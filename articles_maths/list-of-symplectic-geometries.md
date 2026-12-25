@@ -68,7 +68,7 @@ A symmetry of a symplectic manifold with a Hamiltonian function defines a moment
 | Object | The property it has | Introduced in |
 |---|---|---|
 | a Hamiltonian action of a Lie group | an action preserving $\omega$ and admitting a moment map | *Symplectic Geometry*, §Symplectic Reduction |
-| the moment map $\mu : M \to \mathrm{G}^*$ | the map with $d\mu_X = \iota_{X^{\#}}\omega$, encoding the conserved quantities | *Symplectic Geometry*, §Symplectic Reduction |
+| the moment map $\mu : M \to \mathfrak{g}^*$ | the map with $d\mu_X = \iota_{X^{\#}}\omega$, encoding the conserved quantities | *Symplectic Geometry*, §Symplectic Reduction |
 | the fundamental vector field $X^{\#}$ | the field of the infinitesimal action, Hamiltonian with potential $\mu_X$ | *Symplectic Geometry*; *Homogeneous Spaces* |
 | the equivariance of the moment map | the compatibility of $\mu$ with the coadjoint action | *Symplectic Geometry* |
 | the symplectic quotient $M/\!/G = \mu^{-1}(0)/G$ | the reduced symplectic manifold, of dimension $\dim M - 2\dim G$ | *Symplectic Geometry*, §Symplectic Reduction |
@@ -122,7 +122,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 | $T^*Q$, $\varpi = \sum_i p_i\,dq_i$ | Cotangent bundle and tautological form |
 | $X_f$, $\{f,g\}$ | Hamiltonian vector field, Poisson bracket |
 | $(P,\pi)$, Schouten bracket, Casimir | Poisson manifold and its structures |
-| $\mu : M \to \mathrm{G}^*$, $M/\!/G$ | Moment map, symplectic quotient |
+| $\mu : M \to \mathfrak{g}^*$, $M/\!/G$ | Moment map, symplectic quotient |
 | $Sp(2n,K)$, $\mathrm{Sp}(2n,K)$, $J$ | Symplectic group, Lie algebra, matrix of the form |
 | $\operatorname{Lag}(V)$, $\operatorname{Pf}(\Omega)$ | Lagrangian Grassmannian, Pfaffian |
 | $g_J$, $J$ | Compatible metric and almost complex structure |

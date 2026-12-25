@@ -35,7 +35,7 @@ $$
 
 for homogeneous $x,f$ and every $m$, extended bilinearly.
 
-**Theorem.** Let $\mathrm{G}$ be a graded Lie algebra acting on the graded module $M$. Then the adjoint action is a graded action of $\mathrm{G}$ on $M^{\vee}$: $\rho^{\vee}$ is linear, homogeneous of degree zero, and
+**Theorem.** Let $\mathfrak{g}$ be a graded Lie algebra acting on the graded module $M$. Then the adjoint action is a graded action of $\mathfrak{g}$ on $M^{\vee}$: $\rho^{\vee}$ is linear, homogeneous of degree zero, and
 
 $$
 \boxed{\;\rho^{\vee}([x,y])=\rho^{\vee}(x)\rho^{\vee}(y)-(-1)^{|x||y|}\rho^{\vee}(y)\rho^{\vee}(x)\;}
@@ -78,7 +78,7 @@ so that the adjoint action is graded; without the sign $(-1)^{|x||f|}$ in its de
 
 ## Worked Case: The Coadjoint Action
 
-Let $\mathrm{G}$ be a Lie algebra with the trivial grading, $M=\mathrm{G}$ with the adjoint action $\rho=\operatorname{ad}$. The dual $M^{\vee}=\mathrm{G}^{*}$ with the adjoint action is the **coadjoint action**
+Let $\mathfrak{g}$ be a Lie algebra with the trivial grading, $M=\mathfrak{g}$ with the adjoint action $\rho=\operatorname{ad}$. The dual $M^{\vee}=\mathfrak{g}^{*}$ with the adjoint action is the **coadjoint action**
 
 $$
 \boxed{\;\langle\operatorname{ad}^{\vee}(x)f,y\rangle=-\langle f,[x,y]\rangle\;},
@@ -88,7 +88,7 @@ the sign in the general definition becoming the single minus sign of the even ca
 
 For a graded (super) Lie algebra the sign is visible: if $x$ is odd and $f$ is odd, then $|x||f|=1$ and $(\rho^{\vee}(x)f)(m)=+f(x\cdot m)$, whereas for $f$ even the sign is $-$; the two cases are the two values of the Koszul sign, and the graded bracket of the super algebra makes the adjoint action graded, as the theorem requires.
 
-For $\mathrm{G}=\mathrm{sl}(2,K)$ with basis $e,h,f$ and the dual basis $e^{*},h^{*},f^{*}$ defined by $\langle e^{*},e\rangle=1=\langle h^{*},h\rangle=\langle f^{*},f\rangle$, the coadjoint action is $\operatorname{ad}^{\vee}(x)=-\operatorname{ad}_x^{t}$, and the invariant form is the Killing form, which identifies the adjoint and coadjoint modules; the self-duality of the adjoint representation is the statement that this identification is an isomorphism of modules, as in *The Adjoint Representation and the Involution*.
+For $\mathfrak{g}=\mathrm{sl}(2,K)$ with basis $e,h,f$ and the dual basis $e^{*},h^{*},f^{*}$ defined by $\langle e^{*},e\rangle=1=\langle h^{*},h\rangle=\langle f^{*},f\rangle$, the coadjoint action is $\operatorname{ad}^{\vee}(x)=-\operatorname{ad}_x^{t}$, and the invariant form is the Killing form, which identifies the adjoint and coadjoint modules; the self-duality of the adjoint representation is the statement that this identification is an isomorphism of modules, as in *The Adjoint Representation and the Involution*.
 
 
 ## Summary

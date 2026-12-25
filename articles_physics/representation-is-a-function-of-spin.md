@@ -13,7 +13,7 @@ Why it matters. The Standard Model needs the two to be independent. It assigns a
 
 What this article is. The statement, the table, and the three-way comparison. It is the single sentence that the obstructions of three separate articles reduce to: the scalar that cannot be a doublet, the fermion that cannot be chiral, and the vector that matches.
 
-What this article is not. It is not an argument that the framework is wrong. It is a statement of what a framework with this group can and cannot carry, and the record of the one row of the table where the model's need and the algebra's supply coincide.
+What this article is not. It is not an argument that the framework is wrong. It is a statement of what a framework with this group can and cannot carry, and the record of the one row of the table where the model's need and the algebra's supply coincide. The representation theory of the material Lie algebra — the labels $(j,q)$, the characters, the tensor products, the branching and the parity lock — is [The Finite-Dimensional Representations of a Material Lie Algebra](../articles_maths/the-finite-dimensional-representations-of-a-material-lie-algebra.html).
 
 ## The Group and the Carriers
 

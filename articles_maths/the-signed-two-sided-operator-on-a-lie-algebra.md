@@ -13,9 +13,9 @@ The article assumes the Lie algebra and its bracket from *Lie Groups* and *The L
 
 ### The Two Products of the Lie Algebra
 
-**Definition.** Let $\mathrm{G}$ be a Lie algebra over a field $k$ of characteristic different from $2$, and let $\alpha$ be its **grade involution**, the involutive automorphism of the grading $\mathrm{G} = \mathrm{G}^{+}\oplus\mathrm{G}^{-}$ that is $+\mathrm{id}$ on the even part and $-\mathrm{id}$ on the odd part.
+**Definition.** Let $\mathfrak{g}$ be a Lie algebra over a field $k$ of characteristic different from $2$, and let $\alpha$ be its **grade involution**, the involutive automorphism of the grading $\mathfrak{g} = \mathfrak{g}^{+}\oplus\mathfrak{g}^{-}$ that is $+\mathrm{id}$ on the even part and $-\mathrm{id}$ on the odd part.
 
-**Definition.** The **left multiplication** by $a\in\mathrm{G}$ and the **right multiplication** by $b\in\mathrm{G}$ are the endomorphisms
+**Definition.** The **left multiplication** by $a\in\mathfrak{g}$ and the **right multiplication** by $b\in\mathfrak{g}$ are the endomorphisms
 
 $$
 L_a(x) = [a,x], \qquad R_b(x) = [x,b] = -\operatorname{ad}_b(x) ,
@@ -119,19 +119,19 @@ $$
 
 and it is an involution of the algebra exactly when $a+\alpha(a)$ is central.
 
-*Proof.* The square is $\operatorname{Ad}_{\exp a}\alpha\operatorname{Ad}_{\exp a}\alpha = \operatorname{Ad}_{\exp a}\operatorname{Ad}_{\exp\alpha(a)} = \operatorname{Ad}_{\exp(a+\alpha(a))}$, because $\alpha$ commutes with the adjoint action up to the action on the parameter; the inner automorphism of an element is the identity exactly when the element is central in the connected group, which is the condition $[a+\alpha(a),\mathrm{G}] = 0$.
+*Proof.* The square is $\operatorname{Ad}_{\exp a}\alpha\operatorname{Ad}_{\exp a}\alpha = \operatorname{Ad}_{\exp a}\operatorname{Ad}_{\exp\alpha(a)} = \operatorname{Ad}_{\exp(a+\alpha(a))}$, because $\alpha$ commutes with the adjoint action up to the action on the parameter; the inner automorphism of an element is the identity exactly when the element is central in the connected group, which is the condition $[a+\alpha(a),\mathfrak{g}] = 0$.
 
 ### The Relation to the Two-Sided Operator
 
-**Theorem.** In the enveloping algebra $\mathrm{U}(\mathrm{G})$ the signed two-sided operator with the pair of an invertible element $u$ and its inverse $u^{-1}$ is the signed conjugation,
+**Theorem.** In the enveloping algebra $\mathrm{U}(\mathfrak{g})$ the signed two-sided operator with the pair of an invertible element $u$ and its inverse $u^{-1}$ is the signed conjugation,
 
 $$
 \boxed{\;\Sigma^{\alpha}_{u,u^{-1}}(x) = u\,\alpha(x)\,u^{-1} = \rho_u(x)\;} ,
 $$
 
-and on the Lie algebra the restriction of this operator to $\mathrm{G}$ is the signed conjugation by $\exp a$ when $u = \exp a$. Hence the pair of an invertible element and its inverse is the carrying pair of a reflection, and the reflections of the next article are the signed two-sided operators whose carrying pair is inverse.
+and on the Lie algebra the restriction of this operator to $\mathfrak{g}$ is the signed conjugation by $\exp a$ when $u = \exp a$. Hence the pair of an invertible element and its inverse is the carrying pair of a reflection, and the reflections of the next article are the signed two-sided operators whose carrying pair is inverse.
 
-*Proof.* In the enveloping algebra the signed two-sided operator is $\Sigma^{\alpha}_{u,v}(x) = u\alpha(x)v$, and with $v = u^{-1}$ it is $u\alpha(x)u^{-1} = \rho_u$; the group element $\exp a$ acts on $\mathrm{G}$ through the adjoint representation $\operatorname{Ad}_{\exp a} = \exp(\operatorname{ad}_a)$, so the restriction to the algebra is the signed conjugation. The infinitesimal form of the family at $u = e$ is the signed left multiplication, computed in the next article.
+*Proof.* In the enveloping algebra the signed two-sided operator is $\Sigma^{\alpha}_{u,v}(x) = u\alpha(x)v$, and with $v = u^{-1}$ it is $u\alpha(x)u^{-1} = \rho_u$; the group element $\exp a$ acts on $\mathfrak{g}$ through the adjoint representation $\operatorname{Ad}_{\exp a} = \exp(\operatorname{ad}_a)$, so the restriction to the algebra is the signed conjugation. The infinitesimal form of the family at $u = e$ is the signed left multiplication, computed in the next article.
 
 **Corollary.** The signed two-sided operator realises the reflections when the carrying pair is a pair of inverses in the enveloping algebra, and the signed conjugation by $\exp a$ is the case $u = \exp a$; this is why the reflections of the next article are the signed two-sided operators attached to the elements and not to arbitrary pairs.
 
@@ -153,7 +153,7 @@ and it is the composite of two unsigned two-sided operators; the sign therefore 
 
 ### The Abelian Lie Algebra
 
-**Proposition.** If $\mathrm{G}$ is abelian then every two-sided operator is zero, $\Sigma_{a,b} = 0$, since the bracket vanishes; the signed two-sided operator is zero as well and the construction degenerates entirely. The two-sided operator measures the non-commutativity of the algebra, and on a central element either of the two products is the zero operator.
+**Proposition.** If $\mathfrak{g}$ is abelian then every two-sided operator is zero, $\Sigma_{a,b} = 0$, since the bracket vanishes; the signed two-sided operator is zero as well and the construction degenerates entirely. The two-sided operator measures the non-commutativity of the algebra, and on a central element either of the two products is the zero operator.
 
 *Proof.* Immediate from the definition; the bracket of an abelian algebra is zero, and the composite of zero multiplications is zero.
 
@@ -167,11 +167,11 @@ and it is the composite of two unsigned two-sided operators; the sign therefore 
 
 ### The Orthogonal Algebra
 
-Let $\mathrm{G} = \mathrm{so}(3)$ with the basis $E_1,E_2,E_3$ and $[E_i,E_j] = \varepsilon_{ijk}E_k$. The two-sided operator with the pair $(E_1,E_2)$ is $\Sigma_{E_1,E_2}(x) = [E_1,[x,E_2]]$, which on the basis is computed from the structure constants; the operator is a rank-two endomorphism, and it is the Lie-algebraic form of the corresponding matrix two-sided operator. The grade involution is the identity here, and the signed two-sided operator coincides with the unsigned one.
+Let $\mathfrak{g} = \mathrm{so}(3)$ with the basis $E_1,E_2,E_3$ and $[E_i,E_j] = \varepsilon_{ijk}E_k$. The two-sided operator with the pair $(E_1,E_2)$ is $\Sigma_{E_1,E_2}(x) = [E_1,[x,E_2]]$, which on the basis is computed from the structure constants; the operator is a rank-two endomorphism, and it is the Lie-algebraic form of the corresponding matrix two-sided operator. The grade involution is the identity here, and the signed two-sided operator coincides with the unsigned one.
 
 ### The Even-Odd Algebra
 
-Let $\mathrm{G} = \mathrm{G}^{+}\oplus\mathrm{G}^{-}$ with $\mathrm{G}^{+}$ spanned by $H$ and $\mathrm{G}^{-}$ by $E,F$ and the brackets $[H,E] = 2E$, $[H,F] = -2F$, $[E,F] = H$; the grade involution is $\alpha(H) = H$, $\alpha(E) = -E$, $\alpha(F) = -F$. Then the signed two-sided operator with the pair $(H,E)$ is $\Sigma^{\alpha}_{H,E}(x) = [H,[\alpha(x),E]]$, and the sign changes the operator on the odd part, which is the phenomenon of the grading.
+Let $\mathfrak{g} = \mathfrak{g}^{+}\oplus\mathfrak{g}^{-}$ with $\mathfrak{g}^{+}$ spanned by $H$ and $\mathfrak{g}^{-}$ by $E,F$ and the brackets $[H,E] = 2E$, $[H,F] = -2F$, $[E,F] = H$; the grade involution is $\alpha(H) = H$, $\alpha(E) = -E$, $\alpha(F) = -F$. Then the signed two-sided operator with the pair $(H,E)$ is $\Sigma^{\alpha}_{H,E}(x) = [H,[\alpha(x),E]]$, and the sign changes the operator on the odd part, which is the phenomenon of the grading.
 
 ### The Heisenberg Algebra
 

@@ -35,7 +35,7 @@ What "unreachable" means, layer by layer. The three obstructions are Layer-A sta
 
 The read-list article *Non-Abelian Connections in Biquaternionic Form* builds the general non-abelian structure inside $\mathbb{B}$. Its results are established and are used here unchanged.
 
-The vector part of the material sector, $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, closes under the commutator and is $\mathrm{SU}(2)$ in a non-standard normalization,
+The vector part of the material sector, $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, closes under the commutator and is $\mathfrak{su}(2)$ in a non-standard normalization,
 
 $$
 [e_a,e_b] = 2\,\varepsilon_{abc}\,e_c, \qquad a,b,c = 1,2,3,
@@ -67,15 +67,15 @@ What this construction is, for the purposes of this article, is the **general ma
 The available algebra is determined by the algebra, not chosen. The material sector decomposes as a Lie algebra under the commutator,
 
 $$
-\mathbb{B}_{\Phi} \;=\; \mathbb{R}(ie_t) \;\oplus\; \mathrm{SU}(2),
+\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2),
 $$
 
-so the compact algebra present is $\mathrm{U}(1)\oplus\mathrm{SU}(2) = \mathrm{U}(2)$, of real dimension $4$. This is exactly the anti-Hermitian subspace of $\mathbb{B}\cong M_2(\mathbb{C})$: anti-Hermitian $2\times2$ complex matrices *are* the Lie algebra $\mathrm{u}(2)$, and the Cartan decomposition of the real Lie algebra $\mathrm{GL}(2,\mathbb{C})$ is
+so the compact algebra present is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)=\mathfrak{u}(2)$, of real dimension $4$. This is exactly the anti-Hermitian subspace of $\mathbb{B}\cong M_2(\mathbb{C})$: anti-Hermitian $2\times2$ complex matrices *are* the Lie algebra $\mathfrak{u}(2)$, and the Cartan decomposition of the real Lie algebra $\mathfrak{gl}(2,\mathbb{C})$ is
 
-$$\boxed{\;\mathrm{GL}(2,\mathbb{C}) \;=\; \mathrm{U}(2) \;\oplus\; i\,\mathrm{U}(2),
+$$\boxed{\;\mathfrak{gl}(2,\mathbb{C})=\mathfrak{u}(2)\oplus i\,\mathfrak{u}(2),
 \qquad \dim_\mathbb{R} = 4 + 4 = 8\;},$$
 
-with $[\mathrm{U}(2),\mathrm{U}(2)]\subseteq\mathrm{U}(2)$ and $[\mathrm{U}(2),i\mathrm{U}(2)]\subseteq i\mathrm{U}(2)$. The decomposition was checked on a basis of $\mathrm{U}(2)$ and the brackets close as stated. Because every compact subalgebra of a real Lie algebra lies in a maximal compact subalgebra, and the maximal compact subalgebra of $\mathrm{GL}(2,\mathbb{C})$ is $\mathrm{U}(2)$, **any compact algebra that is a subalgebra of $\mathbb{B}$ under the commutator has real dimension at most $4$.**
+with $[\mathfrak{u}(2),\mathfrak{u}(2)]\subseteq\mathfrak{u}(2)$ and $[\mathfrak{u}(2),i\mathfrak{u}(2)]\subseteq i\mathfrak{u}(2)$. The decomposition was checked on a basis of $\mathfrak u(2)$ and the brackets close as stated. Because every compact subalgebra of a real Lie algebra lies in a maximal compact subalgebra, and the maximal compact subalgebra of $\mathfrak{gl}(2,\mathbb{C})$ is $\mathfrak{u}(2)$, **any compact algebra that is a subalgebra of $\mathbb{B}$ under the commutator has real dimension at most $4$.**
 
 The matter side has the matching ceiling. The algebra $\mathbb{B}\cong M_2(\mathbb{C})$ is simple and Artinian, so every module is a direct sum of copies of its unique simple module, which is $\mathbb{C}^2$. Consequently **every $\mathbb{B}$-module has complex dimension divisible by two.** A triplet — a complex three-dimensional internal space for the quark — is not a $\mathbb{B}$-module.
 
@@ -158,18 +158,18 @@ For QCD this means: the *form* of the running and the *sign* of the non-abelian 
 
 ## The Strong Group: Nothing Derives a Three
 
-QCD begins with a group. The strong group is $SU(3)$, its rank-two simple compact algebra $\mathrm{SU}(3)$ has real dimension $8$, and the quarks sit in its complex three-dimensional fundamental representation $\mathbf{3}$ while the gluons sit in the eight-dimensional adjoint. Nothing in the biquaternion series supplies any of this. This section states precisely what is and is not available, and it distinguishes a derivation from a positing.
+QCD begins with a group. The strong group is $SU(3)$, its rank-two simple compact algebra $\mathfrak{su}(3)$ has real dimension $8$, and the quarks sit in its complex three-dimensional fundamental representation $\mathbf{3}$ while the gluons sit in the eight-dimensional adjoint. Nothing in the biquaternion series supplies any of this. This section states precisely what is and is not available, and it distinguishes a derivation from a positing.
 
-What is available. From the preceding section: the compact algebra available in $\mathbb{B}$ is $\mathrm{U}(2)$ at most, of dimension $4$; the unique simple module is $\mathbb{C}^2$; and every $\mathbb{B}$-module has even complex dimension. The tempting identifications of "three" in the framework are all false leads, and it is worth naming them so that they are not mistaken for a route:
+What is available. From the preceding section: the compact algebra available in $\mathbb{B}$ is $\mathfrak u(2)$ at most, of dimension $4$; the unique simple module is $\mathbb{C}^2$; and every $\mathbb{B}$-module has even complex dimension. The tempting identifications of "three" in the framework are all false leads, and it is worth naming them so that they are not mistaken for a route:
 
 - The three quaternion units $\vec e_x,\vec e_y,\vec e_z$. There are three of them, but they span the adjoint of $\mathrm{SU}(2)$ — the spin-one representation — not a complex triplet. $SU(2)$ has no complex three-dimensional representation, and its fundamental is two-dimensional. Counting three basis vectors is not constructing a triplet.
 - The two values, the two sectors, the two summands. These give a $\mathbb{Z}_2$, not a $\mathbb{Z}_3$. The complexification $\mathbb{C}\otimes_\mathbb{R}\mathbb{B}\cong M_2(\mathbb{C})\oplus M_2(\mathbb{C})$ has two simple summands; the field splits into the $L$ and $R$ parts; the sectors are two. Nothing in the corpus produces a triple.
 - The three components of the complement of the light cone. The zero-divisor cone gives a three-part classification of intervals (timelike, spacelike, null) and the complement of the cone has three connected components. A partition of a cone is not a group, and interval type is not an internal quantum number.
-- The dimension count $8 = 8$. Both $\mathbb{B}$ and $\mathrm{SU}(3)$ are eight-real-dimensional, but $\mathbb{B}$'s compact part is $\mathrm{U}(2)$ and its module is two-dimensional. Equality of dimensions is a coincidence of counting, not an embedding.
+- The dimension count $8 = 8$. Both $\mathbb{B}$ and $\mathfrak{su}(3)$ are eight-real-dimensional, but $\mathbb{B}$'s compact part is $\mathfrak u(2)$ and its module is two-dimensional. Equality of dimensions is a coincidence of counting, not an embedding.
 
 What positing would and would not be. One can of course write down a strong group and tensor it on: take the matter field to be $\tilde{Ξ}\otimes c$ with $c\in\mathbb{C}^3$, let $SU(3)$ act on $c$ and $\mathbb{B}$ act on $\tilde{Ξ}$, and build a connection valued in $\mathrm{SU}(3)$ on the group factor. That constructs *a* theory with the strong group, and it is exactly the move through which the corpus already passes once: the chiral-fermion article writes its abelian chiral connection as "a connection valued in the algebra of module endomorphisms", i.e. on an enlarged carrier rather than inside $\mathbb{B}$. But it is an **adjoining of an independent factor**, and adjoining $\mathbb{C}^3$ is not deriving it. The framework fixes neither the dimension three, nor the group $SU(3)$, nor the reason the factor should exist at all. To posit $SU(3)$ and then present the resulting construction as the framework's strong-interaction theory is precisely the fabrication the article must not commit.
 
-The one candidate route, stated as a candidate. If the strong group is to come from the framework rather than be added to it, the construction must be enlarged in a way the algebra *forces*. Two shapes of such an enlargement are conceivable. The first is to let the carrier be the endomorphism algebra of a $\mathbb{B}$-module tensored with an internal space $X$, whose dimension the algebra somehow determines; since the endomorphism algebra of a carrier of complex dimension six contains $\mathrm{SU}(3)$, the group can live there — the question is what fixes $X$. The second is to look for a rank-two compact structure already inside $\mathbb{B}$'s representation theory, for instance in the decomposition of tensor powers or in the complexification, on the chance that an $\mathrm{SU}(3)$ subalgebra of some natural endomorphism algebra appears. Neither of these is a route yet. The first assumes the answer ($X=\mathbb{C}^3$); the second is a search with no known outcome, and the ceiling argument of the preceding section is evidence against it. The honest classification is therefore **no route yet**, with the candidate named so that it can be tried rather than forgotten.
+The one candidate route, stated as a candidate. If the strong group is to come from the framework rather than be added to it, the construction must be enlarged in a way the algebra *forces*. Two shapes of such an enlargement are conceivable. The first is to let the carrier be the endomorphism algebra of a $\mathbb{B}$-module tensored with an internal space $X$, whose dimension the algebra somehow determines; since the endomorphism algebra of a carrier of complex dimension six contains $\mathrm{SU}(3)$, the group can live there — the question is what fixes $X$. The second is to look for a rank-two compact structure already inside $\mathbb{B}$'s representation theory, for instance in the decomposition of tensor powers or in the complexification, on the chance that an $\mathfrak{su}(3)$ subalgebra of some natural endomorphism algebra appears. Neither of these is a route yet. The first assumes the answer ($X=\mathbb{C}^3$); the second is a search with no known outcome, and the ceiling argument of the preceding section is evidence against it. The honest classification is therefore **no route yet**, with the candidate named so that it can be tried rather than forgotten.
 
 What would settle it. A theorem of one of two forms would settle the strong-group question, and either outcome is a result:
 
@@ -242,8 +242,8 @@ The table collects the items of the article and sorts each into the three-way cl
 | Item | Status | Object or computation that would settle it |
 |---|---|---|
 | Non-abelian connection construction: connection, curvature with $[\mathcal{A},\mathcal{A}]$, adjoint law, Bianchi identity, invariant Yang–Mills density | Established | — |
-| Available compact algebra $\mathrm{U}(1)\oplus\mathrm{SU}(2)=\mathrm{U}(2)$, the maximal compact subalgebra of $\mathbb{B}$ | Established | — |
-| No $\mathrm{SU}(3)$ subalgebra and no three-dimensional $\mathbb{B}$-module within the present construction | Established (within the $\mathbb{B}$-valued construction) | A positive internal construction with a principle selecting $N_c=3$, or a no-go covering all $\mathbb{B}$-invariant enlargements |
+| Available compact algebra $\mathfrak{u}(1)\oplus\mathfrak{su}(2)=\mathfrak{u}(2)$, the maximal compact subalgebra of $\mathbb{B}$ | Established | — |
+| No $\mathfrak{su}(3)$ subalgebra and no three-dimensional $\mathbb{B}$-module within the present construction | Established (within the $\mathbb{B}$-valued construction) | A positive internal construction with a principle selecting $N_c=3$, or a no-go covering all $\mathbb{B}$-invariant enlargements |
 | Strong group $SU(3)$ and the count $N_c=3$ | **No route yet** | The two theorems above; positing is not a route |
 | The two values of the field; vector-like centre; mass selection rule $q_L=q_R$ | Established | — |
 | Triplet representation of the quark (internal index, covariant derivative) | Known route, blocked on the carrier | Construct the matter field on the settled carrier and verify covariance |
@@ -270,11 +270,11 @@ Finally, the genre's standing caution applies here in its strongest form. *The E
 
 The finding of this article is that the biquaternion framework reaches the general machinery of a Yang–Mills theory and stops before the strong group.
 
-What is established is recalled: the non-abelian connection construction, with a connection transforming in the adjoint, a curvature containing the commutator term and satisfying the Bianchi identity, and an invariant Yang–Mills density, built on the $\mathrm{SU}(2)$ factor of the material sector; the Lie-algebra decomposition $\mathbb{B}_{\Phi} = \mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$, so that the compact algebra available is $\mathrm{U}(2)$; the two values of the field, a value-odd mass bilinear, and the selection rule $q_L=q_R$; the vector-like character of the centre; and a renormalization-group article that does reach the non-abelian case and reproduces the standard one-loop beta function, $C_2(G)=N$, the QCD coefficient $b_0=11-\tfrac{2}{3}N_f$, and the asymptotic-freedom threshold — as a transcription.
+What is established is recalled: the non-abelian connection construction, with a connection transforming in the adjoint, a curvature containing the commutator term and satisfying the Bianchi identity, and an invariant Yang–Mills density, built on the $\mathfrak{su}(2)$ factor of the material sector; the Lie-algebra decomposition $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2)$, so that the compact algebra available is $\mathfrak{u}(2)$; the two values of the field, a value-odd mass bilinear, and the selection rule $q_L=q_R$; the vector-like character of the centre; and a renormalization-group article that does reach the non-abelian case and reproduces the standard one-loop beta function, $C_2(G)=N$, the QCD coefficient $b_0=11-\tfrac{2}{3}N_f$, and the asymptotic-freedom threshold — as a transcription.
 
 What is not established is everything QCD-specific.
 
-- The strong group. Nothing derives $SU(3)$ or any three-valued internal structure. Within the framework's construction the compact algebra is at most $\mathrm{U}(2)$ of dimension $4$, and every $\mathbb{B}$-module has even complex dimension, so no $\mathrm{SU}(3)$ subalgebra and no triplet are available. Positing $SU(3)$ is not deriving it. No route yet, with the enlarged-carrier construction named as the only candidate.
+- The strong group. Nothing derives $SU(3)$ or any three-valued internal structure. Within the framework's construction the compact algebra is at most $\mathfrak u(2)$ of dimension $4$, and every $\mathbb{B}$-module has even complex dimension, so no $\mathfrak{su}(3)$ subalgebra and no triplet are available. Positing $SU(3)$ is not deriving it. No route yet, with the enlarged-carrier construction named as the only candidate.
 - Confinement. No mechanism has been proposed. The perturbative renormalization group is an ultraviolet result and has no bearing on the infrared area law; there is no Wilson loop, no invariant regulator, no mass gap, and no principle that fixes the representative. No route yet.
 - The chiral-fermion issue. Its connection half does not obstruct the strong group, because it is vector-like; but the quark's representation of the strong group is unbuilt, the axial anomaly has a framework formulation only for a single abelian current with its coefficient quoted, and the framework's mass term, being the linear chiral coupling, breaks the axial charge while leaving fermion number exact.
 - The running coupling. The series has the machinery and reaches the non-abelian case, but the symmetry group, matter content, action, measure, and regulator are all inputs. Known route, blocked on the very objects the other obstacles are missing.
@@ -297,7 +297,7 @@ The two upstream items are a derivation (or a justified fixing) of the internal 
 | $\tilde{Ξ}^{\flat}$ | The algebra's real structure (*Algebra and Element Conventions*); the single-field equation built on it is not the mass |
 | $\tilde Q\tilde Q^{\natural}$ | The central quaternionic-norm invariant; the cutoff is imposed on it |
 | $\mathcal{A}_{\imath}$, $F_{\imath\jmath}$, $\kappa$ | The non-abelian connection, its field strength and the coupling (read list) |
-| $[e_a,e_b]$, $T_a$ | The commutator and the generators of the $\mathrm{SU}(2)$ factor at the material sector (read list) |
+| $[e_a,e_b]$, $T_a$ | The commutator and the generators of the $\mathfrak{su}(2)$ factor at the material sector (read list) |
 | $\beta_g$, $b_0$, $C_2(G)$, $T(r)$ | The one-loop beta function and its coefficients, transcribed (*The Renormalization Group in Biquaternionic Form*) |
 | $c=1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium, and in vacuum |
 | **Standard QCD notation, not framework objects** | |

@@ -9,7 +9,7 @@ The complexified Lorentz algebra has a two-dimensional Cartan subalgebra, four r
 
 This article separates the two questions. The root system is a property of the complex algebra: it is the same for all three forms. The real form is a property of a real slice, and it decides which of the six directions are compact, which is to say which of the two triples are compact and whether the physical group has a light cone at all.
 
-The article assumes *The Six Generators and Their Commutators* for the table and the Killing form, and *The Two Commuting Complex Triples* for the split into two summands. It hands the exponential and the global decomposition to *The Exponential Map from Algebra to Group* and the finite carriers to *The Finite-Dimensional Representations and Their Unitarity Defect*.
+**Scope.** This article treats the Lorentz algebra $\mathfrak{so}(1,3)$ and its complexification, not the material sector of the biquaternion algebra; the Cartan subalgebra, the roots and the real forms of the material sector $\mathbb B_{\Phi}\cong\mathfrak u(2)$ and of a general material Lie algebra are [The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra](../articles_maths/the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html), and the physics companion for the material sector itself is [The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector](the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html). The article assumes *The Six Generators and Their Commutators* for the table and the Killing form, and *The Two Commuting Complex Triples* for the split into two summands. It hands the exponential and the global decomposition to *The Exponential Map from Algebra to Group* and the finite carriers to *The Finite-Dimensional Representations and Their Unitarity Defect*.
 
 ## The Source Table
 
@@ -20,6 +20,7 @@ The article assumes *The Six Generators and Their Commutators* for the table and
 | the real forms and the subgroups of the group of invertibles | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
 | the Cartan involution and the symmetric space | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
 | the anti-Hermitian derivations as $\mathfrak{su}(2)$ | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |
+| the Cartan, root and real-form data of the material sector | [The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra](../articles_maths/the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html); physics companion [The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector](the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html) |
 
 ## The Cartan Subalgebra
 
@@ -312,4 +313,7 @@ The complexified Lorentz algebra has a two-dimensional Cartan subalgebra, four r
 - A. Knapp, *Lie Groups Beyond an Introduction*, 2nd ed., Birkhäuser, 2002 — real forms, conjugations, and the relation between compact and non-compact pictures.
 - R. Gilmore, *Lie Groups, Lie Algebras, and Some of Their Applications*, Wiley, 1974 — the $\mathfrak{so}(4)$, $\mathfrak{so}(1,3)$, $\mathfrak{so}(2,2)$ triad in the physicist's notation.
 - *The Six Generators and Their Commutators* — the table and the Killing form whose inertia separates the forms.
+- [The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra](../articles_maths/the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html) — the material-sector companion in the maths corpus: the Cartan subalgebra, the roots and the real forms reached by associative involutions.
+- [The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector](the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html) — the physics companion: $\mathfrak u(2)$, its rank-two Cartan, the root $A_1$ and the real forms reached by associative involutions.
+- [The Noncompact Material Sectors: Split Directions, Indefinite Forms and the Real Forms of $\mathfrak{gl}_2(\mathbb C)$](the-noncompact-material-sectors-and-their-physical-reading.html) — the noncompact forms, their real ranks and the boosts and dilations.
 - *The Exponential Map from Algebra to Group* — the group-level consequences of compactness and its absence.

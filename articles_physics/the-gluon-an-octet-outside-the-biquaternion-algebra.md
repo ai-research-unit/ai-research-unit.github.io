@@ -11,21 +11,21 @@ The gluon is the connection of the strong interaction: massless, electrically ne
 
 The result is a boundary, and it is sharp. The algebra $\mathbb{B}\cong M_2(\mathbb{C})$ is eight-dimensional over the reals, so the number eight is not by itself the obstruction; the obstruction is that the **compact** Lie structure inside the algebra is four-dimensional. The maximal compact subalgebra of $\mathbb{B}$ under the commutator is
 $$
-\mathrm{U}(2)=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2),
+\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2),
 \qquad
-\dim_\mathbb{R}\mathrm{U}(2)=4 ,
+\dim_\mathbb{R}\mathfrak{u}(2)=4 ,
 $$
 whereas the compact algebra of the strong group is
 $$
-\mathrm{SU}(3),
+\mathfrak{su}(3),
 \qquad
-\dim_\mathbb{R}\mathrm{SU}(3)=8 ,
+\dim_\mathbb{R}\mathfrak{su}(3)=8 ,
 $$
 and there is no eight-dimensional compact subalgebra to be found. The algebra therefore reaches $SU(2)\times \mathrm{U}(1)$ and not $SU(3)$; the Standard Model's symmetry group has the factors $SU(3)\times SU(2)\times \mathrm{U}(1)$, and the framework reaches the last two and not the first. The gluon's **free kinematics**, by contrast, is reached completely: a single gluon, with its index fixed, is a massless spin-one field, and the framework's material vector carries it exactly as it carries the photon. What is outside the algebra is the **triplet multiplet** — the triplet of lines and the octet of gluons — not the free propagation of one of them.
 
 The article is organised as follows. A first section transcribes the gluon's standard field theory: the eight fields, the field strength, the self-couplings, the invariant tensors, asymptotic freedom and confinement. A second section states what the framework reaches, namely the free kinematics of a single constituent. A third section establishes the obstructions, one at a time: the dimension of the compact algebra, the dimension of the modules, the symmetric invariant tensor, and the failure of the octonion route through non-associativity. A fourth section records the enlarged carrier in which the octet can be embedded and identifies the price — the index becomes external data. A fifth section places the result as the ceiling of the category and points to the informational interpretation of confinement.
 
-We use the conventions of the companion articles: the algebra, the invertibles, the sectors, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Frame and Metric Conventions* and *Operator and Calculus Conventions*, and none is restated here. The compact factor is $\mathrm{U}(2)=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$ with $\mathrm{SU}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, $[e_a,e_b]=2\sum_c\varepsilon_{abc}e_c$ and $T_a=\tfrac12 e_a$; the covariant derivative is $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$ with $\kappa=2\pi q$, and the non-abelian curvature is $F_{\imath\jmath}=\partial\mathcal{A}_{\jmath}/\partial R_{\imath}-\partial\mathcal{A}_{\imath}/\partial R_{\jmath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, from the companion articles. Every framework formula carries $\kappa=2\pi q$ explicitly, and the units are the original Planck ones, $c=1$ and $h=1$; in the strong-interaction formulae $g_s$ denotes the standard QCD coupling and the standard symbols $f_{abc},d_{abc}$ the $\mathrm{SU}(3)$ invariant tensors; the framework's coupling is $\kappa$ where it appears in the algebra's expressions. Matrix traces on the group factor are written $\mathrm{Tr}$, distinct from the informational pairing formula of *Norm and Pairing Conventions*.
+We use the conventions of the companion articles: the algebra, the invertibles, the sectors, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Frame and Metric Conventions* and *Operator and Calculus Conventions*, and none is restated here. The compact factor is $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ with $\mathfrak{su}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, $[e_a,e_b]=2\sum_c\varepsilon_{abc}e_c$ and $T_a=\tfrac12 e_a$; the covariant derivative is $D_{\imath}=\partial/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}$ with $\kappa=2\pi q$, and the non-abelian curvature is $F_{\imath\jmath}=\partial\mathcal{A}_{\jmath}/\partial R_{\imath}-\partial\mathcal{A}_{\imath}/\partial R_{\jmath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$, from the companion articles. Every framework formula carries $\kappa=2\pi q$ explicitly, and the units are the original Planck ones, $c=1$ and $h=1$; in the strong-interaction formulae $g_s$ denotes the standard QCD coupling and the standard symbols $f_{abc},d_{abc}$ the $\mathrm{SU}(3)$ invariant tensors; the framework's coupling is $\kappa$ where it appears in the algebra's expressions. Matrix traces on the group factor are written $\mathrm{Tr}$, distinct from the informational pairing formula of *Norm and Pairing Conventions*.
 
 - Companion article *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators*, for the general theorem of which this article is the gluon case.
 - Companion article *Quantum Chromodynamics as the Residual of $\mathrm{SU}(4)$: The $\mathrm{SU}(3)$ Wall, Restated*, for the placement of the strong sector in the framework and the list of open problems.
@@ -141,17 +141,17 @@ $$
 $$
 and the maximal compact subalgebra of $\mathbb{B}$ under the commutator is
 $$
-\mathrm{U}(2)=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2),
+\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2),
 \qquad
-\dim_\mathbb{R}\mathrm{U}(2)=4 ,
+\dim_\mathbb{R}\mathfrak{u}(2)=4 ,
 $$
-the compact real form of the complex algebra $\mathrm{GL}(2,\mathbb{C})$, whose Cartan decomposition is $\mathrm{GL}(2,\mathbb{C})=\mathrm{U}(2)\oplus i\,\mathrm{U}(2)$ with both factors of real dimension four. The strong algebra is compact of dimension eight,
+the compact real form of the complex algebra $\mathfrak{gl}(2,\mathbb{C})$, whose Cartan decomposition is $\mathfrak{gl}(2,\mathbb{C})=\mathfrak{u}(2)\oplus i\,\mathfrak{u}(2)$ with both factors of real dimension four. The strong algebra is compact of dimension eight,
 $$
-\boxed{\;\dim_\mathbb{R}\mathrm{SU}(3)=8\;},
+\boxed{\;\dim_\mathbb{R}\mathfrak{su}(3)=8\;},
 $$
-and a compact Lie algebra of dimension eight cannot embed in a compact Lie algebra of dimension four. The same count is visible in the group: the compact group the algebra's structure generates is $\mathrm{U}(2)$, of real dimension four, and $SU(3)$ has real dimension eight. The number eight that suggests an embedding is the real dimension of $\mathbb{B}$, not the dimension of its compact part; the compact part is half the algebra, and the half is $\mathrm{U}(2)$.
+and a compact Lie algebra of dimension eight cannot embed in a compact Lie algebra of dimension four. The same count is visible in the group: the compact group the algebra's structure generates is $\mathrm{U}(2)$, of real dimension four, and $SU(3)$ has real dimension eight. The number eight that suggests an embedding is the real dimension of $\mathbb{B}$, not the dimension of its compact part; the compact part is half the algebra, and the half is $\mathfrak u(2)$.
 
-It is worth stating why the estimate "eight equals eight, so try to embed" fails even before the modules are examined. An algebra is realized as a subalgebra of $\mathbb{B}$ under the commutator, so an eight-dimensional one would be all of $\mathbb{B}$; but $\mathbb{B}\cong\mathrm{GL}(2,\mathbb{C})$ is not a compact algebra, its maximal compact subalgebra being the four-dimensional $\mathrm{U}(2)$, and an algebra must be compact, because a non-compact redundant direction generates negative-norm states. Every compact subalgebra lies in a maximal compact one, so the compact subalgebras of $\mathbb{B}$ have real dimension at most four, while $\dim_\mathbb{R}\mathrm{SU}(3)=8$. The coincidence of the two numbers eight is the real dimension of $\mathbb{B}$, which is not the size of its compact part. The algebra's symmetry group is therefore $\mathrm{U}(2)$, the electroweak factor and not the group factor.
+It is worth stating why the estimate "eight equals eight, so try to embed" fails even before the modules are examined. An algebra is realized as a subalgebra of $\mathbb{B}$ under the commutator, so an eight-dimensional one would be all of $\mathbb{B}$; but $\mathbb{B}\cong\mathfrak{gl}(2,\mathbb{C})$ is not a compact algebra, its maximal compact subalgebra being the four-dimensional $\mathfrak u(2)$, and an algebra must be compact, because a non-compact redundant direction generates negative-norm states. Every compact subalgebra lies in a maximal compact one, so the compact subalgebras of $\mathbb{B}$ have real dimension at most four, while $\dim_\mathbb{R}\mathfrak{su}(3)=8$. The coincidence of the two numbers eight is the real dimension of $\mathbb{B}$, which is not the size of its compact part. The algebra's symmetry group is therefore $\mathrm{U}(2)$, the electroweak factor and not the group factor.
 
 ### The Dimension of the Modules
 
@@ -185,7 +185,7 @@ G_2\supset SU(3),
 $$
 and the imaginary octonions decompose under that $SU(3)$ as $\mathbb{R}\oplus\mathbb{C}^3$ over the reals, which is seven real dimensions, the complexification being the $\mathrm{SU}(3)$ decomposition $\mathbf{1}\oplus\mathbf{3}\oplus\bar{\mathbf{3}}$ — so that an $SU(3)$ structure carrying a triplet is present. Concretely, $SU(3)$ is the subgroup of $G_2$ that fixes one imaginary unit, and the remaining six span the $\mathbb{C}^3$; the multiplication of the seven units is encoded in the Fano plane. This is the standard relationship of the normed division algebras, and it is the reason the octet is tantalizingly close: the next division algebra after $\mathbb{H}$ does contain the strong group $SU(3)$.
 
-The price is associativity. The octonions are **non-associative**,
+The algebraic statement that survives the failure of the Lie identity is the Malcev algebra: the commutator of an alternative algebra is Malcev, and the octonion commutator is the standard non-Lie example; the computation of the nonzero Jacobiator $-12e_7$ for the standard Fano basis is in [The Commutator Malcev Algebra of an Alternative Algebra](../articles_maths/the-commutator-malcev-algebra-of-an-alternative-algebra.html). The price is associativity. The octonions are **non-associative**,
 $$
 (xy)z\neq x(yz)
 \qquad\text{in general},
@@ -226,7 +226,7 @@ a traceless anti-Hermitian $3\times3$ complex matrix, that is, an element of $\m
 
 The gluon is the boundary of this subcategory, and the boundary is algebraic. The framework's sector is
 $$
-\mathrm{U}(2)=\mathrm{U}(1)\oplus\mathrm{SU}(2)
+\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)
 \qquad\text{and}\qquad
 \mathrm{U}(2)\cong\big(SU(2)\times \mathrm{U}(1)\big)/\mathbb{Z}_2 ,
 $$
@@ -240,7 +240,7 @@ The interpretation of the strong-sector results is not this article's. Confineme
 
 ## What the Algebra Supplies and What It Imports
 
-**Supplied by the algebra, and recomputed here.** The free kinematics of a fixed gluon, as a massless material vector with the self-dual/anti-self-dual helicity split and the field-strength invariants of the companion articles. The form of the non-abelian self-couplings, as the expansion of the commutator with structure constants $f_{abc}=2\varepsilon_{abc}$ of the compact factor. The obstruction: the maximal compact subalgebra of $\mathbb{B}$ is $\mathrm{U}(2)$ of real dimension four, computed from $\mathbb{B}=\mathrm{U}(2)\oplus i\mathrm{U}(2)$ and from $\mathbb{B}_{\Phi}=\mathrm{span}_\mathbb{R}\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$, against $\dim_\mathbb{R}\mathrm{SU}(3)=8$; the module dimension, every $\mathbb{B}$-module being a sum of copies of $\mathbb{C}^2$ and hence even-dimensional over $\mathbb{C}$; the vanishing of the symmetric invariant, $\{T_a,T_b\}=-\tfrac12\delta_{ab}e_t$ and hence $d_{abc}=0$ for the compact factor; and the non-associativity of the octonions, which removes the Jacobi identity on which the curvature and the Bianchi identity depend.
+**Supplied by the algebra, and recomputed here.** The free kinematics of a fixed gluon, as a massless material vector with the self-dual/anti-self-dual helicity split and the field-strength invariants of the companion articles. The form of the non-abelian self-couplings, as the expansion of the commutator with structure constants $f_{abc}=2\varepsilon_{abc}$ of the compact factor. The obstruction: the maximal compact subalgebra of $\mathbb{B}$ is $\mathfrak u(2)$ of real dimension four, computed from $\mathbb{B}=\mathfrak u(2)\oplus i\mathfrak u(2)$ and from $\mathbb{B}_{\Phi}=\mathrm{span}_\mathbb{R}\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$, against $\dim_\mathbb{R}\mathfrak{su}(3)=8$; the module dimension, every $\mathbb{B}$-module being a sum of copies of $\mathbb{C}^2$ and hence even-dimensional over $\mathbb{C}$; the vanishing of the symmetric invariant, $\{T_a,T_b\}=-\tfrac12\delta_{ab}e_t$ and hence $d_{abc}=0$ for the compact factor; and the non-associativity of the octonions, which removes the Jacobi identity on which the curvature and the Bianchi identity depend.
 
 **Imported, and left visible.** The group $SU(3)$ and its adjoint octet; the Gell-Mann matrices, the tensors $f_{abc}$ and $d_{abc}$ and their values; the triplet of the quarks; the QCD action, the self-couplings and the beta function; asymptotic freedom and confinement; the enlarged-carrier embedding $SU(3)\subset \mathrm{U}(3)\subset \mathrm{U}(4)$ of $M_4(\mathbb{C})$; and the explicit closed forms of the embedded $\mathrm{SU}(3)$ elements in biquaternion parameters, which write $\mathcal{A}_{\imath}$ and the finite local transformations out but do not put them in $\mathbb{B}$. The algebra supplies the ceiling and the free kinematics; the triplet data are standard and external.
 
@@ -262,9 +262,9 @@ The framework does not reach the **octet**, and the failure has an algebraic roo
 $$
 \dim_\mathbb{R}\mathbb{B}=8,
 \qquad
-\dim_\mathbb{R}\mathrm{U}(2)=4=\dim_\mathbb{R}\mathbb{B}_{\Phi},
+\dim_\mathbb{R}\mathfrak{u}(2)=4=\dim_\mathbb{R}\mathbb{B}_{\Phi},
 \qquad
-\dim_\mathbb{R}\mathrm{SU}(3)=8,
+\dim_\mathbb{R}\mathfrak{su}(3)=8,
 $$
 so the compact part of the algebra is four-dimensional and cannot contain the eight-dimensional compact strong algebra. The module count reinforces the matter side: every $\mathbb{B}$-module is a sum of copies of $\mathbb{C}^2$ and has even complex dimension, whereas the triplet is three-dimensional; the octet's dimension eight is even, so this argument constrains the triplet and not the gluon. The invariant tensors are the third obstruction: the compact factor's symmetric invariant vanishes, $\{T_a,T_b\}=-\tfrac12\delta_{ab}e_t$ and $d_{abc}=0$, whereas $SU(3)$ has the nonzero symmetric tensor $d_{abc}$ with the components listed above, recomputed from the Gell-Mann matrices together with $f_{abc}$ and the Casimirs $C_2(\text{adj})=3$, $C_2(\text{fund})=\frac43$, $T(\text{fund})=\frac12$.
 
@@ -279,10 +279,10 @@ The one structure that carries the octet is the octonion algebra: $\dim_\mathbb{
 | $i$ | Central scalar imaginary |
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{B}_{\Phi}=\mathrm{span}_\mathbb{R}\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$ | Compact part of the algebra; real dimension 4 |
-| $\mathrm{U}(2)=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$ | Maximal compact subalgebra; real dimension 4 |
-| $\mathrm{SU}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, $[e_a,e_b]=2\sum_c\varepsilon_{abc}e_c$ | Compact factor and its structure constants |
+| $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ | Maximal compact subalgebra; real dimension 4 |
+| $\mathfrak{su}(2)=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, $[e_a,e_b]=2\sum_c\varepsilon_{abc}e_c$ | Compact factor and its structure constants |
 | $f_{abc}=2\varepsilon_{abc}$, $\{T_a,T_b\}=-\tfrac12\delta_{ab}e_t$ | Antisymmetric invariant of the compact factor, in the unnormalized basis $e_a$; vanishing symmetric invariant $d_{abc}=0$ |
-| $\mathrm{SU}(3)$, $\dim_\mathbb{R}\mathrm{SU}(3)=8$ | The strong algebra; not reachable from the compact part |
+| $\mathrm{SU}(3)$, $\dim_\mathbb{R}\mathfrak{su}(3)=8$ | The strong algebra; not reachable from the compact part |
 | $G_{\imath a}$ $(a=1,\dots,8)$ | Gluon fields; adjoint octet |
 | $G_{\imath\jmath a}=\frac{\partial}{\partial R_{\imath}}G_{\jmath a}-\frac{\partial}{\partial R_{\jmath}}G_{\imath a}+g_s\sum_{b,c}f_{abc}G_{\imath b}G_{\jmath c}$ | Gluon field strength; a triplet component, no tilde |
 | $[\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}]=2i\sum_c f_{abc}\digamma_{\mathrm{gmn},c}$, $\{\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}\}=\tfrac43\delta_{ab}I+2\sum_c d_{abc}\digamma_{\mathrm{gmn},c}$ | Gell-Mann tensors |

@@ -13,21 +13,21 @@ The article assumes the Lie group, its Lie algebra and the adjoint representatio
 
 ### The Coadjoint Representation
 
-**Definition.** Let $\mathrm{G}$ be the Lie algebra of $G$ and $\mathrm{G}^{*}$ its dual. The **coadjoint representation** is the action
+**Definition.** Let $\mathfrak{g}$ be the Lie algebra of $G$ and $\mathfrak{g}^{*}$ its dual. The **coadjoint representation** is the action
 
 $$
-\operatorname{Ad}^{*} : G \longrightarrow \mathrm{GL}(\mathrm{G}^{*}), \qquad \langle \operatorname{Ad}^{*}_g\zeta, X\rangle = \langle \zeta, \operatorname{Ad}_{g^{-1}}X\rangle ,
+\operatorname{Ad}^{*} : G \longrightarrow \mathrm{GL}(\mathfrak{g}^{*}), \qquad \langle \operatorname{Ad}^{*}_g\zeta, X\rangle = \langle \zeta, \operatorname{Ad}_{g^{-1}}X\rangle ,
 $$
 
 and its orbits are the **coadjoint orbits** $\mathcal{O}_\zeta = \{\operatorname{Ad}^{*}_g\zeta : g\in G\}$; the orbit is the **coadjoint orbit through** $\zeta$.
 
-**Proposition.** The coadjoint orbits are the orbits of a smooth action on the vector space $\mathrm{G}^{*}$, each is a homogeneous space $G/G_\zeta$ with $G_\zeta$ the stabiliser, and the dimension of $\mathcal{O}_\zeta$ is $\dim\mathrm{G} - \dim\mathrm{G}_\zeta$. The differential of the coadjoint action is the coadjoint representation of the Lie algebra, $\operatorname{ad}^{*}_X\zeta = -\zeta\circ\operatorname{ad}_X$.
+**Proposition.** The coadjoint orbits are the orbits of a smooth action on the vector space $\mathfrak{g}^{*}$, each is a homogeneous space $G/G_\zeta$ with $G_\zeta$ the stabiliser, and the dimension of $\mathcal{O}_\zeta$ is $\dim\mathfrak{g} - \dim\mathfrak{g}_\zeta$. The differential of the coadjoint action is the coadjoint representation of the Lie algebra, $\operatorname{ad}^{*}_X\zeta = -\zeta\circ\operatorname{ad}_X$.
 
 *Proof.* The coadjoint action is the dual of the adjoint action, so its orbits are the orbits of a smooth action; the orbit is the quotient by the stabiliser and its dimension is the codimension of the stabiliser; the differential is the dual of $\operatorname{ad}_X$, with the sign from the inverse in the definition.
 
 ### The Symplectic Structure
 
-**Theorem (Kirillov--Kostant--Souriau).** Every coadjoint orbit $\mathcal{O}\subset\mathrm{G}^{*}$ carries a canonical $G$-invariant symplectic form $\omega$, the **KKS form**, defined at $\zeta\in\mathcal{O}$ by
+**Theorem (Kirillov--Kostant--Souriau).** Every coadjoint orbit $\mathcal{O}\subset\mathfrak{g}^{*}$ carries a canonical $G$-invariant symplectic form $\omega$, the **KKS form**, defined at $\zeta\in\mathcal{O}$ by
 
 $$
 \boxed{\;\omega_\zeta(\operatorname{ad}^{*}_X\zeta, \operatorname{ad}^{*}_Y\zeta) = \langle \zeta, [X,Y]\rangle\;} ,
@@ -35,9 +35,9 @@ $$
 
 and the form is non-degenerate because its kernel is the annihilator of the stabiliser, which is the tangent space of the orbit.
 
-*Proof.* The formula is well defined because the right side depends only on the images of $X$ and $Y$ in $\mathrm{G}/\mathfrak{g}_\zeta$, and it is alternating and bilinear; the closedness is the Jacobi identity, and the non-degeneracy is the vanishing of the annihilator of the stabiliser. The manifold theory of the symplectic form is Part IV, and the present article uses the form only through the associated moment map and the polarisations.
+*Proof.* The formula is well defined because the right side depends only on the images of $X$ and $Y$ in $\mathfrak{g}/\mathfrak{g}_\zeta$, and it is alternating and bilinear; the closedness is the Jacobi identity, and the non-degeneracy is the vanishing of the annihilator of the stabiliser. The manifold theory of the symplectic form is Part IV, and the present article uses the form only through the associated moment map and the polarisations.
 
-**Corollary (the moment map).** The inclusion $\mathcal{O}\hookrightarrow\mathrm{G}^{*}$ is a moment map for the coadjoint action, the orbit is the set of the coadjoint translates of a point, and the Casimir elements of the enveloping algebra are constant on each orbit; hence the invariants of the orbit are the invariants of the representation attached to it.
+**Corollary (the moment map).** The inclusion $\mathcal{O}\hookrightarrow\mathfrak{g}^{*}$ is a moment map for the coadjoint action, the orbit is the set of the coadjoint translates of a point, and the Casimir elements of the enveloping algebra are constant on each orbit; hence the invariants of the orbit are the invariants of the representation attached to it.
 
 *Proof.* The moment map property is the defining identity $\langle \mu(\zeta),X\rangle = \langle\zeta,X\rangle$ with the coadjoint action, which the inclusion satisfies; the constancy of an invariant polynomial on an orbit is the invariance of the polynomial under the coadjoint action.
 
@@ -45,15 +45,15 @@ and the form is non-degenerate because its kernel is the annihilator of the stab
 
 ### The Polarisation
 
-**Definition.** Let $\zeta\in\mathrm{G}^{*}$ and let $\mathfrak{g}_\zeta$ be its stabiliser. A **polarisation** of $\zeta$ is a subalgebra $\mathfrak{p}\subseteq\mathrm{G}$ that is maximal among the isotropic subalgebras for the alternating form $B_\zeta(X,Y) = \langle\zeta,[X,Y]\rangle$ and contains $\mathfrak{g}_\zeta$; it is **real** when it is a real subalgebra, and there always exists a complex polarisation for the complexification.
+**Definition.** Let $\zeta\in\mathfrak{g}^{*}$ and let $\mathfrak{g}_\zeta$ be its stabiliser. A **polarisation** of $\zeta$ is a subalgebra $\mathfrak{p}\subseteq\mathfrak{g}$ that is maximal among the isotropic subalgebras for the alternating form $B_\zeta(X,Y) = \langle\zeta,[X,Y]\rangle$ and contains $\mathfrak{g}_\zeta$; it is **real** when it is a real subalgebra, and there always exists a complex polarisation for the complexification.
 
-**Proposition.** A polarisation $\mathfrak{p}$ of $\zeta$ is a subalgebra with $\langle\zeta,[\mathfrak{p},\mathfrak{p}]\rangle = 0$, so the linear functional $\chi_\zeta(X) = 2\pi i\langle\zeta,X\rangle$ is a character of the group $P$ with algebra $\mathfrak{p}$; the dimension of $\mathfrak{p}$ satisfies $\dim\mathfrak{p} = \frac12(\dim\mathrm{G}+\dim\mathfrak{g}_\zeta)$.
+**Proposition.** A polarisation $\mathfrak{p}$ of $\zeta$ is a subalgebra with $\langle\zeta,[\mathfrak{p},\mathfrak{p}]\rangle = 0$, so the linear functional $\chi_\zeta(X) = 2\pi i\langle\zeta,X\rangle$ is a character of the group $P$ with algebra $\mathfrak{p}$; the dimension of $\mathfrak{p}$ satisfies $\dim\mathfrak{p} = \frac12(\dim\mathfrak{g}+\dim\mathfrak{g}_\zeta)$.
 
 *Proof.* The isotropy is the vanishing of the form on $\mathfrak{p}$; hence $\chi_\zeta$ is multiplicative on $P$ because the commutator of two elements of $\mathfrak{p}$ lies in the kernel of $\zeta$; the dimension formula is the maximality of the isotropic subspace and the inclusion of the stabiliser.
 
 ### The Corresponding Representation
 
-**Theorem (Kirillov).** Let $G$ be a connected simply connected nilpotent Lie group, let $\zeta\in\mathrm{G}^{*}$, and let $\mathfrak{p}$ be a real polarisation of $\zeta$. Then the induced representation
+**Theorem (Kirillov).** Let $G$ be a connected simply connected nilpotent Lie group, let $\zeta\in\mathfrak{g}^{*}$, and let $\mathfrak{p}$ be a real polarisation of $\zeta$. Then the induced representation
 
 $$
 \boxed{\;\pi_\zeta = \operatorname{Ind}_P^G\chi_\zeta\;}
@@ -63,7 +63,7 @@ is irreducible, its equivalence class depends only on the orbit $\mathcal{O}_\ze
 
 *Proof (sketch).* The irreducibility is proved by computing the commutant with the theory of the induced representations and the nilpotency, which makes the orbit method exact; the independence of the polarisation is the theorem that two polarisations of the same functional give equivalent representations; the surjectivity and the injectivity of the assignment are the Kirillov orbit bijection. The complete proof is in the references.
 
-**Theorem (the character formula).** For $G$ nilpotent and $f\in C_c^\infty(G)$ with Fourier transform $(\mathcal F f)(\zeta) = \int_{\mathrm{G}}f(X)\exp(-2\pi i\langle\zeta,X\rangle)\,dX$ on the algebra,
+**Theorem (the character formula).** For $G$ nilpotent and $f\in C_c^\infty(G)$ with Fourier transform $(\mathcal F f)(\zeta) = \int_{\mathfrak{g}}f(X)\exp(-2\pi i\langle\zeta,X\rangle)\,dX$ on the algebra,
 
 $$
 \operatorname{tr}\pi_\zeta(f) = \int_{\mathcal{O}_\zeta}(\mathcal F f)(\eta)\,\frac{d\beta(\eta)}{(2\pi)^{n}} ,
@@ -85,7 +85,7 @@ where $\beta$ is the Liouville measure of the symplectic form on the orbit and $
 
 **Theorem (Borel--Weil).** For a compact connected Lie group $G$ the irreducible representations are in bijection with the integral coadjoint orbits of maximal dimension, by the assignment of the highest weight $\lambda$ to the orbit $\mathcal{O}_\lambda$ through $\lambda$; the representation is realised on the space of holomorphic sections of a line bundle over the orbit, the **Borel--Weil realisation**, and the character is given by the Weyl character formula as the integral over the orbit.
 
-*Proof (statement).* The integral orbits are the orbits of the coadjoint action passing through an integral element of $\mathrm{G}^{*}$, and they are the maximal-dimensional orbits; the Borel--Weil realisation is the induction in the holomorphic category from a Borel subgroup, and its identification with the highest weight representation is the Borel--Weil theorem. The detailed proof is in the references, and the compact representation theory is also in *Unitary Representations of a Lie Group*.
+*Proof (statement).* The integral orbits are the orbits of the coadjoint action passing through an integral element of $\mathfrak{g}^{*}$, and they are the maximal-dimensional orbits; the Borel--Weil realisation is the induction in the holomorphic category from a Borel subgroup, and its identification with the highest weight representation is the Borel--Weil theorem. The detailed proof is in the references, and the compact representation theory is also in *Unitary Representations of a Lie Group*.
 
 ### The General Case and the Obstructions
 
@@ -97,19 +97,19 @@ where $\beta$ is the Liouville measure of the symplectic form on the orbit and $
 
 ### The Moment Map
 
-**Theorem.** Let $\mathcal{O}_\zeta\subseteq\mathrm{G}^{*}$ be a coadjoint orbit with the KKS form $\omega_\zeta$. The inclusion $\mathcal{O}_\zeta\hookrightarrow\mathrm{G}^{*}$ is equivariant for the coadjoint action and is a **moment map**: for every $X\in\mathrm{G}$ the function $\mu_X(\eta) = \langle\eta,X\rangle$ on the orbit has Hamiltonian vector field the fundamental vector field of $X$, that is
+**Theorem.** Let $\mathcal{O}_\zeta\subseteq\mathfrak{g}^{*}$ be a coadjoint orbit with the KKS form $\omega_\zeta$. The inclusion $\mathcal{O}_\zeta\hookrightarrow\mathfrak{g}^{*}$ is equivariant for the coadjoint action and is a **moment map**: for every $X\in\mathfrak{g}$ the function $\mu_X(\eta) = \langle\eta,X\rangle$ on the orbit has Hamiltonian vector field the fundamental vector field of $X$, that is
 
 $$
 d\mu_X = \omega_\zeta(X_{\mathcal{O}},\cdot) , \qquad X_{\mathcal{O}}(\eta) = -\operatorname{ad}^{*}_{X}\eta ,
 $$
 
-so the orbit is a homogeneous Hamiltonian $\mathrm{G}$-space, and the moment map is unique up to the addition of a constant on the central directions.
+so the orbit is a homogeneous Hamiltonian $\mathfrak{g}$-space, and the moment map is unique up to the addition of a constant on the central directions.
 
 *Proof.* The derivative of $\mu_X$ at $\eta$ in the direction $Y_{\mathcal{O}}(\eta) = -\operatorname{ad}^{*}_{Y}\eta$ is $\langle-\operatorname{ad}^{*}_{Y}\eta,X\rangle = \langle\eta,[Y,X]\rangle$, which is $\omega_\zeta(Y_{\mathcal{O}},X_{\mathcal{O}})$ by the definition of the KKS form; the identification of the Hamiltonian field follows, and the equivariance is the invariance of the form.
 
 ### The Convexity Theorem
 
-**Theorem (Kostant).** Let $G$ be compact and connected, let $\mathrm{T}\subseteq\mathrm{G}$ be a Cartan subalgebra and let $W$ be the Weyl group. For a coadjoint orbit $\mathcal{O}_\lambda$ the projection onto the dual of the Cartan subalgebra is the convex hull of the Weyl-group orbit of $\lambda$,
+**Theorem (Kostant).** Let $G$ be compact and connected, let $\mathrm{T}\subseteq\mathfrak{g}$ be a Cartan subalgebra and let $W$ be the Weyl group. For a coadjoint orbit $\mathcal{O}_\lambda$ the projection onto the dual of the Cartan subalgebra is the convex hull of the Weyl-group orbit of $\lambda$,
 
 $$
 \boxed{\;\operatorname{pr}_{\mathrm{T}^{*}}(\mathcal{O}_\lambda) = \operatorname{conv}\bigl(W\cdot\lambda\bigr)\;} ,
@@ -149,7 +149,7 @@ The **coadjoint action** of a Lie group on the dual of its Lie algebra has orbit
 
 | Symbol | Meaning |
 |---|---|
-| $\operatorname{Ad}^{*}_g\zeta$ | the coadjoint action on $\mathrm{G}^{*}$ |
+| $\operatorname{Ad}^{*}_g\zeta$ | the coadjoint action on $\mathfrak{g}^{*}$ |
 | $\mathcal{O}_\zeta$ | the coadjoint orbit through $\zeta$ |
 | $G_\zeta$, $\mathfrak{g}_\zeta$ | the stabiliser of $\zeta$ in the group and in the algebra |
 | $\omega_\zeta$ | the KKS symplectic form on the orbit |

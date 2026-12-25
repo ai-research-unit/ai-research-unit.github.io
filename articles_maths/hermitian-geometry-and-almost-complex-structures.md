@@ -233,7 +233,7 @@ which is a matrix of $(1,1)$-forms.
 
 **Example (the six-sphere).** On $S^6$ with the octonionic almost complex structure the round metric is nearly Kähler: the tensor $\nabla J$ is antisymmetric and nonzero, so $\nabla J \neq 0$ and the structure is not Kähler; its fundamental form satisfies $d\Omega \neq 0$. Since $S^6$ has no complex structure as far as is known, this is the most important example of a nearly Kähler structure that is not Hermitian.
 
-**Example (homogeneous Hermitian manifolds).** If $G$ is a Lie group and $H$ a closed subgroup with a $G$-invariant almost complex structure on $G/H$ and a $G$-invariant metric, the reduction to a Hermitian structure is a question about the isotropy representation and the Lie algebra of $\mathrm{G}$; a flag manifold $G/T$ of a compact Lie group carries an invariant complex structure, and every invariant metric is Hermitian for it. The Lie-theoretic input is that of *Lie Groups* and its companions; the classical groups supply the projective spaces, the Grassmannians and the quadrics.
+**Example (homogeneous Hermitian manifolds).** If $G$ is a Lie group and $H$ a closed subgroup with a $G$-invariant almost complex structure on $G/H$ and a $G$-invariant metric, the reduction to a Hermitian structure is a question about the isotropy representation and the Lie algebra $\mathfrak{g}$ of $G$; a flag manifold $G/T$ of a compact Lie group carries an invariant complex structure, and every invariant metric is Hermitian for it. The Lie-theoretic input is that of *Lie Groups* and its companions; the classical groups supply the projective spaces, the Grassmannians and the quadrics.
 
 ## Summary
 

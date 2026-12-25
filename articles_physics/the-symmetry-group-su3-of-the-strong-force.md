@@ -48,7 +48,7 @@ Proposition (the octet is the stabiliser of a line). The eight are the direction
 
 Remark (the two lines of the claim). Layer A: no strong-generator is an element of $\mathbb{B}$. Layer B: each generator is a sum of two or three Conway words and so is an endomorphism of $\mathbb{B}$ on the formal copy. The group therefore *has an address* — it acts on a copy of the carrier — and the algebra is not entered. Both statements are true and they are true in different layers; a reader who keeps one meaning of *reached* will find "the strong group is a residual" contradictory when it is not.
 
-Remark (why eight equals eight is a coincidence of counting). Both $\mathbb{B}$ and $\mathfrak{su}(3)$ are eight real dimensional, and the equality is not an embedding. $\mathbb{B}$'s compact part is $\mathrm{U}(2)$, of dimension four, and its natural module is two-dimensional, whereas $\mathfrak{su}(3)$ needs a complex three-dimensional fundamental. Equality of dimensions is a coincidence of counting, not a containment, and the corpus states it as such.
+Remark (why eight equals eight is a coincidence of counting). Both $\mathbb{B}$ and $\mathfrak{su}(3)$ are eight real dimensional, and the equality is not an embedding. $\mathbb{B}$'s compact part is $\mathfrak u(2)$, of dimension four, and its natural module is two-dimensional, whereas $\mathfrak{su}(3)$ needs a complex three-dimensional fundamental. Equality of dimensions is a coincidence of counting, not a containment, and the corpus states it as such.
 
 ## The Eight Is a Degeneration, Not a Piece
 

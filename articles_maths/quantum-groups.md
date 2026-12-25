@@ -3,11 +3,11 @@
 
 ## Introduction
 
-A quantum group, in the algebraic sense used here, is a Hopf algebra obtained by deforming the algebra of functions on a group, or the enveloping algebra of a Lie algebra, by a parameter $m$ in such a way that at $m = 1$ the undeformed object is recovered. The deformation is a change of the multiplication, not of the underlying space: the quantised enveloping algebra $U_q(\mathrm{G})$ has the same basis of ordered monomials in the Chevalley generators as $\mathrm{U}(\mathrm{G})$, but the relations between the generators acquire coefficients that are rational functions of $m$, and the deformation of the Hopf algebra of a group produces non-commutative coordinate algebras such as the quantum plane.
+A quantum group, in the algebraic sense used here, is a Hopf algebra obtained by deforming the algebra of functions on a group, or the enveloping algebra of a Lie algebra, by a parameter $m$ in such a way that at $m = 1$ the undeformed object is recovered. The deformation is a change of the multiplication, not of the underlying space: the quantised enveloping algebra $U_q(\mathfrak{g})$ has the same basis of ordered monomials in the Chevalley generators as $\mathrm{U}(\mathfrak{g})$, but the relations between the generators acquire coefficients that are rational functions of $m$, and the deformation of the Hopf algebra of a group produces non-commutative coordinate algebras such as the quantum plane.
 
 This article is the third of the category. It follows *Hopf Algebras*, whose definitions of coalgebra, antipode and integral it assumes, and it precedes *Deformation Quantization*, which is the general theory of which quantisation by a parameter is the algebraic model. It is the algebraic theory: the quantised enveloping algebras, the quantised coordinate algebras, the quasitriangular structure and the universal $\mathcal{R}$-matrix, the ribbon and modular structures, and the special behaviour at roots of unity. The locally compact quantum groups of operator algebra theory, with their Haar weights and their norms, are a different subject and belong to a later Part; they are named once, at the point where the two notions are closest, and deferred.
 
-The article does not assume the classification of Lie algebras or root data beyond what is written: the semisimple Lie algebra $\mathrm{G}$, its Cartan decomposition, its simple roots and its Cartan matrix are used, and they are the constructions andwhich are read as standard background for the definition. Where the deformation needs the Weyl group or the invariant pairing on the weight lattice, the algebra is stated and the form-theoretic statement is deferred to Part II.
+The article does not assume the classification of Lie algebras or root data beyond what is written: the semisimple Lie algebra $\mathfrak{g}$, its Cartan decomposition, its simple roots and its Cartan matrix are used, and they are the constructions andwhich are read as standard background for the definition. Where the deformation needs the Weyl group or the invariant pairing on the weight lattice, the algebra is stated and the form-theoretic statement is deferred to Part II.
 
 Throughout, $k$ is a field, $m \in k^\times$ is the deformation parameter, and we write
 
@@ -21,7 +21,7 @@ for the Gaussian integers and factorial. These are elements of $k$; when $m$ is 
 
 ### The quantised enveloping algebra
 
-**Definition.** Let $\mathrm{G}$ be a semisimple Lie algebra over $k$ with Cartan matrix $A = (a_{ij})$, simple roots $\alpha_1,\dots,\alpha_r$, Chevalley generators $e_i, f_i, h_i$ and $d_i = \langle\alpha_i,\alpha_i\rangle/2$. Assume that $m$ is not a root of unity and that $k$ contains the elements $m^{d_i}$. The **quantised enveloping algebra** $U_q(\mathrm{G})$ is the associative $k$-algebra with generators
+**Definition.** Let $\mathfrak{g}$ be a semisimple Lie algebra over $k$ with Cartan matrix $A = (a_{ij})$, simple roots $\alpha_1,\dots,\alpha_r$, Chevalley generators $e_i, f_i, h_i$ and $d_i = \langle\alpha_i,\alpha_i\rangle/2$. Assume that $m$ is not a root of unity and that $k$ contains the elements $m^{d_i}$. The **quantised enveloping algebra** $U_q(\mathfrak{g})$ is the associative $k$-algebra with generators
 
 $$
 E_i,\ F_i,\ K_i^{\pm 1} \qquad (i = 1,\dots,r)
@@ -49,7 +49,7 @@ $$
 \begin{bmatrix} n \\ s\end{bmatrix}_{m} = \frac{[n]_m!}{[s]_m!\,[n-s]_m!} .
 $$
 
-**Theorem (standard).** The algebra $U_q(\mathrm{G})$ is a Hopf algebra with
+**Theorem (standard).** The algebra $U_q(\mathfrak{g})$ is a Hopf algebra with
 
 $$
 \boxed{\;\Delta(K_i) = K_i\otimes K_i, \quad \Delta(E_i) = E_i\otimes K_i + 1\otimes E_i, \quad \Delta(F_i) = F_i\otimes 1 + K_i^{-1}\otimes F_i\;},
@@ -59,23 +59,23 @@ $$
 \varepsilon(K_i) = 1, \quad \varepsilon(E_i) = \varepsilon(F_i) = 0, \qquad S(K_i) = K_i^{-1}, \quad S(E_i) = -E_iK_i^{-1}, \quad S(F_i) = -K_iF_i .
 $$
 
-When $m = 1$ the algebra $U_q(\mathrm{G})$ degenerates to the enveloping algebra $\mathrm{U}(\mathrm{G})$, with $K_i = 1$ and $E_i, F_i$ the Chevalley generators; the Hopf structure degenerates to the primitive coproduct of *Hopf Algebras*.
+When $m = 1$ the algebra $U_q(\mathfrak{g})$ degenerates to the enveloping algebra $\mathrm{U}(\mathfrak{g})$, with $K_i = 1$ and $E_i, F_i$ the Chevalley generators; the Hopf structure degenerates to the primitive coproduct of *Hopf Algebras*.
 
 *Proof (outline).* The coproduct is checked on the defining relations: for the $E$-$F$ relation, $\Delta(E_i)\Delta(F_i) - \Delta(F_i)\Delta(E_i)$ computes to $K_i\otimes K_i - K_i^{-1}\otimes K_i^{-1}$ divided by $m^{d_i}-m^{-d_i}$ using $\Delta(K_i^{\pm1}) = K_i^{\pm1}\otimes K_i^{\pm1}$ and the commutation of $K_i^{\pm 1}$ with the corresponding $F_i$, which is exactly $\Delta$ of the right-hand side. The Serre relations are preserved by the coproduct because it is an algebra homomorphism and the quantum binomial coefficients satisfy the $m$-Pascal identity. The antipode axioms are verified directly on the generators.
 
 ### Triangular decomposition and the PBW theorem
 
-**Theorem (PBW for $U_q(\mathrm{G})$, standard).** The monomials
+**Theorem (PBW for $U_q(\mathfrak{g})$, standard).** The monomials
 
 $$
 \boxed{\;F_1^{a_1}\cdots F_r^{a_r}\,K_1^{b_1}\cdots K_r^{b_r}\,E_1^{c_1}\cdots E_r^{c_r} \qquad (a_i,c_i \in \mathbb{Z}_{\geq 0},\ b_i \in \mathbb{Z})\;}
 $$
 
-form a $k$-basis of $U_q(\mathrm{G})$ when $m$ is not a root of unity. Hence $U_q(\mathrm{G}) \cong U_q(\mathrm{N}^-)\otimes_k k[K_1^{\pm1},\dots,K_r^{\pm1}]\otimes_k U_q(\mathrm{N}^+)$ as vector spaces, where $U_q(\mathrm{N}^\pm)$ are the subalgebras generated by the $F_i$ and by the $E_i$.
+form a $k$-basis of $U_q(\mathfrak{g})$ when $m$ is not a root of unity. Hence $U_q(\mathfrak{g}) \cong U_q(\mathfrak n^-)\otimes_k k[K_1^{\pm1},\dots,K_r^{\pm1}]\otimes_k U_q(\mathfrak n^+)$ as vector spaces, where $U_q(\mathfrak n^\pm)$ are the subalgebras generated by the $F_i$ and by the $E_i$.
 
-The theorem is due to Drinfeld and Jimbo, and it is the $m$-analogue of the Poincaré–Birkhoff–Witt theorem. The basis statement is what makes $U_q(\mathrm{G})$ finite-dimensional in each weight space and lets representation theory proceed as in the classical case.
+The theorem is due to Drinfeld and Jimbo, and it is the $m$-analogue of the Poincaré–Birkhoff–Witt theorem. The basis statement is what makes $U_q(\mathfrak{g})$ finite-dimensional in each weight space and lets representation theory proceed as in the classical case.
 
-**Example ($\mathrm{G} = \mathrm{SL}_2$).** Here $r = 1$, $A = (2)$, and $U_q(\mathrm{SL}_2)$ is generated by $E, F, K^{\pm1}$ with
+**Example ($\mathfrak{g} = \mathrm{SL}_2$).** Here $r = 1$, $A = (2)$, and $U_q(\mathrm{SL}_2)$ is generated by $E, F, K^{\pm1}$ with
 
 $$
 KEK^{-1} = m^2E, \qquad KFK^{-1} = m^{-2}F, \qquad EF - FE = \frac{K - K^{-1}}{m - m^{-1}} .
@@ -96,12 +96,12 @@ the $m$-analogue of the $(n+1)$-dimensional representation of $\mathrm{SL}_2$; t
 **Definition.** A Hopf algebra $H$ is **quasitriangular** if there is an invertible element $\mathcal{R} = \sum_i s_i\otimes t_i \in H\otimes_k H$ such that
 
 $$
-\Delta_{\mathrm{opp}}(h) = \mathcal{R}\,\Delta(h)\,\mathcal{R}^{-1} \quad \text{for all } h \in H, \qquad (\Delta\otimes\mathrm{id})(\mathcal{R}) = \mathcal{R}_{13}\mathcal{R}_{23}, \qquad (\mathrm{id}\otimes\Delta)(\mathcal{R}) = \mathcal{R}_{13}\mathcal{R}_{12},
+\Delta_{\mathrm{opp}}(h) = \mathcal{R}\,\Delta(h)\,\mathcal{R}^{-1} \quad \text{for all } h \in H, \qquad (\Delta\otimes\operatorname{id})(\mathcal{R}) = \mathcal{R}_{13}\mathcal{R}_{23}, \qquad (\operatorname{id}\otimes\Delta)(\mathcal{R}) = \mathcal{R}_{13}\mathcal{R}_{12},
 $$
 
 where $\Delta_{\mathrm{opp}} = \tau\circ\Delta$ and $\mathcal{R}_{12} = \sum_i s_i\otimes t_i\otimes 1$, $\mathcal{R}_{13} = \sum_i s_i\otimes1\otimes t_i$, $\mathcal{R}_{23} = \sum_i 1\otimes s_i\otimes t_i$. The element $\mathcal{R}$ is the **universal $\mathcal{R}$-matrix**. A quasitriangular Hopf algebra is **triangular** if in addition $\mathcal{R}^{-1} = \mathcal{R}_{21}$, where $\mathcal{R}_{21} = \tau(\mathcal{R})$.
 
-**Theorem (Drinfeld, standard).** $U_q(\mathrm{G})$ is quasitriangular; the $\mathcal{R}$-matrix is
+**Theorem (Drinfeld, standard).** $U_q(\mathfrak{g})$ is quasitriangular; the $\mathcal{R}$-matrix is
 
 $$
 \boxed{\;\mathcal{R} = m^{\sum_{i,j} (A^{-1})_{ij}\,H_i\otimes H_j}\ \prod_{\beta > 0} \exp_{m_\beta}\!\bigl((m_\beta - m_\beta^{-1})E_\beta\otimes F_\beta\bigr)\;},
@@ -109,7 +109,7 @@ $$
 
 where $H_i = d_i^{-1}\log_m K_i$, the product runs over the positive roots $\beta$ in a fixed order, $E_\beta, F_\beta$ are the root vectors, $m_\beta = m^{d_\beta}$, and $\exp_{m}(x) = \sum_{n\geq0} m^{n(n-1)/2}x^n/[n]_m!$ is the $m$-exponential.
 
-The theorem is the deepest structural result of the undeformed theory at generic $m$; the existence of $\mathcal{R}$ is what makes $U_q(\mathrm{G})$ an algebraic analogue of a compact group with a Haar integral and gives its representation category the structure of a braided monoidal category.
+The theorem is the deepest structural result of the undeformed theory at generic $m$; the existence of $\mathcal{R}$ is what makes $U_q(\mathfrak{g})$ an algebraic analogue of a compact group with a Haar integral and gives its representation category the structure of a braided monoidal category.
 
 ### The braiding and the Yang–Baxter equation
 
@@ -122,10 +122,10 @@ $$
 is a natural isomorphism of $H$-modules, and it satisfies the **Yang–Baxter equation**
 
 $$
-(c_{N,P}\otimes\mathrm{id}_M)(\mathrm{id}_N\otimes c_{M,P})(c_{M,N}\otimes\mathrm{id}_P) = (\mathrm{id}_P\otimes c_{M,N})(c_{M,P}\otimes\mathrm{id}_N)(\mathrm{id}_M\otimes c_{N,P})
+(c_{N,P}\otimes\operatorname{id}_M)(\operatorname{id}_N\otimes c_{M,P})(c_{M,N}\otimes\operatorname{id}_P) = (\operatorname{id}_P\otimes c_{M,N})(c_{M,P}\otimes\operatorname{id}_N)(\operatorname{id}_M\otimes c_{N,P})
 $$
 
-on $M\otimes_k N\otimes_k P$. Moreover $c_{N,M}\circ c_{M,N} = \mathrm{id}$ exactly when $H$ is triangular.
+on $M\otimes_k N\otimes_k P$. Moreover $c_{N,M}\circ c_{M,N} = \operatorname{id}$ exactly when $H$ is triangular.
 
 *Proof.* The naturality and $H$-linearity of $c_{M,N}$ are the content of the first quasitriangularity axiom: $\mathcal{R}\Delta(h) = \Delta_{\mathrm{opp}}(h)\mathcal{R}$ means that moving $\mathcal{R}$ past the action of $h$ is the same as applying the coproduct with the factors transposed. The Yang–Baxter equation is the second and third axioms read on a triple tensor product: both sides are the two ways of applying $\mathcal{R}_{12}\mathcal{R}_{13}\mathcal{R}_{23}$. The stated criterion for the inverse is the computation $c_{N,M}\circ c_{M,N} = \tau(\mathcal{R}_{21}\mathcal{R})$ and the triangularity condition $\mathcal{R}_{21} = \mathcal{R}^{-1}$.
 
@@ -171,21 +171,21 @@ with the comultiplication declaring $x,y$ primitive-like under the group-like el
 
 ## Representations and the Crystal Limit
 
-**Definition.** Let $m$ be not a root of unity. The category $\operatorname{Rep}(U_q(\mathrm{G}))$ of finite-dimensional $U_q(\mathrm{G})$-modules of **type 1** — those on which $K_i$ acts with eigenvalues in $m^{\mathbb{Z}}$ — is a braided monoidal category, and for $\mathrm{G}$ semisimple it is semisimple with the same simple objects as $\operatorname{Rep}(\mathrm{G})$: the irreducible modules $V_\lambda$ are parametrised by dominant integral weights $\lambda$, and the Weyl character formula has a $m$-analogue.
+**Definition.** Let $m$ be not a root of unity. The category $\operatorname{Rep}(U_q(\mathfrak{g}))$ of finite-dimensional $U_q(\mathfrak{g})$-modules of **type 1** — those on which $K_i$ acts with eigenvalues in $m^{\mathbb{Z}}$ — is a braided monoidal category, and for $\mathfrak{g}$ semisimple it is semisimple with the same simple objects as $\operatorname{Rep}(\mathfrak{g})$: the irreducible modules $V_\lambda$ are parametrised by dominant integral weights $\lambda$, and the Weyl character formula has a $m$-analogue.
 
-**Theorem (standard).** For $m$ not a root of unity, every finite-dimensional $U_q(\mathrm{G})$-module is completely reducible, and the multiplicity of the irreducible module $V_\lambda$ in the tensor product $V_\mu\otimes_k V_\nu$ is the same Littlewood–Richardson coefficient as in the classical case. Hence $U_q(\mathrm{G})$ is a flat deformation of the enveloping algebra as far as its representation theory is concerned.
+**Theorem (standard).** For $m$ not a root of unity, every finite-dimensional $U_q(\mathfrak{g})$-module is completely reducible, and the multiplicity of the irreducible module $V_\lambda$ in the tensor product $V_\mu\otimes_k V_\nu$ is the same Littlewood–Richardson coefficient as in the classical case. Hence $U_q(\mathfrak{g})$ is a flat deformation of the enveloping algebra as far as its representation theory is concerned.
 
-**Theorem (Lusztig, standard).** There is a $\mathbb{Z}[m,m^{-1}]$-form of $U_q(\mathrm{G})$, the **integral form** $U_{\mathbb{Z}}(\mathrm{G})$, and a **crystal basis** $\mathcal{B}$ of each integrable module, such that the structure constants of the basis are in $\mathbb{Z}_{\geq0}[m,m^{-1}]$ and specialise at $m = 0$ to the combinatorics of **crystals**, the algebraic model of the Young tableaux and the Weyl group action. The crystal limit $m\to0$ replaces the braiding by a combinatorial rule and is the mechanism by which the representation theory of quantum groups recovers the combinatorics and of the symmetric group.
+**Theorem (Lusztig, standard).** There is a $\mathbb{Z}[m,m^{-1}]$-form of $U_q(\mathfrak{g})$, the **integral form** $U_{\mathbb{Z}}(\mathfrak{g})$, and a **crystal basis** $\mathcal{B}$ of each integrable module, such that the structure constants of the basis are in $\mathbb{Z}_{\geq0}[m,m^{-1}]$ and specialise at $m = 0$ to the combinatorics of **crystals**, the algebraic model of the Young tableaux and the Weyl group action. The crystal limit $m\to0$ replaces the braiding by a combinatorial rule and is the mechanism by which the representation theory of quantum groups recovers the combinatorics and of the symmetric group.
 
 The crystal and canonical basis theory is the source of the Kazhdan–Lusztig theory that appears and of the Macdonald polynomial theory; the present article records only that the crystal basis exists and that its structure constants are integral.
 
 ## Roots of Unity and Small Quantum Groups
 
-**Definition.** If $m$ is a primitive $\ell$-th root of unity, then $m^d = 1$ for some $d$, and the elements $E_i^{d}, F_i^{d}, K_i^{d}$ become central in $U_q(\mathrm{G})$; the **small quantum group** $u_q(\mathrm{G})$ is the finite-dimensional Hopf algebra obtained as the quotient of $U_q(\mathrm{G})$ by the ideal generated by those central elements, with $E_i^{d} = F_i^d = 0$ and $K_i^{d} = 1$.
+**Definition.** If $m$ is a primitive $\ell$-th root of unity, then $m^d = 1$ for some $d$, and the elements $E_i^{d}, F_i^{d}, K_i^{d}$ become central in $U_q(\mathfrak{g})$; the **small quantum group** $u_q(\mathfrak{g})$ is the finite-dimensional Hopf algebra obtained as the quotient of $U_q(\mathfrak{g})$ by the ideal generated by those central elements, with $E_i^{d} = F_i^d = 0$ and $K_i^{d} = 1$.
 
-**Theorem (standard, Lusztig).** For $\ell$ odd and coprime to the Coxeter number, the small quantum group $u_q(\mathrm{G})$ is a finite-dimensional Hopf algebra with a one-dimensional space of integrals in the sense of *Hopf Algebras*, it is a **modular** Hopf algebra, and its representation category is a modular tensor category whose fusion rules are the Verlinde formula applied to the affine Lie algebra $\widehat{\mathrm{G}}$ at level $\ell - h^\vee$.
+**Theorem (standard, Lusztig).** For $\ell$ odd and coprime to the Coxeter number, the small quantum group $u_q(\mathfrak{g})$ is a finite-dimensional Hopf algebra with a one-dimensional space of integrals in the sense of *Hopf Algebras*, it is a **modular** Hopf algebra, and its representation category is a modular tensor category whose fusion rules are the Verlinde formula applied to the affine Lie algebra $\widehat{\mathfrak{g}}$ at level $\ell - h^\vee$.
 
-At a root of unity the deformation fails to be flat in the naive sense: $U_q(\mathrm{G})$ acquires a large centre, its category of finite-dimensional modules is no longer semisimple, and the representation theory has a block decomposition analogous to the modular representation theory of finite groups, which is the subject of the last category of this Part. This is the point of contact between the quantum groups and the modular representation theory; it is the Frobenius twist and the Steinberg tensor product theorem that make the analogy precise in the classical case.
+At a root of unity the deformation fails to be flat in the naive sense: $U_q(\mathfrak{g})$ acquires a large centre, its category of finite-dimensional modules is no longer semisimple, and the representation theory has a block decomposition analogous to the modular representation theory of finite groups, which is the subject of the last category of this Part. This is the point of contact between the quantum groups and the modular representation theory; it is the Frobenius twist and the Steinberg tensor product theorem that make the analogy precise in the classical case.
 
 ## Formal Deformations and the Link with Quantisation
 
@@ -195,9 +195,9 @@ $$
 a * b = ab + h\,\mu_1(a,b) + h^2\mu_2(a,b) + \cdots
 $$
 
-whose coefficients $\mu_n : A\times A \to A$ are $k$-bilinear and which is associative on the nose. Writing $h$ for the deformation parameter and $m = \exp h = 1 + h + h^2/2 + \cdots$ recovers the quantum groups of this article: $U_h(\mathrm{G})$ is a formal deformation of $\mathrm{U}(\mathrm{G})$ by a Hopf algebra over $k[[h]]$, and its specialisation at $m$ is $U_q(\mathrm{G})$.
+whose coefficients $\mu_n : A\times A \to A$ are $k$-bilinear and which is associative on the nose. Writing $h$ for the deformation parameter and $m = \exp h = 1 + h + h^2/2 + \cdots$ recovers the quantum groups of this article: $U_h(\mathfrak{g})$ is a formal deformation of $\mathrm{U}(\mathfrak{g})$ by a Hopf algebra over $k[[h]]$, and its specialisation at $m$ is $U_q(\mathfrak{g})$.
 
-**Theorem (standard).** Let $A$ be an associative $k$-algebra. Formal deformations of $A$ are classified, to first order, by the second Hochschild cohomology group $H^2(A,A)$: the associativity of $*$ forces the class of the first-order term $\mu_1$ to be a $2$-cocycle, and a change of the identification $A_h \cong A[[h]]$ changes its class by a coboundary. The first-order term of the deformation $U_h(\mathrm{G})$ of $\mathrm{U}(\mathrm{G})$ is the class of the **Poisson bracket** obtained by symmetrising the Lie bracket, and its vanishing is what makes $U_h(\mathrm{G})$ a genuine deformation and not a mere change of generators.
+**Theorem (standard).** Let $A$ be an associative $k$-algebra. Formal deformations of $A$ are classified, to first order, by the second Hochschild cohomology group $H^2(A,A)$: the associativity of $*$ forces the class of the first-order term $\mu_1$ to be a $2$-cocycle, and a change of the identification $A_h \cong A[[h]]$ changes its class by a coboundary. The first-order term of the deformation $U_h(\mathfrak{g})$ of $\mathrm{U}(\mathfrak{g})$ is the class of the **Poisson bracket** obtained by symmetrising the Lie bracket, and its vanishing is what makes $U_h(\mathfrak{g})$ a genuine deformation and not a mere change of generators.
 
 The general theory of formal deformations, of the **star product** $f*g$ on the algebra of functions with $\mu_n$ built from a Poisson bracket, and of the Gerstenhaber bracket that controls the higher obstructions, is the subject, which follows this article. The Hochschild cohomology that classifies the deformations is the cohomology of the enveloping algebra $A^{\mathrm{e}}$ of *Separable Algebras*, and it is the subject of the homological articles of a later category of this Part.
 
@@ -221,9 +221,9 @@ The word *quantum group* is used in a second sense in operator algebra theory. A
 
 ## Summary
 
-A **quantum group**, algebraically, is a Hopf algebra obtained by deforming the enveloping algebra of a semisimple Lie algebra or the coordinate algebra of a group. The **quantised enveloping algebra** $U_q(\mathrm{G})$ has generators $E_i, F_i, K_i^{\pm1}$ with the relations $K_iE_jK_i^{-1} = m^{d_ia_{ij}}E_j$, $K_iF_jK_i^{-1} = m^{-d_ia_{ij}}F_j$, $E_iF_j - F_jE_i = \delta_{ij}(K_i - K_i^{-1})/(m^{d_i}-m^{-d_i})$ and the quantum Serre relations; it is a Hopf algebra with $\Delta(K_i) = K_i\otimes K_i$, $\Delta(E_i) = E_i\otimes K_i + 1\otimes E_i$, $\Delta(F_i) = F_i\otimes 1 + K_i^{-1}\otimes F_i$, and it has a Poincaré–Birkhoff–Witt basis of ordered monomials when $m$ is not a root of unity, degenerating at $m=1$ to $\mathrm{U}(\mathrm{G})$. For $\mathrm{SL}_2$ the finite-dimensional irreducibles $V_n$ have basis $v_0,\dots,v_n$ with $Kv_m = m^{n-2m}v_m$ and $Ev_m = [n-m+1]_m[m]_qv_{m-1}$.
+A **quantum group**, algebraically, is a Hopf algebra obtained by deforming the enveloping algebra of a semisimple Lie algebra or the coordinate algebra of a group. The **quantised enveloping algebra** $U_q(\mathfrak{g})$ has generators $E_i, F_i, K_i^{\pm1}$ with the relations $K_iE_jK_i^{-1} = m^{d_ia_{ij}}E_j$, $K_iF_jK_i^{-1} = m^{-d_ia_{ij}}F_j$, $E_iF_j - F_jE_i = \delta_{ij}(K_i - K_i^{-1})/(m^{d_i}-m^{-d_i})$ and the quantum Serre relations; it is a Hopf algebra with $\Delta(K_i) = K_i\otimes K_i$, $\Delta(E_i) = E_i\otimes K_i + 1\otimes E_i$, $\Delta(F_i) = F_i\otimes 1 + K_i^{-1}\otimes F_i$, and it has a Poincaré–Birkhoff–Witt basis of ordered monomials when $m$ is not a root of unity, degenerating at $m=1$ to $\mathrm{U}(\mathfrak{g})$. For $\mathrm{SL}_2$ the finite-dimensional irreducibles $V_n$ have basis $v_0,\dots,v_n$ with $Kv_m = m^{n-2m}v_m$ and $Ev_m = [n-m+1]_m[m]_qv_{m-1}$.
 
-$U_q(\mathrm{G})$ is **quasitriangular**: the universal $\mathcal{R}$-matrix $\mathcal{R} \in H\otimes_k H$ satisfies $\Delta_{\mathrm{opp}}(h) = \mathcal{R}\Delta(h)\mathcal{R}^{-1}$ and the two quasitriangularity axioms, and it produces a braiding $c_{M,N}(m\otimes n) = \tau(\mathcal{R}\cdot(m\otimes n))$ on the category of modules that satisfies the **Yang–Baxter equation** and makes the category braided monoidal, triangular exactly when $\mathcal{R}_{21} = \mathcal{R}^{-1}$. Ribbon and modular elements add the data of the Reshetikhin–Turaev theory, whose topological part belongs to Part II. The **quantised coordinate algebras** $\operatorname{SL}_q(2)$ and the **quantum plane** $k_q[x,y]$ with $yx = qxy$ are the deformed function algebras, and the Drinfeld double is the systematic source of quasitriangular quantum groups. For $m$ not a root of unity $U_q(\mathrm{G})$ is semisimple as a Hopf algebra with the same irreducible modules and the same tensor product multiplicities as $\mathrm{G}$, and the **crystal basis** at $m=0$ recovers the combinatorial representation theory; for $m$ a root of unity the **small quantum group** $u_q(\mathrm{G})$ is finite-dimensional and modular, and its non-semisimple representation theory is the quantum analogue of the modular representation theory of finite groups. The operator-algebraic notion of a locally compact quantum group, with its Haar weights and its norms, is a different subject belonging to a later Part.
+$U_q(\mathfrak{g})$ is **quasitriangular**: the universal $\mathcal{R}$-matrix $\mathcal{R} \in H\otimes_k H$ satisfies $\Delta_{\mathrm{opp}}(h) = \mathcal{R}\Delta(h)\mathcal{R}^{-1}$ and the two quasitriangularity axioms, and it produces a braiding $c_{M,N}(m\otimes n) = \tau(\mathcal{R}\cdot(m\otimes n))$ on the category of modules that satisfies the **Yang–Baxter equation** and makes the category braided monoidal, triangular exactly when $\mathcal{R}_{21} = \mathcal{R}^{-1}$. Ribbon and modular elements add the data of the Reshetikhin–Turaev theory, whose topological part belongs to Part II. The **quantised coordinate algebras** $\operatorname{SL}_q(2)$ and the **quantum plane** $k_q[x,y]$ with $yx = qxy$ are the deformed function algebras, and the Drinfeld double is the systematic source of quasitriangular quantum groups. For $m$ not a root of unity $U_q(\mathfrak{g})$ is semisimple as a Hopf algebra with the same irreducible modules and the same tensor product multiplicities as $\mathfrak{g}$, and the **crystal basis** at $m=0$ recovers the combinatorial representation theory; for $m$ a root of unity the **small quantum group** $u_q(\mathfrak{g})$ is finite-dimensional and modular, and its non-semisimple representation theory is the quantum analogue of the modular representation theory of finite groups. The operator-algebraic notion of a locally compact quantum group, with its Haar weights and its norms, is a different subject belonging to a later Part.
 
 ## Summary of Notation
 
@@ -233,11 +233,11 @@ $U_q(\mathrm{G})$ is **quasitriangular**: the universal $\mathcal{R}$-matrix $\m
 | $m$ | deformation parameter, $m \in k^\times$ |
 | $[n]_m$, $[n]_m!$ | Gaussian integer and factorial |
 | $\begin{bmatrix} n\\ s\end{bmatrix}_m$ | Gaussian binomial coefficient |
-| $\mathrm{G}$ | semisimple Lie algebra, Cartan matrix $A = (a_{ij})$ |
-| $e_i, f_i, h_i$ | Chevalley generators of $\mathrm{G}$ |
-| $E_i, F_i, K_i^{\pm1}$ | generators of $U_q(\mathrm{G})$ |
+| $\mathfrak{g}$ | semisimple Lie algebra, Cartan matrix $A = (a_{ij})$ |
+| $e_i, f_i, h_i$ | Chevalley generators of $\mathfrak{g}$ |
+| $E_i, F_i, K_i^{\pm1}$ | generators of $U_q(\mathfrak{g})$ |
 | $d_i$ | $\langle\alpha_i,\alpha_i\rangle/2$ |
-| $U_q(\mathrm{G})$ | quantised enveloping algebra; Hopf algebra |
+| $U_q(\mathfrak{g})$ | quantised enveloping algebra; Hopf algebra |
 | $V_n$ | $(n+1)$-dimensional irreducible $U_q(\mathrm{SL}_2)$-module |
 | $\mathcal{R}$ | universal $\mathcal{R}$-matrix, $H\otimes_k H$ |
 | $\mathcal{R}_{12}, \mathcal{R}_{13}, \mathcal{R}_{23}$ | leg notations for $\mathcal{R}$ in $H^{\otimes3}$ |
@@ -245,9 +245,9 @@ $U_q(\mathrm{G})$ is **quasitriangular**: the universal $\mathcal{R}$-matrix $\m
 | $u, \vartheta_{\mathrm{rib}}, v$ | Drinfeld element, ribbon element, twist |
 | $D(\mathrm{B})$ | Drinfeld double of a Hopf algebra |
 | $\operatorname{SL}_q(2)$, $k_q[x,y]$ | quantised coordinate algebra, quantum plane |
-| $U_{\mathbb{Z}}(\mathrm{G})$, $\mathcal{B}$ | integral form, crystal basis |
-| $u_q(\mathrm{G})$ | small quantum group at a root of unity |
-| $k[[h]]$, $A_h$, $U_h(\mathrm{G})$ | formal deformation and its deformation parameter |
+| $U_{\mathbb{Z}}(\mathfrak{g})$, $\mathcal{B}$ | integral form, crystal basis |
+| $u_q(\mathfrak{g})$ | small quantum group at a root of unity |
+| $k[[h]]$, $A_h$, $U_h(\mathfrak{g})$ | formal deformation and its deformation parameter |
 | $a*b = ab + \sum_{n\geq1}h^n\mu_n(a,b)$ | deformed product, first-order term $\mu_1$ |
 | $\{f,g\}$ | Poisson bracket, the first-order term of $*$ |
 | $H^2(A,A)$ | Hochschild cohomology classifying first-order deformations |
@@ -256,7 +256,7 @@ $U_q(\mathrm{G})$ is **quasitriangular**: the universal $\mathcal{R}$-matrix $\m
 ## Further Reading
 
 - Vladimir G. Drinfeld, "Quantum groups", *Proceedings of the International Congress of Mathematicians* (Berkeley, 1986), 798–820, for the definition, the $\mathcal{R}$-matrix and the Yang–Baxter equation.
-- Michio Jimbo, "A $m$-difference analogue of $\mathrm{U}(\mathrm{G})$ and the Yang–Baxter equation", *Letters in Mathematical Physics* **10** (1985), 63–69, for the quantised enveloping algebras and their representations.
+- Michio Jimbo, "A $m$-difference analogue of $\mathrm{U}(\mathfrak{g})$ and the Yang–Baxter equation", *Letters in Mathematical Physics* **10** (1985), 63–69, for the quantised enveloping algebras and their representations.
 - Christian Kassel, *Quantum Groups* (Springer, 1995), for a systematic Hopf-algebraic treatment.
 - Vyjayanthi Chari and Andrew Pressley, *A Guide to Quantum Groups* (Cambridge, 1994), for the representation theory, the braided category and the small quantum groups.
 - George Lusztig, *Introduction to Quantum Groups* (Birkhäuser, 1993), for the integral form, the canonical and crystal bases.

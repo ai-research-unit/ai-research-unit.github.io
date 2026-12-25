@@ -36,6 +36,14 @@
 
 <a href="../articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html">The Cartan Subalgebra, the Roots and the Three Real Forms</a>
 
+<a href="../articles_physics/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector</a>
+
+<a href="../articles_physics/the-noncompact-material-sectors-and-their-physical-reading.html">The Noncompact Material Sectors: Split Directions, Indefinite Forms and the Real Forms of $\mathfrak{gl}_2(\mathbb C)$</a>
+
+<a href="../articles_physics/central-extensions-of-the-material-lie-algebra-and-the-parity-lock.html">Central Extensions of the Material Lie Algebra: $H^2(\mathfrak{u}(2);\mathbb{R})=0$ and the Parity Lock Outside It</a>
+
+<a href="../articles_physics/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure.html">The Material Sector of a $\mathrm{C}^{*}$-Algebra: The Banach Lie Algebra and the Infinite-Dimensional Boundary</a>
+
 <a href="../articles_physics/the-exponential-map-from-algebra-to-group.html">The Exponential Map from Algebra to Group</a>
 
 <a href="../articles_physics/similitudes-between-biquaternion-rotors-and-hamiltonian-flow.html">Similitudes Between Biquaternion Rotors and Hamiltonian Flow</a>

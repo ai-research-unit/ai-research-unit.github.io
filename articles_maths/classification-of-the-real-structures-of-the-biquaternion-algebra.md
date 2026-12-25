@@ -683,3 +683,8 @@ The first is the quotient by the centre $\{\pm I\}$ of the compact form, and it 
 - Sigurdur Helgason, *Differential Geometry, Lie Groups, and Symmetric Spaces* (American Mathematical Society, 2001), for the Cartan decomposition, the Killing form and its inertia, and the twofold covers of the classical groups.
 - Tsit-Yuen Lam, *A First Course in Noncommutative Rings* (Springer, second edition, 2001), for the theorem of Frobenius and the arithmetic of the quaternions.
 - Nathan Jacobson, *Structure and Representations of Jordan Algebras*, American Mathematical Society Colloquium Publications 39 (1968), for the Jordan product, the identity $XY+YX=\operatorname{tr}(XY)I$ in degree two, and the formally real algebras.
+
+## See also
+
+- [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html). The real forms of a complex Jordan algebra counted by the descent. The Jordan lattices of this article — the subspaces of $\mathfrak{sl}(2,\mathbb R)$ in the split form, and the corresponding list in the compact form — are a different question: they count the Jordan **subalgebras** of one fixed form, not the real **forms** of $M_n(\mathbb C)^{+}$ over $\mathbb R$.
+- [The Tits–Kantor–Koecher Construction of a Spin Factor](the-tits-kantor-koecher-construction-of-a-spin-factor.html). The TKK algebras of the two Jordan algebras of this article: $\mathfrak{sl}(4,\mathbb R)\cong\mathfrak{so}(3,3)$ at $M_2(\mathbb R)^{+}$ and $\mathfrak{so}(5,1)$ at $\mathbb H^{+}$, against $\mathfrak{so}(4,2)$ at $H_2(\mathbb C)$.

@@ -36,6 +36,14 @@
 
 <a href="../articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-three-real-forms_simplified.html">The Cartan Subalgebra, the Roots and the Three Real Forms (simplified)</a>
 
+<a href="../articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector_simplified.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector (simplified)</a>
+
+<a href="../articles_physics_simplified/the-noncompact-material-sectors-and-their-physical-reading_simplified.html">The Noncompact Material Sectors: Split Directions, Indefinite Forms and the Real Forms of $\mathfrak{gl}_2(\mathbb{C})$ (simplified)</a>
+
+<a href="../articles_physics_simplified/central-extensions-of-the-material-lie-algebra-and-the-parity-lock_simplified.html">Central Extensions of the Material Lie Algebra: $H^2(\mathfrak{u}(2);\mathbb{R})=0$ and the Parity Lock Outside It (simplified)</a>
+
+<a href="../articles_physics_simplified/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure_simplified.html">The Material Sector of a $\mathrm{C}^{*}$-Algebra: The Banach Lie Algebra and the Infinite-Dimensional Boundary (simplified)</a>
+
 <a href="../articles_physics_simplified/the-exponential-map-from-algebra-to-group_simplified.html">The Exponential Map from Algebra to Group (simplified)</a>
 
 <a href="../articles_physics_simplified/similitudes-between-biquaternion-rotors-and-hamiltonian-flow_simplified.html">Similitudes Between Biquaternion Rotors and Hamiltonian Flow (simplified)</a>

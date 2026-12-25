@@ -146,7 +146,7 @@ The check is the Casimir. On the six states it takes the values $\tfrac{15}{4}$ 
 Three objections, and their answers.
 
 - *The module of $M_4(\mathbb{C})$ has complex dimension four, so there is a carrier of dimension four.* Its complex dimension four is the closure dimension a $\tfrac32$ carrier would need, and the only invariant space of that dimension is $\mathbb{B}$ itself, which is reducible under both product actions. The module $V_{3/2}$ is $\mathbb{B}$ under the principal copy, the action of the previous subsection but one.
-- *$\mathrm{SU}(4)$ is a subalgebra of the ambient algebra, so its representations inherit the ambient spin labels.* A branching is not an inheritance. The label is relative to the group; the $\mathbf4$ is irreducible for $\mathrm{SU}(4)$ and carries $\tfrac32$ only for the principal copy.
+- *$\mathfrak{su}(4)$ is a subalgebra of the ambient algebra, so its representations inherit the ambient spin labels.* A branching is not an inheritance. The label is relative to the group; the $\mathbf4$ is irreducible for $\mathrm{SU}(4)$ and carries $\tfrac32$ only for the principal copy.
 - *The algebra has a spin-two carrier $V_2$ of complex dimension five, so the graviton is already there.* The number matches and the object does not; it is answered in the next section.
 
 ## The Two Numbers Above One

@@ -790,7 +790,7 @@ The pairing has a second reading in which one slot is material. Since every Herm
 
 The standard separation into two kinds of object is not available here. A state is not a vector and an observable is not an operator on vectors: both are elements, and the operator is the element's left multiplication, which is a different object again. The two kinds of the standard formalism are two uses of one space, and the framework's claim is that this is what the algebra supplies.
 
-Boundary. The symmetry of the pairing does not make states and observables interchangeable in a physical statement. A state has unit weight and a fixed cone; an observable has any spectrum and no normalisation. Reading an observable as a state is a category error, and the algebra prevents it only by the two conditions, not by the shape of the object.
+Boundary. The symmetry of the pairing does not make states and observables interchangeable in a physical statement. A state has unit weight and a fixed cone; an observable has any spectrum and no normalisation. Reading an observable as a state is a category error, and the algebra prevents it only by the two conditions, not by the shape of the object. The identification of the state with an element of the same space uses the trace form and is special to the finite-dimensional Euclidean case: in an infinite-dimensional JB-algebra, a state is a positive norm-one functional in $J^{*}$ and not an element of $J$. The biquaternion instance is finite-dimensional, so the two readings coincide here, but the coincidence is not a general theorem.
 
 ### I.12.s — The Noise Is the Component the State Cannot Predict
 

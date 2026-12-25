@@ -18,7 +18,7 @@ so a component of the field strength is *not* a number; it is an algebra element
 
 The division between what is established and what is interpretation is kept explicit.
 
-- **Established, and recomputed below.** The vector part of the material sector, $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, is a Lie subalgebra of $\mathbb{B}$ under the commutator, and it is $\mathrm{SU}(2)$ up to normalization; the centre contributes the abelian factor. The non-abelian field strength $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath} + i\kappa[A_{\imath},A_{\jmath}]$ transforms in the adjoint representation and is not invariant; it is the commutator of covariant derivatives, $[D_{\imath},D_{\jmath}] = i\kappa F_{\imath\jmath}$, and it obeys the Bianchi identity, those two inherited from the curvature article and cited rather than re-derived, so that the recomputation here is spent on the transformation law; and $\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ is an invariant density. All of these were recomputed exactly on $\mathrm{SU}(2)$, on generic non-commuting connections, and on at least two independent components (in fact on all six).
+- **Established, and recomputed below.** The vector part of the material sector, $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, is a Lie subalgebra of $\mathbb{B}$ under the commutator, and it is $\mathfrak{su}(2)$ up to normalization; the centre contributes the abelian factor. The non-abelian field strength $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath} + i\kappa[A_{\imath},A_{\jmath}]$ transforms in the adjoint representation and is not invariant; it is the commutator of covariant derivatives, $[D_{\imath},D_{\jmath}] = i\kappa F_{\imath\jmath}$, and it obeys the Bianchi identity, those two inherited from the curvature article and cited rather than re-derived, so that the recomputation here is spent on the transformation law; and $\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ is an invariant density. All of these were recomputed exactly on $\mathrm{SU}(2)$, on generic non-commuting connections, and on at least two independent components (in fact on all six).
 - **Defect in the parent, reported rather than inherited.** The parent's packaging of the curvature, $\tilde{F} = \mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ and $\tilde{F} = \tfrac12\sum_{\imath\jmath}F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$, does **not** survive the non-abelian extension. The object $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ is not even in the reality class of the field strength, and it is not the adjoint-covariant object. This is stated in its own section and the repair is given.
 - **Gap, left visible.** The reality condition on the *connection* that would make the non-abelian construction close inside a fixed Hermitian-conjugation eigenspace is obstructed in the time direction by the $i r'_t$ derivative, $\partial/\partial R_t = -i\partial/\partial r'_t$. The obstruction is sharp, is exhibited, and is not smoothed over.
 
@@ -44,15 +44,15 @@ $$
 [e_a, e_b] = 2\,\varepsilon_{abc}\,e_c, \qquad a,b,c = 1,2,3,
 $$
 
-with every generator scalar-free and anti-Hermitian, $e_a^\dagger = -e_a$, $e_a \in \mathbb{B}_{\Phi}$. This is $\mathrm{SU}(2)$ in a non-standard normalization; the conventionally normalized generators are $T_a = \tfrac12 e_a$, in terms of which $[T_a,T_b] = \varepsilon_{abc}T_c$ and $2\,\mathrm{Sc}(T_aT_b) = -\tfrac12\delta_{ab}$. The sign of the scalar part is fixed by $\vec e_{\imath}^2 = -e_t$; the positive-definite form $h_{ab} = -4\,\mathrm{Sc}(T_aT_b) = \delta_{ab}$ is the Killing form of this copy of $\mathrm{SU}(2)$.
+with every generator scalar-free and anti-Hermitian, $e_a^\dagger = -e_a$, $e_a \in \mathbb{B}_{\Phi}$. This is $\mathfrak{su}(2)$ in a non-standard normalization; the conventionally normalized generators are $T_a = \tfrac12 e_a$, in terms of which $[T_a,T_b] = \varepsilon_{abc}T_c$ and $2\,\mathrm{Sc}(T_aT_b) = -\tfrac12\delta_{ab}$. The sign of the scalar part is fixed by $\vec e_{\imath}^2 = -e_t$; the positive-definite form $h_{ab} = -4\,\mathrm{Sc}(T_aT_b) = \delta_{ab}$ is the Killing form of this copy of $\mathfrak{su}(2)$.
 
 **3. The material sector splits as a Lie algebra.** Combining the two, and using that the vector part of $\mathbb{B}_{\Phi}$ is exactly $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$ and the scalar part is $\mathrm{span}_\mathbb{R}\{ie_t\}$,
 
 $$
-\mathbb{B}_{\Phi} \;=\; \mathbb{R}(ie_t) \;\oplus\; \mathrm{SU}(2) \qquad \text{(direct sum of Lie algebras)} .
+\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2) \qquad \text{(direct sum of Lie algebras)} .
 $$
 
-The abelian factor is the imaginary scalar; the non-abelian factor is the real vector part. This is the precise sense in which the algebra already contains a compact simple algebra: the parent article is right that $\mathrm{GL}(2,\mathbb{C})$ is not compact, but the *material sector* is not all of $\mathbb{B}$, and its vector part is $\mathrm{SU}(2)$. What is not yet settled is which reality class the *connection* occupies once it takes values in this algebra — a matter treated in its own section below, and the one place where the $i r'_t$ convention bites.
+The abelian factor is the imaginary scalar; the non-abelian factor is the real vector part. This is the precise sense in which the algebra already contains a compact simple algebra: the parent article is right that $\mathrm{GL}(2,\mathbb{C})$ is not compact, but the *material sector* is not all of $\mathbb{B}$, and its vector part is $\mathfrak{su}(2)$. What is not yet settled is which reality class the *connection* occupies once it takes values in this algebra — a matter treated in its own section below, and the one place where the $i r'_t$ convention bites.
 
 The symmetry group of this article is the group generated by the compact factor,
 
@@ -112,7 +112,7 @@ The field strength is defined as the curvature of the connection. In component f
 
 $$
 \boxed{\;F_{\imath\jmath} = \partial/\partial R_{\imath} \mathcal{A}_{\jmath} - \partial/\partial R_{\jmath} \mathcal{A}_{\imath} + i\kappa\,[\mathcal{A}_{\imath}, \mathcal{A}_{\jmath}]\;}
-\;\in\; \mathrm{SU}(2)\oplus i\,\mathrm{SU}(2) = \mathrm{SL}(2,\mathbb{C}),
+\;\in\; \mathfrak{su}(2)\oplus i\,\mathfrak{su}(2)=\mathfrak{sl}(2,\mathbb{C}),
 $$
 
 or as an algebra-valued two-form,
@@ -208,7 +208,7 @@ It should be said in the parent's defence that its formulas are correct in its o
 
 ## The Reality Condition and the i r'_t Direction
 
-The parent's outstanding gap is a "reality condition selecting a compact algebra". The previous sections supply the algebra — $\mathrm{SU}(2)$ sits inside the material sector — but the reality of the *connection* under a local transformation is obstructed, and this is the honest gap of the present article.
+The parent's outstanding gap is a "reality condition selecting a compact algebra". The previous sections supply the algebra — $\mathfrak{su}(2)$ sits inside the material sector — but the reality of the *connection* under a local transformation is obstructed, and this is the honest gap of the present article.
 
 The obstruction is visible in the inhomogeneous term of the transformation law. For a $*$-unitary $\tilde Q$, differentiation of $UU^\dagger = e_t$ gives
 
@@ -246,9 +246,9 @@ Two things can be said, one verified and one open.
 
 - **Verified.** There is a consistent assignment, namely
 $$
-\mathcal{A}_0 \ \text{anti-Hermitian scalar-free (in } \mathrm{SU}(2)\subset\mathbb{B}_{\Phi}\text{)},
+\mathcal{A}_0 \ \text{anti-Hermitian scalar-free (in } \mathfrak{su}(2)\subset\mathbb{B}_{\Phi}\text{)},
 \qquad
-\mathcal{A}_{\imath} \ \text{Hermitian scalar-free (in } i\,\mathrm{SU}(2)\subset\mathbb{B}_{\Psi}\text{)} ,
+\mathcal{A}_{\imath} \ \text{Hermitian scalar-free (in } i\,\mathfrak{su}(2)\subset\mathbb{B}_{\Psi}$\text{)} ,
 $$
 under which the transformed components close: $\mathcal{A}_{\mathrm g,0}$ is anti-Hermitian and scalar-free and $\mathcal{A}_{\mathrm g,k}$ is Hermitian and scalar-free, to $10^{-9}$ under a generic $*$-unitary $\tilde Q$; and the adjoint transformation $F_{\mathrm g,\imath\jmath} = \tilde Q F_{\imath\jmath}\tilde Q^{-1}$ continues to hold for the mixed pairs. The time component sits in the material sector and the spatial components in the informational sector; the pattern is the one the $i r'_t$ convention dictates for any four-vector ($x_0= i r'_t$ imaginary, $x_{\imath}$ real), and it mirrors the parent's abelian connection $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ with its imaginary scalar and real vector coefficients.
 - **Open.** Whether this mixed assignment is the one the framework intends, or whether the time-like and space-like components should be combined into a single reality condition by a different placement of the factor $i$ in $D_{\imath}$, is not settled here. The obstruction is a property of the $i r'_t$ derivative and not of the algebra; changing the placement of $i$ relabels which components carry which reality but does not remove the mismatch. This is a genuine gap and is carried into the open questions.
@@ -257,7 +257,7 @@ under which the transformed components close: $\mathcal{A}_{\mathrm g,0}$ is ant
 
 1. **The reality class of the connection.** The obstruction above shows that no single Hermitian-conjugation eigenspace is invariant across all four components under the $i r'_t$ derivative. Is the mixed assignment $\mathcal{A}_0$ anti-Hermitian, $\mathcal{A}_{\imath}$ Hermitian the intended one, or is the factor $i$ in $D_{\imath}$ to be placed differently, and with what consequence for the physical identification of the connection with the parent's $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$?
 
-2. **Which compact algebra, and how many factors.** This article exhibits $\mathrm{SU}(2)$ inside the vector part of $\mathbb{B}_{\Phi}$. The material sector decomposes as $\mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$, so the algebra available is $\mathrm{U}(1)\oplus\mathrm{SU}(2)$. Is a larger algebra, such as $\mathrm{SU}(2)\times\mathrm{SU}(2)$ or a higher-rank algebra, available by using the full scalar-free subspace of $\mathbb{B}$ or by complexification, and does the framework select one?
+2. **Which compact algebra, and how many factors.** This article exhibits $\mathfrak{su}(2)$ inside the vector part of $\mathbb{B}_{\Phi}$. The material sector decomposes as $\mathbb R(ie_t)\oplus\mathfrak{su}(2)$, so the algebra available is $\mathfrak{u}(1)\oplus\mathfrak{su}(2)$. Is a larger algebra, such as $\mathfrak{su}(2)\oplus\mathfrak{su}(2)$ or a higher-rank algebra, available by using the full scalar-free subspace of $\mathbb{B}$ or by complexification, and does the framework select one?
 
 3. **The matter representation.** *Answered for the carrier, open for the chiral case.* The covariant derivative here acts by left multiplication, as in the parent, and the carrier of a left-multiplied matter field is settled: it is a plane, its closure is the left module $S$, the action is the spin representation, and [The Connection Carrier of the Material Sector: Why the Action Is One-Sided](the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html) states the three results with the trace criterion that identifies the action as a module action rather than an automorphism. What remains open is not the carrier but the chiral coupling: a left multiplication acts identically on the two values of the field, so the non-abelian version of the chiral-fermion article's charge operator has no left-multiplied form, and the obstruction is stated in [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), §*The Letter Law as an Obstruction*.
 
@@ -271,7 +271,7 @@ under which the transformed components close: $\mathcal{A}_{\mathrm g,0}$ is ant
 
 ## Summary
 
-The non-abelian connection in biquaternionic form is obtained by letting the connection of the parent article take values in the vector part of the material sector, $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\} = \mathrm{SU}(2)$, rather than in the central line. The material sector itself decomposes as a Lie algebra, $\mathbb{B}_{\Phi} = \mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$: the imaginary scalar carries the abelian $\mathrm{U}(1)$ of the parent, and the real vector part carries a compact simple factor. The symmetry group is $SU(2)$, the unit real quaternions, and the connection transforms as
+The non-abelian connection in biquaternionic form is obtained by letting the connection of the parent article take values in the vector part of the material sector, $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\} = \mathfrak{su}(2)$, rather than in the central line. The material sector itself decomposes as a Lie algebra, $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2)$: the imaginary scalar carries the abelian $\mathfrak{u}(1)$ of the parent, and the real vector part carries a compact simple factor. The symmetry group is $SU(2)$, the unit real quaternions, and the connection transforms as
 
 $$
 \mathcal{A}_{\mathrm g,\imath} = \tilde Q\,\mathcal{A}_{\imath}\,\tilde Q^{-1} + \frac{i}{\kappa}\,(\partial/\partial R_{\imath} \tilde Q)\,\tilde Q^{-1},
@@ -297,7 +297,7 @@ $$
 
 This is the essential difference from the abelian case, and it was verified on all six independent components on a generic non-commuting connection, with the transformation law holding to $10^{-11}$ and the change being of order unity. It obeys the Bianchi identity $D_{\imath} F_{\imath\jmath} + D_{\imath} F_{\jmath k} + D_{\jmath} F_{k\imath} = 0$, which holds for any connection: that identity, and the failure of the one-sided reading of the covariant derivative on $F$, are established in [Connection Curvature and the Bianchi Identity in Biquaternionic Form](connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html) and are used here without repetition. What is established *here* is the adjoint law, which no identity of the curvature supplies. The Yang–Mills density $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ is invariant, verified to $10^{-9}$, with the matrix trace on the $\mathrm{SU}(2)$ factor and not the informational pairing formula.
 
-Two things are left visible. First, a **defect in the parent**: the curvature formulas $\tilde{F} = \mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ and $\tilde{F} = \tfrac12\sum F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ do not survive; the non-abelian representative $\mathcal{F} = \tfrac12\sum F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ is a definition, and $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\mathcal{A})$ is neither in the right reality class nor adjoint-covariant. Second, a **gap**: no single Hermitian-conjugation eigenspace is preserved by the local transformation across all four components, because $\partial/\partial R_t = -i\partial/\partial r'_t$ flips the conjugation behaviour of the Maurer–Cartan form in the time direction. A consistent mixed assignment exists — time in $\mathrm{SU}(2)\subset\mathbb{B}_{\Phi}$, space in $i\,\mathrm{SU}(2)\subset\mathbb{B}_{\Psi}$ — but whether it is the intended physical one is not settled here.
+Two things are left visible. First, a **defect in the parent**: the curvature formulas $\tilde{F} = \mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ and $\tilde{F} = \tfrac12\sum F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ do not survive; the non-abelian representative $\mathcal{F} = \tfrac12\sum F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ is a definition, and $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\mathcal{A})$ is neither in the right reality class nor adjoint-covariant. Second, a **gap**: no single Hermitian-conjugation eigenspace is preserved by the local transformation across all four components, because $\partial/\partial R_t = -i\partial/\partial r'_t$ flips the conjugation behaviour of the Maurer–Cartan form in the time direction. A consistent mixed assignment exists — time in $\mathfrak{su}(2)\subset\mathbb{B}_{\Phi}$, space in $i\,\mathfrak{su}(2)\subset\mathbb{B}_{\Psi}$$ — but whether it is the intended physical one is not settled here.
 
 ## Summary of Notation
 
@@ -313,8 +313,8 @@ Two things are left visible. First, a **defect in the parent**: the curvature fo
 | $(\tilde\nabla_\Phi)^{\natural} = e_t\partial/\partial R_t - \sum_{\imath}\,\vec e_{\imath}\partial/\partial R_{\imath}$ | Quaternion-conjugate gradient |
 | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ | d'Alembertian |
 | $[e_a,e_b] = 2\varepsilon_{abc}e_c$ | Commutator on the vector part of $\mathbb{B}_{\Phi}$ |
-| $\mathrm{SU}(2) = \mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ | Compact algebra inside $\mathbb{B}_{\Phi}$ |
-| $\mathbb{B}_{\Phi} = \mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$ | Lie-algebra decomposition of the material sector |
+| $\mathfrak{su}(2) = \operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ | Compact algebra inside $\mathbb{B}_{\Phi}$ |
+| $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2)$ | Lie-algebra decomposition of the material sector |
 | $T_a = \tfrac12 e_a$ | Normalized generators, $[T_a,T_b]=\varepsilon_{abc}T_c$, $2\,\mathrm{Sc}(T_aT_b)=-\tfrac12\delta_{ab}$ |
 | $a,b,c$ | indices of the algebra, written low |
 | $\tilde Q(\tilde{Q}) \in SU(2)$ | Unit real quaternion, $\tilde Q^{-1}=\bar{\tilde Q}=\tilde Q^\dagger$ |

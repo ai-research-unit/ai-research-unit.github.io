@@ -239,3 +239,10 @@ A **Jordan algebra** is a commutative $R$-algebra $(J, \bullet)$ satisfying the 
 - Richard D. Schafer, *An Introduction to Nonassociative Algebras* (Academic Press, 1966), for the place of Jordan algebras among non-associative algebras.
 - Efim Zel'manov, "On prime Jordan algebras", *Algebra i Logika* 18 (1979), for the structure theory over general fields.
 - The eigenvalue decomposition of an element is [The Eigenvalue Decomposition in a Jordan Algebra](the-eigenvalue-decomposition-in-a-jordan-algebra.html).
+
+## See also
+
+- [The Tits–Kantor–Koecher Construction of a Spin Factor](the-tits-kantor-koecher-construction-of-a-spin-factor.html). The TKK Lie algebra $\mathfrak g(J)$ of a Jordan algebra, evaluated on the spin factors.
+- [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html). The descent of the Jordan structure to the real forms.
+
+- [Jordan Superalgebras](jordan-superalgebras.html). The $\mathbb{Z}/2$-graded form: the Grassmann envelope, the odd square zero and the four homogeneous identities.

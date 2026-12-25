@@ -29,7 +29,7 @@ in $\operatorname{End}_k(V)[[z^{\pm1},w^{\pm1}]]$, the bracket being the commuta
 
 **Definition.** A **vertex algebra** over $k$ is a $k$-vector space $V$ with a vector $|0\rangle\in V$, an endomorphism $T:V\to V$ and a linear map $Y:V\to\operatorname{End}_k(V)[[z,z^{-1}]]$ satisfying:
 
-1. **(field axioms)** for each $a\in V$, $Y(a,z)$ is a field on $V$, and $Y(|0\rangle,z) = \mathrm{id}_V$;
+1. **(field axioms)** for each $a\in V$, $Y(a,z)$ is a field on $V$, and $Y(|0\rangle,z) = \operatorname{id}_V$;
 2. **(vacuum and creation)** $Y(a,z)|0\rangle\in V[[z]]$ and $Y(a,z)|0\rangle$ evaluated at $z = 0$ equals $a$; equivalently $a_{(-1)}|0\rangle = a$ and $a_{(n)}|0\rangle = 0$ for $n\geq0$;
 3. **(translation)** $T|0\rangle = 0$ and $[T,Y(a,z)] = \partial/\partial z\,Y(a,z)$ for all $a\in V$;
 4. **(locality)** $Y(a,z)$ and $Y(b,w)$ are local for all $a,b\in V$;
@@ -116,19 +116,19 @@ where the regular terms are those with non-negative powers of $(z-w)$; the singu
 
 ## Examples
 
-**Example (the Heisenberg algebra).** Let $\mathrm{H}$ be the **Heisenberg Lie algebra**, the Lie algebra with basis $b_n$ ($n\in\mathbb{Z}$) and $c$, with
+**Example (the Heisenberg algebra).** Let $\mathfrak h$ be the **Heisenberg Lie algebra**, the Lie algebra with basis $b_n$ ($n\in\mathbb{Z}$) and $c$, with
 
 $$
-[b_m,b_n] = m\,\delta_{m+n,0}\,c, \qquad [c,\mathrm{H}] = 0 .
+[b_m,b_n] = m\,\delta_{m+n,0}\,c, \qquad [c,\mathfrak h] = 0 .
 $$
 
 Let $k_c$ be the one-dimensional module on which the $b_n$ with $n\geq0$ act by zero and $c$ acts by $1$, and let
 
 $$
-V_{\mathrm{H}} = \mathrm{U}(\mathrm{H})\otimes_{\mathrm{U}(\mathrm{H}_{\geq0})}k_c
+V_{\mathfrak h} = \mathrm{U}(\mathfrak h)\otimes_{\mathrm{U}(\mathfrak h_{\geq0})}k_c
 $$
 
-be the induced module, where $\mathrm{H}_{\geq0} = \bigoplus_{n\geq0}kb_n\oplus kc$ is the subalgebra of the non-negative modes; the tensor product over the subalgebra is the balanced product. By the Poincaré–Birkhoff–Witt theorem of *Universal Enveloping Algebras* the module $V_{\mathrm{H}}$ has the basis $b_{-n_1}\cdots b_{-n_r}|0\rangle$ with $n_1\geq\cdots\geq n_r\geq1$, that is $V_{\mathrm{H}} = k[b_{-1},b_{-2},\dots]$, identified with the symmetric algebra on the span of the negative modes. Setting $\omega = b_{-1}|0\rangle$ and $Y(\omega,z) = \sum_{n\in\mathbb{Z}}b_nz^{-n-1}$ makes $V_{\mathrm{H}}$ a vertex algebra, the **Heisenberg vertex algebra** of central charge $1$; the field $Y(\omega,z)$ satisfies the operator product expansion
+be the induced module, where $\mathfrak h_{\geq0} = \bigoplus_{n\geq0}kb_n\oplus kc$ is the subalgebra of the non-negative modes; the tensor product over the subalgebra is the balanced product. By the Poincaré–Birkhoff–Witt theorem of *Universal Enveloping Algebras* the module $V_{\mathfrak h}$ has the basis $b_{-n_1}\cdots b_{-n_r}|0\rangle$ with $n_1\geq\cdots\geq n_r\geq1$, that is $V_{\mathfrak h} = k[b_{-1},b_{-2},\dots]$, identified with the symmetric algebra on the span of the negative modes. Setting $\omega = b_{-1}|0\rangle$ and $Y(\omega,z) = \sum_{n\in\mathbb{Z}}b_nz^{-n-1}$ makes $V_{\mathfrak h}$ a vertex algebra, the **Heisenberg vertex algebra** of central charge $1$; the field $Y(\omega,z)$ satisfies the operator product expansion
 
 $$
 Y(\omega,z)Y(\omega,w) = \frac{1}{(z-w)^2}+\text{regular},
@@ -162,31 +162,31 @@ $$
 
 which is the standard form of the Virasoro field; the vertex algebra is **conformal** of central charge $c$ with the conformal vector $\omega_{\mathrm{Vir}}$ of weight $2$.
 
-**Example (the affine algebras).** Let $\mathrm{G}$ be a finite-dimensional Lie algebra over $k$ with an invariant symmetric bilinear form $\langle-,-\rangle$ — the Killing form of *Structure of Lie Algebras*, or the trace form of a faithful representation, as in *Universal Enveloping Algebras*. The **affine Lie algebra** is
+**Example (the affine algebras).** Let $\mathfrak{g}$ be a finite-dimensional Lie algebra over $k$ with an invariant symmetric bilinear form $\langle-,-\rangle$ — the Killing form of *Structure of Lie Algebras*, or the trace form of a faithful representation, as in *Universal Enveloping Algebras*. The **affine Lie algebra** is
 
 $$
-\hat{\mathrm{G}} = \mathrm{G}\otimes_k k[t,t^{-1}]\oplus kc, \qquad [x\otimes t^m,y\otimes t^n] = [x,y]\otimes t^{m+n}+m\,\langle x,y\rangle\,\delta_{m+n,0}\,c, \qquad [c,\hat{\mathrm{G}}] = 0 ,
+\hat{\mathfrak{g}} = \mathfrak{g}\otimes_k k[t,t^{-1}]\oplus kc, \qquad [x\otimes t^m,y\otimes t^n] = [x,y]\otimes t^{m+n}+m\,\langle x,y\rangle\,\delta_{m+n,0}\,c, \qquad [c,\hat{\mathfrak{g}}] = 0 ,
 $$
 
-a one-dimensional central extension of the **loop algebra** $\mathrm{G}\otimes k[t,t^{-1}]$; the form $\langle-,-\rangle$ is used only through its invariance, exactly as in the Casimir construction. For $k\neq-h^\vee$, where $h^\vee$ is the dual Coxeter number of $\mathrm{G}$, the induced module
+a one-dimensional central extension of the **loop algebra** $\mathfrak{g}\otimes k[t,t^{-1}]$; the form $\langle-,-\rangle$ is used only through its invariance, exactly as in the Casimir construction. For $k\neq-h^\vee$, where $h^\vee$ is the dual Coxeter number of $\mathfrak{g}$, the induced module
 
 $$
-V_k(\mathrm{G}) = U(\hat{\mathrm{G}})\otimes_{U(\hat{\mathrm{G}}_{\geq0})}k_k
+V_k(\mathfrak{g}) = U(\hat{\mathfrak{g}})\otimes_{U(\hat{\mathfrak{g}}_{\geq0})}k_k
 $$
 
-carries a vertex algebra structure, the **affine vertex algebra** of level $k$; here $\hat{\mathrm{G}}_{\geq0}$ is the subalgebra spanned by $\mathrm{G}\otimes t^n$ for $n\geq0$ and by $c$, and the Sugawara construction exhibits the conformal vector
+carries a vertex algebra structure, the **affine vertex algebra** of level $k$; here $\hat{\mathfrak{g}}_{\geq0}$ is the subalgebra spanned by $\mathfrak{g}\otimes t^n$ for $n\geq0$ and by $c$, and the Sugawara construction exhibits the conformal vector
 
 $$
 \omega = \frac{1}{2(k+h^\vee)}\sum_a x^a_{(-1)}\,y_a{}_{(-1)}|0\rangle ,
 $$
 
-with $\{x^a\}$ a basis of $\mathrm{G}$ and $\{y_a\}$ the dual basis with respect to the invariant form, and the resulting central charge is $c = \frac{k\dim\mathrm{G}}{k+h^\vee}$. The construction is the vertex-algebraic form of the Casimir element, and the condition $k+h^\vee\neq0$ is exactly the invertibility of the normalisation; at $k = -h^\vee$ the affine vertex algebra degenerates and the structure with a modified conformal vector has to be used.
+with $\{x^a\}$ a basis of $\mathfrak{g}$ and $\{y_a\}$ the dual basis with respect to the invariant form, and the resulting central charge is $c = \frac{k\dim\mathfrak{g}}{k+h^\vee}$. The construction is the vertex-algebraic form of the Casimir element, and the condition $k+h^\vee\neq0$ is exactly the invertibility of the normalisation; at $k = -h^\vee$ the affine vertex algebra degenerates and the structure with a modified conformal vector has to be used.
 
 **Example (the lattice and Monster vertex algebras, named).** To a lattice $\Lambda$ with a positive definite integral bilinear form one attaches a vertex algebra $V_\Lambda$, the **lattice vertex algebra**, whose construction uses the bilinear form and the finite abelian group $\Lambda^*/\!\Lambda$; and the **Monster vertex algebra** $V^\natural$ is a vertex algebra whose automorphism group is the Monster finite simple group and whose graded dimension is the modular function known as the elliptic modular invariant, the statement of the moonshine conjectures of Conway–Norton proved by Borcherds. The construction of $V_\Lambda$ needs the form theory of Part II, and the analytic and modular statements about the graded dimensions belong to Part III; both are named here for orientation, and neither is used.
 
 ## Modules and the Zhu Algebra
 
-**Definition.** Let $V$ be a vertex algebra. A **$V$-module** is a $k$-vector space $M$ with a linear map $Y_M: V\to\operatorname{End}_k(M)[[z,z^{-1}]]$ such that $Y_M(|0\rangle,z) = \mathrm{id}_M$, each $Y_M(a,z)$ is a field on $M$, and the Jacobi identity holds with one factor from $V$ and one field on $M$; equivalently, the modes of the fields on $M$ satisfy the commutator formula with the modes acting on $V$ on one side. A module is **admissible** if it carries a decomposition $M = \bigoplus_{n\geq0}M_n$ into finite-dimensional pieces with the property that $a_{(n)}M_m\subseteq M_{m-n+\text{wt}(a)-1}$ for homogeneous $a$ of weight $\mathrm{wt}(a)$, and the grading is bounded below.
+**Definition.** Let $V$ be a vertex algebra. A **$V$-module** is a $k$-vector space $M$ with a linear map $Y_M: V\to\operatorname{End}_k(M)[[z,z^{-1}]]$ such that $Y_M(|0\rangle,z) = \operatorname{id}_M$, each $Y_M(a,z)$ is a field on $M$, and the Jacobi identity holds with one factor from $V$ and one field on $M$; equivalently, the modes of the fields on $M$ satisfy the commutator formula with the modes acting on $V$ on one side. A module is **admissible** if it carries a decomposition $M = \bigoplus_{n\geq0}M_n$ into finite-dimensional pieces with the property that $a_{(n)}M_m\subseteq M_{m-n+\text{wt}(a)-1}$ for homogeneous $a$ of weight $\mathrm{wt}(a)$, and the grading is bounded below.
 
 **Definition.** Let $V$ be a vertex algebra with a $\mathbb{Z}$-grading $V = \bigoplus_nV_n$ with $\dim V_n<\infty$ and $V_n = 0$ for $n\ll0$. The **Zhu algebra** $A(V)$ is the quotient of $V$ by the subspace spanned by the elements
 
@@ -234,7 +234,7 @@ together with the existence of the vacuum and the creation axiom. A vector space
 
 ## Summary
 
-A **vertex algebra** over a field $k$ of characteristic zero is a vector space $V$ with a vacuum $|0\rangle$, a translation $T$ and a state-field correspondence $a\mapsto Y(a,z) = \sum_n a_{(n)}z^{-n-1}$ into the fields on $V$, subject to the vacuum axioms $Y(|0\rangle,z) = \mathrm{id}$, $Y(a,z)|0\rangle\in V[[z]]$ with value $a$ at $z=0$, the translation axiom $[T,Y(a,z)] = \partial/\partial z\,Y(a,z)$, and **locality** $(z-w)^N[Y(a,z),Y(b,w)] = 0$ for $N\gg0$. The locality is equivalent to the **Jacobi identity** with the formal delta function, and its coefficient form is the mode commutator formula $[a_{(m)},b_{(n)}] = \sum_{j\ge0}\binom{m}{j}(a_{(j)}b)_{(m+n-j)}$, from which the Borcherds identity and the operator product expansion follow; the field of a vector is determined by $Ta = a_{(-2)}|0\rangle$ and $a = a_{(-1)}|0\rangle$, and the product obeys the antisymmetry $Y(a,z)b = \exp(zT)Y(b,-z)a$. The examples are the **Heisenberg vertex algebra** built from the Heisenberg algebra $[b_m,b_n] = m\delta_{m+n,0}c$; the **Virasoro vertex algebra** built from the Witt algebra, whose central extension by the cocycle $\frac{1}{12}(m^3-m)\delta_{m+n,0}$ has been verified and which is the universal one-dimensional central extension by the one-dimensionality of $H^2$; and the **affine vertex algebras** $V_k(\mathrm{G})$ built from the loop algebras with the invariant form of the structure theory, with the Sugawara conformal vector and central charge $\frac{k\dim\mathrm{G}}{k+h^\vee}$ for $k\neq-h^\vee$. The modules over a vertex algebra are the spaces with fields satisfying the corpus of axioms, and the **Zhu algebra** $A(V) = V/V\circ V$ with its products $\circ$ and $*$ reduces the classification of the simple admissible modules to the simple modules of an associative algebra. Finally the **$\lambda$-bracket** $[a_\lambda b] = \sum_n\frac{\lambda^n}{n!}a_{(n)}b$ turns the axioms into the structure of a **conformal algebra** — a Lie algebra whose bracket is a formal series in a parameter, with the same Jacobi identity — which is the sense in which the vertex algebras belong to the present category. The analytic theory of the characters and the modular invariance, and the lattice and geometric constructions, are deferred to Parts III and II.
+A **vertex algebra** over a field $k$ of characteristic zero is a vector space $V$ with a vacuum $|0\rangle$, a translation $T$ and a state-field correspondence $a\mapsto Y(a,z) = \sum_n a_{(n)}z^{-n-1}$ into the fields on $V$, subject to the vacuum axioms $Y(|0\rangle,z) = \operatorname{id}$, $Y(a,z)|0\rangle\in V[[z]]$ with value $a$ at $z=0$, the translation axiom $[T,Y(a,z)] = \partial/\partial z\,Y(a,z)$, and **locality** $(z-w)^N[Y(a,z),Y(b,w)] = 0$ for $N\gg0$. The locality is equivalent to the **Jacobi identity** with the formal delta function, and its coefficient form is the mode commutator formula $[a_{(m)},b_{(n)}] = \sum_{j\ge0}\binom{m}{j}(a_{(j)}b)_{(m+n-j)}$, from which the Borcherds identity and the operator product expansion follow; the field of a vector is determined by $Ta = a_{(-2)}|0\rangle$ and $a = a_{(-1)}|0\rangle$, and the product obeys the antisymmetry $Y(a,z)b = \exp(zT)Y(b,-z)a$. The examples are the **Heisenberg vertex algebra** built from the Heisenberg algebra $[b_m,b_n] = m\delta_{m+n,0}c$; the **Virasoro vertex algebra** built from the Witt algebra, whose central extension by the cocycle $\frac{1}{12}(m^3-m)\delta_{m+n,0}$ has been verified and which is the universal one-dimensional central extension by the one-dimensionality of $H^2$; and the **affine vertex algebras** $V_k(\mathfrak{g})$ built from the loop algebras with the invariant form of the structure theory, with the Sugawara conformal vector and central charge $\frac{k\dim\mathfrak{g}}{k+h^\vee}$ for $k\neq-h^\vee$. The modules over a vertex algebra are the spaces with fields satisfying the corpus of axioms, and the **Zhu algebra** $A(V) = V/V\circ V$ with its products $\circ$ and $*$ reduces the classification of the simple admissible modules to the simple modules of an associative algebra. Finally the **$\lambda$-bracket** $[a_\lambda b] = \sum_n\frac{\lambda^n}{n!}a_{(n)}b$ turns the axioms into the structure of a **conformal algebra** — a Lie algebra whose bracket is a formal series in a parameter, with the same Jacobi identity — which is the sense in which the vertex algebras belong to the present category. The analytic theory of the characters and the modular invariance, and the lattice and geometric constructions, are deferred to Parts III and II.
 
 ## Summary of Notation
 
@@ -245,10 +245,10 @@ A **vertex algebra** over a field $k$ of characteristic zero is a vector space $
 | $V[[z]]$, $V((z))$, $V[[z,z^{-1}]]$ | formal power, Laurent, and two-sided series |
 | $\delta\bigl(\frac{z-w}{u}\bigr)$ | formal delta function |
 | $[a_\lambda b]$ | $\lambda$-bracket, generating function of the modes $a_{(n)}$, $n\ge0$ |
-| $\mathrm{H}$, $b_n$, $c$ | Heisenberg algebra, $[b_m,b_n] = m\delta_{m+n,0}c$ |
+| $\mathfrak h$, $b_n$, $c$ | Heisenberg algebra, $[b_m,b_n] = m\delta_{m+n,0}c$ |
 | $W$, $L_n$ | Witt algebra, $[L_m,L_n] = (m-n)L_{m+n}$ |
 | $\mathrm{Vir}$, $c$ | Virasoro algebra, central charge, cocycle $\frac{1}{12}(m^3-m)\delta_{m+n,0}$ |
-| $\hat{\mathrm{G}}$, $V_k(\mathrm{G})$ | affine Lie algebra, affine vertex algebra of level $k$ |
+| $\hat{\mathfrak{g}}$, $V_k(\mathfrak{g})$ | affine Lie algebra, affine vertex algebra of level $k$ |
 | $h^\vee$, $V_c$, $V_\Lambda$, $V^\natural$ | dual Coxeter number, Virasoro, lattice and Monster vertex algebras |
 | $A(V)$, $\circ$, $*$ | Zhu algebra and its two products |
 | $\mathrm{wt}(a)$ | conformal weight of a homogeneous vector |

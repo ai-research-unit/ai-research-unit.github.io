@@ -41,7 +41,7 @@ $$
 
 because one doublet of weak isospin $\tfrac12$ produces both masses from the same $v$. The relation is a consequence of the action's structure and not a fit.
 
-*Third, the group is the algebra's and the representation is imported.* The algebra carries $\mathrm{U}(1)$ exactly, and it carries $\mathrm{SU}(2)$ exactly as well, since the compact factor is the spin group $\mathrm{Spin}(3)=S^{3}$; what it cannot supply is the doublet, a representation chosen independently of the spin, nor the chiral split on one letter. So this article's action is written in components and the biquaternionic translation is claimed only where it holds. The status of each line is stated at the line.
+*Third, the group is the algebra's and the representation is imported.* The algebra carries $\mathfrak u(1)$ exactly, and it carries $\mathfrak{su}(2)$ exactly as well, since the compact factor is the spin group $\mathrm{Spin}(3)=S^{3}$; what it cannot supply is the doublet, a representation chosen independently of the spin, nor the chiral split on one letter. So this article's action is written in components and the biquaternionic translation is claimed only where it holds. The status of each line is stated at the line.
 
 The electroweak action is standard and is imported whole. What the corpus contributes is the exact $\mathrm{U}(1)$ line, the identification of the Higgs mass formula with the abelian one, and the statement of where the algebra stops.
 

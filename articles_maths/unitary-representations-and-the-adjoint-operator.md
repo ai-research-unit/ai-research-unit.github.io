@@ -41,7 +41,7 @@ and the map $g\mapsto \pi(g)^{*}$ is again a strongly continuous unitary represe
 
 ### The Derived Representation
 
-**Theorem.** Let $\pi$ be a strongly continuous unitary representation and let $\pi_*$ be its derived representation on the smooth vectors. Then for every $X\in\mathrm{G}$ the operator $\pi_*(X)$ is anti-self-adjoint on the dense invariant domain $\mathcal{H}^\infty$,
+**Theorem.** Let $\pi$ be a strongly continuous unitary representation and let $\pi_*$ be its derived representation on the smooth vectors. Then for every $X\in\mathfrak{g}$ the operator $\pi_*(X)$ is anti-self-adjoint on the dense invariant domain $\mathcal{H}^\infty$,
 
 $$
 \pi_*(X)^{*} = -\pi_*(X) ,
@@ -50,14 +50,14 @@ $$
 and the operator $A_X = i\,\pi_*(X)$ is self-adjoint; the map $X\mapsto A_X$ is real-linear and satisfies the commutation relation
 
 $$
-\boxed{\;[A_X, A_Y] = -i\,A_{[X,Y]} \qquad (X,Y\in\mathrm{G})\;} .
+\boxed{\;[A_X, A_Y] = -i\,A_{[X,Y]} \qquad (X,Y\in\mathfrak{g})\;} .
 $$
 
 *Proof.* The anti-self-adjointness is the derivative at $t = 0$ of the unitarity identity $\pi(\exp tX)^{*}\pi(\exp tX) = \mathrm{id}$, which gives $\pi_*(X)^{*} + \pi_*(X) = 0$; the self-adjointness of $A_X$ follows from that of $i$ times an anti-self-adjoint operator, and the commutation relation from $[\pi_*(X),\pi_*(Y)] = \pi_*([X,Y])$ multiplied by $i^2 = -1$.
 
 ### The One-Parameter Groups
 
-**Theorem (Stone).** For every $X\in\mathrm{G}$ the operators $A_X = i\pi_*(X)$ are the self-adjoint generators of the strongly continuous one-parameter unitary groups
+**Theorem (Stone).** For every $X\in\mathfrak{g}$ the operators $A_X = i\pi_*(X)$ are the self-adjoint generators of the strongly continuous one-parameter unitary groups
 
 $$
 \boxed{\;t\longmapsto\pi(\exp tX) = \exp(-itA_X)\;} ,
@@ -69,7 +69,7 @@ the domain of $A_X$ is the set of $b\in\mathcal{H}$ for which the derivative of 
 
 ### The Analytic Vectors
 
-**Theorem (Nelson).** The set of analytic vectors of $\pi$ — the vectors $b$ for which the map $g\mapsto\pi(g)b$ is real analytic — is dense in $\mathcal{H}$, each $A_X$ is essentially self-adjoint on the analytic vectors of the enveloping algebra, and the representation is determined on them by the algebraic relations. The Gårding domain, the span of the vectors $\pi(f)b$ with $f\in C_c^\infty(G)$, is dense, contained in $\mathcal{H}^\infty$, and stable under every $\pi_*(u)$, $u\in \mathrm{U}(\mathrm{G})$.
+**Theorem (Nelson).** The set of analytic vectors of $\pi$ — the vectors $b$ for which the map $g\mapsto\pi(g)b$ is real analytic — is dense in $\mathcal{H}$, each $A_X$ is essentially self-adjoint on the analytic vectors of the enveloping algebra, and the representation is determined on them by the algebraic relations. The Gårding domain, the span of the vectors $\pi(f)b$ with $f\in C_c^\infty(G)$, is dense, contained in $\mathcal{H}^\infty$, and stable under every $\pi_*(u)$, $u\in \mathrm{U}(\mathfrak{g})$.
 
 *Proof.* The analytic vectors are dense by the analytic-vector theorem of Nelson, which uses the elliptic regularity of the Casimir operator; the essential self-adjointness on them is the commutation theorem for the analytic vectors, and the Gårding domain is dense by the approximate identity of the convolution algebra of *Operators on a Lie Group*. The proofs are in the references.
 
@@ -80,7 +80,7 @@ the domain of $A_X$ is the set of $b\in\mathcal{H}$ for which the derivative of 
 **Theorem.** A representation $\pi$ of $G$ by operators on a dense invariant domain is unitary if and only if the infinitesimal condition
 
 $$
-\langle \pi(X)b, w\rangle + \langle b, \pi(X)w\rangle = 0 \qquad (X\in\mathrm{G},\ b,w\in\mathcal{H}^\infty)
+\langle \pi(X)b, w\rangle + \langle b, \pi(X)w\rangle = 0 \qquad (X\in\mathfrak{g},\ b,w\in\mathcal{H}^\infty)
 $$
 
 holds on the smooth vectors, equivalently if and only if the derived representation is a star-representation of the enveloping algebra, $\pi(u^{\star}) = \pi(u)^{*}$, for the principal anti-automorphism $\sigma(u) = u^{\star}$.
@@ -89,7 +89,7 @@ holds on the smooth vectors, equivalently if and only if the derived representat
 
 ### The Form and the Representation
 
-**Theorem.** Let $H$ be an invariant Hermitian form on $\mathrm{G}$ with $H([X,Y],Z) + H(Y,[X,Z]) = 0$, and let $\pi$ be a star-representation by anti-self-adjoint operators. Then the sesquilinear form
+**Theorem.** Let $H$ be an invariant Hermitian form on $\mathfrak{g}$ with $H([X,Y],Z) + H(Y,[X,Z]) = 0$, and let $\pi$ be a star-representation by anti-self-adjoint operators. Then the sesquilinear form
 
 $$
 \langle b,w\rangle_\pi = \langle b,w\rangle

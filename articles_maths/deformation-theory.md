@@ -135,7 +135,7 @@ $$
 \boxed{\;\operatorname{Def}_A(R)=\operatorname{MC}\bigl(C^{\bullet}(A,A)\otimes_k\mathrm{M}_R\bigr)/\text{gauge}\;},
 $$
 
-where $\operatorname{MC}(\mathrm{G}\otimes\mathrm{M})=\{x \in \mathrm{G}^1\otimes\mathrm{M}:\partial x+\tfrac12[x,x]=0\}$ is the set of Maurer–Cartan elements and the gauge group is the degree-zero part of the differential graded Lie algebra acting by the exponential. In particular the tangent space of the deformation functor is $HH^2(A,A)$, the obstruction space is $HH^3(A,A)$, and the automorphism group of a deformation is computed by $HH^1$ and $HH^0$.
+where $\operatorname{MC}(\mathfrak{g}\otimes\mathrm{M})=\{x \in \mathfrak{g}^1\otimes\mathrm{M}:\partial x+\tfrac12[x,x]=0\}$ is the set of Maurer–Cartan elements and the gauge group is the degree-zero part of the differential graded Lie algebra acting by the exponential. In particular the tangent space of the deformation functor is $HH^2(A,A)$, the obstruction space is $HH^3(A,A)$, and the automorphism group of a deformation is computed by $HH^1$ and $HH^0$.
 
 *Proof (in outline).* The identification of the Maurer–Cartan elements with the associative products is the theorem of the Maurer–Cartan equation above; the gauge action is the action of the degree-zero cochains by conjugating the product, and its orbits are the equivalence classes. The tangent space of the functor at the trivial deformation is the space of $1$-cocycles modulo coboundaries by the standard computation in the differential graded Lie algebra, and the obstruction space is the next cohomology.
 
@@ -162,7 +162,7 @@ For a module $M$ over $A$ the same picture holds with $\operatorname{Ext}$ in pl
 | $f(a,b)$, $m_t$ | deformation cocycle, formal multiplication |
 | $\partial=[m,-]$ | Hochschild coboundary in the dg Lie algebra |
 | $[,]$ | Gerstenhaber bracket |
-| $\operatorname{MC}(\mathrm{G})$ | Maurer–Cartan elements of a differential graded Lie algebra |
+| $\operatorname{MC}(\mathfrak{g})$ | Maurer–Cartan elements of a differential graded Lie algebra |
 | $HH^n(A,A)$ | Hochschild cohomology of $A$ |
 | $\operatorname{Ext}^n_A(M,M)$ | Ext of a module with itself |
 | $\kappa$ | Kuranishi map |

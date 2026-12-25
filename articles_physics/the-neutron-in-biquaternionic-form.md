@@ -113,7 +113,7 @@ which has solutions for special charge ratios (for instance $(n_L,n_R)=(1,2)$ re
 
 The reason the bound composite is unavailable is structural, and the QCD articles of this series states it precisely. Three of its established findings carry over unchanged.
 
-**No strong group.** The compact algebra available inside $\mathbb{B}$ under the commutator is at most $\mathrm{U}(2)=\mathrm{U}(1)\oplus\mathrm{SU}(2)$, of real dimension four: $\mathbb{B}_{\Phi}$ decomposes as a Lie algebra into $\mathbb{R}(ie_t)\oplus\mathrm{su}(2)$. No $\mathrm{SU}(3)$ subalgebra is available, and the three quaternion units $\vec e_x,\vec e_y,\vec e_z$ span the *adjoint* of $\mathrm{SU}(2)$, not a complex triplet. Counting three basis vectors is not constructing a triplet.
+**No strong group.** The compact algebra available inside $\mathbb{B}$ under the commutator is at most $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$, of real dimension four: $\mathbb{B}_{\Phi}$ decomposes as a Lie algebra into $\mathbb{R}(ie_t)\oplus\mathfrak{su}(2)$. No $\mathfrak{su}(3)$ subalgebra is available, and the three quaternion units $\vec e_x,\vec e_y,\vec e_z$ span the *adjoint* of $\mathfrak{su}(2)$, not a complex triplet. Counting three basis vectors is not constructing a triplet.
 
 **No three-dimensional carrier.** The algebra $\mathbb{B}$ is simple, so every **module** is a sum of copies of the unique simple one, of complex dimension two: every module has complex dimension $2k$. A triplet — a three-complex-dimensional internal space for a quark, on which an $\mathrm{SU}(3)$ must act complex-linearly — is not a module of $\mathbb{B}$, and the only three-dimensional complex carrier the algebra has is its own scalar-free part under the adjoint action, which carries no triplet index. The ceiling is a statement about the carrier, not about the arithmetic.
 
@@ -181,7 +181,7 @@ The charge multiplies the two values by $q_L$ and $q_R$; the two rules are one r
 
 The framework does have a Fock space, so a neutral many-particle **state** is not ruled out in principle. But no neutral **bound composite** is expressible: there is no strong group, no confinement, no binding, and no selection rule fixing three constituents. The neutrality is therefore stateable as a constraint on unfixed charges but not derived, and manufacturing it from the standard quark charges would be an import.
 
-The neutron's composite character is not reached. The framework has no strong group (the compact algebra is at most $\mathrm{U}(2)$, of dimension four), no three-dimensional carrier (every carrier of $\mathbb{B}$ has even complex dimension), no confinement mechanism, and no bound-state construction; its baryon number, mass, lifetime, and isospin are not derived here. Its magnetic moment is the sharp quantitative case: a neutral structureless Dirac field has $\mu=0$, while $\mu_n=-1.9130427\,\mu_N$, so the framework's tree-level spin statement does not describe the neutron. The honest summary is that the framework reaches the neutron's neutrality as a constraint and its spin as a generic representation, and reaches nothing of what makes it a composite baryon.
+The neutron's composite character is not reached. The framework has no strong group (the compact algebra is at most $\mathfrak{u}(2)$, of dimension four), no three-dimensional carrier (every carrier of $\mathbb{B}$ has even complex dimension), no confinement mechanism, and no bound-state construction; its baryon number, mass, lifetime, and isospin are not derived here. Its magnetic moment is the sharp quantitative case: a neutral structureless Dirac field has $\mu=0$, while $\mu_n=-1.9130427\,\mu_N$, so the framework's tree-level spin statement does not describe the neutron. The honest summary is that the framework reaches the neutron's neutrality as a constraint and its spin as a generic representation, and reaches nothing of what makes it a composite baryon.
 
 ## Summary of Notation
 
@@ -201,7 +201,7 @@ The neutron's composite character is not reached. The framework has no strong gr
 | $D_{\imath}\tilde{Ξ}=\partial\tilde{Ξ}/\partial R_{\imath}+2\pi iA_{\imath}\tilde{Ξ} b$ | Covariant derivative of the chiral charge; the curvature is $2\pi iF_{\imath\jmath}\tilde{Ξ} b$ |
 | $\tilde{Ξ} b=0$ | Neutrality constraint; no nonzero solution unless $q_L=0$ or $q_R=0$ |
 | $G_N = \sigma\exp(i\theta_{\mathrm{cen}})+\bar{\sigma}\exp(i\theta_{\mathrm{axi}})$, $\sigma=\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm{ls}})$ | Nishijima's two-parameter group of the doubled Lanczos system |
-| $\mathrm{U}(2)=\mathrm{U}(1)\oplus\mathrm{SU}(2)$ | Maximal compact algebra in $\mathbb{B}$; dimension $4$ |
+| $\mathfrak{u}(2)=\mathfrak{u}(1)\oplus\mathfrak{su}(2)$ | Maximal compact algebra in $\mathbb{B}$; dimension $4$ |
 | $m_n$, $\mu_n = -1.9130427\,\mu_N$ | Neutron mass (input) and measured magnetic moment (outside) |
 | $SU(3)$, quark | Standard-model notation, not framework objects |
 

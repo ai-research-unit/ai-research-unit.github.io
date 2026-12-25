@@ -29,17 +29,17 @@ $$
 [Q_1, Q_2] = 0 \qquad \text{for all } Q_1, Q_2 \in \mathbb{C}_{\mathrm{dln},R}.
 $$
 
-Hence the Lie algebra $\mathrm{G} = \mathbb{C}_{\mathrm{dln},R}$ is **abelian**.
+Hence the Lie algebra $\mathfrak{g} = \mathbb{C}_{\mathrm{dln},R}$ is **abelian**.
 
 **Proof.** $Q_1Q_2 = Q_2Q_1$ for all $Q_1, Q_2$ because multiplication of dual numbers is commutative.
 
 ### Nilpotence
 
-**Definition.** A Lie algebra $\mathrm{G}$ is **nilpotent of class $c$** if the descending central series $\mathrm{G}^1 = \mathrm{G}$, $\mathrm{G}^{k+1} = [\mathrm{G}, \mathrm{G}^k]$ reaches $0$ at step $c + 1$, and $\mathrm{G}$ is **abelian** when $[\mathrm{G}, \mathrm{G}] = 0$.
+**Definition.** A Lie algebra $\mathfrak{g}$ is **nilpotent of class $c$** if the descending central series $\mathfrak{g}^1 = \mathfrak{g}$, $\mathfrak{g}^{k+1} = [\mathfrak{g}, \mathfrak{g}^k]$ reaches $0$ at step $c + 1$, and $\mathfrak{g}$ is **abelian** when $[\mathfrak{g}, \mathfrak{g}] = 0$.
 
-**Proposition.** $\mathrm{G} = \mathbb{C}_{\mathrm{dln},R}$ is a nilpotent Lie algebra of class $1$; equivalently, its derived subalgebra is zero, $[\mathrm{G}, \mathrm{G}] = 0$.
+**Proposition.** $\mathfrak{g} = \mathbb{C}_{\mathrm{dln},R}$ is a nilpotent Lie algebra of class $1$; equivalently, its derived subalgebra is zero, $[\mathfrak{g}, \mathfrak{g}] = 0$.
 
-**Proof.** The derived subalgebra is spanned by brackets $[Q_1,Q_2]$, all of which vanish; the series is $\mathrm{G} \supset 0$.
+**Proof.** The derived subalgebra is spanned by brackets $[Q_1,Q_2]$, all of which vanish; the series is $\mathfrak{g} \supset 0$.
 
 So the dual-number Lie algebra is the abelian two-dimensional real Lie algebra, the simplest nilpotent example. Its enveloping algebra is the polynomial algebra on two commuting generators, and its only Lie structure is the underlying vector space.
 
@@ -130,7 +130,7 @@ $$
 **Theorem.** Over $R = \mathbb{R}$ the exponential
 
 $$
-\exp : \mathrm{G} = \mathbb{C}_{\mathrm{dln}} \longrightarrow (\mathbb{C}_{\mathrm{dln}})^\times
+\exp : \mathfrak{g} = \mathbb{C}_{\mathrm{dln}} \longrightarrow (\mathbb{C}_{\mathrm{dln}})^\times
 $$
 
 is injective, with image exactly the identity component $(\mathbb{C}_{\mathrm{dln}})^\times_0 = \{q > 0\}$. It is therefore a bijection, and in fact a diffeomorphism, onto the identity component.
@@ -221,7 +221,7 @@ The dual-number algebra $\mathbb{C}_{\mathrm{dln}}$ is an abelian two-dimensiona
 | $Q = q + \varepsilon q'$ | General dual number |
 | $q = \operatorname{Re} Q$, $q' = \operatorname{Inf} Q$ | Real and infinitesimal parts |
 | $[Q_1,Q_2] = Q_1Q_2 - Q_2Q_1$ | Lie bracket, identically zero |
-| $\mathrm{G} = \mathbb{C}_{\mathrm{dln}}$ | Abelian Lie algebra of the dual numbers |
+| $\mathfrak{g} = \mathbb{C}_{\mathrm{dln}}$ | Abelian Lie algebra of the dual numbers |
 | $\mathrm{M} = (\varepsilon)$ | Maximal ideal, the nilpotent direction |
 | $\exp(q + \varepsilon q') = \exp(q)(1 + \varepsilon q')$ | Exponential |
 | $(\mathbb{C}_{\mathrm{dln}})^\times = \{q \neq 0\}$ | Group of invertibles |

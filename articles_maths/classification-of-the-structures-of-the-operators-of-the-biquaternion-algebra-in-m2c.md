@@ -6,7 +6,7 @@
 
 **Why it is the same statement.** This is the in-depth matrix reading of [Classification of the Structures of the Operators of the Biquaternion Algebra](classification-of-the-structures-of-the-operators-of-the-biquaternion-algebra.html). The source states the operator algebras abstractly and proves the two real forms; the display identifies $\mathcal{E}_{\mathbb{C}}$ with $M_4(\mathbb{C})$, so every proof below is the source's proof written in Kronecker products. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. $\mathcal{E}_{\mathbb{C}}=M_4(\mathbb{C})$ has centre $\mathbb{C}\mathrm I_4$ and is simple. A real structure is a conjugate-linear multiplicative involution, and its fixed set is a real form. $M_4(\mathbb{C})$ has exactly two real forms, $M_4(\mathbb{R})$ and $M_2(\mathbb{H})$; they are separated by the inertia of the trace form, $(10,6)$ against $(6,10)$. $\mathcal{E}_{\mathbb{R}}=M_8(\mathbb{R})$ has no complex structure and its complexification is $M_8(\mathbb{C})$, with the two real forms $M_8(\mathbb{R})$ and $M_4(\mathbb{H})$. The double centralizer reads $M_2\otimes M_2^{\mathrm{op}}\cong M_4$, the regular families are the two tensor factors, and the complement $\mathfrak{sl}_2\otimes\mathfrak{sl}_2$ is nine-dimensional. The Jordan layer has three real forms over one complex algebra, and the Hermitian space $H_4(\mathbb{C})$ has no associative model.
+**What the article proves.** In this order. $\mathcal{E}_{\mathbb{C}}=M_4(\mathbb{C})$ has centre $\mathbb{C}\mathrm I_4$ and is simple. A real structure is a conjugate-linear multiplicative involution, and its fixed set is a real form. $M_4(\mathbb{C})$ has exactly two real forms, $M_4(\mathbb{R})$ and $M_2(\mathbb{H})$; they are separated by the inertia of the trace form, $(10,6)$ against $(6,10)$. $\mathcal{E}_{\mathbb{R}}=M_8(\mathbb{R})$ has no complex structure and its complexification is $M_8(\mathbb{C})$, with the two real forms $M_8(\mathbb{R})$ and $M_4(\mathbb{H})$. The double centralizer reads $M_2\otimes M_2^{\mathrm{op}}\cong M_4$, the regular families are the two tensor factors, and the complement $\mathfrak{sl}_2\otimes\mathfrak{sl}_2$ is nine-dimensional. The Jordan layer has five real forms over one complex algebra, $r_n = \lfloor n/2\rfloor + 2 + [n\ \text{even}]$ at size $n$, and none of the three Hermitian forms $H_{3,1}$, $H_{2,2}$, $H_4(\mathbb{C})$ has an associative model.
 
 **What the article does not do.** It does not develop the subalgebra lattices, Killing forms or group tables of $M_4(\mathbb{R})$ and $M_2(\mathbb{H})$; those are [Classification of the Real Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups in $M_2(\mathbb{C})$](classification-of-the-real-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html). It does not treat the two scalar extensions in detail; that is [Classification of the Complex Structures of the Operators of the Biquaternion Algebra, including Lie Algebras and Lie Groups in $M_2(\mathbb{C})$](classification-of-the-complex-structures-of-the-operators-of-the-biquaternion-algebra-in-m2c.html). It does not prove the element-level theorem, which is [Classification of the Structures of the Biquaternion Algebra](classification-of-the-structures-of-the-biquaternion-algebra.html).
 
@@ -147,13 +147,13 @@ $7+9=16$, so the decomposition is an equality of vector spaces.
 
 **The symmetrized product.** $X\circ Y=\tfrac12(XY+YX)$ is commutative and satisfies the Jordan identity, and the algebra is $M_4(\mathbb{C})^{+}$.
 
-**The three real forms.**
+**The five real forms.**
 $$
-M_4(\mathbb{R})^{+},\qquad M_2(\mathbb{H})^{+},\qquad H_4(\mathbb{C})=\{X:X^{*}=X\},
+M_4(\mathbb{R})^{+},\qquad H_{3,1},\qquad H_{2,2},\qquad M_2(\mathbb{H})^{+},\qquad H_4(\mathbb{C})=\{X:X^{*}=X\},
 $$
-of real dimension sixteen each. The third is closed under $\circ$ because $(X\circ Y)^{*}=X^{*}\circ Y^{*}$, and its real dimension is $4+2\cdot6=16$, counting four real diagonal entries and six complex off-diagonal ones.
+of real dimension sixteen each, where $H_{p,q} = \{X : J_{p,q}X^{*}J_{p,q} = X\}$, $J_{p,q} = \operatorname{diag}(I_p,-I_q)$, is the algebra of matrices self-adjoint for a Hermitian form of signature $(p,q)$; $H_4(\mathbb{C}) = H_{4,0}$. Each is closed under $\circ$ because $(X\circ Y)^{*} = X^{*}\circ Y^{*}$; the real dimension of $H_{p,q}$ is $4+2\cdot6 = 16$ at $n = 4$, counting four real diagonal entries and six complex off-diagonal ones. The number at size $n$ is $r_n = \lfloor n/2\rfloor + 2 + [n\ \text{even}]$, proved in [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html); the three members listed in the first version of this article are the case $q = 0$.
 
-**The separating invariant.** The trace form $\operatorname{tr}(X^{2})$ has inertia $(16,0)$ on $H_4(\mathbb{C})$, $(10,6)$ on $M_4(\mathbb{R})^{+}$ and $(6,10)$ on $M_2(\mathbb{H})^{+}$, so the three are pairwise non-isomorphic.
+**The separating invariant.** The trace form $\operatorname{tr}(X^{2})$ has inertia $(16,0)$ on $H_4(\mathbb{C})$, $(10,6)$ on $M_4(\mathbb{R})^{+}$, $(10,6)$ on $H_{3,1}$, $(8,8)$ on $H_{2,2}$ and $(6,10)$ on $M_2(\mathbb{H})^{+}$ (positive, negative), where the general formula on $H_{p,q}$ is $(p^2+q^2,\,2pq)$ and on the two matrix forms it is the table of the descent article. The inertia separates all five except $M_4(\mathbb{R})^{+}$ against $H_{3,1}$; those two are separated by the signature of the trace form on the Peirce space $J_{1/2}$ at a minimal idempotent, $(3,3)$ against $(2,4)$ in the (negative, positive) convention.
 
 **Three lattices over one complex algebra.** The associative, Jordan and Lie lattices of $M_4(\mathbb{C})$ are different, related by $XY=X\circ Y+\tfrac12[X,Y]$. A real form of the associative algebra gives one of each of the others, and $H_4(\mathbb{C})$ is the witness that the passage cannot be reversed: it is a Jordan real form with no associative real form above it.
 
@@ -190,7 +190,7 @@ because $D\otimes_{\mathbb{R}}D^{\mathrm{op}}\cong\operatorname{End}_{\mathbb{R}
 
 **The double centralizer.** $M_2\otimes M_2^{\mathrm{op}}\cong M_4$ is the display's own isomorphism, and the nine-dimensional complement is $3\times3$; at order $n$ it is $(n^{2}-1)^{2}$, which is nine only at $n=2$.
 
-**Nothing else differs in kind.** The two real structures, the absence of a complex structure on the real operator algebra, the three Jordan forms and the loss of the element-level datum hold at every order.
+**Nothing else differs in kind.** The two real structures, the absence of a complex structure on the real operator algebra, the five Jordan forms (their number is $r_n$, not a constant) and the loss of the element-level datum hold at every order.
 
 ## Summary
 
@@ -200,7 +200,7 @@ The real operator algebra is $M_8(\mathbb{R})$; it has no complex structure, bec
 
 The double centralizer reads $M_2\otimes M_2^{\mathrm{op}}\cong M_4$ with the regular families as the two factors, $\mathrm I_2\otimes M_2$ and $M_2^{\mathsf T}\otimes\mathrm I_2$, and their common centralizer is the scalars. The two-sided operators split as $L+R$ of dimension seven plus the nine-dimensional complement $\mathfrak{sl}_2\otimes\mathfrak{sl}_2$, which is a module over the traceless regular families and neither an associative nor a Lie subalgebra.
 
-The Jordan layer carries the three real forms $M_4(\mathbb{R})^{+}$, $M_2(\mathbb{H})^{+}$ and $H_4(\mathbb{C})$, separated by the inertia of the trace form, and $H_4(\mathbb{C})$ has no associative model. The element level enters through the two-sided span: both $\mathbb{H}$ and $M_2(\mathbb{R})$ generate the split form $M_4(\mathbb{R})$, so the operator-level classification is coarser than the element-level one.
+The Jordan layer carries the five real forms $M_4(\mathbb{R})^{+}$, $H_{3,1}$, $H_{2,2}$, $M_2(\mathbb{H})^{+}$, $H_4(\mathbb{C})$ of [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html), and none of the three Hermitian forms has an associative model. The element level enters through the two-sided span: both $\mathbb{H}$ and $M_2(\mathbb{R})$ generate the split form $M_4(\mathbb{R})$, so the operator-level classification is coarser than the element-level one.
 
 ## Summary of Notation
 

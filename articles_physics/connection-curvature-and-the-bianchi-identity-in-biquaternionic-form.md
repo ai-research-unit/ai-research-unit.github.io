@@ -52,7 +52,7 @@ $$
 F_{\imath\jmath} = \partial/\partial R_{\imath}\,\mathcal{A}_{\jmath} - \partial/\partial R_{\jmath}\,\mathcal{A}_{\imath} + i\kappa\,[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}] \in \mathfrak{su}(2)\oplus i\,\mathfrak{su}(2) = \mathfrak{sl}(2,\mathbb{C}).
 $$
 
-**On the notation.** The direct sum in that display is a decomposition of *real Lie algebras*, not of groups: every traceless complex matrix is anti-Hermitian-traceless plus Hermitian-traceless, and those two spaces are $\mathfrak{su}(2)$ and $i\,\mathfrak{su}(2)$. The second is not a group — it does not contain the identity — so $\mathrm{SU}(2)\oplus i\,\mathrm{SU}(2)$ has no group meaning. Throughout, $\mathfrak{su}(2)$ is the span $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$, which the companion articles write $\mathrm{SU}(2)$; the group of unit quaternions is the separate object $\tilde U$ of the transformation law, and only $\tilde U$ and finite group elements are groups.
+**On the notation.** The direct sum in that display is a decomposition of *real Lie algebras*, not of groups: every traceless complex matrix is anti-Hermitian-traceless plus Hermitian-traceless, and those two spaces are $\mathfrak{su}(2)$ and $i\,\mathfrak{su}(2)$. The second is not a group — it does not contain the identity — so $\mathfrak{su}(2)\oplus i\,\mathfrak{su}(2)$ has no group meaning. Throughout, $\mathfrak{su}(2)$ is the span $\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$; the group of unit quaternions is the separate object $\tilde U$ of the transformation law, and only $\tilde U$ and finite group elements are groups.
 
 Acting on any field, $[D_{\imath},D_{\jmath}]\tilde{Ξ} = i\kappa\,F_{\imath\jmath}\tilde{Ξ}$. The commutator of the two first-order operators is therefore not a second-order operator and not even a first-order one: it has no derivative at all. It is **multiplication by an element of the finite-dimensional algebra** $\mathbb{B}$. This was recomputed exactly on generic non-commuting, position-dependent connections, for all six independent index pairs, with the residual identically zero; and the zeroth-order character was checked separately by verifying $[D_{\imath},D_{\jmath}](f\tilde{Ξ}) = f\,[D_{\imath},D_{\jmath}]\tilde{Ξ}$ for an arbitrary scalar function $f$.
 
@@ -319,7 +319,7 @@ Two things are left visible. First, a **scope limitation**: the curvature is a c
 | $\mathbb{B}_{H}, \mathbb{B}_{C}$ | Real-quaternion subspace; centre $\mathrm{span}_\mathbb{R}\{e_t,ie_t\}$ |
 | $\tilde\nabla_\Phi, (\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its quaternion conjugate |
 | $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$ | Commutator on the vector part of $\mathbb{B}_{\Phi}$ |
-| $\mathfrak{su}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$ | Real Lie algebra inside $\mathbb{B}_{\Phi}$; written $\mathrm{SU}(2)$ in the companion articles |
+| $\mathfrak{su}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$ | Real Lie algebra inside $\mathbb{B}_{\Phi}$; written $\mathfrak{su}(2)$ in the companion articles |
 | $\mathfrak{su}(2)\oplus i\,\mathfrak{su}(2)=\mathfrak{sl}(2,\mathbb{C})$ | Real Lie-algebra decomposition of the traceless part; $i\,\mathfrak{su}(2)$ is not a group |
 | $T_a=\tfrac12 \vec e_a$ | Normalized generators, $[T_a,T_b]=\varepsilon_{abc}T_c$, $2\,\mathrm{Sc}(T_aT_b)=-\tfrac12\delta_{ab}$ |
 | $\tilde U(\tilde{Q}) \in SU(2)$ | Unit real quaternion, $\tilde U^{-1}=\bar{\tilde U}=\tilde U^\dagger$ |

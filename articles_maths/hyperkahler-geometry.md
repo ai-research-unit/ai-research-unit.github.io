@@ -76,10 +76,10 @@ The construction that produces most known examples from simpler ones is a quotie
 **Definition.** Let $(M,g,J_1,J_2,J_3)$ be a hyperkähler manifold and let a Lie group $K$ act on $M$ preserving $\mathcal{Q}$ and $g$. A **hyperkähler moment map** for the action is a map
 
 $$
-\mu = (\mu_1,\mu_2,\mu_3) : M \longrightarrow \mathrm{K}^*\otimes\mathbb{R}^3,
+\mu = (\mu_1,\mu_2,\mu_3) : M \longrightarrow \mathfrak k^*\otimes\mathbb{R}^3,
 $$
 
-where each $\mu_i:M\to\mathrm{K}^*$ is a moment map for the action on the symplectic manifold $(M,\Omega_i)$, and $\mathrm{K}$ is the Lie algebra of $K$. Its components satisfy $d\langle\mu_i, \zeta\rangle = \iota_{\zeta_M}\Omega_i$ for the fundamental vector field $\zeta_M$ of $\zeta\in\mathrm{K}$, the sign convention of *Symplectic Geometry*.
+where each $\mu_i:M\to\mathfrak k^*$ is a moment map for the action on the symplectic manifold $(M,\Omega_i)$, and $\mathfrak k$ is the Lie algebra of $K$. Its components satisfy $d\langle\mu_i, \zeta\rangle = \iota_{\zeta_M}\Omega_i$ for the fundamental vector field $\zeta_M$ of $\zeta\in\mathfrak k$, the sign convention of *Symplectic Geometry*.
 
 **Theorem (hyperkähler quotient).** Let $K$ act on a hyperkähler manifold $M$ with a hyperkähler moment map $\mu$, and let the action be free and proper on the common zero locus $\mu^{-1}(0)$. Then the quotient
 

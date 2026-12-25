@@ -13,7 +13,7 @@ The article assumes the complex and the real Lie algebra, the Killing form and t
 
 ### The Definition
 
-**Definition.** Let $\mathrm{G}$ be a complex Lie algebra. A **Hermitian form** on $\mathrm{G}$ is a map $H : \mathrm{G}\times\mathrm{G}\to\mathbb{C}$ that is linear in the first argument, conjugate-linear in the second, and conjugate-symmetric,
+**Definition.** Let $\mathfrak{g}$ be a complex Lie algebra. A **Hermitian form** on $\mathfrak{g}$ is a map $H : \mathfrak{g}\times\mathfrak{g}\to\mathbb{C}$ that is linear in the first argument, conjugate-linear in the second, and conjugate-symmetric,
 
 $$
 H(\lambda X + \mu Y, Z) = \lambda H(X,Z) + \mu H(Y,Z), \qquad H(X,Y) = \overline{H(Y,X)} ,
@@ -24,12 +24,12 @@ so that in particular $H(X,X)\in\mathbb{R}$. It is **non-degenerate** when $H(X,
 **Definition.** The **associated antilinear map** is
 
 $$
-\flat : \mathrm{G}\to\mathrm{G}^{*}, \qquad \flat(X)(Y) = H(X,Y) ,
+\flat : \mathfrak{g}\to\mathfrak{g}^{*}, \qquad \flat(X)(Y) = H(X,Y) ,
 $$
 
-which is conjugate-linear and is a bijection exactly when $H$ is non-degenerate; a Hermitian form is then the same datum as a non-degenerate Hermitian form on $\mathrm{G}^{*}$ by the inverse of $\flat$.
+which is conjugate-linear and is a bijection exactly when $H$ is non-degenerate; a Hermitian form is then the same datum as a non-degenerate Hermitian form on $\mathfrak{g}^{*}$ by the inverse of $\flat$.
 
-**Proposition.** The non-degenerate Hermitian forms on $\mathrm{G}$ are classified by their signature: over a complex vector space there is a basis in which $H$ has the form
+**Proposition.** The non-degenerate Hermitian forms on $\mathfrak{g}$ are classified by their signature: over a complex vector space there is a basis in which $H$ has the form
 
 $$
 \boxed{\;H(X,Y) = \sum_{i=1}^{p}X_i\overline{Y_i} - \sum_{j=p+1}^{n}X_j\overline{Y_j}\;} ,
@@ -44,7 +44,7 @@ and the absolute value of the signature is the only invariant of the form up to 
 **Definition.** A Hermitian form $H$ is **invariant** under the bracket when
 
 $$
-H([X,Y], Z) = H(X,[Y,Z]) \qquad (X,Y,Z\in\mathrm{G}) .
+H([X,Y], Z) = H(X,[Y,Z]) \qquad (X,Y,Z\in\mathfrak{g}) .
 $$
 
 **Proposition.** The two conditions
@@ -67,9 +67,9 @@ so the adjoint operators of the algebra are anti-Hermitian.
 
 ### The Definite Case
 
-**Theorem.** Let $\mathrm{G}$ be a complex Lie algebra with a positive definite invariant Hermitian form $H$. Then the real Lie algebra $\mathrm{G}_{\mathbb{R}}$ of the Hermitian operators of $H$ is compact, its adjoint operators are anti-Hermitian, and $H$ is the negative of a compact form; conversely a compact real form $\mathrm{K}$ of a complex semisimple Lie algebra carries a positive definite invariant form, and the algebra is identified with a space of anti-Hermitian operators.
+**Theorem.** Let $\mathfrak{g}$ be a complex Lie algebra with a positive definite invariant Hermitian form $H$. Then the real Lie algebra $\mathfrak{g}_{\mathbb{R}}$ of the Hermitian operators of $H$ is compact, its adjoint operators are anti-Hermitian, and $H$ is the negative of a compact form; conversely a compact real form $\mathfrak k$ of a complex semisimple Lie algebra carries a positive definite invariant form, and the algebra is identified with a space of anti-Hermitian operators.
 
-*Proof.* The algebra of the anti-Hermitian operators of a positive definite Hermitian form on $\mathbb{C}^n$ is $\mathrm{u}(n)$, which is compact, and the invariance of $H$ says exactly that $\operatorname{ad}_X$ is anti-Hermitian, so the image of $\mathrm{G}$ lies in $\mathrm{u}(n)$ for a faithful representation and $\mathrm{G}$ is compact; the Killing form of a compact algebra is negative definite by *Structure of Lie Algebras*, hence $-B$ is positive definite and invariant. The converse is the same argument read for $\mathrm{K}$ acting on the complexification.
+*Proof.* The algebra of the anti-Hermitian operators of a positive definite Hermitian form on $\mathbb{C}^n$ is $\mathrm{u}(n)$, which is compact, and the invariance of $H$ says exactly that $\operatorname{ad}_X$ is anti-Hermitian, so the image of $\mathfrak{g}$ lies in $\mathrm{u}(n)$ for a faithful representation and $\mathfrak{g}$ is compact; the Killing form of a compact algebra is negative definite by *Structure of Lie Algebras*, hence $-B$ is positive definite and invariant. The converse is the same argument read for $\mathfrak k$ acting on the complexification.
 
 **Corollary.** A complex semisimple Lie algebra carries a positive definite invariant Hermitian form exactly when it has a compact real form, and then the form is unique up to a positive scalar; the form is the negative of the Killing form of the compact form.
 
@@ -77,27 +77,27 @@ so the adjoint operators of the algebra are anti-Hermitian.
 
 ### The Indefinite Case
 
-**Proposition.** Let $H$ be a non-degenerate invariant Hermitian form of signature $(n,m)$ on a real Lie algebra $\mathrm{G}$. Then the operators $\operatorname{ad}_X$ are in the Lie algebra $\mathrm{u}(n,m)$ of the form, the isometry algebra of $H$ is a real form of the complex algebra preserving the form, and the Cartan involution of $\mathrm{G}$ with respect to the compact part of the form is the map $+\mathrm{id}$ on the maximal compact subalgebra and $-\mathrm{id}$ on its complement.
+**Proposition.** Let $H$ be a non-degenerate invariant Hermitian form of signature $(n,m)$ on a real Lie algebra $\mathfrak{g}$. Then the operators $\operatorname{ad}_X$ are in the Lie algebra $\mathrm{u}(n,m)$ of the form, the isometry algebra of $H$ is a real form of the complex algebra preserving the form, and the Cartan involution of $\mathfrak{g}$ with respect to the compact part of the form is the map $+\mathrm{id}$ on the maximal compact subalgebra and $-\mathrm{id}$ on its complement.
 
-*Proof.* The invariance is the statement that the adjoint action preserves $H$, so the image of $\mathrm{G}$ lies in the isometry algebra $\mathrm{u}(n,m)$; the isometry algebra of the complexification contains the compact part $\mathrm{u}(n)\oplus\mathrm{u}(m)$, whose fixed algebra is the maximal compact subalgebra of the real form, and the Cartan involution is the conjugation of the form. This connects the form with *Real Forms of a Complex Lie Group and the Cartan Involution*.
+*Proof.* The invariance is the statement that the adjoint action preserves $H$, so the image of $\mathfrak{g}$ lies in the isometry algebra $\mathrm{u}(n,m)$; the isometry algebra of the complexification contains the compact part $\mathrm{u}(n)\oplus\mathrm{u}(m)$, whose fixed algebra is the maximal compact subalgebra of the real form, and the Cartan involution is the conjugation of the form. This connects the form with *Real Forms of a Complex Lie Group and the Cartan Involution*.
 
 ## The Forms and the Representations
 
 ### The Form Defines the Star
 
-**Theorem.** Let $\mathrm{G}$ be a real Lie algebra with an invariant Hermitian form $H$, and let $\sigma$ be the principal anti-automorphism of $\mathrm{U}(\mathrm{G})$. Then the adjoint operation for $H$ on the operators coincides with the star,
+**Theorem.** Let $\mathfrak{g}$ be a real Lie algebra with an invariant Hermitian form $H$, and let $\sigma$ be the principal anti-automorphism of $\mathrm{U}(\mathfrak{g})$. Then the adjoint operation for $H$ on the operators coincides with the star,
 
 $$
-\boxed{\;\operatorname{ad}_X^{\dagger} = -\operatorname{ad}_X = \operatorname{ad}_{\sigma(X)} \qquad (X\in\mathrm{G})\;},
+\boxed{\;\operatorname{ad}_X^{\dagger} = -\operatorname{ad}_X = \operatorname{ad}_{\sigma(X)} \qquad (X\in\mathfrak{g})\;},
 $$
 
-and a representation of $\mathrm{G}$ by anti-Hermitian operators with respect to $H$ is a star-representation of $\mathrm{U}(\mathrm{G})$; conversely a star-representation of $\mathrm{U}(\mathrm{G})$ whose operators are anti-Hermitian for $H$ is unitarisable.
+and a representation of $\mathfrak{g}$ by anti-Hermitian operators with respect to $H$ is a star-representation of $\mathrm{U}(\mathfrak{g})$; conversely a star-representation of $\mathrm{U}(\mathfrak{g})$ whose operators are anti-Hermitian for $H$ is unitarisable.
 
-*Proof.* The identity is the invariance of $H$; the equivalence of the two formulations on the enveloping algebra is that both are generated on the first order, by the universality of $\mathrm{U}(\mathrm{G})$. This is the content of *The Involution on the Enveloping Algebra of a Lie Group*, read with the form as the geometric datum.
+*Proof.* The identity is the invariance of $H$; the equivalence of the two formulations on the enveloping algebra is that both are generated on the first order, by the universality of $\mathrm{U}(\mathfrak{g})$. This is the content of *The Involution on the Enveloping Algebra of a Lie Group*, read with the form as the geometric datum.
 
 ### The Casimir and Positivity
 
-**Theorem.** Let $H$ be a positive definite invariant Hermitian form on a real semisimple Lie algebra $\mathrm{G}$, let $(X_i)$ be an orthonormal basis, and let $\Omega = -\sum_i X_i^2$. Then $\Omega$ is a positive Hermitian element of $\mathrm{U}(\mathrm{G})$, it is central, and its image in every star-representation is a positive self-adjoint operator; the scalars by which it acts are the quadratic invariants of the irreducible summands.
+**Theorem.** Let $H$ be a positive definite invariant Hermitian form on a real semisimple Lie algebra $\mathfrak{g}$, let $(X_i)$ be an orthonormal basis, and let $\Omega = -\sum_i X_i^2$. Then $\Omega$ is a positive Hermitian element of $\mathrm{U}(\mathfrak{g})$, it is central, and its image in every star-representation is a positive self-adjoint operator; the scalars by which it acts are the quadratic invariants of the irreducible summands.
 
 *Proof.* The element is Hermitian because the $X_i$ are anti-Hermitian under the star, and it is positive because $-\sum X_i^2 = \sum X_i^{\star}X_i$; the centrality is the invariance of the form; the positivity of the image is the positivity of the sum of the squares of anti-self-adjoint operators, and the eigenvalue statement is *The Casimir Operator of a Lie Group*.
 
@@ -105,19 +105,19 @@ and a representation of $\mathrm{G}$ by anti-Hermitian operators with respect to
 
 ### The Unitary Algebra
 
-Let $\mathrm{G} = \mathrm{u}(n)$ with $H(X,Y) = \operatorname{tr}(X\overline{Y}^{t}) = -\operatorname{tr}(XY)$ on the anti-Hermitian matrices, using that the conjugate transpose of an anti-Hermitian matrix is its negative. The form is positive definite and invariant under the commutator, the adjoint operators are anti-Hermitian, and the algebra is the model compact case.
+Let $\mathfrak{g} = \mathrm{u}(n)$ with $H(X,Y) = \operatorname{tr}(X\overline{Y}^{t}) = -\operatorname{tr}(XY)$ on the anti-Hermitian matrices, using that the conjugate transpose of an anti-Hermitian matrix is its negative. The form is positive definite and invariant under the commutator, the adjoint operators are anti-Hermitian, and the algebra is the model compact case.
 
 ### The Special Linear Algebra
 
-Let $\mathrm{G} = \mathrm{su}(n)$ with $H(X,Y) = -\operatorname{tr}(XY)$ on the traceless anti-Hermitian matrices. The form is positive definite and invariant, it is a positive multiple of $-\frac{1}{2n}B$ with $B$ the Killing form, and the Casimir element is positive; the unitary representations of the compact group act by anti-Hermitian operators, which is the Peter--Weyl situation of *Unitary Representations of a Lie Group*.
+Let $\mathfrak{g} = \mathrm{su}(n)$ with $H(X,Y) = -\operatorname{tr}(XY)$ on the traceless anti-Hermitian matrices. The form is positive definite and invariant, it is a positive multiple of $-\frac{1}{2n}B$ with $B$ the Killing form, and the Casimir element is positive; the unitary representations of the compact group act by anti-Hermitian operators, which is the Peter--Weyl situation of *Unitary Representations of a Lie Group*.
 
 ### An Indefinite Form
 
-Let $\mathrm{G} = \mathrm{u}(n,m)$ with the Hermitian form of signature $(n,m)$ on $\mathbb{C}^{n+m}$. The form on the algebra $H(X,Y) = \operatorname{tr}(X\overline{Y}^{t})$ has the indefinite signature $(n^2+m^2, 2nm)$, the invariance holds, and the Cartan involution is conjugation by the form; the unitary representations are the discrete series and the analytic continuation of *Unitary Representations of a Lie Group*, and the geometry of the associated domain is *Hermitian Lie Groups and the Bounded Domain*.
+Let $\mathfrak{g} = \mathrm{u}(n,m)$ with the Hermitian form of signature $(n,m)$ on $\mathbb{C}^{n+m}$. The form on the algebra $H(X,Y) = \operatorname{tr}(X\overline{Y}^{t})$ has the indefinite signature $(n^2+m^2, 2nm)$, the invariance holds, and the Cartan involution is conjugation by the form; the unitary representations are the discrete series and the analytic continuation of *Unitary Representations of a Lie Group*, and the geometry of the associated domain is *Hermitian Lie Groups and the Bounded Domain*.
 
 ### The Heisenberg Algebra
 
-Let $\mathrm{G}$ be the Heisenberg algebra with the central element $Z$ and the brackets $[X,Y] = Z$. There is no non-degenerate invariant Hermitian form for which $Z$ acts as a scalar in an irreducible representation other than zero: the invariance forces $H([X,Y],Z) = H(X,[Y,Z]) = 0$, so $H(Z,Z) = 0$ and the form is degenerate exactly at the radical; the unitary representations nonetheless exist, and they are those of *Unitary Representations and the Orbit Method*.
+Let $\mathfrak{g}$ be the Heisenberg algebra with the central element $Z$ and the brackets $[X,Y] = Z$. There is no non-degenerate invariant Hermitian form for which $Z$ acts as a scalar in an irreducible representation other than zero: the invariance forces $H([X,Y],Z) = H(X,[Y,Z]) = 0$, so $H(Z,Z) = 0$ and the form is degenerate exactly at the radical; the unitary representations nonetheless exist, and they are those of *Unitary Representations and the Orbit Method*.
 
 ## Summary
 

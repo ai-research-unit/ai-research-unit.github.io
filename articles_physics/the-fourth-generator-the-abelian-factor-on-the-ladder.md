@@ -72,9 +72,9 @@ First: the rank cannot rise, so the abelian factor cannot be a fragment. If $\ma
 
 Second: at the level of the algebra the abelian direction is the centre, and the algebra's own group is a quotient, not a product. The material sector splits as
 $$
-\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2),
+\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2),
 $$
-of real dimension $1+3=4$ — the pair's algebra, and the algebra of $\mathrm{U}(2)$. But the *group* is the $*$-unitary slice and it is the quotient
+of real dimension $1+3=4$ — the pair's algebra, and the algebra $\mathfrak u(2)$. But the *group* is the $*$-unitary slice and it is the quotient
 $$
 \mathrm{U}(2)=\frac{\mathrm{SU}(2)\times\mathrm{U}(1)}{\mathbb{Z}_2},
 \qquad

@@ -20,6 +20,8 @@
 
 <a href="../articles_maths/the-lie-jordan-decomposition-of-a-bilinear-product-and-the-jordan-triple-system.html">The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System</a>
 
+<a href="../articles_maths/the-tits-kantor-koecher-construction-of-a-spin-factor.html">The Tits–Kantor–Koecher Construction of a Spin Factor</a>
+
 <a href="../articles_maths/commutative-algebras.html">Commutative Algebras</a>
 
 <a href="../articles_maths/formal-power-series-and-completion.html">Formal Power Series and Completion</a>
@@ -56,6 +58,8 @@
 
 <a href="../articles_maths/jordan-algebras-with-an-involution.html">Jordan Algebras with an Involution</a>
 
+<a href="../articles_maths/jordan-real-forms-and-the-descent.html">Jordan Real Forms and the Descent</a>
+
 <a href="../articles_maths/the-symmetric-algebra-of-a-module-with-an-involution.html">The Symmetric Algebra of a Module with an Involution</a>
 
 <a href="../articles_maths/commutative-algebras-with-an-involution.html">Commutative Algebras with an Involution</a>
@@ -67,6 +71,10 @@
 <a href="../articles_maths/the-symmetric-powers-of-an-involutive-module.html">The Symmetric Powers of an Involutive Module</a>
 
 <a href="../articles_maths/jordan-triples-with-an-involution.html">Jordan Triples with an Involution</a>
+
+<a href="../articles_maths/jordan-algebras-and-tensor-products.html">Jordan Algebras and Tensor Products</a>
+
+<a href="../articles_maths/jordan-superalgebras.html">Jordan Superalgebras</a>
 
 <a href="../articles_maths/involution-invariant-ideals-of-the-symmetric-algebra.html">Involution-Invariant Ideals of the Symmetric Algebra</a>
 

@@ -26,7 +26,7 @@ The group has dimension $3+1=4$. Three generators are broken by the vacuum and o
 
 ## The Group and the Representations
 
-**The gauge algebra.** $\mathfrak{su}(2)\oplus\mathfrak u(1)$ has dimension $4$. The three $\mathrm{SU}(2)_L$ generators $\tau_a=\tfrac12\sigma_a$ obey $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$; the hypercharge generator $Y$ commutes with them.
+**The gauge algebra.** $\mathfrak{su}(2)\oplus\mathfrak u(1)$ has dimension $4$. The three $\mathfrak{su}(2)_L$ generators $\tau_a=\tfrac12\sigma_a$ obey $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$; the hypercharge generator $Y$ commutes with them.
 
 **The fields.** The gauge fields are the four connections $W_{a,\imath}$ ($a=1,2,3$) and $B_{\imath}$, with couplings $g$ and $g_{\mathrm Y}$. The scalar is one complex doublet
 
@@ -81,7 +81,7 @@ The group has no $\mathrm{SU}(3)_c$ factor, no gluon and no colour index. Its re
 
 ## The Algebra, Normalisations and Transformation Laws
 
-The Lie algebra $\mathfrak{su}(2)\oplus\mathfrak u(1)$ has four real generators. The three $\mathrm{SU}(2)_L$ generators are $\tau_a=\tfrac12\sigma_a$ with $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$ and $\operatorname{tr}(\tau_a\tau_b)=\tfrac12\delta_{ab}$; the hypercharge generator $Y$ commutes with all of them. A group element acts on the doublet as
+The Lie algebra $\mathfrak{su}(2)\oplus\mathfrak u(1)$ has four real generators. The three $\mathfrak{su}(2)_L$ generators are $\tau_a=\tfrac12\sigma_a$ with $[\tau_a,\tau_b]=i\epsilon_{abc}\tau_c$ and $\operatorname{tr}(\tau_a\tau_b)=\tfrac12\delta_{ab}$; the hypercharge generator $Y$ commutes with all of them. A group element acts on the doublet as
 
 $$
 U(x)=\exp\!\bigl(i\alpha_a(x)\tau_a+i\beta(x)Y\bigr),

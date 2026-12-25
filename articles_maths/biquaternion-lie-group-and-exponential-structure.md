@@ -24,7 +24,7 @@ $$
 
 whose elements need not be real quaternions.
 
-**Dimension.** The level set $N = 1$ has complex dimension $3$ and real dimension $6$, the biquaternion norm being a submersion wherever $\langle\tilde{Q}\rangle_{\natural} \neq 0$. The group $\mathbb{B}^\times_1$ is connected, simply connected, and non-compact, and it is the **complexification of the unit quaternions**: the scalar-free subalgebra satisfies $\mathrm{B}_0 = \mathrm{K} \otimes_{\mathbb{R}} \mathbb{C}$ for the compact subalgebra $\mathrm{K}$ below, and $\mathbb{B}^\times_1$ complexifies the compact group $S^3$. Its centre is
+**Dimension.** The level set $N = 1$ has complex dimension $3$ and real dimension $6$, the biquaternion norm being a submersion wherever $\langle\tilde{Q}\rangle_{\natural} \neq 0$. The group $\mathbb{B}^\times_1$ is connected, simply connected, and non-compact, and it is the **complexification of the unit quaternions**: the scalar-free subalgebra satisfies $\mathrm{B}_0 = \mathfrak k \otimes_{\mathbb{R}} \mathbb{C}$ for the compact subalgebra $\mathfrak k$ below, and $\mathbb{B}^\times_1$ complexifies the compact group $S^3$. Its centre is
 
 $$
 Z(\mathbb{B}^\times_1) = \{\pm e_t\} \cong \mathbb{Z}/2.
@@ -36,7 +36,7 @@ $$
 
 The relevant subgroups are: $\mathbb{B}^\times$, the nonzero-norm elements (complex dimension $4$, real dimension $8$); $\mathbb{B}^\times_1$, the unit-norm elements (complex dimension $3$, real dimension $6$); the unit quaternions $S^3$ (real dimension $3$); and the centre $\mathbb{C}^\times e_t$ of nonzero scalars (complex dimension $1$, real dimension $2$).
 
-$S^3$ is the maximal compact subgroup of $\mathbb{B}^\times_1$, with Lie algebra the compact subalgebra $\mathrm{K}$ of *Symmetric and Antisymmetric Decomposition of the Four General Products*, §*The Trace-Free Subalgebra*. The centre $\{\pm e_t\}$ is discrete, so the quotient $\mathbb{B}^\times_1/\{\pm e_t\}$ is a Lie group of real dimension $6$.
+$S^3$ is the maximal compact subgroup of $\mathbb{B}^\times_1$, with Lie algebra the compact subalgebra $\mathfrak k$ of *Symmetric and Antisymmetric Decomposition of the Four General Products*, §*The Trace-Free Subalgebra*. The centre $\{\pm e_t\}$ is discrete, so the quotient $\mathbb{B}^\times_1/\{\pm e_t\}$ is a Lie group of real dimension $6$.
 
 ## The $*$-Unitary Subgroup and the Defining Module
 
@@ -132,7 +132,7 @@ the source's rule, which is the statement of *Adjoint Pair of $L$ and $R$ Operat
 
 The exponential of the full group of invertibles is surjective (*Biquaternion Elementary Functions*, §*The Logarithm*), but the two distinguished subgroups behave differently.
 
-**The compact subgroup: surjective.** Every unit quaternion is $\cos\theta\, e_t + \sin\theta\,\vec u = \exp(\theta\vec u)$, so $\exp : \mathrm{K} \to S^3$ is surjective; this is the general fact that a connected compact Lie group has a surjective exponential map.
+**The compact subgroup: surjective.** Every unit quaternion is $\cos\theta\, e_t + \sin\theta\,\vec u = \exp(\theta\vec u)$, so $\exp : \mathfrak k \to S^3$ is surjective; this is the general fact that a connected compact Lie group has a surjective exponential map.
 
 **The full group: not surjective.** The exponential $\exp : \mathrm{B}_0 \to \mathbb{B}^\times_1$ is **not** surjective: $\mathbb{B}^\times_1$ is not exponential. The element of $\mathbb{B}^\times_1$ with scalar part $-1$ and non-semi-simple behaviour, corresponding to the non-diagonalizable norm-one element with the repeated eigenvalue $-1$, is
 
@@ -150,7 +150,7 @@ The group of invertibles is an open subset of $\mathbb{B}$, hence a smooth real 
 
 ## The Correspondence with the Lie Algebra
 
-The exponential is the correspondence between the group and the algebra. Its differential at the identity is the identity, so it is a local diffeomorphism onto a neighbourhood of $e_t$, and the inverse function theorem makes it a chart of $\mathbb{B}^\times$ near the identity; the tangent space at the identity is the whole algebra, since $\mathbb{B}^\times$ is open, with the commutator as bracket (*Symmetric and Antisymmetric Decomposition of the Four General Products*). The Baker–Campbell–Hausdorff series of the algebra converges near the origin and reproduces the group law there, and the group law $\exp(\tilde Q_3)\exp(\tilde{Q}_1)$ against $\exp(\tilde Q_3+\tilde{Q}_1)$ of *Biquaternion Elementary Functions* is its first two terms. The subgroups correspond to the subalgebras: the compact subalgebra $\mathrm{K}=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ to $S^3$, the scalar-free part $\mathrm{B}_0$ to the norm-one group $\mathbb{B}^\times_1$, and the centre $\mathbb{C}e_t$ to $\mathbb{C}^\times e_t$.
+The exponential is the correspondence between the group and the algebra. Its differential at the identity is the identity, so it is a local diffeomorphism onto a neighbourhood of $e_t$, and the inverse function theorem makes it a chart of $\mathbb{B}^\times$ near the identity; the tangent space at the identity is the whole algebra, since $\mathbb{B}^\times$ is open, with the commutator as bracket (*Symmetric and Antisymmetric Decomposition of the Four General Products*). The Baker–Campbell–Hausdorff series of the algebra converges near the origin and reproduces the group law there, and the group law $\exp(\tilde Q_3)\exp(\tilde{Q}_1)$ against $\exp(\tilde Q_3+\tilde{Q}_1)$ of *Biquaternion Elementary Functions* is its first two terms. The subgroups correspond to the subalgebras: the compact subalgebra $\mathfrak k=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ to $S^3$, the scalar-free part $\mathrm{B}_0$ to the norm-one group $\mathbb{B}^\times_1$, and the centre $\mathbb{C}e_t$ to $\mathbb{C}^\times e_t$.
 
 ## One-Parameter Subgroups
 
@@ -256,19 +256,19 @@ $$
 \kappa(\tilde X,\tilde Y)=16\operatorname{Re}\operatorname{Sc}(\tilde X\tilde Y)=8\operatorname{Re}\operatorname{tr}\bigl(\mathsf M_2(\tilde X)\mathsf M_2(\tilde Y)\bigr),
 $$
 
-nondegenerate. The real subspaces $\mathrm{K}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ and $i\mathrm{K}$ are orthogonal, because $\operatorname{Sc}(\vec e_j\,i\vec e_k)$ is purely imaginary. On $\mathrm{K}$,
+nondegenerate. The real subspaces $\mathfrak k=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ and $i\mathfrak k$ are orthogonal, because $\operatorname{Sc}(\vec e_j\,i\vec e_k)$ is purely imaginary. On $\mathfrak k$,
 
 $$
 \kappa(\vec e_j,\vec e_k)=-16\,\delta_{jk},
 $$
 
-so $\mathrm{K}$ is negative definite; on $i\mathrm{K}$, $\kappa(i\vec e_j,i\vec e_k)=+16\,\delta_{jk}$, so $i\mathrm{K}$ is positive definite. The inertia of $\kappa$ on $\mathrm{B}_0$ is therefore
+so $\mathfrak k$ is negative definite; on $i\mathfrak k$, $\kappa(i\vec e_j,i\vec e_k)=+16\,\delta_{jk}$, so $i\mathfrak k$ is positive definite. The inertia of $\kappa$ on $\mathrm{B}_0$ is therefore
 
 $$
 (3,3),
 $$
 
-with the compact real form $\mathrm{K}=\mathfrak{su}(2)$ negative and its complement $i\mathrm{K}$ positive.
+with the compact real form $\mathfrak k=\mathfrak{su}(2)$ negative and its complement $i\mathfrak k$ positive.
 
 **Invariance.** The Killing form is invariant under the adjoint action,
 
@@ -290,11 +290,11 @@ and the subtraction is the orthogonal projection onto $\mathrm{B}_0$: the $P$-or
 
 The group of invertibles $\mathbb{B}^\times$ is a real Lie group of real dimension $8$, and the exponential map is its link with the Lie algebra: it is a local diffeomorphism at the identity, but it is not surjective onto the group. The unit quaternions $S^3=\{\tilde q\in\mathbb{B}_{H}:\langle\tilde q\rangle_{\natural}=1\}$ form a compact connected simply connected subgroup of real dimension $3$, whose complexification is the norm-one group $\mathbb{B}^\times_1$ of real dimension $6$ and centre $\{\pm e_t\}$. The complexification adds four real dimensions, and the norm-one condition removes two rather than one, so the net gain is three; the scalar part is free on the level set and the determinant is the constraint.
 
-The subgroups are $\mathbb{B}^\times$, $\mathbb{B}^\times_1$, the unit quaternions $S^3$ and the centre $\mathbb{C}^\times e_t$; the maximal compact subgroup of $\mathbb{B}^\times_1$ is $S^3$, and the quotient by the centre $\mathbb{B}^\times_1/\{\pm e_t\}$ is a Lie group of real dimension $6$. Over the reals these are the real forms of the group, and the correspondence with the Lie algebra attaches each subgroup to its subalgebra: $S^3$ to $\mathrm{K}$, $\mathbb{B}^\times_1$ to $\mathrm{B}_0$, and $\mathbb{C}^\times e_t$ to the centre.
+The subgroups are $\mathbb{B}^\times$, $\mathbb{B}^\times_1$, the unit quaternions $S^3$ and the centre $\mathbb{C}^\times e_t$; the maximal compact subgroup of $\mathbb{B}^\times_1$ is $S^3$, and the quotient by the centre $\mathbb{B}^\times_1/\{\pm e_t\}$ is a Lie group of real dimension $6$. Over the reals these are the real forms of the group, and the correspondence with the Lie algebra attaches each subgroup to its subalgebra: $S^3$ to $\mathfrak k$, $\mathbb{B}^\times_1$ to $\mathrm{B}_0$, and $\mathbb{C}^\times e_t$ to the centre.
 
 Surjectivity is not uniform. The exponential is surjective onto $S^3$, a connected compact group, and not surjective onto $\mathbb{B}^\times_1$: the norm-one group is not exponential, the obstruction a non-semi-simple element with the repeated eigenvalue $-1$, and the same obstruction occurs in $SL(2,\mathbb{R})$. The image still contains a neighbourhood of the identity and generates the connected group, so failure of surjectivity is not failure of generation.
 
-The one-parameter subgroups are the exponential lines $t\mapsto\exp(t\tilde X)$; every one-parameter subgroup is of this form, with generator $\tilde X$ unique for a fixed parametrisation. The Killing form is $\kappa(\tilde X,\tilde Y)=16\operatorname{Re}(\operatorname{Sc}(\tilde X\tilde Y)-\operatorname{Sc}\tilde X\operatorname{Sc}\tilde Y)$; its radical is the centre $\mathbb{C}e_t$, and on the trace-free part it has inertia $(3,3)$, negative on the compact $\mathrm{K}$ and positive on $i\mathrm{K}$.
+The one-parameter subgroups are the exponential lines $t\mapsto\exp(t\tilde X)$; every one-parameter subgroup is of this form, with generator $\tilde X$ unique for a fixed parametrisation. The Killing form is $\kappa(\tilde X,\tilde Y)=16\operatorname{Re}(\operatorname{Sc}(\tilde X\tilde Y)-\operatorname{Sc}\tilde X\operatorname{Sc}\tilde Y)$; its radical is the centre $\mathbb{C}e_t$, and on the trace-free part it has inertia $(3,3)$, negative on the compact $\mathfrak k$ and positive on $i\mathfrak k$.
 
 The larger $*$-unitary groups are reached by enlarging the carrier and not the algebra. The matrices over the algebra satisfy $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$, so $M_3(\mathbb{B})\cong M_6(\mathbb{C})$ contains $\mathfrak{su}(3)$ with its eight generators, and the closed forms for $\mathrm{SU}(3)$ and $\mathrm{SU}(4)$ — a Lie-type form and Euler-angles forms, built from the antisymmetric, diagonal and diagonal-less symmetric linear functions of the enveloping-algebra article — are the explicit elements of those groups written with $3\times3$ matrices of biquaternions. They do not put an octet inside $\mathbb{B}$: each element fixes $e_t$ and acts on the vector part, so the matrix is $\operatorname{diag}(\tilde U_3,1)$ and the group is an $\mathrm{SU}(3)$ block on a three-dimensional complex space, while the algebra's own action on $\mathbb{B}$ is four-dimensional over $\mathbb{C}$ with the scalar direction inert. The ceiling is thus untouched and the price of the embedding is the factor $2$ in each matrix direction.
 
@@ -308,7 +308,7 @@ The larger $*$-unitary groups are reached by enlarging the carrier and not the a
 | $\mathbb{B}^\times_1=\{N=1\}$ | Norm-one group; complexification of $S^3$; real dimension $6$ |
 | $\{\pm e_t\}$ | Centre of $\mathbb{B}^\times_1$; the quotient is a Lie group of real dimension $6$ |
 | $\mathrm{B}_0$ | Lie algebra of $\mathbb{B}^\times_1$; scalar-free part |
-| $\mathrm{K}=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ | Lie algebra of $S^3$; compact subalgebra |
+| $\mathfrak k=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$ | Lie algebra of $S^3$; compact subalgebra |
 | $\mathbb{C}^\times e_t$ | Centre of $\mathbb{B}^\times$; Lie algebra $\mathbb{C}e_t$ |
 | $\digamma_{\mathrm{map},\tilde X}(t)=\exp(t\tilde X)$ | One-parameter subgroup with generator $\tilde X$ |
 | $\kappa(\tilde X,\tilde Y)=\operatorname{tr}(\operatorname{ad}_{\tilde X}\operatorname{ad}_{\tilde Y})$ | Killing form; radical $\mathbb{C}e_t$, inertia $(3,3)$ on $\mathrm{B}_0$ |

@@ -31,6 +31,14 @@ The pure states are the rank-one Hermitian idempotents ($|\vec r|=1$, the Bloch 
 
 The general definitions, the state space and the entropy are specialised from [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html), [States and the Positive Cone of the Informational Sector](states-and-the-positive-cone-of-the-informational-sector.html) and [Entropy and Relative Entropy on an Informational Sector](entropy-and-relative-entropy-on-an-informational-sector.html).
 
+**The sector as a Jordan algebra.** With the symmetrised product
+$$
+\tilde Q_1\circ\tilde Q_2=\tfrac12\bigl(\tilde Q_1\tilde Q_2+\tilde Q_2\tilde Q_1\bigr),
+$$
+$\mathbb B_\Psi$ is a real Euclidean special Jordan algebra, isomorphic to $H_2(\mathbb C)\cong JSpin_3$. It is an algebra over $\mathbb R$ and not over $\mathbb C$: multiplication by $i$ carries $\mathbb B_\Psi$ to $\mathbb B_\Phi$. Its complexification as a Jordan algebra is $M_2(\mathbb C)^{+}$ with the symmetrised product, not the associative algebra $\mathbb B$. The Peirce decomposition at a rank-one idempotent has real dimensions $1+2+1=4$; the general computation is [The Hermitian Jordan Algebra](the-hermitian-jordan-algebra.html), §*The Biquaternion Algebra*, and the product, cone and JB-algebra checks are [The Plain Bilinear Product](the-plain-bilinear-product.html), §*The Biquaternion Algebra as a JB-Algebra*.
+
+**The groups of the sector.** The derivation algebra is $\operatorname{Der}(\mathbb B_\Psi)\cong\mathfrak{so}(3)=\mathfrak{su}(2)$; the full Jordan automorphism group is $\operatorname{Aut}(\mathbb B_\Psi)\cong O(3)$, with identity component $\operatorname{SO}(3)\cong PU(2)$; and the structure group, the group of similitudes of the norm $N(\tilde Q)=q_t^2-|\vec q'|^2$, is the full conformal orthogonal group $CO(1,3)$. The subgroup preserving the positive cone is the identity component $CO^{+}(1,3)=\mathbb{R}_{>0}\cdot SO^{+}(1,3)$, of real dimension seven and Lie algebra $\mathfrak{so}(1,3)\oplus\mathbb R$; the dilation scales the cone, the proper orthochronous Lorentz factor preserves the future cone setwise, and the $O(3)$ automorphisms are the subgroup fixing the order unit. These groups are distinct from $\operatorname{Aut}(\mathbb B)$ of the associative algebra. The general spin-factor statement is [Spin Factors and the Clifford Envelope with Inner Conjugation](spin-factors-and-the-clifford-envelope-with-inner-conjugation.html), §*The Structure Group and Conformal Transformations*, and the biquaternion image $CO^{+}(1,3)$ is computed in [The Hermitian Pair of Operators Acting on Two Sides](the-hermitian-pair-of-operators-acting-on-two-sides.html), §*$\mathrm{U}(1)$ and $CO^{+}(1,3)$*.
+
 ## The Qubit Reading: Hilbert Space, Operator Algebra and State Space
 
 The isomorphism $\mathbb B\cong M_2(\mathbb C)$ fixes the exact reading of “qubit” used in this article. A qubit is a two-level system; its Hilbert space is

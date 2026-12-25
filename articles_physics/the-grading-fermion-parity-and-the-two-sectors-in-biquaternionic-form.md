@@ -124,7 +124,7 @@ with no correction factor.
 
 **Corollary (two odd steps give an even one).** If $x$ and $z$ are both odd then $xz$ is even and the composite is the two-sided operator with a bosonic parameter. The parity of the parameter is the sum of the parities; the operator itself carries no parity, and the composition needs no sign because the sign was never in the operator.
 
-**Remark (what the corpus can and cannot see).** The parity table has a row and a column outside the algebra: to speak of an odd parameter one needs an odd element, and the algebra has none. Every computation of the series is therefore a computation with the unsigned two-sided operator, and no observable of the framework distinguishes it from the signed variant, which is the same map up to the scalar $\varepsilon_x$. The parity remains physical on the odd sector, where the fermions are, and the sections below read it there: as the sign of the reflection and as the parity word of an isometry.
+**Remark (what the corpus can and cannot see).** The parity table has a row and a column outside the algebra: to speak of an odd parameter one needs an odd element, and the algebra has none. Every computation of the series is therefore a computation with the unsigned two-sided operator, and no observable of the framework distinguishes it from the signed variant, which is the same map up to the scalar $\varepsilon_x$. The parity remains physical on the odd sector, where the fermions are, and the sections below read it there: in the parity of the parameter and in the parity word of an isometry.
 
 ## The Odd Slot Is a Coset, Not a Second Algebra
 
@@ -135,11 +135,11 @@ with no correction factor.
 **Remark (the Hermitian form on the odd slot).** The odd slot is a module over the algebra and it carries the Hermitian form induced by the module structure, which is scalar-valued: writing $\langle s,t\rangle=\mathrm{Sc}(s^{*}t)$ for even $s,t$,
 
 $$
-\langle su,tu\rangle=-q(u)\,\langle s,t\rangle,\qquad
+\langle su,tu\rangle=\langle s,t\rangle,\qquad
 \langle s,tu\rangle=0 ,
 $$
 
-verified for all four generators and on even samples: the form on the fermionic sector is the form on the algebra up to the scalar $-q(u)$, with $q$ the quadratic form of the ambient algebra, and the two slots are orthogonal for the form, as the parity preservation of the dagger requires. One warning belongs here, because it is easy to get wrong: the corresponding *elementwise* identity $(su)^{*}(tu)=-q(u)s^{*}t$ is **false** in general — a generator need not commute with an even element of the algebra, and the contraction terms spoil it — so the odd slot carries a Hermitian form and not a copy of the algebra's product. The fermionic sector is not a second algebra but a single module generator with the algebra's own Hermitian form.
+verified exactly on all even basis pairs and for all four generators: the form on the fermionic sector is the form on the algebra, with **no scalar factor**, for a timelike and for a spatial generator alike, and the two slots are orthogonal for the form, as the parity preservation of the dagger requires. One warning belongs here, because it is easy to get wrong: the corresponding *elementwise* identity $(su)^{*}(tu)=s^{*}t$ is **false** in general — $(su)^{*}(tu)=u^{*}s^{*}tu$, and a generator need not commute with the even element $s^{*}t$; it fails on $128$ of the $256$ pairs formed by the four generators and the ordered pairs of even basis elements — so the odd slot carries a Hermitian form and not a copy of the algebra's product. The fermionic sector is not a second algebra but a single module generator with the algebra's own Hermitian form.
 
 **Remark (why the two copies are not independent).** The two slots are isomorphic as modules over the even part but are not two subalgebras, and the multiplication between them is the graded multiplication. Two independent copies would have no rule for the product of two odd elements; the rule odd $\times$ odd $=$ even is exactly what is lost, and with it the reflection and the parity.
 
@@ -147,19 +147,19 @@ verified for all four generators and on even samples: the form on the fermionic 
 
 The odd slot is where the parity sign is visible, and the simplest odd elements are the generators, which are the vectors of Minkowski space. The Hermitian interpretation of the reflection count is therefore a statement about the action of the Hermitian pair on them.
 
-**The dagger on the odd slot.** On the ambient algebra the dagger is the coefficient conjugation of the composite of the reversion and the grade involution — the formula of the algebra read on the envelope. It restricts to the algebra's Hermitian conjugation on $\mathbb{B}$, and on a generator it is minus the generator: on a real vector $a$ the reversion is $\mathrm{rev}(a)=a$ while $a^{*}=-a$, which is where the odd slot parts company with the reversion. The corpus's relation $\mathrm{rev}={}^{*}\circ\sigma$ therefore holds on the even slot and picks up the grade sign on the odd one, $\alpha\circ\mathrm{rev}={}^{*}\circ\sigma$.
+**The dagger on the odd slot.** On the ambient algebra the dagger is the coefficient conjugation of the composite of the reversion and the grade involution, $x^{*}=\sigma(\alpha(x^{r}))$ — the formula of the algebra read on the envelope, with $\sigma$ the coefficient conjugation extended to the generating space, the automorphism fixing $v_1,v_2,v_3$ and sending $v_0\mapsto-v_0$. It restricts to the algebra's Hermitian conjugation on $\mathbb{B}$, and on the frame it reads $v_0^{*}=+v_0$ and $v_\imath^{*}=-v_\imath$: on a real vector $a$ the reversion is $\mathrm{rev}(a)=a$ while $a^{*}=\sigma(\alpha(a))$ is $+a$ on the timelike generator and $-a$ on the three spatial ones, which is where the odd slot parts company with the reversion. The corpus's relation $\mathrm{rev}={}^{*}\circ\sigma$ therefore holds on the even slot and picks up the grade sign on the odd one, $\alpha\circ\mathrm{rev}={}^{*}\circ\sigma$. The star is the extension of the algebra's star described in *The Superalgebra Reading and the Odd Extension in Biquaternionic Form*, §*The Module and the Action*; it is not the Clifford conjugation $c(x)=(-1)^{\frac{k(k+1)}{2}}x$, which negates every vector and fixes the pseudoscalar.
 
-**Proposition (the vector identity).** Let $a,v$ be real vectors of the Minkowski space of the envelope, with $q$ the quadratic form, $b$ its polar form, $a^2=q(a)$ and $av+va=2b(a,v)$, and let $\rho_a(v)=v-2b(a,v)a/q(a)$ be the reflection. Then
+**Proposition (the vector identity).** Let $a$ be a generator of the frame, $v$ a real vector of the Minkowski space of the envelope, with $q$ the quadratic form, $b$ its polar form, $a^2=q(a)$ and $av+va=2b(a,v)$, and let $\rho_a(v)=v-2b(a,v)a/q(a)$ be the reflection. Then
 
 $$
-\boxed{\;\mathrm{Sd}_a(v)=q(a)\,\rho_a(v)\;}.
+\boxed{\;\mathrm{Sd}_a(v)=-\rho_a(v)\;}.
 $$
 
-*Proof.* $\mathrm{Sd}_a(v)=a\,v\,a^{*}=a\,v\,(-a)=-a\,v\,a=-2b(a,v)\,a+a^{2}v=q(a)\,v-2b(a,v)\,a=q(a)\,\rho_a(v)$, using $a^{*}=-a$ on the vectors and $a^{2}=q(a)$.
+*Proof.* On the timelike generator $a^{*}=+a$, so $\mathrm{Sd}_a(v)=a\,v\,a=2b(a,v)\,a-a^{2}v=-\bigl(v-2b(a,v)a\bigr)=-\rho_a(v)$, using $q(a)=+1$. On a spatial generator $a^{*}=-a$, so $\mathrm{Sd}_a(v)=-a\,v\,a=-2b(a,v)\,a+a^{2}v=-2b(a,v)\,a-v=-\bigl(v-2b(a,v)a/q(a)\bigr)=-\rho_a(v)$, using $q(a)=-1$. Both use $a^{2}=q(a)$ and $ava=2b(a,v)a-a^{2}v$.
 
-**Corollary (which reflection carries which sign).** On the timelike generator $q=+1$ and the two-sided operator is the reflection itself; on each spatial generator $q=-1$ and the two-sided operator is minus the reflection. The sign is the mark of the vector, $q(a)=\pm1$, and it sits in front of the reflection; it is not a parity factor of the operator. This is the Hermitian form of the parity word of the worked case below, where two odd steps compose to a rotation.
+**Corollary (the sign is uniform on the frame).** On the timelike generator and on each spatial generator the two-sided operator is minus the reflection. The sign does not depend on the inertia: it is the sign of the star on the vector, $a^{*}=\varepsilon a$ with $\varepsilon=+1$ on $v_0$ and $\varepsilon=-1$ on $v_\imath$, and the factor $q(a)$ of the proof above cancels it in both cases. It is not a parity factor of the operator. This is the Hermitian form of the parity word of the worked case below, where two odd steps compose to a rotation.
 
-**Remark (the same statement on the algebra).** The algebra carries a Euclidean quadratic structure of its own on the three Hermitian elements $i\vec e_{\imath}$ of the informational sector, each of which squares to $+e_t$; there the vector identity reads $\mathrm{Sd}_{i\vec e_k}a=-q(i\vec e_{\imath})\rho_{i\vec e_k}a=-\rho_{i\vec e_k}a$ with $q(i\vec e_{\imath})=+1$, so on the algebra the two-sided operator with a Hermitian unit vector is minus the reflection, and the sign is the one carried by the signs of the form and not by the grading. The two signs — the parity sign $\varepsilon_x$ of the parameter and the sign $q(a)$ of the vector — are the two signs a reader must not conflate, and this is where they part.
+**Remark (the same statement on the algebra).** The algebra carries a Euclidean quadratic structure of its own on the three Hermitian elements $i\vec e_{\imath}$ of the informational sector, each of which squares to $+e_t$; there $a^{*}=a$, and the identity reads $\mathrm{Sd}_{i\vec e_k}a=-\rho_{i\vec e_k}a$, the same minus as on the frame. There is one sign in play, the plus or minus carried by the star on the vector; the parity sign $\varepsilon_x$ of the parameter is a different sign and is not a factor of the operator.
 
 ## What the Grading Does and Does Not Explain
 
@@ -197,7 +197,7 @@ Let $x=i\vec e_x$, a boost, with $\langle x\rangle_{\natural}=-1$ and $x^{*}=x$.
 
 ### Two Fermionic Steps Compose to a Bosonic One
 
-The generators for the coordinates $x_x$ and $x_y$ — the actions $Q\mapsto i\vec e_xQ\vec e_y$ and $Q\mapsto i\vec e_yQ\vec e_y$ — are both odd. Their Hermitian pairs are minus the reflections of the previous section, because $q=-1$ on each spatial generator; the two minus signs multiply to $+1$ in the composite. The composite of the two actions reduces by $i^2=-1$,
+The generators for the coordinates $x_x$ and $x_y$ — the actions $Q\mapsto i\vec e_xQ\vec e_y$ and $Q\mapsto i\vec e_yQ\vec e_y$ — are both odd. Their Hermitian pairs are minus the reflections of the previous section, as on every generator of the frame; the two minus signs multiply to $+1$ in the composite. The composite of the two actions reduces by $i^2=-1$,
 
 $$
 Q\mapsto i\vec e_x\bigl(i\vec e_y\,Q\,\vec e_y\bigr)\vec e_y
@@ -216,7 +216,7 @@ The ambient algebra is $\mathbb{Z}/2$-graded, $\mathrm{Cl}_{1,3}=\mathrm{Cl}_{0}
 
 The dagger is not the inverse: for invertible $x$ one has $x^{*}=\sigma(\langle x\rangle_{\natural})\sigma(x)^{-1}$, so the condition for equality is $\sigma(x)=\sigma(\langle x\rangle_{\natural})x$. In particular the two coincide on the real-quaternion slice of norm one, and the two-sided operator multiplies the quaternionic norm by $\lvert \langle x\rangle_{\natural}\rvert^{2}$, being norm-preserving exactly on the norm-one slice. The $*$-unitary slice is a compact group of real dimension four, while the inverse slice is the group of invertibles and the route to the Lorentz group.
 
-The parity is the scalar sign $\varepsilon_x=(-1)^{\lvert x\rvert}$, and the grade involution is its conjugation by the volume element, $\alpha(x)=\varepsilon_x x=\Omega x\Omega^{-1}$. It is **invisible on the algebra**, $\varepsilon_x=+1$ for $x\in\mathbb{B}$, so there is no signed two-sided operator on the bosonic sector and the composition $\mathrm{Sd}_x\mathrm{Sd}_z=\mathrm{Sd}_{xz}$ is exact. On the odd slot the sign is physical: on the vectors $\mathrm{Sd}_a=q(a)\rho_a$, so the time reflection is the two-sided operator exactly and the spatial reflections are minus it, with the sign carried by the inertia $q(a)=\pm1$ and not by a parity factor of the operator.
+The parity is the scalar sign $\varepsilon_x=(-1)^{\lvert x\rvert}$, and the grade involution is its conjugation by the volume element, $\alpha(x)=\varepsilon_x x=\Omega x\Omega^{-1}$. It is **invisible on the algebra**, $\varepsilon_x=+1$ for $x\in\mathbb{B}$, so there is no signed two-sided operator on the bosonic sector and the composition $\mathrm{Sd}_x\mathrm{Sd}_z=\mathrm{Sd}_{xz}$ is exact. On the odd slot $\mathrm{Sd}_a=-\rho_a$ on every generator of the frame, the timelike one and the three spatial ones alike; the minus is the sign of the star on the vector, $v_0^{*}=+v_0$ and $v_\imath^{*}=-v_\imath$, and not a parity factor of the operator.
 
 ## Summary of Notation
 
@@ -232,13 +232,14 @@ The parity is the scalar sign $\varepsilon_x=(-1)^{\lvert x\rvert}$, and the gra
 | $\alpha(x)=\varepsilon_x x=\Omega x\Omega^{-1}$, $\varepsilon_x=(-1)^{\lvert x\rvert}$ | The grade involution as a scalar sign |
 | $\mathrm{Sd}_x(y)=x\,y\,x^{*}$ | The Hermitian pair, the only operator used |
 | $\mathrm{Sd}_x\mathrm{Sd}_z=\mathrm{Sd}_{xz}$ | Exact composition; no sign correction |
-| $\mathrm{Sd}_a=q(a)\rho_a$ ($a\in V$) | The reflection read in the Hermitian pairing |
-| $\mathrm{Cl}^1=u\mathbb{B}$, $\langle su,tu\rangle=-q(u)\langle s,t\rangle$ | The odd slot as a coset, with the induced form |
+| $\mathrm{Sd}_a=-\rho_a$ ($a\in V$, a generator of the frame) | Minus the reflection, read in the Hermitian pairing |
+| $\mathrm{Cl}^1=u\mathbb{B}$, $\langle su,tu\rangle=\langle s,t\rangle$ | The odd slot as a coset, with the induced form |
 | $(-1)^F=i\vec u_{\mathrm r}\in\mathbb{B}_{\Psi}$ | Parity of one mode at its declared axis, an even Hermitian element |
 
 ## Further Reading
 
 - [The Superalgebra Reading and the Odd Extension in Biquaternionic Form](the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form.html), which takes this grading, adds the odd slot as a superalgebra with the graded bracket, and states the sign the adjoint puts on it.
+- [Jordan Superalgebras](../articles_maths/jordan-superalgebras.html), §*The Graded Hermitian Form*, for the form $\langle x,y\rangle=\mathrm{Sc}(x^{*}y)$ on the whole $\mathrm{Cl}(1,3)$: its positive definiteness, parity orthogonality, the isometry of the two slots with no scalar factor, and its relation to the Tits–Kantor–Koecher form.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2nd ed. 2001), for the parity grading, the volume element and the two conjugations.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups*, Cambridge Studies in Advanced Mathematics 50 (Cambridge University Press, 1995), for the grade involution, the reflection count and the split of the orthogonal group.

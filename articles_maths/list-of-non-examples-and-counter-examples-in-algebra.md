@@ -107,7 +107,7 @@ A **field** is a commutative division ring; the objects here are domains or divi
 
 | Object | The property above it, and the failure | Introduced in |
 |---|---|---|
-| A Lie algebra $\mathrm{G}$ | not associative and not commutative: $[x,y] = -[y,x]$ | *Lie Algebras* |
+| A Lie algebra $\mathfrak{g}$ | not associative and not commutative: $[x,y] = -[y,x]$ | *Lie Algebras* |
 | A Jordan algebra | not associative: the Jordan identity replaces associativity | *Jordan Algebras* |
 | The free algebra $k\langle x_1,\dots,x_n\rangle$ | associative but not commutative for $n \geq 2$ | *Tensor Powers and the Free Algebra* |
 | The exterior algebra $\Lambda(V)$ | associative but graded-commutative, not commutative for $\dim V \geq 2$ | *The Exterior Algebra* |

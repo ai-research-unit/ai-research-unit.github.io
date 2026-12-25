@@ -53,6 +53,8 @@ of complex dimension sixteen, real dimension thirty-two. **One relation, and no 
 
 **Why that class matters.** The quotient does not merely *allow* the two imaginary units to be identified; it **forces every element carrying one of them to carry the other**. Every statement in the next section is a consequence of that sentence.
 
+**The Jordan product does not compose the system.** The single-system sector is the real Jordan algebra $H_2(\mathbb C)$ of [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html), §*The Biquaternion Algebra as a JB-Algebra*, but the Jordan product alone does not determine the composite. The two-system sector is the Hermitian slice $H_4(\mathbb C)$ of the complex associative tensor product $M_2(\mathbb C)\otimes_{\mathbb C}M_2(\mathbb C)\cong M_4(\mathbb C)$ above, with the star chosen on the tensor product. A real tensor product of the two Jordan algebras has the same real dimension $16$, but its Jordan product is additional structure and is not automatically the product of the composite informational sector. In particular the single-system Jordan algebra gives the cone and the state space but not a tensor product of cones. The algebraic side of the tensor construction is [Biquaternion Registers: Tensor Products, Partial Trace and Entanglement](../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html), §*The Register Algebra and Its Module*.
+
 ## The Three Obstructions
 
 ### The Antilinear Obstruction

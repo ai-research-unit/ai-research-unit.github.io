@@ -18,6 +18,13 @@ with polar forms $b_{N^{-}}$ and $b_{H^{-}}$ obtained by restricting the polar f
 
 *Proof.* The polarisation formula uses only the vector-space structure and the restriction, so it commutes with restriction; the bijection is [Quadratic Forms and Polarisation](quadratic-forms-and-polarisation.html), §*The Polar Form*.
 
+**Remark (invariant forms and the bracket).** The forms $N$ and $H$ are carried by the algebra and its product; they are not constructed from the commutator bracket, and their polar forms need not be invariant under the adjoint action. In finite dimension the invariant symmetric bilinear forms on a reductive material algebra form a space of dimension $r+\frac{d(d+1)}{2}$, where $r$ is the number of simple ideals of the derived algebra and $d=\dim\mathfrak z$; for $\mathfrak u(2)$ the space is two-dimensional, spanned by $\operatorname{tr}(XY)$ and $\operatorname{tr}X\operatorname{tr}Y$, and the Killing form is the combination $4\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y$ with radical the centre. In the biquaternion instance the polar forms on $\mathbb B_{\Phi}$ are
+$$
+b_{H^{-}}(X,Y)=-\tfrac12\operatorname{tr}(XY),\qquad
+b_{N^{-}}(X,Y)=-\tfrac12\operatorname{tr}(XY)+\tfrac12\operatorname{tr}X\operatorname{tr}Y,
+$$
+which are invariant symmetric forms, and $K=-4(b_{H^{-}}+b_{N^{-}})$; this is an instance check, not a general identity. The invariant forms, their non-degeneracy conditions and the Casimir are in [Invariant Forms and the Casimir of a Material Lie Algebra](invariant-forms-and-the-casimir-of-a-material-lie-algebra.html).
+
 **The radical.** The radical of $N^{-}$ is
 $$
 \operatorname{rad}(N^{-})=\{x\in A^{-}:b_N(x,y)=0\ \text{for all}\ y\in A^{-}\}=A^{-}\cap (A^{-})^{\perp_N}.

@@ -13,7 +13,7 @@ The article assumes the signed left multiplication, its factorisation and its ke
 
 ### The Computation
 
-**Definition.** Let $H$ be a non-degenerate invariant Hermitian form on $\mathrm{G}$, preserved by the grade involution, and let $\ell^{\alpha}_a = L_a\alpha$ be the signed left multiplication. The **adjoint** is the operator $(\ell^{\alpha}_a)^{*}$ with $H(\ell^{\alpha}_ax,y) = H(x,(\ell^{\alpha}_a)^{*}y)$.
+**Definition.** Let $H$ be a non-degenerate invariant Hermitian form on $\mathfrak{g}$, preserved by the grade involution, and let $\ell^{\alpha}_a = L_a\alpha$ be the signed left multiplication. The **adjoint** is the operator $(\ell^{\alpha}_a)^{*}$ with $H(\ell^{\alpha}_ax,y) = H(x,(\ell^{\alpha}_a)^{*}y)$.
 
 **Theorem (the explicit adjoint).** The adjoint of the signed left multiplication is the signed left multiplication by the negative of the image of the parameter,
 
@@ -28,10 +28,10 @@ $$
 **Theorem (self-adjoint and anti-self-adjoint).** The signed left multiplication is self-adjoint exactly for the odd parameters and anti-self-adjoint exactly for the even parameters:
 
 $$
-\boxed{\;\bigl(\ell^{\alpha}_a\bigr)^{*} = \ell^{\alpha}_a \iff \alpha(a) = -a \iff a\in\mathrm{G}^{-}\;} ,
+\boxed{\;\bigl(\ell^{\alpha}_a\bigr)^{*} = \ell^{\alpha}_a \iff \alpha(a) = -a \iff a\in\mathfrak{g}^{-}\;} ,
 $$
 $$
-\bigl(\ell^{\alpha}_a\bigr)^{*} = -\ell^{\alpha}_a \iff \alpha(a) = a \iff a\in\mathrm{G}^{+} .
+\bigl(\ell^{\alpha}_a\bigr)^{*} = -\ell^{\alpha}_a \iff \alpha(a) = a \iff a\in\mathfrak{g}^{+} .
 $$
 
 *Proof.* The adjoint is $\ell^{\alpha}_{-\alpha(a)}$; it equals $\ell^{\alpha}_a$ exactly when $-\alpha(a) = a$, and it equals $-\ell^{\alpha}_a = \ell^{\alpha}_{-a}$ exactly when $-\alpha(a) = -a$; the two conditions are the definitions of the odd and the even parts.
@@ -104,15 +104,15 @@ vanishes identically exactly for the odd parameter; the signed left multiplicati
 
 ### The Compact Algebra
 
-Let $\mathrm{G} = \mathrm{so}(3)$ with the positive definite invariant form $H(X,Y) = -\frac12\operatorname{tr}(XY)$; the grade involution is the identity, and every left multiplication is anti-self-adjoint and unitary only on a complex structure, which the compact algebra of odd dimension does not contain. The example shows the even case in its pure form.
+Let $\mathfrak{g} = \mathrm{so}(3)$ with the positive definite invariant form $H(X,Y) = -\frac12\operatorname{tr}(XY)$; the grade involution is the identity, and every left multiplication is anti-self-adjoint and unitary only on a complex structure, which the compact algebra of odd dimension does not contain. The example shows the even case in its pure form.
 
 ### The Rank-One Algebra
 
-Let $\mathrm{G} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution as the grading and the invariant form of signature $(2,1)$. For an odd element $a$ the signed left multiplication $\ell^{\alpha}_a$ is self-adjoint, its kernel is the centraliser of $\alpha(a)$, and the defect form vanishes; for an even element it is anti-self-adjoint, which is the compact direction of the Cartan decomposition.
+Let $\mathfrak{g} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution as the grading and the invariant form of signature $(2,1)$. For an odd element $a$ the signed left multiplication $\ell^{\alpha}_a$ is self-adjoint, its kernel is the centraliser of $\alpha(a)$, and the defect form vanishes; for an even element it is anti-self-adjoint, which is the compact direction of the Cartan decomposition.
 
 ### The Heisenberg Algebra
 
-Let $\mathrm{G}$ be the Heisenberg algebra with the grading with $Z$ even and $X,Y$ odd, and with the degenerate invariant form vanishing on the radical. The adjoint of the signed left multiplication is not defined on the whole algebra, the parity dichotomy holds on the quotient by the radical, and the central element acts by the zero operator, so the self-adjointness on the radical is vacuous.
+Let $\mathfrak{g}$ be the Heisenberg algebra with the grading with $Z$ even and $X,Y$ odd, and with the degenerate invariant form vanishing on the radical. The adjoint of the signed left multiplication is not defined on the whole algebra, the parity dichotomy holds on the quotient by the radical, and the central element acts by the zero operator, so the self-adjointness on the radical is vacuous.
 
 ## Summary
 
@@ -132,8 +132,8 @@ the signed left multiplication by the negative of the image of the parameter; it
 | $\ell^{\alpha}_a = L_a\alpha$ | the signed left multiplication |
 | $(\ell^{\alpha}_a)^{*} = -\alpha L_a$ | the explicit adjoint |
 | $(\ell^{\alpha}_a)^{*} = \ell^{\alpha}_{-\alpha(a)} = -\ell^{\alpha}_{\alpha(a)}$ | the adjoint as a signed left multiplication |
-| $(\ell^{\alpha}_a)^{*} = \ell^{\alpha}_a \iff a\in\mathrm{G}^{-}$ | self-adjointness for the odd parameters |
-| $(\ell^{\alpha}_a)^{*} = -\ell^{\alpha}_a \iff a\in\mathrm{G}^{+}$ | anti-self-adjointness for the even parameters |
+| $(\ell^{\alpha}_a)^{*} = \ell^{\alpha}_a \iff a\in\mathfrak{g}^{-}$ | self-adjointness for the odd parameters |
+| $(\ell^{\alpha}_a)^{*} = -\ell^{\alpha}_a \iff a\in\mathfrak{g}^{+}$ | anti-self-adjointness for the even parameters |
 | $L_a^{2} = -\mathrm{id}$ | the unitarity condition |
 | $H_{\ell}(x,y)$ | the defect of the self-adjointness |
 | $\Sigma^{\alpha}_{a,b} = \ell^{\alpha}_aR_{\alpha(b)}$ | the two-sided operator as a product |

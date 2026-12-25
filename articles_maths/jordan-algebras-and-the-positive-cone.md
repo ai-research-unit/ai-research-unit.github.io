@@ -132,6 +132,8 @@ because $B(v,w) \leq \sqrt{\mathfrak{Q}(v)\mathfrak{Q}(w)} \leq \alpha\beta$ by 
 
 **Example.** For $JSpin_2 = \mathbb{R}\oplus\mathbb{R}^2$ the cone is $\{(\alpha, v_1, v_2) : \alpha \geq \sqrt{v_1^2 + v_2^2}\}$, the circular cone of revolution in three dimensions. For an indefinite form the spin factor is not formally real at all, since $v$ with $\mathfrak{Q}(v) < 0$ gives $v^2 = \mathfrak{Q}(v)1$ and hence $v^2 + |\mathfrak{Q}(v)|1 = 0$ with both terms nonzero; the set $\{\alpha \geq 0 : \alpha^2 \geq \mathfrak{Q}(v)\}$ then contains whole lines through the origin. The second-order cone proper is the case of a definite form.
 
+**Remark (the TKK algebra of the spin factor).** The Lie algebra the Tits–Kantor–Koecher construction attaches to a spin factor is the conformal algebra of the form: with $\mathfrak g(J)$ the construction of [The Tits–Kantor–Koecher Construction of a Spin Factor](the-tits-kantor-koecher-construction-of-a-spin-factor.html), one has $\mathfrak g(JSpin_n)\cong\mathfrak{so}(2,n+1)$, of dimension $(n+3)(n+2)/2$. At $n = 3$, where $JSpin_3\cong H_2(\mathbb C)$ is the Jordan algebra of the informational sector, this is $\mathfrak{so}(2,4)\cong\mathfrak{so}(4,2)\cong\mathfrak{su}(2,2)$, the conformal algebra of four-dimensional Minkowski space, fifteen-dimensional, graded $\mathfrak{so}(1,3)\oplus\mathbb R$ in degree zero with $\mathbb R^{1,3}$ in degrees $\pm1$. The second-order cone and the conformal algebra of the form are therefore two faces of the same spin factor: the cone is the order of the Jordan structure, and the conformal algebra is the Lie algebra the TKK construction makes of it.
+
 ## The Order Structure
 
 ### Order Units

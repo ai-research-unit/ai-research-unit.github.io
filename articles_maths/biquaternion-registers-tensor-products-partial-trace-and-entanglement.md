@@ -47,6 +47,8 @@ It descends to the complex tensor product and is the Hermitian adjoint of the ma
 
 **Factors, subsystems and copy index.** The algebra tensor product $\mathbb B\otimes_{\mathbb C}\mathbb B\cong M_4(\mathbb C)$ acts on the register module $S\otimes_{\mathbb C}S\cong\mathbb C^4$; its two tensor factors are the two subsystems of the register. The phrase *copy index* names this factor label on the module, not a decomposition of $\mathbb B$ into two algebras and not a surviving central sector label. The complex quotient has no per-factor sector label; the real tensor product below has two summands carrying the central bit.
 
+**What the sector product does not supply.** The tensor product here is a construction of the two **associative** algebras and of the two modules, not of the two Jordan algebras. The naive bilinear extension $(x\otimes y)\circ(x'\otimes y')=(x\circ x')\otimes(y\circ y')$ of the sector product fails the Jordan identity; the composite sector product is the symmetrisation of the tensor product of the envelopes, equal to the naive product plus $\tfrac12[x,x']\otimes\tfrac12[y,y']$, and the composite informational sector is the Hermitian slice $H_4(\mathbb C)$, not a tensor product of the two cones. The three objects — the naive tensor product of the sectors, the tensor product of the envelopes, and the Hermitian slice — are separated in [Jordan Algebras and Tensor Products](jordan-algebras-and-tensor-products.html), and the cone statement is in that article's §*Remark (the cone)*.
+
 **The real tensor product and the central bit.** Over the real numbers,
 $$
 \mathbb B\otimes_{\mathbb R}\mathbb B\cong M_4(\mathbb C)\oplus M_4(\mathbb C).

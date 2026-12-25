@@ -3,16 +3,16 @@
 
 ## Introduction
 
-Every element $x$ of a Lie algebra $\mathrm{G}$ defines the operator $\operatorname{ad}_x$ on $\mathrm{G}$ by $\operatorname{ad}_x(y)=[x,y]$, and the assignment $x\mapsto\operatorname{ad}_x$ is the **adjoint action** of $\mathrm{G}$ on itself. The operators $\operatorname{ad}_x$ are the inner operators of the algebra, and their theory is the operator layer of the structure of $\mathrm{G}$: the Jacobi identity is exactly the statement that each $\operatorname{ad}_x$ is a derivation and that the map $x\mapsto\operatorname{ad}_x$ is a homomorphism of Lie algebras, the centre of $\mathrm{G}$ is exactly its kernel, the ideals of $\mathrm{G}$ are exactly the subspaces stable under all the $\operatorname{ad}_x$, and the inner derivations are exactly the image. The structure theory that uses these facts — the radical, the Killing form, Cartan's criteria, the Levi decomposition — is *Structure of Lie Algebras*; the derivations as a Lie algebra are *Derivations of a Lie Algebra*; the module structure it defines is *Representations of Lie Algebras*.
+Every element $x$ of a Lie algebra $\mathfrak{g}$ defines the operator $\operatorname{ad}_x$ on $\mathfrak{g}$ by $\operatorname{ad}_x(y)=[x,y]$, and the assignment $x\mapsto\operatorname{ad}_x$ is the **adjoint action** of $\mathfrak{g}$ on itself. The operators $\operatorname{ad}_x$ are the inner operators of the algebra, and their theory is the operator layer of the structure of $\mathfrak{g}$: the Jacobi identity is exactly the statement that each $\operatorname{ad}_x$ is a derivation and that the map $x\mapsto\operatorname{ad}_x$ is a homomorphism of Lie algebras, the centre of $\mathfrak{g}$ is exactly its kernel, the ideals of $\mathfrak{g}$ are exactly the subspaces stable under all the $\operatorname{ad}_x$, and the inner derivations are exactly the image. The structure theory that uses these facts — the radical, the Killing form, Cartan's criteria, the Levi decomposition — is *Structure of Lie Algebras*; the derivations as a Lie algebra are *Derivations of a Lie Algebra*; the module structure it defines is *Representations of Lie Algebras*.
 
-The base is a field $K$ and $\mathrm{G}$ is finite-dimensional over $K$. The adjoint map is written $\operatorname{ad}:\mathrm{G}\to\operatorname{End}_K(\mathrm{G})$, its value at $x$ by $\operatorname{ad}_x$, the centre by $\mathrm{Z}(\mathrm{G})$, the derivations by $\operatorname{Der}(\mathrm{G})$ and the inner derivations by $\operatorname{Inn}(\mathrm{G})$. The article reasons with the bracket and linear algebra over $K$ only.
+The base is a field $K$ and $\mathfrak{g}$ is finite-dimensional over $K$. The adjoint map is written $\operatorname{ad}:\mathfrak{g}\to\operatorname{End}_K(\mathfrak{g})$, its value at $x$ by $\operatorname{ad}_x$, the centre by $\mathfrak z(\mathfrak{g})$, the derivations by $\operatorname{Der}(\mathfrak{g})$ and the inner derivations by $\operatorname{Inn}(\mathfrak{g})$. The article reasons with the bracket and linear algebra over $K$ only.
 
 ## The Adjoint Map
 
-**Definition.** The **adjoint action** of $\mathrm{G}$ on itself is the map
+**Definition.** The **adjoint action** of $\mathfrak{g}$ on itself is the map
 
 $$
-\operatorname{ad}:\mathrm{G}\longrightarrow\operatorname{End}_K(\mathrm{G}),\qquad \operatorname{ad}(x)=\operatorname{ad}_x,\qquad \operatorname{ad}_x(y)=[x,y].
+\operatorname{ad}:\mathfrak{g}\longrightarrow\operatorname{End}_K(\mathfrak{g}),\qquad \operatorname{ad}(x)=\operatorname{ad}_x,\qquad \operatorname{ad}_x(y)=[x,y].
 $$
 
 **Proposition.** For each $x$ the operator $\operatorname{ad}_x$ is linear, and the map $\operatorname{ad}$ is linear.
@@ -35,33 +35,33 @@ $$
 \boxed{\;\operatorname{ad}_{[x,y]}=[\operatorname{ad}_x,\operatorname{ad}_y]\qquad\text{for all }x,y\;} .
 $$
 
-**Proof.** Both sides are operators on $\mathrm{G}$; evaluated on $z$, the left is $[[x,y],z]$ and the right is $[x,[y,z]]-[y,[x,z]]$, whose equality is again the Jacobi identity.
+**Proof.** Both sides are operators on $\mathfrak{g}$; evaluated on $z$, the left is $[[x,y],z]$ and the right is $[x,[y,z]]-[y,[x,z]]$, whose equality is again the Jacobi identity.
 
-**Corollary.** The image $\operatorname{Inn}(\mathrm{G})=\operatorname{ad}(\mathrm{G})$ is a Lie subalgebra of $\operatorname{End}_K(\mathrm{G})$ with the commutator bracket, and $\operatorname{ad}$ is a homomorphism of Lie algebras onto it, so $\operatorname{ad}$ is a representation of $\mathrm{G}$ on $\mathrm{G}$, the adjoint representation of *Representations of Lie Algebras*. The derivations $\operatorname{Der}(\mathrm{G})$ of *Derivations of a Lie Algebra* contain $\operatorname{Inn}(\mathrm{G})$ as an ideal.
+**Corollary.** The image $\operatorname{Inn}(\mathfrak{g})=\operatorname{ad}(\mathfrak{g})$ is a Lie subalgebra of $\operatorname{End}_K(\mathfrak{g})$ with the commutator bracket, and $\operatorname{ad}$ is a homomorphism of Lie algebras onto it, so $\operatorname{ad}$ is a representation of $\mathfrak{g}$ on $\mathfrak{g}$, the adjoint representation of *Representations of Lie Algebras*. The derivations $\operatorname{Der}(\mathfrak{g})$ of *Derivations of a Lie Algebra* contain $\operatorname{Inn}(\mathfrak{g})$ as an ideal.
 
 ## The Kernel and the Centre
 
 **Theorem.** The kernel of the adjoint map is the centre:
 
 $$
-\boxed{\;\ker\operatorname{ad}=\{x:\operatorname{ad}_x=0\}=\{x:[x,y]=0\text{ for all }y\}=\mathrm{Z}(\mathrm{G})\;}.
+\boxed{\;\ker\operatorname{ad}=\{x:\operatorname{ad}_x=0\}=\{x:[x,y]=0\text{ for all }y\}=\mathfrak z(\mathfrak{g})\;}.
 $$
 
 **Proof.** $\operatorname{ad}_x=0$ means $[x,y]=0$ for every $y$, which is the definition of the centre.
 
-**Corollary.** The adjoint representation is faithful exactly when $\mathrm{G}$ has trivial centre; and $\operatorname{ad}(\mathrm{G})\cong\mathrm{G}/\mathrm{Z}(\mathrm{G})$ as Lie algebras.
+**Corollary.** The adjoint representation is faithful exactly when $\mathfrak{g}$ has trivial centre; and $\operatorname{ad}(\mathfrak{g})\cong\mathfrak{g}/\mathfrak z(\mathfrak{g})$ as Lie algebras.
 
-**Proposition.** The centre is an ideal and is the smallest ideal $\mathrm{I}$ with $\operatorname{ad}(\mathrm{G})\subseteq\operatorname{Der}(\mathrm{G})$ having $\mathrm{I}$ in its kernel; equivalently, a subspace $\mathrm{I}$ lies in the kernel of every $\operatorname{ad}_x$ exactly when $[\mathrm{G},\mathrm{I}]=0$, which for an ideal $\mathrm{I}$ means $\mathrm{I}\subseteq\mathrm{Z}(\mathrm{G})$ when $\mathrm{G}$ is spanned by $[\mathrm{G},\mathrm{G}]$.
+**Proposition.** The centre is an ideal and is the smallest ideal $\mathfrak i$ with $\operatorname{ad}(\mathfrak{g})\subseteq\operatorname{Der}(\mathfrak{g})$ having $\mathfrak i$ in its kernel; equivalently, a subspace $\mathfrak i$ lies in the kernel of every $\operatorname{ad}_x$ exactly when $[\mathfrak{g},\mathfrak i]=0$, which for an ideal $\mathfrak i$ means $\mathfrak i\subseteq\mathfrak z(\mathfrak{g})$ when $\mathfrak{g}$ is spanned by $[\mathfrak{g},\mathfrak{g}]$.
 
-**Proof.** The centre is an ideal because $[[x,y],z]=[x,[y,z]]-[y,[x,z]]\in\mathrm{Z}$ for $z$ central; the span statement is the definition of the bracket.
+**Proof.** The centre is an ideal because $[[x,y],z]=[x,[y,z]]-[y,[x,z]]\in\mathfrak z$ for $z$ central; the span statement is the definition of the bracket.
 
 ## Ideals as Invariant Subspaces
 
-**Theorem.** A subspace $\mathrm{I}\subseteq\mathrm{G}$ is an ideal if and only if it is stable under every operator $\operatorname{ad}_x$, $x\in\mathrm{G}$; it is characteristic if and only if it is stable under every derivation.
+**Theorem.** A subspace $\mathfrak i\subseteq\mathfrak{g}$ is an ideal if and only if it is stable under every operator $\operatorname{ad}_x$, $x\in\mathfrak{g}$; it is characteristic if and only if it is stable under every derivation.
 
-**Proof.** Stability under $\operatorname{ad}_x$ means $[x,\mathrm{I}]\subseteq\mathrm{I}$ for every $x$, which is the definition of an ideal; the characteristic statement is the analogous reading with derivations in place of the $\operatorname{ad}_x$.
+**Proof.** Stability under $\operatorname{ad}_x$ means $[x,\mathfrak i]\subseteq\mathfrak i$ for every $x$, which is the definition of an ideal; the characteristic statement is the analogous reading with derivations in place of the $\operatorname{ad}_x$.
 
-**Corollary.** The sum and the intersection of ideals are ideals, the quotient $\mathrm{G}/\mathrm{I}$ is a Lie algebra with the induced bracket, and the induced map on the quotient is the adjoint action of the quotient; the correspondence between ideals and invariant subspaces is the linear-algebraic form of the isomorphism theorems.
+**Corollary.** The sum and the intersection of ideals are ideals, the quotient $\mathfrak{g}/\mathfrak i$ is a Lie algebra with the induced bracket, and the induced map on the quotient is the adjoint action of the quotient; the correspondence between ideals and invariant subspaces is the linear-algebraic form of the isomorphism theorems.
 
 ## The Operators and the Bracket
 
@@ -71,17 +71,17 @@ $$
 [\operatorname{ad}_x,\operatorname{ad}_y]=\operatorname{ad}_{[x,y]},
 $$
 
-so $\operatorname{ad}$ is a representation; the operators $\operatorname{ad}_x$ are the inner elements of the normaliser of $\operatorname{ad}(\mathrm{G})$ in $\operatorname{End}_K(\mathrm{G})$, and they act on $\operatorname{End}_K(\mathrm{G})$ by the commutator.
+so $\operatorname{ad}$ is a representation; the operators $\operatorname{ad}_x$ are the inner elements of the normaliser of $\operatorname{ad}(\mathfrak{g})$ in $\operatorname{End}_K(\mathfrak{g})$, and they act on $\operatorname{End}_K(\mathfrak{g})$ by the commutator.
 
-**Proof.** The first is the homomorphism property; the second is the Jacobi identity in the associative algebra $\operatorname{End}_K(\mathrm{G})$.
+**Proof.** The first is the homomorphism property; the second is the Jacobi identity in the associative algebra $\operatorname{End}_K(\mathfrak{g})$.
 
-**Proposition (the transpose action).** The transpose operators $\operatorname{ad}_x^{*}$ on $\mathrm{G}^*$ define the **coadjoint action**, and it is again a representation, $\operatorname{ad}_{[x,y]}^{*}=[\operatorname{ad}_x^{*},\operatorname{ad}_y^{*}]$; with respect to the pairing $\mathrm{G}^*\times\mathrm{G}\to K$ the coadjoint and adjoint actions are transposed, $\langle\operatorname{ad}_x^{*}\zeta,y\rangle=-\langle\zeta,\operatorname{ad}_x y\rangle$ in the convention in which the pairing is $\zeta(y)$.
+**Proposition (the transpose action).** The transpose operators $\operatorname{ad}_x^{*}$ on $\mathfrak{g}^*$ define the **coadjoint action**, and it is again a representation, $\operatorname{ad}_{[x,y]}^{*}=[\operatorname{ad}_x^{*},\operatorname{ad}_y^{*}]$; with respect to the pairing $\mathfrak{g}^*\times\mathfrak{g}\to K$ the coadjoint and adjoint actions are transposed, $\langle\operatorname{ad}_x^{*}\zeta,y\rangle=-\langle\zeta,\operatorname{ad}_x y\rangle$ in the convention in which the pairing is $\zeta(y)$.
 
 **Proof.** Transposition reverses the commutator, so the homomorphism property is preserved; the sign in the pairing is the definition of the transpose.
 
 ## Worked Case: $\mathrm{sl}(2,K)$
 
-Let $\mathrm{G}=\mathrm{sl}(2,K)$ with basis $e,h,f$ and $[h,e]=2e$, $[h,f]=-2f$, $[e,f]=h$. The adjoint operators are
+Let $\mathfrak{g}=\mathrm{sl}(2,K)$ with basis $e,h,f$ and $[h,e]=2e$, $[h,f]=-2f$, $[e,f]=h$. The adjoint operators are
 
 $$
 \operatorname{ad}_h=\begin{pmatrix}2&0&0\\0&0&0\\0&0&-2\end{pmatrix},\qquad
@@ -89,26 +89,26 @@ $$
 \operatorname{ad}_f=\begin{pmatrix}0&0&0\\-1&0&0\\0&2&0\end{pmatrix},
 $$
 
-the centre is zero, so the adjoint representation is faithful and $\operatorname{ad}(\mathrm{G})\cong\mathrm{sl}(2,K)$; the image is the three-dimensional Lie algebra spanned by the displayed matrices, with $[\operatorname{ad}_h,\operatorname{ad}_e]=2\operatorname{ad}_e$ and $[\operatorname{ad}_e,\operatorname{ad}_f]=\operatorname{ad}_h$, the same brackets as $\mathrm{G}$. The operators have trace zero, as they must, and each is a derivation of the bracket by the Jacobi identity.
+the centre is zero, so the adjoint representation is faithful and $\operatorname{ad}(\mathfrak{g})\cong\mathrm{sl}(2,K)$; the image is the three-dimensional Lie algebra spanned by the displayed matrices, with $[\operatorname{ad}_h,\operatorname{ad}_e]=2\operatorname{ad}_e$ and $[\operatorname{ad}_e,\operatorname{ad}_f]=\operatorname{ad}_h$, the same brackets as $\mathfrak{g}$. The operators have trace zero, as they must, and each is a derivation of the bracket by the Jacobi identity.
 
 
 ## Summary
 
-The **adjoint action** is the map $\operatorname{ad}:\mathrm{G}\to\operatorname{End}_K(\mathrm{G})$, $x\mapsto\operatorname{ad}_x$ with $\operatorname{ad}_x(y)=[x,y]$. The Jacobi identity is exactly the statement that each $\operatorname{ad}_x$ is a derivation of the bracket, equivalently that $\operatorname{ad}_{[x,y]}=[\operatorname{ad}_x,\operatorname{ad}_y]$, so $\operatorname{ad}$ is a homomorphism of Lie algebras onto the inner derivations, an ideal of the derivations. The kernel of $\operatorname{ad}$ is the centre $\mathrm{Z}(\mathrm{G})$, so the adjoint representation is faithful exactly when the centre is zero and $\operatorname{ad}(\mathrm{G})\cong\mathrm{G}/\mathrm{Z}(\mathrm{G})$. A subspace is an ideal exactly when it is stable under every $\operatorname{ad}_x$, and characteristic exactly when stable under every derivation. The transpose operators on the dual define the coadjoint action, another representation, transposed to the adjoint action with the sign of the pairing. For $\mathrm{sl}(2,K)$ the adjoint operators are the displayed matrices, the representation is faithful, and the image is a copy of $\mathrm{sl}(2,K)$.
+The **adjoint action** is the map $\operatorname{ad}:\mathfrak{g}\to\operatorname{End}_K(\mathfrak{g})$, $x\mapsto\operatorname{ad}_x$ with $\operatorname{ad}_x(y)=[x,y]$. The Jacobi identity is exactly the statement that each $\operatorname{ad}_x$ is a derivation of the bracket, equivalently that $\operatorname{ad}_{[x,y]}=[\operatorname{ad}_x,\operatorname{ad}_y]$, so $\operatorname{ad}$ is a homomorphism of Lie algebras onto the inner derivations, an ideal of the derivations. The kernel of $\operatorname{ad}$ is the centre $\mathfrak z(\mathfrak{g})$, so the adjoint representation is faithful exactly when the centre is zero and $\operatorname{ad}(\mathfrak{g})\cong\mathfrak{g}/\mathfrak z(\mathfrak{g})$. A subspace is an ideal exactly when it is stable under every $\operatorname{ad}_x$, and characteristic exactly when stable under every derivation. The transpose operators on the dual define the coadjoint action, another representation, transposed to the adjoint action with the sign of the pairing. For $\mathrm{sl}(2,K)$ the adjoint operators are the displayed matrices, the representation is faithful, and the image is a copy of $\mathrm{sl}(2,K)$.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $K$ | the base field |
-| $\mathrm{G}$ | a finite-dimensional Lie algebra over $K$ |
+| $\mathfrak{g}$ | a finite-dimensional Lie algebra over $K$ |
 | $[x,y]$ | the bracket |
 | $\operatorname{ad}_x(y)=[x,y]$ | the adjoint operator of $x$ |
-| $\operatorname{ad}:\mathrm{G}\to\operatorname{End}_K(\mathrm{G})$ | the adjoint map, the adjoint representation |
-| $\operatorname{ad}_x^{*}$ | the transpose, giving the coadjoint action on $\mathrm{G}^*$ |
-| $\mathrm{Z}(\mathrm{G})=\ker\operatorname{ad}$ | the centre |
-| $\operatorname{Der}(\mathrm{G})$, $\operatorname{Inn}(\mathrm{G})$ | the derivations and the inner derivations |
-| $\langle\cdot,\cdot\rangle$ | the pairing of $\mathrm{G}^*$ with $\mathrm{G}$ |
+| $\operatorname{ad}:\mathfrak{g}\to\operatorname{End}_K(\mathfrak{g})$ | the adjoint map, the adjoint representation |
+| $\operatorname{ad}_x^{*}$ | the transpose, giving the coadjoint action on $\mathfrak{g}^*$ |
+| $\mathfrak z(\mathfrak{g})=\ker\operatorname{ad}$ | the centre |
+| $\operatorname{Der}(\mathfrak{g})$, $\operatorname{Inn}(\mathfrak{g})$ | the derivations and the inner derivations |
+| $\langle\cdot,\cdot\rangle$ | the pairing of $\mathfrak{g}^*$ with $\mathfrak{g}$ |
 
 ## Further Reading
 

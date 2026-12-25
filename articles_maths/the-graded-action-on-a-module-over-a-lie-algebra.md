@@ -13,16 +13,16 @@ The article assumes the graded Lie algebra, the grade involution and the Koszul 
 
 ### The Definition
 
-**Definition.** Let $\mathrm{G} = \mathrm{G}^{+}\oplus\mathrm{G}^{-}$ be a graded Lie algebra over a field $k$ of characteristic different from $2$, with the grade involution $\alpha$ and the parity $\lvert x\rvert\in\{0,1\}$ of a homogeneous element. A **graded module** over $\mathrm{G}$ is a vector space with a decomposition
+**Definition.** Let $\mathfrak{g} = \mathfrak{g}^{+}\oplus\mathfrak{g}^{-}$ be a graded Lie algebra over a field $k$ of characteristic different from $2$, with the grade involution $\alpha$ and the parity $\lvert x\rvert\in\{0,1\}$ of a homogeneous element. A **graded module** over $\mathfrak{g}$ is a vector space with a decomposition
 
 $$
 M = M^{+}\oplus M^{-}
 $$
 
-and a bilinear action $\mathrm{G}\times M\to M$, $(x,m)\mapsto x\cdot m$, such that
+and a bilinear action $\mathfrak{g}\times M\to M$, $(x,m)\mapsto x\cdot m$, such that
 
 $$
-\mathrm{G}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta} \qquad (\epsilon,\delta\in\{0,1\}),
+\mathfrak{g}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta} \qquad (\epsilon,\delta\in\{0,1\}),
 $$
 
 and such that the action is compatible with the bracket in the graded sense,
@@ -33,7 +33,7 @@ $$
 
 for homogeneous $x,y$ and every $m\in M$.
 
-**Definition.** The **parity operator** of $M$ is the involution $\beta$ equal to $+\mathrm{id}$ on $M^{+}$ and $-\mathrm{id}$ on $M^{-}$; it is the analogue on $M$ of the grade involution $\alpha$ on $\mathrm{G}$, and the grading of $M$ is the eigenspace decomposition of $\beta$.
+**Definition.** The **parity operator** of $M$ is the involution $\beta$ equal to $+\mathrm{id}$ on $M^{+}$ and $-\mathrm{id}$ on $M^{-}$; it is the analogue on $M$ of the grade involution $\alpha$ on $\mathfrak{g}$, and the grading of $M$ is the eigenspace decomposition of $\beta$.
 
 **Proposition.** The compatibility condition is equivalent to the two statements
 
@@ -41,7 +41,7 @@ $$
 \boxed{\;x\cdot(\beta m) = (-1)^{\lvert x\rvert}\,\beta(x\cdot m), \qquad x\cdot M^{\delta}\subseteq M^{\delta+\lvert x\rvert}\;} ,
 $$
 
-the first of which says that the action graded-commutes with the parity operator, $x\beta = (-1)^{\lvert x\rvert}\beta x$ as operators when $x$ is homogeneous; the odd elements of $\mathrm{G}$ reverse the grading of $M$ and the even elements preserve it.
+the first of which says that the action graded-commutes with the parity operator, $x\beta = (-1)^{\lvert x\rvert}\beta x$ as operators when $x$ is homogeneous; the odd elements of $\mathfrak{g}$ reverse the grading of $M$ and the even elements preserve it.
 
 *Proof.* For $m\in M^{\delta}$ one has $\beta m = (-1)^{\delta}m$ and $x\cdot m\in M^{\delta+\lvert x\rvert}$, so $\beta(x\cdot m) = (-1)^{\delta+\lvert x\rvert}x\cdot m = (-1)^{\lvert x\rvert}x\cdot(\beta m)$; the converse is the same computation read backwards. The last statement is the case distinction on $\lvert x\rvert$.
 
@@ -55,39 +55,39 @@ $$
 
 and the anticommutator replaces the commutator; for two even elements the ordinary commutator appears, and for an even and an odd element the sign is $+1$. Hence the sign $(-1)^{\lvert x\rvert\lvert y\rvert}$ of the definition is the only sign for which the odd-odd case is consistent with the Jacobi identity of the bracket.
 
-*Proof.* The displayed identity is the definition with both parities odd, where $(-1)^{\lvert x\rvert\lvert y\rvert} = -1$; the compatibility of the three parities with the graded Jacobi identity of $\mathrm{G}$ forces the sign, because the action is a representation and the graded Jacobi identity is the associativity of the action.
+*Proof.* The displayed identity is the definition with both parities odd, where $(-1)^{\lvert x\rvert\lvert y\rvert} = -1$; the compatibility of the three parities with the graded Jacobi identity of $\mathfrak{g}$ forces the sign, because the action is a representation and the graded Jacobi identity is the associativity of the action.
 
-**Corollary.** The action extends to the enveloping algebra $\mathrm{U}(\mathrm{G})$ with the graded product: $M$ is a module over the associative algebra $\mathrm{U}(\mathrm{G})$, the multiplication of two odd elements acquiring the sign $-1$, and the parity operator $\beta$ is an automorphism of $M$ as a graded module in the sense of the graded-commutation above.
+**Corollary.** The action extends to the enveloping algebra $\mathrm{U}(\mathfrak{g})$ with the graded product: $M$ is a module over the associative algebra $\mathrm{U}(\mathfrak{g})$, the multiplication of two odd elements acquiring the sign $-1$, and the parity operator $\beta$ is an automorphism of $M$ as a graded module in the sense of the graded-commutation above.
 
-*Proof.* The universal property of $\mathrm{U}(\mathrm{G})$ as the quotient of the tensor algebra by the relations $xy - (-1)^{\lvert x\rvert\lvert y\rvert}yx = [x,y]$ gives the extension; the compatibility of $\beta$ is the proposition.
+*Proof.* The universal property of $\mathrm{U}(\mathfrak{g})$ as the quotient of the tensor algebra by the relations $xy - (-1)^{\lvert x\rvert\lvert y\rvert}yx = [x,y]$ gives the extension; the compatibility of $\beta$ is the proposition.
 
 ## The Structure of the Graded Action
 
 ### The Even and the Odd Parts
 
-**Proposition.** The even part $\mathrm{G}^{+}$ acts on $M$ by operators preserving the decomposition, and the odd part $\mathrm{G}^{-}$ acts by operators exchanging the two pieces; the action of $\mathrm{G}^{+}$ on $M^{+}$ and on $M^{-}$ are two modules over the even subalgebra, and the action of $\mathrm{G}^{-}$ is an intertwining between them.
+**Proposition.** The even part $\mathfrak{g}^{+}$ acts on $M$ by operators preserving the decomposition, and the odd part $\mathfrak{g}^{-}$ acts by operators exchanging the two pieces; the action of $\mathfrak{g}^{+}$ on $M^{+}$ and on $M^{-}$ are two modules over the even subalgebra, and the action of $\mathfrak{g}^{-}$ is an intertwining between them.
 
-*Proof.* The inclusion $\mathrm{G}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta}$ is the statement for the parities; the two modules over $\mathrm{G}^{+}$ are the restrictions of the action, and the odd action maps each into the other, intertwining the two $\mathrm{G}^{+}$-modules by the graded compatibility.
+*Proof.* The inclusion $\mathfrak{g}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta}$ is the statement for the parities; the two modules over $\mathfrak{g}^{+}$ are the restrictions of the action, and the odd action maps each into the other, intertwining the two $\mathfrak{g}^{+}$-modules by the graded compatibility.
 
 ### The Submodules and the Quotients
 
-**Definition.** A **graded submodule** is a subspace $N\subseteq M$ with $N = (N\cap M^{+})\oplus(N\cap M^{-})$ and $\mathrm{G}\cdot N\subseteq N$; the **quotient** $M/N$ is graded with the induced decomposition, and the **homomorphisms** of graded modules are the linear maps respecting the action and the grading, $f(M^{\delta})\subseteq N^{\delta}$.
+**Definition.** A **graded submodule** is a subspace $N\subseteq M$ with $N = (N\cap M^{+})\oplus(N\cap M^{-})$ and $\mathfrak{g}\cdot N\subseteq N$; the **quotient** $M/N$ is graded with the induced decomposition, and the **homomorphisms** of graded modules are the linear maps respecting the action and the grading, $f(M^{\delta})\subseteq N^{\delta}$.
 
-**Theorem.** The graded modules over $\mathrm{G}$ form an abelian category with the exact sequences respecting the grading, every homomorphism has a kernel and a cokernel graded, and the category is equivalent to the category of the graded modules over the enveloping algebra $\mathrm{U}(\mathrm{G})$.
+**Theorem.** The graded modules over $\mathfrak{g}$ form an abelian category with the exact sequences respecting the grading, every homomorphism has a kernel and a cokernel graded, and the category is equivalent to the category of the graded modules over the enveloping algebra $\mathrm{U}(\mathfrak{g})$.
 
-*Proof.* The axioms are verified as for the modules over a ring, with the gradings carried along; the equivalence is the extension of the action to $\mathrm{U}(\mathrm{G})$ of the corollary above, which is an equivalence on the objects and on the morphisms.
+*Proof.* The axioms are verified as for the modules over a ring, with the gradings carried along; the equivalence is the extension of the action to $\mathrm{U}(\mathfrak{g})$ of the corollary above, which is an equivalence on the objects and on the morphisms.
 
 ### The Free Module and the Basis
 
-**Theorem.** The graded module $\mathrm{U}(\mathrm{G})$ with the multiplication as the action is the free graded module of rank one; a graded module is free exactly when it has a homogeneous basis, and over a field every graded module has a homogeneous basis obtained by extending a basis of $M^{+}$ and one of $M^{-}$.
+**Theorem.** The graded module $\mathrm{U}(\mathfrak{g})$ with the multiplication as the action is the free graded module of rank one; a graded module is free exactly when it has a homogeneous basis, and over a field every graded module has a homogeneous basis obtained by extending a basis of $M^{+}$ and one of $M^{-}$.
 
-*Proof.* The action of $\mathrm{U}(\mathrm{G})$ on itself by multiplication satisfies the compatibility by the associativity; the existence of the homogeneous basis is the extension of bases in a graded vector space, and the freeness is the universality of $\mathrm{U}(\mathrm{G})$.
+*Proof.* The action of $\mathrm{U}(\mathfrak{g})$ on itself by multiplication satisfies the compatibility by the associativity; the existence of the homogeneous basis is the extension of bases in a graded vector space, and the freeness is the universality of $\mathrm{U}(\mathfrak{g})$.
 
 ## The Enveloping Algebra and the Induced Structures
 
 ### The Graded Tensor Product
 
-**Definition.** Let $M$ and $N$ be graded modules over the graded algebra $\mathrm{G}$. Their **graded tensor product** is the vector space $M\otimes N$ with the grading
+**Definition.** Let $M$ and $N$ be graded modules over the graded algebra $\mathfrak{g}$. Their **graded tensor product** is the vector space $M\otimes N$ with the grading
 
 $$
 (M\otimes N)^{\epsilon} = \bigoplus_{\delta+\delta'=\epsilon} M^{\delta}\otimes N^{\delta'} ,
@@ -107,9 +107,9 @@ and the **Koszul flip** $\tau(m\otimes n) = (-1)^{\lvert m\rvert\lvert n\rvert}n
 
 ### The Free Module
 
-**Theorem.** For a graded vector space $V$ the module $\mathrm{U}(\mathrm{G})\otimes V$ with the action by the left multiplication of the first factor is the **free graded module** on the generators $V$, and every graded module is a quotient of a free one; a graded module is free exactly when it has a homogeneous basis, and the rank is the graded dimension of $V$.
+**Theorem.** For a graded vector space $V$ the module $\mathrm{U}(\mathfrak{g})\otimes V$ with the action by the left multiplication of the first factor is the **free graded module** on the generators $V$, and every graded module is a quotient of a free one; a graded module is free exactly when it has a homogeneous basis, and the rank is the graded dimension of $V$.
 
-*Proof.* The action of $\mathrm{U}(\mathrm{G})$ on the tensor product by the left multiplication is well defined and satisfies the compatibility; the universal property of the tensor product over the field gives the freeness, and the homogeneous basis is the one of $V$; the quotient statement is the standard presentation of a module by its relations, with the gradings carried along.
+*Proof.* The action of $\mathrm{U}(\mathfrak{g})$ on the tensor product by the left multiplication is well defined and satisfies the compatibility; the universal property of the tensor product over the field gives the freeness, and the homogeneous basis is the one of $V$; the quotient statement is the standard presentation of a module by its relations, with the gradings carried along.
 
 ### The Graded Dual
 
@@ -127,37 +127,37 @@ $$
 
 ### The Adjoint Module
 
-The algebra $\mathrm{G}$ itself is a graded module over $\mathrm{G}$ under the adjoint action $x\cdot m = [x,m]$; the compatibility is the graded Jacobi identity, $[x,[y,m]] - (-1)^{\lvert x\rvert\lvert y\rvert}[y,[x,m]] = [[x,y],m]$, and the parity operator is the grade involution $\alpha$. This is the module of the operator layer of the algebra, and its graded submodules are the graded ideals.
+The algebra $\mathfrak{g}$ itself is a graded module over $\mathfrak{g}$ under the adjoint action $x\cdot m = [x,m]$; the compatibility is the graded Jacobi identity, $[x,[y,m]] - (-1)^{\lvert x\rvert\lvert y\rvert}[y,[x,m]] = [[x,y],m]$, and the parity operator is the grade involution $\alpha$. This is the module of the operator layer of the algebra, and its graded submodules are the graded ideals.
 
 ### The Exterior Algebra
 
-Let $V$ be a vector space placed in odd parity and let $\mathrm{G}$ act on $V$; then the exterior algebra $\Lambda(V)$ is a graded module over $\mathrm{G}$ with the action extended as a graded derivation, and the sign rule of the action is the one of the Koszul sign of *Superalgebras and Graded Structures*; the odd elements of $\mathrm{G}$ act by the multiplication by their images, and the even elements act by derivations.
+Let $V$ be a vector space placed in odd parity and let $\mathfrak{g}$ act on $V$; then the exterior algebra $\Lambda(V)$ is a graded module over $\mathfrak{g}$ with the action extended as a graded derivation, and the sign rule of the action is the one of the Koszul sign of *Superalgebras and Graded Structures*; the odd elements of $\mathfrak{g}$ act by the multiplication by their images, and the even elements act by derivations.
 
 ### The Clifford Module
 
-Let $V$ carry a quadratic form and let $\mathrm{G}$ be the orthogonal Lie algebra of *The Orthogonal Lie Algebra*, graded by the involution that reverses the vector part; then the Clifford module of *Spin Representations and Clifford Modules with Inner Conjugation* is a graded module over $\mathrm{G}$, the even part preserving the chirality and the odd part exchanging the two graded halves, and the sign rule is the one of the Clifford relations.
+Let $V$ carry a quadratic form and let $\mathfrak{g}$ be the orthogonal Lie algebra of *The Orthogonal Lie Algebra*, graded by the involution that reverses the vector part; then the Clifford module of *Spin Representations and Clifford Modules with Inner Conjugation* is a graded module over $\mathfrak{g}$, the even part preserving the chirality and the odd part exchanging the two graded halves, and the sign rule is the one of the Clifford relations.
 
 ### The Trivial Grading
 
-If $\mathrm{G}$ is entirely even, the grade involution is the identity, the sign rule becomes the ordinary one, and the graded modules are the ordinary modules; the graded theory contains the ungraded one as the case of the trivial grading, and the general case is the one in which the odd part is nonzero and the signs of the odd-odd pairs are $-1$.
+If $\mathfrak{g}$ is entirely even, the grade involution is the identity, the sign rule becomes the ordinary one, and the graded modules are the ordinary modules; the graded theory contains the ungraded one as the case of the trivial grading, and the general case is the one in which the odd part is nonzero and the signs of the odd-odd pairs are $-1$.
 
 ## Summary
 
-A **graded module** over a graded Lie algebra is a module $M = M^{+}\oplus M^{-}$ with $\mathrm{G}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta}$ and the graded compatibility $[x,y]\cdot m = x\cdot(y\cdot m) - (-1)^{\lvert x\rvert\lvert y\rvert}y\cdot(x\cdot m)$; it carries the parity operator $\beta$ equal to $\pm\mathrm{id}$ on the two pieces, and the action graded-commutes with it, $x\beta = (-1)^{\lvert x\rvert}\beta x$, so the even elements preserve the grading and the odd elements reverse it. The sign $(-1)^{\lvert x\rvert\lvert y\rvert}$ is forced by the graded Jacobi identity: for two odd elements the anticommutator replaces the commutator, and there is no other consistent sign. The action extends to the enveloping algebra $\mathrm{U}(\mathrm{G})$ with the graded product, so the graded modules are the graded modules over $\mathrm{U}(\mathrm{G})$, and they form an abelian category with the graded submodules, the quotients and the homogeneous bases; the algebra itself is the adjoint module, the exterior algebra on an odd space is the module of the derivations, and the Clifford module of the orthogonal algebra is the module of the two graded halves. The trivial grading recovers the ungraded theory, and the interesting case is the one with a nonzero odd part, in which the sign rule is visible.
+A **graded module** over a graded Lie algebra is a module $M = M^{+}\oplus M^{-}$ with $\mathfrak{g}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta}$ and the graded compatibility $[x,y]\cdot m = x\cdot(y\cdot m) - (-1)^{\lvert x\rvert\lvert y\rvert}y\cdot(x\cdot m)$; it carries the parity operator $\beta$ equal to $\pm\mathrm{id}$ on the two pieces, and the action graded-commutes with it, $x\beta = (-1)^{\lvert x\rvert}\beta x$, so the even elements preserve the grading and the odd elements reverse it. The sign $(-1)^{\lvert x\rvert\lvert y\rvert}$ is forced by the graded Jacobi identity: for two odd elements the anticommutator replaces the commutator, and there is no other consistent sign. The action extends to the enveloping algebra $\mathrm{U}(\mathfrak{g})$ with the graded product, so the graded modules are the graded modules over $\mathrm{U}(\mathfrak{g})$, and they form an abelian category with the graded submodules, the quotients and the homogeneous bases; the algebra itself is the adjoint module, the exterior algebra on an odd space is the module of the derivations, and the Clifford module of the orthogonal algebra is the module of the two graded halves. The trivial grading recovers the ungraded theory, and the interesting case is the one with a nonzero odd part, in which the sign rule is visible.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\mathrm{G} = \mathrm{G}^{+}\oplus\mathrm{G}^{-}$ | the graded Lie algebra |
+| $\mathfrak{g} = \mathfrak{g}^{+}\oplus\mathfrak{g}^{-}$ | the graded Lie algebra |
 | $\alpha$ | the grade involution |
 | $\lvert x\rvert\in\{0,1\}$ | the parity of a homogeneous element |
 | $M = M^{+}\oplus M^{-}$ | the graded module |
 | $x\cdot m$ | the bilinear action |
-| $\mathrm{G}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta}$ | the compatibility with the grading |
+| $\mathfrak{g}^{\epsilon}\cdot M^{\delta}\subseteq M^{\epsilon+\delta}$ | the compatibility with the grading |
 | $[x,y]\cdot m = x(y m) - (-1)^{\lvert x\rvert\lvert y\rvert}y(x m)$ | the sign rule |
 | $\beta$ | the parity operator, $x\beta = (-1)^{\lvert x\rvert}\beta x$ |
-| $\mathrm{U}(\mathrm{G})$ | the enveloping algebra, with the graded product |
+| $\mathrm{U}(\mathfrak{g})$ | the enveloping algebra, with the graded product |
 | graded submodule, homogeneous basis | the submodules and the free modules |
 
 ## Further Reading

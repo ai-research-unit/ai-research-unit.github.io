@@ -174,7 +174,13 @@ For $A = \mathbb{H}$ with the quaternion conjugation over the datum $(\mathbb{R}
 
 ### The Biquaternion Algebra
 
-For $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$ with the star-involution the Hermitian subspace is a Jordan algebra of degree two over $\mathbb{R}$, isomorphic to $H_2(\mathbb{C})$, with the two idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ as a complete Jordan-orthogonal family and the Peirce spaces of $\tilde\Pi_{\mathrm{id},++}$ reading $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$, the span of $e_1$ and $e_2$, and $\mathbb{C}\tilde\Pi_{\mathrm{id},--}$. That layer is *Symmetric and Antisymmetric Decomposition of the Four General Products* and *Remarkable Subspaces and the Four General Products, Forms and Norms*, and it is the worked case in which everything of this article is computed on a basis of eight elements.
+For $\mathbb{B} = \mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$ with the star-involution the Hermitian subspace is a Jordan algebra of degree two over $\mathbb{R}$, isomorphic to $H_2(\mathbb{C})$ and to $JSpin_3$. The algebra is a real Jordan algebra, not a complex one: multiplication by $i$ carries the Hermitian subspace to the anti-Hermitian one. Its complexification as a Jordan algebra is $M_2(\mathbb{C})^{+}$ with the symmetrised product, not the associative algebra $\mathbb B$. With the two idempotents $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ as a complete Jordan-orthogonal family, and with the axis chosen so that $\tilde\Pi_{\mathrm{id},++} = \tfrac12(e_t + i\vec e_z)$, the Peirce spaces of $\tilde\Pi_{\mathrm{id},++}$ are
+$$
+\mathrm{J}_1 = \mathbb{R}\tilde\Pi_{\mathrm{id},++},\qquad
+\mathrm{J}_{1/2} = \operatorname{span}_{\mathbb{R}}\{i\vec e_x, i\vec e_y\},\qquad
+\mathrm{J}_0 = \mathbb{R}\tilde\Pi_{\mathrm{id},--},
+$$
+of real dimensions $1+2+1=4$; the middle space is the two-dimensional real Hermitian off-diagonal space, not a complex line. That layer is *Symmetric and Antisymmetric Decomposition of the Four General Products* and *Remarkable Subspaces and the Four General Products, Forms and Norms*, and it is the worked case in which everything of this article is computed on a basis of eight elements.
 
 ## Summary
 

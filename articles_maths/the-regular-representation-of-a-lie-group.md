@@ -30,12 +30,12 @@ The **two-sided action** is the homomorphism $G\times G \to \operatorname{Aut}(C
 **Definition.** The **derived representation** of the Lie algebra is the linear map
 
 $$
-\mathrm{G} \longrightarrow \operatorname{End}_\mathbb{C}(C^\infty(G)), \qquad X \longmapsto X_{\mathrm{lift}} ,
+\mathfrak{g} \longrightarrow \operatorname{End}_\mathbb{C}(C^\infty(G)), \qquad X \longmapsto X_{\mathrm{lift}} ,
 $$
 
 sending $X$ to the left-invariant vector field $X_{\mathrm{lift}}$ of *Operators on a Lie Group*; it is a representation of the Lie algebra by derivations of $C^\infty(G)$, $[X_{\mathrm{lift}}, Y_{\mathrm{lift}}] = [X,Y]_{\mathrm{lift}}$.
 
-**Theorem (the derived representation is the derivative of the regular representation).** For $X \in \mathrm{G}$ and $f \in C^\infty(G)$,
+**Theorem (the derived representation is the derivative of the regular representation).** For $X \in \mathfrak{g}$ and $f \in C^\infty(G)$,
 
 $$
 \boxed{\;X_{\mathrm{lift}} f = \frac{d}{dt}\Big|_{t=0} L_{\exp(tX)}f\;} .
@@ -50,14 +50,14 @@ Hence the derived representation of the left regular representation is the repre
 **Theorem.** The derived representation extends to an algebra homomorphism
 
 $$
-\mathrm{U}(\mathrm{G}) \longrightarrow \operatorname{End}_\mathbb{C}(C^\infty(G)), \qquad X_1 \cdots X_k \longmapsto X_{\mathrm{lift},1} \cdots X_{\mathrm{lift},k} ,
+\mathrm{U}(\mathfrak{g}) \longrightarrow \operatorname{End}_\mathbb{C}(C^\infty(G)), \qquad X_1 \cdots X_k \longmapsto X_{\mathrm{lift},1} \cdots X_{\mathrm{lift},k} ,
 $$
 
 whose image is the algebra $D_L(G)$ of left-invariant differential operators; it is injective, and its image on the right-invariant side is the opposite algebra $D_R(G)$.
 
-*Proof.* This is the universal property of the enveloping algebra applied to the Lie algebra homomorphism $X \mapsto X_{\mathrm{lift}}$, together with the isomorphism $\mathrm{U}(\mathrm{G}) \cong D_L(G)$ of *Operators on a Lie Group*. The right-invariant side is the same statement with the opposite multiplication, since the right-invariant fields compose in the reverse order.
+*Proof.* This is the universal property of the enveloping algebra applied to the Lie algebra homomorphism $X \mapsto X_{\mathrm{lift}}$, together with the isomorphism $\mathrm{U}(\mathfrak{g}) \cong D_L(G)$ of *Operators on a Lie Group*. The right-invariant side is the same statement with the opposite multiplication, since the right-invariant fields compose in the reverse order.
 
-**Corollary (the derived representations commute).** For all $u, v \in \mathrm{U}(\mathrm{G})$ and the corresponding left- and right-invariant operators $u_{\mathrm{lift}} \in D_L(G)$, $v_{\mathrm{lift}} \in D_R(G)$, one has $u_{\mathrm{lift}}v_{\mathrm{lift}} = v_{\mathrm{lift}}u_{\mathrm{lift}}$.
+**Corollary (the derived representations commute).** For all $u, v \in \mathrm{U}(\mathfrak{g})$ and the corresponding left- and right-invariant operators $u_{\mathrm{lift}} \in D_L(G)$, $v_{\mathrm{lift}} \in D_R(G)$, one has $u_{\mathrm{lift}}v_{\mathrm{lift}} = v_{\mathrm{lift}}u_{\mathrm{lift}}$.
 
 *Proof.* The left and right translations of the group commute and generate the two actions, so their differential operators commute; equivalently, the two-sided action differentiates to two commuting representations of the algebra and of its opposite.
 
@@ -65,12 +65,12 @@ whose image is the algebra $D_L(G)$ of left-invariant differential operators; it
 
 ### The Two-Sided Action on Functions
 
-**Definition.** The **two-sided action** of $\mathrm{U}(\mathrm{G})\otimes \mathrm{U}(\mathrm{G})$ on $C^\infty(G)$ is the extension of $(X,Y)\mapsto X_{\mathrm{lift}} - {Y_{\mathrm{lift}}}^{R}$, sending $u\otimes v$ to the operator $u_{\mathrm{lift}}\,{v_{\mathrm{lift}}}^{R}$; it is an algebra homomorphism from $\mathrm{U}(\mathrm{G})\otimes \mathrm{U}(\mathrm{G})$ to $\operatorname{End}_\mathbb{C}(C^\infty(G))$.
+**Definition.** The **two-sided action** of $\mathrm{U}(\mathfrak{g})\otimes \mathrm{U}(\mathfrak{g})$ on $C^\infty(G)$ is the extension of $(X,Y)\mapsto X_{\mathrm{lift}} - {Y_{\mathrm{lift}}}^{R}$, sending $u\otimes v$ to the operator $u_{\mathrm{lift}}\,{v_{\mathrm{lift}}}^{R}$; it is an algebra homomorphism from $\mathrm{U}(\mathfrak{g})\otimes \mathrm{U}(\mathfrak{g})$ to $\operatorname{End}_\mathbb{C}(C^\infty(G))$.
 
-**Theorem (the bi-invariant operators are the invariants).** An operator $D \in \operatorname{End}_\mathbb{C}(C^\infty(G))$ commutes with every left and every right translation if and only if it lies in the image of the centre $Z(\mathrm{U}(\mathrm{G}))$,
+**Theorem (the bi-invariant operators are the invariants).** An operator $D \in \operatorname{End}_\mathbb{C}(C^\infty(G))$ commutes with every left and every right translation if and only if it lies in the image of the centre $Z(\mathrm{U}(\mathfrak{g}))$,
 
 $$
-\boxed{\;D_L(G)\cap D_R(G) = Z_{\mathrm{lift}}(\mathrm{U}(\mathrm{G}))\;} .
+\boxed{\;D_L(G)\cap D_R(G) = Z_{\mathrm{lift}}(\mathrm{U}(\mathfrak{g}))\;} .
 $$
 
 *Proof.* This is the identification of the bi-invariant differential operators with the centre of the enveloping algebra from *Operators on a Lie Group*, restated as the statement that the operators fixed by the two-sided action are the elements of the centre. An operator commuting with all translations is in particular left-invariant and right-invariant, hence bi-invariant; the converse is the centrality.
@@ -115,7 +115,7 @@ Let $G$ be the Heisenberg group with its three-dimensional nilpotent algebra. Th
 
 ## Summary
 
-The left and right regular representations of a Lie group are the actions on smooth functions by $L_gf(x) = f(g^{-1}x)$ and $R_gf(x) = f(xg)$; they are actions by algebra automorphisms, they commute, and the kernel of the two-sided action is the anti-diagonal copy of the centre. The derived representation of the Lie algebra is by the left-invariant fields, $X \mapsto X_{\mathrm{lift}}$, it is the derivative of the left regular representation, and it extends to an injective algebra homomorphism $\mathrm{U}(\mathrm{G}) \to D_L(G)$ from the universal enveloping algebra onto the left-invariant differential operators; the right-invariant operators are the same statement with the opposite multiplication, and they commute with the left-invariant ones. The operators commuting with both actions are exactly the image of the centre $Z(\mathrm{U}(\mathrm{G}))$, that is the bi-invariant operators; the group algebra acts by convolution and commutes with the left translations, while the enveloping algebra is realised as the distributions supported at the identity. On a compact group the Peter--Weyl theorem decomposes the regular representation into the irreducible unitary representations with multiplicity their dimension, and the Casimir operator, which is the Laplacian of a bi-invariant metric, acts on each summand by its quadratic invariant.
+The left and right regular representations of a Lie group are the actions on smooth functions by $L_gf(x) = f(g^{-1}x)$ and $R_gf(x) = f(xg)$; they are actions by algebra automorphisms, they commute, and the kernel of the two-sided action is the anti-diagonal copy of the centre. The derived representation of the Lie algebra is by the left-invariant fields, $X \mapsto X_{\mathrm{lift}}$, it is the derivative of the left regular representation, and it extends to an injective algebra homomorphism $\mathrm{U}(\mathfrak{g}) \to D_L(G)$ from the universal enveloping algebra onto the left-invariant differential operators; the right-invariant operators are the same statement with the opposite multiplication, and they commute with the left-invariant ones. The operators commuting with both actions are exactly the image of the centre $Z(\mathrm{U}(\mathfrak{g}))$, that is the bi-invariant operators; the group algebra acts by convolution and commutes with the left translations, while the enveloping algebra is realised as the distributions supported at the identity. On a compact group the Peter--Weyl theorem decomposes the regular representation into the irreducible unitary representations with multiplicity their dimension, and the Casimir operator, which is the Laplacian of a bi-invariant metric, acts on each summand by its quadratic invariant.
 
 ## Summary of Notation
 
@@ -125,10 +125,10 @@ The left and right regular representations of a Lie group are the actions on smo
 | $R_gf(x) = f(xg)$ | the right regular representation |
 | $L_gR_h$ | the two-sided action, with kernel the anti-diagonal centre |
 | $X_{\mathrm{lift}}$ | the left-invariant field, the derived representation of $X$ |
-| $\mathrm{U}(\mathrm{G}) \to D_L(G)$ | the extension to the enveloping algebra, injective |
+| $\mathrm{U}(\mathfrak{g}) \to D_L(G)$ | the extension to the enveloping algebra, injective |
 | ${v_{\mathrm{lift}}}^{R}$ | the right-invariant operator attached to $v$ |
 | $u_{\mathrm{lift}}{v_{\mathrm{lift}}}^{R} = {v_{\mathrm{lift}}}^{R}u_{\mathrm{lift}}$ | commutation of the two derived representations |
-| $Z_{\mathrm{lift}}(\mathrm{U}(\mathrm{G}))$ | the operators commuting with both actions |
+| $Z_{\mathrm{lift}}(\mathrm{U}(\mathfrak{g}))$ | the operators commuting with both actions |
 | $k[G]$ | the group algebra, acting by convolution |
 | $\bigoplus_\pi V_\pi\otimes V_\pi^{*}$ | the Peter--Weyl decomposition for compact $G$ |
 | $\langle\lambda,\lambda+2\varrho\rangle$ | the Casimir eigenvalue on a summand |

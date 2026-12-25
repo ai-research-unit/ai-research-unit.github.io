@@ -137,7 +137,7 @@ The order is not arbitrary: the coupling is the first constant to be fixed becau
 3. The types fall from seven to two; the five that die are exactly the five that carry a covariant derivative or a structure constant.
 4. The phase's constants fall from $10=1+2+4+3$ to $9=2+4+3$; the model's ledger falls from $15=10+5$ to $14=9+5$; the two lines are separate objects.
 5. The blocks fall from four to three, the gauge block being the one that empties.
-6. The local algebra is $[\mathrm{U}(1)]^{15}$; the global group is $\mathrm{SU}(4)$; the eighty non-commuting pairs of the parent vanish identically.
+6. The local algebra is $[\mathfrak u(1)]^{15}$; the global group is $\mathrm{SU}(4)$; the eighty non-commuting pairs of the parent vanish identically.
 7. The no-Proca argument rests on the mass term failing to be a local-gauge singlet, not on its failing to be a global $\mathrm{SU}(4)$ singlet.
 8. No mass is built from a coupling above $M_{\mathrm{VR}}$, so the value requires no radius held fixed.
 9. The four below-VR free objects — Maxwell, Proca, Dirac, Klein–Gordon — are refused as names, not as equations.

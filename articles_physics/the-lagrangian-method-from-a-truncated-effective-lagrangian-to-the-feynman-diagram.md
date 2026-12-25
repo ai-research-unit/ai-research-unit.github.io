@@ -211,7 +211,7 @@ The second trap is a coefficient attributed to the wrong label. A number measure
 
 It is not a derivation of the quantisation. The promotion is a postulate. [The Lagrangian and the Second Quantisation](the-lagrangian-and-the-second-quantisation.html) states it and stops; this section begins after it, and no article below re-derives it.
 
-It is not a derivation of any particular theory. The algebra's compact part is $\mathrm{U}(2)$ of dimension four with a two-dimensional module, and the strong and electroweak groups sit outside it. The method runs on whatever density stage $0$ collects. When that density is the Standard Model's, the method is the Standard Model's perturbation theory and the corpus is transcribing; [The Quantisation Hub](the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html) is the ledger of that import.
+It is not a derivation of any particular theory. The algebra's compact part is $\mathfrak u(2)$ of dimension four with a two-dimensional module, and the strong and electroweak groups sit outside it. The method runs on whatever density stage $0$ collects. When that density is the Standard Model's, the method is the Standard Model's perturbation theory and the corpus is transcribing; [The Quantisation Hub](the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html) is the ledger of that import.
 
 It is not exact as a whole. Stage $2$ is exact and each order is exact; the sum is not. The three boundaries of this section state it with the repair attached, where one exists.
 

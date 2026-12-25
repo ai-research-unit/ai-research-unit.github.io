@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The exponential map $\exp : \mathrm{G} \to G$ carries the Lie algebra of a Lie group to the group, and it is the operator by which the linear data become group data: the one-parameter subgroups are its images, the local group law is the Campbell--Baker--Hausdorff series, and the adjoint representation of the group is the exponential of the adjoint representation of the algebra, $\operatorname{Ad}_{\exp X} = \exp(\operatorname{ad}_X)$. Its differential is not the identity, and the correction is the operator $\frac{1 - \exp(-\operatorname{ad}_X)}{\operatorname{ad}_X}$; the correction is the source of every failure of the map to be a homomorphism, and the measure of that failure is the series of the next order.
+The exponential map $\exp : \mathfrak{g} \to G$ carries the Lie algebra of a Lie group to the group, and it is the operator by which the linear data become group data: the one-parameter subgroups are its images, the local group law is the Campbell--Baker--Hausdorff series, and the adjoint representation of the group is the exponential of the adjoint representation of the algebra, $\operatorname{Ad}_{\exp X} = \exp(\operatorname{ad}_X)$. Its differential is not the identity, and the correction is the operator $\frac{1 - \exp(-\operatorname{ad}_X)}{\operatorname{ad}_X}$; the correction is the source of every failure of the map to be a homomorphism, and the measure of that failure is the series of the next order.
 
 This article treats the exponential map as an operator: the map itself and its functoriality, its differential in the left trivialisation, the local diffeomorphism theorem and the logarithm, the Campbell--Baker--Hausdorff series, and the special features of the compact and the nilpotent case. It is the third article of the `- Operator Theory` group of the category; the exponential map as a construction is from *Lie Groups* and *The Lie Algebra and the Exponential Map*, the invariant operators are from *Operators on a Lie Group*, and the map at the level of the enveloping algebra is *The Involution on the Enveloping Algebra of a Lie Group* of the `- * Theory` group.
 
@@ -16,28 +16,28 @@ The article assumes the Lie algebra as the space of left-invariant vector fields
 **Definition.** The **exponential map** of $G$ is
 
 $$
-\exp : \mathrm{G} \to G, \qquad \exp(X) = \gamma_X(1),
+\exp : \mathfrak{g} \to G, \qquad \exp(X) = \gamma_X(1),
 $$
 
 where $\gamma_X : \mathbb{R} \to G$ is the one-parameter subgroup with $\gamma_X'(0) = X$; equivalently $\exp X = \digamma_{\mathrm{opg},1}^X(e)$, with $\digamma_{\mathrm{opg}}^X$ the flow of the left-invariant vector field $X_{\mathrm{lift}}$ of *Operators on a Lie Group*.
 
-**Proposition.** The map $\exp$ is smooth, $\exp(0) = e$, and for every $X$ the curve $t \mapsto \exp(tX)$ is the one-parameter subgroup with derivative $X$ at $0$; the differential of $\exp$ at the origin, $d_0\exp : \mathrm{G} \to T_eG = \mathrm{G}$, is the identity of $\mathrm{G}$.
+**Proposition.** The map $\exp$ is smooth, $\exp(0) = e$, and for every $X$ the curve $t \mapsto \exp(tX)$ is the one-parameter subgroup with derivative $X$ at $0$; the differential of $\exp$ at the origin, $d_0\exp : \mathfrak{g} \to T_eG = \mathfrak{g}$, is the identity of $\mathfrak{g}$.
 
 *Proof.* The flow of a smooth vector field is smooth in the time and the initial condition, and $\exp(tX)$ is the integral curve, so its derivative at $0$ is $X$; the differential at the origin is therefore $X \mapsto X$.
 
 ### Naturality
 
-**Theorem (the exponential is natural in the group).** For a homomorphism of Lie groups $\digamma_{\mathrm{map}} : G \to H$ with differential $\digamma_{\mathrm{map},*} : \mathrm{G} \to \mathrm{H}$ at the identity, the diagram
+**Theorem (the exponential is natural in the group).** For a homomorphism of Lie groups $\digamma_{\mathrm{map}} : G \to H$ with differential $\digamma_{\mathrm{map},*} : \mathfrak{g} \to \mathrm{H}$ at the identity, the diagram
 
 $$
 \begin{array}{ccc}
-\mathrm{G} & \xrightarrow{\digamma_{\mathrm{map},*}} & \mathrm{H}\\
+\mathfrak{g} & \xrightarrow{\digamma_{\mathrm{map},*}} & \mathrm{H}\\
 \big\downarrow\scriptstyle{\exp} & & \big\downarrow\scriptstyle{\exp}\\
 G & \xrightarrow{\digamma_{\mathrm{map}}} & H
 \end{array}
 $$
 
-commutes: $\exp(\digamma_{\mathrm{map},*}X) = \digamma_{\mathrm{map}}(\exp X)$ for every $X \in \mathrm{G}$. In particular the exponential commutes with the inner automorphisms, $\exp(\operatorname{Ad}_gX) = g(\exp X)g^{-1}$, with the adjoint representation of the group.
+commutes: $\exp(\digamma_{\mathrm{map},*}X) = \digamma_{\mathrm{map}}(\exp X)$ for every $X \in \mathfrak{g}$. In particular the exponential commutes with the inner automorphisms, $\exp(\operatorname{Ad}_gX) = g(\exp X)g^{-1}$, with the adjoint representation of the group.
 
 *Proof.* The curve $t \mapsto \digamma_{\mathrm{map}}(\exp tX)$ is a one-parameter subgroup of $H$ with derivative $\digamma_{\mathrm{map},*}X$ at $0$, and the one-parameter subgroup is unique; the inner automorphism statement is the special case $\digamma_{\mathrm{map}} = \digamma_{\mathrm{cnj},g}$.
 
@@ -45,15 +45,15 @@ commutes: $\exp(\digamma_{\mathrm{map},*}X) = \digamma_{\mathrm{map}}(\exp X)$ f
 
 ### The Differential of the Exponential
 
-**Theorem (the differential in the left trivialisation).** Identify the tangent space $T_X\mathrm{G}$ with $\mathrm{G}$ by the left translation $dL_{\exp X}$, so that $d\exp_X$ becomes a linear operator on $\mathrm{G}$. Then
+**Theorem (the differential in the left trivialisation).** Identify the tangent space $T_X\mathfrak{g}$ with $\mathfrak{g}$ by the left translation $dL_{\exp X}$, so that $d\exp_X$ becomes a linear operator on $\mathfrak{g}$. Then
 
 $$
 \boxed{\;d\exp_X = \frac{1 - \exp(-\operatorname{ad}_X)}{\operatorname{ad}_X} = \sum_{k \geq 0}\frac{(-1)^k}{(k+1)!}\,\operatorname{ad}_X^k\;} ,
 $$
 
-the series being finite because $\operatorname{ad}_X$ is nilpotent on a finite-dimensional Lie algebra at every $X$ if $\mathrm{G}$ is nilpotent and being convergent in every case for the endomorphism algebra.
+the series being finite because $\operatorname{ad}_X$ is nilpotent on a finite-dimensional Lie algebra at every $X$ if $\mathfrak{g}$ is nilpotent and being convergent in every case for the endomorphism algebra.
 
-*Proof.* Let $Y \in \mathrm{G}$ and consider the curve $s \mapsto \exp(X + sY)$. Writing the derivative in the right trivialisation and using the left-invariant field equation $d\exp_{X}(Y) = dL_{\exp X}\bigl(\frac{1-\exp(-\operatorname{ad}_X)}{\operatorname{ad}_X}Y\bigr)$, one solves the differential equation $\frac{d}{ds}\big|_{s=0}\exp(X+sY) = dL_{\exp X}\,u(X)Y$ with $u$ the indicated series; the standard computation is that of the left and right trivialisations of the Maurer--Cartan form, and the displayed series is the solution.
+*Proof.* Let $Y \in \mathfrak{g}$ and consider the curve $s \mapsto \exp(X + sY)$. Writing the derivative in the right trivialisation and using the left-invariant field equation $d\exp_{X}(Y) = dL_{\exp X}\bigl(\frac{1-\exp(-\operatorname{ad}_X)}{\operatorname{ad}_X}Y\bigr)$, one solves the differential equation $\frac{d}{ds}\big|_{s=0}\exp(X+sY) = dL_{\exp X}\,u(X)Y$ with $u$ the indicated series; the standard computation is that of the left and right trivialisations of the Maurer--Cartan form, and the displayed series is the solution.
 
 **Corollary (the kernel of the differential).** $d\exp_X$ is invertible exactly when $\operatorname{ad}_X$ has no eigenvalue in $2\pi i\,\mathbb{Z}\setminus\{0\}$; in particular $d\exp_0 = \mathrm{id}$, so $\exp$ is a local diffeomorphism at the origin.
 
@@ -61,11 +61,11 @@ the series being finite because $\operatorname{ad}_X$ is nilpotent on a finite-d
 
 ### The Local Diffeomorphism
 
-**Theorem (the logarithm).** There is an open neighbourhood $\Omega$ of $0$ in $\mathrm{G}$ and an open neighbourhood $V$ of $e$ in $G$ such that $\exp$ restricts to a diffeomorphism $\Omega \to V$ whose inverse is a smooth map $\log : V \to \Omega$.
+**Theorem (the logarithm).** There is an open neighbourhood $\Omega$ of $0$ in $\mathfrak{g}$ and an open neighbourhood $V$ of $e$ in $G$ such that $\exp$ restricts to a diffeomorphism $\Omega \to V$ whose inverse is a smooth map $\log : V \to \Omega$.
 
 *Proof.* The differential at the origin is the identity, so the inverse function theorem of *Smooth Manifolds and Differential Geometry* applies at $0$ and gives open neighbourhoods and a smooth inverse; the inverse is the logarithm, which is therefore defined and smooth near the identity.
 
-**Corollary (exponential coordinates).** The map $X \mapsto \exp X$ carries the coordinate $X$ of $\mathrm{G}$ to a chart at the identity of $G$, the **exponential chart**; in this chart the group law is the Campbell--Baker--Hausdorff series, and the left-invariant fields are the coordinate derivations transformed by the same series.
+**Corollary (exponential coordinates).** The map $X \mapsto \exp X$ carries the coordinate $X$ of $\mathfrak{g}$ to a chart at the identity of $G$, the **exponential chart**; in this chart the group law is the Campbell--Baker--Hausdorff series, and the left-invariant fields are the coordinate derivations transformed by the same series.
 
 *Proof.* The chart is the inverse of $\log$ and the group law in it is by definition $\log(\exp X\exp Y)$, which is the Campbell--Baker--Hausdorff series expanded in the neighbourhood of the identity; the field statement is the transformation rule for the trivialisation.
 
@@ -89,13 +89,13 @@ a series in the free Lie algebra on two generators whose terms of degree $n$ are
 
 ### The Adjoint Representation
 
-**Theorem.** For all $X \in \mathrm{G}$,
+**Theorem.** For all $X \in \mathfrak{g}$,
 
 $$
 \boxed{\;\operatorname{Ad}_{\exp X} = \exp(\operatorname{ad}_X) = \sum_{k\geq0}\frac{1}{k!}\operatorname{ad}_X^k\;} ,
 $$
 
-as an identity of automorphisms of $\mathrm{G}$, and the derivative at the origin of $\operatorname{Ad} : G \to \operatorname{Aut}(\mathrm{G})$ is $\operatorname{ad}$.
+as an identity of automorphisms of $\mathfrak{g}$, and the derivative at the origin of $\operatorname{Ad} : G \to \operatorname{Aut}(\mathfrak{g})$ is $\operatorname{ad}$.
 
 *Proof.* The naturality of the exponential applied to the inner automorphism $\digamma_{\mathrm{cnj},\exp X}$ gives $\exp(\operatorname{Ad}_{\exp X}Y) = \exp X\,\exp Y\,\exp(-X)$, whose differential at $Y = 0$ is $\operatorname{Ad}_{\exp X}$; expanding the right side by the product rule and the series of the group commutator gives $\exp(\operatorname{ad}_X)Y$, and the derivative statement is the first-order term.
 
@@ -109,9 +109,9 @@ as an identity of automorphisms of $\mathrm{G}$, and the derivative at the origi
 
 ### The Nilpotent Case
 
-**Theorem (global diffeomorphism for a simply connected nilpotent group).** If $\mathrm{G}$ is nilpotent and $G$ is the simply connected group with algebra $\mathrm{G}$, then $\exp$ is a diffeomorphism $\mathrm{G} \to G$; the Campbell--Baker--Hausdorff series is a polynomial, and the group law is the polynomial $\exp$ of the finite series.
+**Theorem (global diffeomorphism for a simply connected nilpotent group).** If $\mathfrak{g}$ is nilpotent and $G$ is the simply connected group with algebra $\mathfrak{g}$, then $\exp$ is a diffeomorphism $\mathfrak{g} \to G$; the Campbell--Baker--Hausdorff series is a polynomial, and the group law is the polynomial $\exp$ of the finite series.
 
-*Proof.* For a nilpotent algebra the series terminates, so $\log(\exp X\exp Y)$ is a polynomial in $X$ and $Y$ and defines a group law on the vector space $\mathrm{G}$; the resulting group is simply connected with the given algebra, and by uniqueness of the simply connected group it is $G$, with $\exp$ the identity of the underlying vector space.
+*Proof.* For a nilpotent algebra the series terminates, so $\log(\exp X\exp Y)$ is a polynomial in $X$ and $Y$ and defines a group law on the vector space $\mathfrak{g}$; the resulting group is simply connected with the given algebra, and by uniqueness of the simply connected group it is $G$, with $\exp$ the identity of the underlying vector space.
 
 **Corollary (the exponential is not injective in general).** On the circle group $S^1$ the exponential map is $\mathbb{R} \to S^1$, $t \mapsto \exp(2\pi i t)$, which is a local diffeomorphism and a covering but not injective; on $SU(2)$ the exponential is surjective and a local diffeomorphism away from a measure-zero set of conjugacy classes but not injective.
 
@@ -119,13 +119,13 @@ as an identity of automorphisms of $\mathrm{G}$, and the derivative at the origi
 
 ## Summary
 
-The exponential map $\exp : \mathrm{G} \to G$ sends $X$ to the value at $1$ of the one-parameter subgroup with derivative $X$, it is smooth, its differential at the origin is the identity, and it commutes with every homomorphism of Lie groups, so $\operatorname{Ad}_{\exp X} = \exp(\operatorname{ad}_X)$. In the left trivialisation its differential at $X$ is the operator $\frac{1-\exp(-\operatorname{ad}_X)}{\operatorname{ad}_X}$, which is invertible exactly when $\operatorname{ad}_X$ has no nonzero eigenvalue in $2\pi i\mathbb{Z}$; at the origin it is the identity, so $\exp$ is a local diffeomorphism whose inverse is the logarithm, giving the exponential chart and the Campbell--Baker--Hausdorff series for the group law. The series recovers the group from the bracket and measures the failure of $\exp$ to be a homomorphism by the bracket term $\tfrac12[X,Y]$ and its higher corrections. On a compact connected group the exponential is surjective, and on a simply connected nilpotent group it is a global diffeomorphism with a polynomial group law; in general it is neither injective nor surjective, the periods of the differential being the obstruction.
+The exponential map $\exp : \mathfrak{g} \to G$ sends $X$ to the value at $1$ of the one-parameter subgroup with derivative $X$, it is smooth, its differential at the origin is the identity, and it commutes with every homomorphism of Lie groups, so $\operatorname{Ad}_{\exp X} = \exp(\operatorname{ad}_X)$. In the left trivialisation its differential at $X$ is the operator $\frac{1-\exp(-\operatorname{ad}_X)}{\operatorname{ad}_X}$, which is invertible exactly when $\operatorname{ad}_X$ has no nonzero eigenvalue in $2\pi i\mathbb{Z}$; at the origin it is the identity, so $\exp$ is a local diffeomorphism whose inverse is the logarithm, giving the exponential chart and the Campbell--Baker--Hausdorff series for the group law. The series recovers the group from the bracket and measures the failure of $\exp$ to be a homomorphism by the bracket term $\tfrac12[X,Y]$ and its higher corrections. On a compact connected group the exponential is surjective, and on a simply connected nilpotent group it is a global diffeomorphism with a polynomial group law; in general it is neither injective nor surjective, the periods of the differential being the obstruction.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\exp : \mathrm{G} \to G$ | the exponential map |
+| $\exp : \mathfrak{g} \to G$ | the exponential map |
 | $\log : V \to \Omega$ | the local inverse, the logarithm |
 | $d_0\exp = \mathrm{id}$ | the differential at the origin |
 | $d\exp_X = \frac{1-\exp(-\operatorname{ad}_X)}{\operatorname{ad}_X}$ | the differential in the left trivialisation |

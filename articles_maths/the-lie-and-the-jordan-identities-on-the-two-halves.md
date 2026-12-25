@@ -50,7 +50,7 @@ The symmetric half of the first pair vanishes and its antisymmetric half does no
 
 ## The Lie Algebra Axioms
 
-**Definition (Lie algebra).** A **Lie algebra** over $\mathbb{C}$ is a complex vector space $\mathrm{G}$ with a bilinear product $[\cdot,\cdot]:\mathrm{G}\times\mathrm{G}\to\mathrm{G}$ that is **antisymmetric**,
+**Definition (Lie algebra).** A **Lie algebra** over $\mathbb{C}$ is a complex vector space $\mathfrak{g}$ with a bilinear product $[\cdot,\cdot]:\mathfrak{g}\times\mathfrak{g}\to\mathfrak{g}$ that is **antisymmetric**,
 $$
 [u,v]=-[v,u],
 $$
@@ -58,7 +58,7 @@ and satisfies the **Jacobi identity**
 $$
 \boxed{\;[u,[v,w]]+[v,[w,u]]+[w,[u,v]]=0\;}
 $$
-for all $u,v,w\in\mathrm{G}$. The product is the **Lie bracket**. Antisymmetry gives $[u,u]=0$, because $2$ is invertible over $\mathbb{C}$. The definition is [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html), §*The Definition*. The identity has three equivalent readings: the cyclic sum written above, the statement that the adjoint action $\mathrm{ad}_u(v)=[u,v]$ is a derivation of the bracket, and the representation statement $\mathrm{ad}_{[u,v]}=[\mathrm{ad}_u,\mathrm{ad}_v]$; the last two are §*Why the Jacobi Identity?* of that article.
+for all $u,v,w\in\mathfrak{g}$. The product is the **Lie bracket**. Antisymmetry gives $[u,u]=0$, because $2$ is invertible over $\mathbb{C}$. The definition is [Lie Algebras: A General Introduction](lie-algebras-a-general-introduction.html), §*The Definition*. The identity has three equivalent readings: the cyclic sum written above, the statement that the adjoint action $\mathrm{ad}_u(v)=[u,v]$ is a derivation of the bracket, and the representation statement $\mathrm{ad}_{[u,v]}=[\mathrm{ad}_u,\mathrm{ad}_v]$; the last two are §*Why the Jacobi Identity?* of that article.
 
 **Remark (the bracket of an antisymmetric half).** The antisymmetric half of a product $f$ is written $f^{\mathrm a}$; on the biquaternion space the wedge $\wedge$ and its subscript name the half, $\tilde Q_1\wedge\tilde Q_2=\tfrac12\bigl(f(\tilde Q_1,\tilde Q_2)-f(\tilde Q_2,\tilde Q_1)\bigr)$ in the bilinear case and with the conjugate-symmetric exchange in the sesquilinear one. The commutator is twice the wedge, $[x,y]=xy-yx=2(x\wedge y)$. The commutator and the wedge have the same vanishing Jacobi sum, since the cyclic sum of the commutator is four times the wedge sum; the definitions below are stated for the wedge and are unchanged for the commutator.
 

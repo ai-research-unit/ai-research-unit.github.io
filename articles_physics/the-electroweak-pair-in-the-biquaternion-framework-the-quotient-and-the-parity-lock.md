@@ -16,14 +16,14 @@ The finding, first. The framework shares the **algebra** of the electroweak pair
 
 What this article is, in the family. It is the electroweak part of the Standard Model's group structure, given its own place. The whole-model boundary — the three group factors, the matter content, the parameter count, the ledger — is audited in the articles of *Biquaternion Universe Standard Model* and in *The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$*, which is about the whole model and about the ceiling. The sector's own boundary — the chiral wall, hypercharge, the scalar sector, fixing the representative — is *Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall*. Both are cited and neither is restated. The object of this article is narrower and it is one object: **the pair**, and the exact sense in which the framework has it.
 
-Why the pair is worth an article. Because the error it guards against is the most natural one in the corpus. "The algebra is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, the electroweak algebra is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, therefore the framework contains the electroweak group" is a sentence that writes itself, and it is false at the group level: the framework's group is the quotient, the model's is the product, and the quotient quantises and locks the abelian charge in a way the product does not. The dimension count cannot see the difference. A parity check can.
+The representation-theoretic statement behind the labels and the lock is [The Finite-Dimensional Representations of a Material Lie Algebra](../articles_maths/the-finite-dimensional-representations-of-a-material-lie-algebra.html), which separates the Lie algebra $\mathfrak u(2)$ (no parity condition) from the quotient group $\mathrm U(2)$ (the condition $q\equiv2j\pmod2$). "The algebra is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, the electroweak algebra is $\mathfrak{su}(2)\oplus\mathfrak{u}(1)$, therefore the framework contains the electroweak group" is a sentence that writes itself, and it is false at the group level: the framework's group is the quotient, the model's is the product, and the quotient quantises and locks the abelian charge in a way the product does not. The dimension count cannot see the difference. A parity check can.
 
 ## The Algebra Is the Pair's Algebra
 
 The decomposition, in one display. The material sector is a direct sum of Lie algebras,
 
 $$
-\boxed{\;\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2),\qquad
+\boxed{\;\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2),\qquad
 [e_a,e_b]=2\,\varepsilon_{abc}e_c,\quad T_a=\tfrac12e_a,\quad [T_a,T_b]=\varepsilon_{abc}T_c\;}
 $$
 
@@ -128,7 +128,7 @@ The framework shares the Lie algebra of the electroweak pair, $\mathfrak{u}(2)=\
 
 | Symbol | Meaning |
 |---|---|
-| $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathrm{SU}(2)$ | material sector, a direct sum of Lie algebras, $\mathfrak{u}(2)$ of dimension $4$ |
+| $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2)$ | material sector, a direct sum of Lie algebras, $\mathfrak{u}(2)$ of dimension $4$ |
 | $\mathrm{U}(2)=(SU(2)\times\mathrm{U}(1))/\mathbb{Z}_2$ | the $*$-unitary slice: the framework's compact group, a quotient |
 | $L=\pi i m\,e_t+\pi n\,\vec U$, $m\equiv n\pmod 2$ | kernel lattice of the exponential on the diagonal part |
 | $q$ | integer central charge, the label of the abelian factor |

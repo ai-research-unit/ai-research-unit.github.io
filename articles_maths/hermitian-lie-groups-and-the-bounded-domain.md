@@ -13,31 +13,31 @@ The article assumes the Lie group, its Lie algebra and the exponential from *Lie
 
 ### The Centre of the Maximal Compact Subalgebra
 
-**Definition.** A **Hermitian Lie group** is a connected Lie group $G$ with a Cartan decomposition $\mathrm{G} = \mathrm{K}\oplus\mathrm{P}$ for which the centre $\mathfrak{z}(\mathrm{K})$ of the maximal compact subalgebra is one-dimensional and acts on $\mathrm{P}$ with the eigenvalues $0$ and $\pm i$ under $\operatorname{ad}$; equivalently, $G/K$ carries a $G$-invariant complex structure.
+**Definition.** A **Hermitian Lie group** is a connected Lie group $G$ with a Cartan decomposition $\mathfrak{g} = \mathfrak k\oplus\mathfrak p$ for which the centre $\mathfrak{z}(\mathfrak k)$ of the maximal compact subalgebra is one-dimensional and acts on $\mathfrak p$ with the eigenvalues $0$ and $\pm i$ under $\operatorname{ad}$; equivalently, $G/K$ carries a $G$-invariant complex structure.
 
-**Proposition.** Let $Z_0$ span $\mathfrak{z}(\mathrm{K})$. Then $\operatorname{ad}_{Z_0}$ has the eigenvalues $0$, $i$ and $-i$, its $0$-eigenspace is $\mathrm{K}$, and the decomposition
+**Proposition.** Let $Z_0$ span $\mathfrak{z}(\mathfrak k)$. Then $\operatorname{ad}_{Z_0}$ has the eigenvalues $0$, $i$ and $-i$, its $0$-eigenspace is $\mathfrak k$, and the decomposition
 
 $$
-\boxed{\;\mathrm{P}\otimes\mathbb{C} = \mathrm{P}^{+}\oplus\mathrm{P}^{-}\;}
+\boxed{\;\mathfrak p\otimes\mathbb{C} = \mathfrak p^{+}\oplus\mathfrak p^{-}\;}
 $$
 
-into the $i$- and the $-i$-eigenspaces gives $\mathrm{P}$ a complex structure by the operator $J = \operatorname{ad}_{Z_0}$ restricted to $\mathrm{P}$; the operator $J$ is $K$-invariant, $J^2 = -\mathrm{id}$, and $[JX,JY] = [X,Y]$ for $X,Y\in\mathrm{P}$.
+into the $i$- and the $-i$-eigenspaces gives $\mathfrak p$ a complex structure by the operator $J = \operatorname{ad}_{Z_0}$ restricted to $\mathfrak p$; the operator $J$ is $K$-invariant, $J^2 = -\operatorname{id}$, and $[JX,JY] = [X,Y]$ for $X,Y\in\mathfrak p$.
 
-*Proof.* The operator $\operatorname{ad}_{Z_0}$ commutes with the action of $\mathrm{K}$ and preserves $\mathrm{P}$, since $Z_0$ is central in $\mathrm{K}$; its eigenvalues are purely imaginary because $\mathrm{K}$ is of compact type, and the existence of $Z_0$ with the eigenvalue $i$ on $\mathrm{P}$ is the definition. The identity $J^2 = -\mathrm{id}$ holds on $\mathrm{P}$ by the eigenvalue condition, and the $K$-invariance of the commutator and of the decomposition gives the last statement.
+*Proof.* The operator $\operatorname{ad}_{Z_0}$ commutes with the action of $\mathfrak k$ and preserves $\mathfrak p$, since $Z_0$ is central in $\mathfrak k$; its eigenvalues are purely imaginary because $\mathfrak k$ is of compact type, and the existence of $Z_0$ with the eigenvalue $i$ on $\mathfrak p$ is the definition. The identity $J^2 = -\operatorname{id}$ holds on $\mathfrak p$ by the eigenvalue condition, and the $K$-invariance of the commutator and of the decomposition gives the last statement.
 
 ### The Complex Structure
 
-**Definition.** The almost complex structure on $G/K$ is the left translation of $J$ on $\mathrm{P}\cong T_o(G/K)$; it is **integrable** because $G$ acts by the holomorphic maps defined below, so it is a complex structure.
+**Definition.** The almost complex structure on $G/K$ is the left translation of $J$ on $\mathfrak p\cong T_o(G/K)$; it is **integrable** because $G$ acts by the holomorphic maps defined below, so it is a complex structure.
 
 **Theorem.** The almost complex structure $J$ on $G/K$ is integrable, the Hermitian metric $B_\theta$ is $J$-invariant, and the group $G$ acts on $G/K$ by holomorphic isometries; the curvature form of the metric is a positive $(1,1)$-form, so the metric is Kähler.
 
-*Proof.* The integrability of a left-invariant almost complex structure on a homogeneous space of a complex Lie group is the vanishing of the Nijenhuis tensor, which is verified from the bracket relations and the eigenvalue condition on $\mathrm{ad}_{Z_0}$; the invariance of the metric under $J$ and $G$ follows from the invariance of $B_\theta$ under the adjoint action; the positivity of the curvature form is the positive definiteness of $B_\theta$ on $\mathrm{P}$ read as a Hermitian form. The geometric theory of the Kähler structure belongs to Part IV.
+*Proof.* The integrability of a left-invariant almost complex structure on a homogeneous space of a complex Lie group is the vanishing of the Nijenhuis tensor, which is verified from the bracket relations and the eigenvalue condition on $\operatorname{ad}_{Z_0}$; the invariance of the metric under $J$ and $G$ follows from the invariance of $B_\theta$ under the adjoint action; the positivity of the curvature form is the positive definiteness of $B_\theta$ on $\mathfrak p$ read as a Hermitian form. The geometric theory of the Kähler structure belongs to Part IV.
 
 ## The Bounded Domain
 
 ### The Harish-Chandra Realisation
 
-**Theorem (Harish-Chandra).** Let $G$ be a Hermitian Lie group of non-compact type. Then there is a $\mathbb{C}$-linear embedding of the complexification of $\mathrm{P}$ into the complexification of $\mathrm{G}$ by which the symmetric space $G/K$ is biholomorphic to a bounded symmetric domain $D\subset\mathbb{C}^n$; the group $G$ acts on $D$ by biholomorphic automorphisms, the stabiliser of the base point is $K$, and $D$ is homogeneous under $G$.
+**Theorem (Harish-Chandra).** Let $G$ be a Hermitian Lie group of non-compact type. Then there is a $\mathbb{C}$-linear embedding of the complexification of $\mathfrak p$ into the complexification of $\mathfrak{g}$ by which the symmetric space $G/K$ is biholomorphic to a bounded symmetric domain $D\subset\mathbb{C}^n$; the group $G$ acts on $D$ by biholomorphic automorphisms, the stabiliser of the base point is $K$, and $D$ is homogeneous under $G$.
 
 *Proof (sketch).* The embedding is the Harish-Chandra realisation of the symmetric space as a bounded domain: the complexified group $G_{\mathbb{C}}$ acts on the complexified flag manifold, the real group $G$ preserves the bounded domain that is the orbit of the base point, and the isotropy is $K$; the domain is bounded because the orbit lies in a bounded set of the embedding space, and the biholomorphism is the restriction of the embedding. The complete proof is in the references.
 
@@ -49,31 +49,31 @@ into the $i$- and the $-i$-eigenspaces gives $\mathrm{P}$ a complex structure by
 
 *Proof.* The Bergman space of a bounded domain is a reproducing-kernel Hilbert space of holomorphic functions, the kernel is positive definite, and the metric it defines is Kähler; the invariance of the kernel under the biholomorphic automorphisms gives the invariance of the metric, and the symmetry statement is the existence of the involutive automorphism at each point. The analytic theory of the kernel and the metric is *Hermitian Symmetric Spaces and the Bergman Metric*.
 
-**Corollary.** The bounded symmetric domain is contractible and diffeomorphic to $\mathrm{P}$, the Bergman metric is complete, and the exponential map of the Hermitian Lie group at the base point is the inverse of the Harish-Chandra embedding in the direction of $\mathrm{P}$.
+**Corollary.** The bounded symmetric domain is contractible and diffeomorphic to $\mathfrak p$, the Bergman metric is complete, and the exponential map of the Hermitian Lie group at the base point is the inverse of the Harish-Chandra embedding in the direction of $\mathfrak p$.
 
-*Proof.* The statement is the polar decomposition of *The Cartan Decomposition and the Cartan Involution*, under which $G/K$ is diffeomorphic to the vector space $\mathrm{P}$, transported to the bounded domain by the embedding; completeness is the homogeneity and the closedness of the automorphism group, and the identification of the exponential is the construction of the embedding.
+*Proof.* The statement is the polar decomposition of *The Cartan Decomposition and the Cartan Involution*, under which $G/K$ is diffeomorphic to the vector space $\mathfrak p$, transported to the bounded domain by the embedding; completeness is the homogeneity and the closedness of the automorphism group, and the identification of the exponential is the construction of the embedding.
 
 ## The Tube Domain and the Boundary
 
 ### The Tube Domain
 
-**Definition.** Let $G$ be a Hermitian Lie group of non-compact type with Cartan decomposition $\mathrm{G} = \mathrm{K}\oplus\mathrm{P}$ and let $\Omega\subseteq\mathrm{P}$ be the open convex cone of the elements $X$ for which $\operatorname{ad}_X$ has only real eigenvalues; the cone is self-dual and homogeneous under $K$, and the **tube domain** over it is
+**Definition.** Let $G$ be a Hermitian Lie group of non-compact type with Cartan decomposition $\mathfrak{g} = \mathfrak k\oplus\mathfrak p$ and let $\Omega\subseteq\mathfrak p$ be the open convex cone of the elements $X$ for which $\operatorname{ad}_X$ has only real eigenvalues; the cone is self-dual and homogeneous under $K$, and the **tube domain** over it is
 
 $$
-T_\Omega = \mathrm{P} + i\Omega\;\subseteq\;\mathrm{P}\otimes\mathbb{C} ,
+T_\Omega = \mathfrak p + i\Omega\;\subseteq\;\mathfrak p\otimes\mathbb{C} ,
 $$
 
-a domain of holomorphy in the complexification of $\mathrm{P}$.
+a domain of holomorphy in the complexification of $\mathfrak p$.
 
 **Theorem.** The tube domain is biholomorphic to the bounded symmetric domain, the biholomorphism being the **Cayley transform**
 
 $$
-\boxed{\;c = (\mathrm{id} - J)(\mathrm{id} + J)^{-1}\big|_{\mathrm{P}}\;} ,
+\boxed{\;c = (\operatorname{id} - J)(\operatorname{id} + J)^{-1}\big|_{\mathfrak p}\;} ,
 $$
 
-which extends to a biholomorphism of a neighbourhood of the base point with $c(0) = 0$ and carries the tube to the bounded domain; the group $G$ acts on the tube by the affine transformations $X\mapsto \operatorname{Ad}_kX + Y$ with $k\in K$ and $Y\in\mathrm{P}$.
+which extends to a biholomorphism of a neighbourhood of the base point with $c(0) = 0$ and carries the tube to the bounded domain; the group $G$ acts on the tube by the affine transformations $X\mapsto \operatorname{Ad}_kX + Y$ with $k\in K$ and $Y\in\mathfrak p$.
 
-*Proof.* The eigenvalues of $\operatorname{ad}_X$ for $X\in\Omega$ are real, so $\mathrm{id}\pm J$ is invertible on the tube and the Cayley transform is holomorphic there; the image is bounded because the transform sends the self-dual cone to a bounded set, and the inverse transform recovers the tube. The affine action is the restriction of the action of *The Cartan Decomposition and the Cartan Involution* to the abelian part.
+*Proof.* The eigenvalues of $\operatorname{ad}_X$ for $X\in\Omega$ are real, so $\operatorname{id}\pm J$ is invertible on the tube and the Cayley transform is holomorphic there; the image is bounded because the transform sends the self-dual cone to a bounded set, and the inverse transform recovers the tube. The affine action is the restriction of the action of *The Cartan Decomposition and the Cartan Involution* to the abelian part.
 
 ### The Siegel Domain
 
@@ -101,13 +101,13 @@ and the group acts by the fractional linear transformations $Z\mapsto (AZ+B)(CZ+
 
 ### The Classification
 
-**Theorem (classification).** The Hermitian Lie algebras of non-compact type are classified by their maximal compact subalgebra $\mathrm{K}$, which has a one-dimensional centre, and by the representation of $\mathrm{K}$ on $\mathrm{P}$; the irreducible ones are the algebras of the four infinite families $\mathrm{su}(n,m)$, $\mathrm{so}(2,n)$, $\mathrm{sp}(n,\mathbb{R})$ and $\mathrm{so}^{*}(2n)$ and the two exceptional algebras $\mathfrak{e}_{6(-14)}$ and $\mathfrak{e}_{7(-25)}$, and the corresponding bounded domains are irreducible.
+**Theorem (classification).** The Hermitian Lie algebras of non-compact type are classified by their maximal compact subalgebra $\mathfrak k$, which has a one-dimensional centre, and by the representation of $\mathfrak k$ on $\mathfrak p$; the irreducible ones are the algebras of the four infinite families $\mathrm{su}(n,m)$, $\mathrm{so}(2,n)$, $\mathrm{sp}(n,\mathbb{R})$ and $\mathrm{so}^{*}(2n)$ and the two exceptional algebras $\mathfrak{e}_{6(-14)}$ and $\mathfrak{e}_{7(-25)}$, and the corresponding bounded domains are irreducible.
 
-*Proof.* The classification of the Hermitian Lie algebras is the classification of the pairs $(\mathrm{G},\mathrm{K})$ with $\dim\mathfrak{z}(\mathrm{K}) = 1$ and the eigenvalue condition; it is read from the Satake diagrams of *Real Forms of a Complex Lie Group and the Cartan Involution* by the additional requirement on the centre, and the list is the standard classification. The proof is in the references.
+*Proof.* The classification of the Hermitian Lie algebras is the classification of the pairs $(\mathfrak{g},\mathfrak k)$ with $\dim\mathfrak{z}(\mathfrak k) = 1$ and the eigenvalue condition; it is read from the Satake diagrams of *Real Forms of a Complex Lie Group and the Cartan Involution* by the additional requirement on the centre, and the list is the standard classification. The proof is in the references.
 
 ### The Rank and the Symmetry
 
-**Definition.** The **rank** of a bounded symmetric domain — and of the Hermitian Lie group — is the dimension of a maximal abelian subspace of $\mathrm{P}$; thus rank one gives the complex hyperbolic balls and the higher rank gives the bounded symmetric domains that are not balls.
+**Definition.** The **rank** of a bounded symmetric domain — and of the Hermitian Lie group — is the dimension of a maximal abelian subspace of $\mathfrak p$; thus rank one gives the complex hyperbolic balls and the higher rank gives the bounded symmetric domains that are not balls.
 
 **Theorem.** A bounded symmetric domain of rank one is biholomorphic to the unit ball of $\mathbb{C}^n$, and every bounded symmetric domain is biholomorphic to a product of irreducible ones; the rank is the number of factors in the polydisc case and controls the dimension of the maximal polydisc contained in the domain.
 
@@ -129,27 +129,27 @@ For $G = SO(2,n)$ the symmetric space is the complex quadric, of rank two for $n
 
 ### The Complex Case
 
-For a complex semisimple group regarded as a real Hermitian group, the symmetric space is the space of the maximal compact subgroups, the complex structure is the one of the complex group itself, and the bounded domain is the Harish-Chandra realisation of the complex symmetric space; the group $\mathrm{G}^{\mathbb{R}}$ acts on its compact dual by the complex structure, which is the content of the example of *The Cartan Decomposition and the Cartan Involution*.
+For a complex semisimple group regarded as a real Hermitian group, the symmetric space is the space of the maximal compact subgroups, the complex structure is the one of the complex group itself, and the bounded domain is the Harish-Chandra realisation of the complex symmetric space; the group $G^{\mathbb{R}}$ acts on its compact dual by the complex structure, which is the content of the example of *The Cartan Decomposition and the Cartan Involution*.
 
 ## Summary
 
-A **Hermitian Lie group** is a connected Lie group with a Cartan decomposition whose maximal compact subalgebra has a one-dimensional centre acting on the complement with the eigenvalues $0$ and $\pm i$; the operator $J = \operatorname{ad}_{Z_0}$ is an invariant complex structure on the symmetric space, the metric $B_\theta$ is Kähler for it, and the group acts by holomorphic isometries. The **Harish-Chandra realisation** embeds the symmetric space biholomorphically as a **bounded symmetric domain** $D\subset\mathbb{C}^n$, on which $G$ acts transitively by biholomorphic automorphisms with stabiliser $K$; the bounded symmetric domains are exactly the domains with an involutive biholomorphic automorphism having an isolated fixed point at each point, and they carry the canonical Bergman metric, which is complete and makes the domain a symmetric space diffeomorphic to the vector space $\mathrm{P}$. The irreducible Hermitian Lie algebras of non-compact type are the four infinite families $\mathrm{su}(n,m)$, $\mathrm{so}(2,n)$, $\mathrm{sp}(n,\mathbb{R})$, $\mathrm{so}^{*}(2n)$ and the two exceptional algebras, the rank of the domain is the dimension of a maximal abelian subspace of $\mathrm{P}$, the rank-one case is the unit ball, and the general domain is a product of irreducible ones. The metric, the curvature and the geodesics as objects of study are Part IV, and the holomorphic discrete series of representations attached to the domain is the subject of *Unitary Representations of a Lie Group* and of the harmonic analysis of the group.
+A **Hermitian Lie group** is a connected Lie group with a Cartan decomposition whose maximal compact subalgebra has a one-dimensional centre acting on the complement with the eigenvalues $0$ and $\pm i$; the operator $J = \operatorname{ad}_{Z_0}$ is an invariant complex structure on the symmetric space, the metric $B_\theta$ is Kähler for it, and the group acts by holomorphic isometries. The **Harish-Chandra realisation** embeds the symmetric space biholomorphically as a **bounded symmetric domain** $D\subset\mathbb{C}^n$, on which $G$ acts transitively by biholomorphic automorphisms with stabiliser $K$; the bounded symmetric domains are exactly the domains with an involutive biholomorphic automorphism having an isolated fixed point at each point, and they carry the canonical Bergman metric, which is complete and makes the domain a symmetric space diffeomorphic to the vector space $\mathfrak p$. The irreducible Hermitian Lie algebras of non-compact type are the four infinite families $\mathrm{su}(n,m)$, $\mathrm{so}(2,n)$, $\mathrm{sp}(n,\mathbb{R})$, $\mathrm{so}^{*}(2n)$ and the two exceptional algebras, the rank of the domain is the dimension of a maximal abelian subspace of $\mathfrak p$, the rank-one case is the unit ball, and the general domain is a product of irreducible ones. The metric, the curvature and the geodesics as objects of study are Part IV, and the holomorphic discrete series of representations attached to the domain is the subject of *Unitary Representations of a Lie Group* and of the harmonic analysis of the group.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\mathrm{G} = \mathrm{K}\oplus\mathrm{P}$ | the Cartan decomposition of a Hermitian Lie group |
-| $\mathfrak{z}(\mathrm{K})$ | the centre of the maximal compact subalgebra, one-dimensional |
+| $\mathfrak{g} = \mathfrak k\oplus\mathfrak p$ | the Cartan decomposition of a Hermitian Lie group |
+| $\mathfrak{z}(\mathfrak k)$ | the centre of the maximal compact subalgebra, one-dimensional |
 | $Z_0$ | a generator of the centre |
-| $J = \operatorname{ad}_{Z_0}$ on $\mathrm{P}$ | the invariant complex structure, $J^2 = -\mathrm{id}$ |
-| $\mathrm{P}\otimes\mathbb{C} = \mathrm{P}^+\oplus\mathrm{P}^-$ | the $\pm i$-eigenspaces of $J$ |
+| $J = \operatorname{ad}_{Z_0}$ on $\mathfrak p$ | the invariant complex structure, $J^2 = -\operatorname{id}$ |
+| $\mathfrak p\otimes\mathbb{C} = \mathfrak p^+\oplus\mathfrak p^-$ | the $\pm i$-eigenspaces of $J$ |
 | $G/K$ | the Hermitian symmetric space |
 | $D\subset\mathbb{C}^n$ | the bounded symmetric domain |
 | Harish-Chandra realisation | the biholomorphism $G/K\to D$ |
 | Bergman metric | the canonical complete Kähler metric on $D$ |
 | $\mathrm{su}(n,m)$, $\mathrm{so}(2,n)$, $\mathrm{sp}(n,\mathbb{R})$, $\mathrm{so}^{*}(2n)$ | the classical Hermitian Lie algebras |
-| rank | the dimension of a maximal abelian subspace of $\mathrm{P}$ |
+| rank | the dimension of a maximal abelian subspace of $\mathfrak p$ |
 
 ## Further Reading
 

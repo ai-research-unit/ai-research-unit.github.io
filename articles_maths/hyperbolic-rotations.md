@@ -238,10 +238,10 @@ because the product of the matrices $M_\alpha$ and $M_\beta$ is $M_{\alpha+\beta
 **Definition.** The **orthogonal Lie algebra** of the form is
 
 $$
-\mathrm{SO}(1,1) = \{X \in \mathrm{GL}_2(\mathbb{R}) : X^T G + G X = 0\}.
+\mathfrak{so}(1,1) = \{X \in \mathrm{GL}_2(\mathbb{R}) : X^T G + G X = 0\}.
 $$
 
-**Proposition.** $\mathrm{SO}(1,1)$ is one-dimensional, spanned by
+**Proposition.** $\mathfrak{so}(1,1)$ is one-dimensional, spanned by
 
 $$
 J = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix},
@@ -250,14 +250,14 @@ $$
 and is abelian: $[J, J] = 0$. The exponential map
 
 $$
-\exp : \mathrm{SO}(1,1) \longrightarrow SO^+(1,1), \qquad \exp(tJ) = \begin{pmatrix} \cosh t & \sinh t \\ \sinh t & \cosh t \end{pmatrix},
+\exp : \mathfrak{so}(1,1) \longrightarrow SO^+(1,1), \qquad \exp(tJ) = \begin{pmatrix} \cosh t & \sinh t \\ \sinh t & \cosh t \end{pmatrix},
 $$
 
 is a bijection, and in particular $SO^+(1,1)$ is simply connected and contractible.
 
 **Proof.** For $X = \begin{pmatrix} p & q\\ r & s\end{pmatrix}$ the condition reads $2p = 0$, $q = r$, $2s = 0$, so $X = qJ$; the bracket vanishes in one dimension. Since $J^2 = I$, the exponential series gives $\exp(tJ) = I\cosh t + J\sinh t$, the stated matrix. The map $t \mapsto \exp(tJ)$ is the isomorphism of the previous section, hence bijective.
 
-**Remark.** In the complex plane the analogous map $\mathrm{SO}(2) \to SO(2)$ is surjective but not injective, with kernel $2\pi\mathbb{Z}$, because the exponential of an imaginary number is periodic. Here $J^2 = I$, the exponential is a diffeomorphism onto the identity component, and the group is non-compact. The passage from the Lie algebra to the group loses nothing on the identity component, but the exponential does not see the other components of $O(1,1)$: no $t$ gives $-I$ or a reflection.
+**Remark.** In the complex plane the analogous map $\mathfrak{so}(2) \to SO(2)$ is surjective but not injective, with kernel $2\pi\mathbb{Z}$, because the exponential of an imaginary number is periodic. Here $J^2 = I$, the exponential is a diffeomorphism onto the identity component, and the group is non-compact. The passage from the Lie algebra to the group loses nothing on the identity component, but the exponential does not see the other components of $O(1,1)$: no $t$ gives $-I$ or a reflection.
 
 ### The Group Law in Hyperbolic Coordinates
 
@@ -408,11 +408,11 @@ So the rotation subgroup is normal and its complement is a single coset, the ext
 
 ### The Centre and the Lie Algebra
 
-**Theorem.** The centre of $O(1,1)$ is $\{\pm I\}$. The group $SO(1,1)$ is abelian, so its centre is $SO(1,1)$ itself; the centre of the identity component $SO^+(1,1)$ is $SO^+(1,1)$. The Lie algebra of both is $\mathrm{SO}(1,1) = \mathbb{R}J$; the exponential has image the identity component $SO^+(1,1)$, and is not surjective onto $O(1,1)$.
+**Theorem.** The centre of $O(1,1)$ is $\{\pm I\}$. The group $SO(1,1)$ is abelian, so its centre is $SO(1,1)$ itself; the centre of the identity component $SO^+(1,1)$ is $SO^+(1,1)$. The Lie algebra of both is $\mathfrak{so}(1,1) = \mathbb{R}J$; the exponential has image the identity component $SO^+(1,1)$, and is not surjective onto $O(1,1)$.
 
-**Proof.** A matrix $X = \begin{pmatrix} p & q \\ r & s\end{pmatrix}$ commuting with every $M_{\mathrm{hpa},\theta}$ commutes with $M_{\mathrm{hpa},\theta} - M_0 = (\cosh\theta_{\mathrm{hpa}} - 1)I + \sinh\theta_{\mathrm{hpa}}\, J$, hence with $J$, and the equation $XJ = JX$ gives $q = r$ and $p = s$, so $X = \begin{pmatrix} p & q \\ q & p\end{pmatrix}$. For such an $X$, the condition $X\kappa = \kappa X$ forces $q = 0$, and then $X \in O(1,1)$ forces $p = \pm 1$; hence the centre of $O(1,1)$ is $\{\pm I\}$. Since $M_\alpha M_\beta = M_{\alpha+\beta} = M_\beta M_\alpha$, the group $SO(1,1) = \{M_{\mathrm{hpa},\theta}\} \cup \{-M_{\mathrm{hpa},\theta}\}$ is abelian and equals its own centre; so does its identity component. The Lie algebra was computed above, and $\exp(\mathrm{SO}(1,1)) = \{M_{\mathrm{hpa},\theta}\} = SO^+(1,1)$; the element $-I$, which is $M_{\mathrm{hpa},\theta}$ for no real $\theta_{\mathrm{hpa}}$, and the reflections are not in the image.
+**Proof.** A matrix $X = \begin{pmatrix} p & q \\ r & s\end{pmatrix}$ commuting with every $M_{\mathrm{hpa},\theta}$ commutes with $M_{\mathrm{hpa},\theta} - M_0 = (\cosh\theta_{\mathrm{hpa}} - 1)I + \sinh\theta_{\mathrm{hpa}}\, J$, hence with $J$, and the equation $XJ = JX$ gives $q = r$ and $p = s$, so $X = \begin{pmatrix} p & q \\ q & p\end{pmatrix}$. For such an $X$, the condition $X\kappa = \kappa X$ forces $q = 0$, and then $X \in O(1,1)$ forces $p = \pm 1$; hence the centre of $O(1,1)$ is $\{\pm I\}$. Since $M_\alpha M_\beta = M_{\alpha+\beta} = M_\beta M_\alpha$, the group $SO(1,1) = \{M_{\mathrm{hpa},\theta}\} \cup \{-M_{\mathrm{hpa},\theta}\}$ is abelian and equals its own centre; so does its identity component. The Lie algebra was computed above, and $\exp(\mathfrak{so}(1,1)) = \{M_{\mathrm{hpa},\theta}\} = SO^+(1,1)$; the element $-I$, which is $M_{\mathrm{hpa},\theta}$ for no real $\theta_{\mathrm{hpa}}$, and the reflections are not in the image.
 
-**Remark.** Both $SO(2)$ and $SO^+(1,1)$ are abelian, and both are the image of the exponential of a one-dimensional abelian Lie algebra; what separates them is that $SO(2)$ is compact and the exponential winds around it, whereas $SO^+(1,1)$ is non-compact and contractible. The identity component here is a line, so it is simply connected and its only connected covering is itself; the passage from $\mathrm{SO}(1,1)$ to $SO^+(1,1)$ is a diffeomorphism, while the exponential misses the other component of $SO(1,1)$ and the reflection coset entirely.
+**Remark.** Both $SO(2)$ and $SO^+(1,1)$ are abelian, and both are the image of the exponential of a one-dimensional abelian Lie algebra; what separates them is that $SO(2)$ is compact and the exponential winds around it, whereas $SO^+(1,1)$ is non-compact and contractible. The identity component here is a line, so it is simply connected and its only connected covering is itself; the passage from $\mathfrak{so}(1,1)$ to $SO^+(1,1)$ is a diffeomorphism, while the exponential misses the other component of $SO(1,1)$ and the reflection coset entirely.
 
 ## The Null Cone and the Sectors
 
@@ -469,7 +469,7 @@ The complex rotation group is compact and the angle is periodic, so a rotation i
 
 The split plane carries the indefinite **norm** $\langle q+jq'\rangle_{*} = q^2 - q'{}^2$ of inertia $(1,1)$ and its **polar form** $g(Q,B) = qb - q'b'$. The **isometries** of $\langle\cdot,\cdot\rangle_{*}$ are exactly the maps $Q \mapsto uQ$ and $Q \mapsto u\bar Q$ with $\langle u\rangle_{*} = 1$; the first family is the rotation subgroup with determinant $1$ and the second the reflection coset with determinant $-1$. The **group of invertibles** ${\mathbb{C}_{\mathrm{spl}}}^\times$ is the complement of the null cone, with four components and polar decomposition $Q = \rho u$, $\rho > 0$, $\langle u\rangle_{*} = \pm 1$.
 
-The **unit hyperbola** $\mathcal{H} = \{\langle Q\rangle_{*} = 1\}$ has two branches, parametrised by the **hyperbolic angle** through $u = \exp(\theta_{\mathrm{hpa}} j) = \cosh\theta_{\mathrm{hpa}} + j\sinh\theta_{\mathrm{hpa}}$, and $\mathcal{H}^+ \cong \mathbb{R}$ via the additive angle. The **hyperbolic rotation** $R_u(Q) = uQ$ is an isometry, realises $\mathcal{H}$ as $SO(1,1)$ through $u \mapsto R_u$, and in the idempotent coordinates is the diagonal map $(Q_+, Q_-) \mapsto (\exp(\theta_{\mathrm{hpa}})Q_+, \exp(-\theta_{\mathrm{hpa}})Q_-)$, a squeeze that preserves the product $Q_+Q_-$ and hence the form. The composition law is the addition of angles, $SO^+(1,1) \cong (\mathbb{R},+)$, and the group law transported to the interval $(-1,1)$ by $s = \tanh\theta_{\mathrm{hpa}}$ is $s \star t = (s+t)/(1+st)$. The Lie algebra is $\mathrm{SO}(1,1) = \mathbb{R}J$ with $J^2 = I$, and the exponential is a bijection onto the identity component.
+The **unit hyperbola** $\mathcal{H} = \{\langle Q\rangle_{*} = 1\}$ has two branches, parametrised by the **hyperbolic angle** through $u = \exp(\theta_{\mathrm{hpa}} j) = \cosh\theta_{\mathrm{hpa}} + j\sinh\theta_{\mathrm{hpa}}$, and $\mathcal{H}^+ \cong \mathbb{R}$ via the additive angle. The **hyperbolic rotation** $R_u(Q) = uQ$ is an isometry, realises $\mathcal{H}$ as $SO(1,1)$ through $u \mapsto R_u$, and in the idempotent coordinates is the diagonal map $(Q_+, Q_-) \mapsto (\exp(\theta_{\mathrm{hpa}})Q_+, \exp(-\theta_{\mathrm{hpa}})Q_-)$, a squeeze that preserves the product $Q_+Q_-$ and hence the form. The composition law is the addition of angles, $SO^+(1,1) \cong (\mathbb{R},+)$, and the group law transported to the interval $(-1,1)$ by $s = \tanh\theta_{\mathrm{hpa}}$ is $s \star t = (s+t)/(1+st)$. The Lie algebra is $\mathfrak{so}(1,1) = \mathbb{R}J$ with $J^2 = I$, and the exponential is a bijection onto the identity component.
 
 The **reflection** $S_u(Q) = u\bar Q$ has determinant $-1$, is an involution, fixes a line pointwise and negates the $g$-orthogonal line, interchanges the two null lines, and satisfies $S_uS_v = R_{u\bar v}$: the composition of two reflections is the rotation whose angle is the difference of their angles. Every element of $O(1,1)$ is a product of at most two reflections, since $R_u = S_uS_1$, and the reflections form exactly two conjugacy classes, one for each branch of $\mathcal{H}$, because conjugation sends $S_u$ to $S_{B^2u}$ or to $S_{B^2\bar u}$ and $B^2$ always lies in $\mathcal{H}^+$. The orthogonal group has **four components**, $O(1,1) \cong SO(1,1) \rtimes \mathbb{Z}/2$ with $SO(1,1) \cong \mathbb{R} \times \mathbb{Z}/2$, its centre is $\{\pm I\}$, and the null cone, which is the zero-divisor set, divides the plane into four strata that the rotations preserve and the reflections swap.
 
@@ -500,8 +500,8 @@ The **reflection** $S_u(Q) = u\bar Q$ has determinant $-1$, is an involution, fi
 | $S_u(Q) = u\bar Q$ | Reflection determined by $u$; $S_1 = \bar{\cdot}$ is conjugation |
 | $L_\pm$, $L_+^\perp$ | Fixed and negated lines of a reflection |
 | $\kappa = \operatorname{diag}(1,-1)$ | Matrix of conjugation |
-| $\mathrm{SO}(1,1) = \mathbb{R}J$, $J = \begin{pmatrix}0&1\\1&0\end{pmatrix}$ | Orthogonal Lie algebra, abelian |
-| $\exp : \mathrm{SO}(1,1) \to SO^+(1,1)$ | Matrix exponential, a bijection |
+| $\mathfrak{so}(1,1) = \mathbb{R}J$, $J = \begin{pmatrix}0&1\\1&0\end{pmatrix}$ | Orthogonal Lie algebra, abelian |
+| $\exp : \mathfrak{so}(1,1) \to SO^+(1,1)$ | Matrix exponential, a bijection |
 | $s = \tanh\theta_{\mathrm{hpa}} \in (-1,1)$ | Bounded angle coordinate, law $s \star t = \frac{s+t}{1+st}$ |
 | $\rho = \sqrt{\lvert \langle Q\rangle_{*}\rvert}$ | Positive factor of the polar decomposition |
 
@@ -511,6 +511,6 @@ The **reflection** $S_u(Q) = u\bar Q$ has determinant $-1$, is an involution, fi
 - Felix Klein, *Vorlesungen über nicht-euklidische Geometrie* (Springer, 1928), for the projective treatment of non-Euclidean geometry and its isometries.
 - Carl Ludwig Siegel, *Topics in Complex Function Theory, Vol. I* (Wiley, 1969), for the exponential, the argument and the contrast between the periodic and the injective cases.
 - Michael Artin, *Algebra* (Prentice Hall, 2nd ed. 2011), for the structure of orthogonal groups, semidirect products and the classification of isometries of a plane.
-- John Stillwell, *Naive Lie Theory* (Springer, 2008), for the exponential map, the Lie algebra $\mathrm{SO}(1,1)$ and the topology of the rotation groups.
+- John Stillwell, *Naive Lie Theory* (Springer, 2008), for the exponential map, the Lie algebra $\mathfrak{so}(1,1)$ and the topology of the rotation groups.
 - Vladimir V. Kisil, *Geometry of Möbius Transformations: Elliptic, Parabolic and Hyperbolic Actions of $SL(2,\mathbb{R})$* (Imperial College Press, 2012), for the hyperbolic action and its comparison with the elliptic one.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2nd ed. 2001), for the split complex numbers as a Clifford algebra and the null cone as its zero-divisor set.

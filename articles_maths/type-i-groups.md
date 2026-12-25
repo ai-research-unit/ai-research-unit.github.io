@@ -93,7 +93,7 @@ When these hold, the dual is a standard Borel space and the "smooth" decompositi
 
 **Theorem (semisimple groups).** Every connected semisimple Lie group is of type I.
 
-**Proof.** This is the theorem of Harish-Chandra: the irreducible unitary representations of a connected semisimple Lie group are the irreducible admissible representations with an invariant Hermitian form, their equivalence is a smooth relation, and the dual carries a natural standard Borel structure as a countable union of closed subsets; the group $C^*$-algebra is postliminal. The proof uses the theory of $(\mathrm{G}, K)$-modules of *Representation Theory of Locally Compact Groups*, §The General Case and the Unitary Dual, the classification of the discrete series and the Plancherel theory; it is quoted as the standard reference result, and the analytic part is Part III.
+**Proof.** This is the theorem of Harish-Chandra: the irreducible unitary representations of a connected semisimple Lie group are the irreducible admissible representations with an invariant Hermitian form, their equivalence is a smooth relation, and the dual carries a natural standard Borel structure as a countable union of closed subsets; the group $C^*$-algebra is postliminal. The proof uses the theory of $(\mathfrak{g}, K)$-modules of *Representation Theory of Locally Compact Groups*, §The General Case and the Unitary Dual, the classification of the discrete series and the Plancherel theory; it is quoted as the standard reference result, and the analytic part is Part III.
 
 **Theorem (extensions and quotients).** Let
 

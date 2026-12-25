@@ -173,17 +173,17 @@ So the filtration detects the rank of the radical through the length of the filt
 
 The decomposition also describes the algebra as an extension of a semisimple algebra by a nilpotent ideal.
 
-**Theorem.** Let $\mathrm{G} = \mathrm{Cl}(W, \bar q) \otimes 1$ be the image of the reduced Clifford algebra in $\mathrm{Cl}(V, \mathfrak{Q})$. Then $\mathrm{G}$ is a subalgebra, $\mathrm{N}$ is a two-sided ideal, $\mathrm{G} \cap \mathrm{N} = 0$ and $\mathrm{G} + \mathrm{N} = \mathrm{Cl}(V,\mathfrak{Q})$; hence
+**Theorem.** Let $\mathfrak{g} = \mathrm{Cl}(W, \bar q) \otimes 1$ be the image of the reduced Clifford algebra in $\mathrm{Cl}(V, \mathfrak{Q})$. Then $\mathfrak{g}$ is a subalgebra, $\mathrm{N}$ is a two-sided ideal, $\mathfrak{g} \cap \mathrm{N} = 0$ and $\mathfrak{g} + \mathrm{N} = \mathrm{Cl}(V,\mathfrak{Q})$; hence
 
 $$
-\mathrm{Cl}(V, \mathfrak{Q}) = \mathrm{G} \oplus \mathrm{N}
+\mathrm{Cl}(V, \mathfrak{Q}) = \mathfrak{g} \oplus \mathrm{N}
 $$
 
-as a direct sum of $R$-modules, the quotient map restricts to an isomorphism $\mathrm{G} \to \mathrm{Cl}(V, \mathfrak{Q})/\mathrm{N}$, and $\mathrm{N}$ is the largest nilpotent two-sided ideal of the algebra.
+as a direct sum of $R$-modules, the quotient map restricts to an isomorphism $\mathfrak{g} \to \mathrm{Cl}(V, \mathfrak{Q})/\mathrm{N}$, and $\mathrm{N}$ is the largest nilpotent two-sided ideal of the algebra.
 
 **Proof.** The image of $\mathrm{Cl}(W,\bar q)$ under $x \mapsto x \otimes 1$ is a subalgebra because the map is an algebra homomorphism; the image of the positive part of the exterior algebra is $\mathrm{N}$ by the theorem above, and the intersection is zero because the two factors meet only in degree zero on the second side: an element $x \otimes b$ with $b$ of positive degree is not of the form $y \otimes 1$. The ranks add, $2^{n - r_0} + 2^{n-r_0}(2^{r_0} - 1) = 2^n$, so the sum is everything, and the restriction of the quotient map is injective with image of full rank, hence an isomorphism. Finally $\mathrm{N}$ is nilpotent and the Jacobson radical of the algebra, so it contains every nilpotent ideal.
 
-**Remark.** This is the split extension of the semisimple algebra $\mathrm{G} \cong \mathrm{Cl}(V,\mathfrak{Q})/\mathrm{N}$ by the nilpotent bimodule $\mathrm{N}$: the products of an element of $\mathrm{G}$ with an element of $\mathrm{N}$ lie in $\mathrm{N}$, and the multiplication of the whole algebra is determined by the multiplication in $\mathrm{G}$, the bimodule structure of $\mathrm{N}$ and the multiplication inside $\mathrm{N}$. When $r_0 = 1$ the interior product vanishes, so $\mathrm{N}^2 = 0$ and the extension is a split null extension. The complement $\mathrm{G}$ is not canonical, since it comes from the choice of $W$, while $\mathrm{N}$ and the isomorphism class of the quotient are.
+**Remark.** This is the split extension of the semisimple algebra $\mathfrak{g} \cong \mathrm{Cl}(V,\mathfrak{Q})/\mathrm{N}$ by the nilpotent bimodule $\mathrm{N}$: the products of an element of $\mathfrak{g}$ with an element of $\mathrm{N}$ lie in $\mathrm{N}$, and the multiplication of the whole algebra is determined by the multiplication in $\mathfrak{g}$, the bimodule structure of $\mathrm{N}$ and the multiplication inside $\mathrm{N}$. When $r_0 = 1$ the interior product vanishes, so $\mathrm{N}^2 = 0$ and the extension is a split null extension. The complement $\mathfrak{g}$ is not canonical, since it comes from the choice of $W$, while $\mathrm{N}$ and the isomorphism class of the quotient are.
 
 ## The Degenerate and Non-Degenerate Cases Compared
 

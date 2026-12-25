@@ -19,7 +19,7 @@ The article has five sections: the symmetric space and its invariant measure; th
 
 ### The Space and Its Geometry
 
-A symmetric space is a connected Riemannian manifold in which every point is the isolated fixed point of an involutive isometry, the geodesic symmetry; it is homogeneous, $X = G/K$, with $G$ the identity component of the isometry group and $K$ the stabiliser of a point, and the differential of the geodesic symmetry is the **Cartan involution** $\sigma$ of the Lie algebra $\mathrm G = \mathrm K \oplus \mathrm P$ with $[\mathrm K,\mathrm P]\subseteq\mathrm P$ and $[\mathrm P,\mathrm P]\subseteq\mathrm K$. The isotropy complement $\mathrm P$ is the tangent space at the base point $o = eK$, and the geodesics through $o$ are the images of the one-parameter subgroups $\exp(tX)$, $X \in \mathrm P$. The **rank** is the dimension of a maximal abelian subspace $\mathrm A \subseteq \mathrm P$; the nonzero weights of $\mathrm A$ on the complexified Lie algebra form the restricted root system $\Sigma$, with the positive system $\Sigma_+$ and the half-sum $\rho = \tfrac12\sum_{\alpha\in\Sigma_+}m_\alpha\alpha$, where $m_\alpha$ is the multiplicity. These are the objects of *Riemannian Symmetric Spaces and the Involution*, and the curvature signs are opposite in the compact and the noncompact type.
+A symmetric space is a connected Riemannian manifold in which every point is the isolated fixed point of an involutive isometry, the geodesic symmetry; it is homogeneous, $X = G/K$, with $G$ the identity component of the isometry group and $K$ the stabiliser of a point, and the differential of the geodesic symmetry is the **Cartan involution** $\sigma$ of the Lie algebra $\mathfrak g = \mathrm K \oplus \mathrm P$ with $[\mathrm K,\mathrm P]\subseteq\mathrm P$ and $[\mathrm P,\mathrm P]\subseteq\mathrm K$. The isotropy complement $\mathrm P$ is the tangent space at the base point $o = eK$, and the geodesics through $o$ are the images of the one-parameter subgroups $\exp(tX)$, $X \in \mathrm P$. The **rank** is the dimension of a maximal abelian subspace $\mathrm A \subseteq \mathrm P$; the nonzero weights of $\mathrm A$ on the complexified Lie algebra form the restricted root system $\Sigma$, with the positive system $\Sigma_+$ and the half-sum $\rho = \tfrac12\sum_{\alpha\in\Sigma_+}m_\alpha\alpha$, where $m_\alpha$ is the multiplicity. These are the objects of *Riemannian Symmetric Spaces and the Involution*, and the curvature signs are opposite in the compact and the noncompact type.
 
 ### The Invariant Measure
 
@@ -179,7 +179,7 @@ The harmonic analysis of the spherical functions and of the Plancherel measure i
 | Symbol | Meaning |
 |---|---|
 | $X = G/K$ | the symmetric space; $K$ the fixed group of the Cartan involution |
-| $\mathrm G = \mathrm K\oplus\mathrm P$ | Cartan decomposition; $\mathrm P$ the isotropy complement |
+| $\mathfrak g = \mathrm K\oplus\mathrm P$ | Cartan decomposition; $\mathrm P$ the isotropy complement |
 | $\mathrm A$, $\Sigma$, $\rho$ | maximal abelian subspace, restricted roots, half-sum |
 | $\delta(H)$ | Jacobian $\prod_{\alpha\in\Sigma_+}(\sinh\alpha(H))^{m_\alpha}$; the invariant density |
 | $dx$, $dg$ | invariant measure on $X$; Haar measure on $G$ |

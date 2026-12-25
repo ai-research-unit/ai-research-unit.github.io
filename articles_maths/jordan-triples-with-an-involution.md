@@ -113,6 +113,19 @@ $$
 
 **Example (the binary reduction).** For a Jordan algebra $J$ with involution and the trivial ternary involution the fixed subtriple is $J$ itself; for the involution $\sigma = \mathrm{id}$ the whole triple is fixed, and for the triple of a formally real algebra the fixed subtriple is the ordered object of Part IV.
 
+## The Graded Triple
+
+**Definition.** For a Jordan superalgebra $J$ with product $\cdot$ and parity $\lvert\cdot\rvert$, the graded triple product is the coefficient of the ungraded triple product of the Grassmann envelope: for homogeneous $x,y,z$ and Grassmann monomials $u,v,w$ of the matching parities (a fresh odd generator in each odd slot), $\{x\otimes u,\ y\otimes v,\ z\otimes w\} = \{x,y,z\}\otimes uvw$, that is
+$$
+\{x,y,z\} = (x\cdot y)\cdot z + (-1)^{\lvert x\rvert(\lvert y\rvert+\lvert z\rvert)}(y\cdot z)\cdot x - (-1)^{\lvert z\rvert(\lvert x\rvert+\lvert y\rvert)}(z\cdot x)\cdot y.
+$$
+
+**Proposition.** It satisfies the graded symmetry $\{x,y,z\} = (-1)^{\lvert x\rvert\lvert y\rvert+\lvert y\rvert\lvert z\rvert+\lvert z\rvert\lvert x\rvert}\{z,y,x\}$, the unit identity $\{x,1,y\} = x\cdot y$, and the graded Jordan triple identity
+$$
+\{x,y,\{u,v,w\}\} = \{\{x,y,u\},v,w\} - (-1)^{\lvert x\rvert\lvert y\rvert+\lvert u\rvert(\lvert x\rvert+\lvert y\rvert)}\{u,\{y,x,v\},w\} + (-1)^{(\lvert x\rvert+\lvert y\rvert)(\lvert u\rvert+\lvert v\rvert)}\{u,v,\{x,y,w\}\}.
+$$
+For even arguments the three statements are the outer symmetry, the recovery $\{x,1,y\} = x\circ y$ and the Jordan triple identity of this article; for odd arguments they are the graded forms. Residuals on the six models: at most $8.9\times10^{-15}$ for the symmetry and $1.7\times10^{-13}$ for the identity. The proof and the model computations are in [Jordan Superalgebras](jordan-superalgebras.html), §*The Super Jordan Triple Product and Tripotents*.
+
 ## Summary
 
 A **Jordan triple system** is a module with a trilinear product symmetric in the outer variables and satisfying the Jordan triple identity; a Jordan algebra yields such a triple by $\{x,y,z\} = (x\bullet y)\bullet z+(z\bullet y)\bullet x-(x\bullet z)\bullet y$, with $\{x,y,x\} = 2\mathrm{Jor}_x(y)$. A $\varsigma$-semilinear **involution** of the triple preserves the ternary product and is of order two; its fixed set, the **self-adjoint part** $H(T)$, is a sub-triple, and over a quadratic extension $K/F$ the triple splits as $T = H(T)\oplus iH(T)$, so the fixed subtriple is a **real form** of $T$ and the structure descends to it. The triple of a Jordan algebra with involution inherits the involution, and its fixed subtriple is the triple of the self-adjoint part, so the triple theory contains the binary theory. The rectangular matrix triple with the conjugate transpose is the standard example, its fixed subtriple being the Hermitian matrices. No form, norm, distance or order occurs.
@@ -131,6 +144,8 @@ A **Jordan triple system** is a module with a trilinear product symmetric in the
 | $T = H(T)\oplus iH(T)$ | Decomposition over a quadratic extension |
 | $H(T) = H(J)$ | Fixed subtriple of the triple of $J$ |
 | $M_{p,q}(\mathbb{C})$, $\{x,y,z\}=xy^*z+zy^*x$ | Rectangular matrix example |
+| $\{x,y,z\}=(x\cdot y)\cdot z+(-1)^{\lvert x\rvert(\lvert y\rvert+\lvert z\rvert)}(y\cdot z)\cdot x-(-1)^{\lvert z\rvert(\lvert x\rvert+\lvert y\rvert)}(z\cdot x)\cdot y$ | Graded triple product of a Jordan superalgebra |
+| $\{x,y,z\}=(-1)^{\lvert x\rvert\lvert y\rvert+\lvert y\rvert\lvert z\rvert+\lvert z\rvert\lvert x\rvert}\{z,y,x\}$ | Graded outer symmetry |
 
 ## Further Reading
 
@@ -139,3 +154,9 @@ A **Jordan triple system** is a module with a trilinear product symmetric in the
 - Kevin McCrimmon, *A Taste of Jordan Algebras* (Springer, 2004), for the Jordan triple of an algebra and the quadratic representation.
 - Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, *The Book of Involutions* (American Mathematical Society Colloquium Publications 44, 1998), for the involutions, the descent and the real forms.
 - Erhard Neher, *Jordan Triple Systems by the Grid Approach* (Springer Lecture Notes in Mathematics 1280, 1987), for the rectangular triples and the classification of the Jordan triples.
+
+## See also
+
+- [The Jordan Triple Product and Tripotents in Biquaternionic Form](../articles_physics/the-jordan-triple-product-and-tripotents-in-biquaternionic-form.html). The triple product $\{x,y,z\} = \tfrac12(xyz+zyx)$ of the informational sector, its tripotents and the Peirce decomposition at them.
+- [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html). The descent in the Jordan category.
+- [Jordan Superalgebras](jordan-superalgebras.html). The graded form: the graded triple product $\{x,y,z\}=(x\cdot y)\cdot z+(-1)^{|x|(|y|+|z|)}(y\cdot z)\cdot x-(-1)^{|z|(|x|+|y|)}(z\cdot x)\cdot y$, its symmetry $(-1)^{|x||y|+|y||z|+|z||x|}$, its unit identity, its tripotents and the graded Jordan triple identity.

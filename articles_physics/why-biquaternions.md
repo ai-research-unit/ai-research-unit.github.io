@@ -308,12 +308,12 @@ The non-uniqueness is where the algebra says something the others cannot. Fabbri
 The vector units of the material sector span $\mathfrak{su}(2)$,
 
 $$
-\mathrm{SU}(2)=\mathrm{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi},
+\mathfrak{su}(2)=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi},
 $$
 
 so a connection with values in $\mathfrak{su}(2)$ is a connection on the algebra itself, and instantons and solitons follow from the same product ([Non-Abelian Connections in Biquaternionic Form](non-abelian-connections-in-biquaternionic-form.html), [Instantons and Solitons in Biquaternionic Form](instantons-and-solitons-in-biquaternionic-form.html)).
 
-The ceiling is exact and it is stated as a result rather than a hope. The algebra reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$, so a three-valued index is outside the carrier ([The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html)). The weak isospin fits; the strong interaction does not, and no construction inside the algebra supplies the third line.
+The ceiling is exact and it is stated as a result rather than a hope. The algebra reaches $\mathfrak{su}(2)$ and not $\mathfrak{su}(3)$, so a three-valued index is outside the carrier ([The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html)). The weak isospin fits; the strong interaction does not, and no construction inside the algebra supplies the third line.
 
 ### Antimatter
 
@@ -379,7 +379,7 @@ So the domain of the word is an algebraic condition, checked at each point. At e
 
 4. **A closing condition for the four brackets.** Whether a second structure, a transport equation for the rotor of the kind the classical-spin literature carries, closes the system canonically is open. Fabbri's nineteen forms are the map of the possibilities, and no member of the map is canonical.
 
-5. **The strong group.** The algebra reaches $\mathrm{SU}(2)$ and not $\mathrm{SU}(3)$. Whether a larger carrier, or a tensor construction over the algebra, restores three lines without losing the economy of this one, is open.
+5. **The strong group.** The algebra reaches $\mathfrak{su}(2)$ and not $\mathfrak{su}(3)$. Whether a larger carrier, or a tensor construction over the algebra, restores three lines without losing the economy of this one, is open.
 
 6. **Curved spacetime.** The tangent space is flat and the framework has no curvature dynamics. The tetrad form of the gradient, the coupling to curvature, and the relation to general relativity remain open.
 
@@ -458,7 +458,7 @@ The corpus articles, in the order in which this article uses them:
 - [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html). The two writings of the dynamics.
 - [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html). The convection and spin parts, and $g=2$.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused). The direction an array display writes, and the axis-free display.
-- [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html). $\mathrm{SU}(2)$ from the vector units, and why the strong group is outside.
+- [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html). $\mathfrak{su}(2)$ from the vector units, and why the strong group is outside.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.
 - [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the null cone.
 - [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The anticommutator and the antiparticles.

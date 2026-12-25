@@ -116,7 +116,7 @@ The four-dimensional carrier has one more piece of visible structure. In the tri
 
 ## Open Questions
 
-1. **The Kantor–Koecher construction.** A Lie–Jordan algebra with a compatibility condition is the input to the Kantor–Koecher construction, which builds a Lie algebra (and hence a graded Lie algebra) from a Jordan algebra. Is the source's algebra a Kantor pair, and is the resulting Lie algebra $\mathfrak{sl}(2,\mathbb{C})$ itself, or a larger one?
+1. **The Kantor–Koecher construction.** A Lie–Jordan algebra with a compatibility condition is the input to the Kantor–Koecher construction, which builds a Lie algebra (and hence a graded Lie algebra) from a Jordan algebra. Is the source's algebra a Kantor pair, and is the resulting Lie algebra $\mathfrak{sl}(2,\mathbb{C})$ itself, or a larger one? — **Answered**: no, it is larger. The TJK algebra of the Jordan half $M_2(\mathbb C)^{+}$ is $\mathfrak{sl}(4,\mathbb C)$, of complex dimension $15$; its three real forms are the TKK algebras of the three real forms of $M_2(\mathbb C)^{+}$, namely $\mathfrak{sl}(4,\mathbb R)$, $\mathfrak{so}(5,1)\cong\mathfrak{su}^{*}(4)$ and $\mathfrak{so}(4,2)\cong\mathfrak{su}(2,2)$. The construction is written out in [The Tits–Kantor–Koecher Construction of a Spin Factor](the-tits-kantor-koecher-construction-of-a-spin-factor.html).
 
 2. **The order-three structure.** The algebra carries an order-three automorphism (the triality of the companion companion articles). Does that automorphism act on the Lie half, the Jordan half and the triple system in the way the $S_3$ outer automorphism acts on the three representations of $\mathrm{Spin}(8)$? The triple structure — one Lie algebra, one Jordan algebra, one Jordan triple — is suggestive, and the question is whether the suggestion is a theorem.
 
@@ -159,3 +159,7 @@ The identities Jacobi, Jordan, the derivation identity, the fundamental identity
 - O. Loos, *Jordan Pairs* (Lecture Notes in Mathematics 460, Springer, Berlin, 1975), for Jordan triples, Jordan pairs and the Kantor–Koecher construction.
 - M. Koecher, "Imbedding of Jordan algebras into Lie algebras I, II," *American Journal of Mathematics* **89** (1967) 787–816 and **90** (1968) 476–510, for the Kantor–Koecher construction.
 - The companion corpus articles: [Jordan Algebras](jordan-algebras.html), [Special and Exceptional Jordan Algebras](special-and-exceptional-jordan-algebras.html), *Lie Algebras*, [Automorphisms and Derivations of Algebras](automorphisms-and-derivations-of-algebras.html), [Superalgebras and Graded Structures](superalgebras-and-graded-structures.html), and [Symmetric and Antisymmetric Decomposition of the Four General Products](the-plain-bilinear-product.html).
+
+## See also
+
+- [The Tits–Kantor–Koecher Construction of a Spin Factor](the-tits-kantor-koecher-construction-of-a-spin-factor.html). The Kantor–Koecher Lie algebra of the Jordan half: $\mathfrak g(H_2(\mathbb C))\cong\mathfrak{so}(4,2)\cong\mathfrak{su}(2,2)$ and $\mathfrak g(M_2(\mathbb C)^{+}) = \mathfrak{sl}(4,\mathbb C)$, which answers the first open question above.

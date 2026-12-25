@@ -7,81 +7,81 @@ The structure theory of the companion article *Structure of Lie Algebras* decomp
 
 The classification is the central result of the theory. It reduces a question about Lie algebras to a finite combinatorial computation: a connected Dynkin diagram is a graph of a restricted shape, and the list of such graphs is short and can be derived by h. Once the root system is known, the algebra is reconstructed, and with it the representation theory is reconstructed.
 
-Throughout, $K$ is an algebraically closed field of characteristic zero, and $\mathrm{G}$ is a finite-dimensional semisimple Lie algebra over $K$; the classification is a statement over such a field, and real forms and forms over other fields are mentioned only at the end. Lie algebras are written in lowercase fraktur, so $\mathrm{G}$ is the algebra, $\mathrm{H}$ a Cartan subalgebra, $\mathrm{G}_\alpha$ a root space, and $\mathrm{Z}(\mathrm{G})$ the centre; the field is $K$, $\mathbb{R}$ is used for the ambient Euclidean space of a root system, and the Killing form is $\kappa$, as in *Structure of Lie Algebras*. No physics is invoked.
+Throughout, $K$ is an algebraically closed field of characteristic zero, and $\mathfrak{g}$ is a finite-dimensional semisimple Lie algebra over $K$; the classification is a statement over such a field, and real forms and forms over other fields are mentioned only at the end. Lie algebras are written in lowercase fraktur, so $\mathfrak{g}$ is the algebra, $\mathfrak h$ a Cartan subalgebra, $\mathfrak{g}_\alpha$ a root space, and $\mathfrak z(\mathfrak{g})$ the centre; the field is $K$, $\mathbb{R}$ is used for the ambient Euclidean space of a root system, and the Killing form is $\kappa$, as in *Structure of Lie Algebras*. No physics is invoked.
 
 ## Cartan Subalgebras
 
 ### Definition and Existence
 
-**Definition.** A **Cartan subalgebra** of a Lie algebra $\mathrm{G}$ is a subalgebra $\mathrm{H}$ that is nilpotent and equal to its own normaliser,
+**Definition.** A **Cartan subalgebra** of a Lie algebra $\mathfrak{g}$ is a subalgebra $\mathfrak h$ that is nilpotent and equal to its own normaliser,
 
 $$
-\mathrm{H} = N_{\mathrm{G}}(\mathrm{H}) = \{x \in \mathrm{G} : [x, \mathrm{H}] \subseteq \mathrm{H}\}.
+\mathfrak h = N_{\mathfrak{g}}(\mathfrak h) = \{x \in \mathfrak{g} : [x, \mathfrak h] \subseteq \mathfrak h\}.
 $$
 
-**Theorem.** Every finite-dimensional Lie algebra over a field of characteristic zero has a Cartan subalgebra, and for a semisimple $\mathrm{G}$ every Cartan subalgebra is abelian. Any two Cartan subalgebras of $\mathrm{G}$ have the same dimension, the **rank** of $\mathrm{G}$, and are conjugate under an automorphism of $\mathrm{G}$.
+**Theorem.** Every finite-dimensional Lie algebra over a field of characteristic zero has a Cartan subalgebra, and for a semisimple $\mathfrak{g}$ every Cartan subalgebra is abelian. Any two Cartan subalgebras of $\mathfrak{g}$ have the same dimension, the **rank** of $\mathfrak{g}$, and are conjugate under an automorphism of $\mathfrak{g}$.
 
-**Proof sketch.** Existence is obtained by taking a maximal nilpotent subalgebra or, more elementarily, as the generalised eigenspace of a suitably generic element for eigenvalue zero. For semisimple $\mathrm{G}$, a nilpotent subalgebra that equals its normaliser is abelian: if $\mathrm{H}$ is nilpotent and $x \in [\mathrm{H}, \mathrm{H}]$, then $\operatorname{ad}_x$ is nilpotent on $\mathrm{H}$, and the nondegeneracy of $\kappa$ on $\mathrm{H}$ forces $x = 0$. Conjugacy is Chevalley's theorem; it is the algebraic form of the statement that all maximal tori of the corresponding group are conjugate.
+**Proof sketch.** Existence is obtained by taking a maximal nilpotent subalgebra or, more elementarily, as the generalised eigenspace of a suitably generic element for eigenvalue zero. For semisimple $\mathfrak{g}$, a nilpotent subalgebra that equals its normaliser is abelian: if $\mathfrak h$ is nilpotent and $x \in [\mathfrak h, \mathfrak h]$, then $\operatorname{ad}_x$ is nilpotent on $\mathfrak h$, and the nondegeneracy of $\kappa$ on $\mathfrak h$ forces $x = 0$. Conjugacy is Chevalley's theorem; it is the algebraic form of the statement that all maximal tori of the corresponding group are conjugate.
 
-**Example.** In $\mathrm{SL}(n, K)$ the diagonal matrices of trace zero form a Cartan subalgebra $\mathrm{H}$ of dimension $n - 1$. The rank of $\mathrm{SL}(n)$ is therefore $n - 1$.
+**Example.** In $\mathrm{SL}(n, K)$ the diagonal matrices of trace zero form a Cartan subalgebra $\mathfrak h$ of dimension $n - 1$. The rank of $\mathrm{SL}(n)$ is therefore $n - 1$.
 
 **Example.** In $\mathrm{GL}(n, K)$ the diagonal matrices form a Cartan subalgebra, of dimension $n$; since $\mathrm{GL}(n)$ is reductive rather than semisimple, its Cartan subalgebra need not lie in the derived subalgebra.
 
 ### Conjugacy and the Rank
 
-The rank is an invariant of $\mathrm{G}$, written $r = \operatorname{rank}\mathrm{G} = \dim\mathrm{H}$. For the simple algebras the rank and the algebra are related through the root system, and the classification below shows that the root system determines the algebra, so no further invariants are needed.
+The rank is an invariant of $\mathfrak{g}$, written $r = \operatorname{rank}\mathfrak{g} = \dim\mathfrak h$. For the simple algebras the rank and the algebra are related through the root system, and the classification below shows that the root system determines the algebra, so no further invariants are needed.
 
 ## The Root Space Decomposition
 
 ### Weights and Root Spaces
 
-Let $\mathrm{G}$ be semisimple, $\mathrm{H}$ a Cartan subalgebra, and consider the action of the abelian algebra $\mathrm{H}$ on $\mathrm{G}$ by the adjoint map. Since the $\operatorname{ad}_h$ for $h \in \mathrm{H}$ commute and are simultaneously diagonalisable over the algebraically closed field $K$, the algebra decomposes into common eigenspaces.
+Let $\mathfrak{g}$ be semisimple, $\mathfrak h$ a Cartan subalgebra, and consider the action of the abelian algebra $\mathfrak h$ on $\mathfrak{g}$ by the adjoint map. Since the $\operatorname{ad}_h$ for $h \in \mathfrak h$ commute and are simultaneously diagonalisable over the algebraically closed field $K$, the algebra decomposes into common eigenspaces.
 
-**Definition.** For $\alpha \in \mathrm{H}^*$, the **root space** attached to $\alpha$ is
-
-$$
-\mathrm{G}_\alpha = \{x \in \mathrm{G} : [h, x] = \alpha(h)\, x \ \text{for all } h \in \mathrm{H}\}.
-$$
-
-Since $\mathrm{H}$ is abelian, $\mathrm{H} \subseteq \mathrm{G}_0$. A **root** of $\mathrm{G}$ with respect to $\mathrm{H}$ is a nonzero $\alpha \in \mathrm{H}^*$ with $\mathrm{G}_\alpha \neq 0$; the set of roots is written $\digamma_{\mathrm{rtsys}} \subseteq \mathrm{H}^*$. The **root space decomposition** is
+**Definition.** For $\alpha \in \mathfrak h^*$, the **root space** attached to $\alpha$ is
 
 $$
-\mathrm{G} = \mathrm{H} \oplus \bigoplus_{\alpha \in \Phi} \mathrm{G}_\alpha,
+\mathfrak{g}_\alpha = \{x \in \mathfrak{g} : [h, x] = \alpha(h)\, x \ \text{for all } h \in \mathfrak h\}.
 $$
 
-the sum of the zero eigenspace $\mathrm{G}_0 = \mathrm{H}$ and the nonzero eigenspaces.
+Since $\mathfrak h$ is abelian, $\mathfrak h \subseteq \mathfrak{g}_0$. A **root** of $\mathfrak{g}$ with respect to $\mathfrak h$ is a nonzero $\alpha \in \mathfrak h^*$ with $\mathfrak{g}_\alpha \neq 0$; the set of roots is written $\digamma_{\mathrm{rtsys}} \subseteq \mathfrak h^*$. The **root space decomposition** is
 
-**Theorem.** Let $\mathrm{G}$ be a semisimple Lie algebra over an algebraically closed field of characteristic zero, with Cartan subalgebra $\mathrm{H}$. Then:
+$$
+\mathfrak{g} = \mathfrak h \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha,
+$$
 
-**(a)** $\digamma_{\mathrm{rtsys}}$ is finite, $0 \notin \digamma_{\mathrm{rtsys}}$, and $\digamma_{\mathrm{rtsys}}$ spans $\mathrm{H}^*$;
+the sum of the zero eigenspace $\mathfrak{g}_0 = \mathfrak h$ and the nonzero eigenspaces.
 
-**(b)** $\dim_K \mathrm{G}_\alpha = 1$ and $\dim_K [\mathrm{G}_\alpha, \mathrm{G}_{-\alpha}] = 1$ for each $\alpha \in \digamma_{\mathrm{rtsys}}$;
+**Theorem.** Let $\mathfrak{g}$ be a semisimple Lie algebra over an algebraically closed field of characteristic zero, with Cartan subalgebra $\mathfrak h$. Then:
+
+**(a)** $\digamma_{\mathrm{rtsys}}$ is finite, $0 \notin \digamma_{\mathrm{rtsys}}$, and $\digamma_{\mathrm{rtsys}}$ spans $\mathfrak h^*$;
+
+**(b)** $\dim_K \mathfrak{g}_\alpha = 1$ and $\dim_K [\mathfrak{g}_\alpha, \mathfrak{g}_{-\alpha}] = 1$ for each $\alpha \in \digamma_{\mathrm{rtsys}}$;
 
 **(c)** $\alpha \in \digamma_{\mathrm{rtsys}}$ implies $-\alpha \in \digamma_{\mathrm{rtsys}}$, and no other multiple of $\alpha$ is a root;
 
-**(d)** $[\mathrm{G}_\alpha, \mathrm{G}_\beta] \subseteq \mathrm{G}_{\alpha + \beta}$ for all $\alpha, \beta$, with the convention $\mathrm{G}_\gamma = 0$ when $\gamma \notin \digamma_{\mathrm{rtsys}} \cup \{0\}$;
+**(d)** $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] \subseteq \mathfrak{g}_{\alpha + \beta}$ for all $\alpha, \beta$, with the convention $\mathfrak{g}_\gamma = 0$ when $\gamma \notin \digamma_{\mathrm{rtsys}} \cup \{0\}$;
 
-**(e)** $\kappa(\mathrm{G}_\alpha, \mathrm{G}_\beta) = 0$ unless $\alpha + \beta = 0$.
+**(e)** $\kappa(\mathfrak{g}_\alpha, \mathfrak{g}_\beta) = 0$ unless $\alpha + \beta = 0$.
 
-**Proof sketch.** Parts (c) and (d) are immediate from the definitions, and (e) follows from invariance of $\kappa$: for $x \in \mathrm{G}_\alpha$, $y \in \mathrm{G}_\beta$ and $h \in \mathrm{H}$ one has $\alpha(h)\kappa(x, y) = \kappa([h, x], y) = -\kappa(x, [h, y]) = -\beta(h)\kappa(x, y)$, so $(\alpha + \beta)(h)\kappa(x, y) = 0$ for all $h$, and since the roots span $\mathrm{H}^*$ this forces $\kappa(x, y) = 0$ unless $\alpha + \beta = 0$. Part (b) uses the representation theory of $\mathrm{SL}(2)$: the subalgebra generated by $\mathrm{G}_\alpha$ and $\mathrm{G}_{-\alpha}$ is isomorphic to $\mathrm{SL}(2, K)$, and the classification of its finite-dimensional modules over an algebraically closed field of characteristic zero forces both spaces to be one-dimensional. Part (a) then follows because $\mathrm{G}$ is finite-dimensional and $\digamma_{\mathrm{rtsys}}$ spans $\mathrm{H}^*$ (otherwise $\mathrm{H}$ would not act faithfully on the sum of the root spaces).
+**Proof sketch.** Parts (c) and (d) are immediate from the definitions, and (e) follows from invariance of $\kappa$: for $x \in \mathfrak{g}_\alpha$, $y \in \mathfrak{g}_\beta$ and $h \in \mathfrak h$ one has $\alpha(h)\kappa(x, y) = \kappa([h, x], y) = -\kappa(x, [h, y]) = -\beta(h)\kappa(x, y)$, so $(\alpha + \beta)(h)\kappa(x, y) = 0$ for all $h$, and since the roots span $\mathfrak h^*$ this forces $\kappa(x, y) = 0$ unless $\alpha + \beta = 0$. Part (b) uses the representation theory of $\mathrm{SL}(2)$: the subalgebra generated by $\mathfrak{g}_\alpha$ and $\mathfrak{g}_{-\alpha}$ is isomorphic to $\mathrm{SL}(2, K)$, and the classification of its finite-dimensional modules over an algebraically closed field of characteristic zero forces both spaces to be one-dimensional. Part (a) then follows because $\mathfrak{g}$ is finite-dimensional and $\digamma_{\mathrm{rtsys}}$ spans $\mathfrak h^*$ (otherwise $\mathfrak h$ would not act faithfully on the sum of the root spaces).
 
 ### The Root Lattice and the Inner Product
 
-The Killing form restricts to a nondegenerate symmetric form on $\mathrm{H}$, and by invariance it is preserved by the adjoint action. For each $\alpha \in \mathrm{H}^*$ there is a unique $t_\alpha \in \mathrm{H}$ with
+The Killing form restricts to a nondegenerate symmetric form on $\mathfrak h$, and by invariance it is preserved by the adjoint action. For each $\alpha \in \mathfrak h^*$ there is a unique $t_\alpha \in \mathfrak h$ with
 
 $$
-\kappa(t_\alpha, h) = \alpha(h) \qquad \text{for all } h \in \mathrm{H},
+\kappa(t_\alpha, h) = \alpha(h) \qquad \text{for all } h \in \mathfrak h,
 $$
 
-and one transports the form to $\mathrm{H}^*$ by
+and one transports the form to $\mathfrak h^*$ by
 
 $$
 (\alpha, \beta) = \kappa(t_\alpha, t_\beta).
 $$
 
-**Proposition.** The form $(\cdot, \cdot)$ on $\mathrm{H}^*$ is symmetric and nondegenerate, and its restriction to the real span of the roots $\mathrm{H}_{\mathbb{R}}^* = \operatorname{span}_{\mathbb{R}}\digamma_{\mathrm{rtsys}}$ is positive definite. Hence $\digamma_{\mathrm{rtsys}}$ is a finite configuration of vectors in a Euclidean space.
+**Proposition.** The form $(\cdot, \cdot)$ on $\mathfrak h^*$ is symmetric and nondegenerate, and its restriction to the real span of the roots $\mathfrak h_{\mathbb{R}}^* = \operatorname{span}_{\mathbb{R}}\digamma_{\mathrm{rtsys}}$ is positive definite. Hence $\digamma_{\mathrm{rtsys}}$ is a finite configuration of vectors in a Euclidean space.
 
-**Proof.** Symmetry and nondegeneracy are inherited from $\kappa$. That the real span is positive definite and that $(\alpha, \beta) \in \mathbb{Q}$ for roots is the content of the same $\mathrm{SL}(2)$-computation that gives (b) above: the subalgebra generated by $\mathrm{G}_\alpha$ and $\mathrm{G}_{-\alpha}$ has the bracket relations of $\mathrm{SL}(2)$ with $\alpha(h_\alpha) \in \mathbb{Q}$ and $(\alpha, \alpha) > 0$, and the form on the sum of the root lines is positive definite.
+**Proof.** Symmetry and nondegeneracy are inherited from $\kappa$. That the real span is positive definite and that $(\alpha, \beta) \in \mathbb{Q}$ for roots is the content of the same $\mathrm{SL}(2)$-computation that gives (b) above: the subalgebra generated by $\mathfrak{g}_\alpha$ and $\mathfrak{g}_{-\alpha}$ has the bracket relations of $\mathrm{SL}(2)$ with $\alpha(h_\alpha) \in \mathbb{Q}$ and $(\alpha, \alpha) > 0$, and the form on the sum of the root lines is positive definite.
 
 ## Root Systems
 
@@ -105,9 +105,9 @@ permutes $\digamma_{\mathrm{rtsys}}$;
 
 A root system is **reduced** if for each $\alpha \in \digamma_{\mathrm{rtsys}}$ the only roots proportional to $\alpha$ are $\pm \alpha$, and **irreducible** if $\digamma_{\mathrm{rtsys}}$ cannot be partitioned into two nonempty orthogonal subsets.
 
-**Theorem.** The set $\digamma_{\mathrm{rtsys}}$ of roots of a semisimple Lie algebra with respect to a Cartan subalgebra is a reduced root system in the Euclidean space $\mathrm{H}_{\mathbb{R}}^*$.
+**Theorem.** The set $\digamma_{\mathrm{rtsys}}$ of roots of a semisimple Lie algebra with respect to a Cartan subalgebra is a reduced root system in the Euclidean space $\mathfrak h_{\mathbb{R}}^*$.
 
-**Proof.** Axiom (a) is part (a) of the root space decomposition theorem and the positive definiteness above. Axiom (b) is proved by exhibiting $s_\alpha$ as the reflection induced by the $\mathrm{SL}(2)$-subalgebra generated by $\mathrm{G}_{\pm\alpha}$: the automorphism $\exp(\operatorname{ad}_x)\exp(-\operatorname{ad}_y)\exp(\operatorname{ad}_x)$ for suitable $x, y$ acts on $\mathrm{H}^*$ by $s_\alpha$. Axiom (c) follows because the eigenvalues of $\operatorname{ad}_{h_\alpha}$ on $\mathrm{G}_\beta$ are integers, the representation being the restriction of a finite-dimensional $\mathrm{SL}(2)$-module. Reducedness is part (c) of the decomposition theorem.
+**Proof.** Axiom (a) is part (a) of the root space decomposition theorem and the positive definiteness above. Axiom (b) is proved by exhibiting $s_\alpha$ as the reflection induced by the $\mathrm{SL}(2)$-subalgebra generated by $\mathfrak{g}_{\pm\alpha}$: the automorphism $\exp(\operatorname{ad}_x)\exp(-\operatorname{ad}_y)\exp(\operatorname{ad}_x)$ for suitable $x, y$ acts on $\mathfrak h^*$ by $s_\alpha$. Axiom (c) follows because the eigenvalues of $\operatorname{ad}_{h_\alpha}$ on $\mathfrak{g}_\beta$ are integers, the representation being the restriction of a finite-dimensional $\mathrm{SL}(2)$-module. Reducedness is part (c) of the decomposition theorem.
 
 ### The Weyl Group
 
@@ -143,7 +143,7 @@ takes one of the values $0, 1, 2, 3$, where $\theta$ is the angle between $\alph
 
 **Definition.** Choose $t \in E$ with $(\alpha, t) \neq 0$ for every $\alpha \in \digamma_{\mathrm{rtsys}}$, and call a root $\alpha$ **positive** if $(\alpha, t) > 0$; write $\digamma_{\mathrm{rtsys}}^+$ for the positive roots and $\digamma_{\mathrm{rtsys}}^- = -\digamma_{\mathrm{rtsys}}^+$. The **simple roots** are the positive roots that cannot be written as a sum of two positive roots; their set is written $\Sigma = \{\alpha_1, \ldots, \alpha_r\}$.
 
-**Theorem.** The simple roots form a basis of $E$; every positive root is a nonnegative integer combination of simple roots, and every root is an integer combination with coefficients all of the same sign (or zero). The number of simple roots is $r = \dim\mathrm{H}$, the rank of $\mathrm{G}$, and $|\digamma_{\mathrm{rtsys}}^+| = \tfrac{1}{2}|\digamma_{\mathrm{rtsys}}|$.
+**Theorem.** The simple roots form a basis of $E$; every positive root is a nonnegative integer combination of simple roots, and every root is an integer combination with coefficients all of the same sign (or zero). The number of simple roots is $r = \dim\mathfrak h$, the rank of $\mathfrak{g}$, and $|\digamma_{\mathrm{rtsys}}^+| = \tfrac{1}{2}|\digamma_{\mathrm{rtsys}}|$.
 
 **Proof.** That $\Sigma$ is linearly independent and generates the root lattice is standard; the sign-coherent expression is obtained by induction on the height $(\alpha, t)$. The last statement follows because $\digamma_{\mathrm{rtsys}}^- = -\digamma_{\mathrm{rtsys}}^+$.
 
@@ -199,7 +199,7 @@ with the low-rank coincidences $B_2 = C_2$, $A_3 = D_3$, and $A_1 = B_1 = C_1$ r
 
 The four infinite families are realised by the classical matrix algebras, whose root systems are most conveniently written down using the standard orthonormal basis $e_1, \ldots, e_m$ of $\mathbb{R}^m$.
 
-| Type | Algebra | Root system $\digamma_{\mathrm{rtsys}}$ | Rank | $\dim\mathrm{G} = r + \vert\digamma_{\mathrm{rtsys}}\vert$ | Weyl group |
+| Type | Algebra | Root system $\digamma_{\mathrm{rtsys}}$ | Rank | $\dim\mathfrak{g} = r + \vert\digamma_{\mathrm{rtsys}}\vert$ | Weyl group |
 |---|---|---|---|---|---|
 | $A_n$ | $\mathrm{SL}(n+1, K)$ | $\pm(e_i - e_j)$, $1 \leq i < j \leq n+1$ | $n$ | $n(n+2)$ | $S_{n+1}$ |
 | $B_n$ | $\mathrm{SO}(2n+1, K)$ | $\pm e_i$, $\pm e_i \pm e_j$ | $n$ | $n(2n+1)$ | $(\mathbb{Z}/2)^n \rtimes S_n$ |
@@ -220,7 +220,7 @@ $$
 
 The five exceptional diagrams carry the following data.
 
-| Type | Rank | Number of roots | $\dim\mathrm{G}$ | $\det$ of Cartan matrix |
+| Type | Rank | Number of roots | $\dim\mathfrak{g}$ | $\det$ of Cartan matrix |
 |---|---|---|---|---|
 | $G_2$ | $2$ | $12$ | $14$ | $1$ |
 | $F_4$ | $4$ | $48$ | $52$ | $1$ |
@@ -234,13 +234,13 @@ The dimensions are $r + |\digamma_{\mathrm{rtsys}}|$ as for the classical types.
 
 ### The Root System $A_2$
 
-Let $\mathrm{G} = \mathrm{SL}(3, K)$ with Cartan subalgebra $\mathrm{H}$ the diagonal traceless matrices, described in the coordinates $h = \operatorname{diag}(a_1, a_2, a_3)$ with $a_1 + a_2 + a_3 = 0$. The roots are
+Let $\mathfrak{g} = \mathrm{SL}(3, K)$ with Cartan subalgebra $\mathfrak h$ the diagonal traceless matrices, described in the coordinates $h = \operatorname{diag}(a_1, a_2, a_3)$ with $a_1 + a_2 + a_3 = 0$. The roots are
 
 $$
 \digamma_{\mathrm{rtsys}} = \{ \pm(e_1 - e_2), \pm(e_1 - e_3), \pm(e_2 - e_3) \},
 $$
 
-where $e_i(h) = a_i$; they lie in the plane $\sum_i e_i = 0$, and there are six of them. The root spaces are the lines spanned by the matrix units, $\mathrm{G}_{e_i - e_j} = \langle E_{ij}\rangle$. Choosing $t$ so that $e_1 - e_2$ and $e_2 - e_3$ are positive gives the simple system
+where $e_i(h) = a_i$; they lie in the plane $\sum_i e_i = 0$, and there are six of them. The root spaces are the lines spanned by the matrix units, $\mathfrak{g}_{e_i - e_j} = \langle E_{ij}\rangle$. Choosing $t$ so that $e_1 - e_2$ and $e_2 - e_3$ are positive gives the simple system
 
 $$
 \alpha_1 = e_1 - e_2, \qquad \alpha_2 = e_2 - e_3, \qquad \alpha_1 + \alpha_2 = e_1 - e_3,
@@ -252,7 +252,7 @@ $$
 A = \begin{pmatrix} 2 & -1 \\ -1 & 2 \end{pmatrix},
 $$
 
-and Dynkin diagram $A_2$, the path with two nodes joined by a single edge. The Weyl group is $S_3$, of order $6$, generated by the reflections in the two simple roots; the algebra has dimension $\dim\mathrm{H} + |\digamma_{\mathrm{rtsys}}| = 2 + 6 = 8$, as expected for $\mathrm{SL}(3)$.
+and Dynkin diagram $A_2$, the path with two nodes joined by a single edge. The Weyl group is $S_3$, of order $6$, generated by the reflections in the two simple roots; the algebra has dimension $\dim\mathfrak h + |\digamma_{\mathrm{rtsys}}| = 2 + 6 = 8$, as expected for $\mathrm{SL}(3)$.
 
 ### The Root System $A_n$ in General
 
@@ -262,28 +262,28 @@ For $\mathrm{SL}(n+1, K)$ the Cartan subalgebra is the traceless diagonal matric
 
 ## Summary
 
-A semisimple Lie algebra $\mathrm{G}$ over an algebraically closed field of characteristic zero has a Cartan subalgebra $\mathrm{H}$, abelian, self-normalising, of dimension equal to the rank $r$ of $\mathrm{G}$, and unique up to conjugacy. The adjoint action of $\mathrm{H}$ gives the root space decomposition
+A semisimple Lie algebra $\mathfrak{g}$ over an algebraically closed field of characteristic zero has a Cartan subalgebra $\mathfrak h$, abelian, self-normalising, of dimension equal to the rank $r$ of $\mathfrak{g}$, and unique up to conjugacy. The adjoint action of $\mathfrak h$ gives the root space decomposition
 
 $$
-\boxed{\;\mathrm{G} = \mathrm{H} \oplus \bigoplus_{\alpha \in \Phi} \mathrm{G}_\alpha\;},
+\boxed{\;\mathfrak{g} = \mathfrak h \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha\;},
 $$
 
-with each root space one-dimensional, $[\mathrm{G}_\alpha, \mathrm{G}_\beta] \subseteq \mathrm{G}_{\alpha+\beta}$, and $-\alpha \in \digamma_{\mathrm{rtsys}}$ whenever $\alpha \in \digamma_{\mathrm{rtsys}}$. Transporting the Killing form to $\mathrm{H}^*$ makes $\digamma_{\mathrm{rtsys}}$ a reduced root system in a Euclidean space: finite, spanning, stable under the reflections $s_\alpha$, with integrality of $2(\beta,\alpha)/(\alpha,\alpha)$.
+with each root space one-dimensional, $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] \subseteq \mathfrak{g}_{\alpha+\beta}$, and $-\alpha \in \digamma_{\mathrm{rtsys}}$ whenever $\alpha \in \digamma_{\mathrm{rtsys}}$. Transporting the Killing form to $\mathfrak h^*$ makes $\digamma_{\mathrm{rtsys}}$ a reduced root system in a Euclidean space: finite, spanning, stable under the reflections $s_\alpha$, with integrality of $2(\beta,\alpha)/(\alpha,\alpha)$.
 
-Choosing a positive system gives the simple roots, a basis of $\mathrm{H}^*$ with the Cartan matrix $a_{ij} = 2(\alpha_i,\alpha_j)/(\alpha_i,\alpha_i)$, symmetrisable and positive definite, whose Dynkin diagram encodes the system. The connected Dynkin diagrams are $A_n$, $B_n$, $C_n$, $D_n$, $E_6$, $E_7$, $E_8$, $F_4$, $G_2$, by the theorem of Killing and Cartan, and this list is in bijection with the simple Lie algebras over the algebraic closure and with the irreducible reduced root systems. The classical types are realised by $\mathrm{SL}(n+1)$, $\mathrm{SO}(2n+1)$, $\mathrm{Sp}(2n)$ and $\mathrm{SO}(2n)$, with the dimensions and Weyl groups of the tables; the root system, the Cartan matrix and the Dynkin diagram determine the algebra.
+Choosing a positive system gives the simple roots, a basis of $\mathfrak h^*$ with the Cartan matrix $a_{ij} = 2(\alpha_i,\alpha_j)/(\alpha_i,\alpha_i)$, symmetrisable and positive definite, whose Dynkin diagram encodes the system. The connected Dynkin diagrams are $A_n$, $B_n$, $C_n$, $D_n$, $E_6$, $E_7$, $E_8$, $F_4$, $G_2$, by the theorem of Killing and Cartan, and this list is in bijection with the simple Lie algebras over the algebraic closure and with the irreducible reduced root systems. The classical types are realised by $\mathrm{SL}(n+1)$, $\mathrm{SO}(2n+1)$, $\mathrm{Sp}(2n)$ and $\mathrm{SO}(2n)$, with the dimensions and Weyl groups of the tables; the root system, the Cartan matrix and the Dynkin diagram determine the algebra.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $K$ | Algebraically closed field of characteristic zero |
-| $\mathrm{G}$ | Finite-dimensional semisimple Lie algebra over $K$ |
-| $\mathrm{H}$ | Cartan subalgebra; abelian, self-normalising, of dimension the rank $r$ |
-| $r = \operatorname{rank}\mathrm{G}$ | $\dim\mathrm{H}$ |
-| $\mathrm{G}_\alpha$ | Root space $\{x : [h,x] = \alpha(h)x \ \forall h \in \mathrm{H}\}$ |
-| $\digamma_{\mathrm{rtsys}} \subseteq \mathrm{H}^*$ | Root system; $\mathrm{G} = \mathrm{H} \oplus \bigoplus_{\alpha \in \Phi}\mathrm{G}_\alpha$ |
-| $\kappa$ | Killing form; its transport to $\mathrm{H}^*$ is $(\cdot, \cdot)$ |
-| $(\cdot, \cdot)$ | Positive definite form on $\mathrm{H}^*$ making $\digamma_{\mathrm{rtsys}}$ a root system |
+| $\mathfrak{g}$ | Finite-dimensional semisimple Lie algebra over $K$ |
+| $\mathfrak h$ | Cartan subalgebra; abelian, self-normalising, of dimension the rank $r$ |
+| $r = \operatorname{rank}\mathfrak{g}$ | $\dim\mathfrak h$ |
+| $\mathfrak{g}_\alpha$ | Root space $\{x : [h,x] = \alpha(h)x \ \forall h \in \mathfrak h\}$ |
+| $\digamma_{\mathrm{rtsys}} \subseteq \mathfrak h^*$ | Root system; $\mathfrak{g} = \mathfrak h \oplus \bigoplus_{\alpha \in \Phi}\mathfrak{g}_\alpha$ |
+| $\kappa$ | Killing form; its transport to $\mathfrak h^*$ is $(\cdot, \cdot)$ |
+| $(\cdot, \cdot)$ | Positive definite form on $\mathfrak h^*$ making $\digamma_{\mathrm{rtsys}}$ a root system |
 | $s_\alpha(\beta) = \beta - \frac{2(\beta,\alpha)}{(\alpha,\alpha)}\alpha$ | Reflection in a root |
 | $\alpha^\vee = 2\alpha/(\alpha,\alpha)$ | Coroot |
 | $\langle \beta, \alpha^\vee \rangle = 2(\beta,\alpha)/(\alpha,\alpha)$ | Pairing, an integer for roots |

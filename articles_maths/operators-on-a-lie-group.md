@@ -3,9 +3,9 @@
 
 ## Introduction
 
-A Lie group $G$ is a smooth manifold as well as a group, so its operator layer is richer than that of a topological group: beside the translations and the automorphisms there are the **differential operators**, and among them the ones that commute with the translations. The left-invariant differential operators form an algebra isomorphic to the universal enveloping algebra $\mathrm{U}(\mathrm{G})$ of the Lie algebra, and the bi-invariant ones form its centre. On the other side the group carries a convolution product on its functions, and the two pictures meet in the statement that a left-invariant operator is a convolution by a distribution supported at the identity.
+A Lie group $G$ is a smooth manifold as well as a group, so its operator layer is richer than that of a topological group: beside the translations and the automorphisms there are the **differential operators**, and among them the ones that commute with the translations. The left-invariant differential operators form an algebra isomorphic to the universal enveloping algebra $\mathrm{U}(\mathfrak{g})$ of the Lie algebra, and the bi-invariant ones form its centre. On the other side the group carries a convolution product on its functions, and the two pictures meet in the statement that a left-invariant operator is a convolution by a distribution supported at the identity.
 
-This article fixes the operator layer of a Lie group: the smooth operators, the invariant differential operators and their identification with $\mathrm{U}(\mathrm{G})$, the bi-invariant operators and the Casimir operator as their first example, and the convolution algebra with the operators it defines. It is the first article of the `- Operator Theory` group of the category; the Casimir operator is *The Casimir Operator of a Lie Group*, the exponential map read as an operator is *The Exponential Map as an Operator*, and the action on functions is *The Regular Representation of a Lie Group*, all below in this group.
+This article fixes the operator layer of a Lie group: the smooth operators, the invariant differential operators and their identification with $\mathrm{U}(\mathfrak{g})$, the bi-invariant operators and the Casimir operator as their first example, and the convolution algebra with the operators it defines. It is the first article of the `- Operator Theory` group of the category; the Casimir operator is *The Casimir Operator of a Lie Group*, the exponential map read as an operator is *The Exponential Map as an Operator*, and the action on functions is *The Regular Representation of a Lie Group*, all below in this group.
 
 The article assumes the definition and the elementary structure of a Lie group from *Lie Groups*, the Lie algebra as the space of left-invariant vector fields with the commutator bracket from *The Lie Algebra and the Exponential Map*, the universal enveloping algebra and the Poincaré--Birkhoff--Witt theorem from *Universal Enveloping Algebras*, and the smooth structure of a manifold with its differential operators from *Smooth Manifolds and Differential Geometry* and *Differential Operators on a Manifold*. From the analysis of groups it assumes the convolution of continuous functions of compact support and the Haar integral of *Locally Compact Groups and Haar Measure*; the specific analysis of $L^1(G)$ and the Fourier theory are *The Convolution Algebra $L^1(G)$* and *Harmonic Analysis on Groups*, cited here and not used. No form, no norm and no distance is introduced beyond the differentiability the definitions require, and no geometry is made.
 
@@ -45,13 +45,13 @@ The letters $D_L$ record the side on which the invariance is imposed; the two-si
 
 ### The First-Order Operators
 
-**Definition.** For $X \in \mathrm{G}$ the **left-invariant vector field** determined by $X$ is the operator on $C^\infty(G)$
+**Definition.** For $X \in \mathfrak{g}$ the **left-invariant vector field** determined by $X$ is the operator on $C^\infty(G)$
 
 $$
 X_{\mathrm{lift}} f = \frac{d}{dt}\Big|_{t=0} f(\exp(-tX)\,x) .
 $$
 
-It is the derivation of $C^\infty(G)$ determined by the left-invariant field of *The Lie Algebra and the Exponential Map*, and the assignment $X \mapsto X_{\mathrm{lift}}$ is an injective $\mathbb{C}$-linear map $\mathrm{G} \to D_L(G)$ with
+It is the derivation of $C^\infty(G)$ determined by the left-invariant field of *The Lie Algebra and the Exponential Map*, and the assignment $X \mapsto X_{\mathrm{lift}}$ is an injective $\mathbb{C}$-linear map $\mathfrak{g} \to D_L(G)$ with
 
 $$
 [X_{\mathrm{lift}}, Y_{\mathrm{lift}}] = [X,Y]_{\mathrm{lift}} .
@@ -66,14 +66,14 @@ A **differential operator of order at most $k$** on $G$ is a $\mathbb{C}$-linear
 **Theorem (the universal enveloping algebra).** Evaluation at the identity gives an isomorphism of filtered $\mathbb{C}$-algebras
 
 $$
-\boxed{\;\mathrm{U}(\mathrm{G}) \ \xrightarrow{\ \sim\ }\ D_L(G), \qquad X_1 \cdots X_k \ \longmapsto\ X_{\mathrm{lift},1} \cdots X_{\mathrm{lift},k}\;} ,
+\boxed{\;\mathrm{U}(\mathfrak{g}) \ \xrightarrow{\ \sim\ }\ D_L(G), \qquad X_1 \cdots X_k \ \longmapsto\ X_{\mathrm{lift},1} \cdots X_{\mathrm{lift},k}\;} ,
 $$
 
-from the universal enveloping algebra of $\mathrm{G}$ onto the algebra of left-invariant differential operators on $G$. The inverse sends a left-invariant operator $D$ to its value at the identity, read as an element of $\mathrm{U}(\mathrm{G})$ by the Poincaré--Birkhoff--Witt identification.
+from the universal enveloping algebra of $\mathfrak{g}$ onto the algebra of left-invariant differential operators on $G$. The inverse sends a left-invariant operator $D$ to its value at the identity, read as an element of $\mathrm{U}(\mathfrak{g})$ by the Poincaré--Birkhoff--Witt identification.
 
-*Proof.* The assignment $X \mapsto X_{\mathrm{lift}}$ is a Lie algebra homomorphism $\mathrm{G} \to D(G)$ whose image consists of left-invariant operators, so by the universal property it extends to an algebra homomorphism $\mathrm{U}(\mathrm{G}) \to D_L(G)$. It is injective because the images of a PBW basis are independent operators: on the coordinate functions $x_1, \ldots, x_n$ of a chart at $e$, the monomials in the $X_{\mathrm{lift},i}$ have linearly independent symbols. It is surjective because a left-invariant differential operator is determined by its action at $e$, and that action is a polynomial in the derivations $X_{\mathrm{lift},i}$ of bounded degree, hence an element of $\mathrm{U}(\mathrm{G})$ by PBW.
+*Proof.* The assignment $X \mapsto X_{\mathrm{lift}}$ is a Lie algebra homomorphism $\mathfrak{g} \to D(G)$ whose image consists of left-invariant operators, so by the universal property it extends to an algebra homomorphism $\mathrm{U}(\mathfrak{g}) \to D_L(G)$. It is injective because the images of a PBW basis are independent operators: on the coordinate functions $x_1, \ldots, x_n$ of a chart at $e$, the monomials in the $X_{\mathrm{lift},i}$ have linearly independent symbols. It is surjective because a left-invariant differential operator is determined by its action at $e$, and that action is a polynomial in the derivations $X_{\mathrm{lift},i}$ of bounded degree, hence an element of $\mathrm{U}(\mathfrak{g})$ by PBW.
 
-**Corollary.** $D_L(G)$ is generated as an algebra by the first-order operators $X_{\mathrm{lift}}$, $X \in \mathrm{G}$, it is filtered by the order, and its associated graded algebra is the symmetric algebra $S(\mathrm{G})$; in particular $\mathrm{U}(\mathrm{G})$ and $D_L(G)$ are isomorphic.
+**Corollary.** $D_L(G)$ is generated as an algebra by the first-order operators $X_{\mathrm{lift}}$, $X \in \mathfrak{g}$, it is filtered by the order, and its associated graded algebra is the symmetric algebra $S(\mathfrak{g})$; in particular $\mathrm{U}(\mathfrak{g})$ and $D_L(G)$ are isomorphic.
 
 *Proof.* Generation and the filtration are the content of the theorem; the associated graded statement is the Poincaré--Birkhoff--Witt theorem.
 
@@ -81,29 +81,29 @@ from the universal enveloping algebra of $\mathrm{G}$ onto the algebra of left-i
 
 ### The Adjoint Action on the Enveloping Algebra
 
-**Definition.** For $g \in G$ the **adjoint action** on $\mathrm{U}(\mathrm{G})$ is the algebra automorphism
+**Definition.** For $g \in G$ the **adjoint action** on $\mathrm{U}(\mathfrak{g})$ is the algebra automorphism
 
 $$
-\operatorname{Ad}_g : \mathrm{U}(\mathrm{G}) \to \mathrm{U}(\mathrm{G}), \qquad \operatorname{Ad}_g(X_1 \cdots X_k) = \operatorname{Ad}_gX_1 \cdots \operatorname{Ad}_gX_k ,
+\operatorname{Ad}_g : \mathrm{U}(\mathfrak{g}) \to \mathrm{U}(\mathfrak{g}), \qquad \operatorname{Ad}_g(X_1 \cdots X_k) = \operatorname{Ad}_gX_1 \cdots \operatorname{Ad}_gX_k ,
 $$
 
-extending the adjoint representation of $G$ on $\mathrm{G}$; its derivative at $e$ is the derivation $\operatorname{ad}_X = [X, \cdot]$ extended to $\mathrm{U}(\mathrm{G})$.
+extending the adjoint representation of $G$ on $\mathfrak{g}$; its derivative at $e$ is the derivation $\operatorname{ad}_X = [X, \cdot]$ extended to $\mathrm{U}(\mathfrak{g})$.
 
-**Theorem (the centre is the bi-invariant algebra).** The algebra $D_L(G) \cap D_R(G)$ of bi-invariant differential operators is the centre $Z(\mathrm{U}(\mathrm{G}))$ of the universal enveloping algebra, under the isomorphism of the preceding section.
+**Theorem (the centre is the bi-invariant algebra).** The algebra $D_L(G) \cap D_R(G)$ of bi-invariant differential operators is the centre $Z(\mathrm{U}(\mathfrak{g}))$ of the universal enveloping algebra, under the isomorphism of the preceding section.
 
-*Proof.* A bi-invariant operator is left-invariant, hence of the form $u \in \mathrm{U}(\mathrm{G})$; the right invariance is equivalent to $\operatorname{Ad}_g u = u$ for all $g$, and since $\operatorname{Ad}_g$ is the exponential of $\operatorname{ad}$, to $\operatorname{ad}_Y u = 0$ for all $Y \in \mathrm{G}$, that is to the centrality of $u$.
+*Proof.* A bi-invariant operator is left-invariant, hence of the form $u \in \mathrm{U}(\mathfrak{g})$; the right invariance is equivalent to $\operatorname{Ad}_g u = u$ for all $g$, and since $\operatorname{Ad}_g$ is the exponential of $\operatorname{ad}$, to $\operatorname{ad}_Y u = 0$ for all $Y \in \mathfrak{g}$, that is to the centrality of $u$.
 
 ### The Casimir Operator
 
-**Definition.** Let $\mathrm{G}$ be finite-dimensional and semisimple with Killing form $B$, and let $(X_i)$ be a basis of $\mathrm{G}$ with dual basis $(\check X_i)$ defined by $B(X_i, \check X_j) = \delta_{ij}$. The **Casimir element** is
+**Definition.** Let $\mathfrak{g}$ be finite-dimensional and semisimple with Killing form $B$, and let $(X_i)$ be a basis of $\mathfrak{g}$ with dual basis $(\check X_i)$ defined by $B(X_i, \check X_j) = \delta_{ij}$. The **Casimir element** is
 
 $$
-\Omega = \sum_i X_i \check X_i \ \in\ Z(\mathrm{U}(\mathrm{G})),
+\Omega = \sum_i X_i \check X_i \ \in\ Z(\mathrm{U}(\mathfrak{g})),
 $$
 
 and the **Casimir operator** of $G$ is the bi-invariant differential operator it defines.
 
-**Theorem.** The Casimir element is independent of the basis, it lies in the centre $Z(\mathrm{U}(\mathrm{G}))$, and in an irreducible representation of $G$ it acts as a scalar. Its definition, its eigenvalues and its role in the representation theory are *The Casimir Operator of a Lie Group*, below in this group.
+**Theorem.** The Casimir element is independent of the basis, it lies in the centre $Z(\mathrm{U}(\mathfrak{g}))$, and in an irreducible representation of $G$ it acts as a scalar. Its definition, its eigenvalues and its role in the representation theory are *The Casimir Operator of a Lie Group*, below in this group.
 
 *Proof.* A change of basis replaces the pair of dual bases by a contragredient pair, and the sum is invariant; centrality is the invariance of the form under the adjoint action, $B(\operatorname{ad}_Z X, Y) + B(X, \operatorname{ad}_Z Y) = 0$; the scalar statement is Schur's lemma, developed in the companion article.
 
@@ -149,15 +149,15 @@ $$
 \langle u * v, f\rangle = \langle u \otimes v, (x,y) \mapsto f(xy)\rangle .
 $$
 
-**Theorem (the operators are the distributions).** The algebra $\mathcal{D}_e(G)$ of distributions supported at the identity is isomorphic to $\mathrm{U}(\mathrm{G})$, and a left-invariant operator $D$ is the convolution by the distribution $u \in \mathcal{D}_e(G)$ that corresponds to it,
+**Theorem (the operators are the distributions).** The algebra $\mathcal{D}_e(G)$ of distributions supported at the identity is isomorphic to $\mathrm{U}(\mathfrak{g})$, and a left-invariant operator $D$ is the convolution by the distribution $u \in \mathcal{D}_e(G)$ that corresponds to it,
 
 $$
 \boxed{\;D f = u * f \qquad (f \in C_c^\infty(G))\;} .
 $$
 
-*Proof.* Evaluation at $e$ is a bijection from the distributions supported at $e$ onto the formal polynomials in the coordinate derivations at $e$, that is onto $\mathrm{U}(\mathrm{G})$; convolution of two such distributions is composition of the corresponding operators, because the two-sided action of $G$ on itself makes the convolution reproduce the higher derivatives. Composing with the isomorphism of the first theorem identifies the distributions with the left-invariant operators, and the identity $Df = u * f$ on test functions extends to $C^\infty(G)$.
+*Proof.* Evaluation at $e$ is a bijection from the distributions supported at $e$ onto the formal polynomials in the coordinate derivations at $e$, that is onto $\mathrm{U}(\mathfrak{g})$; convolution of two such distributions is composition of the corresponding operators, because the two-sided action of $G$ on itself makes the convolution reproduce the higher derivatives. Composing with the isomorphism of the first theorem identifies the distributions with the left-invariant operators, and the identity $Df = u * f$ on test functions extends to $C^\infty(G)$.
 
-**Corollary.** The convolution algebra $C_c^\infty(G)$ is represented on $C^\infty(G)$ by the operators $\lambda(f)$, and the map $u \mapsto (f \mapsto u * f)$ is an algebra isomorphism from $\mathrm{U}(\mathrm{G})$ onto the left-invariant operators.
+**Corollary.** The convolution algebra $C_c^\infty(G)$ is represented on $C^\infty(G)$ by the operators $\lambda(f)$, and the map $u \mapsto (f \mapsto u * f)$ is an algebra isomorphism from $\mathrm{U}(\mathfrak{g})$ onto the left-invariant operators.
 
 ## The Examples
 
@@ -175,24 +175,24 @@ Let $G$ be a compact connected Lie group, such as $SU(2)$ or $SO(3)$. The bi-inv
 
 ## Summary
 
-A Lie group carries the monoid of its smooth self-maps, whose units are the diffeomorphisms, and it acts on its smooth functions by the translations $L_g$, $R_g$ and the inversion. A differential operator is left-invariant when it commutes with every $L_g$ and right-invariant when it commutes with every $R_g$; the left-invariant ones form an algebra isomorphic to the universal enveloping algebra $\mathrm{U}(\mathrm{G})$ by evaluation at the identity, with the correspondence $X \mapsto X_{\mathrm{lift}}$ on the first order and the Poincaré--Birkhoff--Witt monomials giving independent operators. The bi-invariant operators are exactly the centre $Z(\mathrm{U}(\mathrm{G}))$, and the first member of that centre is the Casimir element of a semisimple algebra, which acts as a scalar on each irreducible representation. On the group side the Haar integral makes $C_c^\infty(G)$ an associative algebra under convolution, and convolution by a function is a smoothing operator commuting with the left translations, so the assignment $f \mapsto \lambda(f)$ is a representation of the convolution algebra. The distributions supported at the identity form the same algebra of operators, and they are the same object as the left-invariant differential operators: a left-invariant operator is the convolution by a distribution supported at $e$, and the algebra of these distributions is $\mathrm{U}(\mathrm{G})$.
+A Lie group carries the monoid of its smooth self-maps, whose units are the diffeomorphisms, and it acts on its smooth functions by the translations $L_g$, $R_g$ and the inversion. A differential operator is left-invariant when it commutes with every $L_g$ and right-invariant when it commutes with every $R_g$; the left-invariant ones form an algebra isomorphic to the universal enveloping algebra $\mathrm{U}(\mathfrak{g})$ by evaluation at the identity, with the correspondence $X \mapsto X_{\mathrm{lift}}$ on the first order and the Poincaré--Birkhoff--Witt monomials giving independent operators. The bi-invariant operators are exactly the centre $Z(\mathrm{U}(\mathfrak{g}))$, and the first member of that centre is the Casimir element of a semisimple algebra, which acts as a scalar on each irreducible representation. On the group side the Haar integral makes $C_c^\infty(G)$ an associative algebra under convolution, and convolution by a function is a smoothing operator commuting with the left translations, so the assignment $f \mapsto \lambda(f)$ is a representation of the convolution algebra. The distributions supported at the identity form the same algebra of operators, and they are the same object as the left-invariant differential operators: a left-invariant operator is the convolution by a distribution supported at $e$, and the algebra of these distributions is $\mathrm{U}(\mathfrak{g})$.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $G$, $e$, $\mathrm{G} = \operatorname{Lie}(G)$ | a Lie group, its identity and its Lie algebra |
+| $G$, $e$, $\mathfrak{g} = \operatorname{Lie}(G)$ | a Lie group, its identity and its Lie algebra |
 | $\operatorname{Diff}(G)$ | the group of diffeomorphisms of $G$ |
 | $L_g$, $R_g$, $\digamma_{\mathrm{tsd},g} = L_gR_{g^{-1}}$ | left translation, right translation and inner automorphism |
 | $C^\infty(G)$ | the algebra of smooth functions, with the action $L_gf(x) = f(g^{-1}x)$ |
 | $D_L(G)$, $D_R(G)$ | the left- and right-invariant operators |
 | $X_{\mathrm{lift}}$ | the left-invariant vector field determined by $X$ |
-| $\mathrm{U}(\mathrm{G}) \cong D_L(G)$ | the isomorphism of the enveloping algebra with the left-invariant operators |
-| $Z(\mathrm{U}(\mathrm{G})) = D_L(G) \cap D_R(G)$ | the centre, the bi-invariant operators |
+| $\mathrm{U}(\mathfrak{g}) \cong D_L(G)$ | the isomorphism of the enveloping algebra with the left-invariant operators |
+| $Z(\mathrm{U}(\mathfrak{g})) = D_L(G) \cap D_R(G)$ | the centre, the bi-invariant operators |
 | $\Omega = \sum_i X_i \check X_i$ | the Casimir element of a semisimple algebra |
 | $(f*h)(x) = \int_G f(y)h(y^{-1}x)\,dy$ | the convolution of functions |
 | $\lambda(f)h = f*h$ | the convolution operator |
-| $\mathcal{D}_e(G) \cong \mathrm{U}(\mathrm{G})$ | the distributions supported at the identity |
+| $\mathcal{D}_e(G) \cong \mathrm{U}(\mathfrak{g})$ | the distributions supported at the identity |
 
 ## Further Reading
 

@@ -252,9 +252,9 @@ On the slice the four maps act by the sign patterns $(+,+)$, $(+,-)$, $(-,+)$, $
 
 The scalar part of a material element is $ip_0$, purely imaginary (its trace is $2ip_0$), and the quaternionic norm is $-p_0^{2}+\lvert\vec p\rvert^{2}$, real. The imaginary trace is the additive ledger; the real norm is the multiplicative one. The identity $N=(\mathrm{Sc}\,\tilde P_\Phi)^{2}+\lvert\vec p\rvert^{2}$ says the vector square is the excess of the norm over the square of the scalar part, and its sign says the excess is non-negative. Energy and invariant are not two readings of one number: one is additive and imaginary, the other multiplicative and real.
 
-### I.15.aa — The Slice Is a Lie Algebra, Not a Subalgebra
+### I.15.aa — The Slice Is a Lie Algebra, Not an Associative Subalgebra
 
-The product of two material elements has a Hermitian symmetric part and an anti-Hermitian commutator part, $[\,\tilde P_\Phi,\tilde P'_\Phi\,]=2\vec p\times\vec q$. So the slice is not closed under the product but is closed under the commutator, with derived algebra the real vector triple. The reading is the adjoint action: the infinitesimal generators of the frame changes of a four-momentum are the vector cross products, and the energy line is central. This is why the algebra of rotations appears on the material slice without being put in by hand.
+The product of two material elements has a Hermitian symmetric part and an anti-Hermitian commutator part, $[\,\tilde P_\Phi,\tilde P'_\Phi\,]=2\vec p\times\vec q$. So the slice is closed under the commutator — it is a Lie subalgebra of $(\mathbb B,[\ ,\ ])$, with derived algebra the real vector triple — but it is not an associative subalgebra and, since its symmetrised product lands in $\mathbb B_\Psi$, not a Jordan subalgebra either. The reading is the adjoint action: the infinitesimal generators of the frame changes of a four-momentum are the vector cross products, and the energy line is central. This is why the algebra of rotations appears on the material slice without being put in by hand.
 
 ### I.15.ab — No Material Idempotent and No Material Nilpotent
 

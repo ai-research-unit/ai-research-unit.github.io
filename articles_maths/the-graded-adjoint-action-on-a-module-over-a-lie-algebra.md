@@ -13,7 +13,7 @@ The article assumes the graded module, the parity operator, the sign rule and th
 
 ### The Setting
 
-**Definition.** Let $\mathrm{G}$ be a graded Lie algebra with the grade involution $\alpha$ and let $M = M^{+}\oplus M^{-}$ be a graded module over $\mathrm{G}$ with the parity operator $\beta$ equal to $\pm\mathrm{id}$ on the two pieces. Let $(\cdot,\cdot)$ be a Hermitian form on $M$ that is **graded**, $(M^{\epsilon},M^{\delta}) = 0$ for $\epsilon\neq\delta$, and **invariant** under the action, $(x\cdot m,n) + (m,x\cdot n) = 0$ for all homogeneous $x$ and all $m,n$.
+**Definition.** Let $\mathfrak{g}$ be a graded Lie algebra with the grade involution $\alpha$ and let $M = M^{+}\oplus M^{-}$ be a graded module over $\mathfrak{g}$ with the parity operator $\beta$ equal to $\pm\mathrm{id}$ on the two pieces. Let $(\cdot,\cdot)$ be a Hermitian form on $M$ that is **graded**, $(M^{\epsilon},M^{\delta}) = 0$ for $\epsilon\neq\delta$, and **invariant** under the action, $(x\cdot m,n) + (m,x\cdot n) = 0$ for all homogeneous $x$ and all $m,n$.
 
 **Definition.** The **action operators** are the endomorphisms $\rho(x)$ with $\rho(x)m = x\cdot m$, and the **graded action operators** are the composites
 
@@ -91,9 +91,9 @@ $$
 \bigl(\rho^{\alpha}(u)\bigr)^{*} = (-1)^{\lvert u\rvert}\,\rho^{\alpha}(u^{\star})
 $$
 
-on homogeneous $u\in \mathrm{U}(\mathrm{G})$, where $u^{\star}$ is the star of the principal anti-automorphism; hence the graded action is a star-operation with the sign of the parity.
+on homogeneous $u\in \mathrm{U}(\mathfrak{g})$, where $u^{\star}$ is the star of the principal anti-automorphism; hence the graded action is a star-operation with the sign of the parity.
 
-*Proof.* The action extends to $\mathrm{U}(\mathrm{G})$ with the graded product; the adjoint of a product is the product of the adjoints in the reverse order with the sign rule of the parity, and the star of *The Involution on the Enveloping Algebra of a Lie Group* is the adjoint operation of the generators.
+*Proof.* The action extends to $\mathrm{U}(\mathfrak{g})$ with the graded product; the adjoint of a product is the product of the adjoints in the reverse order with the sign rule of the parity, and the star of *The Involution on the Enveloping Algebra of a Lie Group* is the adjoint operation of the generators.
 
 ## The Sign Rule and the Structure
 
@@ -119,7 +119,7 @@ and the form is invariant under the action exactly when the sign rule holds; the
 
 ### The Adjoint Module
 
-Let $M = \mathrm{G}$ be the adjoint module with the graded form and the parity operator $\beta = \alpha$; then the action operator is $\rho(x) = \operatorname{ad}_x = L_x$ and the graded action is $\rho^{\alpha}(x) = L_x\alpha = \ell^{\alpha}_x$, the signed left multiplication. The sign rule of the present article is then the parity dichotomy of *The Signed Adjoint of the Left Multiplication on a Lie Algebra*: anti-self-adjoint for the even elements and self-adjoint for the odd ones. The example shows that the module theory generalises the one-sided theory of the algebra.
+Let $M = \mathfrak{g}$ be the adjoint module with the graded form and the parity operator $\beta = \alpha$; then the action operator is $\rho(x) = \operatorname{ad}_x = L_x$ and the graded action is $\rho^{\alpha}(x) = L_x\alpha = \ell^{\alpha}_x$, the signed left multiplication. The sign rule of the present article is then the parity dichotomy of *The Signed Adjoint of the Left Multiplication on a Lie Algebra*: anti-self-adjoint for the even elements and self-adjoint for the odd ones. The example shows that the module theory generalises the one-sided theory of the algebra.
 
 ### The Exterior Algebra
 
@@ -131,7 +131,7 @@ Let $M$ be a Clifford module with the two graded halves $M^{\pm}$; the parity op
 
 ### The Trivial Grading
 
-If $\mathrm{G}$ is entirely even then the parity operator is the identity, the graded action is the action itself, and the sign rule gives the anti-self-adjointness of every generator; there is no self-adjoint case, and the graded theory reduces to the ungraded theory of *Unitary Representations and the Adjoint Operator*.
+If $\mathfrak{g}$ is entirely even then the parity operator is the identity, the graded action is the action itself, and the sign rule gives the anti-self-adjointness of every generator; there is no self-adjoint case, and the graded theory reduces to the ungraded theory of *Unitary Representations and the Adjoint Operator*.
 
 ## Summary
 

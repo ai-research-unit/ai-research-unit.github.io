@@ -10,10 +10,10 @@ The source is Cui-E Yu, Xin Liu, Hui Luo and Yang Zhang, "Reduced biquaternion t
 
 ## The Color Video Tensor
 
-Let $A_{\mathrm R},A_{\mathrm G},A_{\mathrm B}\in\mathbb{R}^{n_1\times n_2\times n_3}$ be the red, green and blue channels of a video with $n_1\times n_2$ pixels and $n_3$ frames. The **color video tensor** is
+Let $A_{\mathrm R},A_{\mathfrak g},A_{\mathrm B}\in\mathbb{R}^{n_1\times n_2\times n_3}$ be the red, green and blue channels of a video with $n_1\times n_2$ pixels and $n_3$ frames. The **color video tensor** is
 
 $$
-A_{\mathrm C}(m,n,t)=A_{\mathrm R}(m,n,t)i+A_{\mathrm G}(m,n,t)i\vec u_{\mathrm r}+A_{\mathrm B}(m,n,t)(-\vec u_{\mathrm r}).
+A_{\mathrm C}(m,n,t)=A_{\mathrm R}(m,n,t)i+A_{\mathfrak g}(m,n,t)i\vec u_{\mathrm r}+A_{\mathrm B}(m,n,t)(-\vec u_{\mathrm r}).
 $$
 
 The source writes the last term $A_{\mathrm B}k$ with $k=-\vec u_{\mathrm r}$; the basis element is the same. The frame index $t$ is kept apart from the basis symbol $-\vec u_{\mathrm r}$ here.
@@ -21,14 +21,14 @@ The source writes the last term $A_{\mathrm B}k$ with $k=-\vec u_{\mathrm r}$; t
 The frontal slice $A_{\mathrm C}(:,:,t)$ is the $t$-th frame, and each pixel is a pure reduced biquaternion with no real part. In the notation of the branch, $A_{\mathrm C}=A_0+A_1i+A_2i\vec u_{\mathrm r}+A_3(-\vec u_{\mathrm r})$ with
 
 $$
-A_0=0,\qquad A_1=A_{\mathrm R},\qquad A_2=A_{\mathrm G},\qquad A_3=A_{\mathrm B}.
+A_0=0,\qquad A_1=A_{\mathrm R},\qquad A_2=A_{\mathfrak g},\qquad A_3=A_{\mathrm B}.
 $$
 
 The two idempotent coordinates are therefore
 
 $$
-A_{(1)}=A_{\mathrm G}+i(A_{\mathrm R}+A_{\mathrm B}),\qquad
-A_{(2)}=-A_{\mathrm G}+i(A_{\mathrm R}-A_{\mathrm B}),
+A_{(1)}=A_{\mathfrak g}+i(A_{\mathrm R}+A_{\mathrm B}),\qquad
+A_{(2)}=-A_{\mathfrak g}+i(A_{\mathrm R}-A_{\mathrm B}),
 $$
 
 and the color channels are recovered by
@@ -36,7 +36,7 @@ and the color channels are recovered by
 $$
 \boxed{\;
 A_{\mathrm R}=\frac{A_{(1)}+A_{(2)}}{2i},\qquad
-A_{\mathrm G}=\operatorname{Re}\frac{A_{(1)}-A_{(2)}}{2},\qquad
+A_{\mathfrak g}=\operatorname{Re}\frac{A_{(1)}-A_{(2)}}{2},\qquad
 A_{\mathrm B}=\operatorname{Im}\frac{A_{(1)}-A_{(2)}}{2}
 \;}.
 $$
@@ -87,7 +87,7 @@ For $n_1=n_2=256$, $n_3=100$ and $k=20$, the two ratios are $6.39$ and $4.79$. T
 
 **The algorithm.**
 
-1. Encode the video as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$.
+1. Encode the video as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathfrak g}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$.
 2. Compute the t-SVD by the algorithm of *The Singular Value Decomposition of a Reduced Biquaternion Tensor*: transform the two idempotent coordinates, take the complex SVDs of the transform slices, assemble $U,S,V$, and invert the transform.
 3. Keep the first $k$ diagonal tubes and the corresponding columns.
 4. Reconstruct $A_{\mathrm C,k}$ and decode the three channels.
@@ -184,13 +184,13 @@ For the deblurring, the blur tensor was an invertible element with a cyclic shif
 
 ## Summary
 
-A color video is encoded as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$, one frame per frontal slice. The rank-$k$ truncation of its t-SVD compresses the video; the stored factors have $n_3k(n_1+n_2+1)$ reduced biquaternion entries, and the compression ratio is $n_1n_2/[k(n_1+n_2+1)]$ against the encoded tensor and $3n_1n_2/[4k(n_1+n_2+1)]$ against RGB. The reconstruction error is measured by the per-frame PSNR $10\log_{10}(3n_1n_2\lVert C\rVert_\infty^2/\langle C-C_k\rangle_*)$, averaged over the frames. Deblurring solves $H\ast X=B$: the inverse when $H$ is invertible, the pseudoinverse or a Tikhonov solution otherwise, all slicewise in the Fourier domain. The reduced biquaternion algorithms replace the quaternion SVD by two complex SVDs and the quaternion transform by two complex transforms; the asymptotic cost is the same and the constants are smaller. **The compression is optimal for the tubal rank, the deblurring is the tensor-equation solution, and the color video is one reduced biquaternion tensor.**
+A color video is encoded as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathfrak g}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$, one frame per frontal slice. The rank-$k$ truncation of its t-SVD compresses the video; the stored factors have $n_3k(n_1+n_2+1)$ reduced biquaternion entries, and the compression ratio is $n_1n_2/[k(n_1+n_2+1)]$ against the encoded tensor and $3n_1n_2/[4k(n_1+n_2+1)]$ against RGB. The reconstruction error is measured by the per-frame PSNR $10\log_{10}(3n_1n_2\lVert C\rVert_\infty^2/\langle C-C_k\rangle_*)$, averaged over the frames. Deblurring solves $H\ast X=B$: the inverse when $H$ is invertible, the pseudoinverse or a Tikhonov solution otherwise, all slicewise in the Fourier domain. The reduced biquaternion algorithms replace the quaternion SVD by two complex SVDs and the quaternion transform by two complex transforms; the asymptotic cost is the same and the constants are smaller. **The compression is optimal for the tubal rank, the deblurring is the tensor-equation solution, and the color video is one reduced biquaternion tensor.**
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathrm G}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$ | The color video tensor |
+| $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathfrak g}i\vec u_{\mathrm r}+A_{\mathrm B}(-\vec u_{\mathrm r})$ | The color video tensor |
 | $A_{\mathrm C,k}$ | The rank-$k$ reconstruction |
 | $U_k,S_k,V_k$ | The truncated t-SVD factors |
 | $\mathrm{PSNR}$ | The peak signal-to-noise ratio |

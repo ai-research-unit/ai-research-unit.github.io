@@ -190,7 +190,7 @@ j_{R,\imath} = \tilde U^{*}\partial/\partial R_{1,\imath}\,\tilde U ,
 j_{L,\imath} = \partial/\partial R_{1,\imath}\,\tilde U\,\tilde U^{*} .
 $$
 
-Each is a one-form valued in the Lie algebra $\mathrm{SU}(2)$, because differentiating $\tilde Q^{*}\tilde Q = e_t$ gives $\overline{\partial/\partial R_{1,\imath}\,\tilde Q}\,\tilde Q + \tilde Q^{*}\partial/\partial R_{1,\imath}\,\tilde Q=0$, so $j_{R,\imath}$ is anti-Hermitian and scalar-free. The Lagrangian is built from $j_{R,\imath}$,
+Each is a one-form valued in the Lie algebra $\mathfrak{su}(2)$, because differentiating $\tilde Q^{*}\tilde Q = e_t$ gives $\overline{\partial/\partial R_{1,\imath}\,\tilde Q}\,\tilde Q + \tilde Q^{*}\partial/\partial R_{1,\imath}\,\tilde Q=0$, so $j_{R,\imath}$ is anti-Hermitian and scalar-free. The Lagrangian is built from $j_{R,\imath}$,
 
 $$
 \mathcal{L}_2 = -\frac{f^2}{2}\,\mathrm{Sc}\!\left(\overline{j_{R,\imath}}\,j_{R,\imath}\right),

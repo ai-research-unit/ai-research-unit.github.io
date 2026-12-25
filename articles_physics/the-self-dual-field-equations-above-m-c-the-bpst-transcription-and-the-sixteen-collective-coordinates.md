@@ -59,7 +59,7 @@ A_{a,\imath}=\frac{2\eta_{a\imath\jmath}x_{\jmath}}{x^{2}+\rho^{2}}\quad\text{fo
 A_{a,\imath}=0\quad\text{otherwise}.
 $$
 
-This solves the $\mathrm{SU}(4)$ equation because the configuration lies in a subgroup. The commutators close inside the $\mathrm{SU}(2)$, the Bianchi identity holds in the subgroup, and the embedding's only effect is that the trace in the action is the $\mathrm{SU}(4)$ trace. So the solution is exact and its derivation is the subgroup's, which is the sense in which it is a transcription.
+This solves the $\mathrm{SU}(4)$ equation because the configuration lies in a subgroup. The commutators close inside the $\mathfrak{su}(2)$, the Bianchi identity holds in the subgroup, and the embedding's only effect is that the trace in the action is the $\mathrm{SU}(4)$ trace. So the solution is exact and its derivation is the subgroup's, which is the sense in which it is a transcription.
 
 The action's normalisation survives the embedding and the topological charge does too, because both are computed with the trace and the embedded configuration's trace is the $\mathrm{SU}(2)$ trace. So the bound is saturated in the fifteen by a configuration that lives in three of them.
 

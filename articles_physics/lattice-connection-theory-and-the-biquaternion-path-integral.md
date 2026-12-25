@@ -55,7 +55,7 @@ $$
 \qquad
 \mathbb{B}_{H}=\mathrm{span}_\mathbb{R}\{e_t,\vec e_x,\vec e_y,\vec e_z\},
 $$
-the set of unit real quaternions — the coefficients of $e_t,\vec e_x,\vec e_y,\vec e_z$ are real, so that $\bar Q=Q^{*}=Q^{-1}$ and the quaternion conjugate, the Hermitian conjugate and the inverse coincide; it is a three-sphere embedded in the algebra, and it is the group that exponentiates the compact factor $\mathrm{SU}(2)$ in the Hermitian-generator realization fixed above. The link is the lattice approximation to the parallel transporter,
+the set of unit real quaternions — the coefficients of $e_t,\vec e_x,\vec e_y,\vec e_z$ are real, so that $\bar Q=Q^{*}=Q^{-1}$ and the quaternion conjugate, the Hermitian conjugate and the inverse coincide; it is a three-sphere embedded in the algebra, and it is the group that exponentiates the compact factor $\mathfrak{su}(2)$ in the Hermitian-generator realization fixed above. The link is the lattice approximation to the parallel transporter,
 $$
 \tilde U_{\imath}(n)=\exp\!\big(ia\kappa\mathcal{A}_{\imath}(n)\big)
 =\sum_{n_{\mathrm{sum}}=0}^{\infty}\frac{1}{n_{\mathrm{sum}}!}\big(ia\kappa\mathcal{A}_{\imath}(n)\big)^{n_{\mathrm{sum}}} ,

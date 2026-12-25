@@ -68,7 +68,7 @@ and the companion computation gives the spins a pair of operators can carry: eac
 The diagonal is the Lorentz group, and this is the article's most useful sentence. The doubled complex algebra contains its diagonal, $X\mapsto(X,X)$, and that diagonal is $\mathfrak{sl}(2,\mathbb{C})$, whose group covers the proper orthochronous Lorentz group:
 
 $$
-\mathrm{SU}(2)\times\mathrm{SU}(2)=\text{compact form of the doubled algebra},
+\mathfrak{su}(2)\oplus\mathfrak{su}(2)=\text{compact form of the doubled algebra},
 \qquad
 \mathrm{SL}(2,\mathbb{C})=\text{its diagonal}.
 $$
@@ -207,7 +207,7 @@ The lesson of the table. The group is not an unused object. Three of the four ro
 
 ## What the Group Costs
 
-The claim, in one line. The algebra's alphabet is $\mathrm{SU}(2)$ and a circle, and a factor that is a copy of the alphabet costs nothing.
+The claim, in one line. The algebra's alphabet is $\mathfrak{su}(2)$ and a circle $\mathfrak u(1)$, and a factor that is a copy of the alphabet costs nothing.
 
 **The ledger.**
 

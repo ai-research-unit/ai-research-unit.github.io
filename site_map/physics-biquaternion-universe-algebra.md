@@ -53,6 +53,10 @@
 
 <a href="../articles_physics/the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>
 
+#### The Jordan Triple Product and Tripotents
+
+<a href="../articles_physics/the-jordan-triple-product-and-tripotents-in-biquaternionic-form.html">The Jordan Triple Product and Tripotents in Biquaternionic Form</a>
+
 #### The Biquaternion Spectral Theory
 
 <a href="../articles_physics/the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>

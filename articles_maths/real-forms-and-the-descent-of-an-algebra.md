@@ -122,3 +122,7 @@ The **complexification** $A_{\mathbb{C}} = A\otimes_{\mathbb{R}}\mathbb{C}$ of a
 - Nicolas Bourbaki, *Algebra II* (Springer, 2003), for the scalar extension, the semilinear maps and the Galois descent.
 - Jean-Pierre Serre, *Galois Cohomology* (Springer, 1997), for the classification of the real forms by the Galois cohomology of the conjugation.
 - Serge Lang, *Algebra* (Springer, revised third edition, 2002), for the matrix algebras over a field, the central simple algebras and the real forms.
+
+## See also
+
+- [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html). The same descent in the Jordan category: conjugate-linear Jordan involutions, the nonabelian $H^1$ in the Jordan automorphism group with the transpose outer, and the exact counts nine and seven for $M_m(\mathbb C)^{+}\oplus M_n(\mathbb C)^{+}$.

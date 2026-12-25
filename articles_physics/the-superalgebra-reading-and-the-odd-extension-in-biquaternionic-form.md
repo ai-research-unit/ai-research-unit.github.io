@@ -86,7 +86,21 @@ $$
 
 and an odd element is $su$ with $s$ even. The odd slot is reached by one action: $Q\mapsto uQ$ carries the even part into the odd part, and the action of an odd element is $Q\mapsto s\,(uQ)$, the fixed odd multiplier preceded by an even one.
 
-**Remark (two properties of the odd unit).** Since $u$ is a vector, $u^{*}=-u$, the star of *Algebra and Element Conventions*, §*The Conjugations*; and $Q\mapsto uQ$ is an odd action, because it maps the even part to the odd part. Both statements are used below. The star is an anti-automorphism, so that $(su)^{*}=u^{*}s^{*}$ and not $s^{*}u^{*}$.
+**Remark (two properties of the odd unit).** On the frame the star of *Algebra and Element Conventions*, §*The Conjugations* reads $v_0^{*}=+v_0$ and $v_{\imath}^{*}=-v_{\imath}$, the extension to the ambient algebra of the proposition below; a frame vector therefore has $u^{*}=\pm u$, with $+$ on the timelike $v_0$ and $-$ on the three spatial ones, and $u\,u^{*}=u^{*}u=e_t$ both ways. And $Q\mapsto uQ$ is an odd action, because it maps the even part to the odd part. Both statements are used below. The star is an anti-automorphism, so that $(su)^{*}=u^{*}s^{*}$ and not $s^{*}u^{*}$.
+
+**Proposition (the star extends to the ambient algebra).** The star of the even part extends to a parity-preserving involutive anti-automorphism of the graded algebra in exactly two ways,
+
+$$
+\sigma:\quad v_0^{*}=+v_0,\quad v_{\imath}^{*}=-v_{\imath},
+\qquad
+\varepsilon\sigma:\quad v_0^{*}=-v_0,\quad v_{\imath}^{*}=+v_{\imath},
+$$
+
+with $\varepsilon$ the grade involution. On a basis monomial $e_m$ of grade $k$ the first is $\sigma(e_m)=(-1)^{[v_0\in m]+k(k+1)/2}e_m$; on the trivectors $\sigma(v_0v_{\imath}v_{\jmath})=-v_0v_{\imath}v_{\jmath}$ and $\sigma(v_1v_2v_3)=+v_1v_2v_3$. On the even part both are the star of the algebra: they fix $1,v_0v_1,v_0v_2,v_0v_3$ and negate $v_1v_2,v_1v_3,v_2v_3,\omega$.
+
+*Proof.* The sign formula is the reversion of the positive-definite Clifford structure whose orthonormal frame is the timelike vector together with the three boosts, $v_0$ and $v_0v_{\imath}=i\vec e_{\imath}$: these four square to $e_t$ and pairwise anticommute, so the reversion fixes them and sends a product of $k$ of them to $(-1)^{k(k-1)/2}$ times itself. A reversion fixes its vectors and reverses the order, so it is a parity-preserving involutive anti-automorphism; the factor $(-1)^{[v_0\in m]}$ is the sign of the reflection $v_0\mapsto-v_0$, an automorphism commuting with it, and $\varepsilon\sigma$ is the second solution. There is no third: with the even part fixed, the equation $(xy)^{*}=y^{*}x^{*}$ on the pairs with an even argument is linear in the odd part of the star and its solution space is two-dimensional; the odd-odd equations cut a circle out of that plane, $\lvert\sigma\rvert=\sqrt8$ there, on which exactly two points are involutions, the two above. With the Koszul sign $(xy)^{*}=(-1)^{\lvert x\rvert\lvert y\rvert}y^{*}x^{*}$ the odd-odd equations have no real solution on that plane, least residual $8$. Every check is exact on the sixteen basis monomials and on all $256$ of their products, residual $0$. ∎
+
+**Remark (the star on the odd slot, and the colour "Hermitian" there).** The paper uses $\sigma$: the timelike odd unit is Hermitian, $v_0^{*}=v_0$, the three spatial ones are anti-Hermitian, $v_{\imath}^{*}=-v_{\imath}$, and $v_0v_{\imath}$ is Hermitian, as the even part demands. As $iv_0=v_1v_2v_3$ is Hermitian too, the Hermitian odd elements are exactly the **complex line of the timelike frame vector**, $\{av_0+b\,iv_0\}$, of real dimension two, and the anti-Hermitian odd elements are the three complex spatial directions, $\{v_{\imath},iv_{\imath}\}$. The fixed space of $\sigma$ has superdimension $(4\mid2)$ and that of $\varepsilon\sigma$ $(4\mid6)$, both with the even fixed part $\mathbb{B}_{\Psi}$. On the odd slot multiplication by $i$ commutes with the star and with the square, $(iu)^{*}=iu^{*}$ and $(iu)^{2}=u^{2}$, because $i$ is even and anticommutes with an odd element; on the even part it inverts the sign, $(ia)^{*}=-ia^{*}$. Accordingly $\sigma$ is $\mathbb{C}$-antilinear on the even part and $\mathbb{C}$-linear on the odd part, on both sides: $\sigma(ix)=-\sigma(x)i$ for even $x$ and $\sigma(ix)=i\sigma(x)$ for odd $x$.
 
 ## The Adjoint of the Graded Bracket
 
@@ -96,7 +110,7 @@ $$
 \boxed{\;(ab)^{*}=b^{*}a^{*},\qquad (a^{*})^{*}=a,\qquad \lvert a^{*}\rvert=\lvert a\rvert\;}
 $$
 
-so it is an anti-automorphism of the graded algebra and it preserves the grading; it is $\mathbb{C}$-antilinear. The star is that of *Algebra and Element Conventions*, §*The Conjugations*, where the first two clauses are fixed; the parity clause is what the article adds, and it was checked on the sixteen basis elements of the ambient algebra. This is the star on the elements; the dagger is the adjoint of the corresponding actions, the adjoint of $Q\mapsto aQ$ being $Q\mapsto a^{*}Q$, so that the two markings name one structure in the two layers.
+so it is an anti-automorphism of the graded algebra and it preserves the grading; it is $\mathbb{C}$-antilinear on the even part and $\mathbb{C}$-linear on the odd part, on both sides, as the remark in §*The Module and the Action* records. The star is that of *Algebra and Element Conventions*, §*The Conjugations*, where the first two clauses are fixed; the parity clause is what the article adds, and it was checked on the sixteen basis elements of the ambient algebra. This is the star on the elements; the dagger is the adjoint of the corresponding actions, the adjoint of $Q\mapsto aQ$ being $Q\mapsto a^{*}Q$, so that the two markings name one structure in the two layers.
 
 **Proposition (the adjoint reverses a commutator and preserves an anticommutator).** For homogeneous $a,b$,
 
@@ -120,15 +134,17 @@ $$
 
 **Remark (why the two behave differently).** The adjoint reverses the order of the two factors, and the graded bracket distinguishes the two orders by the sign $(-1)^{\lvert a\rvert\lvert b\rvert}$ exactly in the odd-odd case, where the bracket is symmetric: a symmetric bracket is preserved by the reversal, an antisymmetric one is negated. The statement is therefore not an accident of the ambient algebra but the interaction of two signs, the order reversal of the adjoint and the Koszul sign of the bracket. On the even part, where the bracket is the Lie bracket of the framework, the rule reads $\bigl([a,b]\bigr)^{*}=-\bigl[a^{*},b^{*}\bigr]$, so the bracket of two anti-Hermitian elements is anti-Hermitian: the anti-Hermitian part is a Lie subalgebra, the compact form of the framework, while the Hermitian generators enter it with the conventional factor $i$.
 
-**Remark (the Koszul-signed convention and what the star is not).** A superalgebra is often equipped with a super-* satisfying the Koszul-signed rule $(\zeta\varsigma_{\mathrm{odd}})^{*}=(-1)^{\lvert\zeta\rvert\lvert k\rvert}\varsigma_{\mathrm{odd}}^{*}\zeta^{*}$. For such a structure the bracket-adjoint identity reads $\bigl([a,b]_{\mathrm{gr}}\bigr)^{*}=-\bigl[a^{*},b^{*}\bigr]_{\mathrm{gr}}$ without the extra parity sign, and the two rules agree on a mixed pair and differ on an odd-odd one. The star of the corpus is **not** of that kind: on two generators $v_0$ and $v_1$, both odd and both anti-Hermitian, one has
+**Remark (the Koszul-signed convention and what the star is not).** A superalgebra is often equipped with a super-* satisfying the Koszul-signed rule $(\zeta\varsigma_{\mathrm{odd}})^{*}=(-1)^{\lvert\zeta\rvert\lvert k\rvert}\varsigma_{\mathrm{odd}}^{*}\zeta^{*}$. For such a structure the bracket-adjoint identity reads $\bigl([a,b]_{\mathrm{gr}}\bigr)^{*}=-\bigl[a^{*},b^{*}\bigr]_{\mathrm{gr}}$ without the extra parity sign, and the two rules agree on a mixed pair and differ on an odd-odd one. The star of the corpus is **not** of that kind: on two generators $v_0$ and $v_1$, the first Hermitian and the second anti-Hermitian under the star of the proposition in §*The Module and the Action*, one has
 
 $$
-(v_0v_1)^{*}=v_1^{*}v_0^{*}=(-v_1)(-v_0)=v_1v_0=-v_0v_1 ,
+(v_0v_1)^{*}=v_1^{*}v_0^{*}=(-v_1)(+v_0)=-v_1v_0=+v_0v_1 ,
 $$
 
-while the Koszul-signed expression would be $(-1)^{1\cdot1}v_1^{*}v_0^{*}=-v_1v_0=+v_0v_1$. The two minus signs of the anti-Hermitian generators cancel in each expression, so the two results differ by the Koszul sign alone: both rules reverse the order of the factors, and only the plain one reverses it without an extra sign. The corpus's star is the plain anti-involution, and the factor $(-1)^{\lvert a\rvert\lvert b\rvert}$ in the bracket identity is the price of it. A reader importing the super-* convention from the supersymmetry literature must decide which of the two signs his own star obeys, because the two are not the same map.
+which is the value the even part requires, $v_0v_1$ lying in $\mathbb{B}_{\Psi}$; the Koszul-signed expression would be $(-1)^{1\cdot1}v_1^{*}v_0^{*}=-(+v_0v_1)=-v_0v_1$. The two results differ by the Koszul sign alone: both rules reverse the order of the factors, and only the plain one reverses it without an extra sign. The corpus's star is the plain anti-involution, and the factor $(-1)^{\lvert a\rvert\lvert b\rvert}$ in the bracket identity is the price of it. A reader importing the super-* convention from the supersymmetry literature must decide which of the two signs his own star obeys, because the two are not the same map.
 
 **Remark (why the physics forces the plain rule).** The choice is not aesthetic. Take a supercharge that is Hermitian, $\mathcal{Q}^{*}=\mathcal{Q}$, as the Hamiltonian's Hermiticity requires of the operator that squares to it, and compute its graded square under the two rules. Under the plain rule $(ab)^{*}=b^{*}a^{*}$ one finds $(\mathcal{Q}\mathcal{Q})^{*}=\mathcal{Q}^{*}\mathcal{Q}^{*}=\mathcal{Q}^{2}$, so that $\{\mathcal{Q},\mathcal{Q}\}^{*}=2\mathcal{Q}^{2}$ is Hermitian: the Hamiltonian is real. Under the Koszul-signed rule, $(\mathcal{Q}\mathcal{Q})^{*}=(-1)^{1\cdot1}\mathcal{Q}^{*}\mathcal{Q}^{*}=-\mathcal{Q}^{2}$, so the square of a Hermitian odd element is **anti-Hermitian** and its spectrum imaginary. A superalgebra whose odd generator squares to the Hamiltonian therefore cannot carry the signed rule; the corpus's plain star is the one the physics selects, and the parity sign in the bracket identity above is what that selection costs.
+
+**Remark (the star is not a star of the Jordan superalgebra).** The Hermitian conjugation $\sigma$ is an anti-automorphism of the associative graded algebra, so it reverses the odd-odd product: $\sigma(x\cdot y)=-\sigma(x)\cdot\sigma(y)$ for odd $x,y$ (the antipode rule $(ab)^{*}=b^{*}a^{*}$ read on the super-symmetrised product). Hence its fixed space is not a Jordan subalgebra, and no conjugation of the graded algebra repairs this. Nor does a star of the Jordan superalgebra exist in the automorphism sense: the symmetrised-product superalgebra $\mathrm{Cl}(1,3)^+$ has no parity-preserving involutive automorphism whose even fixed part is the informational sector $H_2(\mathbb C)$ — for the only candidates the odd slot is ruled out by $u^{2}+v^{2}=c(S)<0$ (*Jordan Superalgebras*, §*Involutions and Fixed Subalgebras*). The physical reading is that the pairing on the odd slot is the anti-linear Hermitian conjugation with respect to the graded form, and it is not an algebra automorphism of $\mathrm{Cl}(1,3)^+$.
 
 ## Supercharges, the Adjoint and the Odd Generators
 
@@ -150,25 +166,21 @@ $$
 
 with $H'$ the Hamiltonian of that reading; it is the convention of *Supersymmetric Quantum Physics in the Biquaternion Framework*, $\{\mathcal{Q},\mathcal{Q}^{\dagger}\}=H$, $\mathcal{Q}^{2}=(\mathcal{Q}^{\dagger})^{2}=0$. There it is the *nilpotent* realisation that is in play: the supercharge is strictly triangular, its square vanishes, and the Hamiltonian is not a square at all but the off-diagonal product $AA^{\dagger}$, which is why the first display would give $H=0$ and the second does not.
 
-The two agree when $\mathcal{Q}^{*}=\mathcal{Q}$. They also agree, **at zero**, on one family, and it is worth naming because it shows what the agreement is not. Let $\omega=v_0v_1v_2v_3$ be the pseudoscalar, with $\omega^{2}=-1$, and put
+The two agree when $\mathcal{Q}^{*}=\mathcal{Q}$, and only there: the difference is
 
 $$
-B=v\,(1-i\omega)=v+i\omega v .
+\{\mathcal{Q},\mathcal{Q}\}-\{\mathcal{Q},\mathcal{Q}^{*}\}=2\mathcal{Q}^{2}-\bigl(\mathcal{Q}\mathcal{Q}^{*}+\mathcal{Q}^{*}\mathcal{Q}\bigr)=\bigl\{\mathcal{Q},\ \mathcal{Q}-\mathcal{Q}^{*}\bigr\} ,
 $$
 
-A vector changes sign under the star and a trivector does not, so $v$ is anti-Hermitian and $i\omega v$ is anti-Hermitian as well: $B^{*}=-B$. Its square is
+and a search over the odd slot returns no element with $\mathcal{Q}^{*}\neq\mathcal{Q}$ on which it vanishes. Nilpotent odd elements, $\mathcal{Q}^{2}=0$ with $\mathcal{Q}\neq0$, do exist, and they are no exception: on them $\{\mathcal{Q},\mathcal{Q}^{*}\}=2\lvert\mathcal{Q}\rvert^{2}_{\mathrm{E}}e_t\neq0$, with $\lvert\cdot\rvert_{\mathrm{E}}$ the Euclidean length in the frame of the proposition above. What holds always is $\{\mathcal{Q},\mathcal{Q}^{*}\}=2(\mathcal{Q}_{+}^{2}-\mathcal{Q}_{-}^{2})$ for the Hermitian and the anti-Hermitian parts $\mathcal{Q}_{\pm}$, and the two parts of a nilpotent odd element are therefore both nonzero. The agreement is the fixed locus of the star, not a nilpotent family.
+
+Away from it the two differ, and already on a frame vector,
 
 $$
-B^{2}=q(v)\,e_t\,(1+i\omega)(1-i\omega)=q(v)\,e_t\,(1-i^{2}\omega^{2})=0 ,
+\{u,u\}=2q(u)e_t,\qquad \{u,u^{*}\}=2\lvert u\rvert^{2}_{\mathrm{E}}e_t ,
 $$
 
-because $i^{2}=-1$ and $\omega^{2}=-1$ give $i^{2}\omega^{2}=+1$. On such an element both pairings vanish, so their agreement there carries no Hamiltonian. Apart from that vanishing family the agreement forces $\mathcal{Q}^{*}=\mathcal{Q}$: it makes $\mathcal{Q}^{2}$ Hermitian and $(\mathcal{Q}-\mathcal{Q}^{*})^{2}=0$, and a search over the odd slot returns no element on which the two are equal and nonzero. Outside that family, for an odd element that is not Hermitian, the two differ, and on a vector they differ by a sign,
-
-$$
-\{u,u\}=2q(u)e_t,\qquad \{u,u^{*}\}=-2q(u)e_t ,
-$$
-
-because $u^{*}=-u$. The factor $i$ that repairs the anti-Hermitian $u$ into the Hermitian $iu$ multiplies the square by $i^{2}=-1$, and then $\{iu,iu\}=-2q(u)e_t=\{\,iu,(iu)^{*}\}$: the two displays are reconciled by one factor of $i^{2}=-1$, and it is the same sign that the Hermitian repair of the framework's gradient carries.
+the second being twice the Euclidean square, $+2e_t$ on all four frame vectors, while the first is $+2e_t$ on $v_0$ and $-2e_t$ on $v_1,v_2,v_3$: the signs differ because $u^{*}=+u$ on the timelike leg and $u^{*}=-u$ on the spatial ones. The Hermitian unit $iv_0=v_1v_2v_3$ agrees with itself, $\{iv_0,iv_0\}=\{iv_0,(iv_0)^{*}\}=2e_t$. The factor $i^{2}=-1$ of the framework's gradient does not enter this comparison: on the odd slot $i$ preserves the square and the star, $(iu)^{2}=u^{2}$ and $(iu)^{*}=iu^{*}$, and it is on the even part that $i^{2}=-1$ reverses the sign.
 
 **Proposition (the starred pairing is Hermitian and even).** If $\mathcal{Q}$ is odd then $\mathcal{Q}^{*}$ is odd and
 
@@ -184,31 +196,31 @@ is even and Hermitian, $\{\mathcal{Q},\mathcal{Q}^{*}\}^{*}=\{\mathcal{Q},\mathc
 
 **Remark (why the adjoint and not the inverse).** The Hamiltonian of the framework must be Hermitian, and its spectrum real, and the pairing $\{\mathcal{Q},\mathcal{Q}^{*}\}$ is Hermitian automatically because the star is an involution and the two odd factors reverse in it; a pairing built with the inverse, $\{\mathcal{Q},\mathcal{Q}^{-1}\}$, has no reason to be. This is the physical content of the Hermitian reading of the odd sector: the operator that pairs the two values is the adjoint of the supercharge and not its inverse, and the corpus's own supersymmetric realisation of the mass pair is written with the dagger for that reason. The star differs from the inverse by a central scalar and the coefficient conjugation, so on the unit slice of the real quaternions the two coincide and elsewhere they differ by a scalar; the bracket structure below is insensitive to it, which is the honest scope of the distinction.
 
-**Remark (the supercharge in the module).** The odd slot is the set of left multiples $A_{1}=\mathbb{B}u$ for a non-isotropic vector $u$ ($u^2=q(u)e_t$, $q$ the quadratic form), so an odd element is $\mathcal{Q}=su$ with $s$ even. By the anti-automorphism property, and because a vector is anti-Hermitian, its adjoint is
+**Remark (the supercharge in the module).** The odd slot is the set of left multiples $A_{1}=\mathbb{B}u$ for a non-isotropic vector $u$ ($u^2=q(u)e_t$, $q$ the quadratic form), so an odd element is $\mathcal{Q}=su$ with $s$ even. By the anti-automorphism property, and because a frame vector has $u^{*}=\pm u$ with $uu^{*}=e_t$, its adjoint is
 
 $$
-\mathcal{Q}^{*}=(su)^{*}=u^{*}s^{*}=-u\,s^{*},
+\mathcal{Q}^{*}=(su)^{*}=u^{*}s^{*},
 $$
 
-an odd element again, and
+which is $+v_0s^{*}$ for the timelike unit and $-v_{\imath}s^{*}$ for the spatial ones; it is odd again, and
 
 $$
-\mathcal{Q}\,\mathcal{Q}^{*}=s\,u\,(-u)\,s^{*}=-q(u)\,s\,s^{*},
+\mathcal{Q}\,\mathcal{Q}^{*}=s\,u\,u^{*}\,s^{*}=s\,s^{*},
 $$
 
-an even and Hermitian element, the first half of the pairing of the supercharge with its star. The product $u^2=q(u)e_t$ is central, so no commutation is needed in this line. The pairing itself is
+an even and Hermitian element, the first half of the pairing of the supercharge with its star. The pairing itself is
 
 $$
-\{\mathcal{Q},\mathcal{Q}^{*}\}=-q(u)\,s\,s^{*}-u\,s^{*}s\,u ,
+\{\mathcal{Q},\mathcal{Q}^{*}\}=s\,s^{*}+u^{*}\,s^{*}s\,u ,
 $$
 
-and the second term collapses to $-q(u)s^{*}s$ when $s$ has a definite $u$-parity, $us=\pm su$; the standard case is $s$ commuting with $u$, for instance a product of an even number of vectors orthogonal to $u$, and then
+and the second term is $w_{+}-w_{-}$ on the frame: split the even element $s^{*}s=w_{+}+w_{-}$ by the $u$-parity $uw_{\pm}=\pm w_{\pm}u$, then $u\,s^{*}s\,u=q(u)(w_{+}-w_{-})$ and $u^{*}=\varepsilon u$ with $\varepsilon q(u)=1$. So the second term collapses to $s^{*}s$ when $s$ has a definite $u$-parity, $us=\pm su$; the standard case is $s$ commuting with $u$, for instance a product of an even number of vectors orthogonal to $u$, and then
 
 $$
-\{\mathcal{Q},\mathcal{Q}^{*}\}=-q(u)\bigl(s\,s^{*}+s^{*}s\bigr).
+\{\mathcal{Q},\mathcal{Q}^{*}\}=s\,s^{*}+s^{*}s .
 $$
 
-The condition is not cosmetic. Split the even element $s^{*}s=w_{+}+w_{-}$ by the $u$-parity, $uw_{\pm}=\pm w_{\pm}u$; then $u\,s^{*}s\,u=q(u)(w_{+}-w_{-})$, so a part of $u$-parity $-1$ in $s^{*}s$ enters the second term with the opposite sign. The pairing remains even and Hermitian, as the proposition above proves, but it is the symmetric expression only when $w_{-}=0$. For a spacelike $u$ the factor $-q(u)$ is $+1$, and the pairing is the manifestly positive $ss^{*}+s^{*}s$, which is the form the Hamiltonian takes in the one-mode case.
+The parity condition is not cosmetic: a part of $u$-parity $-1$ in $s^{*}s$ enters the second term with the opposite sign. The pairing remains even and Hermitian, as the proposition above proves, and it is the manifestly positive $ss^{*}+s^{*}s$, the form the Hamiltonian takes in the one-mode case, for a unit frame vector of either kind.
 
 ## What Must Be Adjoined
 
@@ -228,17 +240,19 @@ by $i^2=-1$ and $\vec u_{\mathrm r}^2=-e_t$, so it is a parity operator of a $*$
 
 ## One Graded Algebra, Not Two
 
-**Proposition.** With one odd unit $u$ one has $A=\mathbb{B}\oplus\mathbb{B}u$, every supercharge is a $\mathbb{B}$-multiple of $u$, and the odd slot carries the Hermitian form induced by the module structure, $\langle su,tu\rangle_{*}=-q(u)\langle s,t\rangle_{*}$ and $\langle s,tu\rangle_{*}=0$ for even $s,t$.
+**Proposition.** With one odd unit $u$ a vector of the frame one has $A=\mathbb{B}\oplus\mathbb{B}u$, every supercharge is a $\mathbb{B}$-multiple of $u$, and the odd slot carries the Hermitian form induced by the module structure, $\langle su,tu\rangle_{*}=\langle s,t\rangle_{*}$ and $\langle s,tu\rangle_{*}=0$ for even $s,t$.
 
-**Proof.** The decomposition is the rank-two module statement of *The Grading, Fermion Parity and the Two Sectors in Biquaternionic Form*, and an odd element is $su$ with $s$ even. For the form, $(tu)^{*}=u^{*}t^{*}=-u\,t^{*}$, so
+**Proof.** The decomposition is the rank-two module statement of *The Grading, Fermion Parity and the Two Sectors in Biquaternionic Form*, and an odd element is $su$ with $s$ even. For the form, $(tu)^{*}=u^{*}t^{*}$ with $u^{*}=\varepsilon u$, so
 
 $$
-\langle su,tu\rangle_{*}=\mathrm{Sc}\bigl(su\,(tu)^{*}\bigr)=-\mathrm{Sc}\bigl(s\,u^{2}\,t^{*}\bigr)=-q(u)\,\mathrm{Sc}\bigl(st^{*}\bigr)=-q(u)\langle s,t\rangle_{*} ,
+\langle su,tu\rangle_{*}=\mathrm{Sc}\bigl(su\,(tu)^{*}\bigr)=\mathrm{Sc}\bigl(s\,u u^{*}\,t^{*}\bigr)=\mathrm{Sc}\bigl(s\,t^{*}\bigr)=\langle s,t\rangle_{*} ,
 $$
 
-the third step using $u^{2}=q(u)e_t$, which is central and may be moved past $s$. The orthogonality is the vanishing of the scalar part of an odd element, since $s\,(tu)^{*}=-sut^{*}$ is odd for even $s,t$. The elementwise identity without the scalar part is false, a vector need not commute with an even element, and the claim is made only for the form.
+the third step using $u\,u^{*}=\varepsilon q(u)e_t=e_t$, the sign $\varepsilon$ of $u^{*}=\pm u$ being the sign of $q(u)$, and $e_t$ central and movable past $s$. The orthogonality is the vanishing of the scalar part of an odd element, since $s\,(tu)^{*}$ is odd for even $s,t$. The elementwise identity without the scalar part is false, a vector need not commute with an even element, and the claim is made only for the form.
 
-**Remark (the sign of the odd form).** The factor $-q(u)$ is $+1$ for a spacelike odd unit, $q(u)=-1$, and $-1$ for a timelike one, $q(u)=+1$. The odd slot therefore carries the form of $\mathbb{B}$ itself for a spacelike $u$ and its negative for a timelike one, and the two choices are isometric up to sign; the sign is a property of the chosen odd unit and not of the superalgebra.
+**Remark (no sign is traded by the choice of the odd unit).** The factor is $+1$ for every vector of the frame, the timelike one and the three spatial ones alike, because $u^{*}=\varepsilon u$ carries $\varepsilon=q(u)$; the odd slot carries the form of $\mathbb{B}$ itself and not its negative, and the choice of unit does not change it. An odd unit that is not a frame vector, $u=av_0+w$, has $\{u,u^{*}\}=2(a^{2}+\lvert w\rvert^{2})e_t$, positive and vanishing only at $u=0$, but $uu^{*}$ is then not central, and the factorisation above is the statement for the frame.
+
+**Remark (the same form on the whole graded algebra).** The form on the odd slot is the restriction of the graded Hermitian form $\langle x,y\rangle=\mathrm{Sc}(xy^{*})$ of the whole Clifford algebra, whose computation on all sixteen monomials — positive definiteness, parity orthogonality, the isometry of the two slots and the relation to the Tits–Kantor–Koecher form — is in §*The Graded Hermitian Form* of [Jordan Superalgebras](../articles_maths/jordan-superalgebras.html).
 
 **Remark (why this is the answer to the two-copies question).** A superalgebra needs an even part, an odd part, the graded bracket between them and the adjoint; it does not need two algebras. The pair $(\mathbb{B},\mathbb{B})$ of two independent copies has no bracket $\{\cdot,\cdot\}\to\mathbb{B}$ between the copies, no grading and no adjoint pairing across them, so it is not a superalgebra. The single graded algebra $A=\mathbb{B}\oplus\mathbb{B}u$ has all of them, and the biquaternion algebra is its even part.
 
@@ -261,9 +275,9 @@ the third step using $u^{2}=q(u)e_t$, which is central and may be moved past $s$
 - **The algebra is not a superalgebra by itself.** The parity of the ambient algebra puts all of $\mathbb{B}$ in the even part. The subscript $L$ or $R$ of an element takes two values, and it labels a part of an element in a declared frame; the values are exactly two and only the zero element carries both, and a general element is the sum of an $L$ part and an $R$ part and carries no letter of its own, so the subscript is not a second grading. The statement that the biquaternion algebra is a superalgebra needs the odd slot or an explicit further grading, and this article does not make it.
 - **The supercharge is imported.** The odd generator is not an element of $\mathbb{B}$; the Grassmann envelope or the odd slot of the ambient algebra is required, and the naturality of that envelope is open in the BRST article.
 - **The parity of a field is external.** $(-1)^F$ is an element of the algebra for one mode and a product over modes, hence outside it, for a field.
-- **The star of the envelope is a convention.** The corpus fixes the star on the algebra, and this article uses it there. On an envelope the anti-involution has to be chosen again, and this article does not choose it: the bracket-adjoint identity of §*The Adjoint of the Graded Bracket* holds for every parity-preserving anti-involution, so it does not select one. Which anti-involution is the physical adjoint is settled by the form the theory pairs its states with, and not by the algebra.
-- **The symmetric pairing is conditional.** The formula $\{\mathcal{Q},\mathcal{Q}^{*}\}=-q(u)(ss^{*}+s^{*}s)$ is claimed exactly when $s^{*}s$ has no part of $u$-parity $-1$, in particular for an even $s$ of definite $u$-parity, and not in general, where the second term is $-u\,s^{*}s\,u$; what holds always is that the pairing is even and Hermitian.
-- **The two pairings coincide only for a Hermitian supercharge.** For a non-Hermitian odd element they are two different elements, and they coincide only on the nilpotent family $v(1-i\omega)$, where both vanish; a Hamiltonian read from the pair needs $\mathcal{Q}^{*}=\mathcal{Q}$.
+- **The star of the envelope is a convention.** The corpus fixes the star on the algebra; on the ambient algebra it extends in exactly the two ways of the proposition in §*The Module and the Action*, which agree on the even part and differ by the sign on the odd slot, and this article uses $\sigma$, $v_0^{*}=+v_0$ and $v_{\imath}^{*}=-v_{\imath}$. On an envelope the anti-involution has to be chosen again, and this article does not choose it: the bracket-adjoint identity of §*The Adjoint of the Graded Bracket* holds for every parity-preserving anti-involution, so it does not select one. Which anti-involution is the physical adjoint is settled by the form the theory pairs its states with, and not by the algebra.
+- **The symmetric pairing is conditional.** The formula $\{\mathcal{Q},\mathcal{Q}^{*}\}=ss^{*}+s^{*}s$ is claimed exactly when $s^{*}s$ has no part of $u$-parity $-1$, in particular for an even $s$ of definite $u$-parity, and not in general, where the second term is $u^{*}\,s^{*}s\,u$; what holds always is that the pairing is even and Hermitian.
+- **The two pairings coincide only for a Hermitian supercharge.** They coincide exactly on the Hermitian odd elements, the complex line of the timelike frame vector, where both equal $2\mathcal{Q}^{2}$; for a non-Hermitian odd element they differ by $\{\mathcal{Q},\mathcal{Q}-\mathcal{Q}^{*}\}$, which vanishes nowhere else, and a nilpotent odd element is no exception: on it $\{\mathcal{Q},\mathcal{Q}^{*}\}=2\lvert\mathcal{Q}\rvert^{2}_{\mathrm{E}}e_t\neq0$. A Hamiltonian read from the pair needs $\mathcal{Q}^{*}=\mathcal{Q}$.
 - **Nothing here is a measure or an integral.** The Grassmann and Berezin constructions are cited from their articles and are not used; the article is algebra, grading and adjointness.
 - **No supersymmetry algebra is claimed to be contained in $\mathbb{B}$.** The super-Poincaré algebra, if it is to be written, is written on an extension; the corpus's supersymmetry article states which superalgebra its construction realizes, and this article adds the general boundary and the Hermitian structure, not a second claim.
 
@@ -273,7 +287,7 @@ A **superalgebra** is a $\mathbb{Z}/2$-graded algebra with the grading as part o
 
 The body is written in **actions**: an element $a$ acts on an element $Q$ by $Q\mapsto aQ$ on the left and by $Q\mapsto Qa$ on the right, the pair $(a,b)$ acts by $Q\mapsto aQb$, and the adjoint of $Q\mapsto aQb$ is $Q\mapsto a^{*}Qb^{*}$, taken with the Hermitian form of the corpus. The odd slot is $A_{1}=\mathbb{B}u$ for a non-isotropic vector $u$, an odd element is $\mathcal{Q}=su$, and it acts by $Q\mapsto s\,(uQ)$.
 
-Read on the **elements** with the star, the superalgebra carries an even anti-involution, $(ab)^{*}=b^{*}a^{*}$ with $\lvert a^{*}\rvert=\lvert a\rvert$, and the star of the graded bracket is
+Read on the **elements** with the star, the superalgebra carries an even anti-involution, $(ab)^{*}=b^{*}a^{*}$ with $\lvert a^{*}\rvert=\lvert a\rvert$; on the ambient algebra it extends from the even part in exactly two ways, differing by the sign on the odd slot, and the article uses $\sigma$, the reversion of the positive-definite Clifford structure with frame $v_0,v_0v_{\imath}$, under which the timelike unit is Hermitian and the Hermitian odd elements are the complex line $\{av_0+b\,iv_0\}$. The star of the graded bracket is
 
 $$
 \bigl([a,b]_{\mathrm{gr}}\bigr)^{*}=-(-1)^{\lvert a\rvert\lvert b\rvert}\bigl[a^{*},b^{*}\bigr]_{\mathrm{gr}},
@@ -281,7 +295,7 @@ $$
 
 so it reverses a commutator and preserves an anticommutator: the star reverses the order of the factors, and only the odd-odd, symmetric case is even under the reversal. The Koszul-signed super-* convention would give the cleaner rule without the parity sign, and the corpus's star is not of that convention; the two are distinguished on two generators, and the physics selects the plain one, because under the signed rule the square of a Hermitian odd element is anti-Hermitian and the Hamiltonian would be imaginary.
 
-A **supercharge** is an odd element, paired either with **itself**, $\{\mathcal{Q},\mathcal{Q}\}=2\mathcal{Q}^{2}=2H$, which is the square of the ambient algebra and needs $\mathcal{Q}^{2}\neq0$, or with its **star**, $\{\mathcal{Q},\mathcal{Q}^{*}\}=2H'$, which is the nilpotent pairing of the corpus's supersymmetric quantum physics and is Hermitian and even because the star is an involution. The two agree for a Hermitian supercharge and are reconciled by $i^{2}=-1$ otherwise. In the module $A_{1}=\mathbb{B}u$ a supercharge is $\mathcal{Q}=su$ with adjoint $\mathcal{Q}^{*}=-us^{*}$ and $\mathcal{Q}\mathcal{Q}^{*}=-q(u)ss^{*}$, an even element; the symmetric form $\{\mathcal{Q},\mathcal{Q}^{*}\}=-q(u)(ss^{*}+s^{*}s)$ holds when $s$ has a definite $u$-parity, and only the evenness and the Hermiticity hold in general. The odd extension is one generator, not a second algebra, and the odd slot carries the algebra's own Hermitian form, $-q(u)\langle s,t\rangle_{*}$, which is the form of $\mathbb{B}$ for a spacelike $u$ and its negative for a timelike one.
+A **supercharge** is an odd element, paired either with **itself**, $\{\mathcal{Q},\mathcal{Q}\}=2\mathcal{Q}^{2}=2H$, which is the square of the ambient algebra and needs $\mathcal{Q}^{2}\neq0$, or with its **star**, $\{\mathcal{Q},\mathcal{Q}^{*}\}=2H'$, which is the nilpotent pairing of the corpus's supersymmetric quantum physics and is Hermitian and even because the star is an involution. The two agree exactly for a Hermitian supercharge; away from it they differ, on a frame vector by $\{u,u\}=2q(u)e_t$ against $\{u,u^{*}\}=2\lvert u\rvert^{2}_{\mathrm{E}}e_t$. In the module $A_{1}=\mathbb{B}u$ for a frame vector $u$ a supercharge is $\mathcal{Q}=su$ with adjoint $\mathcal{Q}^{*}=u^{*}s^{*}$ and $\mathcal{Q}\mathcal{Q}^{*}=ss^{*}$, an even element; the symmetric form $\{\mathcal{Q},\mathcal{Q}^{*}\}=ss^{*}+s^{*}s$ holds when $s$ has a definite $u$-parity, and only the evenness and the Hermiticity hold in general. The odd extension is one generator, not a second algebra, and the odd slot carries the algebra's own Hermitian form, $\langle su,tu\rangle_{*}=\langle s,t\rangle_{*}$.
 
 The matrix frame is the frame of the actions written as letters: the five basis operators, their squares fixed by $i^2=-1$, the central sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ with $\chi^2=e_t$, and the two Dirac equations — the one-sided chiral pair, whose chirality sits in the two fields, and the two-sided basis operator equation, whose chirality sits in the side of the action. *The AXF Matrices*, §*Migrating from the Pauli Framework*, carries the same correspondence for a reader who wants the arrays.
 
@@ -304,9 +318,10 @@ The matrix frame is the frame of the actions written as letters: the five basis 
 | $(ab)^{*}=(-1)^{\lvert a\rvert\lvert b\rvert}b^{*}a^{*}$ | The Koszul-signed super-*; **not** the star of the corpus |
 | $\{\mathcal{Q},\mathcal{Q}\}=2\mathcal{Q}^{2}=2H$, $\{\mathcal{Q},\mathcal{Q}^{*}\}=2H'$ | The square pairing and the star pairing of a supercharge; both even, the second Hermitian always and the first when $\mathcal{Q}$ is |
 | $Q\mapsto\mathcal{Q}Q$, $Q\mapsto\mathcal{Q}^{*}Q$ | The action of a supercharge and its adjoint |
-| $\mathcal{Q}=su$, $\mathcal{Q}^{*}=-u s^{*}$, $\mathcal{Q}\mathcal{Q}^{*}=-q(u)ss^{*}$ | The supercharge in the module $A_{1}=\mathbb{B}u$ |
-| $\{\mathcal{Q},\mathcal{Q}^{*}\}=-q(u)(ss^{*}+s^{*}s)$ | Its pairing when $s^{*}s$ has no part of $u$-parity $-1$, in particular for an even $s$ of definite $u$-parity |
-| $\langle su,tu\rangle_{*}=-q(u)\langle s,t\rangle_{*}$, $\langle s,tu\rangle_{*}=0$ | The Hermitian form on the odd slot |
+| $\mathcal{Q}=su$, $\mathcal{Q}^{*}=u^{*}s^{*}$, $\mathcal{Q}\mathcal{Q}^{*}=ss^{*}$ | The supercharge in the module $A_{1}=\mathbb{B}u$, for a frame vector $u$ |
+| $\sigma(e_m)=(-1)^{[v_0\in m]+k(k+1)/2}e_m$ | The star extended to the ambient algebra: the reversion of the positive-definite structure with frame $v_0,v_0v_{\imath}$; $v_0^{*}=+v_0$, $v_{\imath}^{*}=-v_{\imath}$ |
+| $\{\mathcal{Q},\mathcal{Q}^{*}\}=ss^{*}+s^{*}s$ | Its pairing when $s^{*}s$ has no part of $u$-parity $-1$, in particular for an even $s$ of definite $u$-parity |
+| $\langle su,tu\rangle_{*}=\langle s,t\rangle_{*}$, $\langle s,tu\rangle_{*}=0$ | The Hermitian form on the odd slot, for a frame vector $u$ |
 | $(-1)^F=i\vec u_{\mathrm r}\in\mathbb{B}_{\Psi}$, $((-1)^F)^2=e_t$ | The one fermionic mode the algebra hosts natively, at the declared axis |
 | $\Gamma=-iR_{\mathrm{axf},\vec e_z}$ | The chirality basis operator of the module; equal to the fifth frame basis operator in the frame |
 | $\chi=i\tilde{Ζ}_{\mathrm{ad}}$, $\chi^2=e_t$ | The central grading; central, outside $\mathbb{B}_{\mathbb{R}}$, represented on the module by the fifth frame basis operator |
@@ -320,3 +335,4 @@ The matrix frame is the frame of the actions written as letters: the five basis 
 - Felix A. Berezin, *Introduction to Superanalysis* (Reidel, 1987), for the anticommuting coefficients and the algebra of the odd extension.
 - Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, *The Book of Involutions*, Colloquium Publications 44 (American Mathematical Society, 1998), for the involutions of a Clifford algebra, the adjoint of an anti-automorphism and the $*$-unitary groups they define.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups*, Cambridge Studies in Advanced Mathematics 50 (Cambridge University Press, 1995), for the graded Clifford algebra, its even part and the parity of its elements.
+- [Jordan Superalgebras](../articles_maths/jordan-superalgebras.html). The super-symmetrised product of the same graded algebra $A$: $A^+$ is a Jordan superalgebra of superdimension $(8\mid8)$ whose even part is $\mathbb{B}^+=H_2(\mathbb{C})\otimes_{\mathbb R}\mathbb{C}$ and whose odd part is $\mathbb{B}u$; its §*The Graded Hermitian Form* computes $\langle x,y\rangle=\mathrm{Sc}(x^{*}y)$ on the sixteen monomials and settles its relation to the TKK form.

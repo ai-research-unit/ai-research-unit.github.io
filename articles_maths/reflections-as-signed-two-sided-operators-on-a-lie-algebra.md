@@ -13,7 +13,7 @@ The article assumes the graded Lie algebra and its grade involution from *Graded
 
 ### The Definition
 
-**Definition.** Let $\mathrm{G}$ be a Lie algebra with the grade involution $\alpha$ and let $a\in\mathrm{G}$. The **signed conjugation** by $a$ is the signed two-sided operator
+**Definition.** Let $\mathfrak{g}$ be a Lie algebra with the grade involution $\alpha$ and let $a\in\mathfrak{g}$. The **signed conjugation** by $a$ is the signed two-sided operator
 
 $$
 \rho_a = \operatorname{Ad}_{\exp a}\circ\alpha , \qquad \rho_a(x) = \exp(\operatorname{ad}_a)\bigl(\alpha(x)\bigr) ,
@@ -45,30 +45,30 @@ and $\rho_a$ is an involution of the algebra exactly when $a+\alpha(a)$ is centr
 
 ### The Definition and the Carrying Elements
 
-**Definition.** A **reflection** of the graded Lie algebra $(\mathrm{G},\alpha)$ is a signed conjugation that is an involution,
+**Definition.** A **reflection** of the graded Lie algebra $(\mathfrak{g},\alpha)$ is a signed conjugation that is an involution,
 
 $$
-\rho_a = \exp(\operatorname{ad}_a)\alpha, \qquad \rho_a^{2} = \mathrm{id} \iff a + \alpha(a)\in Z(\mathrm{G}) ,
+\rho_a = \exp(\operatorname{ad}_a)\alpha, \qquad \rho_a^{2} = \mathrm{id} \iff a + \alpha(a)\in Z(\mathfrak{g}) ,
 $$
 
-where $Z(\mathrm{G})$ is the centre; the element $a$ is a **carrying element** of the reflection.
+where $Z(\mathfrak{g})$ is the centre; the element $a$ is a **carrying element** of the reflection.
 
-**Proposition (the carrying elements).** Two elements $a,a'$ carry the same reflection exactly when $a - a'$ is central: $\rho_a = \rho_{a'}$ if and only if $a - a'\in Z(\mathrm{G})$.
+**Proposition (the carrying elements).** Two elements $a,a'$ carry the same reflection exactly when $a - a'$ is central: $\rho_a = \rho_{a'}$ if and only if $a - a'\in Z(\mathfrak{g})$.
 
-*Proof.* The condition $\rho_a = \rho_{a'}$ is $\exp(\operatorname{ad}_a)\alpha = \exp(\operatorname{ad}_{a'})\alpha$, that is $\exp(\operatorname{ad}_{a-a'}) = \mathrm{id}$ on $\mathrm{G}$, which is the centrality of $a - a'$ in the connected case; conversely a central difference gives the identity of the automorphisms.
+*Proof.* The condition $\rho_a = \rho_{a'}$ is $\exp(\operatorname{ad}_a)\alpha = \exp(\operatorname{ad}_{a'})\alpha$, that is $\exp(\operatorname{ad}_{a-a'}) = \mathrm{id}$ on $\mathfrak{g}$, which is the centrality of $a - a'$ in the connected case; conversely a central difference gives the identity of the automorphisms.
 
-**Corollary.** The reflection attached to $a$ depends only on the coset $a + Z(\mathrm{G})$, and the reflections are the images of the cosets of the elements $a$ with $a+\alpha(a)$ central.
+**Corollary.** The reflection attached to $a$ depends only on the coset $a + Z(\mathfrak{g})$, and the reflections are the images of the cosets of the elements $a$ with $a+\alpha(a)$ central.
 
 *Proof.* The fibres of the map $a\mapsto\rho_a$ are the cosets of the centre by the proposition, and the involution condition is the centrality of $a+\alpha(a)$, which is constant on the cosets.
 
 ### The Correspondence
 
-**Definition.** An element $a\in\mathrm{G}$ **acts by an involution** when the inner automorphism $\exp(\operatorname{ad}_a)$ is an involution of the algebra, equivalently when $2a$ is central.
+**Definition.** An element $a\in\mathfrak{g}$ **acts by an involution** when the inner automorphism $\exp(\operatorname{ad}_a)$ is an involution of the algebra, equivalently when $2a$ is central.
 
-**Theorem (the correspondence).** Let $R$ be the set of reflections of $(\mathrm{G},\alpha)$ and let $E$ be the set of elements acting by an involution. Then the map
+**Theorem (the correspondence).** Let $R$ be the set of reflections of $(\mathfrak{g},\alpha)$ and let $E$ be the set of elements acting by an involution. Then the map
 
 $$
-\boxed{\;E\longrightarrow \operatorname{Aut}(\mathrm{G}), \qquad a\longmapsto \exp(\operatorname{ad}_a)\alpha\;}
+\boxed{\;E\longrightarrow \operatorname{Aut}(\mathfrak{g}), \qquad a\longmapsto \exp(\operatorname{ad}_a)\alpha\;}
 $$
 
 has image the reflections whose carrying element is $a$ up to the centre, and its fibres are the cosets of the centre; when the grade involution is the identity the correspondence reduces to the inner automorphisms, and the reflections are the inner involutions.
@@ -87,7 +87,7 @@ $$
 \boxed{\;\operatorname{Fix}(\rho_a) = \{x : \alpha(x) = \exp(-\operatorname{ad}_a)x\}\;} ,
 $$
 
-and it is a subalgebra of $\mathrm{G}$, nonempty exactly when the operator has a fixed point; when it is nonempty it is a coset of the fixed subalgebra $\mathrm{G}^{\alpha}$ of the grade involution.
+and it is a subalgebra of $\mathfrak{g}$, nonempty exactly when the operator has a fixed point; when it is nonempty it is a coset of the fixed subalgebra $\mathfrak{g}^{\alpha}$ of the grade involution.
 
 *Proof.* The fixed equation is $\exp(\operatorname{ad}_a)\alpha(x) = x$, that is $\alpha(x) = \exp(-\operatorname{ad}_a)x$; a fixed set of an automorphism is a subalgebra, and the closure under the bracket is the multiplicativity of the automorphism. The coset statement is the computation that the difference of two fixed points is fixed by $\alpha$, in parallel with the group case.
 
@@ -105,13 +105,13 @@ and it is a subalgebra of $\mathrm{G}$, nonempty exactly when the operator has a
 
 ### The Abelian Case
 
-**Proposition.** If $\mathrm{G}$ is abelian then the adjoint action is trivial, $\operatorname{ad}_a = 0$, and every reflection is the grade involution itself, $\rho_a = \alpha$, independent of the carrying element; the correspondence collapses to the single point, and the fixed subalgebra of every reflection is the even part $\mathrm{G}^{+}$ with the odd part as its anti-fixed part.
+**Proposition.** If $\mathfrak{g}$ is abelian then the adjoint action is trivial, $\operatorname{ad}_a = 0$, and every reflection is the grade involution itself, $\rho_a = \alpha$, independent of the carrying element; the correspondence collapses to the single point, and the fixed subalgebra of every reflection is the even part $\mathfrak{g}^{+}$ with the odd part as its anti-fixed part.
 
 *Proof.* The adjoint action of an abelian algebra is zero, so $\exp(\operatorname{ad}_a) = \mathrm{id}$ and $\rho_a = \alpha$; the fixed set of the grade involution is the even part, by definition.
 
 ### The Central Element
 
-**Proposition.** If the carrying element is central, $a\in Z(\mathrm{G})$, then the reflection is the grade involution, $\rho_a = \alpha$, and it is an involution; the direction through the centre therefore carries no information, and the correspondence of the theorem is trivial on the centre.
+**Proposition.** If the carrying element is central, $a\in Z(\mathfrak{g})$, then the reflection is the grade involution, $\rho_a = \alpha$, and it is an involution; the direction through the centre therefore carries no information, and the correspondence of the theorem is trivial on the centre.
 
 *Proof.* A central element has $\operatorname{ad}_a = 0$, so $\exp(\operatorname{ad}_a) = \mathrm{id}$; the reflection is $\alpha$, which is an involution.
 
@@ -125,15 +125,15 @@ and it is a subalgebra of $\mathrm{G}$, nonempty exactly when the operator has a
 
 ### The Rank-One Algebra
 
-Let $\mathrm{G} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution $\alpha$ equal to the negative transpose, so that $\mathrm{G}^{+} = \mathrm{so}(2)$ and $\mathrm{G}^{-}$ is the space of the symmetric traceless matrices. For $a\in\mathrm{G}^{-}$ the reflection $\rho_a = \exp(\operatorname{ad}_a)\alpha$ is an involution, its fixed subalgebra is one-dimensional, and the reflections of the odd part are the involutions attached to the hyperbolic directions; the geometric reading in the hyperbolic plane belongs to Part IV.
+Let $\mathfrak{g} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution $\alpha$ equal to the negative transpose, so that $\mathfrak{g}^{+} = \mathrm{so}(2)$ and $\mathfrak{g}^{-}$ is the space of the symmetric traceless matrices. For $a\in\mathfrak{g}^{-}$ the reflection $\rho_a = \exp(\operatorname{ad}_a)\alpha$ is an involution, its fixed subalgebra is one-dimensional, and the reflections of the odd part are the involutions attached to the hyperbolic directions; the geometric reading in the hyperbolic plane belongs to Part IV.
 
 ### The Orthogonal Algebra
 
-Let $\mathrm{G} = \mathrm{so}(n)$ with the grading by the involution that is the conjugation by a diagonal form of signature $(n,m)$. Then the reflections of the odd part are the inner involutions attached to the elements that the involution inverts; the fixed subalgebra is the centraliser, and the correspondence of the theorem is the classical correspondence between the involutions and the elements of the symmetric space, whose geometry is Part IV.
+Let $\mathfrak{g} = \mathrm{so}(n)$ with the grading by the involution that is the conjugation by a diagonal form of signature $(n,m)$. Then the reflections of the odd part are the inner involutions attached to the elements that the involution inverts; the fixed subalgebra is the centraliser, and the correspondence of the theorem is the classical correspondence between the involutions and the elements of the symmetric space, whose geometry is Part IV.
 
 ### The Trivial Involution
 
-Let $\mathrm{G} = \mathrm{gl}(n)$ with $\alpha = \mathrm{id}$. Then the reflections are the inner automorphisms $g\mapsto \exp(X)g\exp(-X)$ with $2X$ central, that is the scalar multiples of the identity in the semisimple part of the parameter; the reflection is an involution exactly on the cosets of the centre, and the fixed subalgebra is the centraliser of $X$.
+Let $\mathfrak{g} = \mathrm{gl}(n)$ with $\alpha = \mathrm{id}$. Then the reflections are the inner automorphisms $g\mapsto \exp(X)g\exp(-X)$ with $2X$ central, that is the scalar multiples of the identity in the semisimple part of the parameter; the reflection is an involution exactly on the cosets of the centre, and the fixed subalgebra is the centraliser of $X$.
 
 ## Summary
 
@@ -146,12 +146,12 @@ A **reflection** of a graded Lie algebra is a signed two-sided operator that is 
 | $\alpha$ | the grade involution, $\alpha^2 = \mathrm{id}$ |
 | $\rho_a = \exp(\operatorname{ad}_a)\alpha$ | the signed conjugation, the reflection |
 | $\rho_a^2 = \exp(\operatorname{ad}_{a+\alpha(a)})$ | the square |
-| $a + \alpha(a)\in Z(\mathrm{G})$ | the involution condition, the carrying elements |
+| $a + \alpha(a)\in Z(\mathfrak{g})$ | the involution condition, the carrying elements |
 | $E$ | the elements acting by an involution, $2a$ central |
 | $\operatorname{Fix}(\rho_a) = \{x : \alpha(x) = \exp(-\operatorname{ad}_a)x\}$ | the fixed subalgebra |
 | $\mathfrak{c}(a) = \{x : [a,x] = 0\}$ | the centraliser, the case $\alpha = \mathrm{id}$ |
-| $\mathrm{G}^{\alpha} = \mathrm{G}^{+}$ | the fixed subalgebra of the grade involution |
-| odd part $\mathrm{G}^{-}$ | the automatically carrying elements |
+| $\mathfrak{g}^{\alpha} = \mathfrak{g}^{+}$ | the fixed subalgebra of the grade involution |
+| odd part $\mathfrak{g}^{-}$ | the automatically carrying elements |
 | $R$ | the set of the reflections, the image of the correspondence |
 
 ## Further Reading

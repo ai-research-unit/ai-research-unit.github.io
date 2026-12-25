@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A connection on a principal bundle is obtained by localising a central phase; for the compact factor $\mathrm{SU}(2)=\mathrm{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi}$ the construction extends to a non-Abelian connection. The connection is treated as a field on a fixed background. This article supplies the geometric object that underlies these constructions: the **principal bundle**. Its claim is sharp and, for this framework, not merely formal. The unit sphere of the biquaternion algebra does not *carry* the Hopf fibration; it *is* the total space of the Hopf fibration, and the Hopf fibration is the simplest nontrivial principal bundle. For the compact factor, the bundle is therefore one of the algebra's own level sets, not an object imported from topology.
+A connection on a principal bundle is obtained by localising a central phase; for the compact factor $\mathfrak{su}(2)=\operatorname{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi}$ the construction extends to a non-Abelian connection. The connection is treated as a field on a fixed background. This article supplies the geometric object that underlies these constructions: the **principal bundle**. Its claim is sharp and, for this framework, not merely formal. The unit sphere of the biquaternion algebra does not *carry* the Hopf fibration; it *is* the total space of the Hopf fibration, and the Hopf fibration is the simplest nontrivial principal bundle. For the compact factor, the bundle is therefore one of the algebra's own level sets, not an object imported from topology.
 
 The Hopf fibration is the map
 

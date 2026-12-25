@@ -222,6 +222,11 @@
 #### The Peirce Decompositions of the Biquaternion Algebra
 
 <a href="articles_physics_simplified/the-peirce-decomposition-of-the-biquaternion-algebra_simplified.html">Peirce Decompositions of the Biquaternion Algebra (simplified)</a>
+
+#### The Jordan Triple Product and Tripotents
+
+<a href="articles_physics_simplified/the-jordan-triple-product-and-tripotents-in-biquaternionic-form_simplified.html">The Jordan Triple Product and Tripotents in Biquaternionic Form (simplified)</a>
+<!-- the triple product $\{x,y,z\}=\tfrac12(xyz+zyx)$, the same data as the Jordan product; the tripotents $0$, $\pm I$, $\pm P$, $2P-I$; the Peirce table $1+2+1$ at a rank-one tripotent and trivial at a signed one; support not sign. -->
 <!-- the nilpotents, the idempotents, the minimal left ideals, the Peirce decomposition and its basis, the companion nilpotents and the special decomposition; read as the idempotent that is a pure state, a rank-one projector and a vacuum at once, the ideal that is a chirality, the Peirce corners that are the four blocks of a measurement, the nilpotent that is a mode with no mass, the square-zero element as mode, differential and supercharge, and the roots of $+1$ and $-1$ as observables and complex structures. -->
 
 #### The Biquaternion Spectral Theory
@@ -636,6 +641,19 @@
 <!-- the two quadratic Casimirs in the universal enveloping algebra of $\mathfrak{so}(1,3)_{\mathbb{C}}$; the normalisation fixed once for all, $C_1=\tfrac12(\vec J^{2}-\vec K^{2})$ and $C_2=-\tfrac{i}{2}\{\vec J,\vec K\}$; their eigenvalues $m(m+1)+n(n+1)$ and $m(m+1)-n(n+1)$ on the $(m,n)$ carrier, both real; $C_1$ alone does not separate $(m,n)$ from $(n,m)$ and the pair does, the sign of $C_2$ being the chirality, so $(\tfrac12,0)$ and $(0,\tfrac12)$ are told apart; the difference from the Poincaré Casimirs, which are mass and spin; why this makes the $(m,n)$ table a classification and not a list. -->
 
 <a href="articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-three-real-forms_simplified.html">The Cartan Subalgebra, the Roots and the Three Real Forms (simplified)</a>
+
+<a href="articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector_simplified.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector (simplified)</a>
+<!-- the material sector $\mathfrak u(2)$; the rank-two Cartan $\{\vec e_z,ie_t\}$; the root system $A_1$ with zero weight multiplicity two; the Killing form and its radical; the real forms as material sectors; the comparison with the $A_1\times A_1$ of the Lorentz algebra; the neutral directions and the parity lock as a group quotient. -->
+
+<a href="articles_physics_simplified/the-noncompact-material-sectors-and-their-physical-reading_simplified.html">The Noncompact Material Sectors: Split Directions, Indefinite Forms and the Real Forms of $\mathfrak{gl}_2(\mathbb{C})$ (simplified)</a>
+<!-- the compact and noncompact real forms as material sectors of associative algebras with involution; the real rank; the Killing and trace form signatures; the compact and noncompact Cartan decomposition; boosts and dilations as split directions; the absence of nontrivial finite-dimensional unitary representations; why the biquaternion star gives only the compact form. -->
+
+<a href="articles_physics_simplified/central-extensions-of-the-material-lie-algebra-and-the-parity-lock_simplified.html">Central Extensions of the Material Lie Algebra: $H^2(\mathfrak{u}(2);\mathbb{R})=0$ and the Parity Lock Outside It (simplified)</a>
+<!-- the cohomology of $\mathfrak u(2)$ as $\Lambda(\eta_1)\otimes\Lambda(\omega_3)$; the vanishing $H^2$ and the one-dimensional centre; the Heisenberg counterexample; the degree-three Killing cocycle and the anomaly coefficient; the discrete quotient and the parity lock as a character, not a cocycle. -->
+
+<a href="articles_physics_simplified/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure_simplified.html">The Material Sector of a $\mathrm{C}^{*}$-Algebra: The Banach Lie Algebra and the Infinite-Dimensional Boundary (simplified)</a>
+<!-- the anti-Hermitian part as a real Banach Lie algebra; the bounded bracket and inner derivations; closed Lie ideals versus associative ideals; the exponential and the Cayley chart; nonsurjectivity for $C(S^{1})$; the Killing form, Cartan criteria, Levi decomposition and root theory that do not pass; the physical reading as the algebra of observables. -->
+
 <!-- a Cartan subalgebra of the complexified algebra and its four roots; the root diagram as two orthogonal lines; the three real forms $\mathfrak{so}(1,3)$, $\mathfrak{so}(4)$ and $\mathfrak{so}(2,2)$ as three real slices of one complex algebra; which slice is the Lorentz algebra of the corpus, which is the Euclidean route and which is the split route; the compact and split Cartan involutions and the inertias they fix; why the choice of slice is a physical choice of signs. -->
 
 <a href="articles_physics_simplified/the-exponential-map-from-algebra-to-group_simplified.html">The Exponential Map from Algebra to Group (simplified)</a>

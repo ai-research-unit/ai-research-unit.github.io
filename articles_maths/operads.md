@@ -126,7 +126,7 @@ computed by the bar resolution of $k$ over $\mathcal{O}$.
 
 *Proof (in outline).* The duality is defined by linear algebra on the space of generating operations, and the identifications $\mathcal{C}om^{!}=\mathcal{L}ie$ and $\mathcal{L}ie^{!}=\mathcal{C}om$ are the classical statement that the Lie operad is the Koszul dual of the commutative one, computed by comparing the generating functions of the two operads, which are related by the Koszul inversion. The Koszul criterion and the Koszul complex are proved by comparing the bar construction with the cobar construction; the weight filtration gives the two spectral sequences, and their degeneracy at the $E^1$-term is the Koszul condition.
 
-**Example.** The associative operad is Koszul, and $H^{\mathcal{A}ss}_{\bullet}(A)=HH_{\bullet}(A,A)$ is the Hochschild homology of *Hochschild Homology*; the commutative operad is Koszul, and $H^{\mathcal{C}om}_{\bullet}(A)$ is the Andr\'e–Quillen homology of the commutative algebra $A$; the Lie operad is Koszul, and $H^{\mathcal{L}ie}_{\bullet}(\mathrm{G})$ is the Chevalley–Eilenberg homology of the Lie algebra $\mathrm{G}$ with trivial coefficients.
+**Example.** The associative operad is Koszul, and $H^{\mathcal{A}ss}_{\bullet}(A)=HH_{\bullet}(A,A)$ is the Hochschild homology of *Hochschild Homology*; the commutative operad is Koszul, and $H^{\mathcal{C}om}_{\bullet}(A)$ is the Andr\'e–Quillen homology of the commutative algebra $A$; the Lie operad is Koszul, and $H^{\mathcal{L}ie}_{\bullet}(\mathfrak{g})$ is the Chevalley–Eilenberg homology of the Lie algebra $\mathfrak{g}$ with trivial coefficients.
 
 **Example (Poisson).** The Poisson operad is Koszul over a field of characteristic zero — a standard result, established by comparing the generating functions of the Poisson and Gerstenhaber operads — and the operadic homology of a Poisson algebra is computed by the corresponding Koszul complex. This is the algebraic input to the formality and deformation statements of *Deformation Theory*.
 
@@ -162,7 +162,7 @@ The free operad on a symmetric sequence is the free monoid under substitution, a
 | $C_{n-1}=\frac{1}{n}\binom{2n-2}{n-1}$ | Catalan number; the dimension $\dim_k\mathcal{F}(M)(n)$ for a generator concentrated in arity two |
 | $G(u)=\sum_n\dim_k\mathcal{F}(M)(n)u^n$ | ordinary generating function of the free operad |
 | $F(u)=\sum_n\dim_k\mathcal{F}(M)(n)u^n/n!$ | exponential generating function, the Borel transform of $G$ |
-| $\mathrm{G}$ | a Lie algebra, an algebra for $\mathcal{L}ie$ |
+| $\mathfrak{g}$ | a Lie algebra, an algebra for $\mathcal{L}ie$ |
 
 
 ## Further Reading

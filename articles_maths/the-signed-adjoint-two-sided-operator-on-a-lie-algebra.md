@@ -13,10 +13,10 @@ The article assumes the Lie algebra and the bracket from *Lie Groups*, the invar
 
 ### The Adjoints of the Factors
 
-**Definition.** Let $H$ be a non-degenerate invariant Hermitian form on $\mathrm{G}$, so that $H([x,y],z) + H(y,[x,z]) = 0$, and suppose that the grade involution is an isometry, $H(\alpha x,\alpha y) = H(x,y)$. The **adjoint** of an endomorphism $T$ is the endomorphism $T^{*}$ with
+**Definition.** Let $H$ be a non-degenerate invariant Hermitian form on $\mathfrak{g}$, so that $H([x,y],z) + H(y,[x,z]) = 0$, and suppose that the grade involution is an isometry, $H(\alpha x,\alpha y) = H(x,y)$. The **adjoint** of an endomorphism $T$ is the endomorphism $T^{*}$ with
 
 $$
-H(Tx,y) = H(x,T^{*}y) \qquad (x,y\in\mathrm{G}) ;
+H(Tx,y) = H(x,T^{*}y) \qquad (x,y\in\mathfrak{g}) ;
 $$
 
 the adjoint is conjugate-linear in the operator and reverses the order of a product, $(ST)^{*} = T^{*}S^{*}$.
@@ -43,7 +43,7 @@ and the adjoint of the unsigned two-sided operator is $\Sigma_{a,b}^{*} = R_bL_a
 
 ### The Explicit Form
 
-**Theorem (the explicit adjoint).** For all $a,b\in\mathrm{G}$,
+**Theorem (the explicit adjoint).** For all $a,b\in\mathfrak{g}$,
 
 $$
 \boxed{\;\Sigma^{\alpha\,*}_{a,b} = \Sigma^{\alpha}_{\alpha(a),\alpha(b)} - \alpha R_{[a,b]}\;} ,
@@ -139,15 +139,15 @@ vanishes identically if and only if the signed two-sided operator is self-adjoin
 
 ### The Orthogonal Algebra
 
-Let $\mathrm{G} = \mathrm{so}(3)$ with the negative definite form $H(X,Y) = -\frac12\operatorname{tr}(XY)$, which is positive definite and invariant; the algebra is compact, the left multiplications are anti-self-adjoint, and every signed two-sided operator with a commuting pair is self-adjoint. The Casimir operator is the negative of the Laplacian, and it is a positive self-adjoint combination of the two-sided operators.
+Let $\mathfrak{g} = \mathrm{so}(3)$ with the negative definite form $H(X,Y) = -\frac12\operatorname{tr}(XY)$, which is positive definite and invariant; the algebra is compact, the left multiplications are anti-self-adjoint, and every signed two-sided operator with a commuting pair is self-adjoint. The Casimir operator is the negative of the Laplacian, and it is a positive self-adjoint combination of the two-sided operators.
 
 ### The Rank-One Algebra
 
-Let $\mathrm{G} = \mathrm{sl}_2(\mathbb{R})$ with the invariant form of signature $(2,1)$ given by the Killing form, and the Cartan involution as the grading. For an odd element $a$ and an even element $b$ with $[a,b] = 0$ the signed two-sided operator is self-adjoint; for a non-commuting pair the correction term is the right multiplication of the commutator, which is nonzero and destroys the self-adjointness.
+Let $\mathfrak{g} = \mathrm{sl}_2(\mathbb{R})$ with the invariant form of signature $(2,1)$ given by the Killing form, and the Cartan involution as the grading. For an odd element $a$ and an even element $b$ with $[a,b] = 0$ the signed two-sided operator is self-adjoint; for a non-commuting pair the correction term is the right multiplication of the commutator, which is nonzero and destroys the self-adjointness.
 
 ### A Degenerate Case
 
-Let $\mathrm{G}$ be the Heisenberg algebra with the central element $Z$; the invariant scalar product is degenerate, vanishing on the radical spanned by $Z$, and there is no non-degenerate invariant form. The adjoint of a signed two-sided operator is then defined only on the quotient by the radical, and the unitarity condition fails on the radical; this is the degenerate case in which the form does not define an adjoint for every operator, treated further in *Unitary Representations and the Orbit Method*.
+Let $\mathfrak{g}$ be the Heisenberg algebra with the central element $Z$; the invariant scalar product is degenerate, vanishing on the radical spanned by $Z$, and there is no non-degenerate invariant form. The adjoint of a signed two-sided operator is then defined only on the quotient by the radical, and the unitarity condition fails on the radical; this is the degenerate case in which the form does not define an adjoint for every operator, treated further in *Unitary Representations and the Orbit Method*.
 
 ## Summary
 

@@ -207,7 +207,7 @@ verified on random real pairs to $4\cdot10^{-15}$.
 
 **The idempotents.** The pair $(P,Q)$ of rank-one projections is an idempotent of the sum, and the Peirce decomposition of the Jordan algebra follows the corner decomposition of the associative one. The non-central Peirce blocks $1,3,3,9$ are the Jordan blocks of a rank-one idempotent of $M_4(\mathbb{C})^{+}$.
 
-**The three real Jordan forms.** $M_4(\mathbb{R})^{+}$, $M_2(\mathbb{H})^{+}$ and $H_4(\mathbb{C})$, of inertias $(10,6)$, $(6,10)$ and $(16,0)$, sit inside the complexified Jordan algebra as its real forms, exactly as the associative ones do.
+**The five real Jordan forms.** $M_4(\mathbb{R})^{+}$, $H_{3,1}$, $H_{2,2}$, $M_2(\mathbb{H})^{+}$ and $H_4(\mathbb{C})$, of inertias $(10,6)$, $(10,6)$, $(8,8)$, $(6,10)$ and $(16,0)$ (positive, negative), sit inside the complexified Jordan algebra as its real forms; the count is $r_n = \lfloor n/2\rfloor + 2 + [n\ \text{even}]$ by [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html), and the earlier list of three is the definite case $q = 0$.
 
 ## Where $n=2$ Differs
 

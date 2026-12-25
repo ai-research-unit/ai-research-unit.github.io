@@ -98,9 +98,9 @@ The Jacobi identity is the replacement for associativity. It says that the failu
 
 ### The Definition
 
-A **Lie algebra** over a commutative ring $R$ is an $R$-module $\mathrm{G}$ equipped with a bilinear, antisymmetric product $[\cdot, \cdot]$ satisfying the Jacobi identity.
+A **Lie algebra** over a commutative ring $R$ is an $R$-module $\mathfrak{g}$ equipped with a bilinear, antisymmetric product $[\cdot, \cdot]$ satisfying the Jacobi identity.
 
-The product $[\cdot, \cdot]$ is called the **Lie bracket**. The elements of $\mathrm{G}$ are called **Lie algebra elements**, or simply **elements** when the context is clear.
+The product $[\cdot, \cdot]$ is called the **Lie bracket**. The elements of $\mathfrak{g}$ are called **Lie algebra elements**, or simply **elements** when the context is clear.
 
 **Key difference from the field case.** Over a field, every Lie algebra is a vector space, so it has a well-defined dimension. Over a general commutative ring, a Lie algebra is a module, which need not be free. When the module is free of rank $n$, we say that the Lie algebra has **rank** $n$. The classical structure theory assumes the module is free and finitely generated.
 
@@ -114,27 +114,27 @@ $$
 [u, [v, w]] + [v, [w, u]] + [w, [u, v]] = 0.
 $$
 
-**Formulation 2: The adjoint action is a derivation.** For each $u \in \mathrm{G}$, define the **adjoint action** $\mathrm{ad}_u : \mathrm{G} \to \mathrm{G}$ by
+**Formulation 2: The adjoint action is a derivation.** For each $u \in \mathfrak{g}$, define the **adjoint action** $\operatorname{ad}_u : \mathfrak{g} \to \mathfrak{g}$ by
 
 $$
-\mathrm{ad}_u(v) = [u, v].
+\operatorname{ad}_u(v) = [u, v].
 $$
 
 The Jacobi identity is equivalent to
 
 $$
-\boxed{\;\mathrm{ad}_u([v, w]) = [\mathrm{ad}_u(v), w] + [v, \mathrm{ad}_u(w)]\;}.
+\boxed{\;\operatorname{ad}_u([v, w]) = [\operatorname{ad}_u(v), w] + [v, \operatorname{ad}_u(w)]\;}.
 $$
 
-In words: the adjoint action $\mathrm{ad}_u$ is a **derivation** of the bracket. This is the precise sense in which the Jacobi identity replaces associativity: it says that the bracket behaves like a derivative with respect to itself.
+In words: the adjoint action $\operatorname{ad}_u$ is a **derivation** of the bracket. This is the precise sense in which the Jacobi identity replaces associativity: it says that the bracket behaves like a derivative with respect to itself.
 
-**Formulation 3: The bracket is a representation.** The map $u \mapsto \mathrm{ad}_u$ is a **representation** of $\mathrm{G}$ on itself: it is linear, and it satisfies
+**Formulation 3: The bracket is a representation.** The map $u \mapsto \operatorname{ad}_u$ is a **representation** of $\mathfrak{g}$ on itself: it is linear, and it satisfies
 
 $$
-\boxed{\;\mathrm{ad}_{[u, v]} = [\mathrm{ad}_u, \mathrm{ad}_v]\;},
+\boxed{\;\operatorname{ad}_{[u, v]} = [\operatorname{ad}_u, \operatorname{ad}_v]\;},
 $$
 
-where the bracket on the right is the commutator of linear maps. This is the **adjoint representation** of $\mathrm{G}$.
+where the bracket on the right is the commutator of linear maps. This is the **adjoint representation** of $\mathfrak{g}$.
 
 The Jacobi identity is what makes the adjoint action a derivation, and it is what makes the adjoint representation a representation. Without it, the bracket would not have these properties, and the theory would be much poorer.
 
@@ -164,55 +164,55 @@ The converse is not true: not every Lie algebra arises from an associative algeb
 
 ### Subalgebras and Ideals
 
-A **Lie subalgebra** of a Lie algebra $\mathrm{G}$ is a submodule $\mathrm{H} \subseteq \mathrm{G}$ such that
+A **Lie subalgebra** of a Lie algebra $\mathfrak{g}$ is a submodule $\mathfrak h \subseteq \mathfrak{g}$ such that
 
 $$
-[u, v] \in \mathrm{H}
+[u, v] \in \mathfrak h
 $$
 
-for all $u, v \in \mathrm{H}$. In other words, $\mathrm{H}$ is closed under the bracket.
+for all $u, v \in \mathfrak h$. In other words, $\mathfrak h$ is closed under the bracket.
 
-A **Lie ideal** of $\mathrm{G}$ is a submodule $\mathrm{I} \subseteq \mathrm{G}$ such that
+A **Lie ideal** of $\mathfrak{g}$ is a submodule $\mathfrak i \subseteq \mathfrak{g}$ such that
 
 $$
-[u, v] \in \mathrm{I}
+[u, v] \in \mathfrak i
 $$
 
-for all $u \in \mathrm{G}$ and $v \in \mathrm{I}$. In other words, $\mathrm{I}$ is closed under bracketing with any element of $\mathrm{G}$.
+for all $u \in \mathfrak{g}$ and $v \in \mathfrak i$. In other words, $\mathfrak i$ is closed under bracketing with any element of $\mathfrak{g}$.
 
 Every ideal is a subalgebra, but not every subalgebra is an ideal. The distinction is the same as in ring theory.
 
 ### Homomorphisms
 
-A **Lie algebra homomorphism** from a Lie algebra $\mathrm{G}$ to a Lie algebra $\mathrm{H}$ is an $R$-linear map $\digamma_{\mathrm{map}} : \mathrm{G} \to \mathrm{H}$ that preserves the bracket:
+A **Lie algebra homomorphism** from a Lie algebra $\mathfrak{g}$ to a Lie algebra $\mathfrak h$ is an $R$-linear map $\digamma_{\mathrm{map}} : \mathfrak{g} \to \mathfrak h$ that preserves the bracket:
 
 $$
 \digamma_{\mathrm{map}}([u, v]) = [\digamma_{\mathrm{map}}(u), \digamma_{\mathrm{map}}(v)]
 $$
 
-for all $u, v \in \mathrm{G}$.
+for all $u, v \in \mathfrak{g}$.
 
-An **isomorphism** is a bijective homomorphism. If there is an isomorphism from $\mathrm{G}$ to $\mathrm{H}$, we say that $\mathrm{G}$ and $\mathrm{H}$ are **isomorphic**, written $\mathrm{G} \cong \mathrm{H}$.
+An **isomorphism** is a bijective homomorphism. If there is an isomorphism from $\mathfrak{g}$ to $\mathfrak h$, we say that $\mathfrak{g}$ and $\mathfrak h$ are **isomorphic**, written $\mathfrak{g} \cong \mathfrak h$.
 
 The kernel of a homomorphism is an ideal, and every ideal is the kernel of some homomorphism (the quotient map). This is the content of the first isomorphism theorem for Lie algebras.
 
 ### Quotients
 
-Let $\mathrm{G}$ be a Lie algebra and let $\mathrm{I}$ be an ideal of $\mathrm{G}$. The **quotient Lie algebra** $\mathrm{G}/\mathrm{I}$ is the set of cosets $\{u + \mathrm{I} : u \in \mathrm{G}\}$ with addition, scalar multiplication, and bracket defined by
+Let $\mathfrak{g}$ be a Lie algebra and let $\mathfrak i$ be an ideal of $\mathfrak{g}$. The **quotient Lie algebra** $\mathfrak{g}/\mathfrak i$ is the set of cosets $\{u + \mathfrak i : u \in \mathfrak{g}\}$ with addition, scalar multiplication, and bracket defined by
 
 $$
-(u + \mathrm{I}) + (v + \mathrm{I}) = (u + v) + \mathrm{I},
-$$
-
-$$
-r(u + \mathrm{I}) = (r u) + \mathrm{I},
+(u + \mathfrak i) + (v + \mathfrak i) = (u + v) + \mathfrak i,
 $$
 
 $$
-[u + \mathrm{I}, v + \mathrm{I}] = [u, v] + \mathrm{I}.
+r(u + \mathfrak i) = (r u) + \mathfrak i,
 $$
 
-These operations are well-defined precisely because $\mathrm{I}$ is an ideal.
+$$
+[u + \mathfrak i, v + \mathfrak i] = [u, v] + \mathfrak i.
+$$
+
+These operations are well-defined precisely because $\mathfrak i$ is an ideal.
 
 ---
 
@@ -220,38 +220,38 @@ These operations are well-defined precisely because $\mathrm{I}$ is an ideal.
 
 ### The Centre
 
-The **centre** of a Lie algebra $\mathrm{G}$ is the set of elements that bracket to zero with every element of $\mathrm{G}$:
+The **centre** of a Lie algebra $\mathfrak{g}$ is the set of elements that bracket to zero with every element of $\mathfrak{g}$:
 
 $$
-Z(\mathrm{G}) = \{z \in \mathrm{G} : [z, v] = 0 \text{ for all } v \in \mathrm{G}\}.
+Z(\mathfrak{g}) = \{z \in \mathfrak{g} : [z, v] = 0 \text{ for all } v \in \mathfrak{g}\}.
 $$
 
-The centre is always an abelian ideal of $\mathrm{G}$.
+The centre is always an abelian ideal of $\mathfrak{g}$.
 
 ### The Derived Subalgebra
 
-The **derived subalgebra** of a Lie algebra $\mathrm{G}$ is the submodule spanned by all brackets:
+The **derived subalgebra** of a Lie algebra $\mathfrak{g}$ is the submodule spanned by all brackets:
 
 $$
-[\mathrm{G}, \mathrm{G}] = \mathrm{span}\{[u, v] : u, v \in \mathrm{G}\}.
+[\mathfrak{g}, \mathfrak{g}] = \mathrm{span}\{[u, v] : u, v \in \mathfrak{g}\}.
 $$
 
-The derived subalgebra is always an ideal of $\mathrm{G}$. It measures how far $\mathrm{G}$ is from being abelian: $\mathrm{G}$ is abelian if and only if $[\mathrm{G}, \mathrm{G}] = 0$.
+The derived subalgebra is always an ideal of $\mathfrak{g}$. It measures how far $\mathfrak{g}$ is from being abelian: $\mathfrak{g}$ is abelian if and only if $[\mathfrak{g}, \mathfrak{g}] = 0$.
 
 ### Solvable and Nilpotent Lie Algebras
 
-A Lie algebra $\mathrm{G}$ is **solvable** if the sequence
+A Lie algebra $\mathfrak{g}$ is **solvable** if the sequence
 
 $$
-\mathrm{G}^{(0)} = \mathrm{G}, \qquad \mathrm{G}^{(k+1)} = [\mathrm{G}^{(k)}, \mathrm{G}^{(k)}],
+\mathfrak{g}^{(0)} = \mathfrak{g}, \qquad \mathfrak{g}^{(k+1)} = [\mathfrak{g}^{(k)}, \mathfrak{g}^{(k)}],
 $$
 
 eventually reaches zero.
 
-A Lie algebra $\mathrm{G}$ is **nilpotent** if the sequence
+A Lie algebra $\mathfrak{g}$ is **nilpotent** if the sequence
 
 $$
-\mathrm{G}_0 = \mathrm{G}, \qquad \mathrm{G}_{k+1} = [\mathrm{G}, \mathrm{G}_k],
+\mathfrak{g}_0 = \mathfrak{g}, \qquad \mathfrak{g}_{k+1} = [\mathfrak{g}, \mathfrak{g}_k],
 $$
 
 eventually reaches zero.
@@ -262,7 +262,7 @@ Every nilpotent Lie algebra is solvable, but not every solvable Lie algebra is n
 
 ### Simple Lie Algebras
 
-A Lie algebra $\mathrm{G}$ is **simple** if it is non-abelian and has no nontrivial ideals.
+A Lie algebra $\mathfrak{g}$ is **simple** if it is non-abelian and has no nontrivial ideals.
 
 Simple Lie algebras are the building blocks of the theory. Every finite-dimensional Lie algebra over a field of characteristic zero is a semidirect product of a solvable Lie algebra and a semisimple Lie algebra, and every semisimple Lie algebra is a direct sum of simple Lie algebras. This is the **Levi decomposition**.
 
@@ -290,10 +290,10 @@ This classification is one of the great achievements of nineteenth-century mathe
 
 ### The Definition
 
-A **representation** of a Lie algebra $\mathrm{G}$ on an $R$-module $V$ is a Lie algebra homomorphism
+A **representation** of a Lie algebra $\mathfrak{g}$ on an $R$-module $V$ is a Lie algebra homomorphism
 
 $$
-\rho : \mathrm{G} \to \mathrm{GL}(V),
+\rho : \mathfrak{g} \to \mathrm{GL}(V),
 $$
 
 where $\mathrm{GL}(V)$ is the Lie algebra of $R$-linear endomorphisms of $V$ with the commutator bracket.
@@ -308,9 +308,9 @@ The module $V$ is called the **representation space**. The representation is **f
 
 ### Examples
 
-**The trivial representation.** The map $\rho(u) = 0$ for all $u \in \mathrm{G}$.
+**The trivial representation.** The map $\rho(u) = 0$ for all $u \in \mathfrak{g}$.
 
-**The adjoint representation.** The map $\mathrm{ad} : \mathrm{G} \to \mathrm{GL}(\mathrm{G})$ defined by $\mathrm{ad}_u(v) = [u, v]$.
+**The adjoint representation.** The map $\operatorname{ad} : \mathfrak{g} \to \mathrm{GL}(\mathfrak{g})$ defined by $\operatorname{ad}_u(v) = [u, v]$.
 
 **The standard representation of $\mathrm{SL}(n, R)$.** The natural action of $\mathrm{SL}(n, R)$ on $R^n$ by matrix multiplication.
 
@@ -328,7 +328,7 @@ The classification of representations of a given Lie algebra is one of the centr
 
 Lie algebras are the infinitesimal versions of **Lie groups**. A Lie group is a group that is also a smooth manifold, with the group operations being smooth maps.
 
-Every Lie group $G$ has an associated Lie algebra $\mathrm{G}$, which is the tangent space to $G$ at the identity element. The bracket on $\mathrm{G}$ is derived from the group commutator. The Lie algebra captures the local structure of the group.
+Every Lie group $G$ has an associated Lie algebra $\mathfrak{g}$, which is the tangent space to $G$ at the identity element. The bracket on $\mathfrak{g}$ is derived from the group commutator. The Lie algebra captures the local structure of the group.
 
 ### Why This Matters
 

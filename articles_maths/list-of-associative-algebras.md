@@ -76,11 +76,11 @@ The universal enveloping algebra is the associative algebra attached to a non-as
 
 | Object | The property it has | Introduced in |
 |---|---|---|
-| $\mathrm{U}(\mathrm{G})$, the universal enveloping algebra | the associative $R$-algebra $T(\mathrm{G})$ modulo $x \otimes y - y \otimes x - [x,y]$ | *Universal Enveloping Algebras* |
-| The universal property of $\mathrm{U}(\mathrm{G})$ | every $R$-linear $\digamma_{\mathrm{map}} : \mathrm{G} \to A$ into an associative $R$-algebra with $\digamma_{\mathrm{map}}([x,y]) = \digamma_{\mathrm{map}}(x)\digamma_{\mathrm{map}}(y) - \digamma_{\mathrm{map}}(y)\digamma_{\mathrm{map}}(x)$ factors uniquely through $\mathrm{G} \to \mathrm{U}(\mathrm{G})$ | *Universal Enveloping Algebras* |
+| $\mathrm{U}(\mathfrak{g})$, the universal enveloping algebra | the associative $R$-algebra $T(\mathfrak{g})$ modulo $x \otimes y - y \otimes x - [x,y]$ | *Universal Enveloping Algebras* |
+| The universal property of $\mathrm{U}(\mathfrak{g})$ | every $R$-linear $\digamma_{\mathrm{map}} : \mathfrak{g} \to A$ into an associative $R$-algebra with $\digamma_{\mathrm{map}}([x,y]) = \digamma_{\mathrm{map}}(x)\digamma_{\mathrm{map}}(y) - \digamma_{\mathrm{map}}(y)\digamma_{\mathrm{map}}(x)$ factors uniquely through $\mathfrak{g} \to \mathrm{U}(\mathfrak{g})$ | *Universal Enveloping Algebras* |
 | The commutator algebra $A_{\mathrm{Lie}}$ | the Lie algebra with bracket $[a,b] = ab - ba$ attached to an associative algebra $A$; not associative | *Universal Enveloping Algebras* |
 | The adjunction | $U$ is the left adjoint of the functor attaching to an associative algebra its commutator Lie algebra $A_{\mathrm{Lie}}$ | *Universal Enveloping Algebras* |
-| The Poincaré–Birkhoff–Witt theorem | the ordered monomials in a basis of $\mathrm{G}$ form a basis of $\mathrm{U}(\mathrm{G})$, and $\mathrm{gr}\,\mathrm{U}(\mathrm{G}) \cong \operatorname{sym}(\mathrm{G})$ | *Universal Enveloping Algebras* |
+| The Poincaré–Birkhoff–Witt theorem | the ordered monomials in a basis of $\mathfrak{g}$ form a basis of $\mathrm{U}(\mathfrak{g})$, and $\mathrm{gr}\,\mathrm{U}(\mathfrak{g}) \cong \operatorname{sym}(\mathfrak{g})$ | *Universal Enveloping Algebras* |
 
 The enveloping algebra is associative by construction, and it is the reason a representation of a Lie algebra is a module over an associative algebra. The Lie algebra itself is the canonical non-example, and it is recorded in the last section with the other algebras that fail associativity.
 
@@ -102,12 +102,12 @@ The following objects are the ones a reader might expect among the associative a
 | Object | Why it is not associative | Introduced in |
 |---|---|---|
 | $\mathbb{S}$, the sedenions | the doubling loses the multiplicative norm: it has zero divisors and is not a division algebra, and it is neither associative nor alternative | *Division Algebras* |
-| A Lie algebra $\mathrm{G}$ | the bracket is anticommutative and satisfies the Jacobi identity; associativity is replaced | *Lie Algebras* |
+| A Lie algebra $\mathfrak{g}$ | the bracket is anticommutative and satisfies the Jacobi identity; associativity is replaced | *Lie Algebras* |
 | A Jordan algebra | the product is commutative and satisfies the Jordan identity in place of associativity | *Jordan Algebras* |
 | The cross product on $\mathbb{R}^3$ | fails associativity: it is antisymmetric and satisfies the Jacobi identity | *Algebras* |
 | The commutator algebra $A_{\mathrm{Lie}}$ | the bracket of an associative algebra is not associative | *Universal Enveloping Algebras* |
 
-The octonions are the standard witness: they are the first algebra of the Cayley–Dickson chain at which associativity is lost, and they retain alternativity and power-associativity, so they separate the top rung from the next. The sedenions lose alternativity as well, and the Lie and Jordan algebras replace associativity by an identity rather than weakening it.
+The octonions are the standard witness: they are the first algebra of the Cayley–Dickson chain at which associativity is lost, and they retain alternativity and power-associativity, so they separate the top rung from the next. The commutator algebra of the octonions is a Malcev algebra and not a Lie algebra, with the Jacobiator nonzero; the general statement for alternative algebras and the octonion computation are [The Commutator Malcev Algebra of an Alternative Algebra](the-commutator-malcev-algebra-of-an-alternative-algebra.html). The sedenions lose alternativity as well, and the Lie and Jordan algebras replace associativity by an identity rather than weakening it.
 
 ## Warnings
 
@@ -118,7 +118,7 @@ The octonions are the standard witness: they are the first algebra of the Cayley
 
 ## Summary
 
-This article has listed the associative algebras of the corpus. The property that gathers them is the vanishing of the associator $[x,y,z] = (xy)z - x(yz)$, a polynomial identity and a linear condition in each argument; power-associativity, alternativity, flexibility and the Moufang identities are the weaker identities implied by it, and the corpus's algebras $A$ and $B$ show that the ladder is strict. The free associative algebras are the tensor algebra $T(V)$ and the free algebra, with the universal property that makes every presented algebra a quotient; the symmetric, exterior and Clifford algebras, the Weyl algebra, the group algebra and the polynomial algebra remain associative because they are quotients of $T(V)$ or are defined by an associative product. The model is the matrix algebra $M_n(R)$ and its endomorphism algebra $\operatorname{End}_A(M)$, the simple finite-dimensional case being $M_n(D)$ over a division ring. The universal enveloping algebra $\mathrm{U}(\mathrm{G})$ is the associative algebra attached to the Lie algebra $\mathrm{G}$ by a quotient of $T(\mathrm{G})$. The non-examples — the octonions, the sedenions, the Lie algebras, the Jordan algebras, the cross product on $\mathbb{R}^3$ and the commutator algebra $A_{\mathrm{Lie}}$ — each name the failure of associativity.
+This article has listed the associative algebras of the corpus. The property that gathers them is the vanishing of the associator $[x,y,z] = (xy)z - x(yz)$, a polynomial identity and a linear condition in each argument; power-associativity, alternativity, flexibility and the Moufang identities are the weaker identities implied by it, and the corpus's algebras $A$ and $B$ show that the ladder is strict. The free associative algebras are the tensor algebra $T(V)$ and the free algebra, with the universal property that makes every presented algebra a quotient; the symmetric, exterior and Clifford algebras, the Weyl algebra, the group algebra and the polynomial algebra remain associative because they are quotients of $T(V)$ or are defined by an associative product. The model is the matrix algebra $M_n(R)$ and its endomorphism algebra $\operatorname{End}_A(M)$, the simple finite-dimensional case being $M_n(D)$ over a division ring. The universal enveloping algebra $\mathrm{U}(\mathfrak{g})$ is the associative algebra attached to the Lie algebra $\mathfrak{g}$ by a quotient of $T(\mathfrak{g})$. The non-examples — the octonions, the sedenions, the Lie algebras, the Jordan algebras, the cross product on $\mathbb{R}^3$ and the commutator algebra $A_{\mathrm{Lie}}$ — each name the failure of associativity.
 
 ## Summary of Notation
 
@@ -134,7 +134,7 @@ A catalogue denotes its objects by name rather than by symbol. The symbols that 
 | $M_n(R)$, $E_{ij}$, $I_n$ | The matrix algebra, its matrix units and identity matrix |
 | $\operatorname{End}_A(M)$, $\operatorname{End}_R(R^n)$ | Endomorphism ring of a module, and of $R^n$ |
 | $M_n(D)$ | The matrix ring over a division ring |
-| $\mathrm{U}(\mathrm{G})$, $A_{\mathrm{Lie}}$ | The universal enveloping algebra, and the commutator Lie algebra of an associative algebra |
+| $\mathrm{U}(\mathfrak{g})$, $A_{\mathrm{Lie}}$ | The universal enveloping algebra, and the commutator Lie algebra of an associative algebra |
 | $\mathbb{O}$, $\mathbb{S}$ | The octonions and the sedenions |
 | $x \bullet y = \tfrac{1}{2}(xy + yx)$ | The symmetrised product |
 

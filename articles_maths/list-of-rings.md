@@ -120,7 +120,7 @@ An object that a reader may expect among the rings, and does not find, is record
 | the octonions $\mathbb{O}$ | a division algebra, but multiplication is not associative, so $\mathbb{O}$ is not a ring | *Octonion Algebra* |
 | the sedenions $\mathbb{S}$ | a sixteen-dimensional real algebra with zero divisors, whose multiplication is not associative; neither a ring nor a division algebra | *Division Algebras* |
 | the zero ring $\{0\}$ | a ring, but excluded from every list by the corpus convention $1 \neq 0$ | *Rings* |
-| a Lie algebra $\mathrm{G}$ | not a ring: the bracket is bilinear and antisymmetric but not associative | *Lie Algebras* |
+| a Lie algebra $\mathfrak{g}$ | not a ring: the bracket is bilinear and antisymmetric but not associative | *Lie Algebras* |
 
 ## Summary
 

@@ -474,35 +474,43 @@ $$
 
 and the Jordan algebra of $\mathcal{E}_{\mathbb{R},\mathbb{C}}$ is $M_8(\mathbb{C})^{+}$. The two are different objects for the reason of the fifth section: one is a sum of two Jordan algebras of complex dimension sixteen, the other a simple one of complex dimension sixty-four.
 
-**The real forms of the simple one.** The Jordan algebra $M_n(\mathbb{C})^{+}$ has exactly three real forms:
-
+**The real forms of the simple one.** The Jordan algebra $M_n(\mathbb{C})^{+}$ has exactly $r_n = \lfloor n/2\rfloor + 2 + [n\ \text{even}]$ real forms:
 $$
-M_n(\mathbb{R})^{+},\qquad M_n(\mathbb{H})^{+},\qquad H_n(\mathbb{C}),
+M_n(\mathbb{R})^{+},\qquad M_{n/2}(\mathbb{H})^{+}\ (n\ \text{even}),\qquad H_{p,q}\ (p+q=n,\ p\ge q\ge 0),
 $$
+all of real dimension $n^2$, where $H_{p,q} = \{X : J_{p,q}X^{*}J_{p,q} = X\}$, $J_{p,q} = \operatorname{diag}(I_p,-I_q)$, is the algebra of complex matrices self-adjoint for a Hermitian form of signature $(p,q)$ with the symmetrised product. $H_{p,q}\cong H_{q,p}$, and $H_{n,0} = H_n(\mathbb{C})$ is the space of complex Hermitian matrices. The first two are the Jordan algebras of the two associative real forms $M_n(\mathbb{R})$ and $M_{n/2}(\mathbb{H})$; the whole family $H_{p,q}$ is the Jordan algebra of no associative real algebra of dimension $n^2$. The trace form is $T(x,y) = \operatorname{tr}(L_{x\circ y}) = n\operatorname{tr}(xy)$ with inertia $\bigl(\tfrac{n(n-1)}2,\tfrac{n(n+1)}2\bigr)$ on $M_n(\mathbb{R})^{+}$, the reverse on $M_{n/2}(\mathbb{H})^{+}$, and $(2pq, p^2+q^2)$ on $H_{p,q}$. The forms are pairwise non-isomorphic with the single exception that $M_n(\mathbb{R})^{+}$ and $H_{p,q}$ share the inertia at $n = k^2$, $p = \tfrac{k(k+1)}2$, $q = \tfrac{k(k-1)}2$; at $n = 4$ this is $H_{3,1}$ against $M_4(\mathbb{R})^{+}$, both $(6,10)$, and the two are separated by the signature of $T$ on the Peirce space $J_{1/2}$ at a minimal idempotent, $(2,4)$ against $(3,3)$. The count is exact and proved, not quoted, in [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html): the cocycle conditions are $g\bar g = \pm 1$ for the inner automorphisms (giving $M_n(\mathbb{R})^{+}$ and, for even $n$, $M_{n/2}(\mathbb{H})^{+}$) and $g\bar g^{-T} = 1$ for the transpose twist (giving the $\lfloor n/2\rfloor + 1$ signatures). At the sizes of this article: $r_2 = 4$, namely $M_2(\mathbb{R})^{+}$, $H_{1,1}$, $M_1(\mathbb{H})^{+} = \mathbb{H}$ with inertia $(3,1)$, and $H_2(\mathbb{C}) \cong JSpin_3$; $r_3 = 3$, namely $M_3(\mathbb{R})^{+}$, $H_{2,1}$, $H_3(\mathbb{C})$; $r_4 = 5$, namely $M_4(\mathbb{R})^{+}$, $H_{3,1}$, $H_{2,2}$, $M_2(\mathbb{H})^{+}$, $H_4(\mathbb{C})$; $r_8 = 7$, namely $M_8(\mathbb{R})^{+}$, $H_{7,1}$, $H_{6,2}$, $H_{5,3}$, $H_{4,4}$, $M_4(\mathbb{H})^{+}$, $H_8(\mathbb{C})$ with inertias $(28,36)$, $(14,50)$, $(24,40)$, $(30,34)$, $(32,32)$, $(36,28)$, $(0,64)$. At $n=4$ this is the statement of the companion article that $H_4(\mathbb{C})$ has no associative lift; at $n=8$ it is the same statement for the family $H_{p,8-p}$, of which $H_8(\mathbb{C})$ is the definite member. The earlier list of this series, with three forms, is the case $q = 0$.
 
-the third the space of complex Hermitian matrices with the symmetrized product, of real dimension $n^2$. The first two are the Jordan algebras of the two associative real forms, and the third is not the Jordan algebra of any associative real algebra of the same dimension: its real dimension is $n^2$, while an associative real form of $M_n(\mathbb{C})$ has real dimension $2n^2$. At $n=4$ this is the statement of the companion article that $H_4(\mathbb{C})$ has no associative lift; at $n=8$ it is the same statement one size up, and the form is $H_8(\mathbb{C})$, of real dimension sixty-four.
-
-**Proposition (the Jordan forms of the first complexification).** $M_4(\mathbb{C})^{+}\oplus M_4(\mathbb{C})^{+}$ has at least seven real forms: the six products of two of the three real forms of $M_4(\mathbb{C})^{+}$,
-
+**Proposition (the Jordan forms of the first complexification).** $M_4(\mathbb{C})^{+}\oplus M_4(\mathbb{C})^{+}$ has exactly $16$ real forms (the count is exact by the descent of [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html)): the fifteen products
 $$
+F\oplus F',\qquad \{F,F'\}\ \text{an unordered pair from}\ \bigl\{M_4(\mathbb{R})^{+},\,H_{3,1},\,H_{2,2},\,M_2(\mathbb{H})^{+},\,H_4(\mathbb{C})\bigr\},
+$$
+that is
+$$
+\begin{gathered}
 M_4(\mathbb{R})^{+}\oplus M_4(\mathbb{R})^{+},\quad
-M_2(\mathbb{H})^{+}\oplus M_2(\mathbb{H})^{+},\quad
-H_4(\mathbb{C})\oplus H_4(\mathbb{C}),
-$$
-
-$$
+M_4(\mathbb{R})^{+}\oplus H_{3,1},\quad
+M_4(\mathbb{R})^{+}\oplus H_{2,2},\quad
 M_4(\mathbb{R})^{+}\oplus M_2(\mathbb{H})^{+},\quad
-M_4(\mathbb{R})^{+}\oplus H_4(\mathbb{C}),\quad
-M_2(\mathbb{H})^{+}\oplus H_4(\mathbb{C}),
+M_4(\mathbb{R})^{+}\oplus H_4(\mathbb{C}),\\
+H_{3,1}\oplus H_{3,1},\quad
+H_{3,1}\oplus H_{2,2},\quad
+H_{3,1}\oplus M_2(\mathbb{H})^{+},\quad
+H_{3,1}\oplus H_4(\mathbb{C}),\\
+H_{2,2}\oplus H_{2,2},\quad
+H_{2,2}\oplus M_2(\mathbb{H})^{+},\quad
+H_{2,2}\oplus H_4(\mathbb{C}),\\
+M_2(\mathbb{H})^{+}\oplus M_2(\mathbb{H})^{+},\quad
+M_2(\mathbb{H})^{+}\oplus H_4(\mathbb{C}),\quad
+H_4(\mathbb{C})\oplus H_4(\mathbb{C}),
+\end{gathered}
 $$
+and the slanted form $\{(X,\bar X)\}$, which is the realification of $M_4(\mathbb{C})^{+}$ and is distinct from all fifteen.
 
-and the slanted form $\{(X,\bar X)\}$, which is the realification of $M_4(\mathbb{C})^{+}$ and is distinct from all six.
+*Proof.* Each product of two real forms is a real form of the product, by the additivity of the tensor product over $\mathbb{R}$, and the fifteen are pairwise non-isomorphic: the multiset of factors separates them, the five factors being of real dimension sixteen each and pairwise non-isomorphic as Jordan algebras (the inertia and the Peirce signatures of the simple-factor section). The slanted form is the fixed set of the exchange real structure, of real dimension thirty-two, and it is not a product, since the exchange structure does not preserve the summands. The count: $5$ forms per slot give $5^{2} = 25$ ordered pairs, hence $\binom{6}{2} = 15$ unordered products, and the exchange contributes one more class with no parameter; no other cocycle exists. ∎
 
-*Proof.* Each product of two real forms is a real form of the product, by the additivity of the tensor product over $\mathbb{R}$, and the six are pairwise non-isomorphic: the multiset of factors separates them, the three factors being of real dimension sixteen each and pairwise non-isomorphic as Jordan algebras, $H_4(\mathbb{C})$ being separated from the other two by the absence of an associative lift. The slanted form is the fixed set of the exchange real structure, of real dimension thirty-two, and it is not a product, since the exchange structure does not preserve the summands. ∎
+**Remark (more Jordan forms than associative ones).** The associative algebra $\mathcal{E}^{\oplus2}_{\mathbb{C}}$ has four real algebras, and its Jordan algebra has sixteen real forms. The excess is the excess of the Hermitian family: at each slot there are $5$ Jordan real forms against $2$ associative ones, so the products give $25$ ordered pairs, hence $15$ unordered products, against the four of the associative layer, and the slanted form adds one more in each layer. The Jordan layer is therefore not determined by the associative layer, and the sentence has a precise meaning: $12$ of the $16$ Jordan forms, the products with at least one factor among $H_{3,1}$, $H_{2,2}$, $H_4(\mathbb{C})$, are the Jordan algebra of no associative real algebra.
 
-**Remark (more Jordan forms than associative ones).** The associative algebra $\mathcal{E}^{\oplus2}_{\mathbb{C}}$ has four real algebras, and its Jordan algebra has at least seven real forms. The excess is the excess of the third form: at each slot there are three Jordan real forms against two associative ones, so the products give $3^2=9$ ordered pairs, hence six unordered products, against the four of the associative layer, and the slanted form adds one more. The Jordan layer is therefore not determined by the associative layer, and the sentence has a precise meaning: two of the seven Jordan forms are not the Jordan algebra of any of the four real algebras.
-
-**Remark (why the count is stated as a lower bound).** The proposition exhibits seven forms and does not claim that there are no others. A full count would have to run the descent of [Real Forms and the Descent of an Algebra](real-forms-and-the-descent-of-an-algebra.html) in the Jordan category, where the automorphism group is the group of Jordan automorphisms and the cocycle computation is not the one of the associative case, and this article does not do it. The number seven is what the two constructions of this section produce, the product construction and the exchange construction, and no claim is made that it is final.
+**Remark (the count is now closed).** The descent of [Real Forms and the Descent of an Algebra](real-forms-and-the-descent-of-an-algebra.html) has been run in the Jordan category in [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html), where the isomorphism classes are the nonabelian $H^{1}\bigl(\operatorname{Gal}(\mathbb C/\mathbb R),\operatorname{Aut}(A)\bigr)$ with $\operatorname{Aut}(A) = PGL_n(\mathbb C)\rtimes\langle\mathsf T\rangle$, the transpose being the outer automorphism. The count there is exact: $r_m r_n$ forms for $M_m(\mathbb C)^{+}\oplus M_n(\mathbb C)^{+}$ when $m\ne n$, and $\tfrac{r_n(r_n+1)}2 + 1$ when $m = n$, the products and one slanted form, with $r_k = \lfloor k/2\rfloor + 2 + [k\ \text{even}]$. At $m = n = 4$ this is $16$, and at $m = n = 2$ it is $11$. The forms exhibited in this article are therefore all of them, and the number is not a lower bound.
 
 **The distinguished Jordan subalgebras.** The table lists the ones this article uses, with the ambient algebra and the real dimension.
 
@@ -517,7 +525,7 @@ and the slanted form $\{(X,\bar X)\}$, which is the realification of $M_4(\mathb
 
 **Remark (the Hermitian spaces, complexified).** The Hermitian space $H_4(\mathbb{C})$ is a real form of $M_4(\mathbb{C})^{+}$ and is not a complex subspace of $M_4(\mathbb{C})$: it has real dimension sixteen and is not closed under multiplication by $i$, since $i$ times a Hermitian matrix is skew-Hermitian. Its relation to the complexification is the relation of a real form, $H_4(\mathbb{C})\otimes_{\mathbb{R}}\mathbb{C}\cong M_4(\mathbb{C})^{+}$, by the decomposition of a complex matrix into Hermitian and skew-Hermitian parts. The same holds at $n=8$. The biquaternion shadow $L(\mathbb{B}_{\Psi})\otimes_{\mathbb{R}}\mathbb{C}$ is a complex subspace of complex dimension four inside $H_4(\mathbb{C})\otimes_{\mathbb{R}}\mathbb{C}$, and it is a subspace and not a Jordan subalgebra, as at the real level.
 
-**Warning (the Jordan layer is larger than the associative one).** The four real algebras of $\mathcal{E}^{\oplus2}_{\mathbb{C}}$ and the two real forms of $\mathcal{E}_{\mathbb{R},\mathbb{C}}$ are the associative classification. The Jordan classification has more members: seven at least for the first complexification, three for $M_8(\mathbb{C})^{+}$, and in each case one member, $H_n(\mathbb{C})$, which is the Jordan algebra of no associative real algebra. A reader who infers the Jordan forms from the associative ones will miss exactly that member, at every size.
+**Warning (the Jordan layer is larger than the associative one).** The four real algebras of $\mathcal{E}^{\oplus2}_{\mathbb{C}}$ and the two real forms of $\mathcal{E}_{\mathbb{R},\mathbb{C}}$ are the associative classification. The Jordan classification has more members: sixteen for the first complexification, seven for $M_8(\mathbb{C})^{+}$, and in each case the excess members are the Hermitian forms $H_{p,q}$ with $q\ge 1$ ($H_{3,1}$, $H_{2,2}$, $H_4(\mathbb{C})$ at $n = 4$; the five $H_{p,8-p}$ with $q\ge 1$ at $n = 8$), which are the Jordan algebra of no associative real algebra. A reader who infers the Jordan forms from the associative ones will miss exactly that family, at every size.
 
 ## Killing Forms and Inertias
 
@@ -607,7 +615,7 @@ because $\operatorname{ad}_X^{\mathbb{R}}$ is the realification of the complex o
 - Its **real-form lattice** up to isomorphism: two forms for $M_4(\mathbb{C})$, two for $M_8(\mathbb{C})$, and the trace-form inertias that separate them.
 - The **associative real algebras** of the complexification: four for the sum, two for the simple algebra, with the diagonal correspondence between the two lists.
 - The **Lie real forms** that arise from associative ones, and the **Killing inertias** of all of them.
-- The **Jordan real forms** arising by the product and exchange constructions, at least seven for the sum and three for the simple algebra.
+- The **Jordan real forms** arising by the product and exchange constructions, sixteen (exact, by [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html)) for the sum and five for the simple algebra.
 - The **structural form** of every subalgebra: Goursat's three families for a sum, the module dictionary for a simple algebra.
 
 **Not determined.** The complexification does not determine the following, and the list is exact.
@@ -636,7 +644,7 @@ The operator algebra has two complexifications, and they are different algebras.
 
 The pattern of the element level repeats exactly in the first complexification, with $M_4$ in place of $M_2$ and with different inertias, and it does not repeat in the second, which is a new object with a new classification. The biquaternion base sits inside both, and its images keep their real dimensions when read as complex ones, since scalar extension trades a real direction for a complex one: two of them, the centre and the pure part, are complex subspaces and four are only real, and the table of the sixth section says which is which. The three layers are treated by three structural theorems, Goursat's for the sums, the module dictionary for the simple algebras, and the product and exchange constructions for the Jordan forms, each with a table of distinguished members and an explicit statement of what is not classified.
 
-The numbers are: five real structures, four real algebras, two real forms of the second complexification, at least seven Jordan real forms, the Killing inertias $(18,12)$, $(10,20)$, $(14,16)$, $(15,15)$ of the four, and the trace-form inertias $(20,12)$, $(12,20)$, $(16,16)$, $(16,16)$ for the sums and $(10,6)$, $(6,10)$, $(0,16)$ at the first size, $(36,28)$, $(28,36)$, $(0,64)$ at the second.
+The numbers are: five real structures, four real algebras, two real forms of the second complexification, sixteen Jordan real forms, the Killing inertias $(18,12)$, $(10,20)$, $(14,16)$, $(15,15)$ of the four, and the trace-form inertias $(20,12)$, $(12,20)$, $(14,18)$, $(16,16)$, $(6,26)$, $(16,16)$, $(18,14)$, $(8,24)$, $(10,22)$, $(0,32)$, $(16,16)$ for the sixteen sums, the five factor inertias $(6,10)$, $(6,10)$, $(8,8)$, $(10,6)$, $(0,16)$ at the first size, and $(28,36)$, $(36,28)$, $(14,50)$, $(24,40)$, $(30,34)$, $(32,32)$, $(0,64)$ at the second.
 
 ## Summary of Notation
 
@@ -665,6 +673,6 @@ The numbers are: five real structures, four real algebras, two real forms of the
 - P. K. Rashevskii, “On the real forms of a complex semisimple Lie algebra”, for the descent used in the fifth section.
 - S. Helgason, *Differential Geometry, Lie Groups, and Symmetric Spaces*, ch. III and X, for the Killing form and the compactness criterion.
 - E. B. Dynkin, “Maximal subgroups of the classical groups”, for the classification of the maximal subalgebras used in the ninth section.
-- K. McCrimmon, *A Taste of Jordan Algebras*, for the three real forms of $M_n(\mathbb{C})^{+}$ and the Hermitian form $H_n(\mathbb{C})$.
+- K. McCrimmon, *A Taste of Jordan Algebras*, for the real forms of $M_n(\mathbb{C})^{+}$, the Hermitian forms $H_{p,q}$, and the Peirce decomposition.
 - T. Y. Lam, *A First Course in Noncommutative Rings*, ch. 1–4, for the module dictionary of the eighth section.
 - A. Knapp, *Lie Groups Beyond an Introduction*, ch. I–II, for the comparison of the real forms at group level.

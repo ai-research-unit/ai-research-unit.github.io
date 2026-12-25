@@ -7,7 +7,7 @@ A **homogeneous space** is a manifold on which a group acts transitively: every 
 
 Homogeneity is a strong restriction, and it is the reason the theory can be organised. A homogeneous Riemannian manifold is complete; its curvature is a single algebraic datum at one point, transported everywhere by the group; its geodesics are the images of one-parameter subgroups under the action; and its isometry group is itself a Lie group acting transitively, so that the homogeneous space is recovered from the pair $(G, H)$. The theory is at its sharpest in the **symmetric** case, where the stabiliser is the fixed group of an involution and the curvature tensor is parallel; that case is, and the two articles are the framework in which the Grassmannians of *Grassmannians and Stiefel Manifolds* and the flag manifolds are read.
 
-This article develops the theory from the orbit–stabiliser theorem. It shows that for a Lie group $G$ and a closed subgroup $H$ the quotient $G/H$ is a smooth manifold and the projection $G \to G/H$ is a principal $H$-bundle; computes the dimension and the examples (spheres, projective spaces, Grassmannians, Stiefel manifolds, hyperbolic spaces, orthogonal and unitary groups as quotients); treats invariant metrics, their existence by averaging on a compact group and by the reductive decomposition in general, the normal metrics and the geodesics; gives the Lie algebra decomposition $\mathrm{G} = \mathrm{H}\oplus\mathrm{M}$ and the curvature formula for a normal homogeneous space; proves that the isometry group of a Riemannian manifold is a Lie group, so that a Riemannian homogeneous space is a quotient of its own isometry group; and describes the Cartan duality between the compact and noncompact families, the isotropy representation and the rank.
+This article develops the theory from the orbit–stabiliser theorem. It shows that for a Lie group $G$ and a closed subgroup $H$ the quotient $G/H$ is a smooth manifold and the projection $G \to G/H$ is a principal $H$-bundle; computes the dimension and the examples (spheres, projective spaces, Grassmannians, Stiefel manifolds, hyperbolic spaces, orthogonal and unitary groups as quotients); treats invariant metrics, their existence by averaging on a compact group and by the reductive decomposition in general, the normal metrics and the geodesics; gives the Lie algebra decomposition $\mathfrak{g} = \mathfrak h\oplus\mathfrak m$ and the curvature formula for a normal homogeneous space; proves that the isometry group of a Riemannian manifold is a Lie group, so that a Riemannian homogeneous space is a quotient of its own isometry group; and describes the Cartan duality between the compact and noncompact families, the isotropy representation and the rank.
 
 The article assumes *Smooth Manifolds and Differential Geometry* for manifolds, submanifolds, group actions and quotients; *Fibre Bundles, Connections and Curvature* for principal bundles and associated bundles; *Riemannian Geometry* and *Curvature and Geodesics* for the metric, the Levi-Civita connection, the geodesics and the curvature; *Grassmannians and Stiefel Manifolds* for the classical examples; *Euclidean Geometry*, *Spherical Geometry* and *Hyperbolic Geometry* for the model spaces; from Part I and Part II, *Groups*, *Group Actions and Structure*, *Transformation Groups*, *Matrix Groups and Classical Groups*, *Topological Groups*, *Lie Groups*, *The Lie Algebra and the Exponential Map* and *The Lie Correspondence and the Adjoint Representation* for the group theory, the Lie algebra and the exponential map, all cited and not re-derived. The invariant measure that makes the averaging over a compact group rigorous is the Haar measure of *Locally Compact Groups and Haar Measure*, in this Part; the general harmonic analysis on a homogeneous space is developed later in this Part. The symmetric case is *Symmetric Spaces* and the generalised case of a complete flag is *Flag Manifolds*. No physics is invoked.
 
@@ -37,7 +37,7 @@ is a well-defined $G$-equivariant bijection. In particular, if the action is tra
 
 **Definition.** A **Lie group** is a smooth manifold with a group structure for which the multiplication and the inversion are smooth; this is the object of *Lie Groups*, whose theory is used here and not re-derived. A **smooth action** of a Lie group $G$ on a smooth manifold $M$ is a smooth map $G \times M \to M$, $(g, p) \mapsto g\cdot p$, satisfying $e\cdot p = p$ and $(gh)\cdot p = g\cdot(h\cdot p)$.
 
-**Definition.** For $p \in M$ the **orbit map** is $\theta_p : G \to M$, $\theta_p(g) = g\cdot p$; its differential at the identity, composed with the exponential map of *The Lie Algebra and the Exponential Map*, describes the infinitesimal action: the **fundamental vector field** of $\zeta \in \mathrm{G}$ is
+**Definition.** For $p \in M$ the **orbit map** is $\theta_p : G \to M$, $\theta_p(g) = g\cdot p$; its differential at the identity, composed with the exponential map of *The Lie Algebra and the Exponential Map*, describes the infinitesimal action: the **fundamental vector field** of $\zeta \in \mathfrak{g}$ is
 
 $$
 \zeta_M(p) = \left.\frac{d}{dt}\right|_{t=0} \exp(t\zeta)\cdot p ,
@@ -45,7 +45,7 @@ $$
 
 a smooth vector field on $M$ whose flow is the one-parameter group $\exp(t\zeta)$.
 
-**Theorem.** For a smooth action of a Lie group $G$ on a manifold $M$ and a point $p$, the stabiliser $G_p$ is a closed Lie subgroup of $G$, its Lie algebra is $\mathrm{G}_p = \{\zeta \in \mathrm{G} : \zeta_M(p) = 0\}$, and the orbit $G\cdot p$ is an immersed submanifold of $M$ with tangent space at $p$ the image of the differential of $\theta_p$, that is $\mathrm{G}/\mathrm{G}_p$.
+**Theorem.** For a smooth action of a Lie group $G$ on a manifold $M$ and a point $p$, the stabiliser $G_p$ is a closed Lie subgroup of $G$, its Lie algebra is $\mathfrak{g}_p = \{\zeta \in \mathfrak{g} : \zeta_M(p) = 0\}$, and the orbit $G\cdot p$ is an immersed submanifold of $M$ with tangent space at $p$ the image of the differential of $\theta_p$, that is $\mathfrak{g}/\mathfrak{g}_p$.
 
 **Proof sketch.** The stabiliser is closed as the preimage of $p$ under the continuous orbit map and is a Lie subgroup by the closed subgroup theorem of *Lie Groups*; the tangent claim follows by differentiating $g \mapsto g\cdot p$ at the identity.
 
@@ -61,7 +61,7 @@ $$
 
 With this structure $G$ acts smoothly and transitively on $G/H$ by left translation, $H$ is the stabiliser of the identity coset, and the orbit map identifies every transitive smooth action of $G$ on a manifold with such a quotient.
 
-**Proof sketch.** The quotient is locally modelled on a slice: the exponential map of a complement of $\mathrm{H}$ in $\mathrm{G}$ provides a local chart in which the action of $H$ is linear, and the quotient of that chart by the linear action of $H$ is a manifold; the charts patch because the construction is equivariant under $G$. Uniqueness follows from the universal property of the quotient, and the dimension count is the dimension of the slice. The details are the closed subgroup theorem of *Lie Groups*.
+**Proof sketch.** The quotient is locally modelled on a slice: the exponential map of a complement of $\mathfrak h$ in $\mathfrak{g}$ provides a local chart in which the action of $H$ is linear, and the quotient of that chart by the linear action of $H$ is a manifold; the charts patch because the construction is equivariant under $G$. Uniqueness follows from the universal property of the quotient, and the dimension count is the dimension of the slice. The details are the closed subgroup theorem of *Lie Groups*.
 
 **Corollary.** A homogeneous space $G/H$ of a Lie group is a smooth manifold; if $G$ is compact so is $G/H$; and the map $\theta_p$ descends to an equivariant diffeomorphism $G/G_p \to G\cdot p$ for any smooth action.
 
@@ -75,11 +75,11 @@ $$
 
 is a principal $H$-bundle: $H$ acts on $G$ by right translation, the action preserves the fibres of $\pi$, and $\pi$ is locally trivial with fibre $H$. Equivalently, $G$ is the total space of a principal $H$-bundle over the homogeneous space $G/H$.
 
-**Proof sketch.** Local sections of $\pi$ exist by the slice theorem: a neighbourhood of the identity coset is diffeomorphic to a neighbourhood of $0$ in a complement of $\mathrm{H}$, and translating by $G$ gives a cover by trivialisations. The bundle theory is that of *Fibre Bundles, Connections and Curvature*.
+**Proof sketch.** Local sections of $\pi$ exist by the slice theorem: a neighbourhood of the identity coset is diffeomorphic to a neighbourhood of $0$ in a complement of $\mathfrak h$, and translating by $G$ gives a cover by trivialisations. The bundle theory is that of *Fibre Bundles, Connections and Curvature*.
 
-**Corollary (dimension count).** The tangent bundle satisfies $TG/H \cong G \times_H (\mathrm{G}/\mathrm{H})$, the bundle associated to the principal bundle by the representation of $H$ on the quotient $\mathrm{G}/\mathrm{H}$; hence $\dim T(G/H) = \dim\mathrm{G} - \dim\mathrm{H}$.
+**Corollary (dimension count).** The tangent bundle satisfies $TG/H \cong G \times_H (\mathfrak{g}/\mathfrak h)$, the bundle associated to the principal bundle by the representation of $H$ on the quotient $\mathfrak{g}/\mathfrak h$; hence $\dim T(G/H) = \dim\mathfrak{g} - \dim\mathfrak h$.
 
-**Definition.** The representation $H \to GL(\mathrm{G}/\mathrm{H})$ afforded by the adjoint action of $H$ on $\mathrm{G}$ followed by the quotient projection is the **isotropy representation**, and the quotient $\mathrm{G}/\mathrm{H}$, identified with the tangent space $T_{eH}(G/H)$ by the differential of $\pi$, is the **isotropy space**. The action of $H$ on $T_{eH}(G/H)$ is the linearisation of the action of $H$ at the fixed point, and it is the local data from which the invariant geometry of $G/H$ is computed.
+**Definition.** The representation $H \to GL(\mathfrak{g}/\mathfrak h)$ afforded by the adjoint action of $H$ on $\mathfrak{g}$ followed by the quotient projection is the **isotropy representation**, and the quotient $\mathfrak{g}/\mathfrak h$, identified with the tangent space $T_{eH}(G/H)$ by the differential of $\pi$, is the **isotropy space**. The action of $H$ on $T_{eH}(G/H)$ is the linearisation of the action of $H$ at the fixed point, and it is the local data from which the invariant geometry of $G/H$ is computed.
 
 ### Examples
 
@@ -120,24 +120,24 @@ which is finite because $G$ is compact and $G$-invariant by the invariance of $\
 **Theorem (the reductive case).** Let $H$ be a closed subgroup of a Lie group $G$, and suppose the Lie algebra splits as a vector space,
 
 $$
-\boxed{\;\mathrm{G} = \mathrm{H} \oplus \mathrm{M}, \qquad [\mathrm{H}, \mathrm{M}] \subseteq \mathrm{M}\;},
+\boxed{\;\mathfrak{g} = \mathfrak h \oplus \mathfrak m, \qquad [\mathfrak h, \mathfrak m] \subseteq \mathfrak m\;},
 $$
 
-a **reductive decomposition** with $\mathrm{M}$ an $\operatorname{Ad}(H)$-invariant complement of $\mathrm{H}$. Then an $\operatorname{Ad}(H)$-invariant inner product on $\mathrm{M}$ induces a $G$-invariant Riemannian metric on $G/H$.
+a **reductive decomposition** with $\mathfrak m$ an $\operatorname{Ad}(H)$-invariant complement of $\mathfrak h$. Then an $\operatorname{Ad}(H)$-invariant inner product on $\mathfrak m$ induces a $G$-invariant Riemannian metric on $G/H$.
 
-**Proof sketch.** Left translation spreads the inner product on $\mathrm{M} \cong T_{eH}(G/H)$ to a metric; $G$-invariance is automatic from the spreading, and the metric is well defined because the inner product on the isotropy space is $H$-invariant.
+**Proof sketch.** Left translation spreads the inner product on $\mathfrak m \cong T_{eH}(G/H)$ to a metric; $G$-invariance is automatic from the spreading, and the metric is well defined because the inner product on the isotropy space is $H$-invariant.
 
-**Example.** For a compact $G$ and any closed $H$, the Killing form of $\mathrm{G}$ restricted to an $\operatorname{Ad}(H)$-invariant complement is $\operatorname{Ad}(H)$-invariant and positive definite on the complement, so every homogeneous space of a compact Lie group carries an invariant metric, in agreement with the averaging theorem.
+**Example.** For a compact $G$ and any closed $H$, the Killing form of $\mathfrak{g}$ restricted to an $\operatorname{Ad}(H)$-invariant complement is $\operatorname{Ad}(H)$-invariant and positive definite on the complement, so every homogeneous space of a compact Lie group carries an invariant metric, in agreement with the averaging theorem.
 
 ### Normal Metrics and Geodesics
 
-**Definition.** A $G$-invariant metric on $G/H$ obtained from a positive definite $\operatorname{Ad}(H)$-invariant inner product on the reductive complement $\mathrm{M}$ by the construction above is a **normal homogeneous metric** when the inner product is the restriction of an $\operatorname{Ad}(G)$-invariant inner product on $\mathrm{G}$.
+**Definition.** A $G$-invariant metric on $G/H$ obtained from a positive definite $\operatorname{Ad}(H)$-invariant inner product on the reductive complement $\mathfrak m$ by the construction above is a **normal homogeneous metric** when the inner product is the restriction of an $\operatorname{Ad}(G)$-invariant inner product on $\mathfrak{g}$.
 
 **Theorem.** On a homogeneous Riemannian manifold $(G/H, g)$ with an invariant metric:
 
 **(a)** the metric is complete, and any two points are joined by a minimising geodesic;
 
-**(b)** for a normal homogeneous metric, the geodesics through the identity coset are the curves $t \mapsto \exp(t\zeta)H$ for $\zeta \in \mathrm{M}$.
+**(b)** for a normal homogeneous metric, the geodesics through the identity coset are the curves $t \mapsto \exp(t\zeta)H$ for $\zeta \in \mathfrak m$.
 
 **Proof sketch.** Part (a): the group $G$ acts transitively by isometries, so for any geodesic $\gamma$ and any $g$ the translate $g\cdot\gamma$ is a geodesic; every point and every direction is reached from the identity coset, so the exponential map of the metric is defined on all of $T_{eH}(G/H)$, which is completeness by the Hopf–Rinow theorem of *Riemannian Geometry*. Part (b): the one-parameter subgroup $\exp(t\zeta)$ gives a curve whose velocity is invariant under left translation, and the invariance of the metric makes it a geodesic, the *canonical connection* of the reductive decomposition having no geodesic terms beyond the group translation; this is the model of the geodesics used for the Grassmannians in *Grassmannians and Stiefel Manifolds*.
 
@@ -147,47 +147,47 @@ a **reductive decomposition** with $\mathrm{M}$ an $\operatorname{Ad}(H)$-invari
 
 ### The Lie Algebra Decomposition
 
-**Definition.** For the reductive decomposition $\mathrm{G} = \mathrm{H}\oplus\mathrm{M}$, let $p : \mathrm{G} \to \mathrm{M}$ and $p_{\mathrm{H}} : \mathrm{G}\to\mathrm{H}$ be the projections, and define, for $\zeta, \eta \in \mathrm{M}$,
+**Definition.** For the reductive decomposition $\mathfrak{g} = \mathfrak h\oplus\mathfrak m$, let $p : \mathfrak{g} \to \mathfrak m$ and $p_{\mathfrak h} : \mathfrak{g}\to\mathfrak h$ be the projections, and define, for $\zeta, \eta \in \mathfrak m$,
 
 $$
-[\zeta, \eta]_{\mathrm{M}} = p([\zeta,\eta]) \in \mathrm{M}, \qquad \text{and} \qquad \Omega_\zeta \eta = - \tfrac{1}{2}\,[\zeta,\eta]_{\mathrm{M}} + (\text{the symmetric part}),
+[\zeta, \eta]_{\mathfrak m} = p([\zeta,\eta]) \in \mathfrak m, \qquad \text{and} \qquad \Omega_\zeta \eta = - \tfrac{1}{2}\,[\zeta,\eta]_{\mathfrak m} + (\text{the symmetric part}),
 $$
 
 the **canonical connection** (or Nomizu connection) of the reductive decomposition.
 
-**Theorem (Nomizu).** Let $(G/H, g)$ be a homogeneous Riemannian manifold. There is a unique $G$-invariant affine connection $\nabla^c$ on $G/H$, the **canonical connection**, whose torsion is the tensor $T(\zeta,\eta) = -[\zeta,\eta]_{\mathrm{M}}$ and which is related to the Levi-Civita connection by
+**Theorem (Nomizu).** Let $(G/H, g)$ be a homogeneous Riemannian manifold. There is a unique $G$-invariant affine connection $\nabla^c$ on $G/H$, the **canonical connection**, whose torsion is the tensor $T(\zeta,\eta) = -[\zeta,\eta]_{\mathfrak m}$ and which is related to the Levi-Civita connection by
 
 $$
-\nabla^c_{\zeta}\eta = \nabla^{\mathrm{LC}}_{\zeta}\eta + \tfrac{1}{2}\,[\zeta,\eta]_{\mathrm{M}} ,
+\nabla^c_{\zeta}\eta = \nabla^{\mathrm{LC}}_{\zeta}\eta + \tfrac{1}{2}\,[\zeta,\eta]_{\mathfrak m} ,
 $$
 
-for $\zeta, \eta \in \mathrm{M}$ extended to invariant vector fields. The canonical connection has parallel curvature and torsion, and it coincides with the Levi-Civita connection if and only if the decomposition satisfies $[\mathrm{M},\mathrm{M}] \subseteq \mathrm{H}$, which is exactly the condition that $(G/H, g)$ be a Riemannian symmetric space.
+for $\zeta, \eta \in \mathfrak m$ extended to invariant vector fields. The canonical connection has parallel curvature and torsion, and it coincides with the Levi-Civita connection if and only if the decomposition satisfies $[\mathfrak m,\mathfrak m] \subseteq \mathfrak h$, which is exactly the condition that $(G/H, g)$ be a Riemannian symmetric space.
 
-**Proof sketch.** The invariance and the antisymmetry requirements determine the connection uniquely; the comparison with the Levi-Civita connection is the Koszul formula of *Riemannian Geometry* applied to invariant fields, whose structure constants are the brackets of $\mathrm{G}$.
+**Proof sketch.** The invariance and the antisymmetry requirements determine the connection uniquely; the comparison with the Levi-Civita connection is the Koszul formula of *Riemannian Geometry* applied to invariant fields, whose structure constants are the brackets of $\mathfrak{g}$.
 
-**Corollary.** The homogeneous space is symmetric precisely when $[\mathrm{M},\mathrm{M}]\subseteq\mathrm{H}$; then the canonical connection is the Levi-Civita connection, its curvature is parallel, and the space is a Riemannian symmetric space. The presence of a nonzero component $[\mathrm{M},\mathrm{M}]_{\mathrm{M}}$ is the obstruction to symmetry, and it is the torsion of the canonical connection.
+**Corollary.** The homogeneous space is symmetric precisely when $[\mathfrak m,\mathfrak m]\subseteq\mathfrak h$; then the canonical connection is the Levi-Civita connection, its curvature is parallel, and the space is a Riemannian symmetric space. The presence of a nonzero component $[\mathfrak m,\mathfrak m]_{\mathfrak m}$ is the obstruction to symmetry, and it is the torsion of the canonical connection.
 
 ### The Curvature Formula
 
-**Theorem (Nomizu).** For a normal homogeneous space $G/H$ with the metric induced from an $\operatorname{Ad}(G)$-invariant inner product $\langle\cdot,\cdot\rangle$ on $\mathrm{G}$, the sectional curvature of the Levi-Civita connection at the identity coset is, for an orthonormal pair $\zeta, \eta \in \mathrm{M}$,
+**Theorem (Nomizu).** For a normal homogeneous space $G/H$ with the metric induced from an $\operatorname{Ad}(G)$-invariant inner product $\langle\cdot,\cdot\rangle$ on $\mathfrak{g}$, the sectional curvature of the Levi-Civita connection at the identity coset is, for an orthonormal pair $\zeta, \eta \in \mathfrak m$,
 
 $$
-\boxed{\;K(\zeta \wedge \eta) = \tfrac{1}{4}\bigl\|[\zeta,\eta]_{\mathrm{M}}\bigr\|^2 + \bigl\|[\zeta,\eta]_{\mathrm{H}}\bigr\|^2\;} ,
+\boxed{\;K(\zeta \wedge \eta) = \tfrac{1}{4}\bigl\|[\zeta,\eta]_{\mathfrak m}\bigr\|^2 + \bigl\|[\zeta,\eta]_{\mathfrak h}\bigr\|^2\;} ,
 $$
 
-where the subscripts denote the components in $\mathrm{M}$ and $\mathrm{H}$. Both terms are nonnegative; the second vanishes when the decomposition satisfies $[\mathrm{M},\mathrm{M}]\subseteq\mathrm{M}$, and the first vanishes when $[\mathrm{M},\mathrm{M}]\subseteq\mathrm{H}$. In particular every normal homogeneous space of a compact group has nonnegative sectional curvature.
+where the subscripts denote the components in $\mathfrak m$ and $\mathfrak h$. Both terms are nonnegative; the second vanishes when the decomposition satisfies $[\mathfrak m,\mathfrak m]\subseteq\mathfrak m$, and the first vanishes when $[\mathfrak m,\mathfrak m]\subseteq\mathfrak h$. In particular every normal homogeneous space of a compact group has nonnegative sectional curvature.
 
-**Proof sketch.** The metric on $G/H$ is the quotient metric of the Riemannian submersion $G \to G/H$, whose fibres are the orbits of right translation by $H$ and are totally geodesic in the bi-invariant metric of $G$; O'Neill's formula for the submersion, together with the O'Neill tensor $A_\zeta\eta = \tfrac12[\zeta,\eta]_{\mathrm{H}}$ and the bi-invariant curvature $K_G(\zeta,\eta) = \tfrac14\|[\zeta,\eta]\|^2$ (verified from the Jacobi identity and the invariance of the inner product, and reducing to the standard formula for the curvature of a bi-invariant metric of Milnor), gives
+**Proof sketch.** The metric on $G/H$ is the quotient metric of the Riemannian submersion $G \to G/H$, whose fibres are the orbits of right translation by $H$ and are totally geodesic in the bi-invariant metric of $G$; O'Neill's formula for the submersion, together with the O'Neill tensor $A_\zeta\eta = \tfrac12[\zeta,\eta]_{\mathfrak h}$ and the bi-invariant curvature $K_G(\zeta,\eta) = \tfrac14\|[\zeta,\eta]\|^2$ (verified from the Jacobi identity and the invariance of the inner product, and reducing to the standard formula for the curvature of a bi-invariant metric of Milnor), gives
 
 $$
-K_{G/H} = \tfrac14\|[\zeta,\eta]\|^2 + \tfrac34\|[\zeta,\eta]_{\mathrm{H}}\|^2 = \tfrac14\|[\zeta,\eta]_{\mathrm{M}}\|^2 + \|[\zeta,\eta]_{\mathrm{H}}\|^2 ,
+K_{G/H} = \tfrac14\|[\zeta,\eta]\|^2 + \tfrac34\|[\zeta,\eta]_{\mathfrak h}\|^2 = \tfrac14\|[\zeta,\eta]_{\mathfrak m}\|^2 + \|[\zeta,\eta]_{\mathfrak h}\|^2 ,
 $$
 
 which is the stated formula.
 
-**Example.** For the Grassmannian $\mathrm{Gr}_k(\mathbb{R}^n) = O(n)/(O(k)\times O(n-k))$ the decomposition satisfies $[\mathrm{M},\mathrm{M}]\subseteq\mathrm{H}$, so the first term vanishes and the curvature is $\|[\zeta,\eta]\|^2 \geq 0$, in agreement with the formula $K = \|[X,Y]\|^2$ of *Grassmannians and Stiefel Manifolds*. For a bi-invariant metric on the group $G$ itself, that is $H = \{e\}$ and $\mathrm{H} = 0$, the second term vanishes and the curvature is $\tfrac14\|[\zeta,\eta]\|^2$, the classical value. The different normalisations of an invariant metric change the curvature by a positive factor, and this is the only ambiguity in the curvature of a homogeneous space.
+**Example.** For the Grassmannian $\mathrm{Gr}_k(\mathbb{R}^n) = O(n)/(O(k)\times O(n-k))$ the decomposition satisfies $[\mathfrak m,\mathfrak m]\subseteq\mathfrak h$, so the first term vanishes and the curvature is $\|[\zeta,\eta]\|^2 \geq 0$, in agreement with the formula $K = \|[X,Y]\|^2$ of *Grassmannians and Stiefel Manifolds*. For a bi-invariant metric on the group $G$ itself, that is $H = \{e\}$ and $\mathfrak h = 0$, the second term vanishes and the curvature is $\tfrac14\|[\zeta,\eta]\|^2$, the classical value. The different normalisations of an invariant metric change the curvature by a positive factor, and this is the only ambiguity in the curvature of a homogeneous space.
 
-**Corollary (the sign and the algebra).** A normal homogeneous space has nonnegative sectional curvature, and it is flat exactly when $[\mathrm{M},\mathrm{M}] = 0$, that is, when the complement is abelian; a flat homogeneous space is locally Euclidean, hence a quotient of $\mathbb{R}^n$ by a discrete group of translations by the Bieberbach theory. The curvature of a $G$-invariant, but not normal, metric need not have a sign: unlike the symmetric case, where the sign is determined by the type, a general homogeneous space may have curvature of varying sign, and the classification of the positively curved homogeneous spaces is a separate and delicate problem.
+**Corollary (the sign and the algebra).** A normal homogeneous space has nonnegative sectional curvature, and it is flat exactly when $[\mathfrak m,\mathfrak m] = 0$, that is, when the complement is abelian; a flat homogeneous space is locally Euclidean, hence a quotient of $\mathbb{R}^n$ by a discrete group of translations by the Bieberbach theory. The curvature of a $G$-invariant, but not normal, metric need not have a sign: unlike the symmetric case, where the sign is determined by the type, a general homogeneous space may have curvature of varying sign, and the classification of the positively curved homogeneous spaces is a separate and delicate problem.
 
 ## The Isometry Group
 
@@ -205,11 +205,11 @@ which is the stated formula.
 
 ### The Two Types
 
-**Definition.** A homogeneous space $G/H$ is of **compact type** if the Lie algebra $\mathrm{G}$ admits an $\operatorname{Ad}(G)$-invariant inner product that is negative definite on $\mathrm{H}$ and on the complement, as happens for a compact $G$; it is of **noncompact type** if the corresponding form is negative definite on $\mathrm{H}$ and positive definite on the complement, as happens for a semisimple group without compact factors. A **symmetric pair** is a pair $(\mathrm{G}, \sigma)$ with $\sigma$ an involution of $\mathrm{G}$; the decomposition $\mathrm{G} = \mathrm{H}\oplus\mathrm{M}$ into the $+1$- and $-1$-eigenspaces of $\sigma$ satisfies $[\mathrm{H},\mathrm{H}] \subseteq \mathrm{H}$, $[\mathrm{H},\mathrm{M}]\subseteq \mathrm{M}$, $[\mathrm{M},\mathrm{M}]\subseteq \mathrm{H}$, the last of which is the symmetric condition of the previous section.
+**Definition.** A homogeneous space $G/H$ is of **compact type** if the Lie algebra $\mathfrak{g}$ admits an $\operatorname{Ad}(G)$-invariant inner product that is negative definite on $\mathfrak h$ and on the complement, as happens for a compact $G$; it is of **noncompact type** if the corresponding form is negative definite on $\mathfrak h$ and positive definite on the complement, as happens for a semisimple group without compact factors. A **symmetric pair** is a pair $(\mathfrak{g}, \sigma)$ with $\sigma$ an involution of $\mathfrak{g}$; the decomposition $\mathfrak{g} = \mathfrak h\oplus\mathfrak m$ into the $+1$- and $-1$-eigenspaces of $\sigma$ satisfies $[\mathfrak h,\mathfrak h] \subseteq \mathfrak h$, $[\mathfrak h,\mathfrak m]\subseteq \mathfrak m$, $[\mathfrak m,\mathfrak m]\subseteq \mathfrak h$, the last of which is the symmetric condition of the previous section.
 
-**Theorem (Cartan duality).** Let $\mathrm{G} = \mathrm{H}\oplus\mathrm{M}$ be a symmetric pair of noncompact type. Then there is a unique (up to isomorphism) symmetric pair of compact type with the same $\mathrm{H}$ that contains the same $\mathrm{H}$, obtained by multiplying the $\mathrm{M}$-part of the complexification by $i$; the corresponding homogeneous spaces are the **compact dual** of one another. Their curvatures are opposite in sign: the compact dual has nonnegative curvature and finite diameter, and the noncompact space has nonpositive curvature and infinite diameter.
+**Theorem (Cartan duality).** Let $\mathfrak{g} = \mathfrak h\oplus\mathfrak m$ be a symmetric pair of noncompact type. Then there is a unique (up to isomorphism) symmetric pair of compact type with the same $\mathfrak h$ that contains the same $\mathfrak h$, obtained by multiplying the $\mathfrak m$-part of the complexification by $i$; the corresponding homogeneous spaces are the **compact dual** of one another. Their curvatures are opposite in sign: the compact dual has nonnegative curvature and finite diameter, and the noncompact space has nonpositive curvature and infinite diameter.
 
-**Proof sketch.** The construction is the real form theory of semisimple Lie algebras: the compact real form is obtained from any real form by taking the $+1$ eigenspace of the Cartan involution on $\mathrm{H}$ and the $i$-multiple of the $-1$ eigenspace; the sign of the curvature follows from the curvature formula, in which the second term changes sign.
+**Proof sketch.** The construction is the real form theory of semisimple Lie algebras: the compact real form is obtained from any real form by taking the $+1$ eigenspace of the Cartan involution on $\mathfrak h$ and the $i$-multiple of the $-1$ eigenspace; the sign of the curvature follows from the curvature formula, in which the second term changes sign.
 
 **Example.** The compact dual of the hyperbolic plane is the round sphere: $SO(1,2)/SO(2)$ dualises to $SO(3)/SO(2)$, and the two are the constant-curvature surfaces of curvature $-1$ and $+1$. The entire trichotomy of *Non-Euclidean Geometry* is a family of Cartan dualities; the Euclidean case is the intermediate flat limit.
 
@@ -217,7 +217,7 @@ which is the stated formula.
 
 ### Isotropy, Rank and Irreducibility
 
-**Definition.** The **isotropy representation** of $G/H$ is the representation $H \to O(T_{eH}(G/H))$ induced by the linearisation of the action at the fixed point; a homogeneous space is **isotropy irreducible** if this representation is irreducible, and **weakly isotropy irreducible** if it is irreducible over $\mathbb{R}$ after restricting to the identity component. The **rank** of a symmetric space is the dimension of a maximal flat totally geodesic submanifold, equal to the dimension of a maximal abelian subspace of $\mathrm{M}$.
+**Definition.** The **isotropy representation** of $G/H$ is the representation $H \to O(T_{eH}(G/H))$ induced by the linearisation of the action at the fixed point; a homogeneous space is **isotropy irreducible** if this representation is irreducible, and **weakly isotropy irreducible** if it is irreducible over $\mathbb{R}$ after restricting to the identity component. The **rank** of a symmetric space is the dimension of a maximal flat totally geodesic submanifold, equal to the dimension of a maximal abelian subspace of $\mathfrak m$.
 
 **Theorem.** If $G/H$ is isotropy irreducible and $G$ is compact, then the invariant metric is unique up to scale, and the space is Einstein; the rank-one symmetric spaces are exactly the spaces of constant sectional curvature and the projective spaces over $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$ and the Cayley projective plane $\mathbb{OP}^2$, and they are characterised by the property that the isotropy representation is transitive on the unit sphere of the tangent space.
 
@@ -227,9 +227,9 @@ which is the stated formula.
 
 ## Summary
 
-A homogeneous space is a manifold with a transitive group of symmetries, and by the orbit–stabiliser theorem it is the coset space $G/H$ of the group by the stabiliser of a point. When $G$ is a Lie group and $H$ a closed subgroup, $G/H$ is a smooth manifold of dimension $\dim G - \dim H$, the projection $G \to G/H$ is a principal $H$-bundle, the tangent bundle is the associated bundle $G\times_H(\mathrm{G}/\mathrm{H})$, and the isotropy representation of $H$ on $\mathrm{G}/\mathrm{H}$ is the local linear data of the space; every transitive smooth action is of this form, and the sphere, the projective spaces, the Grassmannians, the Stiefel manifolds, the hyperbolic spaces, the Euclidean spaces and the flag manifolds are the standard examples.
+A homogeneous space is a manifold with a transitive group of symmetries, and by the orbit–stabiliser theorem it is the coset space $G/H$ of the group by the stabiliser of a point. When $G$ is a Lie group and $H$ a closed subgroup, $G/H$ is a smooth manifold of dimension $\dim G - \dim H$, the projection $G \to G/H$ is a principal $H$-bundle, the tangent bundle is the associated bundle $G\times_H(\mathfrak{g}/\mathfrak h)$, and the isotropy representation of $H$ on $\mathfrak{g}/\mathfrak h$ is the local linear data of the space; every transitive smooth action is of this form, and the sphere, the projective spaces, the Grassmannians, the Stiefel manifolds, the hyperbolic spaces, the Euclidean spaces and the flag manifolds are the standard examples.
 
-A homogeneous space of a compact group carries an invariant Riemannian metric, constructed by averaging against the invariant measure; in general an invariant metric is given by an $\operatorname{Ad}(H)$-invariant inner product on a reductive complement $\mathrm{M}$ of $\mathrm{H}$ in $\mathrm{G}$. Such a metric is complete, and for a normal metric the geodesics through the base point are the one-parameter subgroups $\exp(t\zeta)H$; the canonical connection has torsion the component of the bracket in $\mathrm{M}$ and coincides with the Levi-Civita connection exactly when $[\mathrm{M},\mathrm{M}]\subseteq\mathrm{H}$, which is the symmetric case. The curvature of a normal homogeneous space is given by the Nomizu formula, $\tfrac14\|[\zeta,\eta]_{\mathrm{M}}\|^2 + \|[\zeta,\eta]_{\mathrm{H}}\|^2$ for an orthonormal pair, hence is nonnegative and vanishes exactly when $\mathrm{M}$ is abelian; the compact dual of a noncompact symmetric space has the opposite curvature and finite diameter.
+A homogeneous space of a compact group carries an invariant Riemannian metric, constructed by averaging against the invariant measure; in general an invariant metric is given by an $\operatorname{Ad}(H)$-invariant inner product on a reductive complement $\mathfrak m$ of $\mathfrak h$ in $\mathfrak{g}$. Such a metric is complete, and for a normal metric the geodesics through the base point are the one-parameter subgroups $\exp(t\zeta)H$; the canonical connection has torsion the component of the bracket in $\mathfrak m$ and coincides with the Levi-Civita connection exactly when $[\mathfrak m,\mathfrak m]\subseteq\mathfrak h$, which is the symmetric case. The curvature of a normal homogeneous space is given by the Nomizu formula, $\tfrac14\|[\zeta,\eta]_{\mathfrak m}\|^2 + \|[\zeta,\eta]_{\mathfrak h}\|^2$ for an orthonormal pair, hence is nonnegative and vanishes exactly when $\mathfrak m$ is abelian; the compact dual of a noncompact symmetric space has the opposite curvature and finite diameter.
 
 The isometry group of a Riemannian manifold is a Lie group, so a connected homogeneous Riemannian manifold is a quotient of its own isometry group by a compact stabiliser, and the action of a compact group is locally linearisable. The Cartan duality pairs the compact and noncompact symmetric spaces with the same isotropy algebra and opposite curvature signs; the hyperbolic space dualises to the sphere, and the complex and quaternionic hyperbolic spaces to the complex and quaternionic projective spaces. Isotropy irreducibility forces the invariant metric to be unique up to scale and the space to be Einstein, and the rank-one symmetric spaces are the spaces of constant curvature together with the projective planes over the four division algebras. The symmetric case, the flag case and the cohomology of the classical homogeneous spaces are not covered here.
 
@@ -240,16 +240,16 @@ The isometry group of a Riemannian manifold is a Lie group, so a connected homog
 | $G/H$ | Homogeneous space of the Lie group $G$ by the closed subgroup $H$ |
 | $G_x$, $G\cdot x$ | Stabiliser and orbit of $x$ |
 | $\theta_p : G \to M$, $\theta_p(g) = g\cdot p$ | Orbit map |
-| $\zeta_M$ | Fundamental vector field of $\zeta \in \mathrm{G}$ |
+| $\zeta_M$ | Fundamental vector field of $\zeta \in \mathfrak{g}$ |
 | $\dim G/H = \dim G - \dim H$ | Dimension of a homogeneous space |
 | $\pi : G \to G/H$ | Principal $H$-bundle projection; $G/H$ is the base |
-| $TG/H \cong G\times_H(\mathrm{G}/\mathrm{H})$ | Tangent bundle as an associated bundle |
-| $\mathrm{G} = \mathrm{H}\oplus\mathrm{M}$ | Reductive decomposition; $[\mathrm{H},\mathrm{M}]\subseteq\mathrm{M}$ |
-| $\mathrm{G} = \mathrm{H}\oplus\mathrm{M}$, $[\mathrm{M},\mathrm{M}]\subseteq\mathrm{H}$ | Symmetric pair condition |
+| $TG/H \cong G\times_H(\mathfrak{g}/\mathfrak h)$ | Tangent bundle as an associated bundle |
+| $\mathfrak{g} = \mathfrak h\oplus\mathfrak m$ | Reductive decomposition; $[\mathfrak h,\mathfrak m]\subseteq\mathfrak m$ |
+| $\mathfrak{g} = \mathfrak h\oplus\mathfrak m$, $[\mathfrak m,\mathfrak m]\subseteq\mathfrak h$ | Symmetric pair condition |
 | Isotropy representation | $H \to O(T_{eH}(G/H))$; linearisation at the fixed point |
 | $g$ | $G$-invariant Riemannian metric on $G/H$ |
 | $\nabla^c$, $\nabla^{\mathrm{LC}}$ | Canonical connection; Levi-Civita connection |
-| $K(\zeta\wedge\eta) = \tfrac14\|[\zeta,\eta]_{\mathrm{M}}\|^2 + \|[\zeta,\eta]_{\mathrm{H}}\|^2$ | Curvature of a normal homogeneous space (Nomizu) |
+| $K(\zeta\wedge\eta) = \tfrac14\|[\zeta,\eta]_{\mathfrak m}\|^2 + \|[\zeta,\eta]_{\mathfrak h}\|^2$ | Curvature of a normal homogeneous space (Nomizu) |
 | $\operatorname{Isom}(M,g)$ | Isometry group; a Lie group (Myers–Steenrod) |
 | Compact / noncompact type, compact dual | Sign of the invariant form; Cartan duality |
 | rank | Dimension of a maximal flat totally geodesic submanifold |

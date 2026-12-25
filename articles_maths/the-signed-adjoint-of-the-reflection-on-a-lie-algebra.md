@@ -13,7 +13,7 @@ The article assumes the reflection, the signed conjugation and the carrying elem
 
 ### The Computation
 
-**Definition.** Let $H$ be a non-degenerate invariant Hermitian form on the Lie algebra $\mathrm{G}$, preserved by the grade involution, and let $\rho_a = \exp(\operatorname{ad}_a)\alpha$ be the signed conjugation. The **adjoint** is the operator $\rho_a^{*}$ with $H(\rho_ax,y) = H(x,\rho_a^{*}y)$.
+**Definition.** Let $H$ be a non-degenerate invariant Hermitian form on the Lie algebra $\mathfrak{g}$, preserved by the grade involution, and let $\rho_a = \exp(\operatorname{ad}_a)\alpha$ be the signed conjugation. The **adjoint** is the operator $\rho_a^{*}$ with $H(\rho_ax,y) = H(x,\rho_a^{*}y)$.
 
 **Theorem (the reflection is unitary).** The adjoint of the signed conjugation is its inverse,
 
@@ -40,7 +40,7 @@ since $\alpha \exp(-\operatorname{ad}_a) = \exp(-\operatorname{ad}_{\alpha(a)})\
 **Theorem (the self-adjoint reflections).** The reflection is self-adjoint if and only if it is an involution,
 
 $$
-\boxed{\;\rho_a^{*} = \rho_a \iff \rho_a^{2} = \mathrm{id} \iff a + \alpha(a)\in Z(\mathrm{G})\;} ,
+\boxed{\;\rho_a^{*} = \rho_a \iff \rho_a^{2} = \mathrm{id} \iff a + \alpha(a)\in Z(\mathfrak{g})\;} ,
 $$
 
 and the self-adjoint reflections are exactly the involutive reflections; in particular the reflection by an **odd** element is self-adjoint.
@@ -103,11 +103,11 @@ For $a = 0$ the reflection is the grade involution $\rho_0 = \alpha$, which is a
 
 ### The Odd Reflections
 
-Let $\mathrm{G} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution $\alpha$ as the grading and the invariant form of signature $(2,1)$; for an odd element $a$, that is a symmetric traceless matrix, the reflection $\rho_a = \exp(\operatorname{ad}_a)\alpha$ is a self-adjoint unitary involution, its fixed subalgebra is one-dimensional, and the reflection is a hyperbolic involution of the algebra whose geometric reading is Part IV.
+Let $\mathfrak{g} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution $\alpha$ as the grading and the invariant form of signature $(2,1)$; for an odd element $a$, that is a symmetric traceless matrix, the reflection $\rho_a = \exp(\operatorname{ad}_a)\alpha$ is a self-adjoint unitary involution, its fixed subalgebra is one-dimensional, and the reflection is a hyperbolic involution of the algebra whose geometric reading is Part IV.
 
 ### The Even Reflection
 
-Let $\mathrm{G} = \mathrm{gl}(n)$ with $\alpha = \mathrm{id}$ and $H(X,Y) = \operatorname{tr}(X\overline{Y})$; the reflection is the inner automorphism $\exp(\operatorname{ad}_a)$, which is unitary for the form; it is self-adjoint exactly when $2a$ is central, so a reflection by a traceless diagonal element with distinct eigenvalues is unitary but not self-adjoint.
+Let $\mathfrak{g} = \mathrm{gl}(n)$ with $\alpha = \mathrm{id}$ and $H(X,Y) = \operatorname{tr}(X\overline{Y})$; the reflection is the inner automorphism $\exp(\operatorname{ad}_a)$, which is unitary for the form; it is self-adjoint exactly when $2a$ is central, so a reflection by a traceless diagonal element with distinct eigenvalues is unitary but not self-adjoint.
 
 ## Summary
 
@@ -122,7 +122,7 @@ With respect to a non-degenerate invariant Hermitian form preserved by the grade
 | $\rho_a^{*} = \alpha \exp(-\operatorname{ad}_a) = \rho_a^{-1}$ | the adjoint, the inverse |
 | $\rho_a^{*} = \rho_{-\alpha(a)}$ | the adjoint as a reflection |
 | $\rho_a^{*} = \rho_a \iff \rho_a^{2} = \mathrm{id}$ | the self-adjointness criterion |
-| $a+\alpha(a)\in Z(\mathrm{G})$ | the involution condition |
+| $a+\alpha(a)\in Z(\mathfrak{g})$ | the involution condition |
 | $\operatorname{Fix}(\rho_a) = (\operatorname{im}(\mathrm{id}-\rho_a))^{\perp}$ | the fixed subalgebra |
 | $\rho_a^{*}\rho_a = \alpha^{*}\alpha$ | the defect of the non-isometric involution |
 | degenerate $H$ | the failure of the existence of the adjoint |

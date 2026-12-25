@@ -58,7 +58,7 @@ $$
 
 **Corollary.** The action of a graded-commutative algebra is automatically compatible with the sign rule, and no extra hypothesis on the module is needed; the sign is the one forced by the algebra.
 
-**Theorem (the rule for a graded Lie algebra).** Let $\mathrm{G}$ be a graded Lie algebra with bracket of degree zero and graded antisymmetry, $[a,b]=-(-1)^{|a||b|}[b,a]$, and let $M$ be a graded $\mathrm{G}$-module; the action is compatible with the bracket exactly when
+**Theorem (the rule for a graded Lie algebra).** Let $\mathfrak{g}$ be a graded Lie algebra with bracket of degree zero and graded antisymmetry, $[a,b]=-(-1)^{|a||b|}[b,a]$, and let $M$ be a graded $\mathfrak{g}$-module; the action is compatible with the bracket exactly when
 
 $$
 \boxed{\;a\cdot(b\cdot m)-(-1)^{|a||b|}\,b\cdot(a\cdot m)=[a,b]\cdot m\;}
@@ -68,7 +68,7 @@ for homogeneous $a,b,m$.
 
 **Proof.** The displayed relation is the definition of a module over a graded Lie algebra; it is the graded form of the relation that the action of the commutator is the commutator of the actions, and the sign $(-1)^{|a||b|}$ is the Koszul sign of the graded commutator.
 
-**Corollary.** The adjoint action of *The Adjoint Action of a Lie Algebra* is the case $M=\mathrm{G}$ with $a\cdot m=[a,m]$, and the sign rule above reduces there to the graded Jacobi identity; the reduction is recorded in *Superalgebras and Graded Structures*.
+**Corollary.** The adjoint action of *The Adjoint Action of a Lie Algebra* is the case $M=\mathfrak{g}$ with $a\cdot m=[a,m]$, and the sign rule above reduces there to the graded Jacobi identity; the reduction is recorded in *Superalgebras and Graded Structures*.
 
 ## The Graded Bimodule and the Signed Action
 

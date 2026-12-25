@@ -146,13 +146,11 @@ whose maximal compact subalgebra is $\mathfrak{sp}(2)$ of dimension ten and whos
 
 ## The Jordan Layer
 
-**The symmetrized product.** $X\circ Y=\tfrac12(XY+YX)$ makes $M_4(\mathbb{C})^{+}$ a Jordan algebra, with the three real forms
+**The symmetrized product.** $X\circ Y=\tfrac12(XY+YX)$ makes $M_4(\mathbb{C})^{+}$ a Jordan algebra, with the five real forms
 $$
-M_4(\mathbb{R})^{+},\qquad M_2(\mathbb{H})^{+},\qquad H_4(\mathbb{C}),
+M_4(\mathbb{R})^{+},\qquad H_{3,1},\qquad H_{2,2},\qquad M_2(\mathbb{H})^{+},\qquad H_4(\mathbb{C}),
 $$
-of real dimension sixteen and trace-form inertias $(10,6)$, $(6,10)$ and $(16,0)$.
-
-**The Peirce layer.** The idempotents of $M_4(\mathbb{C})^{+}$ include the two diagonal blocks $P_1\oplus P_2$ and the four coordinate projectors, and the Peirce decomposition of a Jordan algebra with two orthogonal idempotents is the matrix form of the corner decomposition of [One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$](one-sided-operators-on-the-regular-stratum-in-m2c.html).
+of real dimension sixteen and trace-form inertias $(10,6)$, $(10,6)$, $(8,8)$, $(6,10)$, $(16,0)$ in the (positive, negative) convention; $H_{p,q} = \{X : J_{p,q}X^{*}J_{p,q} = X\}$ for $J_{p,q} = \operatorname{diag}(I_p,-I_q)$, and the count at size $n$ is $r_n = \lfloor n/2\rfloor + 2 + [n\ \text{even}]$, proved in [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html). The inertia leaves only $M_4(\mathbb{R})^{+}$ and $H_{3,1}$ unseparated; the Peirce signature on $J_{1/2}$ at a minimal idempotent, $(3,3)$ against $(2,4)$ in the (negative, positive) convention, separates them. The earlier list of three is the definite case $q = 0$.
 
 **The Hermitian subspace.** $H_4(\mathbb{C})$ is closed under $\circ$, is not closed under the associative product, and has no associative real form above it. Its Lie shadow is $\mathfrak{u}(4)$, the compact form that has no associative model.
 
@@ -210,7 +208,7 @@ The semisimple associative subalgebras are classified by the module dictionaries
 
 The Lie layer of the split form is $\mathfrak{gl}(4,\mathbb{R})=\mathfrak{sl}(4,\mathbb{R})\oplus\mathbb{R}\mathrm I_4$ with Killing form $8\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y$, verified to $4\cdot10^{-15}$, and inertia $(9,6)$ on the traceless part. The quaternionic simple part is $\mathfrak{su}^{*}(4)$ with compact $\mathfrak{sp}(2)$ of dimension ten.
 
-The Jordan layer has the three real forms $M_4(\mathbb{R})^{+}$, $M_2(\mathbb{H})^{+}$ and $H_4(\mathbb{C})$. The groups attached to the split algebra are quotients of $\widetilde{SL(4,\mathbb{R})}$ by the five subgroups of $\mathbb{Z}_2^{2}$, and the quaternionic groups $SL(2,\mathbb{H})$ and $GL(2,\mathbb{H})$ are simply connected, with $SL(2,\mathbb{H})\cong Spin(5,1)$.
+The Jordan layer has the five real forms $M_4(\mathbb{R})^{+}$, $H_{3,1}$, $H_{2,2}$, $M_2(\mathbb{H})^{+}$, $H_4(\mathbb{C})$, with the Peirce signature separating $H_{3,1}$ from $M_4(\mathbb{R})^{+}$, both of inertia $(10,6)$. The groups attached to the split algebra are quotients of $\widetilde{SL(4,\mathbb{R})}$ by the five subgroups of $\mathbb{Z}_2^{2}$, and the quaternionic groups $SL(2,\mathbb{H})$ and $GL(2,\mathbb{H})$ are simply connected, with $SL(2,\mathbb{H})\cong Spin(5,1)$.
 
 ## Summary of Notation
 

@@ -405,17 +405,15 @@ $$
 
 This product is commutative and satisfies the Jordan identity $(X\circ Y)\circ(X\circ X)=X\circ\bigl(Y\circ(X\circ X)\bigr)$, and the complex algebra so obtained is written $\mathcal{E}_{\mathbb{C}}^{+}=M_4(\mathbb{C})^{+}$.
 
-**Proposition (the Jordan real forms).** The complex Jordan algebra $\mathcal{E}_{\mathbb{C}}^{+}$ has at least the three real forms
-
+**Proposition (the Jordan real forms).** The complex Jordan algebra $\mathcal{E}_{\mathbb{C}}^{+}$ has exactly the five real forms
 $$
-M_4(\mathbb{R})^{+},\qquad M_2(\mathbb{H})^{+},\qquad H_4(\mathbb{C}),
+M_4(\mathbb{R})^{+},\qquad H_{3,1},\qquad H_{2,2},\qquad M_2(\mathbb{H})^{+},\qquad H_4(\mathbb{C}),
 $$
+of real dimension sixteen each, where $H_{p,q} = \{X : J_{p,q}X^{*}J_{p,q} = X\}$, $J_{p,q} = \operatorname{diag}(I_p,-I_q)$; $H_4(\mathbb{C}) = H_{4,0} = \{X:X^{*}=X\}$ is the space of Hermitian matrices. The count at size $n$ is $r_n = \lfloor n/2\rfloor + 2 + [n\ \text{even}]$, proved in [Jordan Real Forms and the Descent](jordan-real-forms-and-the-descent.html); this proposition exhibits the five at $n = 4$, three of which were listed in the first version.
 
-of real dimension sixteen each, where $X^{*}$ is the conjugate transpose and $H_4(\mathbb{C})=\{X:X^{*}=X\}$ is the space of Hermitian matrices.
+*Proof.* The first two are the Jordan algebras of the two real forms of the associative algebra, since the symmetrized product is invariant under the real structure. For $H_{p,q}$: the adjoint of $X\mapsto X\circ Y$ for the trace form is $X\mapsto X\circ Y^{*}$, so $(X\circ Y)^{*}=X^{*}\circ Y^{*}$ and $J_{p,q}X^{*}J_{p,q} = X$ is preserved by $\circ$; its real dimension is $n^{2}$, and its complex span is all of $\mathcal{E}_{\mathbb{C}}$, since every $X$ is the sum of the $J_{p,q}$-self-adjoint matrices $\tfrac12(X+J_{p,q}X^{*}J_{p,q})$ and $i\cdot\tfrac{1}{2i}(X-J_{p,q}X^{*}J_{p,q})$. The five are pairwise non-isomorphic: the trace form $\operatorname{tr}(X^{2})$ has inertia $(16,0)$, $(10,6)$, $(8,8)$, $(10,6)$, $(6,10)$ (positive, negative) on $H_4(\mathbb{C})$, $H_{3,1}$, $H_{2,2}$, $M_4(\mathbb{R})^{+}$, $M_2(\mathbb{H})^{+}$; the only coincidence is $H_{3,1}$ against $M_4(\mathbb{R})^{+}$, separated by the signature of the trace form on the Peirce space $J_{1/2}$ at a minimal idempotent, $(2,4)$ against $(3,3)$ in the (negative, positive) convention. ∎
 
-*Proof.* The first two are the Jordan algebras of the two real forms of the associative algebra, since the symmetrized product is invariant under the real structure. For the third: the adjoint of $X\mapsto X\circ Y$ for the trace form is $X\mapsto X\circ Y^{*}$, so $(X\circ Y)^{*}=X^{*}\circ Y^{*}$ and the Hermitian space is closed under $\circ$; its real dimension is $4+2\cdot 6=16$, counting the four real diagonal entries and the six complex off-diagonal entries; and its complex span is all of $\mathcal{E}_{\mathbb{C}}$, since every $X$ is the sum of the two Hermitian matrices $\tfrac12(X+X^{*})$ and $i\cdot\tfrac{1}{2i}(X-X^{*})$. The three are pairwise non-isomorphic: the trace form $\operatorname{tr}(X^{2})$ has inertia $(16,0)$ on $H_4(\mathbb{C})$, $(10,6)$ on $M_4(\mathbb{R})^{+}$ and $(6,10)$ on $M_2(\mathbb{H})^{+}$. ∎
-
-**Warning (three Jordan structures over one associative algebra).** The three real forms of the Jordan algebra, the two real forms of the associative algebra and the six real forms of the Lie algebra are three different lattices over the same complex object,
+**Warning (three Jordan structures over one associative algebra).** The five real forms of the Jordan algebra, the two real forms of the associative algebra and the six real forms of the Lie algebra are three different lattices over the same complex object,
 
 $$
 \mathcal{E}_{\mathbb{C}},\qquad

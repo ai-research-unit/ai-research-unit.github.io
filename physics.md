@@ -198,6 +198,11 @@
 <a href="articles_physics/the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>
 <!-- the nilpotents, the idempotents, the minimal left ideals, the Peirce decomposition and its basis, the companion nilpotents and the special decomposition; read as the idempotent that is a pure state, a rank-one projector and a vacuum at once, the ideal that is a chirality, the Peirce corners that are the four blocks of a measurement, the nilpotent that is a mode with no mass, the square-zero element as mode, differential and supercharge, and the roots of $+1$ and $-1$ as observables and complex structures. -->
 
+#### The Jordan Triple Product and Tripotents
+
+<a href="articles_physics/the-jordan-triple-product-and-tripotents-in-biquaternionic-form.html">The Jordan Triple Product and Tripotents in Biquaternionic Form</a>
+<!-- the triple product $\{x,y,z\}=\tfrac12(xyz+zyx)$ of the informational sector, the identity $\{x,y,z\}=(x\circ y)\circ z+(y\circ z)\circ x-(x\circ z)\circ y$ and the recovery $\{x,1,y\}=x\circ y$; the tripotents $\{e,e,e\}=e^3=e$, here $0$, $\pm I$, $\pm P$ and $2P-I$: the Bloch sphere in its three appearances; the Peirce spaces $\{e,e,x\}=kx$ of dimensions $1+2+1$ at a rank-one tripotent and trivial at a signed one; the support-versus-sign statement; the graded odd extension, written in Jordan Superalgebras. -->
+
 #### The Biquaternion Spectral Theory
 
 <a href="articles_physics/the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>
@@ -636,6 +641,18 @@
 <!-- the two quadratic Casimirs in the universal enveloping algebra of $\mathfrak{so}(1,3)_{\mathbb{C}}$; the normalisation fixed once for all, $C_1=\tfrac12(\vec J^{2}-\vec K^{2})$ and $C_2=-\tfrac{i}{2}\{\vec J,\vec K\}$; their eigenvalues $m(m+1)+n(n+1)$ and $m(m+1)-n(n+1)$ on the $(m,n)$ carrier, both real; $C_1$ alone does not separate $(m,n)$ from $(n,m)$ and the pair does, the sign of $C_2$ being the chirality, so $(\tfrac12,0)$ and $(0,\tfrac12)$ are told apart; the difference from the Poincaré Casimirs, which are mass and spin; why this makes the $(m,n)$ table a classification and not a list. -->
 
 <a href="articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html">The Cartan Subalgebra, the Roots and the Three Real Forms</a>
+
+<a href="articles_physics/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector</a>
+<!-- the material sector $\mathfrak u(2)$; the rank-two Cartan $\{\vec e_z,ie_t\}$; the root system $A_1$ with zero weight multiplicity two; the Killing form and its radical; the real forms $\mathfrak u(2)$, $\mathfrak u(1,1)$, $\mathfrak{gl}_2(\mathbb R)$ as material sectors; the comparison with the $A_1\times A_1$ of the Lorentz algebra; the neutral directions as the Cartan and the parity lock as a group quotient. -->
+
+<a href="articles_physics/the-noncompact-material-sectors-and-their-physical-reading.html">The Noncompact Material Sectors: Split Directions, Indefinite Forms and the Real Forms of $\mathfrak{gl}_2(\mathbb C)$</a>
+<!-- the compact and noncompact real forms of $\mathfrak{gl}_2(\mathbb C)$ as material sectors of associative algebras with involution; the real rank; the Killing and trace form signatures; the compact and noncompact Cartan decomposition; boosts and dilations as split directions; the absence of nontrivial finite-dimensional unitary representations; why the biquaternion algebra with its star gives only the compact form. -->
+
+<a href="articles_physics/central-extensions-of-the-material-lie-algebra-and-the-parity-lock.html">Central Extensions of the Material Lie Algebra: $H^2(\mathfrak{u}(2);\mathbb{R})=0$ and the Parity Lock Outside It</a>
+<!-- the cohomology of $\mathfrak u(2)$ as $\Lambda(\eta_1)\otimes\Lambda(\omega_3)$; the vanishing $H^2$ and the one-dimensional centre; the Heisenberg counterexample for two central directions; the degree-three Killing cocycle and the anomaly coefficient; the discrete quotient $\mathrm U(2)=(\mathrm U(1)\times SU(2))/\mathbb Z_2$ and the parity lock $q\equiv2j$ as a character, not a cocycle. -->
+
+<a href="articles_physics/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure.html">The Material Sector of a $\mathrm{C}^{*}$-Algebra: The Banach Lie Algebra and the Infinite-Dimensional Boundary</a>
+<!-- for a $\mathrm{C}^{*}$-algebra the anti-Hermitian part is a real Banach Lie algebra; the bounded bracket and inner derivations; closed Lie ideals versus associative ideals; the exponential and the Cayley chart; nonsurjectivity of the exponential for $C(S^{1})$; the Killing form, Cartan criteria, Levi decomposition and root theory that do not pass; the physical reading as the algebra of observables. -->
 <!-- a Cartan subalgebra of the complexified algebra and its four roots; the root diagram as two orthogonal lines; the three real forms $\mathfrak{so}(1,3)$, $\mathfrak{so}(4)$ and $\mathfrak{so}(2,2)$ as three real slices of one complex algebra; which slice is the Lorentz algebra of the corpus, which is the Euclidean route and which is the split route; the compact and split Cartan involutions and the inertias they fix; why the choice of slice is a physical choice of signs. -->
 
 <a href="articles_physics/the-exponential-map-from-algebra-to-group.html">The Exponential Map from Algebra to Group</a>
