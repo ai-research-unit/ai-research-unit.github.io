@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Commutator Malcev Algebra of an Alternative Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The commutator algebra of an alternative algebra is a Malcev algebra, not a Lie algebra in general; the associative case is the Lie case, and the octonion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-commutator-malcev-algebra-of-an-alternative-algebra"><strong>The Commutator Malcev Algebra of an Alternative Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The commutator algebra of an alternative algebra is a Malcev algebra, not a Lie algebra in general; the associative case is the Lie case, and the octonion commutator algebra is the standard non-Lie example of dimension seven.</strong> The Jacobi identity is exactly the identity that fails when associativity is weakened to alternativity; the Malcev identity takes its place, and the class of Malcev algebras contains the class of Lie algebras as the associative subcase.</p>
+<p>This article defines alternative algebras and Malcev algebras, states the theorem of Malcev, computes the failure of the Jacobi identity in the octonions explicitly, and identifies the scope of the construction: the Lie algebras of material sectors are the associative subcase, and the octonionic commutator algebra is a simple Malcev algebra of dimension seven that is not the Lie algebra of any associative algebra.</p>
+<p>The material case is <a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>; the alternative and Jordan algebras are <a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a> and <a href="non-associative-algebras-and-the-property-ladder.html">Alternative and Jordan Algebras</a>; the octonion route to an octet in physics is the physics-owned <a href="../articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Outside the Biquaternion Algebra</a>.</p>
+<p><strong>Conventions.</strong> An algebra $A$ over a field $k$ of characteristic not two is <strong>alternative</strong> when the associator $(x,y,z)=(xy)z-x(yz)$ satisfies $(x,x,y)=0$ and $(y,x,x)=0$ for all $x,y$ (equivalently $(x,y,z)=-(y,x,z)=-(x,z,y)$). The <strong>commutator algebra</strong> of $A$ is the algebra $(A,[\ ,\ ])$ with $[x,y]=xy-yx$; it is anticommutative. The <strong>Jacobiator</strong> is
+$$
+J(x,y,z)=[x,[y,z]]+[y,[z,x]]+[z,[x,y]],
+$$
+and the identity $J(x,y,z)=0$ is the Jacobi identity. A <strong>Malcev algebra</strong> is an anticommutative algebra satisfying the Malcev identity
+$$
+J(x,y,[x,z])=[J(x,y,z),x].
+$$</p>
+<h2 id="the-theorem-of-malcev">The Theorem of Malcev</h2>
+<p><strong>Theorem (Malcev).</strong> Let $A$ be an alternative algebra. Then the commutator algebra $(A,[\ ,\ ])$ is a Malcev algebra. If $A$ is associative, then $(A,[\ ,\ ])$ is a Lie algebra.</p>
+<p><em>Proof.</em> The anticommutativity is immediate. The Malcev identity is a consequence of alternativity: in an alternative algebra the associator is alternating and satisfies the Moufang identities, and expanding $J(x,y,[x,z])-[J(x,y,z),x]$ in associators and applying the alternating relations of the associator reduces every term to a multiple of $(u,u,v)$ or $(v,u,u)$, which vanish. The full expansion is Malcev's original computation; the only identities used are alternativity and linearity, so the identity holds in every alternative algebra. In the associative case every associator vanishes, and the Jacobiator is a linear combination of associators,
+$$
+J(x,y,z)=-(x,y,z)+(y,z,x)-(z,x,y)+\cdots,
+$$
+hence zero; this is the standard proof of the Jacobi identity from associativity.</p>
+<p><strong>Remark (the same theorem in the material case).</strong> Every associative algebra is alternative, so every material Lie algebra $(A^{-},[\ ,\ ])$ is a Lie algebra and the Malcev theorem adds nothing there; the point of the theorem is the nonassociative case, where the commutator algebra is Malcev but not Lie. The theorem is the structural reason the material Lie algebras are Lie: the associativity of $A$ is the hypothesis that turns the Malcev identity into the Jacobi identity.</p>
+<h2 id="the-octonion-commutator-algebra">The Octonion Commutator Algebra</h2>
+<p>Let $\mathbb O$ be the octonion algebra over $\mathbb R$ with the standard basis $1,e_1,\dots,e_7$ and the multiplication determined by the Fano-plane triples
+$$
+(1,2,3),\quad(1,4,5),\quad(1,7,6),\quad(2,4,6),\quad(2,5,7),\quad(3,4,7),\quad(3,6,5),
+$$
+with $e_ie_j=e_k$, $e_je_k=e_i$ and $e_ke_i=e_j$ for each triple $(i,j,k)$ and the reversed products negative. The commutator algebra $\mathbb O^{-}$ has basis $e_1,\dots,e_7$: the unit $1=e_0$ is central and its commutators vanish, and the bracket of two imaginary units is again imaginary.</p>
+<p><strong>Proposition (the Jacobi identity fails).</strong> With the Fano triples above,
+$$
+J(e_1,e_2,e_4)=-12\,e_7\neq0.
+$$
+Hence $\mathbb O^{-}$ is not a Lie algebra.</p>
+<p><em>Proof.</em> From the triples $(1,2,3)$ and $(2,4,6)$ one gets $[e_1,e_2]=2e_3$ and $[e_2,e_4]=2e_6$. From $(1,7,6)$ one gets $e_6e_1=e_7$ and $e_1e_6=-e_7$, so $[e_1,e_6]=-2e_7$ and $[e_1,[e_2,e_4]]=2[e_1,e_6]=-4e_7$. From $(1,4,5)$ and $(2,5,7)$ one gets $[e_4,e_1]=-2e_5$, $[e_2,e_5]=2e_7$, so $[e_2,[e_4,e_1]]=-2[e_2,e_5]=-4e_7$. From $(3,4,7)$ and $(3,6,5)$? the triple $(3,4,7)$ gives $e_3e_4=e_7$, $e_4e_3=-e_7$, so $[e_4,e_3]=-2e_7$ and $[e_4,[e_1,e_2]]=2[e_4,e_3]=-4e_7$. The three terms sum to $-12e_7$.</p>
+<p><strong>Remark (the Malcev identity holds).</strong> The algebra $\mathbb O^{-}$ is not Lie but is Malcev, by the theorem of Malcev applied to the alternative algebra $\mathbb O$. The Jacobiator is not zero but is a derivation in each of the appropriate variables in the Malcev sense: $J(x,y,[x,z])=[J(x,y,z),x]$. The seven-dimensional algebra $\mathbb O^{-}$ is simple as a Malcev algebra.</p>
+<p><strong>Remark (the scope of the octonion route).</strong> The octonion commutator algebra has dimension $7$ and is not a Lie algebra; it cannot serve as a Lie algebra of dimension $8$ or as the adjoint representation of a compact Lie group. In the physics corpus the octonion route to an octet is the route by a Malcev algebra, not by a Lie algebra, and the obstruction is the Jacobi identity computed above; the physics discussion of the route and its price is <a href="../articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Outside the Biquaternion Algebra</a>, §<em>The Octonion Route and the Price of Non-Associativity</em>. The biquaternion algebra is associative and its material sector is the Lie algebra $\mathbb B_{\Phi}\cong\mathfrak u(2)$; the octonions are alternative but not associative and their commutator sector is Malcev but not Lie.</p>
+<h2 id="malcev-algebras-and-lie-algebras">Malcev Algebras and Lie Algebras</h2>
+<p><strong>Proposition (the classes).</strong> Every Lie algebra is a Malcev algebra. The inclusion is proper: the octonion commutator algebra is Malcev and not Lie. Every alternative algebra has a Malcev commutator algebra, and every associative algebra has a Lie commutator algebra.</p>
+<p><em>Proof.</em> For a Lie algebra the bracket is anticommutative and the Jacobiator vanishes, so the Malcev identity reduces to $0=0$. The octonion example gives an anticommutative algebra that is Malcev and not Lie. The last two statements are the theorem of Malcev and the associative case.</p>
+<p><strong>Remark (the question of representability).</strong> Not every Malcev algebra is the commutator algebra of an alternative algebra; the construction from alternative algebras is a source of Malcev algebras, not a classification. In particular the Malcev identity is the algebraic condition that survives the weakening of associativity, and the passage from Lie to Malcev is the passage from the associative to the alternative hypothesis in the algebraic structure of the bracket. The material sector is on the associative side; no Malcev structure arises there.</p>
+<p><strong>Remark (the two halves of the alternative case).</strong> For an alternative algebra $A$ the symmetrised product $\tfrac12(xy+yx)$ is a Jordan algebra, and the commutator is a Malcev algebra; the two structures are the two halves of the identity $xy=\tfrac12(xy+yx)+\tfrac12(xy-yx)$. In the associative case the two halves are the Jordan structure on $A^{+}$ and the Lie structure on $A^{-}$ of <a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>; in the alternative case the antisymmetric half is Malcev and the symmetric half is Jordan.</p>
+<h2 id="summary">Summary</h2>
+<p>An alternative algebra is an algebra whose associator is alternating; its commutator algebra is anticommutative and satisfies the Malcev identity $J(x,y,[x,z])=[J(x,y,z),x]$, by Malcev's theorem. The associative algebras are alternative, so every material Lie algebra is a Lie algebra; the octonions are alternative and nonassociative, and their commutator algebra is a simple Malcev algebra of dimension $7$ that is not a Lie algebra. The failure of the Jacobi identity is explicit: with the standard Fano basis of the octonions, $J(e_1,e_2,e_4)=-12e_7\neq0$. The octonion route to an octet in the physics corpus is a Malcev route, not a Lie one; the biquaternion material sector is on the associative side.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(x,y,z)=(xy)z-x(yz)$</td>
+<td>associator</td>
+</tr>
+<tr>
+<td>$[x,y]=xy-yx$</td>
+<td>commutator</td>
+</tr>
+<tr>
+<td>$J(x,y,z)=[x,[y,z]]+[y,[z,x]]+[z,[x,y]]$</td>
+<td>Jacobiator</td>
+</tr>
+<tr>
+<td>$J(x,y,[x,z])=[J(x,y,z),x]$</td>
+<td>Malcev identity</td>
+</tr>
+<tr>
+<td>$\mathbb O^{-}$</td>
+<td>commutator algebra of the octonions</td>
+</tr>
+<tr>
+<td>$e_1,\dots,e_7$</td>
+<td>imaginary octonion basis</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>. The associative case.</li>
+<li><a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>. The two halves of $xy$ in the associative case.</li>
+<li><a href="non-associative-algebras-and-the-property-ladder.html">Alternative and Jordan Algebras</a>. Alternative algebras, the associator and the Jordan product.</li>
+<li><a href="../articles_physics/the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Outside the Biquaternion Algebra</a>. The octonion route and its obstruction.</li>
+<li><a href="structure-of-lie-algebras.html">Structure of Lie Algebras</a>. The Lie axioms and the Jacobi identity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

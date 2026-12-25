@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Material Lie Algebras of the Classical Associative Algebras — Biquaternion Universe</title>
+  <meta name="description" content="The material sectors of the classical matrix algebras with involution are the classical Lie algebras: the orthogonal, unitary and symplectic families…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-material-lie-algebras-of-the-classical-associative-algebras"><strong>The Material Lie Algebras of the Classical Associative Algebras</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The material sectors of the classical matrix algebras with involution are the classical Lie algebras: the orthogonal, unitary and symplectic families, real, complex, compact, split and indefinite.</strong> The classification of the involutions of $M_n(\mathbb R)$, $M_n(\mathbb C)$ and $M_n(\mathbb H)$ is the adjoint classification attached to a nondegenerate form, symmetric, Hermitian or quaternionic Hermitian, and the anti-fixed spaces are the Lie algebras that preserve the form: $\mathfrak{so}(p,q)$, $\mathfrak{u}(p,q)$, $\mathfrak{sp}(p,q)$ and their compact, complex and split relatives. This article computes the anti-fixed space for each involution, records the dimension, the centre, the derived algebra and the compactness, and adds the missing compact symplectic algebra $\mathfrak{sp}(n)$ of $M_n(\mathbb H)$.</p>
+<p>The bracket and the centre are <a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>; the structure theory is <a href="the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a>; the examples of the sectors are <a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>; the classification of the real forms is <a href="real-forms-of-a-complex-lie-algebra.html">Real Forms of a Complex Lie Algebra</a>.</p>
+<p><strong>Conventions.</strong> $k$ is $\mathbb R$ or $\mathbb C$; $A$ is one of $M_n(\mathbb R)$, $M_n(\mathbb C)$, $M_n(\mathbb H)$; the involution is written $\sigma$; the anti-fixed space $A^{-}=\{X:\sigma(X)=-X\}$ is written $\mathfrak g^{-}$. The involution attached to a nondegenerate form with matrix $G$ is the adjoint $\sigma(X)=G^{-1}X^{\mathsf T}G$ in the orthogonal and symplectic cases and $\sigma(X)=G^{-1}X^{*}G$ in the Hermitian case; with this convention the anti-fixed equation is the standard one, $X^{\mathsf T}G+GX=0$ or $X^{*}G+GX=0$. In the symplectic case $G=J$ is alternating with $J^{2}=-I$ and $J^{\mathsf T}=-J$; in the Hermitian case $G$ is a Hermitian form matrix of signature $(p,q)$.</p>
+<h2 id="involution-and-adjoint-form">Involution and Adjoint Form</h2>
+<p><strong>Theorem (the anti-fixed equation).</strong> Let $A=M_n(k)$ and let $\sigma(X)=G^{-1}X^{\mathsf T}G$ for an invertible matrix $G$ with $G^{\mathsf T}=G$ (the orthogonal case) or $G^{\mathsf T}=-G$ (the symplectic case). Then $\sigma$ is an involution and
+$$
+A^{-}=\{X\in M_n(k):X^{\mathsf T}G+GX=0\}.
+$$</p>
+<p><em>Proof.</em> Put $\varepsilon=1$ in the orthogonal case and $\varepsilon=-1$ in the symplectic case, so $G^{\mathsf T}=\varepsilon G$. Then
+$$
+\sigma(\sigma(X))=G^{-1}(G^{-1}X^{\mathsf T}G)^{\mathsf T}G=G^{-1}G^{\mathsf T}X(G^{-1})^{\mathsf T}G.
+$$
+In the orthogonal case $G^{\mathsf T}=G$ and $(G^{-1})^{\mathsf T}=G^{-1}$, so the product is $G^{-1}G\,X\,G^{-1}G=X$. In the symplectic case $G^{\mathsf T}=-G$ and $G^{-1}$ is alternating, so $(G^{-1})^{\mathsf T}=-G^{-1}$ and the product is $G^{-1}(-G)X(-G^{-1})G=X$. The anti-fixed equation is $G^{-1}X^{\mathsf T}G=-X$, which is equivalent to $X^{\mathsf T}G+GX=0$ after left multiplication by $G$.</p>
+<p><strong>Proposition (the conjugate-linear case).</strong> Let $A=M_n(\mathbb C)$ and let $\sigma(X)=G^{-1}X^{*}G$ for a Hermitian invertible $G$ (a Hermitian form of signature $(p,q)$). Then $\sigma$ is a conjugate-linear involution and
+$$
+A^{-}=\{X\in M_n(\mathbb C):X^{*}G+GX=0\},
+$$
+a real subspace of real dimension $n^{2}$.</p>
+<p><em>Proof.</em> $\sigma^{2}(X)=G^{-1}(G^{-1}X^{*}G)^{*}G=G^{-1}(G^{*}X(G^{-1})^{*})G=X$ because $G^{*}=G$ and $G$ is invertible. The anti-fixed equation is $G^{-1}X^{*}G=-X$, that is $X^{*}G+GX=0$. Taking conjugate transpose shows the set is real-linear and closed under multiplication by real scalars; it is the real form $\mathfrak u(p,q)$ of $\mathfrak{gl}_n(\mathbb C)$.</p>
+<h2 id="the-real-matrix-algebras">The Real Matrix Algebras</h2>
+<p><strong>Theorem (the orthogonal family).</strong> Let $A=M_n(\mathbb R)$ and $\sigma(X)=G^{-1}X^{\mathsf T}G$ with $G$ symmetric invertible of signature $(p,q)$. Then
+$$
+A^{-}=\{X:X^{\mathsf T}G+GX=0\}=\mathfrak{so}(G)\cong\mathfrak{so}(p,q),
+\qquad
+\dim_{\mathbb R}A^{-}=\frac{n(n-1)}{2}.
+$$</p>
+<p><em>Proof.</em> With $G=I$ the equation is $X^{\mathsf T}+X=0$, the antisymmetric matrices, of dimension $n(n-1)/2$. For general symmetric $G$ write $G=S^{\mathsf T}DS$ with $D=\operatorname{diag}(1,\dots,1,-1,\dots,-1)$ of signature $(p,q)$ and $S$ invertible real. The map $X\mapsto SXS^{-1}$ sends the space to $\{Y:Y^{\mathsf T}D+DY=0\}=\mathfrak{so}(D)$ and is an isomorphism of Lie algebras; the signature is the invariant of the form over $\mathbb R$, so the Lie algebra is $\mathfrak{so}(p,q)$.</p>
+<p><strong>Corollary.</strong> For $G$ definite the algebra $\mathfrak{so}(n)$ is compact with negative definite trace form; for $G$ of signature $(p,q)$ with $p,q&gt;0$ the algebra $\mathfrak{so}(p,q)$ is noncompact. The centre is zero for $n\ge3$, the algebra is simple for $n=3$ and $n\ge5$ (with $\mathfrak{so}(4)\cong\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, $\mathfrak{so}(2)\cong\mathfrak u(1)$ abelian, $\mathfrak{so}(2,1)\cong\mathfrak{sl}_2(\mathbb R)$ and $\mathfrak{so}(1,1)$ abelian), and the derived algebra is the whole algebra for $n\ge3$.</p>
+<p><strong>Theorem (the symplectic family).</strong> Let $n=2m$ and let $J$ be invertible alternating, $J^{\mathsf T}=-J$ and $J^{2}=-I$. Let $A=M_{2m}(\mathbb R)$ and $\sigma(X)=J^{-1}X^{\mathsf T}J$. Then
+$$
+A^{-}=\{X\in M_{2m}(\mathbb R):X^{\mathsf T}J+JX=0\}=\mathfrak{sp}(2m,\mathbb R),
+\qquad
+\dim_{\mathbb R}A^{-}=m(2m+1).
+$$</p>
+<p><em>Proof.</em> With $J=\begin{pmatrix}0&amp;I_m\\-I_m&amp;0\end{pmatrix}$ the condition $X^{\mathsf T}J+JX=0$ is the standard defining equation of $\mathfrak{sp}(2m,\mathbb R)$: writing $X=\begin{pmatrix}A&amp;B\\C&amp;D\end{pmatrix}$ with $A,B,C,D\in M_m(\mathbb R)$, the block computation gives $D=-A^{\mathsf T}$, $B=B^{\mathsf T}$ and $C=C^{\mathsf T}$, so the dimension is $m^{2}+m(m+1)/2+m(m+1)/2=m(2m+1)$. For general alternating $J$ the alternating forms are equivalent over $\mathbb R$ and the algebras are isomorphic by the change of basis $X\mapsto S^{-1}XS$ with $J=S^{\mathsf T}J_0S$.</p>
+<p><strong>Corollary.</strong> For $m=1$, $J=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$ and the condition is the trace-free condition, so $\mathfrak{sp}(2,\mathbb R)=\mathfrak{sl}_2(\mathbb R)$. The symplectic algebra is noncompact for every $m\ge1$, its centre is zero and its derived algebra is itself. The symplectic involution is not of orthogonal type: an orthogonal involution has the form $\sigma(X)=G^{-1}X^{\mathsf T}G$ with $G$ symmetric invertible, whereas here the matrix $J$ is alternating, and no symmetric nonzero form is preserved.</p>
+<h2 id="the-complex-matrix-algebras">The Complex Matrix Algebras</h2>
+<p><strong>Theorem (the transpose involution).</strong> Let $A=M_n(\mathbb C)$ and $\sigma(X)=X^{\mathsf T}$, the complex-linear transpose. Then
+$$
+A^{-}=\{X\in M_n(\mathbb C):X^{\mathsf T}+X=0\}=\mathfrak{so}(n,\mathbb C),
+\qquad
+\dim_{\mathbb C}A^{-}=\frac{n(n-1)}{2}.
+$$
+For $\sigma(X)=G^{-1}X^{\mathsf T}G$ with complex symmetric invertible $G$ the algebra is $\mathfrak{so}(G)$, isomorphic to $\mathfrak{so}(n,\mathbb C)$ over $\mathbb C$.</p>
+<p><em>Proof.</em> The equation is $X^{\mathsf T}+X=0$. Every nondegenerate complex symmetric form is equivalent to the identity over $\mathbb C$, so all such $G$ give isomorphic complex Lie algebras. As a complex Lie algebra $\mathfrak{so}(n,\mathbb C)$ is the complexification of $\mathfrak{so}(n)$ and of each real form $\mathfrak{so}(p,q)$; it is complex simple for $n\ge3$ except $n=4$, where it is $\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)$, and it is abelian for $n=2$.</p>
+<p><strong>Theorem (the conjugate transpose involution).</strong> Let $A=M_n(\mathbb C)$ and $\sigma(X)=X^{*}$, the conjugate transpose. Then
+$$
+A^{-}=\{X\in M_n(\mathbb C):X^{*}+X=0\}=\mathfrak u(n),
+\qquad
+\dim_{\mathbb R}A^{-}=n^{2}.
+$$
+For $\sigma(X)=G^{-1}X^{*}G$ with Hermitian $G$ of signature $(p,q)$ the algebra is $\mathfrak u(p,q)$, of real dimension $n^{2}$, with
+$$
+\mathfrak u(p,q)\cong\mathfrak u(1)\oplus\mathfrak{su}(p,q),
+\qquad
+[\mathfrak u(p,q),\mathfrak u(p,q)]=\mathfrak{su}(p,q),
+$$
+the centre $\mathfrak u(1)=i\mathbb R I$, and $\mathfrak u(p,q)$ compact exactly when $G$ is definite.</p>
+<p><em>Proof.</em> The equation is $X^{*}+X=0$, the skew-Hermitian condition, whose real dimension over $\mathbb C$ is $n^{2}$: the diagonal entries are purely imaginary ($n$ real parameters) and the off-diagonal entry $X_{ij}$ determines $X_{ji}=-\overline{X_{ij}}$ (two real parameters per unordered pair, $n(n-1)$ in total), so $n+n(n-1)=n^{2}$. The scalar $iI$ lies in $\mathfrak u(p,q)$ for every $G$ because $G(iI)^{*}+(iI)G=-iG+iG=0$, and it spans the centre since $\mathfrak{su}(p,q)$ is the traceless part and is semisimple for $p+q\ge2$; the split of the real Lie algebra into $\mathfrak u(1)$ and $\mathfrak{su}(p,q)$ is the split into centre and derived algebra. For $p,q&gt;0$ the form $H=(p+q)$-signature is indefinite and the Cartan form $-B(\cdot,\theta\cdot)$ is not positive definite, so $\mathfrak u(p,q)$ is not compact. The case $p=n,q=0$ is $\mathfrak u(n)$ compact.</p>
+<p><strong>Corollary (the small unitary cases).</strong> $\mathfrak u(2)\cong\mathfrak u(1)\oplus\mathfrak{su}(2)$; $\mathfrak u(1,1)\cong\mathfrak u(1)\oplus\mathfrak{su}(1,1)\cong\mathfrak u(1)\oplus\mathfrak{sl}_2(\mathbb R)$; $\mathfrak u(1)=i\mathbb R$ is one-dimensional abelian. The centre of $\mathfrak u(p,q)$ is one-dimensional for every $(p,q)$ with $p+q=n\ge1$. The real form $\mathfrak{su}(1,1)$ is isomorphic to $\mathfrak{sl}_2(\mathbb R)$ as a real Lie algebra.</p>
+<p><strong>Theorem (the complex symplectic involution).</strong> Let $n=2m$ and let $A=M_{2m}(\mathbb C)$ with $\sigma(X)=J^{-1}X^{\mathsf T}J$ for an invertible alternating complex matrix $J$. Then
+$$
+A^{-}=\mathfrak{sp}(2m,\mathbb C),
+\qquad
+\dim_{\mathbb C}A^{-}=m(2m+1).
+$$
+The algebra $\mathfrak{sp}(2m,\mathbb C)$ is the complexification of $\mathfrak{sp}(2m,\mathbb R)$ and of the compact $\mathfrak{sp}(m)$; it is complex simple for every $m\ge1$.</p>
+<h2 id="the-quaternionic-matrix-algebras">The Quaternionic Matrix Algebras</h2>
+<p><strong>Theorem (the quaternionic conjugate transpose).</strong> Let $A=M_n(\mathbb H)$ and let $\sigma(X)=X^{*}$ be the quaternionic conjugate transpose. Then
+$$
+A^{-}=\{X\in M_n(\mathbb H):X^{*}+X=0\}=\mathfrak{sp}(n),
+\qquad
+\dim_{\mathbb R}A^{-}=n(2n+1).
+$$</p>
+<p><em>Proof.</em> The diagonal entries are purely imaginary quaternions, each of real dimension $3$, and an off-diagonal entry $X_{ij}$ determines $X_{ji}=-\overline{X_{ij}}$ with real dimension $4$ per unordered pair. Hence the real dimension is $3n+4\cdot n(n-1)/2=3n+2n(n-1)=n(2n+1)$. The condition $X^{*}+X=0$ is the defining equation of the compact symplectic algebra $\mathfrak{sp}(n)$.</p>
+<p><strong>Corollary (the missing row of the instance table).</strong> For $n=1$, $\mathfrak{sp}(1)=\operatorname{Im}\mathbb H=\mathfrak{su}(2)$; for $n\ge1$ the algebra $\mathfrak{sp}(n)$ is compact, simple with trivial centre and derived algebra equal to itself. With the indefinite quaternionic Hermitian form $G$ of signature $(p,q)$, the same computation gives
+$$
+A^{-}=\{X\in M_n(\mathbb H):X^{*}G+GX=0\}=\mathfrak{sp}(p,q),
+\qquad
+\dim_{\mathbb R}A^{-}=n(2n+1),
+$$
+a noncompact real form for $p,q&gt;0$. The compact algebra $\mathfrak{sp}(n)$ is missing from the instance table of <a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a> and is supplied here.</p>
+<p><strong>Remark (the quaternion and split-quaternion cases).</strong> For $n=1$ the real algebra $\mathbb H$ with quaternion conjugation has $A^{-}=\operatorname{Im}\mathbb H=\mathfrak{su}(2)$; the split quaternion algebra $\mathbb H_{\mathrm{spl}}\cong M_2(\mathbb R)$ with the symplectic involution has $A^{-}=\mathfrak{sl}_2(\mathbb R)$; the biquaternion algebra $\mathbb B\cong M_2(\mathbb C)$ with the Hermitian conjugation ${}^{*}$ has $A^{-}=\mathbb B_{\Phi}\cong\mathfrak u(2)$.</p>
+<h2 id="the-involution-classification-and-the-table">The Involution Classification and the Table</h2>
+<p><strong>Theorem (the classification).</strong> The involutions of the classical matrix algebras and their anti-fixed spaces are the following.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$A$</th>
+<th>involution</th>
+<th>$A^{-}$</th>
+<th style="text-align: right;">real dimension</th>
+<th>centre</th>
+<th>compact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_n(\mathbb R)$</td>
+<td>$X\mapsto G^{-1}X^{\mathsf T}G$, $G$ symmetric signature $(p,q)$</td>
+<td>$\mathfrak{so}(p,q)$</td>
+<td style="text-align: right;">$n(n-1)/2$</td>
+<td>$0$ for $n\ge3$</td>
+<td>iff $G$ definite</td>
+</tr>
+<tr>
+<td>$M_{2m}(\mathbb R)$</td>
+<td>$X\mapsto J^{-1}X^{\mathsf T}J$, $J$ alternating</td>
+<td>$\mathfrak{sp}(2m,\mathbb R)$</td>
+<td style="text-align: right;">$m(2m+1)$</td>
+<td>$0$</td>
+<td>never</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb C)$</td>
+<td>$X\mapsto X^{\mathsf T}$</td>
+<td>$\mathfrak{so}(n,\mathbb C)$</td>
+<td style="text-align: right;">$n(n-1)$</td>
+<td>$0$ for $n\ge3$</td>
+<td>never</td>
+</tr>
+<tr>
+<td>$M_{2m}(\mathbb C)$</td>
+<td>$X\mapsto J^{-1}X^{\mathsf T}J$, $J$ alternating</td>
+<td>$\mathfrak{sp}(2m,\mathbb C)$</td>
+<td style="text-align: right;">$2m(2m+1)$</td>
+<td>$0$</td>
+<td>never</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb C)$</td>
+<td>$X\mapsto G^{-1}X^{*}G$, $G$ Hermitian signature $(p,q)$</td>
+<td>$\mathfrak u(p,q)$</td>
+<td style="text-align: right;">$n^{2}$</td>
+<td>$\mathfrak u(1)$</td>
+<td>iff $G$ definite</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb H)$</td>
+<td>$X\mapsto X^{*}$, quaternionic conjugate transpose</td>
+<td>$\mathfrak{sp}(n)$</td>
+<td style="text-align: right;">$n(2n+1)$</td>
+<td>$0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$M_n(\mathbb H)$</td>
+<td>$X\mapsto G^{-1}X^{*}G$, $G$ quaternionic Hermitian signature $(p,q)$</td>
+<td>$\mathfrak{sp}(p,q)$</td>
+<td style="text-align: right;">$n(2n+1)$</td>
+<td>$0$</td>
+<td>iff $G$ definite</td>
+</tr>
+<tr>
+<td>$\mathbb B$</td>
+<td>Hermitian conjugation ${}^{*}$</td>
+<td>$\mathbb B_{\Phi}\cong\mathfrak u(2)$</td>
+<td style="text-align: right;">$4$</td>
+<td>$\mathbb R(ie_t)$</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Proposition (the dimension sum).</strong> In every row the anti-fixed space and the fixed space have dimensions summing to the real dimension of $A$:
+$$
+\dim_{\mathbb R}A^{-}+\dim_{\mathbb R}A^{+}=\dim_{\mathbb R}A.
+$$
+For $M_n(\mathbb R)$ the two dimensions are $n(n-1)/2$ and $n(n+1)/2$; for $M_{2m}(\mathbb R)$ symplectic they are $m(2m+1)$ and $m(2m-1)$; for $M_n(\mathbb C)$ with conjugate transpose they are $n^{2}$ and $n^{2}$; for $M_n(\mathbb C)$ with transpose they are $n(n-1)/2$ and $n(n+1)/2$ over $\mathbb C$; for $M_n(\mathbb H)$ they are $n(2n+1)$ and $n(2n-1)$.</p>
+<p><em>Proof.</em> Each fixed space is the space of $G$-symmetric or Hermitian matrices of the stated type; the dimensions are computed as in the theorems above. The sum check: $\frac{n(n-1)}{2}+\frac{n(n+1)}{2}=n^{2}$; $m(2m+1)+m(2m-1)=4m^{2}=n^{2}$; $n^{2}+n^{2}=2n^{2}=\dim_{\mathbb R}M_n(\mathbb C)$; $n(n-1)+n(n+1)=2n^{2}$ for the complex transpose with the complex dimensions doubled for the real count; $n(2n+1)+n(2n-1)=4n^{2}=\dim_{\mathbb R}M_n(\mathbb H)$.</p>
+<p><strong>The biquaternion row in its own notation.</strong> For $A=\mathbb B$ with ${}^{*}$ the Hermitian conjugation, the anti-fixed space is $\mathbb B_{\Phi}=\{iq'_te_t+\vec q\}$ with $q'_t\in\mathbb R$ and $\vec q\in\mathbb R^{3}$, of real dimension $4$, and the Lie algebra is $\mathfrak u(2)=\mathbb R(ie_t)\oplus\mathfrak{su}(2)$. The identification with the matrix row $A=M_2(\mathbb C)$ with conjugate transpose uses the matrix model $\mathsf M_2(\vec e_k)=-i\sigma_k$; it is <a href="matrix-representations-conventions.html">Matrix Representations Conventions</a>, §<em>The $2\times2$ Isomorphism</em>.</p>
+<h2 id="summary">Summary</h2>
+<p>The material sector of $M_n(\mathbb R)$ with the orthogonal involution of a symmetric form of signature $(p,q)$ is $\mathfrak{so}(p,q)$ of dimension $n(n-1)/2$; with the symplectic involution of an alternating form and $n=2m$ it is $\mathfrak{sp}(2m,\mathbb R)$ of dimension $m(2m+1)$ and is never compact. The material sector of $M_n(\mathbb C)$ with the complex transpose is $\mathfrak{so}(n,\mathbb C)$ and with the complex symplectic involution is $\mathfrak{sp}(2m,\mathbb C)$; with the conjugate transpose of a Hermitian form of signature $(p,q)$ it is $\mathfrak u(p,q)$ of real dimension $n^{2}$, with centre $\mathfrak u(1)$ and derived algebra $\mathfrak{su}(p,q)$, compact exactly when the form is definite. The material sector of $M_n(\mathbb H)$ with the quaternionic conjugate transpose is the compact symplectic algebra $\mathfrak{sp}(n)$ of dimension $n(2n+1)$; with an indefinite quaternionic Hermitian form it is $\mathfrak{sp}(p,q)$. In every row the two sector dimensions sum to the dimension of the algebra, the centre is zero or one-dimensional, and the compact rows are the definite orthogonal, unitary and quaternionic cases.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G$</td>
+<td>nondegenerate symmetric or Hermitian form matrix</td>
+</tr>
+<tr>
+<td>$J$</td>
+<td>invertible alternating matrix with $J^{2}=-I$</td>
+</tr>
+<tr>
+<td>$\sigma(X)=G^{-1}X^{\mathsf T}G$</td>
+<td>orthogonal or symplectic involution</td>
+</tr>
+<tr>
+<td>$\sigma(X)=G^{-1}X^{*}G$</td>
+<td>unitary involution</td>
+</tr>
+<tr>
+<td>$\mathfrak{so}(p,q)$</td>
+<td>anti-fixed space of the orthogonal involution of signature $(p,q)$</td>
+</tr>
+<tr>
+<td>$\mathfrak u(p,q)$</td>
+<td>anti-fixed space of the unitary involution of signature $(p,q)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{sp}(2m,\mathbb R)$, $\mathfrak{sp}(n)$</td>
+<td>real and compact symplectic algebras</td>
+</tr>
+<tr>
+<td>$\mathfrak{sp}(p,q)$</td>
+<td>quaternionic indefinite anti-fixed space</td>
+</tr>
+<tr>
+<td>$\mathbb B_{\Phi}$</td>
+<td>biquaternion material sector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>. The decomposition and the examples.</li>
+<li><a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>. The bracket, the centre and the instance table.</li>
+<li><a href="the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a>. Radical, Levi decomposition and semisimplicity.</li>
+<li><a href="the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html">The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra</a>. The root data and the real forms.</li>
+<li><a href="real-forms-of-a-complex-lie-algebra.html">Real Forms of a Complex Lie Algebra</a>. The real forms and the Satake diagrams.</li>
+<li><a href="list-of-lie-groups.html">List of Lie Groups</a>. The corresponding groups.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

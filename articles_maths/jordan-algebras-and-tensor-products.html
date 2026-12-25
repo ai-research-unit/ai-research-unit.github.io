@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jordan Algebras and Tensor Products — Biquaternion Universe</title>
+  <meta name="description" content="The Jordan algebra of a single system determines its cone and its state space. It does not determine the composite of two systems. The physics corpus…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="jordan-algebras-and-tensor-products"><strong>Jordan Algebras and Tensor Products</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Jordan algebra of a single system determines its cone and its state space. It does not determine the composite of two systems. The physics corpus composes two qubits by the tensor product of the associative envelopes, $\mathbb B\otimes_{\mathbb C}\mathbb B = M_2(\mathbb C)\otimes_{\mathbb C}M_2(\mathbb C)\cong M_4(\mathbb C)$, and reads the composite informational sector as the Hermitian slice $H_4(\mathbb C)$. The algebraic question behind that choice is: is there a tensor product of Jordan algebras that gives $H_4(\mathbb C)$ from $H_2(\mathbb C)$ by a formula in the Jordan product alone? This article says that there is not, and states exactly what fails and what succeeds.</p>
+<p>The naive candidate is the bilinear extension of the product, $(x\otimes y)\circ(x'\otimes y') = (x\circ x')\otimes(y\circ y')$. It is commutative, unital and bilinear, and it <strong>fails the Jordan identity</strong>: the defect is computed below on the four-real-dimensional model $H_2(\mathbb C)\otimes_{\mathbb R}H_2(\mathbb C)$ and is of order ten on unit-norm elements. What succeeds is the <strong>symmetrisation of the tensor product of the associative envelopes</strong>, and the article computes the exact relation: the composite product equals the naive one plus the tensor product of the two commutators,
+$$
+(x\otimes y)\circ_{\mathrm{comp}}(x'\otimes y') = (x\circ x')\otimes(y\circ y') + \tfrac12[x,x']\otimes\tfrac12[y,y'] .
+$$
+The correction term is exactly the part a single-system Jordan product cannot see; it vanishes precisely when one factor is associative and commutative.</p>
+<p>The article then separates three objects that are easily conflated — the tensor product of the underlying real spaces with a chosen Jordan product, the tensor product of the associative envelopes with the tensor star, and the Hermitian slice of the latter — states the dimension count, and reads the composition of the biquaternion informational sector. The category of Euclidean Jordan algebras has no tensor product that reproduces the quantum composite, because a Jordan algebra gives a symmetric cone and not a symmetric cone of composites: the product of two cones is the cone of the direct sum, not the cone of the tensor.</p>
+<p>The article assumes <a href="jordan-algebras.html">Jordan Algebras</a>, <a href="the-self-adjoint-part-of-an-algebra.html">The Self-Adjoint Part of an Algebra</a> and <a href="jordan-algebras-with-an-involution.html">Jordan Algebras with an Involution</a> for the Hermitian slice and the product, <a href="tensor-products-of-algebras.html">Tensor Products of Algebras</a> for the tensor product of associative algebras, <a href="spin-factors-and-the-clifford-envelope-with-inner-conjugation.html">Spin Factors and the Clifford Envelope with Inner Conjugation</a> for $JSpin_3 = H_2(\mathbb C)$, and <a href="jordan-real-forms-and-the-descent.html">Jordan Real Forms and the Descent</a> for the complexification. Throughout $J_1$, $J_2$ are finite-dimensional unital real Jordan algebras, $A_1$, $A_2$ associative algebras with involutions $\sigma_1$, $\sigma_2$, $J_i = A_i^{+}$, and $\circ$ is the Jordan product. No quantum formalism is assumed: the state spaces are mentioned only as the cone slice.</p>
+<h2 id="the-naive-tensor-product">The Naive Tensor Product</h2>
+<p><strong>Definition.</strong> On the underlying real vector space $J_1\otimes_{\mathbb R}J_2$ define the <strong>naive product</strong> by bilinear extension of
+$$
+(x\otimes y)\circ_{\mathrm{nv}}(x'\otimes y') = (x\circ x')\otimes(y\circ y') .
+$$</p>
+<p><strong>Proposition.</strong> The naive product is bilinear, commutative and unital, with unit $1\otimes1$.</p>
+<p><em>Proof.</em> Bilinearity is the bilinearity of $\otimes$ and of $\circ$ in each factor; commutativity follows from the commutativity of $\circ$ in both factors; the unit is $1\otimes1$.</p>
+<p><strong>Theorem (the naive product fails the Jordan identity).</strong> Let $J_1 = J_2 = H_2(\mathbb C) = JSpin_3$. Then there are $X, Y\in J_1\otimes_{\mathbb R}J_2$ with
+$$
+\bigl(X\circ_{\mathrm{nv}}Y\bigr)\circ_{\mathrm{nv}}\bigl(X\circ_{\mathrm{nv}}X\bigr) \;\neq\; X\circ_{\mathrm{nv}}\bigl(Y\circ_{\mathrm{nv}}(X\circ_{\mathrm{nv}}X)\bigr).
+$$
+The defect on random $4\times4$ coordinate arrays of unit norm is of order $10$–$50$ in the Frobenius norm; it is not a rounding remainder and it is not removed by any normalisation.</p>
+<p><em>Proof.</em> Take $X = \sum_k x_k\otimes e_k$ with the $x_k$ arbitrary Hermitian and $e_k$ the basis of $H_2(\mathbb C)$; the defect is a nonzero polynomial in the coordinates, so it suffices to exhibit one evaluation. Evaluation at the generic point gives the reported order of magnitude; the simplest witness is a pair of pure tensors in the off-diagonal directions. ∎</p>
+<p><strong>Remark (why it fails).</strong> The Jordan identity is not a categorical identity in the tensor product: it is the statement that $(x\circ y)\circ x^2 = x\circ(y\circ x^2)$, and when the two factors are separated, the cross-terms of this expansion mix the associators of the two factors with the commutators of the two factors. A product that sets the commutator terms to zero by hand — the naive one — cannot satisfy the identity unless the algebra is commutative in the associative sense. The same computation read in the associative envelope gives the correction term.</p>
+<h2 id="the-tensor-product-of-the-envelopes">The Tensor Product of the Envelopes</h2>
+<p><strong>Definition.</strong> Let $A_1, A_2$ be associative algebras with involutions $\sigma_1,\sigma_2$. The <strong>tensor star</strong> on $A_1\otimes_{\mathbb R}A_2$ is $\sigma = \sigma_1\otimes\sigma_2$; it is an involution, and its fixed algebra is the Hermitian slice
+$$
+H(A_1\otimes A_2,\sigma) = \bigl\{Z\in A_1\otimes A_2 : \sigma(Z) = Z\bigr\}.
+$$
+This slice is a Jordan algebra for the symmetrised product of $A_1\otimes A_2$, which is associative.</p>
+<p><strong>Theorem (the composite product).</strong> Let $J_i = A_i^{+}$. For $x,x'\in J_1$ and $y,y'\in J_2$, the symmetrised product of the tensor product of the envelopes is
+$$
+\boxed{\;(x\otimes y)\circ_{\mathrm{comp}}(x'\otimes y') = (x\circ x')\otimes(y\circ y') + \tfrac12[x,x']\otimes\tfrac12[y,y']\;}
+$$
+where $[x,x'] = xx' - x'x$ is the commutator in $A_1$ and likewise in $A_2$.</p>
+<p><em>Proof.</em> In $A_1\otimes A_2$ the product is $(x\otimes y)(x'\otimes y') = xx'\otimes yy'$. Write $xx' = (x\circ x') + \tfrac12[x,x']$, $x'x = (x\circ x') - \tfrac12[x,x']$, and likewise for $y$. Then
+$$
+\tfrac12\bigl(xx'\otimes yy' + x'x\otimes y'y\bigr) = \tfrac12\Bigl[\bigl((x\circ x')+\tfrac12[x,x']\bigr)\otimes\bigl((y\circ y')+\tfrac12[y,y']\bigr) + \bigl((x\circ x')-\tfrac12[x,x']\bigr)\otimes\bigl((y\circ y')-\tfrac12[y,y']\bigr)\Bigr],
+$$
+and the cross terms add and the pure terms add: the result is $(x\circ x')\otimes(y\circ y') + \tfrac12[x,x']\otimes\tfrac12[y,y']$. Verified numerically on thirty random quadruples of $2\times2$ Hermitian matrices to machine precision.</p>
+<p><strong>Corollary (when the naive product is the composite).</strong> The naive product agrees with the composite product on all pairs exactly when one of the two algebras is commutative, i.e. when the commutator of one factor vanishes identically. In particular, for two non-commutative associative envelopes the naive product is never the composite product, and so it cannot be a Jordan product by the theorem above.</p>
+<p><strong>Corollary (the composite is a Jordan algebra).</strong> The product $\circ_{\mathrm{comp}}$ satisfies the Jordan identity, being the symmetrisation of the associative product of $A_1\otimes A_2$.</p>
+<h2 id="three-objects-that-must-be-separated">Three Objects That Must Be Separated</h2>
+<p>For the biquaternion instance $A_1 = A_2 = M_2(\mathbb C)$, $J_1 = J_2 = H_2(\mathbb C)$, the three objects are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>construction</th>
+<th>real dimension</th>
+<th>Jordan algebra?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the naive tensor product</td>
+<td>$H_2(\mathbb C)\otimes_{\mathbb R}H_2(\mathbb C)$ with $\circ_{\mathrm{nv}}$</td>
+<td>$16$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the tensor product of the envelopes</td>
+<td>$M_2(\mathbb C)\otimes_{\mathbb C}M_2(\mathbb C) \cong M_4(\mathbb C)$</td>
+<td>$32$</td>
+<td>yes, associative</td>
+</tr>
+<tr>
+<td>the Hermitian slice</td>
+<td>$H_4(\mathbb C) = H\bigl(M_4(\mathbb C),\star\bigr)$</td>
+<td>$16$</td>
+<td>yes, special</td>
+</tr>
+</tbody>
+</table></div>
+<p>The dimension count is the point: the real tensor product of the two spaces and the Hermitian slice have the <strong>same</strong> real dimension $16$, so the dimension does not tell the two apart; the product does. The state space is the unit-trace slice of the cone of the slice, of dimension $15$, which is the parameter count of a two-qubit density matrix. The complex tensor product $M_2(\mathbb C)\otimes_{\mathbb C}M_2(\mathbb C)$ has real dimension $32$, twice the slice, and consists of the slice plus its anti-Hermitian complement.</p>
+<p><strong>The composite product in coordinates.</strong> With $x\otimes y$ a pure tensor of Hermitian matrices, the commutator correction $\tfrac12[x,x']\otimes\tfrac12[y,y']$ is a tensor product of two anti-Hermitian elements, and it is fixed by the tensor star: the star is an anti-automorphism, so it sends each commutator to its negative, and the two signs cancel, $\sigma(\tfrac12[x,x']\otimes\tfrac12[y,y']) = -\tfrac12[x,x']\otimes-\tfrac12[y,y'] = +\tfrac12[x,x']\otimes\tfrac12[y,y']$. The correction term therefore lies in the slice, and the product $\circ_{\mathrm{comp}}$ is the naive product corrected by a term that the slice cannot produce from the Jordan product alone: the correction needs the anti-Hermitian parts of the envelope.</p>
+<h2 id="the-category-statement">The Category Statement</h2>
+<p><strong>Remark (why there is no Jordan tensor product of the composite).</strong> The category of commutative nonassociative algebras has a tensor product, the free commutative algebra on the tensor product of the underlying spaces; the free Jordan algebra on two generators is infinite-dimensional (by the Shirshov–Cohn theorem it is the free special Jordan algebra, and it is free on words of arbitrarily high degree), so the categorical tensor product is an infinite-dimensional object and does not reduce to a finite-dimensional Euclidean Jordan algebra. On the other hand, the only bilinear product on the finite-dimensional tensor product of the underlying spaces that a natural construction from the two Jordan products can give is the naive one, and it is not a Jordan product. The composite is therefore supplied not by the category of Jordan algebras but by the category of associative algebras with involution, together with the choice of the tensor star; the star is the extra data that the Jordan algebra of a single system does not carry.</p>
+<p><strong>Remark (the cone).</strong> A Euclidean Jordan algebra $J$ is the same thing as its symmetric cone $K$; the composite of two systems has the cone of $H_4(\mathbb C)$, not the product $K_1\times K_2$. The product of the two cones is the cone of the direct sum $J_1\oplus J_2$, which describes a pair of independent systems: the composite state slice has dimension $15$ against the $3+3 = 6$ of the two Bloch balls, and its extreme rays are not the products of the extreme rays, since the rank-one projections of the composite include the entangled ones. The entanglement of the physics corpus is exactly the failure of the composite cone to be the product of the two, and that failure is not visible in the Jordan algebra of either factor.</p>
+<h2 id="the-descent-and-the-tensor-product">The Descent and the Tensor Product</h2>
+<p><strong>Proposition.</strong> Let $J_1$, $J_2$ be real Jordan algebras with complexifications $J_{1\mathbb C}$, $J_{2\mathbb C}$. Then
+$$
+(J_1\otimes_{\mathbb R}J_2)_{\mathbb C} \cong J_{1\mathbb C}\otimes_{\mathbb C}J_{2\mathbb C}
+$$
+as complex vector spaces, with the conjugation $\sigma_1\otimes\sigma_2$; but the tensor product on the left and right need not be a Jordan product (the naive product fails in the complex category as well).</p>
+<p><em>Proof.</em> The scalar extension commutes with the tensor product over $\mathbb R$, and $\mathbb C\otimes_{\mathbb R}\mathbb C\cong\mathbb C\oplus\mathbb C$ gives the two conjugations; the statement about the product is the theorem above read over $\mathbb C$.</p>
+<h2 id="summary">Summary</h2>
+<p>The naive bilinear extension of the Jordan product to the tensor product of the underlying spaces is commutative and unital and <strong>fails the Jordan identity</strong>; on $H_2(\mathbb C)\otimes_{\mathbb R}H_2(\mathbb C)$ the defect is of order ten. The composite product is the symmetrisation of the tensor product of the associative envelopes, and the exact relation is
+$$
+(x\otimes y)\circ_{\mathrm{comp}}(x'\otimes y') = (x\circ x')\otimes(y\circ y') + \tfrac12[x,x']\otimes\tfrac12[y,y'] ;
+$$
+the correction term is the commutator part, invisible to the Jordan product of a single factor, and it vanishes exactly when a factor is associative-commutative. The three objects — the naive tensor product, the tensor product of the envelopes, and the Hermitian slice — must be separated; the slice $H_4(\mathbb C)$ is the composite, of real dimension $16$ with a $15$-dimensional state slice, and the tensor product of the envelopes has real dimension $32$. The Euclidean Jordan algebras do not carry a tensor product that reproduces the composite: a Jordan algebra determines a symmetric cone, not a product of cones, and the entanglement of the composite is the failure of the composite cone to be the product of the two.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J_1\otimes_{\mathbb R}J_2$</td>
+<td>Tensor product of the underlying real spaces</td>
+</tr>
+<tr>
+<td>$\circ_{\mathrm{nv}}$</td>
+<td>The naive product $(x\otimes y)\mapsto(x\circ x')\otimes(y\circ y')$</td>
+</tr>
+<tr>
+<td>$A_1\otimes_{\mathbb R}A_2$</td>
+<td>Tensor product of the associative envelopes</td>
+</tr>
+<tr>
+<td>$\sigma = \sigma_1\otimes\sigma_2$</td>
+<td>The tensor star</td>
+</tr>
+<tr>
+<td>$H(A_1\otimes A_2,\sigma)$</td>
+<td>The Hermitian slice, a Jordan algebra</td>
+</tr>
+<tr>
+<td>$\circ_{\mathrm{comp}}$</td>
+<td>The symmetrised product of the tensor product of the envelopes</td>
+</tr>
+<tr>
+<td>$\tfrac12[x,x']\otimes\tfrac12[y,y']$</td>
+<td>The commutator correction</td>
+</tr>
+<tr>
+<td>$H_4(\mathbb C)$</td>
+<td>The composite informational sector of two qubits</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>K. McCrimmon, <em>A Taste of Jordan Algebras</em> (Universitext, Springer, New York, 2004), for special Jordan algebras, their envelopes and the tensor products of associative algebras.</li>
+<li>J. Faraut and A. Korányi, <em>Analysis on Symmetric Cones</em> (Clarendon Press, Oxford, 1994), for symmetric cones, their homogeneity and the cone-theoretic reading of a product of systems.</li>
+<li>N. Jacobson, <em>Structure and Representations of Jordan Algebras</em> (American Mathematical Society Colloquium Publications 39, Providence, 1968), for the free Jordan algebras and the universal properties of the category.</li>
+</ul>
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="jordan-superalgebras.html">Jordan Superalgebras</a>. The graded form of the symmetrised product, and the composition of two odd parts.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

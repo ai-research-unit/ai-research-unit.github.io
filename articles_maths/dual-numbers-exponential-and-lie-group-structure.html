@@ -89,12 +89,12 @@ $$</p>
 <p>$$
 [Q_1, Q_2] = 0 \qquad \text{for all } Q_1, Q_2 \in \mathbb{C}_{\mathrm{dln},R}.
 $$</p>
-<p>Hence the Lie algebra $\mathrm{G} = \mathbb{C}_{\mathrm{dln},R}$ is <strong>abelian</strong>.</p>
+<p>Hence the Lie algebra $\mathfrak{g} = \mathbb{C}_{\mathrm{dln},R}$ is <strong>abelian</strong>.</p>
 <p><strong>Proof.</strong> $Q_1Q_2 = Q_2Q_1$ for all $Q_1, Q_2$ because multiplication of dual numbers is commutative.</p>
 <h3 id="nilpotence">Nilpotence</h3>
-<p><strong>Definition.</strong> A Lie algebra $\mathrm{G}$ is <strong>nilpotent of class $c$</strong> if the descending central series $\mathrm{G}^1 = \mathrm{G}$, $\mathrm{G}^{k+1} = [\mathrm{G}, \mathrm{G}^k]$ reaches $0$ at step $c + 1$, and $\mathrm{G}$ is <strong>abelian</strong> when $[\mathrm{G}, \mathrm{G}] = 0$.</p>
-<p><strong>Proposition.</strong> $\mathrm{G} = \mathbb{C}_{\mathrm{dln},R}$ is a nilpotent Lie algebra of class $1$; equivalently, its derived subalgebra is zero, $[\mathrm{G}, \mathrm{G}] = 0$.</p>
-<p><strong>Proof.</strong> The derived subalgebra is spanned by brackets $[Q_1,Q_2]$, all of which vanish; the series is $\mathrm{G} \supset 0$.</p>
+<p><strong>Definition.</strong> A Lie algebra $\mathfrak{g}$ is <strong>nilpotent of class $c$</strong> if the descending central series $\mathfrak{g}^1 = \mathfrak{g}$, $\mathfrak{g}^{k+1} = [\mathfrak{g}, \mathfrak{g}^k]$ reaches $0$ at step $c + 1$, and $\mathfrak{g}$ is <strong>abelian</strong> when $[\mathfrak{g}, \mathfrak{g}] = 0$.</p>
+<p><strong>Proposition.</strong> $\mathfrak{g} = \mathbb{C}_{\mathrm{dln},R}$ is a nilpotent Lie algebra of class $1$; equivalently, its derived subalgebra is zero, $[\mathfrak{g}, \mathfrak{g}] = 0$.</p>
+<p><strong>Proof.</strong> The derived subalgebra is spanned by brackets $[Q_1,Q_2]$, all of which vanish; the series is $\mathfrak{g} \supset 0$.</p>
 <p>So the dual-number Lie algebra is the abelian two-dimensional real Lie algebra, the simplest nilpotent example. Its enveloping algebra is the polynomial algebra on two commuting generators, and its only Lie structure is the underlying vector space.</p>
 <h3 id="the-lie-algebra-of-a-commutative-associative-algebra">The Lie Algebra of a Commutative Associative Algebra</h3>
 <p><strong>Remark.</strong> For any associative algebra $A$ the commutator makes $A$ a Lie algebra, and the Jacobi identity is a consequence of associativity. When $A$ is commutative the bracket vanishes, so the Lie algebra records no more than the $R$-module structure. The interesting Lie theory of $\mathbb{C}_{\mathrm{dln}}$ therefore lives not in $\mathbb{C}_{\mathrm{dln}}$ itself but in its derivation algebra $\operatorname{Der}(\mathbb{C}_{\mathrm{dln}}) = \mathbb{R}\,\partial_{\mathrm{nil}}$ and in the Lie group structure of the group of invertibles, which are treated below.</p>
@@ -147,7 +147,7 @@ $$</p>
 <h3 id="surjectivity-of-the-exponential-onto-the-identity-component">Surjectivity of the Exponential onto the Identity Component</h3>
 <p><strong>Theorem.</strong> Over $R = \mathbb{R}$ the exponential</p>
 <p>$$
-\exp : \mathrm{G} = \mathbb{C}_{\mathrm{dln}} \longrightarrow (\mathbb{C}_{\mathrm{dln}})^\times
+\exp : \mathfrak{g} = \mathbb{C}_{\mathrm{dln}} \longrightarrow (\mathbb{C}_{\mathrm{dln}})^\times
 $$</p>
 <p>is injective, with image exactly the identity component $(\mathbb{C}_{\mathrm{dln}})^\times_0 = \{q &gt; 0\}$. It is therefore a bijection, and in fact a diffeomorphism, onto the identity component.</p>
 <p><strong>Proof.</strong> $\exp(q + \varepsilon q') = \exp(q)(1 + \varepsilon q')$ has real part $\exp(q) &gt; 0$, so the image is contained in $\{q &gt; 0\}$. Conversely, for $Q_1 = q_1 + \varepsilon q'_1$ with $q_1 &gt; 0$ set $q = \log q_1$ and $q' = q'_1/q_1$; then $\exp(q + \varepsilon q') = q_1(1 + \varepsilon q'_1/q_1) = q_1 + \varepsilon q'_1$, so the image is $\{q &gt; 0\}$. For injectivity, $\exp(q + \varepsilon q') = 1$ forces $\exp(q) = 1$, hence $q = 0$, and then $\exp(q)q' = q' = 0$. The map is smooth with the explicit smooth inverse $q_1 + \varepsilon q'_1 \mapsto \log q_1 + (q'_1/q_1)\varepsilon$ on $\{q_1 &gt; 0\}$, so it is a diffeomorphism.</p>
@@ -258,7 +258,7 @@ $$</p>
 <td>Lie bracket, identically zero</td>
 </tr>
 <tr>
-<td>$\mathrm{G} = \mathbb{C}_{\mathrm{dln}}$</td>
+<td>$\mathfrak{g} = \mathbb{C}_{\mathrm{dln}}$</td>
 <td>Abelian Lie algebra of the dual numbers</td>
 </tr>
 <tr>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Structure of a Material Lie Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The Lie algebra of a material sector is a Lie algebra with a centre, a derived algebra, ideals, solvable and nilpotent parts, and in finite dimension a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-structure-of-a-material-lie-algebra"><strong>The Structure of a Material Lie Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The Lie algebra of a material sector $\mathfrak g^{-}=(A^{-},[\ ,\ ])$ is a Lie algebra with a centre, a derived algebra, ideals, solvable and nilpotent parts, and in finite dimension a radical and a Levi decomposition; the structure theory that applies to it is the finite-dimensional theory of reductive and semisimple algebras, with the finite-dimensional associative algebra $A$ reducing the classification to the classical matrix algebras.</strong></p>
+<p>This article develops the structure theory of the material Lie algebra over the base field, records the finite-dimensional reduction by the Wedderburn theorem, and states which part of the theory is finite-dimensional and which part holds in any dimension. The bracket, the centre and the Killing form are introduced in <a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>; the involution and the pair are <a href="the-material-sector-as-a-symmetric-pair.html">The Material Sector as a Symmetric Pair</a>; the classical algebras are computed in <a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>; the general theory of radicals, Cartan criteria and the Levi decomposition is <a href="structure-of-lie-algebras.html">Structure of Lie Algebras</a>.</p>
+<p><strong>Conventions.</strong> $k$ is a field, $(A,\sigma)$ is an associative $k$-algebra with a $k$-linear involution (the complex conjugate-linear case is named where it is meant), $A^{+}$ and $A^{-}$ are the two sectors, $[x,y]=xy-yx$, and $\mathfrak g^{-}=(A^{-},[\ ,\ ])$. The centre, the derived algebra and the ideals are defined for a $k$-Lie algebra; the Killing form and the radical theory are used only under the stated finite-dimensional hypothesis, over a field of characteristic zero. The biquaternion instance is written $\mathbb B_{\Phi}=\mathbb B^{-}$ with the Hermitian conjugation ${}^{*}$.</p>
+<h2 id="the-centre-and-the-derived-algebra">The Centre and the Derived Algebra</h2>
+<p><strong>Proposition (the Lie centre).</strong> The centre of $\mathfrak g^{-}$ is
+$$
+\mathfrak z(\mathfrak g^{-})=\{x\in A^{-}:[x,y]=0\ \text{for all}\ y\in A^{-}\}.
+$$
+The anti-fixed part of the associative centre is contained in it,
+$$
+A^{-}\cap Z(A)\subseteq\mathfrak z(\mathfrak g^{-}),
+$$
+and the inclusion is an equality when $A^{-}$ generates $A$ as an associative algebra.</p>
+<p><em>Proof.</em> An element $x\in A^{-}\cap Z(A)$ commutes with every element of $A$, hence with every element of $A^{-}$, which is the inclusion. For the reverse inclusion let $x\in A^{-}$ commute with every element of $A^{-}$. For $y,z\in A$,
+$$
+[x,yz]=[x,y]z+y[x,z];
+$$
+both terms vanish when $y,z\in A^{-}$, so $x$ commutes with every product of elements of $A^{-}$ and hence with the whole associative subalgebra generated by $A^{-}$. If that subalgebra is $A$, then $x$ commutes with every element of $A$, and $x\in A^{-}\cap Z(A)$.</p>
+<p><strong>Remark (the generation hypothesis is necessary).</strong> For $A=M_2(\mathbb R)$ with $\sigma(X)=X^{\mathsf T}$, the sector $A^{-}=\mathfrak{so}(2)$ is one-dimensional and abelian, so $\mathfrak z(\mathfrak g^{-})=A^{-}$, while $A^{-}\cap Z(A)=\{0\}$. The algebra $A$ is simple and the involution is nontrivial, so neither simplicity nor nontriviality forces the equality.</p>
+<p><strong>Definition (derived algebra and series).</strong> The <strong>derived algebra</strong> is $\mathfrak g^{-}{}^{(1)}=[A^{-},A^{-}]$, a Lie ideal of $\mathfrak g^{-}$. The <strong>derived series</strong> is $\mathfrak g^{-}{}^{(n+1)}=[\mathfrak g^{-}{}^{(n)},\mathfrak g^{-}{}^{(n)}]$, and the <strong>lower central series</strong> is $\gamma_1=\mathfrak g^{-}$, $\gamma_{n+1}=[\mathfrak g^{-},\gamma_n]$. The algebra $\mathfrak g^{-}$ is <strong>solvable</strong> when $\mathfrak g^{-}{}^{(n)}=0$ for some $n$, and <strong>nilpotent</strong> when $\gamma_n=0$ for some $n$. A <strong>Lie ideal</strong> is a subspace $\mathfrak i\subseteq A^{-}$ with $[A^{-},\mathfrak i]\subseteq\mathfrak i$.</p>
+<p><strong>Remark (associative ideals and Lie ideals).</strong> An associative two-sided ideal $\mathfrak i$ of $A$ contained in $A^{-}$ is a Lie ideal of $\mathfrak g^{-}$; the converse fails in general because $A^{-}$ is not an associative subalgebra. The ideals of $\mathfrak g^{-}$ are the ideals of the bracket; no general classification is stated without an instance.</p>
+<h2 id="the-radical-the-nilradical-and-the-levi-decomposition">The Radical, the Nilradical and the Levi Decomposition</h2>
+<p>Assume in this section that $\mathfrak g^{-}$ is finite-dimensional over a field of characteristic zero. The <strong>radical</strong> $\operatorname{rad}\mathfrak g^{-}$ is the largest solvable ideal and the <strong>nilradical</strong> is the largest nilpotent ideal; both exist and the nilradical is contained in the radical. The Quotient $\mathfrak g^{-}/\operatorname{rad}\mathfrak g^{-}$ is semisimple.</p>
+<p><strong>Theorem (Levi decomposition).</strong> Let $\mathfrak g$ be a finite-dimensional Lie algebra over a field of characteristic zero. Then there is a semisimple subalgebra $\mathfrak s$ with
+$$
+\mathfrak g=\mathfrak s\ltimes\operatorname{rad}\mathfrak g,
+\qquad
+\mathfrak s\cap\operatorname{rad}\mathfrak g=0,
+$$
+and $\mathfrak s$ is unique up to conjugation by the inner automorphism group of $\mathfrak g$.</p>
+<p><em>Proof.</em> This is Levi's theorem, proved in <a href="structure-of-lie-algebras.html">Structure of Lie Algebras</a>; it is quoted here as the structural decomposition that applies to $\mathfrak g^{-}$ without modification.</p>
+<p><strong>The Killing radical and the reductive criterion.</strong> The <strong>Killing radical</strong> is $\operatorname{rad}K=\{x\in\mathfrak g^{-}:K(x,\mathfrak g^{-})=0\}$. It is an ideal of $\mathfrak g^{-}$, and over a field of characteristic zero
+$$
+\mathfrak g^{-}\ \text{is semisimple}\iff K\ \text{is nondegenerate},
+\qquad
+\mathfrak g^{-}\ \text{is reductive}\iff \operatorname{rad}K=\mathfrak z(\mathfrak g^{-}),
+$$
+the second equivalence for finite-dimensional Lie algebras and the first for finite-dimensional ones over characteristic zero (Cartan's criterion of semisimplicity). A <strong>reductive</strong> Lie algebra is a direct sum of a semisimple algebra and an abelian algebra.</p>
+<p><strong>Proposition (the reductive case is the classical material case).</strong> For each of the classical associative algebras with involution $M_n(\mathbb R)$, $M_n(\mathbb C)$, $M_n(\mathbb H)$ with an adjoint involution, the material sector $\mathfrak g^{-}$ is reductive; the radical of its Killing form is its centre.</p>
+<p><em>Proof.</em> In each case $\mathfrak g^{-}$ is one of $\mathfrak{so}(p,q)$, $\mathfrak{u}(p,q)$, $\mathfrak{sp}(p,q)$ or a complexification, each a direct sum of a semisimple algebra and a centre; the Killing form vanishes on the centre and is nondegenerate on the semisimple part by Cartan's criterion, so its radical is the centre. The computations are in <a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>.</p>
+<p><strong>Remark (a material Lie algebra need not be reductive).</strong> Let $A=M_2(\mathbb R)\otimes_{\mathbb R}\mathbb R[\varepsilon]/(\varepsilon^{2})$ with the symplectic involution on $M_2(\mathbb R)$ extended by the identity on the dual numbers. Then $A^{-}=\mathfrak{sl}_2(\mathbb R)\otimes\mathbb R[\varepsilon]=\mathfrak{sl}_2(\mathbb R)\oplus\varepsilon\,\mathfrak{sl}_2(\mathbb R)$ with
+$$
+[X+\varepsilon Y,\ X'+\varepsilon Y']=[X,X']+\varepsilon([X,Y']+[Y,X']).
+$$
+The subspace $\varepsilon\,\mathfrak{sl}_2(\mathbb R)$ is an abelian ideal, the quotient is $\mathfrak{sl}_2(\mathbb R)$, and the ideal is not central: $[h,\varepsilon e]=\varepsilon[h,e]=2\varepsilon e$. Hence $\operatorname{rad}\mathfrak g^{-}=\varepsilon\,\mathfrak{sl}_2(\mathbb R)\neq\mathfrak z(\mathfrak g^{-})$, and $\mathfrak g^{-}$ is not reductive.</p>
+<h2 id="the-finite-dimensional-reduction-by-wedderburn">The Finite-Dimensional Reduction by Wedderburn</h2>
+<p>Let $A$ be finite-dimensional over $k$, and let $J=\operatorname{rad}(A)$ be its Jacobson radical.</p>
+<p><strong>Proposition (the radical is stable and the sector sequence is exact).</strong> The Jacobson radical is stable under $\sigma$, and there is a short exact sequence of Lie algebras
+$$
+0\longrightarrow J\cap A^{-}\longrightarrow A^{-}\longrightarrow (A/J)^{-}\longrightarrow 0,
+$$
+where $(A/J)^{-}$ is the anti-fixed space of the induced involution of $A/J$. The ideal $J\cap A^{-}$ is nilpotent, and $(A/J)^{-}$ is reductive.</p>
+<p><em>Proof.</em> The radical $J$ is nilpotent and two-sided; its image $\sigma(J)$ is a nilpotent two-sided ideal, and the sum $J+\sigma(J)$ is nilpotent; by maximality of $J$ one has $\sigma(J)=J$, so the involution descends to $A/J$. A surjection of algebras with involution restricts to a map $A^{-}\to(A/J)^{-}$ with kernel $J\cap A^{-}$. The map is surjective: if $x\in A$ has $\sigma(x)\equiv-x\pmod J$, then $x=x^{-}+x^{+}$ with $\sigma(x)+x=2x^{+}\in J$, so $x^{-}=x-x^{+}\in A^{-}$ has the same class as $x$ modulo $J$. The classical theorem of Wedderburn–Artin writes $A/J$ as a finite direct sum of matrix algebras over division algebras; over $\mathbb R$ the division algebras are $\mathbb R$, $\mathbb C$ and $\mathbb H$, and the anti-fixed part of each simple factor with its adjoint involution is one of the reductive algebras computed in <a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>. Hence $(A/J)^{-}$ is reductive. The algebra $J\cap A^{-}$ is a subalgebra of the nilpotent algebra $J$ and is therefore nilpotent as a Lie algebra.</p>
+<p><strong>Corollary (extension of a reductive algebra by a nilpotent ideal).</strong> In finite dimension over characteristic zero, $\mathfrak g^{-}$ is an extension of the reductive algebra $(A/J)^{-}$ by the nilpotent ideal $J\cap A^{-}$; its Levi factor is a Levi factor of this extension, and it is semisimple exactly when $J\cap A^{-}=0$ and $(A/J)^{-}$ has trivial centre.</p>
+<p><strong>Remark (semisimplicity of $A$ and of $\mathfrak g^{-}$ are independent).</strong> The implication $A$ semisimple $\Rightarrow\mathfrak g^{-}$ semisimple fails: $A=M_2(\mathbb R)$ with transpose is simple and $\mathfrak g^{-}=\mathfrak{so}(2)$ is abelian. The implication $\mathfrak g^{-}$ semisimple $\Rightarrow A$ semisimple fails as well: for $A=M_2(\mathbb R)\oplus k[\varepsilon]/(\varepsilon^{2})$ with the symplectic involution on the first factor and the identity on the second, $\mathfrak g^{-}=\mathfrak{sl}_2(\mathbb R)$ is simple while $J=k\varepsilon\neq0$. What survives is the finite-dimensional description: $\mathfrak g^{-}$ is semisimple exactly when the nilpotent ideal $J\cap A^{-}$ vanishes and $(A/J)^{-}$ has trivial centre.</p>
+<h2 id="the-killing-form-of-a-material-lie-algebra">The Killing Form of a Material Lie Algebra</h2>
+<p>Assume $A$ finite-dimensional and $k$ of characteristic zero.</p>
+<p><strong>Definition.</strong> The Killing form of $\mathfrak g^{-}$ is $K(x,y)=\operatorname{tr}(\operatorname{ad}_x\circ\operatorname{ad}_y)$ for $x,y\in A^{-}$, where $\operatorname{ad}_x(y)=[x,y]$.</p>
+<p><strong>Proposition (invariance and radical).</strong> The form $K$ is symmetric and invariant, $K([x,y],z)=K(x,[y,z])$. Its radical is an ideal and is
+$$
+\operatorname{rad}K=\{x\in\mathfrak g^{-}:K(x,\mathfrak g^{-})=0\}.
+$$
+For the classical material Lie algebras the signature of $K$ and the radical are as in the following table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\mathfrak g^{-}$</th>
+<th style="text-align: right;">$\dim_{\mathbb R}$</th>
+<th>centre</th>
+<th>radical of $K$</th>
+<th>signature of $K$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak{su}(2)$</td>
+<td style="text-align: right;">$3$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$(0,3)$ (negative definite)</td>
+</tr>
+<tr>
+<td>$\mathfrak{sl}_2(\mathbb R)$</td>
+<td style="text-align: right;">$3$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$(2,1)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{u}(2)$</td>
+<td style="text-align: right;">$4$</td>
+<td>$i\mathbb R I$</td>
+<td>$i\mathbb R I$</td>
+<td>$(0,3;1)$ (negative semidefinite, rank $3$)</td>
+</tr>
+<tr>
+<td>$\mathfrak{u}(1,1)$</td>
+<td style="text-align: right;">$4$</td>
+<td>$i\mathbb R I$</td>
+<td>$i\mathbb R I$</td>
+<td>$(2,1;1)$ (rank $3$)</td>
+</tr>
+<tr>
+<td>$\mathfrak{so}(2)$</td>
+<td style="text-align: right;">$1$</td>
+<td>$\mathfrak{so}(2)$</td>
+<td>$\mathfrak{so}(2)$</td>
+<td>$(0,0)$ (zero)</td>
+</tr>
+<tr>
+<td>$\mathfrak{sp}(2,\mathbb R)$</td>
+<td style="text-align: right;">$3$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$(2,1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The invariance is $K([x,y],z)=\operatorname{tr}(\operatorname{ad}_{[x,y]}\operatorname{ad}_z)=\operatorname{tr}([\operatorname{ad}_x,\operatorname{ad}_y]\operatorname{ad}_z)=\operatorname{tr}(\operatorname{ad}_x\operatorname{ad}_y\operatorname{ad}_z-\operatorname{ad}_y\operatorname{ad}_x\operatorname{ad}_z)=\operatorname{tr}(\operatorname{ad}_x(\operatorname{ad}_y\operatorname{ad}_z-\operatorname{ad}_z\operatorname{ad}_y))=K(x,[y,z])$, using the cyclicity of the trace. The radical is invariant: if $K(x,\mathfrak g^{-})=0$, then $K([x,y],z)=K(x,[y,z])=0$. For the entries: the Killing form of $\mathfrak u(n)$ is $K(X,Y)=2n\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y$; for $n=2$ it is $4\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y$, negative semidefinite with radical the centre $i\mathbb R I$; $\mathfrak{sl}_2(\mathbb R)$ has Killing form of signature $(2,1)$; $\mathfrak{so}(2)$ is one-dimensional abelian, so $K=0$; $\mathfrak{sp}(2,\mathbb R)\cong\mathfrak{sl}_2(\mathbb R)$.</p>
+<p><strong>Remark (the rank and the centre).</strong> For $\mathfrak u(n)=\mathfrak{su}(n)\oplus\mathfrak u(1)$ the Killing form has rank $n^{2}-1$, the dimension of the semisimple part; the same formula $2n\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y$ vanishes on the centre. The Killing form cannot see the central generator, and any Casimir built from it is blind to it; the invariant forms that are nondegenerate on the centre are the subject of <a href="invariant-forms-and-the-casimir-of-a-material-lie-algebra.html">Invariant Forms and the Casimir of a Material Lie Algebra</a>.</p>
+<h2 id="what-holds-without-finite-dimension">What Holds Without Finite Dimension</h2>
+<p><strong>Proposition (dimension-free statements).</strong> For an associative algebra with involution in any dimension, the following hold without any finite-dimensional hypothesis: the bracket and the three closure rules; the centre, with the inclusion $A^{-}\cap Z(A)\subseteq\mathfrak z(\mathfrak g^{-})$ and its equality under generation; the derived algebra and the derived and lower central series; the definitions of solvable and nilpotent; the ideals; the inner derivations $\operatorname{ad}_x$; and the identification $A^{-}=T_1U(A)$ in a $\mathrm{C}^{*}$-algebra.</p>
+<p><em>Proof.</em> Each statement is a consequence of the closure table and the Jacobi identity, with no use of a trace or of a dimension. The centre and the derived algebra were proved above; the inner derivations are derivations of $\mathfrak g^{-}$ because $\operatorname{ad}_x$ is a derivation of the associative algebra $A$; the tangent-space identification is <a href="the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a>.</p>
+<p><strong>Remark (what fails).</strong> The Killing form is defined as an operator trace and has no general analogue in infinite dimension. Cartan's criteria, the radical of a Killing form, the Levi decomposition, the finite-dimensional Wedderburn reduction and the classification of the simple material algebras are finite-dimensional statements. The infinite-dimensional replacement of the Lie structure is the Banach Lie algebra of a $\mathrm{C}^{*}$-algebra, treated in <a href="the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a>, §§<em>The Two Structures</em>, <em>The Banach Lie Algebra</em>, and in <a href="what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>.</p>
+<h2 id="the-biquaternion-instance-in-its-own-notation">The Biquaternion Instance in Its Own Notation</h2>
+<p>For the biquaternion algebra $\mathbb B$ with the Hermitian conjugation ${}^{*}$ the material sector is $\mathbb B_{\Phi}\cong\mathfrak u(2)$ of real dimension $4$, and
+$$
+\mathbb B_{\Phi}=\mathbb R(ie_t)\oplus\mathfrak{su}(2)
+$$
+as a direct sum of ideals, the centre being $\mathbb R(ie_t)$ and the derived algebra being $\mathfrak{su}(2)$. The Killing form of $\mathbb B_{\Phi}$ is
+$$
+K(X,Y)=4\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y
+\quad(X,Y\in\mathbb B_{\Phi}),
+$$
+which vanishes on $ie_t$ and is negative definite on the three directions $\vec e_x,\vec e_y,\vec e_z$ of $\mathfrak{su}(2)$. The radical of $K$ is $\mathbb R(ie_t)$, and the algebra is reductive and not semisimple. The general structure theory applies to $\mathbb B_{\Phi}$ with $A=\mathbb B$, $A^{-}=\mathbb B_{\Phi}$, $J=0$ and $(A/J)^{-}=\mathbb B_{\Phi}$; the finite-dimensional reduction is the row $A=\mathbb B$ of the table of <a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>.</p>
+<h2 id="summary">Summary</h2>
+<p>The material Lie algebra $\mathfrak g^{-}=(A^{-},[\ ,\ ])$ has centre $\{x\in A^{-}:[x,A^{-}]=0\}$, which contains $A^{-}\cap Z(A)$ and equals it when $A^{-}$ generates $A$; the equality can fail for simple $A$ with nontrivial involution, as $M_2(\mathbb R)$ with transpose shows. In finite dimension over characteristic zero, $J\cap A^{-}$ is a nilpotent ideal, the quotient $(A/J)^{-}$ is reductive, and $\mathfrak g^{-}$ is an extension of a reductive algebra by a nilpotent ideal with a Levi decomposition; the Killing radical is the centre in the reductive case and is the whole algebra for the abelian case $\mathfrak{so}(2)$. The classical material algebras $\mathfrak{so}(p,q)$, $\mathfrak{u}(p,q)$, $\mathfrak{sp}(p,q)$, $\mathfrak{sp}(2m,\mathbb R)$ are reductive; an example with a non-central nilpotent ideal is $\mathfrak{sl}_2(\mathbb R)\otimes\mathbb R[\varepsilon]$, which is not reductive. Semisimplicity of $A$ and of $\mathfrak g^{-}$ are independent. Without finite dimension the bracket, the centre, the derived algebra, the ideals and the tangent-space identification survive; the Killing form, the Cartan criteria and the Levi decomposition do not.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak g^{-}=(A^{-},[\ ,\ ])$</td>
+<td>material Lie algebra</td>
+</tr>
+<tr>
+<td>$\mathfrak z(\mathfrak g^{-})$</td>
+<td>Lie centre</td>
+</tr>
+<tr>
+<td>$Z(A)$</td>
+<td>associative centre</td>
+</tr>
+<tr>
+<td>$\mathfrak g^{-}{}^{(n)}$</td>
+<td>derived series</td>
+</tr>
+<tr>
+<td>$\gamma_n$</td>
+<td>lower central series</td>
+</tr>
+<tr>
+<td>$\operatorname{rad}\mathfrak g^{-}$</td>
+<td>solvable radical</td>
+</tr>
+<tr>
+<td>$J=\operatorname{rad}(A)$</td>
+<td>Jacobson radical</td>
+</tr>
+<tr>
+<td>$K$</td>
+<td>Killing form, finite dimension</td>
+</tr>
+<tr>
+<td>$\operatorname{rad}K$</td>
+<td>radical of the Killing form</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-commutator-lie-algebra-of-a-material-sector.html">The Commutator Lie Algebra of a Material Sector</a>. The bracket, the centre and the Killing form.</li>
+<li><a href="the-material-sector-as-a-symmetric-pair.html">The Material Sector as a Symmetric Pair</a>. The involution $\theta=-\sigma$ and the Cartan pair.</li>
+<li><a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>. The computation of the classical sectors.</li>
+<li><a href="structure-of-lie-algebras.html">Structure of Lie Algebras</a>. Radicals, Cartan criteria, semisimplicity and the Levi decomposition.</li>
+<li><a href="invariant-forms-and-the-casimir-of-a-material-lie-algebra.html">Invariant Forms and the Casimir of a Material Lie Algebra</a>. The invariant forms of the reductive case.</li>
+<li><a href="the-material-sector-of-a-c-star-algebra.html">The Material Sector of a C*-Algebra</a>. The infinite-dimensional Lie structure.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

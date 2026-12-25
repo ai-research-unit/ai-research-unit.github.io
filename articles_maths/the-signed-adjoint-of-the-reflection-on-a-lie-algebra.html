@@ -78,7 +78,7 @@
 <p>The article assumes the reflection, the signed conjugation and the carrying elements from <em>Reflections as Signed Two-Sided Operators on a Lie Algebra</em>, the adjoint operation and the adjoints of the one-sided multiplications from <em>The Signed Adjoint Two-Sided Operator on a Lie Algebra</em>, the invariant Hermitian form and its positive definite case from <em>Hermitian Forms on a Lie Algebra</em>, the inner automorphisms and the exponential from <em>The Lie Correspondence and the Adjoint Representation</em>, and the grading and the grade involution from <em>Graded Lie Algebras with an Involution</em>. The form is used as an instrument; the geometric reflection in a hyperplane, which needs a metric, is Part IV.</p>
 <h2 id="the-adjoint-of-a-reflection">The Adjoint of a Reflection</h2>
 <h3 id="the-computation">The Computation</h3>
-<p><strong>Definition.</strong> Let $H$ be a non-degenerate invariant Hermitian form on the Lie algebra $\mathrm{G}$, preserved by the grade involution, and let $\rho_a = \exp(\operatorname{ad}_a)\alpha$ be the signed conjugation. The <strong>adjoint</strong> is the operator $\rho_a^{*}$ with $H(\rho_ax,y) = H(x,\rho_a^{*}y)$.</p>
+<p><strong>Definition.</strong> Let $H$ be a non-degenerate invariant Hermitian form on the Lie algebra $\mathfrak{g}$, preserved by the grade involution, and let $\rho_a = \exp(\operatorname{ad}_a)\alpha$ be the signed conjugation. The <strong>adjoint</strong> is the operator $\rho_a^{*}$ with $H(\rho_ax,y) = H(x,\rho_a^{*}y)$.</p>
 <p><strong>Theorem (the reflection is unitary).</strong> The adjoint of the signed conjugation is its inverse,</p>
 <p>$$
 \boxed{\;\rho_a^{*} = \alpha \exp(-\operatorname{ad}_a) = \rho_a^{-1}\;} ,
@@ -94,7 +94,7 @@ $$</p>
 <h3 id="self-adjointness">Self-Adjointness</h3>
 <p><strong>Theorem (the self-adjoint reflections).</strong> The reflection is self-adjoint if and only if it is an involution,</p>
 <p>$$
-\boxed{\;\rho_a^{*} = \rho_a \iff \rho_a^{2} = \mathrm{id} \iff a + \alpha(a)\in Z(\mathrm{G})\;} ,
+\boxed{\;\rho_a^{*} = \rho_a \iff \rho_a^{2} = \mathrm{id} \iff a + \alpha(a)\in Z(\mathfrak{g})\;} ,
 $$</p>
 <p>and the self-adjoint reflections are exactly the involutive reflections; in particular the reflection by an <strong>odd</strong> element is self-adjoint.</p>
 <p><em>Proof.</em> The reflection is unitary, so $\rho_a^{*} = \rho_a^{-1}$; the identity $\rho_a^{-1} = \rho_a$ is the involution, whose criterion is the centrality of $a+\alpha(a)$ from <em>Reflections as Signed Two-Sided Operators on a Lie Algebra</em>. For an odd element $a + \alpha(a) = 0$, which is central.</p>
@@ -128,9 +128,9 @@ $$</p>
 <h3 id="the-cartan-involution">The Cartan Involution</h3>
 <p>For $a = 0$ the reflection is the grade involution $\rho_0 = \alpha$, which is an involution and an isometry, hence self-adjoint and unitary; this is the Cartan involution of <em>The Cartan Decomposition and the Cartan Involution</em> read as the simplest reflection, and its fixed subalgebra is the maximal compact subalgebra.</p>
 <h3 id="the-odd-reflections">The Odd Reflections</h3>
-<p>Let $\mathrm{G} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution $\alpha$ as the grading and the invariant form of signature $(2,1)$; for an odd element $a$, that is a symmetric traceless matrix, the reflection $\rho_a = \exp(\operatorname{ad}_a)\alpha$ is a self-adjoint unitary involution, its fixed subalgebra is one-dimensional, and the reflection is a hyperbolic involution of the algebra whose geometric reading is Part IV.</p>
+<p>Let $\mathfrak{g} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution $\alpha$ as the grading and the invariant form of signature $(2,1)$; for an odd element $a$, that is a symmetric traceless matrix, the reflection $\rho_a = \exp(\operatorname{ad}_a)\alpha$ is a self-adjoint unitary involution, its fixed subalgebra is one-dimensional, and the reflection is a hyperbolic involution of the algebra whose geometric reading is Part IV.</p>
 <h3 id="the-even-reflection">The Even Reflection</h3>
-<p>Let $\mathrm{G} = \mathrm{gl}(n)$ with $\alpha = \mathrm{id}$ and $H(X,Y) = \operatorname{tr}(X\overline{Y})$; the reflection is the inner automorphism $\exp(\operatorname{ad}_a)$, which is unitary for the form; it is self-adjoint exactly when $2a$ is central, so a reflection by a traceless diagonal element with distinct eigenvalues is unitary but not self-adjoint.</p>
+<p>Let $\mathfrak{g} = \mathrm{gl}(n)$ with $\alpha = \mathrm{id}$ and $H(X,Y) = \operatorname{tr}(X\overline{Y})$; the reflection is the inner automorphism $\exp(\operatorname{ad}_a)$, which is unitary for the form; it is self-adjoint exactly when $2a$ is central, so a reflection by a traceless diagonal element with distinct eigenvalues is unitary but not self-adjoint.</p>
 <h2 id="summary">Summary</h2>
 <p>With respect to a non-degenerate invariant Hermitian form preserved by the grade involution, the reflection $\rho_a = \exp(\operatorname{ad}_a)\alpha$ has the adjoint $\rho_a^{*} = \alpha \exp(-\operatorname{ad}_a) = \rho_a^{-1}$, so <strong>every reflection is unitary</strong> and its adjoint is the reflection by $-\alpha(a)$; the reflection is <strong>self-adjoint exactly when it is an involution</strong>, which is the centrality of $a+\alpha(a)$, and this holds automatically for every odd element, while for an even element it requires $2a$ central. The self-adjoint reflection has its fixed subalgebra equal to the orthogonal complement of the image of $\mathrm{id}-\rho_a$, and the algebra then splits into the fixed part and the anti-fixed part. The self-adjointness fails in the degenerate forms of the construction: for an even carrying element with $2a$ not central the reflection is unitary but not self-adjoint — the reflection by a generic inner automorphism — and for a degenerate form the adjoint need not exist, while for a non-isometric involution the reflection is not unitary at all, its defect being that of the involution. The Cartan involution is the reflection by the zero element, self-adjoint and unitary, and the reflections by the odd elements are the self-adjoint unitary involutions of the algebra.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -163,7 +163,7 @@ $$</p>
 <td>the self-adjointness criterion</td>
 </tr>
 <tr>
-<td>$a+\alpha(a)\in Z(\mathrm{G})$</td>
+<td>$a+\alpha(a)\in Z(\mathfrak{g})$</td>
 <td>the involution condition</td>
 </tr>
 <tr>

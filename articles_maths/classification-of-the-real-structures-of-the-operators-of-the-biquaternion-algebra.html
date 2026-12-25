@@ -887,7 +887,7 @@ $$</p>
 X\circ Y=\tfrac12(XY+YX)
 $$</p>
 <p>is commutative and satisfies $X^{2}\circ(X\circ Y)=X^{2}\circ Y$; a real vector space with such a product is a <strong>Jordan algebra</strong>. The passage from the associative to the Jordan layer is not invertible, and the layer is therefore a genuinely different lattice. The article uses only the three standard facts: the product $\circ$ is commutative but not associative; an element is invertible in the Jordan sense exactly when it is invertible in the associative sense; and a subspace closed under $\circ$ need not be closed under the product or under the bracket.</p>
-<p><strong>The three Jordan real forms.</strong> The Jordan algebra $M_4(\mathbb{C})^{+}$ has exactly three real forms, and they are not the two of the associative layer.</p>
+<p><strong>The five Jordan real forms.</strong> The Jordan algebra $M_4(\mathbb{C})^{+}$ has exactly five real forms, proved in <a href="jordan-real-forms-and-the-descent.html">Jordan Real Forms and the Descent</a>, and they are not the two of the associative layer: the count at size $n$ is $r_n = \lfloor n/2\rfloor + 2 + [n\ \text{even}]$, the two matrix forms and the Hermitian family $H_{p,q}$, with $H_4(\mathbb{C}) = H_{4,0}$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -907,6 +907,20 @@ $$</p>
 <td>no</td>
 </tr>
 <tr>
+<td>$H_{3,1}$</td>
+<td>self-adjoint for $\operatorname{diag}(I_3,-1)$</td>
+<td>$16$</td>
+<td>$(10,6)$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$H_{2,2}$</td>
+<td>self-adjoint for $\operatorname{diag}(I_2,-I_2)$</td>
+<td>$16$</td>
+<td>$(8,8)$</td>
+<td>no</td>
+</tr>
+<tr>
 <td>$M_2(\mathbb{H})^{+}$</td>
 <td>all of $M_2(\mathbb{H})$</td>
 <td>$16$</td>
@@ -922,8 +936,8 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The third form is the one the associative layer does not have. $H_4(\mathbb{C})$ is the space of complex Hermitian $4\times4$ matrices, of real dimension $4+2\cdot6=16$, and it is closed under $\circ$ because the symmetrized product of two Hermitian matrices is Hermitian. It is not the Hermitian part of a real form of the associative algebra: its real points in $M_4(\mathbb{R})$ are the real symmetric matrices $H_4(\mathbb{R})$, of dimension $10$, and those are only ten-dimensional. $H_4(\mathbb{C})$ has no associative real form above it in $M_4(\mathbb{C})$, and that is the precise sense in which the Jordan layer is larger than the associative one.</p>
-<p>The inertias in the third column are computed on the trace form $(X,Y)\mapsto\operatorname{tr}(XY)$, which is a symmetric bilinear form on the Jordan algebra and not a Hermitian form. On $H_4(\mathbb{C})$ the form is positive definite, because $\operatorname{tr}(X^{2})=\sum_k\lambda_k^{2}$ for a Hermitian $X$ with eigenvalues $\lambda_k$. A Jordan algebra with a positive definite trace form is <strong>formally real</strong>: a sum of squares vanishes only when every term vanishes. That property is what the two associative forms lose, and it is the operator-level statement of the element-level fact that $\mathbb{B}_{\Psi}$ is the observable space.</p>
+<p>The three Hermitian forms are the ones the associative layer does not have. $H_{p,q}$ is the space of $J_{p,q}$-self-adjoint matrices, of real dimension $4+2\cdot6=16$ at $n=4$, and it is closed under $\circ$ because the symmetrized product of two Hermitian matrices is Hermitian; the definite member is $H_4(\mathbb{C})$, the space of complex Hermitian $4\times4$ matrices. It is not the Hermitian part of a real form of the associative algebra: its real points in $M_4(\mathbb{R})$ are the real symmetric matrices $H_4(\mathbb{R})$, of dimension $10$, and those are only ten-dimensional. None of $H_{3,1}$, $H_{2,2}$, $H_4(\mathbb{C})$ has an associative real form above it in $M_4(\mathbb{C})$, and that is the precise sense in which the Jordan layer is larger than the associative one.</p>
+<p>The inertias in the third column are computed on the trace form $(X,Y)\mapsto\operatorname{tr}(XY)$, which is a symmetric bilinear form on the Jordan algebra and not a Hermitian form. On $H_4(\mathbb{C})$ the form is positive definite, because $\operatorname{tr}(X^{2})=\sum_k\lambda_k^{2}$ for a Hermitian $X$ with eigenvalues $\lambda_k$. A Jordan algebra with a positive definite trace form is <strong>formally real</strong>: a sum of squares vanishes only when every term vanishes. That property is what the two associative forms lose and what the indefinite Hermitian forms $H_{3,1}$, $H_{2,2}$ lose, and it is the operator-level statement of the element-level fact that $\mathbb{B}_{\Psi}$ is the observable space.</p>
 <p><strong>The Hermitian layer of the base.</strong> The base enters here through $\mathbb{B}_{\Psi}$, and the entry is the one place in the article where the operator level is <em>smaller</em> than the element level.</p>
 <ul>
 <li>$\mathbb{B}_{\Psi}$ is the Hermitian space at the element level, of real dimension four, and it is closed under $\circ$.</li>
@@ -1020,7 +1034,7 @@ $$</p>
 <p><strong>Proposition.</strong> Let $\pi\subset\mathbb{R}^4$ be a subspace and $A_\pi=\{X:X(\pi)\subset\pi\}$. Then $A_\pi$ is closed under $\circ$.</p>
 <p><em>Proof.</em> If $X(\pi)\subset\pi$ and $Y(\pi)\subset\pi$ then $XY(\pi)\subset\pi$ and $YX(\pi)\subset\pi$, so their sum does. ∎</p>
 <p>The proposition gives the Jordan parabolic of dimension $12$ for a plane and of dimension $13$ for a line, and the Borel of dimension $10$ for a complete flag. None of these is a Hermitian space, and all of them are Jordan subalgebras: the Jordan lattice is the union of two families, the stabilizers of subspaces and the Hermitian spaces with their products, together with their intersections.</p>
-<p><strong>Scope of the Jordan layer.</strong> The article does not attempt a classification of the Jordan subalgebras of the three forms. The reason is the same as in the associative layer, one step worse: the Jordan algebras with a faithful representation in dimension sixteen include the matrix algebras $H_m(\mathbb{D})$ for $m\le4$, their direct sums, the spin factors $J(2,\mathbb{D})$, the parabolics above, and a family of nilpotent-containing algebras that no theorem organises. What the article does claim is the table: the distinguished members, their dimensions, their maximality where the generation test settles it, and the containment $L(\mathbb{B}_{\Psi})\subset H_4(\mathbb{C})$.</p>
+<p><strong>Scope of the Jordan layer.</strong> The article does not attempt a classification of the Jordan subalgebras of the five forms. The reason is the same as in the associative layer, one step worse: the Jordan algebras with a faithful representation in dimension sixteen include the matrix algebras $H_m(\mathbb{D})$ for $m\le4$, their direct sums, the spin factors $J(2,\mathbb{D})$, the parabolics above, and a family of nilpotent-containing algebras that no theorem organises. What the article does claim is the table: the distinguished members, their dimensions, their maximality where the generation test settles it, and the containment $L(\mathbb{B}_{\Psi})\subset H_4(\mathbb{C})$.</p>
 <h2 id="the-relation-between-the-element-level-and-the-operator-level">The Relation Between the Element Level and the Operator Level</h2>
 <p><strong>The theorem.</strong> The two-sided span of a real form is the split operator algebra, for either real form.</p>
 <p><strong>Theorem (two-sided span).</strong> Let $A_0$ be a real form of $\mathbb{B}$, that is $M_2(\mathbb{R})$ or $\mathbb{H}$. Then</p>
@@ -1319,7 +1333,7 @@ $$</p>
 <li><strong>The associative form, up to isomorphism.</strong> By the trace-form inertia, and independently by the presence or absence of the chain $M_2(\mathbb{R})\subset M_2(\mathbb{C})$.</li>
 <li><strong>The Lie algebra, up to isomorphism.</strong> By the Killing inertia, $(9,6)$ against $(5,10)$.</li>
 <li><strong>The lattice of complex subalgebras that are stable under the real structure.</strong> The base $L(\mathbb{B})$ is stable under both, and its real points in each form are the tables of the third section.</li>
-<li><strong>The Jordan form, up to isomorphism.</strong> The three Jordan forms are distinguished by whether the trace form is definite and by whether an associative form lies above.</li>
+<li><strong>The Jordan form, up to isomorphism.</strong> The five Jordan forms are distinguished by the trace-form inertia (with the Peirce signature on $J_{1/2}$ separating $H_{3,1}$ from $M_4(\mathbb{R})^{+}$, both $(10,6)$) and by whether an associative form lies above.</li>
 </ul>
 <p><strong>Not determined.</strong> The following are not determined, and each failure has a witness in the tables.</p>
 <ul>
@@ -1346,7 +1360,7 @@ $$</p>
 <p><strong>What remains at the element level.</strong> The element-level article <a href="classification-of-the-real-structures-of-the-biquaternion-algebra.html">Classification of the Real Structures of the Biquaternion Algebra, including Lie Algebras and Lie Groups</a> is self-contained, and this article does not replace it. A reader who wants the full lattice of $M_2(\mathbb{R})$ or $\mathbb{H}$ should read that article; a reader who wants the general theory of real forms of a Lie algebra should read <a href="real-forms-of-a-complex-lie-algebra.html">Real Forms of a Complex Lie Algebra</a> and <a href="real-forms-of-a-complex-lie-group-and-the-cartan-involution.html">Real Forms of a Complex Lie Group and the Cartan Involution</a>.</p>
 <h2 id="summary">Summary</h2>
 <p>The operator algebra of the biquaternion algebra is $\mathcal{E}_{\mathbb{C}}\cong M_4(\mathbb{C})$, and it has two real forms. The split form $M_4(\mathbb{R})$ has trace inertia $(10,6)$; the quaternionic form $M_2(\mathbb{H})$ has $(6,10)$. The biquaternion base $L(\mathbb{B})$, $R(\mathbb{B})$ is a pair of commuting copies of $M_2(\mathbb{C})$ with a nine-dimensional non-associative, non-Lie complement, and its real points lie in the split form only.</p>
-<p>Each form carries three lattices. The associative lattices are classified at the semisimple level: a semisimple algebra embeds in $M_4(\mathbb{R})$ exactly when $\sum m_in_id_i=4$, giving seventeen types, and in $M_2(\mathbb{H})$ exactly when $\sum n_i\le2$, giving twelve. The Lie lattices are separated by the Killing form, of inertia $(9,6)$ on $\mathfrak{sl}(4,\mathbb{R})$ and $(5,10)$ on $\mathfrak{sl}(2,\mathbb{H})\cong\mathfrak{so}(5,1)$; the maximal subalgebras are the parabolics and Levis with $\mathfrak{sp}(2,\mathbb{R})$ and the three real forms of $\mathfrak{so}(4,\mathbb{C})$ in the split case, and the two $C_2$'s with a parabolic in the quaternionic case. The Jordan lattices have three real forms each, including $H_4(\mathbb{C})$ with a positive definite trace form, and contain the associative lattices as a sublattice.</p>
+<p>Each form carries three lattices. The associative lattices are classified at the semisimple level: a semisimple algebra embeds in $M_4(\mathbb{R})$ exactly when $\sum m_in_id_i=4$, giving seventeen types, and in $M_2(\mathbb{H})$ exactly when $\sum n_i\le2$, giving twelve. The Lie lattices are separated by the Killing form, of inertia $(9,6)$ on $\mathfrak{sl}(4,\mathbb{R})$ and $(5,10)$ on $\mathfrak{sl}(2,\mathbb{H})\cong\mathfrak{so}(5,1)$; the maximal subalgebras are the parabolics and Levis with $\mathfrak{sp}(2,\mathbb{R})$ and the three real forms of $\mathfrak{so}(4,\mathbb{C})$ in the split case, and the two $C_2$'s with a parabolic in the quaternionic case. The Jordan lattices have the five real forms of $M_4(\mathbb{C})^{+}$ above them, the three Hermitian forms $H_{3,1}$, $H_{2,2}$, $H_4(\mathbb{C})$ among them, only $H_4(\mathbb{C})$ with a positive definite trace form, and they contain the associative lattices as a sublattice.</p>
 <p>The passage from the element level to the operator level is not injective: both element forms have the same two-sided span $M_4(\mathbb{R})$, and only the pair of images remembers which form was used. The quaternionic operator form is not a two-sided span at all; it is the endomorphism ring of $\mathbb{B}$ as a right $\mathbb{H}$-module.</p>
 <p>The Lie groups follow. $\mathfrak{sl}(4,\mathbb{R})$ has five connected groups, $\mathfrak{sl}(2,\mathbb{H})$ has two, and $SL(2,\mathbb{H})$ is simply connected while $SL(4,\mathbb{R})$ is not. The discrete central subgroup of the cover is extra data, invisible to the algebra, and its order is the fundamental group of the quotient.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>

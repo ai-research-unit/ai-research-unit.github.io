@@ -94,35 +94,35 @@ $$</p>
 <p><em>Proof.</em> The first identity is the unitarity; the second representation is the composition of $\pi$ with the inversion, which is continuous and a homomorphism; the equivalence with the contragredient is the standard conjugate-linear isomorphism; Schur's lemma is that of <em>Unitary Representations of a Lie Group</em>.</p>
 <h2 id="the-self-adjoint-generators">The Self-Adjoint Generators</h2>
 <h3 id="the-derived-representation">The Derived Representation</h3>
-<p><strong>Theorem.</strong> Let $\pi$ be a strongly continuous unitary representation and let $\pi_*$ be its derived representation on the smooth vectors. Then for every $X\in\mathrm{G}$ the operator $\pi_*(X)$ is anti-self-adjoint on the dense invariant domain $\mathcal{H}^\infty$,</p>
+<p><strong>Theorem.</strong> Let $\pi$ be a strongly continuous unitary representation and let $\pi_*$ be its derived representation on the smooth vectors. Then for every $X\in\mathfrak{g}$ the operator $\pi_*(X)$ is anti-self-adjoint on the dense invariant domain $\mathcal{H}^\infty$,</p>
 <p>$$
 \pi_*(X)^{*} = -\pi_*(X) ,
 $$</p>
 <p>and the operator $A_X = i\,\pi_*(X)$ is self-adjoint; the map $X\mapsto A_X$ is real-linear and satisfies the commutation relation</p>
 <p>$$
-\boxed{\;[A_X, A_Y] = -i\,A_{[X,Y]} \qquad (X,Y\in\mathrm{G})\;} .
+\boxed{\;[A_X, A_Y] = -i\,A_{[X,Y]} \qquad (X,Y\in\mathfrak{g})\;} .
 $$</p>
 <p><em>Proof.</em> The anti-self-adjointness is the derivative at $t = 0$ of the unitarity identity $\pi(\exp tX)^{*}\pi(\exp tX) = \mathrm{id}$, which gives $\pi_*(X)^{*} + \pi_*(X) = 0$; the self-adjointness of $A_X$ follows from that of $i$ times an anti-self-adjoint operator, and the commutation relation from $[\pi_*(X),\pi_*(Y)] = \pi_*([X,Y])$ multiplied by $i^2 = -1$.</p>
 <h3 id="the-one-parameter-groups">The One-Parameter Groups</h3>
-<p><strong>Theorem (Stone).</strong> For every $X\in\mathrm{G}$ the operators $A_X = i\pi_*(X)$ are the self-adjoint generators of the strongly continuous one-parameter unitary groups</p>
+<p><strong>Theorem (Stone).</strong> For every $X\in\mathfrak{g}$ the operators $A_X = i\pi_*(X)$ are the self-adjoint generators of the strongly continuous one-parameter unitary groups</p>
 <p>$$
 \boxed{\;t\longmapsto\pi(\exp tX) = \exp(-itA_X)\;} ,
 $$</p>
 <p>the domain of $A_X$ is the set of $b\in\mathcal{H}$ for which the derivative of the group at $t = 0$ exists, and the spectral theorem for $A_X$ decomposes the representation of the one-parameter subgroup. The common domain of the operators $A_X$ is the intersection of their domains, on which the commutation relations above hold in the sense of the commutator of unbounded operators.</p>
 <p><em>Proof.</em> The group $t\mapsto\pi(\exp tX)$ is strongly continuous and unitary, so Stone's theorem of <em>Unitary Operators and the Spectral Measure</em> gives a self-adjoint generator $B_X$ with $\pi(\exp tX) = \exp(itB_X)$; the derivative at the origin is $\pi_*(X)$, so $B_X = -i\pi_*(X) = A_X$. The domain and the commutation statements are the standard ones for the generators of a representation.</p>
 <h3 id="the-analytic-vectors">The Analytic Vectors</h3>
-<p><strong>Theorem (Nelson).</strong> The set of analytic vectors of $\pi$ — the vectors $b$ for which the map $g\mapsto\pi(g)b$ is real analytic — is dense in $\mathcal{H}$, each $A_X$ is essentially self-adjoint on the analytic vectors of the enveloping algebra, and the representation is determined on them by the algebraic relations. The Gårding domain, the span of the vectors $\pi(f)b$ with $f\in C_c^\infty(G)$, is dense, contained in $\mathcal{H}^\infty$, and stable under every $\pi_*(u)$, $u\in \mathrm{U}(\mathrm{G})$.</p>
+<p><strong>Theorem (Nelson).</strong> The set of analytic vectors of $\pi$ — the vectors $b$ for which the map $g\mapsto\pi(g)b$ is real analytic — is dense in $\mathcal{H}$, each $A_X$ is essentially self-adjoint on the analytic vectors of the enveloping algebra, and the representation is determined on them by the algebraic relations. The Gårding domain, the span of the vectors $\pi(f)b$ with $f\in C_c^\infty(G)$, is dense, contained in $\mathcal{H}^\infty$, and stable under every $\pi_*(u)$, $u\in \mathrm{U}(\mathfrak{g})$.</p>
 <p><em>Proof.</em> The analytic vectors are dense by the analytic-vector theorem of Nelson, which uses the elliptic regularity of the Casimir operator; the essential self-adjointness on them is the commutation theorem for the analytic vectors, and the Gårding domain is dense by the approximate identity of the convolution algebra of <em>Operators on a Lie Group</em>. The proofs are in the references.</p>
 <h2 id="the-unitarity-condition">The Unitarity Condition</h2>
 <h3 id="the-infinitesimal-form">The Infinitesimal Form</h3>
 <p><strong>Theorem.</strong> A representation $\pi$ of $G$ by operators on a dense invariant domain is unitary if and only if the infinitesimal condition</p>
 <p>$$
-\langle \pi(X)b, w\rangle + \langle b, \pi(X)w\rangle = 0 \qquad (X\in\mathrm{G},\ b,w\in\mathcal{H}^\infty)
+\langle \pi(X)b, w\rangle + \langle b, \pi(X)w\rangle = 0 \qquad (X\in\mathfrak{g},\ b,w\in\mathcal{H}^\infty)
 $$</p>
 <p>holds on the smooth vectors, equivalently if and only if the derived representation is a star-representation of the enveloping algebra, $\pi(u^{\star}) = \pi(u)^{*}$, for the principal anti-automorphism $\sigma(u) = u^{\star}$.</p>
 <p><em>Proof.</em> The infinitesimal condition is the differentiated form of the preservation of the inner product and it holds for all smooth vectors exactly when the group action is unitary, by the connectedness of the exponential image and the continuity; the equivalence with the star identity is that both are generated on the first order by $\pi(X)^{*} = -\pi(X)$, and the star of <em>The Involution on the Enveloping Algebra of a Lie Group</em> is the adjoint operation.</p>
 <h3 id="the-form-and-the-representation">The Form and the Representation</h3>
-<p><strong>Theorem.</strong> Let $H$ be an invariant Hermitian form on $\mathrm{G}$ with $H([X,Y],Z) + H(Y,[X,Z]) = 0$, and let $\pi$ be a star-representation by anti-self-adjoint operators. Then the sesquilinear form</p>
+<p><strong>Theorem.</strong> Let $H$ be an invariant Hermitian form on $\mathfrak{g}$ with $H([X,Y],Z) + H(Y,[X,Z]) = 0$, and let $\pi$ be a star-representation by anti-self-adjoint operators. Then the sesquilinear form</p>
 <p>$$
 \langle b,w\rangle_\pi = \langle b,w\rangle
 $$</p>

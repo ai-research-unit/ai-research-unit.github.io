@@ -78,9 +78,9 @@
 <p>The article assumes the Lie algebra and the bracket from <em>Lie Groups</em>, the invariant Hermitian form, its anti-self-adjoint adjoint operators and its positive definite case from <em>Hermitian Forms on a Lie Algebra</em>, the signed two-sided operator, its factorisation and its square from <em>The Signed Two-Sided Operator on a Lie Algebra</em>, the signed left multiplication and its kernel from <em>The Signed Left Multiplication on a Lie Algebra</em>, and the grade involution and the grading from <em>Graded Lie Algebras with an Involution</em>. The form is used as an instrument and not as an object of study; the metric and the geometry of the form belong to Part IV.</p>
 <h2 id="the-adjoint-operation">The Adjoint Operation</h2>
 <h3 id="the-adjoints-of-the-factors">The Adjoints of the Factors</h3>
-<p><strong>Definition.</strong> Let $H$ be a non-degenerate invariant Hermitian form on $\mathrm{G}$, so that $H([x,y],z) + H(y,[x,z]) = 0$, and suppose that the grade involution is an isometry, $H(\alpha x,\alpha y) = H(x,y)$. The <strong>adjoint</strong> of an endomorphism $T$ is the endomorphism $T^{*}$ with</p>
+<p><strong>Definition.</strong> Let $H$ be a non-degenerate invariant Hermitian form on $\mathfrak{g}$, so that $H([x,y],z) + H(y,[x,z]) = 0$, and suppose that the grade involution is an isometry, $H(\alpha x,\alpha y) = H(x,y)$. The <strong>adjoint</strong> of an endomorphism $T$ is the endomorphism $T^{*}$ with</p>
 <p>$$
-H(Tx,y) = H(x,T^{*}y) \qquad (x,y\in\mathrm{G}) ;
+H(Tx,y) = H(x,T^{*}y) \qquad (x,y\in\mathfrak{g}) ;
 $$</p>
 <p>the adjoint is conjugate-linear in the operator and reverses the order of a product, $(ST)^{*} = T^{*}S^{*}$.</p>
 <p><strong>Proposition.</strong> The one-sided multiplications and the grade involution have the adjoints</p>
@@ -96,7 +96,7 @@ $$</p>
 <p>and the adjoint of the unsigned two-sided operator is $\Sigma_{a,b}^{*} = R_bL_a$.</p>
 <p><em>Proof.</em> Substitute the three adjoints in the reversal formula; the signs $(-1)^2 = 1$ cancel.</p>
 <h3 id="the-explicit-form">The Explicit Form</h3>
-<p><strong>Theorem (the explicit adjoint).</strong> For all $a,b\in\mathrm{G}$,</p>
+<p><strong>Theorem (the explicit adjoint).</strong> For all $a,b\in\mathfrak{g}$,</p>
 <p>$$
 \boxed{\;\Sigma^{\alpha\,*}_{a,b} = \Sigma^{\alpha}_{\alpha(a),\alpha(b)} - \alpha R_{[a,b]}\;} ,
 $$</p>
@@ -151,11 +151,11 @@ $$</p>
 <p><em>Proof.</em> Normality is the vanishing of the commutator with the adjoint; for a commuting homogeneous pair the operator is self-adjoint by the corollary above, hence normal.</p>
 <h2 id="examples">Examples</h2>
 <h3 id="the-orthogonal-algebra">The Orthogonal Algebra</h3>
-<p>Let $\mathrm{G} = \mathrm{so}(3)$ with the negative definite form $H(X,Y) = -\frac12\operatorname{tr}(XY)$, which is positive definite and invariant; the algebra is compact, the left multiplications are anti-self-adjoint, and every signed two-sided operator with a commuting pair is self-adjoint. The Casimir operator is the negative of the Laplacian, and it is a positive self-adjoint combination of the two-sided operators.</p>
+<p>Let $\mathfrak{g} = \mathrm{so}(3)$ with the negative definite form $H(X,Y) = -\frac12\operatorname{tr}(XY)$, which is positive definite and invariant; the algebra is compact, the left multiplications are anti-self-adjoint, and every signed two-sided operator with a commuting pair is self-adjoint. The Casimir operator is the negative of the Laplacian, and it is a positive self-adjoint combination of the two-sided operators.</p>
 <h3 id="the-rank-one-algebra">The Rank-One Algebra</h3>
-<p>Let $\mathrm{G} = \mathrm{sl}_2(\mathbb{R})$ with the invariant form of signature $(2,1)$ given by the Killing form, and the Cartan involution as the grading. For an odd element $a$ and an even element $b$ with $[a,b] = 0$ the signed two-sided operator is self-adjoint; for a non-commuting pair the correction term is the right multiplication of the commutator, which is nonzero and destroys the self-adjointness.</p>
+<p>Let $\mathfrak{g} = \mathrm{sl}_2(\mathbb{R})$ with the invariant form of signature $(2,1)$ given by the Killing form, and the Cartan involution as the grading. For an odd element $a$ and an even element $b$ with $[a,b] = 0$ the signed two-sided operator is self-adjoint; for a non-commuting pair the correction term is the right multiplication of the commutator, which is nonzero and destroys the self-adjointness.</p>
 <h3 id="a-degenerate-case">A Degenerate Case</h3>
-<p>Let $\mathrm{G}$ be the Heisenberg algebra with the central element $Z$; the invariant scalar product is degenerate, vanishing on the radical spanned by $Z$, and there is no non-degenerate invariant form. The adjoint of a signed two-sided operator is then defined only on the quotient by the radical, and the unitarity condition fails on the radical; this is the degenerate case in which the form does not define an adjoint for every operator, treated further in <em>Unitary Representations and the Orbit Method</em>.</p>
+<p>Let $\mathfrak{g}$ be the Heisenberg algebra with the central element $Z$; the invariant scalar product is degenerate, vanishing on the radical spanned by $Z$, and there is no non-degenerate invariant form. The adjoint of a signed two-sided operator is then defined only on the quotient by the radical, and the unitarity condition fails on the radical; this is the degenerate case in which the form does not define an adjoint for every operator, treated further in <em>Unitary Representations and the Orbit Method</em>.</p>
 <h2 id="summary">Summary</h2>
 <p>With respect to a non-degenerate invariant Hermitian form $H$ that the grade involution preserves, the one-sided multiplications are anti-self-adjoint, $L_a^{*} = -L_a$ and $R_b^{*} = -R_b$, and the grade involution is self-adjoint; hence the adjoint of the signed two-sided operator is the composite of the adjoints in the reverse order, $\Sigma^{\alpha\,*}_{a,b} = \alpha R_bL_a$, with the explicit form</p>
 <p>$$

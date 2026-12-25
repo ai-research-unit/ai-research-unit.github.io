@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Finite-Dimensional Representations of a Material Lie Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The finite-dimensional complex representations of the material Lie algebra are labelled by a spin and a central charge; the spin is the highest weight of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-finite-dimensional-representations-of-a-material-lie-algebra"><strong>The Finite-Dimensional Representations of a Material Lie Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The finite-dimensional complex representations of the material Lie algebra $\mathfrak u(2)$ are labelled by a spin $j\in\tfrac12\mathbb Z_{\ge0}$ and a central charge $q$; the spin is the highest weight of the derived algebra $\mathfrak su(2)$, the charge is the eigenvalue of the centre, and the two labels are independent for the Lie algebra and locked by the parity condition $q\equiv2j\pmod 2$ for the group $U(2)$.</strong> The tensor product adds the central charges and decomposes the spins by the Clebsch–Gordan rule; branching to the two summands of $\mathfrak u(2)=\mathfrak su(2)\oplus\mathfrak u(1)$ sends $(j,q)$ to the spin-$j$ module with multiplicity one for $\mathfrak su(2)$ and to the scalar charge $q$ with multiplicity $2j+1$ for $\mathfrak u(1)$. The real, complex and quaternionic types are read from the duality $(j,q)^{*}=(j,-q)$ together with the Frobenius–Schur sign of the spin-$j$ representation of $\mathfrak{su}(2)$.</p>
+<p>The general highest-weight theory is <a href="representations-of-lie-algebras.html">Representations of Lie Algebras</a>; the algebra is <a href="the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a> and <a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>; the Cartan data are <a href="the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html">The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra</a>; the Casimir eigenvalue is <a href="invariant-forms-and-the-casimir-of-a-material-lie-algebra.html">Invariant Forms and the Casimir of a Material Lie Algebra</a>; the physics reading is <a href="../articles_physics/representation-is-a-function-of-spin.html">Representation Is a Function of Spin</a> and <a href="../articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a>.</p>
+<p><strong>Conventions.</strong> A <strong>representation</strong> of a real Lie algebra $\mathfrak g$ is a Lie algebra homomorphism $\rho:\mathfrak g\to\mathfrak{gl}(V)$ with $V$ a complex vector space; a representation is <strong>unitary</strong> when $V$ carries a Hermitian inner product with $\rho(x)$ skew-Hermitian for every $x\in\mathfrak g$, equivalently $-\rho(x)$ Hermitian for the real directions. The material algebra is $\mathfrak g^{-}=\mathfrak u(2)=\mathbb R(ie_t)\oplus\mathfrak{su}(2)$, and the central generator $ie_t$ acts on an irreducible representation by a scalar written $iq$ in the unitary case (the <strong>central charge</strong>) and by a complex scalar $\lambda$ in the general complex-linear case. The group $U(2)$ is the quotient $(U(1)\times SU(2))/\{\pm(1,I)\}$; its simply connected cover for the Lie algebra is $\mathbb R\times SU(2)$. The biquaternion notation is $\mathbb B_{\Phi}\cong\mathfrak u(2)$ with $ie_t$ the central direction and $e_z$ the Cartan direction of $\mathfrak{su}(2)$.</p>
+<h2 id="the-labels">The Labels</h2>
+<p><strong>Theorem (the classification).</strong> Let $V$ be a finite-dimensional irreducible complex representation of the real Lie algebra $\mathfrak u(2)=\mathfrak u(1)\oplus\mathfrak{su}(2)$. Then there are a spin $j\in\tfrac12\mathbb Z_{\ge0}$ and a complex scalar $\lambda\in\mathbb C$ such that
+$$
+V\cong V_{j}\otimes\mathbb C_{\lambda},
+$$
+where $V_j$ is the irreducible spin-$j$ representation of $\mathfrak{su}(2)$ of dimension $2j+1$ and $\mathbb C_{\lambda}$ is the one-dimensional representation of the centre on which $ie_t$ acts by $\lambda$. The representation is unitary exactly when $\lambda=iq$ with $q\in\mathbb R$. As a representation of the group $U(2)$ (or of the simply connected cover $\mathbb R\times SU(2)$ with the integrality of the abelian factor), the label $q$ is real in the cover and integer in $U(2)$, with the parity condition
+$$
+q\equiv2j\pmod2.
+$$</p>
+<p><em>Proof.</em> The derived algebra $\mathfrak s=[\mathfrak g^{-},\mathfrak g^{-}]=\mathfrak{su}(2)$ is simple, so any irreducible module restricts to a sum of copies of one irreducible $\mathfrak{su}(2)$-module $V_j$ by complete reducibility and Schur's lemma; the centre acts by a scalar by Schur's lemma and commutes with $\mathfrak s$, so it acts by the same scalar on every copy. Hence $V\cong V_j\otimes\mathbb C_{\lambda}$. Unitarity forces $\lambda$ to be purely imaginary and $V_j$ unitary. For the group statement, a character of $U(1)$ has integer charge $q$ (the parameter $\theta\mapsto e^{iq\theta}$ is single-valued on $\mathbb R/2\pi\mathbb Z$), the spin-$j$ representation of $SU(2)$ has central character $(-1)^{2j}$ on $-I$, and the kernel element $(-1,-I)$ of $U(1)\times SU(2)\to U(2)$ acts by $(-1)^{q}(-1)^{2j}$; the character descends to $U(2)$ exactly when this is $1$, that is $q\equiv2j\pmod2$.</p>
+<p><strong>Corollary (highest weights of $U(2)$).</strong> The irreducible representations of $U(2)$ are labelled by pairs $(a,b)$ of integers with $a\ge b$, by
+$$
+j=\frac{a-b}{2},\qquad q=a+b,\qquad \dim V_{(a,b)}=a-b+1.
+$$
+The pair $(a,b)$ is the dominant weight of the diagonal torus: its character is the Schur polynomial $s_{(a,b)}$, which equals the character formula of the next section at $\theta=(\alpha+\beta)/2$ and $\varphi=(\alpha-\beta)/2$.</p>
+<p><em>Proof.</em> The integer pair $(a,b)$ with $a\ge b$ is the standard parametrisation of the dominant weights of $U(2)$; the spin is $(a-b)/2$, the central charge is $a+b$, and the dimension is $a-b+1$ by the Weyl dimension formula. The parity condition $q\equiv2j\pmod2$ holds automatically because $q=a+b$ and $2j=a-b$ differ by $2b$.</p>
+<p><strong>Remark (the labels of the physics articles).</strong> The physics literature uses the spin $j$ and the hypercharge or electric charge instead of $q$; the two are related by rescaling the central generator. The label $q$ used here is the eigenvalue of $ie_t=iI$, so that the defining representation has $(j,q)=(\tfrac12,1)$, and the parity condition $q\equiv2j\pmod2$ is the parity lock of <a href="../articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a>. The physics statement that $\mathrm{U}(2)$ is a quotient of $\mathrm{SU}(2)\times\mathrm{U}(1)$ by $\mathbb Z_2$, and that the quotient produces the parity lock, is the group statement above; the Lie algebra $\mathfrak u(2)$ alone carries no parity lock.</p>
+<p><strong>The Lie algebra without the quotient.</strong> For the real Lie algebra $\mathfrak u(2)$ and its simply connected cover $\mathbb R\times SU(2)$ the spin $j$ and the charge $\lambda$ are independent: any $\lambda\in\mathbb C$ (any $q\in\mathbb R$ in the unitary case) is allowed with any $j$. The condition $q\equiv2j\pmod2$ is a condition on the quotient group $U(2)$, not on the Lie algebra. In particular the half-integer spin representations of $\mathfrak{su}(2)$ are representations of the Lie algebra and of the cover; they extend to a representation of $U(2)$ only after tensoring with a half-integer central charge, and the result is a complex-type representation of $U(2)$.</p>
+<h2 id="characters-and-tensor-products">Characters and Tensor Products</h2>
+<p><strong>Theorem (the character).</strong> Let $g\in U(2)$ have eigenvalues $e^{i\alpha}$ and $e^{i\beta}$, and put
+$$
+\theta=\frac{\alpha+\beta}{2},\qquad \varphi=\frac{\alpha-\beta}{2}.
+$$
+The character of the irreducible representation $(j,q)$ is
+$$
+\chi_{j,q}(g)=e^{iq\theta}\,\frac{\sin((2j+1)\varphi)}{\sin\varphi},
+$$
+with value $e^{iq\theta}(2j+1)$ at $\varphi=0$.</p>
+<p><em>Proof.</em> The representation is the tensor product of the defining representation of the central factor and the spin-$j$ representation of $SU(2)$; the trace is the product of the central character $e^{iq\theta}$ and the Weyl character of $SU(2)$ at $\varphi$, which is the displayed quotient. The parity condition makes the product single-valued on the eigenvalues: under $\varphi\mapsto\varphi+\pi$, which accompanies the shift of one eigenvalue by $2\pi$, the quotient changes by $(-1)^{2j}$ and the central character by $(-1)^{q}$, and the product is invariant because $q+2j$ is even.</p>
+<p><strong>Theorem (the tensor product).</strong> For two irreducible representations of $\mathfrak u(2)$ (or of $U(2)$ when both satisfy the parity condition),
+$$
+(j_1,q_1)\otimes(j_2,q_2)=\bigoplus_{j=|j_1-j_2|}^{j_1+j_2}(j,\,q_1+q_2),
+$$
+each summand occurring once, with $j$ running in steps of $1$.</p>
+<p><em>Proof.</em> The Clebsch–Gordan decomposition of $V_{j_1}\otimes V_{j_2}$ as a representation of $\mathfrak{su}(2)$ is the direct sum of the $V_j$ with multiplicity one; the central factor acts on the tensor product by the product of the two characters, that is by the charge $q_1+q_2$; the summands are non-isomorphic because they have distinct spins. The parity condition is preserved because $q_1+q_2\equiv2j_1+2j_2\equiv2j\pmod2$ for every $j$ in the range.</p>
+<p><strong>Corollary (adjoint and defining representations).</strong> The defining representation is $(j,q)=(\tfrac12,1)$ of dimension $2$. Its dual is $(\tfrac12,-1)$. The adjoint representation of $\mathfrak u(2)$ is
+$$
+\mathfrak u(2)\cong(0,0)\oplus(1,0),
+$$
+of dimension $1+3=4$: the scalar summand is the centre and the spin-one summand is $\mathfrak{su}(2)$.</p>
+<p><em>Proof.</em> The defining representation is the matrix action of $\mathfrak u(2)$ on $\mathbb C^2$; the dual acts by $-X^{\mathsf T}$, whose central generator $ie_t=iI$ acts by $-i$, hence charge $-1$. The adjoint representation is the action $x\mapsto\operatorname{ad}_x$ on $\mathfrak g^{-}=\mathfrak u(2)$; the centre acts trivially and the semisimple part acts on itself by its adjoint representation, which is the spin-one irreducible of dimension $3$.</p>
+<h2 id="branching-to-the-two-summands">Branching to the Two Summands</h2>
+<p><strong>Proposition (branching).</strong> Let $V_{(j,q)}$ be the irreducible $\mathfrak u(2)$-module with labels $(j,q)$.
+- Restricted to $\mathfrak{su}(2)$, $V_{(j,q)}$ is the irreducible $V_j$, with the central factor acting by the scalar $iq$; the isotypic decomposition is $(2j+1)$ copies of the one-dimensional trivial module of $\mathfrak{su}(2)$ when the $\mathfrak{su}(2)$-action is forgotten, and a single copy of $V_j$ when the $\mathfrak{su}(2)$-action is retained.
+- Restricted to the centre $\mathfrak u(1)=\mathbb R(ie_t)$, $V_{(j,q)}$ is the direct sum of $2j+1$ copies of the one-dimensional character of charge $q$.
+- Restricted to $\mathfrak u(1)\oplus\mathfrak h_{\mathfrak{su}(2)}$ (the Cartan of $\mathfrak u(2)$), there is the weight decomposition by $2j+1$ weights $q$ together with the weights of $V_j$, each of multiplicity one.</p>
+<p><em>Proof.</em> The representation is the tensor product $V_j\otimes\mathbb C_q$; restricting a tensor product to one factor gives copies of the other factor. The weight decomposition is the standard weight decomposition of the irreducible $\mathfrak{su}(2)$-module with the central weight $q$ added.</p>
+<p><strong>Remark (branching is not a decomposition into subrepresentations of $U(2)$).</strong> The restriction of the irreducible of $U(2)$ to the subgroup $SU(2)$ is irreducible, but the splitting $\mathfrak u(2)=\mathfrak{su}(2)\oplus\mathfrak u(1)$ is a splitting of the Lie algebra and the restriction of the module to each summand is not a decomposition of the module as a module over the other summand. The two branching statements above are separate restrictions.</p>
+<h2 id="the-real-complex-and-quaternionic-types">The Real, Complex and Quaternionic Types</h2>
+<p><strong>Definition.</strong> Let $V$ be a finite-dimensional irreducible complex representation of a real Lie algebra (or a compact group). The <strong>dual</strong> is the representation $V^{*}$ on the complex conjugate dual space. The representation is of <strong>real type</strong> if it admits a nondegenerate invariant real structure, of <strong>quaternionic type</strong> if it admits a nondegenerate invariant quaternionic structure, and of <strong>complex type</strong> if $V\not\cong V^{*}$. For a compact group the Frobenius–Schur indicator is $1$ (real type), $-1$ (quaternionic type) or $0$ (complex type).</p>
+<p><strong>Theorem (the types of $\mathfrak u(2)$ and $U(2)$).</strong>
+1. For the real Lie algebra $\mathfrak u(2)$ with unitary representations labelled by $(j,q)\in\tfrac12\mathbb Z_{\ge0}\times\mathbb R$: the dual is $(j,-q)$; the representation is self-dual exactly when $q=0$; for $q\neq0$ it is of complex type; for $q=0$ it is of real type when $2j$ is even and of quaternionic type when $2j$ is odd.
+2. For the group $U(2)$ with labels satisfying $q\equiv2j\pmod2$: the dual is $(j,-q)$; self-duality forces $q=0$ and then $2j$ even, so every self-dual irreducible of $U(2)$ is of real type; the representations with $q\neq0$ are of complex type; no irreducible of $U(2)$ is of quaternionic type.</p>
+<p><em>Proof.</em> The dual of the tensor product $V_j\otimes\mathbb C_q$ is $V_j^{*}\otimes\mathbb C_{-q}$; the spin-$j$ representation of $\mathfrak{su}(2)$ is self-dual, and its Frobenius–Schur indicator is $(-1)^{2j}$, real for integer spin and quaternionic for half-integer spin. The indicator is computed on the $(2j)$-th symmetric power of the defining two-dimensional representation, which is of quaternionic type. A complex one-dimensional character of nonzero charge is not isomorphic to its conjugate because the eigenvalues $iq$ and $-iq$ differ; hence complex type for $q\neq0$. For the group $U(2)$ the parity condition gives $q\equiv2j\pmod2$; if $q=0$ then $2j$ is even, so only the real sign occurs; the quaternionic sign $(-1)^{2j}=-1$ would require $2j$ odd and hence $q$ odd, which is not self-dual; hence no quaternionic irreducible of $U(2)$.</p>
+<p><strong>Corollary (the carriers of the physics corpus).</strong> The defining representation $(j,q)=(\tfrac12,1)$ of $U(2)$ is of complex type; it is the spin-half carrier of the fermion row. The adjoint representation $(1,0)$ is of real type and is the vector carrier. The spin-half representation of $\mathfrak{su}(2)$ alone, $(j,q)=(\tfrac12,0)$ of the Lie algebra or of the cover, is of quaternionic type and does not descend to $U(2)$ without the central charge; the physics distinction between the two carriers is the distinction between the complex-type defining representation of $U(2)$ and the quaternionic-type spinor of $\mathfrak{su}(2)$.</p>
+<h2 id="the-casimir-eigenvalue-in-these-labels">The Casimir Eigenvalue in These Labels</h2>
+<p><strong>Proposition.</strong> With the form $B_{H}=-\tfrac12\operatorname{tr}(XY)$ of <a href="invariant-forms-and-the-casimir-of-a-material-lie-algebra.html">Invariant Forms and the Casimir of a Material Lie Algebra</a>, the Casimir of $\mathfrak u(2)$ acts on $V_{(j,q)}$ by
+$$
+-4j(j+1)-q^{2},
+$$
+and with the form $-\operatorname{tr}(XY)$ by $-2j(j+1)-q^{2}/2$.</p>
+<p><em>Proof.</em> This is the computation of <a href="invariant-forms-and-the-casimir-of-a-material-lie-algebra.html">Invariant Forms and the Casimir of a Material Lie Algebra</a>, §<em>The Casimir of $\mathfrak u(2)$</em>: the semisimple part contributes $-4j(j+1)$ and the centre contributes $-q^{2}$ for $B_{H}$.</p>
+<p><strong>Remark (the sign and the character).</strong> The eigenvalue is independent of the choice of basis and depends on the choice of invariant form; the physical normalisation of the Casimir is a choice of form on $\mathfrak{su}(2)$ and of the central generator. The character and the tensor product do not depend on the choice of form.</p>
+<h2 id="summary">Summary</h2>
+<p>The finite-dimensional complex irreducible representations of $\mathfrak u(2)$ are $V_{(j,q)}=V_j\otimes\mathbb C_q$ with $j\in\tfrac12\mathbb Z_{\ge0}$, $q\in\mathbb R$ in the unitary case and $q\in\mathbb C$ in the complex-linear case; for the group $U(2)$ the charge is an integer with the parity condition $q\equiv2j\pmod2$, while the Lie algebra has no parity condition. The highest weights of $U(2)$ are the pairs $(a,b)$ with $a\ge b$, with $j=(a-b)/2$, $q=a+b$ and dimension $a-b+1$. The character is $e^{iq\theta}\sin((2j+1)\varphi)/\sin\varphi$; the tensor product is $(j_1,q_1)\otimes(j_2,q_2)=\oplus_{j=|j_1-j_2|}^{j_1+j_2}(j,q_1+q_2)$; the adjoint is $(0,0)\oplus(1,0)$; branching to $\mathfrak{su}(2)$ gives $V_j$ and to $\mathfrak u(1)$ gives $2j+1$ copies of charge $q$. The dual is $(j,-q)$; for $\mathfrak u(2)$ the self-dual representations are real type for integer spin and quaternionic type for half-integer spin, and the nonzero-charge ones are complex type; for $U(2)$ the parity condition removes the quaternionic self-dual case, leaving real type for $q=0$ and complex type for $q\neq0$. The Casimir acts by $-4j(j+1)-q^{2}$ for $B_H$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(j,q)$</td>
+<td>spin and central charge of an irreducible representation</td>
+</tr>
+<tr>
+<td>$V_j$</td>
+<td>irreducible spin-$j$ representation of $\mathfrak{su}(2)$</td>
+</tr>
+<tr>
+<td>$\mathbb C_\lambda$</td>
+<td>one-dimensional central representation with $ie_t$ acting by $\lambda$</td>
+</tr>
+<tr>
+<td>$(a,b)$</td>
+<td>highest weight of $U(2)$ with $a\ge b$</td>
+</tr>
+<tr>
+<td>$\chi_{j,q}$</td>
+<td>character</td>
+</tr>
+<tr>
+<td>$q\equiv2j\pmod2$</td>
+<td>parity condition for a representation of $U(2)$</td>
+</tr>
+<tr>
+<td>$\widetilde{U(2)}=\mathbb R\times SU(2)$</td>
+<td>simply connected cover</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="representations-of-lie-algebras.html">Representations of Lie Algebras</a>. Highest weights, the Weyl character formula and the Casimir.</li>
+<li><a href="root-systems-and-classification.html">Root Systems</a>. The root system $A_1$ and its weight lattice.</li>
+<li><a href="the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a>. The decomposition $\mathfrak u(2)=\mathfrak{su}(2)\oplus\mathfrak u(1)$.</li>
+<li><a href="invariant-forms-and-the-casimir-of-a-material-lie-algebra.html">Invariant Forms and the Casimir of a Material Lie Algebra</a>. The Casimir eigenvalue in the labels $(j,q)$.</li>
+<li><a href="the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html">The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra</a>. The Cartan and roots of $\mathfrak u(2)$.</li>
+<li><a href="../articles_physics/representation-is-a-function-of-spin.html">Representation Is a Function of Spin</a>. The physics carrier table.</li>
+<li><a href="../articles_physics/the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a>. The quotient $U(2)$ and the parity lock.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -137,6 +137,16 @@ $$</p>
 <p><strong>Example (the rectangular matrix triple).</strong> Let $T = M_{p,q}(\mathbb{C})$ with the triple $\{x,y,z\} = xy^*z+zy^*x$, where $y^* = \bar y^{\mathsf{T}}$ is the conjugate transpose. This is a Jordan triple, and the map $\sigma(x) = x^*$ is a conjugate-linear involution of $T$: $\sigma\{x,y,z\} = (xy^*z+zy^*x)^* = z^*yx^*+x^*yz^* = \{z^*,y^*,x^*\}$, which is $\{x^*,y^*,z^*\}$ by the outer symmetry. The fixed subtriple $H(T) = \{x : x^* = x\}$ is the space of the Hermitian matrices, nonzero only when $p = q$.</p>
 <p><strong>Example (the Hermitian matrices).</strong> For $p = q = n$ the fixed subtriple $H(T)$ is the space of the Hermitian $n\times n$ matrices, and the ternary product $\{x,y,z\} = xy z+z y x$ restricts to it; this is the triple of the formally real Jordan algebra $H_n(\mathbb{C})$, and its positive structure is the one of <em>Formally Real Algebras and the Sum of Squares</em>.</p>
 <p><strong>Example (the binary reduction).</strong> For a Jordan algebra $J$ with involution and the trivial ternary involution the fixed subtriple is $J$ itself; for the involution $\sigma = \mathrm{id}$ the whole triple is fixed, and for the triple of a formally real algebra the fixed subtriple is the ordered object of Part IV.</p>
+<h2 id="the-graded-triple">The Graded Triple</h2>
+<p><strong>Definition.</strong> For a Jordan superalgebra $J$ with product $\cdot$ and parity $\lvert\cdot\rvert$, the graded triple product is the coefficient of the ungraded triple product of the Grassmann envelope: for homogeneous $x,y,z$ and Grassmann monomials $u,v,w$ of the matching parities (a fresh odd generator in each odd slot), $\{x\otimes u,\ y\otimes v,\ z\otimes w\} = \{x,y,z\}\otimes uvw$, that is
+$$
+\{x,y,z\} = (x\cdot y)\cdot z + (-1)^{\lvert x\rvert(\lvert y\rvert+\lvert z\rvert)}(y\cdot z)\cdot x - (-1)^{\lvert z\rvert(\lvert x\rvert+\lvert y\rvert)}(z\cdot x)\cdot y.
+$$</p>
+<p><strong>Proposition.</strong> It satisfies the graded symmetry $\{x,y,z\} = (-1)^{\lvert x\rvert\lvert y\rvert+\lvert y\rvert\lvert z\rvert+\lvert z\rvert\lvert x\rvert}\{z,y,x\}$, the unit identity $\{x,1,y\} = x\cdot y$, and the graded Jordan triple identity
+$$
+\{x,y,\{u,v,w\}\} = \{\{x,y,u\},v,w\} - (-1)^{\lvert x\rvert\lvert y\rvert+\lvert u\rvert(\lvert x\rvert+\lvert y\rvert)}\{u,\{y,x,v\},w\} + (-1)^{(\lvert x\rvert+\lvert y\rvert)(\lvert u\rvert+\lvert v\rvert)}\{u,v,\{x,y,w\}\}.
+$$
+For even arguments the three statements are the outer symmetry, the recovery $\{x,1,y\} = x\circ y$ and the Jordan triple identity of this article; for odd arguments they are the graded forms. Residuals on the six models: at most $8.9\times10^{-15}$ for the symmetry and $1.7\times10^{-13}$ for the identity. The proof and the model computations are in <a href="jordan-superalgebras.html">Jordan Superalgebras</a>, §<em>The Super Jordan Triple Product and Tripotents</em>.</p>
 <h2 id="summary">Summary</h2>
 <p>A <strong>Jordan triple system</strong> is a module with a trilinear product symmetric in the outer variables and satisfying the Jordan triple identity; a Jordan algebra yields such a triple by $\{x,y,z\} = (x\bullet y)\bullet z+(z\bullet y)\bullet x-(x\bullet z)\bullet y$, with $\{x,y,x\} = 2\mathrm{Jor}_x(y)$. A $\varsigma$-semilinear <strong>involution</strong> of the triple preserves the ternary product and is of order two; its fixed set, the <strong>self-adjoint part</strong> $H(T)$, is a sub-triple, and over a quadratic extension $K/F$ the triple splits as $T = H(T)\oplus iH(T)$, so the fixed subtriple is a <strong>real form</strong> of $T$ and the structure descends to it. The triple of a Jordan algebra with involution inherits the involution, and its fixed subtriple is the triple of the self-adjoint part, so the triple theory contains the binary theory. The rectangular matrix triple with the conjugate transpose is the standard example, its fixed subtriple being the Hermitian matrices. No form, norm, distance or order occurs.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -188,6 +198,14 @@ $$</p>
 <td>$M_{p,q}(\mathbb{C})$, $\{x,y,z\}=xy^*z+zy^*x$</td>
 <td>Rectangular matrix example</td>
 </tr>
+<tr>
+<td>$\{x,y,z\}=(x\cdot y)\cdot z+(-1)^{\lvert x\rvert(\lvert y\rvert+\lvert z\rvert)}(y\cdot z)\cdot x-(-1)^{\lvert z\rvert(\lvert x\rvert+\lvert y\rvert)}(z\cdot x)\cdot y$</td>
+<td>Graded triple product of a Jordan superalgebra</td>
+</tr>
+<tr>
+<td>$\{x,y,z\}=(-1)^{\lvert x\rvert\lvert y\rvert+\lvert y\rvert\lvert z\rvert+\lvert z\rvert\lvert x\rvert}\{z,y,x\}$</td>
+<td>Graded outer symmetry</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
@@ -197,6 +215,12 @@ $$</p>
 <li>Kevin McCrimmon, <em>A Taste of Jordan Algebras</em> (Springer, 2004), for the Jordan triple of an algebra and the quadratic representation.</li>
 <li>Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, <em>The Book of Involutions</em> (American Mathematical Society Colloquium Publications 44, 1998), for the involutions, the descent and the real forms.</li>
 <li>Erhard Neher, <em>Jordan Triple Systems by the Grid Approach</em> (Springer Lecture Notes in Mathematics 1280, 1987), for the rectangular triples and the classification of the Jordan triples.</li>
+</ul>
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../articles_physics/the-jordan-triple-product-and-tripotents-in-biquaternionic-form.html">The Jordan Triple Product and Tripotents in Biquaternionic Form</a>. The triple product $\{x,y,z\} = \tfrac12(xyz+zyx)$ of the informational sector, its tripotents and the Peirce decomposition at them.</li>
+<li><a href="jordan-real-forms-and-the-descent.html">Jordan Real Forms and the Descent</a>. The descent in the Jordan category.</li>
+<li><a href="jordan-superalgebras.html">Jordan Superalgebras</a>. The graded form: the graded triple product $\{x,y,z\}=(x\cdot y)\cdot z+(-1)^{|x|(|y|+|z|)}(y\cdot z)\cdot x-(-1)^{|z|(|x|+|y|)}(z\cdot x)\cdot y$, its symmetry $(-1)^{|x||y|+|y||z|+|z||x|}$, its unit identity, its tripotents and the graded Jordan triple identity.</li>
 </ul>
       </div>
     </main>

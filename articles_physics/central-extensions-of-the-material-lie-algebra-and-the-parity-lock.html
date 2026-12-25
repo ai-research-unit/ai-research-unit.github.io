@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central Extensions of the Material Lie Algebra: $H^2(\mathfrak{u}(2);\mathbb{R})=0$ and the Parity Lock Outside It — Biquaternion Universe</title>
+  <meta name="description" content="A continuous central extension of a Lie algebra by is a new generator that commutes with everything and whose bracket with the algebra is the given Lie…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="central-extensions-of-the-material-lie-algebra-math0-and-the-parity-lock-outside-it"><strong>Central Extensions of the Material Lie Algebra: $H^2(\mathfrak{u}(2);\mathbb{R})=0$ and the Parity Lock Outside It</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/central-extensions-of-the-material-lie-algebra-and-the-parity-lock_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A continuous central extension of a Lie algebra by $\mathbb R$ is a new generator that commutes with everything and whose bracket with the algebra is the given Lie bracket; the extensions are classified by the second cohomology $H^2(\mathfrak g;\mathbb R)$ with trivial coefficients. For the material Lie algebra $\mathfrak u(2)$ the group $H^2$ vanishes, because the centre is one-dimensional: no continuous central extension exists.</p>
+<p>The parity lock $q\equiv2j\pmod2$ of the electroweak pair is not such an extension. It is a condition on the characters of the quotient group $\mathrm U(2)=(SU(2)\times \mathrm U(1))/\mathbb Z_2$, a statement about which representations of the simply connected cover descend to the quotient. The Lie algebra $\mathfrak u(2)$ of the cover and of the quotient is the same, and it sees neither the discrete kernel nor the lock. This article states the two facts, derives the cohomology of $\mathfrak u(2)$, and separates the Lie-algebra extension question from the group quotient.</p>
+<p><strong>Conventions.</strong> $\mathfrak g=\mathfrak u(2)=\mathfrak u(1)\oplus\mathfrak{su}(2)$ is the material sector $\mathbb{B}_{\Phi}$; $\mathbb C_{\mathbb B}=\operatorname{span}_{\mathbb R}\{e_t,ie_t\}$ is the centre of $\mathbb B$, and $\mathfrak z=\mathfrak z(\mathfrak u(2))=i\mathbb R e_t$ is the centre of the algebra. A $2$-cocycle is an alternating bilinear $\omega:\mathfrak g\times\mathfrak g\to\mathbb R$ satisfying $\omega([x,y],z)+\omega([y,z],x)+\omega([z,x],y)=0$; a coboundary is $\omega(x,y)=\lambda([x,y])$ for $\lambda\in\mathfrak g^{*}$. $H^2=\ker d/\operatorname{im}d$ in degree two.</p>
+<h2 id="the-cohomology-of-the-material-lie-algebra">The Cohomology of the Material Lie Algebra</h2>
+<p><strong>Theorem (the cohomology of $\mathfrak u(2)$).</strong> With trivial real coefficients,
+$$
+H^\bullet(\mathfrak u(2);\mathbb R)=\Lambda(\eta_1)\otimes\Lambda(\omega_3),
+$$
+an exterior algebra on two generators of degrees $1$ and $3$, with dimensions
+$$
+\dim H^0=1,\quad \dim H^1=1,\quad \dim H^2=0,\quad \dim H^3=1,\quad \dim H^4=1,
+$$
+and $H^n=0$ for $n\ge5$.</p>
+<p><em>Proof.</em> The algebra is the direct sum $\mathfrak u(1)\oplus\mathfrak{su}(2)$; for a direct sum the exterior algebra splits and the Chevalley–Eilenberg differential is the sum of the two differentials, so the Künneth theorem over the field gives $H^\bullet(\mathfrak u(1);\mathbb R)\otimes H^\bullet(\mathfrak{su}(2);\mathbb R)$. The one-dimensional abelian factor has zero differential and $H^\bullet(\mathfrak u(1);\mathbb R)=\Lambda(\eta_1)$ with $\eta_1$ of degree $1$. For $\mathfrak{su}(2)$ the invariants are generated by the Killing-form three-cocycle $\omega_3(x,y,z)=K(x,[y,z])$; the rank is one and the exponent of the Weyl group of $A_1$ is $1$, so the generator has degree $2\cdot1+1=3$, and $H^\bullet(\mathfrak{su}(2);\mathbb R)=\Lambda(\omega_3)$. The tensor product is the displayed exterior algebra, with top class $\eta_1\wedge\omega_3$ in degree four.</p>
+<p><strong>Corollary (no nontrivial continuous central extension by $\mathbb R$).</strong> Every central extension of $\mathfrak u(2)$ by $\mathbb R$ splits: $H^2(\mathfrak u(2);\mathbb R)=0$. The same vanishing holds for $\mathfrak u(1,1)\cong\mathfrak u(1)\oplus\mathfrak{sl}_2(\mathbb R)$ and $\mathfrak{gl}_2(\mathbb R)$, whose derived algebra is $\mathfrak{sl}_2(\mathbb R)$ and whose centre is one-dimensional.</p>
+<p><em>Proof.</em> For a finite-dimensional reductive algebra $\mathfrak g=\mathfrak s\oplus\mathfrak z$ in characteristic zero, with $\mathfrak s$ semisimple and $\mathfrak z$ abelian, the Künneth theorem and the Whitehead lemmas give
+$$
+H^2(\mathfrak g;\mathbb R)=H^2(\mathfrak s;\mathbb R)\oplus\bigl(H^1(\mathfrak s;\mathbb R)\otimes H^1(\mathfrak z;\mathbb R)\bigr)\oplus H^2(\mathfrak z;\mathbb R).
+$$
+The first summand vanishes by Whitehead, the second because $H^1(\mathfrak s;\mathbb R)=0$, and the third is $\Lambda^2\mathfrak z^{*}$, of dimension $d(d-1)/2$ for $d=\dim\mathfrak z$. For $\mathfrak u(2)$ one has $d=1$, so all three vanish. For $\mathfrak u(1,1)$ and $\mathfrak gl_2(\mathbb R)$ the derived algebra is $\mathfrak{sl}_2(\mathbb R)$ and the centre has dimension one, so the same three summands vanish.</p>
+<p><strong>Remark (the dimension of the centre is the whole reason).</strong> For a reductive material Lie algebra with a centre of dimension $d$, $H^2(\mathfrak g;\mathbb R)\cong\Lambda^2\mathfrak z^{*}$ has dimension $d(d-1)/2$; the vanishing for $\mathfrak u(2)$ is a consequence of $d=1$ and not of the semisimplicity of the derived algebra alone. For two independent central directions the class is the antisymmetric pairing of the two central generators, and the corresponding extension is the Heisenberg Lie algebra: the two central generators become canonically conjugate, with a nonzero mutual bracket. The material sector of $A=\mathbb C^{n}$ with the coordinatewise conjugation is $A^{-}=i\mathbb R^{n}$, abelian of dimension $n$, with $H^2=\Lambda^2(\mathbb R^n)^{*}$ nonzero for $n\ge2$. The compact material algebras of the biquaternion family have a one-dimensional centre, and the vanishing applies to all of them.</p>
+<h2 id="what-a-central-extension-would-add-to-the-physics">What a Central Extension Would Add to the Physics</h2>
+<p>A continuous central extension of $\mathfrak u(2)$ by $\mathbb R$ would add a new abelian gauge direction with an infinitesimal transformation proportional to the commutator of two generators. In the framework the connection components lie in $\mathfrak u(2)=\mathbb R(ie_t)\oplus\mathfrak{su}(2)$, the abelian factor is the central $ie_t$, and the brackets of the central direction vanish identically (<a href="the-w-and-z-bosons-in-biquaternionic-form.html">The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form</a>). The vanishing of $H^2$ says that there is no second, hidden continuous abelian direction with a nontrivial cocycle: the only central direction is the one already present in the algebra, and its bracket with everything is zero.</p>
+<p><strong>Remark (the abelian factor is not an extension).</strong> The central phase $ie_t$ is an element of $\mathfrak u(2)$ and not an added generator; the split $\mathfrak u(2)=\mathfrak u(1)\oplus\mathfrak{su}(2)$ is a direct sum, and a direct sum is the split extension. An extension would be a fifth direction, not present in $\mathbb B_{\Phi}$, with a non-antisymmetric pairing; the theorem forbids it. This is why the group generated by the compact material sector is $\mathrm U(2)$ and not a Heisenberg-type cover of it.</p>
+<p><strong>The higher degree and the Jacobi identity.</strong> The generator of $H^3(\mathfrak u(2);\mathbb R)$ is the Killing cocycle $\omega_3(x,y,z)=K(x,[y,z])$ of the $\mathfrak{su}(2)$ factor. It is the obstruction that would allow a nontrivial central extension of the algebra of loops or a higher-group structure, and it is the class that the BRST nilpotency uses: the Jacobi identity of the bracket, inherited from associativity, is what makes the cochain complex a complex (<a href="brst-symmetry-in-biquaternionic-form.html">BRST Symmetry in Biquaternionic Form</a>).</p>
+<h2 id="the-discrete-quotient-and-the-parity-lock">The Discrete Quotient and the Parity Lock</h2>
+<p><strong>Proposition (the quotient and the character).</strong> The compact group generated by $\mathfrak u(2)$ is the quotient
+$$
+\mathrm U(2)=\frac{\mathrm U(1)\times \mathrm{SU}(2)}{\{\pm(1,I)\}},
+$$
+and a representation of the cover $\mathbb R\times SU(2)$ with spin $j$ and central charge $q$ descends to $\mathrm U(2)$ if and only if $q\equiv2j\pmod2$.</p>
+<p><em>Proof.</em> The kernel element is $(-1,-I)$. The abelian factor acts on the one-dimensional central line by $(-1)^q$ and the spin-$j$ representation of $SU(2)$ acts on the centre $-I$ by $(-1)^{2j}$. The product character is $(-1)^q(-1)^{2j}=(-1)^{q+2j}$, which equals $1$ exactly when $q\equiv2j\pmod2$; a character on the kernel is necessary and sufficient for the representation to factor through the quotient.</p>
+<p><strong>Remark (what the quotient is and is not).</strong> The kernel $\mathbb Z_2$ is a discrete central subgroup. As an extension of groups, $1\to\mathbb Z_2\to \mathrm U(1)\times SU(2)\to \mathrm U(2)\to1$ is a central extension by a finite group, classified in group cohomology by $H^2(\mathrm U(2);\mathbb Z_2)$ and not by the Lie-algebra cohomology with real coefficients. Differentiating at the identity gives the same Lie algebra $\mathfrak u(2)$ on both sides, so no Lie-algebra cohomology class can detect the kernel. The parity lock is the statement that the kernel has order two and acts by the sign above; it is a lattice statement about allowed charges, not a continuous cocycle.</p>
+<p><strong>Consequences for the charges.</strong> For the Lie algebra alone the spin $j\in\tfrac12\mathbb Z_{\ge0}$ and the charge $\lambda\in\mathbb C$ (or $q\in\mathbb R$ in the unitary case) are independent; the half-integer spin representations of $\mathfrak{su}(2)$ are representations of the algebra and of the cover. The condition $q\equiv2j\pmod2$ is imposed only when the representation is required to be single-valued on the quotient $\mathrm U(2)$. The field's values in a carrier therefore carry an extra global datum: whether the carrier is a module of the algebra or of the quotient. The parity lock is read off the group and not the algebra, in agreement with <a href="../articles_maths/the-finite-dimensional-representations-of-a-material-lie-algebra.html">The Finite-Dimensional Representations of a Material Lie Algebra</a>, §<em>The Lie Algebra without the Quotient</em>, and with <a href="the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a>.</p>
+<p><strong>Remark (the group does not come from a cocycle).</strong> A continuous extension of the Lie algebra would give a continuous one-parameter kernel, such as $\mathrm U(1)$; the kernel here is discrete, $\mathbb Z_2$. The two mechanisms are different: the first is classified by $H^2(\mathfrak g;\mathbb R)$ and vanishes for $\mathfrak u(2)$; the second is a group-theoretic quotient whose existence is a fact about the global form of the algebra's group and is invisible infinitesimally.</p>
+<h2 id="the-degree-three-class-and-the-anomaly-coefficient">The Degree-Three Class and the Anomaly Coefficient</h2>
+<p>The gauge-anomaly coefficient of a chiral theory is the symmetric trilinear form
+$$
+\operatorname{tr}_{R}\bigl(T^{a}\{T^{b},T^{c}\}\bigr),
+$$
+evaluated in the representation of the chiral fermions. It is symmetric in $a,b,c$ for one irreducible representation, is representation-dependent, and is not a class in the cohomology of $\mathfrak u(2)$ with trivial coefficients. The cohomology $H^3=\mathbb R$ is generated by the Killing cocycle, which is built from the bracket and an invariant form and is representation-independent; the anomaly coefficient uses a trace in a chosen representation and is not determined by the bracket. The distinction is recorded in <a href="../articles_maths/lie-algebra-cohomology.html">Lie Algebra Cohomology</a>, §<em>The Cohomology and the Gauge Anomaly</em>, and in <a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation</a>. The vanishing of $H^2$ says that no continuous central extension exists; it does not say that a gauge anomaly cancels. The $\mathfrak{su}(2)$ factor has no cubic Casimir, so its triangle coefficient vanishes for one representation, and the central $\mathrm U(1)$ has a cubic trace that cancels only with a vector-like content; that is a separate computation.</p>
+<h2 id="failure-loci">Failure Loci</h2>
+<p>The theorem does not apply to a centre of dimension at least two: $H^2\cong\Lambda^2\mathfrak z^{*}$ is then nonzero, the Heisenberg extension exists, and the material sector of $A=\mathbb C^n$ with coordinatewise conjugation is the explicit counterexample. The vanishing is for trivial coefficients and real scalar extensions; it says nothing about extensions by a general module, about cohomology with nontrivial coefficients, or about the higher cohomology beyond the displayed degrees. The discrete quotient is outside the Lie-algebra classification entirely; $H^2(\mathfrak u(2);\mathbb R)=0$ neither produces nor forbids the parity lock. Finally, the vanishing does not say that the anomaly coefficient vanishes, since that object is representation-dependent and not a Lie-algebra cohomology class.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>For $\mathfrak u(2)=\mathfrak u(1)\oplus\mathfrak{su}(2)$ the cohomology with trivial real coefficients is $\Lambda(\eta_1)\otimes\Lambda(\omega_3)$, with dimensions $1,1,0,1,1$ in degrees $0$ to $4$; in particular $H^2=0$.</li>
+<li>Every continuous central extension of $\mathfrak u(2)$ by $\mathbb R$ splits. The reason is the one-dimensional centre: for a reductive $\mathfrak g=\mathfrak s\oplus\mathfrak z$, $H^2\cong\Lambda^2\mathfrak z^{*}$ of dimension $d(d-1)/2$, which vanishes at $d=1$.</li>
+<li>The central direction $ie_t$ is an element of the algebra and not an extension; there is no hidden continuous abelian gauge direction.</li>
+<li>The parity lock $q\equiv2j\pmod2$ is the central character on the kernel $\{\pm(1,I)\}$ of the quotient $\mathrm U(2)=(\mathrm U(1)\times SU(2))/\mathbb Z_2$; it is a discrete group statement, not a Lie-algebra cocycle, and the quotient has the same Lie algebra as its cover.</li>
+<li>The degree-three generator $K(x,[y,z])$ is representation-independent; the anomaly coefficient $\operatorname{tr}_R(T^a\{T^b,T^c\})$ is a representation-dependent symmetric trace and not a Lie-algebra cohomology class.</li>
+<li><strong>Failure case.</strong> A centre of dimension at least two has $H^2=\Lambda^2\mathfrak z^{*}\neq0$ (the Heisenberg extension), and the vanishing does not imply cancellation of gauge anomalies.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak u(2)=\mathfrak u(1)\oplus\mathfrak{su}(2)$</td>
+<td>Material Lie algebra; real dimension $4$</td>
+</tr>
+<tr>
+<td>$\mathfrak z=i\mathbb R e_t$</td>
+<td>Centre; dimension $1$</td>
+</tr>
+<tr>
+<td>$H^\bullet(\mathfrak g;\mathbb R)$</td>
+<td>Lie-algebra cohomology with trivial coefficients</td>
+</tr>
+<tr>
+<td>$\eta_1,\omega_3$</td>
+<td>Generators of degree $1$ (from $\mathfrak u(1)$) and $3$ (from $\mathfrak{su}(2)$)</td>
+</tr>
+<tr>
+<td>$\omega_3(x,y,z)=K(x,[y,z])$</td>
+<td>Killing-form three-cocycle</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}_R(T^a\{T^b,T^c\})$</td>
+<td>Gauge-anomaly coefficient; representation-dependent trace</td>
+</tr>
+<tr>
+<td>$\mathrm U(2)=(\mathrm U(1)\times SU(2))/\{\pm(1,I)\}$</td>
+<td>Group quotient; kernel $\mathbb Z_2$</td>
+</tr>
+<tr>
+<td>$q\equiv2j\pmod2$</td>
+<td>Parity lock; character condition on the kernel, not a Lie-algebra class</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/lie-algebra-cohomology.html">Lie Algebra Cohomology</a>, for the Chevalley–Eilenberg complex, the $\mathfrak u(2)$ computation and the anomaly distinction.</li>
+<li><a href="../articles_maths/the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a>, for the radical, the derived algebra and the centre.</li>
+<li><a href="../articles_maths/the-finite-dimensional-representations-of-a-material-lie-algebra.html">The Finite-Dimensional Representations of a Material Lie Algebra</a>, for the spin and charge labels and the group quotient.</li>
+<li><a href="the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock.html">The Electroweak Pair in the Biquaternion Framework: The Quotient and the Parity Lock</a>, for the physics of the quotient.</li>
+<li><a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation</a> and <a href="brst-symmetry-in-biquaternionic-form.html">BRST Symmetry in Biquaternionic Form</a>, for the anomaly coefficient and the Jacobi identity in the BRST differential.</li>
+<li>Claude Chevalley and Samuel Eilenberg, "Cohomology theory of Lie groups and Lie algebras", <em>Transactions of the American Mathematical Society</em> 63 (1948) 85–124, for the cochain complex used here.</li>
+<li>James E. Humphreys, <em>Introduction to Lie Algebras and Representation Theory</em> (Springer, 1972), for Whitehead's lemmas and the cohomology of semisimple algebras.</li>
+<li>Jean-Pierre Serre, <em>Lie Algebras and Lie Groups</em> (Benjamin, 1965), for central extensions and the relation between the simply connected cover and its Lie algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

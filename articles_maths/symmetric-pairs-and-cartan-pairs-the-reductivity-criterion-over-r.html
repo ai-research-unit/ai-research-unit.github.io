@@ -74,7 +74,7 @@
         <h1 id="symmetric-pairs-and-cartan-pairs-the-reductivity-criterion-over-math0"><strong>Symmetric Pairs and Cartan Pairs: the Reductivity Criterion over $\mathbb{R}$</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p><strong>An involution of a Lie algebra splits it into a fixed part and an anti-fixed part with the bracket rules $[\mathfrak{k},\mathfrak{k}]\subseteq\mathfrak{k}$, $[\mathfrak{k},\mathfrak{p}]\subseteq\mathfrak{p}$ and $[\mathfrak{p},\mathfrak{p}]\subseteq\mathfrak{k}$, and the involution $\theta(X)=-X^{\mathsf T}$ of $\mathfrak{gl}_n(\mathbb{R})$ gives the pair $\mathfrak{k}=\mathfrak{so}(n)$, $\mathfrak{p}=\operatorname{Sym}_n$.</strong></p>
-<p>The article proves the three bracket rules, works the two standard examples, states the reductivity criterion, computes the Killing forms of $\mathfrak{gl}_n(\mathbb{R})$, $\mathfrak{so}(n)$ and $\mathfrak{sl}_n(\mathbb{R})$ with their inertias, and closes with the Cartan pair of the first kind. It assumes <em>The Two Halves: Symmetric and Antisymmetric</em> and <em>The Two Halves as Orthogonal Complements for the Trace Form</em> for the two halves and the trace form, and <em>The Triangular Decomposition $h\oplus n_+\oplus n_-$</em> for the bracket that fails the third rule.</p>
+<p>The article proves the three bracket rules, works the two standard examples, states the reductivity criterion, computes the Killing forms of $\mathfrak{gl}_n(\mathbb{R})$, $\mathfrak{so}(n)$ and $\mathfrak{sl}_n(\mathbb{R})$ with their inertias, and closes with the Cartan pair of the first kind. The material-sector case, where the involution is $\theta=-\sigma$ for an associative involution $\sigma$ and the fixed part is the anti-fixed space $A^{-}$, is <a href="the-material-sector-as-a-symmetric-pair.html">The Material Sector as a Symmetric Pair</a>. It assumes <em>The Two Halves: Symmetric and Antisymmetric</em> and <em>The Two Halves as Orthogonal Complements for the Trace Form</em> for the two halves and the trace form, and <em>The Triangular Decomposition $h\oplus n_+\oplus n_-$</em> for the bracket that fails the third rule.</p>
 <h2 id="the-involution-of-a-lie-algebra">The Involution of a Lie Algebra</h2>
 <p><strong>Definition.</strong> An involution of a Lie algebra $\mathfrak{g}$ is a linear map $\theta:\mathfrak{g}\to\mathfrak{g}$ with $\theta^{2}=\mathrm{id}$ and</p>
 <p>$$
@@ -99,7 +99,7 @@ $$</p>
 <p><em>Proof.</em> Apply $\theta$ to the bracket. If $X,Y\in\mathfrak{k}$ then $\theta[X,Y]=[\theta X,\theta Y]=[X,Y]$, so the bracket is fixed. If $X\in\mathfrak{k}$ and $Y\in\mathfrak{p}$ then $\theta[X,Y]=[X,-Y]=-[X,Y]$, so the bracket is anti-fixed. If $X,Y\in\mathfrak{p}$ then $\theta[X,Y]=[-X,-Y]=[X,Y]$, so the bracket is fixed.</p>
 <p><strong>The first two rules say that $\mathfrak{k}$ is a subalgebra and that $\mathfrak{p}$ is a module for it.</strong> The third is the one that distinguishes a symmetric pair from a general decomposition: the bracket of two elements of the complement returns to the subalgebra.</p>
 <p><strong>The third rule fails for the triangular decomposition.</strong> In <em>The Triangular Decomposition $h\oplus n_+\oplus n_-$</em> the pieces $n_+$ and $n_-$ satisfy $[n_+,n_-]\not\subseteq h$, with a diagonal shadow of dimension $n-1$ and a total span of dimension $1$, $6$, $13$ at $n=2,3,4$. The triangular picture is not symmetric.</p>
-<h2 id="the-example-math45">The Example $\theta(X)=-X^{\mathsf T}$</h2>
+<h2 id="the-example-math48">The Example $\theta(X)=-X^{\mathsf T}$</h2>
 <p><strong>The map is an involution of $\mathfrak{gl}_n(\mathbb{R})$.</strong> Measured on $100$ random pairs at each of $n=2,3,4$, the identity $\theta([X,Y])=[\theta X,\theta Y]$ held in $100$ cases out of $100$.</p>
 <p><strong>The two eigenspaces are the two halves of the first article.</strong></p>
 <p>$$
@@ -144,7 +144,7 @@ $$</p>
 B(X,Y)=2n\operatorname{tr}(XY)-2\operatorname{tr}(X)\operatorname{tr}(Y).
 $$</p>
 <p>Verified against $\operatorname{tr}(\operatorname{ad}X\operatorname{ad}Y)$ on the matrix-unit basis at $n=2,3$, the two expressions agree entry by entry.</p>
-<h2 id="the-killing-form-of-math132">The Killing Form of $\mathfrak{so}(n)$</h2>
+<h2 id="the-killing-form-of-math135">The Killing Form of $\mathfrak{so}(n)$</h2>
 <p><strong>Proposition.</strong> For $X,Y\in\mathfrak{so}(n)$,</p>
 <p>$$
 B(X,Y)=(n-2)\operatorname{tr}(XY).
@@ -152,7 +152,7 @@ $$</p>
 <p><strong>Measured, the form is negative definite for $n\ge3$.</strong> The eigenvalues are $-2$, each with multiplicity $3$, at $n=3$, and $-4$, each with multiplicity $6$, at $n=4$. Both agree with the formula: $(3-2)\cdot(-2)=-2$ and $(4-2)\cdot(-2)=-4$, and the multiplicity is the dimension $n(n-1)/2$.</p>
 <p><strong>Negative definiteness is compactness.</strong> A real Lie algebra whose Killing form is negative definite is the Lie algebra of a compact group, and here the group is $\mathrm{O}(n)$. Cartan's criterion then gives the semisimplicity of $\mathfrak{so}(n)$ for $n\ge3$.</p>
 <p><strong>The exception is $n=2$.</strong> $\mathfrak{so}(2)$ is one-dimensional and abelian, so its Killing form is zero and the proposition reduces to $0=0$.</p>
-<h2 id="the-killing-form-of-math151">The Killing Form of $\mathfrak{sl}_n(\mathbb{R})$</h2>
+<h2 id="the-killing-form-of-math154">The Killing Form of $\mathfrak{sl}_n(\mathbb{R})$</h2>
 <p><strong>Proposition.</strong> For $X,Y\in\mathfrak{sl}_n(\mathbb{R})$, $B(X,Y)=2n\operatorname{tr}(XY)$, and the inertia is $(n^{2}-1-n(n-1)/2,\ n(n-1)/2)$.</p>
 <p><strong>Measured, the inertias are $(2,1)$, $(5,3)$, $(9,6)$ at $n=2,3,4$.</strong> Both counts grow like $n^{2}/2$, so the form is indefinite at every order and $\mathfrak{sl}_n(\mathbb{R})$ is semisimple and not compact.</p>
 <p><strong>The negative directions are the antisymmetric part.</strong> On $\operatorname{Skew}_n$ the trace form is negative definite and the Killing form is a positive multiple of it, so the compact directions are exactly the antisymmetric ones.</p>

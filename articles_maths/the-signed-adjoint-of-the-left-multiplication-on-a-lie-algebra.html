@@ -78,7 +78,7 @@
 <p>The article assumes the signed left multiplication, its factorisation and its kernel from <em>The Signed Left Multiplication on a Lie Algebra</em>, the adjoint operation, the anti-self-adjoint multiplications and the explicit adjoint of the two-sided operator from <em>The Signed Adjoint Two-Sided Operator on a Lie Algebra</em>, the invariant Hermitian form and its positive definite case from <em>Hermitian Forms on a Lie Algebra</em>, the grading and the grade involution from <em>Graded Lie Algebras with an Involution</em>, and the centraliser from <em>Lie Algebras</em>. The form is an instrument; the geometry of the form is Part IV.</p>
 <h2 id="the-adjoint">The Adjoint</h2>
 <h3 id="the-computation">The Computation</h3>
-<p><strong>Definition.</strong> Let $H$ be a non-degenerate invariant Hermitian form on $\mathrm{G}$, preserved by the grade involution, and let $\ell^{\alpha}_a = L_a\alpha$ be the signed left multiplication. The <strong>adjoint</strong> is the operator $(\ell^{\alpha}_a)^{*}$ with $H(\ell^{\alpha}_ax,y) = H(x,(\ell^{\alpha}_a)^{*}y)$.</p>
+<p><strong>Definition.</strong> Let $H$ be a non-degenerate invariant Hermitian form on $\mathfrak{g}$, preserved by the grade involution, and let $\ell^{\alpha}_a = L_a\alpha$ be the signed left multiplication. The <strong>adjoint</strong> is the operator $(\ell^{\alpha}_a)^{*}$ with $H(\ell^{\alpha}_ax,y) = H(x,(\ell^{\alpha}_a)^{*}y)$.</p>
 <p><strong>Theorem (the explicit adjoint).</strong> The adjoint of the signed left multiplication is the signed left multiplication by the negative of the image of the parameter,</p>
 <p>$$
 \boxed{\;\bigl(\ell^{\alpha}_a\bigr)^{*} = \alpha^{*}L_a^{*} = -\alpha L_a = -L_{\alpha(a)}\alpha = \ell^{\alpha}_{-\alpha(a)} = -\ell^{\alpha}_{\alpha(a)}\;} .
@@ -87,10 +87,10 @@ $$</p>
 <h3 id="the-parity-dichotomy">The Parity Dichotomy</h3>
 <p><strong>Theorem (self-adjoint and anti-self-adjoint).</strong> The signed left multiplication is self-adjoint exactly for the odd parameters and anti-self-adjoint exactly for the even parameters:</p>
 <p>$$
-\boxed{\;\bigl(\ell^{\alpha}_a\bigr)^{*} = \ell^{\alpha}_a \iff \alpha(a) = -a \iff a\in\mathrm{G}^{-}\;} ,
+\boxed{\;\bigl(\ell^{\alpha}_a\bigr)^{*} = \ell^{\alpha}_a \iff \alpha(a) = -a \iff a\in\mathfrak{g}^{-}\;} ,
 $$
 $$
-\bigl(\ell^{\alpha}_a\bigr)^{*} = -\ell^{\alpha}_a \iff \alpha(a) = a \iff a\in\mathrm{G}^{+} .
+\bigl(\ell^{\alpha}_a\bigr)^{*} = -\ell^{\alpha}_a \iff \alpha(a) = a \iff a\in\mathfrak{g}^{+} .
 $$</p>
 <p><em>Proof.</em> The adjoint is $\ell^{\alpha}_{-\alpha(a)}$; it equals $\ell^{\alpha}_a$ exactly when $-\alpha(a) = a$, and it equals $-\ell^{\alpha}_a = \ell^{\alpha}_{-a}$ exactly when $-\alpha(a) = -a$; the two conditions are the definitions of the odd and the even parts.</p>
 <p><strong>Corollary.</strong> The ordinary left multiplication is anti-self-adjoint, $L_a^{*} = -L_a$, and it is the case of the even parameter with the trivial grading; the signed left multiplication by an odd parameter is the self-adjoint modification of the ordinary one, and the modification consists of the single change of sign on the odd part of the argument.</p>
@@ -130,11 +130,11 @@ $$</p>
 <p><em>Proof.</em> The existence of the adjoint is the non-degeneracy, and the unitarity uses $\alpha^{*} = \alpha$; the defect is computed from $\alpha^{*}\alpha$.</p>
 <h2 id="examples">Examples</h2>
 <h3 id="the-compact-algebra">The Compact Algebra</h3>
-<p>Let $\mathrm{G} = \mathrm{so}(3)$ with the positive definite invariant form $H(X,Y) = -\frac12\operatorname{tr}(XY)$; the grade involution is the identity, and every left multiplication is anti-self-adjoint and unitary only on a complex structure, which the compact algebra of odd dimension does not contain. The example shows the even case in its pure form.</p>
+<p>Let $\mathfrak{g} = \mathrm{so}(3)$ with the positive definite invariant form $H(X,Y) = -\frac12\operatorname{tr}(XY)$; the grade involution is the identity, and every left multiplication is anti-self-adjoint and unitary only on a complex structure, which the compact algebra of odd dimension does not contain. The example shows the even case in its pure form.</p>
 <h3 id="the-rank-one-algebra">The Rank-One Algebra</h3>
-<p>Let $\mathrm{G} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution as the grading and the invariant form of signature $(2,1)$. For an odd element $a$ the signed left multiplication $\ell^{\alpha}_a$ is self-adjoint, its kernel is the centraliser of $\alpha(a)$, and the defect form vanishes; for an even element it is anti-self-adjoint, which is the compact direction of the Cartan decomposition.</p>
+<p>Let $\mathfrak{g} = \mathrm{sl}_2(\mathbb{R})$ with the Cartan involution as the grading and the invariant form of signature $(2,1)$. For an odd element $a$ the signed left multiplication $\ell^{\alpha}_a$ is self-adjoint, its kernel is the centraliser of $\alpha(a)$, and the defect form vanishes; for an even element it is anti-self-adjoint, which is the compact direction of the Cartan decomposition.</p>
 <h3 id="the-heisenberg-algebra">The Heisenberg Algebra</h3>
-<p>Let $\mathrm{G}$ be the Heisenberg algebra with the grading with $Z$ even and $X,Y$ odd, and with the degenerate invariant form vanishing on the radical. The adjoint of the signed left multiplication is not defined on the whole algebra, the parity dichotomy holds on the quotient by the radical, and the central element acts by the zero operator, so the self-adjointness on the radical is vacuous.</p>
+<p>Let $\mathfrak{g}$ be the Heisenberg algebra with the grading with $Z$ even and $X,Y$ odd, and with the degenerate invariant form vanishing on the radical. The adjoint of the signed left multiplication is not defined on the whole algebra, the parity dichotomy holds on the quotient by the radical, and the central element acts by the zero operator, so the self-adjointness on the radical is vacuous.</p>
 <h2 id="summary">Summary</h2>
 <p>The adjoint of the signed left multiplication $\ell^{\alpha}_a = \operatorname{ad}_a\alpha$ with respect to a non-degenerate invariant Hermitian form preserved by the involution is</p>
 <p>$$
@@ -167,11 +167,11 @@ $$</p>
 <td>the adjoint as a signed left multiplication</td>
 </tr>
 <tr>
-<td>$(\ell^{\alpha}_a)^{*} = \ell^{\alpha}_a \iff a\in\mathrm{G}^{-}$</td>
+<td>$(\ell^{\alpha}_a)^{*} = \ell^{\alpha}_a \iff a\in\mathfrak{g}^{-}$</td>
 <td>self-adjointness for the odd parameters</td>
 </tr>
 <tr>
-<td>$(\ell^{\alpha}_a)^{*} = -\ell^{\alpha}_a \iff a\in\mathrm{G}^{+}$</td>
+<td>$(\ell^{\alpha}_a)^{*} = -\ell^{\alpha}_a \iff a\in\mathfrak{g}^{+}$</td>
 <td>anti-self-adjointness for the even parameters</td>
 </tr>
 <tr>

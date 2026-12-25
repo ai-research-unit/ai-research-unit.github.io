@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Material Sector of a $\mathrm{C}^{*}$-Algebra: The Banach Lie Algebra and the Infinite-Dimensional Boundary (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For a -algebra the anti-Hermitian part is a real Banach Lie algebra under the commutator and the -norm, with; its exponential is the unitary group…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-material-sector-of-a-math0-algebra-the-banach-lie-algebra-and-the-infinite-dimensional-boundary-simplified"><strong>The Material Sector of a $\mathrm{C}^{*}$-Algebra: The Banach Lie Algebra and the Infinite-Dimensional Boundary (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> For a $\mathrm{C}^{*}$-algebra $A$ the anti-Hermitian part $A^{-}=\{x\in A:x^{*}=-x\}$ is a real Banach Lie algebra under the commutator and the $\mathrm{C}^{*}$-norm, with $\|[x,y]\|\le2\|x\|\,\|y\|$; its exponential is the unitary group $U(A)$ and $A^{-}=T_1U(A)$. The bracket, the closed Lie ideals, the bounded inner derivations, the exponential and the Cayley chart survive; the Killing form, the trace form, Cartan's criteria, the Levi decomposition, the root theory, the finite-dimensional representation classification and the surjectivity of the exponential do not.</p>
+<p><strong>Symbols:</strong> $A$ is a unital $\mathrm{C}^{*}$-algebra with involution ${}^{*}$; $A^{+}=\{x:x^{*}=x\}$, $A^{-}=\{x:x^{*}=-x\}$, $A=A^{+}\oplus A^{-}$; a derivation of $A^{-}$ is a bounded linear $D$ with $D([x,y])=[Dx,y]+[x,Dy]$; inner derivations are $\operatorname{ad}_x$, $x\in A^{-}$. The finite-dimensional case is $A=M_2(\mathbb C)$, $A^{-}=\mathfrak u(2)=\mathbb{B}_{\Phi}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-banach-lie-algebra">1. The Banach Lie algebra</h3>
+<p>$A^{-}$ is the kernel of $x\mapsto x^{*}+x$, a closed real subspace of the Banach space $A$, hence complete. It is closed under the commutator because $\sigma([x,y])=-[\sigma x,\sigma y]=-[x,y]$ for $x,y$ anti-fixed, and Jacobi is inherited from associativity. The norm estimate is the triangle inequality, and every inner derivation $\operatorname{ad}_x:y\mapsto[x,y]$ is bounded with $\|\operatorname{ad}_x\|\le2\|x\|$.</p>
+<p>A closed two-sided associative ideal $\mathfrak i$ cuts out a closed Lie ideal $\mathfrak i\cap A^{-}$, but the converse fails: the centre $i\mathbb R I$ of $\mathfrak u(n)$ is a Lie ideal and not an associative ideal, and for a commutative $\mathrm{C}^{*}$-algebra the bracket is zero so every closed real subspace is a Lie ideal. In finite dimension $\operatorname{Der}(\mathfrak g^{-})=\operatorname{ad}(\mathfrak s)\oplus\operatorname{End}(\mathfrak z)$ and $\operatorname{Inn}(\mathfrak g^{-})=\operatorname{ad}(\mathfrak s)$, so $\mathfrak u(2)$ has a one-dimensional space of outer derivations (scaling of the central generator) and every derivation of $\mathfrak{su}(2)$ is inner. The bounded associative derivations of a von Neumann algebra are inner (Sakai), but the Lie derivations of $A^{-}$ are a separate space and a Lie derivation of $A^{-}$ need not extend to an associative derivation of $A$.</p>
+<h3 id="2-the-exponential-and-the-cayley-chart">2. The exponential and the Cayley chart</h3>
+<p>$\exp:A^{-}\to U(A)$ is the Lie exponential of the Banach Lie algebra, a local diffeomorphism at $0$, with values in $U(A)$ because $\exp(x)^{*}=\exp(x^{*})=\exp(-x)=\exp(x)^{-1}$; $U(A)$ is a real Banach Lie group with Lie algebra $A^{-}$. For $1+x$ invertible,
+$$
+\operatorname{Cay}(x)=(1-x)(1+x)^{-1}=(1+x)^{-1}(1-x)
+$$
+lies in $U(A)$ and is a homeomorphism from $\{x:1+x\ \text{invertible}\}$ onto $\{u\in U(A):1+u\ \text{invertible}\}$; the two expressions agree because the factors are polynomials in $x$.</p>
+<p>The exponential is not surjective in infinite dimension: for $A=C(S^{1})$ the unitary group is the continuous maps $S^{1}\to U(1)$, an exponential $\exp(if)$ has a continuous argument and winding number zero, while $z\mapsto z$ has winding number one and is not an exponential. In finite dimension $\exp:\mathfrak u(n)\to U(n)$ is surjective by the spectral theorem; the failure is tied to the topology of the unitary group.</p>
+<h3 id="3-what-survives-and-what-fails">3. What survives and what fails</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>finite-dimensional structure</th>
+<th>survives in the Banach case?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>commutator bracket, Jacobi, alternation</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>closed Lie ideals, derived algebra, nilpotency and solvability</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>bounded inner derivations $\operatorname{ad}_x$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>exponential and Cayley chart, local diffeomorphism</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$A^{-}=T_1U(A)$ and the unitary group</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Killing form and trace form</td>
+<td>no: no finite operator trace in general</td>
+</tr>
+<tr>
+<td>Cartan's criteria, Killing radical, Levi decomposition</td>
+<td>no: finite-dimensional theorems</td>
+</tr>
+<tr>
+<td>root theory and Cartan subalgebras</td>
+<td>no: finite-dimensional algebraic theory</td>
+</tr>
+<tr>
+<td>finite-dimensional representation classification</td>
+<td>no: the algebra is infinite-dimensional</td>
+</tr>
+<tr>
+<td>surjectivity of the exponential</td>
+<td>no: fails for $C(S^{1})$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Killing form does not pass: $K(x,y)=\operatorname{tr}(\operatorname{ad}_x\operatorname{ad}_y)$ uses a trace of an operator on an infinite-dimensional space, and for $A=B(H)$ the operator trace is not finite on all of $B(H)$. An invariant bilinear form needs a trace functional or a state; a $\mathrm{C}^{*}$-algebra has states but no canonical finite trace. The radical and nilradical still make sense, but $\operatorname{rad}\mathfrak g=\ker K$, Cartan's criterion, the Levi decomposition and the Wedderburn reduction are finite-dimensional theorems without a general Banach substitute: the Banach Lie algebra can be simple, have closed Lie ideals not coming from associative ideals, and have non-inner derivations.</p>
+<h3 id="4-the-physical-reading">4. The physical reading</h3>
+<p>In the finite-dimensional framework the field is valued in $\mathbb{B}_{\Phi}$ and the symmetry algebra is $\mathfrak u(2)$; in the infinite-dimensional framework the carrier is a $\mathrm{C}^{*}$-algebra of observables and the symmetry algebra is $A^{-}$ with the $\mathrm{C}^{*}$-norm, the uniform bound on the field operator. The derivation $\operatorname{ad}_x$ is the derivative at $t=0$ of the inner automorphism $a\mapsto e^{tx}ae^{-tx}$; in the biquaternion case the same conjugation by a unit-norm rotor is the Lorentz action and $\operatorname{ad}_{i\vec e_k}$ is the rotation generator of the adjoint action. The Cayley transform is the chart that avoids the failure points of the exponential, so the unitary symmetry group remains a Banach Lie group with tangent algebra $A^{-}$. The exact stopping point of the finite-dimensional bookkeeping is the Casimir: the bracket survives, but the quadratic Casimir needs an invariant form or a trace functional and a $\mathrm{C}^{*}$-algebra supplies neither canonically.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>For a $\mathrm{C}^{*}$-algebra $A$ the anti-Hermitian part $A^{-}$ is a real Banach Lie algebra with the commutator and the $\mathrm{C}^{*}$-norm, $\|[x,y]\|\le2\|x\|\,\|y\|$, and its exponential is the unitary group $U(A)$ with $A^{-}=T_1U(A)$.</li>
+<li>Closed associative ideals cut out closed Lie ideals but not conversely, and the centre of $\mathfrak u(n)$ is a Lie ideal that is not an associative ideal.</li>
+<li>Inner derivations are bounded with $\|\operatorname{ad}_x\|\le2\|x\|$; in finite dimension $\operatorname{Der}(\mathfrak g^{-})=\operatorname{ad}(\mathfrak s)\oplus\operatorname{End}(\mathfrak z)$, and for a von Neumann algebra bounded associative derivations are inner by Sakai's theorem.</li>
+<li>The exponential is a local diffeomorphism and the Cayley transform a chart, but the exponential is not surjective for $C(S^{1})$, where the winding number is the obstruction.</li>
+<li>The Killing form, trace form, Cartan criteria, Levi decomposition, root theory and finite-dimensional representation classification do not pass, while the bracket, ideals, inner derivations, exponential and local group structure do.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The material sector of a $\mathrm{C}^{*}$-algebra is a real Banach Lie algebra whose bracket, ideals, inner derivations and local exponential structure survive every dimension, while the Killing form, Cartan criteria, root theory and surjectivity of the exponential belong to the finite-dimensional theory.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full introductions and companion lists, the detailed proofs of the associativity and Jacobi steps, the discussion of outer derivations for a general $\mathrm{C}^{*}$-algebra, the GNS and modular-flow paragraphs, the failure-loci section, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: all norm estimates and the derivation bound; the closed-ideal statement and its converse failure; the outer-derivation computation for reductive algebras; the Sakai and Lie-derivation caveat; the exponential, Cayley formula and winding-number failure; the full survives/fails table; the unavailability of the Killing and trace forms; and the physical carrier and inner-automorphism reading.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

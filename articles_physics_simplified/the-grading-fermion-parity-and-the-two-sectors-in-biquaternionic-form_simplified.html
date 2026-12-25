@@ -104,16 +104,16 @@ $$</p>
 <h3 id="5-the-odd-slot-is-a-coset-not-a-second-algebra">5. The odd slot is a coset, not a second algebra</h3>
 <p>$\mathrm{Cl}^{1}\mathrm{Cl}^{1}\subseteq\mathbb{B}$, so the odd slot is not a subalgebra but a single coset of the even slot: fixing an odd unit $u$, every odd element is $us$ with $s$ even, and the odd slot is the copy $u\mathbb{B}$. It is a module over the algebra with the scalar-valued Hermitian form $\langle s,t\rangle=\mathrm{Sc}(s^{*}t)$, for which</p>
 <p>$$
-\langle su,tu\rangle=-q(u)\,\langle s,t\rangle,\qquad \langle s,tu\rangle=0
+\langle su,tu\rangle=\langle s,t\rangle,\qquad \langle s,tu\rangle=0
 $$</p>
-<p>with $q$ the ambient quadratic form — the form on the fermionic sector is the algebra's form up to the scalar $-q(u)$, and the two slots are orthogonal, as the dagger's parity preservation requires. One warning: the elementwise identity $(su)^{*}(tu)=-q(u)s^{*}t$ is false in general, because a generator need not commute with an even element and the contraction terms spoil it — the odd slot carries a Hermitian form, not a copy of the algebra's product. And the two slots are not two independent subalgebras: two independent copies would have no rule for the product of two odd elements, and the rule odd·odd = even is exactly what would be lost, with the reflection and the parity along with it.</p>
-<h3 id="6-the-reflection-and-the-two-signs-that-must-not-be-conflated">6. The reflection, and the two signs that must not be conflated</h3>
-<p>On the odd slot the dagger is minus the generator, $a^{*}=-a$ for a real vector $a$, which is where the odd slot parts company with the reversion: the corpus's $\mathrm{rev}={}^{*}\circ\sigma$ holds on the even slot and picks up the grade sign on the odd one, $\alpha\circ\mathrm{rev}={}^{*}\circ\sigma$. Hence, for a real vector $a$ and the reflection $\rho_{a}(v)=v-2b(a,v)a/q(a)$ (with $b$ the polar form of $q$),</p>
+<p>— the form on the fermionic sector is the algebra's form, with no scalar factor, verified exactly for all four generators, and the two slots are orthogonal, as the dagger's parity preservation requires. One warning: the elementwise identity $(su)^{*}(tu)=s^{*}t$ is false in general — $(su)^{*}(tu)=u^{*}s^{*}tu$, and a generator need not commute with an even element — the odd slot carries a Hermitian form, not a copy of the algebra's product. And the two slots are not two independent subalgebras: two independent copies would have no rule for the product of two odd elements, and the rule odd·odd = even is exactly what would be lost, with the reflection and the parity along with it.</p>
+<h3 id="6-the-reflection-and-the-sign-of-the-star-on-the-frame">6. The reflection, and the sign of the star on the frame</h3>
+<p>On the odd slot the dagger of a real vector is $v_{0}^{*}=+v_{0}$ and $v_{\imath}^{*}=-v_{\imath}$ — the extension of the algebra's star, not minus every generator — which is where the odd slot parts company with the reversion: the corpus's $\mathrm{rev}={}^{*}\circ\sigma$ holds on the even slot and picks up the grade sign on the odd one, $\alpha\circ\mathrm{rev}={}^{*}\circ\sigma$. Hence, for a generator $a$ of the frame and the reflection $\rho_{a}(v)=v-2b(a,v)a/q(a)$ (with $b$ the polar form of $q$),</p>
 <p>$$
-\mathrm{Sd}_{a}(v)=q(a)\,\rho_{a}(v),
+\mathrm{Sd}_{a}(v)=-\rho_{a}(v),
 $$</p>
-<p>the computation being $a\,v\,(-a)=-2b(a,v)a+a^{2}v$ with $a^{2}=q(a)$: on the timelike generator $q=+1$ and the two-sided operator <em>is</em> the reflection, on each spatial generator $q=-1$ and it is <em>minus</em> the reflection. The sign is the mark of the vector, $q(a)=\pm1$, sitting in front of the reflection and not a parity factor of the operator; and on the algebra's own Euclidean structure (the three Hermitian units $i\vec e_{\imath}$, each squaring to $+e_{t}$) the same formula gives minus the reflection — the two signs, the parity sign $\varepsilon_{x}$ of the parameter and the sign $q(a)$ of the vector, are the two a reader must not conflate, and this is where they part.</p>
-<h3 id="7-five-math96s-and-what-the-grading-does-not-supply">7. Five $\mathbb{Z}/2$'s, and what the grading does not supply</h3>
+<p>the computation being $a\,v\,a^{*}$: on the timelike generator $a^{*}=+a$ it is $a\,v\,a=2b(a,v)a-q(a)v=-\rho_{a}(v)$ with $q(a)=+1$, and on a spatial generator $a^{*}=-a$ it is $-a\,v\,a=-\rho_{a}(v)$ with $q(a)=-1$; the sign is the same, minus, on every generator. It is the sign of the star on the vector ($+$ on $v_{0}$, $-$ on $v_{\imath}$) and not a parity factor of the operator; and on the algebra's own Euclidean structure (the three Hermitian units $i\vec e_{\imath}$, each squaring to $+e_{t}$) the same formula gives minus the reflection. The parity sign $\varepsilon_{x}$ of the parameter and the sign of the star on the frame vector are two signs a reader must not conflate.</p>
+<h3 id="7-five-math100s-and-what-the-grading-does-not-supply">7. Five $\mathbb{Z}/2$'s, and what the grading does not supply</h3>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -155,7 +155,7 @@ $$</p>
 <ul>
 <li>It does not claim the sector splitting is a grading, nor that the parity multiplies a two-sided operator.</li>
 <li>It does not claim the dagger is the inverse: the two coincide only where $\sigma(x)=\sigma(\langle x\rangle_{\natural})x$, in particular on the unit real quaternions.</li>
-<li>It does not claim the elementwise identity $(su)^{*}(tu)=-q(u)s^{*}t$, which is false in general.</li>
+<li>It does not claim the elementwise identity $(su)^{*}(tu)=s^{*}t$, which is false in general.</li>
 <li>It does not claim the odd slot is a second algebra: it is a single coset $u\mathbb{B}$ with a Hermitian form.</li>
 <li>It does not claim the framework can see a parity difference on the even sector; and it does not claim the many-mode parity is an algebra element.</li>
 </ul>
@@ -165,7 +165,7 @@ $$</p>
 <li>The operator is the unsigned Hermitian pair, and the parity is a scalar sign on the parameter, invisible on the algebra and composing without correction.</li>
 <li>The parity sign is a genuine conjugation by the pseudoscalar, which anticommutes with each generator and squares to minus the identity.</li>
 <li>The two Hermitian sectors are the dagger's eigen-loci and not a grading, while the odd slot is a coset with a scalar Hermitian form and no product of its own.</li>
-<li>On vectors the two-sided operator is the reflection times $q(a)$, and the several $\mathbb{Z}/2$'s of the framework — parity, chirality, sectors, frame, number — must be kept apart.</li>
+<li>On the frame the two-sided operator is minus the reflection on every generator, the sign being that of the star on the vector, and the several $\mathbb{Z}/2$'s of the framework — parity, chirality, sectors, frame, number — must be kept apart.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
 <p>Fermion parity is the $\mathbb{Z}/2$-grading of the ambient Clifford algebra, realized on the biquaternion algebra as a scalar sign on the parameter — hence a conjugation by the pseudoscalar that is invisible on the even slot where all the physics computes.</p>
@@ -173,7 +173,7 @@ $$</p>
 <ul>
 <li>The introduction's map of the companion articles, the proof texts of the parity-preservation and conjugation propositions, the worked cases (the dagger on the basis, the two slices of the algebra, the norm factor on a boost, two fermionic steps composing to a bosonic one), the summary, the summary of notation, and the further reading.</li>
 </ul>
-<p>Kept: the parity table and the $\mathbb{B}=\mathrm{Cl}_{0}$ identification; the two-sided operator with the scalar sign, its composition, the generator display and the $i$ counting; the dagger's parity preservation, the counterexample $(i\vec e_{x})(i\vec e_{y})$, the $x^{*}$ formula with its corollary, and the norm scaling with the $*$-unitary slice; the pseudoscalar conjugation with its proof arithmetic and the dictionary $i\mapsto-\Omega$; the odd slot as coset with the form $\langle su,tu\rangle=-q(u)\langle s,t\rangle$ and the false elementwise identity; the vector identity with the two signs; the five-structure table; and the many-mode parity with $\Gamma(-I)$ and the one-mode element.</p>
+<p>Kept: the parity table and the $\mathbb{B}=\mathrm{Cl}_{0}$ identification; the two-sided operator with the scalar sign, its composition, the generator display and the $i$ counting; the dagger's parity preservation, the counterexample $(i\vec e_{x})(i\vec e_{y})$, the $x^{*}$ formula with its corollary, and the norm scaling with the $*$-unitary slice; the pseudoscalar conjugation with its proof arithmetic and the dictionary $i\mapsto-\Omega$; the odd slot as coset with the form $\langle su,tu\rangle=\langle s,t\rangle$ and the false elementwise identity; the vector identity $\mathrm{Sd}_{a}(v)=-\rho_{a}(v)$ with the sign of the star on the frame; the five-structure table; and the many-mode parity with $\Gamma(-I)$ and the one-mode element.</p>
       </div>
     </main>
   </div>

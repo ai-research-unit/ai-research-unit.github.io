@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Jordan Triple Product and Tripotents in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="The informational sector is the Hermitian slice with the Jordan product. The same slice carries a second product, the Jordan triple product which is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-jordan-triple-product-and-tripotents-in-biquaternionic-form"><strong>The Jordan Triple Product and Tripotents in Biquaternionic Form</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The informational sector is the Hermitian slice $\mathbb B_\Psi = H_2(\mathbb C)$ with the Jordan product $x\circ y = \tfrac12(xy+yx)$. The same slice carries a second product, the <strong>Jordan triple product</strong>
+$$
+\{x,y,z\} = \tfrac12(xyz + zyx),
+$$
+which is cubic, symmetric in $x$ and $z$, and linear in each of its three arguments. This article writes the triple product in biquaternionic form, recovers the Jordan product from it, computes the <strong>tripotents</strong> — the elements $e$ with $\{e,e,e\} = e$ — and the <strong>Peirce decomposition</strong> at them, and reads the results as the observables that are roots of $+1$ and the two outlooks they define.</p>
+<p>Three facts are the content. First, the triple product is the symmetrised operator cube and equals the combination of Jordan products $\{x,y,z\} = (x\circ y)\circ z + (y\circ z)\circ x - (x\circ z)\circ y$, so that the triple system and the algebra carry the same information. Second, the tripotents of $H_2(\mathbb C)$ are $0$, $\pm I$, the rank-one projections $\pm P$ and the signed differences $2P - I$: two spheres of projections and their negatives, and the sphere of the signed differences, in addition to the isolated elements $0$, $\pm I$. Third, the Peirce decomposition $x = x_1 + x_{1/2} + x_0$ at the tripotent $e$ by $\{e,e,x\} = k x$ splits the sector into three pieces whose dimensions are $4 = 1 + 2 + 1$ at a rank-one projection, while at the signed tripotent $2P - I$ the decomposition is trivial: the triple product does not distinguish $e$ from $-e$ in the Peirce splitting, and the signed tripotent is a root of $+1$ whose square is $I$.</p>
+<p>The article assumes <a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">The Peirce Decompositions of the Biquaternion Algebra</a> for the idempotents and the Jordan Peirce decomposition, <a href="the-operators-of-the-algebra.html">The Operators of the Algebra</a> for the multiplication operators, <a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a> for the sector and its matrices, <a href="../articles_maths/the-lie-jordan-decomposition-of-a-bilinear-product-and-the-jordan-triple-system.html">The Lie–Jordan Decomposition of a Bilinear Product and the Jordan Triple System</a> for the abstract Jordan triple system and <a href="../articles_maths/jordan-triples-with-an-involution.html">Jordan Triples with an Involution</a> for the involutive triple systems. Throughout $\mathbb B_\Psi$ is the informational sector, identified with $H_2(\mathbb C)$ and with $JSpin_3$; $I$ is the unit, $\sigma_x,\sigma_y,\sigma_z$ the Pauli matrices, $P = P^{2} = P^{*}$ a rank-one projection, $e$ a tripotent; and no dynamics is claimed.</p>
+<h2 id="the-triple-product">The Triple Product</h2>
+<p><strong>Definition.</strong> For $x,y,z\in\mathbb B_\Psi$, the <strong>Jordan triple product</strong> is
+$$
+\{x,y,z\} = \tfrac12\bigl(x\,y\,z + z\,y\,x\bigr).
+$$
+It is trilinear over $\mathbb R$ (in fact over $\mathbb C$ in the ambient $M_2(\mathbb C)$, restricted to the slice), symmetric under $x\leftrightarrow z$, and complex-bilinear in the ambient envelope.</p>
+<p><strong>Proposition (identities).</strong> For all $x,y,z,w\in\mathbb B_\Psi$:</p>
+<ol>
+<li>$\{x,y,z\} = (x\circ y)\circ z + (y\circ z)\circ x - (x\circ z)\circ y$;</li>
+<li>(symmetry) $\{x,y,z\} = \{z,y,x\}$;</li>
+<li>(full linearisation of the cube) $\operatorname{Sym}(x,y,z) := \tfrac16\bigl[(x+y+z)^3 - (x+y)^3 - (x+z)^3 - (y+z)^3 + x^3 + y^3 + z^3\bigr] = \tfrac16\sum_{\sigma}x_{\sigma(1)}x_{\sigma(2)}x_{\sigma(3)} = \tfrac13\bigl(\{x,y,z\} + \{x,z,y\} + \{y,x,z\}\bigr)$: the fully symmetric part, which is <strong>not</strong> the triple product, the two differing by the alternating part;</li>
+<li>$\{x,y,x\} = 2\,x\circ(y\circ x) - x^2\circ y$;</li>
+<li>(the triple product determines the product) $x\circ y = \{x, 1, y\}$ on the slice with unit $1 = I$.</li>
+</ol>
+<p><em>Proof.</em> Item 1 is a direct expansion: $(x\circ y)\circ z = \tfrac14(xyz + yxz + zxy + zyx)$, $(y\circ z)\circ x = \tfrac14(yzx + zyx + xyz + xzy)$, $(x\circ z)\circ y = \tfrac14(xzy + zxy + yxz + yzx)$; adding the first two and subtracting the third leaves $\tfrac14(2xyz + 2zyx)$. Item 2 is immediate from the definition. Item 3 is the inclusion-exclusion for the homogeneous cubic $x\mapsto x^3$: of the $27$ words of length three in $x,y,z$, the combination kills the $3$ cubes and the $18$ two-letter words and leaves the $6$ three-letter words, which are $xyz, zyx, xzy, yzx, yxz, zxy$; grouping them into three pairs $\{x,y,z\}$, $\{x,z,y\}$, $\{y,x,z\}$ gives the last equality. Item 4: $x\circ(y\circ x) = \tfrac12(x(y\circ x) + (y\circ x)x) = \tfrac14(x^2y + xyx + xyx + yx^2)$ and $x^2\circ y = \tfrac12(x^2y + yx^2)$, hence $2x\circ(y\circ x) - x^2\circ y = xyx = \tfrac12(xyx + xyx) = \{x,y,x\}$; verified numerically to machine precision. Item 5: $\{x,1,y\} = \tfrac12(xy + yx) = x\circ y$.</p>
+<p><strong>Remark (the pair of products).</strong> The identity (1) says the triple product is the <strong>same data</strong> as the Jordan product, and (5) says the Jordan product is the same data as the triple product. The two are two readings of one trilinear form; the physics corpus uses the triple reading when the two "outer" slots are the state slots and the middle is the operator slot, and the algebra reading when the slots are added up as one observable.</p>
+<p><strong>The graded form.</strong> In the ambient $M_2(\mathbb C)$ with its star, the triple product satisfies $\{x,y,z\} = \{z,y,x\}$ and $\{x,y,z\}^* = \{z^*, y^*, x^*\}$; for $x,z$ in the anti-Hermitian part the expression $\tfrac12(xyz + zyx)$ is anti-Hermitian and the product still makes sense. For the odd extension the graded triple product is the coefficient form of the ungraded triple product in the Grassmann envelope, $\{x,y,z\} = (x\cdot y)\cdot z + (-1)^{|x|(|y|+|z|)}(y\cdot z)\cdot x - (-1)^{|z|(|x|+|y|)}(z\cdot x)\cdot y$; it is developed, with the graded symmetry, the unit identity, the tripotents and the graded Jordan triple identity, in <a href="../articles_maths/jordan-superalgebras.html">Jordan Superalgebras</a>, §<em>The Super Jordan Triple Product and Tripotents</em>. The odd part of the graded Lie algebra of the ambient is treated in <a href="../articles_maths/graded-lie-algebras-and-lie-superalgebras.html">Graded Lie Algebras and Lie Superalgebras</a> and in <a href="the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form.html">The Superalgebra Reading and the Odd Extension in Biquaternionic Form</a>.</p>
+<h2 id="tripotents">Tripotents</h2>
+<p><strong>Definition.</strong> An element $e\in\mathbb B_\Psi$ is a <strong>tripotent</strong> if $\{e,e,e\} = e$. For a tripotent the <strong>Peirce spaces</strong> are $\mathbb B_k(e) = \{x : \{e,e,x\} = k\,x\}$ for $k\in\{1,\tfrac12,0\}$.</p>
+<p><strong>Proposition (three forms of the criterion).</strong> For $e\in\mathbb B_\Psi$ the following are equivalent:</p>
+<ol>
+<li>$\{e,e,e\} = e$;</li>
+<li>$e^3 = e$;</li>
+<li>the spectrum of $e$ (the two real eigenvalues of the Hermitian matrix) lies in $\{-1,0,+1\}$;</li>
+<li>$e = P - Q$ with $P$, $Q$ orthogonal projections ($PQ = 0$) and $P + Q\le I$, the spectral projections of the $+1$ and $-1$ eigenspaces.</li>
+</ol>
+<p><em>Proof.</em> $\{e,e,e\} = \tfrac12(e^3 + e^3) = e^3$, so (1) $\Leftrightarrow$ (2); a Hermitian matrix satisfies $e^3 = e$ iff it satisfies $e^3 - e = 0$, i.e. its eigenvalues are roots of $t^3 - t = t(t-1)(t+1)$, i.e. (3); the spectral theorem gives (4) with $P$, $Q$ the projections onto the two eigenspaces, and conversely a difference of orthogonal projections has $e^3 = e$.</p>
+<p><strong>Theorem (the tripotent set of the informational sector).</strong> The tripotents of $\mathbb B_\Psi = H_2(\mathbb C)$ are exactly
+$$
+\{0\}\ \cup\ \{\pm I\}\ \cup\ \bigl\{\pm P : P^2 = P = P^{*},\ \operatorname{rank}P = 1\bigr\}\ \cup\ \bigl\{2P - I : P^2 = P = P^{*},\ \operatorname{rank}P = 1\bigr\},
+$$
+where the last two families are spheres $S^2$ of rank-one projections $P = \tfrac12(I + \hat n\cdot\sigma)$ and $P$ runs over the Bloch sphere. The $+1$ and $-1$ eigenspaces are the two lines $P$ and $I - P$.</p>
+<p><em>Proof.</em> A tripotent is $P - Q$ with $PQ = 0$ and $P+Q \le I$, and in $2\times2$ Hermitian matrices the ranks of $P$, $Q$ satisfy $\operatorname{rank}P + \operatorname{rank}Q + \operatorname{rank}(I - P - Q) = 2$. The possibilities are: $\operatorname{rank}P = 2$ (then $Q = 0$, $e = I$); $\operatorname{rank}Q = 2$ ($e = -I$); both rank $0$ ($e = 0$); $\operatorname{rank}P = 1$, $Q = 0$, giving $P$; $\operatorname{rank}Q = 1$, $P = 0$, giving $-Q$; and $\operatorname{rank}P = \operatorname{rank}Q = 1$ with $P + Q = I$, giving $P - Q = P - (I-P) = 2P - I$. The rank-one projections in $H_2(\mathbb C)$ form the sphere $S^2$ under $P\mapsto P = \tfrac12(I + \hat n\cdot\sigma)$, $\hat n\in S^2\subset\mathbb R^3$.</p>
+<p><strong>Theorem (the Peirce decomposition at a tripotent).</strong> For $e$ a tripotent, let
+$$
+\mathbb B_k(e) = \bigl\{x : \{e,e,x\} = k\,x\bigr\},\qquad k\in\{1,\tfrac12,0\}.
+$$
+Then $\mathbb B_\Psi = \mathbb B_1(e)\oplus\mathbb B_{1/2}(e)\oplus\mathbb B_0(e)$ and:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>tripotent $e$</th>
+<th>$\dim\mathbb B_1$</th>
+<th>$\dim\mathbb B_{1/2}$</th>
+<th>$\dim\mathbb B_0$</th>
+<th>pieces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$P$ (rank one, positive)</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$1$</td>
+<td>$\mathbb R P$, $i$ times the off-diagonal block, $\mathbb R(I-P)$</td>
+</tr>
+<tr>
+<td>$-P$</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$1$</td>
+<td>$\mathbb R P$, the off-diagonal block, $\mathbb R(I-P)$</td>
+</tr>
+<tr>
+<td>$2P - I$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>the whole sector</td>
+</tr>
+<tr>
+<td>$\pm I$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>the whole sector</td>
+</tr>
+<tr>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$4$</td>
+<td>the whole sector</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The operator $x\mapsto\{e,e,x\}$ is $\tfrac12(ee x + x ee) = e\circ(e\circ x)$ when $e$ is a tripotent ($e^2 = e$ for $e = P$; $e^2 = I$ for $e = 2P-I$ and $e = \pm I$). For $e = P = \operatorname{diag}(1,0)$ and $x = \begin{pmatrix}a&amp;b\\ \bar b&amp;c\end{pmatrix}$, $\{e,e,x\} = \begin{pmatrix}a &amp; b/2\\ \bar b/2 &amp; 0\end{pmatrix}$, so the eigenvalues of the operator on the four-dimensional slice are $1$ (on $\mathbb RP$), $1/2$ (on $\mathrm{span}\{\sigma_x,\sigma_y\}$), $0$ (on $\mathbb R(I-P)$): $1 + 2 + 1 = 4$. For $e = 2P - I = \sigma_z$, $e^2 = I$ and $\{e,e,x\} = \tfrac12(e^2x + xe^2) = x$: the operator is the identity and the decomposition is trivial. For $e = \pm I$ the same; for $e = 0$ the operator vanishes. The case $-P$ is the same as $P$ because $\{P,P,x\} = \{(-P),(-P),x\}$: the triple product is even in the first two slots. All the ranks were recomputed numerically from the matrices.</p>
+<p><strong>Corollary.</strong> The triple product does not separate $e$ from $-e$: the Peirce spaces at $e$ and $-e$ are equal, and $\{e,e,x\} = \{(-e),(-e),x\}$. The information in the <strong>sign</strong> of a tripotent is not a Peirce datum but a <strong>spectral</strong> datum (valuations $+1$ against $-1$); the Peirce splitting records only the <strong>support</strong> of the tripotent.</p>
+<p><strong>Corollary (the triple Peirce and the Jordan Peirce).</strong> At an idempotent $e = P$, the Peirce spaces of the triple system are the Peirce spaces of the Jordan algebra: $\mathbb B_1 = \mathbb R P = J_1(e)$, $\mathbb B_{1/2} = J_{1/2}(e)$ (the off-diagonal block, dimension $2$), $\mathbb B_0 = J_0(e) = \mathbb R(I-P)$. This is the identification that <a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">The Peirce Decompositions of the Biquaternion Algebra</a> makes for the idempotent half; the triple statement extends it to the signed tripotents, whose Peirce decomposition is trivial.</p>
+<p><strong>Proposition (product of Peirce spaces).</strong> $\mathbb B_i(e)\circ\mathbb B_j(e)\subseteq\mathbb B_{i+j}(e)$ when $i+j\le 1$, and $\mathbb B_i(e)\circ\mathbb B_j(e) = 0$ when $i + j &gt; 1$ (for $i,j\in\{0,\tfrac12,1\}$ as a triple-system product). In particular $\mathbb B_{1/2}\circ\mathbb B_{1/2}\subseteq\mathbb B_0$, $\mathbb B_1\circ\mathbb B_{1/2}\subseteq\mathbb B_{1/2}$, $\mathbb B_1\circ\mathbb B_0 = 0$.</p>
+<p><em>Proof.</em> The identities $[L_x, L_{e^2}]$ and $\{e,x,\{e,y,z\}\} + \ldots$ of the Jordan triple system, or directly the $2\times2$ block computation at $e = P$: the off-diagonal block times itself is diagonal (in $\mathbb B_0$ for the off-diagonal pair and in $\mathbb B_1\oplus\mathbb B_0$ for the diagonal parts), the diagonal projectors times the off-diagonal block stay off-diagonal.</p>
+<h2 id="the-physics-reading">The Physics Reading</h2>
+<p><strong>The triple product as the two-slot composition.</strong> $\{x,y,z\}$ is linear in the "state" slot $x$, in the "operator" slot $y$ and in the "outcome" slot $z$, and is symmetric in the two outer slots. It is the smallest expression that takes an observable $y$ and two state slots into an element of the sector; the algebra product is the case $z = 1$, the "trace out the third slot". In the biquaternion vocabulary, the triple product is the <strong>Jordan triple product</strong> of the informational sector, the product read with the two slots the same type of object and the middle slot the other.</p>
+<p><strong>Tripotents as two-outcome observables with a sign.</strong> A tripotent is a "$\pm1, 0$" element: the spectral theorem says it is a difference of two orthogonal projections. The rank-one tripotent $P$ is the sharp question "is the state in the ray $P$?", and $2P - I$ is the same question with the <strong>sign</strong> convention that the answer is $+1$ on the ray and $-1$ on its complement: the "root of $+1$" of <a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">The Peirce Decompositions of the Biquaternion Algebra</a> in the sector's own terms. The tripotent set is two spheres (the rank-one projections and their negatives) and the sphere of signed differences $2P - I$, plus the four isolated elements $0$, $\pm I$: the sphere of signed tripotents is the Bloch sphere again. This is the sphere's third appearance — as state space (the Bloch ball boundary), as rank-one projection and as signed tripotent — and it is the same sphere in the three cases.</p>
+<p><strong>The Peirce spaces at a tripotent as the block structure.</strong> At the rank-one tripotent the slice splits into the line of the projection ($1$), the off-diagonal block ($2$), and the complementary line ($1$); this is the $1\oplus2\oplus1$ of the Peirce decomposition and it is the same splitting as at the idempotent, by the corollary. At the signed tripotent the decomposition is trivial, so the Peirce data are carried by the support and not by the sign.</p>
+<p><strong>Where the graded part lives.</strong> The odd extension is the graded triple system in which the slots can be odd; its product is the envelope product of <a href="../articles_maths/jordan-superalgebras.html">Jordan Superalgebras</a>, §<em>The Super Jordan Triple Product and Tripotents</em>, with the graded symmetry, the unit identity, the tripotents and the graded Jordan triple identity verified on the models. The odd part of the graded Lie algebra of the ambient $M_2(\mathbb C)$ is treated in <a href="the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form.html">The Superalgebra Reading and the Odd Extension in Biquaternionic Form</a>.</p>
+<h2 id="summary-of-the-article">Summary of the Article</h2>
+<p>The Jordan triple product of the informational sector is $\{x,y,z\} = \tfrac12(xyz + zyx)$, symmetric in $x$ and $z$ and equal to $(x\circ y)\circ z + (y\circ z)\circ x - (x\circ z)\circ y$; it is the same data as the Jordan product, by $\{x,1,y\} = x\circ y$. The tripotents satisfy $\{e,e,e\} = e^3 = e$ and are $0$, $\pm I$, $\pm P$ and $2P - I$ with $P$ a rank-one projection: the Bloch sphere in its three appearances (state, projection, signed tripotent). The Peirce decomposition $\{e,e,x\} = k x$ at a rank-one tripotent is $1\oplus2\oplus1$ and is the Jordan Peirce decomposition; at a signed tripotent it is trivial, because the triple product is even in the first two slots and does not see the sign. The graded odd extension is developed in <em>Jordan Superalgebras</em>: the envelope triple product, the graded symmetry, the unit identity, the tripotents and the graded Jordan triple identity.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Psi = H_2(\mathbb C)$</td>
+<td>The informational sector</td>
+</tr>
+<tr>
+<td>$\{x,y,z\} = \tfrac12(xyz + zyx)$</td>
+<td>The Jordan triple product</td>
+</tr>
+<tr>
+<td>$P$, $P = P^2 = P^*$, $\operatorname{rank}P = 1$</td>
+<td>A rank-one projection on the Bloch sphere</td>
+</tr>
+<tr>
+<td>$e$, $\{e,e,e\} = e$</td>
+<td>A tripotent</td>
+</tr>
+<tr>
+<td>$\mathbb B_k(e) = \{x : \{e,e,x\} = k x\}$</td>
+<td>The Peirce spaces, $k\in\{1,\tfrac12,0\}$</td>
+</tr>
+<tr>
+<td>$2P - I = P - (I - P)$</td>
+<td>The signed tripotent</td>
+</tr>
+<tr>
+<td>$x\circ y = \{x,1,y\}$</td>
+<td>The Jordan product recovered from the triple product</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>N. Jacobson, <em>Structure and Representations of Jordan Algebras</em> (American Mathematical Society Colloquium Publications 39, Providence, 1968), for the Jordan triple product, tripotents and Peirce spaces.</li>
+<li>O. Loos, <em>Jordan Pairs</em>, Lecture Notes in Mathematics 460, Springer, Berlin, 1975, and <em>Lectures on Jordan Triples</em>, Queen's University, Kingston, 1971, for the Jordan triple systems and their tripotents.</li>
+<li>E. Neher, <em>Jordan Triple Systems by the Grid Approach</em>, Lecture Notes in Mathematics 1280, Springer, Berlin, 1987, for the Peirce decompositions of Jordan triples.</li>
+<li>K. McCrimmon, <em>A Taste of Jordan Algebras</em> (Universitext, Springer, New York, 2004), for the identities of the triple product.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

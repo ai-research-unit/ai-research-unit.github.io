@@ -79,11 +79,11 @@
 +\sum_{i&lt;j}(-1)^{i+j}f([x_i,x_j],x_1,\dots,\widehat{x_i},\dots,\widehat{x_j},\dots,x_{n+1}),
 $$</p>
 <p>and its square is zero. The complex, the cohomology and the interpretation of the low degrees are the subject of <em>Lie Algebra Cohomology</em>, where the differential is defined and the cohomology is computed; this article treats the differential as an <strong>operator</strong>. It presents the Cartan formula and its equivalence with the alternating-sum form, the derivation property of $d$ for the cup product that makes the cochains a differential graded algebra, the contraction by a vector and the Lie derivative with the <strong>Cartan magic formula</strong> $L_x=d\iota_x+\iota_x d$, and the algebra of commutation relations these operators satisfy. The exterior algebra and its products are <em>The Exterior Algebra</em>; the cochain complex and its cohomology are <em>Lie Algebra Cohomology</em>.</p>
-<p>The article stays inside Part I and reasons with no smooth structure: the exterior derivative of a smooth manifold, the de Rham complex and the Cartan formula of differential geometry are named at the end and deferred to a later Part, and nothing of them is used. The base is a field $K$, the Lie algebra is written $\mathrm{G}$, the module of coefficients is $M$, the cochains are $C^n(\mathrm{G};M)=\operatorname{Hom}_K(\Lambda^n\mathrm{G},M)$, and the contraction and Lie derivative operators are written $\iota_x$ and $L_x$.</p>
+<p>The article stays inside Part I and reasons with no smooth structure: the exterior derivative of a smooth manifold, the de Rham complex and the Cartan formula of differential geometry are named at the end and deferred to a later Part, and nothing of them is used. The base is a field $K$, the Lie algebra is written $\mathfrak{g}$, the module of coefficients is $M$, the cochains are $C^n(\mathfrak{g};M)=\operatorname{Hom}_K(\Lambda^n\mathfrak{g},M)$, and the contraction and Lie derivative operators are written $\iota_x$ and $L_x$.</p>
 <h2 id="the-cochain-complex-and-the-differential">The Cochain Complex and the Differential</h2>
 <h3 id="the-complex-recalled">The Complex, Recalled</h3>
-<p><strong>Definition.</strong> Let $\mathrm{G}$ be a Lie algebra over $K$ and let $M$ be a $\mathrm{G}$-module. The <strong>cochains</strong> are $C^n(\mathrm{G};M)=\operatorname{Hom}_K(\Lambda^n\mathrm{G},M)$, and the <strong>differential</strong> $d:C^n(\mathrm{G};M)\to C^{n+1}(\mathrm{G};M)$ is the operator displayed in the introduction, the module structure entering through the terms $x_i\cdot f(\dots)$.</p>
-<p>The complex $(C^\bullet(\mathrm{G};M),d)$ and the cohomology $H^\bullet(\mathrm{G};M)$ are <em>Lie Algebra Cohomology</em>; the fact that $d$ is well defined on alternating maps, that $d^2=0$, and that the cohomology computes the extension groups are proved or recorded there.</p>
+<p><strong>Definition.</strong> Let $\mathfrak{g}$ be a Lie algebra over $K$ and let $M$ be a $\mathfrak{g}$-module. The <strong>cochains</strong> are $C^n(\mathfrak{g};M)=\operatorname{Hom}_K(\Lambda^n\mathfrak{g},M)$, and the <strong>differential</strong> $d:C^n(\mathfrak{g};M)\to C^{n+1}(\mathfrak{g};M)$ is the operator displayed in the introduction, the module structure entering through the terms $x_i\cdot f(\dots)$.</p>
+<p>The complex $(C^\bullet(\mathfrak{g};M),d)$ and the cohomology $H^\bullet(\mathfrak{g};M)$ are <em>Lie Algebra Cohomology</em>; the fact that $d$ is well defined on alternating maps, that $d^2=0$, and that the cohomology computes the extension groups are proved or recorded there.</p>
 <h3 id="the-cartan-formula">The Cartan Formula</h3>
 <p><strong>Proposition.</strong> The differential is given by the <strong>Cartan formula</strong></p>
 <p>$$
@@ -91,30 +91,30 @@ $$</p>
 +\sum_{i&lt;j}(-1)^{i+j}f([x_i,x_j],x_1,\dots,\widehat{x_i},\dots,\widehat{x_j},\dots,x_{n+1})\;},
 $$</p>
 <p>the hats omitting the argument; this is the sign convention fixed in <em>Lie Algebra Cohomology</em>.</p>
-<p><strong>Corollary (trivial coefficients).</strong> For the trivial module $M=K$ the first sum vanishes and $C^n(\mathrm{G};K)\cong\Lambda^n\mathrm{G}^*$; the differential is the transpose of the bracket, $(df)(x,y)=-f([x,y])$ on $\mathrm{G}^*$, extended as the graded derivation of the next section.</p>
+<p><strong>Corollary (trivial coefficients).</strong> For the trivial module $M=K$ the first sum vanishes and $C^n(\mathfrak{g};K)\cong\Lambda^n\mathfrak{g}^*$; the differential is the transpose of the bracket, $(df)(x,y)=-f([x,y])$ on $\mathfrak{g}^*$, extended as the graded derivation of the next section.</p>
 <p><strong>Proof.</strong> The vanishing of the action terms is immediate; the transposition statement is the definition read in degree one, and its extension is the derivation property proved below.</p>
 <h3 id="the-square-of-the-differential">The Square of the Differential</h3>
 <p><strong>Theorem.</strong> $d\circ d=0$.</p>
 <p><strong>Proof.</strong> This is the proposition of <em>Lie Algebra Cohomology</em>; in the operator reading it is the statement that the differential is a differential, and its proof is the Jacobi identity applied to the bracket terms, the action terms cancelling between the two sums.</p>
 <h2 id="the-differential-as-a-derivation-of-the-cup-product">The Differential as a Derivation of the Cup Product</h2>
 <h3 id="the-cup-product">The Cup Product</h3>
-<p><strong>Definition.</strong> The <strong>cup product</strong> of cochains $\alpha\in C^p(\mathrm{G};K)$ and $\beta\in C^q(\mathrm{G};K)$ with trivial coefficients is the cochain</p>
+<p><strong>Definition.</strong> The <strong>cup product</strong> of cochains $\alpha\in C^p(\mathfrak{g};K)$ and $\beta\in C^q(\mathfrak{g};K)$ with trivial coefficients is the cochain</p>
 <p>$$
 (\alpha\smile\beta)(x_1,\dots,x_{p+q})=\sum_{\sigma}\operatorname{sgn}(\sigma)\,\alpha(x_{\sigma(1)},\dots,x_{\sigma(p)})\,\beta(x_{\sigma(p+1)},\dots,x_{\sigma(p+q)}),
 $$</p>
-<p>the sum over the $(n,m)$-shuffles of the symmetric group. Under the identification $C^\bullet(\mathrm{G};K)=\Lambda^\bullet\mathrm{G}^*$ the cup product is the wedge product of <em>The Exterior Algebra</em>.</p>
+<p>the sum over the $(n,m)$-shuffles of the symmetric group. Under the identification $C^\bullet(\mathfrak{g};K)=\Lambda^\bullet\mathfrak{g}^*$ the cup product is the wedge product of <em>The Exterior Algebra</em>.</p>
 <h3 id="the-derivation-property">The Derivation Property</h3>
 <p><strong>Theorem.</strong> The differential is a graded derivation of degree one for the cup product:</p>
 <p>$$
-\boxed{\;d(\alpha\smile\beta)=d\alpha\smile\beta+(-1)^{p}\,\alpha\smile d\beta,\qquad \alpha\in C^p(\mathrm{G};K)\;}.
+\boxed{\;d(\alpha\smile\beta)=d\alpha\smile\beta+(-1)^{p}\,\alpha\smile d\beta,\qquad \alpha\in C^p(\mathfrak{g};K)\;}.
 $$</p>
-<p><strong>Proof.</strong> With trivial coefficients the statement is the product rule for the differential on the exterior algebra of $\mathrm{G}^*$; both sides are alternating and bilinear, so it suffices to check on basis cochains, where the two sums over the pairs of a $(p+q+1)$-tuple split according to whether the pair meets the first $\alpha$-block or the second.</p>
-<p><strong>Corollary.</strong> With trivial coefficients the cochains form a <strong>differential graded algebra</strong>: a graded associative algebra with a degree-one derivation of square zero. The cohomology $H^\bullet(\mathrm{G};K)$ inherits the product, which is graded-commutative, and is the subject of <em>Lie Algebra Cohomology</em>.</p>
+<p><strong>Proof.</strong> With trivial coefficients the statement is the product rule for the differential on the exterior algebra of $\mathfrak{g}^*$; both sides are alternating and bilinear, so it suffices to check on basis cochains, where the two sums over the pairs of a $(p+q+1)$-tuple split according to whether the pair meets the first $\alpha$-block or the second.</p>
+<p><strong>Corollary.</strong> With trivial coefficients the cochains form a <strong>differential graded algebra</strong>: a graded associative algebra with a degree-one derivation of square zero. The cohomology $H^\bullet(\mathfrak{g};K)$ inherits the product, which is graded-commutative, and is the subject of <em>Lie Algebra Cohomology</em>.</p>
 <h2 id="contraction-lie-derivative-and-the-magic-formula">Contraction, Lie Derivative and the Magic Formula</h2>
 <h3 id="contraction-by-a-vector">Contraction by a Vector</h3>
-<p><strong>Definition.</strong> For $x\in\mathrm{G}$ the <strong>contraction</strong> is the operator</p>
+<p><strong>Definition.</strong> For $x\in\mathfrak{g}$ the <strong>contraction</strong> is the operator</p>
 <p>$$
-\iota_x:C^n(\mathrm{G};M)\longrightarrow C^{n-1}(\mathrm{G};M),\qquad (\iota_x f)(x_1,\dots,x_{n-1})=f(x,x_1,\dots,x_{n-1}).
+\iota_x:C^n(\mathfrak{g};M)\longrightarrow C^{n-1}(\mathfrak{g};M),\qquad (\iota_x f)(x_1,\dots,x_{n-1})=f(x,x_1,\dots,x_{n-1}).
 $$</p>
 <p>It lowers the degree by one and satisfies $\iota_x\circ\iota_x=0$; it is a graded derivation of degree $-1$ for the cup product.</p>
 <h3 id="the-lie-derivative-and-the-magic-formula">The Lie Derivative and the Magic Formula</h3>
@@ -131,14 +131,14 @@ $$</p>
 \boxed{\;L_x=d\iota_x+\iota_x d,\qquad [L_x,d]=0,\qquad [L_x,\iota_y]=\iota_{[x,y]},\qquad [L_x,L_y]=L_{[x,y]},\qquad [\iota_x,\iota_y]=0\;} .
 $$</p>
 <p><strong>Proof.</strong> The magic formula is the definition of $L_x$; the remaining identities are the standard consequences of $d^2=0$ and of the derivation property, each checked by expanding the commutators of the operators $d,\iota_x,\iota_y$ acting on a cochain and using the Jacobi identity.</p>
-<p><strong>Corollary.</strong> The operators $d,\iota_x,L_x$ form the <strong>Cartan calculus</strong> of the cochain complex: $d$ raises the degree, the contractions lower it,$L_x$ preserves it, and the contraction and Lie derivative give a representation of the Lie algebra $\mathrm{G}$ together with the differential.</p>
+<p><strong>Corollary.</strong> The operators $d,\iota_x,L_x$ form the <strong>Cartan calculus</strong> of the cochain complex: $d$ raises the degree, the contractions lower it,$L_x$ preserves it, and the contraction and Lie derivative give a representation of the Lie algebra $\mathfrak{g}$ together with the differential.</p>
 <h2 id="coefficients-in-the-adjoint-module">Coefficients in the Adjoint Module</h2>
-<p><strong>Proposition.</strong> For the adjoint module $M=\mathrm{G}$ the differential has the same Cartan form with the action $x\cdot m=[x,m]$, and the contraction and Lie derivative are formed with the same formulas; the degree-one cochains are the operators $\mathrm{G}\to\mathrm{G}$, the closed ones are the derivations of <em>Derivations of a Lie Algebra</em>, and the exact ones are the inner derivations.</p>
+<p><strong>Proposition.</strong> For the adjoint module $M=\mathfrak{g}$ the differential has the same Cartan form with the action $x\cdot m=[x,m]$, and the contraction and Lie derivative are formed with the same formulas; the degree-one cochains are the operators $\mathfrak{g}\to\mathfrak{g}$, the closed ones are the derivations of <em>Derivations of a Lie Algebra</em>, and the exact ones are the inner derivations.</p>
 <p><strong>Proof.</strong> This is the identification recorded in <em>Lie Algebra Cohomology</em>: the cocycle condition $d\delta=0$ is the Leibniz rule for the bracket, and the coboundaries are the operators $\operatorname{ad}_x$; the operator reading is the one given above.</p>
 <h2 id="the-exterior-derivative-of-a-manifold-named">The Exterior Derivative of a Manifold, Named</h2>
 <p><strong>Remark (forward reference).</strong> On a smooth manifold the sign rule and the square-zero property of the above differential are the algebraic part of the exterior derivative of differential forms, and the identities of the Cartan calculus are the same operator identities with $x$ a vector field and $\iota_x$ the interior product; the smooth structure, the de Rham complex and the integration theory belong to a later Part and are not used here. The exterior derivative of the Lie algebra is the algebraic prototype, and the whole of the Cartan calculus is a theorem about operators on a graded space.</p>
 <h2 id="summary">Summary</h2>
-<p>The <strong>Chevalley–Eilenberg differential</strong> is the operator $d:C^n(\mathrm{G};M)\to C^{n+1}(\mathrm{G};M)$ given by the Cartan formula, the sum of the action terms and the bracket terms with alternating signs; its square is zero and the complex it defines is owned by <em>Lie Algebra Cohomology</em>. With trivial coefficients the cochains are the exterior algebra on the dual, the differential is the transpose of the bracket, and the differential is a graded derivation of degree one for the cup product, so the cochains form a differential graded algebra. The contraction $\iota_x$ lowers the degree, is square-zero and is a graded derivation, and the Lie derivative $L_x=d\iota_x+\iota_x d$ is the operator of the adjoint action; the two, with $d$, satisfy the Cartan calculus $[L_x,d]=0$, $[L_x,\iota_y]=\iota_{[x,y]}$, $[L_x,L_y]=L_{[x,y]}$ and $[\iota_x,\iota_y]=0$. With coefficients in the adjoint module the closed one-cochains are the derivations and the exact ones the inner derivations. For $\mathrm{SL}(2,K)$ the differential has ranks $0,3,0$ in degrees $0,1,2$ with trivial coefficients, so $H^1=H^2=0$. The exterior derivative of a smooth manifold is the same operator with a smooth structure added, and is deferred.</p>
+<p>The <strong>Chevalley–Eilenberg differential</strong> is the operator $d:C^n(\mathfrak{g};M)\to C^{n+1}(\mathfrak{g};M)$ given by the Cartan formula, the sum of the action terms and the bracket terms with alternating signs; its square is zero and the complex it defines is owned by <em>Lie Algebra Cohomology</em>. With trivial coefficients the cochains are the exterior algebra on the dual, the differential is the transpose of the bracket, and the differential is a graded derivation of degree one for the cup product, so the cochains form a differential graded algebra. The contraction $\iota_x$ lowers the degree, is square-zero and is a graded derivation, and the Lie derivative $L_x=d\iota_x+\iota_x d$ is the operator of the adjoint action; the two, with $d$, satisfy the Cartan calculus $[L_x,d]=0$, $[L_x,\iota_y]=\iota_{[x,y]}$, $[L_x,L_y]=L_{[x,y]}$ and $[\iota_x,\iota_y]=0$. With coefficients in the adjoint module the closed one-cochains are the derivations and the exact ones the inner derivations. For $\mathrm{SL}(2,K)$ the differential has ranks $0,3,0$ in degrees $0,1,2$ with trivial coefficients, so $H^1=H^2=0$. The exterior derivative of a smooth manifold is the same operator with a smooth structure added, and is deferred.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -153,15 +153,15 @@ $$</p>
 <td>the base field</td>
 </tr>
 <tr>
-<td>$\mathrm{G}$</td>
+<td>$\mathfrak{g}$</td>
 <td>a Lie algebra over $K$</td>
 </tr>
 <tr>
 <td>$M$</td>
-<td>a $\mathrm{G}$-module of coefficients</td>
+<td>a $\mathfrak{g}$-module of coefficients</td>
 </tr>
 <tr>
-<td>$C^n(\mathrm{G};M)=\operatorname{Hom}_K(\Lambda^n\mathrm{G},M)$</td>
+<td>$C^n(\mathfrak{g};M)=\operatorname{Hom}_K(\Lambda^n\mathfrak{g},M)$</td>
 <td>the $n$-cochains</td>
 </tr>
 <tr>
@@ -170,7 +170,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\iota_x$</td>
-<td>contraction by $x\in\mathrm{G}$</td>
+<td>contraction by $x\in\mathfrak{g}$</td>
 </tr>
 <tr>
 <td>$L_x=d\iota_x+\iota_x d$</td>
@@ -178,10 +178,10 @@ $$</p>
 </tr>
 <tr>
 <td>$\smile$</td>
-<td>the cup product, the wedge product on $\Lambda^\bullet\mathrm{G}^*$</td>
+<td>the cup product, the wedge product on $\Lambda^\bullet\mathfrak{g}^*$</td>
 </tr>
 <tr>
-<td>$H^\bullet(\mathrm{G};M)$</td>
+<td>$H^\bullet(\mathfrak{g};M)$</td>
 <td>the cohomology (owned by <em>Lie Algebra Cohomology</em>)</td>
 </tr>
 </tbody>

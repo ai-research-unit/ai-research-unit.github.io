@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra — Biquaternion Universe</title>
+  <meta name="description" content="For a finite-dimensional reductive material Lie algebra the Cartan subalgebra is the diagonal real part plus the centre, the roots are the roots of its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra"><strong>The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>For a finite-dimensional reductive material Lie algebra the Cartan subalgebra is the diagonal real part plus the centre, the roots are the roots of its semisimple part extended by zero on the centre, and the real forms reached by associative involutions are the orthogonal, unitary, symplectic and split families.</strong> This article computes the Cartan subalgebra of $\mathfrak g^{-}=\mathfrak u(2)$ for the biquaternion algebra, complexifies it to $\mathfrak{gl}_2(\mathbb C)$, lists the roots, the root spaces, the Killing form on the Cartan and the Weyl group, and tabulates the real forms of $\mathfrak{gl}_2(\mathbb C)$ and of $\mathfrak{sl}_2(\mathbb C)$ reached as material sectors. It also compares the complexified algebra with the Lorentz algebra $\mathfrak{so}(1,3)$, whose complexification is $\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)$ and not $\mathfrak{gl}_2(\mathbb C)$.</p>
+<p>The general root theory is <a href="root-systems-and-classification.html">Root Systems</a> and <a href="representations-of-lie-algebras.html">Representations of Lie Algebras</a>; the material structure is <a href="the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a> and <a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>; the physics version of the same algebra with a different grading is <a href="../articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html">The Cartan Subalgebra, the Roots and the Three Real Forms</a>; the Casimir is <a href="invariant-forms-and-the-casimir-of-a-material-lie-algebra.html">Invariant Forms and the Casimir of a Material Lie Algebra</a>.</p>
+<p><strong>Conventions.</strong> $\mathfrak g^{-}$ is the material Lie algebra of a finite-dimensional associative algebra with involution over $\mathbb R$ or $\mathbb C$; $\mathfrak g_{\mathbb C}^{-}$ is its complexification; $\mathfrak h\subseteq\mathfrak g^{-}$ is a Cartan subalgebra (maximal abelian, self-normalising, in the reductive case equal to the centre plus a Cartan of the derived algebra) and $\mathfrak h_{\mathbb C}$ is its complexification. Roots are elements of $\mathfrak h_{\mathbb C}^{*}$; a root $\alpha$ acts on the root space $\mathfrak g_{\alpha}\subseteq\mathfrak g_{\mathbb C}^{-}$ by $\operatorname{ad}_{H}(x)=\alpha(H)x$. The Weyl group is generated by the reflections $s_{\alpha}(H)=H-\alpha(H)H_{\alpha}$ with the coroot $H_{\alpha}$ normalised by $\alpha(H_{\alpha})=2$. The biquaternion notation is $\mathbb B$, ${}^{*}$, $\mathbb B_{\Phi}=\mathbb B^{-}$, with the basis $e_t,e_x,e_y,e_z$ and the matrix model $\mathsf M_2(e_t)=I$, $\mathsf M_2(\vec e_k)=-i\sigma_k$.</p>
+<h2 id="cartan-subalgebras-of-the-classical-material-algebras">Cartan Subalgebras of the Classical Material Algebras</h2>
+<p><strong>Definition.</strong> A <strong>Cartan subalgebra</strong> of a finite-dimensional Lie algebra is a nilpotent subalgebra equal to its own normaliser. For a finite-dimensional reductive Lie algebra over $\mathbb C$, a Cartan subalgebra is a maximal abelian subalgebra consisting of semisimple elements; for a reductive real Lie algebra the complexification of a Cartan subalgebra is a Cartan subalgebra of the complexification.</p>
+<p><strong>Proposition (the rank of the classical sectors).</strong> The compact material algebras have the following Cartan subalgebras and ranks.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\mathfrak g^{-}$</th>
+<th>Cartan subalgebra</th>
+<th style="text-align: right;">rank</th>
+<th>complexification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak u(n)$</td>
+<td>$\{i\operatorname{diag}(t_1,\dots,t_n):t_j\in\mathbb R\}$</td>
+<td style="text-align: right;">$n$</td>
+<td>$\mathfrak{gl}_n(\mathbb C)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{su}(n)$</td>
+<td>$\{i\operatorname{diag}(t_1,\dots,t_n):\sum t_j=0\}$</td>
+<td style="text-align: right;">$n-1$</td>
+<td>$\mathfrak{sl}_n(\mathbb C)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{so}(2m)$</td>
+<td>$\operatorname{span}\{E_{2j-1,2j}-E_{2j,2j-1}:1\le j\le m\}$</td>
+<td style="text-align: right;">$m$</td>
+<td>$\mathfrak{so}(2m,\mathbb C)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{so}(2m+1)$</td>
+<td>$\operatorname{span}\{E_{2j-1,2j}-E_{2j,2j-1}:1\le j\le m\}$</td>
+<td style="text-align: right;">$m$</td>
+<td>$\mathfrak{so}(2m+1,\mathbb C)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{sp}(n)$</td>
+<td>the diagonal quaternionic torus $\{i\operatorname{diag}(t_1,\dots,t_n):t_j\in\mathbb R\}$</td>
+<td style="text-align: right;">$n$</td>
+<td>$\mathfrak{sp}(n,\mathbb C)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{sp}(2m,\mathbb R)$</td>
+<td>the diagonal split torus of the standard symplectic form</td>
+<td style="text-align: right;">$m$</td>
+<td>$\mathfrak{sp}(2m,\mathbb C)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{sl}_2(\mathbb R)$</td>
+<td>$\mathbb R\operatorname{diag}(1,-1)$</td>
+<td style="text-align: right;">$1$</td>
+<td>$\mathfrak{sl}_2(\mathbb C)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> Direct computation of the centraliser of the displayed torus. For $\mathfrak u(n)$ the displayed subalgebra is the whole algebra of diagonal anti-Hermitian matrices, abelian of real dimension $n$; an element of $\mathfrak u(n)$ commuting with it is diagonal, so the normaliser is the subalgebra itself. For $\mathfrak{so}(2m)$ and $\mathfrak{so}(2m+1)$ the rotations in the $m$ coordinate planes commute and a matrix commuting with all of them is block diagonal with $2\times2$ blocks, of which the skew ones are the displayed lines; the rank is $\lfloor n/2\rfloor$. For $\mathfrak{sp}(n)$ the diagonal quaternionic matrices with purely imaginary entries commute and the centraliser condition forces diagonality, giving rank $n$. For $\mathfrak{sp}(2m,\mathbb R)$ the diagonal split torus has dimension $m$. For $\mathfrak{sl}_2(\mathbb R)$ the diagonal line is the unique Cartan and has dimension $1$.</p>
+<p><strong>Corollary (the rank formula for a product and a centre).</strong> For a direct sum $\mathfrak g^{-}=\mathfrak s\oplus\mathfrak z$ with $\mathfrak s$ semisimple and $\mathfrak z$ abelian, the Cartan subalgebras are the sums $\mathfrak h_{\mathfrak s}\oplus\mathfrak z$ with $\mathfrak h_{\mathfrak s}$ a Cartan subalgebra of $\mathfrak s$, and the rank is $\operatorname{rank}\mathfrak s+\dim\mathfrak z$. In particular $\mathfrak u(n)=\mathfrak{su}(n)\oplus\mathfrak u(1)$ has rank $n=(n-1)+1$.</p>
+<p><em>Proof.</em> An abelian self-normalising subalgebra of a direct sum is the sum of its projections, because the projections commute with both summands; the normaliser is the sum of the normalisers and the centre is contained in every maximal abelian subalgebra.</p>
+<h2 id="the-biquaternion-cartan-subalgebra">The Biquaternion Cartan Subalgebra</h2>
+<p><strong>Theorem.</strong> For the biquaternion material sector $\mathbb B_{\Phi}\cong\mathfrak u(2)$ the subalgebra
+$$
+\mathfrak h=\operatorname{span}_{\mathbb R}\{ie_t,\ e_z\},
+\qquad
+e_z=\begin{pmatrix}-i&amp;0\\0&amp;i\end{pmatrix},
+$$
+is a Cartan subalgebra of rank $2$. Its complexification is the diagonal Cartan of $\mathfrak{gl}_2(\mathbb C)$,
+$$
+\mathfrak h_{\mathbb C}=\operatorname{span}_{\mathbb C}\{ie_t,e_z\}=\left\{\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix}:a,d\in\mathbb C\right\}.
+$$</p>
+<p><em>Proof.</em> In the matrix model the elements $ie_t=iI$ and $e_z=\operatorname{diag}(-i,i)$ are diagonal and anti-Hermitian; they commute and span a two-dimensional real subspace of the diagonal anti-Hermitian matrices. Conversely any diagonal anti-Hermitian matrix is $i\operatorname{diag}(t_1,t_2)=i\frac{t_1+t_2}{2}I+\frac{t_1-t_2}{2}i\operatorname{diag}(1,-1)$, and $i\operatorname{diag}(1,-1)=-e_z$? Precisely $e_z=-i\operatorname{diag}(1,-1)$, so the diagonal anti-Hermitian matrices are $\operatorname{span}_{\mathbb R}\{ie_t,e_z\}$. An element $X\in\mathfrak u(2)$ commuting with $\mathfrak h$ commutes with the diagonal matrices and is therefore diagonal, hence lies in $\mathfrak h$. The subalgebra is abelian, self-normalising and of dimension $2$; over $\mathbb C$ its span is the full diagonal subalgebra of $M_2(\mathbb C)$.</p>
+<p><strong>Remark (the basis in the physics notation).</strong> The physics normalisations of the Cartan of $\mathfrak u(2)$ use $T_3=\tfrac12\sigma_3$ and the hypercharge direction; the present basis is $e_z=-i\sigma_3$ and $ie_t=iI$, with $\mathsf M_2(e_z)=-i\sigma_3$ and $\mathsf M_2(e_t)=I$. The change of basis is the linear map $\sigma_3\leftrightarrow e_z$ and $I\leftrightarrow ie_t$ up to factors of $i$; it is the convention recorded in <a href="../articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html">The Cartan Subalgebra, the Roots and the Three Real Forms</a>, §<em>The Source Table</em>.</p>
+<h2 id="the-roots-of-math104-on-the-diagonal-cartan">The Roots of $\mathfrak{gl}_2(\mathbb C)$ on the Diagonal Cartan</h2>
+<p><strong>Theorem (the root decomposition).</strong> With respect to $\mathfrak h_{\mathbb C}$,
+$$
+\mathfrak{gl}_2(\mathbb C)=\mathfrak h_{\mathbb C}\oplus\mathbb C E_{12}\oplus\mathbb C E_{21},
+$$
+and the brackets with the Cartan generators are
+$$
+[ie_t,E_{12}]=[ie_t,E_{21}]=0,
+\qquad
+[e_z,E_{12}]=-2i\,E_{12},
+\qquad
+[e_z,E_{21}]=2i\,E_{21}.
+$$</p>
+<p><em>Proof.</em> The diagonal matrices commute with every $E_{ii}$ and with $ie_t$. For the elementary matrices, $[e_z,E_{12}]=e_zE_{12}-E_{12}e_z=(-i)E_{12}-(i)E_{12}=-2iE_{12}$ and $[e_z,E_{21}]=(i)E_{21}-(-i)E_{21}=2iE_{21}$.</p>
+<p><strong>Corollary (the roots).</strong> There are two roots $\alpha,-\alpha\in\mathfrak h_{\mathbb C}^{*}$ with
+$$
+\alpha(ie_t)=0,\qquad \alpha(e_z)=2i,
+$$
+the root spaces $\mathfrak g_{\alpha}=\mathbb C E_{21}$ and $\mathfrak g_{-\alpha}=\mathbb C E_{12}$ are one-dimensional, and the zero weight space is $\mathfrak g_{0}=\mathfrak h_{\mathbb C}$ of dimension $2$. The dimension count is $2+1+1=4=\dim_{\mathbb C}\mathfrak{gl}_2(\mathbb C)$.</p>
+<p><em>Proof.</em> The eigenvalue of $\operatorname{ad}_{H}$ on $E_{21}$ is $\alpha(H)$ with $\alpha(ie_t)=0$ and $\alpha(e_z)=2i$; on $E_{12}$ it is $-\alpha$. The element $ie_t$ is central, so every root vanishes on it; hence the zero weight space contains $\mathfrak h_{\mathbb C}$.</p>
+<p><strong>Remark (the roots do not see the centre).</strong> The roots span a one-dimensional subspace of $\mathfrak h_{\mathbb C}^{*}$, the annihilator of the centre $\mathbb C ie_t$; the rank of the root system is $1$, while the rank of $\mathfrak{gl}_2(\mathbb C)$ is $2$. The root system is $A_1$ with two roots, and the central direction is a zero weight of multiplicity $2$ in the adjoint representation. The same phenomenon occurs for every $\mathfrak u(n)$: the root system is $A_{n-1}$ and the centre is invisible to the roots.</p>
+<p><strong>Theorem (the coroot and the Cartan matrix).</strong> The coroot of $\alpha$ is
+$$
+H_{\alpha}=-i\,e_z=\begin{pmatrix}-1&amp;0\\0&amp;1\end{pmatrix},
+\qquad
+\alpha(H_{\alpha})=2,
+$$
+and the Cartan matrix of the root system is the $1\times1$ matrix $(2)$.</p>
+<p><em>Proof.</em> $\alpha(H_{\alpha})=(-i)\,\alpha(e_z)=(-i)(2i)=2$. The root system has one simple root and its Cartan matrix is $(2)$.</p>
+<p><strong>Remark (the roots are imaginary on the compact Cartan).</strong> On the real Cartan $\mathfrak h$ the root takes the value $\alpha(ie_t)=0$ and $\alpha(e_z)=2i$; the values are purely imaginary, not real. This is the compact-case phenomenon: for the compact real form $\mathfrak u(2)$ the roots are imaginary on $\mathfrak h$, and the real linear functionals on $\mathfrak h$ are not roots. Real-valued roots on a real Cartan appear in the split form $\mathfrak{sl}_2(\mathbb R)$ and in the noncompact real forms; they are the boundary data of the real form, treated in <a href="real-forms-of-a-complex-lie-algebra.html">Real Forms of a Complex Lie Algebra</a>.</p>
+<p><strong>The Killing form on the Cartan.</strong> With the Killing form of $\mathfrak u(2)$,
+$$
+K(X,Y)=4\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y,
+$$
+the values on the basis of $\mathfrak h$ are
+$$
+K(ie_t,ie_t)=0,\qquad K(ie_t,e_z)=0,\qquad K(e_z,e_z)=-8.
+$$
+The radical of the restriction $K|_{\mathfrak h}$ is the centre $\mathbb R(ie_t)$, and the induced form on $\mathfrak h/\mathbb R(ie_t)$ is nondegenerate. The Killing form is negative definite on the trace-free part $\mathbb R e_z$ and zero on the centre, in agreement with $\operatorname{rad}K=\mathfrak z(\mathfrak u(2))$ of <a href="the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a>.</p>
+<p><em>Proof.</em> The formula gives $K(ie_t,ie_t)=4\operatorname{tr}(-I)-2(2i)^{2}=-8+8=0$, $K(ie_t,e_z)=4\operatorname{tr}(ie_t e_z)-2\operatorname{tr}(ie_t)\operatorname{tr}(e_z)=0$ because $\operatorname{tr}(e_z)=0$, and $K(e_z,e_z)=4\operatorname{tr}(e_z^{2})=4\operatorname{tr}(-I)=-8$.</p>
+<p><strong>The Weyl group.</strong> The root system $A_1$ has Weyl group $\mathbb Z/2$, generated by the reflection $s_{\alpha}$. On $\mathfrak h_{\mathbb C}$,
+$$
+s_{\alpha}(ie_t)=ie_t,\qquad s_{\alpha}(e_z)=-e_z,
+$$
+and on $\mathfrak h_{\mathbb C}^{*}$ it exchanges $\alpha$ and $-\alpha$. In matrix terms the reflection permutes the two diagonal entries: it fixes $iI$ and reverses the traceless diagonal direction. The invariants of the Weyl group on $\mathfrak h_{\mathbb C}$ are the polynomial algebra on $ie_t$ and $e_z^{2}$, and the exponents of $A_1$ are $\{1\}$; the cohomology of the complexification is the exterior algebra on a degree-$3$ class, the Koszul class of <a href="lie-algebra-cohomology.html">Lie Algebra Cohomology</a>.</p>
+<h2 id="the-real-forms-of-math178-and-the-real-forms-of-math179">The Real Forms of $\mathfrak{gl}_2(\mathbb C)$ and the Real Forms of $\mathfrak{sl}_2(\mathbb C)$</h2>
+<p><strong>Definition.</strong> A <strong>real form</strong> of a complex Lie algebra $\mathfrak g_{\mathbb C}$ is a real Lie algebra $\mathfrak g_0$ with $\mathfrak g_0\otimes_{\mathbb R}\mathbb C\cong\mathfrak g_{\mathbb C}$. Two real forms are isomorphic over $\mathbb R$ when they are isomorphic as real Lie algebras.</p>
+<p><strong>Theorem (the real forms of $\mathfrak{gl}_2(\mathbb C)$).</strong> Up to isomorphism of real Lie algebras, the real forms of $\mathfrak{gl}_2(\mathbb C)$ are $\mathfrak u(2)$ and $\mathfrak{gl}_2(\mathbb R)$; the form $\mathfrak u(1,1)$ is isomorphic to $\mathfrak{gl}_2(\mathbb R)$.</p>
+<p><em>Proof.</em> Write $\mathfrak{gl}_2(\mathbb C)=\mathfrak{sl}_2(\mathbb C)\oplus\mathbb C I$. The real forms of $\mathfrak{sl}_2(\mathbb C)$ are $\mathfrak{su}(2)$ and $\mathfrak{sl}_2(\mathbb R)$; the centre $\mathbb C I$ has the two real forms $\mathbb R I$ and $i\mathbb R I$, both isomorphic to $\mathbb R$ as abelian Lie algebras. The combinations give $\mathfrak{su}(2)\oplus i\mathbb R I=\mathfrak u(2)$ and $\mathfrak{sl}_2(\mathbb R)\oplus i\mathbb R I=\mathfrak u(1,1)$, and $\mathfrak{su}(2)\oplus\mathbb R I$ is isomorphic to $\mathfrak u(2)$ via $I\mapsto iI$, and $\mathfrak{sl}_2(\mathbb R)\oplus\mathbb R I=\mathfrak{gl}_2(\mathbb R)$ is isomorphic to $\mathfrak u(1,1)$ via $I\mapsto iI$. Hence two isomorphism classes.</p>
+<p><strong>Theorem (the material involutions of the two algebra types).</strong> The real forms above are reached as material sectors of the following associative algebras with involution.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>real algebra</th>
+<th>complexification</th>
+<th>associative $A$ with $\sigma$</th>
+<th>$A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak u(2)$</td>
+<td>$\mathfrak{gl}_2(\mathbb C)$</td>
+<td>$M_2(\mathbb C)$, conjugate transpose</td>
+<td>$\mathfrak u(2)$</td>
+</tr>
+<tr>
+<td>$\mathfrak u(1,1)$</td>
+<td>$\mathfrak{gl}_2(\mathbb C)$</td>
+<td>$M_2(\mathbb C)$, indefinite conjugate transpose of signature $(1,1)$</td>
+<td>$\mathfrak u(1,1)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{gl}_2(\mathbb R)$</td>
+<td>$\mathfrak{gl}_2(\mathbb C)$</td>
+<td>$M_2(\mathbb R)\oplus M_2(\mathbb R)$, exchange involution $(X,Y)\mapsto(Y^{\mathsf T},X^{\mathsf T})$</td>
+<td>$\{(X,-X^{\mathsf T})\}\cong\mathfrak{gl}_2(\mathbb R)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{su}(2)$</td>
+<td>$\mathfrak{sl}_2(\mathbb C)$</td>
+<td>$\mathbb H$, quaternion conjugation</td>
+<td>$\operatorname{Im}\mathbb H=\mathfrak{su}(2)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{sl}_2(\mathbb R)$</td>
+<td>$\mathfrak{sl}_2(\mathbb C)$</td>
+<td>$\mathbb H_{\mathrm{spl}}\cong M_2(\mathbb R)$, symplectic involution</td>
+<td>$\mathfrak{sl}_2(\mathbb R)$</td>
+</tr>
+<tr>
+<td>$\mathfrak{so}(2)$</td>
+<td>$\mathfrak{so}(2,\mathbb C)$</td>
+<td>$M_2(\mathbb R)$, transpose</td>
+<td>$\mathfrak{so}(2)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof of the rows.</em> The first two rows are the unitary rows of <a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>. For the third row $\sigma(X,Y)=(Y^{\mathsf T},X^{\mathsf T})$ is an involution; the anti-fixed equation $(Y^{\mathsf T},X^{\mathsf T})=(-X,-Y)$ is solved by $Y=-X^{\mathsf T}$, and the resulting subspace $\{(X,-X^{\mathsf T})\}$ is closed under the commutator with the bracket of the first factor, so it is isomorphic to $\mathfrak{gl}_2(\mathbb R)$; its complexification is $\mathfrak{gl}_2(\mathbb C)$. For the last three rows the identification is the computation of the quaternion, split-quaternion and orthogonal rows of the same article.</p>
+<p><strong>Corollary (the compact and split real forms of $\mathfrak{sl}_2$).</strong> Over $\mathfrak{sl}_2(\mathbb C)$ there are exactly two real forms, the compact $\mathfrak{su}(2)$ and the split $\mathfrak{sl}_2(\mathbb R)$, and both are material sectors: $\mathfrak{su}(2)$ of the quaternion algebra with conjugation and $\mathfrak{sl}_2(\mathbb R)$ of the split quaternion algebra with the symplectic involution. The algebra $\mathfrak{su}(1,1)$ is isomorphic to $\mathfrak{sl}_2(\mathbb R)$ as a real Lie algebra, not to $\mathfrak{su}(2)$.</p>
+<p><em>Proof.</em> The classification of real forms of $\mathfrak{sl}_2(\mathbb C)$ is by the sign of the Killing form; the identifications $\mathfrak{su}(1,1)\cong\mathfrak{sl}_2(\mathbb R)$ and $\mathfrak{sp}(2,\mathbb R)\cong\mathfrak{sl}_2(\mathbb R)$ are the classical isomorphisms of the three-dimensional real simple algebras of signature $(2,1)$.</p>
+<p><strong>Remark (the compact real form is not reached from every associative algebra).</strong> The real form $\mathfrak{sl}_2(\mathbb R)$ is reached from $M_2(\mathbb R)$ with the symplectic involution, and $\mathfrak{su}(2)$ from $\mathbb H$ with the quaternion conjugation; the same abstract real algebra can therefore be a material sector of different associative algebras, and the material sector does not determine the involution.</p>
+<h2 id="comparison-with-the-lorentz-algebra">Comparison with the Lorentz Algebra</h2>
+<p><strong>Proposition (two different complexifications).</strong> The complexification of the biquaternion material sector is $\mathfrak{gl}_2(\mathbb C)$, of complex dimension $4$, with root system $A_1$ and a zero weight of multiplicity $2$. The complexification of the Lorentz algebra $\mathfrak{so}(1,3)$ is $\mathfrak{so}(4,\mathbb C)\cong\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)$, of complex dimension $6$, with root system $A_1\times A_1$ and no centre. The two complex Lie algebras are not isomorphic.</p>
+<p><em>Proof.</em> $\mathfrak u(2)\otimes_{\mathbb R}\mathbb C\cong\mathfrak{gl}_2(\mathbb C)$ by the matrix model; $\mathfrak{so}(1,3)\otimes_{\mathbb R}\mathbb C\cong\mathfrak{so}(4,\mathbb C)$ by extension of scalars, and $\mathfrak{so}(4,\mathbb C)\cong\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)$ by the standard $D_2$ isomorphisms. The dimensions are $4$ and $6$, so the algebras are not isomorphic; the root systems are $A_1$ with centre and $A_1\times A_1$ without centre.</p>
+<p><strong>Remark (the Lorentz real forms as material sectors).</strong> The three real forms $\mathfrak{so}(4)$, $\mathfrak{so}(1,3)$ and $\mathfrak{so}(2,2)$ are real forms of $\mathfrak{so}(4,\mathbb C)$, and each is a material sector of $M_4(\mathbb R)$ with the transpose involution of a symmetric form of signature $(4,0)$, $(1,3)$ and $(2,2)$ respectively. Their real ranks are $0$, $1$ and $2$; in particular the Lorentz algebra of the physics articles is a material sector in the general orthogonal family, but it is the sector of $M_4(\mathbb R)$ and not of $\mathbb B$. The physics article <a href="../articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html">The Cartan Subalgebra, the Roots and the Three Real Forms</a> treats the complexified algebra $\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)$ and the roots of the $D_2$ system; the present article treats the material sector of $\mathbb B$ and the roots of $\mathfrak{gl}_2(\mathbb C)$. The two root systems share the $A_1$ factor but are different root data.</p>
+<h2 id="summary">Summary</h2>
+<p>For $\mathfrak u(2)$ the Cartan subalgebra is $\mathfrak h=\operatorname{span}_{\mathbb R}\{ie_t,e_z\}$ of rank $2$, with $e_z=\operatorname{diag}(-i,i)$; its complexification is the diagonal Cartan of $\mathfrak{gl}_2(\mathbb C)$. The roots are $\pm\alpha$ with $\alpha(ie_t)=0$, $\alpha(e_z)=2i$, the root spaces are $\mathbb C E_{12}$ and $\mathbb C E_{21}$, the zero weight space is the two-dimensional Cartan, the coroot is $H_{\alpha}=\operatorname{diag}(-1,1)$, the root system is $A_1$ and the Weyl group is $\mathbb Z/2$. The Killing form restricted to the Cartan has radical the centre and value $-8$ on $e_z$. The real forms of $\mathfrak{gl}_2(\mathbb C)$ reached by associative involutions are $\mathfrak u(2)$, $\mathfrak u(1,1)\cong\mathfrak{gl}_2(\mathbb R)$; those of $\mathfrak{sl}_2(\mathbb C)$ are $\mathfrak{su}(2)$ and $\mathfrak{sl}_2(\mathbb R)$. The complexification of the Lorentz algebra is $\mathfrak{sl}_2(\mathbb C)\oplus\mathfrak{sl}_2(\mathbb C)$, of dimension $6$ and root system $A_1\times A_1$, distinct from $\mathfrak{gl}_2(\mathbb C)$ of dimension $4$ and root system $A_1$ with a central zero weight; the Lorentz algebra is a material sector of $M_4(\mathbb R)$ with the indefinite transpose.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak h$</td>
+<td>Cartan subalgebra of $\mathfrak g^{-}$</td>
+</tr>
+<tr>
+<td>$\mathfrak h_{\mathbb C}$</td>
+<td>its complexification</td>
+</tr>
+<tr>
+<td>$e_t,e_z$</td>
+<td>biquaternion units; $e_z=\operatorname{diag}(-i,i)$</td>
+</tr>
+<tr>
+<td>$\alpha$</td>
+<td>the root with $\alpha(e_z)=2i$</td>
+</tr>
+<tr>
+<td>$\mathfrak g_{\alpha}$</td>
+<td>root space</td>
+</tr>
+<tr>
+<td>$H_{\alpha}$</td>
+<td>coroot with $\alpha(H_{\alpha})=2$</td>
+</tr>
+<tr>
+<td>$s_{\alpha}$</td>
+<td>reflection generating the Weyl group</td>
+</tr>
+<tr>
+<td>$\mathbb B_{\Phi}$</td>
+<td>biquaternion material sector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="root-systems-and-classification.html">Root Systems</a>. Abstract root systems, the Weyl group and the classification.</li>
+<li><a href="real-forms-of-a-complex-lie-algebra.html">Real Forms of a Complex Lie Algebra</a>. The real forms and their classification.</li>
+<li><a href="representations-of-lie-algebras.html">Representations of Lie Algebras</a>. Highest weights, characters and the Casimir.</li>
+<li><a href="../articles_physics/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector</a> and <a href="../articles_physics/the-noncompact-material-sectors-and-their-physical-reading.html">The Noncompact Material Sectors: Split Directions, Indefinite Forms and the Real Forms of $\mathfrak{gl}_2(\mathbb C)$</a>. The physics companions.</li>
+<li><a href="the-structure-of-a-material-lie-algebra.html">The Structure of a Material Lie Algebra</a>. Radical, Killing form and the reductive case.</li>
+<li><a href="the-material-lie-algebras-of-the-classical-associative-algebras.html">The Material Lie Algebras of the Classical Associative Algebras</a>. The classical sectors and their complexity.</li>
+<li><a href="../articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html">The Cartan Subalgebra, the Roots and the Three Real Forms</a>. The Lorentz algebra and the $D_2$ root system.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

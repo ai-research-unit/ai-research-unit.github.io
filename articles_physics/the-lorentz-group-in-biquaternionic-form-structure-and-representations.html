@@ -79,7 +79,7 @@
 <p>The companion articles have developed the biquaternion description of a single Lorentz transformation and of the spinor module on which the Lorentz group acts. The present article treats the Lorentz group as an algebraic object in its own right. Its subject is the <strong>group structure</strong>, the <strong>Lie algebra</strong>, and the <strong>representation theory</strong> of the group of unit-norm biquaternions and of the group of invertibles that contains it, finite-dimensional and $*$-unitary. The parametrisation of one transformation, and the construction of the spinor module with its one-sided action, are used here but not re-derived; they belong to the companions cited in this category.</p>
 <p>Three questions organize the discussion.</p>
 <p><strong>Composition.</strong> A pure rotation and a pure boost are both unit-norm biquaternions, but only the rotations close under multiplication. The product of two boosts is, in general, a boost together with a rotation. The angle of that rotation is the <strong>Thomas–Wigner rotation</strong>, and it is the group-theoretic root of the non-commutativity of the boosts. This is the content of the composition law.</p>
-<p><strong>Infinitesimal structure.</strong> The Lie algebra of the group of unit-norm biquaternions is the real Lie algebra $\mathrm{SL}(2,\mathbb{C})$ of scalar-free $2\times2$ complex matrices. Its complexification splits into two commuting copies of $\mathrm{SU}(2)$. The rotation generators and the boost generators sit in the real algebra in a definite way, and the failure of the boosts to close is visible in the bracket of two boost generators.</p>
+<p><strong>Infinitesimal structure.</strong> The Lie algebra of the group of unit-norm biquaternions is the real Lie algebra $\mathfrak{sl}(2,\mathbb{C})$ of scalar-free $2\times2$ complex matrices. Its complexification splits into two commuting copies of $\mathrm{SU}(2)$. The rotation generators and the boost generators sit in the real algebra in a definite way, and the failure of the boosts to close is visible in the bracket of two boost generators.</p>
 <p><strong>Representations.</strong> The group of invertibles is $GL_2(\mathbb{C})$, the group of invertible biquaternions, with the unit-norm group $SL(2,\mathbb{C})$ as its kernel of the norm. The finite-dimensional irreducible representations are labelled by a pair $(m,n)$ of half-integers, of dimension $(2m+1)(2n+1)$. The biquaternion algebra itself carries the four-dimensional vector representation $(\tfrac12,\tfrac12)$; the two Weyl spinors are $(\tfrac12,0)$ and $(0,\tfrac12)$. The two-to-one cover of the Lorentz group by $SL(2,\mathbb{C})$ determines which of these representations descend to the Lorentz group and which are genuine spin representations. Unitarity is preserved by complexification only for the compact subgroup, so the $*$-unitary representations of the non-compact group are the infinite-dimensional principal and complementary series.</p>
 <p>The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the quaternion basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_{\imath}^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, and the scalar imaginary is $i$, which commutes with the quaternion units. The anti-Hermitian and Hermitian subspaces are
 $$
@@ -258,12 +258,12 @@ the familiar leading Thomas-precession angle. For two boosts of $0.01\,c$ at rig
 <h2 id="the-lie-algebra">The Lie Algebra</h2>
 <p>The Lie algebra of $SL(2,\mathbb{C})$, viewed as a <strong>real</strong> Lie algebra, is the space of traceless $2\times2$ complex matrices,
 $$
-\mathrm{G}=\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}
+\mathfrak{g}=\mathfrak{sl}(2,\mathbb{C})_{\mathbb{R}}
 =\{M\in M_2(\mathbb{C}):\operatorname{tr}M=0\},
 $$
 of real dimension $6$. In the biquaternion basis it is
 $$
-\mathrm{G}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}\ \oplus\ \operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\},
+\mathfrak{g}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}\ \oplus\ \operatorname{span}_{\mathbb{R}}\{i\vec e_x,i\vec e_y,i\vec e_z\},
 $$
 the first summand being the <strong>rotation generators</strong> (anti-Hermitian, in $\mathbb{B}_{H}$) and the second the <strong>boost generators</strong> (Hermitian, in $\mathbb{B}_{\Psi}$). The rotation generators are the vector units, and the boost generators are their $i$-multiples,
 $$
@@ -275,8 +275,8 @@ $$
 [\vec e_j,B_{\mathrm{boost},k}]=2\varepsilon_{j\imath l}B_{\mathrm{boost},l},\qquad
 [B_{\mathrm{boost},j},B_{\mathrm{boost},k}]=-2\varepsilon_{j\imath l}\vec e_l\;}.
 $$
-The first two say that the rotations form a subalgebra $\mathrm{SU}(2)\cong\mathrm{SO}(3)$ (the compact part) and that the boosts transform as a vector under it. The third is the infinitesimal statement that <strong>the boosts do not close</strong>: the bracket of two boost generators is a rotation generator. This is the Lie-algebraic origin of the Thomas–Wigner rotation and of the non-closure of the preceding section.</p>
-<p><strong>Relation to $\mathrm{SO}(1,3)$ and to $\mathrm{SL}(2,\mathbb{C})$.</strong> The real Lie algebra $\mathrm{G}$ is isomorphic to the Lie algebra $\mathrm{SO}(1,3)$ of the Lorentz group, the isomorphism being the infinitesimal form of $\mathrm{Ad}$. It is also, by definition, the real Lie algebra underlying the complex Lie algebra $\mathrm{SL}(2,\mathbb{C})$. The exponential map $\exp:\mathrm{G}\to SL(2,\mathbb{C})$ is neither injective nor surjective. It is not injective: an element $M$ maps to $e_t$ exactly when it is diagonalisable with eigenvalues in $2\pi i\mathbb{Z}$, so the preimage of $e_t$ is nonzero — indeed a union of conjugacy classes, not a discrete set. It is not surjective either: for example, a matrix with a nontrivial Jordan block and eigenvalue $-1$ is not the exponential of any traceless matrix. What is true is that every unit-norm biquaternion is a <strong>product</strong> of exponentials, because the group is connected and $\exp$ is a local diffeomorphism at the identity. The Cartan decomposition makes this explicit: a boost is the exponential of a boost generator and a rotation is the exponential of a rotation generator, so every rotor is
+The first two say that the rotations form a subalgebra $\mathfrak{su}(2)\cong\mathfrak{so}(3)$ (the compact part) and that the boosts transform as a vector under it. The third is the infinitesimal statement that <strong>the boosts do not close</strong>: the bracket of two boost generators is a rotation generator. This is the Lie-algebraic origin of the Thomas–Wigner rotation and of the non-closure of the preceding section.</p>
+<p><strong>Relation to $\mathrm{SO}(1,3)$ and to $\mathrm{SL}(2,\mathbb{C})$.</strong> The real Lie algebra $\mathfrak{g}$ is isomorphic to the Lie algebra $\mathfrak{so}(1,3)$ of the Lorentz group, the isomorphism being the infinitesimal form of $\mathrm{Ad}$. It is also, by definition, the real Lie algebra underlying the complex Lie algebra $\mathfrak{sl}(2,\mathbb{C})$. The exponential map $\exp:\mathfrak{g}\to SL(2,\mathbb{C})$ is neither injective nor surjective. It is not injective: an element $M$ maps to $e_t$ exactly when it is diagonalisable with eigenvalues in $2\pi i\mathbb{Z}$, so the preimage of $e_t$ is nonzero — indeed a union of conjugacy classes, not a discrete set. It is not surjective either: for example, a matrix with a nontrivial Jordan block and eigenvalue $-1$ is not the exponential of any traceless matrix. What is true is that every unit-norm biquaternion is a <strong>product</strong> of exponentials, because the group is connected and $\exp$ is a local diffeomorphism at the identity. The Cartan decomposition makes this explicit: a boost is the exponential of a boost generator and a rotation is the exponential of a rotation generator, so every rotor is
 $$
 \tilde U_{\mathrm{lor}}=\exp(M)\exp(N),\qquad
 M\in\operatorname{span}_{\mathbb{R}}\{K_1,K_2,K_3\},\quad
@@ -290,8 +290,8 @@ B(B_{\mathrm{boost},j},B_{\mathrm{boost},k})=+16\,\delta_{j\imath},\qquad
 B(\vec e_j,B_{\mathrm{boost},k})=0,
 $$
 (computed from $B(M,N)=\operatorname{tr}(\operatorname{ad}M\,\operatorname{ad}N)$ in this algebra). Its inertia is therefore $(3,3)$: negative definite on the compact rotation subalgebra and positive definite on the complementary boost directions. The indefiniteness is the Lie-algebraic expression of the non-compactness of $SL(2,\mathbb{C})$ and of the Lorentz group.</p>
-<h2 id="the-two-math180-halves">The Two $\mathrm{SU}(2)$ Halves</h2>
-<p>The complexification of the real Lie algebra $\mathrm{G}$ splits. Let $\mathsf{i}$ denote the <strong>complexification unit</strong>, which is a formal scalar and is not the scalar imaginary $i\in\mathbb{B}$. Define
+<h2 id="the-two-math180-halves">The Two $\mathfrak{su}(2)$ Halves</h2>
+<p>The complexification of the real Lie algebra $\mathfrak{g}$ splits. Let $\mathsf{i}$ denote the <strong>complexification unit</strong>, which is a formal scalar and is not the scalar imaginary $i\in\mathbb{B}$. Define
 $$
 N_{\imath,\pm}=\frac{1}{2}\bigl(\vec e_{\imath}\pm \mathsf{i}\,B_{\mathrm{boost},k}\bigr)
 =\frac{1}{2}\bigl(\vec e_{\imath}\pm \mathsf{i}\,(i \vec e_{\imath})\bigr),\qquad k=1,2,3 .
@@ -302,11 +302,11 @@ $$
 [N_{j,-},N_{-,\imath}]=2\varepsilon_{j\imath l}N_{-,l},\qquad
 [N_{j,+},N_{-,\imath}]=0 .
 $$
-Thus the complexified algebra is a direct sum of two commuting three-dimensional complex Lie algebras, each isomorphic to the complexification of $\mathrm{SU}(2)$:
+Thus the complexified algebra is a direct sum of two commuting three-dimensional complex Lie algebras, each isomorphic to the complexification of $\mathfrak{su}(2)$:
 $$
-\boxed{\;\mathrm{G}\otimes_{\mathbb{R}}\mathbb{C}
-\;\cong\;\mathrm{SL}(2,\mathbb{C})\oplus\mathrm{SL}(2,\mathbb{C})
-\;\cong\;\mathrm{SU}(2)_{\mathbb{C}}\oplus\mathrm{SU}(2)_{\mathbb{C}}\;}.
+\boxed{\;\mathfrak{g}\otimes_{\mathbb{R}}\mathbb{C}
+\;\cong\;\mathfrak{sl}(2,\mathbb{C})\oplus\mathfrak{sl}(2,\mathbb{C})
+\;\cong\;\mathfrak{su}(2)_{\mathbb{C}}\oplus\mathfrak{su}(2)_{\mathbb{C}}\;}.
 $$
 The two summands are the <strong>self-dual</strong> and <strong>anti-self-dual</strong> halves of the complexified Lorentz algebra. The rotation generators are the diagonal combination,
 $$
@@ -316,9 +316,9 @@ and the boost generators are the off-diagonal combination,
 $$
 B_{\mathrm{boost},k}=\frac{1}{\mathsf{i}}\bigl(N_{\imath,+}-N_{-,\imath}\bigr).
 $$
-So a rotation is a simultaneous equal rotation in the two $\mathrm{SU}(2)$ factors, while a boost is a rotation in one factor and an opposite rotation in the other. This is the algebraic reason why the spatial rotation group is compact and the boosts are not: rotations act in the same sense in both factors, boosts in opposite senses.</p>
+So a rotation is a simultaneous equal rotation in the two $\mathfrak{su}(2)$ factors, while a boost is a rotation in one factor and an opposite rotation in the other. This is the algebraic reason why the spatial rotation group is compact and the boosts are not: rotations act in the same sense in both factors, boosts in opposite senses.</p>
 <p>Two remarks belong here.</p>
-<p><strong>Complexification, not the algebra itself.</strong> Unlike a real form such as $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$, the real algebra $\mathrm{G}$ is simple: it is not itself a sum of two ideals. The splitting occurs only after complexification. Concretely, an element of $\mathrm{G}\otimes_{\mathbb{R}}\mathbb{C}$ is a formal combination of $\vec e_{\imath}$ and $i \vec e_{\imath}$ with complex coefficients, and the combinations $N_{\imath,\pm}$ require the formal unit $\mathsf{i}$, which must be distinguished from the scalar imaginary $i$ already present in $\mathbb{B}$ and in the boost generators $B_{\mathrm{boost},k}=i\vec e_{\imath}$.</p>
+<p><strong>Complexification, not the algebra itself.</strong> Unlike a real form such as $\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, the real algebra $\mathfrak{g}$ is simple: it is not itself a sum of two ideals. The splitting occurs only after complexification. Concretely, an element of $\mathfrak{g}\otimes_{\mathbb{R}}\mathbb{C}$ is a formal combination of $\vec e_{\imath}$ and $i \vec e_{\imath}$ with complex coefficients, and the combinations $N_{\imath,\pm}$ require the formal unit $\mathsf{i}$, which must be distinguished from the scalar imaginary $i$ already present in $\mathbb{B}$ and in the boost generators $B_{\mathrm{boost},k}=i\vec e_{\imath}$.</p>
 <p><strong>Parity.</strong> The two factors are exchanged by parity, $N_{\imath,+}\leftrightarrow N_{-,\imath}$, which is an outer automorphism of the Lorentz group and not an element of $SO_{+}(1,3)$. Correspondingly, a representation labelled $(m,n)$ is sent to $(p,q)$ by parity. This is the algebraic origin of the value of the Weyl spinors.</p>
 <h2 id="finite-dimensional-representations">Finite-Dimensional Representations</h2>
 <p>A finite-dimensional representation of the Lorentz group is a continuous homomorphism $SO_{+}(1,3)\to GL(V)$, or equivalently — because every such representation lifts — a representation of the double cover $SL(2,\mathbb{C})$ that is trivial on $\{\pm e_t\}$ (see the next section). Complex representations of the compact subgroup $SU(2)$ are completely reducible, and the same holds for $SL(2,\mathbb{C})$; so it suffices to describe the irreducible ones.</p>
@@ -328,7 +328,7 @@ $$
 \qquad
 \dim_{\mathbb{C}}(m,n)=(2m+1)(2n+1).
 $$
-Equivalently, writing $m=s_1$, $n=s_2$, the labels $(s_1,s_2)$ are the highest weights of the two $\mathrm{SU}(2)$ halves of the preceding section. The first index refers to the holomorphic (self-dual) half and the second to the antiholomorphic (anti-self-dual) half.</p>
+Equivalently, writing $m=s_1$, $n=s_2$, the labels $(s_1,s_2)$ are the highest weights of the two $\mathfrak{su}(2)$ halves of the preceding section. The first index refers to the holomorphic (self-dual) half and the second to the antiholomorphic (anti-self-dual) half.</p>
 <p><strong>Dictionary.</strong> The low-lying representations have direct interpretations in the biquaternion framework.</p>
 <div class="table-scroll"><table>
 <thead>
