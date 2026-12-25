@@ -356,7 +356,7 @@ with $T(R)$ the Dynkin index, equal to $\tfrac12$ for the fundamental of $\mathr
 
 ## After the Pass: What the Rewritten Articles Say Instead
 
-**The short statement of the reading is *The Trace Is a Matrix Notion*.** It gives the definition, the one carrier of this corpus, the factor $2$ and the four forms as half-traces, in the space of a single sitting; this article is the inventory behind it.
+**The short statement of the reading is *The Trace Is a Matrix Notion***, with the definition superseded by *Trace Suggestions*: a trace is a cyclic functional. It gives the one carrier of this corpus, the factor $2$ and the four forms as half-traces, in the space of a single sitting; this article is the inventory behind it.
 
 **A reader who meets a migrated article meets $\mathrm{Sc}$ where the older text had $\operatorname{tr}$.** The change is a spelling of rule 1 and rule 2, not a change of mathematics. The substitution is fixed, and it is worth writing out once.
 
@@ -398,7 +398,7 @@ The corpus is consistent when the following nine rules are kept. Each rule is a 
 
 ## Summary
 
-The trace is a matrix notion, and every use of it in the corpus is the trace of a named carrier. The carriers are the $2\times2$ isomorphism, the $4\times4$ regular representation, the $4\times4$ real-linear Dirac embedding, a Hilbert space, a representation of a group, a central simple algebra, a field extension, a representative factor and a tangent space. The factor in front of the scalar part is the dimension of the carrier: $2$ for the $2\times2$ image, $4$ for a $4\times4$ carrier, $\dim V$ for a representation, $[L:k]$ for a field extension, and the product for a tensor product.
+A trace is a cyclic functional, and every use of it in the corpus is the trace of a named carrier; the matrix trace is its standard carrier. The carriers are the $2\times2$ isomorphism, the $4\times4$ regular representation, the $4\times4$ real-linear Dirac embedding, a Hilbert space, a representation of a group, a central simple algebra, a field extension, a representative factor and a tangent space. The factor in front of the scalar part is the dimension of the carrier: $2$ for the $2\times2$ image, $4$ for a $4\times4$ carrier, $\dim V$ for a representation, $[L:k]$ for a field extension, and the product for a tensor product.
 
 The trace is the sum of the eigenvalues, the first elementary symmetric function, the only invariant linear functional, the derivative of $\log\det$ at the identity, and the unique associative symmetric form up to scale. It forgets the traceless part, which is a subspace and not the origin. It is not positive, not multiplicative and not injective, and its kernel is where the Lie algebra lives.
 

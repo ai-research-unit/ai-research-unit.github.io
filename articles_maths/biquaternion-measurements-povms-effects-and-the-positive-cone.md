@@ -4,7 +4,7 @@
 
 A measurement on a biquaternion state is fixed by a finite family of **effects** in the Hermitian slice $\mathbb B_\Psi$, with the Born probability given by the trace pairing. This article defines effects and POVMs, proves the rank obstruction for sharp measurements in $\mathbb B\cong M_2(\mathbb C)$, constructs the Naimark dilation with an ancilla of dimension equal to the number of outcomes, and records the associated measurement channels and instruments.
 
-The element-level scalar convention is $2\,\mathrm{Sc}$ (the matrix trace belongs to the named matrix image, not to an element on its own), and the positive cone is $C=\{\tilde Q\in\mathbb B_\Psi:\tilde Q\ge0\}$, as in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. An element $E\in\mathbb B_\Psi$ satisfies $0\le E\le e_t$ exactly when both $E$ and $e_t-E$ lie in $C$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
+The element-level scalar convention is $2\,\mathrm{Sc}$ (the matrix trace is the trace of the named matrix image, and an element is read in $\mathrm{Sc}$ on its own), and the positive cone is $C=\{\tilde Q\in\mathbb B_\Psi:\tilde Q\ge0\}$, as in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*. An element $E\in\mathbb B_\Psi$ satisfies $0\le E\le e_t$ exactly when both $E$ and $e_t-E$ lie in $C$. The Hermitian slice $\mathbb B_\Psi$ is also named the **informational sector**; the definition is in *Informational Theory on Biquaternions: States, Entropy and Relative Entropy*.
 
 ## Effects and POVMs
 

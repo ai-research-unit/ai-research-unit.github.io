@@ -1,5 +1,7 @@
 # __The Trace Is a Matrix Notion__
 
+**Superseded.** The definitional reading of this article — a trace as only the sum of the diagonal entries of a matrix — is superseded by *Trace Suggestions*: a trace is a cyclic linear functional and the matrix trace is its standard carrier. The inventory, the carriers and the factor $2$ recorded below stand.
+
 ## Introduction
 
 **A trace is the sum of the diagonal entries of a matrix.** That is the whole definition. An element of the biquaternion algebra has no diagonal, because it is not an array. Every sentence of the corpus that traces an element therefore rests on a chosen matrix, and the matrix is usually not written in the same line.

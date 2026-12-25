@@ -100,7 +100,7 @@ $$
 p=\frac{\langle\tilde{Ϛ}_{\Psi},\tilde H_{\Psi}\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}=\frac{2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi})}{2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}},\qquad 2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1\iff\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12,
 $$
 
-with $\tilde{Ϛ}_{\Psi}$ a state and $\tilde H_{\Psi}$ an effect. A normalised state therefore has matrix trace one; dropping the $2$ from the trace and inserting it in the ratio are the two opposite mistakes. The word *trace* is used for the matrix image only — an element is read in $\mathrm{Sc}$, and *traceless* on an element is written *scalar-free*. The determinant is the determinant of the image and equals the quaternionic norm with no factor, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$; the factor is absent because a product of eigenvalues needs no dimension count.
+with $\tilde{Ϛ}_{\Psi}$ a state and $\tilde H_{\Psi}$ an effect. A normalised state therefore has matrix trace one; dropping the $2$ from the trace and inserting it in the ratio are the two opposite mistakes. The word *trace* is used for the trace of a carrier named in the sentence: the matrix image here, or a cyclic functional on the algebra; an element is read in $\mathrm{Sc}$, and *traceless* on an element is written *scalar-free*. The determinant is the determinant of the image and equals the quaternionic norm with no factor, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$; the factor is absent because a product of eigenvalues needs no dimension count.
 
 ### The three pairings are three bracketings with non-nested domains
 

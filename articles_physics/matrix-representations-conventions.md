@@ -1022,11 +1022,11 @@ which is the $a,b,c,d$ of §*The Two Tensor Factors*, and the reason the Pauli d
 
 **No frame is needed.** The isomorphism is a map of algebras and does not depend on a frame of $\mathbb{B}$. The four matrices above are the images of the units, not the entries of a matrix read in a basis, and no Peirce family enters. The frame enters only in the two $4\times4$ displays, which read operators on the algebra.
 
-**The trace is the trace of this image.** The Hermitian form is defined on the algebra and needs no matrix. The trace is defined only here, on the image, and it is a reading of the Hermitian form in this presentation, not a second pairing. The symbol is written on a matrix and never on an element: an element of $\mathbb{B}$ has no trace, and the trace of its image is written out,
+**The trace is a cyclic functional, and the matrix trace is its standard carrier.** The Hermitian form is defined on the algebra and needs no matrix. In this presentation the carrier named in the sentence is the image, and the trace of the image is a reading of the Hermitian form, not a second pairing. The trace of the image is written out,
 $$
 \operatorname{tr}\mathsf M_2(\tilde Q)=2Q_t .
 $$
-There is no abbreviation that puts an element under $\operatorname{tr}$. Outside the matrix category the same number is written $2\,\mathrm{Sc}\tilde Q$, because there the element has only a scalar part.
+An element is read in $\mathrm{Sc}$; outside the matrix category the same number is written $2\,\mathrm{Sc}\tilde Q$.
 $$
 2\langle\tilde Q_1,\tilde Q_2\rangle_{*}=2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=\operatorname{tr}\mathsf M_2(\tilde Q_1\tilde Q_2^{*}),\qquad 2\,\mathrm{Sc}(\tilde Q)=\operatorname{tr}\mathsf M_2(\tilde Q),
 $$

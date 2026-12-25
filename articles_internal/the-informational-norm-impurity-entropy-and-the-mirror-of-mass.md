@@ -795,7 +795,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | *What the Biquaternion Algebra Cannot Do* | a pure state has $N=0$ and is a zero divisor; a mixed state has $N\neq0$ and is invertible |
 | *The Unit Metric in the Biquaternion Universe* | one metric $\delta_{{\imath}{\jmath}}=(1,1,1,1)$; the sign delivered by the coordinate; *there is no sign to pick* |
 | *Frame and Metric Conventions* | one metric of four equal coefficients; rule 9, with the inertia $(n,m,r)$ and the excess $\sigma=n-m$ |
-| *Algebra and Element Conventions* | an element is read in $\mathrm{Sc}$ and in $\langle\cdot\rangle_{\natural}$; *the word trace belongs to a matrix*; the determinant identity stated once and used as a bridge |
+| *Algebra and Element Conventions* | an element is read in $\mathrm{Sc}$ and in $\langle\cdot\rangle_{\natural}$; *a trace is a cyclic functional, the matrix trace its standard carrier*; the determinant identity stated once and used as a bridge |
 | *Norm and Pairing Conventions* | the normalised state has matrix trace one; the factor two cancels in the pairing formula; the condition $\langle\tilde Q\rangle_{\natural}=0$ is the zero-divisor cone |
 | *The N Norm: Mass, Angle and the Cone* | the mass is a level set of the norm on a sector, and the sector's form has inertia $(3,1)$ |
 
