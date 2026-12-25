@@ -213,7 +213,7 @@ Charge conjugation is the pseudoautomorphism $\bar{A}=\mathsf{J} A^{*}\mathsf{J}
 
 **No action.** Lines 7 and 62 refer to the same map. The duplicate notation row was removed; these four occurrences stay.
 
-### 7. [The CPT Theorem](../articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), lines 242, 307, 336
+### 7. [The CPT Theorem](the-cpt-theorem-in-biquaternionic-form.html), lines 242, 307, 336
 
 **Charge conjugation is the pseudoautomorphism.** $C$ is the one operation that is not a fundamental automorphism. In the classification it is the map
 

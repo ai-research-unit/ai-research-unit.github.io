@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The warning, stated once.** *Hermitian* is not a property of an object. It is a property of an object together with an involution or a form, and the corpus carries five distinct pairs under the one word. [The Operators of the Algebra](../articles_physics/the-operators-of-the-algebra.html) says it exactly: *"Hermiticity is not a property of an operator. It is a property of a pair, an operator and a form, and the algebra carries four forms."* Every row below therefore carries the pairing that makes it Hermitian, and a row without one is a defect.
 
-**What this note is and is not.** It is an inventory with a classification, and it edits no article but itself. It does not re-derive the sector table, which belongs to [The Algebraic Vocabulary](../articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), and it does not re-derive the general theory of the two halves, which belongs to [Hermitian and Anti-Hermitian Elements](../articles_maths/hermitian-and-anti-hermitian-elements.html).
+**What this note is and is not.** It is an inventory with a classification, and it edits no article but itself. It does not re-derive the sector table, which belongs to [The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html), and it does not re-derive the general theory of the two halves, which belongs to [Hermitian and Anti-Hermitian Elements](../articles_maths/hermitian-and-anti-hermitian-elements.html).
 
 ## The Test, and the Theorem That Makes It Sharp
 
@@ -238,7 +238,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 
 ## Where Each Row Is Stated
 
-- The sector table, the six subspaces and the four conjugations: [The Algebraic Vocabulary](../articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html).
+- The sector table, the six subspaces and the four conjugations: [The Complex Four-Dimensional Space: Results Used in the Biquaternion Algebra](the-complex-four-dimensional-space-results-used-in-the-biquaternion-algebra.html).
 - The general theory of the two halves, the Jordan and Lie structures, the mixed parity rules: [Hermitian and Anti-Hermitian Elements](../articles_maths/hermitian-and-anti-hermitian-elements.html).
 - The four-momentum, its spectrum and the interval: [Four-Vectors and the Interval](../articles_physics/four-vectors-and-the-interval.html).
 - The field strength and the $E$/$B$ split: [Maxwell's Equations in the Biquaternionic Formulation](../articles_physics/maxwells-equations-in-the-biquaternionic-formulation.html), [Electromagnetism in Media](../articles_physics/electromagnetism-in-media-the-local-complex-structure-at-work.html).

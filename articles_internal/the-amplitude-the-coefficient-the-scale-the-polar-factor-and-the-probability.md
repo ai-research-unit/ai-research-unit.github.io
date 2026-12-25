@@ -186,7 +186,7 @@ An object that is invariant under the largest compact group is not the same obje
 | [The LSZ Reduction Formula in Biquaternionic Form](../articles_physics/the-lsz-reduction-formula-in-biquaternionic-form.html) | the coefficient of the external wave form | $\tilde Q_{\mathrm{amp}}$ |
 | [Common Elements Conventions](../articles_physics/common-elements-conventions.html) | the coefficient, the measure, the plane-wave angle | $\tilde Q_{\mathrm{amp}}$, $A_{\vec p}$, $\theta_{\mathrm{pwp}}$ |
 | [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](archives/Standard Model Approximations/the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html) | the scale, the amplitude equation, the density | $\varrho$, $\rho_{\mathrm{num}}=\varrho^{2}$ |
-| [The H Norm: Amplitude and Frame](../articles_physics/the-h-norm-amplitude-and-frame.html) | the polar factor | $\tilde Q_H$ |
+| [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html) | the polar factor | $\tilde Q_H$ |
 | [The S-Matrix in Biquaternionic Form](../articles_physics/the-s-matrix-in-biquaternionic-form.html) | the Cartan amplitude, the Born weight | $\tilde A_{\Phi}$, $P_{i\to f}$ |
 | [The Path Integral in Biquaternionic Form](../articles_physics/the-path-integral-and-the-schrodinger-equation-in-biquaternionic-form.html) | the transition amplitude | the kernel |
 | [Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free](../articles_physics/null-electromagnetic-fields-two-eikonals-force-the-principal-direction-to-be-geodesic-and-shear-free.html) | the coefficient of a null field | $\digamma_{\mathrm{amp}}$ |
@@ -222,7 +222,7 @@ An object that is invariant under the largest compact group is not the same obje
 ## Further Reading
 
 - [Common Elements Conventions](../articles_physics/common-elements-conventions.html), for the mode amplitude and the measure and the plane-wave angle; [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html), for the rule against setting $h$ to $2\pi$.
-- [The H Norm: Amplitude and Frame](../articles_physics/the-h-norm-amplitude-and-frame.html), for the polar pair, the two norm identities, and the answer to the objection that the norm is Euclidean.
+- [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), for the polar pair, the two norm identities, and the answer to the objection that the norm is Euclidean.
 - [The S-Matrix in Biquaternionic Form](../articles_physics/the-s-matrix-in-biquaternionic-form.html), for the Cartan amplitude, the truncated channel, and the Born rule.
 - [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](archives/Standard Model Approximations/the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), for the amplitude equation, the transport equation, and $\rho_{\mathrm{num}}=\varrho^{2}$.
 - [The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit](../articles_physics/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html), for the plane-wave ansatz and the algebraic equation for the constant coefficient.

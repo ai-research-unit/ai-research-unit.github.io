@@ -896,8 +896,8 @@ The isometry group of the fourth form is $\mathrm{U}(1,3)$ of dimension sixteen,
 - [The Biquaternion Group of Invertibles as a Topological Group](../articles_maths/the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the topology of the group of invertibles.
 - [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for the group of invertibles and the norm-one slice.
 - [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html), for the four forms and their isometry groups.
-- [Introduction to the Four Strata of Regularity and Radiality: The Group of Invertibles, the Cone and the Orders](../articles_physics/introduction-to-the-four-strata-of-regularity-and-radiality-the-group-of-invertibles-the-cone-and-the-orders.html), for the compact slice read as a symmetry group.
-- [The K Norm and the Indefinite Structure](../articles_physics/the-k-norm-and-the-indefinite-structure.html), for the physical reading of the fourth form.
+- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the compact slice read as a symmetry group.
+- [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html), for the physical reading of the fourth form.
 - [Kramers Degeneracy and Antiunitary Symmetry in Biquaternionic Form](../articles_physics/kramers-degeneracy-and-antiunitary-symmetry-in-biquaternionic-form.html), for the antiunitary coset.
-- [The CPT Theorem in Biquaternionic Form](../articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), for the discrete symmetries and their components.
+- [The CPT Theorem in Biquaternionic Form](the-cpt-theorem-in-biquaternionic-form.html), for the discrete symmetries and their components.
 - [Integer Spin Quantization and the Adjoint Action on the Material Sector](../articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html), for the adjoint acting on the material sector.
