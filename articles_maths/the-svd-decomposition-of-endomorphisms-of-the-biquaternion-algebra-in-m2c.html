@@ -81,7 +81,7 @@
 <p>$$
 \langle\tilde X,\tilde Y\rangle_{*}=\operatorname{Sc}(\tilde X\tilde Y^{*})=\tfrac12\operatorname{tr}(XY^{\dagger}),
 $$</p>
-<p>and the two norms of an element are $|\tilde Q|^2=\langle\tilde Q,\tilde Q\rangle_{*}=\sum_\mu|Q_\mu|^2$ and $N(\tilde Q)=\det A$. The operator form on $\operatorname{End}$ is $\langle F,G\rangle=\operatorname{Tr}(F^{\dagger}G)$ on the arrays, the full Frobenius form; a signed-permutation array has norm two, and the norm of an operator is $\sum_\mu\lVert F(e_\mu)\rVert^2$ taken over an orthonormal basis of the carrier. Any $4\times4$ array printed here is the axis-free array and not the Pauli array: the axis-free family is the unique representative, among the $96$ signed-permutation bases, whose sixteen operator arrays are signed permutations, so its entries are the multiplication table read aloud and every identity checked in it is an integer check (<a href="m4c-axis-free-representation-operators.html">$M_4(\mathbb{C})$ Axis-Free Representation : Operators</a>). The Pauli and gamma arrays are a translation and are refused as primary, because one entry of one of their matrices is diagonal by privilege, which puts a spatial direction into the notation; the privilege is canonical and fixes no invariant.</p>
+<p>and the two norms of an element are $|\tilde Q|^2=\langle\tilde Q,\tilde Q\rangle_{*}=\sum_\mu|Q_\mu|^2$ and $N(\tilde Q)=\det A$. The operator form on $\operatorname{End}$ is $\langle F,G\rangle=\operatorname{tr}(F^{\dagger}G)$ on the arrays, the full Frobenius form; a signed-permutation array has norm two, and the norm of an operator is $\sum_\mu\lVert F(e_\mu)\rVert^2$ taken over an orthonormal basis of the carrier. Any $4\times4$ array printed here is the axis-free array and not the Pauli array: the axis-free family is the unique representative, among the $96$ signed-permutation bases, whose sixteen operator arrays are signed permutations, so its entries are the multiplication table read aloud and every identity checked in it is an integer check (<a href="m4c-axis-free-representation-operators.html">$M_4(\mathbb{C})$ Axis-Free Representation : Operators</a>). The Pauli and gamma arrays are a translation and are refused as primary, because one entry of one of their matrices is diagonal by privilege, which puts a spatial direction into the notation; the privilege is canonical and fixes no invariant.</p>
 <p><strong>Boundaries.</strong> The carrier and the form are the source article. The one-sided operators are <a href="the-one-sided-operators-at-n-2.html">The One-Sided Operators at $n=2$</a>. The two-sided cone is <a href="the-two-sided-operators-and-the-segre-cone-at-n-2.html">The Two-Sided Operators and the Segre Cone at $n=2$</a>. The polar decomposition of an operator is <a href="the-adjoints-and-the-polar-decomposition-of-an-operator-at-n-2.html">The Adjoints and the Polar Decomposition of an Operator at $n=2$</a>. The $n=2$ spine is <a href="the-symmetric-and-antisymmetric-parts-of-the-operator-space-at-n-2.html">The Symmetric and Antisymmetric Parts of the Operator Space at $n=2$</a> and <a href="end-m2c-as-an-algebra-the-regular-representation.html">$\operatorname{End}(M_2(\mathbb{C}))$ as an Algebra: the Regular Representation</a>.</p>
 <p><strong>Letters.</strong> The array of $F$ is $F\in M_4(\mathbb{C})$, its weights are $\rho_1\geq\rho_2\geq\rho_3\geq\rho_4\geq0$, the left singular vectors are $u_k$ and the right are $v_k$, both coefficient columns of unit norm. The adjoint is $F^{\dagger}$. The singular values of a $2\times2$ matrix $A$ are $s_1(A)\geq s_2(A)\geq0$.</p>
 <h2 id="the-carrier-and-the-two-norms">The Carrier and the Two Norms</h2>
@@ -114,7 +114,7 @@ $$</p>
 <h2 id="the-endomorphisms-and-their-adjoints">The Endomorphisms and Their Adjoints</h2>
 <p><strong>The ambient space.</strong> The endomorphisms form $M_4(\mathbb{C})$, of complex dimension sixteen, with the Hilbert–Schmidt form</p>
 <p>$$
-\langle F,G\rangle=\operatorname{Tr}(F^{\dagger}G).
+\langle F,G\rangle=\operatorname{tr}(F^{\dagger}G).
 $$</p>
 <p>The form is positive definite, and the adjoint of an operator is the conjugate transpose of its array:</p>
 <p>$$
@@ -279,10 +279,10 @@ $$</p>
 <p><strong>The arrays.</strong> The sixteen arrays $L_{e_\mu}R_{e_\nu}$ are signed permutation matrices in the axis-free frame. A signed permutation array has four nonzero entries, all of modulus one, so its singular values are $1,1,1,1$: every basis operator is an isometry of the coefficient space, whatever the element it multiplies by.</p>
 <p><strong>The orthogonality.</strong> The sixteen are mutually orthogonal for the Frobenius form, of norm two:</p>
 <p>$$
-\operatorname{Tr}\bigl((L_{e_\mu}R_{e_\nu})^{\dagger}L_{e_{\mu'}}R_{e_{\nu'}}\bigr)=2\,\delta_{\mu\mu'}\delta_{\nu\nu'} .
+\operatorname{tr}\bigl((L_{e_\mu}R_{e_\nu})^{\dagger}L_{e_{\mu'}}R_{e_{\nu'}}\bigr)=2\,\delta_{\mu\mu'}\delta_{\nu\nu'} .
 $$</p>
 <p>The check is an integer check on the sixteen arrays, and it gives a diagonal Gram matrix with the constant entry two.</p>
-<p><strong>The coefficient chart.</strong> Every array has a unique expansion $F=\sum c_{\mu\nu}L_{e_\mu}R_{e_\nu}$, and the coefficient array is $c_{\mu\nu}=\tfrac14\operatorname{Tr}((L_{e_\mu}R_{e_\nu})^{\mathsf T}F)$. The chart is a linear isomorphism of $M_4(\mathbb{C})$ onto itself; it is not an isometry, because the basis arrays have norm two and the coefficient space carries the constant factor.</p>
+<p><strong>The coefficient chart.</strong> Every array has a unique expansion $F=\sum c_{\mu\nu}L_{e_\mu}R_{e_\nu}$, and the coefficient array is $c_{\mu\nu}=\tfrac14\operatorname{tr}((L_{e_\mu}R_{e_\nu})^{\mathsf T}F)$. The chart is a linear isomorphism of $M_4(\mathbb{C})$ onto itself; it is not an isometry, because the basis arrays have norm two and the coefficient space carries the constant factor.</p>
 <p><strong>The multiplicative basis.</strong> The sixteen arrays form a group up to signs: the product of two basis arrays is again a basis array up to a sign, because the left and right copies each form the quaternion group. The group of order thirty-two generated by the two quaternion groups is the extra-special group of order $32$, and its centre is $\pm\mathrm I_4$.</p>
 <h2 id="the-three-identities">The Three Identities</h2>
 <p><strong>The product is the determinant.</strong></p>
@@ -342,7 +342,7 @@ $$</p>
 <td>the Hilbert–Schmidt form on elements</td>
 </tr>
 <tr>
-<td>$\langle F,G\rangle=\operatorname{Tr}(F^{\dagger}G)$</td>
+<td>$\langle F,G\rangle=\operatorname{tr}(F^{\dagger}G)$</td>
 <td>the Frobenius form on operators</td>
 </tr>
 <tr>

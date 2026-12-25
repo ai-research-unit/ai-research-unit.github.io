@@ -85,7 +85,7 @@ $$</p>
 <p>$$
 S(ABC)+S(B)\le S(AB)+S(BC).
 $$</p>
-<p>For concurrence, $\mathcal C_{AB}^2+\mathcal C_{AC}^2\le \mathcal C_{A(BC)}^2$ (monogamy). The replica moments $\operatorname{Tr}\rho_A^n$ determine $S(A)$ by $-\partial_n\operatorname{Tr}\rho_A^n|_{n=1}$, and for a chain the dependence on the cut suggests the area-law bound.</p>
+<p>For concurrence, $\mathcal C_{AB}^2+\mathcal C_{AC}^2\le \mathcal C_{A(BC)}^2$ (monogamy). The replica moments $\operatorname{tr}\rho_A^n$ determine $S(A)$ by $-\partial_n\operatorname{tr}\rho_A^n|_{n=1}$, and for a chain the dependence on the cut suggests the area-law bound.</p>
 <p><strong>Status.</strong> All are standard finite-dimensional quantum information theorems. The monogamy inequality is a theorem for pure three-qubit states and a definition-level constraint for mixed; the area law is a statement about ground states of local Hamiltonians, not a theorem of finite-dimensional systems, and is marked as such.</p>
 <h2 id="subadditivity-and-the-triangle">Subadditivity and the Triangle</h2>
 <p><strong>Subadditivity.</strong> The mutual information $I(A:B)=S(A)+S(B)-S(AB)$ equals the relative entropy $D(\tilde\rho_{AB}\|\tilde\rho_A\otimes\tilde\rho_B)$, hence is non-negative; subadditivity is the statement $I(A:B)\ge0$. Equality holds iff the state is a product.</p>
@@ -103,7 +103,7 @@ $$</p>
 <p>so entanglement of $A$ with $B$ excludes entanglement of $A$ with $C$ beyond the total. In the register, $\mathcal C_{A(BC)}^2$ is a property of the two-factor state of $A$ with the composite of the other two; the tangle is the difference. The statement is a theorem in the pure three-qubit case; for mixed states the monogamy inequality is the definition of the squared concurrence's admissibility (the tangle may be negative without purification).</p>
 <p><strong>Why it is not subadditivity.</strong> Subadditivity constrains entropies of a bipartite cut; monogamy constrains how a single factor's entanglement can be distributed among two others. They are independent.</p>
 <h2 id="replica-moments-and-the-cut-bound">Replica Moments and the Cut Bound</h2>
-<p><strong>Replica moments.</strong> The Rényi moments $S_n(A)=(1-n)^{-1}\log\operatorname{Tr}\rho_A^n$ recover the von Neumann entropy in the limit $n\to1$; in the biquaternion register the trace is twice the scalar part and $\rho_A$ is the reduction of a $d=2^n$ state. The moments are the algebraic objects behind the replica trick.</p>
+<p><strong>Replica moments.</strong> The Rényi moments $S_n(A)=(1-n)^{-1}\log\operatorname{tr}\rho_A^n$ recover the von Neumann entropy in the limit $n\to1$; in the biquaternion register the trace is twice the scalar part and $\rho_A$ is the reduction of a $d=2^n$ state. The moments are the algebraic objects behind the replica trick.</p>
 <p><strong>The cut bound.</strong> For a chain of qubits in a gapped ground state, the entanglement entropy of an interval is bounded by a constant times the number of cut bonds, $S(A)\le c\,|\partial A|\log d$. In the finite-dimensional algebra this is a structural bound on the <em>family</em> of states, not a universal inequality on an arbitrary state: a random pure state has volume-law entropy. The corpus states the bound with its hypotheses; the article does not claim it for all states.</p>
 <h2 id="shearers-inequality-and-strong-subadditivity">Shearer's Inequality and Strong Subadditivity</h2>
 <p>Shearer's inequality is a classical entropy inequality: if a family of subsets covers each index at least $k$ times, the sum of the entropies of the subsets is at least $k$ times the joint entropy. In the diagonal Peirce basis the biquaternion register realises its classical instances, and the counterexamples are finite. Strong subadditivity is quantum and is not a consequence of Shearer: Shearer constrains the diagonal subalgebra only, while SSA holds for all states of the register. The two are compared in the mathematics article and are not conflated here.</p>
@@ -169,7 +169,7 @@ $$</p>
 </tr>
 <tr>
 <td>$S_n(A)$</td>
-<td>Rényi moment, $\operatorname{Tr}\rho_A^n$</td>
+<td>Rényi moment, $\operatorname{tr}\rho_A^n$</td>
 </tr>
 </tbody>
 </table></div>

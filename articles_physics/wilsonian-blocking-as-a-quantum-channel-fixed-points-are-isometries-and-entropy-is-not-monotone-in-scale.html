@@ -89,11 +89,11 @@
 <p><strong>A conditional expectation keeps a description and discards a distinction within it.</strong> It is a map $Ξ:\mathbb{B}_{\Psi}\to\mathbb{B}_{\Psi}$ that is linear, completely positive, scalar-part preserving, idempotent and unital, and its image is a commutative subalgebra — the algebra of the quantities the description retains. Its canonical case is the fully dephasing map along an axis, whose image is the diameter of the Bloch ball. Everything the coarse-graining article proves is about this map.</p>
 <p><strong>A reduction keeps a subsystem and discards the rest.</strong> On a chain of $N$ modes the algebra is $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, a state is a positive element of trace one, and the reduction over the modes above $m$ is the partial trace</p>
 <p>$$
-\tilde{Ϛ}_{&lt;m} = \mathrm{Tr}_{&gt;m}\,\tilde{Ϛ},
+\tilde{Ϛ}_{&lt;m} = \mathrm{tr}_{&gt;m}\,\tilde{Ϛ},
 \qquad
-\mathrm{Tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+\mathrm{tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$</p>
-<p>normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of <a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">the area-law article</a> and of the entanglement exercise.</p>
+<p>normalised so that $\mathrm{tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of <a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">the area-law article</a> and of the entanglement exercise.</p>
 <p><strong>The two differ in three of the four defining properties</strong>, and the differences are not technical.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -122,7 +122,7 @@ $$</p>
 <tr>
 <td>unital</td>
 <td>yes: $Ξ(e_t)=e_t$</td>
-<td>no: $\mathrm{Tr}_{&gt;m}(\mathrm{I}^{\otimes N})=2^{N-m}\mathrm{I}^{\otimes m}$</td>
+<td>no: $\mathrm{tr}_{&gt;m}(\mathrm{I}^{\otimes N})=2^{N-m}\mathrm{I}^{\otimes m}$</td>
 </tr>
 <tr>
 <td>image</td>
@@ -135,19 +135,19 @@ $$</p>
 <h2 id="the-step-as-a-completely-positive-map">The Step as a Completely Positive Map</h2>
 <p><strong>The Wilsonian step.</strong> Integrate out the modes between two scales, then rescale the momenta, the fields and the coordinates so that the retained modes are described in the original units. The first operation is a reduction, the second is a unitary on the retained factor, and the composition is</p>
 <p>$$
-Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{Tr}_{&gt;m},
+Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{tr}_{&gt;m},
 \qquad
 \ell = \log\frac{\Lambda}{k},
 $$</p>
 <p>where $\ell$ is the RG time of <a href="the-renormalization-group-in-biquaternionic-form.html">the renormalization-group article</a> and increases toward the infrared. The scale is the cut: the modes below $m$ are the retained ones, the modes above are the shell. On a chain the scale is an integer and $\ell$ is not continuous; nothing below depends on that, and the discrete reading is the honest one for the corpus's lattice.</p>
 <p><strong>It is completely positive and trace preserving.</strong> In the Kraus form the reduction is</p>
 <p>$$
-\mathrm{Tr}_{&gt;m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes v_j^{\dagger}\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes v_j\big),
+\mathrm{tr}_{&gt;m}(\tilde{Ϛ}) = \sum_{j=1}^{2^{N-m}} \big(\mathrm{I}^{\otimes m}\otimes v_j^{\dagger}\big)\,\tilde{Ϛ}\,\big(\mathrm{I}^{\otimes m}\otimes v_j\big),
 $$</p>
 <p>a sum of $2^{N-m}$ conjugations, so it is completely positive by the Choi–Kraus theorem; and the normalisation $\sum_j(\mathrm{I}\otimes v_j)(\mathrm{I}\otimes v_j^{\dagger})=\mathrm{I}^{\otimes N}$ makes it trace preserving. The composition with the unitary is a composition of two channels, hence a channel. <strong>The Choi rank of the step is $2^{N-m}$</strong>, the number of modes discarded, and that number is the reason the step is irreversible in the sense of <a href="quantum-channels-and-the-reversible-irreversible-dichotomy.html">the channels article</a>: a Kraus rank above one is exactly the loss of invertibility.</p>
 <p><strong>It is not idempotent.</strong> Applying $Ξ_\ell$ twice reduces two different sets of modes, and the composition is the reduction over a larger set followed by two unitaries, which is not the reduction over either. There is no image to which a second application could return, because the image is a state on $m$ modes and the next step needs a state on $N$ modes to reduce.</p>
 <p><strong>It is not unital.</strong> The reduction multiplies the identity by $2^{N-m}$, so the maximally mixed state of the chain is not sent to the maximally mixed state of the retained modes. This is the single property that decides everything below, and it is the one property the corpus's second law presupposes.</p>
-<p><strong>The scalar-part convention is the only place a normalisation enters.</strong> With $\mathrm{Tr}$ read as $2\,\mathrm{Sc}$ on one factor, every statement above is exact; with $\mathrm{Tr}$ read as $\mathrm{Sc}$, the same statements carry a factor $2^{N-m}$ on the identity and the same conclusions. No result depends on which is chosen, and the article uses the trace throughout.</p>
+<p><strong>The scalar-part convention is the only place a normalisation enters.</strong> With $\mathrm{tr}$ read as $2\,\mathrm{Sc}$ on one factor, every statement above is exact; with $\mathrm{tr}$ read as $\mathrm{Sc}$, the same statements carry a factor $2^{N-m}$ on the identity and the same conclusions. No result depends on which is chosen, and the article uses the trace throughout.</p>
 <h2 id="why-the-second-law-of-the-corpus-does-not-apply">Why the Second Law of the Corpus Does Not Apply</h2>
 <p><strong>The proof of the corpus's second law has one premise.</strong> It runs: a unital completely positive map is a contraction of the Bloch ball by the Kadison–Schwarz inequality; the entropy is a decreasing function of the radius; hence the entropy of the image is not less than the entropy of the state. The first step needs $Ξ(e_t)=e_t$. The reduction does not satisfy it, so the chain of implications does not begin.</p>
 <p><strong>Nor is there a substitute in the same direction.</strong> A reduction can raise the entropy of what it keeps and it can lower it, and the two examples are one number.</p>
@@ -156,7 +156,7 @@ $$</p>
 <tr>
 <th>state</th>
 <th style="text-align: right;">$\mathcal{S}$ of the whole</th>
-<th>state after $\mathrm{Tr}_{&gt;1}$</th>
+<th>state after $\mathrm{tr}_{&gt;1}$</th>
 <th style="text-align: right;">$\mathcal{S}$ of the part</th>
 </tr>
 </thead>
@@ -212,7 +212,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>the reduction $\mathrm{Tr}_{&gt;m}$</td>
+<td>the reduction $\mathrm{tr}_{&gt;m}$</td>
 <td>exists</td>
 <td>does not exist (type III, no trace)</td>
 </tr>
@@ -279,9 +279,9 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p>Integrating out a shell of modes is a map on states. On a chain of $N$ modes with algebra $\mathbb{B}^{\otimes N}\cong M_{2^N}(\mathbb{C})$, the step is a reduction followed by a unitary,</p>
 <p>$$
-Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{Tr}_{&gt;m},
+Ξ_{\ell} = \mathcal{U}_{\ell}\circ\mathrm{tr}_{&gt;m},
 \qquad
-\mathrm{Tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
+\mathrm{tr}_{&gt;m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$</p>
 <p>completely positive and trace preserving, with Choi rank $2^{N-m}$. It is neither idempotent nor unital, and it is for that reason a different map from the conditional expectation on which the corpus proved its second law. The second law does not apply: a reduction can raise the entropy of what it keeps — the singlet has $\mathcal{S}=0$ and reduces to $\mathcal{S}=\ln 2=0.6931$ — and it can lower it, since $\tilde Q_{\mathrm{id},0}\otimes\tfrac12\mathrm{I}$ has $\mathcal{S}=\ln 2$ and reduces to $\mathcal{S}=0$. In the corpus's vocabulary the step is refrigeration, exporting entropy to the modes it discards and keeping no ledger.</p>
 <p>The monotone that survives is relative entropy, by the data-processing inequality, and it needs no unitality. The corpus's second law is the special case of it in which the map is unital and the reference is the maximally mixed state. At a fixed point the step leaves the state invariant, so a pure fixed-point state is carried to a pure state, so the step is an isometry and <strong>the fixed-point vacuum carries no entanglement across any cut</strong>. That is a statement about the state, logically independent of the beta functions, and its contrapositive is a diagnostic: inter-scale entanglement is what a non-trivial flow looks like from the state's side.</p>
@@ -305,14 +305,14 @@ $$</p>
 </tr>
 <tr>
 <td>$\tilde{Ϛ}$</td>
-<td>A state; positive, $\mathrm{Tr}\,\tilde{Ϛ}=1$</td>
+<td>A state; positive, $\mathrm{tr}\,\tilde{Ϛ}=1$</td>
 </tr>
 <tr>
-<td>$\mathrm{Tr}$</td>
+<td>$\mathrm{tr}$</td>
 <td>Trace; $2\,\mathrm{Sc}$ on one factor, $2^N\mathrm{Sc}$ on the chain</td>
 </tr>
 <tr>
-<td>$\mathrm{Tr}_{&gt;m}$</td>
+<td>$\mathrm{tr}_{&gt;m}$</td>
 <td>Partial trace over the modes above $m$; the reduction</td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathcal{S}(\tilde{Ϛ})$</td>
-<td>Entropy, $-\mathrm{Tr}(\tilde{Ϛ}\log\tilde{Ϛ})$</td>
+<td>Entropy, $-\mathrm{tr}(\tilde{Ϛ}\log\tilde{Ϛ})$</td>
 </tr>
 <tr>
 <td>$\mathcal{S}(\tilde{Ϛ}\|\tilde{σ})$</td>

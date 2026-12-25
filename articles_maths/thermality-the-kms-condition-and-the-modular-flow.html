@@ -77,9 +77,9 @@
 <h2 id="gibbs-states-and-the-kms-condition">Gibbs states and the KMS condition</h2>
 <p><strong>Definition.</strong> Let $\mathcal A=M_n(\mathbb C)$ and let $H$ be a self-adjoint Hamiltonian (that is, a self-adjoint element with real spectrum). For the inverse-temperature parameter $\beta&gt;0$ define</p>
 <p>$$
-\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=\operatorname{Tr}(e^{-\beta H}).
+\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=\operatorname{tr}(e^{-\beta H}).
 $$</p>
-<p>The <strong>Gibbs state</strong> at $\beta$ is the positive linear functional $\omega_\beta(a)=\operatorname{Tr}(\rho_\beta a)$. The <strong>partition function</strong> is $Z(\beta)$ and the <strong>free energy</strong> is the normalising function $F(\beta)=-\beta^{-1}\log Z(\beta)$.</p>
+<p>The <strong>Gibbs state</strong> at $\beta$ is the positive linear functional $\omega_\beta(a)=\operatorname{tr}(\rho_\beta a)$. The <strong>partition function</strong> is $Z(\beta)$ and the <strong>free energy</strong> is the normalising function $F(\beta)=-\beta^{-1}\log Z(\beta)$.</p>
 <p><strong>Definition (KMS condition).</strong> A state $\omega$ on a $C^*$-algebra $\mathcal A$ satisfies the <strong>KMS condition</strong> at $\beta\in\mathbb R$ for a one-parameter group $\sigma_t$ of automorphisms if for all $a,b\in\mathcal A$ the function</p>
 <p>$$
 F_{a,b}(t)=\omega(a\sigma_t(b))
@@ -88,14 +88,14 @@ $$</p>
 <p>$$
 F_{a,b}(t+i\beta)=\omega(\sigma_{t}(b)a).
 $$</p>
-<p>In the finite-dimensional case $\omega=\operatorname{Tr}(\rho_\beta\,\cdot)$ and $\sigma_t(a)=e^{itH}ae^{-itH}$ satisfy the KMS condition at $\beta$, as one checks by inserting the trace and using cyclicity.</p>
+<p>In the finite-dimensional case $\omega=\operatorname{tr}(\rho_\beta\,\cdot)$ and $\sigma_t(a)=e^{itH}ae^{-itH}$ satisfy the KMS condition at $\beta$, as one checks by inserting the trace and using cyclicity.</p>
 <p><strong>Theorem (KMS as thermality).</strong> For $M_n(\mathbb C)$ with self-adjoint $H$, the unique state satisfying the KMS condition at $\beta$ for the group $\sigma_t(a)=e^{itH}ae^{-itH}$ is the Gibbs state $\rho_\beta$. For a general von Neumann algebra with a faithful normal state, the modular group $\sigma_t=\operatorname{Ad}\Delta^{it}$ satisfies the KMS condition at $\beta=1$ for the state itself. Rescaling it to $\tau_t=\sigma_{t/\beta}$ gives the KMS condition at $\beta$; the strip width in $t$ is then $\beta$.</p>
 <p><em>Proof (sketch).</em> The finite-dimensional statement is the cyclicity of the trace. In general, the modular operator $\Delta$ and the modular conjugation $J$ satisfy $\Delta^{it}a\Delta^{-it}=\sigma_t(a)$, and the KMS condition at $1$ is the boundary-value relation of the modular theory. Rescaling $\sigma_t\mapsto\sigma_{t/\beta}$ multiplies the analyticity strip width by $\beta$.</p>
 <p><strong>Proposition (modular Hamiltonian).</strong> If $\rho_\beta$ is faithful, the <strong>modular Hamiltonian</strong> is $K=-\log\rho_\beta$, and the modular flow is $\sigma_t(a)=e^{itK}ae^{-itK}$. On a finite-dimensional space $K=\beta H+\log Z(\beta)\mathbf 1$.</p>
 <h2 id="the-parameter-as-a-period">The parameter as a period</h2>
 <p>For fixed $\beta&gt;0$ and $a,b\in M_n(\mathbb C)$, put $a(\tau)=e^{\tau H}ae^{-\tau H}$ and define the analytically continued two-point function</p>
 <p>$$
-G_{a,b}(\tau)=\operatorname{Tr}\bigl(\rho_\beta\,a(\tau)b\bigr).
+G_{a,b}(\tau)=\operatorname{tr}\bigl(\rho_\beta\,a(\tau)b\bigr).
 $$</p>
 <p>The parameter $\beta$ is the circumference of the thermal circle $\mathbb R/\beta\mathbb Z$, but the fixed-order function has a twisted boundary condition. Cyclicity of the trace gives
 $$

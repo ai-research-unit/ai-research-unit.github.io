@@ -188,13 +188,13 @@ $$</p>
 <p><strong>The reason, and it is the article's point.</strong> $\lVert A_{12}\rVert_{*}$ is a function of the two <em>marginals only</em>; it is the same for every state with the same marginals, entangled or not. The concurrence is a function of the <em>phase relation</em> between the two columns of $c$ — the determinant — and it is invariant under the local group, which the nuclear norm is not. <strong>The corner data is the marginal data; the entanglement is in the corner's phase, and the nuclear norm throws the phase away.</strong></p>
 <p><strong>The second trap, from the table.</strong> The Bell state and $\tilde Q_{\mathrm{id},+0}$ have the same corner traces <em>and</em> the same nuclear norm, and one is maximally entangled while the other is a product. Their corners differ — $\tfrac12\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$ against $\tfrac12\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix}$ — and no scalar built from singular values of the corner alone can tell them apart, because both have singular values $(\tfrac12,0)$.</p>
 <h2 id="problem-4-the-reduction">Problem 4: The Reduction</h2>
-<p><strong>Statement.</strong> Show that $\operatorname{Tr}_2\rho$ equals the sum of the reductions of the diagonal corners, and compute it for the three states.</p>
-<p><strong>Solution.</strong> By <em>Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</em>, $\operatorname{Tr}_2\rho=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over a family $\{Q_l\}$ on the second factor. Take the family to be the two projectors of the second qubit's basis; the sum keeps exactly the entries whose second index agrees in row and column, so it keeps every entry of $A_{11}$ and $A_{22}$ that is already diagonal in the second index, and it kills $A_{12}$ and $A_{21}$ on these three states because their only entries are off-diagonal there. Tracing out the second index then gives $\operatorname{diag}(p_{0},p_{1})$.</p>
+<p><strong>Statement.</strong> Show that $\operatorname{tr}_2\rho$ equals the sum of the reductions of the diagonal corners, and compute it for the three states.</p>
+<p><strong>Solution.</strong> By <em>Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</em>, $\operatorname{tr}_2\rho=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$ over a family $\{Q_l\}$ on the second factor. Take the family to be the two projectors of the second qubit's basis; the sum keeps exactly the entries whose second index agrees in row and column, so it keeps every entry of $A_{11}$ and $A_{22}$ that is already diagonal in the second index, and it kills $A_{12}$ and $A_{21}$ on these three states because their only entries are off-diagonal there. Tracing out the second index then gives $\operatorname{diag}(p_{0},p_{1})$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>state</th>
-<th>$\operatorname{Tr}_2\rho$</th>
+<th>$\operatorname{tr}_2\rho$</th>
 </tr>
 </thead>
 <tbody>

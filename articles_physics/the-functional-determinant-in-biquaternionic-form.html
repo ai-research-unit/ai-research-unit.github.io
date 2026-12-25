@@ -82,7 +82,7 @@ $$
 $$
 and the one-loop effective action of the previous article is its logarithm,
 $$
-\Gamma_1 = \tfrac12\,\mathrm{Tr}\log S^{(2)} .
+\Gamma_1 = \tfrac12\,\mathrm{tr}\log S^{(2)} .
 $$
 The determinant is a formal infinite product of the operator's eigenvalues, and its meaning depends on a regularization: the product diverges in the continuum, and the physical content lies in its regularized, renormalized value. This article asks what the biquaternion algebra $\mathbb{B}$ contributes to the determinant, and it separates the contributions that are the algebra's from the regularization that is not.</p>
 <p>The findings are these.</p>
@@ -118,7 +118,7 @@ the heat-kernel and Seeley–DeWitt expansion that evaluates $\zeta(0)$ and $\le
 $$
 \det S^{(2)} = \prod_n \eta_n ,
 \qquad
-\log\det S^{(2)} = \sum_n \log\eta_n = \mathrm{Tr}\log S^{(2)} ,
+\log\det S^{(2)} = \sum_n \log\eta_n = \mathrm{tr}\log S^{(2)} ,
 $$
 the second equality making sense on the principal branch. On one ideal the operator acts on $\mathbb{B}\tilde Q_{\mathrm{id}}(\vec u)\cong\mathbb{C}^2$ per mode, so each $\eta_n$ there is a two-fold object; on the field's fibre, the algebra $\mathbb{B}$ itself, it acts on four complex dimensions, and the determinant is the product of the two ideals' determinants.</p>
 <p><strong>The central case.</strong> If $S^{(2)}=\kappa\,e_t$ is a central scalar (for instance the free kinetic operator at a given mode, $\kappa=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+4\pi^{2}\nu_m^{2}=\mathcal{M}(\tilde Q_{\Phi})$, whose Lorentzian continuation differs from the action's operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ only by the overall sign that the fibre's even dimension absorbs), then on one ideal it is multiplication by $\kappa$ on $\mathbb{C}^2$, and
@@ -172,9 +172,9 @@ S[\tilde{Ξ}_{\mathrm{cl}}+\delta\tilde{Ξ}] = S[\tilde{Ξ}_{\mathrm{cl}}]+\tfra
 $$
 the Gaussian integration of $\delta\tilde{Ξ}$ gives the one-loop effective action
 $$
-\Gamma_1[\tilde{Ξ}_{\mathrm{cl}}] = \tfrac12\,\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] ,
+\Gamma_1[\tilde{Ξ}_{\mathrm{cl}}] = \tfrac12\,\mathrm{tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] ,
 $$
-where $\mathrm{Tr}$ is the trace on the field's fibre. The determinant and the effective action are thus the same object, and the determinant's regularization is the effective action's regularization.</p>
+where $\mathrm{tr}$ is the trace on the field's fibre. The determinant and the effective action are thus the same object, and the determinant's regularization is the effective action's regularization.</p>
 <p><strong>The free case.</strong> For the free biquaternion scalar, $S^{(2)}=W_{\mathrm{kinetic}}$ is central and mode-diagonal, and
 $$
 \Gamma_1 = \frac12\sum_{\text{modes}}\log\big(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+4\pi^{2}\nu_m^{2}\big)^{8}
@@ -197,14 +197,14 @@ is the finite, physical content of the determinant. It is the Ray–Singer torsi
 <h3 id="the-determinant-and-the-propagator">The Determinant and the Propagator</h3>
 <p>The determinant's variation is the trace of the propagator against the variation of the operator,
 $$
-\frac{\delta}{\delta\xi}\log\det S^{(2)}[\xi] = \mathrm{Tr}\left( \big(S^{(2)}[\xi]\big)^{-1}\,\frac{\delta S^{(2)}[\xi]}{\delta\xi}\right),
+\frac{\delta}{\delta\xi}\log\det S^{(2)}[\xi] = \mathrm{tr}\left( \big(S^{(2)}[\xi]\big)^{-1}\,\frac{\delta S^{(2)}[\xi]}{\delta\xi}\right),
 $$
 where $\xi$ is a background field and $(S^{(2)})^{-1}$ is the propagator. This is the identity that makes the determinant the generating functional of one-loop bubbles: differentiating $\log\det$ any number of times produces the connected one-loop graphs with insertions of $\delta S^{(2)}/\delta\xi$. In the biquaternion framework the inverse is the propagator of <em>The Feynman Propagator in Biquaternionic Form</em>, taken on the module, and the trace is taken on the module. The identity is standard and is recorded because it is the practical route by which the framework's determinants are computed: one computes the propagator and integrates the trace, rather than the product.</p>
 <h2 id="regularization">Regularization</h2>
 <p>The determinant is a divergent product, and its regularized value is defined through the zeta function of the operator.</p>
 <p><strong>Zeta-function regularization.</strong> For an operator $S^{(2)}$ with discrete spectrum $\{\eta_n\}$,
 $$
-\zeta_{S^{(2)}}(s) = \sum_n \eta_n^{-s} = \mathrm{Tr}\big(S^{(2)}\big)^{-s},
+\zeta_{S^{(2)}}(s) = \sum_n \eta_n^{-s} = \mathrm{tr}\big(S^{(2)}\big)^{-s},
 \qquad
 \log\det S^{(2)} = -\left.\frac{d\zeta_{S^{(2)}}}{ds}\right|_{s=0},
 $$
@@ -213,7 +213,7 @@ the second relation being the analytic continuation of the first to $s=0$. In th
 $$
 \zeta_{S^{(2)}}(s) = \frac{1}{\Gamma(s)}\int_0^\infty dr'_t\;{r'_{t}}^{s-1}\,G_{\mathrm{prop}}(r'_t),
 \qquad
-G_{\mathrm{prop}}(r'_t) = \mathrm{Tr}\,\exp(-r'_t S^{(2)}),
+G_{\mathrm{prop}}(r'_t) = \mathrm{tr}\,\exp(-r'_t S^{(2)}),
 $$
 and the small-$r'_t$ expansion $G_{\mathrm{prop}}(r'_t)\sim(4\pi r'_t)^{-d/2}\sum_n a_n {r'_{t}}^n$ gives $\zeta(0)$ and $\left.\frac{d\zeta}{ds}\right|_{s=0}$ in terms of the Seeley–DeWitt coefficients $a_n$. In the biquaternion framework $S^{(2)}$ acts on the module and the coefficients $a_n$ carry the module's dimension and the geometry of the sector on which the operator lives. This is the machinery that <em>The Conformal Anomaly in Biquaternionic Form</em> uses; here it is recorded as the regularization that gives the determinant its meaning. The heat-kernel method is standard (Seeley, DeWitt, Gilkey) and is cited rather than rebuilt.</p>
 <p><strong>A remark on scheme dependence.</strong> Different regularizations (zeta function, proper time with a cutoff, dimensional regularization) differ by local counterterms, and the <em>ratios</em> of determinants of operators of the same type are scheme-independent. In the framework, a scheme-independent statement is one that compares two determinants taken on the same module; this is the same caveat that attends any statement about the biquaternion norm's normalization.</p>
@@ -277,7 +277,7 @@ $$
 \det L_{\tilde Q} = \det R_{\tilde Q} = \langle\tilde Q\rangle_{\natural}^2 .
 $$
 Both were verified: for $\tilde Q=(0.7+0.2i,\,0.3-0.5i,\,-0.2+0.4i,\,0.1+0.6i)$, $\det\mathsf{M}_2(\tilde Q)=-0.180000-0.060000i$ and $\det L_{\tilde Q}=\det R_{\tilde Q}=0.0288000+0.0216000i=(\det\mathsf{M}_2(\tilde Q))^2$, with $\mathsf{M}_2(\tilde Q)$'s eigenvalues multiplying correctly.</p>
-<p>For a central fluctuation operator the determinant on one minimal left ideal is the square of the single-complex-dimension value, $\det(\kappa e_t)|_{\text{ideal}}=\kappa^{2}$, and on the field's fibre it is the fourth power, $\det(\kappa e_t)|_{\mathbb{B}}=\kappa^{4}$; the free one-loop effective action is $\Gamma_1=\tfrac12\mathrm{Tr}\log S^{(2)}=\tfrac12\log\kappa^{8}=4\log\kappa$ per mode, eight times that of a real scalar because the fibre has eight real dimensions; for a non-central operator — the value-mixing Dirac mass — the determinant does not factor and acquires a <strong>phase</strong>, the eta invariant of the operator family. Regularization is zeta-function or heat-kernel, with $\log\det=-\left.\frac{d\zeta}{ds}\right|_{s=0}$ and the Seeley–DeWitt coefficient $a_{d/2}$ controlling the divergence; the conformal variation of the determinant is the conformal anomaly (<em>The Conformal Anomaly in Biquaternionic Form</em>) and the phase's topology is the $\theta_{\mathrm{vac}}$ vacuum (<em>The Theta Vacuum in Biquaternionic Form</em>). None of the regularization is the algebra's; the operator on which it acts is.</p>
+<p>For a central fluctuation operator the determinant on one minimal left ideal is the square of the single-complex-dimension value, $\det(\kappa e_t)|_{\text{ideal}}=\kappa^{2}$, and on the field's fibre it is the fourth power, $\det(\kappa e_t)|_{\mathbb{B}}=\kappa^{4}$; the free one-loop effective action is $\Gamma_1=\tfrac12\mathrm{tr}\log S^{(2)}=\tfrac12\log\kappa^{8}=4\log\kappa$ per mode, eight times that of a real scalar because the fibre has eight real dimensions; for a non-central operator — the value-mixing Dirac mass — the determinant does not factor and acquires a <strong>phase</strong>, the eta invariant of the operator family. Regularization is zeta-function or heat-kernel, with $\log\det=-\left.\frac{d\zeta}{ds}\right|_{s=0}$ and the Seeley–DeWitt coefficient $a_{d/2}$ controlling the divergence; the conformal variation of the determinant is the conformal anomaly (<em>The Conformal Anomaly in Biquaternionic Form</em>) and the phase's topology is the $\theta_{\mathrm{vac}}$ vacuum (<em>The Theta Vacuum in Biquaternionic Form</em>). None of the regularization is the algebra's; the operator on which it acts is.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -320,7 +320,7 @@ Both were verified: for $\tilde Q=(0.7+0.2i,\,0.3-0.5i,\,-0.2+0.4i,\,0.1+0.6i)$,
 <td>Fluctuation about the classical field, $\tilde{Ξ}_{\mathrm{cl}}+\delta\tilde{Ξ}$</td>
 </tr>
 <tr>
-<td>$\det S^{(2)}$, $\mathrm{Tr}\log S^{(2)}$</td>
+<td>$\det S^{(2)}$, $\mathrm{tr}\log S^{(2)}$</td>
 <td>Functional determinant; one-loop action</td>
 </tr>
 <tr>
@@ -332,11 +332,11 @@ Both were verified: for $\tilde Q=(0.7+0.2i,\,0.3-0.5i,\,-0.2+0.4i,\,0.1+0.6i)$,
 <td>Gaussian normalization</td>
 </tr>
 <tr>
-<td>$\zeta_{S^{(2)}}(s)=\mathrm{Tr}(S^{(2)})^{-s}$, $\log\det S^{(2)}=-\left.\frac{d\zeta}{ds}\right\lvert_{s=0}$</td>
+<td>$\zeta_{S^{(2)}}(s)=\mathrm{tr}(S^{(2)})^{-s}$, $\log\det S^{(2)}=-\left.\frac{d\zeta}{ds}\right\lvert_{s=0}$</td>
 <td>Zeta-function regularization</td>
 </tr>
 <tr>
-<td>$G_{\mathrm{prop}}(r'_t)=\mathrm{Tr}\,\exp(-r'_t S^{(2)})$, $K\sim(4\pi r'_t)^{-d/2}\sum a_n {r'_{t}}^n$</td>
+<td>$G_{\mathrm{prop}}(r'_t)=\mathrm{tr}\,\exp(-r'_t S^{(2)})$, $K\sim(4\pi r'_t)^{-d/2}\sum a_n {r'_{t}}^n$</td>
 <td>Heat kernel; Seeley–DeWitt coefficients</td>
 </tr>
 <tr>

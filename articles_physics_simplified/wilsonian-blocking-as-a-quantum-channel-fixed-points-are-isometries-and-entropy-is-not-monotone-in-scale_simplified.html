@@ -81,16 +81,16 @@
 <p>A <strong>conditional expectation</strong> keeps a description and discards a distinction inside it: linear, completely positive, scalar-part preserving, idempotent, unital, with a commutative image. That is the corpus's coarse-graining, and it is the map <a href="../articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.html">the coarse-graining article</a> proves its second law for.</p>
 <p>A <strong>reduction</strong> keeps a subsystem and discards the rest. On a chain of $N$ modes with algebra $\mathbb{B}^{\otimes N}\cong M_{2^{N}}(\mathbb{C})$ it is the partial trace</p>
 <p>$$
-\tilde{Ϛ}_{&lt;m}=\mathrm{Tr}_{&gt;m}\,\tilde{Ϛ},\qquad
-\mathrm{Tr}_{&gt;m}\bigl(\mathrm{I}^{\otimes N}\bigr)=2^{N-m}\,\mathrm{I}^{\otimes m},
+\tilde{Ϛ}_{&lt;m}=\mathrm{tr}_{&gt;m}\,\tilde{Ϛ},\qquad
+\mathrm{tr}_{&gt;m}\bigl(\mathrm{I}^{\otimes N}\bigr)=2^{N-m}\,\mathrm{I}^{\otimes m},
 $$</p>
-<p>normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. It is completely positive and trace preserving and fails three of the conditional expectation's properties: not idempotent (a second application reduces a different factor), not unital, and not commutative in its image ($M_{2^{m}}(\mathbb{C})$ retains all its non-commuting structure).</p>
+<p>normalised so that $\mathrm{tr}$ is $2\,\mathrm{Sc}$ on one factor. It is completely positive and trace preserving and fails three of the conditional expectation's properties: not idempotent (a second application reduces a different factor), not unital, and not commutative in its image ($M_{2^{m}}(\mathbb{C})$ retains all its non-commuting structure).</p>
 <h3 id="2-the-step-and-why-unitality-is-the-decisive-property">2. The step, and why unitality is the decisive property</h3>
 <p>The Wilsonian step at RG time $\ell$ is</p>
 <p>$$
-Ξ_{\ell}=\mathcal{U}_{\ell}\circ\mathrm{Tr}_{&gt;m},\qquad \ell=\log\frac{\Lambda}{k},
+Ξ_{\ell}=\mathcal{U}_{\ell}\circ\mathrm{tr}_{&gt;m},\qquad \ell=\log\frac{\Lambda}{k},
 $$</p>
-<p>a reduction composed with the unitary of momentum, field and coordinate rescaling. In Kraus form the reduction is a sum of $2^{N-m}$ conjugations, $\mathrm{Tr}_{&gt;m}(\tilde{Ϛ})=\sum_{j=1}^{2^{N-m}}(\mathrm{I}^{\otimes m}\otimes\langle j\rvert)\tilde{Ϛ}(\mathrm{I}^{\otimes m}\otimes\lvert j\rangle)$, so it is completely positive by Choi–Kraus, trace preserving by $\sum_{j}(\mathrm{I}\otimes\lvert j\rangle)(\mathrm{I}\otimes\langle j\rvert)=\mathrm{I}^{\otimes N}$, and of Choi rank $2^{N-m}$ — the dimension of what it discards. Unitality is the one that matters: the reduction multiplies the identity by that same factor and is therefore not unital.</p>
+<p>a reduction composed with the unitary of momentum, field and coordinate rescaling. In Kraus form the reduction is a sum of $2^{N-m}$ conjugations, $\mathrm{tr}_{&gt;m}(\tilde{Ϛ})=\sum_{j=1}^{2^{N-m}}(\mathrm{I}^{\otimes m}\otimes\langle j\rvert)\tilde{Ϛ}(\mathrm{I}^{\otimes m}\otimes\lvert j\rangle)$, so it is completely positive by Choi–Kraus, trace preserving by $\sum_{j}(\mathrm{I}\otimes\lvert j\rangle)(\mathrm{I}\otimes\langle j\rvert)=\mathrm{I}^{\otimes N}$, and of Choi rank $2^{N-m}$ — the dimension of what it discards. Unitality is the one that matters: the reduction multiplies the identity by that same factor and is therefore not unital.</p>
 <h3 id="3-the-corpuss-second-law-does-not-apply-and-the-counterexamples-run-both-ways">3. The corpus's second law does not apply, and the counterexamples run both ways</h3>
 <p>The proof of the second law begins with the Kadison–Schwarz inequality, which needs $Ξ(e_{t})=e_{t}$. With that premise missing the chain of implications does not begin, and no inequality in the entropy survives in either direction:</p>
 <div class="table-scroll"><table>
@@ -98,7 +98,7 @@ $$</p>
 <tr>
 <th>state</th>
 <th style="text-align: right;">$\mathcal{S}$ of the whole</th>
-<th>after $\mathrm{Tr}_{&gt;1}$</th>
+<th>after $\mathrm{tr}_{&gt;1}$</th>
 <th style="text-align: right;">$\mathcal{S}$ of the part</th>
 </tr>
 </thead>
@@ -146,7 +146,7 @@ $$</p>
 <p>Integrating out a shell is a non-unital channel, so entropy is not monotone in scale and only relative entropy is, while at a fixed point the step is an isometry and the vacuum is disentangled across scales.</p>
 <h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
 <ul>
-<li>The full Kraus derivation's bookkeeping, the discussion of the two normalisation conventions for $\mathrm{Tr}$, and the argument that no result depends on which is chosen.</li>
+<li>The full Kraus derivation's bookkeeping, the discussion of the two normalisation conventions for $\mathrm{tr}$, and the argument that no result depends on which is chosen.</li>
 <li>The brief against reading the corpus's arrow of unitality as an arrow of scale, which the full article gives in the vocabulary of the covariant-channel article.</li>
 <li>The table comparing what exists on a finite chain and in the continuum, and the discussion of the fixed-point definition's independence from the beta functions.</li>
 <li>The four open questions on the modular isometry, the interacting mode factorisation, a computed diagnostic on a four-mode chain, and the two sectors.</li>

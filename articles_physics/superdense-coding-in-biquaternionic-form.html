@@ -101,8 +101,8 @@ $$</p>
 <p>The state $\tilde\Pi_{\mathrm{id},Ξ_{+}}$ has the following properties, all used in the protocol:</p>
 <ul>
 <li>it is <strong>pure</strong>, $\tilde\Pi_{\mathrm{id},Ξ_{+}}^2 = \tilde\Pi_{\mathrm{id},Ξ_{+}}$, and positive, with trace one;</li>
-<li>it is <strong>maximally entangled</strong>: its partial traces are both maximally mixed, $\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}} = \mathrm{Tr}_A \tilde\Pi_{\mathrm{id},Ξ_{+}} = \tfrac12 e_t$;</li>
-<li>it is a <strong>maximal-uncertainty</strong> state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\vec u)\,\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}}\bigr) = \tfrac12$ for every direction $\vec u$.</li>
+<li>it is <strong>maximally entangled</strong>: its partial traces are both maximally mixed, $\mathrm{tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}} = \mathrm{tr}_A \tilde\Pi_{\mathrm{id},Ξ_{+}} = \tfrac12 e_t$;</li>
+<li>it is a <strong>maximal-uncertainty</strong> state with respect to every local basis: the reduced state of either qubit alone carries no information, $2\,\mathrm{Sc}\bigl(\tilde Q_{\mathrm{id}}(\vec u)\,\mathrm{tr}_B \tilde\Pi_{\mathrm{id},Ξ_{+}}\bigr) = \tfrac12$ for every direction $\vec u$.</li>
 </ul>
 <p>The last property is what makes the protocol worth performing: <strong>Alice's half, on its own, contains no information about anything</strong>, so all the transmitted information must be created by her local operation and revealed only by Bob's joint measurement. This is the operational meaning of maximal entanglement in the algebra.</p>
 <h2 id="encoding-by-local-conjugation">Encoding by Local Conjugation</h2>
@@ -172,7 +172,7 @@ $$</p>
 $$</p>
 <p>so the outcome identifies the operation with certainty. Bob recovers two bits: the pair of eigenvalues of $S_1$ and $S_3$, or equivalently the Klein-group element Alice applied.</p>
 <h3 id="why-the-measurement-can-be-joint">Why the measurement can be joint</h3>
-<p>The measurement is a joint measurement on the two-qubit module. It is not a pair of local measurements, and it could not be: no local measurement on either qubit alone can distinguish the Bell states, because the reduced states are all maximally mixed, $\mathrm{Tr}_B \tilde\Pi_{\mathrm{id},\epsilon} = \mathrm{Tr}_A \tilde\Pi_{\mathrm{id},\epsilon} = \tfrac12 e_t$. The information is stored entirely in the <strong>correlations</strong>, which are accessible only to a joint measurement. This is the operational content of maximal entanglement in the framework: the local reductions are informationless, and the whole message lives in the tensor structure.</p>
+<p>The measurement is a joint measurement on the two-qubit module. It is not a pair of local measurements, and it could not be: no local measurement on either qubit alone can distinguish the Bell states, because the reduced states are all maximally mixed, $\mathrm{tr}_B \tilde\Pi_{\mathrm{id},\epsilon} = \mathrm{tr}_A \tilde\Pi_{\mathrm{id},\epsilon} = \tfrac12 e_t$. The information is stored entirely in the <strong>correlations</strong>, which are accessible only to a joint measurement. This is the operational content of maximal entanglement in the framework: the local reductions are informationless, and the whole message lives in the tensor structure.</p>
 <h2 id="why-entanglement-helps">Why Entanglement Helps</h2>
 <p>Without shared entanglement, the classical information that one qubit can carry is bounded by the Holevo quantity of the ensemble Alice prepares, and for a single qubit this is at most</p>
 <p>$$

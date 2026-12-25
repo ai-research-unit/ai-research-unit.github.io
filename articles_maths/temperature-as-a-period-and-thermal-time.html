@@ -73,11 +73,11 @@
       <div class="article-body">
         <h1 id="temperature-as-a-period-and-thermal-time"><strong>Temperature as a Period and Thermal Time</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>Let $H$ be a self-adjoint element with real spectrum and let $\beta&gt;0$ be a real parameter. In the algebraic formulation of Gibbs states, $\beta$ is read as the width of the KMS analytic strip and the circumference of the thermal circle. The fixed-order function $\tau\mapsto\operatorname{Tr}(\rho_\beta e^{\tau H}ae^{-\tau H}b)$ is not periodic in general: it obeys the twisted boundary relation $G_{a,b}(\tau+\beta)=G_{b,a}(-\tau)$. Periodic (or antiperiodic) correlation functions on the circle have Fourier frequencies $2\pi n/\beta$ (or $(2n+1)\pi/\beta$ after a half-integer shift). This article records that twisted periodicity, the KMS reflection relation, the Matsubara frequencies, and the identification of the rescaled modular flow as the flow carrying the KMS parameter $\beta$. The term <strong>thermal time</strong> denotes only this flow; no external time enters.</p>
+<p>Let $H$ be a self-adjoint element with real spectrum and let $\beta&gt;0$ be a real parameter. In the algebraic formulation of Gibbs states, $\beta$ is read as the width of the KMS analytic strip and the circumference of the thermal circle. The fixed-order function $\tau\mapsto\operatorname{tr}(\rho_\beta e^{\tau H}ae^{-\tau H}b)$ is not periodic in general: it obeys the twisted boundary relation $G_{a,b}(\tau+\beta)=G_{b,a}(-\tau)$. Periodic (or antiperiodic) correlation functions on the circle have Fourier frequencies $2\pi n/\beta$ (or $(2n+1)\pi/\beta$ after a half-integer shift). This article records that twisted periodicity, the KMS reflection relation, the Matsubara frequencies, and the identification of the rescaled modular flow as the flow carrying the KMS parameter $\beta$. The term <strong>thermal time</strong> denotes only this flow; no external time enters.</p>
 <h2 id="the-circle-of-period-math8">The circle of period $\beta$</h2>
 <p><strong>Definition.</strong> Let $\mathcal A=M_n(\mathbb C)$, let $H$ be self-adjoint, and let $\beta&gt;0$. The <strong>period circle</strong> is $\mathbb R/\beta\mathbb Z$: the analytic parameter $\tau$ is taken modulo $\beta$. Correlation functions on it carry the appropriate periodic or twisted boundary condition. For $a,b\in\mathcal A$ and $\tau\in\mathbb C$ put $a(\tau)=e^{\tau H}ae^{-\tau H}$ and</p>
 <p>$$
-G_{a,b}(\tau)=\operatorname{Tr}\bigl(\rho_\beta\,a(\tau)b\bigr),
+G_{a,b}(\tau)=\operatorname{tr}\bigl(\rho_\beta\,a(\tau)b\bigr),
 \qquad
 \rho_\beta=\frac{e^{-\beta H}}{Z(\beta)}.
 $$</p>
@@ -89,10 +89,10 @@ $$</p>
 <p>$$
 \begin{aligned}
 G_{b,a}(\beta-\tau)
-&amp;=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{(\beta-\tau)H}be^{-(\beta-\tau)H}a\bigr)\\
-&amp;=\frac1Z\operatorname{Tr}\bigl(e^{-\tau H}be^{-(\beta-\tau)H}a\bigr)\\
-&amp;=\frac1Z\operatorname{Tr}\bigl(ae^{-\tau H}be^{-\beta H}e^{\tau H}\bigr)\\
-&amp;=\frac1Z\operatorname{Tr}\bigl(e^{-\beta H}e^{\tau H}ae^{-\tau H}b\bigr)
+&amp;=\frac1Z\operatorname{tr}\bigl(e^{-\beta H}e^{(\beta-\tau)H}be^{-(\beta-\tau)H}a\bigr)\\
+&amp;=\frac1Z\operatorname{tr}\bigl(e^{-\tau H}be^{-(\beta-\tau)H}a\bigr)\\
+&amp;=\frac1Z\operatorname{tr}\bigl(ae^{-\tau H}be^{-\beta H}e^{\tau H}\bigr)\\
+&amp;=\frac1Z\operatorname{tr}\bigl(e^{-\beta H}e^{\tau H}ae^{-\tau H}b\bigr)
 =G_{a,b}(\tau).
 \end{aligned}
 $$</p>

@@ -106,7 +106,7 @@ so the coordinate column of a $2\times2$ matrix $Y$ is $(y_{11},y_{21},y_{12},y_
 $$
 \mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i\bigl(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3\bigr),
 $$
-where $\sigma_1,\sigma_2,\sigma_3$ are the Pauli matrices; the four units map to $\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3$. The trace is $\operatorname{Tr}A=2Q_t$, and the determinant is $\det A=\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the quaternionic norm. A second element is $\tilde Q_2$, with $B=\mathsf M_2(\tilde Q_2)$. The $4\times4$ matrices $L,R$ are those of the Pauli Representation article, and $\otimes$ is the Kronecker product in the frame order.</p>
+where $\sigma_1,\sigma_2,\sigma_3$ are the Pauli matrices; the four units map to $\mathrm I_2,-i\sigma_1,-i\sigma_2,-i\sigma_3$. The trace is $\operatorname{tr}A=2Q_t$, and the determinant is $\det A=\langle\tilde Q\rangle_{\natural}=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, the quaternionic norm. A second element is $\tilde Q_2$, with $B=\mathsf M_2(\tilde Q_2)$. The $4\times4$ matrices $L,R$ are those of the Pauli Representation article, and $\otimes$ is the Kronecker product in the frame order.</p>
 <h2 id="the-one-sided-operators">The One-Sided Operators</h2>
 <h3 id="the-element-as-one-matrix">The Element as One Matrix</h3>
 <p><strong>The compression.</strong> The map $\mathsf M_2:\mathbb{B}\to M_2(\mathbb{C})$ is an algebra isomorphism: it is linear, bijective and multiplicative. It reads the element itself as one $2\times2$ matrix, with the four Peirce coordinates as entries. The unit is $\mathrm I_2$, the product is the matrix product, and the norm is the determinant.</p>
@@ -124,7 +124,7 @@ $$
 $$
 The second block is a copy of the first, which is the compression of the Pauli Representation article: the left regular matrix of $\tilde Q$ is this matrix, and its one block is $A$.</p>
 <p><strong>The law.</strong> The composition is $L_A L_C=L_{AC}$, and the map $A\mapsto L_A$ is injective. The left copy is the four-dimensional subalgebra $\mathbb{B}_L=\{\mathrm I_2\otimes A\}$.</p>
-<p><strong>The invariants.</strong> The rank is $2\operatorname{rank}A$, because the matrix is two copies of $A$. The trace is $2\operatorname{Tr}A=4Q_t$, and the determinant is $(\det A)^2=\langle\tilde Q\rangle_{\natural}^2$.</p>
+<p><strong>The invariants.</strong> The rank is $2\operatorname{rank}A$, because the matrix is two copies of $A$. The trace is $2\operatorname{tr}A=4Q_t$, and the determinant is $(\det A)^2=\langle\tilde Q\rangle_{\natural}^2$.</p>
 <h3 id="the-right-operator">The Right Operator</h3>
 <p><strong>The operator.</strong> For $B\in M_2(\mathbb{C})$, the right multiplication is
 $$
@@ -142,7 +142,7 @@ b_{12}\mathrm I_2&amp;b_{22}\mathrm I_2
 $$
 The transpose is the price of the column-major frame: the block matrix records $B^{\mathsf T}$, while the operator uses $B$. The compressed block of the Pauli Representation article is $B^{\mathsf T}$ for the same reason, and the action itself is right multiplication by $B$.</p>
 <p><strong>The law.</strong> The composition is anti-multiplicative, $R_B R_D=R_{DB}$, and the map $B\mapsto R_B$ is injective. The right copy is the four-dimensional subalgebra $\mathbb{B}_R=\{B^{\mathsf T}\otimes\mathrm I_2\}$.</p>
-<p><strong>The invariants.</strong> The rank is $2\operatorname{rank}B$. The trace is $2\operatorname{Tr}B=4P_t$, and the determinant is $(\det B)^2=\langle\tilde Q_2\rangle_{\natural}^2$.</p>
+<p><strong>The invariants.</strong> The rank is $2\operatorname{rank}B$. The trace is $2\operatorname{tr}B=4P_t$, and the determinant is $(\det B)^2=\langle\tilde Q_2\rangle_{\natural}^2$.</p>
 <h3 id="the-two-copies">The Two Copies</h3>
 <p><strong>The intersection.</strong> A matrix that is both block-diagonal with two equal blocks and block-scalar with scalar blocks is a scalar matrix:
 $$
@@ -304,10 +304,10 @@ The $4\times4$ matrix and the $2\times2$ pair have the same rank.</p>
 <h3 id="the-trace-and-the-determinant">The Trace and the Determinant</h3>
 <p><strong>The invariants.</strong> The trace and the determinant of the pair are
 $$
-\operatorname{Tr}L_AR_B=4Q_tP_t,\qquad
+\operatorname{tr}L_AR_B=4Q_tP_t,\qquad
 \det L_AR_B=\langle\tilde Q\rangle_{\natural}^2\langle\tilde Q_2\rangle_{\natural}^2.
 $$</p>
-<p><em>Proof.</em> The $4\times4$ matrix is $B^{\mathsf T}\otimes A$. The trace of a Kronecker product is the product of the traces, and $\operatorname{Tr}A=2Q_t$, $\operatorname{Tr}B=2P_t$. The determinant of a Kronecker product is $\det(B^{\mathsf T})^2\det(A)^2=(\det B)^2(\det A)^2$, and the determinants are the norms.</p>
+<p><em>Proof.</em> The $4\times4$ matrix is $B^{\mathsf T}\otimes A$. The trace of a Kronecker product is the product of the traces, and $\operatorname{tr}A=2Q_t$, $\operatorname{tr}B=2P_t$. The determinant of a Kronecker product is $\det(B^{\mathsf T})^2\det(A)^2=(\det B)^2(\det A)^2$, and the determinants are the norms.</p>
 <p><strong>The inverse.</strong> If $A$ and $B$ are invertible, the inverse is $(L_AR_B)^{-1}=L_{A^{-1}}R_{B^{-1}}$. If one of them is singular, the rank is at most two and the operator is not invertible.</p>
 <h3 id="the-three-examples">The Three Examples</h3>
 <p><strong>The rank one.</strong> For $A=B=E_{11}$, the operator is $Y\mapsto y_{11}E_{11}$; its $4\times4$ matrix is $E_{11}\otimes E_{11}$, the matrix with a single $1$ at the first diagonal entry. The rank is $1\cdot1=1$.</p>
@@ -501,7 +501,7 @@ in the coefficient order $(t,x,y,z)$, of rank four. By the length theorem, four 
 </tr>
 <tr>
 <td>$c(M)$</td>
-<td>the coefficient matrix, $c_{\mu\nu}=\frac14\operatorname{Tr}((L_{e_\mu}R_{e_\nu})^{\dagger}M)$</td>
+<td>the coefficient matrix, $c_{\mu\nu}=\frac14\operatorname{tr}((L_{e_\mu}R_{e_\nu})^{\dagger}M)$</td>
 </tr>
 <tr>
 <td>$\ell(M)=\operatorname{rank}c(M)$</td>

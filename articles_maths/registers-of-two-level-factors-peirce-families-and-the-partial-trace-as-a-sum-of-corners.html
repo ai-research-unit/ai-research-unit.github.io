@@ -77,7 +77,7 @@
 <p>The article states the decomposition and its counts, then shows how a binary refinement of the family produces the factors of <a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a>. Nothing in the first half is a new construction: the lines are <a href="the-peirce-decomposition-in-n-dimensions.html">The Peirce Decomposition in $n$ Dimensions</a>, the coordinates are <a href="spinors-as-peirce-coordinates-in-n-dimensions.html">Spinors as Peirce Coordinates in $n$ Dimensions</a>, and the freedom of the basis is <a href="the-frame-the-simple-nilpotents-and-the-frame-group-of-mnc.html">The Frame, the Simple Nilpotents and the Frame Group of $M_{n}(\mathbb{C})$</a>. What is new is the reading: the register is the family plus the refinement.</p>
 <p><strong>The reduction is a sum of diagonal corners.</strong> With families $\{P_k\}$ on $A$ and $\{Q_l\}$ on $B$, the joint family is $\{P_k\otimes Q_l\}$ and the corners are one-dimensional. The partial trace over $B$ is the sum of the diagonal corners in the second index,</p>
 <p>$$
-\operatorname{Tr}_B(\rho)=\sum_l (1\otimes Q_l)\,\rho\,(1\otimes Q_l),
+\operatorname{tr}_B(\rho)=\sum_l (1\otimes Q_l)\,\rho\,(1\otimes Q_l),
 $$</p>
 <p>with the labels $l$ discarded after the sum. The reduction carries no inverse: it is invariant under permuting the labels and under any change of the summed family, and it discards $d_A^{2}(d_B^{2}-1)$ real parameters. The second half of the article proves this identity, computes the count, and isolates the invariance that makes the sum blind.</p>
 <h2 id="the-family-and-its-counts">The Family and Its Counts</h2>
@@ -259,11 +259,11 @@ $$</p>
 <p><strong>The setup.</strong> Let $A=\mathsf M_{d_A}(\mathbb{C})$ and $B=\mathsf M_{d_B}(\mathbb{C})$ act on $S_A$ and $S_B$. Choose complete families $\{P_k\}_{k=1}^{d_A}$ and $\{Q_l\}_{l=1}^{d_B}$ of rank-one idempotents, so that $\sum_kP_k=1_A$ and $\sum_lQ_l=1_B$. The joint algebra is $\mathsf M_{d_Ad_B}(\mathbb{C})$ and the joint family is $\{P_k\otimes Q_l\}$: $d_Ad_B$ idempotents, as many as the degree.</p>
 <p><strong>The expansion.</strong> Every element is the sum of its corners, $\rho=\sum_{k,m}\sum_{l,n}(P_k\otimes Q_l)\,\rho\,(P_m\otimes Q_n)$, and each corner is one-dimensional: $(P_k\otimes Q_l)\,\rho\,(P_m\otimes Q_n)=c_{kl,mn}\,P_k\otimes Q_l$ for a complex number $c_{kl,mn}$. The partial trace removes the second factor:</p>
 <p>$$
-\operatorname{Tr}_B\bigl(P_k\otimes Q_l\bigr)=P_k\,\operatorname{Tr}(Q_l)=P_k .
+\operatorname{tr}_B\bigl(P_k\otimes Q_l\bigr)=P_k\,\operatorname{tr}(Q_l)=P_k .
 $$</p>
-<p><strong>The sum of corners.</strong> Applying $\operatorname{Tr}_B$ to the expansion and using the displayed value,</p>
+<p><strong>The sum of corners.</strong> Applying $\operatorname{tr}_B$ to the expansion and using the displayed value,</p>
 <p>$$
-\operatorname{Tr}_B(\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)P_k ,
+\operatorname{tr}_B(\rho)=\sum_{k,m}\Bigl(\sum_l\rho_{kl,ml}\Bigr)P_k ,
 $$</p>
 <p>which is the same element as $\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$, since that sum kills every term with $l\ne n$ and leaves the diagonal ones with coefficient one. <strong>The two expressions are the same map written twice</strong>: once as a trace and once as a finite sum of conjugations.</p>
 <p><strong>Why this is worth writing.</strong> The trace is basis-free and says nothing about a family. The sum is a statement about the register: <em>the reduction is what remains when one family's labels are summed over and forgotten.</em> The second form is the one that generalises — to a subsystem that is a summand of a coarse idempotent, to a chain in which the discarded part is a block of sites, and to the sector question below.</p>
@@ -327,7 +327,7 @@ $$</p>
 <h2 id="limits-of-the-reduction">Limits of the Reduction</h2>
 <p>The reduction part is an identity and a count. It does not treat the conditional states, the measurement postulates, or the entropy; those are statements about the reduced element and belong to the articles that use them. It also does not claim that the sum form is more fundamental than the trace: the trace is the invariant definition, and the sum is the same map read in a family.</p>
 <h2 id="summary">Summary</h2>
-<p>A register of $n$ two-level factors is a complete family of $d=2^{n}$ rank-one idempotents together with a hierarchical binary refinement of its $d$ values; the family gives $d$ values and $d^{2}$ lines, the refinement is one of $d!/2^{n}$ ordered coordinate systems, and the $n$ coordinates give the $n$ tensor factors. The frame group has dimension $d-1$, of which $n$ is local and $d-1-n$ is non-local, and the Hermitian case halves the off-diagonal parameters to $d(d-1)/2$. The partial trace over one factor is the sum of the diagonal corners in that factor's family, $\operatorname{Tr}_B(\rho)=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$; it discards $d_A^{2}(d_B^{2}-1)$ real parameters, and its blindness to the summed labels is the invariance of the finite sum under permutation of the family. The first family is not summed, which is the asymmetry between the kept and the discarded factor.</p>
+<p>A register of $n$ two-level factors is a complete family of $d=2^{n}$ rank-one idempotents together with a hierarchical binary refinement of its $d$ values; the family gives $d$ values and $d^{2}$ lines, the refinement is one of $d!/2^{n}$ ordered coordinate systems, and the $n$ coordinates give the $n$ tensor factors. The frame group has dimension $d-1$, of which $n$ is local and $d-1-n$ is non-local, and the Hermitian case halves the off-diagonal parameters to $d(d-1)/2$. The partial trace over one factor is the sum of the diagonal corners in that factor's family, $\operatorname{tr}_B(\rho)=\sum_l(1\otimes Q_l)\rho(1\otimes Q_l)$; it discards $d_A^{2}(d_B^{2}-1)$ real parameters, and its blindness to the summed labels is the invariance of the finite sum under permutation of the family. The first family is not summed, which is the asymmetry between the kept and the discarded factor.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -370,7 +370,7 @@ $$</p>
 <td>the degrees, so $d_Ad_B$ is the degree of the joint algebra</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}_B$</td>
+<td>$\operatorname{tr}_B$</td>
 <td>the partial trace over the second factor</td>
 </tr>
 <tr>

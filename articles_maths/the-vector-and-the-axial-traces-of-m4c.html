@@ -85,7 +85,7 @@ $$
 Hence $\operatorname{tr}\mathsf{M}_4(ib)\ne i\operatorname{tr}\mathsf{M}_4(b)$ in general, and the complex trace of the matrix is not the complex-linear regular trace. The vector and axial traces are the two traces that recover the regular one.</p>
 <p>This article computes the two traces, proves the identity
 $$
-\operatorname{Tr}_{\mathrm{reg}}=\operatorname{Tr}_{\Delta}+\operatorname{Tr}_{\Delta,5},
+\operatorname{tr}_{\mathrm{reg}}=\operatorname{tr}_{\Delta}+\operatorname{tr}_{\Delta,5},
 $$
 identifies the two coordinates of the two-sided basis that carry them, states the vanishing on the odd sector, and reads the determinant of the embedding,
 $$
@@ -143,44 +143,44 @@ because $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ squares to $-I$.</p>
 <p><strong>The two traces.</strong> Adding the two pieces,
 $$
 \boxed{\;
-\operatorname{Tr}_{\Delta}(b):=\operatorname{tr}\mathsf{M}_4(b)=4a_0=4\operatorname{Re}b_0,
+\operatorname{tr}_{\Delta}(b):=\operatorname{tr}\mathsf{M}_4(b)=4a_0=4\operatorname{Re}b_0,
 \qquad
-\operatorname{Tr}_{\Delta,5}(b):=\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4i a'_0=4i\operatorname{Im}b_0 .
+\operatorname{tr}_{\Delta,5}(b):=\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4i a'_0=4i\operatorname{Im}b_0 .
 \;}
 $$
 The vector trace is real; the axial trace is purely imaginary. Together they are the real and imaginary parts of the complex scalar coordinate, multiplied by four.</p>
 <h2 id="the-identity">The Identity</h2>
 <p><strong>The regular trace.</strong> The left regular representation of $\mathbb{B}$ on itself has trace
 $$
-\operatorname{Tr}_{\mathrm{reg}}(b)=4b_0 .
+\operatorname{tr}_{\mathrm{reg}}(b)=4b_0 .
 $$
-This is the complex-linear trace: $\operatorname{Tr}_{\mathrm{reg}}(ib)=i\operatorname{Tr}_{\mathrm{reg}}(b)$.</p>
+This is the complex-linear trace: $\operatorname{tr}_{\mathrm{reg}}(ib)=i\operatorname{tr}_{\mathrm{reg}}(b)$.</p>
 <p><strong>Theorem (the trace identity).</strong> For every $b\in\mathbb{B}$,
 $$
-\boxed{\;\operatorname{Tr}_{\mathrm{reg}}(b)
-=\operatorname{Tr}_{\Delta}(b)+\operatorname{Tr}_{\Delta,5}(b)\; } .
+\boxed{\;\operatorname{tr}_{\mathrm{reg}}(b)
+=\operatorname{tr}_{\Delta}(b)+\operatorname{tr}_{\Delta,5}(b)\; } .
 $$</p>
 <p><strong>Proof.</strong> The two displayed values are $4a_0$ and $4ia'_0$, and $b_0=a_0+ia'_0$.</p>
 <p><strong>The reading.</strong> The identity is not a decomposition of the trace of an arbitrary $4\times4$ matrix. It holds on the image of $\mathbb{B}$, where the two traces are the real and imaginary parts of one complex number. For a general $A\in M_4(\mathbb{C})$, $\operatorname{tr}A$ and $\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})A\bigr)$ are two independent complex functionals, and their sum is not $\operatorname{tr}A$. The identity is a statement about the <strong>even Clifford subalgebra</strong> and its real-linear parametrisation by $\mathbb{B}$.</p>
 <p><strong>The central imaginary.</strong> For $b=i$,
 $$
-\operatorname{Tr}_{\Delta}(i)=0,\qquad
-\operatorname{Tr}_{\Delta,5}(i)=4i,\qquad
-\operatorname{Tr}_{\mathrm{reg}}(i)=4i .
+\operatorname{tr}_{\Delta}(i)=0,\qquad
+\operatorname{tr}_{\Delta,5}(i)=4i,\qquad
+\operatorname{tr}_{\mathrm{reg}}(i)=4i .
 $$
 The vector trace does not see the central imaginary; the axial trace sees only the central imaginary. This is the sharpest illustration of the pair.</p>
 <p><strong>The chiral traces.</strong> With $P_{\pm}=\tfrac12(I\mp iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})$,
 $$
-\operatorname{tr}\bigl(P_+\mathsf{M}_4(b)\bigr)=\tfrac12\bigl(\operatorname{Tr}_{\Delta}(b)+\operatorname{Tr}_{\Delta,5}(b)\bigr)=2b_0,
+\operatorname{tr}\bigl(P_+\mathsf{M}_4(b)\bigr)=\tfrac12\bigl(\operatorname{tr}_{\Delta}(b)+\operatorname{tr}_{\Delta,5}(b)\bigr)=2b_0,
 $$
 $$
-\operatorname{tr}\bigl(P_-\mathsf{M}_4(b)\bigr)=\tfrac12\bigl(\operatorname{Tr}_{\Delta}(b)-\operatorname{Tr}_{\Delta,5}(b)\bigr)=2\bar b_0 .
+\operatorname{tr}\bigl(P_-\mathsf{M}_4(b)\bigr)=\tfrac12\bigl(\operatorname{tr}_{\Delta}(b)-\operatorname{tr}_{\Delta,5}(b)\bigr)=2\bar b_0 .
 $$
 The two chiral traces are twice the element and twice its coefficient conjugate. The vector trace is their sum, the axial trace their difference:
 $$
-\operatorname{Tr}_{\Delta}=\operatorname{tr}P_++\operatorname{tr}P_-,
+\operatorname{tr}_{\Delta}=\operatorname{tr}P_++\operatorname{tr}P_-,
 \qquad
-\operatorname{Tr}_{\Delta,5}=\operatorname{tr}P_+-\operatorname{tr}P_- .
+\operatorname{tr}_{\Delta,5}=\operatorname{tr}P_+-\operatorname{tr}P_- .
 $$</p>
 <p><strong>The two chiral blocks.</strong> The image commutes with the pseudoscalar basis operator, because $\mathsf{M}_4(a)$ is a combination of $I$ and the six bivectors and $\mathsf{M}_4(i)$ is the pseudoscalar itself; the matrix is therefore block diagonal on the two planes of $P_\pm$, and the two blocks are, up to similarity, the $2\times2$ Pauli images $\mathsf{M}_2$ of $b$ and of $\bar b$,
 $$
@@ -224,7 +224,7 @@ $$
 \operatorname{tr}\mathsf{M}_4(b)=4c_{tt},\qquad
 \operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4i\,c_{tz}.
 $$
-The identity $\operatorname{Tr}_{\mathrm{reg}}=4(c_{tt}+ic_{tz})$ is the coordinate form of the trace identity.</p>
+The identity $\operatorname{tr}_{\mathrm{reg}}=4(c_{tt}+ic_{tz})$ is the coordinate form of the trace identity.</p>
 <h2 id="the-odd-sector">The Odd Sector</h2>
 <p><strong>Proposition (the odd traces vanish).</strong> Let $X\in\mathrm{Cl}(1,3)$ be odd. Then
 $$
@@ -233,7 +233,7 @@ $$
 $$</p>
 <p><strong>Proof.</strong> In the chiral basis the pseudoscalar basis operator reads $-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}=\operatorname{diag}(I_2,-I_2)$; an odd element is off-diagonal, so its trace is zero. The product $(-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})X$ is also off-diagonal, so its trace is zero.</p>
 <p><strong>The reading.</strong> The odd sector is invisible to both traces. The vector and axial traces see the even part only, and within the even part they see only the scalar and the pseudoscalar. This is why a trace cannot detect the odd generator: the odd generator is not an element of the biquaternion algebra but an operation on the module, and its contribution to a closed trace vanishes.</p>
-<p><strong>The anomaly.</strong> The chiral anomaly is a statement about the pair $(\operatorname{Tr}_{\Delta},\operatorname{Tr}_{\Delta,5})$, not about $\operatorname{Tr}_{\mathrm{reg}}$. The regular trace is their sum; using it as the axial trace adds the vector part $4\operatorname{Re}b_0$ to the axial part $4i\operatorname{Im}b_0$. The anomaly computation needs the two separately, and the odd operators have zero trace in either. The replacement of the Clifford layer by the biquaternion calculus therefore preserves the trace pair; it does not preserve a single regular trace as a substitute for the pair.</p>
+<p><strong>The anomaly.</strong> The chiral anomaly is a statement about the pair $(\operatorname{tr}_{\Delta},\operatorname{tr}_{\Delta,5})$, not about $\operatorname{tr}_{\mathrm{reg}}$. The regular trace is their sum; using it as the axial trace adds the vector part $4\operatorname{Re}b_0$ to the axial part $4i\operatorname{Im}b_0$. The anomaly computation needs the two separately, and the odd operators have zero trace in either. The replacement of the Clifford layer by the biquaternion calculus therefore preserves the trace pair; it does not preserve a single regular trace as a substitute for the pair.</p>
 <h2 id="the-sign-conventions">The Sign Conventions</h2>
 <p><strong>The pseudoscalar basis operator.</strong> The article uses
 $$
@@ -241,7 +241,7 @@ $$
 (-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})^2=I,\qquad
 P_{\pm}=\tfrac12(I\mp iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}),
 $$
-and the embedding $\mathsf{M}_4(i)=L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$. The opposite sign of $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ exchanges $P_+$ and $P_-$ and changes the sign of the axial trace; the identity $\operatorname{Tr}_{\mathrm{reg}}=\operatorname{Tr}_{\Delta}+\operatorname{Tr}_{\Delta,5}$ is invariant under the exchange, because both the axial trace and the chiral difference change sign. The absolute statement is the pair, not the sign of either member.</p>
+and the embedding $\mathsf{M}_4(i)=L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$. The opposite sign of $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$ exchanges $P_+$ and $P_-$ and changes the sign of the axial trace; the identity $\operatorname{tr}_{\mathrm{reg}}=\operatorname{tr}_{\Delta}+\operatorname{tr}_{\Delta,5}$ is invariant under the exchange, because both the axial trace and the chiral difference change sign. The absolute statement is the pair, not the sign of either member.</p>
 <p><strong>The trace of the pseudoscalar basis operator.</strong> Its trace is zero:
 $$
 \operatorname{tr}L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}=0 .
@@ -250,9 +250,9 @@ The axial trace of an element $b$ is not the trace of $L_{\mathrm{pau},e_t}R_{\m
 <h2 id="summary">Summary</h2>
 <p>The Clifford embedding $\mathsf{M}_4:\mathbb{B}\to M_4(\mathbb{C})$ is real-linear, not complex-linear: $\mathsf{M}_4(i)=L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$. The vector trace and the axial trace of $b=a+ia'$ are
 $$
-\operatorname{Tr}_{\Delta}(b)=\operatorname{tr}\mathsf{M}_4(b)=4a_0=4\operatorname{Re}b_0,
+\operatorname{tr}_{\Delta}(b)=\operatorname{tr}\mathsf{M}_4(b)=4a_0=4\operatorname{Re}b_0,
 \qquad
-\operatorname{Tr}_{\Delta,5}(b)=\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4ia'_0=4i\operatorname{Im}b_0 .
+\operatorname{tr}_{\Delta,5}(b)=\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4ia'_0=4i\operatorname{Im}b_0 .
 $$
 Their sum is the regular trace $4b_0$. The chiral traces are $2b_0$ and $2\bar b_0$. On the two-sided basis the vector trace reads the coefficient of $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=I$ and the axial trace reads the coefficient of the pseudoscalar basis operator $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$; the other fourteen coordinates are invisible. The odd elements have zero trace in both. The pair is the data the anomaly needs; the regular trace is their sum and cannot replace either member. The image is block diagonal on the two chiral planes, with the two $2\times2$ images of $b$ and $\bar b$ as blocks, so the determinant of the embedding is the product of the two chiral determinants,
 $$
@@ -269,17 +269,17 @@ the squared modulus of the quaternionic norm, where the complex-linear regular m
 </thead>
 <tbody>
 <tr>
-<td>$\operatorname{Tr}_{\Delta}(b)$</td>
+<td>$\operatorname{tr}_{\Delta}(b)$</td>
 <td>$4a_0$</td>
 <td>$4c_{tt}$</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}_{\Delta,5}(b)$</td>
+<td>$\operatorname{tr}_{\Delta,5}(b)$</td>
 <td>$4ia'_0$</td>
 <td>$4i\,c_{tz}$</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}_{\mathrm{reg}}(b)$</td>
+<td>$\operatorname{tr}_{\mathrm{reg}}(b)$</td>
 <td>$4(a_0+ia'_0)$</td>
 <td>$4(c_{tt}+ic_{tz})$</td>
 </tr>
@@ -331,15 +331,15 @@ the squared modulus of the quaternionic norm, where the complex-linear regular m
 <td>the grading projectors $\tfrac12(I\mp iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})$</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}_{\Delta}$</td>
+<td>$\operatorname{tr}_{\Delta}$</td>
 <td>the vector trace $\operatorname{tr}\mathsf{M}_4(\cdot)$</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}_{\Delta,5}$</td>
+<td>$\operatorname{tr}_{\Delta,5}$</td>
 <td>the axial trace $\operatorname{tr}((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(\cdot))$</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}_{\mathrm{reg}}$</td>
+<td>$\operatorname{tr}_{\mathrm{reg}}$</td>
 <td>the regular trace $4b_0$</td>
 </tr>
 <tr>

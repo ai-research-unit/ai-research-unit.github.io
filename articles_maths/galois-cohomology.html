@@ -99,7 +99,7 @@ $$</p>
 <p><strong>(d)</strong> $H^2(G,A)$ classifies the group extensions of $G$ by $A$ that realise the given action of $G$ on $A$, that is, the exact sequences $1 \to A \to E \to G \to 1$ with the conjugation action of $E$ on $A$ inducing the given $G$-action, up to equivalence. When $A$ is central in $E$, the classification is by the second cohomology with the trivial action.</p>
 <p><strong>Proof.</strong> (a) is the definition of the zeroth cohomology. (b) is the standard identification: a $1$-cochain is a map $G \to A$, the cocycle condition $\partial f = 0$ is exactly $f(gh) = f(g) + g f(h)$, and the $1$-coboundaries are the principal crossed homomorphisms. (c) is immediate from (b) with trivial action. (d) is the classical classification of extensions: given an extension one chooses a section $s : G \to E$ and the failure of $s$ to be a homomorphism is a $2$-cocycle; changing the section by an element of $A$ changes it by a coboundary.</p>
 <p><strong>Example (the absolute Galois group of a finite field).</strong> Let $K = \mathbb{F}_q$. Then $\overline K = \overline{\mathbb{F}_q}$ and $G_K$ is the inverse limit of the groups $\operatorname{gal}(\mathbb{F}_{q^n}/\mathbb{F}_q) \cong \mathbb{Z}/n\mathbb{Z}$ under the natural compatible maps, which we may write $\widehat{\mathbb{Z}}$; it is generated in the natural sense by the Frobenius. It is abelian, and $H^1(G_K, A) = \operatorname{Hom}(G_K, A)$ for trivial coefficients.</p>
-<p><strong>Example (the absolute Galois group of a real closed field).</strong> For $K = \mathbb{R}$, $\overline K = \mathbb{C}$ and $G_K = \mathbb{Z}/2\mathbb{Z}$ with the nontrivial element acting by complex conjugation. Hence $H^n(\mathbb{R}, A) = H^n(\mathbb{Z}/2\mathbb{Z}, A)$, which by the periodicity of the cohomology of a cyclic group is $2$-periodic: $H^{2i}(\mathbb{R},A) = A^{\mathbb{Z}/2}/\{\text{norms}\}$ and $H^{2i+1}(\mathbb{R}, A) = \{a \in A : \operatorname{Tr}(a) = 0\}/(\sigma-1)A$, for the action of complex conjugation.</p>
+<p><strong>Example (the absolute Galois group of a real closed field).</strong> For $K = \mathbb{R}$, $\overline K = \mathbb{C}$ and $G_K = \mathbb{Z}/2\mathbb{Z}$ with the nontrivial element acting by complex conjugation. Hence $H^n(\mathbb{R}, A) = H^n(\mathbb{Z}/2\mathbb{Z}, A)$, which by the periodicity of the cohomology of a cyclic group is $2$-periodic: $H^{2i}(\mathbb{R},A) = A^{\mathbb{Z}/2}/\{\text{norms}\}$ and $H^{2i+1}(\mathbb{R}, A) = \{a \in A : \operatorname{tr}(a) = 0\}/(\sigma-1)A$, for the action of complex conjugation.</p>
 <p><strong>Proposition (the zeroth cohomology of the multiplicative group).</strong> For $L/K$ finite Galois with group $G$, $H^0(L/K, L^\times) = K^\times$ and $H^0(L/K, L) = K$. For the absolute Galois group, $H^0(K, \overline K^\times) = K^\times$ and $H^0(K, \overline K) = K$.</p>
 <p><strong>Proof.</strong> The invariants of $L^\times$ under $G$ are the elements of $L^\times$ fixed by every $K$-automorphism of $L$, and these are exactly $K^\times$ by the fundamental theorem of Galois theory; the same argument for the additive group.</p>
 <hr />
@@ -280,7 +280,7 @@ $$</p>
 <td>Field norm, the multiplicative $H^0$</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}$</td>
+<td>$\operatorname{tr}$</td>
 <td>Field trace, the additive $H^0$</td>
 </tr>
 <tr>

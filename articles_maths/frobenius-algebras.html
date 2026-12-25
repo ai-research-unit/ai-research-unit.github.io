@@ -137,7 +137,7 @@ $$</p>
 <li>$\lambda\bigl(\mu(\Omega)\bigr) = \dim_k A$, where $\mu$ is the multiplication of $A$.</li>
 <li>For every $a \in A$ the trace of the left multiplication $L_a$ is
 $$
-\boxed{\;\operatorname{Tr}(L_a) \;=\; \lambda\Bigl(\sum_i a\,a_i\,\check a_i\Bigr)\;},
+\boxed{\;\operatorname{tr}(L_a) \;=\; \lambda\Bigl(\sum_i a\,a_i\,\check a_i\Bigr)\;},
 $$
 so the trace is computed by contracting the Casimir element with $a$ in the first tensor factor.</li>
 <li>If $A$ is symmetric, then $\Omega$ is fixed by the flip $\tau(x\otimes y) = y\otimes x$; if $A$ is Frobenius but not symmetric then $\Omega$ is not flip-fixed, and the failure is measured by $\nu$.</li>
@@ -146,9 +146,9 @@ so the trace is computed by contracting the Casimir element with $a$ in the firs
 <p>$$
 \lambda\bigl(a\,a_i\,\check a_i\bigr) = \sum_j c_{ij}\lambda\bigl(a_j \check a_i\bigr) = c_{ii},
 $$</p>
-<p>and summing over $i$ gives $\lambda\bigl(\sum_i a\,a_i\,\check a_i\bigr) = \sum_i c_{ii} = \operatorname{Tr}(L_a)$. For 3, the flip sends $\Omega$ to $\sum_i \check a_i\otimes a_i$; when $\lambda(ab) = \lambda(ba)$ the pairing is invariant under the flip and the metric-dual bases may be interchanged, so the two sums agree, while for a general $\nu$ they differ, the defect being the twist $\nu$ of the pairing.</p>
+<p>and summing over $i$ gives $\lambda\bigl(\sum_i a\,a_i\,\check a_i\bigr) = \sum_i c_{ii} = \operatorname{tr}(L_a)$. For 3, the flip sends $\Omega$ to $\sum_i \check a_i\otimes a_i$; when $\lambda(ab) = \lambda(ba)$ the pairing is invariant under the flip and the metric-dual bases may be interchanged, so the two sums agree, while for a general $\nu$ they differ, the defect being the twist $\nu$ of the pairing.</p>
 <h3 id="examples">Examples</h3>
-<p><strong>Example (matrix algebras).</strong> $A = M_n(k)$ with $\lambda = \operatorname{Tr}$, the matrix trace. The pairing $(X,Y)\mapsto\operatorname{Tr}(XY)$ is non-degenerate because the trace form is non-degenerate on $M_n(k)$; and $\operatorname{Tr}(XY) = \operatorname{Tr}(YX)$, so $M_n(k)$ is symmetric. The Casimir element is $\sum_{i,j}E_{ij}\otimes E_{ji}$.</p>
+<p><strong>Example (matrix algebras).</strong> $A = M_n(k)$ with $\lambda = \operatorname{tr}$, the matrix trace. The pairing $(X,Y)\mapsto\operatorname{tr}(XY)$ is non-degenerate because the trace form is non-degenerate on $M_n(k)$; and $\operatorname{tr}(XY) = \operatorname{tr}(YX)$, so $M_n(k)$ is symmetric. The Casimir element is $\sum_{i,j}E_{ij}\otimes E_{ji}$.</p>
 <p><strong>Example (truncated polynomial algebras).</strong> $A = k[x]/(x^n)$ with basis $1, x, \dots, x^{n-1}$ and $\lambda$ the coefficient of $x^{n-1}$. Then $\lambda(x^ix^j) \neq 0$ exactly when $i+j=n-1$, and $\lambda(x^ix^j) = \lambda(x^jx^i)$, so $A$ is symmetric. The Casimir element is $\sum_{i=0}^{n-1} x^i \otimes x^{n-1-i}$, and $A$ is a local Frobenius algebra with socle spanned by $x^{n-1}$, the unique simple module being $k$.</p>
 <p><strong>Example (group algebras).</strong> $A = k[G]$ for a finite group $G$, with $\lambda$ the coefficient of the identity: $\lambda\bigl(\sum_g c_g g\bigr) = c_1$. Then $\lambda(gh) = 1$ if $gh = 1$ and $0$ otherwise, so $\lambda(gh) = \lambda(hg)$ and $k[G]$ is symmetric. The socle of $k[G]$ is spanned by the sum of the elements of a Sylow $p$-subgroup when $\operatorname{char}k = p$ divides $\lvert G\rvert$, and $k[G]$ is semisimple exactly when it is separable, that is, when $p \nmid \lvert G\rvert$.</p>
 <p><strong>Example (exterior algebras).</strong> $A = \Lambda(V)$ with $\dim_k V = n$, with $\lambda$ the coefficient of the top class $e_1\wedge\cdots\wedge e_n$. For homogeneous $u$ of degree $i$ and $v$ of degree $n-i$ the two products $uv$ and $vu$ differ by the sign $(-1)^{i(n-i)}$; that sign equals $(-1)^i$ when $n$ is even, and it equals $1$ for every $i$ when $n$ is odd. The exterior algebra is therefore symmetric in an odd number of variables and is the standard example of a Frobenius algebra that is not symmetric in an even number of variables: for $n \geq 2$ even the Nakayama automorphism is the parity automorphism</p>
@@ -258,7 +258,7 @@ $$</p>
 <td>socle and Jacobson radical</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}$, $\operatorname{Trd}$</td>
+<td>$\operatorname{tr}$, $\operatorname{Trd}$</td>
 <td>matrix trace, reduced trace</td>
 </tr>
 <tr>

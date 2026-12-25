@@ -83,7 +83,7 @@
 <p>$$
 \boxed{\;
 \mathcal L_{\mathrm{chiral}}
-=\frac{v^2}{4}\operatorname{Tr}\bigl[(D_{\imath} U)^\dagger D_{\imath} U\bigr]
+=\frac{v^2}{4}\operatorname{tr}\bigl[(D_{\imath} U)^\dagger D_{\imath} U\bigr]
 +\sum_{d\ge6}\frac{c_d}{M_W^{d-4}}\mathcal O_d
 +\mathcal L_{\mathrm{EM}},\qquad
 \mathcal L_{\mathrm{EM}}=-\frac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath\jmath}F_{\imath\jmath}+\mathcal O\!\left(\frac{(2\pi\alpha_u)^{2}}{M_W^4}F^4\right) .\;}
@@ -107,14 +107,14 @@ $$</p>
 <p>transforming as $U\to LUR^\dagger$ under $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. The leading chiral Lagrangian is</p>
 <p>$$
 \mathcal L_{\mathrm{chiral}}^{(2)}
-=\frac{v^2}{4}\operatorname{Tr}\bigl[(D_{\imath} U)^\dagger D_{\imath} U\bigr],
+=\frac{v^2}{4}\operatorname{tr}\bigl[(D_{\imath} U)^\dagger D_{\imath} U\bigr],
 \qquad
 D_{\imath} U=\partial_{\imath} U+igW_{a,\imath}\tau_aU-ig_{\mathrm Y}B_{\imath} U\tau_3 .
 $$</p>
 <p>With the Higgs kept, the same object appears in the linear parametrisation as</p>
 <p>$$
 \mathcal L_H=\frac12\partial_{\imath} h\,\partial_{\imath} h
-+\frac{v^2}{4}\left(1+\frac{h}{v}\right)^2\operatorname{Tr}\bigl[(D_{\imath} U)^\dagger D_{\imath} U\bigr]-V(h).
++\frac{v^2}{4}\left(1+\frac{h}{v}\right)^2\operatorname{tr}\bigl[(D_{\imath} U)^\dagger D_{\imath} U\bigr]-V(h).
 $$</p>
 <p>The three Goldstone directions become the longitudinal polarisations of $W_{\pm}$ and $Z$; the photon remains transverse and massless. The chiral Lagrangian contains no fermion kinetic term, no Yukawa term and no colour term. Its coefficients are fixed by $g$, $g_{\mathrm Y}$ and $v$; the Higgs mass enters only if $h$ is retained.</p>
 <h2 id="matching-at-math43">Matching at $M_W$</h2>
@@ -129,7 +129,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\frac{v^2}{4}\operatorname{Tr}[(D_{\imath} U)^\dagger D_{\imath} U]$</td>
+<td>$\frac{v^2}{4}\operatorname{tr}[(D_{\imath} U)^\dagger D_{\imath} U]$</td>
 <td>$1$</td>
 <td>scalar kinetic term</td>
 </tr>
@@ -182,7 +182,7 @@ $$</p>
 <p>with $L\in\mathrm{SU}(2)_L$ and $R$ the hypercharge phase rotation in the appropriate representation. The leading chiral Lagrangian is</p>
 <p>$$
 \mathcal L_{\mathrm{chiral}}^{(2)}
-=\frac{v^2}{4}\operatorname{Tr}\left[(D_{\imath} U)^\dagger D_{\imath} U\right],
+=\frac{v^2}{4}\operatorname{tr}\left[(D_{\imath} U)^\dagger D_{\imath} U\right],
 $$</p>
 <p>with the chiral covariant derivative</p>
 <p>$$
@@ -190,7 +190,7 @@ D_{\imath} U=\partial_{\imath} U+ig\tau_aW_{a,\imath} U-ig_{\mathrm Y}B_{\imath}
 $$</p>
 <p>in the convention where $\tau_a=\sigma_a/2$ and the right hypercharge generator acts on the right. The normalization is fixed by the matching to the linear scalar kinetic term; expanding $U=1+i\pi_{a}\tau_a/v+\cdots$ gives</p>
 <p>$$
-\frac{v^2}{4}\operatorname{Tr}\left[(D_{\imath} U)^\dagger D_{\imath} U\right]
+\frac{v^2}{4}\operatorname{tr}\left[(D_{\imath} U)^\dagger D_{\imath} U\right]
 =\frac12(\partial_{\imath}\pi_{a})^2+\frac{\hat g^2v^2}{4}W_{a,\imath} W_{a,\imath}
 +\cdots,
 $$</p>
@@ -200,7 +200,7 @@ $$</p>
 \mathcal L_H
 =\frac12\partial_{\imath} h\,\partial_{\imath} h
 +\frac{v^2}{4}\left(1+\frac{h}{v}\right)^2
-\operatorname{Tr}\left[(D_{\imath} U)^\dagger D_{\imath} U\right]
+\operatorname{tr}\left[(D_{\imath} U)^\dagger D_{\imath} U\right]
 -V(h),
 $$</p>
 <p>where $V(h)=\tfrac12m_h^2h^2+\tfrac{m_h^2}{2v}h^3+\tfrac{m_h^2}{8v^2}h^4$. Expanding the factor $(1+h/v)^2$ reproduces the $hVV$ and $h^2VV$ couplings of the linear broken model. The chiral formulation is therefore equivalent to the linear formulation when the Higgs is retained; it becomes the electroweak chiral Lagrangian when the Higgs is taken heavy and integrated out.</p>
@@ -211,20 +211,20 @@ $$</p>
 <h2 id="what-the-effective-theory-does-not-contain_1">What the Effective Theory Does Not Contain</h2>
 <p>The effective theory contains no spin-half operator, no magnetic-dipole operator, no four-fermion operator, no CKM or PMNS parameter and no colour operator. The only light fields below $M_W$ are the photon and, if not integrated out, the physical Higgs; the Goldstone modes live in the chiral matrix and are absorbed by the massive vectors above the matching scale. The effective theory is therefore the electromagnetic Euler–Heisenberg theory plus, when $m_h&lt;M_W$, the Higgs sector coupled to the photon only through a $W$ loop. There is no gluon operator, no colour matching, no theta term and no spin-half threshold. The matching at $M_W$ is complete at one loop with the four parameters of the bosonic model; the higher-dimensional operators are predictions of those parameters and the vector masses, not independent couplings.</p>
 <h2 id="checks-on-the-effective-theory">Checks on the Effective Theory</h2>
-<p>First, the derivative cut keeps $-\tfrac14F^2$, the chiral Goldstone term and the dimension-eight photon self-interactions; heavier fields decouple. Second, there is no spin-half, colour, Yukawa or four-fermion operator. Third, the chiral Lagrangian is $\tfrac{v^2}{4}\operatorname{Tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ with $U=e^{i\pi_{a}\tau_a/v}$; with the Higgs retained, the factor $(1+h/v)^2$ multiplies the chiral term. Fourth, matching at $M_W$ fixes the leading coefficients in terms of $g,g_{\mathrm Y},v$ and $m_h$ if retained. Fifth, the tree-level photon self-interaction vanishes; the first $F^4$ term is one-loop $W$ exchange of order $(2\pi\alpha_u)^{2}/M_W^4$. Sixth, there is no theta term and no colour matching. These checks show that the effective theory is the correct low-energy derivative expansion of the bosonic electroweak model and that its content is determined by the same four parameters as the full theory.</p>
+<p>First, the derivative cut keeps $-\tfrac14F^2$, the chiral Goldstone term and the dimension-eight photon self-interactions; heavier fields decouple. Second, there is no spin-half, colour, Yukawa or four-fermion operator. Third, the chiral Lagrangian is $\tfrac{v^2}{4}\operatorname{tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ with $U=e^{i\pi_{a}\tau_a/v}$; with the Higgs retained, the factor $(1+h/v)^2$ multiplies the chiral term. Fourth, matching at $M_W$ fixes the leading coefficients in terms of $g,g_{\mathrm Y},v$ and $m_h$ if retained. Fifth, the tree-level photon self-interaction vanishes; the first $F^4$ term is one-loop $W$ exchange of order $(2\pi\alpha_u)^{2}/M_W^4$. Sixth, there is no theta term and no colour matching. These checks show that the effective theory is the correct low-energy derivative expansion of the bosonic electroweak model and that its content is determined by the same four parameters as the full theory.</p>
 <h2 id="standing">Standing</h2>
 <p>The parent effective theory is <a href="the-effective-theory-of-the-electroweak-model-the-fermi-theory-the-derivative-cut-and-the-matching-at-m-w.html">The Effective Theory of the Electroweak Model</a>. The complete density is <a href="the-complete-lagrangian-density-of-the-bosonic-electroweak-model.html">The Complete Lagrangian Density of the Bosonic Electroweak Model</a>. The electromagnetic effective theory is <a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Electrodynamic Effective Theory: Euler–Heisenberg</a>.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>Derivative cut keeps $-\frac14F^2$, the chiral Goldstone term and dimension-eight photon self-interactions.</li>
 <li>No spin-half, colour, Yukawa or four-fermion operator.</li>
-<li>Chiral Lagrangian $v^2/4\operatorname{Tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ with $U=e^{i\pi_{a}\tau_a/v}$; with Higgs, factor $(1+h/v)^2$.</li>
+<li>Chiral Lagrangian $v^2/4\operatorname{tr}[(D_{\imath} U)^\dagger D_{\imath} U]$ with $U=e^{i\pi_{a}\tau_a/v}$; with Higgs, factor $(1+h/v)^2$.</li>
 <li>Matching at $M_W$ fixes leading coefficients in terms of $g,g_{\mathrm Y},v$ and $m_h$ if retained.</li>
 <li>Tree-level photon self-interaction vanishes; first $F^4$ term is one-loop $W$ exchange of order $(2\pi\alpha_u)^{2}/M_W^4$.</li>
 <li>No theta term and no colour matching.</li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>The effective theory of the bosonic electroweak model is obtained by a derivative cut at $M_W$. Heavy $W_{\pm}$, $Z$ and (if heavier) $h$ are integrated out; the photon survives, and the Goldstone directions form the electroweak chiral Lagrangian $v^2/4\operatorname{Tr}[(D_{\imath} U)^\dagger D_{\imath} U]$.</p>
+<p>The effective theory of the bosonic electroweak model is obtained by a derivative cut at $M_W$. Heavy $W_{\pm}$, $Z$ and (if heavier) $h$ are integrated out; the photon survives, and the Goldstone directions form the electroweak chiral Lagrangian $v^2/4\operatorname{tr}[(D_{\imath} U)^\dagger D_{\imath} U]$.</p>
 <p>Matching at $M_W$ fixes the chiral coefficients from $g$, $g_{\mathrm Y}$ and $v$; the first photon self-interaction is a one-loop $W$ effect. There are no spin-half, colour or Fermi operators.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>

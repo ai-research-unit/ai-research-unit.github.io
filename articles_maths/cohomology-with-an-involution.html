@@ -118,8 +118,8 @@ $$</p>
 <p>$$
 \boxed{\;H^i(X/G,\Bbbk)\cong H^i(X,\Bbbk)^{G}\;},
 $$</p>
-<p>the invariants of the cohomology of $X$ under the action of the group; the isomorphism is the pullback $q^*$, and its inverse is the <strong>transfer</strong> $\operatorname{Tr}$, a map $H^i(X,\Bbbk)\to H^i(X/G,\Bbbk)$ with $q^*\operatorname{Tr}=1+\tau=\mathrm{id}+\mathrm{J}$ and $\operatorname{Tr}q^*=2$.</p>
-<p><em>Proof.</em> The free proper action makes $q$ a covering with deck group $\mathbb{Z}/2$, and the transfer is the composition of the inverse of the pullback along the sheets with the sum over the two sheets; on the cohomology of the quotient the composition $q^*\operatorname{Tr}$ is the sum of the identity and the involution $\mathrm{J}$, and $2$ is invertible by hypothesis, so $q^*$ restricts to an isomorphism onto the invariants with inverse $\operatorname{Tr}$ on them. This is the transfer of <em>The Fundamental Group and Covering Spaces</em> and the invariant theory of <em>Group Cohomology</em>.</p>
+<p>the invariants of the cohomology of $X$ under the action of the group; the isomorphism is the pullback $q^*$, and its inverse is the <strong>transfer</strong> $\operatorname{tr}$, a map $H^i(X,\Bbbk)\to H^i(X/G,\Bbbk)$ with $q^*\operatorname{tr}=1+\tau=\mathrm{id}+\mathrm{J}$ and $\operatorname{tr}q^*=2$.</p>
+<p><em>Proof.</em> The free proper action makes $q$ a covering with deck group $\mathbb{Z}/2$, and the transfer is the composition of the inverse of the pullback along the sheets with the sum over the two sheets; on the cohomology of the quotient the composition $q^*\operatorname{tr}$ is the sum of the identity and the involution $\mathrm{J}$, and $2$ is invertible by hypothesis, so $q^*$ restricts to an isomorphism onto the invariants with inverse $\operatorname{tr}$ on them. This is the transfer of <em>The Fundamental Group and Covering Spaces</em> and the invariant theory of <em>Group Cohomology</em>.</p>
 <p><strong>Corollary (the sheaf form).</strong> With the same hypotheses and $\mathcal{F}$ a $\mathbb{Z}/2$-equivariant sheaf on $X$, the descended sheaf $q_*^{G}\mathcal{F}$ of <em>Equivariant Sheaves and Descent</em> satisfies</p>
 <p>$$
 \boxed{\;H^i(X/G,q_*^{G}\mathcal{F})\cong H^i(X,\mathcal{F})^{G}\;},
@@ -137,7 +137,7 @@ $$</p>
 <p>For a complexification $Y_{\mathbb{C}}$ of a real space $Y$ with the conjugation, the involution on $H^*(Y_{\mathbb{C}},\underline{\mathbb{C}})$ is conjugate-linear with real fixed part, and the transfer theorem gives $H^*(Y_{\mathbb{C}},\underline{\mathbb{C}})^{G}\cong H^*(Y,\underline{\mathbb{R}})\otimes_{\mathbb{R}}\mathbb{C}$ when the action is free on the complement of the real locus and the real locus is a deformation retract; the real cohomology is the fixed part of the complex cohomology, which is the sheaf-theoretic form of the comparison of <em>Sheaves with a Real Structure</em>.</p>
 <h2 id="summary">Summary</h2>
 <p>An involution of a graded cohomology group is a degree-zero endomorphism of order two; its fixed part and its anti-invariant part are graded subgroups spanning the group when $2$ is invertible, and for a ring involution the fixed part is a graded subring, the anti-invariant part a module over it with products in the fixed part. Involutions arise from an equivariant sheaf, as the action of a group of order two on the cohomology, and from an involution of the coefficients, as the induced map of <em>The Involution on the Structure Sheaf</em>; the two agree in the geometric case.</p>
-<p>A short exact sequence of equivariant sheaves has an equivariant long exact sequence commuting with the connecting maps, and taking fixed parts preserves the exactness only in the low degrees: the failure is measured by the group cohomology of $\mathbb{Z}/2$, the derived functor of the invariants. The three objects the fixed part of the cohomology, the cohomology of the quotient and the cohomology of the fixed locus are distinct in general; for a free proper action with coefficients in a field of characteristic different from two, the transfer identifies the invariant cohomology with the cohomology of the quotient, $\operatorname{Tr}q^*=2$ and $q^*\operatorname{Tr}=\mathrm{id}+\mathrm{J}$, and the comparison gives the expectation values of the elementary Lefschetz formula. The conjugation on a projective space, the antipodal involution on a sphere and the involution of a complexification are the standard computations.</p>
+<p>A short exact sequence of equivariant sheaves has an equivariant long exact sequence commuting with the connecting maps, and taking fixed parts preserves the exactness only in the low degrees: the failure is measured by the group cohomology of $\mathbb{Z}/2$, the derived functor of the invariants. The three objects the fixed part of the cohomology, the cohomology of the quotient and the cohomology of the fixed locus are distinct in general; for a free proper action with coefficients in a field of characteristic different from two, the transfer identifies the invariant cohomology with the cohomology of the quotient, $\operatorname{tr}q^*=2$ and $q^*\operatorname{tr}=\mathrm{id}+\mathrm{J}$, and the comparison gives the expectation values of the elementary Lefschetz formula. The conjugation on a projective space, the antipodal involution on a sphere and the involution of a complexification are the standard computations.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -168,8 +168,8 @@ $$</p>
 <td>induced involution from an involution of the coefficients (article 8)</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}:H^i(X,\Bbbk)\to H^i(X/G,\Bbbk)$</td>
-<td>transfer; $\operatorname{Tr}q^*=2$, $q^*\operatorname{Tr}=\mathrm{id}+\mathrm{J}$</td>
+<td>$\operatorname{tr}:H^i(X,\Bbbk)\to H^i(X/G,\Bbbk)$</td>
+<td>transfer; $\operatorname{tr}q^*=2$, $q^*\operatorname{tr}=\mathrm{id}+\mathrm{J}$</td>
 </tr>
 <tr>
 <td>$H^i(X/G,\Bbbk)\cong H^i(X,\Bbbk)^{G}$</td>

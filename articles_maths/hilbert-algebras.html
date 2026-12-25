@@ -176,17 +176,17 @@ $$</p>
 <p>Let $A$ be a finite-dimensional unital associative algebra over a field $F$, and for $x \in A$ let $m_x : A \to A$ be left multiplication by $x$, an $F$-linear endomorphism.</p>
 <p><strong>Definition.</strong> The <strong>regular norm</strong> and the <strong>regular trace</strong> of $x$ are</p>
 <p>$$
-N(x) = \det(m_x), \qquad \operatorname{Tr}(x) = \operatorname{Tr}(m_x),
+N(x) = \det(m_x), \qquad \operatorname{tr}(x) = \operatorname{tr}(m_x),
 $$</p>
 <p>and the <strong>trace form</strong> of $A$ is the symmetric bilinear form</p>
 <p>$$
-T(x, y) = \operatorname{Tr}(m_{xy}) = \operatorname{Tr}(m_x m_y).
+T(x, y) = \operatorname{tr}(m_{xy}) = \operatorname{tr}(m_x m_y).
 $$</p>
 <p><strong>Proposition.</strong> The regular norm is multiplicative, $N(xy) = N(x)N(y)$, and homogeneous of degree $n = \dim_F A$; the trace form is symmetric, $T(x, y) = T(y, x)$.</p>
-<p><strong>Proof.</strong> $m_{xy} = m_x \circ m_y$, so $\det(m_{xy}) = \det(m_x)\det(m_y)$; homogeneity of degree $n$ follows from $\det(\lambda I) = \lambda^n$ applied to $m_{\lambda x} = \lambda m_x$. The trace form is symmetric because $\operatorname{Tr}(m_{xy}) = \operatorname{Tr}(m_xm_y) = \operatorname{Tr}(m_ym_x) = \operatorname{Tr}(m_{yx})$.</p>
+<p><strong>Proof.</strong> $m_{xy} = m_x \circ m_y$, so $\det(m_{xy}) = \det(m_x)\det(m_y)$; homogeneity of degree $n$ follows from $\det(\lambda I) = \lambda^n$ applied to $m_{\lambda x} = \lambda m_x$. The trace form is symmetric because $\operatorname{tr}(m_{xy}) = \operatorname{tr}(m_xm_y) = \operatorname{tr}(m_ym_x) = \operatorname{tr}(m_{yx})$.</p>
 <p>When $A$ is central simple over $F$ of degree $d$, so that $A\otimes_F \bar F \cong M_d(\bar F)$, the <strong>reduced trace</strong> and <strong>reduced norm</strong> are the trace and determinant of the image in $M_d(\bar F)$; both lie in $F$ and are independent of the isomorphism, and for $d$ invertible,</p>
 <p>$$
-\operatorname{Trd}(x) = \operatorname{Tr}(m_x)/d, \qquad \operatorname{Nrd}(x)^{\,d} = N(x).
+\operatorname{Trd}(x) = \operatorname{tr}(m_x)/d, \qquad \operatorname{Nrd}(x)^{\,d} = N(x).
 $$</p>
 <p>The <strong>reduced trace form</strong> is $T_{\operatorname{red}}(x,y) = \operatorname{Trd}(xy)$.</p>
 <p><strong>Definition.</strong> The <strong>trace form of the Hilbert algebra</strong> is the scalar form obtained by inserting the dagger into the trace:</p>
@@ -233,7 +233,7 @@ $$</p>
 <p>A <strong>Hilbert algebra</strong> is an associative algebra with an involution $\bar{\cdot}$ carrying a positive definite sesquilinear form $\langle \cdot, \cdot\rangle$ subject to the <strong>adjoint axiom</strong> $\langle xy, z\rangle = \langle y, x^{\dagger}z\rangle$. Equivalently $\langle xy, z\rangle = \langle x, zy^{\dagger}\rangle$ and $\langle x^{\dagger}y, z\rangle = \langle y, xz\rangle$, and the left regular representation $\lambda(x) = m_x$ is a $\ast$-representation, $\lambda(x^{\dagger}) = \lambda(x)^{\ast}$. The form at the two equal arguments is Hermitian and takes values in the fixed field.</p>
 <p>For each $x$ the element $x^{\dagger}x$ is self-adjoint and $\langle x^{\dagger}x, 1\rangle = \langle x, x\rangle \geq 0$, and the finite sums $\sum_i x_i^{\dagger}x_i$ form the <strong>positive cone</strong>, which meets its negative only in $0$ and defines an order on the algebra. An involution whose $x^{\dagger}x$ lie in the cone is <strong>positive</strong>, and in finite dimension over $\mathbb{R}$ a positive involution makes the algebra a $C^*$-algebra. Positive definiteness gives Cauchy–Schwarz and hence the completion, on which the left regular representation acts by bounded operators.</p>
 <p>The involution is built in two steps. The algebra carries a $\mathbb{Z}/2$-grading and the grade involution $\alpha$, and with them two intrinsic anti-involutions, <strong>reversion</strong> $x^{r}$ and the <strong>conjugate</strong> $x^{\natural} = \alpha(x^{r})$, which agree on the even part and differ on the odd part by a sign per degree. An involution $\sigma$ of the base extends to a $\sigma$-semilinear automorphism fixing the vectors, and the composite $x^{\dagger} = \sigma(\alpha(x^{r})) = \sigma(x^{\natural})$ is the <strong>dagger</strong>, an anti-automorphism of order two with $(xz)^{\dagger} = \bar{z}x^{\dagger}$ and $(ax)^{\dagger} = \sigma(a)x^{\dagger}$. Its companion is the <strong>conjugate reversion</strong> $x^{r,\sigma} = \sigma(x^{r})$, related by $x^{\dagger} = \alpha(x^{r,\sigma})$; the choice between them is a choice of sign per grade, hence of signature.</p>
-<p>The form is the <strong>trace form</strong> $\langle x, y\rangle = \tau(x^{\dagger}y)$, with $\tau$ the reduced trace $\operatorname{Trd} = \operatorname{Tr}/d$ for a central simple algebra of degree $d$ and the regular trace otherwise. It is Hermitian with respect to the dagger, its Gram matrix satisfies $H^{\dagger} = \sigma(H)^T = H$, the form is represented by $x^{\dagger}Hy$, and its radical is the kernel of $H$, so it is non-degenerate. In the biquaternion algebra the trace form $\operatorname{Trd}(\tilde Q_1\bar{\tilde{Q}}_2)$ has diagonal $2\sum_\mu\lvert Q_{1\mu}\rvert^2$, a sum of non-negative reals, so it is positive definite, while the symmetric form $\operatorname{Trd}(\tilde Q_1\tilde Q_2)$ is not; the two differ by the insertion of the dagger. The polar form of the reduced norm, $B_N(x,y) = \tfrac{1}{2}\operatorname{Trd}(x y^{\natural})$, is never proportional to the reduced trace form.</p>
+<p>The form is the <strong>trace form</strong> $\langle x, y\rangle = \tau(x^{\dagger}y)$, with $\tau$ the reduced trace $\operatorname{Trd} = \operatorname{tr}/d$ for a central simple algebra of degree $d$ and the regular trace otherwise. It is Hermitian with respect to the dagger, its Gram matrix satisfies $H^{\dagger} = \sigma(H)^T = H$, the form is represented by $x^{\dagger}Hy$, and its radical is the kernel of $H$, so it is non-degenerate. In the biquaternion algebra the trace form $\operatorname{Trd}(\tilde Q_1\bar{\tilde{Q}}_2)$ has diagonal $2\sum_\mu\lvert Q_{1\mu}\rvert^2$, a sum of non-negative reals, so it is positive definite, while the symmetric form $\operatorname{Trd}(\tilde Q_1\tilde Q_2)$ is not; the two differ by the insertion of the dagger. The polar form of the reduced norm, $B_N(x,y) = \tfrac{1}{2}\operatorname{Trd}(x y^{\natural})$, is never proportional to the reduced trace form.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -304,7 +304,7 @@ $$</p>
 <td>Left multiplication by $x$; the left regular representation</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}$, $N(x) = \det(m_x)$</td>
+<td>$\operatorname{tr}$, $N(x) = \det(m_x)$</td>
 <td>Regular trace and regular norm</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@ $$</p>
 <td>Reduced trace and reduced norm, $A$ central simple of degree $d$</td>
 </tr>
 <tr>
-<td>$T(x,y) = \operatorname{Tr}(m_{xy})$</td>
+<td>$T(x,y) = \operatorname{tr}(m_{xy})$</td>
 <td>Trace form of the algebra</td>
 </tr>
 <tr>

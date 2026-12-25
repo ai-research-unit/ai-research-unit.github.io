@@ -85,7 +85,7 @@ $$</p>
 <p>Why the number three is not in the Lagrangian. Nothing in the algebra or in the Lagrangian's structure fixes $N_c=3$. The number is measured, four independent ways, and the section <em>Why Three Lines</em> records them. That is the same status as the nineteen parameters of <a href="the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html">the content article</a>: a fact about the world, imported.</p>
 <h2 id="conventions">Conventions</h2>
 <p>The corpus's coordinates, stated once. The derivative is $\partial/\partial R_{\imath}$, every four-index sum obeys the sign rule $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$, and the metric is the corpus's $(1,1,1,1)$ on the biquaternion coordinates, so a display here and the same display in a text with a mostly-minus metric differ by the sign of every summed pair. The frame basis operator is written low and contracted as $i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}X_{\imath}$ with $\varepsilon_t=+1$. The measure is $\mathrm{d}^4r$.</p>
-<p>The index bookkeeping. Triplet indices are $i,j,k,l=1,2,3$; adjoint indices are $a,b,c,d,e=1,\dots,8$; flavour is $f$, and the triplet index never mixes with flavour. The generators are $T_{a}=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{Tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$; the covariant derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath} T_{a}$ on the triplet, $-T_{a}^{*}$ on the antitriplet, and $-if_{abc}$ on the octet.</p>
+<p>The index bookkeeping. Triplet indices are $i,j,k,l=1,2,3$; adjoint indices are $a,b,c,d,e=1,\dots,8$; flavour is $f$, and the triplet index never mixes with flavour. The generators are $T_{a}=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$; the covariant derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath} T_{a}$ on the triplet, $-T_{a}^{*}$ on the antitriplet, and $-if_{abc}$ on the octet.</p>
 <p>The couplings and the parameters. $g_s$ is the strong coupling, taken positive, and $\alpha_s=g_s^2/4\pi$. The parameter is $\zeta$, with $\zeta=1$ the Feynman fixing condition. The quark mass $m_f$ is an input from the Yukawa sector and not a parameter of this action. Of the numbers used below, $T_R$ is a convention and $N_c=3$ is a measurement; $C_F=4/3$ and $C_A=3$ are facts once $N_c$ is granted.</p>
 <p>One convention is a restriction. Spinors, generators and projectors are written in the component dictionary, because the octet is not in $\mathbb{B}$. Where a biquaternion object exists — the sign rule, the transverse projector, the reality conditions — the display is the algebra's; where it does not, the display is a transcription and is labelled one.</p>
 <h2 id="the-action-in-element-form">The Action in Element Form</h2>
@@ -202,11 +202,11 @@ $$</p>
 <p>The two invariant tensors $f_{abc}$ and $d_{abc}$, their nonzero components and the structure of the algebra are the subject of <a href="the-gluon-an-octet-outside-the-biquaternion-algebra.html">The Gluon: An Octet Inside the Carrier's Group</a>, and they are not repeated here; what this article needs is one number from each of them.</p>
 <p>The normalisation, which is a choice. The trace is fixed by convention,</p>
 <p>$$
-\mathrm{Tr}\left(T_{a}T_{b}\right)=T_R\,\delta_{ab} ,
+\mathrm{tr}\left(T_{a}T_{b}\right)=T_R\,\delta_{ab} ,
 \qquad
 T_R=\frac12 ,
 $$</p>
-<p>the value that follows from $\mathrm{Tr}\left(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b}\right)=2\delta_{ab}$. This is a convention and not a fact: a rescaling $T_{a}\to\kappa T_{a}$ changes $T_R\to\kappa^2T_R$ and can be compensated by $g_s\to g_s/\kappa$, leaving every product $g_sT_{a}$ unchanged. What is convention-independent is the combination that appears in observables, and the invariant way to say it is that the three numbers below are tied together by $C_F=T_R(N^2-1)/N$, which a rescaling of $T_{a}$ leaves unchanged because $\kappa^2$ cancels between $C_F$ and $T_R$:</p>
+<p>the value that follows from $\mathrm{tr}\left(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b}\right)=2\delta_{ab}$. This is a convention and not a fact: a rescaling $T_{a}\to\kappa T_{a}$ changes $T_R\to\kappa^2T_R$ and can be compensated by $g_s\to g_s/\kappa$, leaving every product $g_sT_{a}$ unchanged. What is convention-independent is the combination that appears in observables, and the invariant way to say it is that the three numbers below are tied together by $C_F=T_R(N^2-1)/N$, which a rescaling of $T_{a}$ leaves unchanged because $\kappa^2$ cancels between $C_F$ and $T_R$:</p>
 <p>$$
 C_F=\frac{N^2-1}{2N}=\frac43 ,
 \qquad
@@ -236,7 +236,7 @@ $$</p>
 </tr>
 <tr>
 <td>$T_R$</td>
-<td>$\mathrm{Tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$</td>
+<td>$\mathrm{tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$</td>
 <td>$1/2$</td>
 </tr>
 <tr>
@@ -254,7 +254,7 @@ $$</p>
 <p>The ratio that sets asymptotic freedom. The gluon and ghost loops contribute $11C_A/3$ and the quark loop $4T_RN_f/3$, so per flavour the gluon outweighs the quark by $\frac{11C_A/3}{4T_R/3}=16.5$, and the gluon's antiscreening wins for every $N_f\le16$. The ratio $C_A/C_F=9/4$ is a different number — two Casimirs divided — and it does not enter the beta function, because $C_F$ appears in the quark self-energy and nowhere in the $N_f$ bookkeeping. The full arithmetic is <a href="asymptotic-freedom-and-the-running-of-the-strong-coupling.html">the running article's</a>; what belongs here is that $N=3$, $T_R=\frac12$ and the two loop integrals are the whole of the input.</p>
 <p>The trace identity that is used most often. For three generators,</p>
 <p>$$
-\mathrm{Tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right) ,
+\mathrm{tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right) ,
 $$</p>
 <p>which is checked below to machine precision and which is the reason the symmetric tensor $d_{abc}$ is not decorative: it is the real part of a trace, so any process with three gluons attached to a quark loop sees it.</p>
 <h3 id="the-covariant-derivative-and-the-field-strength">The Covariant Derivative and the Field Strength</h3>
@@ -455,7 +455,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\mathrm{Tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$</td>
+<td>$\mathrm{tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$</td>
 <td>exact</td>
 </tr>
 <tr>
@@ -479,7 +479,7 @@ $$</p>
 <td>$1.3\times10^{-15}$</td>
 </tr>
 <tr>
-<td>$\mathrm{Tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right)$</td>
+<td>$\mathrm{tr}\left(T_{a}T_{b}T_{c}\right)=\frac14\left(d_{abc}+if_{abc}\right)$</td>
 <td>$0$</td>
 </tr>
 <tr>
@@ -632,7 +632,7 @@ $$</p>
 </tr>
 <tr>
 <td>$T_R=1/2$</td>
-<td>Trace normalisation, $\mathrm{Tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$</td>
+<td>Trace normalisation, $\mathrm{tr}\left(T_{a}T_{b}\right)=T_R\delta_{ab}$</td>
 </tr>
 <tr>
 <td>$C_F=4/3$</td>

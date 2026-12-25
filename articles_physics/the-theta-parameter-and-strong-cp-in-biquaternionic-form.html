@@ -88,13 +88,13 @@ I_2=\vec E\cdot\vec B ,
 $$</p>
 <p>as <em>Instantons and Solitons in Biquaternionic Form</em> recomputed from the component conventions of <em>The Field-Strength Biquaternion and Its Invariants</em>. The quarter-density is one half of the full density $\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4iI_2$ used below, because the $\tfrac12$ in the definition of the dual is counted once there and twice in $\tfrac14\sum\epsilon FF$. Both displays are written out, so that neither is read as the other. The theta term of the Maxwell sector is therefore proportional to the integral of one of the framework's own invariants, and it is specifically the <strong>parity-odd</strong> invariant: $I_1=\vec E^2-\vec B^2$ is parity-even and $I_2$ is parity-odd. The CP-odd character of the theta term, which is the source of the strong CP problem, is thus visible in the algebra as the parity of the second invariant.</p>
 <p>$$
-Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\in\mathbb Z ,
+Ϙ=\frac{1}{8\pi^2}\int\mathrm{tr}\bigl(F\wedge F\bigr)\in\mathbb Z ,
 \qquad
 S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath} ,
 \qquad
 F_{\mathrm{dual},\imath\jmath}=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma} ,
 $$</p>
-<p>with all indices summed in the $i r'_t$ convention as in the companion connection articles. A quantisation statement carries the factor $2\pi$ beside the charge product. The trace $\mathrm{Tr}$ is the matrix trace on the group factor, distinguished from the trace of an element of the algebra, and it is taken in the fundamental representation with $\mathrm{Tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; that normalization is what makes $Ϙ$ an integer.</p>
+<p>with all indices summed in the $i r'_t$ convention as in the companion connection articles. A quantisation statement carries the factor $2\pi$ beside the charge product. The trace $\mathrm{tr}$ is the matrix trace on the group factor, distinguished from the trace of an element of the algebra, and it is taken in the fundamental representation with $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$; that normalization is what makes $Ϙ$ an integer.</p>
 <p>Two things follow, and the article states them separately. The framework <strong>supplies</strong> the theta term's density and its discrete periodicity; it <strong>does not supply</strong> the value of $\theta_{\mathrm{vac}}$, because $\theta_{\mathrm{vac}}$ is a parameter labelling the vacuum and not an output of a complexified classical algebra. The strong CP problem is the statement that the observed near-vanishing of the physical theta parameter is not explained by the framework — or by the Standard Model without additional structure. This is reported as the boundary of what the algebra can address.</p>
 <p><strong>Notation.</strong> The imaginary unit is the central $i$, with $i^2=-1$; it commutes with the four units, so wherever two central units meet in a product they are reduced before the display is read. Every field equation of this article is written with the <strong>biquaternionic gradient</strong> $\tilde\nabla_\Phi$ of <em>Operator and Calculus Conventions</em>, an element of the algebra whose coefficients are derivatives; it acts from the left, its conjugate is $(\tilde\nabla_\Phi)^{\natural}$, and the <strong>d'Alembertian</strong> $\Box_\Phi$ is its quaternionic norm. The derivative on the material sector, the time coefficient included, is that article's.</p>
 <p><strong>The free equation and the massive one.</strong> The free equation is first order in one field, $\tilde\nabla_\Phi\tilde F=0$. The massive equation is not, because $\tilde\nabla_\Phi^2$ is not scalar: $e_t$ commutes with the three spatial units, so the two orders of a mixed derivative add a vector term instead of cancelling, and the diagonal part is not the d'Alembertian either. The massive equation is the <strong>chiral pair</strong></p>
@@ -114,9 +114,9 @@ $$</p>
 <p>The theta term of a Yang–Mills theory is</p>
 <p>$$
 \boxed{\;S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int d^4r\,\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}
-=\frac{\theta_{\mathrm{vac}}}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\;},
+=\frac{\theta_{\mathrm{vac}}}{8\pi^2}\int\mathrm{tr}\bigl(F\wedge F\bigr)\;},
 $$</p>
-<p>so that $S_\theta=\theta_{\mathrm{vac}}\,Ϙ$ with the charge normalisation used here, since $\int\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}=4\int\mathrm{Tr}(F\wedge F)=32\pi^2Ϙ$. In the five-block decomposition of the Standard Model density this term is $\mathcal L_{1,\mathrm{top}}$, the block with no row. It is a total derivative,</p>
+<p>so that $S_\theta=\theta_{\mathrm{vac}}\,Ϙ$ with the charge normalisation used here, since $\int\sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}=4\int\mathrm{tr}(F\wedge F)=32\pi^2Ϙ$. In the five-block decomposition of the Standard Model density this term is $\mathcal L_{1,\mathrm{top}}$, the block with no row. It is a total derivative,</p>
 <p>$$
 \sum_{\imath,\jmath,a}F_{\imath\jmath a}F_{\mathrm{dual},\imath\jmath a}
 =\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural} ,
@@ -246,7 +246,7 @@ $$</p>
 <td>Hodge dual field strength</td>
 </tr>
 <tr>
-<td>$Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}(F\wedge F)$</td>
+<td>$Ϙ=\frac{1}{8\pi^2}\int\mathrm{tr}(F\wedge F)$</td>
 <td>Topological charge, $Ϙ\in\mathbb Z$</td>
 </tr>
 <tr>

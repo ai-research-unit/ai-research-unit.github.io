@@ -567,7 +567,7 @@ $$
 The sixteen are closed under multiplication up to sign, with unit $L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t}=\mathrm I_4$; they are not a group, because $-L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$ is not one of the sixteen. The full product family contains the signs, since $-L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}=L_{\mathrm{axf},-\tilde e_\mu}R_{\mathrm{axf},\tilde e_\nu}$.</p>
 <p><strong>Trace and determinant.</strong> For $\tilde Q,\tilde Q_2$ with $\langle\tilde Q\rangle_{\natural}\langle\tilde Q_2\rangle_{\natural}\neq0$,
 $$
-\operatorname{Tr}L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)=4\,Q_tP_t,\qquad
+\operatorname{tr}L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)=4\,Q_tP_t,\qquad
 \det L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)
 =\langle\tilde Q\rangle_{\natural}^{2}\langle\tilde Q_2\rangle_{\natural}^{2},
 \qquad
@@ -583,9 +583,9 @@ L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t}+L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf
 $$
 has rank two. A basis of invertible matrices does not make the algebra a division algebra; the algebra is $M_4(\mathbb{C})$ and has many zero divisors.</p>
 <h3 id="orthogonality">Orthogonality</h3>
-<p><strong>Theorem (orthogonality).</strong> This is the proposition of §<em>The Sixteen Words, and Their Names</em>, proved a second time here through the transposition and composition laws, which the sections below need anyway. For the Hilbert–Schmidt inner product $\langle A,B\rangle_{\mathrm{HS}}=\operatorname{Tr}(A^{\dagger}B)$,
+<p><strong>Theorem (orthogonality).</strong> This is the proposition of §<em>The Sixteen Words, and Their Names</em>, proved a second time here through the transposition and composition laws, which the sections below need anyway. For the Hilbert–Schmidt inner product $\langle A,B\rangle_{\mathrm{HS}}=\operatorname{tr}(A^{\dagger}B)$,
 $$
-\operatorname{Tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\dagger}L_{\mathrm{axf},e_\rho}R_{\mathrm{axf},e_\sigma}\bigr)
+\operatorname{tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\dagger}L_{\mathrm{axf},e_\rho}R_{\mathrm{axf},e_\sigma}\bigr)
 =4\,\delta_{\mu\rho}\,\delta_{\nu\sigma}.
 $$
 The sixteen basis matrices are orthogonal, each of Hilbert–Schmidt norm $2$. Because the matrices are real, the dagger is the transpose.</p>
@@ -602,7 +602,7 @@ $$
 The trace of $L_{\mathrm{axf},e_{\mu'}}R_{\mathrm{axf},e_{\nu'}}$ is $4$ exactly when $\mu'=\nu'=t$ and $0$ otherwise. The condition $\mu^{-1}\rho=t$ is $\rho=\mu$, and the condition $\sigma\nu^{-1}=t$ is $\sigma=\nu$; in that case the two signs are $+1$. Hence the inner product is $4$ exactly when $\mu=\rho$ and $\nu=\sigma$, and $0$ otherwise.</p>
 <p><strong>The coefficient formula.</strong> If $M=\sum c_{\mu\nu}L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$, then orthogonality gives
 $$
-c_{\mu\nu}=\tfrac14\operatorname{Tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M\bigr).
+c_{\mu\nu}=\tfrac14\operatorname{tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M\bigr).
 $$
 The map $M\mapsto c(M)$ is a linear isomorphism of $M_4(\mathbb{C})$ onto itself. It is the coordinate chart used in §<em>The Cone of Products</em>.</p>
 <p><strong>No change of frame is needed.</strong> In the axis-free basis the coefficient matrix is computed from the matrix $M$ by the sixteen traces above, with no conjugation and no change-of-frame matrix. The sixteen basis operators are real, so for a real matrix $M$ the coefficient matrix is real and its rank is the same over $\mathbb{R}$ and over $\mathbb{C}$.</p>
@@ -671,7 +671,7 @@ $$
 The $4\times4$ matrix $c(M)=(c_{\mu\nu})$ is the <strong>coefficient matrix</strong> of $M$. Orthogonality gives it directly:
 $$
 c(M)_{\mu\nu}
-=\tfrac14\operatorname{Tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M\bigr).
+=\tfrac14\operatorname{tr}\bigl((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M\bigr).
 $$
 The map $M\mapsto c(M)$ is a linear isomorphism of $M_4(\mathbb{C})$ onto itself.</p>
 <p><strong>The coefficient column.</strong> For $\tilde Q\in\mathbb{B}$ write $[Q]=(Q_t,Q_x,Q_y,Q_z)^{\mathsf T}$ for the column of its coefficients in the axis-free basis.</p>
@@ -810,7 +810,7 @@ For $M\neq0$ the rank is exactly one; the zero matrix has $c=0$ and rank zero.</
 </tr>
 </tbody>
 </table></div>
-<p><strong>How to decide.</strong> Compute the sixteen numbers $\tfrac14\operatorname{Tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$ and form $c$. If $\operatorname{rank}c=1$, take $[Q]$ to be a nonzero column of $c$; choose a nonzero entry $Q_i$ of that column and take $[P]^{\mathsf T}$ to be the $i$-th row of $c$ divided by $Q_i$. If $\operatorname{rank}c=r&gt;1$, a rank factorization $c=UV$ gives the $r$ terms. No test on $\operatorname{rank}M$ alone decides the question.</p>
+<p><strong>How to decide.</strong> Compute the sixteen numbers $\tfrac14\operatorname{tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$ and form $c$. If $\operatorname{rank}c=1$, take $[Q]$ to be a nonzero column of $c$; choose a nonzero entry $Q_i$ of that column and take $[P]^{\mathsf T}$ to be the $i$-th row of $c$ divided by $Q_i$. If $\operatorname{rank}c=r&gt;1$, a rank factorization $c=UV$ gives the $r$ terms. No test on $\operatorname{rank}M$ alone decides the question.</p>
 <h3 id="the-two-one-sided-boundaries">The Two One-Sided Boundaries</h3>
 <p><strong>The two boundary cases.</strong> The left and right copies are the two boundary cases of the cone:
 $$
@@ -1005,7 +1005,7 @@ is an isomorphism of complex algebras. The sixteen elementary tensors $e_\mu\oti
 <p>The operators on the biquaternion algebra sit at three levels. Every endomorphism has a matrix in $M_4(\mathbb{C})$, and the axis-free basis gives an isomorphism of sixteen-dimensional algebras. The one-sided operators fill the two four-dimensional copies $\mathbb{B}_L=\{L_{\mathrm{axf}}(\tilde Q)\}$ and $\mathbb{B}_R=\{R_{\mathrm{axf}}(\tilde Q_2)\}$; their intersection is the scalars and each is the commutant of the other. The two-sided operators are the products $L_{\mathrm{axf}}(\tilde Q)R_{\mathrm{axf}}(\tilde Q_2)$.</p>
 <p>The left matrix is the structure-constant display with $Q_t$ on the diagonal and the three vector coefficients in the off-diagonal positions; the right matrix differs by the signs of the stitch $R_{\mathrm{axf}}=D(L_{\mathrm{axf}})^{\mathsf T}D$, with $D=\operatorname{diag}(1,-1,-1,-1)$. The four left matrices and the four right matrices are real signed permutations, each family a basis of its copy.</p>
 <p>The sixteen products $L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$ are real signed permutations and an orthogonal basis of $M_4(\mathbb{C})$, of Hilbert–Schmidt norm two. They compose up to sign with the second slot reversed, their trace is $4Q_tP_t$, and their determinant is $\langle Q\rangle_{\natural}^2\langle P\rangle_{\natural}^2$. Every basis matrix is a unit of determinant one and rank four; the span is not a division algebra, since $L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t}+L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_x}=\operatorname{diag}(0,0,2,2)$ has rank two. The first row of the table is the right family, the first column the left family, and the nine remaining basis operators are genuinely two-sided. Read as words $W_{\mu\nu}=L_{\mathrm{axf}}(e_\mu)R_{\mathrm{axf}}(e_\nu)$, the sixteen are $\mathrm I_4$, the six $\ell_k$ and $r_k$ and the nine $N_{jk}$, and exactly one of them carries the trace: removing the trace is deleting the word $W_{tt}$, which leaves fifteen.</p>
-<p>The coefficient matrix $c(M)$ is the coordinate matrix of $M$ in the sixteen-dimensional basis $L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$, computed by $c_{\mu\nu}=\frac14\operatorname{Tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$. It is a linear isomorphism of $M_4(\mathbb{C})$ onto itself, and it is not the matrix $M$. The product set is the seven-dimensional Segre cone of pure tensors in $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\cong M_4(\mathbb{C})$. It is not a subspace. The factorisation map has eight parameters, one scaling orbit, and the zero operator as vertex. The product condition is the rank condition $\operatorname{rank}c(M)\le1$.</p>
+<p>The coefficient matrix $c(M)$ is the coordinate matrix of $M$ in the sixteen-dimensional basis $L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu}$, computed by $c_{\mu\nu}=\frac14\operatorname{tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$. It is a linear isomorphism of $M_4(\mathbb{C})$ onto itself, and it is not the matrix $M$. The product set is the seven-dimensional Segre cone of pure tensors in $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}\cong M_4(\mathbb{C})$. It is not a subspace. The factorisation map has eight parameters, one scaling orbit, and the zero operator as vertex. The product condition is the rank condition $\operatorname{rank}c(M)\le1$.</p>
 <p>The length is the coefficient rank, $\ell(M)=\operatorname{rank}c(M)$, and it takes the values $0,1,2,3,4$; every matrix is a sum of at most four products, and a generic matrix needs four. A one-sided operator has rank four for an invertible element, two for a nonzero zero divisor, and zero for zero. A product has rank $0$, $1$, $2$ or $4$, never three; it is invertible exactly when both parameters are invertible, and its rank can drop to one when both are zero divisors. The matrix rank and the length are independent: the matrix unit $E_{11}$ has matrix rank one and length four, and the product $L_{\mathrm{axf}}(e_t+\vec e_x)R_{\mathrm{axf}}(e_t+\vec e_y)$ has matrix rank four and length one. All sixteen units have length four. The length is frame-invariant: a change of the element basis sends $c$ to $C^{-1}cC^{-\mathsf T}$, which has the same rank, and a change of the display alone leaves $c$ unchanged, so the length belongs to the operator and not to the array that displays it.</p>
 <p>The plain adjoint swaps the two parameters, and the type criteria are $\tilde Q_2=\lambda\tilde Q$ for self-adjoint, $\tilde Q_2\tilde Q=\pm e_t$ for isometry and $\tilde Q_2\tilde Q=e_t$ for multiplicative. The isometry group is $\{\pm\mathrm{Ad}_{\tilde Q}\}$, of complex dimension three, and it is not a pin group.</p>
 <p>In one line: every two-sided operator is a single product of one left and one right multiplication; the set of such products is the seven-dimensional cone of pure tensors, characterised by a rank-one coefficient matrix, closed under composition but not under addition, with length the coefficient rank, product matrix rank in $\{0,1,2,4\}$, and the real form $M_4(\mathbb{R})$ visible as the real span of the sixteen real basis operators.</p>
@@ -1076,7 +1076,7 @@ is an isomorphism of complex algebras. The sixteen elementary tensors $e_\mu\oti
 </tr>
 <tr>
 <td>$c(M)$</td>
-<td>coefficient matrix, $c_{\mu\nu}=\frac14\operatorname{Tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$</td>
+<td>coefficient matrix, $c_{\mu\nu}=\frac14\operatorname{tr}((L_{\mathrm{axf},e_\mu}R_{\mathrm{axf},e_\nu})^{\mathsf T}M)$</td>
 </tr>
 <tr>
 <td>$\ell(M)$</td>

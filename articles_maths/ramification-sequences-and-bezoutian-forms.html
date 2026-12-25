@@ -137,7 +137,7 @@ $$</p>
 <p>so that $s_g(y)$ is the coefficient of $\vartheta_{\mathrm{rts}}^{n-1}$ in the expansion of $y$ in the basis. For $y \in F[t]$ of degree less than $n$ it is the coefficient of $t^{n-1}$. For $n = 1$ and $g = t + c$ the algebra is $F$ and $s_g(y) = y(-c)$.</p>
 <p><strong>Proposition (trace description).</strong> Let $g \in F[t]$ be monic of degree $n$ and square-free, let $\alpha_1, \ldots, \alpha_n$ be its roots in a splitting field, and let $y \in F[t]$. Then</p>
 <p>$$
-s_g(y \bmod g) = \sum_{i=1}^n \frac{y(\alpha_i)}{g'(\alpha_i)} = \operatorname{Tr}_{E_g/F}\!\left(\frac{y(\vartheta_{\mathrm{rts}})}{g'(\vartheta_{\mathrm{rts}})}\right),
+s_g(y \bmod g) = \sum_{i=1}^n \frac{y(\alpha_i)}{g'(\alpha_i)} = \operatorname{tr}_{E_g/F}\!\left(\frac{y(\vartheta_{\mathrm{rts}})}{g'(\vartheta_{\mathrm{rts}})}\right),
 $$</p>
 <p>the last term being the trace of the element $y(\vartheta_{\mathrm{rts}})/g'(\vartheta_{\mathrm{rts}})$ of $E_g$ over $F$.</p>
 <p><strong>Proof.</strong> Write $y = qg + r$ with $\deg r &lt; n$. Then $s_g(y \bmod g) = s_g(r)$ is the coefficient of $t^{n-1}$ in $r$, and $y(\alpha_i) = r(\alpha_i)$ for every $i$, because $g(\alpha_i) = 0$. The partial fraction decomposition of $r/g$ is</p>
@@ -278,7 +278,7 @@ $$</p>
 0 \to k_2(F) \to k_2(F(t)) \xrightarrow{\ \partial\ } \bigoplus_{n \in P'} k_1(\kappa_n) \xrightarrow{\ N\ } k_1(F) \to 0
 $$</p>
 <p>the ramification map is injective on $k_2(F)$ and its image is the <strong>group of ramification sequences</strong> $R_2(F)$, the kernel of the norm. The support and the degree of a sequence measure the places carrying it, and a sequence is <strong>represented by a symbol</strong> when it is $\partial(\{f,g\})$ for a single symbol.</p>
-<p>The <strong>Bezoutian form</strong> of $f$ modulo a monic square-free $g$ is the form $m_{f,g}(x) = s_g(f(\vartheta_{\mathrm{rts}})x^2)$ on $E_g = F[t]/(g)$, where $s_g$ is the coefficient of $\vartheta_{\mathrm{rts}}^{n-1}$ in the basis $1,\vartheta_{\mathrm{rts}},\ldots,\vartheta_{\mathrm{rts}}^{n-1}$; equivalently $s_g(y\bmod g) = \operatorname{Tr}_{E_g/F}(y(\vartheta_{\mathrm{rts}})/g'(\vartheta_{\mathrm{rts}}))$. It is non-degenerate exactly when $f$ is coprime to $g$, and its class $B(f/g)$ in the Witt group is computed by the two rules</p>
+<p>The <strong>Bezoutian form</strong> of $f$ modulo a monic square-free $g$ is the form $m_{f,g}(x) = s_g(f(\vartheta_{\mathrm{rts}})x^2)$ on $E_g = F[t]/(g)$, where $s_g$ is the coefficient of $\vartheta_{\mathrm{rts}}^{n-1}$ in the basis $1,\vartheta_{\mathrm{rts}},\ldots,\vartheta_{\mathrm{rts}}^{n-1}$; equivalently $s_g(y\bmod g) = \operatorname{tr}_{E_g/F}(y(\vartheta_{\mathrm{rts}})/g'(\vartheta_{\mathrm{rts}}))$. It is non-degenerate exactly when $f$ is coprime to $g$, and its class $B(f/g)$ in the Witt group is computed by the two rules</p>
 <p>$$
 B\!\left(\frac{f}{g_1g_2}\right) = B\!\left(\frac{fg_2}{g_1}\right) + B\!\left(\frac{fg_1}{g_2}\right), \qquad
 B\!\left(\frac{f}{g}\right) + B\!\left(\frac{g}{f}\right) = 0 \ \text{or}\ [1],
@@ -348,7 +348,7 @@ $$</p>
 </tr>
 <tr>
 <td>$s_g$</td>
-<td>Coefficient functional of $\vartheta_{\mathrm{rts}}^{n-1}$; $\operatorname{Tr}_{E_g/F}(\cdot/g'(\vartheta_{\mathrm{rts}}))$</td>
+<td>Coefficient functional of $\vartheta_{\mathrm{rts}}^{n-1}$; $\operatorname{tr}_{E_g/F}(\cdot/g'(\vartheta_{\mathrm{rts}}))$</td>
 </tr>
 <tr>
 <td>$m_{f,g}$, $B(f/g)$</td>

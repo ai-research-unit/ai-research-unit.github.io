@@ -103,7 +103,7 @@ relating them, and the relations involve the ghost.</p>
 <p><strong>The classical limit.</strong> $\Gamma$ at tree level is the gauge-fixed action, so the whole of the tree approximation is a
 statement that the functional's expansion stops at its first term.</p>
 <h2 id="the-colour-trace">The Colour Trace</h2>
-<p><strong>Where it enters.</strong> Every closed colour line contributes a trace: $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ for a
+<p><strong>Where it enters.</strong> Every closed colour line contributes a trace: $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$ for a
 quark loop, $f_{acd}f_{bcd}=C_A\delta_{ab}$ for a gluon or ghost loop, and the appropriate tensor for a loop with more
 external legs.</p>
 <p><strong>What it factorises.</strong> The amplitude for a process with fixed external colours is a colour factor times a kinematic
@@ -112,7 +112,7 @@ combination — multiplying the squared kinematic amplitude. This factorisation 
 10 reusable across processes.</p>
 <p><strong>What it forbids.</strong> A process whose colour factor vanishes is absent, not small. The classic case is the
 $q\bar q\to gg$ amplitude with the two gluons in the <em>antisymmetric</em> octet: its colour weight is the structure-constant
-combination $f_{abc}$, while the quark loop's $\mathrm{Tr}(T_aT_b)$ is symmetric in $a,b$, so the antisymmetric part
+combination $f_{abc}$, while the quark loop's $\mathrm{tr}(T_aT_b)$ is symmetric in $a,b$, so the antisymmetric part
 vanishes identically. The vanishing is a group-theoretic fact and it is why the colour factor is worth computing before
 the integrals.</p>
 <h2 id="the-two-crossings-of-the-chain">The Two Crossings of the Chain</h2>
@@ -167,20 +167,20 @@ the one-loop article can compute it from the self-energy alone.</p>
 <h2 id="the-colour-trace-in-every-place-it-appears">The Colour Trace, in Every Place It Appears</h2>
 <p>The trace is one line of algebra and it appears at four different points of the chain, each time with a different
 interpretation.</p>
-<p><strong>In the amplitude.</strong> Every closed colour line gives $\mathrm{Tr}(T_{a_1}\dots T_{a_n})$, and the trace is what makes
+<p><strong>In the amplitude.</strong> Every closed colour line gives $\mathrm{tr}(T_{a_1}\dots T_{a_n})$, and the trace is what makes
 the amplitude a scalar in colour. For two generators the trace is $\tfrac12\delta_{ab}$; for three it is
 $\tfrac14(d_{abc}+if_{abc})$; for four it is a combination of the two invariant tensors.</p>
-<p><strong>In the squared amplitude.</strong> Squaring and summing over colours produces $\sum_a\mathrm{Tr}(T_aXT_aY)$, which is the
+<p><strong>In the squared amplitude.</strong> Squaring and summing over colours produces $\sum_a\mathrm{tr}(T_aXT_aY)$, which is the
 colour factor of the exchange. The identity $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij} \delta_{kl})$
 is what evaluates it, and the second term is the one that distinguishes $\mathrm{SU}(N_c)$ from
 $\mathrm{U}(N_c)$.</p>
-<p><strong>In the loop.</strong> A closed gluon loop gives $\mathrm{Tr}(T_aT_b)=T_R\delta_{ab}$ with the trace over the adjoint
+<p><strong>In the loop.</strong> A closed gluon loop gives $\mathrm{tr}(T_aT_b)=T_R\delta_{ab}$ with the trace over the adjoint
 representation's generators, which is $C_A\delta_{ab}$. The two traces differ by a factor $2N_c$, and the difference is
 why the gluon loop and the quark loop contribute with different weights to the beta function.</p>
 <p><strong>In the vacuum.</strong> The trace over colour of the identity is $N_c$, one per colour state, which is the factor that makes
 the $R$ ratio three times the muon cross section. In the functional integral the same trace is the volume of the colour
 orbit, and it is absorbed into the normalisation.</p>
-<p><strong>The one trace that vanishes.</strong> $\mathrm{Tr}(T_a)=0$: the generators are traceless, which is the statement that the
+<p><strong>The one trace that vanishes.</strong> $\mathrm{tr}(T_a)=0$: the generators are traceless, which is the statement that the
 gluon carries no colour singlet piece. A theory with a $\mathrm{U}(1)$ factor would have a nonzero trace for the extra
 generator and a corresponding extra singlet gauge field; QCD has neither.</p>
 <p><strong>Why the trace is the chain's colour content.</strong> Because every other colour object is built from it. The structure
@@ -232,8 +232,8 @@ the $n$-point irreducible one. The counts match and the difference is the propag
 <p><strong>The tree-level limit.</strong> $\Gamma$ at tree level equals the action. The check is dimensional: the action and
 $\Gamma$ have the same dimension — none — and the loop terms carry powers of the
 coupling over $16\pi^{2}$.</p>
-<p><strong>The trace identities.</strong> $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$, $\mathrm{Tr}(T_a)=0$,
-$\mathrm{Tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c} \delta_{ij}\delta_{kl})$.
+<p><strong>The trace identities.</strong> $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$, $\mathrm{tr}(T_a)=0$,
+$\mathrm{tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c} \delta_{ij}\delta_{kl})$.
 Four identities, consistent with one another, and all four are used in the Feynman-rules
 article.</p>
 <p><strong>The average factors.</strong> A gluon's $2(N_c^2-1)=16$, a quark's $2N_c=6$. The two numbers reproduce the $R$ ratio's

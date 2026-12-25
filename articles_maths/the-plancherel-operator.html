@@ -75,7 +75,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>The Plancherel theorem is an identity of integrals; its operator form is the statement that the transform which produces the integrals is a single unitary operator between two Hilbert spaces. This article develops that operator: the <strong>Plancherel operator</strong> $\mathcal{F}$, defined on $L^2(G)$ and taking values in the direct integral of Hilbert–Schmidt fibres over the unitary dual, its unitarity and its inverse, the way it intertwines the left and the right regular representations with the field of representations, and its decomposable, measurable-field structure. The theorem and the measure are assumed; the object constructed here is the operator.</p>
 <p>The article assumes the group, its Haar measure and the modular function from <em>Locally Compact Groups and Haar Measure</em>; the algebra $L^1(G)$, its involution and its completion from <em>The Convolution Algebra $L^1(G)$</em>; the characters, Pontryagin duality and the abelian transform from <em>Harmonic Analysis on Groups</em>; the unitary dual, the operator-valued transform, the direct integral, the Plancherel measure and the group von Neumann algebra from <em>Noncommutative Harmonic Analysis</em> and <em>The Plancherel Theorem</em>, the latter owning the theorem, the measure and its construction; the regular representations and the completions from <em>Convolution on a Group</em> and <em>The Group Algebra as an Algebra of Operators</em>; and the Hilbert spaces, direct integrals and measurable fields from <em>Operator Algebras</em>. The abelian specialisation is the Fourier operator of <em>The Fourier Operator</em>, written in parallel in this Part; the adjoint of a Plancherel-side operator belongs to the <code>- * Operator Theory</code> group of this category; the convolution operators are <em>Convolution on a Group</em>.</p>
-<p>Throughout, $G$ is a second countable unimodular group of type I with left Haar measure $dx$, unitary dual $\operatorname{Irr}(G)$, representation spaces $\mathcal{H}_\pi$ and Plancherel measure $\mu_P$; the fibres are the Hilbert–Schmidt spaces $\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*$ with inner product $\langle A,B\rangle = \operatorname{Tr}(AB^*)$; the transform on $L^1(G)\cap L^2(G)$ is $(\mathcal F f)(\pi) = \int_G f(x)\pi(x)\,dx$; and the <strong>direct integral</strong> is</p>
+<p>Throughout, $G$ is a second countable unimodular group of type I with left Haar measure $dx$, unitary dual $\operatorname{Irr}(G)$, representation spaces $\mathcal{H}_\pi$ and Plancherel measure $\mu_P$; the fibres are the Hilbert–Schmidt spaces $\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*$ with inner product $\langle A,B\rangle = \operatorname{tr}(AB^*)$; the transform on $L^1(G)\cap L^2(G)$ is $(\mathcal F f)(\pi) = \int_G f(x)\pi(x)\,dx$; and the <strong>direct integral</strong> is</p>
 <p>$$
 \mathcal{H}_P = \int_{\operatorname{Irr}(G)}^{\oplus}\bigl(\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*\bigr)\,d\mu_P(\pi) .
 $$</p>
@@ -114,21 +114,21 @@ $$</p>
 <h2 id="the-inverse-and-the-inversion-formula">The Inverse and the Inversion Formula</h2>
 <p><strong>Definition.</strong> The <strong>inverse Plancherel operator</strong> is $\mathcal{F}^{-1}$, which on the field $\mathcal F h$ is given by</p>
 <p>$$
-(\mathcal{F}^{-1}\mathcal F h)(x) = \int_{\operatorname{Irr}(G)}\operatorname{Tr}\bigl((\mathcal F h)(\pi)\,\pi(x)^{-1}\bigr)\,d\mu_P(\pi) ,
+(\mathcal{F}^{-1}\mathcal F h)(x) = \int_{\operatorname{Irr}(G)}\operatorname{tr}\bigl((\mathcal F h)(\pi)\,\pi(x)^{-1}\bigr)\,d\mu_P(\pi) ,
 $$</p>
 <p>the integral converging in $L^2(G)$ and defining the inverse transform.</p>
-<p><strong>Theorem (inversion).</strong> For $f \in L^1(G)\cap L^2(G)$ with $\pi\mapsto\operatorname{Tr}((\mathcal F f)(\pi)\pi(x)^{-1})$ integrable against $\mu_P$ for almost every $x$,</p>
+<p><strong>Theorem (inversion).</strong> For $f \in L^1(G)\cap L^2(G)$ with $\pi\mapsto\operatorname{tr}((\mathcal F f)(\pi)\pi(x)^{-1})$ integrable against $\mu_P$ for almost every $x$,</p>
 <p>$$
-\boxed{\;f(x) = \int_{\operatorname{Irr}(G)}\operatorname{Tr}\bigl((\mathcal F f)(\pi)\,\pi(x)^{-1}\bigr)\,d\mu_P(\pi)\;}
+\boxed{\;f(x) = \int_{\operatorname{Irr}(G)}\operatorname{tr}\bigl((\mathcal F f)(\pi)\,\pi(x)^{-1}\bigr)\,d\mu_P(\pi)\;}
 $$</p>
 <p>for almost every $x$; equivalently $\mathcal{F}^{-1}\mathcal{F} = \mathrm{id}$ and $\mathcal{F}\mathcal{F}^{-1} = \mathrm{id}$.</p>
 <p><strong>Proof.</strong> The formula is the inversion theorem of <em>The Plancherel Theorem</em>; it identifies the right-hand side with $f$ and hence with $\mathcal{F}^{-1}(\mathcal{F}f)$, which gives the two identities by the unitarity of $\mathcal{F}$.</p>
 <p><strong>Proposition (the definite form as a fibre trace).</strong> The operator trace of the transform recovers the value at the identity,</p>
 <p>$$
-f(e) = \int_{\operatorname{Irr}(G)}\operatorname{Tr}\bigl((\mathcal F f)(\pi)\bigr)\,d\mu_P(\pi) ,
+f(e) = \int_{\operatorname{Irr}(G)}\operatorname{tr}\bigl((\mathcal F f)(\pi)\bigr)\,d\mu_P(\pi) ,
 $$</p>
 <p>for $f$ in the coefficient algebra for which the integral converges absolutely, the trace being the ordinary trace on the finite-rank operators; in operator language the Plancherel isomorphism sends the evaluation functional at $e$ to the fibre-wise operator trace.</p>
-<p><strong>Proof.</strong> This is the definite form of the Plancherel theorem; the operator reading is the statement that $\operatorname{Tr}$ is the trace of the $B(\mathcal{H}_\pi)$ fibre, so that the identity is the disintegration of the trace $\tau$ of $L(G)$ along $\mu_P$.</p>
+<p><strong>Proof.</strong> This is the definite form of the Plancherel theorem; the operator reading is the statement that $\operatorname{tr}$ is the trace of the $B(\mathcal{H}_\pi)$ fibre, so that the identity is the disintegration of the trace $\tau$ of $L(G)$ along $\mu_P$.</p>
 <h2 id="decomposability-and-the-measurable-field">Decomposability and the Measurable Field</h2>
 <p><strong>Theorem (the operator is decomposable).</strong> The Plancherel operator is a <strong>decomposable</strong> operator of the direct integral: it is measurable in the field sense, its inverse is decomposable, and for every $f \in L^1(G)$ the operator $\mathcal{F}\lambda(f)\mathcal{F}^{-1}$ has constant fibre $(\mathcal F f)(\pi)$ on the diagonal of the field algebra. The fibres are the multiplication operators $(\mathcal F f)(\pi)$, and their essential supremum against $\mu_P$ is the norm of the operator in the algebra.</p>
 <p><strong>Proof.</strong> A unitary equivalence onto a direct integral carries the measurable-field structure of the algebra to that of the fibres; the fibre of $\mathcal{F}\lambda(f)\mathcal{F}^{-1}$ is $(\mathcal F f)(\pi)$ by the intertwining theorem, and the norm of a decomposable operator's image in the algebra of the field is the essential supremum of the fibre norms.</p>
@@ -136,7 +136,7 @@ $$</p>
 <p><strong>Proof.</strong> The equivalence of the type I property, the direct-integral decomposition of the regular representation and the existence of $\mu_P$ is the dichotomy of <em>The Plancherel Theorem</em>; the operator statement is its restatement in terms of the field algebra.</p>
 <p><strong>Remark (what the article does not do).</strong> The article has taken no adjoint: unitarity is stated as isometry and surjectivity, and the inverse is $\mathcal{F}^{-1}$, not $\mathcal{F}^*$; the equality $\mathcal{F}^* = \mathcal{F}^{-1}$ and the adjoints of the operators on the Plancherel side belong to the <code>- * Operator Theory</code> group of this category. The construction of the measure, the definite and inversion forms are <em>The Plancherel Theorem</em>, cited; the abelian operator is <em>The Fourier Operator</em>, written in parallel.</p>
 <h2 id="summary">Summary</h2>
-<p>The Plancherel operator is the transform $\mathcal{F}f(\pi) = \int_G f(x)\pi(x)dx$, taking $L^2(G)$ to the direct integral $\mathcal{H}_P = \int^\oplus(\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*)d\mu_P(\pi)$ of Hilbert–Schmidt fibres; it is a unitary operator, isometric on $L^1(G)\cap L^2(G)$ by the Plancherel identity $\int\langle (\mathcal F f)(\pi)\rangle_*d\mu_P = \int|f|^2dx$ and surjective because the finite-rank fields are total. Conjugation by $\mathcal{F}$ turns left convolution into the field of pointwise multiplications $(\mathcal F f)(\pi)$, and turns the left and right regular representations into the two legs $\pi\otimes1$ and $1\otimes\pi^*$ of the field algebra, so that $L(G)$ becomes the decomposable algebra $\int^\oplus B(\mathcal{H}_\pi)d\mu_P$ with centre $L^\infty(\operatorname{Irr}(G),\mu_P)$. The inverse is the inversion formula $\mathcal{F}^{-1}(\mathcal F h)(x) = \int\operatorname{Tr}((\mathcal F h)(\pi)\pi(x)^{-1})d\mu_P$, and the definite form $f(e) = \int\operatorname{Tr}(\mathcal F f)(\pi)d\mu_P$ is the fibre-wise trace. The operator is decomposable, its fibres are the multiplication operators, and the type I property of $G$ is exactly the condition that the field algebra be indexed by $\operatorname{Irr}(G)$ with the constant multiplicity $d_\pi$. No adjoint is taken, and the measure, the theorem and the abelian specialisation are cited from <em>The Plancherel Theorem</em> and <em>The Fourier Operator</em>.</p>
+<p>The Plancherel operator is the transform $\mathcal{F}f(\pi) = \int_G f(x)\pi(x)dx$, taking $L^2(G)$ to the direct integral $\mathcal{H}_P = \int^\oplus(\mathcal{H}_\pi\otimes\mathcal{H}_\pi^*)d\mu_P(\pi)$ of Hilbert–Schmidt fibres; it is a unitary operator, isometric on $L^1(G)\cap L^2(G)$ by the Plancherel identity $\int\langle (\mathcal F f)(\pi)\rangle_*d\mu_P = \int|f|^2dx$ and surjective because the finite-rank fields are total. Conjugation by $\mathcal{F}$ turns left convolution into the field of pointwise multiplications $(\mathcal F f)(\pi)$, and turns the left and right regular representations into the two legs $\pi\otimes1$ and $1\otimes\pi^*$ of the field algebra, so that $L(G)$ becomes the decomposable algebra $\int^\oplus B(\mathcal{H}_\pi)d\mu_P$ with centre $L^\infty(\operatorname{Irr}(G),\mu_P)$. The inverse is the inversion formula $\mathcal{F}^{-1}(\mathcal F h)(x) = \int\operatorname{tr}((\mathcal F h)(\pi)\pi(x)^{-1})d\mu_P$, and the definite form $f(e) = \int\operatorname{tr}(\mathcal F f)(\pi)d\mu_P$ is the fibre-wise trace. The operator is decomposable, its fibres are the multiplication operators, and the type I property of $G$ is exactly the condition that the field algebra be indexed by $\operatorname{Irr}(G)$ with the constant multiplicity $d_\pi$. No adjoint is taken, and the measure, the theorem and the abelian specialisation are cited from <em>The Plancherel Theorem</em> and <em>The Fourier Operator</em>.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -155,7 +155,7 @@ $$</p>
 <td>The direct-integral Hilbert space of fibres</td>
 </tr>
 <tr>
-<td>$\langle A,B\rangle = \operatorname{Tr}(AB^*)$</td>
+<td>$\langle A,B\rangle = \operatorname{tr}(AB^*)$</td>
 <td>Hilbert–Schmidt inner product on a fibre</td>
 </tr>
 <tr>
@@ -175,11 +175,11 @@ $$</p>
 <td>Fibres of the left and right regular representations</td>
 </tr>
 <tr>
-<td>$\mathcal{F}^{-1}(\mathcal F h)(x) = \int\operatorname{Tr}((\mathcal F h)(\pi)\pi(x)^{-1})\,d\mu_P$</td>
+<td>$\mathcal{F}^{-1}(\mathcal F h)(x) = \int\operatorname{tr}((\mathcal F h)(\pi)\pi(x)^{-1})\,d\mu_P$</td>
 <td>Inverse (inversion formula)</td>
 </tr>
 <tr>
-<td>$f(e) = \int\operatorname{Tr}((\mathcal F f)(\pi))\,d\mu_P$</td>
+<td>$f(e) = \int\operatorname{tr}((\mathcal F f)(\pi))\,d\mu_P$</td>
 <td>Definite form as a fibre trace</td>
 </tr>
 <tr>

@@ -112,13 +112,13 @@ $$</p>
 <p><strong>Proof.</strong> The Kraus form is the theorem; substituting $R=1$, $V = x$ gives $\mathrm{Sd}_x$, and the unitality condition $\sum_rV_rV_r^{\dagger}=1$ is $\sum_rx_rx_r^{\dagger}=1$.</p>
 <p><strong>Remark (Stinespring).</strong> Equivalently, a completely positive map on the algebra is the compression of a representation on a larger Hilbert space, $\Lambda(y) = P\,\pi(y)\,P$ with $P$ a projection; for the two-sided operator, $\pi$ is the representation on the tensor product with the Kraus space and $P$ the projection onto the range of $x$. The two descriptions are the same statement in two languages, and the one used in the corpus is the Kraus form.</p>
 <h2 id="channels-with-a-clifford-structure">Channels with a Clifford Structure</h2>
-<p><strong>Definition.</strong> A <strong>Clifford channel</strong> of the algebra is a completely positive, trace-preserving map $\Lambda$ with respect to the trace form $T(x,y) = \operatorname{Tr}(m_{xy})$ of <em>The Blade Form and the Hermitian Structure with Hermitian Adjoint</em>.</p>
+<p><strong>Definition.</strong> A <strong>Clifford channel</strong> of the algebra is a completely positive, trace-preserving map $\Lambda$ with respect to the trace form $T(x,y) = \operatorname{tr}(m_{xy})$ of <em>The Blade Form and the Hermitian Structure with Hermitian Adjoint</em>.</p>
 <p><strong>Proposition.</strong> The two-sided operator $\mathrm{Sd}_x$ preserves the trace functional $\mathrm{Sc}$ exactly when $x \in U$:</p>
 <p>$$
 \mathrm{Sc}\bigl(\mathrm{Sd}_x(y)\bigr) = \mathrm{Sc}(y) \ \text{ for all } y \iff x \in U .
 $$</p>
 <p><strong>Proof.</strong> By cyclicity of the scalar part, $\mathrm{Sc}(xyx^{\dagger}) = \mathrm{Sc}(y\,x^{\dagger}x)$, so the condition is $\mathrm{Sc}\bigl(y\,(x^{\dagger}x)\bigr) = \mathrm{Sc}(y)$ for all $y$. Since $x^{\dagger}x = 1$ for $x \in U$ this is satisfied, and conversely the trace form $T(y,z) = 2^{n}\mathrm{Sc}(yz)$ of <em>The Blade Form and the Hermitian Structure with Hermitian Adjoint</em> is non-degenerate, so the vanishing of $\mathrm{Sc}\bigl(y(x^{\dagger}x-1)\bigr)$ for all $y$ forces $x^{\dagger}x = 1$.</p>
-<p><strong>Corollary.</strong> A two-sided operator is trace-preserving exactly when it is unital, and then it is the unitary channel $\mathrm{Ad}_x$; the trace form is invariant under the automorphisms $\mathrm{Ad}_x$, $x \in U$, because $T(xyx^{-1}, xzx^{-1}) = \operatorname{Tr}(m_ym_z) = T(y,z)$ by cyclicity of the trace.</p>
+<p><strong>Corollary.</strong> A two-sided operator is trace-preserving exactly when it is unital, and then it is the unitary channel $\mathrm{Ad}_x$; the trace form is invariant under the automorphisms $\mathrm{Ad}_x$, $x \in U$, because $T(xyx^{-1}, xzx^{-1}) = \operatorname{tr}(m_ym_z) = T(y,z)$ by cyclicity of the trace.</p>
 <p><strong>Remark.</strong> The statement is the trace-preservation condition, and it is the same as the unitarity condition because the trace and the involution are compatible when the involution is positive. The channels of the algebra are thus the completely positive maps whose Kraus operators have $\sum_rx_rx_r^{\dagger} = \sum_rx_r^{\dagger}x_r = 1$; the unitary slice is the group of invertible channels, and the non-invertible ones have Kraus rank larger than one.</p>
 <h2 id="the-biquaternion-instance">The Biquaternion Instance</h2>
 <p>The biquaternion algebra is the case $d=2$: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$, with the Hermitian conjugation ${}^{*}$ and the matrix model $\mathsf{M}_2$. A completely positive map of $\mathbb{B}$ has a $4\times4$ Choi matrix, and its Kraus form has $r=\operatorname{rank}C_{\Lambda}\le d^{2}=4$ terms; the maps of $\mathbb{B}$ are therefore the general maps of this article, and the two-sided operator $\mathrm{Sd}_{\tilde{Q}}$ of an element is the rank-one case.</p>
@@ -172,7 +172,7 @@ $$</p>
 <td>Group of inner automorphisms</td>
 </tr>
 <tr>
-<td>$T(x,y) = \operatorname{Tr}(m_{xy})$</td>
+<td>$T(x,y) = \operatorname{tr}(m_{xy})$</td>
 <td>Trace form, defining trace-preserving channels</td>
 </tr>
 <tr>

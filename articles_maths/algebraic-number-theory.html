@@ -81,7 +81,7 @@
 <p><strong>Definition.</strong> A <strong>number field</strong> is a field $K$ with $[K:\mathbb{Q}] = n &lt; \infty$. Its <strong>signature</strong> is the pair $(r_1, r_2)$, where $r_1$ is the number of embeddings $K \hookrightarrow \mathbb{R}$ and $r_2$ the number of conjugate pairs of embeddings $K \hookrightarrow \mathbb{C}$ that are not real; thus $r_1 + 2r_2 = n$ and $K$ <strong>has</strong> $r_1 + r_2$ archimedean places, two embeddings defining the same place from a conjugate pair. The field is <strong>totally real</strong> if $r_1 = n$, <strong>totally imaginary</strong> if $r_1 = 0$.</p>
 <p><strong>Definition.</strong> Let $\sigma_1, \ldots, \sigma_n$ be the distinct embeddings $K \hookrightarrow \mathbb{C}$. The <strong>discriminant</strong> of an $n$-tuple $\alpha_1, \ldots, \alpha_n \in K$ is</p>
 <p>$$
-\operatorname{disc}(\alpha_1, \ldots, \alpha_n) = \Bigl(\det\bigl(\sigma_i(\alpha_j)\bigr)_{i,j=1}^{n}\Bigr)^{2} = \det\bigl(\operatorname{Tr}_{K/\mathbb{Q}}(\alpha_i\alpha_j)\bigr)_{i,j=1}^{n},
+\operatorname{disc}(\alpha_1, \ldots, \alpha_n) = \Bigl(\det\bigl(\sigma_i(\alpha_j)\bigr)_{i,j=1}^{n}\Bigr)^{2} = \det\bigl(\operatorname{tr}_{K/\mathbb{Q}}(\alpha_i\alpha_j)\bigr)_{i,j=1}^{n},
 $$</p>
 <p>and the two expressions agree. If $K = \mathbb{Q}(\alpha)$ with $f \in \mathbb{Q}[x]$ the minimal polynomial of $\alpha$, then</p>
 <p>$$
@@ -177,14 +177,14 @@ $$</p>
 <h2 id="the-different-and-the-discriminant">The Different and the Discriminant</h2>
 <p><strong>Definition.</strong> Let $L/K$ be a finite extension of number fields. The <strong>inverse different</strong> is</p>
 <p>$$
-\mathrm{D}_{L/K}^{-1} = \{x \in L : \operatorname{Tr}_{L/K}(x\,\mathcal{O}_L) \subseteq \mathcal{O}_K\},
+\mathrm{D}_{L/K}^{-1} = \{x \in L : \operatorname{tr}_{L/K}(x\,\mathcal{O}_L) \subseteq \mathcal{O}_K\},
 $$</p>
 <p>a fractional ideal of $L$ containing $\mathcal{O}_L$; its inverse $\mathrm{D}_{L/K}$ is the <strong>different</strong>, a nonzero ideal of $\mathcal{O}_L$, and the <strong>relative discriminant</strong> is $\mathrm{d}_{L/K} = \operatorname{N}_{L/K}(\mathrm{D}_{L/K})$, an ideal of $\mathcal{O}_K$. For $K = \mathbb{Q}$ one has $\operatorname{N}(\mathrm{d}_{L/\mathbb{Q}}) = \lvert d_L\rvert$.</p>
 <p><strong>Theorem (the different detects ramification).</strong> Let $\mathrm{P}$ be a nonzero prime of $\mathcal{O}_L$ over $\mathrm{p}$.</p>
 <p><strong>(a)</strong> $\mathrm{P} \mid \mathrm{D}_{L/K}$ if and only if $\mathrm{p}$ ramifies in $L$, that is, if and only if $e(\mathrm{P}/\mathrm{p}) &gt; 1$.</p>
 <p><strong>(b)</strong> Consequently $\mathrm{P}$ divides $\mathrm{D}_{L/K}$ if and only if $\mathrm{P}$ divides $\mathrm{d}_{L/K}\mathcal{O}_L$.</p>
 <p><strong>(c)</strong> If $L/K$ is Galois with group $G$ and $\mathrm{p}$ is unramified, then $\mathrm{D}_{L/K} = (1)$ over $\mathrm{p}$, and the Frobenius element $\operatorname{Frob}_{\mathrm{P}}$ of <em>Class Field Theory</em> describes the splitting completely.</p>
-<p><strong>Proof sketch.</strong> (a) The trace pairing $L \times L \to K$, $(x,y) \mapsto \operatorname{Tr}_{L/K}(xy)$, is nondegenerate, and its behaviour modulo $\mathrm{P}$ is governed by the residue extension; the pairing is nondegenerate on $\mathcal{O}_L/\mathrm{P}$ exactly when the residue extension is separable with the same degree as the field extension, which by the fundamental identity means $e = 1$. (b) Norms of prime ideals are prime powers, so the prime divisors are the same. (c) If $e = 1$ then the different is coprime to $\mathrm{P}$ by (a), so it is the unit ideal above $\mathrm{p}$.</p>
+<p><strong>Proof sketch.</strong> (a) The trace pairing $L \times L \to K$, $(x,y) \mapsto \operatorname{tr}_{L/K}(xy)$, is nondegenerate, and its behaviour modulo $\mathrm{P}$ is governed by the residue extension; the pairing is nondegenerate on $\mathcal{O}_L/\mathrm{P}$ exactly when the residue extension is separable with the same degree as the field extension, which by the fundamental identity means $e = 1$. (b) Norms of prime ideals are prime powers, so the prime divisors are the same. (c) If $e = 1$ then the different is coprime to $\mathrm{P}$ by (a), so it is the unit ideal above $\mathrm{p}$.</p>
 <p><strong>Theorem (conductor–discriminant formula).</strong> Let $L/K$ be a finite abelian extension and let $\widehat{G}$ be the group of irreducible characters of $G = \operatorname{gal}(L/K)$. Then</p>
 <p>$$
 \boxed{\;\mathrm{d}_{L/K} = \prod_{\chi \in \widehat G} \mathrm{F}(\chi)\;},
@@ -303,7 +303,7 @@ $$</p>
 <td>The distinct embeddings $K \hookrightarrow \mathbb{C}$</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}_{K/\mathbb{Q}}$, $\operatorname{N}_{K/\mathbb{Q}}$</td>
+<td>$\operatorname{tr}_{K/\mathbb{Q}}$, $\operatorname{N}_{K/\mathbb{Q}}$</td>
 <td>Field trace and norm</td>
 </tr>
 <tr>

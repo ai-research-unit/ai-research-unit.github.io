@@ -149,7 +149,7 @@ $$</p>
 <h2 id="the-index-computation">The Index Computation</h2>
 <p><strong>Theorem (McKean–Singer).</strong> For $t&gt;0$ the index is given by the heat-kernel supertrace</p>
 <p>$$
-\operatorname{ind}(D_+)=\operatorname{Tr}\bigl(\exp(-tD_-D_+)\bigr)-\operatorname{Tr}\bigl(\exp(-tD_+D_-)\bigr),
+\operatorname{ind}(D_+)=\operatorname{tr}\bigl(\exp(-tD_-D_+)\bigr)-\operatorname{tr}\bigl(\exp(-tD_+D_-)\bigr),
 $$</p>
 <p>and the right-hand side is independent of $t$.</p>
 <p><strong>Proof.</strong> The nonzero eigenvalues of $D_-D_+$ and $D_+D_-$ coincide, with the same multiplicities, by the standard argument: if $D_+D_-v=\lambda v$ with $\lambda\neq0$ then $D_-v$ is an eigenvector of $D_-D_+$ with the same eigenvalue, and the map is a bijection between the eigenspaces. The trace difference therefore selects only the eigenvalue $0$; the kernel of $D_-D_+$ is $\ker D_+$ and the kernel of $D_+D_-$ is $\ker D_-$, so the difference is $\dim\ker D_+-\dim\ker D_-$. Since the nonzero spectra agree, the difference is $t$-independent.</p>
@@ -243,7 +243,7 @@ $$</p>
 <td>Lichnerowicz formula, untwisted case</td>
 </tr>
 <tr>
-<td>$\operatorname{Tr}(\exp(-tD_-D_+))-\operatorname{Tr}(\exp(-tD_+D_-))$</td>
+<td>$\operatorname{tr}(\exp(-tD_-D_+))-\operatorname{tr}(\exp(-tD_+D_-))$</td>
 <td>McKean–Singer supertrace, equal to the index</td>
 </tr>
 <tr>
