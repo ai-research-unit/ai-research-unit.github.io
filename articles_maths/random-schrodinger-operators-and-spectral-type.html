@@ -83,23 +83,23 @@ where $\lambda&gt;0$ is the disorder. The operator is bounded and self-adjoint. 
 <h2 id="the-almost-sure-spectrum">The Almost-Sure Spectrum</h2>
 <p><strong>Standard result (Pastur).</strong> The almost-sure spectrum is
 $$
-\Sigma=[-2d,\,2d]+\operatorname{supp}(\lambda\omega),
+\Sigma=[-4d,\,0]+\operatorname{supp}(\lambda\omega),
 $$
-up to the standard hypotheses on the distribution (Pastur; standard literature, cited). On $\ell^2(\mathbb Z)$ with $\operatorname{supp}\omega=[-1,1]$ one gets $\Sigma=[-2+\lambda,2+\lambda]\cap[-2-\lambda,2+\lambda]$ in the small-disorder regime, and the interval shape is the standard picture.</p>
-<p>The spectral theorem of <em>Unbounded Operators and Spectral Measures</em> applies to $H_\omega$ and gives the decomposition of the spectral measure of any vector into its absolutely continuous, singular continuous and pure-point parts. The question is which parts are non-zero.</p>
+up to the standard hypotheses on the distribution (Pastur; standard literature, cited). The free part of $H_\omega$ is the discrete Laplacian $-\Delta$, with spectrum $[-4d,0]$, so on $\ell^2(\mathbb Z)$ with $\operatorname{supp}\omega=[-1,1]$ one gets $\Sigma=[-4-\lambda,\lambda]$; the interval shape is the standard picture.</p>
+<p>The spectral theorem for bounded self-adjoint operators applies to $H_\omega$ and gives the decomposition of the spectral measure of any vector into its absolutely continuous, singular continuous and pure-point parts. The question is which parts are non-zero.</p>
 <h2 id="the-three-spectral-types">The Three Spectral Types</h2>
 <p>A self-adjoint operator has a spectral measure whose absolutely continuous part is carried by an absolutely continuous measure, whose singular continuous part is carried by a measure singular to Lebesgue but with no atoms, and whose pure-point part is the sum of the point masses. For the Anderson model the three possibilities are not symmetric:</p>
 <ul>
 <li><strong>Pure point.</strong> For $d=1$ and every $\lambda&gt;0$, $H_\omega$ has pure-point spectrum and exponentially decaying eigenfunctions almost surely (Pastur; Kunz–Souillard; Goldsheid–Molchanov–Pastur; standard literature, cited). The same conclusion holds in every $d$ at large disorder (Fröhlich–Martinelli–Scoppola–Spencer; standard literature, cited).</li>
-<li><strong>Absolutely continuous.</strong> For $d\ge3$ and small disorder, the spectrum contains an interval of absolutely continuous spectrum (Kiselev–Last–Simon; Germinet–Klein; standard literature, cited). The mechanism is the extended-state regime near the band centre.</li>
+<li><strong>Absolutely continuous.</strong> For $d=1$ there is no absolutely continuous spectrum (the spectrum is pure point, above). For $d\ge3$ and small disorder, whether an interval of absolutely continuous spectrum exists (the extended-state or delocalization regime) is the central open question of the model; absolutely continuous spectrum is proved only on tree-like graphs (Klein, <em>Absolutely Continuous Spectrum in the Anderson Model on the Bethe Lattice</em>; standard literature, cited) and for decaying perturbations in $d=1$ (Kiselev–Last–Simon; standard literature, cited).</li>
 <li><strong>Singular continuous.</strong> Whether singular continuous spectrum occurs for this operator in the standard models is a question; the literature contains results for related models and the status is recorded as a question here.</li>
 </ul>
 <h2 id="what-is-open">What Is Open</h2>
-<p>The dimension contrast is the classical open-problem area. In $d=2$, the question of whether the spectrum is pure point for all $\lambda$ or whether an absolutely continuous part survives at small disorder is open (and the weak-disorder regime in $d=2$ is the standard formulation of the question). In $d\ge3$, whether the entire spectrum is pure point at large disorder and whether the absolutely continuous part at weak disorder extends to the whole band are questions with partial answers in the literature. This article states these as questions; it does not settle them.</p>
+<p>The dimension contrast is the classical open-problem area. In $d=2$, the question of whether the spectrum is pure point for all $\lambda$ or whether an absolutely continuous part survives at small disorder is open (and the weak-disorder regime in $d=2$ is the standard formulation of the question). In $d\ge3$ at small disorder, whether any interval of absolutely continuous spectrum exists is open (the delocalization problem); large disorder is resolved at every $d$ (pure point, above). This article states these as questions; it does not settle them.</p>
 <h2 id="the-capacitary-side">The Capacitary Side</h2>
-<p>The corpus's <em>Potential Theory</em> supplies the capacity and the equilibrium measure. In the random-operator literature the capacity enters through the multiscale analysis: a singular measure of finite capacity is controlled by the capacity of cubes, and the capacity of a cube of side $L$ in $\mathbb Z^d$ grows like $L^{d-2}$. The corpus's note that capacity is the commodity that multiscale analysis spends is the right reading; the article records the dictionary between the corpus's $\operatorname{cap}(K)$ and the Wiener criterion of <em>Potential Theory</em>, and leaves the multiscale argument to the literature.</p>
+<p>The corpus's <em>Potential Theory</em> supplies the capacity and the equilibrium measure. In the random-operator literature the capacity enters through the multiscale analysis: a singular measure of finite capacity is controlled by the capacity of cubes, and the capacity of a cube of side $L$ in $\mathbb Z^d$ grows like $L^{d-2}$ (for $d\ge3$). The corpus's note that capacity is the commodity that multiscale analysis spends is the right reading; the article records the dictionary between the corpus's $\operatorname{cap}(K)$ and the Wiener criterion of <em>Potential Theory</em>, and leaves the multiscale argument to the literature.</p>
 <h2 id="summary">Summary</h2>
-<p>The Anderson model on $\mathbb Z^d$ is the standard random Schrödinger operator. Its almost-sure spectrum is deterministic by ergodicity; in $d=1$ and at large disorder the spectrum is pure point, in $d\ge3$ at small disorder there is absolutely continuous spectrum in a band, and the remaining cases are open questions stated here. The corpus has no random potential elsewhere; this article supplies the definitions and cites the standard literature for the theorems.</p>
+<p>The Anderson model on $\mathbb Z^d$ is the standard random Schrödinger operator. Its almost-sure spectrum is deterministic by ergodicity; in $d=1$ and at large disorder the spectrum is pure point, and in $d\ge3$ at small disorder the existence of absolutely continuous spectrum is the open delocalization question. The corpus has no random potential elsewhere; this article supplies the definitions and cites the standard literature for the theorems.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -130,10 +130,6 @@ up to the standard hypotheses on the distribution (Pastur; standard literature, 
 <td>almost-sure spectrum</td>
 </tr>
 <tr>
-<td>$N(V)$, $R_T$, $\sigma(T)$</td>
-<td>as in <em>The Spectra of Self-Adjoint Operators of the Form</em></td>
-</tr>
-<tr>
 <td>$\operatorname{cap}$</td>
 <td>capacity of <em>Potential Theory</em></td>
 </tr>
@@ -143,7 +139,7 @@ up to the standard hypotheses on the distribution (Pastur; standard literature, 
 <ul>
 <li>Werner Kirsch, <em>An Invitation to Random Schrödinger Operators</em> (2008), for the model and the spectral-type results.</li>
 <li>Leonid Pastur and Alexander Figotin, <em>Spectra of Random and Almost-Periodic Operators</em> (Springer, 1992), for the ergodic spectrum.</li>
-<li>Abel Klein, <em>Absolutely Continuous Spectrum in a Class of Random Schrödinger Operators</em>, and the multiscale-analysis papers of the field, for the absolutely continuous part.</li>
+<li>Abel Klein, <em>Absolutely Continuous Spectrum in the Anderson Model on the Bethe Lattice</em>, and the multiscale-analysis papers of the field, for the absolutely continuous part on tree-like graphs.</li>
 </ul>
       </div>
     </main>
