@@ -26,6 +26,8 @@
 
 <a href="../articles_physics_simplified/the-2x2-matrix-model_simplified.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group (simplified)</a>
 
+<a href="../articles_physics_simplified/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state_simplified.html">Supersymmetric Matrix Quantum Mechanics and the Threshold State (simplified)</a>
+
 #### The generators
 
 <a href="../articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html">The Six Generators and Their Commutators (simplified)</a>

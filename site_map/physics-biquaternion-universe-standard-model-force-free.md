@@ -154,6 +154,9 @@
 
 <a href="../articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html">Conformal Invariance and the Massless Limit in Biquaternionic Form</a>
 
+limit, the dilation Ward identity and the improved trace, the Maxwell case, the massless Dirac field and
+the scattering statement. -->
+
 #### Deformations, Speculative Sectors and External Programmes
 
 #### Branches Not Taken

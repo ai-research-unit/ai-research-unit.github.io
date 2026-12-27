@@ -422,6 +422,9 @@
 <a href="articles_physics_simplified/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework_simplified.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework (simplified)</a>
 <!-- the qubit Bloch ball as the reference point; spin one and its operators in the framework; the state space of a three-level system; the inscribed generalized Bloch ball; pure states, coherent states and the two three-balls. -->
 
+<a href="articles_physics_simplified/the-heisenberg-ferromagnet-in-biquaternionic-form_simplified.html">The Heisenberg Ferromagnet in Biquaternionic Form (simplified)</a>
+<!-- the exchange Hamiltonian; the $T^{3/2}$ Bloch law; order in $d=3$ only. -->
+
 <a href="articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html">The Exceptional Point of a Boosted State (simplified)</a>
 <!-- the state's spectrum $\tfrac12(1\pm r)$ and its single degeneration at the centre $\tfrac12e_t$; the centre as the unique state fixed by every frame change up to normalisation, of no axis and of maximal entropy; the exact boost action, the rescaling by $\cosh\theta+s_\parallel\sinh\theta$, the untouched transverse vector and the axial part $s_\parallel\cosh\theta+\sinh\theta$, the renormalised radius driven to one, and the theorem that no finite boost reaches the trace-zero plane; the comparison with the material exceptional point, a Jordan defect off the real slice against a semi-simple point every frame agrees on. -->
 
@@ -451,6 +454,9 @@
 
 <a href="articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</a>
 <!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
+
+<a href="articles_physics_simplified/entropy-inequalities-for-bosonic-gaussian-channels_simplified.html">Entropy Inequalities for Bosonic Gaussian Channels (simplified)</a>
+<!-- the beam splitter; the entropy photon-number and entropy power inequalities. -->
 
 <!-- adaptation of the mathematics *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*: completely positive trace-preserving maps, Kraus and Choi data, Stinespring dilation, unitality and the dichotomy. -->
 
@@ -486,6 +492,9 @@
 <a href="articles_physics_simplified/entangled-subsystems-in-the-biquaternion-framework_simplified.html">Entangled Subsystems in the Biquaternion Framework (simplified)</a>
 <!-- the two-factor states; the partial trace as the corner sum and its blindness; the singlet; pure-state entropy and concurrence; the biquaternion reading of a subsystem and what the marginal discards; the general Schmidt statement is in the finite-dimensional bipartite article and is cited. -->
 
+<a href="articles_physics_simplified/entanglement-distillation-and-secret-key-agreement_simplified.html">Entanglement Distillation and Secret-Key Agreement (simplified)</a>
+<!-- LOCC; the PPT criterion; bound entanglement; the secret-key rate. -->
+
 <!-- the informational block of the non-relativistic band, carried here whole: the von Neumann entropy, the positive cone and POVMs, contextuality, the unbiased bases, Bell, the discord, no-cloning, decoherence, the channels and gates, the code, and the two ledgers of Landauer and Maxwell's demon. -->
 
 <a href="articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Atoms Before Qubits: The Multi-Qubit Register (simplified)</a>
@@ -493,6 +502,9 @@
 
 <a href="articles_physics_simplified/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form_simplified.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form (simplified)</a>
 <!-- subadditivity and strong subadditivity; monogamy of concurrence and tangle; replica moments and the area/cut bound for a chain; adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
+
+<a href="articles_physics_simplified/area-laws-and-tensor-network-approximation_simplified.html">Area Laws and Tensor-Network Approximation (simplified)</a>
+<!-- the area law; matrix-product and projected-entangled-pair states. -->
 
 <!-- adaptation of the mathematics *Biquaternion Accessible Information: The Holevo Bound and Discord*: ensembles, the Holevo quantity, accessible information, mutual information and discord. -->
 
@@ -580,6 +592,9 @@
 <a href="articles_physics_simplified/mutually-unbiased-bases-and-the-kochen-specker-obstruction_simplified.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction (simplified)</a>
 <!-- mutually unbiased bases in dimension d; the d+1 bound and prime-power construction; sharp states on the projection lattice; Gleason's theorem; the Kochen–Specker obstruction. -->
 
+<a href="articles_physics_simplified/complex-hadamard-matrices-and-the-dimension-six-mub-problem_simplified.html">Complex Hadamard Matrices and the Dimension-Six MUB Problem (simplified)</a>
+<!-- complex Hadamard matrices; the MUB dictionary; dimension six open. -->
+
 <a href="articles_physics_simplified/operator-correlation-bounds-and-the-bell-inequality_simplified.html">Operator Correlation Bounds and the Bell Inequality (simplified)</a>
 <!-- CHSH operator correlation bound 2 sqrt 2; bounded dichotomic observables; commutative versus noncommutative bounds; Bell inequality and Tsirelson bound. -->
 
@@ -628,6 +643,9 @@
 
 <a href="articles_physics_simplified/the-2x2-matrix-model_simplified.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group (simplified)</a>
 <!-- the convention box first, because every later claim depends on it: $\det M(\tilde Q)=N=Q_t^{2}+B^{2}$ is the algebra's complex form and not the interval; the interval $\det M=q_t^{2}-\lvert\vec q\rvert^{2}$ on the Hermitian slice $Q_t=q_t$ real, $Q_j=iq_j$ real, where $M=q_tI+\vec q\cdot\vec\sigma$; the trace as twice the time; the singular values as the two scales $re^{\pm\theta_{\mathrm{rap}}/2}$; the images of the two walls; the two things the matrix cannot show, that the two walls have one image each and that the scale and the phase are both a modulus. -->
+
+<a href="articles_physics_simplified/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state_simplified.html">Supersymmetric Matrix Quantum Mechanics and the Threshold State (simplified)</a>
+<!-- the supercharge; the matrix model; the threshold-state question. -->
 
 #### The generators
 
@@ -1624,6 +1642,9 @@
 <a href="articles_physics_simplified/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form_simplified.html">The Index Theorem and the Zero-Mode Count in Biquaternionic Form (simplified)</a>
 <!-- the Dirac operator and its index; the Atiyah–Singer theorem; the density, the charge and the total derivative; a worked case, the abelian index and the charge-$n$ zero modes; the index and the instanton moduli; the biquaternion reading and the rank-two limitation. -->
 
+<a href="articles_physics_simplified/gapped-spin-one-chains_simplified.html">Gapped Spin-One Chains (simplified)</a>
+<!-- the AKLT state; Haldane's conjecture; the gap as a question. -->
+
 <!-- the reading block, sections 14 and 15: what the equation the chain produces *means*, stated once at no
      particular group. The order is forced and is read downwards. *From the Element to the Fluid Equations* states the
      polar chart in two halves — the eight variables and the loci at which they fail, then the criterion that grades an
@@ -1805,6 +1826,9 @@
 
 <a href="articles_physics_simplified/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map_simplified.html">Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map (simplified)</a>
 <!-- A dilute Bose gas at zero temperature has an order parameter $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS}$ as its fundamental object, and its Madelung pair — continuity plus Hamilton–Jacobi with the quantum potential — is exactly the reverse map's pair with the quadratic pressure $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$, so the linear Schrödinger equation is the $g=0$ idealisation and not the law. -->
+
+<a href="articles_physics_simplified/interacting-bose-gases-condensate-and-depletion_simplified.html">Interacting Bose Gases: Condensate and Depletion (simplified)</a>
+<!-- the Bogoliubov quadratic approximation; the depletion and the $k^{-4}$ tail. -->
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- the closure of a fluid into a substance, stated once and applied in each band's fluid slot. The input is
@@ -5637,6 +5661,9 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/conformal-invariance-and-the-massless-limit-in-biquaternionic-form_simplified.html">Conformal Invariance and the Massless Limit in Biquaternionic Form (simplified)</a>
 <!-- the conformal group and the massless equation, the covariance, the two-point function, the massless
+
+<a href="articles_physics_simplified/scale-invariance-and-conformal-invariance-in-four-dimensions_simplified.html">Scale and Conformal Invariance in Four Dimensions (simplified)</a>
+<!-- scale versus conformal; the conditions; the open four-dimensional question. -->
      limit, the dilation Ward identity and the improved trace, the Maxwell case and the massless Dirac field. -->
 
 #### Deformations, Speculative Sectors and External Programmes
@@ -7152,8 +7179,14 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case_simplified.html">The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case (simplified)</a>
 <!-- the Coulomb Hamiltonian in $\mathbb{B}_{\Psi}$; the state module and the spinor wave function; separation of the Coulomb problem; the spectrum and the eigenstates; correspondence with the standard solution; what the framework does not supply. **And the relativistic case is the same closed form with $\kappa$ for $\ell$: the Sommerfeld–Dirac spectrum adds the fine structure and nothing else changes.** -->
 
+<a href="articles_physics_simplified/many-electron-atoms-and-molecules-in-biquaternionic-form_simplified.html">Many-Electron Atoms and Molecules in Biquaternionic Form (simplified)</a>
+<!-- the antisymmetric $N$-electron sector; Thomas–Fermi as the large-$N$ limit. -->
+
 <a href="articles_physics_simplified/landau-levels-in-biquaternionic-form_simplified.html">Landau Levels in Biquaternionic Form (simplified)</a>
 <!-- the charged particle in the framework; the Landau condition; the symmetric representative and the guiding centre; degeneracy and the flux quantum; spin, and what is not here. -->
+
+<a href="articles_physics_simplified/the-laughlin-wave-function-and-the-lowest-landau-level_simplified.html">The Laughlin Wave Function and the Lowest Landau Level (simplified)</a>
+<!-- the Laughlin zero mode; the gap and incompressibility as questions. -->
 
 #### The composite corner: ε_cls→0 then v→0
 
@@ -7496,11 +7529,17 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/horizons-without-a-global-structure_simplified.html">Horizons Without a Global Structure (simplified)</a>
 <!-- A horizon comes in three layers — the pointwise condition, the locus of that condition on a manifold, and the causal boundary of a spacetime — and the framework reaches one and a half of them: expansion is a spin coefficient hosted by the algebra, marginality is $\mathrm{Re}\,\rho=0$, the locus and its area are writable once a frame field is placed on a manifold, but the locus is not identified and no causal structure is available. -->
 
+<a href="articles_physics_simplified/horizon-regularity-and-continuation-problems_simplified.html">Horizon Regularity and Continuation Problems (simplified)</a>
+<!-- the characteristic horizon; regularity and continuability as questions; the censorships. -->
+
 <a href="articles_physics_simplified/two-obstructions-the-spin-structure-and-the-idempotent_simplified.html">Two Obstructions: the Spin Structure and the Idempotent (simplified)</a>
 <!-- no spin structure for the algebra, $w_{2}$ for the one-sided field, an idempotent for the chiral one; $e(E)$ in degree three and zero on $\mathbb{R}\times\Sigma$; $\mathbb{C}P^{2}$ minus a point as the separator -->
 
 <a href="articles_physics_simplified/black-hole-thermodynamics-in-biquaternionic-form_simplified.html">Black Hole Thermodynamics in Biquaternionic Form (simplified)</a>
 <!-- conventions and units; the horizon as a thermodynamic system; the temperature from the Hawking article; the entropy as the horizon area; the first law, term by term; the Smarr relation by scaling; beyond the asymptotically flat case. -->
+
+<a href="articles_physics_simplified/mass-area-inequalities-for-a-horizon_simplified.html">Mass–Area Inequalities for a Horizon (simplified)</a>
+<!-- the mass–area comparison for a horizon; Riemannian inequality and its equality case; the other versions as questions. -->
 
 <a href="articles_physics_simplified/hawking-radiation-in-biquaternionic-form_simplified.html">Hawking Radiation in Biquaternionic Form (simplified)</a>
 <!-- the Schwarzschild horizon and its surface gravity; the near-horizon region and the Unruh identification; Bogoliubov coefficients and the in and out vacua; from mode mixing to the Planck spectrum; the Hawking temperature; what the framework carries and what it imports. -->

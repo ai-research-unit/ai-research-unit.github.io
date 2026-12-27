@@ -12,6 +12,8 @@
 
 <a href="../articles_maths/complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>
 
+<a href="../articles_maths/quantum-complexity-the-circuit-model-and-the-classes.html">Quantum Complexity: The Circuit Model, the Query Model and the Classes</a>
+
 ### Special Functions
 
 <a href="../articles_maths/combinatorial-functions-and-generating-functions.html">Combinatorial Functions and Generating Functions</a>

@@ -401,6 +401,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-heisenberg-ferromagnet-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-exceptional-point-of-a-boosted-state.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -431,6 +435,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/entropy-inequalities-for-bosonic-gaussian-channels.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html</loc>
@@ -473,12 +481,20 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/entanglement-distillation-and-secret-key-agreement.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/atoms-before-qubits-the-multi-qubit-register.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/area-laws-and-tensor-network-approximation.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-holevo-bound-and-accessible-information-in-biquaternionic-form.html</loc>
@@ -565,6 +581,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/complex-hadamard-matrices-and-the-dimension-six-mub-problem.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/operator-correlation-bounds-and-the-bell-inequality.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -611,6 +631,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-2x2-matrix-model.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-six-generators-and-their-commutators.html</loc>
@@ -1233,6 +1257,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/gapped-spin-one-chains.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-quantum-space-as-a-fluid.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -1375,6 +1403,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/interacting-bose-gases-condensate-and-depletion.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/impurity-in-a-boosted-frame.html</loc>
@@ -3689,6 +3721,10 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/scale-invariance-and-conformal-invariance-in-four-dimensions.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -4937,8 +4973,16 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/many-electron-atoms-and-molecules-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/landau-levels-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-laughlin-wave-function-and-the-lowest-landau-level.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html</loc>
@@ -5341,12 +5385,20 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/horizon-regularity-and-continuation-problems.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/two-obstructions-the-spin-structure-and-the-idempotent.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/black-hole-thermodynamics-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/mass-area-inequalities-for-a-horizon.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/hawking-radiation-in-biquaternionic-form.html</loc>
@@ -5869,6 +5921,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-heisenberg-ferromagnet-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -5899,6 +5955,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/entropy-inequalities-for-bosonic-gaussian-channels_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/povms-and-the-positive-cone-in-biquaternionic-form_simplified.html</loc>
@@ -5941,12 +6001,20 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/entanglement-distillation-and-secret-key-agreement_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/area-laws-and-tensor-network-approximation_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-holevo-bound-and-accessible-information-in-biquaternionic-form_simplified.html</loc>
@@ -6033,6 +6101,10 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/complex-hadamard-matrices-and-the-dimension-six-mub-problem_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/operator-correlation-bounds-and-the-bell-inequality_simplified.html</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -6079,6 +6151,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-2x2-matrix-model_simplified.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html</loc>
@@ -6729,6 +6805,10 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/gapped-spin-one-chains_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-relativistic-quantum-space-as-a-fluid_simplified.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -6871,6 +6951,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map_simplified.html</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/interacting-bose-gases-condensate-and-depletion_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/impurity-in-a-boosted-frame_simplified.html</loc>
@@ -9153,6 +9237,10 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/scale-invariance-and-conformal-invariance-in-four-dimensions_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-components-maxwell-proca-dirac-and-klein-gordon_simplified.html</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
@@ -10405,8 +10493,16 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/many-electron-atoms-and-molecules-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/landau-levels-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-laughlin-wave-function-and-the-lowest-landau-level_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive_simplified.html</loc>
@@ -10809,12 +10905,20 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/horizon-regularity-and-continuation-problems_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/two-obstructions-the-spin-structure-and-the-idempotent_simplified.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/black-hole-thermodynamics-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/mass-area-inequalities-for-a-horizon_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/hawking-radiation-in-biquaternionic-form_simplified.html</loc>
@@ -12219,6 +12323,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/vertex-algebras.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/vertex-operator-algebras-and-conformal-nets.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/superalgebras-and-graded-structures.html</loc>
@@ -14145,6 +14253,10 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/spectral-moment-bounds-for-one-dimensional-schrodinger-operators.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-polar-decomposition-of-an-operator-of-the-form.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -14623,6 +14735,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/potential-theory.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/random-schrodinger-operators-and-spectral-type.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-integral-operator.html</loc>
@@ -15123,6 +15239,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/dirichlet-forms-and-the-hermitian-dirichlet-principle.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-many-body-dirichlet-form-and-the-hard-sphere-gas.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/self-adjoint-operators-and-the-spectral-theorem.html</loc>
@@ -15849,6 +15969,10 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-sherrington-kirkpatrick-model-and-the-parisi-functional.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-bowen-ruelle-measure-and-equilibrium-states.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -16521,6 +16645,10 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/mean-curvature-flow-and-the-mass-area-inequality.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-atiyah-singer-index-theorem-and-k-theory.html</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -16999,6 +17127,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/large-deviations-on-an-informational-sector.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/parallel-repetition-for-entangled-games.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/asymptotic-tensor-rank-on-an-informational-sector.html</loc>
@@ -17662,6 +17794,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/quantum-complexity-the-circuit-model-and-the-classes.html</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
@@ -23346,11 +23482,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/physics.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/physics_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/site_map.html</loc>

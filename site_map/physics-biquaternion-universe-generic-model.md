@@ -258,6 +258,8 @@
 
 <a href="../articles_physics/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form.html">The Index Theorem and the Zero-Mode Count in Biquaternionic Form</a>
 
+<a href="../articles_physics/gapped-spin-one-chains.html">Gapped Spin-One Chains</a>
+
 ### From the Element to the Fluid Equations
 
 #### The Polar Chart: The Fluid Variables and Their Limits
@@ -335,6 +337,8 @@
 <a href="../articles_physics/the-one-dimensional-reverse-map-characteristics-kdv-hopf.html">The One-Dimensional Reverse Map: Characteristics, KdV, Hopf</a>
 
 <a href="../articles_physics/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map.html">Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map</a>
+
+<a href="../articles_physics/interacting-bose-gases-condensate-and-depletion.html">Interacting Bose Gases: Condensate and Depletion</a>
 
 ### From the Fluid Equations to the Thermodynamic Equations
 

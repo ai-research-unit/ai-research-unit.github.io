@@ -272,6 +272,8 @@
 
 <a href="../articles_physics_simplified/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form_simplified.html">The Index Theorem and the Zero-Mode Count in Biquaternionic Form (simplified)</a>
 
+<a href="../articles_physics_simplified/gapped-spin-one-chains_simplified.html">Gapped Spin-One Chains (simplified)</a>
+
 ### From the Element to the Fluid Equations
 
 #### The Polar Chart: The Fluid Variables and Their Limits
@@ -349,6 +351,8 @@
 <a href="../articles_physics_simplified/the-one-dimensional-reverse-map-characteristics-kdv-hopf_simplified.html">The One-Dimensional Reverse Map: Characteristics, KdV, Hopf (simplified)</a>
 
 <a href="../articles_physics_simplified/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map_simplified.html">Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map (simplified)</a>
+
+<a href="../articles_physics_simplified/interacting-bose-gases-condensate-and-depletion_simplified.html">Interacting Bose Gases: Condensate and Depletion (simplified)</a>
 
 ### From the Fluid Equations to the Thermodynamic Equations
 

@@ -20,6 +20,8 @@
 
 <a href="../articles_maths/potential-theory.html">Potential Theory</a>
 
+<a href="../articles_maths/random-schrodinger-operators-and-spectral-type.html">Random Schrödinger Operators and Spectral Type</a>
+
 ### Operator Theory
 
 <a href="../articles_maths/the-integral-operator.html">The Integral Operator</a>

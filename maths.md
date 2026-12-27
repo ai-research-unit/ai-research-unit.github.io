@@ -1034,6 +1034,9 @@
 <a href="articles_maths/vertex-algebras.html">Vertex Algebras</a>
 <!-- vertex algebras and their modules; the state-field correspondence; the relation to the affine Lie algebras and to the symmetric algebra construction. -->
 
+<a href="articles_maths/vertex-operator-algebras-and-conformal-nets.html">Vertex Operator Algebras and Conformal Nets</a>
+<!-- the conformal net and its axioms; the dictionary from the vertex operator algebra; the representation category and the rationality hypothesis; the KMS reading; the questions. -->
+
 <a href="articles_maths/superalgebras-and-graded-structures.html">Superalgebras and Graded Structures</a>
 <!-- $\mathbb{Z}/2$-gradings, the Koszul sign rule, super Lie brackets, derivations, the super-Jacobi identity. -->
 
@@ -2627,6 +2630,9 @@
 <a href="articles_maths/the-spectra-of-self-adjoint-operators-of-the-form.html">The Spectra of Self-Adjoint Operators of the Form</a>
 <!-- the finite-dimensional spectral theorem in the definite case: the $h$-orthonormal diagonalisation, the real spectrum, the spectral decomposition and the functional calculus; the min-max principle and the Rayleigh quotient; the norm identity $\|T\|=\rho(T)$; the positivity criterion $T$ positive $\iff$ the spectrum in $[0,\infty)$ and the positive square root; the imaginary spectrum of the anti-self-adjoint operators and the unit circle of the unitary ones; the invariance under the unitary group; the failure in the indefinite case with the hyperbolic witness. -->
 
+<a href="articles_maths/spectral-moment-bounds-for-one-dimensional-schrodinger-operators.html">Spectral Moment Bounds for One-Dimensional Schrödinger Operators</a>
+<!-- the one-dimensional Schrödinger family; the $L^1$ counting bound; the Lieb–Thirring moment inequality; sharp constants; why the one-dimensional exponent is special. -->
+
 <a href="articles_maths/the-polar-decomposition-of-an-operator-of-the-form.html">The Polar Decomposition of an Operator of the Form</a>
 <!-- the modulus $|T|=(T^{\dagger}T)^{1/2}$ and the phase $U$ with $U(|T|x)=Tx$; the decomposition $T=U|T|$ with the partial-isometry projections, the unitary case and the uniqueness; the obstruction in the indefinite case, the hyperbolic operator whose modulus would be $\mathrm{i}$ times the identity. -->
 
@@ -3039,6 +3045,9 @@
 <a href="articles_maths/potential-theory.html">Potential Theory</a>
 <!-- harmonic functions and the Dirichlet problem; potentials and capacity. -->
 
+<a href="articles_maths/random-schrodinger-operators-and-spectral-type.html">Random Schrödinger Operators and Spectral Type</a>
+<!-- the Anderson model and its almost-sure spectrum; pure point, absolutely continuous and singular continuous spectrum; the open questions; the capacity dictionary. -->
+
 ### Operator Theory
 
 <a href="articles_maths/the-integral-operator.html">The Integral Operator</a>
@@ -3447,6 +3456,9 @@
 
 <a href="articles_maths/dirichlet-forms-and-the-hermitian-dirichlet-principle.html">Dirichlet Forms and the Hermitian Dirichlet Principle</a>
 <!-- Dirichlet forms and the Hermitian Dirichlet principle; the minimisation and the associated semigroup. -->
+
+<a href="articles_maths/the-many-body-dirichlet-form-and-the-hard-sphere-gas.html">The Many-Body Dirichlet Form and the Hard-Sphere Gas</a>
+<!-- the punctured configuration space; the $N$-particle Dirichlet form and its generator; the bosonic sector; the ground state; the occupation and dilute-limit questions. -->
 
 <a href="articles_maths/self-adjoint-operators-and-the-spectral-theorem.html">Self-Adjoint Operators and the Spectral Theorem</a>
 <!-- self-adjoint operators and the spectral theorem; the spectral measure and the functional calculus. -->
@@ -4047,6 +4059,9 @@
 <a href="articles_maths/thermodynamic-formalism-pressure-gibbs-and-variational-principles.html">Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</a>
 <!-- pressure from the weighted transfer operator and from partition sums; Gibbs states; the variational principle; the Legendre transform as free-energy duality; periodic-orbit counts. -->
 
+<a href="articles_maths/the-sherrington-kirkpatrick-model-and-the-parisi-functional.html">The Sherrington–Kirkpatrick Model and the Parisi Functional</a>
+<!-- the Gaussian couplings; the quenched pressure; the replica computation as heuristic; the Parisi functional and the variational formula; the questions. -->
+
 <a href="articles_maths/the-bowen-ruelle-measure-and-equilibrium-states.html">The Bowen–Ruelle Measure and Equilibrium States</a>
 <!-- the Bowen–Ruelle and SRB measures; equilibrium states for the geometric potential; the Ruelle operator and the pressure; the hyperbolic specialisation of the general thermodynamic formalism. -->
 
@@ -4639,6 +4654,9 @@
 <a href="articles_maths/mean-curvature-flow.html">Mean Curvature Flow</a>
 <!-- the mean curvature flow and its properties; the evolution of hypersurfaces; the relation to the partial differential equations of Part III and to the minimal surfaces. -->
 
+<a href="articles_maths/mean-curvature-flow-and-the-mass-area-inequality.html">Mean-Curvature Flow and the Mass–Area Inequality</a>
+<!-- the Hawking mass and the inverse mean curvature flow; the weak level-set flow; outer-minimizing surfaces and the isoperimetric inequality; the Riemannian Penrose inequality and its equality case; the open versions. -->
+
 <a href="articles_maths/the-atiyah-singer-index-theorem-and-k-theory.html">The Atiyah–Singer Index Theorem and K-Theory</a>
 <!-- topological K-theory and the K-groups of a space; the Grothendieck group of vector bundles; algebraic K-theory and $K_0$ of a ring; the Chern character and the ring structure; elliptic operators and their symbols; the analytic index as the difference of the dimensions of the kernel and the cokernel; the topological index and the Atiyah–Singer theorem; the local index formula; the heat kernel proof in outline; the spin manifold case, where the index reduces to a characteristic number. -->
 
@@ -5074,6 +5092,9 @@
 
 <a href="articles_maths/large-deviations-on-an-informational-sector.html">Large Deviations on an Informational Sector</a>
 <!-- Cramér and Gärtner-Ellis; finite-alphabet Sanov; measured POVM statistics and the relative-entropy rate. -->
+
+<a href="articles_maths/parallel-repetition-for-entangled-games.html">Parallel Repetition for Entangled Games</a>
+<!-- two-player games and their classical and entangled values; the $n$-fold repetition; Raz's classical theorem; the entangled case and the finite-dimension hypothesis; the questions. -->
 
 <a href="articles_maths/asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a>
 <!-- tensor rank, restriction, asymptotic rank, flattenings and Strassen spectral theorem. -->
@@ -5645,6 +5666,9 @@
 
 <a href="articles_maths/complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>
 <!-- P, NP, polynomial-time reductions and NP-completeness; the Cook–Levin theorem; diagonalization and its limits; the matrix multiplication tensor, Strassen's 7 product bound, the exponent omega, the upper and lower bounds, and the status of an n^{9/4} claim. -->
+
+<a href="articles_maths/quantum-complexity-the-circuit-model-and-the-classes.html">Quantum Complexity: The Circuit Model, the Query Model and the Classes</a>
+<!-- uniform circuit families; the query model and oracles; the adversary and polynomial methods; BQP and QMA; the local Hamiltonian problem; open questions. -->
 
 ### Special Functions
 

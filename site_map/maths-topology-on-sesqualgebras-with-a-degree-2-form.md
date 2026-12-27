@@ -22,6 +22,8 @@
 
 <a href="../articles_maths/the-spectra-of-self-adjoint-operators-of-the-form.html">The Spectra of Self-Adjoint Operators of the Form</a>
 
+<a href="../articles_maths/spectral-moment-bounds-for-one-dimensional-schrodinger-operators.html">Spectral Moment Bounds for One-Dimensional Schrödinger Operators</a>
+
 <a href="../articles_maths/the-polar-decomposition-of-an-operator-of-the-form.html">The Polar Decomposition of an Operator of the Form</a>
 
 <a href="../articles_maths/unitary-equivalence-and-congruence-of-operators-of-the-form.html">Unitary Equivalence and Congruence of Operators of the Form</a>

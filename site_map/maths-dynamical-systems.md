@@ -24,6 +24,8 @@
 
 <a href="../articles_maths/thermodynamic-formalism-pressure-gibbs-and-variational-principles.html">Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</a>
 
+<a href="../articles_maths/the-sherrington-kirkpatrick-model-and-the-parisi-functional.html">The Sherrington–Kirkpatrick Model and the Parisi Functional</a>
+
 <a href="../articles_maths/the-bowen-ruelle-measure-and-equilibrium-states.html">The Bowen–Ruelle Measure and Equilibrium States</a>
 
 ### Operator Theory

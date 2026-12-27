@@ -397,6 +397,9 @@
 <a href="articles_physics/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</a>
 <!-- the qubit Bloch ball as the reference point; spin one and its operators in the framework; the state space of a three-level system; the inscribed generalized Bloch ball; pure states, coherent states and the two three-balls. -->
 
+<a href="articles_physics/the-heisenberg-ferromagnet-in-biquaternionic-form.html">The Heisenberg Ferromagnet in Biquaternionic Form</a>
+<!-- the exchange Hamiltonian with the corpus's spin operators; the polarised ground state; spin waves and the $T^{3/2}$ Bloch law; the spherical model; spontaneous magnetisation in $d\le2$ and $d=3$; the Gibbs/KMS reading. -->
+
 
 <a href="articles_physics/the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a>
 <!-- the state's spectrum $\tfrac12(1\pm r)$ and its single degeneration at the centre $\tfrac12e_t$; the centre as the unique state fixed by every frame change up to normalisation, of no axis and of maximal entropy; the exact boost action, the rescaling by $\cosh\theta+s_\parallel\sinh\theta$, the untouched transverse vector and the axial part $s_\parallel\cosh\theta+\sinh\theta$, the renormalised radius driven to one, and the theorem that no finite boost reaches the trace-zero plane; the comparison with the material exceptional point, a Jordan defect off the real slice against a semi-simple point every frame agrees on. -->
@@ -430,6 +433,9 @@
 
 <a href="articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a>
 <!-- the Umegaki relative entropy on $\mathbb{B}_{\Psi}$ and its tensor powers; nonnegativity; monotonicity under CPTP maps; conditional entropy and mutual information; the diagonal Shannon specialization; the mutual information as the upper term of the discord. -->
+
+<a href="articles_physics/entropy-inequalities-for-bosonic-gaussian-channels.html">Entropy Inequalities for Bosonic Gaussian Channels</a>
+<!-- the bosonic mode and the Gaussian state on the Fock space; the beam splitter as a channel; the entropy photon-number inequality and the entropy power inequality; finite energy and the convexity route. -->
 
 <a href="articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html">POVMs and the Positive Cone in Biquaternionic Form</a>
 <!-- the positive cone; effects; POVMs; two worked examples; the positive cone and the meaning of a measurement; what the framework does and does not claim. -->
@@ -475,6 +481,9 @@
 <a href="articles_physics/entangled-subsystems-in-the-biquaternion-framework.html">Entangled Subsystems in the Biquaternion Framework</a>
 <!-- the two-factor states; the partial trace as the corner sum and its blindness; the singlet; pure-state entropy and concurrence; the biquaternion reading of a subsystem and what the marginal discards; the general Schmidt statement is in the finite-dimensional bipartite article and is cited. -->
 
+<a href="articles_physics/entanglement-distillation-and-secret-key-agreement.html">Entanglement Distillation and Secret-Key Agreement</a>
+<!-- local operations and classical communication; distillable entanglement; the partial transpose and the PPT criterion; bound entanglement; the secret-key rate and the relative-entropy reading; the questions. -->
+
 <a href="articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>
 <!-- the mode space $W=\mathbb{C}^{2n}$ of two modes per site; the four dimensions $\dim\Lambda W=4^n$, the single-occupancy sector $2^n$, $\dim\Lambda^nW=\binom{2n}{n}$ and the mode count $2n$, with the table $16$, $4$, $6$ at $n=2$; the occupation numbers $N_i$ and the projector $\prod_iN_i(2-N_i)$; the isomorphism of the sector to $S^{\otimes n}$ and the fermionic sign; the bilinears generating $M_{2^n}(\mathbb{C})$ on the sector; the precedent of $\operatorname{Sym}^{2s}(S)$ and the Rarita–Schwinger constraints. -->
 
@@ -483,6 +492,9 @@
 
 <a href="articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form</a>
 <!-- subadditivity and strong subadditivity; monogamy of concurrence and tangle; replica moments and the area/cut bound for a chain; adaptation of the mathematics *Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound*. -->
+
+<a href="articles_physics/area-laws-and-tensor-network-approximation.html">Area Laws and Tensor-Network Approximation</a>
+<!-- the lattice Hamiltonian and its ground state; the area law $S(\rho_A)\le c|\partial A|$; the gap hypothesis; the matrix-product state in one dimension and the projected-entangled-pair question in two; what the register area law does not give. -->
 
 <!-- adaptation of the mathematics *Biquaternion Accessible Information: The Holevo Bound and Discord*: ensembles, the Holevo quantity, accessible information, mutual information and discord. -->
 
@@ -580,6 +592,9 @@
 <a href="articles_physics/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>
 <!-- mutually unbiased bases in dimension d; the d+1 bound and prime-power construction; sharp states on the projection lattice; Gleason's theorem; the Kochen–Specker obstruction. -->
 
+<a href="articles_physics/complex-hadamard-matrices-and-the-dimension-six-mub-problem.html">Complex Hadamard Matrices and the Dimension-Six MUB Problem</a>
+<!-- unimodular orthogonal matrices; the Fourier family; equivalence and dephasing; the transition matrix to the MUBs; the dimension-six maximum as the corpus's MUB article records it, open. -->
+
 <a href="articles_physics/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
 <!-- CHSH operator correlation bound 2 sqrt 2; bounded dichotomic observables; commutative versus noncommutative bounds; Bell inequality and Tsirelson bound. -->
 <a href="articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a>
@@ -628,6 +643,9 @@
 
 <a href="articles_physics/the-2x2-matrix-model.html">The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group</a>
 <!-- the convention box first, because every later claim depends on it: $\det M(\tilde Q)=N=Q_t^{2}+B^{2}$ is the algebra's complex form and not the interval; the interval $\det M=q_t^{2}-\lvert\vec q\rvert^{2}$ on the Hermitian slice $Q_t=q_t$ real, $Q_j=iq_j$ real, where $M=q_tI+\vec q\cdot\vec\sigma$; the trace as twice the time; the singular values as the two scales $re^{\pm\theta_{\mathrm{rap}}/2}$; the images of the two walls; the two things the matrix cannot show, that the two walls have one image each and that the scale and the phase are both a modulus. -->
+
+<a href="articles_physics/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state.html">Supersymmetric Matrix Quantum Mechanics and the Threshold State</a>
+<!-- the supercharge and its Hamiltonian; nine bosonic matrices and the gauge group; the Witten index; the threshold bound state's existence and uniqueness as questions; definition level only. -->
 
 #### The generators
 
@@ -1621,6 +1639,9 @@
 <a href="articles_physics/the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form.html">The Index Theorem and the Zero-Mode Count in Biquaternionic Form</a>
 <!-- the Dirac operator and its index; the Atiyah–Singer theorem; the density, the charge and the total derivative; a worked case, the abelian index and the charge-$n$ zero modes; the index and the instanton moduli; the biquaternion reading and the rank-two limitation. -->
 
+<a href="articles_physics/gapped-spin-one-chains.html">Gapped Spin-One Chains</a>
+<!-- the AKLT model and its valence-bond matrix-product ground state; its gap and edge spin-$\tfrac12$; Haldane's conjecture; the transfer matrix and boundary fields; the index reading of the edge state; the isotropic gap as a question. -->
+
 <!-- the reading block, sections 14 and 15: what the equation the chain produces *means*, stated once at no
      particular group. The order is forced and is read downwards. *From the Element to the Fluid Equations* states the
      polar chart in two halves — the eight variables and the loci at which they fail, then the criterion that grades an
@@ -1802,6 +1823,9 @@
 
 <a href="articles_physics/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map.html">Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map</a>
 <!-- The previous articles argued that a fluid with a pressure maps to a nonlinear wave equation; this one exhibits the fluid, the equation and the measurement. A dilute Bose gas at zero temperature has an order parameter, the order parameter obeys the Gross–Pitaevskii equation, and the fluid's density and phase obey the Madelung pair with a quadratic pressure. -->
+
+<a href="articles_physics/interacting-bose-gases-condensate-and-depletion.html">Interacting Bose Gases: Condensate and Depletion</a>
+<!-- the second-quantised Hamiltonian and the contact coupling; the Bogoliubov quadratic approximation and its dispersion; the depletion $\frac{8}{3\sqrt\pi}\sqrt{na^3}$ and the $k^{-4}$ momentum tail; the condensate fraction as a question. -->
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- the closure of a fluid into a substance, stated once and applied in each band's fluid slot. The input is
@@ -5704,6 +5728,9 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html">Conformal Invariance and the Massless Limit in Biquaternionic Form</a>
 <!-- the conformal group and the massless equation, the covariance, the two-point function, the massless
+
+<a href="articles_physics/scale-invariance-and-conformal-invariance-in-four-dimensions.html">Scale and Conformal Invariance in Four Dimensions</a>
+<!-- dilation and special conformal transformation; conformal implies scale; scale implies conformal in two dimensions and under the standard conditions in four; the virial current and the trace; the open four-dimensional question. -->
      limit, the dilation Ward identity and the improved trace, the Maxwell case, the massless Dirac field and
      the scattering statement. -->
 
@@ -7193,8 +7220,14 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case.html">The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case</a>
 <!-- the Coulomb Hamiltonian in $\mathbb{B}_{\Psi}$; the state module and the spinor wave function; separation of the Coulomb problem; the spectrum and the eigenstates; correspondence with the standard solution; what the framework does not supply. **And the relativistic case is the same closed form with $\kappa$ for $\ell$: the Sommerfeld–Dirac spectrum adds the fine structure and nothing else changes.** -->
 
+<a href="articles_physics/many-electron-atoms-and-molecules-in-biquaternionic-form.html">Many-Electron Atoms and Molecules in Biquaternionic Form</a>
+<!-- the antisymmetric $N$-electron sector; the Coulomb interaction; ground-state energy and ionisation differences; the Thomas–Fermi functional as the large-$N$ limit; size, excess charge and the density as questions. -->
+
 <a href="articles_physics/landau-levels-in-biquaternionic-form.html">Landau Levels in Biquaternionic Form</a>
 <!-- the charged particle in the framework; the Landau condition; the symmetric representative and the guiding centre; degeneracy and the flux quantum; spin, and what is not here. -->
+
+<a href="articles_physics/the-laughlin-wave-function-and-the-lowest-landau-level.html">The Laughlin Wave Function and the Lowest Landau Level</a>
+<!-- the lowest Landau level as a polynomial space; the Laughlin state on the plane and the sphere; the pseudopotential zero-mode reading; the gap and incompressibility as questions. -->
 
 #### The composite corner: ε_cls→0 then v→0
 
@@ -7537,11 +7570,17 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/horizons-without-a-global-structure.html">Horizons Without a Global Structure</a>
 <!-- A horizon is the place where the corpus's language quietly stops. The neighbouring articles carry a metric, a frame, a connection, a curvature bivector, a Dirac operator and a thermodynamics of black holes, and every one of those objects is either pointwise or a rewriting of something pointwise. A horizon is not. It is a statement about which events can send signals to which other events, and that is a statement about a whole spacetime at once. -->
 
+<a href="articles_physics/horizon-regularity-and-continuation-problems.html">Horizon Regularity and Continuation Problems</a>
+<!-- the Cauchy problem at the level of definitions; the horizon as a characteristic boundary; regularity and extendibility as questions; the two censorships as questions; the Kerr–Schild instance and its ledge. -->
+
 <a href="articles_physics/two-obstructions-the-spin-structure-and-the-idempotent.html">Two Obstructions: the Spin Structure and the Idempotent</a>
 <!-- which carrier needs which subspace, and therefore which field can fail to exist; the algebra bundle needs no spin structure, but the Dirac field does, because its action is left multiplication and $-\mathbb{1}$ acts as $-\mathbb{1}$ there; $w_{2}(TM)=0$ for the one-sided field; the chiral field needs an idempotent as well, a section of the sphere bundle of the spacelike three-plane bundle, obstructed by $e(E)\in H^{3}$, which vanishes on $\mathbb{R}\times\Sigma$ because $\chi(\Sigma)=0$ -->
 
 <a href="articles_physics/black-hole-thermodynamics-in-biquaternionic-form.html">Black Hole Thermodynamics in Biquaternionic Form</a>
 <!-- conventions and units; the horizon as a thermodynamic system; the temperature from the Hawking article; the entropy as the horizon area; the first law, term by term; the Smarr relation by scaling; beyond the asymptotically flat case. -->
+
+<a href="articles_physics/mass-area-inequalities-for-a-horizon.html">Mass–Area Inequalities for a Horizon</a>
+<!-- the initial data set, ADM mass and apparent horizon; the Riemannian inequality and its equality case; the charged, spacetime, cosmological and local versions; no inequality proved here. -->
 
 <a href="articles_physics/hawking-radiation-in-biquaternionic-form.html">Hawking Radiation in Biquaternionic Form</a>
 <!-- the Schwarzschild horizon and its surface gravity; the near-horizon region and the Unruh identification; Bogoliubov coefficients and the in and out vacua; from mode mixing to the Planck spectrum; the Hawking temperature; what the framework carries and what it imports. -->

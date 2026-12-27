@@ -14,6 +14,8 @@
 
 <a href="../articles_maths/mean-curvature-flow.html">Mean Curvature Flow</a>
 
+<a href="../articles_maths/mean-curvature-flow-and-the-mass-area-inequality.html">Mean-Curvature Flow and the Mass–Area Inequality</a>
+
 <a href="../articles_maths/the-atiyah-singer-index-theorem-and-k-theory.html">The Atiyah–Singer Index Theorem and K-Theory</a>
 
 <a href="../articles_maths/spectral-triples-and-noncommutative-geometry.html">Spectral Triples and Noncommutative Geometry</a>

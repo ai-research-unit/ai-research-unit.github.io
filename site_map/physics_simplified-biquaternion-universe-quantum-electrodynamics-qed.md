@@ -238,7 +238,11 @@
 
 <a href="../articles_physics_simplified/the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case_simplified.html">The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case (simplified)</a>
 
+<a href="../articles_physics_simplified/many-electron-atoms-and-molecules-in-biquaternionic-form_simplified.html">Many-Electron Atoms and Molecules in Biquaternionic Form (simplified)</a>
+
 <a href="../articles_physics_simplified/landau-levels-in-biquaternionic-form_simplified.html">Landau Levels in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-laughlin-wave-function-and-the-lowest-landau-level_simplified.html">The Laughlin Wave Function and the Lowest Landau Level (simplified)</a>
 
 #### The composite corner: ε_cls→0 then v→0
 

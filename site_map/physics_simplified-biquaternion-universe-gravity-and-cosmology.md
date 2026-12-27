@@ -82,9 +82,13 @@
 
 <a href="../articles_physics_simplified/horizons-without-a-global-structure_simplified.html">Horizons Without a Global Structure (simplified)</a>
 
+<a href="../articles_physics_simplified/horizon-regularity-and-continuation-problems_simplified.html">Horizon Regularity and Continuation Problems (simplified)</a>
+
 <a href="../articles_physics_simplified/two-obstructions-the-spin-structure-and-the-idempotent_simplified.html">Two Obstructions: the Spin Structure and the Idempotent (simplified)</a>
 
 <a href="../articles_physics_simplified/black-hole-thermodynamics-in-biquaternionic-form_simplified.html">Black Hole Thermodynamics in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/mass-area-inequalities-for-a-horizon_simplified.html">Mass–Area Inequalities for a Horizon (simplified)</a>
 
 <a href="../articles_physics_simplified/hawking-radiation-in-biquaternionic-form_simplified.html">Hawking Radiation in Biquaternionic Form (simplified)</a>
 

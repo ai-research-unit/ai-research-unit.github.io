@@ -92,6 +92,8 @@
 
 <a href="../articles_maths/large-deviations-on-an-informational-sector.html">Large Deviations on an Informational Sector</a>
 
+<a href="../articles_maths/parallel-repetition-for-entangled-games.html">Parallel Repetition for Entangled Games</a>
+
 <a href="../articles_maths/asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a>
 
 <a href="../articles_maths/spectral-points-on-an-informational-sector.html">Spectral Points on an Informational Sector</a>

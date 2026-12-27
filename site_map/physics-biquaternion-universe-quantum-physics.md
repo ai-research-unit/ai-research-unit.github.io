@@ -20,6 +20,8 @@
 
 <a href="../articles_physics/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</a>
 
+<a href="../articles_physics/the-heisenberg-ferromagnet-in-biquaternionic-form.html">The Heisenberg Ferromagnet in Biquaternionic Form</a>
+
 <a href="../articles_physics/the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a>
 
 <a href="../articles_physics/the-berry-phase-and-geometric-phases-in-biquaternionic-form.html">The Berry Phase and Geometric Phases in Biquaternionic Form</a>
@@ -37,6 +39,8 @@
 <a href="../articles_physics/covariant-qubit-channels.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank</a>
 
 <a href="../articles_physics/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework</a>
+
+<a href="../articles_physics/entropy-inequalities-for-bosonic-gaussian-channels.html">Entropy Inequalities for Bosonic Gaussian Channels</a>
 
 <a href="../articles_physics/povms-and-the-positive-cone-in-biquaternionic-form.html">POVMs and the Positive Cone in Biquaternionic Form</a>
 
@@ -60,9 +64,13 @@
 
 <a href="../articles_physics/entangled-subsystems-in-the-biquaternion-framework.html">Entangled Subsystems in the Biquaternion Framework</a>
 
+<a href="../articles_physics/entanglement-distillation-and-secret-key-agreement.html">Entanglement Distillation and Secret-Key Agreement</a>
+
 <a href="../articles_physics/atoms-before-qubits-the-multi-qubit-register.html">Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</a>
 
 <a href="../articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form</a>
+
+<a href="../articles_physics/area-laws-and-tensor-network-approximation.html">Area Laws and Tensor-Network Approximation</a>
 
 <a href="../articles_physics/the-holevo-bound-and-accessible-information-in-biquaternionic-form.html">The Holevo Bound and Accessible Information in Biquaternionic Form</a>
 
@@ -111,6 +119,8 @@
 <a href="../articles_physics/mutually-unbiased-bases-and-the-biquaternion-algebra.html">Mutually Unbiased Bases and the Biquaternion Algebra</a>
 
 <a href="../articles_physics/mutually-unbiased-bases-and-the-kochen-specker-obstruction.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction</a>
+
+<a href="../articles_physics/complex-hadamard-matrices-and-the-dimension-six-mub-problem.html">Complex Hadamard Matrices and the Dimension-Six MUB Problem</a>
 
 <a href="../articles_physics/operator-correlation-bounds-and-the-bell-inequality.html">Operator Correlation Bounds and the Bell Inequality</a>
 

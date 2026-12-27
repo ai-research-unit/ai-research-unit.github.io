@@ -20,6 +20,8 @@
 
 <a href="../articles_physics_simplified/the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework_simplified.html">The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework (simplified)</a>
 
+<a href="../articles_physics_simplified/the-heisenberg-ferromagnet-in-biquaternionic-form_simplified.html">The Heisenberg Ferromagnet in Biquaternionic Form (simplified)</a>
+
 <a href="../articles_physics_simplified/the-exceptional-point-of-a-boosted-state_simplified.html">The Exceptional Point of a Boosted State (simplified)</a>
 
 <a href="../articles_physics_simplified/the-berry-phase-and-geometric-phases-in-biquaternionic-form_simplified.html">The Berry Phase and Geometric Phases in Biquaternionic Form (simplified)</a>
@@ -37,6 +39,8 @@
 <a href="../articles_physics_simplified/covariant-qubit-channels_simplified.html">Covariant Qubit Channels: The Mixture Family, Unitality and Choi Rank (simplified)</a>
 
 <a href="../articles_physics_simplified/quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework_simplified.html">Quantum Relative Entropy and Data Processing in the Biquaternion Framework (simplified)</a>
+
+<a href="../articles_physics_simplified/entropy-inequalities-for-bosonic-gaussian-channels_simplified.html">Entropy Inequalities for Bosonic Gaussian Channels (simplified)</a>
 
 <a href="../articles_physics_simplified/povms-and-the-positive-cone-in-biquaternionic-form_simplified.html">POVMs and the Positive Cone in Biquaternionic Form (simplified)</a>
 
@@ -60,9 +64,13 @@
 
 <a href="../articles_physics_simplified/entangled-subsystems-in-the-biquaternion-framework_simplified.html">Entangled Subsystems in the Biquaternion Framework (simplified)</a>
 
+<a href="../articles_physics_simplified/entanglement-distillation-and-secret-key-agreement_simplified.html">Entanglement Distillation and Secret-Key Agreement (simplified)</a>
+
 <a href="../articles_physics_simplified/atoms-before-qubits-the-multi-qubit-register_simplified.html">Atoms Before Qubits: The Multi-Qubit Register (simplified)</a>
 
 <a href="../articles_physics_simplified/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form_simplified.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/area-laws-and-tensor-network-approximation_simplified.html">Area Laws and Tensor-Network Approximation (simplified)</a>
 
 <a href="../articles_physics_simplified/the-holevo-bound-and-accessible-information-in-biquaternionic-form_simplified.html">The Holevo Bound and Accessible Information in Biquaternionic Form (simplified)</a>
 
@@ -111,6 +119,8 @@
 <a href="../articles_physics_simplified/mutually-unbiased-bases-and-the-biquaternion-algebra_simplified.html">Mutually Unbiased Bases and the Biquaternion Algebra (simplified)</a>
 
 <a href="../articles_physics_simplified/mutually-unbiased-bases-and-the-kochen-specker-obstruction_simplified.html">Mutually Unbiased Bases and the Kochen–Specker Obstruction (simplified)</a>
+
+<a href="../articles_physics_simplified/complex-hadamard-matrices-and-the-dimension-six-mub-problem_simplified.html">Complex Hadamard Matrices and the Dimension-Six MUB Problem (simplified)</a>
 
 <a href="../articles_physics_simplified/operator-correlation-bounds-and-the-bell-inequality_simplified.html">Operator Correlation Bounds and the Bell Inequality (simplified)</a>
 

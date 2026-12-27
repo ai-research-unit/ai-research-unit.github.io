@@ -24,6 +24,8 @@
 
 <a href="../articles_maths/vertex-algebras.html">Vertex Algebras</a>
 
+<a href="../articles_maths/vertex-operator-algebras-and-conformal-nets.html">Vertex Operator Algebras and Conformal Nets</a>
+
 <a href="../articles_maths/superalgebras-and-graded-structures.html">Superalgebras and Graded Structures</a>
 
 <a href="../articles_maths/graded-lie-algebras-and-lie-superalgebras.html">Graded Lie Algebras and Lie Superalgebras</a>

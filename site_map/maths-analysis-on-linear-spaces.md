@@ -64,6 +64,8 @@
 
 <a href="../articles_maths/dirichlet-forms-and-the-hermitian-dirichlet-principle.html">Dirichlet Forms and the Hermitian Dirichlet Principle</a>
 
+<a href="../articles_maths/the-many-body-dirichlet-form-and-the-hard-sphere-gas.html">The Many-Body Dirichlet Form and the Hard-Sphere Gas</a>
+
 <a href="../articles_maths/self-adjoint-operators-and-the-spectral-theorem.html">Self-Adjoint Operators and the Spectral Theorem</a>
 
 <a href="../articles_maths/unitary-operators-and-the-spectral-measure.html">Unitary Operators and the Spectral Measure</a>
