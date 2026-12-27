@@ -193,18 +193,18 @@ $$</p>
 <p>so $\omega\otimes\omega$ is invariant under the local group. The same computation for $\varepsilon\otimes\varepsilon$ gives $\varepsilon(a,c)\varepsilon(b,d)$ only when $u=v$, so it is invariant diagonally and not locally. <strong>The local group is the one that matters physically</strong> — a basis change in one subsystem is not a basis change in the other — and its unique invariant bilinear form is $\omega\otimes\omega$. One invariant, one measure.</p>
 <p><strong>The mixed pairings are not invariants.</strong> $\varepsilon\otimes\omega$ is invariant under the diagonal $\mathrm{SL}(2)$ only up to the sign of one factor, and its invariance group is smaller. The corpus uses it, in the form of the twisted product of <em>The Tensor Square of $\mathbb{C}^2$</em>, but it is not an invariant of the full group and it is not one of the two.</p>
 <h2 id="the-determinant">The Determinant</h2>
-<p><strong>The reading.</strong> Let $v_\psi=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ be the auxiliary module vector in $S\otimes S$, with $c$ the $2\times2$ matrix of coefficients, and let $\widetilde\Pi_\psi=v_\psi v_\psi^{*}/(v_\psi^{*}v_\psi)$ be the pure state it represents in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$. The two columns of $c$ are vectors of $S$, and</p>
+<p><strong>The reading.</strong> Let $v=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ be the auxiliary module vector in $S\otimes S$, with $c$ the $2\times2$ matrix of coefficients, and let $\widetilde\Pi=vv^{*}/(v^{*}v)$ be the pure state it represents in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$. The two columns of $c$ are vectors of $S$, and</p>
 <p>$$
 \det c=\omega(\text{column}_1,\text{column}_2) ,
 $$</p>
-<p>the alternating form applied to the pair of columns. So $\det c$ is a reading of $\omega$ — the same form that produced the singlet — and it is the unique invariant of the coefficient matrix under the local group, since $\det(ucv^{\mathsf T})=\det u\,\det c\,\det v=\det c$ for $u,v\in\mathrm{SL}(2,\mathbb{C})$ and the determinant is the only such polynomial of degree two. Under the diagonal group there is a second quadratic invariant, $\left(\psi_{01}-\psi_{10}\right)^{2}$, and it is blind to entanglement: it is the square of the antisymmetric part and it is nonzero for a product state.</p>
+<p>the alternating form applied to the pair of columns. So $\det c$ is a reading of $\omega$ — the same form that produced the singlet — and it is the unique invariant of the coefficient matrix under the local group, since $\det(ucv^{\mathsf T})=\det u\,\det c\,\det v=\det c$ for $u,v\in\mathrm{SL}(2,\mathbb{C})$ and the determinant is the only such polynomial of degree two. Under the diagonal group there is a second quadratic invariant, $\left(c_{01}-c_{10}\right)^{2}$, and it is blind to entanglement: it is the square of the antisymmetric part and it is nonzero for a product state.</p>
 <p><strong>The concurrence.</strong> For a normalised pure state the concurrence is $C=2\lvert\det c\rvert$. The factor two normalises the maximally entangled states to one.</p>
 <p><strong>The check, on four states.</strong> Every entry is exact.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>state</th>
-<th>module representative $v_\psi$</th>
+<th>module representative $v$</th>
 <th>$c$</th>
 <th style="text-align: right;">$\det c$</th>
 <th style="text-align: right;">$C=2\lvert\det c\rvert$</th>
@@ -219,21 +219,21 @@ $$</p>
 <td style="text-align: right;">$0$</td>
 </tr>
 <tr>
-<td>$\tilde Q_{\psi}$</td>
+<td>$\tilde Q_{\mathrm{id},1}$</td>
 <td>$(e_0\otimes e_0+e_0\otimes e_1)/\sqrt2$</td>
 <td>$\tfrac{1}{\sqrt2}\begin{pmatrix}1&amp;1\\0&amp;0\end{pmatrix}$</td>
 <td style="text-align: right;">$0$</td>
 <td style="text-align: right;">$0$</td>
 </tr>
 <tr>
-<td>$\tilde Q_{\psi'}$</td>
+<td>$\tilde Q_{\mathrm{id},2}$</td>
 <td>$(e_0\otimes e_0+e_1\otimes e_1)/\sqrt2$</td>
 <td>$\tfrac{1}{\sqrt2}\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}$</td>
 <td style="text-align: right;">$\tfrac12$</td>
 <td style="text-align: right;">$1$</td>
 </tr>
 <tr>
-<td>$\tilde Q_{\psi''}$</td>
+<td>$\tilde Q_{\mathrm{id},3}$</td>
 <td>$(e_0\otimes e_1-e_1\otimes e_0)/\sqrt2$</td>
 <td>$\tfrac{1}{\sqrt2}\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$</td>
 <td style="text-align: right;">$-\tfrac12$</td>

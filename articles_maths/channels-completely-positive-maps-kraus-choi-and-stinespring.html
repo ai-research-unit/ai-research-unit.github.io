@@ -93,11 +93,11 @@ $$
 $$
 The map is trace preserving if and only if $\sum_\alpha K_\alpha^{*}K_\alpha=1_n$; it is unital if and only if $\sum_\alpha K_\alpha K_\alpha^{*}=1_m$.</p>
 <p><em>Proof.</em> This is Choi's theorem; for a completely positive map the Choi matrix is positive and admits a decomposition in rank-one operators, whose factors give the $K_\alpha$. The trace conditions follow by expanding $\operatorname{tr}(\mathcal E(a))$.</p>
-<p><strong>Definition.</strong> The <strong>Choi matrix</strong> of $\mathcal E:M_n(\mathbb C)\to M_m(\mathbb C)$ is
+<p><strong>Definition.</strong> Let $v_1,\dots,v_n$ be the standard basis vectors of $\mathbb C^n$. The <strong>Choi matrix</strong> of $\mathcal E:M_n(\mathbb C)\to M_m(\mathbb C)$ is
 $$
-J(\mathcal E)=(\mathcal E\otimes\operatorname{id}_{M_n})(|\Omega\rangle\langle\Omega|)\in M_n(\mathbb C)\otimes M_m(\mathbb C),
+J(\mathcal E)=(\mathcal E\otimes\operatorname{id}_{M_n})(ww^{*})\in M_n(\mathbb C)\otimes M_m(\mathbb C),
 \qquad
-|\Omega\rangle=\sum_{j=1}^{n}|j\rangle\otimes|j\rangle.
+w=\sum_{j=1}^{n}v_j\otimes v_j.
 $$
 The <strong>Choi rank</strong> is $\operatorname{rank}J(\mathcal E)$; it equals the minimal number of Kraus operators.</p>
 <p><strong>Proposition (Choi rank is intrinsic).</strong> $\operatorname{rank}J(\mathcal E)$ does not depend on the Kraus presentation and equals the minimal number of Kraus operators.</p>
@@ -107,7 +107,7 @@ $$
 \mathcal E(a)=V^{*}\pi(a)V.
 $$
 Equivalently, $\mathcal E(a)=V^{*}(a\otimes1_r)V$ under the identification $M_m(\mathbb C)\otimes M_r(\mathbb C)\cong M_{mr}(\mathbb C)$.</p>
-<p><em>Proof.</em> Put $V|j\rangle=\sum_\alpha K_\alpha|j\rangle\otimes|e_\alpha\rangle$. Then $V^{*}V=\sum_\alpha K_\alpha^{*}K_\alpha=1$ when the map is trace preserving, and $V^{*}(a\otimes1_r)V=\sum_\alpha K_\alpha a K_\alpha^{*}$.</p>
+<p><em>Proof.</em> Let $e_1,\dots,e_n$ be the standard basis of $\mathbb C^n$ and $u_1,\dots,u_r$ those of $\mathbb C^r$, and put $Ve_j=\sum_\alpha K_\alpha e_j\otimes u_\alpha$. Then $V^{*}V=\sum_\alpha K_\alpha^{*}K_\alpha=1$ when the map is trace preserving, and $V^{*}(a\otimes1_r)V=\sum_\alpha K_\alpha a K_\alpha^{*}$.</p>
 <p>For a general finite-dimensional $\mathrm{C}^{*}$-algebra the statement is blockwise; for a map between different blocks the dilation uses a representation of $A$ on a Hilbert space carrying the trace.</p>
 <h2 id="the-reversibleirreversible-dichotomy">The Reversible–Irreversible Dichotomy</h2>
 <p><strong>Theorem.</strong> A channel $\mathcal E:A\to A$ is invertible by a channel if and only if it is a $*$-automorphism. For a simple matrix algebra $A=M_n(\mathbb C)$, this means

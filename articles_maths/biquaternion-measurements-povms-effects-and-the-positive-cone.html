@@ -131,16 +131,16 @@ p_+(\tilde\rho)=\frac{1+r_z}{2},\qquad p_-(\tilde\rho)=\frac{1-r_z}{2}.
 $$
 Indeed $2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde\rho)=(1+ r_z)/2,\quad 2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--}\tilde\rho)=(1- r_z)/2$.</p>
 <h2 id="naimark-dilation">Naimark Dilation</h2>
-<p><strong>Theorem.</strong> Let $\{E_i\}_{i=1}^m$ be a finite POVM on $\mathbb B_\Psi$ with $E_i\ge0$ and $\sum_iE_i=e_t$. Choose a basis $(g_i)$ of the ancilla space $\mathbb C^m$ and define
+<p><strong>Theorem.</strong> Let $\{E_i\}_{i=1}^m$ be a finite POVM on $\mathbb B_\Psi$ with $E_i\ge0$ and $\sum_iE_i=e_t$. Choose an orthonormal basis $(g_i)$ of the ancilla space $\mathbb C^m$ and define
 $$
 V:S\longrightarrow S\otimes\mathbb C^m,
 \qquad
-V\psi=\sum_{i=1}^m E_i^{1/2}\psi\otimes g_i,
+Vv=\sum_{i=1}^m E_i^{1/2}v\otimes g_i,
 $$
 where $E_i^{1/2}$ is the positive square root in $\mathbb B_\Psi$ and $S=\mathbb C^2$ is only the underlying module. Then:</p>
 <ol>
 <li>$V$ is an isometry;</li>
-<li>the orthogonal elements $P_i=e_t\otimes|g_i\rangle\langle g_i|$ of the dilated matrix algebra $\mathbb B\otimes M_m(\mathbb C)$ form a sharp measurement;</li>
+<li>the orthogonal elements $P_i=e_t\otimes g_ig_i^{*}$ of the dilated matrix algebra $\mathbb B\otimes M_m(\mathbb C)$ form a sharp measurement;</li>
 <li>for every state $\tilde\rho$,
 $$
 V^*P_iV=E_i,
@@ -305,7 +305,7 @@ so the three bases are pairwise mutually unbiased. The probabilities in the thre
 </tr>
 <tr>
 <td>Naimark dilation</td>
-<td>$V\psi=\sum_iE_i^{1/2}\psi\otimes g_i$</td>
+<td>$Vv=\sum_iE_i^{1/2}v\otimes g_i$</td>
 <td>dilated algebra $\mathbb B\otimes M_m(\mathbb C)$</td>
 </tr>
 <tr>

@@ -84,13 +84,13 @@ it is a compact smooth manifold of dimension $2$ without boundary, embedded in $
 $$
 (x_1,x_2,x_3)\mapsto\Bigl(\frac{x_1}{1-x_3},\frac{x_2}{1-x_3}\Bigr),
 $$
-with inverse $u\mapsto\bigl(\frac{2u}{1+\lVert u\rVert^{2}},\frac{\lVert u\rVert^{2}-1}{1+\lVert u\rVert^{2}}\bigr)$; the corresponding chart from the south pole covers $S^{2}\setminus\{S\}$. The two charts give the standard atlas. The <strong>spherical coordinates</strong> $x=(\sin\theta\cos\varphi,\sin\theta\sin\varphi,\cos\theta)$, $\theta\in(0,\pi)$, $\varphi\in(0,2\pi)$ are a further chart.</p>
+with inverse $u\mapsto\bigl(\frac{2u}{1+\lVert u\rVert^{2}},\frac{\lVert u\rVert^{2}-1}{1+\lVert u\rVert^{2}}\bigr)$; the corresponding chart from the south pole covers $S^{2}\setminus\{S\}$. The two charts give the standard atlas. The <strong>spherical coordinates</strong> $x=(\sin\theta\cos\theta_{\mathrm{azm}},\sin\theta\sin\theta_{\mathrm{azm}},\cos\theta)$, $\theta\in(0,\pi)$, $\theta_{\mathrm{azm}}\in(0,2\pi)$ are a further chart.</p>
 <p><strong>The tangent space.</strong> $T_xS^{2}=\{v\in\mathbb{R}^{3}:x\cdot v=0\}$ is the plane orthogonal to $x$, a copy of $\mathbb{R}^{2}$; the tangent bundle $TS^{2}=\{(x,v):|x|=1,\ x\cdot v=0\}$ is the rank-2 vector bundle of the orthogonal planes, and $TS^{2}\oplus(\text{normal line})=S^{2}\times\mathbb{R}^{3}$ is the restriction of the trivial bundle.</p>
 <p><strong>The round metric.</strong> The Euclidean form restricted to the tangent planes is a Riemannian metric of constant curvature $1$, the <strong>round metric</strong>; in the spherical coordinates
 $$
-ds^{2}=d\theta^{2}+\sin^{2}\theta\,d\varphi^{2},
+ds^{2}=d\theta^{2}+\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2},
 $$
-the area form is $\omega=\sin\theta\,d\theta\wedge d\varphi$, the <strong>area</strong> is $\int\omega=4\pi$, and the <strong>geodesics</strong> are the great circles.</p>
+the area form is $\omega=\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$, the <strong>area</strong> is $\int\omega=4\pi$, and the <strong>geodesics</strong> are the great circles.</p>
 <h2 id="the-complex-structure-and-math33">The Complex Structure and $\mathbb{CP}^{1}$</h2>
 <p><strong>The almost complex structure.</strong> The map $J_x:T_xS^{2}\to T_xS^{2}$, $J_x v=x\times v$ (the cross product in $\mathbb{R}^{3}$), is an orthogonal complex structure on each tangent plane: $J_x^{2}v=x\times(x\times v)=x(x\cdot v)-v(x\cdot x)=-v$. It is the rotation by $\pi/2$ of the tangent plane and defines the <strong>standard complex structure</strong> of the sphere.</p>
 <p><strong>Proposition ($S^{2}\cong\mathbb{CP}^{1}$).</strong> The map
