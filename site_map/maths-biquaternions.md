@@ -650,9 +650,15 @@
 
 <a href="../articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>
 
+<a href="../articles_maths/biquaternion-three-factor-registers-ghz-w-and-the-tangle.html">Biquaternion Three-Factor Registers: GHZ, W and the Tangle</a>
+
+<a href="../articles_maths/biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Biquaternion Multi-Factor Registers: The Chain, the Central Involution and the Cut Bound</a>
+
 ##### Entropy and Information
 
 <a href="../articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
+
+<a href="../articles_maths/biquaternion-replica-moments-and-the-area-law.html">Biquaternion Replica Moments and the Area Law</a>
 
 <a href="../articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>
 
@@ -676,6 +682,8 @@
 
 <a href="../articles_maths/biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>
 
+<a href="../articles_maths/biquaternion-spectral-points-and-entanglement-entropy-what-equality-cannot-hold.html">Biquaternion Spectral Points and Entanglement Entropy: What Equality Cannot Hold</a>
+
 <a href="../articles_maths/biquaternion-description-length-and-prefix-codes.html">Biquaternion Description Length and Prefix Codes</a>
 
 <a href="../articles_maths/biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>
@@ -685,6 +693,8 @@
 <a href="../articles_maths/biquaternion-shearers-inequality-and-the-entropy-method.html">Biquaternion Shearer’s Inequality and the Entropy Method</a>
 
 <a href="../articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
+
+<a href="../articles_maths/biquaternion-bit-accounting-and-the-two-error-bound.html">Biquaternion Bit Accounting and the Two-Error Bound</a>
 
 #### Material Theory on Biquaternions
 

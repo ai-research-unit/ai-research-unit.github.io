@@ -38,6 +38,14 @@
 
 <a href="../articles_maths/the-riemann-hypothesis.html">The Riemann Hypothesis</a>
 
+<a href="../articles_maths/the-generalised-riemann-hypothesis-and-the-extended-hypothesis.html">The Generalised Riemann Hypothesis and the Extended Hypothesis</a>
+
+<a href="../articles_maths/heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a>
+
+<a href="../articles_maths/the-abc-conjecture-radical-szpiro-and-the-function-field-theorem.html">The ABC Conjecture: Radical, Szpiro and the Function-Field Theorem</a>
+
+<a href="../articles_maths/transcendence-lindemann-weierstrass-gelfond-schneider-and-schanuels-conjecture.html">Transcendence: Lindemann–Weierstrass, Gelfond–Schneider and Schanuel's Conjecture</a>
+
 <a href="../articles_maths/maximal-curves-and-the-simplicity-hypothesis-over-function-fields.html">Maximal Curves and the Simplicity Hypothesis over Function Fields</a>
 
 <a href="../articles_maths/modular-forms.html">Modular Forms</a>

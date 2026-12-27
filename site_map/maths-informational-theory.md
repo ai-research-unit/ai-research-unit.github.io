@@ -62,11 +62,19 @@
 
 <a href="../articles_maths/registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>
 
+<a href="../articles_maths/multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers: The Three Obstructions and the Composition Counts</a>
+
 #### Entropy and Information
 
 <a href="../articles_maths/entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>
 
 <a href="../articles_maths/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
+
+<a href="../articles_maths/three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement: The Hyperdeterminant, the Tangle and the Two Classes</a>
+
+<a href="../articles_maths/quantitative-monogamy-on-a-two-level-marginal-the-bloch-ball-form-and-the-cut-bound.html">Quantitative Monogamy on a Two-Level Marginal: The Bloch-Ball Form and the Cut Bound</a>
+
+<a href="../articles_maths/replica-moments-and-the-area-law-on-a-register.html">Replica Moments and the Area Law on a Register</a>
 
 <a href="../articles_maths/accessible-information-the-holevo-bound-and-discord.html">Accessible Information: The Holevo Bound and Discord</a>
 
@@ -87,6 +95,10 @@
 <a href="../articles_maths/asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a>
 
 <a href="../articles_maths/spectral-points-on-an-informational-sector.html">Spectral Points on an Informational Sector</a>
+
+<a href="../articles_maths/spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html">Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy</a>
+
+<a href="../articles_maths/the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a>
 
 <a href="../articles_maths/description-length-on-an-informational-sector.html">Description Length on an Informational Sector</a>
 

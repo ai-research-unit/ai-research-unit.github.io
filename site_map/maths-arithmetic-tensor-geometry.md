@@ -6,6 +6,8 @@
 
 <a href="../articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
 
+<a href="../articles_maths/arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html">Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open</a>
+
 <a href="../articles_maths/the-half-perimeter-functional-and-the-sum-bound.html">The Half-Perimeter Functional and the Sum Bound</a>
 
 <a href="../articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html">Submodular Spectral Functionals and the Half-Perimeter</a>

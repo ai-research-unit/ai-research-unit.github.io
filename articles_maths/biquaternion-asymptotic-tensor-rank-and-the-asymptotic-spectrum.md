@@ -130,31 +130,31 @@ The exact value of the asymptotic rank of the three-term one-excitation tensor i
 
 **Definition.** The **asymptotic spectrum** $\Delta$ of tensors (in a fixed format or in all formats) is the set of functions
 $$
-\varphi:\{\text{nonzero tensors}\}\longrightarrow\mathbb R_{>0}
+\sigma:\{\text{nonzero tensors}\}\longrightarrow\mathbb R_{>0}
 $$
 such that:
 
-1. **Normalization:** $\varphi(v_1\otimes\cdots\otimes v_k)=1$ for every nonzero simple tensor.
-2. **Monotonicity:** if $S\le T$ then $\varphi(S)\le\varphi(T)$.
-3. **Multiplicativity:** $\varphi(S\otimes T)=\varphi(S)\varphi(T)$.
-4. **Additivity under direct sum:** $\varphi(S\oplus T)=\varphi(S)+\varphi(T)$ for tensors in direct-sum formats.
+1. **Normalization:** $\sigma(v_1\otimes\cdots\otimes v_k)=1$ for every nonzero simple tensor.
+2. **Monotonicity:** if $S\le T$ then $\sigma(S)\le\sigma(T)$.
+3. **Multiplicativity:** $\sigma(S\otimes T)=\sigma(S)\sigma(T)$.
+4. **Additivity under direct sum:** $\sigma(S\oplus T)=\sigma(S)+\sigma(T)$ for tensors in direct-sum formats.
 
 **Theorem (Strassen).** For every tensor $T$,
 $$
-R_\infty(T)=\max_{\varphi\in\Delta}\varphi(T).
+R_\infty(T)=\max_{\sigma\in\Delta}\sigma(T).
 $$
-The maximum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a>0$, the associated spectral functional is $H=a\log_2\varphi$; its sum bound and monotonicity properties are proved in *Biquaternion Spectral Points and the Restriction Order*.
+The maximum is attained, and the spectrum is a compact Hausdorff space in the topology of pointwise convergence. For a scale $a>0$, the associated spectral functional is $H=a\log_2\sigma$; its sum bound and monotonicity properties are proved in *Biquaternion Spectral Points and the Restriction Order*.
 
-*Proof sketch.* Every $\varphi\in\Delta$ satisfies $\varphi(T)\le R_\infty(T)$: monotonicity and normalization give $\varphi(T)\le R(T)$, multiplicativity gives $\varphi(T)^n=\varphi(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the supremum; with the bound $\varphi(T)\le R_\infty(T)$ for every $\varphi$ this gives the identity. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in *Biquaternion Spectral Points and the Restriction Order*; the finite-dimensional examples above are consistent with it.
+*Proof sketch.* Every $\sigma\in\Delta$ satisfies $\sigma(T)\le R_\infty(T)$: monotonicity and normalization give $\sigma(T)\le R(T)$, multiplicativity gives $\sigma(T)^n=\sigma(T^{\otimes n})\le R(T^{\otimes n})$, and taking $n$-th roots gives the bound. The hard direction is the separation theorem: the set of functions defined by the tensor powers and their duals separates the spectral values, and a compactness argument produces a spectral point attaining the supremum; with the bound $\sigma(T)\le R_\infty(T)$ for every $\sigma$ this gives the identity. Strassen's original proof uses the theory of compact convex sets and the asymptotic rank as a support function. The theorem is stated here and used in *Biquaternion Spectral Points and the Restriction Order*; the finite-dimensional examples above are consistent with it.
 
 **What the spectrum contains.**
 - The flattening ranks $\operatorname{rank}_{A:B}$ (suitably normalized on simple tensors) are spectral points; they give the lower bounds of the previous section.
-- The **entropy functionals** built from the entropy of the reduced slices of a tensor, and the **support functionals**, are further spectral points; they are multiplicative and monotone.
+- The **support functionals** are further spectral points; they are multiplicative and monotone. The **entropy** $S(\rho_S(T))$ of a reduced slice is not a spectral point: $2^{S}$ is multiplicative and normalized, but it is neither monotone under the restriction order nor additive on direct sums; see [Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy](spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html).
 - The maximum over the spectrum is the asymptotic rank; it can be strictly smaller than the ordinary rank, which is the content of Strassen's asymptotic rank problem.
 
 ## Warnings and Scope
 
-1. **Rank is not entropy.** The flattening rank is a dimension count; the entropy of a reduced state is a different function. The spectral points relevant to the biquaternion information theory are not identified with the von Neumann entropy of a single state except in the pure bipartite case.
+1. **Rank is not entropy.** The flattening rank is a dimension count; the entropy of a reduced state is a different function. The spectral points relevant to the biquaternion information theory are not identified with the von Neumann entropy of a single state; on a bipartite pure placement the two satisfy $2^{S}\le\operatorname{rank}$ with equality only for a maximally entangled state of equal Schmidt rank, as in [Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy](spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html).
 2. **The asymptotic rank is not additive in general.** It is submultiplicative and monotone, and the spectral theorem represents it as a maximum of multiplicative functions, not as an additive function of the whole tensor.
 3. **Border rank is not treated.** The rank defined here is the exact rank; border rank and its asymptotic theory are a different invariant.
 4. **No equality with entanglement measures is asserted.** The examples show that flattening ranks and asymptotic ranks are algebraic invariants; a claim that one of them equals an entropic quantity requires a separate theorem.
@@ -170,7 +170,7 @@ The maximum is attained, and the spectrum is a compact Hausdorff space in the to
 | identity $I_2$ | $e_0\otimes e_0+e_1\otimes e_1$ | $R=R_\infty=2$ |
 | diagonal two-term $D_3$ | $e_0^{\otimes3}+e_1^{\otimes3}$ | $R=R_\infty=2$ |
 | three-term one-excitation $T_3$ | $e_0^{\otimes2}\otimes e_1+e_0\otimes e_1\otimes e_0+e_1\otimes e_0^{\otimes2}$ | $R=3$, $2\le R_\infty\le3$ |
-| asymptotic spectrum | monotone multiplicative normalized functions | Strassen: $R_\infty=\max_\Delta\varphi$ |
+| asymptotic spectrum | monotone multiplicative normalized functions | Strassen: $R_\infty=\max_\Delta\sigma$ |
 
 ## Further Reading
 

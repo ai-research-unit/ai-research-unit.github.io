@@ -10,6 +10,8 @@
 
 <a href="../articles_maths/computability-theory.html">Computability Theory</a>
 
+<a href="../articles_maths/complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>
+
 ### Special Functions
 
 <a href="../articles_maths/combinatorial-functions-and-generating-functions.html">Combinatorial Functions and Generating Functions</a>

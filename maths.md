@@ -3257,6 +3257,18 @@
 <a href="articles_maths/the-riemann-hypothesis.html">The Riemann Hypothesis</a>
 <!-- the Riemann hypothesis and its consequences; the critical strip; the relation to the zeta functions and to the prime number theorem; the generalised Riemann hypothesis. -->
 
+<a href="articles_maths/the-generalised-riemann-hypothesis-and-the-extended-hypothesis.html">The Generalised Riemann Hypothesis and the Extended Hypothesis</a>
+<!-- the disambiguation: RH, GRH for Dirichlet and Dedekind L-functions, the extended and grand forms, the function-field theorem of Weil and Deligne; the vocabulary collected. -->
+
+<a href="articles_maths/heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a>
+<!-- the normalized absolute values and the product formula; relative and absolute heights; height inequalities and Northcott's theorem; the canonical height on an elliptic curve. -->
+
+<a href="articles_maths/the-abc-conjecture-radical-szpiro-and-the-function-field-theorem.html">The ABC Conjecture: Radical, Szpiro and the Function-Field Theorem</a>
+<!-- the radical, the quality and the abc conjecture; the Frey curve and Szpiro's conjecture at statement level; the theorem of Mason–Stothers and the characteristic-p caveat; the number-field/function-field dictionary. -->
+
+<a href="articles_maths/transcendence-lindemann-weierstrass-gelfond-schneider-and-schanuels-conjecture.html">Transcendence: Lindemann–Weierstrass, Gelfond–Schneider and Schanuel's Conjecture</a>
+<!-- algebraic and transcendental numbers; the two classical theorems and their examples; Schanuel's conjecture, its consequence for both and the open status; the name disambiguation. -->
+
 <a href="articles_maths/maximal-curves-and-the-simplicity-hypothesis-over-function-fields.html">Maximal Curves and the Simplicity Hypothesis over Function Fields</a>
 <!-- the zeta function of a curve over a finite field and Weil's theorem; maximal curves, all Frobenius eigenvalues equal to minus the square root of the field size; one zero of multiplicity twice the genus, and the Hermitian curve attaining Ihara's bound; the failure of the analogue of the Grand Simplicity Hypothesis in positive characteristic. -->
 
@@ -4679,6 +4691,9 @@
 <a href="articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
 <!-- the public synthesis: the two-error bound for shared indices; the definitions, the theorem statement, the unit-triangle count and the proof map; citations to the advanced articles of the category. -->
 
+<a href="articles_maths/arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html">Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open</a>
+<!-- the public confrontation: the two-error bound and its lower-bound scope; the positivity criteria of the Riemann and ABC hypotheses and Schanuel's conjecture; the complexity prerequisites and the status of the $n^{9/4}$ claim against Lemma 17.1; the exact non-identifications of rank, von Neumann entropy and counting entropy; the claim/object/what-would-settle table. -->
+
 <a href="articles_maths/the-half-perimeter-functional-and-the-sum-bound.html">The Half-Perimeter Functional and the Sum Bound</a>
 <!-- finite planar point sets and the half-perimeter of the convex hull; the functional $H(D_I(d))=\Delta(I)\log_2d$; dilation and the moving-index estimate; the geometric sum bound. -->
 
@@ -5010,6 +5025,9 @@
 <a href="articles_maths/registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>
 <!-- registers, tensor products, the Hermitian slice, the partial trace, entanglement and purification. -->
 
+<a href="articles_maths/multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers: The Three Obstructions and the Composition Counts</a>
+<!-- the total star and the non-descent of the partial star; the corner collapse and parity rule; the sign condition for the two-level Pauli basis; the real splitting and frozen central involution; the parameter and composition counts; the qutrit obstruction. -->
+
 #### Entropy and Information
 
 <a href="articles_maths/entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>
@@ -5017,6 +5035,15 @@
 
 <a href="articles_maths/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
 <!-- subadditivity, the Araki-Lieb inequality, strong subadditivity, monogamy and the cut bound. -->
+
+<a href="articles_maths/three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement: The Hyperdeterminant, the Tangle and the Two Classes</a>
+<!-- the parity no-go for a quadratic invariant; Cayley's quartic hyperdeterminant; the three-tangle; the GHZ/W table and the two SLOCC classes. -->
+
+<a href="articles_maths/quantitative-monogamy-on-a-two-level-marginal-the-bloch-ball-form-and-the-cut-bound.html">Quantitative Monogamy on a Two-Level Marginal: The Bloch-Ball Form and the Cut Bound</a>
+<!-- the CKW inequality for squared concurrences; the Bloch-ball form C_AB^2+C_AC^2+|s_A|^2<=1; the GHZ and W extremes; the ln2 strong-subadditivity deficit; the cut bound and its cut-factorization hypothesis. -->
+
+<a href="articles_maths/replica-moments-and-the-area-law-on-a-register.html">Replica Moments and the Area Law on a Register</a>
+<!-- the moments tr rho_A^k as power sums and Rényi entropies; the replica identity with the cyclic permutation; the cut bound S_A<=|boundary A| ln 2 and its hypothesis; the distinctions from parameter counts and tensor rank. -->
 
 <a href="articles_maths/accessible-information-the-holevo-bound-and-discord.html">Accessible Information: The Holevo Bound and Discord</a>
 <!-- ensembles, the Holevo quantity and bound, accessible information, mutual information and discord. -->
@@ -5044,6 +5071,12 @@
 
 <a href="articles_maths/spectral-points-on-an-informational-sector.html">Spectral Points on an Informational Sector</a>
 <!-- placements, restriction order, spectral points and the sum bound. -->
+
+<a href="articles_maths/spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html">Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy</a>
+<!-- the flattening rank against the entropy of the reduced slice; the equality condition; the two counterexamples; the ternary counting entropy. -->
+
+<a href="articles_maths/the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a>
+<!-- finite-dimensional setting, shared index, half-perimeter functional, the two-error parameters, the modular bound and the place transfer; the biquaternion instance. -->
 
 <a href="articles_maths/description-length-on-an-informational-sector.html">Description Length on an Informational Sector</a>
 <!-- Kraft inequality, source coding, diagonal specialization, MDL/NML and Kolmogorov complexity. -->
@@ -5600,6 +5633,9 @@
 
 <a href="articles_maths/computability-theory.html">Computability Theory</a>
 <!-- computable functions and Turing machines; decidability and undecidability; the halting problem and the recursion theorems; the relation to the formal logic of Part I. -->
+
+<a href="articles_maths/complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>
+<!-- P, NP, polynomial-time reductions and NP-completeness; the Cook–Levin theorem; diagonalization and its limits; the matrix multiplication tensor, Strassen's 7 product bound, the exponent omega, the upper and lower bounds, and the status of an n^{9/4} claim. -->
 
 ### Special Functions
 
@@ -8838,10 +8874,19 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>
 <!-- algebra and module tensor products; $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$; partial trace; Bell idempotents and the central involution; pure two-factor entanglement and concurrence. -->
 
+<a href="articles_maths/biquaternion-three-factor-registers-ghz-w-and-the-tangle.html">Biquaternion Three-Factor Registers: GHZ, W and the Tangle</a>
+<!-- the three-factor register $\mathbb{B}^{\otimes3}\cong M_8(\mathbb{C})$ and the normalization $8\,\mathrm{Sc}=1$; the balanced two-term and one-excitation representatives; the GHZ/W table with pair concurrence, one-tangle, tangle and hyperdeterminant; the two SLOCC classes; the total star, non-descent of the partial star and the corner collapse at three factors. -->
+
+<a href="articles_maths/biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Biquaternion Multi-Factor Registers: The Chain, the Central Involution and the Cut Bound</a>
+<!-- the $n$-factor register $\mathbb{B}^{\otimes n}\cong M_{2^n}(\mathbb{C})$, state normalization and total star; non-descent of the partial star; the corner collapse by parity; the real splitting into $2^{n-1}$ copies of $M_{2^n}(\mathbb{C})$; the pair central involutions and the element $i^{\otimes n}$; the chain, the block cuts, the cut bound with its hypothesis, and the contrast with the parameter count. -->
+
 ##### Entropy and Information
 
 <a href="articles_maths/biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
 <!-- subadditivity and strong subadditivity; balanced examples; monogamy of concurrence and tangle; replica moments; the cut bound. -->
+
+<a href="articles_maths/biquaternion-replica-moments-and-the-area-law.html">Biquaternion Replica Moments and the Area Law</a>
+<!-- the biquaternion moments $Z_k=\operatorname{tr}(\rho_X^k)=2^m\,\mathrm{Sc}(\tilde\rho_X^k)$ and Rényi entropies; the replica identity $Z_k=2^{nk}\,\mathrm{Sc}(\tilde\rho^{\otimes k}\mathsf C_k)$ for pure states; the worked one-parameter family; the cut bound $S(\rho_X)\le|\partial X|\ln2$ for cut-factorized states and the unrestricted volume/Schmidt bounds. -->
 
 <a href="articles_maths/biquaternion-accessible-information-the-holevo-bound-and-discord.html">Biquaternion Accessible Information: The Holevo Bound and Discord</a>
 <!-- ensembles, average states and the Holevo quantity; accessible information; the Holevo bound via relative-entropy data processing; mutual information and discord. -->
@@ -8873,6 +8918,9 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>
 <!-- index sets and tensor placements; the restriction preorder; monotone multiplicative spectral points; the simple-tensor indicator; the spectral functional and the sum bound. -->
 
+<a href="articles_maths/biquaternion-spectral-points-and-entanglement-entropy-what-equality-cannot-hold.html">Biquaternion Spectral Points and Entanglement Entropy: What Equality Cannot Hold</a>
+<!-- the exact relation $2^{S(\rho_S(T))}\le\operatorname{rank}_{S:S^c}(T)$ with equality iff the nonzero Schmidt weights are equal; the biquaternion module and algebra counterexamples to monotonicity and direct-sum additivity of the entropy; the GHZ/W flattening values; the non-equality of the von Neumann, counting and coordinate bit counts; the distinct asymptotic spectrum and entropy rate. -->
+
 <a href="articles_maths/biquaternion-description-length-and-prefix-codes.html">Biquaternion Description Length and Prefix Codes</a>
 <!-- the Peirce binary alphabet; Kraft's inequality and the source-coding theorem; diagonal-state coding; finite-model MDL and redundancy; Kolmogorov complexity. -->
 
@@ -8887,6 +8935,9 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <a href="articles_maths/biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>
 <!-- coordinate lattices for $\mathbb{B}\cong\mathbb{C}^4$; congruence modulo $2^q$; dyadic rounding and packing; bit loss and the congruence fraction; scope as coordinate accounting. -->
+
+<a href="articles_maths/biquaternion-bit-accounting-and-the-two-error-bound.html">Biquaternion Bit Accounting and the Two-Error Bound</a>
+<!-- the shared index $D_I(4)$ and its $2$-bit reduced-slice entropy; the coordinate bits $8q$/$4q$ and the parameter $\beta=b/(b+q)$ at the biquaternion algebra; the fractions $\alpha,\beta,\gamma$ and the ternary counting entropy; the modular two-error lower bound on $\mathbb{B}$; the distinctions among coordinate bits, reduced-slice entropy and counting entropy. -->
 
 #### Material Theory on Biquaternions
 
