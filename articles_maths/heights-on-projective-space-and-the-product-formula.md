@@ -12,7 +12,7 @@ Let $K$ be a number field of degree $n=[K:\mathbb Q]$, with ring of integers $\m
 $$
 \|x\|_v=|x|_v^{n_v},\qquad x\in K_v .
 $$
-The local degrees satisfy $\sum_v n_v=n$; at a finite place $v$ over $p$, $n_v=e_vf_v$ is the local degree of $K_v/\mathbb Q_p$; at a real place $n_v=1$; at a complex place $n_v=2$.
+For each place $w$ of $\mathbb Q$, the local degrees satisfy $\sum_{v\mid w} n_v=n$; at a finite place $v$ over $p$, $n_v=e_vf_v$ is the local degree of $K_v/\mathbb Q_p$; at a real place $n_v=1$; at a complex place $n_v=2$.
 
 **Theorem (product formula).** For every $x\in K^\times$,
 $$
@@ -111,7 +111,7 @@ and differs from the naïve height by a bounded amount: $\lvert\widehat h(P)-\tf
 
 | object | definition | role |
 |---|---|---|
-| $n_v$ | $[K_v:\mathbb Q_v]$ | local degree, $\sum_v n_v=[K:\mathbb Q]$ |
+| $n_v$ | $[K_v:\mathbb Q_v]$ | local degree, $\sum_{v\mid w} n_v=[K:\mathbb Q]$ for each place $w$ of $\mathbb Q$ |
 | $\|\cdot\|_v$ | $\lvert\cdot\rvert_v^{n_v}$ | normalized absolute value; $\prod_v\|x\|_v=1$ |
 | $H_K(P)$ | $\prod_v\max_i\|x_i\|_v$ | relative height |
 | $h(P)$ | $\frac1{[K:\mathbb Q]}\log H_K(P)$ | absolute logarithmic height |
