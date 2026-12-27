@@ -34,12 +34,12 @@ $$
 - The charged mass matrix gives $M_W=\hat g\,v/2$; the neutral mass matrix has eigenvalues $0$ and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ with $\tan\theta_W=g_{\mathrm Y}/g$.
 - The Higgs mass is $m_h=\sqrt{2\lambda}v$; the cubic and quartic couplings are fixed by $v$ and $m_h$.
 - The electromagnetic coupling satisfies $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and the tree-level $\rho$ parameter is $1$.
-- The Goldstone bosons have gauge-dependent masses $\xi M_W$ and $\xi M_Z$ in $R_\xi$ gauge and are absent from the physical spectrum.
+- The Goldstone bosons have gauge-dependent masses $\zeta M_W$ and $\zeta M_Z$ in $R_\zeta$ gauge and are absent from the physical spectrum.
 - No fermion mass is generated: the vacuum value $v$ enters only the gauge and Higgs masses.
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Write $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $\mu^2>0$, $\lambda>0$, and minimise to obtain $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$. Choose unitary gauge $H=(0,(v+h)/\sqrt2)^T$; the three Goldstone fields are absorbed into the longitudinal polarisations of $W_{\pm}$ and $Z$. Expand $(D_{\imath} H)^\dagger(D_{\imath} H)$ to obtain $M_W=\hat g\,v/2$ for the charged pair and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ for the neutral $Z$. The massless orthogonal combination $A=c_WB+s_WW_{3}$ remains the photon; the eight gluons remain massless because colour is unbroken. Expand the potential around $v$ to obtain $m_h^2=2\lambda v^2$ and the cubic and quartic Higgs self-couplings. Couple fermions only through the gauge covariant derivative; because $Y_{u}=Y_{d}=Y_{e}=0$, no term proportional to $v\bar\psi\psi$ is generated.
+**Derivation snapshot.** Write $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $\mu^2>0$, $\lambda>0$, and minimise to obtain $H^\dagger H=v^2/2$ with $v^2=\mu^2/\lambda$. Choose unitary gauge $H=(0,(v+h)/\sqrt2)^T$; the three Goldstone fields are absorbed into the longitudinal polarisations of $W_{\pm}$ and $Z$. Expand $(D_{\imath} H)^\dagger(D_{\imath} H)$ to obtain $M_W=\hat g\,v/2$ for the charged pair and $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ for the neutral $Z$. The massless orthogonal combination $A=c_WB+s_WW_{3}$ remains the photon; the eight gluons remain massless because colour is unbroken. Expand the potential around $v$ to obtain $m_h^2=2\lambda v^2$ and the cubic and quartic Higgs self-couplings. Couple fermions only through the gauge covariant derivative; because $Y_{u}=Y_{d}=Y_{e}=0$, no term proportional to $v\bar\xi\xi$ is generated.
 
 **Counting check.** The breaking is parameterised by $g,g_{\mathrm Y},v,m_h$ (with $g_s$ unaffected); the vector masses $M_W,M_Z$ are derived and all fermion masses vanish. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

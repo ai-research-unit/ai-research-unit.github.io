@@ -38,7 +38,7 @@ $$
 $$
 The nonlocal vacuum polarisation below the threshold is expanded in local operators suppressed by $m_e^{-4}$; the leading dimension-four Maxwell term is unchanged.
 
-**The low-energy coupling.** As $\mu$ decreases through $m_e$, the running of $2\pi\alpha_u$ freezes: below the electron threshold there are no active charged particles in the purely electromagnetic effective theory: the electron, muon and tau have been integrated out at their masses, so the photon couples only through the Euler–Heisenberg operators. The coupling approaches the Thomson value $\alpha_u\simeq1/861.023$. The charge sum $\sum_\psi N_cQ_\psi^2=8$ above all thresholds drops to zero active charged species below $m_e$.
+**The low-energy coupling.** As $\mu$ decreases through $m_e$, the running of $2\pi\alpha_u$ freezes: below the electron threshold there are no active charged particles in the purely electromagnetic effective theory: the electron, muon and tau have been integrated out at their masses, so the photon couples only through the Euler–Heisenberg operators. The coupling approaches the Thomson value $\alpha_u\simeq1/861.023$. The charge sum $\sum_\xi N_cQ_\xi^2=8$ above all thresholds drops to zero active charged species below $m_e$.
 
 **The electron threshold in $g-2$.** The electron loop is the dominant vacuum-polarisation contribution to the muon anomalous magnetic moment; at momenta below $m_e$ it becomes the Euler–Heisenberg operator contribution. The electron mass appears in the logarithmic matching of $2\pi\alpha_u$ between $m_e$ and $m_\mu$:
 $$
@@ -72,7 +72,7 @@ with $b_0=11-\tfrac23N_f$; its numerical value depends on the scheme and on the 
 
 **Threshold continuity.** At each fermion mass the next effective theory matches on-shell quantities; $\alpha_s$ is continuous at quark thresholds at one loop; $2\pi\alpha_u$ is continuous at charged-fermion thresholds at one loop with threshold constants at higher order.
 
-**Running steps.** Crossing downward: $b_0$ rises by $\tfrac23$ per removed quark; $b_{\mathrm{em}}$ drops by $\tfrac43$ per removed charged lepton. Starting from eight units of $\sum N_cQ_\psi^2$, removing the top quark (charge $2/3$, colour 3) subtracts $3\cdot4/9=\tfrac43$ from the summed charge-squared weight, i.e. $\tfrac43\cdot\tfrac43=\tfrac{16}{9}$ from $b_{\mathrm{em}}$, consistent with the per-species formula $\tfrac43N_cQ^2$. The exact bookkeeping is in [The Running of the Two Couplings](the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling.html).
+**Running steps.** Crossing downward: $b_0$ rises by $\tfrac23$ per removed quark; $b_{\mathrm{em}}$ drops by $\tfrac43$ per removed charged lepton. Starting from eight units of $\sum N_cQ_\xi^2$, removing the top quark (charge $2/3$, colour 3) subtracts $3\cdot4/9=\tfrac43$ from the summed charge-squared weight, i.e. $\tfrac43\cdot\tfrac43=\tfrac{16}{9}$ from $b_{\mathrm{em}}$, consistent with the per-species formula $\tfrac43N_cQ^2$. The exact bookkeeping is in [The Running of the Two Couplings](the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling.html).
 
 **Scale check.** $\Lambda_{\mathrm{QCD}}$ has dimensions of mass and is the only generated scale; $m_e$ is an input parameter. Their ratio is independent of units.
 

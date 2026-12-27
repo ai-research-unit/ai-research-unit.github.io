@@ -30,7 +30,7 @@ Fix the canonical positive trace $\tau:A\to\mathbb C$ with $\tau(ab)=\tau(ba)$ a
 
 ## The Matrix Case
 
-For $A=M_n(\mathbb C)$ with $\tau=\operatorname{tr}$, the states are the density matrices: $\rho\ge0$, $\operatorname{tr}\rho=1$. A pure state is a rank-one projection $|\psi\rangle\langle\psi|$; a state of rank $r$ is a convex combination of at most $r$ pure states. The state space is the convex hull of the rank-one projections and its extreme points are exactly these projections. The maximally mixed state is $\rho=1/n$. More generally, in a block $M_{n_i}(\mathbb C)$ of a direct-sum algebra, a state restricts to a weighted density matrix $p_i\rho_i$ with $p_i\ge0$, $\sum_i p_i\,\operatorname{tr}(1_{n_i})=1$ when $\tau=\sum_i\operatorname{tr}_i$.
+For $A=M_n(\mathbb C)$ with $\tau=\operatorname{tr}$, the states are the density matrices: $\rho\ge0$, $\operatorname{tr}\rho=1$. A pure state is a rank-one Hermitian idempotent $vv^*$ of a unit vector representative $v$; a state of rank $r$ is a convex combination of at most $r$ pure states. The state space is the convex hull of the rank-one projections and its extreme points are exactly these projections. The maximally mixed state is $\rho=1/n$. More generally, in a block $M_{n_i}(\mathbb C)$ of a direct-sum algebra, a state restricts to a weighted density matrix $p_i\rho_i$ with $p_i\ge0$, $\sum_i p_i\,\operatorname{tr}(1_{n_i})=1$ when $\tau=\sum_i\operatorname{tr}_i$.
 
 ## Summary of Notation
 

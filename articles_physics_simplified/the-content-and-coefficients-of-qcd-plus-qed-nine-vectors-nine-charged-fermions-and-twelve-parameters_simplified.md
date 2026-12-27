@@ -48,11 +48,11 @@ b_{\mathrm{QCD},0}=11-\frac23 N_f=7>0
 $$
 (asymptotic freedom), while
 $$
-b_{\mathrm{em}}=\frac43\sum_\psi N_cQ_\psi^2=\frac43\cdot 8=\frac{32}{3}>0
+b_{\mathrm{em}}=\frac43\sum_\xi N_cQ_\xi^2=\frac43\cdot 8=\frac{32}{3}>0
 $$
 (screening). The charge sum uses $N_c=3$ for quarks and $1$ for leptons:
 $$
-\sum_\psi N_cQ_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=4+1+3=8.
+\sum_\xi N_cQ_\xi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=4+1+3=8.
 $$
 
 ### 6. The theta angle

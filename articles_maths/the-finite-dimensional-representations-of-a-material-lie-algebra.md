@@ -25,7 +25,7 @@ $$
 $$
 j=\frac{a-b}{2},\qquad q=a+b,\qquad \dim V_{(a,b)}=a-b+1.
 $$
-The pair $(a,b)$ is the dominant weight of the diagonal torus: its character is the Schur polynomial $s_{(a,b)}$, which equals the character formula of the next section at $\theta=(\alpha+\beta)/2$ and $\varphi=(\alpha-\beta)/2$.
+The pair $(a,b)$ is the dominant weight of the diagonal torus: its character is the Schur polynomial $s_{(a,b)}$, which equals the character formula of the next section at $\theta=(\alpha+\beta)/2$ and $\theta_{\mathrm{rot}}=(\alpha-\beta)/2$.
 
 *Proof.* The integer pair $(a,b)$ with $a\ge b$ is the standard parametrisation of the dominant weights of $U(2)$; the spin is $(a-b)/2$, the central charge is $a+b$, and the dimension is $a-b+1$ by the Weyl dimension formula. The parity condition $q\equiv2j\pmod2$ holds automatically because $q=a+b$ and $2j=a-b$ differ by $2b$.
 
@@ -37,15 +37,15 @@ The pair $(a,b)$ is the dominant weight of the diagonal torus: its character is 
 
 **Theorem (the character).** Let $g\in U(2)$ have eigenvalues $e^{i\alpha}$ and $e^{i\beta}$, and put
 $$
-\theta=\frac{\alpha+\beta}{2},\qquad \varphi=\frac{\alpha-\beta}{2}.
+\theta=\frac{\alpha+\beta}{2},\qquad \theta_{\mathrm{rot}}=\frac{\alpha-\beta}{2}.
 $$
 The character of the irreducible representation $(j,q)$ is
 $$
-\chi_{j,q}(g)=e^{iq\theta}\,\frac{\sin((2j+1)\varphi)}{\sin\varphi},
+\chi_{j,q}(g)=e^{iq\theta}\,\frac{\sin((2j+1)\theta_{\mathrm{rot}})}{\sin\theta_{\mathrm{rot}}},
 $$
-with value $e^{iq\theta}(2j+1)$ at $\varphi=0$.
+with value $e^{iq\theta}(2j+1)$ at $\theta_{\mathrm{rot}}=0$.
 
-*Proof.* The representation is the tensor product of the defining representation of the central factor and the spin-$j$ representation of $SU(2)$; the trace is the product of the central character $e^{iq\theta}$ and the Weyl character of $SU(2)$ at $\varphi$, which is the displayed quotient. The parity condition makes the product single-valued on the eigenvalues: under $\varphi\mapsto\varphi+\pi$, which accompanies the shift of one eigenvalue by $2\pi$, the quotient changes by $(-1)^{2j}$ and the central character by $(-1)^{q}$, and the product is invariant because $q+2j$ is even.
+*Proof.* The representation is the tensor product of the defining representation of the central factor and the spin-$j$ representation of $SU(2)$; the trace is the product of the central character $e^{iq\theta}$ and the Weyl character of $SU(2)$ at $\theta_{\mathrm{rot}}$, which is the displayed quotient. The parity condition makes the product single-valued on the eigenvalues: under $\theta_{\mathrm{rot}}\mapsto\theta_{\mathrm{rot}}+\pi$, which accompanies the shift of one eigenvalue by $2\pi$, the quotient changes by $(-1)^{2j}$ and the central character by $(-1)^{q}$, and the product is invariant because $q+2j$ is even.
 
 **Theorem (the tensor product).** For two irreducible representations of $\mathfrak u(2)$ (or of $U(2)$ when both satisfy the parity condition),
 $$
@@ -100,7 +100,7 @@ and with the form $-\operatorname{tr}(XY)$ by $-2j(j+1)-q^{2}/2$.
 
 ## Summary
 
-The finite-dimensional complex irreducible representations of $\mathfrak u(2)$ are $V_{(j,q)}=V_j\otimes\mathbb C_q$ with $j\in\tfrac12\mathbb Z_{\ge0}$, $q\in\mathbb R$ in the unitary case and $q\in\mathbb C$ in the complex-linear case; for the group $U(2)$ the charge is an integer with the parity condition $q\equiv2j\pmod2$, while the Lie algebra has no parity condition. The highest weights of $U(2)$ are the pairs $(a,b)$ with $a\ge b$, with $j=(a-b)/2$, $q=a+b$ and dimension $a-b+1$. The character is $e^{iq\theta}\sin((2j+1)\varphi)/\sin\varphi$; the tensor product is $(j_1,q_1)\otimes(j_2,q_2)=\oplus_{j=|j_1-j_2|}^{j_1+j_2}(j,q_1+q_2)$; the adjoint is $(0,0)\oplus(1,0)$; branching to $\mathfrak{su}(2)$ gives $V_j$ and to $\mathfrak u(1)$ gives $2j+1$ copies of charge $q$. The dual is $(j,-q)$; for $\mathfrak u(2)$ the self-dual representations are real type for integer spin and quaternionic type for half-integer spin, and the nonzero-charge ones are complex type; for $U(2)$ the parity condition removes the quaternionic self-dual case, leaving real type for $q=0$ and complex type for $q\neq0$. The Casimir acts by $-4j(j+1)-q^{2}$ for $B_H$.
+The finite-dimensional complex irreducible representations of $\mathfrak u(2)$ are $V_{(j,q)}=V_j\otimes\mathbb C_q$ with $j\in\tfrac12\mathbb Z_{\ge0}$, $q\in\mathbb R$ in the unitary case and $q\in\mathbb C$ in the complex-linear case; for the group $U(2)$ the charge is an integer with the parity condition $q\equiv2j\pmod2$, while the Lie algebra has no parity condition. The highest weights of $U(2)$ are the pairs $(a,b)$ with $a\ge b$, with $j=(a-b)/2$, $q=a+b$ and dimension $a-b+1$. The character is $e^{iq\theta}\sin((2j+1)\theta_{\mathrm{rot}})/\sin\theta_{\mathrm{rot}}$; the tensor product is $(j_1,q_1)\otimes(j_2,q_2)=\oplus_{j=|j_1-j_2|}^{j_1+j_2}(j,q_1+q_2)$; the adjoint is $(0,0)\oplus(1,0)$; branching to $\mathfrak{su}(2)$ gives $V_j$ and to $\mathfrak u(1)$ gives $2j+1$ copies of charge $q$. The dual is $(j,-q)$; for $\mathfrak u(2)$ the self-dual representations are real type for integer spin and quaternionic type for half-integer spin, and the nonzero-charge ones are complex type; for $U(2)$ the parity condition removes the quaternionic self-dual case, leaving real type for $q=0$ and complex type for $q\neq0$. The Casimir acts by $-4j(j+1)-q^{2}$ for $B_H$.
 
 ## Summary of Notation
 

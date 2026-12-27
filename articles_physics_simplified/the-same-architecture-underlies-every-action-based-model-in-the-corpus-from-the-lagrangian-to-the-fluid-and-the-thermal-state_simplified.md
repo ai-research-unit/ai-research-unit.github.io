@@ -47,9 +47,9 @@ The architecture is force-agnostic; it is not group-blind. It does not name a fo
 | slot | real scalar | Dirac spinor |
 |---|---|---|
 | carrier | scalar, dimension $1$ | spinor, dimension $2$ |
-| density | $\tfrac12\partial\phi\,\partial\phi-V(\phi)$ | $\bar\psi(\mathbf{D}_{\partial}-m)\psi$ |
+| density | $\tfrac12\partial\phi\,\partial\phi-V(\phi)$ | $\bar\xi(\mathbf{D}_{\partial}-m)\xi$ |
 | field equation | Klein–Gordon | Dirac |
-| current | the shift current, $\partial\phi$ | the vector current, $\bar\psi\gamma\psi$ |
+| current | the shift current, $\partial\phi$ | the vector current, $\bar\xi\gamma\xi$ |
 | promotion | commutator; spin $0$, Bose statistics | anticommutator; spin $\tfrac12$, Fermi statistics |
 | fluid variable | density and flow from the polar chart of the scalar | density and flow from the polar chart of the spinor |
 | thermal state | KMS/Gibbs, periodic Matsubara modes | KMS/Gibbs, antiperiodic Matsubara modes |

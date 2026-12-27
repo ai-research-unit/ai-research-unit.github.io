@@ -6,10 +6,10 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** Corner 2, coordinate $v\to0$, is the only place the $3.692\times10^{-21}$ $J/\psi$–$\eta_c$ gap exists: it needs a potential, a wavefunction and a two-state description, none of which is in the density. In the Coulombic wavefunction it is $1.0535\,m_c\alpha_s^4$, giving $\alpha_s=0.539$ at $1.764\times10^{-20}$. The naive $1/m^2$ scaling predicts ${10.8}$ between charm and bottom where ${1.9}$ is observed; the failure is the fixed coupling, and $m\alpha_s^4$ gives ${1.87}$.
+**Claim.** Corner 2, coordinate $v\to0$, is the only place the $3.692\times10^{-21}$ $J/\Xi_{\mathrm{wfn}}$–$\eta_c$ gap exists: it needs a potential, a wavefunction and a two-state description, none of which is in the density. In the Coulombic wavefunction it is $1.0535\,m_c\alpha_s^4$, giving $\alpha_s=0.539$ at $1.764\times10^{-20}$. The naive $1/m^2$ scaling predicts ${10.8}$ between charm and bottom where ${1.9}$ is observed; the failure is the fixed coupling, and $m\alpha_s^4$ gives ${1.87}$.
 
 $$
-\boxed{\;\Delta M=\frac{32\pi}{9}\frac{\alpha_s}{m_c^2}\lvert\psi(0)\rvert^2
+\boxed{\;\Delta M=\frac{32\pi}{9}\frac{\alpha_s}{m_c^2}\lvert\Xi_{\mathrm{wfn}}(0)\rvert^2
 =\frac49m_cC_F^3\alpha_s^4=1.0535\,m_c\alpha_s^4
 \;\Rightarrow\;\alpha_s=\left(\frac{0.113}{1.0535\times1.27}\right)^{1/4}=0.539\;}
 $$
@@ -30,7 +30,7 @@ $$
 Without the potential there are no states; without $v\to0$ there is no two-state description. So the gap is a property of the corner's model, not of the density.
 
 ### 2. The fourth power
-Proportional to $\alpha_s$ from the operator and to $\lvert\psi(0)\rvert^2\propto(m\alpha_s)^3$ from the Coulombic wavefunction: $1.0535\,m_c\alpha_s^4$. A ten per cent error in $\alpha_s$ moves the gap forty per cent.
+Proportional to $\alpha_s$ from the operator and to $\lvert\Xi_{\mathrm{wfn}}(0)\rvert^2\propto(m\alpha_s)^3$ from the Coulombic wavefunction: $1.0535\,m_c\alpha_s^4$. A ten per cent error in $\alpha_s$ moves the gap forty per cent.
 
 ### 3. The Coulombic shortfall
 At $\alpha_s=0.2672$ the formula gives $2.222\times10^{-22}$ against $3.692\times10^{-21}$, a factor ${16.6}$. The confinement's share of the contact density is the discrepancy.

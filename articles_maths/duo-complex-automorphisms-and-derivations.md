@@ -10,23 +10,23 @@ This article computes the algebra automorphisms and the derivations of the duo-c
 
 **Theorem (the automorphisms).** The algebra automorphisms of $\mathcal{D}$ are exactly the maps
 $$
-\phi_{\lambda,\mu}:\mathcal{D}\longrightarrow\mathcal{D},
+\digamma_{\mathrm{map}}_{\lambda,\mu}:\mathcal{D}\longrightarrow\mathcal{D},
 \qquad
-\phi_{\lambda,\mu}(Q_{\mathrm{id}})=Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}},
+\digamma_{\mathrm{map}}_{\lambda,\mu}(Q_{\mathrm{id}})=Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}},
 \qquad
-\phi_{\lambda,\mu}(Q_{\mathrm{nil}})=\mu Q_{\mathrm{nil}},
+\digamma_{\mathrm{map}}_{\lambda,\mu}(Q_{\mathrm{nil}})=\mu Q_{\mathrm{nil}},
 $$
 with $\lambda\in\mathbb{C}$ and $\mu\in\mathbb{C}^{\times}$. In coordinates,
 $$
-\phi_{\lambda,\mu}(Q)
+\digamma_{\mathrm{map}}_{\lambda,\mu}(Q)
 =Q_+Q_{\mathrm{id}}+(\lambda Q_++\mu Q_-)Q_{\mathrm{nil}}.
 $$
 
-*Proof.* Let $\phi$ be an automorphism. The element $\phi(Q_{\mathrm{nil}})$ is nilpotent, hence $\mu Q_{\mathrm{nil}}$ for some $\mu\in\mathbb{C}$; bijectivity forces $\mu\neq0$. The element $\phi(Q_{\mathrm{id}})$ is an idempotent, hence by *The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra* it is either $0$ or $Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}}$; bijectivity excludes $0$. The induced map must preserve the two mixed relations:
+*Proof.* Let $\digamma_{\mathrm{map}}$ be an automorphism. The element $\digamma_{\mathrm{map}}(Q_{\mathrm{nil}})$ is nilpotent, hence $\mu Q_{\mathrm{nil}}$ for some $\mu\in\mathbb{C}$; bijectivity forces $\mu\neq0$. The element $\digamma_{\mathrm{map}}(Q_{\mathrm{id}})$ is an idempotent, hence by *The Idempotents, the Nilpotents and the Zero Divisors of the Duo-Complex Algebra* it is either $0$ or $Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}}$; bijectivity excludes $0$. The induced map must preserve the two mixed relations:
 $$
-0=\phi(Q_{\mathrm{id}}Q_{\mathrm{nil}})=\phi(Q_{\mathrm{id}})\phi(Q_{\mathrm{nil}}),
+0=\digamma_{\mathrm{map}}(Q_{\mathrm{id}}Q_{\mathrm{nil}})=\digamma_{\mathrm{map}}(Q_{\mathrm{id}})\digamma_{\mathrm{map}}(Q_{\mathrm{nil}}),
 \qquad
-\phi(Q_{\mathrm{nil}})=\phi(Q_{\mathrm{nil}}Q_{\mathrm{id}})=\phi(Q_{\mathrm{nil}})\phi(Q_{\mathrm{id}}),
+\digamma_{\mathrm{map}}(Q_{\mathrm{nil}})=\digamma_{\mathrm{map}}(Q_{\mathrm{nil}}Q_{\mathrm{id}})=\digamma_{\mathrm{map}}(Q_{\mathrm{nil}})\digamma_{\mathrm{map}}(Q_{\mathrm{id}}),
 $$
 and these hold for the displayed pairs:
 $$
@@ -37,7 +37,7 @@ Conversely, the displayed formula is linear and preserves the basis relations, h
 
 **Corollary (the character is fixed).** Every automorphism fixes the character:
 $$
-\chi(\phi_{\lambda,\mu}(Q))=Q_+=\chi(Q).
+\chi(\digamma_{\mathrm{map}}_{\lambda,\mu}(Q))=Q_+=\chi(Q).
 $$
 
 ## The Automorphism Group
@@ -46,8 +46,8 @@ $$
 
 **Theorem (the group law).** The composition of two automorphisms is
 $$
-\phi_{\lambda,\mu}\circ\phi_{\lambda',\mu'}
-=\phi_{\lambda+\lambda'\mu,\ \mu\mu'}.
+\digamma_{\mathrm{map}}_{\lambda,\mu}\circ\digamma_{\mathrm{map}}_{\lambda',\mu'}
+=\digamma_{\mathrm{map}}_{\lambda+\lambda'\mu,\ \mu\mu'}.
 $$
 Thus
 $$
@@ -57,7 +57,7 @@ $$
 $$
 with $\mathbb{C}^{\times}$ acting on $\mathbb{C}$ by multiplication.
 
-*Proof.* Apply $\phi_{\lambda,\mu}$ to the images under $\phi_{\lambda',\mu'}$:
+*Proof.* Apply $\digamma_{\mathrm{map}}_{\lambda,\mu}$ to the images under $\digamma_{\mathrm{map}}_{\lambda',\mu'}$:
 $$
 Q_{\mathrm{id}}\longmapsto Q_{\mathrm{id}}+\lambda'Q_{\mathrm{nil}}
 \longmapsto Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}}+\lambda'\mu Q_{\mathrm{nil}},
@@ -72,7 +72,7 @@ and $Q_{\mathrm{nil}}\mapsto\mu'Q_{\mathrm{nil}}\mapsto\mu\mu'Q_{\mathrm{nil}}$.
 
 **The orbits are the zero, the nonzero nilpotents, and each nonzero fiber of the character.**
 
-**Theorem (the orbits).** Let $\phi_{\lambda,\mu}$ act as above.
+**Theorem (the orbits).** Let $\digamma_{\mathrm{map}}_{\lambda,\mu}$ act as above.
 
 1. The orbit of $0$ is $\{0\}$.
 2. The orbit of a nonzero nilpotent $Q_-Q_{\mathrm{nil}}$ with $Q_-\neq0$ is
@@ -85,7 +85,7 @@ $$
 \{cQ_{\mathrm{id}}+wQ_{\mathrm{nil}}:w\in\mathbb{C}\}.
 $$
 
-*Proof.* The formulas are $\phi_{\lambda,\mu}(Q)=Q_+Q_{\mathrm{id}}+(\lambda Q_++\mu Q_-)Q_{\mathrm{nil}}$. The coefficient $Q_+$ is invariant. If $Q_+=0$, then the second coefficient is multiplied by $\mu\in\mathbb{C}^{\times}$, giving the punctured line for $Q_-\neq0$ and the origin for $Q=0$. If $Q_+=c\neq0$, then for any target coefficient $w\in\mathbb{C}$ choose $\mu=1$ and $\lambda=(w-Q_-)/c$; this shows transitivity on the fiber. ∎
+*Proof.* The formulas are $\digamma_{\mathrm{map}}_{\lambda,\mu}(Q)=Q_+Q_{\mathrm{id}}+(\lambda Q_++\mu Q_-)Q_{\mathrm{nil}}$. The coefficient $Q_+$ is invariant. If $Q_+=0$, then the second coefficient is multiplied by $\mu\in\mathbb{C}^{\times}$, giving the punctured line for $Q_-\neq0$ and the origin for $Q=0$. If $Q_+=c\neq0$, then for any target coefficient $w\in\mathbb{C}$ choose $\mu=1$ and $\lambda=(w-Q_-)/c$; this shows transitivity on the fiber. ∎
 
 **The quotient by the orbits** is the character line $\mathbb{C}$, with the origin splitting into $\{0\}$ and $\mathbb{C}^{\times}Q_{\mathrm{nil}}$ and the nonzero points remaining as the nonzero fibers.
 
@@ -168,11 +168,11 @@ This is the two-dimensional nonabelian Lie algebra.
 
 The automorphisms of $\mathcal{D}$ are
 $$
-\phi_{\lambda,\mu}(Q_{\mathrm{id}})=Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}},\qquad
-\phi_{\lambda,\mu}(Q_{\mathrm{nil}})=\mu Q_{\mathrm{nil}},
+\digamma_{\mathrm{map}}_{\lambda,\mu}(Q_{\mathrm{id}})=Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}},\qquad
+\digamma_{\mathrm{map}}_{\lambda,\mu}(Q_{\mathrm{nil}})=\mu Q_{\mathrm{nil}},
 \qquad \lambda\in\mathbb{C},\ \mu\in\mathbb{C}^{\times},
 $$
-with composition $\phi_{\lambda,\mu}\circ\phi_{\lambda',\mu'}=\phi_{\lambda+\lambda'\mu,\mu\mu'}$, forming $\mathbb{C}\rtimes\mathbb{C}^{\times}$. The orbits are $\{0\}$, $\mathbb{C}^{\times}Q_{\mathrm{nil}}$, and the fibers $\{Q:Q_+=c\}$ for $c\in\mathbb{C}^{\times}$. The derivations are
+with composition $\digamma_{\mathrm{map}}_{\lambda,\mu}\circ\digamma_{\mathrm{map}}_{\lambda',\mu'}=\digamma_{\mathrm{map}}_{\lambda+\lambda'\mu,\mu\mu'}$, forming $\mathbb{C}\rtimes\mathbb{C}^{\times}$. The orbits are $\{0\}$, $\mathbb{C}^{\times}Q_{\mathrm{nil}}$, and the fibers $\{Q:Q_+=c\}$ for $c\in\mathbb{C}^{\times}$. The derivations are
 $$
 \delta(Q_{\mathrm{id}})=\beta Q_{\mathrm{nil}},\qquad
 \delta(Q_{\mathrm{nil}})=dQ_{\mathrm{nil}},
@@ -184,7 +184,7 @@ and every derivation is inner, with $\operatorname{ad}_{R}(Q_{\mathrm{id}})=r_-Q
 
 | Symbol | Meaning |
 |---|---|
-| $\phi_{\lambda,\mu}$ | the automorphism fixing $Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}}$ and scaling $Q_{\mathrm{nil}}\mapsto\mu Q_{\mathrm{nil}}$ |
+| $\digamma_{\mathrm{map}}_{\lambda,\mu}$ | the automorphism fixing $Q_{\mathrm{id}}+\lambda Q_{\mathrm{nil}}$ and scaling $Q_{\mathrm{nil}}\mapsto\mu Q_{\mathrm{nil}}$ |
 | $\mathbb{C}\rtimes\mathbb{C}^{\times}$ | the automorphism group, with composition $(\lambda,\mu)(\lambda',\mu')=(\lambda+\lambda'\mu,\mu\mu')$ |
 | $\mathbb{C}^{\times}Q_{\mathrm{nil}}$ | orbit of a nonzero nilpotent |
 | $\delta(Q_{\mathrm{id}})=\beta Q_{\mathrm{nil}}$, $\delta(Q_{\mathrm{nil}})=dQ_{\mathrm{nil}}$ | the general derivation |

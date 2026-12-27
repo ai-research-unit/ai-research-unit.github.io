@@ -16,7 +16,7 @@
 **What a scalar sector would add.** In the Standard Model the scalar sector consists of a complex $\mathrm{SU}(2)_L$ doublet $H$ with hypercharge $+\tfrac12$:
 $$
 \mathcal L_H=(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
--\sum_{\psi}Y_\psi\,\bar\psi_L H\psi_R+\text{h.c.}
+-\sum_{\xi}Y_\xi\,\bar\xi_L H\xi_R+\text{h.c.}
 $$
 It gives masses to $W,Z$ and to the fermions after $H$ acquires a vacuum expectation value, and it leaves one physical Higgs boson $h$ with mass $m_h$.
 
@@ -72,7 +72,7 @@ The CKM matrix has four physical parameters (three angles and one CP-violating p
 
 **CKM removability.** A unitary rotation $q_{L,R}\to U_{u,d}q_{L,R}$ leaves the kinetic and gauge terms invariant and diagonalises the mass matrix; no residual mixing matrix appears.
 
-**Anomaly check.** Without weak currents, the gauge anomalies of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ vanish pairwise by vector-like content; the axial anomaly remains with colour coefficient $N_f$ and electromagnetic coefficient $\sum_\psi N_cQ_\psi^2=8$.
+**Anomaly check.** Without weak currents, the gauge anomalies of $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ vanish pairwise by vector-like content; the axial anomaly remains with colour coefficient $N_f$ and electromagnetic coefficient $\sum_\xi N_cQ_\xi^2=8$.
 
 ## Summary
 

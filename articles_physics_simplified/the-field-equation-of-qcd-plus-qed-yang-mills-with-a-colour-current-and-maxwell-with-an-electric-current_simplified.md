@@ -11,9 +11,9 @@
 $$
 D_{\imath} G_{a,\imath\jmath}=g_s J_{a,\jmath},\qquad
 \partial_{\imath} F_{\imath\jmath}=e J_{\mathrm{em},\jmath},\qquad
-(\mathbf D-m_\psi)\psi=0.
+(\mathbf D-m_\xi)\xi=0.
 $$
-$D_{\imath}$ is the covariant derivative with both $g_sT_{a}G_{a,\imath}$ (quarks) and $eQ_\psi A_{\imath}$ (all charged fermions). There is no scalar equation.
+$D_{\imath}$ is the covariant derivative with both $g_sT_{a}G_{a,\imath}$ (quarks) and $eQ_\xi A_{\imath}$ (all charged fermions). There is no scalar equation.
 
 ### 2. The two currents
 The colour current is
@@ -76,7 +76,7 @@ The full article writes the two field equations, the Dirac equations, the Bianch
 Varying the QCD+QED density yields a Yang–Mills equation with the quark colour current, a Maxwell equation with the electric current of six quarks and three charged leptons, and Dirac equations for all nine species. The colour equation has the gluon self-interaction term; the Maxwell equation has none. The colour current is covariantly conserved and the electric current ordinarily conserved. The Bianchi identities hold identically. There is no gauge-boson mass term, no photon self-coupling, no scalar and no weak current.
 
 ## The One-Sentence Version
-The equations are $D_{\imath} G_{a,\imath\jmath}=g_sJ_{a,\jmath}$, $\partial_{\imath} F_{\imath\jmath}=eJ_{\mathrm{em},\jmath}$ and $(\mathbf D-m_\psi)\psi=0$, with the quark colour current and the electric current of nine charged species.
+The equations are $D_{\imath} G_{a,\imath\jmath}=g_sJ_{a,\jmath}$, $\partial_{\imath} F_{\imath\jmath}=eJ_{\mathrm{em},\jmath}$ and $(\mathbf D-m_\xi)\xi=0$, with the quark colour current and the electric current of nine charged species.
 
 ## What This Simplification Omits
 The explicit derivation by varying the action, the detailed index conventions, the discussion of the metric sign rule and the separate abelian/classical limits are compressed. The full article also spells out the Bianchi identities and the current-conservation consistency with the Dirac equations.

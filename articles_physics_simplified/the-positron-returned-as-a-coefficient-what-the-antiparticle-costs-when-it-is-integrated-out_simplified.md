@@ -9,7 +9,7 @@ $$
 \boxed{\;
 c_F-1=\alpha_u\ \text{is the positron's trace},
 \qquad
-\mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\psi^{\dagger}\psi)^{2},
+\mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\xi^{\dagger}\xi)^{2},
 \qquad
 c_{4}=\mathcal O(2\pi\alpha_u)
 \;}

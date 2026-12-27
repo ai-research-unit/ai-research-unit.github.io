@@ -46,7 +46,7 @@ The factor three is not a trace over a colour representation and there is no col
 
 ## Chirality, Masses and the Biquaternion Framework
 
-A gauge-invariant bare mass $\bar\psi_L\psi_R$ would require $L$ and $R$ to have the same $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ representation. They do not. The only renormalisable mass terms are the Yukawa couplings to $H$ and $\tilde H= i\tau_{2} H^*$, which after breaking give $m_f=y_fv/\sqrt2$. There are three Yukawa matrices for $(u,d,e)$; the neutrinos remain massless without a $\nu_R$ or a dimension-five operator. The nine charged-fermion masses and the four CKM parameters are the flavour data of the minimal model.
+A gauge-invariant bare mass $\bar\xi_L\xi_R$ would require $L$ and $R$ to have the same $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ representation. They do not. The only renormalisable mass terms are the Yukawa couplings to $H$ and $\tilde H= i\tau_{2} H^*$, which after breaking give $m_f=y_fv/\sqrt2$. There are three Yukawa matrices for $(u,d,e)$; the neutrinos remain massless without a $\nu_R$ or a dimension-five operator. The nine charged-fermion masses and the four CKM parameters are the flavour data of the minimal model.
 
 In the biquaternion framework the chiral splitting is a separate input, not a consequence of a one-sided algebra action; the corpus's discussion of chiral fermions states this boundary. The category transcribes the left/right reps from the Standard Model content and keeps the colour multiplicity as a degeneracy. The result is a consistent chiral gauge theory with fifteen Weyl fields per generation before colour and forty-five after colour is counted.
 

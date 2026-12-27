@@ -17,7 +17,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{Yuk}}
-=\sum_{\psi}\bar\psi\,\mathbf D_\partial\psi
+=\sum_{\xi}\bar\xi\,\mathbf D_\partial\xi
 +\partial_{\imath} H^\dagger\partial_{\imath} H+\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 -\bar Q_L\tilde H Y_{u} u_R-\bar Q_L H Y_{d} d_R-\bar L_L H Y_{e} e_R+\text{h.c.}
 \;}
@@ -57,7 +57,7 @@ In the Electroweak Model the quark Yukawa matrices are two independent $3\times3
 The physical scalar $h$ couples diagonally in the same mass basis:
 
 $$
-\mathcal L_{h\bar f f}=-\sum_f\frac{m_f}{v}\,h\,\bar\psi_f\psi_f,
+\mathcal L_{h\bar f f}=-\sum_f\frac{m_f}{v}\,h\,\bar\xi_f\xi_f,
 $$
 
 so the Higgs–fermion couplings are fixed by the same nine masses that enter the kinetic terms. There is no $hWW$, $hZZ$ or $h\gamma\gamma$ coupling because there are no gauge fields, and no $hgg$ coupling because there is no colour connection.

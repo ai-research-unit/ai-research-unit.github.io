@@ -21,11 +21,11 @@ so the vertex's renormalisation equals the fermion field's and the charge is ren
 
 ### 1. The identity is the local phase's conservation
 
-The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi i e\,\chi}\psi$ and $A_{\imath}\to A_{\imath}-\partial_{\imath}\chi$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_{\imath} J_{\imath}=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
+The identity has three derivations. The path integral changes variables by a local phase, $\xi\to e^{2\pi i e\,\chi}\xi$ and $A_{\imath}\to A_{\imath}-\partial_{\imath}\chi$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_{\imath} J_{\imath}=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
 $$
-\partial_{\imath}^{(x)}\bigl\langle T\,J_{\imath}(x)\,\psi(x_1)\bar\psi(x_2)\bigr\rangle
+\partial_{\imath}^{(x)}\bigl\langle T\,J_{\imath}(x)\,\xi(x_1)\bar\xi(x_2)\bigr\rangle
 =-ie\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]
-\bigl\langle T\,\psi(x_1)\bar\psi(x_2)\bigr\rangle ,
+\bigl\langle T\,\xi(x_1)\bar\xi(x_2)\bigr\rangle ,
 $$
 and the right-hand side is not zero: the current is conserved except at the points where the fermion fields sit, and the two contact terms are the two external legs. That is why the identity relates $Z_1$ to $Z_2$ and not to $Z_3$: the identity is a statement about the vertex and the two fermion propagators at once, and the photon leg does not appear on either side. The three routes agree because they are the same statement in three languages — the local phase is a symmetry of the measure, of the equations and of the diagrams — and the agreement is what makes the identity exact rather than a one-loop accident.
 

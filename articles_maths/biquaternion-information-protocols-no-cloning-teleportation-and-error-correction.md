@@ -59,33 +59,33 @@ The induced map on rank-one idempotents is conjugation by the corresponding $*$-
 
 ## Teleportation
 
-**Protocol.** Alice holds an unknown pure state $\tilde\rho_\psi$ of the first factor and shares a Bell idempotent on factors two and three, for instance $\tilde Q_{\mathrm{id},(+,-,-)}$ in a chosen sign ordering. The initial three-factor state is
+**Protocol.** Alice holds an unknown pure state $\tilde\rho_{\mathrm{in}}$ of the first factor and shares a Bell idempotent on factors two and three, for instance $\tilde Q_{\mathrm{id},(+,-,-)}$ in a chosen sign ordering. The initial three-factor state is
 $$
-\tilde\rho_{123}=\tilde\rho_{\psi,1}\otimes\tilde Q_{\mathrm{bell},23}^{(+)}.
+\tilde\rho_{123}=\tilde\rho_{\mathrm{in},1}\otimes\tilde Q_{\mathrm{bell},23}^{(+)}.
 $$
 Alice performs the four-outcome Bell measurement on factors $1$ and $2$ in the complete family of Bell idempotents. She sends the two classical bits naming the outcome to Bob. Bob applies the corresponding unitary to factor $3$.
 
 **Conditional recovery.** For each of the four Bell idempotents on factors $1$ and $2$, the conditional reduced state on Bob's factor before correction is one of the four unitary conjugates
 $$
-\tilde\rho_{\psi,3},\qquad
-\widetilde U_{\mathrm{ph}}\tilde\rho_{\psi,3}\widetilde U_{\mathrm{ph}}^*,\qquad
-\widetilde U_{\mathrm{flip}}\tilde\rho_{\psi,3}\widetilde U_{\mathrm{flip}}^*,\qquad
-\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}\tilde\rho_{\psi,3}\widetilde U_{\mathrm{ph}}^*\widetilde U_{\mathrm{flip}}^*.
+\tilde\rho_{\mathrm{in},3},\qquad
+\widetilde U_{\mathrm{ph}}\tilde\rho_{\mathrm{in},3}\widetilde U_{\mathrm{ph}}^*,\qquad
+\widetilde U_{\mathrm{flip}}\tilde\rho_{\mathrm{in},3}\widetilde U_{\mathrm{flip}}^*,\qquad
+\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}\tilde\rho_{\mathrm{in},3}\widetilde U_{\mathrm{ph}}^*\widetilde U_{\mathrm{flip}}^*.
 $$
-Each Bell outcome occurs with probability $1/4$, independent of the coefficients of $\tilde\rho_\psi$. The algebraic reason is that the four Bell idempotents form a complete orthogonal idempotent family, and each paired with the corresponding correction conjugates to the same pure state under the partial trace over factors $1,2$.
+Each Bell outcome occurs with probability $1/4$, independent of the coefficients of $\tilde\rho_{\mathrm{in}}$. The algebraic reason is that the four Bell idempotents form a complete orthogonal idempotent family, and each paired with the corresponding correction conjugates to the same pure state under the partial trace over factors $1,2$.
 
 **Correction table.**
 
 | Alice outcome | Bob's correction | state on factor 3 |
 | --- | --- | --- |
-| $\tilde Q_{\mathrm{bell}}^{(+)}$ | $e_t$ | $\tilde\rho_\psi$ |
-| $\tilde Q_{\mathrm{bell}}^{(-)}$ | $\widetilde U_{\mathrm{ph}}$ | $\tilde\rho_\psi$ |
-| $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip})}$ | $\widetilde U_{\mathrm{flip}}$ | $\tilde\rho_\psi$ |
-| $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ | $\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ (up to central sign) | $\tilde\rho_\psi$ |
+| $\tilde Q_{\mathrm{bell}}^{(+)}$ | $e_t$ | $\tilde\rho_{\mathrm{in}}$ |
+| $\tilde Q_{\mathrm{bell}}^{(-)}$ | $\widetilde U_{\mathrm{ph}}$ | $\tilde\rho_{\mathrm{in}}$ |
+| $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip})}$ | $\widetilde U_{\mathrm{flip}}$ | $\tilde\rho_{\mathrm{in}}$ |
+| $\tilde Q_{\mathrm{bell}}^{(\mathrm{flip\,ph})}$ | $\widetilde U_{\mathrm{flip}}\widetilde U_{\mathrm{ph}}$ (up to central sign) | $\tilde\rho_{\mathrm{in}}$ |
 
-**Proposition (perfect transmission).** For every pure input state and every Bell outcome, after the correction Bob's state is exactly $\tilde\rho_\psi$. Before correction, each unconditional reduced state of Bob is the maximally mixed state $e_t/2$.
+**Proposition (perfect transmission).** For every pure input state and every Bell outcome, after the correction Bob's state is exactly $\tilde\rho_{\mathrm{in}}$. Before correction, each unconditional reduced state of Bob is the maximally mixed state $e_t/2$.
 
-*Proof.* The four Bell effects have equal probability because the maximally mixed reduction of a Bell idempotent is $e_t/2$, and the conditional states are the displayed unitary conjugates; applying the listed unitaries returns $\tilde\rho_\psi$. The pre-correction reduction follows directly from the partial trace of each Bell idempotent over Alice's factors, which is $e_t/2$.
+*Proof.* The four Bell effects have equal probability because the maximally mixed reduction of a Bell idempotent is $e_t/2$, and the conditional states are the displayed unitary conjugates; applying the listed unitaries returns $\tilde\rho_{\mathrm{in}}$. The pre-correction reduction follows directly from the partial trace of each Bell idempotent over Alice's factors, which is $e_t/2$.
 
 **Entanglement and classical communication.** Teleportation consumes one Bell idempotent and uses two classical bits. It does not transmit information faster than light: the outcomes are uniformly random, so Alice's message is required for Bob to know the correction. The classical message is two bits, matching the four outcomes.
 
@@ -146,7 +146,7 @@ The syndrome distinguishes the four cases without revealing $\alpha$ or $\beta$.
 ## Summary of Checks
 
 1. No-cloning: two nonorthogonal pure states cannot both satisfy the cloning identity; the proof forces their overlap to be $0$ or $1$.
-2. Teleportation: four equally likely Bell outcomes, each corrected to $\tilde\rho_\psi$; each pre-correction reduction is $e_t/2$.
+2. Teleportation: four equally likely Bell outcomes, each corrected to $\tilde\rho_{\mathrm{in}}$; each pre-correction reduction is $e_t/2$.
 3. Superdense coding: four encoded Bell idempotents are orthogonal; two classical bits are decoded from one transmitted factor plus one shared Bell idempotent.
 4. Bit-flip code: the syndrome table has four distinct rows and recovery returns the codeword for every single bit flip.
 

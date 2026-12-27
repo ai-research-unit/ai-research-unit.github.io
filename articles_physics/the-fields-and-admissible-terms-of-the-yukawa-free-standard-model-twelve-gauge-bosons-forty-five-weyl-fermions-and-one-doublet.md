@@ -45,7 +45,7 @@ The dimension-four gauge-invariant Lagrangian is
 
 $$
 \mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2
-+\sum_f \bar\psi_f\mathbf D\psi_f
++\sum_f \bar\xi_f\mathbf D\xi_f
 +(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda(H^\dagger H)^2+\mu^2H^\dagger H.
 $$
 
@@ -117,7 +117,7 @@ The table below records the census that is used throughout the category.
 The load-bearing facts specific to this article are:
 
 - The curvature squares are $-\frac14G^2-\frac14W^2-\frac14B^2$ with $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$.
-- Each chiral fermion contributes $i\bar\psi_f\mathbf D\psi_f$; colour is contracted on quarks and weak indices on left-handed doublets, with no mass term.
+- Each chiral fermion contributes $i\bar\xi_f\mathbf D\xi_f$; colour is contracted on quarks and weak indices on left-handed doublets, with no mass term.
 - The scalar kinetic term is $(D_{\imath} H)^\dagger(D_{\imath} H)$ with the same $D_{\imath}$.
 - All Yukawa matrices vanish, $Y_{u}=Y_{d}=Y_{e}=0$, so the operator list contains no $\bar Q_LHd_R$, $\bar Q_L\widetilde Hu_R$ or $\bar L_Le_R$ term.
 
@@ -163,7 +163,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check the parameter count: $g_s,g,g_{\mathrm Y},v,m_h$ are the only continuous parameters and $M_W,M_Z,m_h$ are derived.
 4. Check that no fermion mass, $h\bar ff$, Goldstone–fermion coupling or physical theta angle appears.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

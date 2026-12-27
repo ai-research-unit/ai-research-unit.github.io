@@ -54,7 +54,7 @@ In unitary gauge, $H=(0,(v+h)/\sqrt2)^T$, and the density becomes
 $$
 \begin{aligned}
 \mathcal L_{\mathrm{EW},\mathrm{broken}}={}&-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}
-+\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f\\
++\sum_f n_f\bar\xi_f(\mathbf D-m_f)\xi_f\\
 &+\tfrac12\partial_{\imath} h\partial_{\imath} h-\tfrac12m_h^2h^2
 +\frac{2m_W^2}{v}hW_{+,\imath} W_{-,\imath}+\frac{m_Z^2}{v}hZ_{\imath} Z_{\imath}
 -\sum_f n_f\frac{m_f}{v}h\bar f f+\mathcal L_{h^3,h^4,hhVV},

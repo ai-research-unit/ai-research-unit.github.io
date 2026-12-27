@@ -17,7 +17,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 15\ \text{Weyl components per generation}\times3=45,\qquad
-\mathcal L_f=\sum_f \bar\psi_f\mathbf D\psi_f,\qquad m_f=0\ \forall f.\;}
+\mathcal L_f=\sum_f \bar\xi_f\mathbf D\xi_f,\qquad m_f=0\ \forall f.\;}
 $$
 
 ## Roster and Masslessness
@@ -67,7 +67,7 @@ Anomalies cancel generation by generation and the massless fermions contribute $
 $$
 \boxed{\;
 15\ \text{Weyl components per generation}\times3=45,\qquad
-\mathcal L_f=\sum_f \bar\psi_f\mathbf D\psi_f,\qquad m_f=0\ \forall f.\;}
+\mathcal L_f=\sum_f \bar\xi_f\mathbf D\xi_f,\qquad m_f=0\ \forall f.\;}
 $$
 
 In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
@@ -78,7 +78,7 @@ The statement of this article follows from the field content, the gauge group an
 
 1. List one generation of Weyl fields: $Q_L$ gives $3\times2=6$, $u_R$ gives $3$, $d_R$ gives $3$, $L_L$ gives $2$ and $e_R$ gives $1$, summing to $15$.
 2. Multiply by three generations to obtain $45$ massless Weyl components, colour multiplicity included.
-3. Write the kinetic term $\mathcal L_f=\sum_f\bar\psi_f i\mathbf D\psi_f$; no Dirac mass bilinear is allowed because $Y_{u}=Y_{d}=Y_{e}=0$.
+3. Write the kinetic term $\mathcal L_f=\sum_f\bar\xi_f i\mathbf D\xi_f$; no Dirac mass bilinear is allowed because $Y_{u}=Y_{d}=Y_{e}=0$.
 4. Check that left-handed doublets carry the $\mathrm{SU}(2)_L$ representation and right-handed fields are singlets.
 5. Verify that CKM is a basis artefact because there is no mass basis to compare with the weak basis.
 6. Verify anomaly cancellation generation by generation; the chiral content is identical to the parent.
@@ -147,10 +147,10 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 
 1. Count $6+3+3+2+1=15$ per generation and $45$ in total, including colour and weak multiplicity.
 2. Check the chiral gauge couplings: left-handed doublets couple to $W_{1},W_{2},W_{3},B$; right-handed fields couple only to colour and hypercharge.
-3. Check that the Weyl kinetic operator has no $\bar\psi\psi$ mass term and no $h\bar\psi\psi$ term.
+3. Check that the Weyl kinetic operator has no $\bar\xi\xi$ mass term and no $h\bar\xi\xi$ term.
 4. Check that the anomaly coefficients are those of the parent and cancel over three generations.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

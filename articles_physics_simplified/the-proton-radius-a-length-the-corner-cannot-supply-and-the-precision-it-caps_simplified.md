@@ -27,7 +27,7 @@ $$
 V(\mathbf r)=-\frac{e^{2}}{r}-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)+\cdots .
 $$
 
-The delta function's expectation value is the wavefunction at the origin squared, non-zero only for $s$-states, so $2S$ takes the shift whole and $2P$ takes nothing at leading order. The $2S$–$2P$ difference is therefore the $2S$ finite-size shift. The coefficient is $1/n^{3}$ of the $1S$ one: $|\psi_{nS}(0)|^{2}=(2\pi Z\alpha_u m_e)^{3}/(\pi n^{3})$.
+The delta function's expectation value is the wavefunction at the origin squared, non-zero only for $s$-states, so $2S$ takes the shift whole and $2P$ takes nothing at leading order. The $2S$–$2P$ difference is therefore the $2S$ finite-size shift. The coefficient is $1/n^{3}$ of the $1S$ one: $|\xi_{nS}(0)|^{2}=(2\pi Z\alpha_u m_e)^{3}/(\pi n^{3})$.
 
 ### 2. The arithmetic
 

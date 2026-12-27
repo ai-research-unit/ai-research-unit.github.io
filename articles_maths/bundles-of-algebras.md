@@ -32,7 +32,7 @@ so the two products computed in two charts are related by the same transition fu
 
 ## Automorphisms and Derivations
 
-**Skolem–Noether.** For $A=\mathsf{M}_{n}(k)$ with $k=\mathbb{R}$ or $\mathbb{C}$, every automorphism is inner: $\phi(a)=gag^{-1}$ for some $g\in\mathsf{GL}(n,k)$, and two $g$'s that differ by a scalar give the same $\phi$. Hence
+**Skolem–Noether.** For $A=\mathsf{M}_{n}(k)$ with $k=\mathbb{R}$ or $\mathbb{C}$, every automorphism is inner: $\digamma_{\mathrm{map}}(a)=gag^{-1}$ for some $g\in\mathsf{GL}(n,k)$, and two $g$'s that differ by a scalar give the same $\digamma_{\mathrm{map}}$. Hence
 
 $$
 \mathrm{Aut}\bigl(\mathsf{M}_{n}(k)\bigr)=\mathrm{PGL}(n,k),

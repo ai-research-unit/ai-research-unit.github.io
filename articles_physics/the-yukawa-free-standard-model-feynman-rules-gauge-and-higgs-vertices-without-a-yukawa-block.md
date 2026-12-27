@@ -18,9 +18,9 @@ $$
 \boxed{\;
 \begin{array}{c|c}
 \text{rule} & \text{status}\\\hline
-G,W,B,h,\text{ghost},\psi\ \text{propagators} & \text{present}\\
+G,W,B,h,\text{ghost},\xi\ \text{propagators} & \text{present}\\
 ggg,gggg,WWW,WWWW,W_{+}W_{-}A,W_{+}W_{-}Z & \text{present}\\
-\psi\psi\text{-gauge} & \text{present (massless, chiral)}\\
+\xi\xi\text{-gauge} & \text{present (massless, chiral)}\\
 hVV,hhVV,h^3,h^4,\text{Goldstone–gauge} & \text{present}\\
 h\bar ff,\ \text{Goldstone–fermion},\ \text{charged-Higgs–fermion} & 0
 \end{array}\;}
@@ -42,7 +42,7 @@ $$
 
 for left doublets, with no CKM factor; the quark–gluon vertex is $-ig_s\mathbf{g}_{\imath} T_{A}$. All fermion propagators are $i\bigl(i\sum_{\imath} p_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/(p^2+i\epsilon)$.
 
-The cubic and quartic gauge rules follow from the curvature squares with the Standard Model structure constants. The scalar rules follow from $V(H)$ and $(D_{\imath} H)^\dagger(D_{\imath} H)$; the $hVV$ rule is proportional to $M_V^2/v$, the $hhVV$ rule to $2M_V^2/v^2$, and the Higgs self-rules to $m_h^2/v$ and $m_h^2/v^2$. The Goldstone–gauge rules are the usual $R_\xi$ rules and cancel gauge dependence.
+The cubic and quartic gauge rules follow from the curvature squares with the Standard Model structure constants. The scalar rules follow from $V(H)$ and $(D_{\imath} H)^\dagger(D_{\imath} H)$; the $hVV$ rule is proportional to $M_V^2/v$, the $hhVV$ rule to $2M_V^2/v^2$, and the Higgs self-rules to $m_h^2/v$ and $m_h^2/v^2$. The Goldstone–gauge rules are the usual $R_\zeta$ rules and cancel gauge dependence.
 
 ## Absence of Yukawa Rules
 
@@ -80,9 +80,9 @@ $$
 \boxed{\;
 \begin{array}{c|c}
 \text{rule} & \text{status}\\\hline
-G,W,B,h,\text{ghost},\psi\ \text{propagators} & \text{present}\\
+G,W,B,h,\text{ghost},\xi\ \text{propagators} & \text{present}\\
 ggg,gggg,WWW,WWWW,W_{+}W_{-}A,W_{+}W_{-}Z & \text{present}\\
-\psi\psi\text{-gauge} & \text{present (massless, chiral)}\\
+\xi\xi\text{-gauge} & \text{present (massless, chiral)}\\
 hVV,hhVV,h^3,h^4,\text{Goldstone–gauge} & \text{present}\\
 h\bar ff,\ \text{Goldstone–fermion},\ \text{charged-Higgs–fermion} & 0
 \end{array}\;}
@@ -94,7 +94,7 @@ In this review the derivation is separated from the result: first the logical st
 
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
-1. List the propagators: massless gluon and photon, massive $W_{\pm}$ and $Z$ in $R_\xi$ gauge, ghosts, the Higgs with $m_h$ and massless fermions.
+1. List the propagators: massless gluon and photon, massive $W_{\pm}$ and $Z$ in $R_\zeta$ gauge, ghosts, the Higgs with $m_h$ and massless fermions.
 2. List the gauge self-vertices from the curvature squares: $ggg$, $gggg$, $WWW$, $WWWW$, $W_{+}W_{-}A$ and $W_{+}W_{-}Z$; the hypercharge field $B$ has no self-vertex.
 3. List the fermion–gauge vertices from the chiral currents: quark–gluon, fermion–photon, fermion–$Z$ and the left-handed charged current; no CKM factor is physical.
 4. List the scalar and gauge–Higgs vertices from the potential and kinetic term: $h^3$, $h^4$, $hVV$, $hhVV$ and the Goldstone–gauge vertices; these are unchanged from the parent.
@@ -120,7 +120,7 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The vertex table has propagators for $G,W,B,h,$ ghost and massless $\psi$; gauge self-vertices $ggg,gggg,WWW,WWWW,W_{+}W_{-}A,W_{+}W_{-}Z$; and gauge–fermion vertices.
+- The vertex table has propagators for $G,W,B,h,$ ghost and massless $\xi$; gauge self-vertices $ggg,gggg,WWW,WWWW,W_{+}W_{-}A,W_{+}W_{-}Z$; and gauge–fermion vertices.
 - The scalar–gauge vertices $hVV$, $hhVV$ and the scalar self-vertices $h^3$, $h^4$ are present with the Standard Model expressions.
 - The Yukawa rules $h\bar ff$, Goldstone–fermion and charged-Higgs–fermion vanish identically because $Y_{u}=Y_{d}=Y_{e}=0$.
 - The fermion lines are massless and chiral; there is no mass insertion and no chirality flip on a fermion propagator.
@@ -169,7 +169,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check that the scalar–gauge vertices match the parent values with $v$ and $m_h$ unchanged.
 4. Check that all Yukawa-type rules are zero and that no CKM factor appears in the charged-current rule.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

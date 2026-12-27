@@ -32,7 +32,7 @@ $$
 \Delta_{Z,\imath\jmath}(k)=\frac{-i \delta_{\imath\jmath}}{k^2-M_Z^2+i\epsilon}
 $$
 
-in $R_\xi=1$ gauge (with the $R_\xi$ longitudinal term restored in general). The Higgs propagator has $m_h$; the three Goldstone propagators are gauge dependent and cancel in physical amplitudes. The $45$ Weyl components have massless propagators $i\bigl(i\sum_{\imath} k_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/(k^2+i\epsilon)$ with colour and weak indices. Ghost propagators are massless for unbroken generators and have the appropriate $R_\xi$ masses in the broken phase.
+in $R_\zeta=1$ gauge (with the $R_\zeta$ longitudinal term restored in general). The Higgs propagator has $m_h$; the three Goldstone propagators are gauge dependent and cancel in physical amplitudes. The $45$ Weyl components have massless propagators $i\bigl(i\sum_{\imath} k_{\imath} L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/(k^2+i\epsilon)$ with colour and weak indices. Ghost propagators are massless for unbroken generators and have the appropriate $R_\zeta$ masses in the broken phase.
 
 ## Vertices
 
@@ -78,7 +78,7 @@ In this review the derivation is separated from the result: first the logical st
 
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
-1. List the propagators: massless gluon and photon propagators with gauge-fixing terms, massive Proca propagators for $W_{\pm}$ and $Z$ in $R_\xi$ gauge, ghost propagators, the Higgs propagator with $m_h$, and massless fermion propagators.
+1. List the propagators: massless gluon and photon propagators with gauge-fixing terms, massive Proca propagators for $W_{\pm}$ and $Z$ in $R_\zeta$ gauge, ghost propagators, the Higgs propagator with $m_h$, and massless fermion propagators.
 2. List the gauge vertices: cubic and quartic gluon vertices, cubic and quartic weak vertices, the $W_{+}W_{-}A$ and $W_{+}W_{-}Z$ vertices, and the fermion–gauge vertices from the chiral currents.
 3. List the scalar and gauge–Higgs vertices: $hVV$, $hhVV$, $h^3$, $h^4$, Goldstone–gauge vertices and the scalar–ghost mixing; these are unchanged from the parent.
 4. Set the Yukawa block to zero: there is no $h\bar ff$, no Goldstone–fermion and no charged-Higgs–fermion vertex, and no fermion mass insertion.
@@ -104,9 +104,9 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The gluon propagator is $\Delta_G(k)=\frac{-i\delta_{AB}}{k^2+i\epsilon}$ in Feynman gauge with the appropriate gauge-fixing term; the massive vector propagators are $(-i)(\delta_{\imath\jmath}-(1-\xi)k_{\imath} k_{\jmath}/(k^2-\xi M^2))/(k^2-M^2+i\epsilon)$.
+- The gluon propagator is $\Delta_G(k)=\frac{-i\delta_{AB}}{k^2+i\epsilon}$ in Feynman gauge with the appropriate gauge-fixing term; the massive vector propagators are $(-i)(\delta_{\imath\jmath}-(1-\zeta)k_{\imath} k_{\jmath}/(k^2-\zeta M^2))/(k^2-M^2+i\epsilon)$.
 - The fermion propagator is $\Delta_f(k)=\frac{i k\!\!\!/}{k^2+i\epsilon}$ with the $45$ massless Weyl components carrying colour and weak indices.
-- The Higgs propagator is $\Delta_h(k)=\frac{i}{k^2-m_h^2+i\epsilon}$; the Goldstone and ghost propagators are gauge dependent with masses $\xi M_W$ and $\xi M_Z$.
+- The Higgs propagator is $\Delta_h(k)=\frac{i}{k^2-m_h^2+i\epsilon}$; the Goldstone and ghost propagators are gauge dependent with masses $\zeta M_W$ and $\zeta M_Z$.
 - All gauge self-vertices and gauge–fermion vertices are present and equal to the Standard Model expressions with massless fermions.
 - The Yukawa vertex block is identically zero: $h\bar ff$, Goldstone–fermion and charged-Higgs–fermion vertices vanish because every Yukawa matrix is zero.
 
@@ -149,11 +149,11 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 ### Worked Checks
 
 1. Verify the fermion propagator: massless, one chiral structure, colour and weak indices inert.
-2. Verify the massive vector propagator: three physical polarisations in unitary gauge and the correct $R_\xi$ form with gauge-dependent longitudinal part.
+2. Verify the massive vector propagator: three physical polarisations in unitary gauge and the correct $R_\zeta$ form with gauge-dependent longitudinal part.
 3. Verify that every vertex in the list is gauge invariant and that the Slavnov–Taylor identities hold, including the cancellation of Goldstone and ghost contributions.
 4. Verify that no vertex proportional to a Yukawa matrix appears in the complete list.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

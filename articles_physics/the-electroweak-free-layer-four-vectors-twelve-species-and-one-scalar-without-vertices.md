@@ -20,7 +20,7 @@ $$
 =-\frac14 F_{A,\imath\jmath}F_{A,\imath\jmath}-\frac14 F_{Z,\imath\jmath}F_{Z,\imath\jmath}
 -\frac14 F_{W,\imath\jmath}F_{W,\imath\jmath}^{\dagger}
 +\frac{M_Z^2}{2}Z_{\imath} Z_{\imath}+M_W^2 W_{+,\imath} W_{-,\imath}
-+\bar\psi(\mathbf D_\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
++\bar\xi(\mathbf D_\partial-m_\xi)\xi+\frac12(\partial h)^2-\frac12m_h^2h^2
 \;}
 $$
 
@@ -49,7 +49,7 @@ $$
 =-\frac14 F_{A,\imath\jmath}F_{A,\imath\jmath}-\frac14 F_{Z,\imath\jmath}F_{Z,\imath\jmath}
 -\frac14 F_{W,\imath\jmath}F_{W,\imath\jmath}^{\dagger}
 +\frac{M_Z^2}{2}Z_{\imath} Z_{\imath}+M_W^2 W_{+,\imath} W_{-,\imath}
-+\bar\psi(\mathbf D_\partial-m_\psi)\psi+\frac12(\partial h)^2-\frac12m_h^2h^2
++\bar\xi(\mathbf D_\partial-m_\xi)\xi+\frac12(\partial h)^2-\frac12m_h^2h^2
 \;}
 $$
 

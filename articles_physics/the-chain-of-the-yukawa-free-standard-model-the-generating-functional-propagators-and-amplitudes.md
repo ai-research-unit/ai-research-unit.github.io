@@ -16,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,
+Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D c\,
 e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\Phi)},\qquad Y_{u,d,e}=0.\;}
 $$
 
@@ -64,7 +64,7 @@ The diagrammatic chain produces gauge and scalar amplitudes with no Yukawa inser
 
 $$
 \boxed{\;
-Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,
+Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D c\,
 e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\Phi)},\qquad Y_{u,d,e}=0.\;}
 $$
 
@@ -74,7 +74,7 @@ In this review the derivation is separated from the result: first the logical st
 
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
-1. Write the path integral $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$.
+1. Write the path integral $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$.
 2. Expand around the vacuum in the broken phase, separating the quadratic terms, the interactions and the source couplings.
 3. Introduce the generating functional $W[J]$ and the effective action $\Gamma[\phi]$ by Legendre transformation; the connected and one-particle-irreducible correlators follow by functional differentiation.
 4. The Yukawa matrices vanish, so the fermion–scalar source coupling is absent and the free fermion propagator has no mass insertion.
@@ -100,7 +100,7 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The boxed generating functional is $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$.
+- The boxed generating functional is $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$.
 - The effective action has the same operator structure as the classical action plus loop corrections; it depends on five parameters and no Yukawa coupling.
 - The fermion propagator is massless, $i k\!\!\!/(k^2+i\epsilon)$, and the scalar propagator is $i/(k^2-m_h^2+i\epsilon)$.
 - The perturbative expansion contains the full gauge, ghost, Higgs and gauge–Higgs vertices and no $h\bar ff$, Goldstone–fermion or charged-Higgs–fermion vertex.
@@ -149,7 +149,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check that the interaction expansion generates the gauge self-vertices and gauge–fermion vertices but no Yukawa vertices.
 4. Check the LSZ amputation for massless fermions and massive vectors; the external wavefunctions carry the correct normalisations.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

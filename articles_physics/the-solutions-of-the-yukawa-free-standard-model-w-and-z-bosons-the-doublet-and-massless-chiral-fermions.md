@@ -17,7 +17,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 W_{\pm},Z:\ \text{massive Proca};\quad A,G_{A}:\ \text{massless Maxwell/Yang--Mills};\quad
-h:\ (\partial^2+m_h^2)h=0;\quad \psi_f:\ \mathbf D\psi_f=0.\;}
+h:\ (\partial^2+m_h^2)h=0;\quad \xi_f:\ \mathbf D\xi_f=0.\;}
 $$
 
 ## Bosonic Solutions
@@ -32,10 +32,10 @@ The massive vectors obey $(\partial^2+M^2)W_{\pm,\imath}=0$ in the free limit wi
 
 ## Fermionic Solutions
 
-Each Weyl component has two massless helicity solutions of $\mathbf D\psi_f=0$; in the free limit
+Each Weyl component has two massless helicity solutions of $\mathbf D\xi_f=0$; in the free limit
 
 $$
-\psi_f(x)=\int\frac{d^3k}{(2\pi)^3\sqrt{2|\mathbf k|}}\bigl(u_{\mathbf k}e^{-ikx}+v_{\mathbf k}e^{ikx}\bigr),
+\xi_f(x)=\int\frac{d^3k}{(2\pi)^3\sqrt{2|\mathbf k|}}\bigl(u_{\mathbf k}e^{-ikx}+v_{\mathbf k}e^{ikx}\bigr),
 $$
 
 with $k_{0}=|\mathbf k|$. There are $90$ helicity states total. Because $m_f=0$, there is no rest-frame spin solution and no positive/negative energy gap. The flavour basis is arbitrary; no mass eigenbasis exists.
@@ -71,7 +71,7 @@ No fermion rest frame or mass threshold exists; topology includes sphalerons but
 $$
 \boxed{\;
 W_{\pm},Z:\ \text{massive Proca};\quad A,G_{A}:\ \text{massless Maxwell/Yang--Mills};\quad
-h:\ (\partial^2+m_h^2)h=0;\quad \psi_f:\ \mathbf D\psi_f=0.\;}
+h:\ (\partial^2+m_h^2)h=0;\quad \xi_f:\ \mathbf D\xi_f=0.\;}
 $$
 
 In this review the derivation is separated from the result: first the logical steps that force the statement, then the census of fields and parameters, then the consistency audit, then the limits that connect the article to its neighbours, and finally the checks a reader can repeat. The purpose is not to add assumptions but to make the existing statement auditable. Every symbol below has the meaning assigned in the Summary of Notation of the full article; the covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$ with the sign convention declared in the parent Standard Model articles, so every covariant derivative and field strength in this category has the same sign as in the electroweak and QCD+QED siblings. No dimensionful number survives because the Original Planck Units make every ratio implicit in the letter.
@@ -83,7 +83,7 @@ The statement of this article follows from the field content, the gauge group an
 1. Solve the free Proca equations for $W_{\pm,\imath}$ and $Z_{\imath}$: each massive vector has three polarisations with dispersion $\omega_{\mathbf k}=\sqrt{\mathbf k^2+M^2}$.
 2. Solve Maxwell for the photon and linearised Yang–Mills for the gluons: two transverse polarisations with $\omega_{\mathbf k}=|\mathbf k|$.
 3. Solve $(\partial^2+m_h^2)h=0$: one real scalar mode with $\omega_{\mathbf k}=\sqrt{\mathbf k^2+m_h^2}$.
-4. Solve the massless Weyl equation $\mathbf D\psi_f=0$: each Weyl component has two helicity states with $\omega_{\mathbf k}=|\mathbf k|$.
+4. Solve the massless Weyl equation $\mathbf D\xi_f=0$: each Weyl component has two helicity states with $\omega_{\mathbf k}=|\mathbf k|$.
 5. Account for the Goldstones: three would-be Goldstone modes are eaten by $W_{\pm}$ and $Z$ and provide the longitudinal polarisations.
 6. Verify the broken-phase particle content and total degrees of freedom: $118$ states, unchanged from the symmetric phase.
 
@@ -106,7 +106,7 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The massive vector solutions satisfy $(\partial^2+M_W^2)W_{\pm,\imath}=0$ and $(\partial^2+M_Z^2)Z_{\imath}=0$ in $R_\xi$ gauge, with gauge-dependent Goldstone and ghost contributions cancelling physically.
+- The massive vector solutions satisfy $(\partial^2+M_W^2)W_{\pm,\imath}=0$ and $(\partial^2+M_Z^2)Z_{\imath}=0$ in $R_\zeta$ gauge, with gauge-dependent Goldstone and ghost contributions cancelling physically.
 - The Higgs solution is $h(x)=\int\frac{d^3k}{(2\pi)^3\sqrt{2\omega_k}}(a_{\mathbf k}e^{-ikx}+a_{\mathbf k}^\dagger e^{ikx})$ with $\omega_k=\sqrt{\mathbf k^2+m_h^2}$.
 - The fermion solutions are massless chiral Weyl waves with helicity $\pm1/2$; particle and antiparticle are distinct and there is no Dirac mass gap.
 - The photon and gluons have two transverse polarisations each; the eight gluons carry colour and the photon is colour-neutral.
@@ -155,7 +155,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Verify that the three Goldstone modes are absent from the physical spectrum in unitary gauge and appear only as longitudinal vector polarisations.
 4. Verify that no fermion rest frame or mass threshold exists: the massless dispersion relation is linear for all $45$ Weyl components.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

@@ -49,9 +49,9 @@ Hence $I_{\mathrm{acc}}\le\chi$.
 $$
 D(p_{\cdot\mid x}\|p_\cdot)=\sum_yp_{y\mid x}\ln\frac{p_{y\mid x}}{p_y},
 $$
-so $I(X:Y)=\sum_xp_xD(p_{\cdot\mid x}\|p_\cdot)$. Let $\mathcal M$ be the measurement channel $A\to\mathbb C^{k}$,
+so $I(X:Y)=\sum_xp_xD(p_{\cdot\mid x}\|p_\cdot)$. Let $v_y$ be the standard basis vectors of $\mathbb C^{k}$ and let $\mathcal M$ be the measurement channel $A\to\mathbb C^{k}$,
 $$
-\mathcal M(\rho)=\sum_y\tau(\rho E_y)\,|y\rangle\langle y|.
+\mathcal M(\rho)=\sum_y\tau(\rho E_y)\,v_yv_y^{*}.
 $$
 Then $\mathcal M(\rho_x)$ and $\mathcal M(\rho_{\mathrm{avg}})$ are diagonal matrices with eigenvalues $p_{y\mid x}$ and $p_y$, so $D(p_{\cdot\mid x}\|p_\cdot)=D(\mathcal M\rho_x\|\mathcal M\rho_{\mathrm{avg}})\le D(\rho_x\|\rho_{\mathrm{avg}})$ by the data-processing inequality. Summing over $x$ with weights $p_x$ gives
 $$

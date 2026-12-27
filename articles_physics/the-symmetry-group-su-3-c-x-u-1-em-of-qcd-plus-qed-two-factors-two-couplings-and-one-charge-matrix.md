@@ -19,7 +19,7 @@ $$
 $$
 A group element acts as
 $$
-\psi\longmapsto e^{i2\pi\alpha_u Q}U\psi,
+\xi\longmapsto e^{i2\pi\alpha_u Q}U\xi,
 $$
 where $U\in\mathrm{SU}(3)_c$ acts on colour indices and $e^{i2\pi\alpha_u Q}$ is the electromagnetic phase with charge matrix $Q$. Because $Q$ is proportional to the identity on every colour multiplet, the factors commute and the Lie algebra splits:
 $$
@@ -59,9 +59,9 @@ All left- and right-handed components of a given Dirac field sit in the same row
 
 ## The Covariant Derivative and the Two Couplings
 
-On a field $\psi$ with colour generator $T_{a}$ and charge $Q$, the covariant derivative is
+On a field $\xi$ with colour generator $T_{a}$ and charge $Q$, the covariant derivative is
 $$
-D_{\imath}\psi=\left(\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q A_{\imath}\right)\psi.
+D_{\imath}\xi=\left(\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q A_{\imath}\right)\xi.
 $$
 The two couplings appear once each, multiplying the two commuting generators. There is no cross term: a mixed generator proportional to both $T_{a}$ and $Q$ would require a non-central element commuting with all of $\mathrm{SU}(3)$, and none exists beyond the identity, already absorbed into $Q$.
 
@@ -86,25 +86,25 @@ $$
 
 **Vector-like check.** On each Dirac field, $Q_L=Q_R$. Therefore the electromagnetic current is purely vector,
 $$
-J_{\mathrm{em},\imath}=\sum_\psi Q_\psi\bar\psi\mathbf{g}_{\imath}\psi,
+J_{\mathrm{em},\imath}=\sum_\xi Q_\xi\bar\xi\mathbf{g}_{\imath}\xi,
 $$
 with no axial part.
 
 **Gauge anomalies.** The triangle anomaly is proportional to the difference between left- and right-handed charges. Because $Q_L=Q_R$ for every species, each species contributes zero to the gauge anomaly sums; hence the $\mathrm{SU}(3)^3$, $\mathrm{SU}(3)^2\mathrm{U}(1)$, $\mathrm{U}(1)^3$ and mixed gravitational anomalies cancel pairwise. The charge sums that enter loop amplitudes are not zero:
 $$
-\sum_\psi Q_\psi^2=\frac{16}{3},\qquad
-\sum_\psi N_c Q_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8.
+\sum_\xi Q_\xi^2=\frac{16}{3},\qquad
+\sum_\xi N_c Q_\xi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8.
 $$
-The first counts colour singlets as one; the second includes $N_c=3$ for the six quarks and $1$ for the three leptons. The fact that $\sum_\psi Q_\psi=-2\neq0$ does not signal a gauge anomaly in a vector-like theory; it is the coefficient of a mixed anomaly with an external axial current, not a gauge-gauge-gauge triangle.
+The first counts colour singlets as one; the second includes $N_c=3$ for the six quarks and $1$ for the three leptons. The fact that $\sum_\xi Q_\xi=-2\neq0$ does not signal a gauge anomaly in a vector-like theory; it is the coefficient of a mixed anomaly with an external axial current, not a gauge-gauge-gauge triangle.
 
 **The axial anomaly.** The singlet axial current
 $$
-j_{5,\imath}=\sum_{\text{species}}\bar\psi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\psi
+j_{5,\imath}=\sum_{\text{species}}\bar\xi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\xi
 $$
 is not conserved:
 $$
 \partial_{\imath} j_{5,\imath}=\frac{g_s^2 N_f}{16\pi^2}\sum_a G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
-+\alpha_u/2\sum_\psi N_c Q_\psi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath},
++\alpha_u/2\sum_\xi N_c Q_\xi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath},
 $$
 with the trace normalisation $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and $N_f=6$ coloured quark flavours. The colour coefficient is fixed by the same normalisation that fixes the coefficient of the theta term; the anomaly and $\theta_{\mathrm{QCD}}$ are two readings of one number. This surviving axial anomaly is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
 

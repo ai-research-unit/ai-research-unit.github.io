@@ -116,7 +116,7 @@ the block matrix whose positivity is the complete positivity of $\digamma_{\math
 
 *Proof.* The theorem is the finite-dimensional Choi–Kraus theorem for a map of a matrix algebra. The reconstruction $\digamma_{\mathrm{map}}(X) = \sum_{i,j}X_{ij}\digamma_{\mathrm{map}}(E_{ij})$ shows that $\digamma_{\mathrm{map}}$ is determined by the images of the matrix units, and the columns of the Choi matrix are those images arranged in blocks; a decomposition $C_{\digamma_{\mathrm{map}}} = VV^{*}$ with $V$ of $r$ columns reads the columns of $V$ as the Kraus operators, and the positivity of $C_{\digamma_{\mathrm{map}}}$ is the existence of such a decomposition by the spectral theorem.
 
-**Example (the two-sided operator has rank one).** The Choi matrix of the two-sided operator $\mathrm{Sd}_{a}$ on $M_{n}(\mathbb{C})$ is the rank-one matrix $\lvert a\rangle\langle a\rvert$ in the vectorised basis, $C_{\mathrm{Sd}_{a}} = \mathrm{vec}(a)\,\mathrm{vec}(a)^{*}$, so the Kraus rank of the two-sided operator is one and every completely positive map of the model is a sum of two-sided operators. The example is the reason the two-sided operator is the elementary completely positive map of the layer.
+**Example (the two-sided operator has rank one).** The Choi matrix of the two-sided operator $\mathrm{Sd}_{a}$ on $M_{n}(\mathbb{C})$ is the rank-one matrix $C_{\mathrm{Sd}_{a}} = \mathrm{vec}(a)\,\mathrm{vec}(a)^{*}$ in the vectorised basis, so the Kraus rank of the two-sided operator is one and every completely positive map of the model is a sum of two-sided operators. The example is the reason the two-sided operator is the elementary completely positive map of the layer.
 
 ### Positivity Is Strictly Weaker than Complete Positivity
 
@@ -154,13 +154,13 @@ so the two-sided operator is **unital**, $\mathrm{Sd}_{a}(1) = 1$, exactly when 
 
 ### The Matrices
 
-**Example (the matrices).** Let $A = M_{n}(\mathbb{C})$ with the trace form $h(X,Y) = \operatorname{tr}(XY^{*})$. The two-sided operator $\mathrm{Sd}_{a}(X) = aXa^{*}$ is completely positive of Kraus rank one by the general theorem, its Choi matrix is $\lvert a\rangle\langle a\rvert$, and it is unital exactly when $aa^{*} = 1$ and multiplicative exactly when $a = 0$ or $a^{*}a = 1$ (the zero two-sided operator being multiplicative too); the inner automorphisms of the trace form are the channels $\mathrm{Sd}_{u}$ with $u$ unitary, which are exactly the $*$-automorphisms of the matrix algebra that preserve the trace form. The transpose $X \mapsto X^{T}$ is the standard positive and not completely positive map, its Choi matrix being the flip operator. The smallest case is explicit:
+**Example (the matrices).** Let $A = M_{n}(\mathbb{C})$ with the trace form $h(X,Y) = \operatorname{tr}(XY^{*})$. The two-sided operator $\mathrm{Sd}_{a}(X) = aXa^{*}$ is completely positive of Kraus rank one by the general theorem, its Choi matrix is $\mathrm{vec}(a)\,\mathrm{vec}(a)^{*}$, and it is unital exactly when $aa^{*} = 1$ and multiplicative exactly when $a = 0$ or $a^{*}a = 1$ (the zero two-sided operator being multiplicative too); the inner automorphisms of the trace form are the channels $\mathrm{Sd}_{u}$ with $u$ unitary, which are exactly the $*$-automorphisms of the matrix algebra that preserve the trace form. The transpose $X \mapsto X^{T}$ is the standard positive and not completely positive map, its Choi matrix being the flip operator. The smallest case is explicit:
 
 $$
-a=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\qquad \mathrm{Sd}_a(\sigma_1)=\sigma_3\sigma_1\sigma_3=-\sigma_1,\qquad \lvert a\rangle\langle a\rvert=\begin{pmatrix}1&0&0&-1\\0&0&0&0\\0&0&0&0\\-1&0&0&1\end{pmatrix},\qquad F=\begin{pmatrix}1&0&0&0\\0&0&1&0\\0&1&0&0\\0&0&0&1\end{pmatrix},
+a=\begin{pmatrix}1&0\\0&-1\end{pmatrix},\qquad \mathrm{Sd}_a(\sigma_1)=\sigma_3\sigma_1\sigma_3=-\sigma_1,\qquad \mathrm{vec}(a)\,\mathrm{vec}(a)^{*}=\begin{pmatrix}1&0&0&-1\\0&0&0&0\\0&0&0&0\\-1&0&0&1\end{pmatrix},\qquad F=\begin{pmatrix}1&0&0&0\\0&0&1&0\\0&1&0&0\\0&0&0&1\end{pmatrix},
 $$
 
-with $\lvert a\rangle=(1,0,0,-1)$ the vectorisation of $a$ and $F$ the flip $F(e_i\otimes e_j)=e_j\otimes e_i$. The example is the model of the article and the smallest in which all the phenomena — the two-sided operator, the Kraus form, the rank, the channels and the obstruction — are visible.
+with $\mathrm{vec}(a)=(1,0,0,-1)$ the vectorisation of $a$ and $F$ the flip $F(e_i\otimes e_j)=e_j\otimes e_i$. The example is the model of the article and the smallest in which all the phenomena — the two-sided operator, the Kraus form, the rank, the channels and the obstruction — are visible.
 
 ## Summary
 
@@ -180,7 +180,7 @@ A map of a sesqualgebra with a form is **positive** when it carries the **cone o
 | $\mathrm{Sd}_{a}^{\dagger} = \mathrm{Sd}_{a^{*}}$ | the adjoint of the two-sided operator |
 | $\digamma_{\mathrm{map}}(X) = \sum_{i}V_{i}XV_{i}^{*}$ | the Kraus form of a completely positive map |
 | $C_{\digamma_{\mathrm{map}}} = \sum_{i,j}E_{ij}\otimes\digamma_{\mathrm{map}}(E_{ij})$ | the Choi matrix, positive iff $\digamma_{\mathrm{map}}$ is completely positive |
-| $C_{\mathrm{Sd}_{a}} = \lvert a\rangle\langle a\rvert$ | the Choi matrix of the two-sided operator has rank one |
+| $C_{\mathrm{Sd}_{a}} = \mathrm{vec}(a)\,\mathrm{vec}(a)^{*}$ | the Choi matrix of the two-sided operator has rank one |
 | $\mathrm{Sd}_{a}(1) = aa^{*}$, $\mathrm{Sd}_{a}(xy) = \mathrm{Sd}_{a}(x)\mathrm{Sd}_{a}(y)$ if $a^{*}a = 1$ | the unital and the multiplicative two-sided operators |
 | $\mathrm{Sd}_{u}$, $u$ unitary | the unitary channels, the inner automorphisms |
 

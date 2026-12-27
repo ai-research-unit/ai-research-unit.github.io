@@ -11,7 +11,7 @@
 $$
 D_{\imath} G_{a,\imath\jmath}=g_s J_{a,\jmath},\qquad
 \partial_{\imath} F_{\imath\jmath}=e J_{\mathrm{em},\jmath},\qquad
-(\mathbf D-m_\psi)\psi=0.
+(\mathbf D-m_\xi)\xi=0.
 $$
 
 **Where this sits.** This is the variation of [The Complete Lagrangian Density of QCD+QED](the-complete-lagrangian-density-of-qcd-plus-qed.html). It is the combined version of [The Field Equation of QCD](../articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html) and the Maxwell equation of [The Field Equation of the Free Layer](../articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html). The currents are the sources; their conservation follows from the equations and the Bianchi identities.
@@ -57,9 +57,9 @@ There is no photon self-interaction term and no commutator term. The electric ch
 
 **Fermion equations.** For each quark and lepton,
 $$
-(\mathbf D-m_\psi)\psi=0,
+(\mathbf D-m_\xi)\xi=0,
 $$
-with $D_{\imath}$ containing $g_sT_{a}G_{a,\imath}$ for quarks and $eQ_\psi A_{\imath}$ for all charged fermions. The quark equation carries the colour triplet index; the lepton equation is a colour singlet. There is no neutrino equation and no scalar equation.
+with $D_{\imath}$ containing $g_sT_{a}G_{a,\imath}$ for quarks and $eQ_\xi A_{\imath}$ for all charged fermions. The quark equation carries the colour triplet index; the lepton equation is a colour singlet. There is no neutrino equation and no scalar equation.
 
 **Bianchi identities.** The identities
 $$
@@ -81,7 +81,7 @@ $$
 $$
 because $\partial_{\jmath}\partial_{\imath} F_{\imath\jmath}=0$. The electric current is conserved by a plain divergence.
 
-**Consistency with the fermion equations.** The vector current conservation also follows from the Dirac equations: $\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}(\bar\psi\mathbf{g}_{\jmath}\psi)=0$ for a massive Dirac field, and $\sum_{\jmath}\varepsilon_{\jmath} D_{\jmath}(\bar q\mathbf{g}_{\jmath} T_{a} q)=0$ for the colour current up to the covariant derivative. There is no vector anomaly; the axial anomaly is a separate divergence of $j_{5,\imath}$ and is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
+**Consistency with the fermion equations.** The vector current conservation also follows from the Dirac equations: $\sum_{\jmath}\varepsilon_{\jmath}\partial_{\jmath}(\bar\xi\mathbf{g}_{\jmath}\xi)=0$ for a massive Dirac field, and $\sum_{\jmath}\varepsilon_{\jmath} D_{\jmath}(\bar q\mathbf{g}_{\jmath} T_{a} q)=0$ for the colour current up to the covariant derivative. There is no vector anomaly; the axial anomaly is a separate divergence of $j_{5,\imath}$ and is treated in [The Gauge Identity, the Anomaly and the Axioms of QCD+QED](the-gauge-identity-the-anomaly-and-the-axioms-of-qcd-plus-qed.html).
 
 ## The Two Limits
 

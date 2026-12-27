@@ -66,7 +66,7 @@ $\chi(Q_1Q_2)=Q_{1+}Q_{2+}=\chi(Q_1)\chi(Q_2)$. Its kernel is $\{Q:Q_+=0\}=\math
 
 **Proposition (uniqueness of the character).** The map $\chi$ is the unique nonzero algebra homomorphism $\mathcal{D}\to\mathbb{C}$.
 
-*Proof.* Any homomorphism $\psi:\mathcal{D}\to\mathbb{C}$ satisfies $\psi(Q_{\mathrm{nil}})^{2}=\psi(0)=0$, so $\psi(Q_{\mathrm{nil}})=0$; and $\psi(Q_{\mathrm{id}})^{2}=\psi(Q_{\mathrm{id}})$ gives $\psi(Q_{\mathrm{id}})\in\{0,1\}$. If $\psi$ is nonzero, the value is $1$, so $\psi(Q)=Q_+$. ∎
+*Proof.* Any homomorphism $\digamma_{\mathrm{map}}:\mathcal{D}\to\mathbb{C}$ satisfies $\digamma_{\mathrm{map}}(Q_{\mathrm{nil}})^{2}=\digamma_{\mathrm{map}}(0)=0$, so $\digamma_{\mathrm{map}}(Q_{\mathrm{nil}})=0$; and $\digamma_{\mathrm{map}}(Q_{\mathrm{id}})^{2}=\digamma_{\mathrm{map}}(Q_{\mathrm{id}})$ gives $\digamma_{\mathrm{map}}(Q_{\mathrm{id}})\in\{0,1\}$. If $\digamma_{\mathrm{map}}$ is nonzero, the value is $1$, so $\digamma_{\mathrm{map}}(Q)=Q_+$. ∎
 
 **Corollary (not semisimple).** The algebra is not semisimple, because $\mathcal{N}\neq0$ is a nilpotent two-sided ideal.
 

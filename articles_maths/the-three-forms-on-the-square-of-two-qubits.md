@@ -80,24 +80,24 @@ so $\omega\otimes\omega$ is invariant under the local group. The same computatio
 
 ## The Determinant
 
-**The reading.** Let $v_\psi=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ be the auxiliary module vector in $S\otimes S$, with $c$ the $2\times2$ matrix of coefficients, and let $\widetilde\Pi_\psi=v_\psi v_\psi^{*}/(v_\psi^{*}v_\psi)$ be the pure state it represents in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$. The two columns of $c$ are vectors of $S$, and
+**The reading.** Let $v=\sum_{i,j}c_{ij}\,e_i\otimes e_j$ be the auxiliary module vector in $S\otimes S$, with $c$ the $2\times2$ matrix of coefficients, and let $\widetilde\Pi=vv^{*}/(v^{*}v)$ be the pure state it represents in $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}$. The two columns of $c$ are vectors of $S$, and
 
 $$
 \det c=\omega(\text{column}_1,\text{column}_2) ,
 $$
 
-the alternating form applied to the pair of columns. So $\det c$ is a reading of $\omega$ — the same form that produced the singlet — and it is the unique invariant of the coefficient matrix under the local group, since $\det(ucv^{\mathsf T})=\det u\,\det c\,\det v=\det c$ for $u,v\in\mathrm{SL}(2,\mathbb{C})$ and the determinant is the only such polynomial of degree two. Under the diagonal group there is a second quadratic invariant, $\left(\psi_{01}-\psi_{10}\right)^{2}$, and it is blind to entanglement: it is the square of the antisymmetric part and it is nonzero for a product state.
+the alternating form applied to the pair of columns. So $\det c$ is a reading of $\omega$ — the same form that produced the singlet — and it is the unique invariant of the coefficient matrix under the local group, since $\det(ucv^{\mathsf T})=\det u\,\det c\,\det v=\det c$ for $u,v\in\mathrm{SL}(2,\mathbb{C})$ and the determinant is the only such polynomial of degree two. Under the diagonal group there is a second quadratic invariant, $\left(c_{01}-c_{10}\right)^{2}$, and it is blind to entanglement: it is the square of the antisymmetric part and it is nonzero for a product state.
 
 **The concurrence.** For a normalised pure state the concurrence is $C=2\lvert\det c\rvert$. The factor two normalises the maximally entangled states to one.
 
 **The check, on four states.** Every entry is exact.
 
-| state | module representative $v_\psi$ | $c$ | $\det c$ | $C=2\lvert\det c\rvert$ |
+| state | module representative $v$ | $c$ | $\det c$ | $C=2\lvert\det c\rvert$ |
 | --- | --- | --- | ---: | ---: |
 | $\tilde Q_{\mathrm{id},00}$ | $e_0\otimes e_0$ | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $0$ | $0$ |
-| $\tilde Q_{\psi}$ | $(e_0\otimes e_0+e_0\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&1\\0&0\end{pmatrix}$ | $0$ | $0$ |
-| $\tilde Q_{\psi'}$ | $(e_0\otimes e_0+e_1\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&0\\0&1\end{pmatrix}$ | $\tfrac12$ | $1$ |
-| $\tilde Q_{\psi''}$ | $(e_0\otimes e_1-e_1\otimes e_0)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $-\tfrac12$ | $1$ |
+| $\tilde Q_{\mathrm{id},1}$ | $(e_0\otimes e_0+e_0\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&1\\0&0\end{pmatrix}$ | $0$ | $0$ |
+| $\tilde Q_{\mathrm{id},2}$ | $(e_0\otimes e_0+e_1\otimes e_1)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}1&0\\0&1\end{pmatrix}$ | $\tfrac12$ | $1$ |
+| $\tilde Q_{\mathrm{id},3}$ | $(e_0\otimes e_1-e_1\otimes e_0)/\sqrt2$ | $\tfrac{1}{\sqrt2}\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $-\tfrac12$ | $1$ |
 
 **The reading of the table.** The two product states have linearly dependent columns and zero determinant. The two maximally entangled states have maximal determinant in modulus, and the singlet differs from the triplet state only in the *sign*: the determinant sees the singlet and the $m=0$ triplet as two signs of one modulus. That is the quantitative form of the statement that the singlet is $\omega$, since the state whose coefficient matrix is $\omega$ itself has $\det\omega=1$ and $C=2$ — the unnormalised singlet.
 

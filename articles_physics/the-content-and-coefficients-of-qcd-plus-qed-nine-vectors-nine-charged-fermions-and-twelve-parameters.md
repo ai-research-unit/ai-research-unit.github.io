@@ -68,7 +68,7 @@ The nine fermion masses and $\theta_{\mathrm{QCD}}$ are untouched, and the stron
 | Strong coupling constant | $\alpha_s=g_s^2/(4\pi)$ | runs with scale |
 | Fine-structure constant | $\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023$ | $\simeq1/861.023$ at low energy |
 | Colour Casimirs | $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$ | from $N_c=3$ |
-| Charge sum | $\sum_\psi N_c Q_\psi^2=8$ | enters QED beta function |
+| Charge sum | $\sum_\xi N_c Q_\xi^2=8$ | enters QED beta function |
 | QCD scale | $\Lambda_{\mathrm{QCD}}$ | generated from $g_s$ by dimensional transmutation |
 | One-loop QCD coefficient | $b_{\mathrm{QCD},0}=11-\tfrac23N_f$ | with all six quarks active: $7$ |
 
@@ -78,7 +78,7 @@ b_{\mathrm{QCD},0}=11-\frac23 N_f=11-4=7>0,
 $$
 which is asymptotic freedom. The QED coefficient in $\beta(e)=e^3 b_{\mathrm{em}}/(16\pi^2)$ is
 $$
-b_{\mathrm{em}}=\frac43\sum_\psi N_c Q_\psi^2=\frac43\cdot 8=\frac{32}{3}>0,
+b_{\mathrm{em}}=\frac43\sum_\xi N_c Q_\xi^2=\frac43\cdot 8=\frac{32}{3}>0,
 $$
 which is screening. The two signs are opposite because the gluon's antiscreening dominates its quark screening while the photon has no self-interaction. These numbers are derived in the one-loop articles.
 

@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The abelian charges commute, so the algebra is trivial at the charge level, while the current level carries the Schwinger term and the axial anomaly: $[Q,Q']=0$, $[j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^{3}(\vec x-\vec y)+\text{the Schwinger term}$, and $\rho_Q=e\,\psi^{\natural}\psi$. The c-number fixes the representation, the axial current closes on the same algebra with an anomalous divergence, and the polar chart writes the charge density as the amplitude squared.
+**Claim.** The abelian charges commute, so the algebra is trivial at the charge level, while the current level carries the Schwinger term and the axial anomaly: $[Q,Q']=0$, $[j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^{3}(\vec x-\vec y)+\text{the Schwinger term}$, and $\rho_Q=e\,\xi^{\natural}\xi$. The c-number fixes the representation, the axial current closes on the same algebra with an anomalous divergence, and the polar chart writes the charge density as the amplitude squared.
 
 ## The Load-Bearing Ideas
 
@@ -27,10 +27,10 @@ The commutativity is an integration: $[Q,Q']=\int\mathrm d^3x\int\mathrm d^3y\,[
 If a local operator shifts the charge by $q_\mathcal O$, then $\langle q'|[Q,\mathcal O]|q\rangle=(q'-q)\langle q'|\mathcal O|q\rangle=q_\mathcal O\langle q'|\mathcal O|q\rangle$, so $\langle q'|\mathcal O|q\rangle$ vanishes unless $q'=q+q_\mathcal O$: the Hilbert space splits into sectors no local operator connects. As an operator the charge is the number weighted by the charges,
 
 $$
-Q=2\pi e\sum_f Q_f\int\mathrm d^{3}x\,\psi_f^{\dagger}\psi_f ,
+Q=2\pi e\sum_f Q_f\int\mathrm d^{3}x\,\xi_f^{\dagger}\xi_f ,
 $$
 
-with the $2\pi$ the one-quantum conversion, so the eigenvalues are integer multiples of $e Q_f$. For copper $n=5.65\times10^{-75}$ gives $\rho_Q=en=3.41\times10^{-2}\times5.65\times10^{-75}=1.93\times10^{-76}$, the number density being $\psi^{\natural}\psi=n$.
+with the $2\pi$ the one-quantum conversion, so the eigenvalues are integer multiples of $e Q_f$. For copper $n=5.65\times10^{-75}$ gives $\rho_Q=en=3.41\times10^{-2}\times5.65\times10^{-75}=1.93\times10^{-76}$, the number density being $\xi^{\natural}\xi=n$.
 
 ### 3. The vector current and the Schwinger term
 
@@ -47,10 +47,10 @@ The equal-time commutator is $[j_0(\vec x),j_k(\vec y)]=i\partial_k\delta^3(\vec
 The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:
 
 $$
-\partial_{\imath} j^{5}_{\imath}=\frac{\alpha_u}{2}F\tilde F+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
+\partial_{\imath} j^{5}_{\imath}=\frac{\alpha_u}{2}F\tilde F+2m\bar\xi i\mathsf{V}_{\mathrm{vol}}\xi .
 $$
 
-With $e^{2}=\alpha_u$ the anomaly coefficient is $\alpha_u/2=1/(861.023\times2)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m$ is a frequency: for the electron $2m_e=3.34\times10^{-23}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, $\delta P=2i2\pi\alpha_u\bar\psi\psi$, so $[Q_5,P]=2i\bar\psi\psi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_{\imath}]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
+With $e^{2}=\alpha_u$ the anomaly coefficient is $\alpha_u/2=1/(861.023\times2)=5.81\times10^{-4}$, loop-suppressed, dimensionless and the model's only anomaly because one species sums against nothing. The mass coefficient $2m$ is a frequency: for the electron $2m_e=3.34\times10^{-23}$. The algebra ties the pseudoscalar to the scalar condensate — with $P=\bar\xi i\mathsf{V}_{\mathrm{vol}}\xi$, $\delta P=2i2\pi\alpha_u\bar\xi\xi$, so $[Q_5,P]=2i\bar\xi\xi$ — and Goldberger–Treiman $g_Am_N=f_\pi g_{\pi NN}$ illustrates it: $1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}$, about two per cent. The vector charge commutes with the axial current, $[Q,j^{5}_{\imath}]=0$, and the anomaly shifts the divergence by a fixed multiple of $F\tilde F$ without changing any commutator.
 
 ### 5. The axial Gordon companion: the two slots exchanged
 
@@ -61,14 +61,14 @@ With $e^{2}=\alpha_u$ the anomaly coefficient is $\alpha_u/2=1/(861.023\times2)=
 ### 6. The polar chart
 
 $$
-\rho_Q=e\,\psi^{\natural}\psi=e\,n,
+\rho_Q=e\,\xi^{\natural}\xi=e\,n,
 \qquad
 \vec j_Q=e\,n\,\vec v,
 \qquad
 \vec v=\frac{\nabla\varsigma-e\vec A}{m}.
 $$
 
-With $\psi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma}$ in the abelian case, the charge density is the amplitude squared and the current is density times velocity; the velocity is the gauge-invariant phase gradient. It is a vector of the base — one tangent vector at each point — while $U^{\natural}\partial_{\imath} U$ is an algebra element and a connection rather than a velocity; the two coincide up to $2\pi i$ in the abelian case because a $U(1)$ connection is a pure gradient. Under $\varsigma\mapsto\varsigma+e\chi$ and $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\chi$ the combination moves by $e\partial_{\imath}\chi-e\partial_{\imath}\chi=0$, so velocity is gauge invariant and phase is not; a closed loop encloses $2\pi$ per flux quantum $1/e$, which is $1/e=29.3$.
+With $\xi=\sqrt{n}\,U$, $U=e^{2\pi i\varsigma}$ in the abelian case, the charge density is the amplitude squared and the current is density times velocity; the velocity is the gauge-invariant phase gradient. It is a vector of the base — one tangent vector at each point — while $U^{\natural}\partial_{\imath} U$ is an algebra element and a connection rather than a velocity; the two coincide up to $2\pi i$ in the abelian case because a $U(1)$ connection is a pure gradient. Under $\varsigma\mapsto\varsigma+e\chi$ and $A_{\imath}\mapsto A_{\imath}+\partial_{\imath}\chi$ the combination moves by $e\partial_{\imath}\chi-e\partial_{\imath}\chi=0$, so velocity is gauge invariant and phase is not; a closed loop encloses $2\pi$ per flux quantum $1/e$, which is $1/e=29.3$.
 
 ### 7. The chart's bracket and a worked flow
 
@@ -91,7 +91,7 @@ The trembling is the interference of the $\pm$-frequency branches: angular frequ
 1. The abelian charges commute and are superselected, with $\langle q'|\mathcal O|q\rangle\propto\delta_{q',q+q_\mathcal O}$.
 2. The current algebra is not trivial: the equal-time commutator carries the derivative term and the Schwinger term, a c-number central extension.
 3. In the regulated vector case the coefficient vanishes because the current is neutral, so $[Q,j_k]=0$ while the local derivative term survives.
-4. The axial current closes with the anomaly $\alpha_u F\tilde F/2+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi$, whose coefficient is $\alpha_u/2=5.81\times10^{-4}$.
+4. The axial current closes with the anomaly $\alpha_u F\tilde F/2+2m\bar\xi i\mathsf{V}_{\mathrm{vol}}\xi$, whose coefficient is $\alpha_u/2=5.81\times10^{-4}$.
 5. The polar chart writes $\rho_Q=e n$ and $\vec j_Q=e n\vec v$, and its bracket reproduces the algebra.
 
 ## One-Sentence Version

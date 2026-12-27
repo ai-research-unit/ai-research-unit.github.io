@@ -32,7 +32,7 @@ $$
 
 ## The Running of $2\pi\alpha_u$
 
-**The running.** With $b_{\mathrm{em}}=\tfrac43\sum_\psi N_cQ_\psi^2=\tfrac{32}{3}$,
+**The running.** With $b_{\mathrm{em}}=\tfrac43\sum_\xi N_cQ_\xi^2=\tfrac{32}{3}$,
 $$
 2\pi\alpha_u(\mu)=\frac{2\pi\alpha_u(\mu_0)}{1-\frac{b_{\mathrm{em}}2\pi\alpha_u(\mu_0)}{2\pi}\ln(\mu/\mu_0)}.
 $$

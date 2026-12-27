@@ -5,12 +5,12 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The commutator and the anticommutator both vanish as $\varepsilon_{\mathrm{cls}}\to0$, but the classical limit of a Dirac field is a Grassmann-valued field, not a commuting one. The vanishing removes the c-number $\frac{1}{2\pi}$ from $\{\psi,\psi^{\dagger}\}$, not the sign in $\psi\eta=-\eta\psi$. Spin–statistics survives the corner intact, and it is the one structural difference between the thirteen bosonic carriers and the twelve fermionic ones that the corner does not erase.
+**Claim.** The commutator and the anticommutator both vanish as $\varepsilon_{\mathrm{cls}}\to0$, but the classical limit of a Dirac field is a Grassmann-valued field, not a commuting one. The vanishing removes the c-number $\frac{1}{2\pi}$ from $\{\xi,\xi^{\dagger}\}$, not the sign in $\xi\eta=-\eta\xi$. Spin–statistics survives the corner intact, and it is the one structural difference between the thirteen bosonic carriers and the twelve fermionic ones that the corner does not erase.
 
 $$
-\boxed{\;\lim_{\varepsilon_{\mathrm{cls}}\to0}\{\psi_a,\psi_b^{\dagger}\}=0,
+\boxed{\;\lim_{\varepsilon_{\mathrm{cls}}\to0}\{\xi_a,\xi_b^{\dagger}\}=0,
 \qquad
-\psi_a\psi_b=-\psi_b\psi_a\ \text{at every}\ h,
+\xi_a\xi_b=-\xi_b\xi_a\ \text{at every}\ h,
 \qquad
 13\neq12.\;}
 $$
@@ -22,9 +22,9 @@ $$
 The equal-time algebra is
 
 $$
-\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\frac{1}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
+\{\xi_a(\mathbf x),\xi_b^{\dagger}(\mathbf y)\}=\frac{1}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
 \qquad
-\{\psi_a,\psi_b\}=0 .
+\{\xi_a,\xi_b\}=0 .
 $$
 
 The first right-hand side carries the action quantum and goes to zero. The second is already zero and carries nothing. A vanishing commutator says two objects can be measured together; a vanishing anticommutator says two objects are odd. The corner makes the first true and leaves the second untouched.
@@ -35,7 +35,7 @@ A Grassmann number obeys $\theta^{2}=0$ and $\theta\eta=-\eta\theta$. Neither re
 
 ### 3. The density is even, so it is safe
 
-The fermion row is a bilinear, $\bar\psi_f(\mathbf D_\partial-m_f)\psi_f$, and a bilinear in odd objects is even. The density commutes with itself, the action is a number, and every observable is a bilinear. That is why a classical fermion can have an energy density and a fluid description even though the field that generates them is odd.
+The fermion row is a bilinear, $\bar\xi_f(\mathbf D_\partial-m_f)\xi_f$, and a bilinear in odd objects is even. The density commutes with itself, the action is a number, and every observable is a bilinear. That is why a classical fermion can have an energy density and a fluid description even though the field that generates them is odd.
 
 ### 4. The count
 

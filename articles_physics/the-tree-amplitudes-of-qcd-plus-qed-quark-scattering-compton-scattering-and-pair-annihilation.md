@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** Tree amplitudes in QCD+QED are built from the propagators and vertices of [The QCD+QED Feynman Rules](the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes.html). The four generic processes — quark–quark scattering, Compton scattering on a quark, quark–antiquark pair annihilation, and lepton–photon scattering — each exhibit the same structure: a sum of exchange or annihilation diagrams, with colour factors from $T_{a}$ and electric factors from $Q_\psi$. There is no photon self-vertex and no mixed vertex.
+**The claim.** Tree amplitudes in QCD+QED are built from the propagators and vertices of [The QCD+QED Feynman Rules](the-qcd-plus-qed-feynman-rules-three-propagators-the-quark-gluon-and-quark-photon-vertices-and-the-tree-amplitudes.html). The four generic processes — quark–quark scattering, Compton scattering on a quark, quark–antiquark pair annihilation, and lepton–photon scattering — each exhibit the same structure: a sum of exchange or annihilation diagrams, with colour factors from $T_{a}$ and electric factors from $Q_\xi$. There is no photon self-vertex and no mixed vertex.
 
 **The one-line statement.** Four topologies, factorised colour and charge, and a squared amplitude averaged over colour and spin.
 
@@ -77,9 +77,9 @@ $$
 \overline{|\mathcal M|^2}=\overline{|\mathcal L|^2}\;\langle|\mathcal C|^2\rangle\;\langle|\mathcal Q|^2\rangle
 +\text{interference terms allowed by the same colour/charge structure}.
 $$
-The colour average uses $\frac1{N_c^m}\sum_{\text{colour}}\mathrm{tr}(\cdots)$ with $m$ the number of initial coloured particles; the charge factor is the sum/average of products of $Q_\psi$'s.
+The colour average uses $\frac1{N_c^m}\sum_{\text{colour}}\mathrm{tr}(\cdots)$ with $m$ the number of initial coloured particles; the charge factor is the sum/average of products of $Q_\xi$'s.
 
-**Key constants.** $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $T_R=\tfrac12$, $C_F=\tfrac43$, $C_A=3$, $\sum_\psi N_cQ_\psi^2=8$.
+**Key constants.** $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $T_R=\tfrac12$, $C_F=\tfrac43$, $C_A=3$, $\sum_\xi N_cQ_\xi^2=8$.
 
 ## Checks
 

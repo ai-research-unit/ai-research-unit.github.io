@@ -31,11 +31,11 @@ The map is trace preserving if and only if $\sum_\alpha K_\alpha^{*}K_\alpha=1_n
 
 *Proof.* This is Choi's theorem; for a completely positive map the Choi matrix is positive and admits a decomposition in rank-one operators, whose factors give the $K_\alpha$. The trace conditions follow by expanding $\operatorname{tr}(\mathcal E(a))$.
 
-**Definition.** The **Choi matrix** of $\mathcal E:M_n(\mathbb C)\to M_m(\mathbb C)$ is
+**Definition.** Let $v_1,\dots,v_n$ be the standard basis vectors of $\mathbb C^n$. The **Choi matrix** of $\mathcal E:M_n(\mathbb C)\to M_m(\mathbb C)$ is
 $$
-J(\mathcal E)=(\mathcal E\otimes\operatorname{id}_{M_n})(|\Omega\rangle\langle\Omega|)\in M_n(\mathbb C)\otimes M_m(\mathbb C),
+J(\mathcal E)=(\mathcal E\otimes\operatorname{id}_{M_n})(ww^{*})\in M_n(\mathbb C)\otimes M_m(\mathbb C),
 \qquad
-|\Omega\rangle=\sum_{j=1}^{n}|j\rangle\otimes|j\rangle.
+w=\sum_{j=1}^{n}v_j\otimes v_j.
 $$
 The **Choi rank** is $\operatorname{rank}J(\mathcal E)$; it equals the minimal number of Kraus operators.
 
@@ -49,7 +49,7 @@ $$
 $$
 Equivalently, $\mathcal E(a)=V^{*}(a\otimes1_r)V$ under the identification $M_m(\mathbb C)\otimes M_r(\mathbb C)\cong M_{mr}(\mathbb C)$.
 
-*Proof.* Put $V|j\rangle=\sum_\alpha K_\alpha|j\rangle\otimes|e_\alpha\rangle$. Then $V^{*}V=\sum_\alpha K_\alpha^{*}K_\alpha=1$ when the map is trace preserving, and $V^{*}(a\otimes1_r)V=\sum_\alpha K_\alpha a K_\alpha^{*}$.
+*Proof.* Let $e_1,\dots,e_n$ be the standard basis of $\mathbb C^n$ and $u_1,\dots,u_r$ those of $\mathbb C^r$, and put $Ve_j=\sum_\alpha K_\alpha e_j\otimes u_\alpha$. Then $V^{*}V=\sum_\alpha K_\alpha^{*}K_\alpha=1$ when the map is trace preserving, and $V^{*}(a\otimes1_r)V=\sum_\alpha K_\alpha a K_\alpha^{*}$.
 
 For a general finite-dimensional $\mathrm{C}^{*}$-algebra the statement is blockwise; for a map between different blocks the dilation uses a representation of $A$ on a Hilbert space carrying the trace.
 

@@ -76,16 +76,16 @@ Indeed $2\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++}\tilde\rho)=(1+ r_z)/2,\quad 2\ma
 
 ## Naimark Dilation
 
-**Theorem.** Let $\{E_i\}_{i=1}^m$ be a finite POVM on $\mathbb B_\Psi$ with $E_i\ge0$ and $\sum_iE_i=e_t$. Choose a basis $(g_i)$ of the ancilla space $\mathbb C^m$ and define
+**Theorem.** Let $\{E_i\}_{i=1}^m$ be a finite POVM on $\mathbb B_\Psi$ with $E_i\ge0$ and $\sum_iE_i=e_t$. Choose an orthonormal basis $(g_i)$ of the ancilla space $\mathbb C^m$ and define
 $$
 V:S\longrightarrow S\otimes\mathbb C^m,
 \qquad
-V\psi=\sum_{i=1}^m E_i^{1/2}\psi\otimes g_i,
+Vv=\sum_{i=1}^m E_i^{1/2}v\otimes g_i,
 $$
 where $E_i^{1/2}$ is the positive square root in $\mathbb B_\Psi$ and $S=\mathbb C^2$ is only the underlying module. Then:
 
 1. $V$ is an isometry;
-2. the orthogonal elements $P_i=e_t\otimes|g_i\rangle\langle g_i|$ of the dilated matrix algebra $\mathbb B\otimes M_m(\mathbb C)$ form a sharp measurement;
+2. the orthogonal elements $P_i=e_t\otimes g_ig_i^{*}$ of the dilated matrix algebra $\mathbb B\otimes M_m(\mathbb C)$ form a sharp measurement;
 3. for every state $\tilde\rho$,
 $$
 V^*P_iV=E_i,
@@ -252,7 +252,7 @@ Effects are partially ordered by $E\le F$ iff $F-E$ is positive. They form the [
 | effect | $0\le E\le e_t$ | $0\le2\,\mathrm{Sc}(E\tilde\rho)\le1$ |
 | POVM | $E_i\ge0$, $\sum_iE_i=e_t$ | probabilities sum to $1$ |
 | sharp measurement | orthogonal projections summing to $e_t$ | at most $2$ outcomes in $\mathbb B$ |
-| Naimark dilation | $V\psi=\sum_iE_i^{1/2}\psi\otimes g_i$ | dilated algebra $\mathbb B\otimes M_m(\mathbb C)$ |
+| Naimark dilation | $Vv=\sum_iE_i^{1/2}v\otimes g_i$ | dilated algebra $\mathbb B\otimes M_m(\mathbb C)$ |
 | Lüders channel | $\mathcal M(\tilde Q)=\sum_iE_i^{1/2}\tilde QE_i^{1/2}$ | CPTP |
 | instrument | CP maps summing to TP | POVM $E_i=\mathcal I_i^*(e_t)$ |
 

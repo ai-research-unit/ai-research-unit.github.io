@@ -90,7 +90,7 @@ where $\sum_f Q_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=2-1=1$. With the $\tfrac12$ f
 
 **Colour trace checks.** $\mathrm{tr}(T_{a})=0$ kills gluon–photon two-point mixing; $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ gives the quark-loop gluon self-energy colour factor; $N_c=3$ gives the quark-loop photon self-energy factor.
 
-**Charge sums.** $\sum_f Q_f^2=\tfrac53$; with colour $3$ this gives $5$; the three charged leptons give $3$; total $8$. The uncoloured quark charge sum is $\sum_f Q_f=1$. The cubic charge sum is $\sum_\psi N_cQ_\psi^3$: quarks $3[3(8/27)+3(-1/27)]=3(7/9)=7/3$, leptons $3(-1)^3=-3$, total $7/3-3=-2/3$. For the $gg\gamma$ loop there is one quark loop and no colour averaging; $\mathrm{tr}(T_{a}T_{b})=\tfrac12$ times $\sum_f Q_f=1$ gives the factor $\tfrac12$.
+**Charge sums.** $\sum_f Q_f^2=\tfrac53$; with colour $3$ this gives $5$; the three charged leptons give $3$; total $8$. The uncoloured quark charge sum is $\sum_f Q_f=1$. The cubic charge sum is $\sum_\xi N_cQ_\xi^3$: quarks $3[3(8/27)+3(-1/27)]=3(7/9)=7/3$, leptons $3(-1)^3=-3$, total $7/3-3=-2/3$. For the $gg\gamma$ loop there is one quark loop and no colour averaging; $\mathrm{tr}(T_{a}T_{b})=\tfrac12$ times $\sum_f Q_f=1$ gives the factor $\tfrac12$.
 
 **Finite $gg\gamma$ vertex.** The loop is finite because there is no dimension-four gauge-invariant local counterterm with three gauge fields: $GGA$ has dimension $5$ before derivatives ($6$ with a derivative) and $GGF$ has dimension $6$, so no local mixing term is available at dimension four. The one-loop $gg\gamma$ vertex is therefore finite and is fixed by the anomaly-like loop structure.
 

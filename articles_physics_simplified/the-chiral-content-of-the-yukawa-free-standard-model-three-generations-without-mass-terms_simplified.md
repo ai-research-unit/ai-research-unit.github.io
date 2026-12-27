@@ -23,7 +23,7 @@ No right-handed neutrino or Majorana mass exists. Each massless Weyl component h
 $$
 \boxed{\;
 15\ \text{Weyl components per generation}\times3=45,\qquad
-\mathcal L_f=\sum_f \bar\psi_f\mathbf D\psi_f,\qquad m_f=0\ \forall f.\;}
+\mathcal L_f=\sum_f \bar\xi_f\mathbf D\xi_f,\qquad m_f=0\ \forall f.\;}
 $$
 
 ## Additional Review Points
@@ -36,13 +36,13 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** List one generation of Weyl fields: $Q_L$ gives $3\times2=6$, $u_R$ gives $3$, $d_R$ gives $3$, $L_L$ gives $2$ and $e_R$ gives $1$, summing to $15$. Multiply by three generations to obtain $45$ massless Weyl components, colour multiplicity included. Write the kinetic term $\mathcal L_f=\sum_f\bar\psi_f i\mathbf D\psi_f$; no Dirac mass bilinear is allowed because $Y_{u}=Y_{d}=Y_{e}=0$. Check that left-handed doublets carry the $\mathrm{SU}(2)_L$ representation and right-handed fields are singlets. Verify that CKM is a basis artefact because there is no mass basis to compare with the weak basis. Verify anomaly cancellation generation by generation; the chiral content is identical to the parent.
+**Derivation snapshot.** List one generation of Weyl fields: $Q_L$ gives $3\times2=6$, $u_R$ gives $3$, $d_R$ gives $3$, $L_L$ gives $2$ and $e_R$ gives $1$, summing to $15$. Multiply by three generations to obtain $45$ massless Weyl components, colour multiplicity included. Write the kinetic term $\mathcal L_f=\sum_f\bar\xi_f i\mathbf D\xi_f$; no Dirac mass bilinear is allowed because $Y_{u}=Y_{d}=Y_{e}=0$. Check that left-handed doublets carry the $\mathrm{SU}(2)_L$ representation and right-handed fields are singlets. Verify that CKM is a basis artefact because there is no mass basis to compare with the weak basis. Verify anomaly cancellation generation by generation; the chiral content is identical to the parent.
 
 **Counting check.** The fermion sector contributes no continuous parameter: the would-be Yukawa matrices are set to zero, so all fermion masses and mixing angles vanish from the parameter list. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
 **Limit check.** Restoring the Yukawa matrices gives $m_f=y_fv/\sqrt2$ and $h\bar ff$ couplings; CKM becomes physical when both quark Yukawa matrices are nonzero. Deleting all fermions gives Bosonic Electroweak, where the chiral content is absent and the parameter count drops to four. Decoupling the weak sector gives massless QCD+QED with six massless quarks, three charged leptons, eight gluons and a photon.
 
-**Consistency check.** Count $6+3+3+2+1=15$ per generation and $45$ in total, including colour and weak multiplicity. Check the chiral gauge couplings: left-handed doublets couple to $W_{1},W_{2},W_{3},B$; right-handed fields couple only to colour and hypercharge. Check that the Weyl kinetic operator has no $\bar\psi\psi$ mass term and no $h\bar\psi\psi$ term. Check that the anomaly coefficients are those of the parent and cancel over three generations.
+**Consistency check.** Count $6+3+3+2+1=15$ per generation and $45$ in total, including colour and weak multiplicity. Check the chiral gauge couplings: left-handed doublets couple to $W_{1},W_{2},W_{3},B$; right-handed fields couple only to colour and hypercharge. Check that the Weyl kinetic operator has no $\bar\xi\xi$ mass term and no $h\bar\xi\xi$ term. Check that the anomaly coefficients are those of the parent and cancel over three generations.
 
 **Place in the category.** This simplified account keeps the claim, the main equation, the load-bearing facts and the limits; the full article supplies the detailed derivation, the consistency audit, the internal links and the convention notes.
 

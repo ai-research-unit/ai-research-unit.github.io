@@ -23,7 +23,7 @@ In the quenched approximation one replaces the determinant by a constant ($\det\
 $$
 b_{\mathrm{quenched},0}=11-\frac23N_{\mathrm{sea}}=11\quad(N_{\mathrm{sea}}=0),
 $$
-the pure Yang–Mills value, while the valence quarks remain dynamical in the external fields. In the electromagnetic sector, removing closed quark loops removes the quark contribution $5$ from $\sum_\psi N_cQ_\psi^2$; if the charged-lepton loops are retained (quenching only the colour sector's sea quarks), the sum becomes $3$ and
+the pure Yang–Mills value, while the valence quarks remain dynamical in the external fields. In the electromagnetic sector, removing closed quark loops removes the quark contribution $5$ from $\sum_\xi N_cQ_\xi^2$; if the charged-lepton loops are retained (quenching only the colour sector's sea quarks), the sum becomes $3$ and
 $$
 b_{\mathrm{em},\mathrm{quenched}}= \frac43\cdot3=4.
 $$

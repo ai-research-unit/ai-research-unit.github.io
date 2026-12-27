@@ -7,10 +7,10 @@
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{NR}}=\psi^{\dagger}\Bigl[iD_0+\frac{\mathbf D^{2}}{2m}
+\mathcal L_{\mathrm{NR}}=\xi^{\dagger}\Bigl[iD_0+\frac{\mathbf D^{2}}{2m}
 +c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
 +c_D\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E
-+c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\psi
++c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\xi
 +\mathcal L_{\mathrm{contact}},
 \quad c_F=1+\alpha_u,\quad g-2=2(c_F-1)=2\alpha_u
 \;}
@@ -25,7 +25,7 @@ $$
 | $c_F$ | $\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B$ | $1$ | $1+\alpha_u$ | $a_e$ |
 | $c_D$ | $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$ | $1$ | $1+\mathcal O(2\pi\alpha_u\ln(m_e/\mu))$ | the Lamb shift, mixed |
 | $c_S$ | $\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)$ | $1$ | $1+\mathcal O(2\pi\alpha_u\ln(m_e/\mu))$ | the fine structure, mixed |
-| contact | $\frac{1}{m^{2}}(\psi^{\dagger}\psi)^{2}$ and spin partners | $0$ | $\mathcal O(2\pi\alpha_u/m^{2})$ | low-energy scattering |
+| contact | $\frac{1}{m^{2}}(\xi^{\dagger}\xi)^{2}$ and spin partners | $0$ | $\mathcal O(2\pi\alpha_u/m^{2})$ | low-energy scattering |
 
 Four and not fewer: the kinetic term is fixed, the three coefficients multiply three independent operators, and no non-relativistic symmetry relates them. The contact is the only entry with no tree value.
 

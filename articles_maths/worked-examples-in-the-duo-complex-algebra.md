@@ -100,7 +100,7 @@ Then
 $$
 \exp X=\begin{pmatrix}e&0\\ 2(e-1)&1\end{pmatrix},
 \qquad
-\varphi(1,0)=\frac{e-1}{1}=e-1.
+\digamma_{\mathrm{map}}(1,0)=\frac{e-1}{1}=e-1.
 $$
 In the algebra basis this is $(e-1)Q_{\mathrm{id}}+2(e-1)Q_{\mathrm{nil}}+1$.
 
@@ -123,14 +123,14 @@ $$
 \delta(Q)=(2Q_+-3Q_-)Q_{\mathrm{nil}}.
 $$
 
-**Example 14 (an automorphism).** The automorphism $\phi_{2,3}$ sends $Q_{\mathrm{id}}\mapsto Q_{\mathrm{id}}+2Q_{\mathrm{nil}}$ and $Q_{\mathrm{nil}}\mapsto3Q_{\mathrm{nil}}$. For $Q=Q_{\mathrm{id}}+5Q_{\mathrm{nil}}$,
+**Example 14 (an automorphism).** The automorphism $\digamma_{\mathrm{map}}_{2,3}$ sends $Q_{\mathrm{id}}\mapsto Q_{\mathrm{id}}+2Q_{\mathrm{nil}}$ and $Q_{\mathrm{nil}}\mapsto3Q_{\mathrm{nil}}$. For $Q=Q_{\mathrm{id}}+5Q_{\mathrm{nil}}$,
 $$
-\phi_{2,3}(Q)=Q_{\mathrm{id}}+(2+15)Q_{\mathrm{nil}}=Q_{\mathrm{id}}+17Q_{\mathrm{nil}}.
+\digamma_{\mathrm{map}}_{2,3}(Q)=Q_{\mathrm{id}}+(2+15)Q_{\mathrm{nil}}=Q_{\mathrm{id}}+17Q_{\mathrm{nil}}.
 $$
-Its inverse is $\phi_{2,3}^{-1}=\phi_{-2/3,1/3}$, since
+Its inverse is $\digamma_{\mathrm{map}}_{2,3}^{-1}=\digamma_{\mathrm{map}}_{-2/3,1/3}$, since
 $$
-\phi_{2,3}\circ\phi_{-2/3,1/3}
-=\phi_{2+(-2/3)\cdot3,\ 3\cdot(1/3)}=\phi_{0,1}.
+\digamma_{\mathrm{map}}_{2,3}\circ\digamma_{\mathrm{map}}_{-2/3,1/3}
+=\digamma_{\mathrm{map}}_{2+(-2/3)\cdot3,\ 3\cdot(1/3)}=\digamma_{\mathrm{map}}_{0,1}.
 $$
 
 ## Quadratic Iterates

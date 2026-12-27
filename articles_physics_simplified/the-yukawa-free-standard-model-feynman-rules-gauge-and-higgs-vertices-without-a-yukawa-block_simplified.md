@@ -27,9 +27,9 @@ $$
 \boxed{\;
 \begin{array}{c|c}
 \text{rule} & \text{status}\\\hline
-G,W,B,h,\text{ghost},\psi\ \text{propagators} & \text{present}\\
+G,W,B,h,\text{ghost},\xi\ \text{propagators} & \text{present}\\
 ggg,gggg,WWW,WWWW,W_{+}W_{-}A,W_{+}W_{-}Z & \text{present}\\
-\psi\psi\text{-gauge} & \text{present (massless, chiral)}\\
+\xi\xi\text{-gauge} & \text{present (massless, chiral)}\\
 hVV,hhVV,h^3,h^4,\text{Goldstone–gauge} & \text{present}\\
 h\bar ff,\ \text{Goldstone–fermion},\ \text{charged-Higgs–fermion} & 0
 \end{array}\;}
@@ -37,7 +37,7 @@ $$
 
 ## Additional Review Points
 
-- The vertex table has propagators for $G,W,B,h,$ ghost and massless $\psi$; gauge self-vertices $ggg,gggg,WWW,WWWW,W_{+}W_{-}A,W_{+}W_{-}Z$; and gauge–fermion vertices.
+- The vertex table has propagators for $G,W,B,h,$ ghost and massless $\xi$; gauge self-vertices $ggg,gggg,WWW,WWWW,W_{+}W_{-}A,W_{+}W_{-}Z$; and gauge–fermion vertices.
 - The scalar–gauge vertices $hVV$, $hhVV$ and the scalar self-vertices $h^3$, $h^4$ are present with the Standard Model expressions.
 - The Yukawa rules $h\bar ff$, Goldstone–fermion and charged-Higgs–fermion vanish identically because $Y_{u}=Y_{d}=Y_{e}=0$.
 - The fermion lines are massless and chiral; there is no mass insertion and no chirality flip on a fermion propagator.
@@ -45,7 +45,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** List the propagators: massless gluon and photon, massive $W_{\pm}$ and $Z$ in $R_\xi$ gauge, ghosts, the Higgs with $m_h$ and massless fermions. List the gauge self-vertices from the curvature squares: $ggg$, $gggg$, $WWW$, $WWWW$, $W_{+}W_{-}A$ and $W_{+}W_{-}Z$; the hypercharge field $B$ has no self-vertex. List the fermion–gauge vertices from the chiral currents: quark–gluon, fermion–photon, fermion–$Z$ and the left-handed charged current; no CKM factor is physical. List the scalar and gauge–Higgs vertices from the potential and kinetic term: $h^3$, $h^4$, $hVV$, $hhVV$ and the Goldstone–gauge vertices; these are unchanged from the parent. Set the Yukawa block to zero: all $h\bar ff$, Goldstone–fermion and charged-Higgs–fermion rules vanish, and there is no fermion mass insertion. Check the signs and symmetry factors: every vertex comes from the same classical density with the stated covariant derivative and curvature conventions.
+**Derivation snapshot.** List the propagators: massless gluon and photon, massive $W_{\pm}$ and $Z$ in $R_\zeta$ gauge, ghosts, the Higgs with $m_h$ and massless fermions. List the gauge self-vertices from the curvature squares: $ggg$, $gggg$, $WWW$, $WWWW$, $W_{+}W_{-}A$ and $W_{+}W_{-}Z$; the hypercharge field $B$ has no self-vertex. List the fermion–gauge vertices from the chiral currents: quark–gluon, fermion–photon, fermion–$Z$ and the left-handed charged current; no CKM factor is physical. List the scalar and gauge–Higgs vertices from the potential and kinetic term: $h^3$, $h^4$, $hVV$, $hhVV$ and the Goldstone–gauge vertices; these are unchanged from the parent. Set the Yukawa block to zero: all $h\bar ff$, Goldstone–fermion and charged-Higgs–fermion rules vanish, and there is no fermion mass insertion. Check the signs and symmetry factors: every vertex comes from the same classical density with the stated covariant derivative and curvature conventions.
 
 **Counting check.** The rules are fixed by $g_s,g,g_{\mathrm Y},v,m_h$ and gauge-fixing parameters; no Yukawa coupling appears in any rule. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

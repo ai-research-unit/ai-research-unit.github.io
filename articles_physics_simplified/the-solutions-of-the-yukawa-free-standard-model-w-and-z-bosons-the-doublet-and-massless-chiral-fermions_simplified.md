@@ -26,12 +26,12 @@ In the free limit the Higgs and vector modes are plane waves with $\omega_k=\sqr
 $$
 \boxed{\;
 W_{\pm},Z:\ \text{massive Proca};\quad A,G_{A}:\ \text{massless Maxwell/Yang--Mills};\quad
-h:\ (\partial^2+m_h^2)h=0;\quad \psi_f:\ \mathbf D\psi_f=0.\;}
+h:\ (\partial^2+m_h^2)h=0;\quad \xi_f:\ \mathbf D\xi_f=0.\;}
 $$
 
 ## Additional Review Points
 
-- The massive vector solutions satisfy $(\partial^2+M_W^2)W_{\pm,\imath}=0$ and $(\partial^2+M_Z^2)Z_{\imath}=0$ in $R_\xi$ gauge, with gauge-dependent Goldstone and ghost contributions cancelling physically.
+- The massive vector solutions satisfy $(\partial^2+M_W^2)W_{\pm,\imath}=0$ and $(\partial^2+M_Z^2)Z_{\imath}=0$ in $R_\zeta$ gauge, with gauge-dependent Goldstone and ghost contributions cancelling physically.
 - The Higgs solution is $h(x)=\int\frac{d^3k}{(2\pi)^3\sqrt{2\omega_k}}(a_{\mathbf k}e^{-ikx}+a_{\mathbf k}^\dagger e^{ikx})$ with $\omega_k=\sqrt{\mathbf k^2+m_h^2}$.
 - The fermion solutions are massless chiral Weyl waves with helicity $\pm1/2$; particle and antiparticle are distinct and there is no Dirac mass gap.
 - The photon and gluons have two transverse polarisations each; the eight gluons carry colour and the photon is colour-neutral.
@@ -39,7 +39,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Solve the free Proca equations for $W_{\pm,\imath}$ and $Z_{\imath}$: each massive vector has three polarisations with dispersion $\omega_{\mathbf k}=\sqrt{\mathbf k^2+M^2}$. Solve Maxwell for the photon and linearised Yang–Mills for the gluons: two transverse polarisations with $\omega_{\mathbf k}=|\mathbf k|$. Solve $(\partial^2+m_h^2)h=0$: one real scalar mode with $\omega_{\mathbf k}=\sqrt{\mathbf k^2+m_h^2}$. Solve the massless Weyl equation $\mathbf D\psi_f=0$: each Weyl component has two helicity states with $\omega_{\mathbf k}=|\mathbf k|$. Account for the Goldstones: three would-be Goldstone modes are eaten by $W_{\pm}$ and $Z$ and provide the longitudinal polarisations. Verify the broken-phase particle content and total degrees of freedom: $118$ states, unchanged from the symmetric phase.
+**Derivation snapshot.** Solve the free Proca equations for $W_{\pm,\imath}$ and $Z_{\imath}$: each massive vector has three polarisations with dispersion $\omega_{\mathbf k}=\sqrt{\mathbf k^2+M^2}$. Solve Maxwell for the photon and linearised Yang–Mills for the gluons: two transverse polarisations with $\omega_{\mathbf k}=|\mathbf k|$. Solve $(\partial^2+m_h^2)h=0$: one real scalar mode with $\omega_{\mathbf k}=\sqrt{\mathbf k^2+m_h^2}$. Solve the massless Weyl equation $\mathbf D\xi_f=0$: each Weyl component has two helicity states with $\omega_{\mathbf k}=|\mathbf k|$. Account for the Goldstones: three would-be Goldstone modes are eaten by $W_{\pm}$ and $Z$ and provide the longitudinal polarisations. Verify the broken-phase particle content and total degrees of freedom: $118$ states, unchanged from the symmetric phase.
 
 **Counting check.** The solutions are labelled by $M_W=\hat g\,v/2$, $M_Z=\sqrt{\hat g^2+\hat g_{\mathrm Y}^2}\,v/2$ and $m_h=\sqrt{2\lambda}v$, while $m_f=0$ for all fermions and $M_A=M_{\text{gluon}}=0$. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 
@@ -67,4 +67,4 @@ Solutions of the Yukawa-free model: massive $W,Z,h$, massless photon, gluons and
 
 The explicit mode expansions and sphaleron profile.
 
-The full article writes the mode expansions, discusses the $R_\xi$ gauge Goldstone cancellations, and checks the polarisation and degree-of-freedom counts.
+The full article writes the mode expansions, discusses the $R_\zeta$ gauge Goldstone cancellations, and checks the polarisation and degree-of-freedom counts.

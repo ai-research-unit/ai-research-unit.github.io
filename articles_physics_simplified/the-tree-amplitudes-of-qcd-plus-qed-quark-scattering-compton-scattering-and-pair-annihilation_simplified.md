@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-tree-amplitudes-of-qcd-plus-qed-quark-scattering-compton-scattering-and-pair-annihilation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Tree amplitudes in QCD+QED are sums of exchange or annihilation diagrams whose colour factor from $T_{a},f_{abc}$ and charge factor from $Q_\psi,e$ factorise; there is no photon self-vertex, no mixed vertex, and no weak or scalar diagram.
+**Claim.** Tree amplitudes in QCD+QED are sums of exchange or annihilation diagrams whose colour factor from $T_{a},f_{abc}$ and charge factor from $Q_\xi,e$ factorise; there is no photon self-vertex, no mixed vertex, and no weak or scalar diagram.
 
 ## The Load-Bearing Ideas
 
@@ -35,7 +35,7 @@ For $g q\to g q$, the two diagrams carry $(T_{a}T_{b})_{ij}$ and $(T_{b}T_{a})_{
 - $e_{+}e_{-}\to\mu_{+}\mu_{-}$: photon $s$-channel only, $\overline{|\mathcal M|^2}=2e^4(t^2+u^2)/s^2$; no gluon channel because leptons are colour singlets.
 
 ### 4. Order counting and trace checks
-Orders: $q\bar q\to\gamma$ ($e$), $\to g$ ($g_s$), $\to g\gamma$ ($g_se$), $\to\gamma\gamma$ ($e^2$), $\to gg$ ($g_s^2$); $e_{+}e_{-}\to\mu_{+}\mu_{-}$ ($e^2$); Compton ($e^2$). Key traces: $\mathrm{tr}(T_{a})=0$, $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $\sum_\psi N_cQ_\psi^2=8$.
+Orders: $q\bar q\to\gamma$ ($e$), $\to g$ ($g_s$), $\to g\gamma$ ($g_se$), $\to\gamma\gamma$ ($e^2$), $\to gg$ ($g_s^2$); $e_{+}e_{-}\to\mu_{+}\mu_{-}$ ($e^2$); Compton ($e^2$). Key traces: $\mathrm{tr}(T_{a})=0$, $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $\sum_\xi N_cQ_\xi^2=8$.
 
 ### 5. Absence checks
 No photon self-vertex, no mixed photon–gluon vertex, no $W/Z$, no scalar exchange, no CKM factor, no neutrino leg.

@@ -29,7 +29,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; no colour connection |
 | parameter count | $17=4+9+4$ in the broken basis |
 | where the ellipsis denotes contact and recoil terms from the finite $W,Z$ masses; in the local limit the neutral-current force is suppressed by $1/M_Z^2$. No colour term appears. | preserved relation |
-| Write the matter current as $j_{\imath}=\sum_f n_f\bar\psi_f\mathbf{g}_{\imath}\psi_f$ and the density as $\rho=j_{0}$. The guidance equation equates the trajectory four-velocity to the normalized current, | preserved relation |
+| Write the matter current as $j_{\imath}=\sum_f n_f\bar\xi_f\mathbf{g}_{\imath}\xi_f$ and the density as $\rho=j_{0}$. The guidance equation equates the trajectory four-velocity to the normalized current, | preserved relation |
 | which in the non-relativistic limit gives the velocity field $v_{i}=j_{i}/j_{0}$. Differentiating along the trajectory gives the acceleration, which for a Dirac field in an external electromagnetic field is the Lorentz force $m\ddot x_{i}=q(E_{i}+\epsilon_{ijk}v_jB_k)$. | preserved relation |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.

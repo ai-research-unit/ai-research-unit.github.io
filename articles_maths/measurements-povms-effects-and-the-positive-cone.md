@@ -46,7 +46,7 @@ $$
 E_i=V^{*}P_iV,\qquad i=1,\dots,m.
 $$
 
-*Proof.* Choose an orthonormal basis $(g_i)$ of $\mathbb C^{m}$ and define $V\psi=\sum_i(\sqrt{E_i}\psi)\otimes g_i$. Then $V^{*}V=\sum_iE_i=1$, so $V$ is an isometry. With $P_i$ the projection onto the $i$-th summand $H\otimes g_i$, one has $V^{*}P_iV=E_i$.
+*Proof.* Choose an orthonormal basis $(g_i)$ of $\mathbb C^{m}$ and define $Vv=\sum_i(\sqrt{E_i}v)\otimes g_i$. Then $V^{*}V=\sum_iE_i=1$, so $V$ is an isometry. With $P_i$ the projection onto the $i$-th summand $H\otimes g_i$, one has $V^{*}P_iV=E_i$.
 
 **Corollary.** Every POVM on $A$ is the compression of a sharp measurement on $A\otimes M_m(\mathbb C)$ by an isometry; in consequence every POVM arises from a projective measurement on an ancilla of dimension equal to the outcome count.
 

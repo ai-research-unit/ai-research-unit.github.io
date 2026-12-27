@@ -60,7 +60,7 @@ $$
 **Explicitly.**
 - Colour–colour–colour: the quark representation is a real (vector-like) triplet; the $\mathrm{SU}(3)$ anomaly coefficient for a Dirac triplet vanishes (the symmetric trace of three triplet generators is zero since the triplet is real up to equivalence). The colour gauge anomaly is absent.
 - Colour–colour–photon: the coefficient involves $\mathrm{tr}_{\mathbf3}(\{T_{a},T_{b}\}Q_f)\propto\mathrm{tr}(T_{a}T_{b})\sum_f Q_f$; the colour trace is $\tfrac12\delta_{ab}$ and the charge sum over all six quarks is $\sum_fQ_f=3\cdot\tfrac23+3\cdot(-\tfrac13)=1$. This is the coefficient of the would-be mixed colour–colour–electromagnetic anomaly if the content were chiral; for vector-like content left and right are identical, so the left-minus-right difference cancels for every flavour separately.
-- Photon–photon–photon: the charge sum $\sum_\psi N_cQ_\psi^3$ with left minus right; vector-like again cancels.
+- Photon–photon–photon: the charge sum $\sum_\xi N_cQ_\xi^3$ with left minus right; vector-like again cancels.
 - Gravitational and mixed anomalies: same cancellation for each Dirac species.
 
 The gauge group is non-chiral and the content is vector-like, so the category is gauge-anomaly-free by construction. No Green–Schwarz mechanism, no extra fermion, no scalar is needed.
@@ -69,16 +69,16 @@ The gauge group is non-chiral and the content is vector-like, so the category is
 
 The axial current of a Dirac fermion species,
 $$
-j_{5,\imath}=\bar\psi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\psi,
+j_{5,\imath}=\bar\xi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\xi,
 $$
 is not conserved even with vector-like content. In QCD+QED the flavour-singlet axial current anomaly is
 $$
 \partial_{\imath} j_{5,\imath}
 =\frac{g_s^2N_f}{16\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
-+\alpha_u/2\sum_\psi N_cQ_\psi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
++\alpha_u/2\sum_\xi N_cQ_\xi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
 +\text{mass terms},
 $$
-with $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$ and similarly for $F$, and $N_f$ the number of quark flavours contributing through the colour term. For the flavour-singlet current with six flavours the colour coefficient is $N_f=6$; the electromagnetic coefficient uses the charge sum $\sum_\psi N_cQ_\psi^2=8$.
+with $\tilde G_{a,\imath\jmath}=\tfrac12\sum_{\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}G_{a,\rho\sigma}$ and similarly for $F$, and $N_f$ the number of quark flavours contributing through the colour term. For the flavour-singlet current with six flavours the colour coefficient is $N_f=6$; the electromagnetic coefficient uses the charge sum $\sum_\xi N_cQ_\xi^2=8$.
 
 **The coefficients.** Both coefficients are one-loop exact (Adler–Bardeen): they are fixed by the anomaly and receive no higher-order corrections. The colour term's coefficient matches the theta term weight $g_s^2\theta_{\mathrm{QCD}}/(32\pi^2)$ up to the conventional factor of $N_f$; the electromagnetic term's coefficient matches the Wess–Zumino–Witten term that gives $\pi_{0}\to\gamma\gamma$ the factor $N_c=3$.
 
@@ -109,7 +109,7 @@ but non-perturbative $\mathrm{SU}(3)$ instantons give it physical meaning throug
 
 **Vector-like cancellation.** For every Dirac species left and right have the same representation, so the difference in the anomaly coefficient is identically zero; hence no gauge anomaly. The colour triplet is real (pseudoreal) and contributes no $\mathrm{SU}(3)^3$ anomaly.
 
-**Anomaly coefficients.** $\sum_\psi N_cQ_\psi^2=8$ (six quarks give $5$, three leptons give $3$). $\sum_fQ_f=1$ over the six quarks; $\sum_\psi N_cQ_\psi^3=3(3\cdot8/27+3\cdot(-1/27))+3(-1)=3(7/9)-3=-2/3$ (a number relevant to three-photon amplitudes, not to the one-loop beta function).
+**Anomaly coefficients.** $\sum_\xi N_cQ_\xi^2=8$ (six quarks give $5$, three leptons give $3$). $\sum_fQ_f=1$ over the six quarks; $\sum_\xi N_cQ_\xi^3=3(3\cdot8/27+3\cdot(-1/27))+3(-1)=3(7/9)-3=-2/3$ (a number relevant to three-photon amplitudes, not to the one-loop beta function).
 
 **Current conservation.** $\partial_{\imath} J_{\mathrm{em},\imath}=0$ at the quantum level because the abelian Ward identity holds; $D_{\imath} J_{a,\imath}=0$ by the Slavnov–Taylor identity. The axial current is not conserved.
 
@@ -117,7 +117,7 @@ but non-perturbative $\mathrm{SU}(3)$ instantons give it physical meaning throug
 
 ## Summary
 
-The axioms of QCD+QED are Lorentz invariance, locality, unitarity, gauge invariance under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, and the vector-like content of nine gauge bosons and nine charged Dirac fermions with the dimension-four interactions. Because the fermions are vector-like, all gauge anomalies cancel pairwise and both gauge currents are conserved, as expressed in the Ward and Slavnov–Taylor identities. The axial anomaly remains: the singlet axial current divergence carries the colour term with $N_f$ and the electromagnetic term with $\sum_\psi N_cQ_\psi^2=8$, matching the theta term and the Wess–Zumino–Witten coefficient $N_c=3$. The theta term is the single physical CP-odd parameter; there is no $\theta_{\mathrm{em}}$.
+The axioms of QCD+QED are Lorentz invariance, locality, unitarity, gauge invariance under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, and the vector-like content of nine gauge bosons and nine charged Dirac fermions with the dimension-four interactions. Because the fermions are vector-like, all gauge anomalies cancel pairwise and both gauge currents are conserved, as expressed in the Ward and Slavnov–Taylor identities. The axial anomaly remains: the singlet axial current divergence carries the colour term with $N_f$ and the electromagnetic term with $\sum_\xi N_cQ_\xi^2=8$, matching the theta term and the Wess–Zumino–Witten coefficient $N_c=3$. The theta term is the single physical CP-odd parameter; there is no $\theta_{\mathrm{em}}$.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
@@ -135,7 +135,7 @@ Comparisons among theories are most reliable when they are made term by term rat
 
 Structural comparisons must also account for the global form of the gauge group and for the matter representations. The colour group acts only on quarks; the electromagnetic group acts on quarks and charged leptons with different charges; the two groups commute, so the gauge group is a direct product. The quark representation is the tensor product of a colour triplet and a one-dimensional electric-charge representation, while the lepton is a colour singlet. This product structure is why the colour and electric currents can both be constructed from the same quark field and why the mixed gauge self-couplings are absent. It also explains why the anomaly cancellation is flavour-by-flavour for the vector currents and why the axial anomaly has separate colour and electromagnetic pieces.
 
-The axioms are the standard ones of a four-dimensional local gauge theory: the fields transform under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the action is local and Lorentz invariant, the S-matrix is unitary, and the theory is renormalisable with the twelve parameters and field normalisations. The gauge identities follow from the Slavnov–Taylor and Ward identities; they imply that unphysical polarisations decouple and that the gauge parameters drop out of physical amplitudes. The global symmetries include the vector baryon-number-like quark number (one per flavour in the absence of mixing) and the vector electric charge; the axial transformations are anomalous. For a Dirac species the vector current $\bar\psi\mathbf{g}_{\imath}\psi$ is conserved by the gauge-invariant measure, while the axial current $\bar\psi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\psi$ has a divergence containing $g_s^2G\tilde G\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}G_{a,\imath\jmath}G_{a,\rho\sigma}/(16\pi^2)$ and $e^2Q_f^2F\tilde F/(16\pi^2)$, with the sums over species. The coefficients are fixed by the triangle diagram and are not renormalised beyond one loop. The anomaly is consistent with the Ward identities because it is the divergence of a global current, not of a gauged current; the gauged vector currents remain conserved. The theta angle is the coupling of the colour topological density, and its periodicity follows from the quantisation of the instanton number. The axioms therefore fix the field content, the allowed terms, and the anomaly, without introducing a scalar, weak boson, neutrino, or mixing matrix.
+The axioms are the standard ones of a four-dimensional local gauge theory: the fields transform under $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, the action is local and Lorentz invariant, the S-matrix is unitary, and the theory is renormalisable with the twelve parameters and field normalisations. The gauge identities follow from the Slavnov–Taylor and Ward identities; they imply that unphysical polarisations decouple and that the gauge parameters drop out of physical amplitudes. The global symmetries include the vector baryon-number-like quark number (one per flavour in the absence of mixing) and the vector electric charge; the axial transformations are anomalous. For a Dirac species the vector current $\bar\xi\mathbf{g}_{\imath}\xi$ is conserved by the gauge-invariant measure, while the axial current $\bar\xi\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\xi$ has a divergence containing $g_s^2G\tilde G\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}G_{a,\imath\jmath}G_{a,\rho\sigma}/(16\pi^2)$ and $e^2Q_f^2F\tilde F/(16\pi^2)$, with the sums over species. The coefficients are fixed by the triangle diagram and are not renormalised beyond one loop. The anomaly is consistent with the Ward identities because it is the divergence of a global current, not of a gauged current; the gauged vector currents remain conserved. The theta angle is the coupling of the colour topological density, and its periodicity follows from the quantisation of the instanton number. The axioms therefore fix the field content, the allowed terms, and the anomaly, without introducing a scalar, weak boson, neutrino, or mixing matrix.
 
 ### Consistency Audit
 

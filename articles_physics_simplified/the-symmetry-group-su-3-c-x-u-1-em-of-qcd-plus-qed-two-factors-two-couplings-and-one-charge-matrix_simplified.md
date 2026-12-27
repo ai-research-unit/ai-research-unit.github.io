@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. Two factors, direct product
-A group element acts as $\psi\mapsto e^{i2\pi\alpha_u Q}U\psi$ with $U\in\mathrm{SU}(3)_c$. Because $Q$ is central in colour (proportional to the identity on each colour multiplet), the factors commute:
+A group element acts as $\xi\mapsto e^{i2\pi\alpha_u Q}U\xi$ with $U\in\mathrm{SU}(3)_c$. Because $Q$ is central in colour (proportional to the identity on each colour multiplet), the factors commute:
 $$
 \mathfrak{su}(3)_c\oplus\mathfrak u(1)_{\mathrm{em}}.
 $$
@@ -47,12 +47,12 @@ Only the colour curvature has a commutator term; the photon is abelian.
 ### 4. Vector-like fermions and anomalies
 For every retained Dirac field the left- and right-handed components have the same representation and the same charge: $Q_L=Q_R$. Hence every gauge triangle anomaly cancels pairwise for each species. The charge sums are
 $$
-\sum_\psi Q_\psi^2=\frac{16}{3},\qquad
-\sum_\psi N_cQ_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8.
+\sum_\xi Q_\xi^2=\frac{16}{3},\qquad
+\sum_\xi N_cQ_\xi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8.
 $$
 The axial anomaly remains: the singlet axial current has
 $$
-\partial_{\imath} j_{5,\imath}=\frac{g_s^2N_f}{16\pi^2}G_{a}\tilde G_{a}+\alpha_u/2\sum_\psi N_cQ_\psi^2 F\tilde F,
+\partial_{\imath} j_{5,\imath}=\frac{g_s^2N_f}{16\pi^2}G_{a}\tilde G_{a}+\alpha_u/2\sum_\xi N_cQ_\xi^2 F\tilde F,
 $$
 with $N_f=6$ coloured quark flavours and the same trace normalisation as the theta term. This is why $\theta_{\mathrm{QCD}}$ is physical.
 

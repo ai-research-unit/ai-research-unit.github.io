@@ -23,7 +23,7 @@ u_3=+\sqrt{u_1^{2}+u_2^{2}},\qquad u_3=-\sqrt{u_1^{2}+u_2^{2}},
 $$
 meeting at $0$; it separates the **spacelike** region $Q>0$ (outside the cone) from the two **timelike** regions $Q<0$ (the future and the past cones). The **causal** vectors are the timelike or null ones; the future cone is the upper sheet of $Q<0$.
 
-**The null directions.** A null ray $(\cos\varphi,\sin\varphi,1)$ with $\varphi\in[0,2\pi)$ is a future null direction; the set of future null directions is the circle $S^{1}$, the **celestial circle** of $\mathbb{R}^{2,1}$, and $\mathrm{SO}^{+}(2,1)\cong\mathrm{PSL}_2(\mathbb{R})$ acts on it by the Möbius transformations of the circle. In complex coordinates $z=u_1+iu_2$ the null cone is $|z|=|u_3|$.
+**The null directions.** A null ray $(\cos\theta_{\mathrm{azm}},\sin\theta_{\mathrm{azm}},1)$ with $\theta_{\mathrm{azm}}\in[0,2\pi)$ is a future null direction; the set of future null directions is the circle $S^{1}$, the **celestial circle** of $\mathbb{R}^{2,1}$, and $\mathrm{SO}^{+}(2,1)\cong\mathrm{PSL}_2(\mathbb{R})$ acts on it by the Möbius transformations of the circle. In complex coordinates $z=u_1+iu_2$ the null cone is $|z|=|u_3|$.
 
 ## The Hyperboloid and the Hyperbolic Plane
 

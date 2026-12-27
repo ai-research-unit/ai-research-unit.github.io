@@ -37,7 +37,7 @@ S(A\mid B)=S(\rho_{AB})-S(\rho_B);
 $$
 it satisfies the chain rule $S(AB)=S(A)+S(B\mid A)$ but can be negative, unlike the classical conditional entropy.
 
-**Example (negative conditional entropy).** Let $A=B=M_2(\mathbb C)$ and let $\rho_{AB}$ be the maximally entangled pure state $\frac12\sum_{i,j}|i\rangle\langle j|\otimes|i\rangle\langle j|$. Then $S(\rho_{AB})=0$ and $S(\rho_B)=\log2$, so $S(A\mid B)=-\log2$.
+**Example (negative conditional entropy).** Let $A=B=M_2(\mathbb C)$, let $v_0,v_1$ be the standard basis vectors of $\mathbb C^2$, and let $\rho_{AB}$ be the maximally entangled pure state $\frac12\sum_{i,j=0}^{1}v_iv_j^{*}\otimes v_iv_j^{*}$. Then $S(\rho_{AB})=0$ and $S(\rho_B)=\log2$, so $S(A\mid B)=-\log2$.
 
 ## Monogamy
 

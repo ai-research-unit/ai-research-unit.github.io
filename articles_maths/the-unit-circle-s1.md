@@ -26,7 +26,7 @@ is a local diffeomorphism and a covering map with deck group $2\pi\mathbb{Z}$; t
 
 ## The Circle as a Group
 
-**The circle group.** Identifying $S^{1}\subset\mathbb{C}$ with the unit complex numbers, the multiplication $(\cos\theta+i\sin\theta)(\cos\varphi+i\sin\varphi)=\cos(\theta+\varphi)+i\sin(\theta+\varphi)$ makes $S^{1}$ a compact abelian Lie group of dimension $1$, with the inverse given by conjugation. It is $\mathrm{SO}(2)$, the rotations of the Euclidean plane acting simply transitively on $S^{1}$ (*The Euclidean Plane*).
+**The circle group.** Identifying $S^{1}\subset\mathbb{C}$ with the unit complex numbers, the multiplication $(\cos\theta+i\sin\theta)(\cos\theta_{\mathrm{pha}}+i\sin\theta_{\mathrm{pha}})=\cos(\theta+\theta_{\mathrm{pha}})+i\sin(\theta+\theta_{\mathrm{pha}})$ makes $S^{1}$ a compact abelian Lie group of dimension $1$, with the inverse given by conjugation. It is $\mathrm{SO}(2)$, the rotations of the Euclidean plane acting simply transitively on $S^{1}$ (*The Euclidean Plane*).
 
 **The characters and the Fourier modes.** The characters of $S^{1}$ are $e^{in\theta}$, $n\in\mathbb{Z}$; the Fourier expansion on $S^{1}$ is the periodic case of *Fourier Analysis on Euclidean Spaces*.
 

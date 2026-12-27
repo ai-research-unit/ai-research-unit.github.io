@@ -11,16 +11,16 @@
 $$
 \mathcal L_{\mathrm{QED}}
 =-\frac14F_{\imath\jmath}F_{\imath\jmath}
-+\sum_{i=1}^9\bar\psi_i(\mathbf D_\partial-eQ_i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} A_{\imath}-m_i)\psi_i,
++\sum_{i=1}^9\bar\xi_i(\mathbf D_\partial-eQ_i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} A_{\imath}-m_i)\xi_i,
 $$
 with charges $Q_f=+\tfrac23$ (up-type) or $-\tfrac13$ (down-type) and $Q_\alpha=-1$ (charged leptons). Ten parameters: $e$ + nine masses. There is no $\theta$ term because $\mathrm{U}(1)$ has no instanton sectors and $F\tilde F$ has no vacuum angle.
 
 ### 2. Colour degeneracy and the beta function
 With the quarks retaining their $N_c=3$ colour degeneracy as a global spectator,
 $$
-\sum_\psi N_cQ_\psi^2=5+3=8,\qquad b_{\mathrm{em}}=\frac43\cdot8=\frac{32}{3}.
+\sum_\xi N_cQ_\xi^2=5+3=8,\qquad b_{\mathrm{em}}=\frac43\cdot8=\frac{32}{3}.
 $$
-If quarks are treated as colour singlets ($N_c=1$), $\sum Q^2=\tfrac53+3=\tfrac{14}{3}$, and $b_{\mathrm{em}}=\tfrac43\cdot\tfrac{14}{3}=\tfrac{56}{9}$. Both readings follow from $\tfrac43\sum N_cQ_\psi^2$.
+If quarks are treated as colour singlets ($N_c=1$), $\sum Q^2=\tfrac53+3=\tfrac{14}{3}$, and $b_{\mathrm{em}}=\tfrac43\cdot\tfrac{14}{3}=\tfrac{56}{9}$. Both readings follow from $\tfrac43\sum N_cQ_\xi^2$.
 
 ### 3. Ward identity and screening
 $$
@@ -36,7 +36,7 @@ $$
 $$
 
 ### 4. No gluon dynamics
-No colour gauge interaction, no colour beta function, no confinement, no glueballs, no chiral condensate, no $\theta_{\mathrm{QCD}}$. The axial anomaly keeps only its electromagnetic term $e^2\sum_\psi N_cQ_\psi^2F\tilde F/(16\pi^2)$. Physical phenomena include positronium/hydrogen-like bound states, Compton scattering, pair production, light-by-light scattering, and the perturbative quark-loop contribution to vacuum polarisation. At finite $T$ there is an $e_{\pm}\gamma$ pair plasma and, at higher $T$, a quark–photon plasma with the colour degeneracy.
+No colour gauge interaction, no colour beta function, no confinement, no glueballs, no chiral condensate, no $\theta_{\mathrm{QCD}}$. The axial anomaly keeps only its electromagnetic term $e^2\sum_\xi N_cQ_\xi^2F\tilde F/(16\pi^2)$. Physical phenomena include positronium/hydrogen-like bound states, Compton scattering, pair production, light-by-light scattering, and the perturbative quark-loop contribution to vacuum polarisation. At finite $T$ there is an $e_{\pm}\gamma$ pair plasma and, at higher $T$, a quark–photon plasma with the colour degeneracy.
 
 ### 5. Absence checks
 No gluon, colour interaction, theta angle, confinement or colour anomaly; no weak, scalar or neutrino content.
@@ -56,7 +56,7 @@ The full article writes the QED-case Lagrangian, derives transversality and the 
 
 ### 7. Key checks and limits
 
-**Derivation snapshot.** The Lagrangian is $\mathcal L_{\mathrm{QED}}=-\tfrac14F_{\imath\jmath}F_{\imath\jmath}+\sum_\psi\bar\psi(\mathbf D-m_\psi)\psi$ with $D_{\imath}=\partial_{\imath}-ieQ_\psi A_{\imath}$, summed over six quark flavours and three charged leptons. The photon self-energy is transverse by the Ward identity, so no photon mass is generated and electric charge renormalisation is universal; the beta function is $\beta(e)=+b_{\mathrm{em}}e^3/(16\pi^2)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_fQ_f^2+\sum_\alpha Q_\alpha^{2}]$ where $N_c=3$ is the multiplicity of the quark colour index, which here is a global degeneracy rather than a gauge interaction.
+**Derivation snapshot.** The Lagrangian is $\mathcal L_{\mathrm{QED}}=-\tfrac14F_{\imath\jmath}F_{\imath\jmath}+\sum_\xi\bar\xi(\mathbf D-m_\xi)\xi$ with $D_{\imath}=\partial_{\imath}-ieQ_\xi A_{\imath}$, summed over six quark flavours and three charged leptons. The photon self-energy is transverse by the Ward identity, so no photon mass is generated and electric charge renormalisation is universal; the beta function is $\beta(e)=+b_{\mathrm{em}}e^3/(16\pi^2)$ with $b_{\mathrm{em}}=\tfrac43[N_c\sum_fQ_f^2+\sum_\alpha Q_\alpha^{2}]$ where $N_c=3$ is the multiplicity of the quark colour index, which here is a global degeneracy rather than a gauge interaction.
 
 **Counting check.** The QED case has one gauge field, nine charged Dirac species, one coupling, nine masses, and ten parameters. The photon is massless and transverse; the beta coefficient is positive; there is no theta term.
 

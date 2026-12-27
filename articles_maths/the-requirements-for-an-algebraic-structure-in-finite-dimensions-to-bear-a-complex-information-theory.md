@@ -291,7 +291,7 @@ For $A=M_n(\mathbb C)$:
 - the **carrier module** is $\mathbb C^{n}$; it is the fundamental irreducible module, realized as the minimal left ideal $A E_{11}\cong\mathbb C^{n}$ for a rank-one matrix unit $E_{11}$;
 - the **operator algebra** is $\operatorname{End}(\mathbb C^{n})=M_n(\mathbb C)$;
 - the **informational sector** is $A^{+}=\mathrm{Herm}_n(\mathbb C)$;
-- the **state space** is $\mathcal S(A)=\{\rho\in\mathrm{Herm}_n(\mathbb C):\rho\ge0,\ \operatorname{tr}\rho=1\}$, the convex set of density matrices; pure states are rank-one projections $|\psi\rangle\langle\psi|$; effects are $0\le E\le1$; channels are completely positive trace-preserving maps; gates are unitary elements of $M_n(\mathbb C)$ modulo global phase.
+- the **state space** is $\mathcal S(A)=\{\rho\in\mathrm{Herm}_n(\mathbb C):\rho\ge0,\ \operatorname{tr}\rho=1\}$, the convex set of density matrices; pure states are rank-one Hermitian idempotents $vv^*$; effects are $0\le E\le1$; channels are completely positive trace-preserving maps; gates are unitary elements of $M_n(\mathbb C)$ modulo global phase.
 
 For $n=2$ this is the qubit: $\mathbb C^2$ is the Hilbert space of pure-state representatives (unit vectors modulo phase), $M_2(\mathbb C)$ is the full operator algebra, and the state space is the Bloch ball inside $\mathrm{Herm}_2(\mathbb C)$, with the Bloch sphere as its boundary. The algebra $M_2(\mathbb C)$ is **not** the state space; the Hilbert space $\mathbb C^2$ is **not** the operator algebra; the state space is the convex subset of $\mathrm{Herm}_2(\mathbb C)$ cut out by positivity and trace one. The biquaternion instance of these identifications is in [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html).
 

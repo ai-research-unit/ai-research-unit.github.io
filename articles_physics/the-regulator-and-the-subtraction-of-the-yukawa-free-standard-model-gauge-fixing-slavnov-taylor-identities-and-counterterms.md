@@ -17,7 +17,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}=-\frac14\delta Z_G G^2-\frac14\delta Z_W W^2-\frac14\delta Z_B B^2
-+\delta Z_\psi\sum_f \bar\psi_f\mathbf D\psi_f
++\delta Z_\xi\sum_f \bar\xi_f\mathbf D\xi_f
 +\delta Z_H|D H|^2-\delta\mu^2H^\dagger H-\delta\lambda(H^\dagger H)^2;\;}
 $$
 
@@ -27,7 +27,7 @@ Gauge fixing is implemented by the Faddeev–Popov procedure with ghosts in the 
 
 ## Counterterms and Subtraction
 
-The independent counterterms are those of the five parameters plus field renormalisations. For the gauge couplings the renormalisation constants are defined from the three-point functions; the scalar mass and quartic from the one-point/two-point and four-point functions. In $\overline{\mathrm{MS}}$ the poles in $1/\epsilon$ are subtracted and the five renormalised parameters run according to the beta functions of [The One-Loop Coefficient](the-one-loop-coefficient-of-the-yukawa-free-standard-model-beta-functions-of-g-s-g-g-y-and-the-higgs-quartic-without-yukawa-terms.html). No counterterm of the form $\bar\psi\psi$ or $\bar\psi\psi H$ is generated because no such operator is present and chiral symmetry forbids a mass term for the massless fermions. Fermion loops do contribute to gauge and scalar self-energies through their gauge couplings, so their wavefunction and gauge-coupling renormalisations remain.
+The independent counterterms are those of the five parameters plus field renormalisations. For the gauge couplings the renormalisation constants are defined from the three-point functions; the scalar mass and quartic from the one-point/two-point and four-point functions. In $\overline{\mathrm{MS}}$ the poles in $1/\epsilon$ are subtracted and the five renormalised parameters run according to the beta functions of [The One-Loop Coefficient](the-one-loop-coefficient-of-the-yukawa-free-standard-model-beta-functions-of-g-s-g-g-y-and-the-higgs-quartic-without-yukawa-terms.html). No counterterm of the form $\bar\xi\xi$ or $\bar\xi\xi H$ is generated because no such operator is present and chiral symmetry forbids a mass term for the massless fermions. Fermion loops do contribute to gauge and scalar self-energies through their gauge couplings, so their wavefunction and gauge-coupling renormalisations remain.
 
 ## Checks
 
@@ -60,7 +60,7 @@ Chiral symmetry and the absence of Yukawa vertices prevent any fermion mass or Y
 $$
 \boxed{\;
 \mathcal L_{\mathrm{ct}}=-\frac14\delta Z_G G^2-\frac14\delta Z_W W^2-\frac14\delta Z_B B^2
-+\delta Z_\psi\sum_f \bar\psi_f\mathbf D\psi_f
++\delta Z_\xi\sum_f \bar\xi_f\mathbf D\xi_f
 +\delta Z_H|D H|^2-\delta\mu^2H^\dagger H-\delta\lambda(H^\dagger H)^2;\;}
 $$
 
@@ -71,7 +71,7 @@ In this review the derivation is separated from the result: first the logical st
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
 1. Continue spacetime to $d=4-\epsilon$ and keep the gauge couplings with their $d$-dimensional normalization; the gauge and scalar curvature terms preserve the Slavnov–Taylor identities.
-2. List the counterterms: $\delta Z_G,\delta Z_W,\delta Z_B$ for the gauge fields, $\delta Z_\psi$ for the massless fermions, $\delta Z_H$ for the scalar, and parameter renormalisations $\delta g_s,\delta g,\delta g_{\mathrm Y},\delta\mu^2,\delta\lambda$.
+2. List the counterterms: $\delta Z_G,\delta Z_W,\delta Z_B$ for the gauge fields, $\delta Z_\xi$ for the massless fermions, $\delta Z_H$ for the scalar, and parameter renormalisations $\delta g_s,\delta g,\delta g_{\mathrm Y},\delta\mu^2,\delta\lambda$.
 3. Because the Yukawa matrices vanish, no fermion mass counterterm and no Yukawa vertex counterterm is generated; the fermion wavefunction counterterm is the only fermionic counterterm.
 4. Choose a subtraction scheme, for example $\overline{\mathrm{MS}}$ with $\mu^{2\epsilon}$ factors; the poles in $1/\epsilon$ cancel in physical amplitudes and the finite parts define the renormalised parameters.
 5. Check the Ward and Slavnov–Taylor identities: the gauge-fixing and ghost counterterms are related to the gauge-field wavefunction counterterms, and the photon remains massless.
@@ -96,7 +96,7 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The counterterm Lagrangian is $\mathcal L_{\mathrm{ct}}=-\frac14\delta Z_GG^2-\frac14\delta Z_WW^2-\frac14\delta Z_BB^2+\delta Z_\psi\sum_f\bar\psi_f i\mathbf D\psi_f+\delta Z_H|DH|^2-\delta\mu^2H^\dagger H+\delta\lambda(H^\dagger H)^2$.
+- The counterterm Lagrangian is $\mathcal L_{\mathrm{ct}}=-\frac14\delta Z_GG^2-\frac14\delta Z_WW^2-\frac14\delta Z_BB^2+\delta Z_\xi\sum_f\bar\xi_f i\mathbf D\xi_f+\delta Z_H|DH|^2-\delta\mu^2H^\dagger H+\delta\lambda(H^\dagger H)^2$.
 - The fermion wavefunction counterterm is present and equal to the massless limit of the parent; no fermion mass counterterm exists because $m_f=0$.
 - The gauge-field and ghost counterterms satisfy the Slavnov–Taylor identities; the photon remains massless and the gluon remains massless.
 - No Yukawa vertex counterterm appears because the classical Yukawa block is identically zero and counterterms are proportional to the operators present.
@@ -145,7 +145,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check that the $1/\epsilon$ poles cancel in the one-loop gauge boson self-energies and in the scalar mass and quartic renormalisation.
 4. Check that the number of independent renormalised parameters remains five.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

@@ -10,7 +10,7 @@ Let $A=M_n(\mathbb C)$ with the conjugate-transpose involution $a^{*}=a^{\dagger
 $$
 A^{+}=\mathrm{Herm}_n(\mathbb C),\qquad \dim_{\mathbb R}A^{+}=n^{2},\qquad \dim_{\mathbb C}A=n^{2},
 $$
-the positive cone $C_+$ is the cone of positive semidefinite Hermitian matrices, and the canonical trace is $\tau(a)=\operatorname{tr}(a)$, with $\tau(1)=n$. A state is a **density matrix**: $\rho\in\mathrm{Herm}_n(\mathbb C)$, $\rho\ge0$, $\operatorname{tr}\rho=1$. The pure states are the rank-one projections $|\psi\rangle\langle\psi|$; the minimal projections are all rank-one projections, and $\tau(e)=1$ for each. The spectral theorem is the unitary diagonalisation of Hermitian matrices. The entropy is $S(\rho)=-\operatorname{tr}(\rho\log\rho)$ with $0\le S(\rho)\le\log n$. The quantum layer is present for $n\ge2$.
+the positive cone $C_+$ is the cone of positive semidefinite Hermitian matrices, and the canonical trace is $\tau(a)=\operatorname{tr}(a)$, with $\tau(1)=n$. A state is a **density matrix**: $\rho\in\mathrm{Herm}_n(\mathbb C)$, $\rho\ge0$, $\operatorname{tr}\rho=1$. The pure states are the rank-one Hermitian idempotents $vv^*$; the minimal projections are all rank-one projections, and $\tau(e)=1$ for each. The spectral theorem is the unitary diagonalisation of Hermitian matrices. The entropy is $S(\rho)=-\operatorname{tr}(\rho\log\rho)$ with $0\le S(\rho)\le\log n$. The quantum layer is present for $n\ge2$.
 
 **Tensor products.** $M_n(\mathbb C)\otimes_{\mathbb C}M_m(\mathbb C)\cong M_{nm}(\mathbb C)$, and the Hermitian slice of the complex tensor product is the real tensor product of the Hermitian slices: $\mathrm{Herm}_{nm}(\mathbb C)=\mathrm{Herm}_n(\mathbb C)\otimes_{\mathbb R}\mathrm{Herm}_m(\mathbb C)$.
 

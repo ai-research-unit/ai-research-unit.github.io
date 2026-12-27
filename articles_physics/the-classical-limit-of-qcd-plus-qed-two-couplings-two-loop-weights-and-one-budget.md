@@ -77,7 +77,7 @@ with the colour and electromagnetic field strengths entering through the covaria
 
 | Expansion parameter | Colour sector | Electromagnetic sector | Mixed |
 |---|---|---|---|
-| Coupling weight per vertex | $g_s$ | $eQ_\psi$ | $g_seQ_\psi$ |
+| Coupling weight per vertex | $g_s$ | $eQ_\xi$ | $g_seQ_\xi$ |
 | Loop weight (conventional) | $w_s=g_s^2/(16\pi^2)$ | $w_e=\alpha_u/2$ | product $w_sw_e$ at higher loops |
 | Loop count | $L_{\mathrm{colour}}$ | $L_{\mathrm{em}}$ | $L_{\mathrm{mixed}}$ (counted once in $L$) |
 | $\lambda$ factor | $\lambda^L$ shared | $\lambda^L$ shared | $\lambda^L$ shared |

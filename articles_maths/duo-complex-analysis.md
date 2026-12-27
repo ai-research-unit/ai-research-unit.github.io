@@ -142,9 +142,9 @@ Because the underlying space $\mathbb{C}^{2}$ is simply connected, each holomorp
 
 **The function $\exp$ requires the unit and is written in the unitisation.** In $T_2(\mathbb{C})$, for $X=\begin{pmatrix}\rho&0\\ \sigma&\tau\end{pmatrix}$,
 $$
-\exp X=\begin{pmatrix}e^{\rho}&0\\ \sigma\varphi(\rho,\tau)&e^{\tau}\end{pmatrix},
+\exp X=\begin{pmatrix}e^{\rho}&0\\ \sigma\digamma_{\mathrm{map}}(\rho,\tau)&e^{\tau}\end{pmatrix},
 \qquad
-\varphi(\rho,\tau)=\begin{cases}\dfrac{e^{\rho}-e^{\tau}}{\rho-\tau},&\rho\neq\tau,\\[4pt] e^{\rho},&\rho=\tau.\end{cases}
+\digamma_{\mathrm{map}}(\rho,\tau)=\begin{cases}\dfrac{e^{\rho}-e^{\tau}}{\rho-\tau},&\rho\neq\tau,\\[4pt] e^{\rho},&\rho=\tau.\end{cases}
 $$
 The detailed construction is *The Exponential and Lie Group Structure of the Duo-Complex Algebra*.
 

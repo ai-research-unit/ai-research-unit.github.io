@@ -13,7 +13,7 @@
 1. **Kept matter and scalar:** twelve fermion species with colour multiplicity three on quarks, one complex scalar doublet, the scalar potential and the three Yukawa matrices $Y_{u},Y_{d},Y_{e}$; derivatives are ordinary, not covariant.
 2. **Deleted gauge sector:** the four connections $W_{1},W_{2},W_{3},B$, gauge kinetic terms, gauge vertices, ghosts, $g$, $g_{\mathrm Y}$ and the weak mixing angle $\theta_W$; there is no colour connection, gluon, QCD vertex or $\theta_{\mathrm{QCD}}$ term.
 3. **Scalar breaking without gauge fields:** the potential gives $v^2=\mu^2/\lambda$, $m_h^2=2\lambda v^2$, one physical scalar $h$ and three massless global Goldstones; $v$ is the Yukawa mass scale, not a vector-boson scale.
-4. **Flavour:** the nine fermion masses survive as $m_f=Y_f v/\sqrt2$; the physical scalar couples diagonally as $-m_f h\bar\psi_f\psi_f/v$. Without the $W_{\pm}$ charged current, the CKM matrix is removable by flavour rotations, leaving no CP phase; the massless neutrinos still have no PMNS matrix.
+4. **Flavour:** the nine fermion masses survive as $m_f=Y_f v/\sqrt2$; the physical scalar couples diagonally as $-m_f h\bar\xi_f\xi_f/v$. Without the $W_{\pm}$ charged current, the CKM matrix is removable by flavour rotations, leaving no CP phase; the massless neutrinos still have no PMNS matrix.
 5. **Parameters:** eleven in total — $v$, $m_h$ and nine fermion masses — against seventeen in the Electroweak Model.
 6. **Quantum status:** with no gauge connections the gauge anomaly conditions are not imposed here; the twelve species and colour multiplicity three are retained, and restoring the connections restores the anomaly constraints.
 
@@ -30,7 +30,7 @@ The following relations are the exact ones preserved from the full article; they
 | colour | multiplicity $3$ on quark sums only; colour is not gauged |
 | parameter count | $11 = v + m_h + 9$ fermion masses |
 | scalar relations | $v^2=\mu^2/\lambda$, $m_h^2=2\lambda v^2$, $m_f=Y_f v/\sqrt2$ |
-| Higgs coupling | $\mathcal{L}_{h\bar f f}=-\sum_f (m_f/v)h\bar\psi_f\psi_f$ |
+| Higgs coupling | $\mathcal{L}_{h\bar f f}=-\sum_f (m_f/v)h\bar\xi_f\xi_f$ |
 
 The qualifications are the same as in the full article: colour is not gauged, the dimension-four cut excludes higher-dimensional operators, the Standard Model parent is not edited, and the numerical values of the parameters are inputs rather than predictions.
 

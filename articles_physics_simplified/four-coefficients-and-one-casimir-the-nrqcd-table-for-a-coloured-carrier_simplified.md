@@ -6,10 +6,10 @@
 **Claim.** Corner 2, coordinate $v\to0$, replaces the Dirac field with a two-component coloured spinor and deletes every operator that needs a separate antiquark field. What remains at order $1/m^2$ is four operators – magnetic moment $c_F$, Darwin $c_D$, and two annihilation coefficients $f_1,f_2$ – all carrying one Casimir $C_F=\tfrac43$, each coefficient being $1$ plus a correction of order $\alpha_s/\pi$. The table is closed here and open above, where $d_{ab}$ enters.
 
 $$
-\boxed{\;\mathcal L_{\mathrm{NR}}=\psi^\dagger\Big(iD_0+\frac{\vec D^{\,2}}{2m}\Big)\psi
-+\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\,\psi
-+\frac{c_D}{8m^2}\psi^\dagger g_s\vec\nabla\cdot\vec E\,\psi
-+\frac{f_1}{m^2}(\psi^\dagger\psi)^2+\frac{f_2}{m^2}(\psi^\dagger\vec\sigma\psi)^2\;}
+\boxed{\;\mathcal L_{\mathrm{NR}}=\xi^\dagger\Big(iD_0+\frac{\vec D^{\,2}}{2m}\Big)\xi
++\frac{c_F}{2m}\xi^\dagger\vec\sigma\cdot g_s\vec B\,\xi
++\frac{c_D}{8m^2}\xi^\dagger g_s\vec\nabla\cdot\vec E\,\xi
++\frac{f_1}{m^2}(\xi^\dagger\xi)^2+\frac{f_2}{m^2}(\xi^\dagger\vec\sigma\xi)^2\;}
 $$
 
 ## The Corner in Brief
@@ -28,13 +28,13 @@ $$
 Two spin states times three colours: six components against the Dirac field's four. The reduction is the corner's content, so no operator may contain an independent antiparticle field.
 
 ### 2. The admissible bilinears
-Colour singlets built from $\psi^\dagger$, $\psi$ and the field strengths with the right rotation properties. The list at dimension six is short and closed.
+Colour singlets built from $\xi^\dagger$, $\xi$ and the field strengths with the right rotation properties. The list at dimension six is short and closed.
 
 ### 3. Why the octet bilinear is absent
-$\psi^\dagger T_{a}\psi$ is not gauge invariant, so the table has singlet bilinears only. The carrier's colour appears through the Casimir in the coefficients and through the matching's potential.
+$\xi^\dagger T_{a}\xi$ is not gauge invariant, so the table has singlet bilinears only. The carrier's colour appears through the Casimir in the coefficients and through the matching's potential.
 
 ### 4. The counting's reason
-Four invariant contractions: $\vec\sigma\cdot\vec B$, $\vec\nabla\cdot\vec E$, $(\psi^\dagger\psi)^2$, $(\psi^\dagger\vec\sigma\psi)^2$. There is no fifth, and the absence is a joint statement about the rotation and gauge groups.
+Four invariant contractions: $\vec\sigma\cdot\vec B$, $\vec\nabla\cdot\vec E$, $(\xi^\dagger\xi)^2$, $(\xi^\dagger\vec\sigma\xi)^2$. There is no fifth, and the absence is a joint statement about the rotation and gauge groups.
 
 ### 5. One Casimir, four coefficients
 Each operator carries $C_F=\tfrac43$; their sizes are separate. $c_F=c_D=1$ at tree level with a loop correction of order $\alpha_s/\pi=3.75\times10^{-2}$; $f_1,f_2$ start at $\alpha_s^2=7.1\times10^{-2}$.

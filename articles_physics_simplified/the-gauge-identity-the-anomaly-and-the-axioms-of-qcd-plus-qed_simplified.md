@@ -33,12 +33,12 @@ For the singlet axial current,
 $$
 \partial_{\imath} j_{5,\imath}
 =\frac{g_s^2N_f}{16\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
-+\alpha_u/2\sum_\psi N_cQ_\psi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
++\alpha_u/2\sum_\xi N_cQ_\xi^2\,F_{\imath\jmath}\tilde F_{\imath\jmath}
 +\text{mass terms},
 $$
 with $N_f=6$ for the colour part and
 $$
-\sum_\psi N_cQ_\psi^2=5+3=8
+\sum_\xi N_cQ_\xi^2=5+3=8
 $$
 for the electromagnetic part. Both coefficients are one-loop exact (Adler–Bardeen). The axial anomaly is not a gauge anomaly: the vector gauge currents are conserved, so unitarity and gauge invariance survive.
 
@@ -70,7 +70,7 @@ The full article states the gauge-theory axioms, derives the vector and axial cu
 **Place in the category.** The axioms underpin The Symmetry Group, The Regulator and Subtraction, and The Angle the Classical Limit Cannot See. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The axioms specify $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with nine gauge fields and nine vector-like charged fermions, and twelve parameters. Because the content is vector-like, every gauge anomaly cancels pairwise and both gauge currents are conserved. The axial anomaly remains, with colour coefficient $N_f=6$ and electromagnetic coefficient $\sum_\psi N_cQ_\psi^2=8$, both one-loop exact. The theta term is the single CP-odd parameter, because $\mathrm{SU}(3)$ instantons make $G\tilde G$ physical while $\mathrm{U}(1)$ has no instantons and no $\theta_{\mathrm{em}}$. The same anomaly fixes the Wess–Zumino–Witten term with $N_c=3$.
+The axioms specify $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ with nine gauge fields and nine vector-like charged fermions, and twelve parameters. Because the content is vector-like, every gauge anomaly cancels pairwise and both gauge currents are conserved. The axial anomaly remains, with colour coefficient $N_f=6$ and electromagnetic coefficient $\sum_\xi N_cQ_\xi^2=8$, both one-loop exact. The theta term is the single CP-odd parameter, because $\mathrm{SU}(3)$ instantons make $G\tilde G$ physical while $\mathrm{U}(1)$ has no instantons and no $\theta_{\mathrm{em}}$. The same anomaly fixes the Wess–Zumino–Witten term with $N_c=3$.
 
 ## The One-Sentence Version
 Vector-like content cancels all gauge anomalies and conserves the gauge currents, while the axial anomaly survives with coefficients matching the theta term and the Wess–Zumino–Witten term.

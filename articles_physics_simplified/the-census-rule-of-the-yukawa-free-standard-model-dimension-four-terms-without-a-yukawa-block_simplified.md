@@ -11,7 +11,7 @@
 ## The Load-Bearing Ideas
 
 1. **Filters.** Lorentz, gauge, locality, dimension at most four, fixed field roster.
-2. **Kept.** $G^2,W^2,B^2$, $i\bar\psi\gamma D\psi$, $|DH|^2$, $\mu^2H^\dagger H$, $-\lambda(H^\dagger H)^2$.
+2. **Kept.** $G^2,W^2,B^2$, $i\bar\xi\gamma D\xi$, $|DH|^2$, $\mu^2H^\dagger H$, $-\lambda(H^\dagger H)^2$.
 3. **Removed.** Yukawa terms, fermion masses, bare vector masses, scalar cubic, dimension-five/six operators.
 4. **Theta.** Total derivative, removed by chiral rephasing of massless quarks.
 5. **Parameters.** Five: $g_s,g,g_{\mathrm Y},v,m_h$.
@@ -25,7 +25,7 @@ Gauge-fixing and ghost terms belong to the quantum promotion. Fermion kinetic no
 
 $$
 \boxed{\;
-\mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
+\mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\xi_f\mathbf D\xi_f
 +(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda(H^\dagger H)^2+\mu^2H^\dagger H.\;}
 $$
 
@@ -39,7 +39,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** List the fields with their gauge representations and enumerate all local Lorentz-scalar operators of mass dimension four invariant under $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. The gauge kinetic terms are the three curvature squares $-\frac14G^2-\frac14W^2-\frac14B^2$; no gauge-field mass term is allowed by gauge invariance. The fermion terms of dimension four with one derivative are the chiral kinetic terms $\sum_f\bar\psi_f i\mathbf D\psi_f$; mass bilinears are forbidden because the Yukawa matrices vanish. The scalar terms are $(D_{\imath} H)^\dagger(D_{\imath} H)$, $-\mu^2H^\dagger H$ and $\lambda(H^\dagger H)^2$; no odd powers of $H$ are gauge invariant. The single dimension-four total derivative in the colour sector is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$; with massless quarks it is removed by a chiral rephasing. Count the independent coefficients: $g_s,g,g_{\mathrm Y},\mu^2,\lambda$, or $g_s,g,g_{\mathrm Y},v,m_h$ after breaking, giving five.
+**Derivation snapshot.** List the fields with their gauge representations and enumerate all local Lorentz-scalar operators of mass dimension four invariant under $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$. The gauge kinetic terms are the three curvature squares $-\frac14G^2-\frac14W^2-\frac14B^2$; no gauge-field mass term is allowed by gauge invariance. The fermion terms of dimension four with one derivative are the chiral kinetic terms $\sum_f\bar\xi_f i\mathbf D\xi_f$; mass bilinears are forbidden because the Yukawa matrices vanish. The scalar terms are $(D_{\imath} H)^\dagger(D_{\imath} H)$, $-\mu^2H^\dagger H$ and $\lambda(H^\dagger H)^2$; no odd powers of $H$ are gauge invariant. The single dimension-four total derivative in the colour sector is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$; with massless quarks it is removed by a chiral rephasing. Count the independent coefficients: $g_s,g,g_{\mathrm Y},\mu^2,\lambda$, or $g_s,g,g_{\mathrm Y},v,m_h$ after breaking, giving five.
 
 **Counting check.** The independent coefficients are the three gauge couplings $g_s,g,g_{\mathrm Y}$ and the two scalar potential parameters $\mu^2,\lambda$, equivalently $v$ and $m_h$; the theta angle is removed by chiral rephasing. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

@@ -8,9 +8,9 @@ The Euclidean space $\mathbb{R}^{3}$ is $\mathbb{R}^{3}$ with the positive defin
 
 **Definition.** The **Euclidean inner product** on $\mathbb{R}^{3}$ is $\langle u,v\rangle=u_1v_1+u_2v_2+u_3v_3$, a symmetric positive definite bilinear form of inertia $(3,0)$; the norm, the distance and the balls are the standard ones. The metric is flat, complete, and has curvature $0$; the **volume form** is $\operatorname{vol}=dx\wedge dy\wedge dz$ and the volume of the unit ball is $\tfrac{4\pi}{3}$.
 
-**The coordinates.** The **spherical coordinates** $(r,\theta,\varphi)$ give
+**The coordinates.** The **spherical coordinates** $(r,\theta,\theta_{\mathrm{azm}})$ give
 $$
-ds^{2}=dr^{2}+r^{2}(d\theta^{2}+\sin^{2}\theta\,d\varphi^{2}),
+ds^{2}=dr^{2}+r^{2}(d\theta^{2}+\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2}),
 $$
 the geodesic spheres are the spheres of radius $r$ of area $4\pi r^{2}$, and the geodesic ball of radius $r$ has volume $\tfrac{4\pi}{3}r^{3}$.
 

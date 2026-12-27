@@ -24,7 +24,7 @@ $$
 $$
 Colour rules: $\mathrm{tr}(T_{a})=0$, $\mathrm{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$, $f_{acd}f_{bcd}=3\delta_{ab}$, and an external quark line carries $(T_{a_1}T_{a_2}\cdots)_{ij}$. Charge rules: $Q_f=+\tfrac23,-\tfrac13$ for quarks and $Q_\alpha=-1$ for leptons, with colour factor $N_c$ for a closed quark loop and $1$ for a lepton loop. The key sums are
 $$
-\sum_\psi N_cQ_\psi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8,
+\sum_\xi N_cQ_\xi^2=3\left(3\cdot\frac49+3\cdot\frac19\right)+3=8,
 \qquad
 \frac1{N_c}\sum_{a,ij}T_{a,ij}(T_{a,ij})^*=C_F=\frac43.
 $$
@@ -71,7 +71,7 @@ The full article follows the chain from path integral to connected functions to 
 **Place in the category.** The chain starts from The Promotion and produces The Feynman Rules and The Tree Amplitudes. The regulator and identities are in The Regulator and Subtraction. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The generating functional of QCD+QED has sources for the nine gauge fields, nine charged fermion species and colour ghosts only. LSZ reduction converts its correlators into amplitudes with transverse gauge bosons and on-shell fermions, with ghosts confined to loops. Colour traces from $T_{a}$ and $f_{abc}$ and electric factors from $Q_\psi$ and $e$ factorise out of every amplitude. The cross-section is the flux factor times the initial-averaged, final-summed squared amplitude times phase space. The key numbers are $\sum_\psi N_cQ_\psi^2=8$ and $C_F=\tfrac43$, with no weak or scalar contribution.
+The generating functional of QCD+QED has sources for the nine gauge fields, nine charged fermion species and colour ghosts only. LSZ reduction converts its correlators into amplitudes with transverse gauge bosons and on-shell fermions, with ghosts confined to loops. Colour traces from $T_{a}$ and $f_{abc}$ and electric factors from $Q_\xi$ and $e$ factorise out of every amplitude. The cross-section is the flux factor times the initial-averaged, final-summed squared amplitude times phase space. The key numbers are $\sum_\xi N_cQ_\xi^2=8$ and $C_F=\tfrac43$, with no weak or scalar contribution.
 
 ## The One-Sentence Version
 The action's generating functional yields amplitudes whose colour and charge traces factorise, and the cross-section is their averaged square integrated over phase space.

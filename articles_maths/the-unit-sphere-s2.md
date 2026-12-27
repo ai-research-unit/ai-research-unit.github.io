@@ -16,15 +16,15 @@ it is a compact smooth manifold of dimension $2$ without boundary, embedded in $
 $$
 (x_1,x_2,x_3)\mapsto\Bigl(\frac{x_1}{1-x_3},\frac{x_2}{1-x_3}\Bigr),
 $$
-with inverse $u\mapsto\bigl(\frac{2u}{1+\lVert u\rVert^{2}},\frac{\lVert u\rVert^{2}-1}{1+\lVert u\rVert^{2}}\bigr)$; the corresponding chart from the south pole covers $S^{2}\setminus\{S\}$. The two charts give the standard atlas. The **spherical coordinates** $x=(\sin\theta\cos\varphi,\sin\theta\sin\varphi,\cos\theta)$, $\theta\in(0,\pi)$, $\varphi\in(0,2\pi)$ are a further chart.
+with inverse $u\mapsto\bigl(\frac{2u}{1+\lVert u\rVert^{2}},\frac{\lVert u\rVert^{2}-1}{1+\lVert u\rVert^{2}}\bigr)$; the corresponding chart from the south pole covers $S^{2}\setminus\{S\}$. The two charts give the standard atlas. The **spherical coordinates** $x=(\sin\theta\cos\theta_{\mathrm{azm}},\sin\theta\sin\theta_{\mathrm{azm}},\cos\theta)$, $\theta\in(0,\pi)$, $\theta_{\mathrm{azm}}\in(0,2\pi)$ are a further chart.
 
 **The tangent space.** $T_xS^{2}=\{v\in\mathbb{R}^{3}:x\cdot v=0\}$ is the plane orthogonal to $x$, a copy of $\mathbb{R}^{2}$; the tangent bundle $TS^{2}=\{(x,v):|x|=1,\ x\cdot v=0\}$ is the rank-2 vector bundle of the orthogonal planes, and $TS^{2}\oplus(\text{normal line})=S^{2}\times\mathbb{R}^{3}$ is the restriction of the trivial bundle.
 
 **The round metric.** The Euclidean form restricted to the tangent planes is a Riemannian metric of constant curvature $1$, the **round metric**; in the spherical coordinates
 $$
-ds^{2}=d\theta^{2}+\sin^{2}\theta\,d\varphi^{2},
+ds^{2}=d\theta^{2}+\sin^{2}\theta\,d\theta_{\mathrm{azm}}^{2},
 $$
-the area form is $\omega=\sin\theta\,d\theta\wedge d\varphi$, the **area** is $\int\omega=4\pi$, and the **geodesics** are the great circles.
+the area form is $\omega=\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$, the **area** is $\int\omega=4\pi$, and the **geodesics** are the great circles.
 
 ## The Complex Structure and $\mathbb{CP}^{1}$
 

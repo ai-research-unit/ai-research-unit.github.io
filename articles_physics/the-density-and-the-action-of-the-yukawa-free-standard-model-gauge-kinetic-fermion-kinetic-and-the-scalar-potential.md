@@ -16,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
+\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\xi_f\mathbf D\xi_f
 +(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2.\;}
 $$
 
@@ -64,7 +64,7 @@ The Yukawa block is zero and theta is removable. The five parameters are the gau
 
 $$
 \boxed{\;
-\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
+\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\xi_f\mathbf D\xi_f
 +(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2.\;}
 $$
 
@@ -75,7 +75,7 @@ In this review the derivation is separated from the result: first the logical st
 The statement of this article follows from the field content, the gauge group and the dimension-four census. The steps below make the chain explicit; each step is a finite algebraic or counting operation, not an appeal to a dynamical approximation.
 
 1. Assemble the gauge block $-\frac14G_{A,\imath\jmath}G_{A,\imath\jmath}-\frac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\frac14B_{\imath\jmath}B_{\imath\jmath}$ with standard curvatures and generator normalisations.
-2. Add the massless chiral fermion kinetic block $\sum_f\bar\psi_f i\mathbf D\psi_f$ with the covariant derivative acting in the representation of each field.
+2. Add the massless chiral fermion kinetic block $\sum_f\bar\xi_f i\mathbf D\xi_f$ with the covariant derivative acting in the representation of each field.
 3. Add the scalar kinetic block $(D_{\imath} H)^\dagger(D_{\imath} H)$ and the potential $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$.
 4. Integrate over four-volume to obtain $S_{\mathrm{YF}}=\int d^4x\,\mathcal L_{\mathrm{YF}}$; boundary conditions and the variational principle are supplied by the action.
 5. Separate the classical density from the quantum action: gauge-fixing and ghost terms are added in the promotion and are not part of the physical density.
@@ -100,7 +100,7 @@ The table below records the census that is used throughout the category.
 
 The load-bearing facts specific to this article are:
 
-- The boxed classical density is $\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f\bar\psi_f i\mathbf D\psi_f+(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
+- The boxed classical density is $\mathcal L_{\mathrm{YF}}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f\bar\xi_f i\mathbf D\xi_f+(D_{\imath} H)^\dagger(D_{\imath} H)+\mu^2H^\dagger H-\lambda(H^\dagger H)^2$.
 - The three curvature squares encode the entire gauge self-interaction: gluon cubic and quartic vertices from $G_{A,\imath\jmath}$ and weak cubic and quartic vertices from $W_{a,\imath\jmath}$.
 - The scalar potential is unchanged from the parent, so electroweak breaking gives the same $v,M_W,M_Z,m_h$ at tree level; only fermion mass terms are absent.
 - The theta term is a total derivative removed by chiral rephasing of massless quarks and does not appear in the density.
@@ -148,7 +148,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check the scalar potential sign: $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ gives $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$.
 4. Check the absence of the theta term: the only dimension-four total derivative is removed by chiral rephasing of massless quarks.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

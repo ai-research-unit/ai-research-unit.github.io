@@ -76,7 +76,7 @@ rows; the zero is not small but absent.
 
 $$
 \partial_{\imath} G_{a,\imath\jmath}=0,\quad \partial_{\imath} F_{\imath\jmath}=0,\quad
-(\mathbf D_\partial-m_f)\psi_f=0,\quad (\Box+m_h^2)h=0 .
+(\mathbf D_\partial-m_f)\xi_f=0,\quad (\Box+m_h^2)h=0 .
 $$
 
 Not one coefficient carries the constant, and none of them can: the constant has the dimensions of action while every

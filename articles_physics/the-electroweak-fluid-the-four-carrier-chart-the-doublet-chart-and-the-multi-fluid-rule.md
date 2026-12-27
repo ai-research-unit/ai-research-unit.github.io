@@ -20,7 +20,7 @@ $$
 \partial_{\imath} J_{Y,\imath}=0,\qquad
 \partial_{\imath} J_{\mathrm{em},\imath}=0;
 \qquad
-J_{\imath,f}=n_f\,\bar\psi_f\mathbf{g}_{\imath}\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
+J_{\imath,f}=n_f\,\bar\xi_f\mathbf{g}_{\imath}\xi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
 \;}
 $$
 
@@ -69,7 +69,7 @@ $$
 \partial_{\imath} J_{Y,\imath}=0,\qquad
 \partial_{\imath} J_{\mathrm{em},\imath}=0;
 \qquad
-J_{\imath,f}=n_f\,\bar\psi_f\mathbf{g}_{\imath}\psi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
+J_{\imath,f}=n_f\,\bar\xi_f\mathbf{g}_{\imath}\xi_f,\quad n_f=3\ (\text{quarks}),\ 1\ (\text{leptons}).
 \;}
 $$
 

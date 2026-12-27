@@ -36,7 +36,7 @@ The first two vanish because they are loops: the loop expansion is an expansion 
 The axial divergence is
 
 $$
-\partial_{\imath} j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi ,
+\partial_{\imath} j_{\imath,5}=2\alpha_uF_{\imath\jmath}\tilde F_{\imath\jmath}+2im_f\bar\xi\mathsf{V}_{\mathrm{vol}}\xi ,
 $$
 
 and the coefficient $2\alpha_u$ is the whole of the anomaly, fixed by the triangle's topology, exact at one loop. It is not the first term of a series the corner is truncating: it exists only when the triangle exists. The triangle's fermion line is closed through both energy signs, so the corner has the branch as a solution and not as a loop. It can be told the number and use it; it can derive none of it.
@@ -51,7 +51,7 @@ The measured $\alpha_u^{-1}$ moves from $861.023$ to $803.934$ between $m_e$ and
 
 ### 5. No regulator, no counterterm, no scale
 
-$Z_1=Z_2=Z_3=1$ and $\delta m=0$. The classical Maxwell stress is traceless and the Dirac trace is $m\bar\psi\psi$, so the trace anomaly is loop-induced and absent: the corner's conformal symmetry in the massless limit is exact. A classical theory with one dimensionless coupling and fixed masses has no scale to run with, so the charge cannot run even in principle; the absence is structural, not a fine-tuning.
+$Z_1=Z_2=Z_3=1$ and $\delta m=0$. The classical Maxwell stress is traceless and the Dirac trace is $m\bar\xi\xi$, so the trace anomaly is loop-induced and absent: the corner's conformal symmetry in the massless limit is exact. A classical theory with one dimensionless coupling and fixed masses has no scale to run with, so the charge cannot run even in principle; the absence is structural, not a fine-tuning.
 
 ### 6. The restoration is one move
 

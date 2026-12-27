@@ -90,9 +90,9 @@ There is no multi-qubit algebra, no spinor tensor product, no colour singlet alg
 The classical field content is four connections $W_{a,\imath},B_{\imath}$ and one complex scalar doublet $H$. The Hilbert space before gauge fixing is the tensor product of the gauge-field Fock space and the scalar Fock space. The gauge symmetry is not a physical symmetry but a redundancy: two configurations related by a local $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ transformation are the same physical state. The physical Hilbert space is obtained by imposing the BRST condition
 
 $$
-Q_{\mathrm{BRST}}v_\psi=0,
+Q_{\mathrm{BRST}}v_\xi=0,
 \qquad
-v_\psi\sim v_\psi+Q_{\mathrm{BRST}}v_\chi,
+v_\xi\sim v_\xi+Q_{\mathrm{BRST}}v_\chi,
 $$
 
 so that
@@ -104,7 +104,7 @@ $$
 
 The cohomology is graded by the ghost number; physical states have ghost number zero. The longitudinal components of the massive vectors, the Goldstones and the ghosts combine into BRST multiplets that cancel out of the cohomology, leaving the three massive vectors with three polarisations each, the photon with two and the Higgs with one. This is the same physical count obtained from the classical field content, and it is the definition of the gauge-singlet subspace.
 
-The gauge-fixing conditions and the ghost fields are not physical degrees of freedom. In a covariant $R_\xi$ gauge they make the path integral local and the propagator invertible; the Slavnov–Taylor identity ensures that the physical cohomology is independent of the gauge parameter. The ghosts are Grassmann fields and carry no physical states; the antighosts and the Nakanishi–Lautrup field are auxiliary. The physical inner product is positive definite on the cohomology; the unphysical longitudinal and scalar modes have indefinite norm in a covariant gauge and are removed by the BRST condition.
+The gauge-fixing conditions and the ghost fields are not physical degrees of freedom. In a covariant $R_\zeta$ gauge they make the path integral local and the propagator invertible; the Slavnov–Taylor identity ensures that the physical cohomology is independent of the gauge parameter. The ghosts are Grassmann fields and carry no physical states; the antighosts and the Nakanishi–Lautrup field are auxiliary. The physical inner product is positive definite on the cohomology; the unphysical longitudinal and scalar modes have indefinite norm in a covariant gauge and are removed by the BRST condition.
 
 ## The Real Doublet and the Gauge Directions
 
@@ -127,7 +127,7 @@ The four real components are not independent qubits. They are coordinates on $\m
 
 ## Entropy and the Absence of Entanglement Carriers
 
-Entanglement requires a tensor-product decomposition into two or more distinguishable subsystems, $v_\psi=\sum_{ij}c_{ij}v_{i,A}\otimes v_{j,B}$ with a nontrivial matrix of coefficients. In the bosonic electroweak model the available tensor factors are the bosonic mode factors of the gauge fields and the scalar modulus. There is no spin-half field, hence no local spin qubit and no chiral fermion multiplet; there is no colour index, hence no colour degeneracy factor and no colour singlet algebra; there is no flavour or generation index, hence no mixing-matrix qubit. The gauge redundancy is a quotient, not a tensor factor, so it does not supply an entanglement carrier either.
+Entanglement requires a tensor-product decomposition into two or more distinguishable subsystems, $v_\xi=\sum_{ij}c_{ij}v_{i,A}\otimes v_{j,B}$ with a nontrivial matrix of coefficients. In the bosonic electroweak model the available tensor factors are the bosonic mode factors of the gauge fields and the scalar modulus. There is no spin-half field, hence no local spin qubit and no chiral fermion multiplet; there is no colour index, hence no colour degeneracy factor and no colour singlet algebra; there is no flavour or generation index, hence no mixing-matrix qubit. The gauge redundancy is a quotient, not a tensor factor, so it does not supply an entanglement carrier either.
 
 The entropy of a reduced state on the physical subspace is the von Neumann entropy
 

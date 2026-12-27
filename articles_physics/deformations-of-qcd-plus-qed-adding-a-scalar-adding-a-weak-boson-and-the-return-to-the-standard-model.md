@@ -15,9 +15,9 @@
 
 **A gauge-singlet real scalar.** The simplest deformation adds a real scalar $\phi$ with
 $$
-\Delta\mathcal L_\phi=\tfrac12(\partial_{\imath}\phi)^2-\tfrac12m_\phi^2\phi^2-\frac{\lambda_\phi}{4!}\phi^4-\sum_\psi y_\psi\phi\,\bar\psi\psi
+\Delta\mathcal L_\phi=\tfrac12(\partial_{\imath}\phi)^2-\tfrac12m_\phi^2\phi^2-\frac{\lambda_\phi}{4!}\phi^4-\sum_\xi y_\xi\phi\,\bar\xi\xi
 $$
-(optionally with Yukawa couplings $y_\psi$). This is a legitimate deformation of QCD+QED: the scalar is a gauge singlet, so no new gauge field or anomaly is introduced. It adds one real scalar degree of freedom and up to three types of new parameter: $m_\phi$, $\lambda_\phi$, and the Yukawa couplings $y_\psi$ (one per species if allowed by the retained symmetries; a singlet scalar can couple to any pair $\bar\psi\psi$ diagonal in flavour). It does not break any retained gauge symmetry, does not give mass to the gluon or photon (the photon stays massless because the scalar is electrically neutral; a charged scalar would contribute a screening term to $b_{\mathrm{em}}$ and a scalar loop to $b_0$ only if coloured — a colour-triplet scalar would add a screening contribution to $b_0$ and a new scalar mass, but no symmetry breaking of $\mathrm{SU}(3)_c$). It gives no $W/Z$, no CKM, no neutrino; it is not the Standard Model scalar sector.
+(optionally with Yukawa couplings $y_\xi$). This is a legitimate deformation of QCD+QED: the scalar is a gauge singlet, so no new gauge field or anomaly is introduced. It adds one real scalar degree of freedom and up to three types of new parameter: $m_\phi$, $\lambda_\phi$, and the Yukawa couplings $y_\xi$ (one per species if allowed by the retained symmetries; a singlet scalar can couple to any pair $\bar\xi\xi$ diagonal in flavour). It does not break any retained gauge symmetry, does not give mass to the gluon or photon (the photon stays massless because the scalar is electrically neutral; a charged scalar would contribute a screening term to $b_{\mathrm{em}}$ and a scalar loop to $b_0$ only if coloured — a colour-triplet scalar would add a screening contribution to $b_0$ and a new scalar mass, but no symmetry breaking of $\mathrm{SU}(3)_c$). It gives no $W/Z$, no CKM, no neutrino; it is not the Standard Model scalar sector.
 
 **Adding a charged scalar.** A complex scalar $\Phi$ in the colour triplet with charge $Q$ (or the fundamental of $\mathrm{SU}(3)_c$) adds a new gauge representation, a kinetic term with covariant derivative, a mass and a quartic potential. If colour-triplet and charged, it contributes to the running of both $g_s$ and $e$: a complex scalar in the fundamental contributes $\Delta b_0=-\tfrac13T_R=-\tfrac16$ (with $T_R=\tfrac12$), and a charged complex scalar contributes $\Delta b_{\mathrm{em}}=\tfrac13N_cQ^2$ per scalar (equivalently $\beta(e)=e^3/(48\pi^2)$ per unit charge in scalar QED). It does not change the fact that no symmetry breaking of the Standard Model type occurs unless a doublet and Yukawa structure are added. Such a scalar is consistent with the retained gauge group but is not present in QCD+QED; it is a deformation parameterised by its mass, quartic and gauge representation. If it acquires a vev, it would break the retained gauge symmetry, changing the photon mass or colour confinement — a different branch not taken.
 
@@ -48,7 +48,7 @@ $$
 
 | Deformation | Fields added | Symmetry change | Parameters added | Endpoint |
 |---|---|---|---|---|
-| Add singlet scalar $\phi$ | 1 real scalar | none | $m_\phi,\lambda_\phi,y_\psi$ | QCD+QED + scalar, not SM |
+| Add singlet scalar $\phi$ | 1 real scalar | none | $m_\phi,\lambda_\phi,y_\xi$ | QCD+QED + scalar, not SM |
 | Add charged/coloured scalar | complex scalar rep. | none (if unbroken) | mass, quartic, couplings | QCD+QED + scalar rep. |
 | Add weak gauge group | $W^{1,2,3},B$ | $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ | $g,g'$, neutrinos, chiral content | requires scalar doublet |
 | Add scalar doublet + Yukawa + weak group | $H,h$, neutrinos, CKM | broken to $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ | $+7$ over QCD+QED | Standard Model (19 params) |

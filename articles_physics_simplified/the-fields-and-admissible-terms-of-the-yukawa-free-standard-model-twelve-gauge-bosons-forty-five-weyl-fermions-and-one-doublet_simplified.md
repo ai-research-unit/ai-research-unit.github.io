@@ -31,7 +31,7 @@ $$
 ## Additional Review Points
 
 - The curvature squares are $-\frac14G^2-\frac14W^2-\frac14B^2$ with $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$.
-- Each chiral fermion contributes $i\bar\psi_f\mathbf D\psi_f$; colour is contracted on quarks and weak indices on left-handed doublets, with no mass term.
+- Each chiral fermion contributes $i\bar\xi_f\mathbf D\xi_f$; colour is contracted on quarks and weak indices on left-handed doublets, with no mass term.
 - The scalar kinetic term is $(D_{\imath} H)^\dagger(D_{\imath} H)$ with the same $D_{\imath}$.
 - All Yukawa matrices vanish, $Y_{u}=Y_{d}=Y_{e}=0$, so the operator list contains no $\bar Q_LHd_R$, $\bar Q_L\widetilde Hu_R$ or $\bar L_Le_R$ term.
 

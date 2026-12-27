@@ -12,11 +12,11 @@ $$
 $$
 such that $\mathcal E(\rho\otimes\sigma)=\rho\otimes\rho$ for every state $\rho$ of $A$.
 
-*Proof.* Restrict to a pure state $\rho$ of the block. The map $\Phi(\rho)=\mathcal E(\rho\otimes\sigma)$ is completely positive and trace preserving and sends every pure state to the pure state $\rho\otimes\rho$. A completely positive map sending every pure state to a pure state has Kraus rank one (Choi's theorem: the purity condition forces $K_\alpha^{*}K_\beta=0$ for $\alpha\ne\beta$), hence $\Phi(\rho)=V\rho V^{*}$ for an isometry $V$. The cloning condition forces $V|\psi\rangle=e^{i\theta_\psi}|\psi\rangle\otimes|\psi\rangle$ for every pure $|\psi\rangle$. For an orthonormal pair $|0\rangle,|1\rangle$ and $|+\rangle=(|0\rangle+|1\rangle)/\sqrt2$, linearity gives
+*Proof.* Restrict to a pure state $\rho$ of the block. The map $\Phi(\rho)=\mathcal E(\rho\otimes\sigma)$ is completely positive and trace preserving and sends every pure state to the pure state $\rho\otimes\rho$. A completely positive map sending every pure state to a pure state has Kraus rank one (Choi's theorem: the purity condition forces $K_\alpha^{*}K_\beta=0$ for $\alpha\ne\beta$), hence $\Phi(\rho)=V\rho V^{*}$ for an isometry $V$. The cloning condition forces $Vv=e^{i\theta_{\mathrm{pha}}}v\otimes v$ for every unit vector representative $v$. For an orthonormal pair $v_0,v_1$ and $v_+=(v_0+v_1)/\sqrt2$, linearity gives
 $$
-V|+\rangle=\frac{|0\rangle|0\rangle+|1\rangle|1\rangle}{\sqrt2},
+Vv_+=\frac{v_0\otimes v_0+v_1\otimes v_1}{\sqrt2},
 \qquad\text{while}\qquad
-|+\rangle\otimes|+\rangle=\frac{|0\rangle|0\rangle+|0\rangle|1\rangle+|1\rangle|0\rangle+|1\rangle|1\rangle}{2};
+v_+\otimes v_+=\frac{v_0\otimes v_0+v_0\otimes v_1+v_1\otimes v_0+v_1\otimes v_1}{2};
 $$
 the two differ, a contradiction.
 
@@ -28,28 +28,29 @@ the two differ, a contradiction.
 
 ## Teleportation and Superdense Coding
 
-Let $A=M_d(\mathbb C)$ with $d\ge2$, and let $H=\mathbb C^{d}$. Put
+Let $A=M_d(\mathbb C)$ with $d\ge2$, let $H=\mathbb C^{d}$ and let $v_1,\dots,v_d$ be the standard basis vectors of $H$. Put
 $$
-|\Omega\rangle=\frac{1}{\sqrt d}\sum_{i=1}^{d}|i\rangle\otimes|i\rangle\in H\otimes H.
+w=\frac{1}{\sqrt d}\sum_{i=1}^{d}v_i\otimes v_i\in H\otimes H,
 $$
-Choose an orthonormal basis $\{U_k\}_{k=1}^{d^{2}}$ of $M_d(\mathbb C)$ with respect to the Hilbert–Schmidt inner product, $\operatorname{tr}(U_l^{*}U_k)=d\,\delta_{lk}$; for instance the $d^{2}$ Weyl operators. The states
+so that the rank-one Hermitian idempotent $ww^{*}$ is the maximally entangled pure state.
+Choose an orthonormal basis $\{U_k\}_{k=1}^{d^{2}}$ of $M_d(\mathbb C)$ with respect to the Hilbert–Schmidt inner product, $\operatorname{tr}(U_l^{*}U_k)=d\,\delta_{lk}$; for instance the $d^{2}$ Weyl operators. The vectors
 $$
-|\Omega_k\rangle=(1\otimes U_k)|\Omega\rangle
+w_k=(1\otimes U_k)w
 $$
 form an orthonormal basis of $H\otimes H$.
 
-**Theorem (teleportation).** The following protocol realises the identity channel on all states of $A$: prepare the maximally entangled pair $|\Omega\rangle$ on a pair of copies $A'\otimes B$, perform on the unknown system $A$ together with $A'$ the sharp measurement in the basis $\{|\Omega_k\rangle\}$, and, conditional on outcome $k$, apply the unitary conjugation $U_k$ on $B$.
+**Theorem (teleportation).** The following protocol realises the identity channel on all states of $A$: prepare the maximally entangled pair in the state $ww^{*}$ on a pair of copies $A'\otimes B$, perform on the unknown system $A$ together with $A'$ the sharp measurement with idempotents $\{w_kw_k^{*}\}$, and, conditional on outcome $k$, apply the unitary conjugation $U_k$ on $B$.
 
 *Proof.* For the outcome $k$, the unnormalised post-measurement state on $B$ is
 $$
-\sigma_k=\operatorname{tr}_{A'A}\Bigl((|\Omega_k\rangle\langle\Omega_k|\otimes1_B)(\rho_A\otimes|\Omega\rangle\langle\Omega|)\Bigr)
+\sigma_k=\operatorname{tr}_{A'A}\Bigl((w_kw_k^{*}\otimes1_B)(\rho_A\otimes ww^{*})\Bigr)
 =\frac{1}{d^{2}}\,U_k^{*}\rho U_k .
 $$
 Its trace is $1/d^{2}$, so every outcome has probability $1/d^{2}$. The correction $U_k\sigma_kU_k^{*}=\rho/d^{2}$ is the same for every $k$, and summing over the $d^{2}$ outcomes gives $\rho$.
 
-**Proposition (superdense coding).** A maximally entangled pair on two copies of $A=M_d(\mathbb C)$ carries $2\log d$ bits: applying one of the $d^{2}$ unitaries $U_k$ to one half and sending that half to the receiver allows the receiver to identify $k$ by the sharp measurement in the basis $\{|\Omega_k\rangle\}$.
+**Proposition (superdense coding).** A maximally entangled pair on two copies of $A=M_d(\mathbb C)$ carries $2\log d$ bits: applying one of the $d^{2}$ unitaries $U_k$ to one half and sending that half to the receiver allows the receiver to identify $k$ by the sharp measurement with idempotents $\{w_kw_k^{*}\}$.
 
-*Proof.* The states $(U_k\otimes1)|\Omega\rangle$ are mutually orthogonal by the orthonormality of the $U_k$, so the measurement distinguishes all $d^{2}$ messages with probability one.
+*Proof.* The vectors $(U_k\otimes1)w$ are mutually orthogonal by the orthonormality of the $U_k$, so the measurement distinguishes all $d^{2}$ messages with probability one.
 
 **Remark.** For $A=\mathbb B\cong M_2(\mathbb C)$ one has $d^{2}=4$, the four Bell idempotents, and the explicit biquaternion protocol is in [Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction](biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html).
 
@@ -73,15 +74,15 @@ for all Kraus operators $K_\alpha,K_\beta$.
 
 ## Summary
 
-No channel can clone or delete all pure states of a block $M_n(\mathbb C)$ with $n\ge2$; the obstruction is linearity and complete positivity. A maximally entangled pair on two copies of $M_d(\mathbb C)$ with the basis of the $d^{2}$ states $|\Omega_k\rangle$ teleports an unknown state with unit fidelity and carries $2\log d$ bits. A channel with Kraus operators $K_\alpha$ is correctable on a code projection $P$ exactly when $PK_\alpha^{*}K_\beta P=c_{\alpha\beta}P$.
+No channel can clone or delete all pure states of a block $M_n(\mathbb C)$ with $n\ge2$; the obstruction is linearity and complete positivity. A maximally entangled pair on two copies of $A=M_d(\mathbb C)$, measured in the orthonormal basis of the $d^{2}$ vectors $w_k$ with idempotents $w_kw_k^{*}$, teleports an unknown state with unit fidelity and carries $2\log d$ bits. A channel with Kraus operators $K_\alpha$ is correctable on a code projection $P$ exactly when $PK_\alpha^{*}K_\beta P=c_{\alpha\beta}P$.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $|\Omega\rangle$ | maximally entangled state |
+| $w$, $ww^{*}$ | unit vector representative, maximally entangled pure state |
 | $\{U_k\}$ | Hilbert–Schmidt orthonormal basis of $M_d(\mathbb C)$ |
-| $|\Omega_k\rangle$ | Bell-like basis states |
+| $w_k$, $w_kw_k^{*}$ | Bell-like basis vectors and their idempotents |
 | $P$ | code projection |
 | $K_\alpha$ | Kraus operators |
 | $c_{\alpha\beta}$ | Knill–Laflamme scalar matrix |

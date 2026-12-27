@@ -5,7 +5,7 @@
 
 **Claim.** The Standard Model adds no new field equation. Its twelve connections obey the Yang–Mills equation with the fermion and scalar currents, its twelve fermion species obey the Dirac equation with the Yukawa mass matrix, and its one Higgs doublet obeys the Klein–Gordon equation with the potential. The general derivations are the Generic Model's; the strong and electroweak articles are the instances.
 
-**Symbols:** $A_{\imath}$ a connection; $G_{a},W_{a},B$ the three factors; $F_{\imath\jmath}$ the curvature; $D_{\imath}=\partial_{\imath}+i\kappa A_{\imath}$ the covariant derivative; $J_{\jmath}$ the total current; $\psi_{f}$ a fermion of species $f$; $M_{f}=y_{f}v/\sqrt2$ the Yukawa mass matrix at the vacuum; $H$ the Higgs doublet; $V=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$; $v$ the vacuum value; $m_{h}$ the Higgs mass.
+**Symbols:** $A_{\imath}$ a connection; $G_{a},W_{a},B$ the three factors; $F_{\imath\jmath}$ the curvature; $D_{\imath}=\partial_{\imath}+i\kappa A_{\imath}$ the covariant derivative; $J_{\jmath}$ the total current; $\xi_{f}$ a fermion of species $f$; $M_{f}=y_{f}v/\sqrt2$ the Yukawa mass matrix at the vacuum; $H$ the Higgs doublet; $V=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$; $v$ the vacuum value; $m_{h}$ the Higgs mass.
 
 Standing: a synthesis of the Generic Model's derivations and the Standard Model's content. It derives no equation and solves none; it states the three equations, the currents and the count.
 
@@ -30,7 +30,7 @@ The scalar current is the part a pure gauge theory does not have. It is why the 
 There are six quarks and six leptons, twelve species in twenty-four fields once colour and the value are counted. Each species obeys
 
 $$
-(i\mathbf{g}_{\imath}D_{\imath}-M_{f})\psi_{f}=0,
+(i\mathbf{g}_{\imath}D_{\imath}-M_{f})\xi_{f}=0,
 $$
 
 with $D_{\imath}$ carrying the gluon, weak and hypercharge connections in the representation of the field, and $M_{f}$ the Yukawa mass matrix at the vacuum, $M_{f}=y_{f}v/\sqrt2$. For the quarks the matrix is the one the CKM rotation diagonalises; for the leptons the one the PMNS rotation diagonalises.

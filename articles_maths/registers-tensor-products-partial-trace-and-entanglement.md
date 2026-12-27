@@ -75,13 +75,13 @@ Since $\rho\ge0$ and $(1-p)\otimes1\ge0$, faithfulness gives $((1-p)\otimes1)\rh
 
 ## Purification
 
-**Proposition (purification).** Let $\rho$ be a state of $A$. There are a finite-dimensional $\mathrm{C}^{*}$-algebra $B$ and a pure state $|\Psi\rangle\langle\Psi|$ of $A\otimes B$ with reduced state $\rho$ on $A$.
+**Proposition (purification).** Let $\rho$ be a state of $A$. There are a finite-dimensional $\mathrm{C}^{*}$-algebra $B$ and a pure state $vv^{*}$ of $A\otimes B$, whose unit vector representative $v$ lies in a representation of $A\otimes B$, with reduced state $\rho$ on $A$.
 
-*Proof.* Write the spectral resolution $\rho=\sum_{k=1}^{r}p_ke_k$ with $e_k$ orthogonal minimal projections. Take $B=M_r(\mathbb C)$ with its matrix trace and
+*Proof.* Write the spectral resolution $\rho=\sum_{k=1}^{r}p_ke_k$ with $e_k$ orthogonal minimal projections. Take $B=M_r(\mathbb C)$ with its matrix trace, let $v_1,\dots,v_r$ be its standard basis vectors and put
 $$
-\Psi=\sum_{k=1}^{r}\sqrt{p_k}\,e_k\otimes|k\rangle\in A\otimes B.
+v=\sum_{k=1}^{r}\sqrt{p_k}\,e_k\otimes v_k\in A\otimes B.
 $$
-Then $\Psi$ is a unit vector in a representation where each $e_k$ is rank one, the projection $\rho_{AB}=|\Psi\rangle\langle\Psi|$ is pure, and tracing out $B$ gives $\sum_kp_ke_k=\rho$.
+Then $v$ is a unit vector in a representation where each $e_k$ is rank one, the rank-one Hermitian idempotent $\rho_{AB}=vv^{*}$ is pure, and tracing out $B$ gives $\sum_kp_ke_k=\rho$.
 
 **Corollary.** Every state of every finite-dimensional $\mathrm{C}^{*}$-algebra has a purification, and the purifying algebra can be chosen to be a matrix algebra $M_r(\mathbb C)$ with $r$ at most the number of spectral terms of $\rho$.
 
@@ -97,7 +97,7 @@ A register is a tensor product of finite-dimensional $\mathrm{C}^{*}$-algebras w
 | $\tau_B$ | partial trace over $B$ |
 | $\rho_A=\tau_B(\rho)$ | reduced state |
 | $\rho\otimes\sigma$ | product state |
-| $|\Psi\rangle\langle\Psi|$ | pure state |
+| $vv^{*}$ | pure state |
 | $S(\rho_A)$ | entanglement entropy of a pure state |
 
 ## Further Reading

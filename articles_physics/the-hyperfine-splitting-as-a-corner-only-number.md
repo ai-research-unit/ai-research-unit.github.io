@@ -5,9 +5,9 @@
 
 ## Introduction
 
-**The claim.** The hyperfine splitting — the energy difference between spin-triplet and spin-singlet states of a bound pair — is a short-distance, spin-dependent quantity that can be computed only in the non-relativistic/short-distance corner of the theory. It is not a parameter of QCD+QED and not needed for renormalisability: it is a derived number, a function of $2\pi\alpha_u$, $\alpha_s$, the fermion masses and the wavefunction at the origin. In positronium it is the leading spin-spin splitting $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$; in heavy quarkonium it is $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$ at leading order. The weak, scalar and neutrino interactions are absent, so there is no additional hyperfine contribution from them.
+**The claim.** The hyperfine splitting — the energy difference between spin-triplet and spin-singlet states of a bound pair — is a short-distance, spin-dependent quantity that can be computed only in the non-relativistic/short-distance corner of the theory. It is not a parameter of QCD+QED and not needed for renormalisability: it is a derived number, a function of $2\pi\alpha_u$, $\alpha_s$, the fermion masses and the wavefunction at the origin. In positronium it is the leading spin-spin splitting $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$; in heavy quarkonium it is $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\Xi_{\mathrm{wfn}}(0)|^2$ at leading order. The weak, scalar and neutrino interactions are absent, so there is no additional hyperfine contribution from them.
 
-**The one-line statement.** Hyperfine splitting is a corner-only number: a short-distance spin–spin matrix element, $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ for positronium and $\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$ for quarkonium, not a parameter and not an input to the renormalisable Lagrangian.
+**The one-line statement.** Hyperfine splitting is a corner-only number: a short-distance spin–spin matrix element, $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ for positronium and $\tfrac{32\pi\alpha_s}{9m_Q^2}|\Xi_{\mathrm{wfn}}(0)|^2$ for quarkonium, not a parameter and not an input to the renormalisable Lagrangian.
 
 **Where this sits.** This uses the Coulomb wavefunctions of [The Non-Relativistic Corner of QCD+QED](the-non-relativistic-corner-of-qcd-plus-qed-colour-coulomb-positronium-and-the-integrated-out-positron.html) and the colour algebra of [The Colour–Coulomb Potential at $N=3$](the-colour-coulomb-potential-at-n-3-c-f-4-3-and-the-octet-repulsion.html). It is the QCD+QED version of the Standard Model hyperfine-splitting article.
 
@@ -22,7 +22,7 @@ $$
 for the contact (Fermi) part. The matrix element in an $S$-wave state is proportional to the wavefunction at the origin:
 $$
 \Delta E_{\mathrm{hf}}
-=\frac{8\pi}{3}\frac{g_1g_2Q_1Q_22\pi\alpha_u}{m_1m_2}\,\langle\mathbf S_1\cdot\mathbf S_2\rangle\,|\psi(0)|^2.
+=\frac{8\pi}{3}\frac{g_1g_2Q_1Q_22\pi\alpha_u}{m_1m_2}\,\langle\mathbf S_1\cdot\mathbf S_2\rangle\,|\Xi_{\mathrm{wfn}}(0)|^2.
 $$
 The tensor term vanishes for $S$-waves; the spin-orbit term is absent for the $l=0$ states; relativistic and radiative corrections modify the coefficient at higher order.
 
@@ -35,7 +35,7 @@ $$
 
 ## Positronium
 
-**Leading splitting.** Positronium has $g_e\simeq2$, $Q_1Q_2=-1$ in magnitude (attractive; the magnetic moment signs and the spin–spin matrix element give the standard result), $\mu=m_e/2$, and $|\psi(0)|^2=(\mu(2\pi\alpha_u))^3/\pi=(m_e(2\pi\alpha_u)/2)^3/\pi$. For the spin states, $\langle\mathbf S_1\cdot\mathbf S_2\rangle=\tfrac14$ (triplet) or $-\tfrac34$ (singlet), difference $1$. The leading hyperfine splitting is
+**Leading splitting.** Positronium has $g_e\simeq2$, $Q_1Q_2=-1$ in magnitude (attractive; the magnetic moment signs and the spin–spin matrix element give the standard result), $\mu=m_e/2$, and $|\Xi_{\mathrm{wfn}}(0)|^2=(\mu(2\pi\alpha_u))^3/\pi=(m_e(2\pi\alpha_u)/2)^3/\pi$. For the spin states, $\langle\mathbf S_1\cdot\mathbf S_2\rangle=\tfrac14$ (triplet) or $-\tfrac34$ (singlet), difference $1$. The leading hyperfine splitting is
 $$
 \Delta E_{\mathrm{hfs},\mathrm{Ps}}
 =\frac{7}{12}m_e(2\pi\alpha_u)^{4}
@@ -50,21 +50,21 @@ The coefficient $\tfrac{7}{12}$ includes the one-photon annihilation contributio
 
 **Coulombic estimate.** For a heavy quark–antiquark pair in a colour singlet, with reduced mass $\mu=m_Q/2$ and Coulomb wavefunction
 $$
-|\psi(0)|^2=\frac{(\mu C_F\alpha_s)^3}{\pi}
+|\Xi_{\mathrm{wfn}}(0)|^2=\frac{(\mu C_F\alpha_s)^3}{\pi}
 =\frac{1}{\pi}\left(\frac{2m_Q\alpha_s}{3}\right)^3
 \quad(C_F=\tfrac43),
 $$
 the leading spin-spin splitting between the $^3S_1$ and $^1S_0$ states is
 $$
 \Delta M_{\mathrm{hfs}}
-=\frac{32\pi\alpha_s}{9m_Q^2}\,|\psi(0)|^2
+=\frac{32\pi\alpha_s}{9m_Q^2}\,|\Xi_{\mathrm{wfn}}(0)|^2
 =\frac{32\pi\alpha_s}{9m_Q^2}\cdot\frac{1}{\pi}\left(\frac{2m_Q\alpha_s}{3}\right)^3
 =\frac{256}{243}\,m_Q\alpha_s^4
 \simeq1.05\,m_Q\alpha_s^4.
 $$
-This is the leading-order result in the Coulombic approximation; it uses the colour factor $C_F=\tfrac43$ and the singlet colour algebra $\mathbf T_q\cdot\mathbf T_{\bar q}=-C_F$. For charmonium ($m_c\simeq4.2479\times10^{-20}$, $\alpha_s\sim0.3$–$0.4$), this gives a splitting of order $10^{-22}$; the physical $J/\psi$–$\eta_c$ splitting is $\simeq3.8231\times10^{-21}$ because the actual wavefunction is modified by confinement and relativistic corrections, and the coupling is larger at the relevant scale. For bottomonium the splitting is smaller ($\Upsilon$–$\eta_b$ is of order $10^{-22}$), scaling approximately as $m_b\alpha_s^4$ with $\alpha_s$ evaluated at the shorter distance. The formula is the leading short-distance term; the full spectrum requires solving the non-relativistic Schrödinger equation with the Coulomb-plus-linear potential and adding relativistic/spin-orbit/tensor corrections. The hyperfine splitting is not a parameter; it is predicted from $\alpha_s$, $m_Q$ and the wavefunction at the origin (itself determined by the potential).
+This is the leading-order result in the Coulombic approximation; it uses the colour factor $C_F=\tfrac43$ and the singlet colour algebra $\mathbf T_q\cdot\mathbf T_{\bar q}=-C_F$. For charmonium ($m_c\simeq4.2479\times10^{-20}$, $\alpha_s\sim0.3$–$0.4$), this gives a splitting of order $10^{-22}$; the physical $J/\Xi_{\mathrm{wfn}}$–$\eta_c$ splitting is $\simeq3.8231\times10^{-21}$ because the actual wavefunction is modified by confinement and relativistic corrections, and the coupling is larger at the relevant scale. For bottomonium the splitting is smaller ($\Upsilon$–$\eta_b$ is of order $10^{-22}$), scaling approximately as $m_b\alpha_s^4$ with $\alpha_s$ evaluated at the shorter distance. The formula is the leading short-distance term; the full spectrum requires solving the non-relativistic Schrödinger equation with the Coulomb-plus-linear potential and adding relativistic/spin-orbit/tensor corrections. The hyperfine splitting is not a parameter; it is predicted from $\alpha_s$, $m_Q$ and the wavefunction at the origin (itself determined by the potential).
 
-**Light hadrons.** For light quarks the non-relativistic expansion is not valid; the hyperfine splitting (e.g. the $\rho$–$\pi$ mass difference $\simeq2.0586\times10^{-20}$, or the $J/\psi$–$\eta_c$ comparison) is a non-perturbative strong-interaction quantity, not a corner-only perturbative number. The hyperfine splitting of the hydrogen-like systems (muonium) follows the positronium formula with the reduced mass and the appropriate magnetic moments.
+**Light hadrons.** For light quarks the non-relativistic expansion is not valid; the hyperfine splitting (e.g. the $\rho$–$\pi$ mass difference $\simeq2.0586\times10^{-20}$, or the $J/\Xi_{\mathrm{wfn}}$–$\eta_c$ comparison) is a non-perturbative strong-interaction quantity, not a corner-only perturbative number. The hyperfine splitting of the hydrogen-like systems (muonium) follows the positronium formula with the reduced mass and the appropriate magnetic moments.
 
 **Table of hyperfine splittings.**
 
@@ -73,7 +73,7 @@ This is the leading-order result in the Coulombic approximation; it uses the col
 | Positronium ($e_{+}e_{-}$) | $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ | $\Delta\nu\,t_P\simeq2.7448\times10^{-32}$ | $2\pi\alpha_u$ |
 | Muonium ($\mu_{+}e_{-}$) | Fermi contact with $\mu$ | $\Delta\nu\,t_P\simeq6.03\times10^{-33}$ | $2\pi\alpha_u$ |
 | Hydrogen ($p e_{-}$) | Fermi contact with $g_p$ | $\Delta\nu\,t_P\simeq1.92\times10^{-33}$ | $2\pi\alpha_u$ |
-| Heavy quarkonium ($c\bar c$) | $\tfrac{256}{243}m_Q\alpha_s^4$ (Coulomb) | $J/\psi$–$\eta_c\simeq3.8231\times10^{-21}$ | $\alpha_s$, $C_F=4/3$ |
+| Heavy quarkonium ($c\bar c$) | $\tfrac{256}{243}m_Q\alpha_s^4$ (Coulomb) | $J/\Xi_{\mathrm{wfn}}$–$\eta_c\simeq3.8231\times10^{-21}$ | $\alpha_s$, $C_F=4/3$ |
 | Heavy quarkonium ($b\bar b$) | same with $m_b$ | $\Upsilon$–$\eta_b$ $\sim10^{-22}$ | $\alpha_s$ |
 | Light hadrons | non-perturbative | $\rho$–$\pi\simeq2.0586\times10^{-20}$ | strong |
 
@@ -83,15 +83,15 @@ This is the leading-order result in the Coulombic approximation; it uses the col
 
 **Not needed for consistency.** The gauge anomalies, renormalisability, unitarity and RG running do not depend on it. It is a prediction: given the parameters, the short-distance corner computes the splitting (up to non-perturbative binding corrections for light systems).
 
-**Order counting.** In positronium it is $O(m(2\pi\alpha_u)^{4})$ (relative to the rest mass, $O((2\pi\alpha_u)^{4})$), coming from the magnetic contact interaction at order $2\pi\alpha_u$ times the wavefunction probability $|\psi(0)|^2\sim(m2\pi\alpha_u)^3$ times $1/m^2$. In quarkonium it is $O(m_Q\alpha_s^4)$ in the Coulombic limit, with the colour factor from the singlet algebra. It is a corner-only number in the sense that it requires the short-distance/non-relativistic expansion; it is not a Wilson coefficient of the local operator alone (the operator coefficient is perturbative, but the matrix element $|\psi(0)|^2$ is non-perturbative in general, and for the Coulombic approximation it is evaluated from the corner wavefunction).
+**Order counting.** In positronium it is $O(m(2\pi\alpha_u)^{4})$ (relative to the rest mass, $O((2\pi\alpha_u)^{4})$), coming from the magnetic contact interaction at order $2\pi\alpha_u$ times the wavefunction probability $|\Xi_{\mathrm{wfn}}(0)|^2\sim(m2\pi\alpha_u)^3$ times $1/m^2$. In quarkonium it is $O(m_Q\alpha_s^4)$ in the Coulombic limit, with the colour factor from the singlet algebra. It is a corner-only number in the sense that it requires the short-distance/non-relativistic expansion; it is not a Wilson coefficient of the local operator alone (the operator coefficient is perturbative, but the matrix element $|\Xi_{\mathrm{wfn}}(0)|^2$ is non-perturbative in general, and for the Coulombic approximation it is evaluated from the corner wavefunction).
 
 **Absence of weak/electroweak contributions.** In the Standard Model the hyperfine splitting of hydrogen-like atoms receives $Z$-exchange and $W$-exchange corrections (parity-violating and axial contributions) and neutrino-loop effects; in QCD+QED these are absent. The only interactions are colour (for quarks) and electromagnetic (for all charged fermions), so the hyperfine splitting is purely QCD+QED.
 
 ## Checks
 
-**Positronium coefficient.** $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ with $\langle\mathbf S_1\cdot\mathbf S_2\rangle$ difference $1$ and $|\psi(0)|^2=(m_e(2\pi\alpha_u)/2)^3/\pi$; numerical $\Delta\nu\,t_P\simeq2.7448\times10^{-32}$. The $7/12$ decomposes as contact $1/2$ plus annihilation $1/12$.
+**Positronium coefficient.** $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ with $\langle\mathbf S_1\cdot\mathbf S_2\rangle$ difference $1$ and $|\Xi_{\mathrm{wfn}}(0)|^2=(m_e(2\pi\alpha_u)/2)^3/\pi$; numerical $\Delta\nu\,t_P\simeq2.7448\times10^{-32}$. The $7/12$ decomposes as contact $1/2$ plus annihilation $1/12$.
 
-**Quarkonium formula.** Leading $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$; with $|\psi(0)|^2=(\mu C_F\alpha_s)^3/\pi$ and $C_F=4/3$, $\mu=m_Q/2$, it becomes $\tfrac{256}{243}m_Q\alpha_s^4\simeq1.05m_Q\alpha_s^4$. This is the colour-singlet contact term; colour factor $\mathbf T_q\cdot\mathbf T_{\bar q}=-C_F=-4/3$ enters via $C_F$.
+**Quarkonium formula.** Leading $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\Xi_{\mathrm{wfn}}(0)|^2$; with $|\Xi_{\mathrm{wfn}}(0)|^2=(\mu C_F\alpha_s)^3/\pi$ and $C_F=4/3$, $\mu=m_Q/2$, it becomes $\tfrac{256}{243}m_Q\alpha_s^4\simeq1.05m_Q\alpha_s^4$. This is the colour-singlet contact term; colour factor $\mathbf T_q\cdot\mathbf T_{\bar q}=-C_F=-4/3$ enters via $C_F$.
 
 **Colour algebra.** The singlet spin-spin coefficient uses $C_F=\tfrac43$; the octet channel would have the opposite sign from $\mathbf T_q\cdot\mathbf T_{\bar q}=+\tfrac16$ and is repulsive; physical quarkonium is in the singlet.
 
@@ -101,11 +101,11 @@ This is the leading-order result in the Coulombic approximation; it uses the col
 
 ## Summary
 
-The hyperfine splitting is a short-distance spin–spin observable computed in the non-relativistic corner: in positronium it is $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ (about $\Delta\nu\,t_P=2.7448\times10^{-32}$), and in heavy quarkonium it is the colour-singlet contact term $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$, which in the Coulombic approximation becomes $\tfrac{256}{243}m_Q\alpha_s^4$ using $C_F=\tfrac43$ and $|\psi(0)|^2=(\mu C_F\alpha_s)^3/\pi$. It is not a parameter of QCD+QED (still twelve parameters) and is not required for renormalisability or anomaly cancellation; it is a derived corner number depending on $2\pi\alpha_u$, $\alpha_s$, the masses and the wavefunction at the origin. Light-hadron spin splittings are non-perturbative and not corner-computable; no weak, scalar or neutrino contribution exists.
+The hyperfine splitting is a short-distance spin–spin observable computed in the non-relativistic corner: in positronium it is $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$ (about $\Delta\nu\,t_P=2.7448\times10^{-32}$), and in heavy quarkonium it is the colour-singlet contact term $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\Xi_{\mathrm{wfn}}(0)|^2$, which in the Coulombic approximation becomes $\tfrac{256}{243}m_Q\alpha_s^4$ using $C_F=\tfrac43$ and $|\Xi_{\mathrm{wfn}}(0)|^2=(\mu C_F\alpha_s)^3/\pi$. It is not a parameter of QCD+QED (still twelve parameters) and is not required for renormalisability or anomaly cancellation; it is a derived corner number depending on $2\pi\alpha_u$, $\alpha_s$, the masses and the wavefunction at the origin. Light-hadron spin splittings are non-perturbative and not corner-computable; no weak, scalar or neutrino contribution exists.
 
 ## Extended Review: Derivation, Limits, and Consistency
 
-Hyperfine splitting is a short-distance spin-dependent derived quantity, not a parameter and not needed for renormalisability. In positronium it is $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$; in heavy quarkonium it is $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$ at leading order. No weak, scalar, or neutrino contribution exists.
+Hyperfine splitting is a short-distance spin-dependent derived quantity, not a parameter and not needed for renormalisability. In positronium it is $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$; in heavy quarkonium it is $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\Xi_{\mathrm{wfn}}(0)|^2$ at leading order. No weak, scalar, or neutrino contribution exists.
 
 A corner of the category is defined by a small expansion parameter and by the fields that remain active at the corresponding energy or velocity scale. The construction proceeds in three steps: identify the scale separating active from inactive degrees of freedom, integrate out heavy fields and match Wilson coefficients at that scale, then expand remaining amplitudes or potentials in the small ratio. Matching must preserve gauge invariants of the retained theory and reproduce the full amplitude up to the order kept. Power counting determines which operators can contribute at a given order and which are suppressed by powers of the expansion parameter.
 
@@ -119,7 +119,7 @@ The effective-theory logic is the same in every corner: match, run, and expand. 
 
 The corners also illustrate the difference between a parameter and a computed coefficient. The Wilson coefficients of the effective theory are not new parameters of QCD+QED; they are functions of $g_s$, $e$, the nine masses, and $\theta_{\mathrm{QCD}}$, computed by matching. A corner article that lists a coefficient such as the Euler–Heisenberg coefficient, the colour-Coulomb potential, or a hyperfine splitting is therefore reporting a derived number. If the coefficient depends on a non-perturbative matrix element such as a condensate or a decay constant, the article labels it as an input from the confined sector rather than as a perturbative prediction. This labelling is the main safeguard against overstating what the corner has computed.
 
-The spin–spin interaction between two magnetic moments plus the Darwin/Fermi contact term gives a potential proportional to $\boldsymbol\sigma_1\cdot\boldsymbol\sigma_2$ times a delta function at the origin. Taking the expectation value in the non-relativistic Coulomb wave function yields the splitting between triplet ($S=1$) and singlet ($S=0$) states. For positronium, the leading order result is $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$, including the contact and magnetic dipole terms with the correct reduced mass and the annihilation contribution for the triplet channel; higher-order corrections in $2\pi\alpha_u$ and recoil are calculable. For heavy quarkonium, the colour factor and the wave function at the origin give $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$, with $|\psi(0)|^2$ determined by the short-distance Coulomb wave function and therefore by $\alpha_s$ and the reduced mass; the overall colour factor follows from the singlet channel. The splitting is sensitive to the short-distance potential and hence to $\alpha_s$ at the scale $m_Q$, while the absolute level spacing is more sensitive to the long-distance confining potential. Because the splitting is a derived number, it can be used to extract $\alpha_s$ or $m_Q$ from experiment rather than being an input to the Lagrangian. In QCD+QED there is no weak annihilation or scalar exchange contribution, so the electromagnetic and colour hyperfine interactions are the only ones present.
+The spin–spin interaction between two magnetic moments plus the Darwin/Fermi contact term gives a potential proportional to $\boldsymbol\sigma_1\cdot\boldsymbol\sigma_2$ times a delta function at the origin. Taking the expectation value in the non-relativistic Coulomb wave function yields the splitting between triplet ($S=1$) and singlet ($S=0$) states. For positronium, the leading order result is $\Delta E=\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$, including the contact and magnetic dipole terms with the correct reduced mass and the annihilation contribution for the triplet channel; higher-order corrections in $2\pi\alpha_u$ and recoil are calculable. For heavy quarkonium, the colour factor and the wave function at the origin give $\Delta M=\tfrac{32\pi\alpha_s}{9m_Q^2}|\Xi_{\mathrm{wfn}}(0)|^2$, with $|\Xi_{\mathrm{wfn}}(0)|^2$ determined by the short-distance Coulomb wave function and therefore by $\alpha_s$ and the reduced mass; the overall colour factor follows from the singlet channel. The splitting is sensitive to the short-distance potential and hence to $\alpha_s$ at the scale $m_Q$, while the absolute level spacing is more sensitive to the long-distance confining potential. Because the splitting is a derived number, it can be used to extract $\alpha_s$ or $m_Q$ from experiment rather than being an input to the Lagrangian. In QCD+QED there is no weak annihilation or scalar exchange contribution, so the electromagnetic and colour hyperfine interactions are the only ones present.
 
 ### Consistency Audit
 
@@ -140,7 +140,7 @@ The third test is symmetry and anomaly content of the effective theory. Integrat
 
 ### Worked Checks and Exercises
 
-1. **Counting check.** Positronium hyperfine splitting at leading order is $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$; quarkonium is $\tfrac{32\pi\alpha_s}{9m_Q^2}|\psi(0)|^2$. Both are derived from the short-distance spin–spin potential and wave function, not parameters of the density. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
+1. **Counting check.** Positronium hyperfine splitting at leading order is $\tfrac{7}{12}m_e(2\pi\alpha_u)^{4}$; quarkonium is $\tfrac{32\pi\alpha_s}{9m_Q^2}|\Xi_{\mathrm{wfn}}(0)|^2$. Both are derived from the short-distance spin–spin potential and wave function, not parameters of the density. Reproduce the count from the terms displayed in the article and explain why the derived scale $\Lambda_{\mathrm{QCD}}$, the group constant $N_c=3$, and the normalisation constants are not parameters.
 2. **Limit check.** Set $2\pi\alpha_u=0$: the positronium hyperfine splitting vanishes. Set $\alpha_s=0$: the quarkonium hyperfine splitting vanishes and the colour Coulomb wave function is undefined in the confined theory. The absence of weak interactions removes any weak hyperfine term in both. Identify which terms disappear and which discrete labels remain, then compare with the corresponding QCD, QED, or free-layer article.
 3. **Boundary and review check.** Verify that no retained equation contains a scalar, weak boson, neutrino, Yukawa, or flavour-mixing entry. If a sentence mentions such an object, it must be stating only what is deleted or comparing with the Standard Model parent.
 

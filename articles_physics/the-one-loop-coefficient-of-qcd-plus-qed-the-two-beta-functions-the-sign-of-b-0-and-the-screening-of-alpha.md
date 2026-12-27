@@ -14,11 +14,11 @@ with six quark flavours, and
 $$
 \beta(e)\equiv\mu\frac{\mathrm de}{\mathrm d\mu}
 =+\frac{b_{\mathrm{em}}e^3}{16\pi^2},\qquad
-b_{\mathrm{em}}=\frac43\sum_\psi N_cQ_\psi^2=\frac{32}{3}>0,
+b_{\mathrm{em}}=\frac43\sum_\xi N_cQ_\xi^2=\frac{32}{3}>0,
 $$
 where the sum runs over the nine charged Dirac species. The colour coupling is asymptotically free (antiscreening from gluon loops); the electric coupling is screened (fermion loops only).
 
-**The one-line statement.** Gluon self-interaction gives $11$, each Dirac colour-triplet quark subtracts $\tfrac23$ (six flavours: $4$), leaving $b_0=7$; in QED each charged Dirac fermion adds $\tfrac43N_cQ_\psi^2$, giving $32/3$.
+**The one-line statement.** Gluon self-interaction gives $11$, each Dirac colour-triplet quark subtracts $\tfrac23$ (six flavours: $4$), leaving $b_0=7$; in QED each charged Dirac fermion adds $\tfrac43N_cQ_\xi^2$, giving $32/3$.
 
 **Where this sits.** This computes the one-loop coefficients with the counterterms of [The Counterterms of QCD+QED](the-counterterms-of-qcd-plus-qed-two-couplings-nine-masses-and-the-theta-term.html). The mixed one-loop corrections are in [The Mixed One-Loop Contributions](the-mixed-one-loop-contributions-quark-loops-in-the-photon-self-energy-and-charged-loop-corrections-to-the-gluon.html), and the physical consequences in [What the Coefficient Is For in QCD+QED](what-the-coefficient-is-for-in-qcd-plus-qed-asymptotic-freedom-the-running-of-alpha-and-the-scale.html).
 
@@ -52,7 +52,7 @@ The photon self-energy receives only fermion loops; there is no photon self-inte
 
 **Summing over the nine species.**
 $$
-\sum_\psi N_cQ_\psi^2
+\sum_\xi N_cQ_\xi^2
 =3\left[3\cdot\frac49+3\cdot\frac19\right]+3\cdot1
 =3\cdot\frac53+3
 =5+3=8.
@@ -65,7 +65,7 @@ The charges are those of the retained category: the up-type quarks, down-type qu
 
 **Sign and screening.** $b_{\mathrm{em}}>0$, so $\beta(e)>0$: $e(\mu)$ increases as $\mu$ increases. The photon vacuum polarisation screens a test charge at long distances and antiscreens at short distances; the running is the quantitative statement.
 
-**Charge-by-charge sum.** $\sum_\psi N_cQ_\psi^3$ is nonzero (and equals $3(3\cdot8/27-3\cdot1/27)+3(-1)=3(8/9-1/9)-3=3\cdot7/9-3=7/3-3=-2/3$), but it does not enter the one-loop beta function; it enters three-photon fermion amplitudes. The one-loop coefficient depends on $Q^2$ only.
+**Charge-by-charge sum.** $\sum_\xi N_cQ_\xi^3$ is nonzero (and equals $3(3\cdot8/27-3\cdot1/27)+3(-1)=3(8/9-1/9)-3=3\cdot7/9-3=7/3-3=-2/3$), but it does not enter the one-loop beta function; it enters three-photon fermion amplitudes. The one-loop coefficient depends on $Q^2$ only.
 
 ## The Running Solutions
 
@@ -97,7 +97,7 @@ The one-loop beta-function coefficients are independent of the subtraction schem
 
 **Colour coefficient.** $\tfrac{11}{3}C_A-\tfrac43T_RN_f=11-\tfrac23\cdot6=7$. With $N_f=3$: $9$; with $N_f=5$: $23/3$; with $N_f=6$: $7$. All positive for $N_f\le16$ (above that asymptotic freedom is lost).
 
-**Electric coefficient.** $\tfrac43\sum_\psi N_cQ_\psi^2=\tfrac43\cdot8=32/3$. Per species the contribution is $\tfrac43N_cQ^2$: an up quark gives $\tfrac43\cdot3\cdot\tfrac49=\tfrac{16}{9}$ (three up quarks $\tfrac{16}{3}$), a down quark gives $\tfrac43\cdot3\cdot\tfrac19=\tfrac49$ (three down quarks $\tfrac43$), so quarks total $\tfrac{20}{3}=5\cdot\tfrac43$; the three charged leptons give $\tfrac43\cdot3=4$; total $\tfrac{20}{3}+4=\tfrac{32}{3}$.
+**Electric coefficient.** $\tfrac43\sum_\xi N_cQ_\xi^2=\tfrac43\cdot8=32/3$. Per species the contribution is $\tfrac43N_cQ^2$: an up quark gives $\tfrac43\cdot3\cdot\tfrac49=\tfrac{16}{9}$ (three up quarks $\tfrac{16}{3}$), a down quark gives $\tfrac43\cdot3\cdot\tfrac19=\tfrac49$ (three down quarks $\tfrac43$), so quarks total $\tfrac{20}{3}=5\cdot\tfrac43$; the three charged leptons give $\tfrac43\cdot3=4$; total $\tfrac{20}{3}+4=\tfrac{32}{3}$.
 
 **Sign check.** $\beta(g_s)<0$ (asymptotic freedom), $\beta(e)>0$ (screening).
 
@@ -107,7 +107,7 @@ The one-loop beta-function coefficients are independent of the subtraction schem
 
 ## Summary
 
-At one loop the colour beta function has coefficient $b_0=11-\tfrac23N_f=7$ with six active quarks, positive because the gluon and ghost self-interaction ($11$) dominates the quark screening ($4$), so $\alpha_s$ decreases at high energy. The electromagnetic beta function has coefficient $b_{\mathrm{em}}=\tfrac43\sum_\psi N_cQ_\psi^2=\tfrac{32}{3}$, positive because only charged fermion loops contribute, so $2\pi\alpha_u$ increases at high energy. The running solutions give $\Lambda_{\mathrm{QCD}}$ by dimensional transmutation and a growing $2\pi\alpha_u$; both one-loop coefficients are universal and depend only on the field content and representations.
+At one loop the colour beta function has coefficient $b_0=11-\tfrac23N_f=7$ with six active quarks, positive because the gluon and ghost self-interaction ($11$) dominates the quark screening ($4$), so $\alpha_s$ decreases at high energy. The electromagnetic beta function has coefficient $b_{\mathrm{em}}=\tfrac43\sum_\xi N_cQ_\xi^2=\tfrac{32}{3}$, positive because only charged fermion loops contribute, so $2\pi\alpha_u$ increases at high energy. The running solutions give $\Lambda_{\mathrm{QCD}}$ by dimensional transmutation and a growing $2\pi\alpha_u$; both one-loop coefficients are universal and depend only on the field content and representations.
 
 ## Extended Review: Derivation, Limits, and Consistency
 

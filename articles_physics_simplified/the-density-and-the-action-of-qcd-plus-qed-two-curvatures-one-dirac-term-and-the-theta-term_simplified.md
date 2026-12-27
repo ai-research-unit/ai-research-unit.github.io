@@ -9,7 +9,7 @@ $$
 \mathcal L_{\mathrm{QCD+QED}}
 =-\frac14 G_{a,\imath\jmath}G_{a,\imath\jmath}
 -\frac14 F_{\imath\jmath}F_{\imath\jmath}
-+\sum_\psi\bar\psi(\mathbf D-m_\psi)\psi
++\sum_\xi\bar\xi(\mathbf D-m_\xi)\xi
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
 $$
 with
@@ -18,7 +18,7 @@ G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}
 F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath},
 $$
 $$
-D_{\imath}=\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q_\psi A_{\imath}.
+D_{\imath}=\partial_{\imath}-i g_s T_{a} G_{a,\imath}-i e Q_\xi A_{\imath}.
 $$
 
 ## The Load-Bearing Ideas
@@ -27,10 +27,10 @@ $$
 The colour curvature contains the commutator term $g_s f_{abc}G_{b,\imath} G_{c,\jmath}$; the photon curvature does not. Squaring the colour curvature gives the inverse gluon propagator, the three-gluon vertex and the four-gluon vertex in the fixed ratio $1:g_s:g_s^2$. The photon square has only the inverse propagator.
 
 ### 2. One Dirac term for nine species
-The sum over $\psi$ runs over six quark flavours (each with a colour index) and three charged leptons (colour singlets). Expanding $D_{\imath}$ gives the free Dirac kinetic term, the quark–gluon vertex with factor $g_sT_{a}$, and the fermion–photon vertex with factor $eQ_\psi$. Minimal coupling means there is no independent four-fermion or magnetic-moment term at dimension four.
+The sum over $\xi$ runs over six quark flavours (each with a colour index) and three charged leptons (colour singlets). Expanding $D_{\imath}$ gives the free Dirac kinetic term, the quark–gluon vertex with factor $g_sT_{a}$, and the fermion–photon vertex with factor $eQ_\xi$. Minimal coupling means there is no independent four-fermion or magnetic-moment term at dimension four.
 
 ### 3. Nine masses are allowed because the fermions are vector-like
-The mass terms $-\sum_\psi m_\psi\bar\psi\psi$ require left- and right-handed components in the same representation. Here $Q_L=Q_R$ and the colour representation is the same for both chiralities, so all nine Dirac masses are gauge invariant.
+The mass terms $-\sum_\xi m_\xi\bar\xi\xi$ require left- and right-handed components in the same representation. Here $Q_L=Q_R$ and the colour representation is the same for both chiralities, so all nine Dirac masses are gauge invariant.
 
 ### 4. The theta block
 $$

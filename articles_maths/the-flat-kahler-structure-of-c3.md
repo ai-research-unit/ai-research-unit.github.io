@@ -23,7 +23,7 @@ $$
 
 **The Kähler metric is flat with zero curvature; the holomorphic isometries are the maps $Q\mapsto AQ+b$ with $A\in\mathrm{U}(3)$.**
 
-**Theorem (flatness).** $\mathbb{C}^{3}$ has Kähler potential $\varphi(Q)=\frac12\sum_{j}\lvert Q_{j}\rvert^{2}$, with $\Omega=i\partial\bar\partial\varphi$, and its Riemann, Ricci and scalar curvatures vanish identically.
+**Theorem (flatness).** $\mathbb{C}^{3}$ has Kähler potential $\digamma_{\mathrm{map}}(Q)=\frac12\sum_{j}\lvert Q_{j}\rvert^{2}$, with $\Omega=i\partial\bar\partial\digamma_{\mathrm{map}}$, and its Riemann, Ricci and scalar curvatures vanish identically.
 
 *Proof.* The metric coefficients in the coordinates $Q_{j}$ are constant, so all derivatives of the metric vanish and the curvature tensors are zero; the potential identity follows by computing $\partial\bar\partial\lvert Q_{j}\rvert^{2}=dQ_{j}\wedge d\bar Q_{j}$.
 
@@ -42,7 +42,7 @@ of real dimension $6+9=15$.
 ## Summary
 
 - $J(Q)=iQ$, $g=\operatorname{Re}H$ and $\Omega=\operatorname{Im}H=\frac i2\sum_{j}dQ_{j}\wedge d\bar Q_{j}$ define a Kähler structure on $\mathbb{C}^{3}$.
-- $\Omega$ is constant, so $d\Omega=0$ and the curvature vanishes; the Kähler potential is $\varphi=\frac12\lVert Q\rVert^{2}$.
+- $\Omega$ is constant, so $d\Omega=0$ and the curvature vanishes; the Kähler potential is $\digamma_{\mathrm{map}}=\frac12\lVert Q\rVert^{2}$.
 - The holomorphic isometries are the maps $Q\mapsto AQ+b$ with $A\in\mathrm{U}(3)$, forming $\mathbb{C}^{3}\rtimes\mathrm{U}(3)$ of real dimension $15$.
 
 ## Further Reading

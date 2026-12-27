@@ -51,9 +51,9 @@ $$
 $$
 So $\mathbb B$ is the operator algebra of a single qubit, not the qubit state space itself. More concretely:
 
-- **Pure qubit states** are rays in $\mathbb C^2$, i.e. unit vectors $|\psi\rangle$ modulo global phase. Equivalently they are rank-one projections
+- **Pure qubit states** are rays in $\mathbb C^2$, i.e. unit vectors $v$ modulo global phase. Equivalently they are the rank-one Hermitian idempotents
   $$
-  P_\psi=|\psi\rangle\langle\psi|\in M_2(\mathbb C).
+  vv^*\in M_2(\mathbb C).
   $$
   In the Hermitian slice $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ these are the rank-one Hermitian idempotents
   $$

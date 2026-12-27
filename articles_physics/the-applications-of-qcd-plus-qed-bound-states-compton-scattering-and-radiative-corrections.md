@@ -62,11 +62,11 @@ with $\alpha_u\simeq0.001161$. The one-loop diagram is a photon attached to the 
 
 **Vacuum polarisation and the running of $2\pi\alpha_u$.** The photon self-energy at one loop receives a fermion loop from every charged species. Its coefficient is
 $$
-b_{\mathrm{em}}=\frac43\sum_\psi N_cQ_\psi^2=\frac43\cdot 8=\frac{32}{3},
+b_{\mathrm{em}}=\frac43\sum_\xi N_cQ_\xi^2=\frac43\cdot 8=\frac{32}{3},
 $$
-with $N_c=3$ for quarks and $1$ for leptons, and the charge sum $\sum_\psi N_cQ_\psi^2=8$. The running is
+with $N_c=3$ for quarks and $1$ for leptons, and the charge sum $\sum_\xi N_cQ_\xi^2=8$. The running is
 $$
-2\pi\alpha_u(Q^2)=\frac{2\pi\alpha_u(0)}{1-\frac{2\pi\alpha_u}{3\pi}\sum_\psi N_cQ_\psi^2\ln(Q^2/\mu^2)}
+2\pi\alpha_u(Q^2)=\frac{2\pi\alpha_u(0)}{1-\frac{2\pi\alpha_u}{3\pi}\sum_\xi N_cQ_\xi^2\ln(Q^2/\mu^2)}
 $$
 in the one-loop leading-log form, with thresholds when a fermion mass is crossed. This is the QED half of [The Running of the Two Couplings](the-running-of-the-two-couplings-thresholds-and-the-piecewise-coupling.html).
 
@@ -84,7 +84,7 @@ in the one-loop leading-log form, with thresholds when a fermion mass is crossed
 
 **Anomalous moment.** $a_e=\alpha_u\simeq1.161\times10^{-3}$ at one loop, with $\alpha_u=e^2/(\epsilon_0hc_0)=1/861.023$.
 
-**Charge sum.** $\sum_\psi N_cQ_\psi^2=8$; $b_{\mathrm{em}}=32/3$.
+**Charge sum.** $\sum_\xi N_cQ_\xi^2=8$; $b_{\mathrm{em}}=32/3$.
 
 **Absence checks.** No weak correction, no scalar exchange, no neutrino loop.
 

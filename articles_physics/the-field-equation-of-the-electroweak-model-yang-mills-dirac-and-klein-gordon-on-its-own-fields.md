@@ -18,7 +18,7 @@ $$
 \boxed{\;
 (D_{\imath} W_{\imath\jmath})_a=g\,J_{a,\jmath},\qquad
 \partial_{\imath} B_{\imath\jmath}=g_{\mathrm Y}J_{Y,\jmath},\qquad
-(\mathbf D-m_f)\psi_f=0,\qquad
+(\mathbf D-m_f)\xi_f=0,\qquad
 (D_{\imath} D_{\imath} H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
 \;}
 $$
@@ -49,7 +49,7 @@ The left-hand sides are the covariant divergences of the curvatures. The right-h
 For each fermion species $f$ (quarks carrying three copies),
 
 $$
-\left(\mathbf D-m_f\right)\psi_f=0,
+\left(\mathbf D-m_f\right)\xi_f=0,
 \qquad
 D_{\imath}=\partial_{\imath}-ig\frac{\tau_{a}}{2}W_{a,\imath}-ig_{\mathrm Y}YB_{\imath} .
 $$
@@ -83,7 +83,7 @@ $$
 \boxed{\;
 (D_{\imath} W_{\imath\jmath})_a=g\,J_{a,\jmath},\qquad
 \partial_{\imath} B_{\imath\jmath}=g_{\mathrm Y}J_{Y,\jmath},\qquad
-(\mathbf D-m_f)\psi_f=0,\qquad
+(\mathbf D-m_f)\xi_f=0,\qquad
 (D_{\imath} D_{\imath} H)+2\mu^2H-4\lambda(H^\dagger H)H=0 .
 \;}
 $$

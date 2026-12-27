@@ -16,7 +16,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
+\mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\xi_f\mathbf D\xi_f
 +(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda(H^\dagger H)^2+\mu^2H^\dagger H.\;}
 $$
 
@@ -72,7 +72,7 @@ No Yukawa block exists; the theta term is removable. The parameter count is five
 
 $$
 \boxed{\;
-\mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\psi_f\mathbf D\psi_f
+\mathcal L^{(4)}=-\frac14G^2-\frac14W^2-\frac14B^2+\sum_f \bar\xi_f\mathbf D\xi_f
 +(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda(H^\dagger H)^2+\mu^2H^\dagger H.\;}
 $$
 
@@ -84,7 +84,7 @@ The statement of this article follows from the field content, the gauge group an
 
 1. List the fields with their gauge representations and enumerate all local Lorentz-scalar operators of mass dimension four invariant under $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$.
 2. The gauge kinetic terms are the three curvature squares $-\frac14G^2-\frac14W^2-\frac14B^2$; no gauge-field mass term is allowed by gauge invariance.
-3. The fermion terms of dimension four with one derivative are the chiral kinetic terms $\sum_f\bar\psi_f i\mathbf D\psi_f$; mass bilinears are forbidden because the Yukawa matrices vanish.
+3. The fermion terms of dimension four with one derivative are the chiral kinetic terms $\sum_f\bar\xi_f i\mathbf D\xi_f$; mass bilinears are forbidden because the Yukawa matrices vanish.
 4. The scalar terms are $(D_{\imath} H)^\dagger(D_{\imath} H)$, $-\mu^2H^\dagger H$ and $\lambda(H^\dagger H)^2$; no odd powers of $H$ are gauge invariant.
 5. The single dimension-four total derivative in the colour sector is $\theta_{\mathrm{QCD}}g_s^2G\tilde G/(32\pi^2)$; with massless quarks it is removed by a chiral rephasing.
 6. Count the independent coefficients: $g_s,g,g_{\mathrm Y},\mu^2,\lambda$, or $g_s,g,g_{\mathrm Y},v,m_h$ after breaking, giving five.
@@ -156,7 +156,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Verify the theta removal: $\sum_A G_{A,\imath\jmath}\tilde G_{A,\imath\jmath}=\partial_{\imath} K_{\imath}$ and axial rotation of massless quarks shifts $\theta$.
 4. Verify the parameter count: five continuous parameters; no derived scale such as $\Lambda_{\mathrm{QCD}}$ and no group constant counted.
 
-A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\psi_f iD\!\!\!/\psi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
+A reader can repeat each check with the stated conventions. The covariant derivative is $D_{\imath}=\partial_{\imath}-ig_sT_{A}G_{A,\imath}-ig\tau_{a}W_{a,\imath}/2-ig_{\mathrm Y}YB_{\imath}$; the field strengths are $G_{A,\imath\jmath}=\partial_{\imath} G_{A,\jmath}-\partial_{\jmath} G_{A,\imath}+g_sf_{ABC}G_{B,\imath} G_{C,\jmath}$, $W_{a,\imath\jmath}=\partial_{\imath} W_{a,\jmath}-\partial_{\jmath} W_{a,\imath}+g\epsilon_{abc}W_{b,\imath} W_{c,\jmath}$ and $B_{\imath\jmath}=\partial_{\imath} B_{\jmath}-\partial_{\jmath} B_{\imath}$; the scalar potential is $V=-\mu^2H^\dagger H+\lambda(H^\dagger H)^2$ with $v^2=\mu^2/\lambda$ and $m_h^2=2\lambda v^2$. The fermion kinetic term is $\sum_f\bar\xi_f iD\!\!\!/\xi_f$ with the colour index contracted on quarks and no mass term. Any sign discrepancy in a draft can be traced to one of three places: an overall sign in the covariant derivative, the sign of the structure-constant term in the field strength, or the mostly-minus metric sign on summed Lorentz pairs; the convention stated here is the one used across the parent Standard Model and the electroweak siblings.
 
 ### What Would Change the Answer
 

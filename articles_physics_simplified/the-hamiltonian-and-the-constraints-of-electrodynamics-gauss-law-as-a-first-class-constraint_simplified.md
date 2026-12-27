@@ -9,7 +9,7 @@
 
 ### 1. The momenta and the Legendre transform
 
-With $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\mathbf{g}_{\imath} D_{\imath}-m)\psi$ and the unit metric,
+With $\mathcal L=-\tfrac14F^{2}+\bar\xi(i\mathbf{g}_{\imath} D_{\imath}-m)\xi$ and the unit metric,
 $$
 \mathsf{P}_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
 $$
@@ -17,7 +17,7 @@ so $\mathsf{P}_i=E_i$. For the temporal component $\mathsf{P}_0=0$, because $\pa
 $$
 \mathcal H=\mathsf{P}_{\imath}\partial_0A_{\imath}-\mathcal L=\tfrac12(\mathsf{P}_i\mathsf{P}_i+B_iB_i)-A_0(\partial_i\mathsf{P}_i-j_0),
 $$
-and $A_0$ multiplies $G$ and appears nowhere else, so varying with respect to it returns $G=0$. For the Dirac field $\mathsf{P}_\psi=i\psi^{\dagger}$ is not independent of the field: that is a primary second-class constraint, solved by the Dirac bracket, which is the anticommutator. The second-class structure is why the fermion's anticommutator is not the naive Poisson bracket of a second-order theory, and why the count of its components has to be done separately from the vector's.
+and $A_0$ multiplies $G$ and appears nowhere else, so varying with respect to it returns $G=0$. For the Dirac field $\mathsf{P}_\xi=i\xi^{\dagger}$ is not independent of the field: that is a primary second-class constraint, solved by the Dirac bracket, which is the anticommutator. The second-class structure is why the fermion's anticommutator is not the naive Poisson bracket of a second-order theory, and why the count of its components has to be done separately from the vector's.
 
 ### 2. The constraint chain
 

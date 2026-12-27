@@ -21,7 +21,7 @@ $$
 
 ### 1. The square produces the spin term
 
-Applying $(\mathbf{D}+m)$ to $(\mathbf{D}-m)\psi=0$ gives $(\mathbf{D}^{2}-m^{2})\psi=0$. The identity $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S_{\imath\jmath}F_{\imath\jmath}$ puts the spin coupling in with coefficient $\tfrac12$ relative to the orbital coupling.
+Applying $(\mathbf{D}+m)$ to $(\mathbf{D}-m)\xi=0$ gives $(\mathbf{D}^{2}-m^{2})\xi=0$. The identity $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S_{\imath\jmath}F_{\imath\jmath}$ puts the spin coupling in with coefficient $\tfrac12$ relative to the orbital coupling.
 
 ### 2. The commutator is the field strength
 

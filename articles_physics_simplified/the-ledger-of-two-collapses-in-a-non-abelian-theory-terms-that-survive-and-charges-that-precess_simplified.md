@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;\mathcal L\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\mathcal L_{\text{cl}}\xrightarrow[v\to0]{}
-\psi^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\psi-\tfrac14G^2+\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\psi;
+\xi^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\xi-\tfrac14G^2+\frac{c_F}{2m}\xi^\dagger\vec\sigma\cdot g_s\vec B\xi;
 \qquad \frac{dQ_{a}}{d\tau}=-g_sf_{ab}u_{\imath} A_{b,\imath} Q\;}
 $$
 

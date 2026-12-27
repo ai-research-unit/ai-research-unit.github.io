@@ -12,7 +12,7 @@ Set the fermion determinant to one (remove closed sea-quark loops) while keeping
 $$
 b_{\mathrm{quenched},0}=11-\frac23N_{\mathrm{sea}}=11,
 $$
-the pure Yang–Mills value. In the photon sector, removing quark loops subtracts $5$ from $\sum_\psi N_cQ_\psi^2=8$:
+the pure Yang–Mills value. In the photon sector, removing quark loops subtracts $5$ from $\sum_\xi N_cQ_\xi^2=8$:
 - if lepton loops are retained, sum $=3$, $b_{\mathrm{em}}=\tfrac43\cdot3=4$;
 - if all closed fermion loops are removed, $b_{\mathrm{em}}=0$;
 - if only one specified loop is removed (e.g. the top quark), the changes are additive per species: $\Delta b_0=+\tfrac23$, $\Delta b_{\mathrm{em}}=-\tfrac{16}{9}$; removing a charged lepton changes $b_{\mathrm{em}}$ by $-\tfrac43$ only.

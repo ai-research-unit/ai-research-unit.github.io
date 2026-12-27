@@ -64,7 +64,7 @@ The writings are not rival theories. They are the same density in different vari
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath},\\
-\mathcal L_{1/2}&=\sum_f\sum_{\imath}\varepsilon_{\imath}\bar\psi_f\,\mathbf D\psi_f,\\
+\mathcal L_{1/2}&=\sum_f\sum_{\imath}\varepsilon_{\imath}\bar\xi_f\,\mathbf D\xi_f,\\
 \mathcal L_{0}&=\sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
@@ -81,7 +81,7 @@ $$
 The gauge interaction is already inside $D_{\imath}$. Written separately it is
 $$
 \mathcal L_{1/2,\mathrm{gi}}
-=-\sum_f\sum_{\imath}\varepsilon_{\imath}\varepsilon_{\imath}\bar\psi_f\mathbf{g}_{\imath}\left(g_s\sum_aG_{a,\imath}T_a+g\sum_aW_{a,\imath}\tau_a+g_YB_{\imath} Y\right)\psi_f,
+=-\sum_f\sum_{\imath}\varepsilon_{\imath}\varepsilon_{\imath}\bar\xi_f\mathbf{g}_{\imath}\left(g_s\sum_aG_{a,\imath}T_a+g\sum_aW_{a,\imath}\tau_a+g_YB_{\imath} Y\right)\xi_f,
 $$
 which is the same term as vertices and not a sixth block.
 
@@ -95,7 +95,7 @@ $$
 -\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{a,\imath\jmath}W_{a,\imath\jmath}
 -\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath},\\
 \mathcal L_{1/2}={}&
-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar\psi_f\,\mathbf D\psi_f,\\
+\sum_f\sum_{\imath}\varepsilon_{\imath}\bar\xi_f\,\mathbf D\xi_f,\\
 \mathcal L_{0}={}&
 \sum_{\imath}\varepsilon_{\imath}(D_{\imath} H)^\dagger(D_{\imath} H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -116,14 +116,14 @@ $$
 -\tfrac14\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{a,\imath\jmath}W_{a,\imath\jmath}
 -\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}B_{\imath\jmath}B_{\imath\jmath},\\
 \mathcal L_{1/2}={}&
-\sum_f\sum_{\imath}\varepsilon_{\imath}\bar\psi_f\,\mathbf D\psi_f,\\
+\sum_f\sum_{\imath}\varepsilon_{\imath}\bar\xi_f\,\mathbf D\xi_f,\\
 \mathcal L_{0}={}&
 \sum_{\imath}\varepsilon_{\imath}\tfrac12\partial_{\imath} h\,\partial_{\imath} h
 +\sum_{\imath}\varepsilon_{\imath}\tfrac{g^2}{8}(v+h)^2\left(W_{1,\imath}W_{1,\imath}+W_{2,\imath}W_{2,\imath}\right)
 +\sum_{\imath}\varepsilon_{\imath}\tfrac18(v+h)^2\left(gW_{3,\imath}-g_YB_{\imath}\right)^2\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\tfrac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+-\sum_f m_f\bar\xi_f\xi_f-\sum_f\tfrac{m_f}{v}h\,\bar\xi_f\xi_f,\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 \end{aligned}
@@ -140,7 +140,7 @@ $$
 -\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}Z_{\imath\jmath}Z_{\imath\jmath}
 -\tfrac12\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}W_{+,\imath\jmath}W_{-,\imath\jmath},\\
 \mathcal L_{1/2}={}&
-\sum_i\sum_{\imath}\varepsilon_{\imath}\bar\psi_i\,\mathbf D\psi_i,\\
+\sum_i\sum_{\imath}\varepsilon_{\imath}\bar\xi_i\,\mathbf D\xi_i,\\
 \mathcal L_{0}={}&
 \sum_{\imath}\varepsilon_{\imath}\tfrac12\partial_{\imath} h\,\partial_{\imath} h
 +\sum_{\imath}\varepsilon_{\imath} M_W^2W_{+,\imath} W_{-,\imath}
@@ -151,7 +151,7 @@ $$
 +\sum_{\imath}\varepsilon_{\imath}\tfrac{M_Z^2}{2v^2}h^2Z_{\imath} Z_{\imath}\\
 &-\tfrac12m_h^2h^2-\tfrac{m_h^2}{2v}h^3-\tfrac{m_h^2}{8v^2}h^4,\\
 \mathcal L_{1/2\otimes0}={}&
--\sum_f m_f\bar\psi_f\psi_f-\sum_f\frac{m_f}{v}h\,\bar\psi_f\psi_f,\\
+-\sum_f m_f\bar\xi_f\xi_f-\sum_f\frac{m_f}{v}h\,\bar\xi_f\xi_f,\\
 \mathcal L_{1,\mathrm{top}}={}&
 \frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 \end{aligned}

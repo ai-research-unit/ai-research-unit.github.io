@@ -53,7 +53,7 @@ The action is $S_{\mathrm{EW}}=\int\mathrm d^4x\,\mathcal L_{\mathrm{EW}}$. Unde
 $$
 \mathcal L_{\mathrm{EW},\mathrm{broken}}
 =\mathcal L_{\mathrm{gauge}}
-+\sum_f n_f\bar\psi_f(\mathbf D-m_f)\psi_f
++\sum_f n_f\bar\xi_f(\mathbf D-m_f)\xi_f
 +\tfrac12(\partial h)^2-\tfrac12m_h^2h^2
 +\frac{2m_W^2}{v}hW_{+}W_{-}+\frac{m_Z^2}{v}hZZ+\cdots ,
 $$

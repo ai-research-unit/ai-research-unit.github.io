@@ -25,13 +25,13 @@ Connected and one-particle-irreducible functionals are $\ln Z$ and $\Gamma$. The
 
 $$
 \boxed{\;
-Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,
+Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D c\,
 e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\Phi)},\qquad Y_{u,d,e}=0.\;}
 $$
 
 ## Additional Review Points
 
-- The boxed generating functional is $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$.
+- The boxed generating functional is $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$.
 - The effective action has the same operator structure as the classical action plus loop corrections; it depends on five parameters and no Yukawa coupling.
 - The fermion propagator is massless, $i k\!\!\!/(k^2+i\epsilon)$, and the scalar propagator is $i/(k^2-m_h^2+i\epsilon)$.
 - The perturbative expansion contains the full gauge, ghost, Higgs and gauge–Higgs vertices and no $h\bar ff$, Goldstone–fermion or charged-Higgs–fermion vertex.
@@ -39,7 +39,7 @@ $$
 
 ## Key Checks and Limits
 
-**Derivation snapshot.** Write the path integral $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\psi\,\mathcal D\bar\psi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$. Expand around the vacuum in the broken phase, separating the quadratic terms, the interactions and the source couplings. Introduce the generating functional $W[J]$ and the effective action $\Gamma[\phi]$ by Legendre transformation; the connected and one-particle-irreducible correlators follow by functional differentiation. The Yukawa matrices vanish, so the fermion–scalar source coupling is absent and the free fermion propagator has no mass insertion. Expand the interaction vertices: gauge self-interactions, fermion–gauge couplings, scalar potential terms and gauge–Higgs couplings; no Yukawa vertex appears. Obtain the amplitudes as sums over connected diagrams with external propagators removed and the amputated on-shell wavefunctions; the massless fermions have no threshold and the massive vectors have their Proca polarisations.
+**Derivation snapshot.** Write the path integral $Z[J]=\int\mathcal D G\,\mathcal D W\,\mathcal D B\,\mathcal D H\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D c\,e^{i\int d^4x(\mathcal L_{\mathrm{YF}}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{ghost}}+J\cdot\phi)}$. Expand around the vacuum in the broken phase, separating the quadratic terms, the interactions and the source couplings. Introduce the generating functional $W[J]$ and the effective action $\Gamma[\phi]$ by Legendre transformation; the connected and one-particle-irreducible correlators follow by functional differentiation. The Yukawa matrices vanish, so the fermion–scalar source coupling is absent and the free fermion propagator has no mass insertion. Expand the interaction vertices: gauge self-interactions, fermion–gauge couplings, scalar potential terms and gauge–Higgs couplings; no Yukawa vertex appears. Obtain the amplitudes as sums over connected diagrams with external propagators removed and the amputated on-shell wavefunctions; the massless fermions have no threshold and the massive vectors have their Proca polarisations.
 
 **Counting check.** The generating functional depends only on $g_s,g,g_{\mathrm Y},v,m_h$ and the gauge-fixing parameters; the source terms for fermions couple to massless chiral fields. The fields are twelve gauge bosons, $45$ massless Weyl components and one complex scalar doublet; all Yukawa matrices vanish.
 

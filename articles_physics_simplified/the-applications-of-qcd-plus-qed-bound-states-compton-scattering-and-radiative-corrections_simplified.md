@@ -35,9 +35,9 @@ a_e=\alpha_u\simeq1.161\times10^{-3}.
 $$
 Photon vacuum polarisation receives loops from all nine charged species with coefficient
 $$
-b_{\mathrm{em}}=\frac43\sum_\psi N_cQ_\psi^2=\frac43\cdot8=\frac{32}{3},
+b_{\mathrm{em}}=\frac43\sum_\xi N_cQ_\xi^2=\frac43\cdot8=\frac{32}{3},
 $$
-where $\sum_\psi N_cQ_\psi^2=3(3\cdot4/9+3\cdot1/9)+3=8$. The running $2\pi\alpha_u(Q^2)$ follows with thresholds at the fermion masses. No weak or scalar loop exists in this category.
+where $\sum_\xi N_cQ_\xi^2=3(3\cdot4/9+3\cdot1/9)+3=8$. The running $2\pi\alpha_u(Q^2)$ follows with thresholds at the fermion masses. No weak or scalar loop exists in this category.
 
 ### 4. Scheme independence
 The finite parts are fixed by the counterterms and subtraction scheme; physical observables such as $a_e$ and cross-sections are independent of the renormalisation scale when written in terms of $2\pi\alpha_u$ and the masses.

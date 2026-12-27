@@ -14,8 +14,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-h(\mathbf x,t)=\frac{1}{\sqrt{2m_h}}\Bigl(e^{-im_ht}\psi_h+e^{+im_ht}\psi_h^*\Bigr),\qquad
-i\partial_t\psi_h=-\frac{\nabla^2}{2m_h}\psi_h+V_{\mathrm{nl}}(\psi_h,\psi_h^*);
+h(\mathbf x,t)=\frac{1}{\sqrt{2m_h}}\Bigl(e^{-im_ht}\xi_h+e^{+im_ht}\xi_h^*\Bigr),\qquad
+i\partial_t\xi_h=-\frac{\nabla^2}{2m_h}\xi_h+V_{\mathrm{nl}}(\xi_h,\xi_h^*);
 \;}
 $$
 
@@ -26,15 +26,15 @@ for the longitudinal vector, the equivalence theorem replaces $W_L$ by the eaten
 For a real scalar with mass $m_h$, the Klein–Gordon equation $(\Box+m_h^2)h=0$ in the non-relativistic limit $E=m_h+\epsilon$, $|\epsilon|\ll m_h$ becomes
 
 $$
-i\partial_t\psi_h=-\frac{\nabla^2}{2m_h}\psi_h+\cdots ,
+i\partial_t\xi_h=-\frac{\nabla^2}{2m_h}\xi_h+\cdots ,
 $$
 
-with $\psi_h$ the positive-frequency envelope. The cubic and quartic self-interactions of [The Higgs Sector](the-higgs-sector-one-real-scalar-without-gauge-fields.html) generate the non-relativistic potential
+with $\xi_h$ the positive-frequency envelope. The cubic and quartic self-interactions of [The Higgs Sector](the-higgs-sector-one-real-scalar-without-gauge-fields.html) generate the non-relativistic potential
 
 $$
-V_{\mathrm{nl}}(\psi_h,\psi_h^*)
-=\frac{m_h^2}{2v}\frac{1}{\sqrt{2m_h}}\left(\psi_h e^{-im_ht}+\psi_h^*e^{im_ht}\right)^3
-+\frac{m_h^2}{8v^2}\frac{1}{2m_h}\left(\psi_h e^{-im_ht}+\psi_h^*e^{im_ht}\right)^4 .
+V_{\mathrm{nl}}(\xi_h,\xi_h^*)
+=\frac{m_h^2}{2v}\frac{1}{\sqrt{2m_h}}\left(\xi_h e^{-im_ht}+\xi_h^*e^{im_ht}\right)^3
++\frac{m_h^2}{8v^2}\frac{1}{2m_h}\left(\xi_h e^{-im_ht}+\xi_h^*e^{im_ht}\right)^4 .
 $$
 
 In the non-relativistic regime the rapidly oscillating factors average out; the leading term is the quartic contact interaction of order $m_h^2/v^2$, while the cubic term averages to zero over a period. The scalar has one real degree of freedom and no spin.
@@ -69,7 +69,7 @@ Consequently:
 - there is no Pauli Hamiltonian and no spin–orbit term from a two-component spinor;
 - there is no Thomas half multiplying a spin–orbit coupling of a spin-half carrier;
 - there is no anomalous magnetic moment $a=(g-2)/2$ of a spin-half field;
-- the only slow mode of the scalar is its envelope $\psi_h$; the vector's polarisation is not a spin-half two-state system.
+- the only slow mode of the scalar is its envelope $\xi_h$; the vector's polarisation is not a spin-half two-state system.
 
 A spin-one Proca field has a polarisation vector and a magnetic dipole coupling, but the spin-half Thomas–BMT structure of the parent is absent. The bosonic non-relativistic corner is therefore the scalar envelope plus the constrained longitudinal vector mode.
 
@@ -86,17 +86,17 @@ h(\mathbf x,t)
 \omega_p=\sqrt{\mathbf p^2+m_h^2}.
 $$
 
-In the non-relativistic regime $|\mathbf p|\ll m_h$ and $\omega_p=m_h+\mathbf p^2/(2m_h)+\cdots$, the positive-frequency part can be written as $e^{-im_ht}$ times a slowly varying envelope $\psi_h(\mathbf x,t)$:
+In the non-relativistic regime $|\mathbf p|\ll m_h$ and $\omega_p=m_h+\mathbf p^2/(2m_h)+\cdots$, the positive-frequency part can be written as $e^{-im_ht}$ times a slowly varying envelope $\xi_h(\mathbf x,t)$:
 
 $$
 h(\mathbf x,t)=\frac{1}{\sqrt{2m_h}}
-\left(e^{-im_ht}\psi_h(\mathbf x,t)+e^{im_ht}\psi_h^*(\mathbf x,t)\right).
+\left(e^{-im_ht}\xi_h(\mathbf x,t)+e^{im_ht}\xi_h^*(\mathbf x,t)\right).
 $$
 
 Substituting into the Klein–Gordon equation and dropping the rapidly oscillating second-derivative terms gives the Schrödinger equation
 
 $$
-i\partial_t\psi_h=-\frac{\nabla^2}{2m_h}\psi_h+\cdots.
+i\partial_t\xi_h=-\frac{\nabla^2}{2m_h}\xi_h+\cdots.
 $$
 
 The scalar has no conserved particle number in the relativistic theory (it is a real field, so its antiparticle is itself), so the non-relativistic envelope is a complex field only as a convenient packaging of the real field; for the free scalar the envelope satisfies the Schrödinger equation with the mass $m_h$ and no potential.
@@ -104,14 +104,14 @@ The scalar has no conserved particle number in the relativistic theory (it is a 
 With the cubic and quartic self-interactions, the potential becomes
 
 $$
-V_{\mathrm{nl}}(\psi_h,\psi_h^*)
+V_{\mathrm{nl}}(\xi_h,\xi_h^*)
 =\frac{m_h^2}{2v}\frac{1}{\sqrt{2m_h}}
-\left(\psi_he^{-im_ht}+\psi_h^*e^{im_ht}\right)^3
+\left(\xi_he^{-im_ht}+\xi_h^*e^{im_ht}\right)^3
 +\frac{m_h^2}{8v^2}\frac{1}{2m_h}
-\left(\psi_he^{-im_ht}+\psi_h^*e^{im_ht}\right)^4.
+\left(\xi_he^{-im_ht}+\xi_h^*e^{im_ht}\right)^4.
 $$
 
-The cubic term oscillates at frequencies $\pm m_h,\pm3m_h$ and averages to zero over a period in the leading non-relativistic approximation; the quartic term has a non-oscillating piece proportional to $|\psi_h|^4$, giving a contact interaction of order $m_h^2/v^2$ (with the appropriate $1/m_h^2$ normalization). The scalar is spin zero; there is no spinor index and no magnetic coupling.
+The cubic term oscillates at frequencies $\pm m_h,\pm3m_h$ and averages to zero over a period in the leading non-relativistic approximation; the quartic term has a non-oscillating piece proportional to $|\xi_h|^4$, giving a contact interaction of order $m_h^2/v^2$ (with the appropriate $1/m_h^2$ normalization). The scalar is spin zero; there is no spinor index and no magnetic coupling.
 
 ## The Longitudinal Vector Mode
 
@@ -141,7 +141,7 @@ In the parent Electroweak Model the non-relativistic corner contains spin-half q
 - there is no Pauli spinor and no Pauli Hamiltonian;
 - there is no spin–orbit term of a spin-half carrier and hence no Thomas half;
 - there is no anomalous magnetic moment $a=(g-2)/2$ of a spin-half field;
-- the only slow scalar mode is the envelope $\psi_h$ of the real Higgs; the vector polarisations are not a two-state spin-half system.
+- the only slow scalar mode is the envelope $\xi_h$ of the real Higgs; the vector polarisations are not a two-state spin-half system.
 
 A spin-one Proca field has a polarisation vector and a magnetic dipole coupling; its precession in a magnetic field is a spin-one effect, not the Thomas–BMT precession of a spin-half two-component spinor. The bosonic non-relativistic corner is therefore the scalar envelope plus the constrained vector modes, with no spin-half Thomas precession and no colour carriers.
 
@@ -149,15 +149,15 @@ A spin-one Proca field has a polarisation vector and a magnetic dipole coupling;
 
 ## Corrections to the Non-Relativistic Expansion
 
-The non-relativistic expansion of the real scalar is controlled by $|\mathbf p|/m_h$ and by the amplitude of the field relative to $v$. The leading Schrödinger equation for the envelope $\psi_h$ receives corrections at order $\mathbf p^4/m_h^3$ from the expansion of $\omega_p=\sqrt{\mathbf p^2+m_h^2}$, at order $m_h/v$ from the cubic interaction and at order $m_h^2/v^2$ from the quartic. The cubic term oscillates at frequency $m_h$ and averages to zero in the leading non-relativistic approximation; it can contribute through virtual exchanges or in a background with a slow time dependence, but it does not generate a static contact potential at leading order. The quartic term generates the contact interaction $|\psi_h|^4$ with strength of order $m_h^2/v^2$ after the appropriate $1/(2m_h)^2$ normalization. The vector field expansion is controlled by $|\mathbf p|/M_W$; the constraint $\partial_{\imath} W_{\imath}=0$ expresses the time component in terms of the divergence of the spatial components, and in the non-relativistic limit the spatial components obey a Schrödinger-like equation with mass $M_W$ and a constraint that removes one longitudinal component in the source-free case. At energies above $M_W$ the longitudinal polarization is replaced by the eaten Goldstone through the equivalence theorem, so the high-energy behaviour is scalar-like while the low-energy behaviour is that of a constrained massive vector. There are no spin-half fields, so no Pauli spinor, no spin–orbit Thomas half, no anomalous spin-half magnetic moment and no colour Thomas term appear; the only slow modes are the scalar envelope and the vector polarisations.
+The non-relativistic expansion of the real scalar is controlled by $|\mathbf p|/m_h$ and by the amplitude of the field relative to $v$. The leading Schrödinger equation for the envelope $\xi_h$ receives corrections at order $\mathbf p^4/m_h^3$ from the expansion of $\omega_p=\sqrt{\mathbf p^2+m_h^2}$, at order $m_h/v$ from the cubic interaction and at order $m_h^2/v^2$ from the quartic. The cubic term oscillates at frequency $m_h$ and averages to zero in the leading non-relativistic approximation; it can contribute through virtual exchanges or in a background with a slow time dependence, but it does not generate a static contact potential at leading order. The quartic term generates the contact interaction $|\xi_h|^4$ with strength of order $m_h^2/v^2$ after the appropriate $1/(2m_h)^2$ normalization. The vector field expansion is controlled by $|\mathbf p|/M_W$; the constraint $\partial_{\imath} W_{\imath}=0$ expresses the time component in terms of the divergence of the spatial components, and in the non-relativistic limit the spatial components obey a Schrödinger-like equation with mass $M_W$ and a constraint that removes one longitudinal component in the source-free case. At energies above $M_W$ the longitudinal polarization is replaced by the eaten Goldstone through the equivalence theorem, so the high-energy behaviour is scalar-like while the low-energy behaviour is that of a constrained massive vector. There are no spin-half fields, so no Pauli spinor, no spin–orbit Thomas half, no anomalous spin-half magnetic moment and no colour Thomas term appear; the only slow modes are the scalar envelope and the vector polarisations.
 
 ## Checks on the Non-Relativistic Corner
 
-First, the scalar non-relativistic limit is the Schrödinger equation for $\psi_h$ with mass $m_h$; the cubic term averages out and the quartic contact survives. Second, the longitudinal $W$ is a constrained Proca mode with $\partial_{\imath} W_{\imath}=0$, and at $E\gg M_W$ it is described by the Goldstone through the equivalence theorem. Third, there is no spin-half carrier, no Pauli Hamiltonian, no Thomas half and no spin-half anomalous magnetic moment. Fourth, the physical modes are the one real scalar envelope and the constrained vector polarisations. Fifth, there is no colour carrier or colour Thomas term. These checks confirm that the non-relativistic corner contains only the bosonic scalar envelope and massive-vector modes and that the spin-half Thomas precession of the parent is absent.
+First, the scalar non-relativistic limit is the Schrödinger equation for $\xi_h$ with mass $m_h$; the cubic term averages out and the quartic contact survives. Second, the longitudinal $W$ is a constrained Proca mode with $\partial_{\imath} W_{\imath}=0$, and at $E\gg M_W$ it is described by the Goldstone through the equivalence theorem. Third, there is no spin-half carrier, no Pauli Hamiltonian, no Thomas half and no spin-half anomalous magnetic moment. Fourth, the physical modes are the one real scalar envelope and the constrained vector polarisations. Fifth, there is no colour carrier or colour Thomas term. These checks confirm that the non-relativistic corner contains only the bosonic scalar envelope and massive-vector modes and that the spin-half Thomas precession of the parent is absent.
 
 ## Checks
 
-1. Scalar non-relativistic limit: Schrödinger equation for $\psi_h$ with mass $m_h$; cubic averages out, quartic contact survives.
+1. Scalar non-relativistic limit: Schrödinger equation for $\xi_h$ with mass $m_h$; cubic averages out, quartic contact survives.
 2. Longitudinal $W$: Proca field with constraint $\partial_{\imath} W_{\imath}=0$; equivalence theorem at $E\gg M_W$.
 3. No spin-half carrier, no Pauli Hamiltonian, no Thomas half, no anomalous spin-half magnetic moment.
 4. Physical modes: one real scalar envelope and the constrained vector polarisations.
@@ -173,7 +173,7 @@ There are no spin-half carriers, so there is no Pauli spin–orbit term, no Thom
 
 | Symbol | Meaning |
 |---|---|
-| $\psi_h$ | Non-relativistic scalar envelope |
+| $\xi_h$ | Non-relativistic scalar envelope |
 | $W_L$ | Longitudinal vector mode |
 | $\phi$ | Eaten Goldstone |
 | $M_W$ | Vector mass |

@@ -104,7 +104,7 @@ $$
 \mathcal L_{\mathrm{EW}}
 =-\frac14W_{a,\imath\jmath}W_{a,\imath\jmath}
 -\frac14B_{\imath\jmath}B_{\imath\jmath}
-+\sum_f n_f\bar\psi_f \mathbf D\psi_f
++\sum_f n_f\bar\xi_f \mathbf D\xi_f
 +(D_{\imath} H)^\dagger D_{\imath} H
 +\mu^2H^\dagger H-\lambda(H^\dagger H)^2
 +\mathcal L_{\mathrm{Yuk}},

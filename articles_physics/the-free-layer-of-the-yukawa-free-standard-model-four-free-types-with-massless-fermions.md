@@ -20,7 +20,7 @@ $$
 =-\frac14\sum_{A=1}^8G_{A,\imath\jmath}G_{A,\imath\jmath}-\frac14F^2_{\imath\jmath}
 -\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
 +\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_{\imath} Z_{\imath}
-+\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
++\sum_{f=1}^{45}\bar\xi_f \mathbf D_\partial\xi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$
 
@@ -69,7 +69,7 @@ $$
 =-\frac14\sum_{A=1}^8G_{A,\imath\jmath}G_{A,\imath\jmath}-\frac14F^2_{\imath\jmath}
 -\frac12W_{+,\imath\jmath}W_{-,\imath\jmath}-\frac14Z_{\imath\jmath}Z_{\imath\jmath}
 +\frac12M_W^2W_{+,\imath} W_{-,\imath}+\frac12M_Z^2Z_{\imath} Z_{\imath}
-+\sum_{f=1}^{45}\bar\psi_f \mathbf D_\partial\psi_f
++\sum_{f=1}^{45}\bar\xi_f \mathbf D_\partial\xi_f
 +\frac12(\partial h)^2-\frac12m_h^2h^2.\;}
 $$
 
@@ -155,7 +155,7 @@ Within the 21-slot architecture this article plays its declared role: it presupp
 3. Check that all $45$ Weyl components are massless and that colour is only a degeneracy.
 4. Check that ghosts, Goldstones and anomalies are absent in the free theory.
 
-A reader can repeat each check with the stated conventions. The free kinetic terms use the ordinary derivative $\partial_{\imath}$; there is no covariant derivative, no field strength, no gauge potential and no scalar potential. The fermion kinetic term is $\sum_f\bar\psi_f i\partial\!\!\!/\psi_f$ with no mass term, the vectors have Maxwell or Proca kinetic terms with the stated masses, and the real scalar has $\frac12(\partial h)^2-\frac12m_h^2h^2$. Any sign discrepancy in a draft can be traced to the mostly-minus metric sign on summed Lorentz pairs or to the sign of the mass term in the Proca and Klein–Gordon equations; the convention stated here is the one used across the parent Standard Model and the sibling categories in the zero-coupling limit.
+A reader can repeat each check with the stated conventions. The free kinetic terms use the ordinary derivative $\partial_{\imath}$; there is no covariant derivative, no field strength, no gauge potential and no scalar potential. The fermion kinetic term is $\sum_f\bar\xi_f i\partial\!\!\!/\xi_f$ with no mass term, the vectors have Maxwell or Proca kinetic terms with the stated masses, and the real scalar has $\frac12(\partial h)^2-\frac12m_h^2h^2$. Any sign discrepancy in a draft can be traced to the mostly-minus metric sign on summed Lorentz pairs or to the sign of the mass term in the Proca and Klein–Gordon equations; the convention stated here is the one used across the parent Standard Model and the sibling categories in the zero-coupling limit.
 
 ### What Would Change the Answer
 

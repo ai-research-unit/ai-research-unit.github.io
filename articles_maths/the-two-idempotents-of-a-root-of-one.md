@@ -403,17 +403,17 @@ This is the halving map $\tilde Z\mapsto\tfrac12(e_t+\tilde Z)$ of *The Square R
 
 **The Hermitian row is the one that matters here.** Every Hermitian root gives Hermitian projectors, for every point of $S^{2}$ and independently of any frame, so the halving map carries the sphere of imaginary roots onto a family of Hermitian idempotents and nothing has to be checked case by case. Since $\mathbb{B}_{\Psi}$ is by definition the $+1$ eigenspace of the star, both projectors lie in $\mathbb{B}_{\Psi}$, and so does the root they come from.
 
-**The matrix image, and the two angles it prints.** In the standard display $e_t\mapsto\mathrm{I}$ and $i\vec e_{\imath}\mapsto\sigma_{\imath}$, so with $\vec u=(\sin\theta\cos\varphi,\ \sin\theta\sin\varphi,\ \cos\theta)$,
+**The matrix image, and the two angles it prints.** In the standard display $e_t\mapsto\mathrm{I}$ and $i\vec e_{\imath}\mapsto\sigma_{\imath}$, so with $\vec u=(\sin\theta\cos\theta_{\mathrm{azm}},\ \sin\theta\sin\theta_{\mathrm{azm}},\ \cos\theta)$,
 
 $$
 \tilde\Pi_{\mathrm{id},++}\ \mapsto\ \tfrac12
 \begin{pmatrix}
-1+\cos\theta & \sin\theta\,e^{-i\varphi}\\[2pt]
-\sin\theta\,e^{i\varphi} & 1-\cos\theta
+1+\cos\theta & \sin\theta\,e^{-i\theta_{\mathrm{azm}}}\\[2pt]
+\sin\theta\,e^{i\theta_{\mathrm{azm}}} & 1-\cos\theta
 \end{pmatrix},
 $$
 
-the spectral projector of $\vec u\cdot\vec\sigma$. The diagonal split prints the polar angle and the phase of the off-diagonal entry prints the azimuth, so one idempotent carries the whole direction. At the equator $\theta=\pi/2$ the off-diagonal entry has modulus one and the projector is $\tfrac12\begin{pmatrix}1&e^{-i\varphi}\\ e^{i\varphi}&1\end{pmatrix}$, the rank-one projector of a pure state with the phase of $\vec u$ as its interference term.
+the spectral projector of $\vec u\cdot\vec\sigma$. The diagonal split prints the polar angle and the phase of the off-diagonal entry prints the azimuth, so one idempotent carries the whole direction. At the equator $\theta=\pi/2$ the off-diagonal entry has modulus one and the projector is $\tfrac12\begin{pmatrix}1&e^{-i\theta_{\mathrm{azm}}}\\ e^{i\theta_{\mathrm{azm}}}&1\end{pmatrix}$, the rank-one projector of a pure state with the phase of $\vec u$ as its interference term.
 
 **The two conjugations act differently.** The star fixes each projector; the quaternion conjugation exchanges them, $\tilde\Pi_{\mathrm{id},++}^{\natural}=\tilde\Pi_{\mathrm{id},--}$, so
 

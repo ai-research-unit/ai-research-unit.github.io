@@ -39,16 +39,16 @@ The Hermitian form is $\langle Q,R\rangle=g(Q,R)+ig(Q,JR)=\sum_\mu Q_\mu\bar R_\
 
 ## The Kähler Potential
 
-**The Kähler form is $\omega=i\partial\bar\partial\varphi$ with $\varphi(Q)=\frac12\lVert Q\rVert^2$; the potential is strictly plurisubharmonic and globally defined.**
+**The Kähler form is $\omega=i\partial\bar\partial\digamma_{\mathrm{map}}$ with $\digamma_{\mathrm{map}}(Q)=\frac12\lVert Q\rVert^2$; the potential is strictly plurisubharmonic and globally defined.**
 
 **Definition.** The **Kähler potential** of the flat metric is
 $$
-\varphi(Q)=\frac12\sum_\mu\lvert Q_\mu\rvert^2=\frac12\lVert Q\rVert^2.
+\digamma_{\mathrm{map}}(Q)=\frac12\sum_\mu\lvert Q_\mu\rvert^2=\frac12\lVert Q\rVert^2.
 $$
 
-**Proposition (the potential).** $\omega=i\partial\bar\partial\varphi$ and the Kähler metric has components $g_{\mu\bar\nu}=\partial^2\varphi/\partial Q_\mu\partial\bar Q_\nu=\frac12\delta_{\mu\nu}$ in the convention of the next proof.
+**Proposition (the potential).** $\omega=i\partial\bar\partial\digamma_{\mathrm{map}}$ and the Kähler metric has components $g_{\mu\bar\nu}=\partial^2\digamma_{\mathrm{map}}/\partial Q_\mu\partial\bar Q_\nu=\frac12\delta_{\mu\nu}$ in the convention of the next proof.
 
-*Proof.* $\partial\bar\partial\lvert Q_\mu\rvert^2=dQ_\mu\wedge d\bar Q_\mu$, so $i\partial\bar\partial\varphi=\frac{i}{2}\sum dQ_\mu\wedge d\bar Q_\mu=\omega$. The mixed second derivative of $\frac12\lvert Q_\mu\rvert^2$ is $\frac12$, so in the convention $g_{\mu\bar\nu}=\partial^2\varphi/\partial Q_\mu\partial\bar Q_\nu$ the component is $\frac12\delta_{\mu\nu}$, and the real metric is $2\sum g_{\mu\bar\nu}\,dQ_\mu d\bar Q_\nu=\sum_\mu(dq_\mu^2+d{q'_\mu}^2)$; the metric is constant and positive definite.
+*Proof.* $\partial\bar\partial\lvert Q_\mu\rvert^2=dQ_\mu\wedge d\bar Q_\mu$, so $i\partial\bar\partial\digamma_{\mathrm{map}}=\frac{i}{2}\sum dQ_\mu\wedge d\bar Q_\mu=\omega$. The mixed second derivative of $\frac12\lvert Q_\mu\rvert^2$ is $\frac12$, so in the convention $g_{\mu\bar\nu}=\partial^2\digamma_{\mathrm{map}}/\partial Q_\mu\partial\bar Q_\nu$ the component is $\frac12\delta_{\mu\nu}$, and the real metric is $2\sum g_{\mu\bar\nu}\,dQ_\mu d\bar Q_\nu=\sum_\mu(dq_\mu^2+d{q'_\mu}^2)$; the metric is constant and positive definite.
 
 **Proposition (the Kähler condition).** $d\omega=0$ and $J$ is parallel with respect to the Levi-Civita connection; $(g,J,\omega)$ is a Kähler structure.
 
@@ -109,7 +109,7 @@ the Lebesgue measure of $\mathbb{C}^4$.
 ## Summary
 
 - The standard metric $g=\sum(dq_\mu^2+d{q'_\mu}^2)$, complex structure $J$ and Kähler form $\omega=\sum dq_\mu\wedge dq'_\mu$ make $\mathbb{C}^4$ a flat Kähler manifold of complex dimension four.
-- The Kähler potential is $\varphi=\frac12\lVert Q\rVert^2$, with $\omega=i\partial\bar\partial\varphi$ and constant positive-definite metric.
+- The Kähler potential is $\digamma_{\mathrm{map}}=\frac12\lVert Q\rVert^2$, with $\omega=i\partial\bar\partial\digamma_{\mathrm{map}}$ and constant positive-definite metric.
 - The curvature, Ricci curvature and scalar curvature vanish; the connection is trivial, geodesics are affine lines, the holonomy is trivial and the exponential map is the identity.
 - The holomorphic volume form $\Omega=dQ_t\wedge dQ_x\wedge dQ_y\wedge dQ_z$ is parallel and nowhere vanishing; the canonical bundle is trivial and $c_1=0$.
 - $\mathbb{C}^4$ is the zero-curvature complex space form of complex dimension four; the ball and $\mathbb{CP}^3$ are the negative and positive ones. The holomorphic isometry group of the flat model is $\mathbb{C}^4\rtimes\mathrm{U}(4)$, of real dimension $24$.
@@ -121,7 +121,7 @@ the Lebesgue measure of $\mathbb{C}^4$.
 | $g$ | the flat Euclidean metric on $\mathbb{C}^4$ |
 | $J$ | the standard complex structure |
 | $\omega$ | the Kähler form, $\omega(X,Y)=g(JX,Y)$ |
-| $\varphi=\frac12\lVert Q\rVert^2$ | the Kähler potential |
+| $\digamma_{\mathrm{map}}=\frac12\lVert Q\rVert^2$ | the Kähler potential |
 | $\Omega=dQ_t\wedge dQ_x\wedge dQ_y\wedge dQ_z$ | the holomorphic volume form |
 
 Conventions follow *Algebra and Element Conventions* and *Operator and Calculus Conventions*.

@@ -4,7 +4,7 @@
 ----> <a href="../articles_physics/the-one-loop-coefficient-of-qcd-plus-qed-the-two-beta-functions-the-sign-of-b-0-and-the-screening-of-alpha.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At one loop the colour coupling is asymptotically free with $b_0=11-\tfrac23N_f=7$ for six flavours, while the electric coupling is screened with $b_{\mathrm{em}}=\tfrac43\sum_\psi N_cQ_\psi^2=\tfrac{32}{3}$.
+**Claim.** At one loop the colour coupling is asymptotically free with $b_0=11-\tfrac23N_f=7$ for six flavours, while the electric coupling is screened with $b_{\mathrm{em}}=\tfrac43\sum_\xi N_cQ_\xi^2=\tfrac{32}{3}$.
 
 ## The Load-Bearing Ideas
 
@@ -25,7 +25,7 @@ With $N_f=6$: $b_0=11-4=7>0$. Quark charges and masses do not enter. Below a qua
 ### 3. The electric coefficient
 Only fermion loops contribute (no photon self-interaction). Per Dirac fermion of charge $Q$ and colour factor $N_c$, the contribution is $+\tfrac43N_cQ^2$. Summing the nine species:
 $$
-\sum_\psi N_cQ_\psi^2
+\sum_\xi N_cQ_\xi^2
 =3\left[3\cdot\frac49+3\cdot\frac19\right]+3\cdot1
 =5+3=8,
 $$
@@ -74,7 +74,7 @@ The full article computes both one-loop coefficients from the loop content, comp
 **Place in the category.** The coefficients follow from the counterterms of The Counterterms and the amplitudes of The Mixed One-Loop Contributions. Their consequences are in What the Coefficient Is For and The Running of the Two Couplings. The parent limits are obtained by setting the other coupling to zero, and the boundary statements above identify which fields and parameters are deleted.
 
 ## Five-Sentence Summary
-The colour beta function has $b_0=11-\tfrac23N_f$, equalling $7$ with six active quarks because gluon and ghost antiscreening beats quark screening. The electric beta function has $b_{\mathrm{em}}=\tfrac43\sum_\psi N_cQ_\psi^2=32/3$ because only fermion loops contribute. Hence $\alpha_s$ decreases at high energy and $2\pi\alpha_u$ increases. The running of $\alpha_s$ generates $\Lambda_{\mathrm{QCD}}$, while $2\pi\alpha_u$ grows toward a distant Landau pole. Both one-loop coefficients are universal and independent of scheme, gauge, theta and absent weak or scalar content.
+The colour beta function has $b_0=11-\tfrac23N_f$, equalling $7$ with six active quarks because gluon and ghost antiscreening beats quark screening. The electric beta function has $b_{\mathrm{em}}=\tfrac43\sum_\xi N_cQ_\xi^2=32/3$ because only fermion loops contribute. Hence $\alpha_s$ decreases at high energy and $2\pi\alpha_u$ increases. The running of $\alpha_s$ generates $\Lambda_{\mathrm{QCD}}$, while $2\pi\alpha_u$ grows toward a distant Landau pole. Both one-loop coefficients are universal and independent of scheme, gauge, theta and absent weak or scalar content.
 
 ## The One-Sentence Version
 $b_0=11-\tfrac23\cdot6=7$ gives asymptotic freedom for colour, and $b_{\mathrm{em}}=\tfrac43\cdot8=\tfrac{32}{3}$ gives screening for the photon.
