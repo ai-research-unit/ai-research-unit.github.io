@@ -44,7 +44,7 @@ $$
 
 A reading belongs to the element read, not to the writer: the writer forms the second element, and multiplication by the central $i$ constructs it. The word *transfer* is not used for this map.
 
-**The result in one line.** The informational reading of a material element is its multiple by the central $i$; it is a linear bijection from $\mathbb{B}_\Phi$ onto $\mathbb{B}_\Psi$, it preserves the Hermitian form and reverses the quaternionic norm, and it is not an algebra homomorphism; the fifteen common material entries are read into Hermitian elements whose spectra are the two null combinations, whose determinant is the invariant, and whose quantum roles are listed entry by entry. The sign $+i$ is the informational reading; $-J$ is the same exchange with the opposite orientation; the positive representative of a future-timelike four-vector is $-i\tilde Q_\Phi$; and for a generator the Hermitian representative selected by the generator sign is $+i\tilde Q_\Phi$. The catalogue is a dictionary of the material half, not a reduction of all physics to $\mathbb{B}_\Psi$.
+**The result in one line.** The informational reading of a material element is its multiple by the central $i$; it is a linear bijection from $\mathbb{B}_\Phi$ onto $\mathbb{B}_\Psi$, it preserves the Hermitian form and reverses the quaternionic norm, and it is not an algebra homomorphism; the seventeen common material entries are read into Hermitian elements whose spectra are the two null combinations, whose determinant is the invariant, and whose quantum roles are listed entry by entry. The sign $+i$ is the informational reading; $-J$ is the same exchange with the opposite orientation; the positive representative of a future-timelike four-vector is $-i\tilde Q_\Phi$; and for a generator the Hermitian representative selected by the generator sign is $+i\tilde Q_\Phi$. The catalogue is a dictionary of the material half, not a reduction of all physics to $\mathbb{B}_\Psi$.
 
 ## The Operation
 
@@ -180,7 +180,7 @@ The phrase "the Hermitian representative selected by the positivity or generator
 
 ## The Catalogue
 
-The catalogue is closed at fifteen rows drawn from *Common Elements Conventions*: the two operator rows $\tilde\nabla_\Phi$ and $\tilde\Lambda_{\Phi,\mathrm{ret}}$, and the thirteen material-element rows. The table gives the material element, its informational reading $i\tilde Q_\Phi$, the spectrum, invariant or type, and the quantum role.
+The catalogue is closed at seventeen rows: the fifteen entries of *Common Elements Conventions* (the two operator rows $\tilde\nabla_\Phi$ and $\tilde\Lambda_{\Phi,\mathrm{ret}}$, and the thirteen material-element rows) and the two generator rows, the anti-Hermitian generator $\tilde Q_{\Phi,\mathrm{gen}}$ and the rotation generator $s\vec e_{\imath}$. The table gives the material element, its informational reading $i\tilde Q_\Phi$, the spectrum, invariant or type, and the quantum role.
 
 | Material element | Informational reading $i\tilde Q_\Phi$ | Spectrum, invariant or type | Quantum role |
 |---|---|---|---|
@@ -199,8 +199,12 @@ The catalogue is closed at fifteen rows drawn from *Common Elements Conventions*
 | $\tilde\Xi_\Phi$ | $-q'_t(x)e_t+i\vec q_\Phi(x)$ | pointwise; reads as a field | informational reading of the material half of a field |
 | $\tilde E_{\Phi,\imath}$ | $i\tilde E_{\Phi,\imath}$ | type: frame; flat frame gives $-e_t$ and $i\vec e_{\imath}$ | Hermitian frame; Pauli matrix basis; not an effect |
 | $\tilde G_{\Phi,\tilde\nabla_\Phi}$ | $i(\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi}$ | type: kernel; real kernel gives Hermitian kernel | Hermitian propagator kernel; transition amplitude |
+| $\tilde Q_{\Phi,\mathrm{gen}}$ | $-\omega'_t e_t+i\vec\omega_\Phi$ | $-\omega'_t\pm\lvert\vec\omega_\Phi\rvert$; determinant $(\omega'_t)^2-\lvert\vec\omega_\Phi\rvert^2$ | Hermitian generator-role observable; equals $\tilde H_{\Psi,\mathrm{ham}}$ when $\tilde Q_{\Phi,\mathrm{gen}}=-i\tilde H_{\Psi,\mathrm{ham}}$ |
+| $s\vec e_{\imath}$ | $is\vec e_{\imath}=\tilde S_{\Psi,k}$ | Hermitian spin operator; the unit reading $i\vec e_{\imath}$ is the boost generator | spin observable about the axis; the rotation generator's reading |
 
 For the future-timelike four-vector entries the positive representative is the negative of the displayed informational reading, for example $-i\tilde P_\Phi=Ee_t-i\vec p_\Phi$. The retarded coefficient is already positive in the displayed orientation. The operator, frame and kernel entries have no scalar-positivity rule; their displayed sign is the algebraic informational reading. The null pure-state entry has the positive representative $-i\tilde{\mathcal L}_\Phi(\vec u)=\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$, the pure-state idempotent, which is the negative of the displayed informational reading $i\tilde{\mathcal L}_\Phi(\vec u)=-\tilde Q_{\mathrm{id}}(\vec u)$.
+
+**The two generator rows.** The anti-Hermitian generator $\tilde Q_{\Phi,\mathrm{gen}}=i\omega'_t e_t+\vec\omega_\Phi$ is the general material element in the generator role of a norm-preserving flow; its reading is the Hermitian generator-role observable, and it is the Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$ when $\tilde Q_{\Phi,\mathrm{gen}}=-i\tilde H_{\Psi,\mathrm{ham}}$. The rotation generator $s\vec e_{\imath}$ is pure, so it carries the arrow and no tilde, and it is outside the tilde catalogue of *Common Elements Conventions*; it is included as the seventeenth row because it is the material preimage of the spin observable $\tilde S_{\Psi,k}=is\vec e_{\imath}$. The same Hermitian element $i\vec e_{\imath}$ is the boost generator $B_{\mathrm{boost},k}$ of the Lorentz group, so one axis carries a rotation generator in $\mathbb{B}_\Phi$ and a boost generator in $\mathbb{B}_\Psi$.
 
 ## Notes on the Entries
 
@@ -318,7 +322,7 @@ has imaginary scalar part and real vector part; writing $\tilde G=i g_t e_t+\vec
 
 ## What Is Not in the List
 
-The catalogue is the material half and nothing more. The following rows are outside the fifteen.
+The catalogue is the material half and nothing more. The following rows are outside the seventeen.
 
 **Already Hermitian.** The rows of $\mathbb{B}_\Psi$ — $\tilde H_\Psi$, $\tilde H_{\Psi,\mathrm{ham}}$, $\tilde S_{\Psi,k}$, $\tilde{\mathcal E}_\Psi$, $\tilde{Ϛ}_\Psi$, $\tilde H_{\Psi,\mathrm{modular}}$, $\tilde\Sigma_\Psi$ and the Hermitian idempotent $\tilde Q_{\mathrm{id}}$ — are not material elements. Their material preimages, when wanted, are $-i$ times them.
 
@@ -348,8 +352,6 @@ $$
 is the sum of the anti-Hermitian gradient and the Hermitian coupling, hence in neither sector; it has no single informational reading. Its derivative part and connection part are kept apart by the algebra.
 
 **The central and scalar rows.** The mass-shell operator $\mathcal M(\tilde Q_\Phi)$, the coupling $q$, the scalar kernels $G_{\Box,\Phi}$, the amplitudes $G_F(\omega,\vec p)$ and the other central rows are not material elements.
-
-**The arrowed pure elements.** The rotation generator $s\vec e_{\imath}$ with $s=m/(4\pi\nu_m)$ is anti-Hermitian and material, and its informational reading is the spin observable $\tilde S_{\Psi,k}=is\vec e_{\imath}$. It is outside the tilde catalogue but inside the material sector. The same Hermitian element $i\vec e_{\imath}$ is also the boost generator, so one axis carries a rotation generator in $\mathbb{B}_\Phi$ and a boost generator in $\mathbb{B}_\Psi$.
 
 ## The Inverse Direction
 
@@ -390,7 +392,7 @@ The identities below were checked algebraically and on one thousand random mater
 
 ## Scope
 
-The informational reading is a dictionary between the two real forms of the algebra. It does not make every Hermitian element an observable and it does not reduce the whole physics to $\mathbb{B}_\Psi$: the field strength is half in each sector, the covariant gradient is in neither, the real quaternions have no fixed sector, and the generic elements range over the full algebra. What it does is name, for each material element, the Hermitian element that carries its real spectrum, its determinant and its quantum role. The catalogue closes at fifteen because the common-elements list is itself a closed list.
+The informational reading is a dictionary between the two real forms of the algebra. It does not make every Hermitian element an observable and it does not reduce the whole physics to $\mathbb{B}_\Psi$: the field strength is half in each sector, the covariant gradient is in neither, the real quaternions have no fixed sector, and the generic elements range over the full algebra. What it does is name, for each material element, the Hermitian element that carries its real spectrum, its determinant and its quantum role. The catalogue closes at seventeen: the fifteen entries of the common-elements catalogue and the two generator rows.
 
 ## Summary of Notation
 
@@ -410,6 +412,8 @@ The informational reading is a dictionary between the two real forms of the alge
 | $\tilde\nabla_\Phi=-ie_t\partial_{r'_t}+\sum_{\imath}\vec e_{\imath}\partial_{r_{\imath}}$ | biquaternionic gradient, anti-Hermitian |
 | $\tilde E_{\Phi,\imath}$ | frame field, tetrad |
 | $\tilde G_{\Phi,\tilde\nabla_\Phi}=(\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi}$ | first-order Green's function |
+| $\tilde Q_{\Phi,\mathrm{gen}}=-i\tilde H_{\Psi,\mathrm{ham}}$ | anti-Hermitian generator; its reading is $\tilde H_{\Psi,\mathrm{ham}}$ |
+| $s\vec e_{\imath}$; $is\vec e_{\imath}=\tilde S_{\Psi,k}$ | rotation generator and its reading, the spin operator |
 
 ## Further Reading
 

@@ -234,6 +234,11 @@
 <a href="articles_physics/classification-of-the-structures-of-the-biquaternion-algebra.html">Classification of the Structures of the Biquaternion Algebra</a>
 <!-- the two real forms, the one complex structure and the two-copy complexification; read as the two real readings of one complex algebra, the compact and split directions, the doubled complex description, and the subalgebra lattices as inventories of closed operations. -->
 
+#### The sector switch
+
+<a href="articles_physics/the-switch-between-the-material-elements-and-their-informational-reading.html">The Switch Between the Material Elements and Their Informational Reading</a>
+<!-- the central complex structure J(Q)=iQ that carries a material element to its informational reading and back: the two readings, the forms it reverses and preserves, the sign and the two orientations, the generator role (the Hamiltonian and the spin), and what the switch is not. -->
+
 #### The two ledgers
 
 <a href="articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>
@@ -290,6 +295,9 @@
 ### Biquaternion Universe Algebra in the Material Sector
 
 #### The Material Sector: Element, Forms, Carriers and Analysis
+
+<a href="articles_physics/the-common-elements-of-the-material-sector.html">The Common Elements of the Material Sector</a>
+<!-- the closed list of the material elements with their formulas and their informational reading under the central i: the fifteen catalogue entries and the two generators, the anti-Hermitian generator and the rotation generator, with the reading of each. -->
 
 <a href="articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>
 <!-- The anti-Hermitian slice as a four-real-dimensional space, the Klein group of conjugations, the fixed sets, the additive imaginary scalar and the multiplicative interval. -->
@@ -379,7 +387,7 @@
 <!-- This entry is the third of section I.12, and it reads the informational sector as a state space. The sector is the Hermitian half of the algebra, four real dimensions, and it carries both of the objects that a physical theory of probability needs: the thing that is measured and the thing that is prepared. The entry states what the algebra supplies to each of them, what it refuses, and which of the standard quantum statements are theorems rather than postulates. -->
 
 <a href="articles_physics/the-informational-reading-of-the-common-material-elements.html">The Informational Reading of the Common Material Elements</a>
-<!-- the central exchange read as the informational reading of each material element of the common elements catalogue: the fifteen material entries, the sign of the representative, the special rows that split or lie in neither sector, and the inverse reading. -->
+<!-- the central exchange read as the informational reading of each material element of the common elements catalogue: the seventeen material entries, the sign of the representative, the special rows that split or lie in neither sector, and the inverse reading. -->
 
 <a href="articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>
 <!-- the normalised Hermitian pairing; reality, positivity, normalisation and the spectral law; the pure-state overlap; comparison with the Hilbert-space postulate; the frequency interpretation stated as empirical. -->

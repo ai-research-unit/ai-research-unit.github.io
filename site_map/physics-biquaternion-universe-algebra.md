@@ -81,6 +81,10 @@
 
 <a href="../articles_physics/classification-of-the-structures-of-the-biquaternion-algebra.html">Classification of the Structures of the Biquaternion Algebra</a>
 
+#### The sector switch
+
+<a href="../articles_physics/the-switch-between-the-material-elements-and-their-informational-reading.html">The Switch Between the Material Elements and Their Informational Reading</a>
+
 #### The two ledgers
 
 <a href="../articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>
@@ -122,6 +126,8 @@
 ### Biquaternion Universe Algebra in the Material Sector
 
 #### The Material Sector: Element, Forms, Carriers and Analysis
+
+<a href="../articles_physics/the-common-elements-of-the-material-sector.html">The Common Elements of the Material Sector</a>
 
 <a href="../articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>
 
