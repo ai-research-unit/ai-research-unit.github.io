@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy — Biquaternion Universe</title>
+  <meta name="description" content="Three quantities carry the name entropy on the finite-dimensional side of the corpus, and they answer three different questions. A spectral point is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy"><strong>Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Three quantities carry the name entropy on the finite-dimensional side of the corpus, and they answer three different questions. A <strong>spectral point</strong> is a monotone multiplicative functional on tensor placements and a <strong>flattening rank</strong> is its basic example; a <strong>von Neumann entropy</strong> is a function of a state of an algebra; the <strong>ternary counting entropy</strong> $h(\gamma,\alpha,\beta)$ is a term of the modular two-error bound. This article separates them, states the exact relation between a flattening rank and the entropy of the reduced slice of a tensor, and records which of the three is a spectral point and which is not. The relation is an inequality — $S\le\log_2 r$, with equality only for a maximally entangled state of equal Schmidt rank — and the von Neumann entropy is not a spectral point: it is multiplicative but neither monotone under the restriction order nor additive on direct sums.</p>
+<p>The definitions of placement, spectral point and the restriction order are those of <a href="spectral-points-on-an-informational-sector.html">Spectral Points on an Informational Sector</a> and <a href="spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>; the asymptotic spectrum and its theorem are those of <a href="asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a>. The state, the partial trace and the entropy are those of <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a> and <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>. The counting entropy is the one of <a href="the-method-of-types-on-an-informational-sector.html">The Method of Types on an Informational Sector</a>, and its use in the lower bound is <a href="the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>. The biquaternion instance of the same three quantities is <a href="biquaternion-spectral-points-and-the-restriction-order.html">Biquaternion Spectral Points and the Restriction Order</a>.</p>
+<h2 id="placements-flattenings-and-reduced-slices">Placements, Flattenings and Reduced Slices</h2>
+<p><strong>Conventions.</strong> $A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with its canonical trace $\tau$ and $A\cong\bigoplus_iM_{n_i}(\mathbb C)$, of complex dimension $d=\dim_{\mathbb C}A=\sum_in_i^2$. A <strong>placement</strong> is a tensor $T\in\bigotimes_{x\in I}V_x$ on a finite index set $I$, with each $V_x$ a finite-dimensional complex vector space; for the algebra factor $V_x=A$, and for a matrix module $V_x=\mathbb C^{n_i}$ (the conventions of <em>Spectral Points on an Informational Sector</em>). Entropies are in <strong>bits</strong> throughout this article; a value in nats is converted by $S_{\text{bit}}=S_{\text{nat}}/\ln2$.</p>
+<p><strong>Definition (flattening).</strong> Let $I=S\sqcup S^{c}$ be a bipartition of the index set with both parts nonempty. Put $V_S=\bigotimes_{x\in S}V_x$ and $V_{S^c}=\bigotimes_{x\in S^c}V_x$. The <strong>flattening</strong> of $T$ across the cut $S:S^{c}$ is the linear map
+$$
+T_{S:S^{c}}:V_S^{*}\longrightarrow V_{S^{c}}
+$$
+obtained by regrouping the factors. Its matrix rank is the <strong>flattening rank</strong> $\operatorname{rank}_{S:S^{c}}(T)$.</p>
+<p><strong>Definition (reduced slice and its entropy).</strong> Let $T\in V_S\otimes V_{S^{c}}$ be nonzero and let $M=T_{S:S^{c}}$ be its flattening matrix. The <strong>reduced slice</strong> of $T$ on $S$ is the positive operator
+$$
+\rho_S(T)=\frac{M^{*}M}{\|T\|^{2}}\in\operatorname{End}(V_S),
+$$
+of trace one; the reduced slice on $S^{c}$ is $MM^{*}/\|T\|^{2}$. The <strong>entropy of the reduced slice</strong> is the von Neumann entropy
+$$
+S(\rho_S(T))=-\operatorname{tr}\bigl(\rho_S(T)\log_2\rho_S(T)\bigr),
+$$
+computed by the spectral resolution of $\rho_S(T)$. Since $M^{*}M$ and $MM^{*}$ have the same nonzero eigenvalues, the two reduced slices have the same nonzero spectrum and the same entropy; $\rho_S(T)$ is the state of $\operatorname{End}(V_S)\cong M_{d_S}(\mathbb C)$ induced by the ray of $T$. When $V_S$ is a matrix module $\mathbb C^{n_i}$, the algebra $\operatorname{End}(V_S)$ is the block $M_{n_i}(\mathbb C)$ itself, so $\rho_S(T)$ is a state of the informational sector of that block. For the algebra factor $V_x=A$ of dimension $d$, the reduced slice lives in $\operatorname{End}(A)\cong M_d(\mathbb C)$, not in $A$; the two coincide only when $A$ is a single matrix block.</p>
+<p><strong>Definition (Schmidt coefficients and weights).</strong> Let $r=\operatorname{rank}_{S:S^{c}}(T)$ and let $\sigma_1\ge\cdots\ge\sigma_r&gt;0$ be the nonzero singular values of $M$. The numbers $p_i=\sigma_i^{2}/\|T\|^{2}$ are the <strong>Schmidt weights</strong> of $T$ across the cut; they sum to $1$ and they are the nonzero eigenvalues of $\rho_S(T)$ with multiplicity. The tensor is <strong>maximally entangled across the cut</strong> when the nonzero singular values are equal, $\sigma_1=\cdots=\sigma_r$.</p>
+<h2 id="rank-entropy-and-the-equality-case">Rank, Entropy and the Equality Case</h2>
+<p><strong>Proposition (flattening rank counts the Schmidt coefficients).</strong> For every nonzero placement $T$ and every bipartition $S:S^{c}$, the flattening rank $\operatorname{rank}_{S:S^{c}}(T)$ equals the number $r$ of nonzero Schmidt coefficients of $T$ across the cut, and the flattening rank is at most the tensor rank, $\operatorname{rank}_{S:S^{c}}(T)\le R(T)$.</p>
+<p><em>Proof.</em> The singular value decomposition of the flattening writes $T=\sum_{i=1}^{r}\sigma_i u_i\otimes v_i$ with orthonormal $u_i,v_i$; this is the Schmidt decomposition, and its length is the number of nonzero singular values. A decomposition of $T$ into $R(T)$ simple tensors gives a flattening of matrix rank at most $R(T)$, which is the second assertion (as in <em>Asymptotic Tensor Rank on an Informational Sector</em>).</p>
+<p><strong>Theorem (entropy is bounded by the logarithm of the flattening rank).</strong> For every nonzero placement $T$ and every cut $S:S^{c}$, with $r=\operatorname{rank}_{S:S^{c}}(T)$ and Schmidt weights $p_1,\dots,p_r$,
+$$
+S(\rho_S(T))=-\sum_{i=1}^{r}p_i\log_2p_i\ \le\ \log_2r=\log_2\operatorname{rank}_{S:S^{c}}(T),
+\qquad\text{equivalently}\qquad
+2^{S(\rho_S(T))}\le\operatorname{rank}_{S:S^{c}}(T).
+$$
+Equality holds if and only if $p_1=\cdots=p_r=1/r$, that is, if and only if $T$ is maximally entangled across the cut. For a state $\rho$ of a finite-dimensional algebra with canonical trace, $S(\rho)\le\log_2\operatorname{rank}\rho$ with equality if and only if $\rho$ is the normalised projection onto its support.</p>
+<p><em>Proof.</em> The weights $p_i$ form a probability vector on $r$ points. Jensen's inequality applied to the concave function $t\mapsto-t\log_2t$ gives $\sum_i p_i\log_2 p_i\ge\sum_i p_i\log_2(1/r)=-\log_2 r$, with equality if and only if all $p_i$ are equal, $p_i=1/r$. For a state, the same computation applies to the nonzero eigenvalues of $\rho$ counted with multiplicity.</p>
+<p><strong>Remark (the equality is one-sided and cut-relative).</strong> The bound $2^{S}\le\operatorname{rank}$ is an inequality of two quantities of different kinds: the left side is a real entropy, the right side an integer. Equality is the exceptional case of equal Schmidt rank; it is not an identity, and it holds at a chosen cut and not at all cuts at once. When $T$ is simple across the cut, $r=1$ and $S=0$, so $2^{0}=1=\operatorname{rank}$; the equality in the trivial case is the normalization of a spectral point, not entanglement.</p>
+<h2 id="the-three-different-quantities">The Three Different Quantities</h2>
+<h3 id="the-counting-entropy-of-the-two-error-bound">The Counting Entropy of the Two-Error Bound</h3>
+<p>The ternary entropy is the Shannon entropy of a three-outcome trial,
+$$
+h(\gamma,\alpha,\beta)=-\gamma\log_2\gamma-\alpha\log_2\alpha-\beta\log_2\beta,
+\qquad \gamma+\alpha+\beta=1,\quad \gamma,\alpha,\beta\ge0,
+$$
+with $0\log_20=0$. It counts the type class of sequences with frequencies $(\gamma,\alpha,\beta)$, the trinomial coefficient $\binom{n}{n\gamma,\,n\alpha,\,n\beta}\approx2^{nh(\gamma,\alpha,\beta)}$ of <a href="the-method-of-types-on-an-informational-sector.html">The Method of Types on an Informational Sector</a> and <a href="the-method-of-types-and-the-counting-of-errors.html">The Method of Types and the Counting of Errors</a>. Two values used below: $h(1/2,1/4,1/4)=1.5$ bits, and $h(1/3,1/3,1/3)=\log_23=1.584963$ bits.</p>
+<p>In the modular two-error bound the term appears multiplied by the half-perimeter:
+$$
+\gamma\,w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)\,h(\gamma,\alpha,\beta),
+$$
+with $\gamma=1-\alpha-\beta$, $\alpha=\log_2(1+3\epsilon)$, $\beta=B/(B+Q)$; here $w(Y)$ is the wire cost, $P_k$ the flat functional, $K_L,K_G$ the geometric errors and $\Delta(S)$ the half-perimeter of <em>Arithmetic Tensor Geometry</em> and <em>The Modular Two-Error Bound and Cube-Exclusion Compression</em>. The product $\Delta(S)h(\gamma,\alpha,\beta)$ counts the ways to place the corrections, one binary choice per correction site, and the companion term $\Delta(S)\log_2(2+h_m)$ carries the denominator of the high-precision error. The quantity is a classical Shannon entropy of an empirical type: it has no state space, no reduced slice, no tensor placement argument and no monotonicity or multiplicativity axiom under the restriction order. It is an additive error term in a lower bound, not a spectral point.</p>
+<h3 id="the-von-neumann-entropy">The von Neumann Entropy</h3>
+<p>For a state $\rho$ of $A$ the von Neumann entropy is $S(\rho)=-\tau(\rho\log\rho)$ of <a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>. On a pure bipartite state it equals the entropy of the reduced slice, the entanglement entropy of <a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>. It is additive on tensor products of states, concave on mixtures and nondecreasing under unital channels; it is not a function of a tensor placement's rank, and the inequality of the Theorem is the only general relation between the two.</p>
+<h3 id="the-flattening-rank-and-the-spectral-point">The Flattening Rank and the Spectral Point</h3>
+<p>The flattening rank $\operatorname{rank}_{S:S^{c}}$ is a spectral point of <a href="spectral-points-on-an-informational-sector.html">Spectral Points on an Informational Sector</a>: it is normalized to $1$ on a nonzero simple tensor and to $0$ on the zero tensor, monotone under the restriction order, multiplicative under tensor products and additive on direct sums in separate blocks. The entropy $S$ and the exponential $2^{S}$ are not: the next section exhibits the two failures.</p>
+<h2 id="the-von-neumann-entropy-is-not-a-spectral-point">The von Neumann Entropy Is Not a Spectral Point</h2>
+<p><strong>Proposition (normalization and multiplicativity hold).</strong> For nonzero placements $T,T'$ and a cut $S:S^{c}$, put $\sigma_S(T)=2^{S(\rho_S(T))}$ and $\sigma_S(0)=0$. Then $\sigma_S$ equals $1$ on a nonzero tensor simple across the cut, is invariant under nonzero scalars, and is multiplicative:
+$$
+\sigma_S(T\otimes T')=\sigma_S(T)\,\sigma_S(T').
+$$</p>
+<p><em>Proof.</em> A tensor simple across the cut has reduction $\rho_S$ of rank one, hence pure, $S=0$ and $\sigma_S=1$. Scaling $T$ by a nonzero scalar leaves $\rho_S$ unchanged. The flattening of a tensor product across a cut that respects the two placements is the Kronecker product $M\otimes M'$ up to the ordering of the factors; then
+$$
+\rho_S(T\otimes T')=\frac{(M\otimes M')(M\otimes M')^{*}}{\|T\otimes T'\|^{2}}
+=\rho_S(T)\otimes\rho_S(T'),
+$$
+and the additivity $S(\rho\otimes\rho')=S(\rho)+S(\rho')$ of the entropy, proved in <em>Entropy Rates and Tensor Powers on an Informational Sector</em>, gives the exponential identity.</p>
+<p><strong>Proposition (monotonicity fails).</strong> There are placements $T'$ and $T$ with $T'\le T$ in the restriction order and $S(\rho_S(T'))&gt;S(\rho_S(T))$. Hence neither $S(\rho_S(\cdot))$ nor $\sigma_S=2^{S(\rho_S(\cdot))}$ is monotone under restriction.</p>
+<p><em>Proof.</em> Take the two-factor placement in $\mathbb C^2\otimes\mathbb C^2$
+$$
+T=e_0\otimes e_0+2\,e_1\otimes e_1,
+$$
+with $S=\{1\}$ the cut. Its flattening is the diagonal matrix $\operatorname{diag}(1,2)$, the Schmidt weights are $(1/5,4/5)$, and
+$$
+S(\rho_S(T))=h_2(1/5)=0.721928\ \text{bits}.
+$$
+The linear map $L=\operatorname{diag}(1,\tfrac12)$ on the first factor, $Le_0=e_0$ and $Le_1=\tfrac12e_1$, gives
+$$
+T'=(L\otimes I)T=e_0\otimes e_0+e_1\otimes e_1,
+$$
+of Schmidt weights $(1/2,1/2)$ and entropy $S(\rho_S(T'))=1$ bit. The relation $T'=(L\otimes I)T$ is exactly the restriction order of <em>Spectral Points on an Informational Sector</em>, and $1&gt;0.721928$. The flattening rank is $2$ for both tensors, so no monotonicity of a spectral point is contradicted.</p>
+<p><strong>Proposition (direct-sum additivity fails).</strong> There are tensors $T_1,T_2$ in separate blocks with
+$$
+\sigma_S(T_1\oplus T_2)\ne\sigma_S(T_1)+\sigma_S(T_2).
+$$</p>
+<p><em>Proof.</em> Take the one-factor-against-one-factor tensors in separate blocks
+$$
+T_1=e_0\otimes e_0,\qquad T_2=2\,e_1\otimes e_1 .
+$$
+Each has a simple flattening, hence $\sigma_S(T_1)=\sigma_S(T_2)=1$. The direct sum $T_1\oplus T_2$ has flattening the diagonal matrix $\operatorname{diag}(1,2)$, weights $(1/5,4/5)$ and entropy $h_2(1/5)=0.721928$ bits, so
+$$
+\sigma_S(T_1\oplus T_2)=2^{0.721928}=1.649385,\qquad
+\sigma_S(T_1)+\sigma_S(T_2)=1+1=2.
+$$
+The two differ. The flattening rank is additive here ($2=1+1$), which shows that the failure belongs to the entropy and not to the dimension count.</p>
+<p><strong>Corollary (the entropy of a reduced slice is not a spectral point).</strong> The map $\sigma_S$ fails the monotonicity and direct-sum axioms of a spectral point; the entropy $S(\rho_S(\cdot))$ is additive on tensor products and concave on mixtures but is not a spectral point. The flattening ranks, and the support functionals, are the spectral points of this comparison; the spectral-point sentence of <em>Asymptotic Tensor Rank on an Informational Sector</em> carries this qualification.</p>
+<h2 id="rank-and-entropy-on-small-placements">Rank and Entropy on Small Placements</h2>
+<p>In every line below $e_0,e_1$ is an orthonormal basis of a two-dimensional factor and the cut is the displayed one; the numbers are recomputed directly from the definitions, on at most eight amplitudes per state.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Placement and cut</th>
+<th style="text-align: right;">Flattening rank $r$</th>
+<th>Schmidt weights</th>
+<th style="text-align: right;">$S$ (bits)</th>
+<th>$2^{S}$ versus $r$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simple $e_0\otimes e_0$, $1:1$</td>
+<td style="text-align: right;">$1$</td>
+<td>$(1)$</td>
+<td style="text-align: right;">$0$</td>
+<td>$2^{0}=1=r$, equality (trivial)</td>
+</tr>
+<tr>
+<td>$I_2=e_0\otimes e_0+e_1\otimes e_1$, $1:1$</td>
+<td style="text-align: right;">$2$</td>
+<td>$(1/2,1/2)$</td>
+<td style="text-align: right;">$1$</td>
+<td>$2^{1}=2=r$, equality (maximal)</td>
+</tr>
+<tr>
+<td>$e_0\otimes e_0+2e_1\otimes e_1$, $1:1$</td>
+<td style="text-align: right;">$2$</td>
+<td>$(1/5,4/5)$</td>
+<td style="text-align: right;">$0.721928$</td>
+<td>$1.649385&lt;2$</td>
+</tr>
+<tr>
+<td>$D_3=e_0^{\otimes3}+e_1^{\otimes3}$, single-factor cut</td>
+<td style="text-align: right;">$2$</td>
+<td>$(1/2,1/2)$</td>
+<td style="text-align: right;">$1$</td>
+<td>$2=2$, equality</td>
+</tr>
+<tr>
+<td>$T_3=e_0e_0e_1+e_0e_1e_0+e_1e_0e_0$, single-factor cut</td>
+<td style="text-align: right;">$2$</td>
+<td>$(2/3,1/3)$</td>
+<td style="text-align: right;">$0.918296$</td>
+<td>$1.889&lt;2$</td>
+</tr>
+<tr>
+<td>GHZ $\tfrac1{\sqrt2}(e_{000}+e_{111})$, $1:2$ cut</td>
+<td style="text-align: right;">$2$</td>
+<td>$(1/2,1/2)$</td>
+<td style="text-align: right;">$1$</td>
+<td>$2=2$, equality</td>
+</tr>
+<tr>
+<td>$W$ $\tfrac1{\sqrt3}(e_{001}+e_{010}+e_{100})$, $1:2$ cut</td>
+<td style="text-align: right;">$2$</td>
+<td>$(2/3,1/3)$</td>
+<td style="text-align: right;">$0.918296$</td>
+<td>$1.889&lt;2$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Reading the table.</strong> At a single-factor cut the flattening of $D_3$ is the identity $I_2$ and the flattening of $T_3$ is the matrix $\begin{pmatrix}0&amp;1&amp;1&amp;0\\1&amp;0&amp;0&amp;0\end{pmatrix}/\sqrt3$, while the flattening of the balanced two-term state is $\begin{pmatrix}1&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;1\end{pmatrix}/\sqrt2$ and that of the three-term one-excitation state has the same rows as $T_3$. The rank of a flattening is $2$ in all four cases, while the entropy distinguishes the balanced case from the one-excitation case: the first is maximally entangled across the cut and the second is not. The tensor rank of $T_3$ is $3$, as in <em>Asymptotic Tensor Rank on an Informational Sector</em>, and no flattening rank and no reduced-slice entropy sees that $3$; the rank and the entropy read one cut at a time.</p>
+<p><strong>Where the equality lives.</strong> The equality $2^{S}=r$ holds exactly at the cuts where the nonzero Schmidt coefficients are equal: $I_2$, the balanced two-term state $D_3$ and GHZ at the cuts displayed, and not for the one-excitation state $T_3$ or $W$, nor for $e_0\otimes e_0+2e_1\otimes e_1$. The entropic values of the balanced two-term and three-term one-excitation states coincide with the reductions recorded in <a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a> and in the physics multi-qubit article, in nats; here they are in bits. In the biquaternion three-factor case the single-factor reductions have the same spectra, $(1/2,1/2)$ for the balanced two-term state and $(2/3,1/3)$ for the three-term one-excitation state.</p>
+<h2 id="two-asymptotic-objects">Two Asymptotic Objects</h2>
+<p>The phrase <strong>asymptotic entropy spectrum</strong> names two objects of the corpus that must not be merged.</p>
+<ul>
+<li>The <strong>asymptotic spectrum</strong> $\Delta$ of Strassen is the set of spectral points $\digamma_{\mathrm{spt}}$, with $R_\infty(T)=\max_{\digamma_{\mathrm{spt}}\in\Delta}\digamma_{\mathrm{spt}}(T)$; it is a compact space of multiplicative monotone functionals on tensor placements and none of its points is the von Neumann entropy. The flattening ranks are its simplest members; the maximum is the asymptotic rank, of <a href="asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a>.</li>
+<li>The <strong>entropy rate</strong> is $h(\rho)=\lim_nS(\rho_n)/n$ for a sequence of states $\rho_n$ on $A^{\otimes n}$, of <a href="entropy-rates-and-tensor-powers-on-an-informational-sector.html">Entropy Rates and Tensor Powers on an Informational Sector</a>; for a product sequence $\rho^{\otimes n}$ the rate is $S(\rho)$. It is a limit of state entropies and has no tensor-rank argument.</li>
+</ul>
+<p>The two are taken over different objects — a tensor and its tensor powers against a sequence of states — and no theorem in the corpus identifies them. A statement about an asymptotic spectral value $R_\infty$ and a statement about an entropy rate are statements about different limits.</p>
+<h2 id="warnings-and-scope">Warnings and Scope</h2>
+<ol>
+<li><strong>Rank is not entropy.</strong> The flattening rank is a dimension count, an integer spectral point; the entropy of the reduced slice is a real concave function of a state. The only general relation is $2^{S}\le r$, with equality only for equal nonzero Schmidt coefficients.</li>
+<li><strong>The von Neumann entropy is not a spectral point.</strong> It is multiplicative and normalized, but not monotone under the restriction order and not additive on direct sums; the two counterexamples are the two propositions above. The entropy functionals of the source sentence are not to be counted among the spectral points.</li>
+<li><strong>The counting entropy is not a von Neumann entropy.</strong> The ternary entropy $h(\gamma,\alpha,\beta)$ is the Shannon entropy of a three-outcome type; it counts correction placements in the two-error bound and has no state space.</li>
+<li><strong>The entropy of a reduced slice depends on the cut.</strong> A $k$-factor tensor carries one such entropy per bipartition cut; a maximally entangled state across one cut need not be maximally entangled across another. The entropy sees a single flattening and cannot recover the tensor rank, as $T_3$ shows.</li>
+<li><strong>No equality with entanglement measures beyond the pure bipartite cut.</strong> For a mixed state on a bipartite register the von Neumann entropy of the state is bounded by $\log_2\operatorname{rank}$ as well, but the rank here is the rank of the state, not a flattening rank; the two ranks are different objects.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+<th>axioms it satisfies</th>
+<th>axioms it fails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>flattening rank $\operatorname{rank}_{S:S^{c}}(T)$</td>
+<td>integer $r\ge1$</td>
+<td>normalization, monotonicity, multiplicativity, direct-sum additivity</td>
+<td>— (spectral point)</td>
+</tr>
+<tr>
+<td>von Neumann entropy $S(\rho_S(T))$</td>
+<td>real $\ge0$</td>
+<td>invariance under scaling, additivity on tensor products</td>
+<td>monotonicity under restriction, direct-sum additivity</td>
+</tr>
+<tr>
+<td>exponential $\sigma_S(T)=2^{S(\rho_S(T))}$</td>
+<td>real $\ge1$</td>
+<td>normalization, multiplicativity</td>
+<td>monotonicity, direct-sum additivity (not a spectral point)</td>
+</tr>
+<tr>
+<td>counting entropy $h(\gamma,\alpha,\beta)$</td>
+<td>real $\ge0$</td>
+<td>—</td>
+<td>no state-space or tensor axioms; a Shannon entropy of a type</td>
+</tr>
+</tbody>
+</table></div>
+<p>The inequality $2^{S(\rho_S(T))}\le\operatorname{rank}_{S:S^{c}}(T)$ holds on every cut, with equality if and only if the nonzero Schmidt coefficients of $T$ across the cut are equal.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T\in\bigotimes_{x\in I}V_x$</td>
+<td>tensor placement</td>
+<td>the object whose rank and reduced slices are read</td>
+</tr>
+<tr>
+<td>$T_{S:S^{c}}$</td>
+<td>flattening matrix across the cut $S:S^{c}$</td>
+<td>its rank is the flattening rank $r$</td>
+</tr>
+<tr>
+<td>$r=\operatorname{rank}_{S:S^{c}}(T)$</td>
+<td>number of nonzero Schmidt coefficients</td>
+<td>the spectral point of the comparison</td>
+</tr>
+<tr>
+<td>$\sigma_i$</td>
+<td>nonzero singular values of $T_{S:S^{c}}$</td>
+<td>Schmidt coefficients</td>
+</tr>
+<tr>
+<td>$p_i=\sigma_i^{2}/\|T\|^{2}$</td>
+<td>Schmidt weights</td>
+<td>probability vector entering the entropy</td>
+</tr>
+<tr>
+<td>$\rho_S(T)=M^{*}M/\|T\|^{2}$</td>
+<td>reduced slice on $S$</td>
+<td>a state of $\operatorname{End}(V_S)$</td>
+</tr>
+<tr>
+<td>$S(\rho_S(T))$</td>
+<td>entropy of the reduced slice, in bits</td>
+<td>bounded by $\log_2r$</td>
+</tr>
+<tr>
+<td>$h(\gamma,\alpha,\beta)$</td>
+<td>ternary counting entropy</td>
+<td>the correction count of the two-error bound</td>
+</tr>
+<tr>
+<td>$\Delta(S)$</td>
+<td>half-perimeter of the point set $S$</td>
+<td>the coefficient multiplying the counting entropy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="spectral-points-on-an-informational-sector.html">Spectral Points on an Informational Sector</a>. The definition of a spectral point and the sum bound.</li>
+<li><a href="asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a>. Rank, flattenings, the asymptotic rank and Strassen's spectral theorem.</li>
+<li><a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>. Reduced states and entanglement entropy.</li>
+<li><a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>. The von Neumann entropy and the Umegaki relative entropy.</li>
+<li><a href="the-method-of-types-on-an-informational-sector.html">The Method of Types on an Informational Sector</a>. The ternary entropy and the type count.</li>
+<li><a href="the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>. The term $\Delta(S)h(\gamma,\alpha,\beta)$ in the two-error bound.</li>
+<li><a href="entropy-rates-and-tensor-powers-on-an-informational-sector.html">Entropy Rates and Tensor Powers on an Informational Sector</a>. The entropy rate of a sequence of states.</li>
+<li><a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>. The biquaternion three-factor examples and their entropic spectra.</li>
+<li><a href="../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>. The physics multi-qubit article with the GHZ/$W$ table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

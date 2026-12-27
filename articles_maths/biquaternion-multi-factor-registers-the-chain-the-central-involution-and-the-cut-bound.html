@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Multi-Factor Registers: The Chain, the Central Involution and the Cut Bound — Biquaternion Universe</title>
+  <meta name="description" content="The -factor biquaternion register is with Hermitian slice of real dimension and states normalized by. This article is the biquaternion specialisation of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound"><strong>Biquaternion Multi-Factor Registers: The Chain, the Central Involution and the Cut Bound</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The $n$-factor biquaternion register is
+$$
+\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C),
+\qquad
+S^{\otimes n}=(\mathbb C^2)^{\otimes n}\cong\mathbb C^{2^n},
+$$
+with Hermitian slice of real dimension $4^n$ and states normalized by $2^n\,\mathrm{Sc}(\rho)=1$. This article is the biquaternion specialisation of <a href="multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers: The Three Obstructions and the Composition Counts</a> and <a href="quantitative-monogamy-on-a-two-level-marginal-the-bloch-ball-form-and-the-cut-bound.html">Quantitative Monogamy on a Two-Level Marginal: The Bloch-Ball Form and the Cut Bound</a>; the general statements and proofs are there and are cited, not repeated. It records the factorwise structure at $n$ biquaternion factors, the real splitting and the central involution, the chain and its bond cuts, and the cut bound with its hypothesis. The $n=2$ source is <a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a> and <a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>.</p>
+<p>The warning of the two-factor article continues to hold at every $n\ge2$: $\mathbb B^{\otimes n}$ is a full matrix algebra of degree $2^n$, not a biquaternion algebra; the biquaternion reading stops at $n=1$. The algebra is simple and has no sector decomposition; only the total star and the parity of the corner collapse survive on the complex tensor product.</p>
+<h2 id="the-register-and-the-total-star">The Register and the Total Star</h2>
+<p><strong>Algebra and trace.</strong> $\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$ has complex dimension $4^n$ and real dimension $2\cdot4^n$; the trace is $\operatorname{tr}=\operatorname{tr}_{\mathbb B}^{\otimes n}=2^n\,\mathrm{Sc}$ in the element scalar convention of <a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras</a>. The Hermitian slice has real dimension $4^n$, and the state space has real dimension $4^n-1$.</p>
+<p><strong>Total star.</strong> The involution
+$$
+\sigma_{\mathrm{tot}}(x_1\otimes\cdots\otimes x_n)=x_1^*\otimes\cdots\otimes x_n^*
+$$
+descends to the complex tensor product and is the Hermitian adjoint of the matrix model; its fixed space is $\mathbb B_\Psi^{\otimes_{\mathbb R}n}=\mathrm{Herm}(M_{2^n}(\mathbb C))$.</p>
+<p><strong>Non-descent of a partial star.</strong> For any proper nonempty subset $I$ of the factors, the partial star acting by $*$ on the factors in $I$ and by the identity on the others does not descend. The proof is the quotient relation $i\otimes e_t=e_t\otimes i$: applying the partial star to the first factor of a two-factor block gives $-i\otimes e_t$, whose class is $-2i$ times the identity, not zero. This is the general proposition of <a href="multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers</a> in the biquaternion quotient; no per-factor Hermitian label exists on $\mathbb B^{\otimes n}$.</p>
+<p><strong>Corner collapse.</strong> With $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$ where $\mathbb B_\Psi$ is Hermitian and $\mathbb B_\Phi$ is the anti-Hermitian material sector, a decomposable tensor with $k$ material factors has total-star sign $(-1)^k$. The $2^n$ corner sign patterns collapse to the two eigenspaces
+$$
+\bigoplus_{k\ \mathrm{even}}C_k=\mathrm{Herm}\bigl(M_{2^n}(\mathbb C)\bigr),
+\qquad
+\bigoplus_{k\ \mathrm{odd}}C_k=\operatorname{anti\text{-}Herm}\bigl(M_{2^n}(\mathbb C)\bigr),
+$$
+each of real dimension $4^n$. The two spaces are real subspaces, not ideals; the corner collapse is the vector-space parity rule and not a sector decomposition.</p>
+<h2 id="the-real-splitting-and-the-central-involution">The Real Splitting and the Central Involution</h2>
+<p><strong>The real algebra.</strong> Over $\mathbb R$,
+$$
+\mathbb B^{\otimes_{\mathbb R}n}
+ \cong \prod_{2^{n-1}}M_{2^n}(\mathbb C),
+$$
+a direct sum of $2^{n-1}$ copies of $M_{2^n}(\mathbb C)$ read as real algebras. The complex tensor product is the single summand in which the central scalars of all factors agree.</p>
+<p><strong>Central elements and central involutions.</strong> Write $i$ for the central scalar $iI_2$ in each factor. For each pair of distinct slots $a,b$ define
+$$
+J_{ab}=e_t\otimes\cdots\otimes i\otimes\cdots\otimes i\otimes\cdots\otimes e_t
+$$
+with $i$ in slots $a$ and $b$ and $e_t$ in the others. Then $J_{ab}$ is central and
+$$
+J_{ab}^{2}=i^{2}\otimes i^{2}\otimes e_t^{\otimes(n-2)}=e_t^{\otimes n},
+\qquad
+J_{ab}\ne\pm e_t^{\otimes n},
+$$
+so $J_{ab}$ is a central involution of the real tensor product. On the complex tensor product the central scalars are identified, so $J_{ab}$ takes the value $i^{2}=-1$: every pair involution is frozen at $-1$ on the complex summand. The $n-1$ independent central bits of the real splitting are not hidden; they are fixed at the values imposed by the identification of the central scalars. This is the $n$-factor form of the two-factor computation of <a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras</a>.</p>
+<p><strong>The element $i^{\otimes n}$.</strong> The product $i^{\otimes n}$ of all $n$ central scalars is central and satisfies
+$$
+\bigl(i^{\otimes n}\bigr)^{2}=(-1)^{n}e_t^{\otimes n}.
+$$
+Hence $i^{\otimes n}$ is an involution only when $n$ is even; when $n$ is odd its square is $-e_t^{\otimes n}$, so it is a central complex structure and not an involution. On the complex tensor product it takes the value $i^{n}$, which is $(-1)^{n/2}$ for even $n$ and $-i$ or $i$ for odd $n$. The central involutions that are frozen at $-1$ on the complex summand are the pair involutions $J_{ab}$; the notation $J=i^{\otimes n}$ is correct as an involution only at $n=2$, and for general even $n$ its value on the complex summand is $(-1)^{n/2}$, not always $-1$. This is the precise statement behind the phrase "central involution" in the multi-factor biquaternion register.</p>
+<p><strong>What the real algebra carries that the complex algebra does not.</strong> The real algebra carries the factor stars and the $2^{n-1}$ central idempotents; the complex algebra carries only the total star and one central scalar. A state of the complex algebra is a state of one summand; lifting it to the real algebra requires choosing the summand, that is, fixing the frozen central bits.</p>
+<h2 id="the-chain-and-its-cuts">The Chain and Its Cuts</h2>
+<p><strong>Sites and bonds.</strong> Let the $n$ factors be arranged as a chain with sites $1,\dots,n$ and bonds between consecutive sites. A <strong>block</strong> $X\subseteq\{1,\dots,n\}$ has boundary $\partial X$, the set of bonds with exactly one endpoint in $X$; for a contiguous interval $\partial X$ has at most two bonds, and for the whole chain it is empty.</p>
+<p><strong>Reduced state.</strong> For a state $\rho$ of $\mathbb B^{\otimes n}$ and a block $X$ of $m$ sites, the reduced state $\rho_X$ is the partial trace over the complement; it is a state of $\mathbb B^{\otimes m}\cong M_{2^m}(\mathbb C)$ normalized by $2^m\,\mathrm{Sc}(\rho_X)=1$. Its state space has real dimension $4^m-1$, and the reduction discards
+$$
+4^n-4^m=4^m(4^{n-m}-1)
+$$
+real parameters, exactly as in <a href="multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers</a>.</p>
+<p><strong>Cut-factorized states.</strong> A state of the chain is <strong>cut-factorized</strong> across the cut $X\mid X^c$ if each bond crossing the cut carries a single Bell idempotent of <a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers</a> and no other correlation is present; equivalently, after pairing the sites across the cut, the state is a tensor product of Bell idempotents, one per crossing bond, and a state on the unmatched sites.</p>
+<p><strong>The cut bound.</strong> For a cut-factorized state,
+$$
+S(\rho_X)\le\lvert\partial X\rvert\ln2,
+$$
+with equality when every crossing bond carries a Bell idempotent. This is the specialisation of the general cut bound of <a href="quantitative-monogamy-on-a-two-level-marginal-the-bloch-ball-form-and-the-cut-bound.html">Quantitative Monogamy on a Two-Level Marginal</a> and <a href="replica-moments-and-the-area-law-on-a-register.html">Replica Moments and the Area Law on a Register</a> to $d=2$; the proof is the additivity of entropy over the Bell pairs.</p>
+<p><strong>The bound is not universal.</strong> For an unrestricted state of $n$ biquaternion factors,
+$$
+S(\rho_X)\le\lvert X\rvert\ln2,
+$$
+and for a pure global state,
+$$
+S(\rho_X)\le\min\{\lvert X\rvert,\lvert X^c\rvert\}\ln2.
+$$
+The maximally mixed state on $X$ saturates the first and a maximally entangled pure state across the cut saturates the second. The linear-in-boundary bound requires cut-factorization; it is not a consequence of the biquaternion algebra. The GHZ and W three-factor states of <a href="biquaternion-three-factor-registers-ghz-w-and-the-tangle.html">Biquaternion Three-Factor Registers: GHZ, W and the Tangle</a> are not cut-factorized across any nontrivial cut and therefore do not satisfy the hypothesis; their entropies are Schmidt/volume values.</p>
+<p><strong>Comparison with the parameter count.</strong> The reduced state of a block of $m$ sites has $4^m-1$ real parameters; the discarded count is $4^m(4^{n-m}-1)$. The entropy bound $\lvert\partial X\rvert\ln2$ counts bits across the boundary and is linear in the chain length for an interval; the parameter counts are exponential in the block size. They are different quantities, as recorded in <a href="registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html">Registers of Two-Level Factors</a> and <a href="replica-moments-and-the-area-law-on-a-register.html">Replica Moments and the Area Law on a Register</a>.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>biquaternion $n$-factor form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>algebra</td>
+<td>$\mathbb B^{\otimes_{\mathbb C}n}\cong M_{2^n}(\mathbb C)$, complex dimension $4^n$</td>
+</tr>
+<tr>
+<td>state normalization</td>
+<td>$2^n\,\mathrm{Sc}(\rho)=1$</td>
+</tr>
+<tr>
+<td>total star</td>
+<td>fixed space $\mathrm{Herm}(M_{2^n}(\mathbb C))$, real dimension $4^n$</td>
+</tr>
+<tr>
+<td>partial star</td>
+<td>does not descend; only the total star survives</td>
+</tr>
+<tr>
+<td>corner collapse</td>
+<td>$2^n$ patterns collapse to Hermitian/anti-Hermitian by parity $(-1)^k$</td>
+</tr>
+<tr>
+<td>real splitting</td>
+<td>$\mathbb B^{\otimes_{\mathbb R}n}\cong\prod_{2^{n-1}}M_{2^n}(\mathbb C)$</td>
+</tr>
+<tr>
+<td>pair central involution</td>
+<td>$J_{ab}=i$ in slots $a,b$; $J_{ab}^2=e_t^{\otimes n}$, $J_{ab}=-1$ on the complex summand</td>
+</tr>
+<tr>
+<td>element $i^{\otimes n}$</td>
+<td>$(i^{\otimes n})^2=(-1)^n e_t^{\otimes n}$; involution only for even $n$</td>
+</tr>
+<tr>
+<td>state space</td>
+<td>real dimension $4^n-1$</td>
+</tr>
+<tr>
+<td>block of $m$ sites</td>
+<td>reduced state dimension $4^m-1$; discarded $4^m(4^{n-m}-1)$</td>
+</tr>
+<tr>
+<td>cut bound</td>
+<td>$S(\rho_X)\le\lvert\partial X\rvert\ln2$ for cut-factorized states; not universal</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers: The Three Obstructions and the Composition Counts</a>. The general statements and proofs.</li>
+<li><a href="quantitative-monogamy-on-a-two-level-marginal-the-bloch-ball-form-and-the-cut-bound.html">Quantitative Monogamy on a Two-Level Marginal: The Bloch-Ball Form and the Cut Bound</a>. The general cut bound and the CKW inequality.</li>
+<li><a href="replica-moments-and-the-area-law-on-a-register.html">Replica Moments and the Area Law on a Register</a>. The replica identity and the area-law hypothesis.</li>
+<li><a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a>. The two-factor real splitting and the central involution.</li>
+<li><a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>. The Bell idempotents and the two-factor registers.</li>
+<li><a href="registers-of-two-level-factors-peirce-families-and-the-partial-trace-as-a-sum-of-corners.html">Registers of Two-Level Factors: Peirce Families and the Partial Trace as a Sum of Corners</a>. The parameter count.</li>
+<li><a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>. The biquaternion cut bound and its worked cuts.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

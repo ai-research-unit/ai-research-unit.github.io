@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The ABC Conjecture: Radical, Szpiro and the Function-Field Theorem — Biquaternion Universe</title>
+  <meta name="description" content="The abc conjecture is the statement that coprime integers with have a height controlled by the squarefree part of their product: the multiplicities in…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-abc-conjecture-radical-szpiro-and-the-function-field-theorem"><strong>The ABC Conjecture: Radical, Szpiro and the Function-Field Theorem</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The abc conjecture is the statement that coprime integers $a,b,c$ with $a+b=c$ have a height controlled by the squarefree part of their product: the multiplicities in $abc$ cannot make the summands much larger than the product of the distinct primes dividing them. This article states the conjecture in its integer, height and quality forms, records the classical example and the elementary lower bound on the quality, describes the circle of ideas around the Szpiro conjecture for elliptic curves through the Frey curve, and states and proves the function-field analogue, the theorem of Mason–Stothers, with its characteristic-$p$ caveat and the number-field/function-field dictionary. The conjecture over $\mathbb Q$ is open; the function-field theorem is proved.</p>
+<p>The prerequisites are <a href="heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a> for the absolute logarithmic height and the product formula, <a href="algebraic-number-theory.html">Algebraic Number Theory</a> for ideals and norms, <a href="elliptic-curves.html">Elliptic Curves</a> for the Weierstrass equation and the discriminant, and <a href="global-fields.html">Global Fields</a> for the function-field vocabulary. The arithmetic tensor geometry of Part IV uses the height of the radical and the discriminant of an elliptic curve as test quantities; the general two-error bound is in <a href="arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>.</p>
+<h2 id="radical-and-quality">Radical and Quality</h2>
+<p><strong>Definition (radical).</strong> For a nonzero integer $n=\pm\prod_pp^{v_p(n)}$, the <strong>radical</strong> is
+$$
+\operatorname{rad}(n)=\prod_{p\mid n}p,\qquad \operatorname{rad}(\pm1)=1 .
+$$
+Thus $\operatorname{rad}(n)$ is the product of the distinct primes dividing $n$, with each prime counted once. More intrinsically, $\operatorname{rad}(n)$ generates the radical of the principal ideal $(n)$ in $\mathbb Z$, in the sense of <a href="commutative-rings.html">Commutative Rings</a>; the notation is the number-field instance of the reduced ideal below.</p>
+<p><strong>Definition (abc triple and quality).</strong> An <strong>abc triple</strong> is a triple of nonzero integers $a,b,c$, pairwise coprime, with $a+b=c$. Its <strong>quality</strong> is
+$$
+q(a,b,c)=\frac{\log\max\{\lvert a\rvert,\lvert b\rvert,\lvert c\rvert\}}{\log\operatorname{rad}(abc)}
+$$
+when $\operatorname{rad}(abc)&gt;1$; triples with $\operatorname{rad}(abc)=1$ are the trivial cases $(a,b,c)$ with $a+b=c$ and $abc=\pm1$, and are excluded.</p>
+<p>Since $a,b,c$ are pairwise coprime, a prime divides at most one of the three; the radical $\operatorname{rad}(abc)$ is the product of the distinct primes of the three. The definition is unchanged if the triple is multiplied by $-1$ and permuted.</p>
+<p><strong>Examples.</strong></p>
+<ul>
+<li>$2+3^{10}\cdot109=23^5$: the radical is $2\cdot3\cdot109\cdot23=15042$, so
+  $$
+  q=\frac{\log(23^5)}{\log(15042)}\approx1.6299 .
+  $$</li>
+<li>$1+(2^n-1)=2^n$: for $n\ge1$ the triple is pairwise coprime, and
+  $$
+  \operatorname{rad}(2^n(2^n-1))=2\operatorname{rad}(2^n-1)\le2^{n+1},
+  $$
+  so $q(2^n)\ge n/(n+1)\to1$. Thus $\limsup q\ge1$; the lower bound $1$ is elementary.</li>
+<li>$1+8=9$ has radical $2\cdot3=6$ and quality $\log9/\log6\approx1.226$; $1+3=4$ has radical $2\cdot3=6$ and quality $\log4/\log6\approx0.774$.</li>
+</ul>
+<h2 id="the-abc-conjecture">The ABC Conjecture</h2>
+<p><strong>Conjecture (abc, $\varepsilon$-form).</strong> For every $\varepsilon&gt;0$ there exists a constant $C_\varepsilon&gt;0$ such that for every abc triple $a,b,c$,
+$$
+\max\{\lvert a\rvert,\lvert b\rvert,\lvert c\rvert\}\le C_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.
+$$</p>
+<p><strong>Equivalent form (quality).</strong> The conjecture is equivalent to saying that for every $\varepsilon&gt;0$ only finitely many abc triples have $q(a,b,c)\ge1+\varepsilon$; equivalently,
+$$
+\limsup_{\text{abc triples}}q(a,b,c)=1 .
+$$
+The implication from the $\varepsilon$-form to the limit is immediate. Conversely, if the limit is $1$, then for fixed $\varepsilon&gt;0$ the triples with $q\ge1+\varepsilon$ are finite, and their finitely many values of $\max(\lvert a\rvert,\lvert b\rvert,\lvert c\rvert)/\operatorname{rad}(abc)^{1+\varepsilon}$ are absorbed into $C_\varepsilon$.</p>
+<p><strong>Height form.</strong> For pairwise coprime positive integers $a,b,c$ with $a+b=c$, the height of the point $[a:b:c]\in\mathbb P^2(\mathbb Q)$ is
+$$
+h(a,b,c)=\log\max\{\lvert a\rvert,\lvert b\rvert,\lvert c\rvert\}
+$$
+by <a href="heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a>; and the height of the positive integer $\operatorname{rad}(abc)$ is $\log\operatorname{rad}(abc)$. The conjecture reads
+$$
+h(a,b,c)\le(1+\varepsilon)\log\operatorname{rad}(abc)+C_\varepsilon .
+$$
+This is the form in which the statement generalises: over a number field, the radical is replaced by the reduced ideal or the reduced divisor of the support of the three elements, and $\log\operatorname{rad}$ by the height of that radical. The definitions over $\mathbb Q$ are the ones used in the rest of this article.</p>
+<p><strong>Status.</strong> The abc conjecture over $\mathbb Q$ is open. The function-field analogue is a theorem (Mason–Stothers, below). The conjecture has a long list of consequences, from the finiteness of solutions of the Fermat curve $x^n+y^n=z^n$ for large $n$ to bounds for the number of solutions of binary forms and to the uniformity of the Mordell conjecture; those consequences are stated in the articles on Diophantine geometry and are not reproved here. In the arithmetic tensor geometry of Part IV the radical height is one of the arithmetic quantities that a lower bound on the cost of a tensor must respect; the two-error bound itself is not a proof of abc, as <a href="the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a> states.</p>
+<h2 id="the-frey-curve-and-szpiros-conjecture">The Frey Curve and Szpiro's Conjecture</h2>
+<p><strong>Elliptic curves and their arithmetic invariants.</strong> For an elliptic curve $E/K$ over a number field $K$, the Weierstrass equation has a discriminant $\Delta_E$ and a <strong>minimal discriminant</strong> $\Delta_E^{\min}$ once the equation is chosen minimal at every prime; the <strong>conductor</strong> $N_E$ is the ideal whose prime support is the set of primes of bad reduction, with exponent $1$ at a multiplicative prime and at least $2$ at an additive prime (the precise exponents are those of the local field theory of <a href="elliptic-curves.html">Elliptic Curves</a> and Part II). Over $\mathbb Q$ one writes $\lvert\Delta_E\rvert$ and $N_E$ for positive integers.</p>
+<p><strong>Conjecture (Szpiro).</strong> For every $\varepsilon&gt;0$ there exists $C_\varepsilon&gt;0$ such that for every elliptic curve $E/\mathbb Q$,
+$$
+\lvert\Delta_E^{\min}\rvert\le C_\varepsilon N_E^{6+\varepsilon}.
+$$
+Over a number field $K$ the inequality is stated with the norms of the minimal discriminant ideal and the conductor ideal, or equivalently in the height form
+$$
+\log N_{K/\mathbb Q}(\Delta_E^{\min})\le(6+\varepsilon)\log N_{K/\mathbb Q}(N_E)+C_{\varepsilon,K}.
+$$</p>
+<p><strong>The Frey curve.</strong> Let $a,b,c$ be pairwise coprime positive integers with $a+b=c$. The <strong>Frey curve</strong> of the triple is
+$$
+E_{a,b,c}:\quad y^2=x(x-a)(x+b).
+$$
+Its discriminant is
+$$
+\Delta(E_{a,b,c})=16\,a^2b^2c^2=16(abc)^2 ,
+$$
+and its conductor is supported at the primes dividing $2abc$; away from $2$, the reduction is multiplicative at the primes dividing $abc$ and good otherwise, so that $N_{E_{a,b,c}}$ is, up to a power of $2$, the radical $\operatorname{rad}(abc)$. The exact powers of $2$ depend on the residues of $a,b,c$ modulo powers of $2$ and do not affect the exponents below.</p>
+<p><strong>The dictionary at statement level.</strong> Substituting the Frey curve into Szpiro's inequality gives
+$$
+(abc)^2\le C_\varepsilon' \operatorname{rad}(abc)^{6+\varepsilon},
+$$
+hence the <strong>weak abc inequality</strong>
+$$
+\max\{a,b,c\}\le C_\varepsilon''\operatorname{rad}(abc)^{3+\varepsilon}.
+$$
+The abc conjecture gives the stronger exponent $1$:
+$$
+(abc)^2\le C_\varepsilon\operatorname{rad}(abc)^{2+2\varepsilon},
+$$
+which is a special case of the Szpiro shape for the Frey curve (the exponent $2+2\varepsilon$ is far below $6+\varepsilon$). Thus the Frey construction shows that the abc conjecture controls the Szpiro ratio for these curves, while the Szpiro inequality with exponent $6$ yields only the weak exponent $3$; the two conjectures are distinct statements at this level, and no equivalence is used in this article. The reader should not infer from the common phrase "abc–Szpiro" that the elementary Frey substitution proves one from the other in both directions.</p>
+<p><strong>The function-field circle.</strong> Over a function field of one variable over an algebraically closed field of characteristic zero, the analogue of the abc conjecture is the theorem of Mason–Stothers stated below. The analogue of Szpiro's inequality for non-isotrivial elliptic curves over such a function field is also a theorem and is proved by Riemann–Hurwitz and the theory of elliptic surfaces; it is the reason the function-field case is a model for what a number-field proof would have to supply. The two statements are not the same statement; the polynomial abc theorem is the one used in this article.</p>
+<h2 id="the-function-field-theorem-masonstothers">The Function-Field Theorem: Mason–Stothers</h2>
+<p>Let $k$ be a field of characteristic zero and let $A,B,C\in k[x]$ be nonzero polynomials, pairwise coprime, with
+$$
+A+B=C
+$$
+and not all constant. Write $\operatorname{rad}(ABC)$ for the product of the distinct monic irreducible polynomials dividing $ABC$, and $\deg$ for the degree in $x$.</p>
+<p><strong>Theorem (Mason–Stothers).</strong> Under these hypotheses,
+$$
+\max\{\deg A,\deg B,\deg C\}\le\deg\operatorname{rad}(ABC)-1 .
+$$</p>
+<p><strong>Proof.</strong> Put
+$$
+W=A'B-AB'=A'C-AC' .
+$$
+Since $A/C$ is not constant and $\operatorname{char} k=0$, one has $W\ne0$; and $\deg W\le\deg A+\deg B-1$. Let $\alpha$ be a root of $A$ of multiplicity $m\ge1$. At $\alpha$ the polynomial $C=A+B$ does not vanish (the pair $A,B$ is coprime), so in $W=A'C-AC'$ the first term has order $m-1$ and the second order $m$; hence $W$ has order $m-1$ at $\alpha$. Similarly, at a root of $B$ of multiplicity $k$ the expression $W=A'B-AB'$ has order $k-1$, and at a root of $C$ of multiplicity $n$ the expression $W=C'B-CB'$ has order $n-1$ (using $C=A+B$). Therefore the product $\prod_{\mathfrak p}\mathfrak p^{e_{\mathfrak p}-1}=(ABC)/\operatorname{rad}(ABC)$ divides $W$ in $k[x]$. Comparing degrees,
+$$
+\deg A+\deg B+\deg C-\deg\operatorname{rad}(ABC)\le\deg W\le\deg A+\deg B-1,
+$$
+so $\deg C\le\deg\operatorname{rad}(ABC)-1$. Applying the same argument to the relations $A=C-B$ and $B=C-A$ bounds $\deg A$ and $\deg B$. $\square$</p>
+<p><strong>Corollary (Fermat for polynomials).</strong> Let $n\ge3$ and let $A,B,C\in k[x]$ be nonzero pairwise coprime polynomials with $A^n+B^n=C^n$. Then $A,B,C$ are constant.</p>
+<p><em>Proof.</em> If one is nonconstant, put $A_1=A^n$, $B_1=B^n$, $C_1=C^n$; these are pairwise coprime and satisfy $A_1+B_1=C_1$. Mason bounds $n\deg C\le\deg\operatorname{rad}(A_1B_1C_1)-1\le\deg A+\deg B+\deg C-1\le3\deg C-1$, impossible for $n\ge3$ and $\deg C&gt;0$; permuting the three bounds the other cases. $\square$</p>
+<p><strong>Theorem (function-field abc, geometric form).</strong> Let $X$ be a smooth projective curve over an algebraically closed field $k$ of characteristic zero, of genus $g$, with function field $K=k(X)$. Let $a,b,c\in K^\times$ with $a+b=c$ and with no common zero or pole. Let $S$ be the union of the supports of the divisors of $a,b,c$, and let $h(a)=\deg(a)_\infty$ be the degree of the pole divisor of $a$. Then
+$$
+\max\{h(a),h(b),h(c)\}\le 2g-2+\lvert S\rvert .
+$$
+Here $\lvert S\rvert$ is the degree of the reduced divisor $\sum_{P\in S}P$, the function-field <strong>radical</strong> of the triple.</p>
+<p><em>Proof sketch.</em> The argument is the derivative argument above in the language of divisors. For the rational map $f=a/c:X\to\mathbb P^1$, the Wronskian $W=a'c-ac'$ is a section whose divisor is bounded below by the reduced divisor of the zeros and poles of $a,b,c$ (the local-order computation at a zero of multiplicity $m$ gives order $m-1$); the degree of $W$ is bounded by the Riemann–Hurwitz formula for $f$, and the difference is the genus term $2g-2$. This is the geometric form of the polynomial argument; on $X=\mathbb P^1$ a polynomial has its only pole at infinity, so $h$ is the degree and $\lvert S\rvert=\deg\operatorname{rad}(ABC)+1$ for coprime polynomials, and the inequality reduces to Mason–Stothers. $\square$</p>
+<p><strong>Remark (characteristic $p$).</strong> The derivative argument fails in characteristic $p$: the derivative of a $p$-th power is zero. Indeed in characteristic $p$ the triple
+$$
+A=x^p,\qquad B=1,\qquad C=(x+1)^p=x^p+1
+$$
+is pairwise coprime and satisfies $A+B=C$, but $\operatorname{rad}(ABC)=x(x+1)$ has degree $2$ while $\max\{\deg A,\deg B,\deg C\}=p$; the Mason–Stothers inequality fails for $p&gt;3$. The hypothesis $\operatorname{char}k=0$ (or a replacement such as the nonvanishing of the Wronskian) is essential; over a function field of characteristic $p$ the abc statement requires the characteristic-$p$ correction.</p>
+<h2 id="the-number-field-and-function-field-dictionary">The Number-Field and Function-Field Dictionary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>number field</th>
+<th>function field</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a,b,c\in\mathbb Z$ pairwise coprime, $a+b=c$</td>
+<td>$A,B,C\in k[x]$ pairwise coprime, $A+B=C$</td>
+</tr>
+<tr>
+<td>$\operatorname{rad}(abc)=\prod_{p\mid abc}p$</td>
+<td>$\operatorname{rad}(ABC)=\prod_{\mathfrak p\mid ABC}\mathfrak p$ (squarefree)</td>
+</tr>
+<tr>
+<td>$\log\operatorname{rad}(abc)$</td>
+<td>$\deg\operatorname{rad}(ABC)$</td>
+</tr>
+<tr>
+<td>height $\log\max(\lvert a\rvert,\lvert b\rvert,\lvert c\rvert)$</td>
+<td>$\max(\deg A,\deg B,\deg C)$</td>
+</tr>
+<tr>
+<td>abc conjecture: exponent $1+\varepsilon$</td>
+<td>Mason–Stothers: exponent $1$, with $-1$</td>
+</tr>
+<tr>
+<td>open</td>
+<td>theorem (characteristic zero)</td>
+</tr>
+<tr>
+<td>the archimedean place contributes to the height</td>
+<td>the place at infinity contributes the pole order</td>
+</tr>
+<tr>
+<td>elliptic curve $E/\mathbb Q$, discriminant and conductor</td>
+<td>elliptic surface over the curve, discriminant and conductor divisors</td>
+</tr>
+<tr>
+<td>Szpiro conjecture: $6+\varepsilon$</td>
+<td>Szpiro inequality for non-isotrivial elliptic surfaces: theorem</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is a dictionary of statements, not a transfer of proofs: the number-field column has an archimedean place and an infinite places set with a product formula, whereas the function-field column is one-variable geometry; the genus term $2g-2$ in the geometric form is what the constant $-1$ of the polynomial case becomes.</p>
+<h2 id="summary">Summary</h2>
+<p>The radical of an abc triple is the product of its distinct primes, and the quality $q=\log\max(\lvert a\rvert,\lvert b\rvert,\lvert c\rvert)/\log\operatorname{rad}(abc)$ is conjectured to have upper limit $1$; equivalently $\max(\lvert a\rvert,\lvert b\rvert,\lvert c\rvert)\le C_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$. The conjecture is open over $\mathbb Q$. The Frey curve $y^2=x(x-a)(x+b)$ has discriminant $16(abc)^2$ and conductor supported on $2abc$; Szpiro's inequality $\lvert\Delta\rvert\le C_\varepsilon N^{6+\varepsilon}$ gives only the exponent $3$ on the radical, whereas abc gives exponent $1$. The function-field theorem of Mason–Stothers states $\max(\deg A,\deg B,\deg C)\le\deg\operatorname{rad}(ABC)-1$ in characteristic zero, with the geometric form $\max h\le2g-2+\lvert S\rvert$ on a curve; it fails in characteristic $p$ for $x^p+1=(x+1)^p$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{rad}(n)$</td>
+<td>product of the distinct primes dividing $n$</td>
+</tr>
+<tr>
+<td>$q(a,b,c)$</td>
+<td>quality $\log\max(\lvert a\rvert,\lvert b\rvert,\lvert c\rvert)/\log\operatorname{rad}(abc)$</td>
+</tr>
+<tr>
+<td>$h(a,b,c)$</td>
+<td>height of $[a:b:c]$</td>
+</tr>
+<tr>
+<td>$\Delta_E$, $\Delta_E^{\min}$</td>
+<td>discriminant and minimal discriminant</td>
+</tr>
+<tr>
+<td>$N_E$</td>
+<td>conductor</td>
+</tr>
+<tr>
+<td>$E_{a,b,c}$</td>
+<td>Frey curve $y^2=x(x-a)(x+b)$</td>
+</tr>
+<tr>
+<td>$\operatorname{rad}(ABC)$</td>
+<td>product of distinct monic irreducible factors</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>genus in the function-field form</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>union of supports of the divisors of $a,b,c$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a>, for the height notation used in the height form of abc.</li>
+<li><a href="elliptic-curves.html">Elliptic Curves</a>, for Weierstrass equations, discriminants and reduction.</li>
+<li><a href="global-fields.html">Global Fields</a>, for the number-field/function-field comparison.</li>
+<li>Joseph H. Silverman, <em>Arithmetic of Elliptic Curves</em> (Springer, 2nd ed. 2009), for the conductor, the minimal discriminant and the Frey curve.</li>
+<li>Serge Lang, <em>Algebra</em> (Springer, revised 3rd ed. 2002), and the surveys of the abc conjecture by Granville and Tucker, for the polynomial abc theorem and the function-field dictionary.</li>
+<li>Enrico Bombieri and Walter Gubler, <em>Heights in Diophantine Geometry</em> (Cambridge University Press, 2006), for the height form of abc and the abc–Szpiro circle.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

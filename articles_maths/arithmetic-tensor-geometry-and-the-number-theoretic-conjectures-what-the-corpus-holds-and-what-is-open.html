@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open — Biquaternion Universe</title>
+  <meta name="description" content="A video summary circulated under the title Breakthroughs in Number Theory via Arithmetic Tensor Geometry and Computational Complexity reports proofs…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open"><strong>Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open</strong></h1>
+<h2 id="1-the-claims-and-their-standing">1. The Claims and Their Standing</h2>
+<p>A video summary circulated under the title <em>Breakthroughs in Number Theory via Arithmetic Tensor Geometry and Computational Complexity</em> reports proofs, attributed to OpenAI, of the extended Riemann hypothesis, the ABC conjecture and Schanuel's conjecture, together with a matrix-multiplication exponent of $n^{9/4}$, a framework called arithmetic tensor geometry, formal verification in Lean, a dependency graph attributed to Ryan Williams, and a cryptographically obfuscated competing proof. The source is a summary of a video, not a paper. It contains no theorem statement, no hypothesis and no proof text, and no linked Lean artefact. Every claim below is therefore an <strong>external, unverified claim</strong>; nothing in this article treats any of them as established, and no theorem of the corpus is presented as proving or refuting them.</p>
+<p>This article is the public confrontation. It states, in order, what the corpus holds in arithmetic tensor geometry and its lower-bound scope; the positivity criteria that the three number-theoretic conjectures would require; the complexity prerequisites; the exact non-identifications among rank, von Neumann entropy and counting entropy; the conditional check of the $n^{9/4}$ claim against Lemma 17.1; and a final table of claim, nearest corpus object and what would settle it.</p>
+<h2 id="2-what-the-corpus-holds-the-two-error-bound-and-its-scope">2. What the Corpus Holds: The Two-Error Bound and Its Scope</h2>
+<p><strong>The public synthesis.</strong> The starting point is <a href="arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>, with the technical articles <a href="the-half-perimeter-functional-and-the-sum-bound.html">The Half-Perimeter Functional and the Sum Bound</a>, <a href="wire-capacity-and-the-two-error-bound.html">Wire Capacity and the Two-Error Bound</a>, <a href="the-two-error-bound-for-products-of-shared-indices.html">The Two-Error Bound for Products of Shared Indices</a>, <a href="the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>, <a href="integrality-modulo-a-power-of-two-and-the-congruence-error.html">Integrality Modulo a Power of Two and the Congruence Error</a>, <a href="arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>, <a href="the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a> and <a href="spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a>.</p>
+<p><strong>The set-up in brief.</strong> For a finite nonempty $S\subset\mathbb R^2$, $I\subseteq S$ and $d\ge1$, let $\Delta(I)$ be half the perimeter of the convex hull of $I$, and let
+$$
+D_I(d)=\sum_{\jmath=1}^{d}\bigotimes_{x\in I}e_{\jmath}
+$$
+be the shared index of size $d$ on $I$, with wire cost $w(D_I(d))=\Delta(I)\log_2 d$, additive over products. If a product $Y$ of shared indices decomposes as
+$$
+Y=Z+G+L,\qquad Z\in2^{-b}\mathbb Z,\qquad G\in2^q\mathbb Z
+$$
+entrywise, with $b\ge0$, $q\ge1$, and
+$$
+\alpha=\log_2\Bigl(1+3\frac{\lVert L\rVert_F}{\lVert Y\rVert_F}\Bigr),\qquad
+\beta=\frac{b}{b+q},
+$$
+then whenever $\alpha+\beta&lt;1$,
+$$
+(1-\alpha-\beta)P(Y)-P(Z)
+ \le(\alpha+\beta)\operatorname{diam}(S)\log_2 D_Y+\Delta(S)\log_2 3,
+$$
+where $D_Y$ is the number of entries of $Y$ including zeros. The modular form of Theorem 8.1 replaces the planar term by
+$$
+\gamma\,w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)\,h(\gamma,\alpha,\beta),
+\qquad \gamma=1-\alpha-\beta,
+$$
+where $h(\gamma,\alpha,\beta)$ is the ternary counting entropy of correction placements. The per-copy corollary states: if $Y^{\otimes n}=Z_n+G_n+L_n$ with $b_n/q_n\to0$ and $\lVert L_n\rVert_F/\lVert Y\rVert_F^n\to0$, then
+$$
+\liminf_{n\to\infty}\frac1nP(Z_n)\ge w(Y),
+$$
+and if $Z_n$ is a sum of $2^{o(n)}$ tensor restrictions of products of wires, some summand has weighted wire length at least $n\,w(Y)-o(n)$. On the unit equilateral triangle this is $3n/2-o(n)$ bits in some summand.</p>
+<p><strong>Scope, in the corpus's own words.</strong> The theory is a <strong>lower-bound theory</strong>: it does not compute exact asymptotic spectral values beyond the diagonal law and the Gaussian cut identities, and it does not give a general numerical method. The archimedean transfer theorem (Theorem 16.4 of <a href="arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>), its single-flattening corollary (16.5), the transfer through a finite prime (16.7) and the line version (16.9) forbid a tensor with a certificate at all places and a close approximation at one. <a href="spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a> supplies Lemma 17.1: a structured-read matrix-product circuit with two controllers, two followers, an auxiliary factor, the stated budgets and correction rank at most $s^{-3000}$ has a certificate of bound $w-g$ with $g=s^{-52}$, which the transfer theorem excludes.</p>
+<p><strong>The informational sector.</strong> The finite-dimensional form of the same statement is in <a href="the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a>: for $A=\bigoplus_iM_{n_i}(\mathbb C)$ with canonical trace and complex dimension $d=\sum_in_i^2$, placements, shared indices, spectral points and the half-perimeter functional; the $A=\mathbb B\cong M_2(\mathbb C)$ instance is recorded there with the biquaternion bit-accounting numbers. The spectral-point background is <a href="spectral-points-on-an-informational-sector.html">Spectral Points on an Informational Sector</a>, <a href="spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a> and <a href="asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a>.</p>
+<p><strong>What is not in the theory.</strong> There is no map from a number-theoretic object (a zero of an $L$-function, an abc triple, a transcendence-degree statement) to a tensor placement satisfying the hypotheses of the two-error theorem. The corpus has the place-wise transfer, the field trace with multiplier, the discriminant and covering lemma, and the product formula; it does not have that object bridge. The theory has no positivity statement about zeros of $L$-functions, no estimate for the radical of an abc triple, and no lower bound for a transcendence degree. Those are different theorems.</p>
+<h2 id="3-the-three-conjectures-in-corpus-terms">3. The Three Conjectures in Corpus Terms</h2>
+<h3 id="31-the-riemann-hypothesis-and-the-extended-hypothesis">3.1 The Riemann Hypothesis and the "Extended" Hypothesis</h3>
+<p><strong>The statements.</strong> In <a href="the-riemann-hypothesis.html">The Riemann Hypothesis</a>, the classical RH is the statement that every nontrivial zero of $\zeta(s)$ has real part $\tfrac12$. Its equivalent formulations include the error term in the prime number theorem, Robin's inequality, Lagarias' inequality, the nonnegativity of all Li coefficients, the Nyman–Beurling density condition, Weil's positivity $W(h*h_{\mathrm{refl}})\ge0$ for every Schwartz function $h$, and the vanishing of the de Bruijn–Newman constant (whose nonnegativity was proved by Rodgers and Tao). The function-field analogue for curves over finite fields is a theorem of Weil, and for varieties by Deligne.</p>
+<p><strong>The vocabulary.</strong> The mandatory disambiguation is <a href="the-generalised-riemann-hypothesis-and-the-extended-hypothesis.html">The Generalised Riemann Hypothesis and the Extended Hypothesis</a>: GRH-Dirichlet, GRH-$K$ for number fields and Hecke $L$-functions, the grand hypothesis for all automorphic $L$-functions, and the ambiguous phrase "extended Riemann hypothesis", which in different literatures denotes GRH-Dirichlet or GRH-$K$, never classical RH alone and never a proved theorem over number fields. A claim of having proved "the extended Riemann hypothesis" without naming the class of $L$-functions, the base field and the range of zeros is not a well-defined claim.</p>
+<p><strong>What would be needed.</strong> A proof of any number-field form requires a positivity or an object-specific argument for the family of $L$-functions; the positivity criteria listed above are the corpus's nearest objects. The arithmetic tensor geometry of Part IV is a lower-bound theory about tensor placements and has no positivity statement about zeros of $L$-functions. No theorem of the corpus proves or refutes RH or any of its generalised forms.</p>
+<h3 id="32-the-abc-conjecture">3.2 The ABC Conjecture</h3>
+<p><strong>The statements.</strong> In <a href="the-abc-conjecture-radical-szpiro-and-the-function-field-theorem.html">The ABC Conjecture: Radical, Szpiro and the Function-Field Theorem</a>, an abc triple is a pairwise coprime triple of nonzero integers $a,b,c$ with $a+b=c$; its radical is $\operatorname{rad}(abc)=\prod_{p\mid abc}p$, and its quality is $q=\log\max\{|a|,|b|,|c|\}/\log\operatorname{rad}(abc)$. The abc conjecture is the statement that for every $\epsilon&gt;0$ there is a constant $C_\epsilon$ such that
+$$
+\max\{|a|,|b|,|c|\}\le C_\epsilon\operatorname{rad}(abc)^{1+\epsilon}
+$$
+for every abc triple; equivalently the radical is bounded below by a power of the height, which is a lower-bound statement on the radical. The article records the Szpiro and Masser–Oesterlé forms at statement level, the Frey-curve relation, the classical examples and the elementary lower bound on the quality, and it states and proves the function-field analogue, the theorem of Mason–Stothers, with its characteristic-$p$ caveat. The conjecture over $\mathbb Q$ is open.</p>
+<p><strong>What would be needed.</strong> The corpus has the height definitions in <a href="heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a>, the radical and the quality in the ABC article, and the function-field theorem; it does not have a map from abc triples to tensor placements. The two-error bound is a lower bound on spectral cost, not a lower bound on a radical; no implication in either direction is known. An abc proof would be a new theorem, not a corollary of the ground-state count of the two-error bound.</p>
+<h3 id="33-schanuels-conjecture-and-the-name-collision">3.3 Schanuel's Conjecture and the Name Collision</h3>
+<p><strong>The statement.</strong> In <a href="transcendence-lindemann-weierstrass-gelfond-schneider-and-schanuels-conjecture.html">Transcendence: Lindemann–Weierstrass, Gelfond–Schneider and Schanuel's Conjecture</a>, Schanuel's conjecture is the statement that for complex numbers $z_1,\dots,z_n$ linearly independent over $\mathbb Q$, the field $\mathbb Q(z_1,\dots,z_n,e^{z_1},\dots,e^{z_n})$ has transcendence degree at least $n$ over $\mathbb Q$. It would imply Lindemann–Weierstrass and Gelfond–Schneider, the algebraic independence of $e$ and $\pi$, and many open algebraic-independence statements. The two classical theorems are proved; Schanuel's conjecture is open; the article records the known cases and the consequences.</p>
+<p><strong>The name collision.</strong> The corpus also has the homological <strong>Schanuel's lemma</strong> in <a href="projective-and-injective-modules.html">Projective and Injective Modules</a>, an unrelated statement about modules. The video's spelling "Shanuel" is a variant spelling of Schanuel's conjecture, not a different object; the corpus uses "Schanuel". A proof claim about "Shanuel's conjecture" must mean the exponential algebraic-independence statement, not the homological lemma.</p>
+<p><strong>What would be needed.</strong> A proof would be a new algebraic-independence theorem. The corpus has no arithmetic-tensor-geometry argument for transcendence degree; the two-error bound and the spectral points of Part IV/V do not mention exponentials, linear forms in logarithms or transcendence bases. The name collision is a separate issue from the mathematics, and both must be fixed before the claim is well formed.</p>
+<h2 id="4-the-complexity-prerequisites">4. The Complexity Prerequisites</h2>
+<p><strong>The classes.</strong> In <a href="complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>, $\mathrm P$ and $\mathrm{NP}$ are the polynomial-time deterministic and nondeterministic decision classes; $\mathrm{NP}$ has the certificate characterisation; $\mathrm{coNP}$ is the class of complements. Whether $\mathrm P=\mathrm{NP}$ is open; whether $\mathrm{NP}=\mathrm{coNP}$ is open. The Cook–Levin theorem makes SAT (and 3-SAT) NP-complete by encoding the accepting computation of a nondeterministic polynomial-time machine as a Boolean formula. It is a completeness theorem, not a lower bound; it does not show $\mathrm P\ne\mathrm{NP}$.</p>
+<p><strong>Diagonalization.</strong> The time hierarchies give $\mathrm{DTIME}(n^k)\subsetneq\mathrm{DTIME}(n^{k+1})$ and $\mathrm P\subsetneq\mathrm{EXPTIME}$, but do not separate $\mathrm P$ from $\mathrm{NP}$; relativisation and natural-proof barriers limit diagonal arguments. Diagonalization is a technique of computability and complexity, not a construction of a geometric object; no theorem of complexity theory says that diagonalization produces an emergent Euclidean geometry. The video's "diagonalization in the reverse direction" is not a standard theorem.</p>
+<p><strong>The exponent $\omega$.</strong> The matrix multiplication tensor is $\langle n,n,n\rangle=\sum_{i,j,k}E_{ik}\otimes E_{kj}\otimes E_{ji}\in M_n(F)^{\otimes3}$; its tensor rank equals the least number of scalar multiplications in a bilinear algorithm; $\omega=\inf\{\tau:R(\langle n,n,n\rangle)\le n^{\tau+o(1)}\}$. Strassen's seven-product algorithm gives $R(\langle2,2,2\rangle)=7$ and $\omega\le\log_2 7\approx2.807355$; the Alder–Strassen bound gives $R(\langle n,n,n\rangle)\ge2n^2-1$ and $\omega\ge2$. The best published upper bound known to the corpus is $\omega&lt;2.371552$ (Vassilevska Williams–Xu–Xu–Zhou, 2024); $\omega=2$ is open. An $n^{9/4}$ algorithm would improve $2.371552$ by a wide margin; since $9/4=2.25$, no such algorithm is known in the standard bilinear model, and the claim is recorded as unverified and unused. The asymptotic spectrum of tensors (Strassen) is a compact set of monotone multiplicative functions on tensors, with asymptotic rank the maximum; it is a different object from the complexity classes and from the von Neumann entropy of a state.</p>
+<p><strong>What complexity does not give.</strong> A tensor-rank lower bound is not a lower bound on the running time of a Turing machine, and a class inclusion is not a statement about tensor rank. The Cook–Levin theorem is about Boolean satisfiability and polynomial-time reductions, not about representing an arbitrary number-theoretic problem as a tensor network of the type used in the two-error bound. The corpus has no theorem converting a complexity-class separation into a number-theoretic conjecture or conversely.</p>
+<h2 id="5-the-exact-non-identifications">5. The Exact Non-Identifications</h2>
+<p>The word "entropy" and the word "spectrum" each cover several objects. The corpus separates them explicitly.</p>
+<p><strong>Rank is not entropy.</strong> For a nonzero tensor $T$ and a cut $S:S^c$, with $r=\operatorname{rank}_{S:S^c}(T)$ and Schmidt weights $p_1,\dots,p_r$,
+$$
+S(\rho_S(T))=-\sum_{i=1}^r p_i\log_2 p_i\le\log_2 r,
+\qquad\text{equivalently}\qquad
+2^{S(\rho_S(T))}\le r,
+$$
+with equality if and only if $p_1=\cdots=p_r=1/r$, that is, if and only if $T$ is maximally entangled across the cut. Equality is one-sided and cut-relative; it is not an identity. The general statement and counterexamples are in <a href="spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html">Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy</a>; the biquaternion version is <a href="biquaternion-spectral-points-and-entanglement-entropy-what-equality-cannot-hold.html">Biquaternion Spectral Points and Entanglement Entropy: What Equality Cannot Hold</a>. In particular the von Neumann entropy is not a spectral point: it is multiplicative and normalized, but it fails monotonicity under the restriction order and direct-sum additivity.</p>
+<p><strong>The counting entropy is not a von Neumann entropy.</strong> The ternary entropy $h(\gamma,\alpha,\beta)=-\sum_iP_i\log_2P_i$ of the modular two-error theorem is the Shannon entropy of a three-outcome type: it counts the type class of correction placements and appears multiplied by the half-perimeter $\Delta(S)$. It has no state space, no reduced slice, no monotonicity under restriction and no tensor-placement argument. The coordinate bits $8q$ or $4q$ of <a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a> count lattice precision and are neither $S(\rho_S(T))$ nor $2^{S(\rho_S(T))}$.</p>
+<p><strong>The entropy functionals are not spectral points.</strong> The phrase "the entropy functionals built from the entropy of the reduced slices of a tensor are spectral points" is not valid. The flattening ranks and the support functionals are the spectral points; the reduced-slice entropy is a concave function of a state and an entanglement measure on pure bipartite cuts. The entropy rate $\lim_nS(\rho_n)/n$ and Strassen's asymptotic spectrum are different limits over different objects; no theorem in the corpus identifies them.</p>
+<p><strong>The multi-factor layer.</strong> The general statements are in the Part V articles <a href="multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers: The Three Obstructions and the Composition Counts</a>, <a href="three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement: The Hyperdeterminant, the Tangle and the Two Classes</a>, <a href="quantitative-monogamy-on-a-two-level-marginal-the-bloch-ball-form-and-the-cut-bound.html">Quantitative Monogamy on a Two-Level Marginal: The Bloch-Ball Form and the Cut Bound</a> and <a href="replica-moments-and-the-area-law-on-a-register.html">Replica Moments and the Area Law on a Register</a>, with the biquaternion specialisations <a href="biquaternion-three-factor-registers-ghz-w-and-the-tangle.html">Biquaternion Three-Factor Registers: GHZ, W and the Tangle</a>, <a href="biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Biquaternion Multi-Factor Registers: The Chain, the Central Involution and the Cut Bound</a>, <a href="biquaternion-replica-moments-and-the-area-law.html">Biquaternion Replica Moments and the Area Law</a>, <a href="biquaternion-bit-accounting-and-the-two-error-bound.html">Biquaternion Bit Accounting and the Two-Error Bound</a> and <a href="biquaternion-spectral-points-and-entanglement-entropy-what-equality-cannot-hold.html">Biquaternion Spectral Points and Entanglement Entropy: What Equality Cannot Hold</a>. The physics reading and the numerical checks are in <a href="../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>. None of these articles proves a number-theoretic conjecture, and none asserts that entanglement is a proof of one.</p>
+<h2 id="6-the-math102-claim-and-the-lemma-171-check">6. The $n^{9/4}$ Claim and the Lemma 17.1 Check</h2>
+<p><strong>The lemma (statement).</strong> Lemma 17.1 of <a href="spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a> concerns a structured-read matrix-product circuit with two controllers, two followers and an auxiliary factor. Under the read structure, the size budgets
+$$
+n_{\mathrm{aux}}\le \frac{N}{s^2},\qquad
+n_D\ge \frac{N}{s},\qquad
+n_F\le M n_D,\qquad
+(1+m)\log J=o(n_D),
+$$
+the two phase budgets, polynomially bounded prime divisors, and correction rank at most $s^{-3000}$ per step, the lemma produces a certificate of bound $w-g$ with $g=s^{-52}$; the transfer theorem then excludes the circuit.</p>
+<p><strong>The conditional verdict.</strong> An $n^{9/4}$ algorithm would contradict Lemma 17.1 and the transfer theorem <strong>if</strong> its circuit meets every one of these hypotheses. If any hypothesis fails — the read structure, any of the four size budgets, either phase budget, the polynomial bound on prime divisors, or the correction-rank bound — the check reads <strong>not applicable</strong>, not contradiction. No actual circuit is supplied in the source, so the check cannot be applied here. The corpus records the claim as unverified and the lemma as the object against which a supplied circuit would be tested.</p>
+<h2 id="7-claim-nearest-corpus-object-and-what-would-settle-it">7. Claim, Nearest Corpus Object and What Would Settle It</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>claim</th>
+<th>nearest corpus object</th>
+<th>what would settle it</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"extended Riemann hypothesis" proved</td>
+<td><a href="the-riemann-hypothesis.html">The Riemann Hypothesis</a>; <a href="the-generalised-riemann-hypothesis-and-the-extended-hypothesis.html">The Generalised Riemann Hypothesis and the Extended Hypothesis</a>; the positivity criteria (Weil, Li, Nyman–Beurling, de Bruijn–Newman)</td>
+<td>a named $L$-family, a positivity/object-specific proof, and a formal or peer-checkable artefact</td>
+<td>external, unverified; the phrase is ambiguous; no corpus theorem</td>
+</tr>
+<tr>
+<td>ABC conjecture proved</td>
+<td><a href="the-abc-conjecture-radical-szpiro-and-the-function-field-theorem.html">The ABC Conjecture: Radical, Szpiro and the Function-Field Theorem</a>; <a href="heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a></td>
+<td>a proof of the radical lower bound, or a checked formal proof; an object bridge from abc triples to tensor placements</td>
+<td>external, unverified; no corpus theorem</td>
+</tr>
+<tr>
+<td>Schanuel's conjecture proved</td>
+<td><a href="transcendence-lindemann-weierstrass-gelfond-schneider-and-schanuels-conjecture.html">Transcendence: Lindemann–Weierstrass, Gelfond–Schneider and Schanuel's Conjecture</a>; the name disambiguation</td>
+<td>an algebraic-independence proof; the spelling "Shanuel" resolved to Schanuel; not the homological lemma</td>
+<td>external, unverified; no corpus theorem</td>
+</tr>
+<tr>
+<td>$n^{9/4}$ matrix multiplication</td>
+<td><a href="complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>; Lemma 17.1 of <a href="spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a></td>
+<td>a circuit meeting every hypothesis of Lemma 17.1, or a standard bilinear algorithm; if the hypotheses fail, not applicable</td>
+<td>conditional; no circuit supplied; recorded as unverified</td>
+</tr>
+<tr>
+<td>computation as a tensor network via Cook–Levin</td>
+<td><a href="complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>; <a href="asymptotic-tensor-rank-on-an-informational-sector.html">Asymptotic Tensor Rank on an Informational Sector</a></td>
+<td>a theorem converting a computation tableau to a tensor placement of the two-error type; Cook–Levin alone does not give it</td>
+<td>conceptual; no such theorem in the corpus</td>
+</tr>
+<tr>
+<td>"Euclidean geometry emerges from diagonalization"</td>
+<td><a href="the-half-perimeter-functional-and-the-sum-bound.html">The Half-Perimeter Functional and the Sum Bound</a>; <a href="the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>; <a href="distance-changes-forced-by-probes.html">Distance Changes Forced by Probes</a></td>
+<td>a theorem deriving geometry from the spectral structure; the corpus has geometric consequences of cube exclusion and probes, not of diagonalization</td>
+<td>no such theorem</td>
+</tr>
+<tr>
+<td>"$p$-adic distances extend the geometry"</td>
+<td><a href="arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>; <a href="heights-on-projective-space-and-the-product-formula.html">Heights on Projective Space and the Product Formula</a></td>
+<td>an object bridge from a number field's places to a tensor placement; the product formula and transfer are not such a map</td>
+<td>conceptual; no object bridge</td>
+</tr>
+<tr>
+<td>"entanglement background"</td>
+<td><a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers: Tensor Products, Partial Trace and Entanglement</a>; <a href="entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>; <a href="three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement: The Hyperdeterminant, the Tangle and the Two Classes</a>; the biquaternion articles</td>
+<td>a proved relation between entanglement invariants and the claimed number-theoretic proofs; none is asserted</td>
+<td>definitions and inequalities only; no number-theoretic proof</td>
+</tr>
+<tr>
+<td>formal verification in Lean</td>
+<td>no Lean layer in the corpus</td>
+<td>a linked, machine-checkable proof artefact</td>
+<td>unverified</td>
+</tr>
+<tr>
+<td>cryptographic obfuscation of a competing proof</td>
+<td>no corpus object</td>
+<td>a public proof artefact; obfuscation is not verification</td>
+<td>external, unverified</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="8-conclusion">8. Conclusion</h2>
+<p>The corpus contains a substantial arithmetic tensor geometry of its own, with the two-error bound, the modular Theorem 8.1, the per-copy corollary and the place-transfer theorems, and it states its scope: a lower-bound theory on tensor placements. The corpus also contains the informational theory that the video's language assumes, the multipartite layer and the biquaternion specialisations, with the explicit non-identifications among rank, von Neumann entropy and counting entropy. The three number-theoretic conjectures are stated and open; their positivity criteria are recorded; the complexity classes and the exponent $\omega$ are stated; the $n^{9/4}$ claim is conditional on the Lemma 17.1 hypotheses and no circuit is supplied. The real missing pieces are the object bridge from a number-theoretic object to a tensor placement and the primal (achievability) face; neither is supplied by the video summary, and neither is a theorem of the corpus. The honest position is therefore: the claims are external and unverified; no theorem in the corpus proves or refutes them; what the corpus can do is state what would be needed and check what can be checked.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>, for the synthesis and the scope statement.</li>
+<li><a href="the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>, for Theorem 8.1 and the counting entropy.</li>
+<li><a href="arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>, for the place-transfer theorems.</li>
+<li><a href="spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a>, for Lemma 17.1 and the circuit criterion.</li>
+<li><a href="the-riemann-hypothesis.html">The Riemann Hypothesis</a> and <a href="the-generalised-riemann-hypothesis-and-the-extended-hypothesis.html">The Generalised Riemann Hypothesis and the Extended Hypothesis</a>, for the RH family and the disambiguation.</li>
+<li><a href="the-abc-conjecture-radical-szpiro-and-the-function-field-theorem.html">The ABC Conjecture: Radical, Szpiro and the Function-Field Theorem</a>, for the statement and the function-field theorem.</li>
+<li><a href="transcendence-lindemann-weierstrass-gelfond-schneider-and-schanuels-conjecture.html">Transcendence: Lindemann–Weierstrass, Gelfond–Schneider and Schanuel's Conjecture</a>, for Schanuel's conjecture and the name collision.</li>
+<li><a href="complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>, for the complexity prerequisites and $\omega$.</li>
+<li><a href="spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html">Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy</a>, for the non-identifications.</li>
+<li><a href="the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a>, for the finite-dimensional form and the biquaternion instance.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

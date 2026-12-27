@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Three-Factor Registers: GHZ, W and the Tangle — Biquaternion Universe</title>
+  <meta name="description" content="The three-factor register of biquaternion systems is with the Hermitian slice of real dimension and the trace normalization on states. This article is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-three-factor-registers-ghz-w-and-the-tangle"><strong>Biquaternion Three-Factor Registers: GHZ, W and the Tangle</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The three-factor register of biquaternion systems is
+$$
+\mathbb B^{\otimes_{\mathbb C}3}\cong M_8(\mathbb C),
+\qquad
+S^{\otimes3}=(\mathbb C^2)^{\otimes3}\cong\mathbb C^8,
+$$
+with the Hermitian slice of real dimension $64$ and the trace normalization $8\,\mathrm{Sc}(\rho)=1$ on states. This article is the biquaternion specialisation of <a href="three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement: The Hyperdeterminant, the Tangle and the Two Classes</a>; the general definitions, the parity no-go, the hyperdeterminant and the two-class theorem are proved there and not repeated here. What is recorded here is the identification of the two representative states of <a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a> with the GHZ and W states, the numerical invariants of the table, and the structural facts from <a href="multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers: The Three Obstructions and the Composition Counts</a> and <a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a> that hold at $n=3$.</p>
+<p>The reader should keep three warnings: $\mathbb B^{\otimes3}$ is not a biquaternion algebra (its degree is $8$, not $2$); the three-factor state is an element of the Hermitian slice $M_8(\mathbb C)_\Psi$, not a triple of biquaternions; and the tangle is an invariant of the pure state, not a von Neumann entropy and not a spectral point. The two-factor layer is <a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>.</p>
+<h2 id="the-two-representative-states">The Two Representative States</h2>
+<p>Let $v_{000},\dots,v_{111}$ be the computational basis of $(\mathbb C^2)^{\otimes3}$. A pure state is a rank-one Hermitian idempotent in the Hermitian slice; it is written $\tilde Q_{\mathrm{id}}$ with the computational coefficient representative of its amplitudes.</p>
+<p><strong>Balanced two-term state (GHZ).</strong> Define the unit vector representative $w_{\mathrm{bal}}=\frac1{\sqrt2}(v_{000}+v_{111})$ and the rank-one Hermitian idempotent
+$$
+\tilde Q_{\mathrm{bal},3}=w_{\mathrm{bal}}w_{\mathrm{bal}}^*.
+$$
+It is the balanced two-term pure three-factor state of <a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities</a>.</p>
+<p><strong>Three-term one-excitation state (W).</strong> Define the unit vector representative $w_{\mathrm{exc}}=\frac1{\sqrt3}(v_{001}+v_{010}+v_{100})$ and the rank-one Hermitian idempotent
+$$
+\tilde Q_{\mathrm{exc},3}=w_{\mathrm{exc}}w_{\mathrm{exc}}^*.
+$$
+It is the three-term one-excitation pure three-factor state of the same article.</p>
+<p><strong>Normalization.</strong> With the algebra trace $8\,\mathrm{Sc}$ on $M_8(\mathbb C)$, both idempotents satisfy $8\,\mathrm{Sc}(\tilde Q)=1$; their rank is one, so they are pure states.</p>
+<h2 id="the-invariants">The Invariants</h2>
+<p>The invariants below are those of <a href="three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement</a>, computed on the two representatives.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>invariant</th>
+<th style="text-align: right;">$\tilde Q_{\mathrm{bal},3}$ (GHZ)</th>
+<th style="text-align: right;">$\tilde Q_{\mathrm{exc},3}$ (W)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one-qubit marginal eigenvalues</td>
+<td style="text-align: right;">$(1/2,1/2)$</td>
+<td style="text-align: right;">$(2/3,1/3)$</td>
+</tr>
+<tr>
+<td>pair concurrence $C_{AB}$ (each pair)</td>
+<td style="text-align: right;">$0$</td>
+<td style="text-align: right;">$2/3$</td>
+</tr>
+<tr>
+<td>$4\det\rho_A$ (one-tangle squared)</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$8/9$</td>
+</tr>
+<tr>
+<td>three-tangle $\tau=4\lvert\operatorname{Hdet}\rvert$</td>
+<td style="text-align: right;">$1$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>hyperdeterminant $\operatorname{Hdet}$</td>
+<td style="text-align: right;">$1/4$</td>
+<td style="text-align: right;">$0$</td>
+</tr>
+<tr>
+<td>entanglement entropy $S(\rho_A)$ (nats)</td>
+<td style="text-align: right;">$\ln2$</td>
+<td style="text-align: right;">$h_{\mathrm{nat}}(2/3)\approx0.636514$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Checks.</strong>
+1. On the balanced two-term state the coefficients are $a_{000}=a_{111}=1/\sqrt2$, so the hyperdeterminant is $a_{000}^2a_{111}^2=1/4$ and $\tau=1$. The one-qubit marginal is $\tfrac12\mathrm I_2$, so $\det\rho_A=1/4$, $4\det\rho_A=1$; the pair reduction is the classical mixture $\tfrac12(v_{00}v_{00}^*+v_{11}v_{11}^*)$ with $v_{00}=v_0\otimes v_0$, $v_{11}=v_1\otimes v_1$ and concurrence $0$.
+2. On the three-term one-excitation state the only nonzero coefficients are $a_{001}=a_{010}=a_{100}=1/\sqrt3$; every term of the hyperdeterminant vanishes, so $\tau=0$. The one-qubit marginal has eigenvalues $(2/3,1/3)$, so $\det\rho_A=2/9$ and $4\det\rho_A=8/9$. The pair reduction has spectrum $(2/3,1/3,0,0)$ and matrix entries $\rho_{01,10}=1/3$, $\rho_{00,00}=1/3$, $\rho_{11,11}=0$, so Wootters concurrence $C_{AB}=2/3$. The one-tangle relation $8/9=8/9-4/9-4/9$ holds, with zero residual tangle.
+3. The entropies in the last row coincide with the reductions of <a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities</a>: $S(\rho_A)=\ln2$ on the balanced two-term state, $h_{\mathrm{nat}}(2/3)$ on the one-excitation state. In bits they are $1$ and $0.918296\ldots$.</p>
+<h2 id="the-two-classes">The Two Classes</h2>
+<p>By <a href="three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement</a>, the pure three-qubit states have two genuinely entangled SLOCC classes: the GHZ class, characterized by $\operatorname{Hdet}\ne0$, and the W class, characterized by $\operatorname{Hdet}=0$ with the state not biseparable. The balanced two-term state is the GHZ representative; the three-term one-excitation state is the W representative. The pair concurrences separate them operationally: tracing out one factor of the balanced two-term state leaves a classical mixture with no coherence, while tracing out one factor of the one-excitation state leaves a pair with concurrence $2/3$.</p>
+<p><strong>What the biquaternion reading does not add.</strong> The local unitary group of the three factors is $SU(2)^3$ on the module $(\mathbb C^2)^{\otimes3}$; the biquaternion star is the total star of the matrix model and supplies no extra invariant beyond the Hermitian structure of $M_8(\mathbb C)$. The hyperdeterminant is a polynomial invariant of the complexified local group $SL_2(\mathbb C)^3$, not a polynomial in the biquaternion units as such.</p>
+<h2 id="structural-facts-at-three-factors">Structural Facts at Three Factors</h2>
+<p><strong>Algebra.</strong> $\mathbb B^{\otimes_{\mathbb C}3}\cong M_8(\mathbb C)$ is simple, central and of complex dimension $64$; it is not a biquaternion algebra. The real tensor product $\mathbb B^{\otimes_{\mathbb R}3}$ is a direct sum of $2^{2}=4$ copies of $M_8(\mathbb C)$ as real algebras; the complex tensor product is one summand.</p>
+<p><strong>Star.</strong> Only the total star descends; the partial star on one factor does not. The two-factor non-descent computation of <a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers</a> extends to three factors verbatim: the quotient relation $i\otimes e_t=e_t\otimes i$ identifies the central scalars and sends any partial star to a non-multiple of the relation. There is no per-factor sector label on $\mathbb B^{\otimes3}$.</p>
+<p><strong>Corners.</strong> The $2^3$ corner sign patterns collapse to the two eigenspaces of the total star: the Hermitian and anti-Hermitian parts of $M_8(\mathbb C)$, each of real dimension $64$. The surviving distinction is the parity of the number of material factors.</p>
+<p><strong>Central involution.</strong> In the real tensor product the pair involutions such as $J_{12}=i\otimes i\otimes e_t$ satisfy $J_{12}^2=e_t^{\otimes3}$; on the complex tensor product $J_{12}=-e_t^{\otimes3}$. The element $i^{\otimes3}$ is central with $(i^{\otimes3})^2=(-1)^3e_t^{\otimes3}=-e_t^{\otimes3}$; it is not an involution, and on the complex quotient it takes the value $i^3=-i$. The precise statement is in <a href="biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Biquaternion Multi-Factor Registers: The Chain, the Central Involution and the Cut Bound</a>.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value / statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>register algebra</td>
+<td>$\mathbb B^{\otimes_{\mathbb C}3}\cong M_8(\mathbb C)$</td>
+</tr>
+<tr>
+<td>state normalization</td>
+<td>$8\,\mathrm{Sc}(\rho)=1$</td>
+</tr>
+<tr>
+<td>GHZ representative</td>
+<td>$\tilde Q_{\mathrm{bal},3}$; $C_{AB}=0$, $4\det\rho_A=1$, $\tau=1$, $\operatorname{Hdet}=1/4$</td>
+</tr>
+<tr>
+<td>W representative</td>
+<td>$\tilde Q_{\mathrm{exc},3}$; $C_{AB}=2/3$, $4\det\rho_A=8/9$, $\tau=0$, $\operatorname{Hdet}=0$</td>
+</tr>
+<tr>
+<td>two SLOCC classes</td>
+<td>GHZ ($\operatorname{Hdet}\ne0$) and W ($\operatorname{Hdet}=0$, not biseparable)</td>
+</tr>
+<tr>
+<td>partial star</td>
+<td>does not descend; only the total star survives</td>
+</tr>
+<tr>
+<td>corner collapse</td>
+<td>$2^3$ corner patterns collapse to the Hermitian and anti-Hermitian parts of $M_8(\mathbb C)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="three-factor-entanglement-the-hyperdeterminant-the-tangle-and-the-two-classes.html">Three-Factor Entanglement: The Hyperdeterminant, the Tangle and the Two Classes</a>. The general statement and the proofs.</li>
+<li><a href="biquaternion-registers-tensor-products-partial-trace-and-entanglement.html">Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</a>. The two-factor biquaternion states and the Bell idempotents.</li>
+<li><a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>. The worked three-factor examples and the entropy values.</li>
+<li><a href="multi-factor-registers-the-three-obstructions-and-the-composition-counts.html">Multi-Factor Registers: The Three Obstructions and the Composition Counts</a>. The general obstructions and counts.</li>
+<li><a href="tensor-products-of-biquaternion-algebras-real-splitting-matrix-algebras-of-degree-2n-and-subsystem-cuts.html">Tensor Products of Biquaternion Algebras: Real Splitting, Matrix Algebras of Degree $2^{n}$ and Subsystem Cuts</a>. The three-factor structural facts.</li>
+<li><a href="../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a>. The physical reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

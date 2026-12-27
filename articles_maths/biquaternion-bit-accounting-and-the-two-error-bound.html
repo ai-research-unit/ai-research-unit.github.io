@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Bit Accounting and the Two-Error Bound — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion instance of the two-error bound of The Two-Error Bound on an Informational Sector is the algebra with the coordinate lattice of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-bit-accounting-and-the-two-error-bound"><strong>Biquaternion Bit Accounting and the Two-Error Bound</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion instance of the two-error bound of <a href="the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a> is the algebra
+$$
+A=\mathbb B\cong\mathbb C^4\cong\mathbb R^8,
+\qquad
+A\cong M_2(\mathbb C),
+\qquad
+d=\dim_{\mathbb C}A=4,
+$$
+with the coordinate lattice of <a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>. This article records the identification of the lattice bits with the two-error parameters $\alpha,\beta,\gamma$, the shared index of size $d=4$, the ternary counting entropy and the status of the bound as a lower-bound theory. It is a bridge: the theorem is <a href="the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a> and its informational form is <a href="the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a>; no theorem of Part IV is reproved here.</p>
+<p>The distinctions that the article is written to preserve are:
+- the bits counted in the dyadic lattice and the congruence class are <strong>coordinate bits</strong>, not a von Neumann entropy and not an entanglement measure;
+- the ternary entropy $h(\gamma,\alpha,\beta)$ is the <strong>counting entropy</strong> of the three error classes, not the entropy of a reduced state;
+- the two-error bound is a <strong>lower bound</strong> on the cost of a tensor with two errors; it does not prove the Riemann hypothesis, the ABC conjecture or Schanuel's conjecture, and no statement in the corpus does;
+- the parameter $\beta$ is the dyadic fraction $b/(b+q)$ of the per-coordinate bit budget (the congruence class carries $q/(b+q)$), not a state-space parameter and not a probability of a reduced state.</p>
+<h2 id="the-shared-index-of-the-biquaternion-algebra">The Shared Index of the Biquaternion Algebra</h2>
+<p><strong>Definition.</strong> In a chosen biquaternion basis $e_1,\dots,e_4$ of the complex vector space $\mathbb B$ (the basis $\{e_t,\vec e_x,\vec e_y,\vec e_z\}$ in the quaternion convention), the shared index of the algebra factor is
+$$
+D_I(4)=\sum_{j=1}^{4}\bigotimes_{x\in I}e_j ,
+$$
+with factor $e_t$ at the points outside $I$.</p>
+<p><strong>Proposition.</strong> Across any cut $I=S_1\sqcup S_2$, the flattening of $D_I(4)$ is the identity $I_4$; its flattening rank is $4$; its reduced slice is $I_4/4$; and its entropy is
+$$
+S(\rho_{S_1})=\log_2 4=2\ \text{bits}.
+$$
+The equality $2^{S}=\operatorname{rank}$ of <a href="spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html">Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy</a> holds on this shared index, and only there as an equality case.</p>
+<p><em>Proof.</em> The tensor is $\sum_{j=1}^{4}e_j\otimes e_j$ across the cut; the flattening matrix is $\sum_j e_j e_j^{\mathsf T}=I_4$; the reduced slice is $I_4/4$; its entropy is $-\sum_{j=1}^{4}\frac14\log_2\frac14=2$ bits. $\square$</p>
+<p><strong>The entropy here is the reduced-slice entropy of the shared index</strong>, not the coordinate bit count of the next section; the two coincide numerically only on the maximally mixed slice $I_4/4$, and the identity $2^S=\operatorname{rank}$ is the equality case of the rank-entropy inequality, not a general identity.</p>
+<h2 id="the-coordinate-bit-count">The Coordinate Bit Count</h2>
+<p><strong>The lattice.</strong> In the quaternion basis, an element is
+$$
+\tilde Q=z_0e_t+z_1\vec e_x+z_2\vec e_y+z_3\vec e_z,
+\qquad z_m=a_m+ib_m,\quad a_m,b_m\in\mathbb R,
+$$
+so $\tilde Q$ has four complex coordinates and eight real coordinates. The dyadic lattice is $\Lambda_b=2^{-b}\mathbb Z[i]^4$, and congruence modulo $2^q$ is difference in $2^q\mathbb Z[i]^4$; see <a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting</a>.</p>
+<p><strong>The count.</strong> On the full eight-real-coordinate algebra:
+- congruence modulo $2^q$ fixes $8q$ bits;
+- a dyadic denominator $2^{-b}$ carries $b$ fractional bits per real coordinate;
+- the congruence-sector parameter is
+$$
+\beta=\frac{b}{b+q},
+$$
+the dyadic fraction of the per-coordinate bit budget (the complement $q/(b+q)$ is the congruence-class fraction), as defined in <a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting</a>; for $b=3$, $q=2$ it is $\beta=3/5=0.6$.</p>
+<p>On the Hermitian slice $\mathbb B_\Psi$, which has four real coordinates, congruence modulo $2^q$ fixes $4q$ bits; the congruence-sector parameter retains the same definition $\beta=b/(b+q)$ with $b,q$ the same per-coordinate counts. The numbers at $b=3,q=2$ are:
+$$
+\text{full algebra: }8q=16\ \text{congruence bits},\qquad
+\text{Hermitian slice: }4q=8\ \text{congruence bits},\qquad
+\beta=0.6 .
+$$</p>
+<p><strong>The small-error parameter.</strong> For a tensor decomposition $Y=Z+G+L$ with small error $L$ of norm $\lVert L\rVert_F$, the small-error fraction is
+$$
+\alpha=\log_2\bigl(1+3\lVert L\rVert_F/\lVert Y\rVert_F\bigr),
+$$
+as in <a href="the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a>; the lower-bound fraction is
+$$
+\gamma=1-\alpha-\beta ,
+$$
+and the regime in which the bound is informative is $\gamma&gt;0$.</p>
+<p><strong>The three fractions.</strong> At $b=3$, $q=2$, $\epsilon=\lVert L\rVert_F/\lVert Y\rVert_F=0$ (no small error), $\alpha=0$ and $\gamma=1-\beta=0.4$; for a nonzero small error $\alpha$ increases and $\gamma$ decreases until the bound becomes non-informative when $\alpha+\beta\ge1$. The fractions satisfy $\alpha,\beta,\gamma\ge0$ and $\alpha+\beta+\gamma=1$ when the bound applies.</p>
+<h2 id="the-biquaternion-instance-of-the-modular-two-error-bound">The Biquaternion Instance of the Modular Two-Error Bound</h2>
+<p><strong>The theorem (statement; Theorem 8.1 of Part IV).</strong> Assume a modular spectral $k$-flat exists. Let $P_k$ be the supremum of ordinary values on the flat, let $h$ be the ternary entropy in bits, and let $K_A=\max\{0,P_k(A)-w(Y)\}$ for $A=L,G$. If $\gamma&gt;0$, then
+$$
+\gamma\,w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)\,h(\gamma,\alpha,\beta),
+$$
+where
+$$
+h(\gamma,\alpha,\beta)=-\gamma\log_2\gamma-\alpha\log_2\alpha-\beta\log_2\beta,
+\qquad \gamma+\alpha+\beta=1 .
+$$</p>
+<p><strong>The biquaternion values.</strong> For $\mathbb B$ with $d=4$:
+- the shared index is $D_I(4)$ of flattening rank $4$ and reduced-slice entropy $2$ bits;
+- the coordinate counts are $8q=16$ congruence bits on the full algebra and $4q=8$ on the Hermitian slice, with $b=3,q=2$;
+- the fractions are $\alpha=\log_2(1+3\lVert L\rVert_F/\lVert Y\rVert_F)$, $\beta=b/(b+q)$, $\gamma=1-\alpha-\beta$;
+- the entropy term is $\Delta(S)h(\gamma,\alpha,\beta)$, the ternary counting entropy of the three classes of corrections, not the $2$-bit reduced-slice entropy of the shared index and not the von Neumann entropy of any biquaternion register state.</p>
+<p><strong>The bound is a lower bound.</strong> It forbids a cheap decomposition of a tensor with a small error and a congruence error; it is not an upper bound, not a construction, and not a positivity statement. In particular it does not establish the Riemann hypothesis, the ABC conjecture or Schanuel's conjecture. For the biquaternion algebra the statement is the general theorem applied at $A=\mathbb B$; no special biquaternion improvement is claimed.</p>
+<h2 id="what-the-bits-are-and-are-not">What the Bits Are and Are Not</h2>
+<p><strong>Coordinate bits.</strong> The bits $8q$, $4q$, $b$ are bits of the coordinates of $\tilde Q$ in the lattice $\Lambda_b$ and the congruence class modulo $2^q$. They count the precision of an element of $\mathbb B$ or of its Hermitian slice. They are not the von Neumann entropy of a state and not an entanglement measure; the warning is stated in <a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting</a> and holds here.</p>
+<p><strong>Counting entropy.</strong> The ternary entropy $h(\gamma,\alpha,\beta)$ is the Shannon entropy of a three-outcome type; it counts the type class of correction placements in the two-error bound and is multiplied by the half-perimeter $\Delta(S)$. It has no state space, no reduced slice and no monotonicity under the restriction order; it is not a spectral point and not a von Neumann entropy.</p>
+<p><strong>The shared-index entropy.</strong> The value $2$ bits for $D_I(4)$ is the von Neumann entropy of the reduced slice $I_4/4$ of a maximally entangled shared index; it is the equality case of $2^S=\operatorname{rank}$ and is not the coordinate bit count $4q$ or $8q$ and not the ternary entropy. The three numbers $2$, $4q$ (or $8q$), and $h(\gamma,\alpha,\beta)$ are different quantities attached to different objects; the article records them side by side so that they are not conflated.</p>
+<p><strong>Two-error bound versus entropy inequalities.</strong> The entropy inequalities of <a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities</a> concern reduced states of biquaternion registers; the two-error bound concerns lattice approximations of tensors and spectral functionals of placements. The two theories share the algebra $\mathbb B$ and the spectral point language, but neither implies the other; in particular $S(\rho_A)\le\lvert\partial A\rvert\ln2$ (cut-factorized) and $\gamma w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)h$ are different inequalities.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>biquaternion value / statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>algebra</td>
+<td>$\mathbb B\cong M_2(\mathbb C)$, $d=\dim_{\mathbb C}\mathbb B=4$</td>
+</tr>
+<tr>
+<td>shared index</td>
+<td>$D_I(4)$; flattening rank $4$; reduced slice $I_4/4$; entropy $2$ bits</td>
+</tr>
+<tr>
+<td>coordinate lattice</td>
+<td>$\Lambda_b=2^{-b}\mathbb Z[i]^4$; full algebra $8$ real coordinates, Hermitian slice $4$</td>
+</tr>
+<tr>
+<td>congruence bits</td>
+<td>$8q$ on the full algebra, $4q$ on the Hermitian slice; at $b=3,q=2$: $16$ and $8$</td>
+</tr>
+<tr>
+<td>congruence-sector parameter</td>
+<td>$\beta=b/(b+q)$ (dyadic fraction; congruence class $q/(b+q)$); at $b=3,q=2$: $0.6$</td>
+</tr>
+<tr>
+<td>small-error fraction</td>
+<td>$\alpha=\log_2(1+3\lVert L\rVert_F/\lVert Y\rVert_F)$</td>
+</tr>
+<tr>
+<td>lower-bound fraction</td>
+<td>$\gamma=1-\alpha-\beta$; informative when $\gamma&gt;0$</td>
+</tr>
+<tr>
+<td>counting entropy</td>
+<td>$h(\gamma,\alpha,\beta)=-\sum P_i\log_2P_i$; not a von Neumann entropy</td>
+</tr>
+<tr>
+<td>modular bound</td>
+<td>$\gamma w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)h(\gamma,\alpha,\beta)$</td>
+</tr>
+<tr>
+<td>status</td>
+<td>lower-bound theory; not a proof of RH, ABC or Schanuel</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting: Congruence, Dyadic Approximation and Bit Loss</a>. The coordinate lattice and the bit counts.</li>
+<li><a href="the-two-error-bound-on-an-informational-sector.html">The Two-Error Bound on an Informational Sector</a>. The general informational form and the biquaternion instance.</li>
+<li><a href="the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>. Theorem 8.1 and the entropy term.</li>
+<li><a href="spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html">Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy</a>. The rank-entropy inequality and the ternary counting entropy.</li>
+<li><a href="biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>. The entropy inequalities of the biquaternion registers.</li>
+<li><a href="biquaternion-spectral-points-and-entanglement-entropy-what-equality-cannot-hold.html">Biquaternion Spectral Points and Entanglement Entropy: What Equality Cannot Hold</a>. The non-equality statement.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
