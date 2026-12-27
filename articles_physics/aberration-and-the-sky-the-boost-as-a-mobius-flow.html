@@ -78,7 +78,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>The sky is the sphere of light directions. A boost does not deform it: it moves every direction by a Möbius map, and the map's fixed points are the two points on the boost axis. The angle between two stars is not preserved, but the <em>conformal</em> structure is: the boost rescales the round metric by a factor that depends on the direction, so shapes are distorted and angles between directions at the same point are preserved.</p>
 <p>This article states the sky's geometry, derives the aberration formula from the block's congruence action, exhibits the boost as a one-parameter Möbius flow, computes the conformal factor, and takes the two limits.</p>
-<p>The article assumes <em>The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase</em> for the sky, <em>The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group</em> for the spinor coordinates, <em>The Group of Unit-Norm Biquaternions</em> for the congruence action, and <em>Velocity Space as Hyperbolic Geometry in Biquaternionic Form</em> for the related hyperbolic picture on the other side of the correspondence.</p>
+<p>The article assumes <em>The Celestial Sphere of the N-Null Cone: Null Directions, Chirality and the Phase</em> for the sky, <em>The $2\times2$ Matrix Model: Determinant and Trace, Two-to-One on the Group</em> for the spinor coordinates, <em>The Group of Unit-Norm Biquaternions</em> for the congruence action, and <em>Velocity Space as Hyperbolic Geometry in Biquaternionic Form</em> for the related hyperbolic picture on the other side of the correspondence.</p>
 <h2 id="the-sky">The Sky</h2>
 <h3 id="the-sphere-of-directions">The Sphere of Directions</h3>
 <p>A light direction is a future-pointing null vector up to positive scale. The set of them is the two-sphere:</p>
@@ -117,7 +117,7 @@ $$</p>
 $$</p>
 <p>The sign convention is that the moving observer sees the stars crowd toward the direction of motion. The inverse relation is the same formula with $\tanh\theta_{\mathrm{rap}}\to-\tanh\theta_{\mathrm{rap}}$.</p>
 <h3 id="the-derivation-from-the-congruence">The Derivation From the Congruence</h3>
-<p>Take the null element</p>
+<p>Take the N-null element</p>
 <p>$$
 \tilde X=\tfrac12\bigl(e_t+i\sin\theta\,\vec e_x+i\cos\theta\,\vec e_z\bigr)
 $$</p>
@@ -239,12 +239,12 @@ $$</p>
 <p>The transverse displacement is $\tanh\theta_{\mathrm{rap}}\sin\theta$ because the boost moves the observer sideways relative to the line of sight by $\tanh\theta_{\mathrm{rap}}\sin\theta$ per unit time, and the line of sight's angle changes by that transverse displacement divided by the unit distance. The $\sin\theta$ is the only geometric factor available.</p>
 <h3 id="large-velocity">Large Velocity</h3>
 <p>As $\tanh\theta_{\mathrm{rap}}\to1$ the whole sky crowds into a small cap around the forward direction: $\theta'\to0$ for every $\theta&lt;\pi$. The numerical values: at $\tanh\theta_{\mathrm{rap}}=0.9999$, $\theta=1$ is seen at $0.0077$ and $\theta=3$ at $0.199$. The star exactly at $\theta=\pi$ stays at $\pi$ for every $\tanh\theta_{\mathrm{rap}}$, and that is the second fixed point surviving the limit.</p>
-<h3 id="the-isotropic-point">The Isotropic Point</h3>
+<h3 id="the-null-point">The Null Point</h3>
 <p>There is no direction with zero aberration except the axis. A reader sometimes expects the direction perpendicular to the motion to be undistorted; it is not: at $\theta=\pi/2$ the aberration is $\cos\theta'=\tanh\theta_{\mathrm{rap}}$, so $\theta'=\arccos\tanh\theta_{\mathrm{rap}}$, which is a substantial displacement at high speed. What <em>is</em> undistorted at $\theta=\pi/2$ is nothing at all; the only undistorted directions are the two poles.</p>
 <h3 id="the-telescopes">The Telescopes</h3>
 <p>The aberration of starlight is a $\tanh\theta_{\mathrm{rap}}=10^{-4}$ effect for the Earth's orbital motion, of order $20$ arcseconds, and it was measured in 1728. The relativistic formula's deviations from the classical one are of order $\tanh^{2}\theta_{\mathrm{rap}}\sim10^{-8}$ for the Earth and are measured for particles, not for stars.</p>
 <h2 id="summary">Summary</h2>
-<p>The sky is the sphere of null directions, coordinatised by $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$, and the Lorentz group acts on it by Möbius maps. A boost along the axis acts by $z\mapsto\digamma_{\mathrm{mlt}} z$ with $\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}$, verified exactly; it is a flow with two fixed points at the poles of the axis, attracting forward and repelling backward, whose orbits are the meridians. The aberration formula $\cos\theta'=(\cos\theta+\tanh\theta_{\mathrm{rap}})/(1+\tanh\theta_{\mathrm{rap}}\cos\theta)$ follows from the congruence action on a null element and is verified at three angles. The map is conformal, with the metric rescaled by $\Omega^{2}$ and $\Omega=1/\cosh\theta_{\mathrm{rap}}/(1+\tanh\theta_{\mathrm{rap}}\cos\theta)$, verified to be isotropic. In the small-velocity limit the displacement is $\tanh\theta_{\mathrm{rap}}\sin\theta$; in the large-velocity limit the whole sky crowds into a cap around the forward direction, and only the two poles stay put.</p>
+<p>The sky is the sphere of null directions, coordinatised by $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$, and the Lorentz group acts on it by Möbius maps. A boost along the axis acts by $z\mapsto\digamma_{\mathrm{mlt}} z$ with $\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rap}}}$, verified exactly; it is a flow with two fixed points at the poles of the axis, attracting forward and repelling backward, whose orbits are the meridians. The aberration formula $\cos\theta'=(\cos\theta+\tanh\theta_{\mathrm{rap}})/(1+\tanh\theta_{\mathrm{rap}}\cos\theta)$ follows from the congruence action on an N-null element and is verified at three angles. The map is conformal, with the metric rescaled by $\Omega^{2}$ and $\Omega=1/\cosh\theta_{\mathrm{rap}}/(1+\tanh\theta_{\mathrm{rap}}\cos\theta)$, verified to be null. In the small-velocity limit the displacement is $\tanh\theta_{\mathrm{rap}}\sin\theta$; in the large-velocity limit the whole sky crowds into a cap around the forward direction, and only the two poles stay put.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -286,7 +286,7 @@ $$</p>
 <li>R. Penrose and W. Rindler, <em>Spinors and Space-Time</em>, Vol. 1, Cambridge University Press, 1984 — the sky as $\mathbb{CP}^{1}$ and the Möbius action of the Lorentz group.</li>
 <li>C. W. Misner, K. S. Thorne and J. A. Wheeler, <em>Gravitation</em>, Freeman, 1973, §6.6 — the aberration formula and the conformal rescaling of the sky.</li>
 <li>W. Pauli, <em>Theory of Relativity</em>, Pergamon, 1958, §21 and its appendix — aberration, stellar and terrestrial, with the historical references.</li>
-<li><em>The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase</em> — the sky and its relation to the cone.</li>
+<li><em>The Celestial Sphere of the N-Null Cone: Null Directions, Chirality and the Phase</em> — the sky and its relation to the cone.</li>
 <li><em>Velocity Space as Hyperbolic Geometry in Biquaternionic Form</em> — the boost's action on the other space of directions.</li>
 </ul>
       </div>

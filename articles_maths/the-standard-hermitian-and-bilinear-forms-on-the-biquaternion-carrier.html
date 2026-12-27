@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier"><strong>The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The biquaternion carrier carries two preferred forms: the standard Hermitian form $H$ and the standard complex-bilinear form $B_{\mathrm{std}}$. This article fixes their definitions, Gram matrices, symmetry or sesquilinearity, actions under $J$, positivity or isotropy, and isometry groups. It uses no product.</p>
+<p>The biquaternion carrier carries two preferred forms: the standard Hermitian form $H$ and the standard complex-bilinear form $B_{\mathrm{std}}$. This article fixes their definitions, Gram matrices, symmetry or sesquilinearity, actions under $J$, positivity or null vectors, and isometry groups. It uses no product.</p>
 <p>The carrier is <em>The Complex Four-Dimensional Space of the Biquaternion Carrier</em>; the operator $J$ is <em>The Complex Structure $J$ of the Biquaternion Carrier</em>; the real and imaginary parts of the forms are computed in <em>The Realification of the Biquaternion Carrier</em>. The fuller C4 treatment is <em>The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{4}$</em>. The general space of sesquilinear forms on the carrier is <em>The Sesquilinear Forms on the Biquaternion Carrier</em> when present, and <em>The Sesquilinear Forms on $\mathbb{C}^{4}$</em>.</p>
 <p><strong>The letter $B$.</strong> In the biquaternion conventions $B$ is reserved for the complex modulus of the vector part and for the discriminant. The standard bilinear form is written $B_{\mathrm{std}}$ throughout this article.</p>
 <p>In compact sums $e_\mu$ denotes $e_t$ at $\mu=t$ and $\vec e_k$ at $\mu=k\in\{x,y,z\}$.</p>
@@ -112,12 +112,12 @@ B_{\mathrm{std}}(J\tilde Q,\tilde R)=i\,B_{\mathrm{std}}(\tilde Q,\tilde R)=B_{\
 B_{\mathrm{std}}(J\tilde Q,J\tilde R)=-B_{\mathrm{std}}(\tilde Q,\tilde R).
 $$
 Thus $J$ is $B_{\mathrm{std}}$-self-adjoint and $B_{\mathrm{std}}$ is anti-invariant under $J$: $B_{\mathrm{std}}(J\tilde Q,\tilde R)=B_{\mathrm{std}}(\tilde Q,J\tilde R)$ and $B_{\mathrm{std}}(J\tilde Q,J\tilde R)=-B_{\mathrm{std}}(\tilde Q,\tilde R)$.</p>
-<p><strong>Nondegeneracy and the isotropic set.</strong> $B_{\mathrm{std}}$ is symmetric and nondegenerate. Its isotropic set is
+<p><strong>Nondegeneracy and the null set.</strong> $B_{\mathrm{std}}$ is symmetric and nondegenerate. Its null set is
 $$
 \mathcal{Q}=\{\tilde Q\in\mathbb{C}^{4}:B_{\mathrm{std}}(\tilde Q,\tilde Q)=0\}
 =\{\tilde Q:Q_t^2+Q_x^2+Q_y^2+Q_z^2=0\}.
 $$
-Its projectivisation is a smooth quadric in $\mathbb{CP}^{3}$, isomorphic to $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$; the maximal $B_{\mathrm{std}}$-isotropic subspaces have complex dimension $2$ and form two rulings.</p>
+Its projectivisation is a smooth quadric in $\mathbb{CP}^{3}$, isomorphic to $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$; the maximal $B_{\mathrm{std}}$-null subspaces have complex dimension $2$ and form two rulings.</p>
 <p><strong>Isometry group.</strong> The $\mathbb{C}$-linear operators preserving $B_{\mathrm{std}}$ form the complex orthogonal group
 $$
 \mathrm{Isom}(B_{\mathrm{std}})=\{A\in\mathsf{M}_4(\mathbb{C}):A^{\mathsf T}A=I_4\}=\mathrm{O}(4,\mathbb{C}),
@@ -163,7 +163,7 @@ of complex dimension $6$; $\mathrm{SO}(4,\mathbb{C})$ is the determinant-one sub
 <li>The standard Hermitian form $H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$ is sesquilinear, positive definite, conjugate-symmetric, of Gram matrix $I_4$, with isometry group $\mathrm{U}(4)$ of real dimension $16$.</li>
 <li>The standard bilinear form $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$ is complex-bilinear, symmetric, nondegenerate, of Gram matrix $I_4$, with isometry group $\mathrm{O}(4,\mathbb{C})$ of complex dimension $6$.</li>
 <li>$H$ is $J$-invariant with the two complementary signs; $B_{\mathrm{std}}$ is $J$-anti-invariant.</li>
-<li>The isotropic set of $B_{\mathrm{std}}$ is the smooth quadric $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ with two rulings of maximal isotropic planes.</li>
+<li>The null set of $B_{\mathrm{std}}$ is the smooth quadric $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ with two rulings of maximal null planes.</li>
 <li>Once products are introduced, $H$ is the scalar part of the plain sesquilinear product and $B_{\mathrm{std}}$ that of the quaternionic bilinear product; no product is defined here.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -193,7 +193,7 @@ of complex dimension $6$; $\mathrm{SO}(4,\mathbb{C})$ is the determinant-one sub
 </tr>
 <tr>
 <td>$\mathcal{Q}$</td>
-<td>the isotropic cone of $B_{\mathrm{std}}$</td>
+<td>the null cone of $B_{\mathrm{std}}$</td>
 </tr>
 </tbody>
 </table></div>

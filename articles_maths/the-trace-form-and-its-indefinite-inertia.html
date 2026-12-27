@@ -74,7 +74,7 @@
         <h1 id="the-trace-form-and-its-indefinite-inertia"><strong>The Trace Form and Its Indefinite Inertia</strong></h1>
 <h2 id="introduction">Introduction</h2>
 <p><strong>The form $\langle X,Y\rangle=\operatorname{tr}(XY)$ on $M_n(\mathbb{R})$ is symmetric, nondegenerate, and indefinite for every $n\ge2$, with inertia $\bigl(n(n+1)/2,\,n(n-1)/2\bigr)$.</strong></p>
-<p>The article computes the Gram matrix of the form in the matrix-unit basis and identifies it with the permutation matrix of the transposition. It counts the signs, describes the isotropic cone and gives an explicit null vector, proves the associativity of the form and its invariance under the derivations, and reads the transpose as the fundamental symmetry of a Krein space. It assumes <em>The Matrix Algebra $M_n(\mathbb{R})$</em> for the algebra and its two halves, and it defers the definite competitor to <em>The Hilbert–Schmidt Form: Definite but Not Invariant</em>.</p>
+<p>The article computes the Gram matrix of the form in the matrix-unit basis and identifies it with the permutation matrix of the transposition. It counts the signs, describes the null cone and gives an explicit null vector, proves the associativity of the form and its invariance under the derivations, and reads the transpose as the fundamental symmetry of a Krein space. It assumes <em>The Matrix Algebra $M_n(\mathbb{R})$</em> for the algebra and its two halves, and it defers the definite competitor to <em>The Hilbert–Schmidt Form: Definite but Not Invariant</em>.</p>
 <h2 id="the-form">The Form</h2>
 <p><strong>Define $\langle X,Y\rangle=\operatorname{tr}(XY)$ for $X,Y\in M_n(\mathbb{R})$.</strong> The expression is bilinear, because the trace is linear and the matrix product is bilinear.</p>
 <p><strong>The form is symmetric.</strong> The identity $\operatorname{tr}(XY)=\operatorname{tr}(YX)$ holds for all pairs, by the cyclicity of the trace on a product of two factors.</p>
@@ -87,7 +87,7 @@ $$</p>
 <p>$$
 \operatorname{tr}(E_{ij}^{2})=\operatorname{tr}(\delta_{ji}E_{ij})=0.
 $$</p>
-<p>So a nonzero vector is isotropic. A positive definite form has no isotropic vector, and the form is not definite.</p>
+<p>So a nonzero vector is null. A positive definite form has no null vector, and the form is not definite.</p>
 <h2 id="the-gram-matrix">The Gram Matrix</h2>
 <p><strong>In the matrix-unit basis the Gram matrix is the permutation matrix of the transposition.</strong> On matrix units,</p>
 <p>$$
@@ -160,7 +160,7 @@ $$</p>
 <p>so $\operatorname{tr}(SK)=0$. The first step uses the invariance of the trace under transposition, and the last uses $\operatorname{tr}(KS)=\operatorname{tr}(SK)$.</p>
 <p><strong>The halves are the inertia decomposition.</strong> They are orthogonal, their dimensions add to $n^{2}$, and the form is positive on one and negative on the other. So $p=\dim\operatorname{Sym}_n$ and $q=\dim\operatorname{Skew}_n$ with no diagonalisation.</p>
 <p><strong>At $n=2$ the count reads $4=3+1$.</strong> The symmetric part is spanned by $E_{11}$, $E_{22}$ and $E_{12}+E_{21}$, and it is positive definite. The antisymmetric part is spanned by $J=E_{12}-E_{21}$, and $\operatorname{tr}(J^{2})=-2$. This is the inertia $(3,1)$ of the form on the split-quaternion algebra, as in <em>Split-Quaternion Algebra</em>.</p>
-<h2 id="the-isotropic-cone">The Isotropic Cone</h2>
+<h2 id="the-null-cone">The Null Cone</h2>
 <p><strong>The null vectors are the solutions of $\operatorname{tr}(X^{2})=0$.</strong> They form a quadric cone of dimension $n^{2}-1$. The cone is not a linear subspace for $n\ge2$: it contains $E_{12}$ and $E_{21}$ but not their sum, because $\operatorname{tr}\bigl((E_{12}+E_{21})^{2}\bigr)=2$.</p>
 <p><strong>A null vector is built from one positive direction and one negative direction of equal norm.</strong> Take</p>
 <p>$$
@@ -175,7 +175,7 @@ $$</p>
 X=H+K=E_{11}-E_{22}+E_{12}-E_{21},\qquad \operatorname{tr}(X^{2})=2-2=0.
 $$</p>
 <p>This was checked with numpy: the trace of $X^{2}$ is zero and $X$ is not zero.</p>
-<p><strong>The pair $E_{12}+E_{21}$ and $E_{11}-E_{22}$ is orthogonal but not isotropic.</strong> Both are symmetric, both have norm $2$, and their product has trace zero. Two positive directions span a positive definite plane, so that plane carries no null vector. The check with numpy gives $\operatorname{tr}(S^{2})=2$, $\operatorname{tr}(H^{2})=2$ and $\operatorname{tr}(SH)=0$ for $S=E_{12}+E_{21}$. A null vector needs one direction of each sign.</p>
+<p><strong>The pair $E_{12}+E_{21}$ and $E_{11}-E_{22}$ is orthogonal but not null.</strong> Both are symmetric, both have norm $2$, and their product has trace zero. Two positive directions span a positive definite plane, so that plane carries no null vector. The check with numpy gives $\operatorname{tr}(S^{2})=2$, $\operatorname{tr}(H^{2})=2$ and $\operatorname{tr}(SH)=0$ for $S=E_{12}+E_{21}$. A null vector needs one direction of each sign.</p>
 <h2 id="the-form-is-associative">The Form Is Associative</h2>
 <p><strong>The form satisfies $\langle XY,Z\rangle=\langle X,YZ\rangle$.</strong> Both sides equal</p>
 <p>$$
@@ -215,7 +215,7 @@ $$</p>
 <p><strong>So definiteness and invariance exclude each other on $M_n(\mathbb{R})$.</strong> The trace form is invariant and indefinite. The Hilbert–Schmidt form is definite and not invariant, and the next article measures its defect.</p>
 <p><strong>Every symmetric associative form is a multiple of the trace form.</strong> Solving the associativity conditions $B(XY,Z)=B(X,YZ)$ for a symmetric $B$ leaves a one-dimensional space, spanned by $\operatorname{tr}(XY)$. The computation was done numerically at $n=2$ with ten unknowns and at $n=3$ with forty-five, and in both cases the solution space has dimension one and its Gram matrix is the transposition permutation of the units. Every member of that line is indefinite, because $\operatorname{tr}(E_{12}^{2})=0$.</p>
 <h2 id="summary">Summary</h2>
-<p>The form $\langle X,Y\rangle=\operatorname{tr}(XY)$ on $M_n(\mathbb{R})$ is symmetric and nondegenerate. Its Gram matrix in the matrix-unit basis is the permutation matrix of the transposition $(i,j)\mapsto(j,i)$, so its inertia is $\bigl(n(n+1)/2,n(n-1)/2\bigr)$, measured as $(3,1)$, $(6,3)$, $(10,6)$ and $(15,10)$ at $n=2,3,4,5$. The form is therefore indefinite for every $n\ge2$, with exactly $n(n-1)/2$ negative directions, and the negative directions are the antisymmetric ones. The form is positive definite on $\operatorname{Sym}_n$ and negative definite on $\operatorname{Skew}_n$, and the two halves are orthogonal, which is the inertia decomposition. The isotropic cone has dimension $n^{2}-1$, and an explicit null vector is $E_{11}-E_{22}+E_{12}-E_{21}$, the sum of a positive direction and a negative direction of equal norm. The form is associative, every inner derivation is anti-self-adjoint for it, and it is invariant under conjugation by any invertible matrix. The transpose is an isometric involution and the fundamental symmetry, so the space is a Krein space of type $\bigl(n(n+1)/2,n(n-1)/2\bigr)$. No positive definite form is invariant under the inner derivations, and every symmetric associative form is a scalar multiple of this one.</p>
+<p>The form $\langle X,Y\rangle=\operatorname{tr}(XY)$ on $M_n(\mathbb{R})$ is symmetric and nondegenerate. Its Gram matrix in the matrix-unit basis is the permutation matrix of the transposition $(i,j)\mapsto(j,i)$, so its inertia is $\bigl(n(n+1)/2,n(n-1)/2\bigr)$, measured as $(3,1)$, $(6,3)$, $(10,6)$ and $(15,10)$ at $n=2,3,4,5$. The form is therefore indefinite for every $n\ge2$, with exactly $n(n-1)/2$ negative directions, and the negative directions are the antisymmetric ones. The form is positive definite on $\operatorname{Sym}_n$ and negative definite on $\operatorname{Skew}_n$, and the two halves are orthogonal, which is the inertia decomposition. The null cone has dimension $n^{2}-1$, and an explicit null vector is $E_{11}-E_{22}+E_{12}-E_{21}$, the sum of a positive direction and a negative direction of equal norm. The form is associative, every inner derivation is anti-self-adjoint for it, and it is invariant under conjugation by any invertible matrix. The transpose is an isometric involution and the fundamental symmetry, so the space is a Krein space of type $\bigl(n(n+1)/2,n(n-1)/2\bigr)$. No positive definite form is invariant under the inner derivations, and every symmetric associative form is a scalar multiple of this one.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>

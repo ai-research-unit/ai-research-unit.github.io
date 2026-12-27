@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="the-involution-and-the-hermitian-structure-of-math0"><strong>The Involution and the Hermitian Structure of $M_4(\mathbb{C})$</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p><strong>The conjugate transpose $A^*=\bar A^{\mathsf T}$ is a $\mathbb{C}$-antilinear involution of $M_4(\mathbb{C})$, and the form $\langle A,B\rangle=\operatorname{tr}(A^*B)$ is a positive definite Hermitian form.</strong> The form defines the Frobenius norm, the Hermitian and anti-Hermitian subspaces, the $*$-unitary group $U(4)$ and the compact real forms $\mathfrak{u}(4)$ and $\mathfrak{su}(4)$. It is definite: the only isotropic vector is $0$, and there is no null cone. This is the sharp contrast with the biquaternion algebra, whose norm is complex-valued and whose zero divisors form a null cone.</p>
+<p><strong>The conjugate transpose $A^*=\bar A^{\mathsf T}$ is a $\mathbb{C}$-antilinear involution of $M_4(\mathbb{C})$, and the form $\langle A,B\rangle=\operatorname{tr}(A^*B)$ is a positive definite Hermitian form.</strong> The form defines the Frobenius norm, the Hermitian and anti-Hermitian subspaces, the $*$-unitary group $U(4)$ and the compact real forms $\mathfrak{u}(4)$ and $\mathfrak{su}(4)$. It is definite: the only null vector is $0$, and there is no null cone. This is the sharp contrast with the biquaternion algebra, whose norm is complex-valued and whose zero divisors form a null cone.</p>
 <p>The article defines the involution, proves its properties, constructs the positive definite trace form and the Frobenius norm, identifies the Hermitian and anti-Hermitian subspaces and the $*$-unitary groups, and contrasts the definite case with the null cone of $\mathbb{B}$.</p>
 <p>The algebra is <em>The Matrix Algebra $M_4(\mathbb{C})$</em>; the element and the trace pairing $\operatorname{tr}(AB)$ are <em>The Element, the Coordinates and the Trace of $M_4(\mathbb{C})$</em>; the polar decomposition is <em>The Polar Decomposition of $M_4(\mathbb{C})$</em>; the forms and the singular set are <em>The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$</em>.</p>
 <h2 id="the-conjugate-transpose">The Conjugate Transpose</h2>
@@ -157,7 +157,7 @@ $$</p>
 <p>$$
 \langle A,A\rangle=\operatorname{tr}(A^*A)=\sum_{i,j=1}^{4}\lvert A_{ij}\rvert^2\ge0,
 $$</p>
-<p>with equality if and only if $A=0$. The only isotropic vector is the zero matrix.</p>
+<p>with equality if and only if $A=0$. The only null vector is the zero matrix.</p>
 <p><strong>Proof.</strong> The diagonal entry $(A^*A)_{ii}$ is $\sum_k\overline{A_{ki}}A_{ki}=\sum_k\lvert A_{ki}\rvert^2$, so the trace is the sum of the squares of the moduli of all sixteen entries. A sum of non-negative real numbers is zero exactly when every entry is zero.</p>
 <p><strong>The Frobenius norm.</strong> The form defines the <strong>Frobenius norm</strong></p>
 <p>$$
@@ -259,21 +259,21 @@ $$</p>
 $$</p>
 <p>It preserves the Hermitian, anti-Hermitian, positive semidefinite and $*$-unitary subsets, and it preserves the Frobenius norm.</p>
 <h2 id="the-definite-form-and-the-absence-of-a-null-cone">The Definite Form and the Absence of a Null Cone</h2>
-<p><strong>The isotropic set.</strong> For a positive definite form, the <strong>isotropic set</strong> is</p>
+<p><strong>The null set.</strong> For a positive definite form, the <strong>null set</strong> is</p>
 <p>$$
 \{A:\langle A,A\rangle=0\}=\{0\}.
 $$</p>
-<p>There is no nonzero isotropic vector and no null cone. The zero divisors of $M_4$ are the singular matrices $\{\det A=0\}$; they are not the isotropic set of the form. The singular set is a complex hypersurface of real codimension $2$, and it contains many nonzero matrices, but every nonzero matrix has positive Frobenius norm.</p>
+<p>There is no nonzero null vector and no null cone. The zero divisors of $M_4$ are the singular matrices $\{\det A=0\}$; they are not the null set of the form. The singular set is a complex hypersurface of real codimension $2$, and it contains many nonzero matrices, but every nonzero matrix has positive Frobenius norm.</p>
 <p><strong>The basis of $\mathbb{B}$.</strong> The contrast is read in the coefficient basis $\mathcal{E}=(e_t,\vec e_x,\vec e_y,\vec e_z)$ of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$, and with $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ and $B^2=Q_x^2+Q_y^2+Q_z^2$. The basis, the four left matrices and the trace of the regular model are <em>$M_4(\mathbb{C})$ Axis-Free Representation</em> and <em>The Element, the Coordinates and the Trace of $M_4(\mathbb{C})$</em>.</p>
 <p><strong>The contrast with $\mathbb{B}$.</strong> The biquaternion algebra $\mathbb{B}=M_2(\mathbb{C})$ carries the quaternionic norm</p>
 <p>$$
 N(\tilde Q)=Q_t^2+B^2,
 $$</p>
-<p>which is complex-valued and isotropic on a nonzero cone; its zero set is the <strong>null cone</strong> of the zero divisors. The regular representation $M_4(\mathbb{C})_{\mathbb{B}_L}$ inherits the determinant as the square of the norm, and its singular set is the null cone. The full algebra $M_4(\mathbb{C})$ is different: its determinant is not a norm, and its singular set is not the zero set of a definite form. The positive definite form $\operatorname{tr}(A^*B)$ exists on the full algebra, but its zero set is only the origin. The null cone of $\mathbb{B}$ and the singular set of $M_4$ are different objects.</p>
-<p><strong>The two determinants.</strong> The determinant of the full algebra is the usual $4\times4$ determinant; the determinant of the regular model is the square of the biquaternion norm. The full determinant vanishes on the singular matrices; the biquaternion norm vanishes on the null cone. The two singular sets have different dimensions and different geometry. The full algebra has no null cone; the regular model does.</p>
-<p><strong>The singular set is not the isotropic cone.</strong> The set $\{\det A=0\}$ is the zero locus of a holomorphic polynomial of degree four, of complex dimension $15$ and real codimension $2$. The set $\{\langle A,A\rangle=0\}$ is the origin, of real dimension $0$. The two sets are not comparable: the first is large and complex, the second is a point. The definite form does not detect the zero divisors; the determinant does.</p>
+<p>which is complex-valued and null on a nonzero cone; its zero set is the <strong>null cone</strong> of the zero divisors. The regular representation $M_4(\mathbb{C})_{\mathbb{B}_L}$ inherits the determinant as the square of the norm, and its singular set is the null cone. The full algebra $M_4(\mathbb{C})$ is different: its determinant is not a norm, and its singular set is not the zero set of a definite form. The positive definite form $\operatorname{tr}(A^*B)$ exists on the full algebra, but its zero set is only the origin. The null cone of $\mathbb{B}$ and the singular set of $M_4$ are different objects.</p>
+<p><strong>The two determinants.</strong> The determinant of the full algebra is the usual $4\times4$ determinant; the determinant of the regular model is the square of the biquaternion norm. The full determinant vanishes on the singular matrices; the biquaternion norm vanishes on the N-null cone. The two singular sets have different dimensions and different geometry. The full algebra has no N-null cone; the regular model does.</p>
+<p><strong>The singular set is not the null cone.</strong> The set $\{\det A=0\}$ is the zero locus of a holomorphic polynomial of degree four, of complex dimension $15$ and real codimension $2$. The set $\{\langle A,A\rangle=0\}$ is the origin, of real dimension $0$. The two sets are not comparable: the first is large and complex, the second is a point. The definite form does not detect the zero divisors; the determinant does.</p>
 <h2 id="summary">Summary</h2>
-<p>The conjugate transpose $A^*=\bar A^{\mathsf T}$ is a $\mathbb{C}$-antilinear involution and anti-automorphism of $M_4(\mathbb{C})$. Its fixed real subspace is the Hermitian matrices $\operatorname{Herm}_4$, of real dimension $16$; the anti-Hermitian matrices $\mathfrak{u}(4)$ form the other eigenspace, also of real dimension $16$; the real direct sum $M_4=\operatorname{Herm}_4\oplus\mathfrak{u}(4)$ has real dimension $32$. The trace form $\langle A,B\rangle=\operatorname{tr}(A^*B)$ is positive definite, with Frobenius norm $\langle A\rangle_*=\sum_{i,j}\lvert A_{ij}\rvert^2$; its only isotropic vector is $0$, and there is no null cone. The Hermitian matrices are a Jordan algebra with the positive semidefinite cone; the anti-Hermitian matrices are the Lie algebra $\mathfrak{u}(4)$ of the $*$-unitary group $U(4)$, and the traceless part is $\mathfrak{su}(4)$ of dimension $15$. The compact real forms complexify to $\mathfrak{gl}_4$ and $\mathfrak{sl}_4$. The singular set of the full algebra is the determinantal hypersurface $\{\det A=0\}$, of real codimension $2$, not the isotropic cone of the form; the null cone belongs to the biquaternion algebra and its regular model, not to the full matrix algebra.</p>
+<p>The conjugate transpose $A^*=\bar A^{\mathsf T}$ is a $\mathbb{C}$-antilinear involution and anti-automorphism of $M_4(\mathbb{C})$. Its fixed real subspace is the Hermitian matrices $\operatorname{Herm}_4$, of real dimension $16$; the anti-Hermitian matrices $\mathfrak{u}(4)$ form the other eigenspace, also of real dimension $16$; the real direct sum $M_4=\operatorname{Herm}_4\oplus\mathfrak{u}(4)$ has real dimension $32$. The trace form $\langle A,B\rangle=\operatorname{tr}(A^*B)$ is positive definite, with Frobenius norm $\langle A\rangle_*=\sum_{i,j}\lvert A_{ij}\rvert^2$; its only null vector is $0$, and there is no null cone. The Hermitian matrices are a Jordan algebra with the positive semidefinite cone; the anti-Hermitian matrices are the Lie algebra $\mathfrak{u}(4)$ of the $*$-unitary group $U(4)$, and the traceless part is $\mathfrak{su}(4)$ of dimension $15$. The compact real forms complexify to $\mathfrak{gl}_4$ and $\mathfrak{sl}_4$. The singular set of the full algebra is the determinantal hypersurface $\{\det A=0\}$, of real codimension $2$, not the null cone of the form; the null cone belongs to the biquaternion algebra and its regular model, not to the full matrix algebra.</p>
 <p>$$
 \boxed{\ \langle A,B\rangle=\operatorname{tr}(A^*B)&gt;0\ \text{for }A\ne0,\quad \dim_\mathbb{R}\operatorname{Herm}_4=16,\quad \dim_\mathbb{R}\mathfrak{u}(4)=16,\quad \dim_\mathbb{R}\mathfrak{su}(4)=15. }
 $$</p>
@@ -322,7 +322,7 @@ $$</p>
 <td>$U^*U=I$, $\det U=1$</td>
 </tr>
 <tr>
-<td>Isotropic set of the trace form</td>
+<td>Null set of the trace form</td>
 <td>$0$</td>
 <td>$A=0$</td>
 </tr>

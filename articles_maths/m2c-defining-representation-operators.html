@@ -347,7 +347,7 @@ $$
 <td>$(1,i),\ (1,i)$</td>
 <td>$0$</td>
 <td>$0$</td>
-<td>the isotropic nilpotent, symmetric and of square zero</td>
+<td>the null nilpotent, symmetric and of square zero</td>
 </tr>
 <tr>
 <td>$\pi=\tfrac12\begin{pmatrix}1&amp;-i\\ i&amp;1\end{pmatrix}$</td>
@@ -394,7 +394,7 @@ $$
 </tbody>
 </table></div>
 <p><strong>Every entry of the table is checked by the proposition above.</strong> For $K$ the two rows are $(1,i)$ and $(i,-1)=i(1,i)$, the two columns are $(1,i)$ and $(i,-1)$, and the trace is $1+(-1)=0$; for $\pi$ the trace is one and the matrix is Hermitian, so $\pi^{2}=\pi$ is the projection property itself. <strong>The two entries $E_{12}$ and $K$ have square zero and the four entries $E_{11}$, $E_{22}$, $P/2$ and $\pi$ have square themselves</strong>, and no other type occurs.</p>
-<p><strong>The two nilpotents of the table are not the same nilpotent.</strong> $E_{12}$ has image $\mathbb{C}e_1$ and kernel $\mathbb{C}e_1$, equal lines and non-isotropic; $K$ has image and kernel the isotropic line $\mathbb{C}(1,i)$. <strong>Both are of length one and both have square zero, and they are distinguished by the form $B$ and by nothing in the matrix</strong>: $e_1^{\mathsf T}e_1=1$ and $(1,i)^{\mathsf T}(1,i)=0$.</p>
+<p><strong>The two nilpotents of the table are not the same nilpotent.</strong> $E_{12}$ has image $\mathbb{C}e_1$ and kernel $\mathbb{C}e_1$, equal lines and non-null; $K$ has image and kernel the null line $\mathbb{C}(1,i)$. <strong>Both are of length one and both have square zero, and they are distinguished by the form $B$ and by nothing in the matrix</strong>: $e_1^{\mathsf T}e_1=1$ and $(1,i)^{\mathsf T}(1,i)=0$.</p>
 <h3 id="the-scalar-that-decides">The Scalar That Decides</h3>
 <p><strong>One number, three types, and the type is the geometry of the two lines.</strong></p>
 <p><strong>Proposition (the trichotomy).</strong> For $T=L_{u}R_{\digamma_{\mathrm{map}}}\neq0$,
@@ -530,7 +530,7 @@ evaluated at an arbitrary $v$ gives $\lambda(v)a+\mu(v)b=0$, hence $\lambda(v)=\
 <p><strong>Remark (what the table of this section says about the length).</strong> The identity, the reflection, the indefinite form and the complex structure are each the half-sum or half-difference of two members of length one, so their length is at most two; and each of them has a nonzero determinant, so the length is exactly two. <strong>The length is the number of terms, and this basis exhibits the two terms of every one of them.</strong></p>
 <h3 id="the-spectral-decomposition-of-math456">The Spectral Decomposition of $J_2$</h3>
 <p><strong>The smallest member of length two is the difference of two projectors, and the two projectors are Hermitian.</strong></p>
-<p><strong>Proposition (the spectral pair of $J_2$).</strong> The eigenvalues of $J_2$ are $i$ and $-i$, on the isotropic lines $\mathbb{C}(1,i)$ and $\mathbb{C}(1,-i)$, and the spectral members are
+<p><strong>Proposition (the spectral pair of $J_2$).</strong> The eigenvalues of $J_2$ are $i$ and $-i$, on the null lines $\mathbb{C}(1,i)$ and $\mathbb{C}(1,-i)$, and the spectral members are
 $$
 \pi=\tfrac12\begin{pmatrix}1&amp;-i\\ i&amp;1\end{pmatrix},\qquad
 I_2-\pi=\tfrac12\begin{pmatrix}1&amp;i\\-i&amp;1\end{pmatrix},
@@ -569,7 +569,7 @@ $$</p>
 <td>$K$</td>
 <td>$\mathbb{C}(1,i)$</td>
 <td>$\mathbb{C}(1,i)$</td>
-<td>equal, and isotropic</td>
+<td>equal, and null</td>
 </tr>
 <tr>
 <td>$\pi$</td>
@@ -859,7 +859,7 @@ of rank at most one as well, and of rank zero when $\tau=0$. Neither can be $I_2
 <h2 id="summary">Summary</h2>
 <p>The carrier is the module $V=\mathbb{C}^{2}$, and there is no product on it, so the two-sided operator of the module is $L_{u}R_{\digamma_{\mathrm{map}}}(v)=\digamma_{\mathrm{map}}(v)u=u\digamma_{\mathrm{map}}^{\mathsf T}$, a rank-one matrix with a column and a row. The left side is the whole algebra $M_2(\mathbb{C})$ acting faithfully, of complex dimension four, and the right side is the dual $V^{*}$, of complex dimension two; the transpose adjoint of the right slot is the left slot and the Hermitian adjoint is not. The parametrisation by $V\times V^{*}$ has fibres the scaling orbits $\mathbb{C}^{\times}$ and image the determinantal cone of $\mathbb{P}^{3}$, that is the Segre quadric $\mathbb{P}^{1}\times\mathbb{P}^{1}$, of complex dimension three and real dimension six inside an ambient of real dimension eight; the coefficient array in the matrix-unit basis is the matrix itself, so the rank criterion and the determinant criterion are the same condition, and the cone spans the ambient although the identity is not a member.</p>
 <p>The composition is $L_{u}R_{\digamma_{\mathrm{map}}}L_{u'}R_{\digamma_{\mathrm{map}}'}=\digamma_{\mathrm{map}}(u')L_{u}R_{\digamma_{\mathrm{map}}'}$, with powers $\digamma_{\mathrm{map}}(u)^{n-1}L_{u}R_{\digamma_{\mathrm{map}}}$; the member is nilpotent exactly when $\digamma_{\mathrm{map}}(u)=0$ and idempotent exactly when $\digamma_{\mathrm{map}}(u)=1$; the trace is $\digamma_{\mathrm{map}}(u)$, the determinant is zero, and the Cayley–Hamilton identity is $T^{2}=\digamma_{\mathrm{map}}(u)T$. The family is a semigroup with zero and without identity, and no member is invertible. The length is the rank, with the values $0,1,2$: zero for the zero matrix, one on the cone, two on the complement, and two for the identity. The two ranks, of the operator and of its coefficient array, coincide identically here, in contrast with the algebra pairs, where the operator basis is $L_{e_\mu}R_{e_\nu}$ and the two separate.</p>
-<p><strong>The gallery of §<em>The Gallery of Members</em> is the whole of the length formula at this size.</strong> A member is a column, a row and the single scalar $\digamma_{\mathrm{map}}(u)$: the scalar zero gives the nilpotents, of which $E_{12}$ has kernel equal to image and $K=\begin{pmatrix}1&amp;i\\ i&amp;-1\end{pmatrix}$ has kernel and image the isotropic line; the scalar one gives the four projectors $E_{11}$, $E_{22}$, $\frac12 P$ and $\pi=\frac12\begin{pmatrix}1&amp;-i\\ i&amp;1\end{pmatrix}$; and the general scalar gives the member up to the projectors. <strong>The Hermitian members of length one are the real multiples of $uu^{\dagger}$ and none is indefinite</strong>, so $\sigma_3$ sits in the length-two stratum; and every length-two member has the two canonical splits $M=\sum_j c_je_j^{\mathsf T}=\sum_k e_k\rho_k^{\mathsf T}$, which for $J_2$ become the spectral pair $J_2=i\pi-i(I_2-\pi)$.</p>
+<p><strong>The gallery of §<em>The Gallery of Members</em> is the whole of the length formula at this size.</strong> A member is a column, a row and the single scalar $\digamma_{\mathrm{map}}(u)$: the scalar zero gives the nilpotents, of which $E_{12}$ has kernel equal to image and $K=\begin{pmatrix}1&amp;i\\ i&amp;-1\end{pmatrix}$ has kernel and image the null line; the scalar one gives the four projectors $E_{11}$, $E_{22}$, $\frac12 P$ and $\pi=\frac12\begin{pmatrix}1&amp;-i\\ i&amp;1\end{pmatrix}$; and the general scalar gives the member up to the projectors. <strong>The Hermitian members of length one are the real multiples of $uu^{\dagger}$ and none is indefinite</strong>, so $\sigma_3$ sits in the length-two stratum; and every length-two member has the two canonical splits $M=\sum_j c_je_j^{\mathsf T}=\sum_k e_k\rho_k^{\mathsf T}$, which for $J_2$ become the spectral pair $J_2=i\pi-i(I_2-\pi)$.</p>
 <p>Two rank-one families live in the ambient: the bilinear cone, of complex dimension three, with two rulings and fibres $\mathbb{C}^{\times}$, and the Hermitian cone $uu^{\dagger}$, of real dimension three, with one ruling, fibres $S^{1}$, and the future light cone $t^{2}-\lvert\vec x\rvert^{2}=0$, $t\ge0$ in the Pauli coordinates; the second is the fixed locus of the dagger in the first, up to real scale. The transpose adjoint swaps the slots and its fixed locus is the symmetric cone $c\,uu^{\mathsf T}$; the dagger's fixed locus is the Hermitian cone; no nonzero member of the cone is anti-self-adjoint, and no nonzero member is an isometry. Four units are needed and two do not suffice: the four matrix units $E_{jk}=L_{e_j}R_{\epsilon^{k}}$ are a basis of the operator space, and two matrices with complex coefficients span a plane through $I_2$, of complex dimension two, which is never the rank-one locus. <strong>The pair buys the parametrisation, the single criterion, the composition rule, the length and the comparison of the two cones, and it pays with the identity, the inverses, the isometries and the ladder $1,4,7,16$.</strong></p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>

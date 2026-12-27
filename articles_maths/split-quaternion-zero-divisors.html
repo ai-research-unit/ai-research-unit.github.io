@@ -92,7 +92,7 @@ $$</p>
 \mathcal{N} = \{\tilde q : \langle\tilde q\rangle_{\natural} = 0\} = Z \cup \{0\}
 $$</p>
 <p>is the <strong>null cone</strong> of the product $\langle\cdot\rangle_{\natural}$. It is a cone: if $\langle\tilde q\rangle_{\natural} = 0$ then $\langle\lambda \tilde q\rangle_{\natural} = \lambda^2 \langle\tilde q\rangle_{\natural} = 0$ for every real $\lambda$. It has real dimension $3$, the expected dimension of one equation in four real variables. That it is closed, that its only singular point is the origin, and that the complement of $Z$ in $\mathbb{H}_{\mathrm{spl}} \setminus \{0\}$ is open, dense and of full measure are topological statements and belong to <em>Split-Quaternion Topology</em> and <em>Split-Quaternion Norm and Invertibility</em>, §<em>Distribution of the Invertible Elements</em>.</p>
-<p>That the zero divisor set is connected is a topological statement and belongs to <em>Split-Quaternion Topology</em>. What is used here is the algebraic parametrisation of <em>Split-Quaternion Norm and Invertibility</em>, §<em>Isotropy</em>: every zero divisor $\tilde q$ is a positive multiple of a vector $(\cos\alpha, \sin\alpha, \cos\beta, \sin\beta)$.</p>
+<p>That the zero divisor set is connected is a topological statement and belongs to <em>Split-Quaternion Topology</em>. What is used here is the algebraic parametrisation of <em>Split-Quaternion Norm and Invertibility</em>, §<em>Null Elements</em>: every zero divisor $\tilde q$ is a positive multiple of a vector $(\cos\alpha, \sin\alpha, \cos\beta, \sin\beta)$.</p>
 <h2 id="the-annihilator-of-a-zero-divisor">The Annihilator of a Zero Divisor</h2>
 <p>The zero divisors are exactly the elements with a nonzero annihilator: $\tilde q \neq 0$ is a zero divisor if and only if $\{\tilde q_1 : \tilde q_1\tilde q = 0\}$ or $\{\tilde q_2 : \tilde q\tilde q_2 = 0\}$ is nonzero.</p>
 <p><strong>Theorem (The Left Annihilator Is a Minimal Left Ideal).</strong> Let $\tilde q \neq 0$ be a zero divisor. Then the left annihilator $P_{\tilde q} = \{\tilde q_1 : \tilde q_1\tilde q = 0\}$ is a two-dimensional minimal left ideal, and the right annihilator is a two-dimensional minimal right ideal. Consequently the zero divisor set is the union of the nonzero elements of the minimal one-sided ideals, with the origin removed.</p>
@@ -139,7 +139,7 @@ $$</p>
 \tilde q^2 = q_t^2 + 2q_t\vec v + \vec v^2 = q_t^2 + 2q_t\vec v - \langle \vec v\rangle_{\natural},
 $$</p>
 <p>where $\vec v^2 = -\langle \vec v\rangle_{\natural}$ is the identity for pure vectors recorded in (<em>Split-Quaternion Norm and Invertibility</em>, §<em>The Split-Quaternion Norm</em>). If $\tilde q^2 = 0$, then comparing the components in $S$ and in $V$ gives $2q_t\vec v = 0$, so $q_t = 0$ or $\vec v = 0$. If $\vec v = 0$ then $q_t^2 = 0$, so $q_t = 0$ and $\tilde q = 0$, excluded by hypothesis; hence $q_t = 0$ and $\tilde q = \vec v \in V$. Then $\tilde q^2 = -\langle\tilde q\rangle_{\natural}$, so $\tilde q^2 = 0$ exactly when $\langle\tilde q\rangle_{\natural} = 0$. Conversely every such $\tilde q$ has $\tilde q^2 = 0$. The computation for $\vec e_x + \vec e_z$ uses $\vec e_x \vec e_z = -\vec e_z \vec e_x$ and $\vec e_x^2 = -1$, $\vec e_z^2 = +1$. Every nilpotent satisfies $\langle\tilde q\rangle_{\natural}^2 = \langle\tilde q^2\rangle_{\natural} = 0$, hence $\langle\tilde q\rangle_{\natural} = 0$, so it is a zero divisor; the element $1 + \vec e_y$ is a zero divisor with $\langle 1+\vec e_y\rangle_{\natural} = 0$ but $(1+\vec e_y)^2 = 2(1+\vec e_y) \neq 0$, so the inclusion is proper.</p>
-<p>The nilpotent set is the level set $N = 0$ in $V$; by <em>Split-Quaternion Norm and Invertibility</em>, §<em>Isotropy</em>, its lines are the curve $\mathbb{R}(\vec e_x + \cos\theta\, \vec e_y + \sin\theta\, \vec e_z)$.</p>
+<p>The nilpotent set is the level set $N = 0$ in $V$; by <em>Split-Quaternion Norm and Invertibility</em>, §<em>Null Elements</em>, its lines are the curve $\mathbb{R}(\vec e_x + \cos\theta\, \vec e_y + \sin\theta\, \vec e_z)$.</p>
 <h3 id="the-contrast-with-the-division-algebras">The Contrast with the Division Algebras</h3>
 <p>The existence of nilpotents is the sharpest structural contrast the category has.</p>
 <p><strong>Theorem (No Nilpotents in the Division Algebras).</strong> The quaternion algebra $\mathbb{H}$ has no nonzero nilpotent, and the eight-dimensional $\mathbb{B}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{spl}} \otimes_{\mathbb{R}} \mathbb{H}$ has no nonzero nilpotent.</p>
@@ -257,8 +257,8 @@ $$</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li>Pertti Lounesto, <em>Clifford Algebras and Spinors</em>, 2nd ed. (Cambridge University Press, 2001), for the coquaternions, their idempotents and their nilpotents.</li>
-<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995), for maximal isotropic subspaces and the ruling of the null quadric.</li>
-<li>T. Y. Lam, <em>Introduction to Quadratic Forms over Fields</em> (American Mathematical Society, 2005), for isotropic forms, the inertia law and the geometry of the null cone.</li>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995), for maximal null subspaces and the ruling of the null quadric.</li>
+<li>T. Y. Lam, <em>Introduction to Quadratic Forms over Fields</em> (American Mathematical Society, 2005), for null forms, the inertia law and the geometry of the null cone.</li>
 <li>John H. Conway and Derek A. Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003), for the split composition algebras and their zero divisors.</li>
 </ul>
       </div>

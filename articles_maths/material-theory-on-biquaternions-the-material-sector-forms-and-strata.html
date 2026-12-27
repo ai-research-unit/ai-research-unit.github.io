@@ -73,7 +73,7 @@
       <div class="article-body">
         <h1 id="material-theory-on-biquaternions-the-material-sector-forms-and-strata"><strong>Material Theory on Biquaternions: The Material Sector, Forms and Strata</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>This is the lead article of the <strong>Material Theory on Biquaternions</strong> series. It fixes the object every later article uses: the anti-Hermitian subspace of the biquaternion algebra, its real form and its Lie algebra structure, the two quadratic forms that survive there, the null cone and the four strata, and the congruence action. Everything is stated inside the algebra; no physical model, no state, no channel and no entropy enters the definitions.</p>
+<p>This is the lead article of the <strong>Material Theory on Biquaternions</strong> series. It fixes the object every later article uses: the anti-Hermitian subspace of the biquaternion algebra, its real form and its Lie algebra structure, the two quadratic forms that survive there, the N-null cone and the four strata, and the congruence action. Everything is stated inside the algebra; no physical model, no state, no channel and no entropy enters the definitions.</p>
 <p>The general theory of the material sector is the Part V category <strong>Material Theory</strong> (<a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>); the biquaternion series is the instance of its finite-dimensional wing, whose lead is <a href="material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a>. The parent lead is <a href="informational-material-theory-on-biquaternions.html">Informational-Material Theory on Biquaternions: The Common Setting</a>, the common object is <a href="the-common-object-on-the-biquaternion-algebra.html">The Common Object on the Biquaternion Algebra</a>, and the comparison series is <a href="synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>. The counterpart series is <a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>, which works on the Hermitian subspace. The vocabulary is the one of the reserved-letters conventions: the biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^2=-e_t$, $\vec e_x\vec e_y=\vec e_z$ cyclically, and with the central scalar $i$, $i^2=-1$.</p>
 <p><strong>Definition (the material sector).</strong> The anti-Hermitian subspace of the biquaternion algebra,
 $$
@@ -114,7 +114,7 @@ the fixed space of the anti-Hermitian involution, is also named the <strong>mate
 <td>$\mathrm{Sd}_{\tilde Q}(\tilde Q_1)=\tilde Q\tilde Q_1\tilde Q^*$</td>
 </tr>
 <tr>
-<td>null cone</td>
+<td>N-null cone</td>
 <td>$\mathcal{N}_\Phi=\{\tilde Q\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q)=0\}$</td>
 </tr>
 </tbody>
@@ -149,8 +149,8 @@ $$
 H+N=2|\vec q|^2,\qquad H-N=2q'_t{}^2,\qquad P+N=2(\mathrm{Sc}\,\tilde Q)^2 .
 $$
 $N$ is multiplicative, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, and its zero set defines the zero divisors; $H$ is positive definite but not multiplicative. The polarizations and the inertias $(4,0),(0,4),(3,1),(1,3)$ are in <a href="material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>.</p>
-<h2 id="the-null-cone-and-the-four-strata">The Null Cone and the Four Strata</h2>
-<p>The material null cone is
+<h2 id="the-n-null-cone-and-the-four-strata">The N-Null Cone and the Four Strata</h2>
+<p>The material N-null cone is
 $$
 \mathcal{N}_\Phi=\{\tilde Q\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q)=0\}=\{iq'_te_t+\vec q:q'_t{}^2=|\vec q|^2\},
 $$
@@ -166,25 +166,25 @@ the punctured part of a double cone of real dimension three with apex at the ori
 </thead>
 <tbody>
 <tr>
-<td>$\Sigma_{11}$ regular radial</td>
+<td>$\Sigma_{11}$ N-regular radial</td>
 <td>$N\neq0,\ \vec q\neq0$</td>
 <td style="text-align: right;">$4$</td>
 <td>$N&lt;0$ with $q'_t&gt;0$, $N&lt;0$ with $q'_t&lt;0$, and $N&gt;0$</td>
 </tr>
 <tr>
-<td>$\Sigma_{10}$ regular non-radial</td>
+<td>$\Sigma_{10}$ N-regular non-radial</td>
 <td>$q'_t\neq0,\ \vec q=0$</td>
 <td style="text-align: right;">$1$</td>
 <td>the two half-lines of $i\mathbb{R}e_t$</td>
 </tr>
 <tr>
-<td>$\Sigma_{01}$ non-regular radial</td>
+<td>$\Sigma_{01}$ N-null radial</td>
 <td>$q'_t{}^2=\lvert\vec q\rvert^2,\ \vec q\neq0$</td>
 <td style="text-align: right;">$3$</td>
 <td>the two sheets of $\mathcal{N}_\Phi$</td>
 </tr>
 <tr>
-<td>$\Sigma_{00}$ non-regular non-radial</td>
+<td>$\Sigma_{00}$ N-null non-radial</td>
 <td>$q'_t=0,\ \vec q=0$</td>
 <td style="text-align: right;">$0$</td>
 <td>the origin</td>
@@ -195,7 +195,7 @@ the punctured part of a double cone of real dimension three with apex at the ori
 $$
 \tilde Q=2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n),\qquad q'_t=\pm|\vec q|,\qquad \vec n=\vec q/q'_t,
 $$
-so the non-zero lightlike material elements are exactly the imaginary multiples of the rank-one Hermitian idempotents. The strata and this identity are the content of <a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>.</p>
+so the non-zero lightlike material elements are exactly the imaginary multiples of the rank-one Hermitian idempotents. The strata and this identity are the content of <a href="material-theory-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>.</p>
 <h2 id="the-congruence-action">The Congruence Action</h2>
 <p>Every $\tilde Q\in\mathbb{B}$ defines $\mathrm{Sd}_{\tilde Q}(\tilde Q_1)=\tilde Q\tilde Q_1\tilde Q^*$, which maps $\mathbb{B}_\Phi$ into itself; on invertible $\tilde Q$ the action factors through the effective group $\mathrm{PSL}_2(\mathbb{C})$, the proper orthochronous Lorentz group of the quadratic $q'_t{}^2-|\vec q|^2$. Its norm identity is
 $$
@@ -207,12 +207,12 @@ so $N$ is preserved exactly when $|N(\tilde Q)|=1$; on a real slice this is $N(\
 <ol>
 <li><a href="material-theory-element-conjugations-and-the-lie-algebra.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a></li>
 <li><a href="material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a></li>
-<li><a href="material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector</a></li>
-<li><a href="material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a></li>
-<li><a href="the-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The Regular Radial Stratum in the Material Sector: Apotent Elements</a></li>
-<li><a href="the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a></li>
-<li><a href="the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements</a></li>
-<li><a href="the-non-regular-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Material Sector: Nilpotent Elements</a></li>
+<li><a href="material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector</a></li>
+<li><a href="material-theory-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a></li>
+<li><a href="the-n-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The N-Regular Radial Stratum in the Material Sector: Apotent Elements</a></li>
+<li><a href="the-n-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The N-Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a></li>
+<li><a href="the-n-null-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The N-Null Radial Stratum in the Material Sector: Scaled Idempotent Elements</a></li>
+<li><a href="the-n-null-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The N-Null Non-Radial Stratum in the Material Sector: Nilpotent Elements</a></li>
 <li><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a></li>
 <li><a href="material-theory-carriers-and-the-zero-divisor-cone.html">The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector</a></li>
 <li><a href="material-theory-derivative-regularity-and-the-dalembertian.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a></li>
@@ -222,7 +222,7 @@ so $N$ is preserved exactly when $|N(\tilde Q)|=1$; on a real slice this is $N(\
 <h2 id="limits">Limits</h2>
 <p>The series does not define a physical model, a four-momentum, an energy, a mass shell, a spacetime, a wave equation or a gauge field; those readings belong to the physics <em>Material Sector</em> articles and are not used here. It does not define a state, a positive cone, a channel, a measurement, a POVM, a register, an entropy, a relative entropy, a thermal state, a protocol or a code; those objects have no material counterpart and belong to the informational series. The sector name is a name: no article claims that one sector is more fundamental than the other, and the only passage from one type of object to the other is the stratum map by the central $i$ and the idempotent identity above.</p>
 <h2 id="summary">Summary</h2>
-<p>The material sector is the anti-Hermitian slice $\mathbb{B}_\Phi=\{iq'_te_t+\vec q\}$, a four-real-dimensional real form whose commutator algebra is $\mathfrak{u}(2)$ and which is closed under no symmetric plain product. Its four forms collapse to $H$, $P=-H$, $N$ and the Krein form $-N$; the identities $H\pm N$ recover $q'_t{}^2$ and $|\vec q|^2$; the multiplicative form $N$ defines the null cone and the four strata; and the congruence $\mathrm{Sd}_{\tilde Q}$ acts on the slice with norm multiplier $|N(\tilde Q)|^2$. The Hermitian counterpart is the informational sector, reached by multiplication by the central $i$.</p>
+<p>The material sector is the anti-Hermitian slice $\mathbb{B}_\Phi=\{iq'_te_t+\vec q\}$, a four-real-dimensional real form whose commutator algebra is $\mathfrak{u}(2)$ and which is closed under no symmetric plain product. Its four forms collapse to $H$, $P=-H$, $N$ and the Krein form $-N$; the identities $H\pm N$ recover $q'_t{}^2$ and $|\vec q|^2$; the multiplicative form $N$ defines the N-null cone and the four strata; and the congruence $\mathrm{Sd}_{\tilde Q}$ acts on the slice with norm multiplier $|N(\tilde Q)|^2$. The Hermitian counterpart is the informational sector, reached by multiplication by the central $i$.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -254,7 +254,7 @@ so $N$ is preserved exactly when $|N(\tilde Q)|=1$; on a real slice this is $N(\
 </tr>
 <tr>
 <td>$\mathcal{N}_\Phi$</td>
-<td>the material null cone $\{N=0\}\setminus\{0\}$</td>
+<td>the material N-null cone $\{N=0\}\setminus\{0\}$</td>
 </tr>
 <tr>
 <td>$\mathrm{Sd}_{\tilde Q}$</td>
@@ -270,7 +270,7 @@ so $N$ is preserved exactly when $|N(\tilde Q)|=1$; on a real slice this is $N(\
 <li><a href="comparison-of-the-four-products-their-forms-and-their-halves.html">Comparison of the Four Products, Their Forms and Their Halves</a>. The four forms and their Gram matrices.</li>
 <li><a href="the-lie-and-the-jordan-identities-on-the-two-halves.html">The Lie and the Jordan Identities on the Two Halves</a>. The Lie and Jordan axioms and the admissibility conditions on the two halves.</li>
 <li><a href="the-table-of-the-four-algebraic-norms.html">The Table of the Four Algebraic Norms</a>. The norm table including the Krein form.</li>
-<li><a href="introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>. The strata predicate in the full algebra.</li>
+<li><a href="introduction-to-the-four-strata-of-n-regularity-and-radiality.html">Introduction to the Four Strata of N-Regularity and Radiality</a>. The strata predicate in the full algebra.</li>
 <li><a href="biquaternion-information-theory-states-entropy-and-relative-entropy.html">Informational Theory on Biquaternions: States, Entropy and Relative Entropy</a>. The counterpart series on $\mathbb{B}_\Psi$.</li>
 </ul>
       </div>

@@ -110,7 +110,7 @@ and then $\vec H_0 = Z^{-1}\,\vec u_\Phi\times\vec E_0$, with $\vec u_\Phi = 2\p
 $$
 \langle\tilde{F}_0\rangle_{\natural} = \sum_{\imath\in\{x,y,z\}}(F_{tk})^2 = 0,
 $$
-so a free plane wave in a medium is Non-Regular, a zero divisor of $\mathbb{B}$, exactly as the parent states.</p>
+so a free plane wave in a medium is N-Null, a zero divisor of $\mathbb{B}$, exactly as the parent states.</p>
 <p>An exercise built on parents tests them. The parent states the conditions above and the nullness without deriving them, so the exercise derives them from $\tilde\nabla_\Phi\tilde{F}=0$ and then checks them on cases the parent did not use: oblique propagation, elliptical polarisation, and media with $\epsilon \neq \mu$. The parent's plane-wave results survive all of them. The exercise also records what the parent leaves open: a restricted real normalisation, an energy expression that is non-dispersive, and a label — "Lorentz invariants" — that the parent's own medium setting does not establish. These are collected in the section <em>Where the Parent Leaves a Gap</em>, and none of them is smoothed over.</p>
 <h2 id="the-problem">The Problem</h2>
 <p>The parent's plane-wave section fixes the conventions and quotes the consequences. The problem here is to <em>apply</em> them: to take the single biquaternionic Maxwell equation with no source, substitute the plane-wave ansatz, and obtain every downstream statement by computation rather than by quotation. The natural objects are the ones the parent fixes — the field-strength biquaternion $\tilde{F}$, the medium speed $c$, the impedance $Z$, the Riemann–Silberstein vector $\vec N$ — and the natural operator is $\tilde\nabla_\Phi$ with its medium entry $\partial/\partial R_t = -i\partial/\partial r'_t$.</p>
@@ -192,7 +192,7 @@ $$
 $$
 So both classical invariants of the amplitude vanish, $I_1 = \vec E_0^2 - c^2\vec B_0^2 = 0$ and $I_2 = \vec E_0\cdot\vec B_0 = 0$. That is the statement whose algebraic form is the next problem.</p>
 <h2 id="problem-2-the-null-amplitude-and-the-wave-biquaternion">Problem 2: The Null Amplitude and the Wave Biquaternion</h2>
-<p><strong>Statement.</strong> (a) Show that the field-strength amplitude is null, $\langle\tilde{F}_0\rangle_{\natural} = 0$, hence that $\tilde{F}_0$ is Non-Regular, a zero divisor of $\mathbb{B}$. (b) Show that $\tilde P_{\Phi}$ is itself null and that it annihilates $\tilde{F}_0$ from the left. (c) Show by contrast that a standing wave in the same medium is not null, so that nullness is a property of the single running plane wave rather than of the Maxwell field in general.</p>
+<p><strong>Statement.</strong> (a) Show that the field-strength amplitude is null, $\langle\tilde{F}_0\rangle_{\natural} = 0$, hence that $\tilde{F}_0$ is N-Null, a zero divisor of $\mathbb{B}$. (b) Show that $\tilde P_{\Phi}$ is itself null and that it annihilates $\tilde{F}_0$ from the left. (c) Show by contrast that a standing wave in the same medium is not null, so that nullness is a property of the single running plane wave rather than of the Maxwell field in general.</p>
 <p><strong>Solution (a).</strong> Factor out the electric half. From $\vec H_0 = Z^{-1}\vec u_\Phi\times\vec E_0$ and $c\mu = Z$,
 $$
 -c\,\vec B_0 = -c\mu\,\vec H_0 = -Z\,\vec H_0 = -\,\vec u_\Phi\times\vec E_0 ,
@@ -220,11 +220,11 @@ Since $\tilde{F}_0$ is a pure vector, $\tilde{F}_0^2 = -\vec F_0\cdot\vec F_0 = 
 $$
 \langle\tilde P_{\Phi}\rangle_{\natural} = \left(\frac{i\omega}{c}\right)^2 + 4\pi^{2}\nu_{\Phi}^{2} = -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^2 = 0
 $$
-by the dispersion relation of Problem 1. So $\tilde P_{\Phi}$ is a nonzero null element, hence a zero divisor, and Problem 1 established that
+by the dispersion relation of Problem 1. So $\tilde P_{\Phi}$ is a nonzero N-null element, hence a zero divisor, and Problem 1 established that
 $$
 \tilde P_{\Phi}\tilde{F}_0 = 0 .
 $$
-The statement has a clean interpretation: the field-strength amplitude is annihilated by the four-wavevector of the wave. Both objects lie on the zero-divisor cone, and their product vanishes. This is the algebraic content of the parent's sentence that a free plane wave is a zero divisor, made explicit: neither the nullness of $\tilde P_{\Phi}$ nor the nullness of $\tilde{F}_0$ alone is the whole statement — it is the annihilation $\tilde P_{\Phi}\tilde{F}_0 = 0$ of one null element by another. Since $\tilde P_{\Phi} \in \mathbb{B}_{\Phi}$ and $\tilde{F}_0$ is a pure vector with one Hermitian and one anti-Hermitian half, the product mixes the sectors; its two parts vanishing separately is exactly the transversality condition and the two curl relations.</p>
+The statement has a clean interpretation: the field-strength amplitude is annihilated by the four-wavevector of the wave. Both objects lie on the zero-divisor cone, and their product vanishes. This is the algebraic content of the parent's sentence that a free plane wave is a zero divisor, made explicit: neither the nullness of $\tilde P_{\Phi}$ nor the nullness of $\tilde{F}_0$ alone is the whole statement — it is the annihilation $\tilde P_{\Phi}\tilde{F}_0 = 0$ of one N-null element by another. Since $\tilde P_{\Phi} \in \mathbb{B}_{\Phi}$ and $\tilde{F}_0$ is a pure vector with one Hermitian and one anti-Hermitian half, the product mixes the sectors; its two parts vanishing separately is exactly the transversality condition and the two curl relations.</p>
 <p><strong>Solution (c).</strong> Superpose two counter-propagating waves of the same frequency in the same medium, choosing a linear polarisation:
 $$
 \vec E = E_0\cos(2\pi\nu_{\Phi} z-\omega r'_t/c)\,\vec u_x + E_0\cos(2\pi\nu_{\Phi} z+\omega r'_t/c)\,\vec u_x = 2E_0\cos 2\pi\nu_{\Phi} z\cos(\omega r'_t/c)\,\vec u_x .
@@ -299,7 +299,7 @@ using $\vec\nu_\Phi\vec u_\Phi = -\nu_{\Phi} e_t$. So $\tilde\nabla_\Phi\tilde\S
 $$
 \langle\tilde\Sigma_{\Psi}\rangle_{\natural} = \frac{W^2}{\epsilon^2}\left(1 + (i\vec u_\Phi)^2\right) = \frac{W^2}{\epsilon^2}\left(1 - \vec u_\Phi\cdot\vec u_\Phi\right) = \frac{W^2}{\epsilon^2}\left(1 - 1\right) = 0 .
 $$
-So the energy–momentum biquaternion of the wave is itself a <strong>zero divisor</strong>, on the null cone of $\mathbb{B}_{\Psi}$. The wave is null in the field strength and null in its energy–momentum simultaneously, and this is a consequence of the single null direction $\vec u_\Phi$ that the plane wave carries.</p>
+So the energy–momentum biquaternion of the wave is itself a <strong>zero divisor</strong>, on the N-null cone of $\mathbb{B}_{\Psi}$. The wave is null in the field strength and null in its energy–momentum simultaneously, and this is a consequence of the single null direction $\vec u_\Phi$ that the plane wave carries.</p>
 <h2 id="problem-4-dispersion-and-the-spectral-complex-structure">Problem 4: Dispersion and the Spectral Complex Structure</h2>
 <p><strong>Statement.</strong> (a) For a homogeneous medium with frequency-dependent $\epsilon(\omega),\mu(\omega)$, identify the eigenvalue of $\partial/\partial R_t$ at frequency $\omega$ and state the sense in which the complex structure is spectral. (b) Derive the phase velocity and the group velocity from $2\pi\nu_{\Phi} = n(\omega)\omega$, and verify the group velocity on a two-frequency superposition. (c) Take the vacuum limit and check that every relation of Problems 1–3 reduces correctly.</p>
 <p><strong>Solution (a).</strong> The gradient's temporal component acts on a monochromatic wave as

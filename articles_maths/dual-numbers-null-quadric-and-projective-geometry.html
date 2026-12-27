@@ -79,9 +79,9 @@
 Q = q + \varepsilon q', \qquad q, q' \in \mathbb{R},
 $$</p>
 <p>with $q = \operatorname{Re} Q$, $q' = \operatorname{Inf} Q$, dual conjugation $\bar Q = q - \varepsilon q'$, the norm $\langle Q\rangle = Q\bar Q = q^2$ and its polar form $\langle Q_1, Q_2\rangle = q_1 q_2$ (a form and a distance, defined in <em>Dual-Numbers Norm and Invertibility</em>), and the maximal ideal $\mathrm{M} = (\varepsilon) = \varepsilon\mathbb{R}$, real submodule $R_{\mathbb{C}_{\mathrm{dln}}}$ and infinitesimal submodule $\varepsilon R_{\mathbb{C}_{\mathrm{dln}}}$. The geometry of the dual plane itself—dilations, shears, the parabolic angle—is developed in <em>Shears and Parabolic Rotations</em>.</p>
-<h2 id="the-degenerate-isotropic-cone">The Degenerate Isotropic Cone</h2>
-<h3 id="the-isotropic-set">The Isotropic Set</h3>
-<p><strong>Definition.</strong> The <strong>isotropic set</strong> of the norm is</p>
+<h2 id="the-degenerate-null-cone">The Degenerate Null Cone</h2>
+<h3 id="the-null-set">The Null Set</h3>
+<p><strong>Definition.</strong> The <strong>null set</strong> of the norm is</p>
 <p>$$
 \mathcal{N} = \{Q \in \mathbb{C}_{\mathrm{dln}} : \langle Q\rangle = 0\} = \{Q : q = 0\} = \mathrm{M},
 $$</p>
@@ -89,7 +89,7 @@ $$</p>
 <p><strong>Theorem.</strong> $\mathcal{N} = \mathrm{M}$ is a single line through the origin, closed and of real dimension one, and it is a cone with apex $0$; it is the radical of $B$. As a quadratic cone it is a <strong>double line</strong>: the equation $q^2 = 0$ is the square of the linear equation $q = 0$, so the cone is the line $q = 0$ counted twice.</p>
 <p><strong>Proof.</strong> $\langle Q\rangle = q^2 = 0$ forces $q = 0$, giving the line $\varepsilon\mathbb{R}$; homogeneity gives the cone property; and $q^2$ factors as $q\cdot q$, so the defining polynomial is the square of the linear form $q$.</p>
 <h3 id="comparison-with-a-non-degenerate-cone">Comparison with a Non-Degenerate Cone</h3>
-<p>For a non-degenerate binary quadratic form $q^2 - \sigma q'{}^2$ with $\sigma \neq 0$ the isotropic set is a union of two distinct lines through the origin, the two null directions; for the positive-definite form $q^2 + q'{}^2$ it is a single point, the origin. The degenerate dual form is the intermediate case: the two null directions of the split-complex form have coalesced into a single line, and because the form is a perfect square, the coalescence is a genuine doubling rather than a loss. The real dimension of the isotropic set is one, whereas for the split-complex form it is also one (a union of two lines is one-dimensional), but the two cases differ in multiplicity: the dual line is met with multiplicity two by every transverse line, the split-complex pair with multiplicity one each.</p>
+<p>For a non-degenerate binary quadratic form $q^2 - \sigma q'{}^2$ with $\sigma \neq 0$ the null set is a union of two distinct lines through the origin, the two null directions; for the positive-definite form $q^2 + q'{}^2$ it is a single point, the origin. The degenerate dual form is the intermediate case: the two null directions of the split-complex form have coalesced into a single line, and because the form is a perfect square, the coalescence is a genuine doubling rather than a loss. The real dimension of the null set is one, whereas for the split-complex form it is also one (a union of two lines is one-dimensional), but the two cases differ in multiplicity: the dual line is met with multiplicity two by every transverse line, the split-complex pair with multiplicity one each.</p>
 <h2 id="the-projective-line">The Projective Line</h2>
 <h3 id="the-projective-dual-line">The Projective Dual Line</h3>
 <p><strong>Definition.</strong> The <strong>projective dual line</strong> is</p>
@@ -107,15 +107,15 @@ $$</p>
 [0 : 1] = [\varepsilon],
 $$</p>
 <p>the class of the maximal ideal, the point at infinity of the chart.</p>
-<h3 id="the-projective-isotropic-point">The Projective Isotropic Point</h3>
-<p><strong>Theorem.</strong> The projectivised isotropic set is the single point</p>
+<h3 id="the-projective-null-point">The Projective Null Point</h3>
+<p><strong>Theorem.</strong> The projectivised null set is the single point</p>
 <p>$$
 \boxed{\; \mathbb{P}(\mathcal{N}) = \{[0 : 1]\} = \{[\varepsilon]\} \subset \mathbb{P}^1(\mathbb{R}) \;},
 $$</p>
 <p>a point of multiplicity two. It is the unique real point of the projective quadric $q^2 = 0$, and the projective quadric is that point counted twice.</p>
 <p><strong>Proof.</strong> In homogeneous coordinates the equation $N = 0$ reads $q^2 = 0$, whose only solution is $q = 0$, giving the point $[0 : 1]$; the equation is a square, so the zero is of multiplicity two.</p>
 <h3 id="the-ramified-point">The Ramified Point</h3>
-<p>So the projective dual quadric is a <strong>single ramified point</strong> rather than a pair of rational points or a smooth conic. In the affine picture the line $q = 0$ has two ends, $q' \to +\infty$ and $q' \to -\infty$; the projective line identifies them into one point, and the fact that the projective quadric counts it twice is exactly the statement that both ends are isotropic. A non-degenerate binary form would give two distinct points—the two null directions—or, in the definite case, no real point; the dual form gives one point of multiplicity two, the degenerate intermediate.</p>
+<p>So the projective dual quadric is a <strong>single ramified point</strong> rather than a pair of rational points or a smooth conic. In the affine picture the line $q = 0$ has two ends, $q' \to +\infty$ and $q' \to -\infty$; the projective line identifies them into one point, and the fact that the projective quadric counts it twice is exactly the statement that both ends are null. A non-degenerate binary form would give two distinct points—the two null directions—or, in the definite case, no real point; the dual form gives one point of multiplicity two, the degenerate intermediate.</p>
 <h2 id="the-parabolic-projectivity">The Parabolic Projectivity</h2>
 <h3 id="the-action-on-the-projective-line">The Action on the Projective Line</h3>
 <p>Multiplication by the unit $u = 1 + s\varepsilon$ is the shear $S(s)$, which acts on the dual plane by</p>
@@ -130,10 +130,10 @@ $$</p>
 <p>$$
 \boxed{\; t = \frac{q'}{q} \;\longmapsto\; \frac{q' + sq}{q} = t + s \;}.
 $$</p>
-<p>It fixes the isotropic point $[\varepsilon] = [0:1]$ and no other point, and it is the one-parameter unipotent subgroup of the parabolic subgroup of $PGL_2(\mathbb{R})$ that fixes that point.</p>
+<p>It fixes the null point $[\varepsilon] = [0:1]$ and no other point, and it is the one-parameter unipotent subgroup of the parabolic subgroup of $PGL_2(\mathbb{R})$ that fixes that point.</p>
 <p><strong>Proof.</strong> The computation of $t \mapsto t + s$ is immediate; the point $[0:1]$ is fixed because $S(s)(\varepsilon) = \varepsilon$, and a translation of the affine line fixes only its point at infinity. The matrix has a repeated eigenvalue $1$ and is unipotent, so the subgroup is parabolic and conjugate to the translations.</p>
 <h3 id="the-projectivity-fixing-the-ramified-point">The Projectivity Fixing the Ramified Point</h3>
-<p>So the parabolic one-parameter group of the dual numbers is exactly the unipotent subgroup of $PGL_2(\mathbb{R})$ that fixes the isotropic point, and the isotropic point is fixed with multiplicity two, matching its multiplicity as a point of the projective quadric. The shears are the "rotations" of the degenerate form, and the geometry they generate is the geometry of the dual plane described in <em>Shears and Parabolic Rotations</em>: the orbits are the fibres of the augmentation, the isotropic line is fixed pointwise, and the parabolic angle is additive.</p>
+<p>So the parabolic one-parameter group of the dual numbers is exactly the unipotent subgroup of $PGL_2(\mathbb{R})$ that fixes the null point, and the null point is fixed with multiplicity two, matching its multiplicity as a point of the projective quadric. The shears are the "rotations" of the degenerate form, and the geometry they generate is the geometry of the dual plane described in <em>Shears and Parabolic Rotations</em>: the orbits are the fibres of the augmentation, the null line is fixed pointwise, and the parabolic angle is additive.</p>
 <h2 id="relation-to-the-geometry-of-the-dual-plane">Relation to the Geometry of the Dual Plane</h2>
 <p>The contrast is with the non-degenerate forms of the higher members of the family. In the dual case the form has rank one on a real vector space of dimension two. The consequences are the following, and they are all forced by the rank:</p>
 <div class="table-scroll"><table>
@@ -151,7 +151,7 @@ $$</p>
 <td>degenerate, $\operatorname{rad} B = \mathrm{M}$</td>
 </tr>
 <tr>
-<td>Isotropic set</td>
+<td>Null set</td>
 <td>null cone, codimension $2$</td>
 <td>single line $\mathrm{M}$, codimension $1$</td>
 </tr>
@@ -161,7 +161,7 @@ $$</p>
 <td>single point of multiplicity two</td>
 </tr>
 <tr>
-<td>Maximal totally isotropic subspace</td>
+<td>Maximal totally null subspace</td>
 <td>dimension $2$ (null planes)</td>
 <td>dimension $1$ (the line $\mathrm{M}$)</td>
 </tr>
@@ -182,11 +182,11 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The comparison isolates the single feature that controls the whole degeneration: the rank of the polar form. Rank one means the radical is a hyperplane (the maximal ideal), so the isotropic set is the radical, the maximal totally isotropic subspace is one-dimensional, and the projective quadric is a doubled point. A non-degenerate form on a space of dimension four gives a radical of dimension zero, an isotropic cone of codimension two, and a smooth quadric surface with rulings. There is no intermediate for a two-dimensional real form except the split case of rank two, whose projective quadric is two distinct points.</p>
+<p>The comparison isolates the single feature that controls the whole degeneration: the rank of the polar form. Rank one means the radical is a hyperplane (the maximal ideal), so the null set is the radical, the maximal totally null subspace is one-dimensional, and the projective quadric is a doubled point. A non-degenerate form on a space of dimension four gives a radical of dimension zero, a null cone of codimension two, and a smooth quadric surface with rulings. There is no intermediate for a two-dimensional real form except the split case of rank two, whose projective quadric is two distinct points.</p>
 <h3 id="the-geometry-of-the-dual-plane">The Geometry of the Dual Plane</h3>
-<p>Read on the dual plane rather than on the projective line, the picture is the one developed in <em>Shears and Parabolic Rotations</em>: the isotropic line $\mathrm{M}$ is the fixed line of the shear, the shear translates the fibres of the augmentation, and the norm registers none of the displacement because the nilpotent direction lies in the radical. The projective statement—the shear is the parabolic projectivity fixing the doubled isotropic point—is the compact way to say that multiplication by an invertible element acts on the dual plane as a unipotent map with a single fixed line, the isotropic line.</p>
+<p>Read on the dual plane rather than on the projective line, the picture is the one developed in <em>Shears and Parabolic Rotations</em>: the null line $\mathrm{M}$ is the fixed line of the shear, the shear translates the fibres of the augmentation, and the norm registers none of the displacement because the nilpotent direction lies in the radical. The projective statement—the shear is the parabolic projectivity fixing the doubled null point—is the compact way to say that multiplication by an invertible element acts on the dual plane as a unipotent map with a single fixed line, the null line.</p>
 <h2 id="summary">Summary</h2>
-<p>The norm $\langle q + \varepsilon q'\rangle = q^2$ of the dual numbers has the polar form $\langle Q_1, Q_2\rangle = q_1 q_2$, a symmetric $\mathbb{R}$-bilinear form of rank one with radical the maximal ideal $\mathrm{M} = \varepsilon\mathbb{R}$. The isotropic set is the single line $\mathrm{M}$, a cone with apex $0$ that is the <strong>double line</strong> $q^2 = 0$; the form admits no polarity, since every point off the isotropic line has the same polar $\mathrm{M}$ and the isotropic line has polar the whole space. On the projective dual line $\mathbb{P}^1(\mathbb{R})$ with affine coordinate $t = q'/q$, the projective quadric is the single point $[\varepsilon] = [0:1]$ of multiplicity two, the ramified point at infinity of the chart. Multiplication by the unit $1 + s\varepsilon$ acts as the shear, which on the projective line is the parabolic projectivity $t \mapsto t + s$ fixing $[\varepsilon]$, the unipotent subgroup of $PGL_2(\mathbb{R})$ that fixes the doubled isotropic point and generates the geometry of the dual plane. Compared with a non-degenerate form, the dual quadric is the total degeneration forced by rank one: a single doubled point, no rulings, no polarity, and a one-dimensional isotropic subspace.</p>
+<p>The norm $\langle q + \varepsilon q'\rangle = q^2$ of the dual numbers has the polar form $\langle Q_1, Q_2\rangle = q_1 q_2$, a symmetric $\mathbb{R}$-bilinear form of rank one with radical the maximal ideal $\mathrm{M} = \varepsilon\mathbb{R}$. The null set is the single line $\mathrm{M}$, a cone with apex $0$ that is the <strong>double line</strong> $q^2 = 0$; the form admits no polarity, since every point off the null line has the same polar $\mathrm{M}$ and the null line has polar the whole space. On the projective dual line $\mathbb{P}^1(\mathbb{R})$ with affine coordinate $t = q'/q$, the projective quadric is the single point $[\varepsilon] = [0:1]$ of multiplicity two, the ramified point at infinity of the chart. Multiplication by the unit $1 + s\varepsilon$ acts as the shear, which on the projective line is the parabolic projectivity $t \mapsto t + s$ fixing $[\varepsilon]$, the unipotent subgroup of $PGL_2(\mathbb{R})$ that fixes the doubled null point and generates the geometry of the dual plane. Compared with a non-degenerate form, the dual quadric is the total degeneration forced by rank one: a single doubled point, no rulings, no polarity, and a one-dimensional null subspace.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -222,11 +222,11 @@ $$</p>
 </tr>
 <tr>
 <td>$\mathrm{M} = (\varepsilon) = \operatorname{rad}(B)$</td>
-<td>Maximal ideal, radical, isotropic line</td>
+<td>Maximal ideal, radical, null line</td>
 </tr>
 <tr>
 <td>$\mathcal{N} = \mathrm{M}$</td>
-<td>Isotropic set, the double line $q^2 = 0$</td>
+<td>Null set, the double line $q^2 = 0$</td>
 </tr>
 <tr>
 <td>$\mathbb{P}(\mathbb{C}_{\mathrm{dln}}) = \mathbb{P}^1(\mathbb{R})$</td>
@@ -254,10 +254,10 @@ $$</p>
 <ul>
 <li>Pierre Samuel, <em>Projective Geometry</em> (Springer, New York, 1988), for polarity, degenerate quadrics, and the projective classification of binary quadratic forms.</li>
 <li>J. G. Semple and G. T. Kneebone, <em>Algebraic Projective Geometry</em> (Oxford University Press, Oxford, 1952), for quadrics, their rulings, and degenerate limits.</li>
-<li>Eduard Study, <em>Geometrie der Dynamen</em> (Teubner, Leipzig, 1903), for the projective geometry of the dual numbers and their isotropic line.</li>
-<li>Wilhelm Blaschke, <em>Vorlesungen über Differentialgeometrie I</em> (Springer, Berlin, 1930), for the classical use of the dual isotropic direction in line geometry.</li>
+<li>Eduard Study, <em>Geometrie der Dynamen</em> (Teubner, Leipzig, 1903), for the projective geometry of the dual numbers and their null line.</li>
+<li>Wilhelm Blaschke, <em>Vorlesungen über Differentialgeometrie I</em> (Springer, Berlin, 1930), for the classical use of the dual null direction in line geometry.</li>
 <li>Vladimir V. Kisil, <em>Geometry of Möbius Transformations: Elliptic, Parabolic and Hyperbolic Actions of $SL(2,\mathbb{R})$</em> (Imperial College Press, London, 2012), for parabolic projectivities fixing a point of the projective line and the unipotent one-parameter subgroups.</li>
-<li>Max-Albert Knus, <em>Quadratic and Hermitian Forms over Rings</em> (Grundlehren der mathematischen Wissenschaften 294, Springer, Berlin, 1991), for the radical of a degenerate form and the dimension of its maximal totally isotropic subspaces.</li>
+<li>Max-Albert Knus, <em>Quadratic and Hermitian Forms over Rings</em> (Grundlehren der mathematischen Wissenschaften 294, Springer, Berlin, 1991), for the radical of a degenerate form and the dimension of its maximal totally null subspaces.</li>
 </ul>
       </div>
     </main>
