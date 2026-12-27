@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Switch Between the Material Elements and Their Informational Reading — Biquaternion Universe</title>
+  <meta name="description" content="The algebra is cut in two. The biquaternion algebra splits as the direct sum of its Hermitian and its anti-Hermitian subspaces,">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-switch-between-the-material-elements-and-their-informational-reading"><strong>The Switch Between the Material Elements and Their Informational Reading</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The algebra is cut in two.</strong> The biquaternion algebra $\mathbb{B}$ splits as the direct sum of its Hermitian and its anti-Hermitian subspaces,</p>
+<p>$$
+\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi},\qquad
+\mathbb{B}_{\Psi}=\bigl\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=\tilde Q\bigr\},\qquad
+\mathbb{B}_{\Phi}=\bigl\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\bigr\},
+$$</p>
+<p>four real dimensions each. The material sector $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the Lorentz action; the informational sector $\mathbb{B}_{\Psi}$ carries the states, the observables and the Born weight.</p>
+<p><strong>The switch.</strong> The two halves are joined by one map, multiplication by the central scalar $i$:</p>
+<p>$$
+J(\tilde Q)=i\tilde Q,\qquad J^{2}=-I .
+$$</p>
+<p>The map is the complex structure of the carrier, and it exchanges the two sectors. Its restriction to $\mathbb{B}_{\Phi}$, $\tilde Q_\Phi\mapsto i\tilde Q_\Phi$, is the <strong>informational reading</strong> of a material element; its inverse, $\tilde Q_\Psi\mapsto-i\tilde Q_\Psi$, is the <strong>material reading</strong> of an informational element. The inverse switch is the negative of the switch, $J^{-1}=-J$, so the two readings are one map read in its two directions and with its two orientations.</p>
+<p><strong>A reading belongs to the element read.</strong> The switch does not move the material element out of its sector. The element $\tilde Q_\Phi$ stays anti-Hermitian with its four real numbers; $i\tilde Q_\Phi$ is a second element, Hermitian, constructed from the same four numbers by the multiplication. The writer forms the second element, and the multiplication by the central $i$ constructs it. The word <em>transfer</em> is not used for this map, and §<em>What the Switch Is Not</em> says why: there is no destination and no carrier.</p>
+<p><strong>What this article owns.</strong> The switch as a map of the algebra, at the level of the element: its definition, the two readings, what it preserves and what it reverses, the sign and the two orientations, the generator role that carries the Hamiltonian and the spin observable, and what the map is not. The catalogue of the material elements with their readings is <a href="the-common-elements-of-the-material-sector.html">The Common Elements of the Material Sector</a>, and the entry-by-entry quantum roles are <a href="the-informational-reading-of-the-common-material-elements.html">The Informational Reading of the Common Material Elements</a>. The switch at the corner level, with a Peirce basis, is <a href="the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis</a>, and the conventions-level statement is <a href="algebra-and-element-conventions.html">Algebra and Element Conventions</a>, §<em>The Hermitian and Anti-Hermitian Subspaces</em>.</p>
+<h2 id="the-map">The Map</h2>
+<p><strong>Definition.</strong> For every element of $\mathbb{B}$,</p>
+<p>$$
+J(\tilde Q)=i\tilde Q .
+$$</p>
+<p>In the basis $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ the map multiplies each complex coefficient by $i$:</p>
+<p>$$
+J(Q_t,Q_x,Q_y,Q_z)=(iQ_t,iQ_x,iQ_y,iQ_z).
+$$</p>
+<p><strong>On the real parameters.</strong> Writing $Q_{\imath}=q_{\imath}+iq'_{\imath}$ with $q_{\imath},q'_{\imath}\in\mathbb{R}$, the map rotates each of the four pairs by a quarter turn:</p>
+<p>$$
+J:(q_{\imath},q'_{\imath})\longmapsto(-q'_{\imath},q_{\imath}),\qquad \imath\in\{t,x,y,z\}.
+$$</p>
+<p><strong>The complex structure.</strong> The map is $\mathbb{C}$-linear and $\mathbb{R}$-linear, it is invertible, and $J^{2}=-I$; its inverse is its negative, $J^{-1}=-J$. A real-linear operator of square $-I$ is a complex structure, and $J$ is the one the carrier carries: the complex scalars are recovered from it as $a+ib\mapsto aI+bJ$. The switch is also the quarter turn of the central phase, $\exp(i\theta_{\mathrm{cen}})=\cos\theta_{\mathrm{cen}}\,I+\sin\theta_{\mathrm{cen}}\,J$, reached at $\theta_{\mathrm{cen}}=\pi/2$.</p>
+<p><strong>The sector exchange.</strong> The star reverses the sign of $i$ and is an anti-involution, so it anticommutes with the switch:</p>
+<p>$$
+(i\tilde Q)^{*}=-i\,\tilde Q^{*}.
+$$</p>
+<p>An element with $\tilde Q^{*}=-\tilde Q$ therefore has $(i\tilde Q)^{*}=i\tilde Q$, and an element with $\tilde Q^{*}=\tilde Q$ has $(i\tilde Q)^{*}=-i\tilde Q$. Hence</p>
+<p>$$
+J\,\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi},\qquad J\,\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}.
+$$</p>
+<p>On a general element $\tilde Q=\tilde Q_\Phi+\tilde Q_\Psi$ the map exchanges the two halves, $i\tilde Q=i\tilde Q_\Phi+i\tilde Q_\Psi$, and it does not project onto either. The projection onto a sector is the Hermitian split $\tfrac12(\tilde Q\pm\tilde Q^{*})$, a real-linear map of square itself; the switch is invertible of square $-I$. The two operations are different and both are needed.</p>
+<p><strong>In the matrix image.</strong> Under $\mathsf M_2(e_t)=I_2$, $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$, the map is the multiplication of the $2\times2$ matrix by the scalar $i$:</p>
+<p>$$
+\mathsf M_2(J\tilde Q)=i\,\mathsf M_2(\tilde Q),\qquad
+\operatorname{tr}\mathsf M_2(J\tilde Q)=i\,\operatorname{tr}\mathsf M_2(\tilde Q),\qquad
+\det\mathsf M_2(J\tilde Q)=-\det\mathsf M_2(\tilde Q),
+$$</p>
+<p>the determinant carrying $i^{2}$ because the matrix is $2\times2$.</p>
+<h2 id="the-two-readings">The Two Readings</h2>
+<p><strong>The informational reading of a material element.</strong> Let</p>
+<p>$$
+\tilde Q_\Phi=i q'_t\,e_t+\vec Q_\Phi,
+\qquad
+q'_t\in\mathbb{R},\quad \vec Q_\Phi=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z,\quad q_x,q_y,q_z\in\mathbb{R}.
+$$</p>
+<p>Then</p>
+<p>$$
+i\tilde Q_\Phi=-q'_t\,e_t+i\vec Q_\Phi\in\mathbb{B}_{\Psi}.
+$$</p>
+<p>The same four real numbers are read from the Hermitian element, with the scalar coefficient real and the three vector coefficients imaginary.</p>
+<p><strong>The material reading of an informational element.</strong> For</p>
+<p>$$
+\tilde Q_\Psi=h_t\,e_t+i\vec h_\Psi,
+\qquad
+h_t\in\mathbb{R},\quad \vec h_\Psi=h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z,
+$$</p>
+<p>the inverse switch gives</p>
+<p>$$
+-i\tilde Q_\Psi=-ih_t\,e_t+\vec h_\Psi\in\mathbb{B}_{\Phi}.
+$$</p>
+<p>The two formulas are the two directions of one map: to read a material element informationally apply $J$, and to read an informational element materially apply $J^{-1}=-J$.</p>
+<p><strong>The two orientations.</strong> The sign not written in a given formula is the other orientation of the same exchange, $-i\tilde Q_\Phi\in\mathbb{B}_{\Psi}$ and $+i\tilde Q_\Psi\in\mathbb{B}_{\Phi}$. The map $J$ names one orientation; the corpus chooses the sign per role by the representative rules of §<em>The Sign and the Two Orientations</em>, and a sign names a representative and not a second definition of the exchange.</p>
+<h2 id="what-the-switch-preserves-and-what-it-reverses">What the Switch Preserves and What It Reverses</h2>
+<p><strong>The four forms.</strong> The plain form $P$, the quaternionic norm $N$, the Hermitian norm $H$ and the Krein form $\mathrm{Kr}$ are read on the element, and the switch acts on them by a sign or fixes them:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Value on $\tilde Q$</th>
+<th>Value on $J\tilde Q$</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plain $P$</td>
+<td>$Q_t^2-Q_x^2-Q_y^2-Q_z^2$</td>
+<td>$-P(\tilde Q)$</td>
+<td>sign reversed</td>
+</tr>
+<tr>
+<td>Quaternionic $N$</td>
+<td>$Q_t^2+Q_x^2+Q_y^2+Q_z^2$</td>
+<td>$-N(\tilde Q)$</td>
+<td>sign reversed</td>
+</tr>
+<tr>
+<td>Hermitian $H$</td>
+<td>$\lvert Q_t\rvert^2+\lvert Q_x\rvert^2+\lvert Q_y\rvert^2+\lvert Q_z\rvert^2$</td>
+<td>$H(\tilde Q)$</td>
+<td>preserved</td>
+</tr>
+<tr>
+<td>Krein $\mathrm{Kr}$</td>
+<td>$\lvert Q_t\rvert^2-\lvert Q_x\rvert^2-\lvert Q_y\rvert^2-\lvert Q_z\rvert^2$</td>
+<td>$\mathrm{Kr}(\tilde Q)$</td>
+<td>preserved</td>
+</tr>
+</tbody>
+</table></div>
+<p>The determinant of a matrix image is the quaternionic norm, $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}=N(\tilde Q)$, so the switch reverses it. For a material element the reversed norm is the invariant the reading carries: $\det\mathsf M_2(i\tilde Q_\Phi)=-N(\tilde Q_\Phi)=(q'_t)^2-\lvert\vec Q_\Phi\rvert^2$, which is $m^{2}$ on the four-momentum shell and $\nu_m^{2}$ on the wave-number shell. The eigenvalues are multiplied by $i$: the matrix image of a material element is anti-Hermitian with purely imaginary eigenvalues $i(q'_t\mp\lvert\vec Q_\Phi\rvert)$, and the reading is Hermitian with the real eigenvalues $\eta_{\pm}=-q'_t\pm\lvert\vec Q_\Phi\rvert$.</p>
+<p><strong>The conjugations.</strong> Quaternionic conjugation commutes with the switch, $(i\tilde Q)^{\natural}=i\tilde Q^{\natural}$; coefficient conjugation and the star anticommute with it, $\overline{i\tilde Q}=-i\overline{\tilde Q}$ and $(i\tilde Q)^{*}=-i\tilde Q^{*}$. The switch is $\mathbb{C}$-linear and commutes with the conjugation of the quaternion factor; the two conjugations that carry the complex unit are the ones that reverse its sign.</p>
+<p><strong>The product.</strong> The central $i$ commutes with every element, so the switch distributes on either factor,</p>
+<p>$$
+J(\tilde Q_1\tilde Q_2)=(J\tilde Q_1)\tilde Q_2=\tilde Q_1(J\tilde Q_2),
+$$</p>
+<p>and it may be applied to one factor of an equation. But the two switches together give a sign,</p>
+<p>$$
+(J\tilde Q_1)(J\tilde Q_2)=-\tilde Q_1\tilde Q_2,
+$$</p>
+<p>so $J$ is not an algebra homomorphism and not an automorphism, and the failure is a sign and not a defect of the definition: it is what $i^{2}=-1$ says. Two consequences follow.</p>
+<ul>
+<li><strong>A product of two material elements is not a material element.</strong> For $\tilde A,\tilde B\in\mathbb{B}_{\Phi}$, $(\tilde A\tilde B)^{*}=\tilde B^{*}\tilde A^{*}=\tilde B\tilde A$, so the product is Hermitian when the factors commute and anti-Hermitian when they anticommute. In general
+  $$
+  \tilde A\tilde B=\tfrac12\{\tilde A,\tilde B\}+\tfrac12[\tilde A,\tilde B],
+  $$
+  with the anticommutator in $\mathbb{B}_{\Psi}$ and the commutator in $\mathbb{B}_{\Phi}$. Neither sector is a subalgebra, and a product of two field values is not a field value of either sector.</li>
+<li><strong>The switch of a product is not the product of the switches.</strong> It differs by the sign, $(J\tilde Q_1)(J\tilde Q_2)=-J(\tilde Q_1\tilde Q_2)$. A statement that multiplies a whole equation by $i$ is a statement about each term.</li>
+</ul>
+<h2 id="the-sign-and-the-two-orientations">The Sign and the Two Orientations</h2>
+<p>The switch has two orientations, $J$ and $-J=J^{-1}$, each carrying one sector onto the other. For a material element both $i\tilde Q_\Phi$ and $-i\tilde Q_\Phi$ are Hermitian; they have the same eigenprojectors and the same Born weights, and opposite eigenvalues.</p>
+<ul>
+<li><strong>The informational reading.</strong> The corpus's reading is $i\tilde Q_\Phi$, the orientation $J$.</li>
+<li><strong>The positive representative.</strong> Where a positive Hermitian element is wanted, the sign is chosen so that the scalar coefficient is positive. For a future-timelike material four-vector this is $-i\tilde Q_\Phi$: for the four-momentum, $i\tilde P_\Phi=-Ee_t+i\vec p_\Phi$ is the informational reading and $-i\tilde P_\Phi=Ee_t-i\vec p_\Phi$ is the positive representative.</li>
+<li><strong>The generator sign.</strong> Where the material element is a generator, the Hermitian representative selected by the generator sign is $i\tilde Q_\Phi$, the reading $J$.</li>
+</ul>
+<p>A sign in an article names the representative, not a second definition of the exchange.</p>
+<h2 id="the-generator-role">The Generator Role</h2>
+<p><strong>The generator of a norm-preserving flow.</strong> A one-parameter flow $\tilde U(\theta)=\exp(\theta\tilde Q)$ is $*$-unitary when its generator is anti-Hermitian:</p>
+<p>$$
+\tilde U(\theta)^{*}\tilde U(\theta)
+=\exp(\theta\tilde Q^{*})\exp(\theta\tilde Q)
+=\exp\bigl(\theta(\tilde Q^{*}+\tilde Q)\bigr)=e_t .
+$$</p>
+<p>An anti-Hermitian generator therefore lies in $\mathbb{B}_{\Phi}$, and its informational reading is the Hermitian element in the generator role. Written with the Hermitian element, the flow is $\exp(-i\theta\tilde H)=\exp(\theta\tilde Q)$ with $\tilde H=i\tilde Q$.</p>
+<p><strong>The Hamiltonian.</strong> Let $\tilde H_{\Psi,\mathrm{ham}}=h_te_t+i\vec h_\Psi$. The material generator of the same flow is</p>
+<p>$$
+\tilde Q_{\Phi,\mathrm{gen}}=-i\tilde H_{\Psi,\mathrm{ham}}=-ih_t\,e_t+\vec h_\Psi,
+$$</p>
+<p>and the informational reading returns $\tilde H_{\Psi,\mathrm{ham}}=i\tilde Q_{\Phi,\mathrm{gen}}$. This is the origin of the central $i$ in the Schrödinger equation: the generator of a norm-preserving flow is anti-Hermitian and the observable Hamiltonian is Hermitian, and the switch is the factor between them.</p>
+<p><strong>The rotation generator.</strong> The rotation about the axis $\vec e_{\imath}$ is generated by the pure real vector $s\vec e_{\imath}$ (the unit generator is $\vec e_{\imath}$), which is anti-Hermitian and lies in $\mathbb{B}_{\Phi}$. Its informational reading is the Hermitian spin operator</p>
+<p>$$
+i\,s\vec e_{\imath}=\tilde S_{\Psi,k}=\frac{m}{4\pi\nu_m}\,i\vec e_{\imath},
+$$</p>
+<p>the observable of the spin role.</p>
+<p><strong>One axis, two readings.</strong> At unit normalisation the Hermitian element is $i\vec e_{\imath}$, the boost generator $B_{\mathrm{boost},k}$ of the Lorentz group. The same element is the spin component in the spin normalisation, and the material preimage is in both cases the rotation generator $\vec e_{\imath}$. The algebra's one axis therefore carries a rotation generator in $\mathbb{B}_{\Phi}$ and a boost generator in $\mathbb{B}_{\Psi}$: the switch of the rotation generator is the boost generator, and the factor of $i$ turns the anti-Hermitian generator of the $*$-unitary rotation into a Hermitian observable. The two roles carry their own normalising constants and the axis is one.</p>
+<h2 id="what-the-switch-is-not">What the Switch Is Not</h2>
+<ul>
+<li><strong>Not a transfer and not a motion.</strong> The material element remains in $\mathbb{B}_{\Phi}$ with its four real numbers; the reading is a second element in $\mathbb{B}_{\Psi}$. There is no destination and no carrier, and the word <em>transfer</em> is not used for this map.</li>
+<li><strong>Not a projection.</strong> The Hermitian split $\tfrac12(\tilde Q\pm\tilde Q^{*})$ returns the sector parts of one element; it is idempotent, real-linear and not invertible. The switch is invertible, $J^{2}=-I$, and exchanges the sectors. A projection loses a part; the switch loses nothing.</li>
+<li><strong>Not an algebra homomorphism.</strong> $(J\tilde Q_1)(J\tilde Q_2)=-J(\tilde Q_1\tilde Q_2)$: it is the central multiplication, not a map of the product.</li>
+<li><strong>Not a conjugation.</strong> The conjugations ${}^{*}$, $\bar{\cdot}$ and ${}^{\natural}$ are involutions with real fixed subspaces; $J$ is not an involution, has no nonzero fixed element ($J\tilde Q=\tilde Q$ forces $\tilde Q=0$), and its square is $-I$.</li>
+<li><strong>Not the Wick coefficient map.</strong> The map $W=\operatorname{diag}(-i,1,1,1)$ multiplies the temporal coefficient by $-i$ and leaves the three spatial coefficients fixed; it changes the real slice, from the material sector to the quaternion subspace $\mathbb{B}_{H}$. The switch multiplies the whole element by the central $i$, leaves each sector a real form of the algebra, and exchanges the two sectors. The comparison is <a href="interpretation-of-the-wick-rotation-in-the-biquaternion-universe.html">Interpretation of the Wick Rotation in the Biquaternion Universe</a>.</li>
+<li><strong>Not a measurement.</strong> No state, effect or Born weight enters the definition; the switch constructs the Hermitian element whose spectrum is then read, and the measurement rules are separate.</li>
+<li><strong>Not the whole central phase.</strong> The central phase is the one-parameter group $\exp(i\theta_{\mathrm{cen}})$; the switch is its value at $\theta_{\mathrm{cen}}=\pi/2$, the quarter turn that is a closed rotation.</li>
+</ul>
+<h2 id="where-the-switch-appears">Where the Switch Appears</h2>
+<ul>
+<li><a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a>: the split, the four general products and the anti-isometry of the two sectors.</li>
+<li><a href="the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis</a>: the same map at the corner level, where the sector split cuts two corners and misses two.</li>
+<li><a href="relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html">Relational Time from the Sector Exchange: The Material and Informational Clocks</a>: the switch as a quarter turn of the central coordinate, read as a clock with a period and no arrow.</li>
+<li><a href="energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>: the two ledgers and the exchange between them.</li>
+<li><a href="the-informational-reading-of-the-common-material-elements.html">The Informational Reading of the Common Material Elements</a>: the catalogue with the spectra, invariants and quantum roles.</li>
+<li><a href="the-common-elements-of-the-material-sector.html">The Common Elements of the Material Sector</a>: the list of the material elements and their readings.</li>
+<li><a href="classification-of-the-structures-of-the-biquaternion-algebra.html">Classification of the Structures of the Biquaternion Algebra</a>: the one complex structure that the switch is.</li>
+<li><a href="../articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>: the mathematical statement of $J$, its real matrix and the linear and antilinear maps.</li>
+<li><a href="the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>: the element on which the switch acts, in the sector in which it starts.</li>
+<li><a href="algebra-and-element-conventions.html">Algebra and Element Conventions</a>: the definitions of the sectors and of the two readings.</li>
+</ul>
+<h2 id="checks">Checks</h2>
+<p>The identities below were checked algebraically and on two thousand random elements in double precision; the departures of $J^{2}=-I$, the star relation $(i\tilde Q)^{*}=-i\tilde Q^{*}$, the product rule, the four forms, the determinant sign and the matrix relation were zero in the random arithmetic.</p>
+<ul>
+<li><strong>Squares and inverses.</strong> $J^{2}=-I$ and $J^{-1}=-J$; the eigenvalues of $J$ are $\pm i$, each of multiplicity four, and $J$ has no nonzero fixed element.</li>
+<li><strong>Sector exchange.</strong> For $\tilde Q_\Phi=i q'_t e_t+\vec Q_\Phi$ with real coefficients, $i\tilde Q_\Phi=-q'_t e_t+i\vec Q_\Phi$ satisfies $(i\tilde Q_\Phi)^{*}=i\tilde Q_\Phi$, and $-i\tilde Q_\Phi$ satisfies the same with opposite sign.</li>
+<li><strong>Forms.</strong> $N(i\tilde Q_\Phi)=-N(\tilde Q_\Phi)$, $H(i\tilde Q_\Phi)=H(\tilde Q_\Phi)$, $P(i\tilde Q_\Phi)=-P(\tilde Q_\Phi)$, $\mathrm{Kr}(i\tilde Q_\Phi)=\mathrm{Kr}(\tilde Q_\Phi)$.</li>
+<li><strong>Spectrum and determinant.</strong> The eigenvalues of $i\tilde Q_\Phi$ are $\eta_{\pm}=-q'_t\pm\lvert\vec Q_\Phi\rvert$, and $\det\mathsf M_2(i\tilde Q_\Phi)=(q'_t)^{2}-\lvert\vec Q_\Phi\rvert^{2}=-N(\tilde Q_\Phi)$.</li>
+<li><strong>Four-momentum.</strong> $\tilde P_\Phi=iEe_t+\vec p_\Phi$ reads as $-Ee_t+i\vec p_\Phi$, with readings $-E\pm\lvert\vec p_\Phi\rvert$ and determinant $E^{2}-\lvert\vec p_\Phi\rvert^{2}=m^{2}$; at rest the two eigenvalues are equal and equal to $-m$.</li>
+<li><strong>Null four-vector of a pure state.</strong> $\tilde{\mathcal L}_\Phi(\vec u)=\tfrac12(ie_t-\vec u)$ reads as $-\tfrac12(e_t+i\vec u)=-\tilde Q_{\mathrm{id}}(\vec u)$, with eigenvalues $0$ and $-1$.</li>
+<li><strong>Products.</strong> $(i\tilde Q_1)(i\tilde Q_2)=-\tilde Q_1\tilde Q_2$, and $i(\tilde Q_1\tilde Q_2)=\tilde Q_1(i\tilde Q_2)$; for $\tilde A,\tilde B\in\mathbb{B}_{\Phi}$ the anticommutator is Hermitian and the commutator anti-Hermitian.</li>
+<li><strong>Generator and Hamiltonian.</strong> For $\tilde H_{\Psi,\mathrm{ham}}=h_te_t+i\vec h_\Psi$, the element $-i\tilde H_{\Psi,\mathrm{ham}}=-ih_te_t+\vec h_\Psi$ is anti-Hermitian, and $i(-i\tilde H_{\Psi,\mathrm{ham}})=\tilde H_{\Psi,\mathrm{ham}}$; the flow $\exp(\theta(-i\tilde H_{\Psi,\mathrm{ham}}))=\exp(-i\theta\tilde H_{\Psi,\mathrm{ham}})$ is $*$-unitary.</li>
+<li><strong>Rotation generator.</strong> $s\vec e_{\imath}$ is anti-Hermitian for real $s$, and $i s\vec e_{\imath}$ is Hermitian; at $s=1$ the reading is $i\vec e_{\imath}$, the same Hermitian element as the boost generator.</li>
+</ul>
+<h2 id="scope">Scope</h2>
+<p>The switch is a map of the algebra and of nothing else. It does not by itself make every Hermitian element an observable, it does not choose a state, and it does not replace the Born rule: it constructs the Hermitian element whose spectrum is read. What it fixes is the relation between the two sectors at the level of the element: a bijection with square $-I$, reversing the two norms and preserving the Hermitian one, multiplicative in the sense of the central factor but not on products, and with two orientations that are one exchange. The catalogue of the entries and their quantum roles, the corner-level statement and the clock reading are the separate articles named in §<em>Where the Switch Appears</em>.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_\Phi,\mathbb{B}_\Psi$</td>
+<td>anti-Hermitian material sector and Hermitian informational sector, each of four real dimensions</td>
+</tr>
+<tr>
+<td>$J(\tilde Q)=i\tilde Q$</td>
+<td>the switch: the complex structure of the carrier, $J^{2}=-I$, $J^{-1}=-J$; $\mathbb{C}$-linear, $\mathbb{R}$-linear, invertible</td>
+</tr>
+<tr>
+<td>$i\tilde Q_\Phi$</td>
+<td>informational reading of the material element $\tilde Q_\Phi$</td>
+</tr>
+<tr>
+<td>$-i\tilde Q_\Psi$</td>
+<td>material reading of the informational element $\tilde Q_\Psi$</td>
+</tr>
+<tr>
+<td>$\tilde Q_\Phi=iq'_t e_t+\vec Q_\Phi$</td>
+<td>general material element, $\vec Q_\Phi=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, real coefficients</td>
+</tr>
+<tr>
+<td>$i\tilde Q_\Phi=-q'_t e_t+i\vec Q_\Phi$</td>
+<td>the reading, in $\mathbb{B}_\Psi$</td>
+</tr>
+<tr>
+<td>$(i\tilde Q)^{*}=-i\tilde Q^{*}$</td>
+<td>the star anticommutes with the switch; hence $J\mathbb{B}_\Phi=\mathbb{B}_\Psi$</td>
+</tr>
+<tr>
+<td>$N(i\tilde Q)=-N(\tilde Q)$, $H(i\tilde Q)=H(\tilde Q)$</td>
+<td>quaternionic norm reversed, Hermitian form preserved</td>
+</tr>
+<tr>
+<td>$(J\tilde Q_1)(J\tilde Q_2)=-\tilde Q_1\tilde Q_2$</td>
+<td>the switch is not an algebra homomorphism</td>
+</tr>
+<tr>
+<td>$\eta_\pm=-q'_t\pm\lvert\vec Q_\Phi\rvert$</td>
+<td>eigenvalues of the informational reading</td>
+</tr>
+<tr>
+<td>$-i\tilde Q_\Phi$</td>
+<td>positive representative of a future-timelike material four-vector</td>
+</tr>
+<tr>
+<td>$\tilde Q_{\Phi,\mathrm{gen}}=-i\tilde H_{\Psi,\mathrm{ham}}$</td>
+<td>the anti-Hermitian generator read with the generator sign; its reading is $\tilde H_{\Psi,\mathrm{ham}}$</td>
+</tr>
+<tr>
+<td>$s\vec e_{\imath}$; $i s\vec e_{\imath}=\tilde S_{\Psi,k}$</td>
+<td>rotation generator and its reading, the spin operator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="algebra-and-element-conventions.html">Algebra and Element Conventions</a>, §<em>The Hermitian and Anti-Hermitian Subspaces</em>, for the definitions of the sectors, the readings and the two orientations.</li>
+<li><a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: The Hermitian Split and the Four Bridges</a>, for the four ways an element crosses between the sectors.</li>
+<li><a href="the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis</a>, for the two cuts and their intersection.</li>
+<li><a href="relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html">Relational Time from the Sector Exchange: The Material and Informational Clocks</a>, for the quarter turn read as a clock.</li>
+<li><a href="the-informational-reading-of-the-common-material-elements.html">The Informational Reading of the Common Material Elements</a>, for the catalogue and the quantum roles.</li>
+<li><a href="the-common-elements-of-the-material-sector.html">The Common Elements of the Material Sector</a>, for the list of the material elements and their counterparts.</li>
+<li><a href="interpretation-of-the-wick-rotation-in-the-biquaternion-universe.html">Interpretation of the Wick Rotation in the Biquaternion Universe</a>, for the coefficient map that is not this switch.</li>
+<li><a href="../articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>, for the linear and antilinear maps and the real matrix of $J$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
