@@ -24,7 +24,7 @@ and gives the flow in the constant setting as the phase $\exp(-2\pi i E r'_t)$. 
 
 ## Conventions
 
-**The algebra and its units are those of *Algebra and Element Conventions*, the gradient and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*.**
+**The algebra and its units are those of *Algebra and Element Conventions*, the gradient and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and the Original Planck Units*.**
 
 **The bookkeeping is quoted once.** With $t'$ the time and $r'_t=t'$ the material time, a positive-frequency plane wave is $\Xi=\Xi_{0}\exp(-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r)$, so
 

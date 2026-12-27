@@ -258,6 +258,8 @@ number is $f_m=m$ ($f_m=mc_0^{2}/h$ in SI). Away from rest the energy takes the 
 
 **A dimensionless object takes no row and no unit.** $\alpha$, $v=\tanh\theta_{\mathrm{rap}}$, an angle, a mass ratio, the $g$ factor, a strain and the argument of an exponential are numbers already; a row for one of them would divide a pure number by a Planck unit of a dimension it does not have.
 
+**A dimension belongs to the identification, not to the element.** No element of $\mathbb{B}$ carries a dimension of its own; the coefficients of one element share the unit of the quantity it is identified with, which is what makes the biquaternion norm a sum of like terms. The rotors, the idempotents, the states, the effects and the Kraus operators are dimensionless because their formulas fix no unit, and a rotor that carried a dimension would not rotate. An operator's dimension is read against the coordinate displayed in its own formula: in the time writing of the temporal slot the derivative carries $\mathrm{T}^{-1}$ and the coefficient $1/(ic)$, and the operator's dimension is unchanged.
+
 **An angle is a ratio of two lengths, so `rad` is a label on a number and not a unit.** An arc over a radius is a
 length over a length, so the radian is already a pure number in every unit system and takes no row for the same reason
 $\alpha$ takes none. The corpus keeps the word: $2\pi$ is one turn, a phase of $3.8\times10^{-11}$ rad is a number
@@ -286,6 +288,5 @@ number, and a page that prints $h$ prints nothing, because a factor of one is no
 ## Further Reading
 
 - M. Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsber. Kgl. Preuss. Akad. Wiss. Berlin* **5** (1899) 440-480. The proposal is in its closing pages, together with the universality sentence.
-- [Common Elements Conventions](common-elements-conventions.html), for the glyph catalogue, the operators, the four-vectors, the fields and the observables.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the base, the conjugations and the tilde-free glyphs.
 - [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for the three wave numbers and the three wavelengths whose units are fixed here.

@@ -19,7 +19,7 @@ There is no new solution, no new action and no new current. The action is the pa
 
 ## Conventions
 
-The algebra and the invertibles are those of *Algebra and Element Conventions*, the gradient those of *Operator and Calculus Conventions*, the products those of *Product and Form Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*. The transform is the one of *Derivatives, Fields and Transforms*, with the symbol rule
+The algebra and the invertibles are those of *Algebra and Element Conventions*, the gradient those of *Operator and Calculus Conventions*, the products those of *Product and Form Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and the Original Planck Units*. The transform is the one of *Derivatives, Fields and Transforms*, with the symbol rule
 
 $$
 \tilde\nabla_\Phi\longmapsto 2\pi i\tilde\Upsilon_\Phi ,

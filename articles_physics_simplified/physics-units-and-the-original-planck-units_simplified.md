@@ -57,7 +57,7 @@ an inverse time carries the time row and is converted, which is why a frequency 
 
 1. The corpus writes five dimensions, $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$, $\mathrm{Q}$, every other dimension being a product of powers of them, and a display carries its whole dimension or none.
 2. Planck's units of 1899 are built on four constants, $c_0$, $G$, $h$ and $k_B$, and they give the scales of length, time, mass and temperature with the action anchored on $h$; charge is the fifth, $q_P=\sqrt{\epsilon_0hc_0}$, which reads $1$.
-3. Every physical quantity is the number of Planck units of its dimension, and the letter carries that number: no quotient is printed, so the theory is written in dimensionless ratios.
+3. Every physical quantity is the number of Planck units of its dimension, and the letter carries that number: no quotient is printed, so the theory is written in dimensionless ratios. No element of $\mathbb{B}$ carries a dimension of its own; the coefficients of one element share the unit of the quantity it is identified with, and rotors, idempotents, states, effects and Kraus operators are dimensionless because their formulas fix no unit.
 4. The constants become the number one, the set $c_0=G=h=k_B=\epsilon_0=1$ is named exclusively, and the physics is left in the couplings and hierarchies, where $e/q_P=\sqrt{\alpha_u}$ is the single measured residue.
 
 ## One-Sentence Version

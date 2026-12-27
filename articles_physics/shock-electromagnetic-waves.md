@@ -174,7 +174,7 @@ $$
 [W]_{F_t} = c^{-1}\,(\vec u,[\vec P]_{F_t}),
 $$
 
-which is the electric-energy component of the electromagnetic Rankine–Hugoniot condition; it is what makes the energy conservation law hold distributionally across the front, and the energy section below states the full biquaternionic relation $[\tilde U_{\mathrm n}\tilde\Sigma_{\Psi}]_S = -[\tilde{\mathcal F}]_S$.
+which is the electric-energy component of the electromagnetic Rankine–Hugoniot condition; it is what makes the energy conservation law hold distributionally across the front, and the energy section below states the full biquaternionic relation $[\tilde U_{\mathrm n}\tilde\Sigma_{\Psi}]_S = -[\tilde Q_{\mathrm{pwf}}]_S$.
 
 ### The Shock Waves of the Charge–Current Field
 
@@ -354,10 +354,10 @@ For a shock front in a nonlinear medium, the **energy** of the electromagnetic f
 Let $\tilde\Sigma_{\Psi}$ be the biquaternionic energy–momentum. Across the shock front $S$ with normal $\tilde U_{\mathrm n}$, the jump satisfies
 
 $$
-\boxed{\;[\tilde U_{\mathrm n}\tilde\Sigma_{\Psi}]_S = -[\tilde{\mathcal F}]_S\;},
+\boxed{\;[\tilde U_{\mathrm n}\tilde\Sigma_{\Psi}]_S = -[\tilde Q_{\mathrm{pwf}}]_S\;},
 $$
 
-where $\tilde{\mathcal F}$ is the biquaternionic power–force density. This is the biquaternionic form of the **Rankine–Hugoniot condition** for electromagnetic shocks, and it is the counterpart of the standard conservation-law relation for fluid shocks.
+where $\tilde Q_{\mathrm{pwf}}$ is the biquaternionic power–force density. This is the biquaternionic form of the **Rankine–Hugoniot condition** for electromagnetic shocks, and it is the counterpart of the standard conservation-law relation for fluid shocks.
 
 The physical content is the same as in the fluid case: the jump in the flux of energy–momentum across the shock is balanced by the work done by the medium on the field.
 
@@ -405,7 +405,7 @@ These are open questions, and they are the subject of ongoing research in nonlin
 9. **The consistency of its jumps.** $[\vec J]_{F_\tau}=\vec m[\rho]_{F_\tau}-i\vec m\times[\vec J]_{F_\tau}$ has inner product $\vec m\cdot[\vec J]_{F_\tau}=[\rho]_{F_\tau}-i\vec m\cdot(\vec m\times[\vec J]_{F_\tau})=[\rho]_{F_\tau}$, which is the first relation.
 10. **The longitudinal part.** That inner product is the charge jump, so a non-zero $[\rho]_{F_\tau}$ puts a longitudinal component into $[\vec J]_{F_\tau}$ and the shock is transverse only for $[\rho]_{F_\tau}=0$.
 11. **The bigradient form.** Normalising the wave vector gives $n_0=-1$, so $(-1,\vec u)$ is lightlike with $|\vec u|=1$; the scalar equation $[b]+i(\vec u,[\vec B])=0$ then reads $(\vec u,[\vec B])=0$ for $[b]=0$, the transversality of the light-cone condition.
-12. **The energy balance.** $[\tilde U_{\mathrm n}\tilde\Sigma_{\Psi}]_S=-[\tilde{\mathcal F}]_S$ carries the same surface term as the scalar jump $[W]_{F_t}=c^{-1}(\vec u,[\vec P]_{F_t})$, one power of the normal each side.
+12. **The energy balance.** $[\tilde U_{\mathrm n}\tilde\Sigma_{\Psi}]_S=-[\tilde Q_{\mathrm{pwf}}]_S$ carries the same surface term as the scalar jump $[W]_{F_t}=c^{-1}(\vec u,[\vec P]_{F_t})$, one power of the normal each side.
 
 ## Summary
 

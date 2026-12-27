@@ -21,7 +21,7 @@ The transform acts on $\mathbb{B}$-valued functions and returns $\mathbb{B}$-val
 
 ## Conventions
 
-The algebra, the products, the two forms, the invertibles and the sectors are those of *Algebra and Element Conventions*, *Product and Form Conventions*, *Norm and Pairing Conventions*, *Physics Units and Common Elements Conventions*. The gradient and the d'Alembertian are those of *Operator and Calculus Conventions*, and the transform is the one of *Derivatives, Fields and Transforms*, with the symbol rule
+The algebra, the products, the two forms, the invertibles and the sectors are those of *Algebra and Element Conventions*, *Product and Form Conventions*, *Norm and Pairing Conventions*, *Physics Units and the Original Planck Units*. The gradient and the d'Alembertian are those of *Operator and Calculus Conventions*, and the transform is the one of *Derivatives, Fields and Transforms*, with the symbol rule
 
 $$
 \tilde\nabla_\Phi\longmapsto 2\pi i\tilde\Upsilon_\Phi ,

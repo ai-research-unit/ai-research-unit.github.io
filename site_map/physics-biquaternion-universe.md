@@ -70,8 +70,6 @@
 
 <a href="../articles_physics/physics-units-and-the-original-planck-units.html">Physics Units and the Original Planck Units</a>
 
-<a href="../articles_physics/common-elements-conventions.html">Common Elements Conventions</a>
-
 <a href="../articles_physics/reserved-letters-conventions.html">Reserved Letters Conventions</a>
 
 <a href="../articles_physics/conceptual-conventions.html">Conceptual Conventions</a>

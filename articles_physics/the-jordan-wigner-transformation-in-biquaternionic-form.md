@@ -28,7 +28,7 @@ with $\tilde Z_{\imath}=i\vec u_{\mathrm r}$ the parity of site $k$, at the chai
 
 ## The One-Site Case
 
-The chain's algebra contains a fermionic mode, and it contains it with no string and no extension. The spin of a site is $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, the element the conventions fix (*Algebra and Element Conventions*, §*The Observables, the States and the Quantum Objects*), and the ladder is the derived pair
+The chain's algebra contains a fermionic mode, and it contains it with no string and no extension. The spin of a site is $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, the element the conventions fix (*Correspondences between the Common Elements of the Material and the Informational Sectors*, §*The Generators*), and the ladder is the derived pair
 
 $$
 \tilde S_{\Psi,+}=\tilde S_{\Psi,x}+i\tilde S_{\Psi,y}=\frac{1}{4\pi}\bigl(i\vec e_x-\vec e_y\bigr) ,

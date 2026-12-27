@@ -213,6 +213,26 @@ The boost is the hyperbolic rotation of the $(t,x)$ plane by arc length $\theta_
 
 **Linear and bilinear.** The frame rotor acts on a spinor by left multiplication, $\xi\mapsto\tilde U_{\Psi,\mathrm b}(\frac{\theta_{\mathrm{rap}}}{2})\xi$, and on a four-vector by the congruence $X\mapsto\tilde U_{\Psi,\mathrm b}(\frac{\theta_{\mathrm{rap}}}{2})X\tilde U_{\Psi,\mathrm b}(\frac{\theta_{\mathrm{rap}}}{2})^{*}$. A four-vector is bilinear in the spinor, so the factor that the four-vector element itself carries is the inverse square, $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}(\frac{\theta_{\mathrm{rap}}}{2})^{-2}=e^{-i\theta_{\mathrm{rap}}\vec u_{\mathrm b}}$: the same boost, read twice. The word stores the boost in the frame rotor and deposits it twice in the four-vector; its parameter is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$.
 
+### The Lorentz Rotor and the Evolution Rotors
+
+The Lorentz rotor is the product of the frame rotor and the real rotor, in that order:
+
+| glyph | name | formula | what it is |
+| --- | --- | --- | --- |
+| $\tilde U_{\mathrm{lor}}$ | Lorentz rotor | $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r}$, with $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t$ | the product of the boost and the rotor, in that order; the element is a Lorentz rotor and the transformation is its congruence, so a bare boost is a Lorentz rotor as well. The series fixes this order, the factors do not commute, and the decomposition is unique when the boost is positive definite |
+| $\tilde u_H$ | evolution rotor | $\exp(-i\theta_{\mathrm{evo}})=\exp(-\frac{\theta_{\mathrm{rat}}}{2}\vec u_R)$ | the same rotor for the evolution inside that frame: axis $\vec u_R$, angle $\theta_{\mathrm{rat}}$ |
+| $\tilde U_{\mathrm{int}}$ | Thomas interval rotor | $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{-1}$ | the unit-norm biquaternion that carries the rest frame at $r'_t$ to the rest frame at $r'_t+dr'_t$; it takes the glyph of the U family because it is of norm one, and the role label $\mathrm{int}$ fixes it |
+
+**The two polar orders.** The word fixes the Hermitian positive boost on the left, $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$. The opposite word is equally valid and is used where the right polar decomposition is the natural one:
+$$
+\tilde U_{\mathrm{lor}}=\tilde u_{\mathrm r}B_{\mathrm{right}},
+\qquad
+B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}\neq\tilde U_{\Psi,\mathrm b}.
+
+$$
+
+The two words are the left and the right polar decompositions of the same rotor. They share the rotation factor $\tilde u_{\mathrm r}$ and the Wigner angle; they differ in the boost, which has the same rapidity magnitude and the axis $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$. Only the rotation factor and the Wigner angle are independent of the word, so a statement about "the boost factor" must name the word. The symbols $\tilde U_{\Psi,\mathrm b}$ and $B_{\mathrm{right}}$ are not interchangeable when the rotation axis is not parallel to the boost axis.
+
 ### The Four-Momentum
 
 Let $\tilde P_{\Phi}=i(E)e_t+\vec p_\Phi$ with $E=m\cosh\theta_{\mathrm{rap}}$ and $\vec p=m\sinh\theta_{\mathrm{rap}}\,\vec u_p$, so that $\theta_{\mathrm{rap}}$ is the kinematic rapidity. Then
@@ -303,6 +323,7 @@ The trace of the $2\times2$ image is $2\,\mathrm{Sc}\tilde Q=2Q_t$, and the fact
 | $\varrho\,e^{i\theta_{\mathrm{pha}}},\Theta,\vec U,B$ | The Hamilton data of the complete polar decomposition; $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rap}}$, $\vec U=\vec u_p$, $B=\lvert\vec p\rvert$ for a four-momentum |
 | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rap},w}$ | The kinematic rapidity and the word parameter, $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$ for a four-vector |
 | $\tilde U_{\Psi,\mathrm b}$, $\mathcal B_{\Psi}$ | The frame rotor and the four-vector factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ |
+| $\tilde U_{\mathrm{lor}}$, $\tilde u_H$, $\tilde U_{\mathrm{int}}$ | The Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, its opposite polar order $\tilde U_{\mathrm{lor}}=\tilde u_{\mathrm r}B_{\mathrm{right}}$, the evolution rotor $\tilde u_H$ and the Thomas interval rotor $\tilde U_{\mathrm{int}}$ |
 | $p=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)/2\,\mathrm{Sc}\tilde{Ϛ}_{\Psi}$ | The Born weight, a ratio in which the factor two cancels |
 
 ## Further Reading

@@ -124,7 +124,7 @@ so the material counterpart of the spin operator is the rotation generator $s\ve
 
 **Real quaternions.** The quaternion-layer rows $\tilde q$, $\tilde p$, $\tilde u$, $\tilde u_{\mathrm r}$, $\tilde u_H$ and $\tilde q_{\mathrm{id}}$ have no fixed sector; multiplying one by $i$ gives one part in each sector.
 
-**No fixed sector.** The generic rows $\tilde Q$, $\tilde U$, $\tilde U_{\mathrm{lor}}$, $\tilde U_{\mathrm{int}}$, $\tilde\Xi$, $\tilde{\mathcal F}$, $\tilde G$, $\tilde Q_{\mathrm{amp}}$ and $\tilde M_{\mathrm{kraus}}$ range over the full algebra or both halves. A general element splits as $\tilde Q=\tilde Q_\Phi+\tilde Q_\Psi$, and a reading applies to one part only.
+**No fixed sector.** The generic rows $\tilde Q$, $\tilde U$, $\tilde U_{\mathrm{lor}}$, $\tilde U_{\mathrm{int}}$, $\tilde\Xi$, $\tilde Q_{\mathrm{pwf}}$, $\tilde Q_{\mathrm{bws}}$, $\tilde Q_{\mathrm{amp}}$ and $\tilde M_{\mathrm{kraus}}$ range over the full algebra or both halves. A general element splits as $\tilde Q=\tilde Q_\Phi+\tilde Q_\Psi$, and a reading applies to one part only.
 
 **The field strength $\tilde F$.** It lies in $\mathbb{B}_V$ and splits across the two sectors:
 
@@ -196,7 +196,6 @@ The two lists are the dictionary of the two halves and nothing more: the common 
 
 - [The Switch Between the Material Elements and Their Informational Reading](the-switch-between-the-material-elements-and-their-informational-reading.html), for the map that produces the reading and its properties.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the Hermitian observable, the pure state and the Born weight.
-- [Common Elements Conventions](common-elements-conventions.html), for the layer glyphs and the entries absent from the two lists.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the sectors and the readings.
 - [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html), for the element and its conjugations.
 - [The Element and the Conjugations in the Informational Sector](the-element-and-the-conjugations-in-the-informational-sector.html), for the informational element and its conjugations.

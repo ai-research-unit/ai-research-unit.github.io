@@ -120,7 +120,7 @@
 ### Conventions & Notations
 
 <a href="articles_physics_simplified/algebra-and-element-conventions_simplified.html">Algebra and Element Conventions (simplified)</a>
-<!-- the first of the ten conventions articles, and the one that fixes the base: the algebra and its basis, the base and its units, the element and its coefficients, the remarkable subspaces and the conjugations; the nine companion articles that carry the rest of the conventions, in dependency order. no physical readings. -->
+<!-- the first of the conventions articles, and the one that fixes the base: the algebra and its basis, the base and its units, the element and its coefficients, the remarkable subspaces and the conjugations; the companion articles that carry the rest of the conventions, in dependency order. no physical readings. -->
 
 <a href="articles_physics_simplified/product-and-form-conventions_simplified.html">Product and Form Conventions (simplified)</a>
 <!-- the twelve products and their names, the four general products and their symmetric and antisymmetric parts, the three-letter code read letter by letter; the four maps and the four forms $B$, $N$, $H$, $K$, with the inertia convention and the pairwise sign rule; the generic Form and Norm; the Hermitian form, its unit, its normalisation and its weight; what is forced and what is chosen. no physical readings. -->
@@ -145,9 +145,6 @@
 
 <a href="articles_physics_simplified/physics-units-and-the-original-planck-units_simplified.html">Physics Units and the Original Planck Units (simplified)</a>
 <!-- the five dimensions and the rule of the display; the original h-based Planck units the corpus uses exclusively, with their provenance and their interlock; the ratio rule, the one residue and the fold c=G=h=k_B=epsilon_0=1 -->
-<a href="articles_physics_simplified/common-elements-conventions_simplified.html">Common Elements Conventions (simplified)</a>
-<!-- the element conventions: the rule that the coefficients of one element share one unit; the glyph catalogue, the operators, the four-vectors, the fields and the observables; the units and the Planck system are in Physics Units and the Original Planck Units -->
-
 <a href="articles_physics_simplified/reserved-letters-conventions_simplified.html">Reserved Letters Conventions (simplified)</a>
 <!-- Eleven scalar letters — $\theta$ (an angle), $\varrho$ (a scale), $\nu$ (a wave number), $\lambda$ (a wavelength), $\eta$ (an eigenvalue), $i$ (the scalar imaginary), $c_0$ (the vacuum speed of light), $\Phi$ and $\Psi$ (the two sectors), $\tau$ (the proper time) and $m$ (the mass) — and four element families — $Q$ (the generic element), $\Xi$ (the generic field), $Ζ$ (a root) and $\Pi$ (an idempotent or nilpotent) — are each spent once and carry no second sense, and every other scalar takes $\digamma$ with a subscript naming its sense. -->
 

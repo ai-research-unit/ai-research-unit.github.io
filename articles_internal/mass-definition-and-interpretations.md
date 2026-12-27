@@ -220,4 +220,4 @@ A real scalar is central and Hermitian, so it lies in $\mathbb{B}_{\Psi}$. An im
 - [Conformal Invariance and the Massless Limit in Biquaternionic Form](../articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html), for the dilation that rescales the mass.
 - [Canonical Quantization of the Biquaternion Proca Field](Archives/Relativistic Quantum Theory/canonical-quantization-of-the-biquaternion-proca-field.html), for the massless limit as the return of the local symmetry.
 - [The Euler and Continuity Equations in Biquaternionic Form](../articles_physics/the-euler-and-continuity-equations-in-biquaternionic-form.html), for the mass density as a coefficient.
-- [Common Elements Conventions](../articles_physics/common-elements-conventions.html), for the $\tilde P_{\Phi}$ row and its informational reading.
+- [Correspondences between the Common Elements of the Material and the Informational Sectors](../articles_physics/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html), for the $\tilde P_{\Phi}$ row and its informational reading.

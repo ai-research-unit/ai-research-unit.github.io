@@ -66,7 +66,6 @@ The gauge entry is a rule of sense and not a refusal: the word keeps one meaning
 - [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html). The three displays, the Pauli form, the Clifford structure and the legacy gamma block.
 - [Operator and Calculus Conventions](../articles_physics/operator-and-calculus-conventions.html). The operator that is its element, the Fock exception and the calculus.
 - [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html). The physical units.
-- [Common Elements Conventions](../articles_physics/common-elements-conventions.html). The common glyphs.
 - [Index and Notation Conventions](../articles_physics/index-and-notation-conventions.html). The marks and the subscripts.
 - [Conceptual Conventions](../articles_physics/conceptual-conventions.html). The same rule at the algebraic layer, where the three kinds of defect are stated in full.
 - [The Differentiable Field: One Primary Equation and the linear part](../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-part.html). The ledger of the postulated, the derived and the imported, which classifies claims and not concepts.

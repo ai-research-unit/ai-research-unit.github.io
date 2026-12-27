@@ -637,10 +637,10 @@ The scalar part of $\tilde\Sigma_{\Psi}$ is the energy density, real; the vector
 The energy law is the scalar part of the biquaternionic equation
 
 $$
-\tilde\nabla_\Phi \tilde\Sigma_{\Psi} = -\tilde{\mathcal F},
+\tilde\nabla_\Phi \tilde\Sigma_{\Psi} = -\tilde Q_{\mathrm{pwf}},
 $$
 
-where $\tilde{\mathcal F}$ is the biquaternionic power–force density, whose scalar part is fixed by the work done on the charges. Only the scalar part of this equation is used below. Writing out the two parts of the left-hand side, with $\partial/\partial R_t=-i\,\partial/\partial r'_t$,
+where $\tilde Q_{\mathrm{pwf}}$ is the biquaternionic power–force density, whose scalar part is fixed by the work done on the charges. Only the scalar part of this equation is used below. Writing out the two parts of the left-hand side, with $\partial/\partial R_t=-i\,\partial/\partial r'_t$,
 
 $$
 \mathrm{Sc}\bigl(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}\bigr)=\frac{\partial W}{\partial R_t}-\frac{i}{c}\,\mathrm{div}\,\vec S,
@@ -648,7 +648,7 @@ $$
 \mathrm{Vect}\bigl(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}\bigr)=\frac{1}{c}\frac{\partial\vec S}{\partial r'_t}+\vec\nabla_\Phi W+\frac{i}{c}\,\mathrm{rot}\,\vec S .
 $$
 
-The scalar part is the Poynting theorem: with $\mathrm{Sc}(\tilde{\mathcal F})=-\frac{i}{c}\vec J\cdot\vec E$ the equation reads
+The scalar part is the Poynting theorem: with $\mathrm{Sc}(\tilde Q_{\mathrm{pwf}})=-\frac{i}{c}\vec J\cdot\vec E$ the equation reads
 
 $$
 \frac{\partial W}{\partial r'_t}+\mathrm{div}\,\vec S+\vec J\cdot\vec E=0 .
@@ -658,10 +658,10 @@ The vector part is not the momentum balance. That balance pairs $\partial/\parti
 
 ## Energy Conservation and the Cauchy Problem
 
-The biquaternionic energy–momentum $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W + (i/c)\vec S$ satisfies the energy law $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}) = -\mathrm{Sc}(\tilde{\mathcal F})$, where $\tilde{\mathcal F}$ is the biquaternionic power–force density. Integrating the scalar part over a spacetime region $D$ with smooth boundary $\partial D$, and using the divergence theorem, gives
+The biquaternionic energy–momentum $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W + (i/c)\vec S$ satisfies the energy law $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}) = -\mathrm{Sc}(\tilde Q_{\mathrm{pwf}})$, where $\tilde Q_{\mathrm{pwf}}$ is the biquaternionic power–force density. Integrating the scalar part over a spacetime region $D$ with smooth boundary $\partial D$, and using the divergence theorem, gives
 
 $$
-\int_{\partial D} \mathrm{Sc}\bigl(\tilde U_{\mathrm n} \tilde\Sigma_{\Psi}\bigr)\,dS = -\int_D \mathrm{Sc}\bigl(\tilde{\mathcal F}\bigr)\,dV,
+\int_{\partial D} \mathrm{Sc}\bigl(\tilde U_{\mathrm n} \tilde\Sigma_{\Psi}\bigr)\,dS = -\int_D \mathrm{Sc}\bigl(\tilde Q_{\mathrm{pwf}}\bigr)\,dV,
 $$
 
 where $\tilde U_{\mathrm n} = i n_t e_t + \vec n$, $n_t^2 + \lvert\vec n\rvert^2 = 1$, is the outward unit normal on $\partial D$. This is the biquaternionic form of the **Poynting theorem**: the flux of energy through the boundary equals the work done by the sources inside.
@@ -871,7 +871,7 @@ Maxwell's equations in a linear, null, non-dispersive medium collapse into the s
 
 The retarded Green's function supplies the causal solution, the field at a point depending only on the sources in its past light cone; it is the fundamental solution of the hyperbolic wave operator and is related by the Wick rotation to the elliptic Cauchy kernel $\tilde{Q}^{\natural}/\|\tilde{Q}\|^4$ used in biquaternion analysis. In the stationary limit the equation becomes purely spatial and the solution is the gradient of the Newton kernel, whose first term is Coulomb's law for a point charge and whose second is the Biot–Savart law. The potential $\tilde{A}_{\Phi}$ is subject to the local transformation $\tilde{A}_{\Phi,\mathrm g} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$, under which $\tilde{F}$ is invariant while the scalar $S = \mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ shifts by $S_2 = S - \Box_\Phi\Gamma$; the Lorenz fixing condition $S = 0$ reduces the first-order equation to the wave equation $\Box_\Phi\tilde{A}_{\Phi} = -4\pi\mu\tilde J_{\Phi}$.
 
-The energy and momentum of the field are carried by the Hermitian form $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W + (i/c)\vec S$, an element of the Hermitian subspace $\mathbb{B}_{\Psi}$ whose scalar part is the energy density $W$ and whose vector part is $(i/c)\vec S$, carrying the Poynting flux. Its scalar part obeys the energy law $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}) = -\mathrm{Sc}(\tilde{\mathcal F})$, which integrates to the biquaternionic Poynting theorem and gives uniqueness and stability of the Cauchy problem with finite energy; its vector part is not the momentum balance, which requires the rank-two Maxwell stress. The four-potential transforms by rotor conjugation, $\tilde{A}_{\Phi,2} = \tilde U\tilde{A}_{\Phi}\tilde U^{*}$, which reproduces the standard boost formulas for $\xi_{\mathrm{scp}}$ and $\vec A$ and exhibits the Lorentz covariance of the formulation. The vacuum limit is $\epsilon\to1$, $\mu\to1$, $c\to1$, leaving the structure of the equations unchanged; whether the vacuum speed or the pair of vacuum ratios is fundamental is a structural question, not a settled one. Finally, the formulation extends to fully complexified coefficients, in which the electromagnetic field is the real projection of a complex field on the larger arena of complexified spacetime.
+The energy and momentum of the field are carried by the Hermitian form $\tilde\Sigma_{\Psi} = \tfrac{\epsilon}{2}\tilde{F}\tilde{F}^{*} = W + (i/c)\vec S$, an element of the Hermitian subspace $\mathbb{B}_{\Psi}$ whose scalar part is the energy density $W$ and whose vector part is $(i/c)\vec S$, carrying the Poynting flux. Its scalar part obeys the energy law $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}) = -\mathrm{Sc}(\tilde Q_{\mathrm{pwf}})$, which integrates to the biquaternionic Poynting theorem and gives uniqueness and stability of the Cauchy problem with finite energy; its vector part is not the momentum balance, which requires the rank-two Maxwell stress. The four-potential transforms by rotor conjugation, $\tilde{A}_{\Phi,2} = \tilde U\tilde{A}_{\Phi}\tilde U^{*}$, which reproduces the standard boost formulas for $\xi_{\mathrm{scp}}$ and $\vec A$ and exhibits the Lorentz covariance of the formulation. The vacuum limit is $\epsilon\to1$, $\mu\to1$, $c\to1$, leaving the structure of the equations unchanged; whether the vacuum speed or the pair of vacuum ratios is fundamental is a structural question, not a settled one. Finally, the formulation extends to fully complexified coefficients, in which the electromagnetic field is the real projection of a complex field on the larger arena of complexified spacetime.
 
 ## Summary of Notation
 

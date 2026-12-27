@@ -94,7 +94,7 @@
 ### Conventions & Notations
 
 <a href="articles_physics/algebra-and-element-conventions.html">Algebra and Element Conventions</a>
-<!-- the first of the ten conventions articles, and the one that fixes the base: the algebra and its basis, the base and its units, the element and its coefficients, the remarkable subspaces and the conjugations; the nine companion articles that carry the rest of the conventions, in dependency order. no physical readings. -->
+<!-- the first of the conventions articles, and the one that fixes the base: the algebra and its basis, the base and its units, the element and its coefficients, the remarkable subspaces and the conjugations; the companion articles that carry the rest of the conventions, in dependency order. no physical readings. -->
 
 <a href="articles_physics/product-and-form-conventions.html">Product and Form Conventions</a>
 <!-- the twelve products and their names, the four general products and their symmetric and antisymmetric parts, the three-letter code read letter by letter; the four maps and the four forms $B$, $N$, $H$, $K$, with the inertia convention and the pairwise sign rule; the generic Form and Norm; the Hermitian form, its unit, its normalisation and its weight; what is forced and what is chosen. no physical readings. -->
@@ -118,12 +118,9 @@
 <!-- the two superscript tokens; the subscripts, count against name, role labels, signs and the allowed forms; the labels and the Fock and opposite marks. no physical readings. -->
 
 <a href="articles_physics/physics-units-and-the-original-planck-units.html">Physics Units and the Original Planck Units</a>
-<!-- the five dimensions with their SI units and the rule that a display carries its whole dimension or none; then Planck's original h-based units, the provenance, the scales, the interlock, the ratio rule, the residues (the single one being e/q_P to sqrt(alpha_u)), the conversion factors, the table that gives every object the corpus writes with the Planck unit its letter counts, and the fold c=G=h=k_B=epsilon_0=1, unrationalized, declared the corpus's system exclusively -->
-<a href="articles_physics/common-elements-conventions.html">Common Elements Conventions</a>
-<!-- the element conventions: the rule that the coefficients of one element share one unit; the glyph catalogue, the operators, the four-vectors, the fields and the observables; the units and the Planck system are in Physics Units and the Original Planck Units -->
-
+<!-- the five dimensions with their SI units and the rule that a display carries its whole dimension or none; the rule that the coefficients of one element share one unit; then Planck's original h-based units, the provenance, the scales, the interlock, the ratio rule, the residues (the single one being e/q_P to sqrt(alpha_u)), the conversion factors, the table that gives every object the corpus writes with the Planck unit its letter counts, and the fold c=G=h=k_B=epsilon_0=1, unrationalized, declared the corpus's system exclusively -->
 <a href="articles_physics/reserved-letters-conventions.html">Reserved Letters Conventions</a>
-<!-- This article is the tenth and last of the conventions articles of the physics corpus. It gathers the glyphs that the corpus spends once — eleven scalar letters and four element families — together with the glyph that every other scalar takes, so that a reader who meets a scalar or an element anywhere in the series finds the rule in one place. Five of them were fixed in the first statement of the rule and are repeated here unchanged: the angle, the scale, the wave number, the wavelength and the eigenvalue. -->
+<!-- This article is the last of the conventions articles of the physics corpus. It gathers the glyphs that the corpus spends once — eleven scalar letters, four element families and the state's stigma — together with the glyph that every other scalar takes, so that a reader who meets a scalar or an element anywhere in the series finds the rule in one place. Five of them were fixed in the first statement of the rule and are repeated here unchanged: the angle, the scale, the wave number, the wavelength and the eigenvalue. -->
 
 <a href="articles_physics/conceptual-conventions.html">Conceptual Conventions</a>
 <!-- The rule. A concept is used in this corpus only when two conditions hold together. It must be consistent with mathematics. And no result of experiment may contradict it. A concept that fails either condition is left out here. -->
