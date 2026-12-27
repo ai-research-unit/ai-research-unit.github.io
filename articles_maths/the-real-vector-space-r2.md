@@ -25,7 +25,7 @@ $$
 
 **The forms.** $\operatorname{Bil}(\mathbb{R}^{2})=M_{2}(\mathbb{R})$ of dimension $4=3+1$: the symmetric forms have dimension $3$ and are classified by the inertia $(2,0)$, $(1,1)$, $(0,2)$ (with the rank-one and zero degenerate cases); the alternating forms have dimension $1$ and are the multiples of $\det$ (*The Bilinear and Quadratic Forms on $\mathbb{R}^{2}$*, *The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$*).
 
-**The endomorphisms.** The characteristic polynomial of $A\in M_{2}(\mathbb{R})$ is $t^{2}-(\operatorname{tr}A)t+\det A$; real roots give invariant lines and a diagonal or Jordan form, a non-real conjugate pair gives a rotation-dilation block with no invariant line (*The Endomorphisms of $\mathbb{R}^{2}$ and Their Canonical Forms$*).
+**The endomorphisms.** The characteristic polynomial of $A\in M_{2}(\mathbb{R})$ is $t^{2}-(\operatorname{tr}A)t+\det A$; real roots give invariant lines and a diagonal or Jordan form, a non-real conjugate pair gives a rotation-dilation block with no invariant line (*The Endomorphisms of $\mathbb{R}^{2}$ and Their Canonical Forms*).
 
 **The tensor and exterior powers.** $\mathbb{R}^{2}\otimes\mathbb{R}^{2}$ has dimension $4$ and splits as $\operatorname{Sym}^{2}\oplus\Lambda^{2}$ of dimensions $3+1$; $\Lambda^{j}\mathbb{R}^{2}$ has dimensions $1,2,1$ for $j=0,1,2$ (*The Tensor Powers on $\mathbb{R}^{2}$*, *The Exterior Powers on $\mathbb{R}^{2}$*).
 

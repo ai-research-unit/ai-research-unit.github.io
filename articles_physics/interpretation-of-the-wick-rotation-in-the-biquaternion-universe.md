@@ -197,7 +197,7 @@ The interpretation above suggests a classification of the applications of the Wi
 - Real-time dynamics: transport coefficients, relaxation, response functions.
 - Massless-particle physics, where the light cone is essential.
 - Non-equilibrium systems, which require real-time methods.
-- The sign problem in finite-density QCD, where the complex phase cannot be projected out by the transfer.
+- The sign problem in finite-density QCD, where the complex phase cannot be projected out by the change of slice.
 - Quantum gravity, where the Euclidean action is unbounded below.
 - Any process in which the causal ordering of events matters.
 

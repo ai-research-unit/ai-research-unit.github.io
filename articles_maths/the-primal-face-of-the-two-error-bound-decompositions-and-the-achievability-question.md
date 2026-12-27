@@ -48,9 +48,9 @@ P(T)\le\Delta(S)\log_2R(T),\qquad
 P(T)\le\Delta(S)\log_2R_\infty(T).
 $$
 
-*Proof.* Let $W_\jmath=\bigotimes_{x\in S}v_{x,\jmath}$. The direct sum $\bigoplus_{\jmath=1}^{r}W_\jmath$ on $r$ separate blocks has $\sigma_S(\bigoplus_\jmath W_\jmath)=\sum_\jmath\sigma_S(W_\jmath)=r$, since each $W_\jmath$ is either zero or a nonzero simple tensor. The direct sum is mapped to $\sum_\jmath W_\jmath=T$ by the restriction that identifies the blocks; monotonicity of $\sigma_S$ under restriction gives
+*Proof.* Let $W_{\jmath}=\bigotimes_{x\in S}v_{x,\jmath}$. The direct sum $\bigoplus_{\jmath=1}^{r}W_{\jmath}$ on $r$ separate blocks has $\sigma_S(\bigoplus_{\jmath} W_{\jmath})=\sum_{\jmath}\sigma_S(W_{\jmath})=r$, since each $W_{\jmath}$ is either zero or a nonzero simple tensor. The direct sum is mapped to $\sum_{\jmath} W_{\jmath}=T$ by the restriction that identifies the blocks; monotonicity of $\sigma_S$ under restriction gives
 $$
-\sigma_S(T)\le\sigma_S\Bigl(\bigoplus_{\jmath=1}^{r}W_\jmath\Bigr)=r ,
+\sigma_S(T)\le\sigma_S\Bigl(\bigoplus_{\jmath=1}^{r}W_{\jmath}\Bigr)=r ,
 $$
 and $H(T)=\Delta(S)\log_2\sigma_S(T)\le\Delta(S)\log_2r$. Taking the infimum over all decompositions gives $P(T)\le\Delta(S)\log_2R(T)$. For the asymptotic form, take tensor powers: $\sigma_S(T^{\otimes n})=\sigma_S(T)^n$ gives $H(T^{\otimes n})=nH(T)$ for every compatible $H$, so $P(T^{\otimes n})=nP(T)$; applying the first bound to $T^{\otimes n}$ and taking $n$-th roots gives $P(T)\le\Delta(S)\log_2R(T^{\otimes n})^{1/n}$, and the limit $n\to\infty$ is $\Delta(S)\log_2R_\infty(T)$. $\square$
 
@@ -58,13 +58,13 @@ and $H(T)=\Delta(S)\log_2\sigma_S(T)\le\Delta(S)\log_2r$. Taking the infimum ove
 
 ## The diagonal law is attained
 
-**Proposition (shared indices and products).** For a nonempty $I\subseteq S$ and $d\ge1$, let $D_I(d)=\sum_{\jmath=1}^{d}\bigotimes_{x\in I}e_\jmath$ be the shared index on $I$ of size $d$, placed on $S$ with the trivial factor at $S\setminus I$.
+**Proposition (shared indices and products).** For a nonempty $I\subseteq S$ and $d\ge1$, let $D_I(d)=\sum_{\jmath=1}^{d}\bigotimes_{x\in I}e_{\jmath}$ be the shared index on $I$ of size $d$, placed on $S$ with the trivial factor at $S\setminus I$.
 
 1. $P(D_I(d))=\Delta(I)\log_2d=w(D_I(d))$; and $R(D_I(d))=d$ when $|I|\ge2$, while $R(D_I(d))=1$ when $|I|=1$.
 2. For a product $Y=\bigotimes_\kappa D_{I_\kappa}(d_\kappa)$ of shared indices on subsets of $S$, $P(Y)=w(Y)$; the expanded decomposition has length $\prod_\kappa d_\kappa$, so $P(Y)\le\Delta(S)\log_2\prod_\kappa d_\kappa$.
 3. For every $n\ge1$, $P(Y^{\otimes n})=n\,w(Y)$ and $R(Y^{\otimes n})\le(\prod_\kappa d_\kappa)^n$.
 
-*Proof.* (1) The expression $D_I(d)=\sum_{\jmath=1}^{d}\bigotimes_{x\in I}e_\jmath$ is a primal object of length $d$. For $|I|\ge2$, any nontrivial bipartition of $I$ turns the flattening of $D_I(d)$ into a diagonal matrix with $d$ nonzero entries, so the flattening rank is $d$ and $R(D_I(d))\ge d$; for $|I|=1$, $D_I(d)$ is a nonzero vector, simple, of rank $1$. The upper bound $R\le d$ is the displayed decomposition. The lower bound $P(D_I(d))\ge\Delta(I)\log_2d$ is the flat law $H(D_I(d))=\Delta(I)\log_2d$, valid for every system counted in the supremum $P$; the upper bound is the decomposition bound with $R=d$ when $|I|\ge2$ and with $R=1$, $\Delta(I)=0$ when $|I|=1$. (2) Every system counted in $P$ is multiplicative under tensor products and satisfies the flat law, so $H(Y)=\sum_\kappa H(D_{I_\kappa}(d_\kappa))=\sum_\kappa\Delta(I_\kappa)\log_2d_\kappa=w(Y)$, and the systems are nonempty; taking the supremum gives $P(Y)=w(Y)$. (3) Multiplicativity of $\sigma_S$ in tensor powers gives $H(Y^{\otimes n})=n\,H(Y)=n\,w(Y)$, hence $P(Y^{\otimes n})=n\,w(Y)$; the decomposition of the tensor power is the $n$-fold product of the expanded decomposition, of length $(\prod_\kappa d_\kappa)^n$. $\square$
+*Proof.* (1) The expression $D_I(d)=\sum_{\jmath=1}^{d}\bigotimes_{x\in I}e_{\jmath}$ is a primal object of length $d$. For $|I|\ge2$, any nontrivial bipartition of $I$ turns the flattening of $D_I(d)$ into a diagonal matrix with $d$ nonzero entries, so the flattening rank is $d$ and $R(D_I(d))\ge d$; for $|I|=1$, $D_I(d)$ is a nonzero vector, simple, of rank $1$. The upper bound $R\le d$ is the displayed decomposition. The lower bound $P(D_I(d))\ge\Delta(I)\log_2d$ is the flat law $H(D_I(d))=\Delta(I)\log_2d$, valid for every system counted in the supremum $P$; the upper bound is the decomposition bound with $R=d$ when $|I|\ge2$ and with $R=1$, $\Delta(I)=0$ when $|I|=1$. (2) Every system counted in $P$ is multiplicative under tensor products and satisfies the flat law, so $H(Y)=\sum_\kappa H(D_{I_\kappa}(d_\kappa))=\sum_\kappa\Delta(I_\kappa)\log_2d_\kappa=w(Y)$, and the systems are nonempty; taking the supremum gives $P(Y)=w(Y)$. (3) Multiplicativity of $\sigma_S$ in tensor powers gives $H(Y^{\otimes n})=n\,H(Y)=n\,w(Y)$, hence $P(Y^{\otimes n})=n\,w(Y)$; the decomposition of the tensor power is the $n$-fold product of the expanded decomposition, of length $(\prod_\kappa d_\kappa)^n$. $\square$
 
 **Remark (the triangle).** For the unit equilateral triangle $S$, $\Delta(S)=3/2$; for $d=2$ one has $w(D_S(2))=3/2$ and $R(D_S(2))=2$. This is the elementary excess of [Wire Capacity and the Two-Error Bound](wire-capacity-and-the-two-error-bound.html): a pair of vertices carries a wire of cost $1$ per bit, while the three-terminal shared index has half-perimeter $3/2$.
 
@@ -72,14 +72,14 @@ and $H(T)=\Delta(S)\log_2\sigma_S(T)\le\Delta(S)\log_2r$. Taking the infimum ove
 
 The primal object used by the per-copy corollary is not a single decomposition but a sum of products of shared indices.
 
-**Proposition (sum of wire products).** If $T=\sum_{\jmath=1}^{m}W_\jmath$ with each $W_\jmath$ a product of shared indices on nonempty subsets of $S$, then
+**Proposition (sum of wire products).** If $T=\sum_{\jmath=1}^{m}W_{\jmath}$ with each $W_{\jmath}$ a product of shared indices on nonempty subsets of $S$, then
 $$
-P(T)\le\max_{1\le\jmath\le m}w(W_\jmath)+\Delta(S)\log_2m,
+P(T)\le\max_{1\le\jmath\le m}w(W_{\jmath})+\Delta(S)\log_2m,
 \qquad
-P(T)\le\Delta(S)\log_2\Bigl(\sum_{\jmath=1}^{m}2^{w(W_\jmath)/\Delta(S)}\Bigr).
+P(T)\le\Delta(S)\log_2\Bigl(\sum_{\jmath=1}^{m}2^{w(W_{\jmath})/\Delta(S)}\Bigr).
 $$
 
-*Proof.* For every compatible $H$, the sum bound of [The Half-Perimeter Functional and the Sum Bound](the-half-perimeter-functional-and-the-sum-bound.html) gives $H(\sum_\jmath W_\jmath)\le\max_\jmath H(W_\jmath)+\Delta(S)\log_2m$; since $H(W_\jmath)=w(W_\jmath)$ for every compatible $H$, the first inequality follows after taking the supremum over $H$. The second is the exponential form $\Delta(S)\log_2\sum_\jmath2^{H(W_\jmath)/\Delta(S)}$ of the same bound. $\square$
+*Proof.* For every compatible $H$, the sum bound of [The Half-Perimeter Functional and the Sum Bound](the-half-perimeter-functional-and-the-sum-bound.html) gives $H(\sum_{\jmath} W_{\jmath})\le\max_{\jmath} H(W_{\jmath})+\Delta(S)\log_2m$; since $H(W_{\jmath})=w(W_{\jmath})$ for every compatible $H$, the first inequality follows after taking the supremum over $H$. The second is the exponential form $\Delta(S)\log_2\sum_{\jmath}2^{H(W_{\jmath})/\Delta(S)}$ of the same bound. $\square$
 
 This is the dual side of the per-copy corollary: a tensor that is a sum of $2^{o(n)}$ tensor restrictions of products of wires cannot have $P$ smaller than $n\,w(Y)-o(n)$ at the top summand. It also shows the shape of the object that a primal theory has to construct: a product of shared indices, or a short sum of them, whose spectral value is explicitly computable from the decomposition and whose rank is explicitly bounded.
 

@@ -34,7 +34,7 @@ $$
 \simeq2.7448\times10^{-32}
 \quad(\Delta\nu\,t_P\simeq2.7448\times10^{-32}).
 $$
-The $7/12$ is contact $1/2$ plus one-photon annihilation $1/12$. Para-positronium ($^1S_0$)\to2\gamma$, ortho-positronium ($^3S_1$)\to3\gamma.
+The $7/12$ is contact $1/2$ plus one-photon annihilation $1/12$. Para-positronium $(^1S_0)\to2\gamma$, ortho-positronium $(^3S_1)\to3\gamma$.
 
 ### 3. Heavy quarkonium
 With Coulomb wavefunction

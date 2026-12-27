@@ -153,7 +153,13 @@ The grouping is the Cartan one: the scale sits with the boost and the phase with
 | factor | symbol | range | parameters | factor of the pair |
 | --- | --- | --- | --- | --- |
 | scale | $\varrho$ | $\varrho>0$ | $1$ | $\tilde M_{\mathrm{kraus},H}$ |
-| phase | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{pha}}\in[The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html), for the theorem, its uniqueness with the initial and final projections, and the rank-one case.
+| phase | $e^{i\theta_{\mathrm{pha}}}$ | $\theta_{\mathrm{pha}}\in[0,2\pi)$ | $1$ | $\tilde M_{\mathrm{kraus},0}$ |
+| boost | $\tilde U_{\Psi,\mathrm b}$ | $\theta_{\mathrm{rap},w}\ge0$, unit $\vec u_{\mathrm b}$ | $3$ | $\tilde M_{\mathrm{kraus},H}$ |
+| rotor | $\tilde u_{\mathrm r}$ | $\theta_{\mathrm{rot}}\in[0,2\pi)$, unit $\vec u_{\mathrm r}$ | $3$ | $\tilde M_{\mathrm{kraus},0}$ |
+
+## Further Reading
+
+- [The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html), for the theorem, its uniqueness with the initial and final projections, and the rank-one case.
 - *The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions*, for the pairing off the N-null cone and the $*$-unitary factor.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the four-factor word and the action of each factor on the two sectors.
 - [The Two Idempotents of a Root of One](../articles_maths/the-two-idempotents-of-a-root-of-one.html), for the rank-one idempotents and the Bloch sphere.

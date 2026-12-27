@@ -89,7 +89,7 @@ The signs in the ledger follow from the covariant derivative $D_{\imath}=\partia
 
 ## Limits and Special Cases
 The article's statement is stable under the standard limiting operations of the category, and each limit removes a definite piece.
-- $$ Adding a gauge-singlet right-handed neutrino $\nu_R=(1,1)_0$ preserves all gauge anomaly conditions (it is a singlet) and adds no colour copy.
+- Adding a gauge-singlet right-handed neutrino $\nu_R=(1,1)_0$ preserves all gauge anomaly conditions (it is a singlet) and adds no colour copy.
 - **Free-layer limit.** Turning the gauge couplings to zero leaves the four vector fields, the twelve species and the scalar as a free layer; the vertices disappear while the colour multiplicity three remains in the quark sums.
 - **No-scalar or decoupling limit.** Removing the doublet or taking its mass scale to infinity deletes the scalar block; the electroweak gauge fields are then not given masses by a vacuum value, and the resulting theory is not the broken Electroweak Model. The category records this as a different particular case, not as a deformation inside the model.
 

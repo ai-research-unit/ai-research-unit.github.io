@@ -36,7 +36,7 @@ $$
 
 The four-position biquaternion lives in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (imaginary scalar part, real vector part), matching the material coordinate element $\tilde R_\Phi=i r'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ with its real coefficient list $(r'_t, r_x, r_y, r_z)$ in the $i r'_t$ convention.
 
-It is a material element; it is what is observed. Its observable is the Hermitian representative $i\tilde R_\Phi\in\mathbb{B}_{\Psi}$, whose eigenvalues are the readings.
+It is a material element; it is what is observed. Its observable is the informational reading $i\tilde R_\Phi\in\mathbb{B}_{\Psi}$ (the Hermitian representative), whose eigenvalues are the readings.
 
 ## The Invariant Interval
 

@@ -88,8 +88,7 @@ $$
 $(Q_1Q_2)Q_3=Q_1(Q_2Q_3)$.
 
 *Proof.* Both sides equal
-$Q_{1+}Q_{2+}Q_{3+}Q_{\mathrm{id}}
-+Q_{1-}Q_{2+}Q_{3+}Q_{\mathrm{nil}}$. ∎
+$Q_{1+}Q_{2+}Q_{3+}Q_{\mathrm{id}} +Q_{1-}Q_{2+}Q_{3+}Q_{\mathrm{nil}}$. ∎
 
 ## The Products by the Basis
 

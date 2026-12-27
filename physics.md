@@ -378,6 +378,9 @@
 <a href="articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>
 <!-- This entry is the third of section I.12, and it reads the informational sector as a state space. The sector is the Hermitian half of the algebra, four real dimensions, and it carries both of the objects that a physical theory of probability needs: the thing that is measured and the thing that is prepared. The entry states what the algebra supplies to each of them, what it refuses, and which of the standard quantum statements are theorems rather than postulates. -->
 
+<a href="articles_physics/the-informational-reading-of-the-common-material-elements.html">The Informational Reading of the Common Material Elements</a>
+<!-- the central exchange read as the informational reading of each material element of the common elements catalogue: the fifteen material entries, the sign of the representative, the special rows that split or lie in neither sector, and the inverse reading. -->
+
 <a href="articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>
 <!-- the normalised Hermitian pairing; reality, positivity, normalisation and the spectral law; the pure-state overlap; comparison with the Hilbert-space postulate; the frequency interpretation stated as empirical. -->
 
@@ -448,8 +451,6 @@
 
 <a href="articles_physics/decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>
 <!-- the idempotent and the state; the dephasing channel; from the Bloch sphere into the ball; whether decoherence is a projection; pointer basis and einselection; the relation to the quantum–classical divide; the decoherence-free singlet under collective noise. **And the measurement problem as an element count: two conditions — diagonal in the pointer basis, correct weights — select the mixture, an interior point of the pointer diameter, never an endpoint unless the state is an eigenstate; the algebra carries no index $\pm$, so the rewriting relocates the problem instead of solving it** -->
-
-
 
 <!-- adaptation of the mathematics *Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy*: completely positive trace-preserving maps, Kraus and Choi data, Stinespring dilation, unitality and the dichotomy. -->
 
