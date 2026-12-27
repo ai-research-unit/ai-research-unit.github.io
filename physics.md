@@ -234,11 +234,6 @@
 <a href="articles_physics/classification-of-the-structures-of-the-biquaternion-algebra.html">Classification of the Structures of the Biquaternion Algebra</a>
 <!-- the two real forms, the one complex structure and the two-copy complexification; read as the two real readings of one complex algebra, the compact and split directions, the doubled complex description, and the subalgebra lattices as inventories of closed operations. -->
 
-#### The sector switch
-
-<a href="articles_physics/the-switch-between-the-material-elements-and-their-informational-reading.html">The Switch Between the Material Elements and Their Informational Reading</a>
-<!-- the central complex structure J(Q)=iQ that carries a material element to its informational reading and back: the two readings, the forms it reverses and preserves, the sign and the two orientations, the generator role (the Hamiltonian and the spin), and what the switch is not. -->
-
 #### The two ledgers
 
 <a href="articles_physics/energy-and-information-four-conservation-laws-from-one-identity.html">Energy and Information: Four Conservation Laws from One Identity</a>
@@ -295,9 +290,6 @@
 ### Biquaternion Universe Algebra in the Material Sector
 
 #### The Material Sector: Element, Forms, Carriers and Analysis
-
-<a href="articles_physics/the-common-elements-of-the-material-sector.html">The Common Elements of the Material Sector</a>
-<!-- the closed list of the material elements with their formulas and their informational reading under the central i: the fifteen catalogue entries and the two generators, the anti-Hermitian generator and the rotation generator, with the reading of each. -->
 
 <a href="articles_physics/the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>
 <!-- The anti-Hermitian slice as a four-real-dimensional space, the Klein group of conjugations, the fixed sets, the additive imaginary scalar and the multiplicative interval. -->
@@ -385,9 +377,6 @@
 
 <a href="articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>
 <!-- This entry is the third of section I.12, and it reads the informational sector as a state space. The sector is the Hermitian half of the algebra, four real dimensions, and it carries both of the objects that a physical theory of probability needs: the thing that is measured and the thing that is prepared. The entry states what the algebra supplies to each of them, what it refuses, and which of the standard quantum statements are theorems rather than postulates. -->
-
-<a href="articles_physics/the-informational-reading-of-the-common-material-elements.html">The Informational Reading of the Common Material Elements</a>
-<!-- the central exchange read as the informational reading of each material element of the common elements catalogue: the seventeen material entries, the sign of the representative, the special rows that split or lie in neither sector, and the inverse reading. -->
 
 <a href="articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>
 <!-- the normalised Hermitian pairing; reality, positivity, normalisation and the spectral law; the pure-state overlap; comparison with the Hilbert-space postulate; the frequency interpretation stated as empirical. -->
@@ -857,6 +846,20 @@
 
 <a href="articles_physics/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The N-Null Cone Read Twice: The Speed Limit and the Third Law</a>
 <!-- The material sector has a cone and a limit. Its null cone is the set on which the interval vanishes, the speed of light is the rate at which that set is approached, and the rapidity is the coordinate in which the approach is uniform. The informational sector has a cone too — the boundary of the ball, the locus of pure states. The question this article answers is what, if anything, plays there the part that the speed of light plays in the material sector. -->
+
+## Biquaternion Universe Informational-Material Relations
+
+<!-- **The two sectors side by side.** The category carries the articles that need both the quantum vocabulary of *Biquaternion Universe Quantum Physics* and the relativistic vocabulary of *Biquaternion Universe Relativity*, and it is placed after both: the switch between the material elements and their informational reading, and the common elements of the two sectors with their counterparts, each element in one sector and its reading in the other. -->
+
+### The Switch Between the Material Elements and Their Informational Reading
+
+<a href="articles_physics/the-switch-between-the-material-elements-and-their-informational-reading.html">The Switch Between the Material Elements and Their Informational Reading</a>
+<!-- the central complex structure J(Q)=iQ that carries a material element to its informational reading and back: the two readings, the forms it reverses and preserves, the sign and the two orientations, the generator role (the Hamiltonian and the spin), and what the switch is not. -->
+
+### Correspondences between the Common Elements of the Material and the Informational Sectors
+
+<a href="articles_physics/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html">Correspondences between the Common Elements of the Material and the Informational Sectors</a>
+<!-- the two closed lists side by side, under the central i and under the inverse switch -i: the seventeen material elements with their formulas and their informational reading, the eleven informational elements with their formulas and their material counterparts, the generators of the two sectors, and the rows that are in neither list. -->
 
 ## Biquaternion Universe Generic Model
 

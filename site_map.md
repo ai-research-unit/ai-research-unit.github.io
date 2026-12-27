@@ -12,6 +12,8 @@
 
 ### [Biquaternion Universe Relativity](site_map/physics-biquaternion-universe-relativity.html)
 
+### [Biquaternion Universe Informational-Material Relations](site_map/physics-biquaternion-universe-informational-material-relations.html)
+
 ### [Biquaternion Universe Generic Model](site_map/physics-biquaternion-universe-generic-model.html)
 
 ### [Biquaternion Universe Primordial Model](site_map/physics-biquaternion-universe-primordial-model.html)

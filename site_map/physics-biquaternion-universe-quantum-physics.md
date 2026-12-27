@@ -6,8 +6,6 @@
 
 <a href="../articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>
 
-<a href="../articles_physics/the-informational-reading-of-the-common-material-elements.html">The Informational Reading of the Common Material Elements</a>
-
 <a href="../articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>
 
 <a href="../articles_physics/unitarity-from-centrality-the-biquaternion-norm-preservation-theorem.html">Unitarity from Centrality: The Biquaternion Norm-Preservation Theorem</a>
