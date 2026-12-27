@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Schrödinger Operators and Spectral Type — Biquaternion Universe</title>
+  <meta name="description" content="Every Schrödinger operator in the corpus is written with a deterministic potential. The present article writes the potential as a random variable and asks…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="random-schrodinger-operators-and-spectral-type"><strong>Random Schrödinger Operators and Spectral Type</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Every Schrödinger operator in the corpus is written with a deterministic potential. The present article writes the potential as a random variable and asks which spectral types the resulting operator has. The model is the discrete one on the lattice $\mathbb Z^d$, the Anderson model, and the questions are the almost-sure spectrum and the pure-point, singular-continuous and absolutely-continuous parts of the spectral measure. The article is a survey of definitions and of the standard results; it proves nothing new, and it records where the literature leaves an open question.</p>
+<h2 id="the-model">The Model</h2>
+<p>Let $d\ge1$ and let $\{\omega_x\}_{x\in\mathbb Z^d}$ be independent identically distributed real random variables with bounded density. On $\ell^2(\mathbb Z^d)$ let
+$$
+(H_\omega\psi)(x)=\sum_{\lvert y-x\rvert=1}\bigl(\psi(y)-\psi(x)\bigr)+\lambda\,\omega_x\,\psi(x),
+$$
+where $\lambda&gt;0$ is the disorder. The operator is bounded and self-adjoint. The shifts of the lattice act on the environment, so the family $(H_\omega)$ is ergodic under $\mathbb Z^d$; the almost-sure spectrum $\Sigma$ is a fixed closed set, and the spectral types of $H_\omega$ are deterministic almost surely.</p>
+<h2 id="the-almost-sure-spectrum">The Almost-Sure Spectrum</h2>
+<p><strong>Standard result (Pastur).</strong> The almost-sure spectrum is
+$$
+\Sigma=[-2d,\,2d]+\operatorname{supp}(\lambda\omega),
+$$
+up to the standard hypotheses on the distribution (Pastur; standard literature, cited). On $\ell^2(\mathbb Z)$ with $\operatorname{supp}\omega=[-1,1]$ one gets $\Sigma=[-2+\lambda,2+\lambda]\cap[-2-\lambda,2+\lambda]$ in the small-disorder regime, and the interval shape is the standard picture.</p>
+<p>The spectral theorem of <em>Unbounded Operators and Spectral Measures</em> applies to $H_\omega$ and gives the decomposition of the spectral measure of any vector into its absolutely continuous, singular continuous and pure-point parts. The question is which parts are non-zero.</p>
+<h2 id="the-three-spectral-types">The Three Spectral Types</h2>
+<p>A self-adjoint operator has a spectral measure whose absolutely continuous part is carried by an absolutely continuous measure, whose singular continuous part is carried by a measure singular to Lebesgue but with no atoms, and whose pure-point part is the sum of the point masses. For the Anderson model the three possibilities are not symmetric:</p>
+<ul>
+<li><strong>Pure point.</strong> For $d=1$ and every $\lambda&gt;0$, $H_\omega$ has pure-point spectrum and exponentially decaying eigenfunctions almost surely (Pastur; Kunz–Souillard; Goldsheid–Molchanov–Pastur; standard literature, cited). The same conclusion holds in every $d$ at large disorder (Fröhlich–Martinelli–Scoppola–Spencer; standard literature, cited).</li>
+<li><strong>Absolutely continuous.</strong> For $d\ge3$ and small disorder, the spectrum contains an interval of absolutely continuous spectrum (Kiselev–Last–Simon; Germinet–Klein; standard literature, cited). The mechanism is the extended-state regime near the band centre.</li>
+<li><strong>Singular continuous.</strong> Whether singular continuous spectrum occurs for this operator in the standard models is a question; the literature contains results for related models and the status is recorded as a question here.</li>
+</ul>
+<h2 id="what-is-open">What Is Open</h2>
+<p>The dimension contrast is the classical open-problem area. In $d=2$, the question of whether the spectrum is pure point for all $\lambda$ or whether an absolutely continuous part survives at small disorder is open (and the weak-disorder regime in $d=2$ is the standard formulation of the question). In $d\ge3$, whether the entire spectrum is pure point at large disorder and whether the absolutely continuous part at weak disorder extends to the whole band are questions with partial answers in the literature. This article states these as questions; it does not settle them.</p>
+<h2 id="the-capacitary-side">The Capacitary Side</h2>
+<p>The corpus's <em>Potential Theory</em> supplies the capacity and the equilibrium measure. In the random-operator literature the capacity enters through the multiscale analysis: a singular measure of finite capacity is controlled by the capacity of cubes, and the capacity of a cube of side $L$ in $\mathbb Z^d$ grows like $L^{d-2}$. The corpus's note that capacity is the commodity that multiscale analysis spends is the right reading; the article records the dictionary between the corpus's $\operatorname{cap}(K)$ and the Wiener criterion of <em>Potential Theory</em>, and leaves the multiscale argument to the literature.</p>
+<h2 id="summary">Summary</h2>
+<p>The Anderson model on $\mathbb Z^d$ is the standard random Schrödinger operator. Its almost-sure spectrum is deterministic by ergodicity; in $d=1$ and at large disorder the spectrum is pure point, in $d\ge3$ at small disorder there is absolutely continuous spectrum in a band, and the remaining cases are open questions stated here. The corpus has no random potential elsewhere; this article supplies the definitions and cites the standard literature for the theorems.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$d$</td>
+<td>lattice dimension</td>
+</tr>
+<tr>
+<td>$\omega_x$</td>
+<td>independent random potential values</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>disorder</td>
+</tr>
+<tr>
+<td>$H_\omega$</td>
+<td>Anderson Hamiltonian on $\ell^2(\mathbb Z^d)$</td>
+</tr>
+<tr>
+<td>$\Sigma$</td>
+<td>almost-sure spectrum</td>
+</tr>
+<tr>
+<td>$N(V)$, $R_T$, $\sigma(T)$</td>
+<td>as in <em>The Spectra of Self-Adjoint Operators of the Form</em></td>
+</tr>
+<tr>
+<td>$\operatorname{cap}$</td>
+<td>capacity of <em>Potential Theory</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Werner Kirsch, <em>An Invitation to Random Schrödinger Operators</em> (2008), for the model and the spectral-type results.</li>
+<li>Leonid Pastur and Alexander Figotin, <em>Spectra of Random and Almost-Periodic Operators</em> (Springer, 1992), for the ergodic spectrum.</li>
+<li>Abel Klein, <em>Absolutely Continuous Spectrum in a Class of Random Schrödinger Operators</em>, and the multiscale-analysis papers of the field, for the absolutely continuous part.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

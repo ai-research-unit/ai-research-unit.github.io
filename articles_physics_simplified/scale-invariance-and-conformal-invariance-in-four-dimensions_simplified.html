@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scale and Conformal Invariance in Four Dimensions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Conformal invariance implies scale invariance. Scale invariance implies conformal invariance in two dimensions under standard assumptions, and in…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="scale-and-conformal-invariance-in-four-dimensions-simplified"><strong>Scale and Conformal Invariance in Four Dimensions (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/scale-invariance-and-conformal-invariance-in-four-dimensions.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Conformal invariance implies scale invariance. Scale invariance implies conformal invariance in two dimensions under standard assumptions, and in four dimensions only under Polchinski's conditions (unitarity, discrete spectrum, local stress tensor, no dimension-two symmetric traceless operator). The general four-dimensional implication is open.</p>
+<p><strong>Symbols:</strong> $x^\mu$ coordinate; $\lambda$ dilation factor; $K^\mu$ special conformal generator; $V_\mu$ virial current; $T^\mu_{\ \mu}$ stress-tensor trace.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-algebras">1. Two algebras</h3>
+<p>The dilation $x\mapsto\lambda x$ and the special conformal transformation belong to the conformal algebra of <em>The Conformal Group in Biquaternionic Form</em>.</p>
+<h3 id="2-the-implication">2. The implication</h3>
+<p>Conformal implies scale in every dimension. Scale implies conformal in $d=2$ under assumptions (Zamolodchikov) and in $d=4$ under Polchinski's hypotheses; the general $d=4$ case is open.</p>
+<h3 id="3-the-obstruction">3. The obstruction</h3>
+<p>A dimension-two vector (virial current) makes the stress-tensor trace a total derivative, so a scale-invariant theory need not be conformal.</p>
+<h3 id="4-what-the-corpus-does">4. What the corpus does</h3>
+<p>The corpus imports the quantisation and the trace anomaly of <em>The Conformal Anomaly in Biquaternionic Form</em>; it states the four-dimensional implication as a question and claims neither proof nor counterexample.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove or refute the four-dimensional implication and does not weaken the standard hypotheses.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Scale invariance implies conformal invariance in two dimensions and conditionally in four; in four dimensions in general it is open.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

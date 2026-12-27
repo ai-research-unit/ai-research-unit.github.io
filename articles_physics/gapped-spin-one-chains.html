@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gapped Spin-One Chains — Biquaternion Universe</title>
+  <meta name="description" content="The spin-one operators and their state space are written in The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework; the index of a spectral…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gapped-spin-one-chains"><strong>Gapped Spin-One Chains</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/gapped-spin-one-chains_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The spin-one operators and their state space are written in <em>The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</em>; the index of a spectral problem in <em>The Index Theorem and the Zero-Mode Count in Biquaternionic Form</em>; the Gibbs layer in <em>Gibbs States and the Modular Hamiltonian in Biquaternionic Form</em>; the transfer operator and matrix-product states in <em>Area Laws and Tensor-Network Approximation</em>. This article writes the spin-one chain: the AKLT model and its exact ground state and gap, Haldane's conjecture as a conjecture, the rigorous status of the isotropic chain as a question, the transfer-matrix and boundary-field vocabulary, and the index reading of the edge state. The gap is stated as a question; no gap value and no certified gap statement is claimed.</p>
+<h2 id="spin-one-operators-on-the-chain">Spin-One Operators on the Chain</h2>
+<p>Let $\Lambda=\{1,\dots,N\}$ be a finite chain and let $\vec S_x$ be the spin-one operators: $\vec S_x^2=2$, the spectrum of $S_x^z$ is $\{-1,0,1\}$, and the components obey $[S_x^a,S_y^b]=i\epsilon_{abc}S_x^c\,\delta_{xy}$. The state space at each site is $\mathbb C^3$; the chain is the tensor product $\bigotimes_{x=1}^N\mathbb C^3$ of the three-level registers of <em>The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</em>. A <strong>spin-one chain</strong> is a local Hamiltonian
+$$
+H=\sum_x h_x(\vec S_x,\vec S_{x+1})
+$$
+with nearest-neighbour terms; the two models of this article are the isotropic Heisenberg chain, $h_x=\vec S_x\cdot\vec S_{x+1}$, and the AKLT chain below.</p>
+<h2 id="the-aklt-model">The AKLT Model</h2>
+<p>The <strong>AKLT model</strong> (Affleck–Kennedy–Lieb–Tasaki) is
+$$
+H_{\mathrm{AKLT}}=\sum_x\Bigl(\vec S_x\cdot\vec S_{x+1}+\frac13\bigl(\vec S_x\cdot\vec S_{x+1}\bigr)^2\Bigr),
+$$
+which, up to an additive constant and the standard normalisation, is the projector onto the total-spin-$2$ channel of a neighbour pair: $\vec S_x\cdot\vec S_{x+1}$ has the eigenvalues $+1$, $-1$, $-2$ on the total-spin $2$, $1$, $0$ channels, so the term $\vec S_x\cdot\vec S_{x+1}+\frac13(\vec S_x\cdot\vec S_{x+1})^2+\frac23$ equals $2$ on the spin-$2$ channel and $0$ on the other two (standard literature, cited). The ground state is the <strong>valence-bond solid</strong>: each site's spin one is the symmetric part of two spin-$\tfrac12$ variables, and neighbouring sites share a singlet. The state has an exact representation as a <strong>matrix-product state</strong> of bond dimension $2$ with
+$$
+A^{+}=\tfrac{1}{\sqrt3}\begin{pmatrix}0&amp;1\\ 0&amp;0\end{pmatrix},\qquad
+A^{0}=\tfrac{1}{\sqrt3}\begin{pmatrix}1&amp;0\\ 0&amp;-1\end{pmatrix},\qquad
+A^{-}=\tfrac{1}{\sqrt3}\begin{pmatrix}0&amp;0\\ -1&amp;0\end{pmatrix},
+$$
+the $A$ of <em>Area Laws and Tensor-Network Approximation</em> (standard literature, cited). The AKLT ground state is the unique ground state with periodic boundary conditions, the gap of the AKLT Hamiltonian is a positive constant (proved by the standard transfer-matrix and spectral arguments of the literature, cited), and the open chain carries a spin-$\tfrac12$ edge degree of freedom at each end, giving a four-fold degeneracy.</p>
+<h2 id="haldanes-conjecture-and-its-status">Haldane's Conjecture and Its Status</h2>
+<p>Haldane's conjecture (1983): the isotropic spin-$s$ Heisenberg chain is gapped for integer $s$ and gapless for half-integer $s$ (standard literature, Haldane; cited as a conjecture). The conjecture is supported by the nonlinear-sigma-model argument, by the Lieb–Schultz–Mattis theorem (which rules out a unique gapped ground state for half-integer $s$ — standard literature, cited), and by the spin-wave and numerical evidence.</p>
+<p>The rigorous status of the isotropic spin-one chain is a question: the existence of a positive spectral gap for the isotropic spin-one Heisenberg chain has been the subject of a long proof literature, and the status is recorded here as a question, not as a theorem. The article claims no gap value and no gap theorem. What is established is the AKLT case (an explicit Hamiltonian with an exact gapped ground state) and the Lieb–Schultz–Mattis obstruction for the half-integer chains.</p>
+<h2 id="the-transfer-matrix-and-boundary-fields">The Transfer Matrix and Boundary Fields</h2>
+<p>The transfer matrix is the operator on the auxiliary (bond) space that builds the state: in the AKLT case it is the matrix $M=\sum_{i} A^{i}\otimes \bar A^{i}$ acting on pairs of spin-$\tfrac12$ variables, and the correlation functions and the gap of the model are read from its eigenvalues (standard literature, cited). The transfer operator of <em>Area Laws and Tensor-Network Approximation</em> is the same object in the general matrix-product language.</p>
+<p><strong>Boundary fields.</strong> A chain with free ends carries the edge spin-$\tfrac12$ of the valence-bond construction; a boundary field or a boundary term $\vec B\cdot\vec S_1$ lifts or keeps the edge degeneracy. The edge state is the standard boundary phenomenon of the AKLT and Haldane chains (standard literature, cited); the article states the vocabulary and leaves the phase structure of general boundary fields as a question.</p>
+<h2 id="the-gap-as-a-spectral-question">The Gap as a Spectral Question</h2>
+<p>The <strong>gap</strong> of the chain is the spectral gap of the Hamiltonian above its ground state, defined as the infimum of the spectrum above the ground-state energy in the thermodynamic limit. For the AKLT model it is positive; for the isotropic spin-one chain it is the Haldane question; for the isotropic spin-$\tfrac12$ chain it is zero (Lieb–Schultz–Mattis; standard literature, cited). The gap is the quantity that the area-law and matrix-product theory of <em>Area Laws and Tensor-Network Approximation</em> takes as its hypothesis; the article records that the hypothesis is a theorem only in the AKLT and related cases.</p>
+<h2 id="the-index-reading-of-the-edge-state">The Index Reading of the Edge State</h2>
+<p>The edge spin-$\tfrac12$ is a zero mode of the open chain, and the index of <em>The Index Theorem and the Zero-Mode Count in Biquaternionic Form</em> is the algebraic count of such modes: the bulk matrix-product state with bond dimension $2$ carries a half-integer end degree of freedom, and the index counts the unpaired modes of the boundary. The biquaternion reading of the index article is the corpus's; the standard reading is the one of the matrix-product classification (standard literature, cited). The article states the reading and does not go beyond it.</p>
+<h2 id="summary">Summary</h2>
+<p>The spin-one chain has the AKLT Hamiltonian with its exact valence-bond ground state (a bond-dimension-2 matrix-product state), a positive gap, and edge spin-$\tfrac12$ modes; the isotropic Heisenberg chain has Haldane's conjecture (gapped for integer spin) as a conjecture, the Lieb–Schultz–Mattis obstruction for half-integer spin, and the rigorous gap status of the isotropic spin-one chain is a question. The transfer matrix and the boundary fields are the standard tools; the index counts the edge modes.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec S_x$</td>
+<td>spin-one operator at site $x$</td>
+</tr>
+<tr>
+<td>$H_{\mathrm{AKLT}}$</td>
+<td>the AKLT Hamiltonian</td>
+</tr>
+<tr>
+<td>$A^{i}$</td>
+<td>matrix-product tensors of bond dimension $2$</td>
+</tr>
+<tr>
+<td>$M$</td>
+<td>transfer matrix</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>spectral gap</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian Affleck, Tom Kennedy, Elliott H. Lieb and Hal Tasaki, <em>Valence Bond Ground States in Isotropic Quantum Antiferromagnets</em>, Communications in Mathematical Physics (1988), for the AKLT model.</li>
+<li>Duncan Haldane, <em>Continuum Dynamics of the 1-D Heisenberg Antiferromagnet: Identification with the $O(3)$ Nonlinear Sigma Model</em>, for the conjecture.</li>
+<li>Elliott H. Lieb, Theodore Schultz and Daniel Mattis, <em>Two Soluble Models of an Antiferromagnetic Chain</em>, for the Lieb–Schultz–Mattis theorem.</li>
+<li>Matthew B. Hastings, <em>An Area Law for One-Dimensional Quantum Systems</em>, and <em>Area Laws and Tensor-Network Approximation</em>, for the matrix-product reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

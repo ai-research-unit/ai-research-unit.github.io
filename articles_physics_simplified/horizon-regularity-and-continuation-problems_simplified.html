@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon Regularity and Continuation Problems (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Cauchy problem is written at the level of definitions (initial data set, constraints, maximal development, domain of dependence); the horizon…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="horizon-regularity-and-continuation-problems-simplified"><strong>Horizon Regularity and Continuation Problems (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/horizon-regularity-and-continuation-problems.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The Cauchy problem is written at the level of definitions (initial data set, constraints, maximal development, domain of dependence); the horizon is a characteristic null hypersurface and not a surface of initial data; the regularity and extendibility of a general horizon are questions; the strong and weak cosmic censorship are stated as questions; the Kerr–Schild instance is the corpus's only worked example.</p>
+<p><strong>Symbols:</strong> $(M,g,K)$ initial data set; $D(S)$ domain of dependence; $\rho$, $j$ matter density; $L$ development; $\mathcal I^+$ future null infinity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-cauchy-problem">1. The Cauchy problem</h3>
+<p>Data $(M,g,K)$ satisfying the constraints $R(g)-|K|^2+(\operatorname{tr}K)^2=16\pi\rho$ and $\operatorname{div}K-d(\operatorname{tr}K)=8\pi j$; the maximal development is the largest spacetime in which $M$ is a Cauchy surface (standard literature, cited).</p>
+<h3 id="2-the-horizon-is-characteristic">2. The horizon is characteristic</h3>
+<p>A null hypersurface is characteristic for the Einstein equations: the event horizon is null, so it is not a surface of initial data; the apparent horizon is the outermost minimal surface of <em>Mass–Area Inequalities for a Horizon</em>, a different object.</p>
+<h3 id="3-regularity-and-extendibility">3. Regularity and extendibility</h3>
+<p>Smoothness for stationary horizons (rigidity, cited); Lipschitz or $C^1$ under energy conditions in general (cited); the general smoothness and the extendibility across a regular surface are questions.</p>
+<h3 id="4-the-censorships-and-the-worked-instance">4. The censorships and the worked instance</h3>
+<p>Strong and weak cosmic censorship are stated as questions (standard literature, conjectural; cited). The Kerr–Schild sub-class of <em>The Kerr–Schild Sub-class and the Vacuum Wave</em> is the only worked instance, with its ledge; <em>Horizons Without a Global Structure</em> records that the global objects are out of reach.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove either censorship, does not claim a general regular horizon, and does not claim a continuation beyond the Kerr–Schild instance.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The horizon is a characteristic null surface; its regularity and continuation, and the censorships, are questions; the Kerr–Schild instance is the only worked example and carries its ledge.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

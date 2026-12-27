@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Many-Electron Atoms and Molecules in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case supplies one electron and its spectrum, and its What the Framework Does Not Supply…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="many-electron-atoms-and-molecules-in-biquaternionic-form"><strong>Many-Electron Atoms and Molecules in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/many-electron-atoms-and-molecules-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><em>The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case</em> supplies one electron and its spectrum, and its <em>What the Framework Does Not Supply</em> records the many-electron problem as outside its range. <em>Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</em> supplies the antisymmetric register, and the exterior powers of <em>Exterior Powers</em> and the registers of <em>Registers: Tensor Products, Partial Trace and Entanglement</em> (the biquaternion register article) the antisymmetric sector. This article writes the $N$-electron Coulomb system: the Hamiltonian, the Thomas–Fermi functional as the large-$N$ limit, the ground-state energy and its differences, the size of an atom, the binding of excess charge and the density as the primary variable. No hardness statement and no certified eigenvalue accuracy is claimed; the Thomas–Fermi and ionisation vocabulary is the standard literature's.</p>
+<h2 id="the-antisymmetric-math2-electron-sector">The Antisymmetric $N$-Electron Sector</h2>
+<p>For $N$ electrons the state space is the antisymmetric sector
+$$
+\mathcal H_N=\bigwedge^{N}\mathcal H_1,\qquad \mathcal H_1=L^2(\mathbb R^3;\mathbb C^2),
+$$
+the exterior power of the one-electron space (spin included). The corpus's register of <em>Registers: Tensor Products, Partial Trace and Entanglement</em> and its biquaternion form (<em>Biquaternion Registers: Tensor Products, Partial Trace and Entanglement</em>) is the finite-dimensional model of the same construction; <em>Atoms Before Qubits: The Single-Occupancy Constraint of the Multi-Qubit Register</em> is the occupancy constraint on the register. The antisymmetric sector is the sector of <em>Exterior Powers</em>; a state is a Slater determinant of one-electron orbitals, and the general state is a sum of such determinants.</p>
+<h2 id="the-coulomb-hamiltonian">The Coulomb Hamiltonian</h2>
+<p>The non-relativistic $N$-electron Hamiltonian for nuclei of charges $Z_\alpha$ at positions $R_\alpha$ is
+$$
+H_N=\sum_{i=1}^N\Bigl(-\frac{1}{2}\nabla_i^2-\sum_\alpha\frac{Z_\alpha}{|x_i-R_\alpha|}\Bigr)+\sum_{1\le i&lt;j\le N}\frac{1}{|x_i-x_j|},
+$$
+in atomic units, acting on $\mathcal H_N$. The one-electron part is the Coulomb Hamiltonian of <em>The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case</em> (with charge $Z_\alpha$); the two-electron term $|x_i-x_j|^{-1}$ is the coupling that makes the problem many-body. The path-integral reading of the Coulomb problem is <em>The Coulomb Path Integral and the Duru–Kleinert Transformation in Biquaternionic Form</em>; the direct variational method is <em>Nonsmooth and Variational Analysis</em>.</p>
+<h2 id="the-ground-state-energy-and-its-differences">The Ground-State Energy and Its Differences</h2>
+<p>The ground-state energy is
+$$
+E(N,Z)=\inf\bigl\{\langle\Psi,H_N\Psi\rangle:\ \Psi\in\mathcal H_N,\ \|\Psi\|=1\bigr\}.
+$$
+The <strong>ionisation energy</strong> is $I(N)=E(N-1,Z)-E(N,Z)$: the energy to remove one electron. The <strong>electron affinity</strong> is $E(N,Z)-E(N+1,Z)$ when it is positive. The minimisation is the variational principle of <em>Nonsmooth and Variational Analysis</em>; the existence of a ground state of $H_N$ for a neutral or positively charged atom is a standard theorem (the HVZ-type theorem; standard literature, cited). The exact values of $E(N,Z)$ for $N\ge2$ are not known in closed form: the helium atom has no closed-form ground-state energy (standard literature, cited); the article records the standard statement and no numerical claim.</p>
+<h2 id="the-thomasfermi-functional-as-the-large-math18-limit">The Thomas–Fermi Functional as the Large-$N$ Limit</h2>
+<p>The <strong>Thomas–Fermi functional</strong> of an electron density $\rho\ge0$ is
+$$
+\mathcal E_{\mathrm{TF}}(\rho)=\frac{3}{10}(3\pi^2)^{2/3}\int\rho^{5/3}+\int V\,\rho+\frac12\iint\frac{\rho(x)\rho(y)}{|x-y|},
+$$
+with $V$ the nuclear potential; the <strong>Thomas–Fermi energy</strong> is its infimum over $\int\rho=N$ (standard literature, cited). The functional is the large-$N$ (large-$Z$) limit of the quantum energy: the kinetic term is the local-density approximation, and the limit
+$$
+\lim_{Z\to\infty}\frac{E(N,Z)}{Z^{7/3}}=\mathcal E_{\mathrm{TF}}^{\mathrm{scaled}}
+$$
+for $N/Z$ fixed is the standard <strong>Thomas–Fermi limit</strong> (Lieb–Simon; standard literature, cited). The functional is imported; the corpus's screening articles and <em>Thirteen Refusals, Thirteen Counts</em> name the limit and its refusal, not the functional. The leading term of the energy in the large-$N$ limit is the Thomas–Fermi value; the next term (the Scott correction) is the standard literature's (cited).</p>
+<h2 id="the-size-of-an-atom">The Size of an Atom</h2>
+<p>The <strong>size</strong> of an atom is the radius containing all but a fixed fraction of the charge. In the Thomas–Fermi scaling the neutral atom has radius $R\sim N^{1/3}$ (the density is supported on a ball of that radius, fixed by the Thomas–Fermi equation) — standard literature, cited for the leading scaling. The precise law for the radius of a neutral atom (the exact power and constant, and the radius of the outermost electron) is a question; the standard results give bounds of the same order (cited). The article states the scaling and the question.</p>
+<h2 id="binding-of-excess-charge">Binding of Excess Charge</h2>
+<p>The question is how much charge an atom binds: whether $N$ electrons bind to a nucleus of charge $Z$ for $N&gt;Z$, and how many extra. The standard statement is that a neutral atom binds at most one extra electron (an anion with $N=Z+1$ can be stable, $N=Z+2$ cannot) — the theorem of Lieb (standard literature, cited). The quantitative threshold for a short-range or screened excess charge and the exact binding energy of the anions are questions; the article states the qualitative theorem and the question.</p>
+<h2 id="the-density-as-primary-variable">The Density as Primary Variable</h2>
+<p>The <strong>Hohenberg–Kohn</strong> statement is that the ground-state density determines the external potential and hence the ground state (standard literature, cited). The <strong>Kohn–Sham</strong> construction writes the interacting energy as the kinetic energy of an auxiliary non-interacting system of the same density plus an exchange-correlation term; the existence of the potential that reproduces a given density is the <strong>representability</strong> problem, and the exchange-correlation functional is not known in closed form (standard literature, cited). Whether every density from an interacting ground state is a non-interacting ground-state density ($v$-representability) is a question in the exact sense; the article states the question and the standard vocabulary.</p>
+<h2 id="what-the-framework-supplies-and-what-it-imports">What the Framework Supplies and What It Imports</h2>
+<p>The corpus supplies: the one-electron Coulomb spectrum, the antisymmetric register, the variational and nonsmooth-analysis tools, and the biquaternion reading of the registers. It imports: the Coulomb interaction, the variational ground-state energy, the Thomas–Fermi functional, the large-$N$ limit, the Hohenberg–Kohn and Kohn–Sham statements and the ionisation vocabulary. The article records the boundary; it claims no hardness statement, no certified eigenvalue accuracy, and no result beyond the standard literature.</p>
+<h2 id="summary">Summary</h2>
+<p>The $N$-electron Coulomb Hamiltonian acts on the antisymmetric sector $\bigwedge^N L^2(\mathbb R^3;\mathbb C^2)$; its ground-state energy exists and its differences are the ionisation energies, with no closed form for $N\ge2$. The Thomas–Fermi functional is the large-$N$ limit of the energy; the size of a neutral atom scales as $N^{1/3}$ and its precise law is a question; a neutral atom binds at most one extra electron (standard theorem) and the threshold is a question; the density as primary variable is the Hohenberg–Kohn and Kohn–Sham vocabulary, with representability a question.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$, $Z$</td>
+<td>number of electrons, nuclear charge</td>
+</tr>
+<tr>
+<td>$H_N$</td>
+<td>$N$-electron Coulomb Hamiltonian</td>
+</tr>
+<tr>
+<td>$E(N,Z)$</td>
+<td>ground-state energy</td>
+</tr>
+<tr>
+<td>$I(N)$</td>
+<td>ionisation energy</td>
+</tr>
+<tr>
+<td>$\rho$</td>
+<td>electron density</td>
+</tr>
+<tr>
+<td>$\mathcal E_{\mathrm{TF}}$</td>
+<td>Thomas–Fermi functional</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Elliott H. Lieb and Barry Simon, <em>The Thomas–Fermi Theory of Atoms, Molecules and Solids</em>, Advances in Mathematics (1977), for the Thomas–Fermi limit and the energy asymptotics.</li>
+<li>Elliott H. Lieb, <em>Bound on the Maximum Negative Ionization of Atoms and Molecules</em>, for the excess-charge theorem.</li>
+<li>Pierre Hohenberg and Walter Kohn, <em>Inhomogeneous Electron Gas</em>, and Walter Kohn and Lu Jeu Sham, <em>Self-Consistent Equations Including Exchange and Correlation Effects</em>, for the density functional vocabulary.</li>
+<li>Elliott H. Lieb, <em>Thomas–Fermi and Related Theories of Atoms and Molecules</em>, Reviews of Modern Physics (1981), for the review.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

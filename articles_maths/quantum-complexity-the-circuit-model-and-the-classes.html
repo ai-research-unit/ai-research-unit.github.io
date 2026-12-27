@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Complexity: The Circuit Model, the Query Model and the Classes — Biquaternion Universe</title>
+  <meta name="description" content="The corpus has the classical complexity classes of Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent and the gate-level circuits of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quantum-complexity-the-circuit-model-the-query-model-and-the-classes"><strong>Quantum Complexity: The Circuit Model, the Query Model and the Classes</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The corpus has the classical complexity classes of <em>Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</em> and the gate-level circuits of <em>Quantum Gates and Circuits in Biquaternionic Form</em>. The present article puts the two together: the uniform circuit family, the query model with its oracle, and the classes BQP and QMA. The article states definitions and the standard results, cites the literature for the separations and the lower bounds, and records the open questions.</p>
+<h2 id="from-circuits-to-uniform-families">From Circuits to Uniform Families</h2>
+<p>A quantum circuit on $n$ qubits is a finite composition of gates from a fixed set; the corpus's gate article writes the gates as elements of the biquaternion algebra and computes their action. A <strong>uniform family</strong> is a sequence $\{C_n\}$ of circuits, one for each input length $n$, whose description is produced from $n$ by a classical algorithm in time $\operatorname{poly}(n)$. The uniform family is the quantum analogue of the Turing machine of <em>Decision Problems and Reductions</em>: without uniformity, a non-computable sequence of circuits could decide any language, and the class would be uninteresting.</p>
+<p>The standard gate set is universal: the Hadamard gate, the controlled-phase gate and the Toffoli gate generate a dense subgroup of the unitary group on $n$ qubits (standard literature, cited). Solovay–Kitaev quantises the density into an approximation with polylogarithmic overhead, and the exact versus approximate gate set is one of the technical questions of the field.</p>
+<h2 id="the-query-model-and-oracles">The Query Model and Oracles</h2>
+<p>In the <strong>query model</strong> the algorithm is given oracle access to an unknown function $f:\{0,1\}^n\to\{0,1\}^m$ and is charged for each query. The query complexity is the number of queries; the quantum query is a unitary $O_f$ acting as $|x\rangle|y\rangle\mapsto|x\rangle|y\oplus f(x)\rangle$. The model separates from the uniform circuit model at the level of technique, and it is the model in which the lower bounds are proved.</p>
+<p>Two lower-bound methods are standard: the <strong>adversary method</strong>, which bounds the number of queries by a spectral quantity of the adversary matrix (Ambainis; standard literature, cited), and the <strong>polynomial method</strong>, which expresses the acceptance amplitude as a polynomial in the oracle's bits and bounds its degree (Beals–Buhrman–Cleve–Mosca–de Wolf; standard literature, cited). The corpus's <em>Spectral Bounds for Matrix Products</em> is the spectral-proxy technique for the classical analogue; the adversary bound is the same kind of certificate on a different object.</p>
+<h2 id="the-classes-bqp-and-qma">The Classes BQP and QMA</h2>
+<p><strong>BQP</strong> is the class of languages decidable by a uniform family of polynomial-size quantum circuits with error at most $1/3$. <strong>QMA</strong> is its verification analogue: a language is in QMA when a polynomial-time quantum verifier accepts a yes-instance with a witness of polynomial size with probability at least $2/3$ and rejects a no-instance for every witness with probability at least $2/3$. The two definitions are the standard ones (cited).</p>
+<p>The known containments are
+$$
+\mathrm{P}\subseteq \mathrm{BQP}\subseteq \mathrm{PP},\qquad
+\mathrm{NP}\subseteq \mathrm{QMA}\subseteq \mathrm{NEXP},
+$$
+and the oracle separations: relative to an oracle, BQP is not contained in $\mathrm{PH}$ (Raz–Tal) and QMA is not contained in $\mathrm{PP}$ (standard literature, cited). The containment $\mathrm{BPP}\subseteq\mathrm{BQP}$ is an equality only if quantum circuits can be simulated classically in polynomial time, which is the central open question.</p>
+<h2 id="the-classical-contrast">The Classical Contrast</h2>
+<p>The Cook–Levin theorem of <em>Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</em> says that SAT is NP-complete: every NP language reduces to it in polynomial time. The quantum analogue is the local Hamiltonian problem: given a $k$-local Hamiltonian on $n$ qubits and two thresholds, decide whether the ground-state energy is below the lower threshold or above the upper one. The local Hamiltonian problem is QMA-complete (Kitaev; standard literature, cited). The classical article's reduction is the template: a local constraint system is encoded as a Hamiltonian term.</p>
+<h2 id="open-questions">Open Questions</h2>
+<ul>
+<li>Does BQP equal BPP?</li>
+<li>Does the complexity class BQP contain NP, or is NP not contained in BQP?</li>
+<li>Is there a quantum analogue of the PCP theorem for QMA?</li>
+<li>Are the two query lower-bound methods (adversary and polynomial) equivalent in strength? The standard literature gives cases where they differ.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>Uniform quantum circuit families define BQP; verifier-based circuits define QMA; the local Hamiltonian problem is QMA-complete. The query model gives the adversary and polynomial lower bounds. All theorems quoted are standard literature; the article's questions are those the literature leaves open.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$n$</td>
+<td>input length / number of qubits</td>
+</tr>
+<tr>
+<td>$C_n$</td>
+<td>the circuit of the uniform family at size $n$</td>
+</tr>
+<tr>
+<td>$O_f$</td>
+<td>the oracle unitary for $f$</td>
+</tr>
+<tr>
+<td>BQP, QMA</td>
+<td>the quantum complexity classes</td>
+</tr>
+<tr>
+<td>$k$</td>
+<td>locality of the local Hamiltonian</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>John Watrous, <em>The Theory of Quantum Information</em> (Cambridge, 2018), for the circuit model and the classes.</li>
+<li>Michael Nielsen and Isaac Chuang, <em>Quantum Computation and Quantum Information</em> (Cambridge, 2000), for the query model and the standard algorithms.</li>
+<li>Alexei Kitaev, <em>Quantum NP</em>, and the QMA-completeness literature, for the local Hamiltonian problem.</li>
+<li>Robert Beals, Harry Buhrman, Richard Cleve, Michele Mosca and Ronald de Wolf, <em>Quantum Lower Bounds by Polynomials</em>, for the polynomial method.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sherrington–Kirkpatrick Model and the Parisi Functional — Biquaternion Universe</title>
+  <meta name="description" content="A spin glass is a disordered spin system whose couplings are random and whose quenched free energy is the quantity of interest. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-sherringtonkirkpatrick-model-and-the-parisi-functional"><strong>The Sherrington–Kirkpatrick Model and the Parisi Functional</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A spin glass is a disordered spin system whose couplings are random and whose quenched free energy is the quantity of interest. The Sherrington–Kirkpatrick model is the mean-field spin glass: $N$ spins, all coupled to all, with independent Gaussian couplings of variance $1/N$. The present article states the model, the quenched pressure, the Parisi functional and the variational formula, and distinguishes the replica computation — which is a heuristic derivation — from the theorem, which is the standard literature's (Guerra's interpolation, Talagrand's proof). The corpus's thermodynamic formalism and large deviations supply the vocabulary; no result is claimed here.</p>
+<h2 id="the-model">The Model</h2>
+<p>Let $(\sigma_1,\dots,\sigma_N)\in\{-1,+1\}^N$ and let $(g_{ij})_{1\le i&lt;j\le N}$ be independent standard Gaussian variables. The Hamiltonian is
+$$
+H_N(\sigma)=-\frac{1}{\sqrt N}\sum_{1\le i&lt;j\le N} g_{ij}\,\sigma_i\sigma_j ,
+$$
+and the partition function at inverse temperature $\beta&gt;0$ is
+$$
+Z_N(\beta)=\sum_{\sigma\in\{-1,+1\}^N}\exp\bigl(-\beta H_N(\sigma)\bigr).
+$$
+The quenched pressure is
+$$
+p(\beta)=\lim_{N\to\infty}\frac{1}{N}\,\mathbb E\log Z_N(\beta),
+$$
+where the expectation is over the couplings and the limit exists by subadditivity (standard literature, cited). The quenched pressure is the mean-field analogue of the pressure of <em>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</em>.</p>
+<h2 id="the-quenched-pressure-and-the-replica-computation">The Quenched Pressure and the Replica Computation</h2>
+<p>The replica computation writes the quenched average $\mathbb E\log Z_N$ as the limit of the moments $\mathbb E Z_N^n$ as $n\to0$, computes the moments by Gaussian integration, and obtains a functional of an overlap matrix $q_{ab}=\frac1N\sum_i\sigma_i^a\sigma_i^b$ for replicas $a,b$. The result is
+$$
+p(\beta)=\inf_{q}\Bigl\{\frac{\beta^2}{2}\Bigl(1-\frac{1}{n}\sum_{a,b}q_{ab}^2\Bigr)+\frac{1}{n}\log\sum_{\sigma}\exp\Bigl(\beta^2\sum_{a&lt;b}q_{ab}\sigma_a\sigma_b\Bigr)\Bigr\}
+$$
+in the replica limit $n\to0$. The computation is a heuristic: the analytic continuation in $n$ is not justified at the level of the computation, and the symmetry among replicas is an assumption. The replica computation and the replica identity are the subject of <em>Replica Moments and the Area Law on a Register</em>.</p>
+<h2 id="the-parisi-functional">The Parisi Functional</h2>
+<p>The Parisi functional is built from a nondecreasing function $x:[0,1]	o[0,1]$ with $x(1)=1$, the <strong>Parisi order parameter</strong>, by a recursion over the jumps of $x$: one starts from $\Phi_0(u)=\log\cosh u$ and applies, at each step of the (finite) order parameter, the operation that averages $\Phi$ against a centred Gaussian of the variance fixed by the jump and takes the logarithm divided by the jump. The resulting number is
+$$
+P_\beta(x)=\text{the value at the origin}-\frac{\beta^2}{2}\int_0^1 x(t)\,dt ,
+$$
+with the explicit recursion given in the standard references (cited); the notation here is only the shape. The Parisi formula states
+$$
+p(\beta)=\inf_{x}P_\beta(x),
+$$
+where the infimum is over the nondecreasing order parameters (Parisi; proved by Talagrand for the pure model and by Panchenko for the mixed model — standard literature, cited). The existence of the minimiser and the uniqueness of the Gibbs measure at each $\beta$ are the questions; the formula itself is a theorem of the literature.</p>
+<h2 id="the-variational-principle-and-the-gaussian-process">The Variational Principle and the Gaussian Process</h2>
+<p>The leading-order term of the Parisi functional can be read as a variational principle over the Gaussian process of covariances $q$. The variational principle is the one of <em>Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles</em> with the energy replaced by the random Hamiltonian. The large-deviations rate function of <em>Large Deviations on an Informational Sector</em> gives the entropy of the overlap distribution; the combination is the standard interpolation argument of the literature (cited), not a new derivation.</p>
+<h2 id="summary">Summary</h2>
+<p>The SK model is the mean-field spin glass; its quenched pressure is given by the infimum of the Parisi functional, a theorem of the standard literature. The replica computation is a heuristic derivation; the theorem is the interpolation formula. The questions — the uniqueness of the minimiser, the exact value of the pressure in each $\beta$ regime — are stated here as questions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>number of spins</td>
+</tr>
+<tr>
+<td>$g_{ij}$</td>
+<td>Gaussian couplings</td>
+</tr>
+<tr>
+<td>$H_N$</td>
+<td>SK Hamiltonian</td>
+</tr>
+<tr>
+<td>$Z_N$, $p(\beta)$</td>
+<td>partition function and quenched pressure</td>
+</tr>
+<tr>
+<td>$q_{ab}$</td>
+<td>replica overlap</td>
+</tr>
+<tr>
+<td>$x(t)$</td>
+<td>Parisi order parameter</td>
+</tr>
+<tr>
+<td>$P_\beta(x)$</td>
+<td>Parisi functional</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Dmitry Panchenko, <em>The Sherrington–Kirkpatrick Model</em> (Springer, 2013), for the Parisi formula and the interpolation argument.</li>
+<li>Michel Talagrand, <em>The Parisi Formula</em>, Annals of Mathematics (2006), for the proof of the formula for the SK model.</li>
+<li>Francesco Guerra, <em>Broken Replica Symmetry Bounds in the Mean Field Spin Glass Model</em>, for the interpolation bound.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon Regularity and Continuation Problems — Biquaternion Universe</title>
+  <meta name="description" content="Horizons Without a Global Structure writes the ledger: the event horizon, the singularity theorems and the global topology are out of reach of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="horizon-regularity-and-continuation-problems"><strong>Horizon Regularity and Continuation Problems</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/horizon-regularity-and-continuation-problems_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><em>Horizons Without a Global Structure</em> writes the ledger: the event horizon, the singularity theorems and the global topology are out of reach of the algebra. <em>The Kerr–Schild Sub-class and the Vacuum Wave</em> is the corpus's only worked instance of a solution with a horizon. <em>Pseudo-Riemannian and Lorentzian Geometry</em> supplies the causal vocabulary — Cauchy surface, chronological and causal future. <em>The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap</em> supplies the linearised equation. This article writes what can be said about a solution through a horizon: the Cauchy problem at the level of definitions, the horizon as a characteristic boundary, regularity and extendibility, and the cosmic-censorship-type questions stated as questions.</p>
+<h2 id="the-cauchy-problem-at-the-level-of-definitions">The Cauchy Problem at the Level of Definitions</h2>
+<p>An <strong>initial data set</strong> for the Einstein equations is a triple $(M,g,K)$ — a Riemannian three-manifold, a metric $g$ and a symmetric second fundamental form $K$ — satisfying the Hamiltonian and momentum constraints
+$$
+R(g)-|K|^2+(\operatorname{tr}K)^2=16\pi\rho,\qquad
+\operatorname{div}K-d(\operatorname{tr}K)=8\pi j ,
+$$
+with $\rho$ and $j$ the matter energy and momentum densities. The <strong>Cauchy problem</strong> asks for a spacetime $(L,h)$ and an embedding $i:M\to L$ so that the induced metric and second fundamental form are $(g,K)$ and $h$ solves the Einstein equations. A <strong>Cauchy surface</strong> is a spacelike hypersurface met by every inextendible causal curve exactly once — the vocabulary of <em>Pseudo-Riemannian and Lorentzian Geometry</em>, <em>Causal Structure</em>. The <strong>maximal development</strong> is the largest spacetime for which $i(M)$ is a Cauchy surface; the <strong>domain of dependence</strong> $D(S)$ of a set $S$ is the set of points whose causal past and causal future meet $S$ (standard literature, cited). These are definitions; the article makes no existence claim beyond the standard local one (the Cauchy–Kowalevski-type local existence and uniqueness for the Einstein equations in a suitable gauge; standard literature, cited).</p>
+<h2 id="the-horizon-as-a-characteristic-boundary">The Horizon as a Characteristic Boundary</h2>
+<p>A <strong>null hypersurface</strong> is a hypersurface whose normal is null; it is <strong>characteristic</strong> for the Einstein equations because the constraint equations do not determine the data across it. The event horizon is the boundary of the causal past of future null infinity, and it is a null hypersurface — hence characteristic (standard literature, cited). The article records the consequence: the horizon is not a surface on which the initial data of the Cauchy problem are prescribed; it is a surface whose data propagate along it. The <strong>apparent horizon</strong> is a marginally trapped surface in a slice — the outermost minimal surface of <em>Mass–Area Inequalities for a Horizon</em> — and is not the same object as the event horizon; the horizon ledger of <em>Horizons Without a Global Structure</em> records the three objects called a horizon and what the algebra reaches of each.</p>
+<h2 id="regularity-of-a-horizon">Regularity of a Horizon</h2>
+<p>The question is what <strong>regularity</strong> a horizon has. The standard notions are: the horizon is a $C^2$ (or smoother) null hypersurface; it is <strong>regular</strong> when it is generated by null geodesics without caustics before the slice, and when its null generator is complete in the appropriate sense (standard literature, cited for the definitions). The standard result is that a black-hole horizon in a stationary, asymptotically flat spacetime is smooth (the rigidity theorems; standard literature, cited), and that in general the horizon of the maximal development is at least Lipschitz or $C^1$ under the standard energy conditions (standard literature, cited). Whether a general horizon is smooth without stationary hypotheses is a question; the article states it.</p>
+<h2 id="extendibility-across-a-regular-surface">Extendibility Across a Regular Surface</h2>
+<p>A spacetime is <strong>extendible</strong> when it is isometric to a proper subset of a larger solution; it is <strong>maximal</strong> when it is not. For a regular surface $S$ (the horizon, or a regular point of it), the question is whether a solution can be continued across $S$ and in how many ways. The standard local statement is the uniqueness of the extension across a regular Cauchy surface or a regular characteristic surface under the standard hypotheses (standard literature, cited); the <strong>strong cosmic censorship</strong> statement is that the maximal development of generic initial data is inextendible, and it is a <strong>question</strong> (standard literature, conjectural; cited). The <strong>weak cosmic censorship</strong> statement is that the maximal development of generic initial data has a complete future null infinity outside a region of trapped surfaces; it is a question as well (standard literature, conjectural; cited). The article states both as questions and does not claim either.</p>
+<h2 id="the-kerrschild-instance">The Kerr–Schild Instance</h2>
+<p><em>The Kerr–Schild Sub-class and the Vacuum Wave</em> writes a frame in which the Kerr–Schild form of the metric is produced by an N-null element, with a constant null direction and a vacuum wave; it is the corpus's only worked instance of a solution with a horizon. Its <em>What the Instance Is Worth</em> records the ledge: the instance is a Kerr–Schild sub-class, the non-linear equation is outside the algebra's range, and the horizon is a horizon of the instance only. The article records the instance as the worked example and repeats the ledge: the instance does not supply the general regular horizon or the general continuation.</p>
+<h2 id="what-the-framework-could-host">What the Framework Could Host</h2>
+<p>The corpus's algebra could host, if it is given a causal structure: the null cone and the characteristic surfaces (the pseudo-Riemannian geometry article), the null generators of the horizon (the Kerr–Schild frame), the characteristic data of the constraint equations (the linearised dictionary), and the index-like count of modes across the horizon (the index article). It does not host the global objects — the maximal development, the event horizon as a global set, the rigour of the censorships — and the ledger of <em>Horizons Without a Global Structure</em> is the record of that boundary. The list is the list of what a causal structure would have to supply.</p>
+<h2 id="summary">Summary</h2>
+<p>The Cauchy problem is written at the level of definitions (initial data set, constraints, maximal development, domain of dependence); the horizon is a characteristic null hypersurface and not a surface of initial data; the regularity and the extendibility of a general horizon are questions; the strong and weak cosmic censorship are stated as questions; the Kerr–Schild instance is the corpus's only worked example and carries its ledge.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(M,g,K)$</td>
+<td>initial data set</td>
+</tr>
+<tr>
+<td>$D(S)$</td>
+<td>domain of dependence</td>
+</tr>
+<tr>
+<td>$\rho$, $j$</td>
+<td>matter energy and momentum density</td>
+</tr>
+<tr>
+<td>$L$, $h$</td>
+<td>development and its metric</td>
+</tr>
+<tr>
+<td>$i:M\to L$</td>
+<td>embedding of the initial data</td>
+</tr>
+<tr>
+<td>$\mathcal I^+$</td>
+<td>future null infinity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Robert M. Wald, <em>General Relativity</em> (Chicago, 1984), for the Cauchy problem, the initial-data vocabulary and the definition of the event horizon.</li>
+<li>Stephen W. Hawking and Roger Penrose, <em>The Nature of Space and Time</em>, for the cosmic censorship statements.</li>
+<li>Demetrios Christodoulou and Sergiu Klainerman, <em>The Global Nonlinear Stability of the Minkowski Space</em>, for the rigorous development results.</li>
+<li>Mihalis Dafermos and Igor Rodnianski, and the black-hole stability literature, for the horizon regularity results.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

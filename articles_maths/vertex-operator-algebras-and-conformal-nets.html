@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vertex Operator Algebras and Conformal Nets — Biquaternion Universe</title>
+  <meta name="description" content="A vertex operator algebra is the algebraic axiomatisation of a chiral conformal field theory: fields, their locality, the Jacobi identity, the operator…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="vertex-operator-algebras-and-conformal-nets"><strong>Vertex Operator Algebras and Conformal Nets</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A vertex operator algebra is the algebraic axiomatisation of a chiral conformal field theory: fields, their locality, the Jacobi identity, the operator product expansion, the modules and the Zhu algebra. A conformal net is the operator-algebraic axiomatisation of the same theory: a family of von Neumann algebras indexed by the intervals of the circle, with isotony, locality and conformal covariance. The two axiomatisations are related, and this article writes the net, the dictionary between the two, the representation category and the rationality hypothesis. The vertex-algebra side is the corpus's <em>Vertex Algebras</em>; the modular side is <em>Krein–Tomita–Takesaki Theory</em>; the conformal-invariance side is <em>Conformal Invariance and the Massless Limit in Biquaternionic Form</em>. The net itself is new in the corpus, and the compactness of the axioms below is the standard literature's.</p>
+<h2 id="the-conformal-net">The Conformal Net</h2>
+<p>Let $\mathcal I$ be the set of open intervals of the circle $S^1$. A <strong>conformal net</strong> is a family $\mathcal A$ assigning to each $I\in\mathcal I$ a von Neumann algebra $\mathcal A(I)\subset\mathcal B(\mathcal H)$ on a Hilbert space $\mathcal H$, together with a strongly continuous projective representation $U$ of the Möbius group $\mathrm{PSL}_2(\mathbb R)$ on $\mathcal H$, subject to:</p>
+<ul>
+<li><strong>Isotony.</strong> $I\subseteq J\Rightarrow\mathcal A(I)\subseteq\mathcal A(J)$.</li>
+<li><strong>Locality.</strong> If $I\cap J=\varnothing$, then $\mathcal A(I)$ commutes with $\mathcal A(J)$.</li>
+<li><strong>Conformal covariance.</strong> $U(g)\mathcal A(I)U(g)^{-1}=\mathcal A(gI)$ for the Möbius transformations $g$.</li>
+<li><strong>Vacuum.</strong> $\mathcal A(I)$ is in the vacuum representation, and there is a vacuum vector $\Omega$ with $U(g)\Omega=\Omega$.</li>
+<li><strong>Cyclicity.</strong> $\Omega$ is cyclic for $\mathcal A(I)$.</li>
+</ul>
+<p>The net is the standard object of the operator-algebraic approach (Kawahigashi–Longo; standard literature, cited). Its interval structure is the analogue of the local algebras of algebraic quantum field theory in one chiral dimension.</p>
+<h2 id="from-the-vertex-algebra-to-the-net">From the Vertex Algebra to the Net</h2>
+<p>The passage from a vertex operator algebra $V$ to a conformal net uses the vacuum module: a vertex algebra with a conformal vector determines a representation of the Virasoro algebra, and a strongly rational vertex operator algebra determines a net by exponentiating the smeared fields $Y(a,z)$ over the intervals of the circle. The dictionary is: the vector space of fields is the net's algebra of observables; the modes $a_{(n)}$ are the unbounded generators; the Jacobi identity of <em>Vertex Algebras</em> is the locality of the net. Constructing the net from a given $V$ requires assumptions on the conformal weights and the modular invariance of the characters (standard literature, cited). The direction is not proved in this article: the construction is quoted from the literature.</p>
+<p>The reverse direction — a net from a VOA — is the standard comparison of the two axiomatisations; the correspondence is one-to-one for the known family (strongly rational VOA and completely rational net). The comparisons and the cases where the two classes are known to differ are the questions recorded here.</p>
+<h2 id="the-representation-category-and-the-rationality-hypothesis">The Representation Category and the Rationality Hypothesis</h2>
+<p>The representations of a conformal net form a category, and when the net is <strong>completely rational</strong> the category is a modular tensor category (Kawahigashi–Longo; standard literature, cited). The objects are the superselection sectors (the irreducible representations that are local with respect to the net), the tensor product is induced by composition, and the modularity gives the braiding and the twist.</p>
+<p><strong>Rationality hypothesis.</strong> A vertex operator algebra is rational when the module category is semisimple with finitely many simple modules. The rationality of $V$ and the complete rationality of the net are the hypotheses on which the modular tensor category statement rests. The hypothesis is not a theorem for an arbitrary $V$; it is an assumption, and the cases where it is known are the standard literature's (cited). This article states the hypothesis and does not aim to verify it.</p>
+<h2 id="the-kms-reading">The KMS Reading</h2>
+<p>The modular theory of <em>Krein–Tomita–Takesaki Theory</em> associates with a cyclic separating vector for a von Neumann algebra a modular group and a modular conjugation. For a local net, the modular group of the region algebra $\mathcal A(I)$ with respect to the vacuum is geometric: it is the one-parameter group of the Möbius transformation fixing the endpoints of $I$ (standard literature, Bisognano–Wichmann; cited). The KMS and modular-flow article of the physics corpus carries the same modular group in the biquaternion letters; the net's geometric modular action is the operator-algebraic version of that reading.</p>
+<h2 id="questions">Questions</h2>
+<ul>
+<li>Is the correspondence between vertex operator algebras and conformal nets one-to-one for the known classes, and where does it fail?</li>
+<li>Which strongly rational vertex operator algebras give completely rational nets?</li>
+<li>What is the modular tensor category for a net whose rationality is not known?</li>
+<li>Does the geometric modular group of the net extend to the full conformal group in the non-vacuum representations?</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>A conformal net is a local net of von Neumann algebras indexed by the intervals of the circle. The vacuum module of a vertex operator algebra and the net are two axiomatisations of chiral conformal field theory; the dictionary is the state-field correspondence on one side and locality on the other. Complete rationality makes the representation category modular. The rationality hypothesis and the correspondence are stated as questions where the literature leaves them open.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$I$, $J$</td>
+<td>intervals of the circle</td>
+</tr>
+<tr>
+<td>$\mathcal A(I)$</td>
+<td>von Neumann algebra attached to $I$</td>
+</tr>
+<tr>
+<td>$U$</td>
+<td>projective representation of $\mathrm{PSL}_2(\mathbb R)$</td>
+</tr>
+<tr>
+<td>$\Omega$</td>
+<td>vacuum vector</td>
+</tr>
+<tr>
+<td>$V$, $Y(a,z)$</td>
+<td>vertex operator algebra and its state-field map</td>
+</tr>
+<tr>
+<td>$\mathcal C$</td>
+<td>representation category of the net</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>James Lepowsky and Haisheng Li, <em>Introduction to Vertex Operator Algebras and Their Representations</em> (Kluwer, 2004), for the vertex-algebra axioms.</li>
+<li>Henning Rehren, <em>Locality and Modular Invariance in OPE of Chiral Algebras</em>, and the conformal-net literature, for the net axioms.</li>
+<li>Yasuyuki Kawahigashi and Roberto Longo, <em>Classification of Local Conformal Nets</em>, for the representation category and complete rationality.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

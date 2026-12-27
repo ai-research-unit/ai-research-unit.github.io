@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scale and Conformal Invariance in Four Dimensions — Biquaternion Universe</title>
+  <meta name="description" content="Dilations rescale the coordinates by a constant; conformal transformations rescale by a position-dependent factor. In dimensions every conformal…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="scale-and-conformal-invariance-in-four-dimensions"><strong>Scale and Conformal Invariance in Four Dimensions</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/scale-invariance-and-conformal-invariance-in-four-dimensions_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Dilations rescale the coordinates by a constant; conformal transformations rescale by a position-dependent factor. In dimensions $d\ge2$ every conformal transformation is a dilation times a finite sequence of special conformal transformations, so conformal invariance implies scale invariance; the converse is the question. The corpus's <em>The Conformal Group in Biquaternionic Form</em>, <em>The Conformal Anomaly in Biquaternionic Form</em> and <em>Conformal Invariance and the Massless Limit in Biquaternionic Form</em> fix the symmetry group and its anomaly; this article writes the implication and its status in four dimensions.</p>
+<h2 id="the-two-invariances">The Two Invariances</h2>
+<p>The <strong>dilation</strong> sends $x^\mu\mapsto\lambda x^\mu$ and a field of scaling dimension $\Delta$ to $\lambda^{-\Delta}\phi(\lambda^{-1}x)$. A theory is <strong>scale invariant</strong> when its action or equations are invariant under the dilation. A <strong>special conformal transformation</strong> is
+$$
+x^\mu\mapsto\frac{x^\mu+a^\mu x^2}{1+2a\cdot x+a^2x^2},
+$$
+which is an inversion, a translation and an inversion; it is the generator $K^\mu$ of the conformal algebra. A theory is <strong>conformal invariant</strong> when it is invariant under dilations and special conformal transformations (and translations and rotations). The two algebras are the conformal group of <em>The Conformal Group in Biquaternionic Form</em>; the special conformal generators $K^\mu$ are the ones that the dilation alone lacks.</p>
+<h2 id="the-implication-and-its-status">The Implication and Its Status</h2>
+<p><strong>Conformal invariance implies scale invariance</strong> in every dimension; this is a statement about the algebras. <strong>Scale invariance implies conformal invariance</strong> is proved in two dimensions under assumptions (Zamolodchikov; standard literature, cited) and in higher dimensions under a set of hypotheses: unitarity, a discrete spectrum, a local stress tensor, and the absence of a dimension-two symmetric traceless operator (Polchinski's conditions; standard literature, cited). In four dimensions the implication in general — for a unitary local quantum field theory with a stress tensor, without the extra conditions — is open (question).</p>
+<p>The standard obstruction is a dimension-two vector operator $V_\mu$: the trace of a virial current contributes a total derivative to the trace of the stress tensor, and the theory can be scale invariant without the stress tensor being traceless. Whether such a current must exist or must vanish in four dimensions is the question.</p>
+<h2 id="conditions-in-four-dimensions">Conditions in Four Dimensions</h2>
+<p>In four dimensions the hypotheses under which the implication is known are: the theory is unitary; the spectrum is discrete (a gap); there is a local stress-energy tensor; and the theory's operator spectrum has no dimension-two symmetric traceless operator that could carry the obstruction. Each is a condition of the standard theorem (cited); the article names them and does not weaken them.</p>
+<h2 id="the-stress-tensor-improvement">The Stress-Tensor Improvement</h2>
+<p>The <strong>improvement</strong> of the stress tensor is the addition of a local term to make the tensor traceless on shell. In the conformal case the improvement exists: the trace of the stress tensor vanishes when the virial current vanishes. The standard relation is
+$$
+T^\mu_{\ \mu}\propto \partial_\mu V^\mu ,
+$$
+so the trace is a total derivative of the virial current; the improvement removes it when the current is itself a derivative. The corpus's <em>The Conformal Anomaly in Biquaternionic Form</em> writes the trace of the stress tensor with the anomaly term; the four-dimensional trace is the anomaly plus this total derivative. The relation is the standard one (cited).</p>
+<h2 id="the-corpuss-position-on-the-imported-quantization">The Corpus's Position on the Imported Quantization</h2>
+<p>The corpus's conformal articles are written in the biquaternion algebra and its massless limit; they import the standard quantisation of the conformal group and the trace anomaly. The question of the implication is imported as a question: the corpus does not prove scale-to-conformal in four dimensions, and it does not claim a counterexample. The position is recorded here as an open question with the standard hypotheses named.</p>
+<h2 id="summary">Summary</h2>
+<p>Conformal invariance implies scale invariance; scale invariance implies conformal invariance in two dimensions under standard assumptions and in four dimensions only under Polchinski's conditions. The obstruction is a dimension-two vector operator (the virial current); the stress-tensor trace is a total derivative plus the anomaly. The general four-dimensional implication is open.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$x^\mu$</td>
+<td>spacetime coordinate</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>dilation factor</td>
+</tr>
+<tr>
+<td>$K^\mu$, $V_\mu$</td>
+<td>special conformal generator, virial current</td>
+</tr>
+<tr>
+<td>$T^\mu_{\ \mu}$</td>
+<td>trace of the stress-energy tensor</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>scaling dimension</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Joseph Polchinski, <em>Scale and Conformal Invariance in Quantum Field Theory</em>, Nuclear Physics B (1988), for the conditions of the implication.</li>
+<li>Alexander Zamolodchikov, <em>Renormalization Group and Critical Phenomena</em>, for the two-dimensional case.</li>
+<li>Yu Nakayama, <em>Scale Invariance vs Conformal Invariance</em> (Springer Briefs in Physics, 2015), for the review of the hypothesis and its status in each dimension.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

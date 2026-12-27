@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Many-Electron Atoms and Molecules in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The -electron Coulomb Hamiltonian acts on the antisymmetric sector; its ground-state energy exists and its differences are the ionisation energies…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="many-electron-atoms-and-molecules-in-biquaternionic-form-simplified"><strong>Many-Electron Atoms and Molecules in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/many-electron-atoms-and-molecules-in-biquaternionic-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The $N$-electron Coulomb Hamiltonian acts on the antisymmetric sector $\bigwedge^N L^2(\mathbb R^3;\mathbb C^2)$; its ground-state energy exists and its differences are the ionisation energies; the Thomas–Fermi functional is the large-$N$ limit; the size of a neutral atom scales as $N^{1/3}$; a neutral atom binds at most one extra electron; the density as primary variable is the Hohenberg–Kohn and Kohn–Sham vocabulary. No hardness statement and no certified eigenvalue accuracy is claimed.</p>
+<p><strong>Symbols:</strong> $N$, $Z$ electrons and nuclear charge; $H_N$ Hamiltonian; $E(N,Z)$ ground-state energy; $I(N)$ ionisation energy; $\rho$ density; $\mathcal E_{\mathrm{TF}}$ Thomas–Fermi functional.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-hamiltonian">1. The Hamiltonian</h3>
+<p>$H_N=\sum_i(-\tfrac12\nabla_i^2-\sum_\alpha Z_\alpha/|x_i-R_\alpha|)+\sum_{i&lt;j}1/|x_i-x_j|$ on the antisymmetric sector (exterior power of the one-electron space of <em>The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case</em>).</p>
+<h3 id="2-energies-and-differences">2. Energies and differences</h3>
+<p>$E(N,Z)$ the variational infimum; $I(N)=E(N-1,Z)-E(N,Z)$; no closed form for $N\ge2$ (standard literature, cited).</p>
+<h3 id="3-thomasfermi-as-the-large-math15-limit">3. Thomas–Fermi as the large-$N$ limit</h3>
+<p>$\mathcal E_{\mathrm{TF}}(\rho)=\frac{3}{10}(3\pi^2)^{2/3}\int\rho^{5/3}+\int V\rho+\frac12\iint\rho\rho/|\cdot|$; $E(N,Z)/Z^{7/3}\to$ the TF value at fixed $N/Z$ (standard literature, cited).</p>
+<h3 id="4-size-excess-charge-density">4. Size, excess charge, density</h3>
+<p>Radius $\sim N^{1/3}$ (standard scaling); exact law is a question. At most one extra electron binds (standard theorem); the threshold is a question. Hohenberg–Kohn and Kohn–Sham are the density-functional vocabulary; representability is a question.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It claims no hardness statement, no certified eigenvalue accuracy, and no result beyond the standard Thomas–Fermi and ionisation vocabulary.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The $N$-electron Coulomb problem lives on the antisymmetric sector; its energies are the variational infima, Thomas–Fermi is the large-$N$ limit, and the exact size, threshold and representability are questions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interacting Bose Gases: Condensate and Depletion (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A dilute repulsive Bose gas, in contact form with (the coupling set by the scattering length ), is approximated quadratically about the condensate…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="interacting-bose-gases-condensate-and-depletion-simplified"><strong>Interacting Bose Gases: Condensate and Depletion (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/interacting-bose-gases-condensate-and-depletion.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A dilute repulsive Bose gas, in contact form with $g=4\pi a/m$ (the coupling set by the scattering length $a$), is approximated quadratically about the condensate; the Bogoliubov transformation diagonalises the quadratic part with dispersion $E_k=\sqrt{\varepsilon_k(\varepsilon_k+2gn)}$. The depletion is $\frac{8}{3\sqrt\pi}\sqrt{na^3}$ at leading order, and the momentum distribution is $v_k^2$ with its $k^{-4}$ tail.</p>
+<p><strong>Symbols:</strong> $a_k$ mode annihilation operators; $n$, $n_0$ total and condensate density; $a$ scattering length; $g$ contact coupling; $E_k$ Bogoliubov dispersion.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-microscopic-hamiltonian">1. The microscopic Hamiltonian</h3>
+<p>$H=\int\psi^\dagger(-\nabla^2/2m)\psi+\frac g2\int\psi^\dagger\psi^\dagger\psi\psi$ on the Fock space, with $v\to g\,\delta$ and $g=4\pi a/m$ (imported step).</p>
+<h3 id="2-the-quadratic-approximation">2. The quadratic approximation</h3>
+<p>$a_0=\sqrt{N_0}$ and terms to second order in $a_k$, $k\ne0$: the quadratic form is diagonalised by $b_k=u_ka_k+v_ka_{-k}^\dagger$ with $u_k^2-v_k^2=1$, giving $\sum E_k b_k^\dagger b_k$ and $E_k=\sqrt{\varepsilon_k(\varepsilon_k+2\mu)}$, $\mu=gn$.</p>
+<h3 id="3-depletion-and-momentum-distribution">3. Depletion and momentum distribution</h3>
+<p>$v_k^2=\frac12\bigl((\varepsilon_k+\mu)/E_k-1\bigr)$, giving the depletion $\frac{8}{3\sqrt\pi}\sqrt{na^3}$ and the $k^{-4}$ tail of $n(k)=v_k^2$ (standard literature, cited).</p>
+<h3 id="4-what-is-supplied-and-what-is-imported">4. What is supplied and what is imported</h3>
+<p>The algebra supplies the Bogoliubov transformation; it imports the Hamiltonian, the quadratic step, the contact coupling and the scattering length. The condensate fraction at finite $na^3$ and the exact momentum distribution are questions.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the Bogoliubov formula beyond leading order in $\sqrt{na^3}$ and does not derive the Gross–Pitaevskii equation from the Hamiltonian.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A dilute Bose gas depletes by $\frac{8}{3\sqrt\pi}\sqrt{na^3}$ in the Bogoliubov approximation, with dispersion $\sqrt{\varepsilon_k(\varepsilon_k+2gn)}$; the exact condensate fraction is a question.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

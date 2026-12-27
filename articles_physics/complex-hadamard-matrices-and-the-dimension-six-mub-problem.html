@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complex Hadamard Matrices and the Dimension-Six MUB Problem — Biquaternion Universe</title>
+  <meta name="description" content="A complex Hadamard matrix is a square matrix of unimodular entries whose rows are orthogonal. It is the transition matrix between two orthonormal bases…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="complex-hadamard-matrices-and-the-dimension-six-mub-problem"><strong>Complex Hadamard Matrices and the Dimension-Six MUB Problem</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/complex-hadamard-matrices-and-the-dimension-six-mub-problem_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A complex Hadamard matrix is a square matrix of unimodular entries whose rows are orthogonal. It is the transition matrix between two orthonormal bases that are as far apart as two bases can be: every entry has modulus $1/\sqrt d$. The corpus's <em>Mutually Unbiased Bases and the Kochen–Specker Obstruction</em> records the $d+1$ bound and the case $d=6$ as open; the present article supplies the matrix-side object, its equivalence relations and its classification, and writes the connection to that open case.</p>
+<h2 id="the-object-and-the-fourier-family">The Object and the Fourier Family</h2>
+<p>A complex Hadamard matrix of order $d$ is a matrix $H\in M_d(\mathbb C)$ with
+$$
+\lvert H_{ij}\rvert=1\quad\text{for all }i,j,\qquad HH^{\dagger}=d\,I .
+$$
+The Fourier matrix $F_d$ with entries $F_{ij}=\omega^{ij}$, $\omega=e^{2\pi i/d}$, is the standard example. A family interpolating between $F_d$ and its reverse is the <strong>Fourier family</strong> (standard literature, cited); it is one of the known infinite families of complex Hadamard matrices.</p>
+<h2 id="equivalence-and-dephasing">Equivalence and Dephasing</h2>
+<p>Two complex Hadamard matrices are <strong>equivalent</strong> when one is obtained from the other by permuting rows and columns, multiplying rows and columns by unimodular phases, and transposing or conjugating. The equivalence relation is the one of the bases: the permutations and phases are the changes of basis within each of the two bases, and the transpose is the interchange of the bases.</p>
+<p><strong>Dephasing</strong> identifies matrices that give the same set of diagonal projections in a fixed basis: two matrices are dephasing-equivalent when a diagonal unitary and a permutation turn one into the other (Haagerup; standard literature, cited). The dephasing class is the relevant object for the MUB problem, because a transition matrix and its dephasing equivalent produce the same mutual unbiasedness conditions.</p>
+<h2 id="the-dictionary-with-mubs">The Dictionary with MUBs</h2>
+<p>Two orthonormal bases $\{|a_i\rangle\}$ and $\{|b_j\rangle\}$ of $\mathbb C^d$ are mutually unbiased when
+$$
+\lvert\langle a_i|b_j\rangle\rvert^2=\frac1d\quad\text{for all }i,j.
+$$
+The transition matrix $U_{ij}=\langle a_i|b_j\rangle$ is then unitary with all entries of modulus $1/\sqrt d$; $H=\sqrt d\,U$ is a complex Hadamard matrix. A family of $m$ pairwise mutually unbiased bases gives $m-1$ complex Hadamard matrices (each the transition matrix from one fixed basis to the others) whose pairwise products, after the corresponding permutations and phases, are again complex Hadamard. A complete set of $d+1$ bases is the case $m-1=d$. This is the standard dictionary (cited); the corpus's MUB article writes the basis side.</p>
+<h2 id="the-state-of-the-dimension-six-question">The State of the Dimension-Six Question</h2>
+<p>The $d+1$ bound of the MUB article gives $m\le 7$ in dimension six. The existence of a complete set of seven bases in $\mathbb C^6$, and the exact maximum, are recorded there as open; the complex-Hadamard literature agrees: the classification of the order-six complex Hadamard matrices is known only in part, and the equivalence and dephasing classes are not enumerated in full (standard literature, cited). The article states the dimension-six question as the corpus states it, open, and claims no value for the maximum.</p>
+<h2 id="summary">Summary</h2>
+<p>A complex Hadamard matrix is a unimodular matrix with orthogonal rows; it is the transition matrix between two mutually unbiased bases. Equivalence is by permutations and phases; dephasing is the finer relation relevant to MUBs. In dimension six the classification is partial and the exact maximum number of MUBs is open, as the corpus's MUB article records.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>complex Hadamard matrix of order $d$</td>
+</tr>
+<tr>
+<td>$F_d$</td>
+<td>Fourier matrix</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>$d$-th root of unity</td>
+</tr>
+<tr>
+<td>$U$</td>
+<td>unitary transition matrix between two bases</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Teiko Heinosaari, Jussi Schultz and Zbigniew Zimborás, <em>Complex Hadamard Matrices and Their Applications</em>, for the matrix theory and the dephasing classes.</li>
+<li>Wojciech Tadej and Karol Życzkowski, <em>A Concise Guide to Complex Hadamard Matrices</em>, Open Systems and Information Dynamics (2006), for the classification and the Fourier family.</li>
+<li>Uffe Haagerup, *Orthogonal Maximal Abelian <em>-Subalgebras of the $n\times n$ Matrices and Orthogonal Decompositions</em>, for the dephasing equivalence.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

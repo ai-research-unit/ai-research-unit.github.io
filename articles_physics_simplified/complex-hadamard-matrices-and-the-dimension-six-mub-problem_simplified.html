@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complex Hadamard Matrices and the Dimension-Six MUB Problem (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A complex Hadamard matrix of order is a matrix of unimodular entries with. It is the transition matrix between two mutually unbiased orthonormal…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="complex-hadamard-matrices-and-the-dimension-six-mub-problem-simplified"><strong>Complex Hadamard Matrices and the Dimension-Six MUB Problem (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/complex-hadamard-matrices-and-the-dimension-six-mub-problem.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A complex Hadamard matrix of order $d$ is a $d\times d$ matrix of unimodular entries with $HH^\dagger=dI$. It is the transition matrix between two mutually unbiased orthonormal bases; a set of $m$ MUBs gives $m-1$ such matrices. The $d=6$ maximum is open, as the corpus's MUB article records.</p>
+<p><strong>Symbols:</strong> $H$ complex Hadamard matrix; $F_d$ Fourier matrix; $\omega=e^{2\pi i/d}$; $d$ dimension.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-object">1. The object</h3>
+<p>$H$ is square, $\lvert H_{ij}\rvert=1$ and $HH^\dagger=dI$. The Fourier matrix $F_{ij}=\omega^{ij}$ is the standard example.</p>
+<h3 id="2-equivalence-and-dephasing">2. Equivalence and dephasing</h3>
+<p>Permuting rows and columns and multiplying by unimodular phases, plus transposition and conjugation, is the equivalence of bases. Dephasing (Haagerup) is the finer relation that keeps the same diagonal projections.</p>
+<h3 id="3-the-dictionary-with-mubs">3. The dictionary with MUBs</h3>
+<p>Two bases are mutually unbiased when all overlaps have modulus squared $1/d$; $H=\sqrt d\,U$ for the transition matrix $U$. $m$ pairwise MUBs give $m-1$ complex Hadamard matrices.</p>
+<h3 id="4-dimension-six-is-open">4. Dimension six is open</h3>
+<p>The $d+1$ bound gives $m\le7$; the exact maximum and the existence of seven bases in $\mathbb C^6$ are open in the corpus's MUB article and in the Hadamard literature.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not classify the order-six matrices and does not claim a value for the maximum number of MUBs in dimension six.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Complex Hadamard matrices are the transition matrices of mutually unbiased bases, and whether six-dimensional space has seven of them is open.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

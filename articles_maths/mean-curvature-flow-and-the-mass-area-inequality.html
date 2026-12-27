@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mean-Curvature Flow and the Mass–Area Inequality — Biquaternion Universe</title>
+  <meta name="description" content="The mass–area inequality for a horizon compares the mass of an asymptotically flat initial data set with the area of the horizon it encloses. The analytic…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="mean-curvature-flow-and-the-massarea-inequality"><strong>Mean-Curvature Flow and the Mass–Area Inequality</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The mass–area inequality for a horizon compares the mass of an asymptotically flat initial data set with the area of the horizon it encloses. The analytic mechanism behind the comparison is a geometric flow: the Hawking mass of a surface is monotone under inverse mean curvature flow, and the flow carries the surface out to infinity, where the mass is read off. This article writes the Hawking mass, the flow and its weak form, the outer-minimizing hypothesis and the isoperimetric inequality, and the equality case. The geometric analysis is the corpus's <em>Mean Curvature Flow</em> and <em>Minimal Surfaces</em>; the mass itself is the corpus's <em>Mass–Area Inequalities for a Horizon</em> in its physics reading. No inequality is proved here; the standard literature is cited.</p>
+<h2 id="the-hawking-mass">The Hawking Mass</h2>
+<p>For a closed two-surface $\Sigma$ in a Riemannian three-manifold with second fundamental form and mean curvature $H$, the Hawking mass is
+$$
+m_H(\Sigma)=\sqrt{\frac{|\Sigma|}{16\pi}}\left(1-\frac{1}{16\pi}\int_\Sigma H^2\,dA\right),
+$$
+where $|\Sigma|$ is the area. The definition uses only the area and the mean curvature of the surface. When $\Sigma$ is a round sphere of radius $r$ in flat space, $H=2/r$, $\int H^2=16\pi$, and $m_H=0$. In a Schwarzschild slice the horizon sphere has $m_H$ equal to the Schwarzschild mass.</p>
+<p>The monotonicity of $m_H$ along the flow is the standard lemma: under the inverse mean curvature flow
+$$
+\frac{\partial x}{\partial t}=\frac{1}{H}\,\nu
+$$
+(the flow in the outward unit normal $\nu$), the derivative of $m_H(\Sigma_t)$ is a nonnegative integral over $\Sigma_t$ — the integrand is a sum of squares in the second fundamental form and in $\nabla H$ (Geroch's computation, in the form given by Huisken–Ilmanen; standard literature, cited). The flow moves the surface outward, and the Hawking mass increases.</p>
+<h2 id="the-flow-and-its-weak-form">The Flow and Its Weak Form</h2>
+<p>The inverse mean curvature flow is a quasilinear parabolic equation. Its smooth solution exists locally; its long-time existence fails in general, because the flow can hit a singularity. The standard remedy is the <strong>weak flow</strong> of level sets: a proper lower-semicontinuous function $u$ solving
+$$
+\operatorname{div}\left(\frac{\nabla u}{|\nabla u|}\right)=|\nabla u|
+$$
+in the weak sense. Huisken and Ilmanen (2001) build the weak flow and prove that the Hawking mass is monotone along it, with the inequalities of the smoothed-out parts controlled by the isoperimetric inequality. The weak flow is the analytic core of the proof of the Riemannian Penrose inequality.</p>
+<p>The <strong>conformal flow</strong> of Bray (2001) is the alternative: a conformal deformation of the metric preserving the area of the outermost minimal surface inner boundary, with the Schwarzschild mass as a stationary point. The two proofs are the standard routes (cited).</p>
+<h2 id="outer-minimizing-surfaces-and-the-isoperimetric-inequality">Outer-Minimizing Surfaces and the Isoperimetric Inequality</h2>
+<p>The monotonicity argument requires the surface to be <strong>outer-minimizing</strong>: no surface enclosing the same region has smaller area. The condition is what prevents the flow from losing area to an interior competitor, and the standard statement is formulated with it. The minimal-surface theory of <em>Minimal Surfaces</em> supplies the existence and regularity of the outermost minimal surface; its area is the area on the right-hand side of the mass–area inequality.</p>
+<p>The isoperimetric inequality on the boundary of an initial data set — a lower bound on the area of an enclosing surface in terms of the volume enclosed — is the second input. In the Huisken–Ilmanen argument it is used to control the jumps of the level-set flow; in the conformal-flow argument it is used to control the conformal factor.</p>
+<h2 id="the-massarea-inequality-and-equality">The Mass–Area Inequality and Equality</h2>
+<p>The Riemannian Penrose inequality states: for an asymptotically flat three-dimensional initial data set with nonnegative scalar curvature and outermost minimal surface $\Sigma_0$ of area $|\Sigma_0|$,
+$$
+m_{\mathrm{ADM}}\ge\sqrt{\frac{|\Sigma_0|}{16\pi}},
+$$
+with equality if and only if the data set is a slice of the Schwarzschild solution outside $\Sigma_0$ (standard literature, Huisken–Ilmanen 2001; Bray 2001; cited). The inequality is the Riemannian case of the spacetime inequality of <em>Mass–Area Inequalities for a Horizon</em>.</p>
+<h2 id="open-ends">Open Ends</h2>
+<ul>
+<li>The charged version and the cosmological-constant version are the questions recorded in the companion article.</li>
+<li>The higher-dimensional ($n\ge4$) inequality needs a positive mass theorem and a regularity theory for surfaces of codimension at least two; the cases known in the literature are cited, and the rest are questions.</li>
+<li>The local or small-perturbation version — an inequality for a surface close to a round sphere — is a question.</li>
+<li>Whether the weak flow of Huisken–Ilmanen is the only monotonicity route, or the conformal flow is equivalent to it, is a question of the theory of the flows.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<p>The Hawking mass of a two-surface is monotone under inverse mean curvature flow; the flow's weak level-set form exists and carries the surface to infinity. Together with the isoperimetric inequality and the outer-minimizing condition it yields the Riemannian Penrose inequality $m_{\mathrm{ADM}}\ge\sqrt{|\Sigma_0|/16\pi}$ with the Schwarzschild equality case. The charged, cosmological, higher-dimensional and local versions are questions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma$</td>
+<td>closed two-surface</td>
+</tr>
+<tr>
+<td>$H$, $\nu$</td>
+<td>mean curvature and outward normal</td>
+</tr>
+<tr>
+<td>$m_H(\Sigma)$</td>
+<td>Hawking mass</td>
+</tr>
+<tr>
+<td>$|\Sigma|$</td>
+<td>area of $\Sigma$</td>
+</tr>
+<tr>
+<td>$\partial_t x=\nu/H$</td>
+<td>inverse mean curvature flow</td>
+</tr>
+<tr>
+<td>$m_{\mathrm{ADM}}$</td>
+<td>ADM mass</td>
+</tr>
+<tr>
+<td>$\Sigma_0$</td>
+<td>outermost minimal surface</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Gerhard Huisken and Tom Ilmanen, <em>The Inverse Mean Curvature Flow and the Riemannian Penrose Inequality</em>, Journal of Differential Geometry (2001), for the weak flow and the inequality.</li>
+<li>Hubert Bray, <em>Proof of the Riemannian Penrose Inequality Using the Positive Mass Theorem</em>, Journal of Differential Geometry (2001), for the conformal flow.</li>
+<li>Robert Geroch, <em>Energy Extraction</em>, for the monotonicity of the Hawking mass along the inverse mean curvature flow.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

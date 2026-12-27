@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supersymmetric Matrix Quantum Mechanics and the Threshold State — Biquaternion Universe</title>
+  <meta name="description" content="A supersymmetric matrix model is a quantum mechanics whose variables are the entries of matrices and whose Hamiltonian is the square of a supercharge. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="supersymmetric-matrix-quantum-mechanics-and-the-threshold-state"><strong>Supersymmetric Matrix Quantum Mechanics and the Threshold State</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A supersymmetric matrix model is a quantum mechanics whose variables are the entries of matrices and whose Hamiltonian is the square of a supercharge. The model of BFSS type has nine bosonic Hermitian matrices, sixteen fermionic matrices and the gauge group $\mathrm{SU}(N)$; its Hamiltonian is the quantum mechanics whose threshold bound state is the question. The present article is definition-level: the supercharge and its Hamiltonian, gauge invariance, the index count and the threshold-state questions. The corpus's <em>Fredholm Operators and the Index</em>, <em>Representations of Lie Algebras</em> and <em>Invariant Theory</em> supply the index and the gauge-invariant ring; the supersymmetry and the matrix model are imported.</p>
+<h2 id="the-supercharge-and-its-hamiltonian">The Supercharge and Its Hamiltonian</h2>
+<p>The supersymmetric quantum mechanics of a finite-dimensional bosonic space $\mathbb R^n$ and a real supercharge $Q$ has the Hamiltonian $H=Q^2$ on the Hilbert space $L^2(\mathbb R^n)\otimes\mathbb C^{2^{m}}$ (the fermionic Fock space of $m$ modes). The supercharge
+$$
+Q=\sum_{j=1}^n\gamma^j\Bigl(-i\partial_{xj}+W_j(x)\Bigr)
+$$
+with $\gamma^j$ the Clifford generators $\{\gamma^j,\gamma^k\}=2\delta^{jk}$ gives $H=-\partial^2+(\nabla W)^2+\text{fermionic}$; the index of $Q$ is the Witten index, the trace of the fermion parity on the ground states. The construction is the standard supersymmetric quantum mechanics (cited); the Clifford module is the corpus's <em>Clifford Algebras</em> and its modules.</p>
+<p>For the matrix model the bosonic variables are nine Hermitian matrices $X^i$ in $\mathfrak{u}(N)$ (or $\mathfrak{su}(N)$),
+$$
+X^i=X^{i\,a}T^a,\qquad i=1,\dots,9,
+$$
+and the supercharge is built from the matrix derivative and the commutator term. Its Hamiltonian is
+$$
+H=\frac{1}{2g^2}\operatorname{Tr}\Bigl(-[X^i,X^j]^2+\text{fermionic terms}\Bigr)\ \ge 0 ,
+$$
+the bosonic potential being the sum of the squares of the commutators (standard literature, BFSS; cited). The flat directions $[X^i,X^j]=0$ make the model a gauge theory of $N$ D-particles; the gauge group is $\mathrm{SU}(N)$, acting by simultaneous conjugation $X^i\mapsto U X^i U^\dagger$.</p>
+<h2 id="gauge-invariance">Gauge Invariance</h2>
+<p>The physical Hilbert space is the gauge-invariant subspace: the states are the polynomials in the matrix entries that are invariant under the conjugation, tensored with the fermionic variables. The ring of such invariants is the invariant ring of <em>Invariant Theory</em> for the adjoint representation; the representations involved are those of <em>Representations of Lie Algebras</em> for $\mathfrak{su}(N)$. The gauge constraint is the Gauss law, the vanishing of the total charge; the states of the quantum mechanics are the gauge-invariant states, of which the trace of a product of matrices is the basic example.</p>
+<h2 id="the-index-count">The Index Count</h2>
+<p>The Witten index of the model is the index of the supercharge on the gauge-invariant subspace:
+$$
+\mathcal I=\operatorname{tr}_{\text{gauge-inv}}(-1)^F .
+$$
+The index is computed by the path-integral or by the heat-kernel, and in the $\mathrm{SU}(N)$ model it is the coefficient of the identity in the representation ring (standard literature, cited). The index is the Fredholm index of the operator $Q$ of <em>Fredholm Operators and the Index</em>: the non-zero part of the spectrum cancels in pairs and the index counts the unpaired ground states. The article does not compute the index; it records its definition and its role.</p>
+<h2 id="the-threshold-state">The Threshold State</h2>
+<p>A <strong>threshold bound state</strong> is a normalisable state of zero energy — a ground state at the threshold of the continuous spectrum — that is annihilated by the supercharge and is an $\mathrm{SU}(N)$ singlet. In the matrix model the threshold state is the normalisable zero-energy state of the supergravity multiplet sector; whether such a state exists and whether it is unique are the questions. The standard literature has the existence statements for the low ranks and the partial arguments for general $N$ (cited); the general existence and uniqueness are stated here as questions.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>The article states the model at the level of definitions. It does not compute the index, does not prove or disprove the existence or uniqueness of the threshold state, and does not make the reduction to the supergravity limit. The BFSS-type model is quoted from the standard literature; the corpus has no supersymmetry elsewhere and this is the article that supplies the definition.</p>
+<h2 id="summary">Summary</h2>
+<p>The supersymmetric matrix quantum mechanics of BFSS type has nine bosonic matrices, sixteen fermionic ones, the gauge group $\mathrm{SU}(N)$ and the Hamiltonian $H=Q^2$ from a supercharge $Q$. The physical states are gauge-invariant; the index is the Witten index, the Fredholm index of $Q$. The threshold bound state's existence and uniqueness are questions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$X^i$</td>
+<td>nine bosonic Hermitian matrices</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>rank of the gauge group</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>supercharge</td>
+</tr>
+<tr>
+<td>$H=Q^2$</td>
+<td>Hamiltonian</td>
+</tr>
+<tr>
+<td>$\mathcal I$</td>
+<td>Witten index</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>coupling</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Tom Banks, Willy Fischler, Stephen Shenker and Leonard Susskind, <em>M-Theory as a Matrix Model: A Conjecture</em>, Physical Review D (1997), for the model.</li>
+<li>Bernard de Wit, Jens Hoppe and Hermann Nicolai, <em>On the Quantum Mechanics of Supermembranes</em>, Nuclear Physics B (1988), for the matrix quantum mechanics.</li>
+<li>Edward Witten, <em>Constraints on Supersymmetry Breaking</em>, and the supersymmetric-quantum-mechanics literature, for the index.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

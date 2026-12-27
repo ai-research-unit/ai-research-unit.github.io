@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Laughlin Wave Function and the Lowest Landau Level — Biquaternion Universe</title>
+  <meta name="description" content="Landau Levels in Biquaternionic Form writes the single-particle problem — the Landau fixing condition, the degeneracy and the flux quantum — and its Open…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-laughlin-wave-function-and-the-lowest-landau-level"><strong>The Laughlin Wave Function and the Lowest Landau Level</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-laughlin-wave-function-and-the-lowest-landau-level_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><em>Landau Levels in Biquaternionic Form</em> writes the single-particle problem — the Landau fixing condition, the degeneracy and the flux quantum — and its <em>Open Questions</em> records the many-body problem as outside its range. <em>Anyons and Braid Statistics in Biquaternionic Form</em> writes the statistics of the excitations, not the many-body state. <em>Fock Space and Creation/Annihilation Operators in Biquaternionic Form</em> supplies the second-quantised language. This article writes the many-body state: the lowest Landau level as a polynomial space, the Laughlin wave function, the spherical geometry, the pseudopotential and zero-mode reading, and the gap and incompressibility as questions.</p>
+<h2 id="the-lowest-landau-level-as-a-degeneracy-space">The Lowest Landau Level as a Degeneracy Space</h2>
+<p>A particle of charge $q$ and mass $m$ in a perpendicular field $B$ has the energies $\hbar\omega_c(n+\tfrac12)$ with $\omega_c=qB/m$, and the ground level $n=0$ is degenerate. In the symmetric gauge $A=\tfrac12 B(-y,x)$ the lowest Landau level (LLL) is spanned by
+$$
+\varphi_l(z)=\frac{1}{\sqrt{2\pi\, 2^{l}l!\,\ell_B^{2(l+1)}}}\ z^{l}\,e^{-|z|^2/4\ell_B^2},\qquad l=0,1,2,\dots,\qquad \ell_B^2=\frac{\hbar}{qB},
+$$
+with $z=x+iy$; the degeneracy on a plane of area $A$ is $A/(2\pi\ell_B^2)$ (the flux quantum $\Phi_0=2\pi\hbar/q$ gives one state per flux quantum) — the degeneracy and flux quantum of <em>Landau Levels in Biquaternionic Form</em>. On a disk of radius $R$ with $N_\phi$ flux quanta, the LLL consists of the polynomials of degree $\le N_\phi$ in $z$ times the Gaussian: the <strong>polynomial description</strong>.</p>
+<h2 id="the-many-body-polynomial-description">The Many-Body Polynomial Description</h2>
+<p>For $N$ fermions the LLL many-body states are the antisymmetric polynomials $\psi(z_1,\dots,z_N)\,e^{-\sum_i|z_i|^2/4\ell_B^2}$, with $\psi$ antisymmetric and holomorphic. The polynomials are the antisymmetric sector of the polynomial ring — the exterior power of <em>Exterior Powers</em> on the register of the single-particle states — and the Vandermonde determinant
+$$
+\psi_{\mathrm{FQH}}(z_1,\dots,z_N)=\prod_{i&lt;j}\bigl(z_i-z_j\bigr)\,\exp\Bigl(-\frac{1}{4\ell_B^2}\sum_i|z_i|^2\Bigr)
+$$
+is the integer-Hall ground state of $N$ filled LLL orbitals.</p>
+<h2 id="the-laughlin-wave-function">The Laughlin Wave Function</h2>
+<p>The <strong>Laughlin wave function</strong> at filling $1/m$ (odd integer $m$) is
+$$
+\psi_{m}(z_1,\dots,z_N)=\prod_{i&lt;j}\bigl(z_i-z_j\bigr)^{m}\exp\Bigl(-\frac{1}{4\ell_B^2}\sum_i|z_i|^2\Bigr),
+$$
+the antisymmetric state of $N$ fermions at angular momentum $m$ per pair (standard literature, Laughlin 1983; cited). For $m=1$ it is the Vandermonde determinant above; for $m$ odd and larger it vanishes as a pair of particles coincide, as $(z_i-z_j)^m$, the order that the Coulomb repulsion prefers. Its filling is $\nu=1/m$ with respect to the flux, and the state is the polynomial of degree $m(N-1)$ in each variable, i.e. it lives on the sphere of $N_\phi=m(N-1)$ flux quanta.</p>
+<h2 id="the-spherical-geometry">The Spherical Geometry</h2>
+<p>On the sphere of radius $R=S\ell_B$, $N_\phi=2S$ flux quanta pass through the surface; the LLL orbitals are
+$$
+\varphi_{l}(u,v)=\sqrt{\tfrac{2S+1}{4\pi R^2}}\binom{2S}{l}^{1/2}u^{l}v^{2S-l},\qquad (u,v)\in\mathbb C^2,\ |u|^2+|v|^2=1,
+$$
+with the spinor coordinates $u=\cos(\theta/2)e^{i\phi/2}$, $v=\sin(\theta/2)e^{-i\phi/2}$ (standard literature, cited). The Laughlin state on the sphere is
+$$
+\psi_{m}=\prod_{i&lt;j}\bigl(u_iv_j-u_jv_i\bigr)^{m},\qquad N_\phi=m(N-1),
+$$
+the rotational invariant of maximal angular momentum — the spherical conventions are imported (standard literature, cited). The sphere is the geometry in which the state is rotationally invariant and the finite-size spectrum is cleanly labelled by the total angular momentum.</p>
+<h2 id="zero-mode-and-pseudopotential-reading">Zero-Mode and Pseudopotential Reading</h2>
+<p>The <strong>Haldane pseudopotentials</strong> $V_l$ are the energies assigned to a pair of particles in relative angular momentum $l$; a model Hamiltonian with pseudopotentials $V_l$ is a sum over pairs of projectors onto the relative-angular-momentum channels (standard literature, cited). For the Laughlin state $\psi_m$ the key statement is: $\psi_m$ is the unique zero-energy eigenstate of the Hamiltonian that penalises the relative angular momenta $l&lt;m$ (for fermions $l$ even, $l\le m-2$) and vanishes otherwise (standard literature, cited). Equivalently: every pair in $\psi_m$ has relative angular momentum $\ge m$, and the state is the unique polynomial with that property — the <strong>zero-mode</strong> reading of the Laughlin state. The zero-mode count is the combinatorial count of the polynomial (the "squeezing" of the partition), not the spectral count.</p>
+<h2 id="the-gap">The Gap</h2>
+<p>Whether the realistic Coulomb Hamiltonian (the LLL projection of the $1/r$ interaction plus the background) has a <strong>gap</strong> above the Laughlin ground state in the thermodynamic limit is a question. Numerical work gives the finite-size spectra and the gap for small systems (standard literature, cited); the rigorous statement in the thermodynamic limit is open. The article states the question; it does not claim the gap.</p>
+<h2 id="incompressibility">Incompressibility</h2>
+<p><strong>Incompressibility</strong> is the statement that the bulk density cannot be changed by a local perturbation at fixed chemical potential — the finite energy cost of a density change, the compressibility zero. The standard statement for the Laughlin state is that the trial state is incompressible in the sense of the plasma analogy (the two-dimensional Coulomb gas is in a screening phase at the Laughlin plasma parameter $m$) — standard literature, cited. Whether the realistic Coulomb ground state is incompressible is a question; the article states the question and the analogy as the standard one.</p>
+<h2 id="the-single-particle-result-at-the-end-of-the-chain">The Single-Particle Result at the End of the Chain</h2>
+<p>The chain ends in the single-particle result of <em>Landau Levels in Biquaternionic Form</em>: the degeneracy, the flux quantum, the Landau fixing condition, and the relativistic oscillator; the biquaternion algebra supplies the single-particle level. The many-body state of this article is imported in its standard form; the corpus's anyon article supplies the statistics of the excitations (the quasiparticles with charge $e/m$ and statistics $\theta=\pi/m$, standard literature, cited) and not the state. What the framework could add is the algebra of the many-body polynomial — the symmetric and exterior powers of the single-particle module; the article records that this is the corpus's language, not a new result.</p>
+<h2 id="summary">Summary</h2>
+<p>The lowest Landau level is the polynomial space of degree at most $N_\phi$ in $z$ times the Gaussian; the Laughlin state $\psi_m=\prod_{i&lt;j}(z_i-z_j)^m$ (spherical $\prod(u_iv_j-u_jv_i)^m$) is the antisymmetric zero mode of the pseudopotential that penalises relative angular momentum below $m$. The gap above the Laughlin state in the thermodynamic limit and the incompressibility of the Coulomb ground state are questions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\ell_B$</td>
+<td>magnetic length</td>
+</tr>
+<tr>
+<td>$z_i$</td>
+<td>particle coordinate</td>
+</tr>
+<tr>
+<td>$m$</td>
+<td>odd integer of the Laughlin state</td>
+</tr>
+<tr>
+<td>$N_\phi$</td>
+<td>number of flux quanta</td>
+</tr>
+<tr>
+<td>$V_l$</td>
+<td>Haldane pseudopotential</td>
+</tr>
+<tr>
+<td>$u,v$</td>
+<td>spinor coordinates on the sphere</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Robert B. Laughlin, <em>Anomalous Quantum Hall Effect: An Incompressible Quantum Fluid with Fractionally Charged Excitations</em>, Physical Review Letters (1983), for the state.</li>
+<li>F. Duncan M. Haldane, <em>Fractional Quantization of the Hall Effect: A Hierarchy of Incompressible Quantum Fluid States</em>, for the pseudopotentials and the sphere.</li>
+<li>Robert B. Laughlin, <em>Elementary Theory: The Incompressible Quantum Fluid</em>, and the standard quantum-Hall reviews, for the plasma analogy and the gap.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

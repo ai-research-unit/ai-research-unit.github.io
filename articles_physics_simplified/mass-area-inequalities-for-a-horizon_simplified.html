@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mass–Area Inequalities for a Horizon (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For an asymptotically flat initial data set the ADM mass is at least the area scale of the horizon,. The Riemannian inequality with Schwarzschild…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="massarea-inequalities-for-a-horizon-simplified"><strong>Mass–Area Inequalities for a Horizon (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/mass-area-inequalities-for-a-horizon.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> For an asymptotically flat initial data set the ADM mass is at least the area scale of the horizon, $m_{\mathrm{ADM}}\ge\sqrt{|\Sigma_0|/16\pi}$. The Riemannian inequality with Schwarzschild equality is a theorem (Huisken–Ilmanen, Bray); the charged, spacetime, cosmological and local versions are the standard literature's or questions.</p>
+<p><strong>Symbols:</strong> $(M,g,K)$ initial data; $m_{\mathrm{ADM}}$ ADM mass; $\Sigma_0$ outermost minimal surface; $Q$ charge.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-data">1. The data</h3>
+<p>An asymptotically flat initial data set $(M,g,K)$ with ADM mass $m_{\mathrm{ADM}}$; the horizon is the outermost minimal surface $\Sigma_0$ (the apparent horizon).</p>
+<h3 id="2-the-riemannian-inequality">2. The Riemannian inequality</h3>
+<p>$m_{\mathrm{ADM}}\ge\sqrt{|\Sigma_0|/16\pi}$, with equality iff the data are the Schwarzschild slice outside $\Sigma_0$ (standard literature, cited). The proof is the inverse-mean-curvature-flow and conformal-flow argument.</p>
+<h3 id="3-the-charged-and-spacetime-versions">3. The charged and spacetime versions</h3>
+<p>The charged case is the Reissner–Nordström formula with the charge term $Q^2/(2\sqrt{|\Sigma|/4\pi})$; the spacetime version replaces the scalar curvature condition by the dominant energy condition and the minimal surface by a trapped surface. Both are stated as in the standard literature.</p>
+<h3 id="4-the-other-versions-are-questions">4. The other versions are questions</h3>
+<p>The asymptotically hyperbolic, positive-cosmological-constant and local small-perturbation versions are questions; the corpus states them and does not claim them.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove the inequalities and does not extend the Riemannian theorem beyond its hypotheses.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The ADM mass bounds the horizon area; the Riemannian version is a theorem, and the other versions are the literature's or open.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

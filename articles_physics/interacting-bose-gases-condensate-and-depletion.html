@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interacting Bose Gases: Condensate and Depletion — Biquaternion Universe</title>
+  <meta name="description" content="Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map solves the nonlinear equation exactly; it does not derive the equation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="interacting-bose-gases-condensate-and-depletion"><strong>Interacting Bose Gases: Condensate and Depletion</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/interacting-bose-gases-condensate-and-depletion_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><em>Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map</em> solves the nonlinear equation exactly; it does not derive the equation from a microscopic Hamiltonian. <em>Bogoliubov Transformations in Biquaternionic Form</em> writes the transformation as an algebraic object; it attaches no condensate and no occupation number to it. This article supplies the step between the two: the second-quantised Hamiltonian of a dilute repulsive Bose gas, the quadratic (Bogoliubov) approximation as an imported step, and the condensate fraction, the depletion and the momentum distribution that follow. The approximation is marked as imported at every point at which it enters.</p>
+<h2 id="the-microscopic-hamiltonian">The Microscopic Hamiltonian</h2>
+<p>On the Fock space of <em>Fock Space and Creation/Annihilation Operators in Biquaternionic Form</em>, the second-quantised Hamiltonian of $N$ identical bosons with a pairwise potential $v$ is
+$$
+H=\int\!d^3x\ \psi^\dagger(x)\Bigl(-\frac{\nabla^2}{2m}\Bigr)\psi(x)+\frac{1}{2}\int\!d^3x\,d^3y\ \psi^\dagger(x)\psi^\dagger(y)\,v(x-y)\,\psi(y)\psi(x),
+$$
+with $[\psi(x),\psi^\dagger(y)]=\delta(x-y)$ and the field expanded in one-particle modes $\psi(x)=\sum_k a_k\,\varphi_k(x)/\sqrt{V}$. For the <strong>dilute repulsive gas</strong> the potential is a hard sphere of diameter $a$; at low energy it is replaced by the contact interaction $v\to g\,\delta(x-y)$ with
+$$
+g=\frac{4\pi a}{m}
+$$
+(the <strong>scattering length</strong> $a$ is the zero-energy scattering length of the true potential, $a$ for the hard sphere of diameter $a$ — standard literature, cited). The replacement is the first imported step.</p>
+<h2 id="the-quadratic-approximation">The Quadratic Approximation</h2>
+<p>The <strong>Bogoliubov approximation</strong> separates the $k=0$ mode, writes $a_0=\sqrt{N_0}$ and keeps the terms of the Hamiltonian to second order in the operators $a_k$, $k\ne0$:
+$$
+H\approx \frac{g}{2V}N_0^2+\sum_{k\ne0}\Bigl(\varepsilon_k+\frac{gN_0}{V}\Bigr)a_k^\dagger a_k+\frac{gN_0}{2V}\sum_{k\ne0}\bigl(a_k^\dagger a_{-k}^\dagger+a_k a_{-k}\bigr),\qquad \varepsilon_k=\frac{k^2}{2m}.
+$$
+The quadratic form is diagonalised by the Bogoliubov transformation of <em>Bogoliubov Transformations in Biquaternionic Form</em>: with
+$$
+b_k=u_k a_k+v_k a_{-k}^\dagger,\qquad
+u_k^2-v_k^2=1,\quad
+u_k^2=\frac12\Bigl(\frac{\varepsilon_k+\mu}{E_k}+1\Bigr),
+$$
+the Hamiltonian becomes $\sum_{k\ne0}E_k b_k^\dagger b_k$ plus a constant, with the <strong>Bogoliubov dispersion</strong>
+$$
+E_k=\sqrt{\varepsilon_k\bigl(\varepsilon_k+2\mu\bigr)},\qquad \mu=\frac{gN_0}{V}=gn ,
+$$
+which is linear in $k$ at small $k$ ($E_k\approx c\,k$, $c=\sqrt{gn/m}$) and quadratic at large $k$ ($E_k\approx \varepsilon_k$). The approximation drops the cubic and quartic terms in $a_k$, $k\ne0$; it is the imported step, and it is the standard step of the literature (cited).</p>
+<h2 id="the-condensate-fraction">The Condensate Fraction</h2>
+<p>The <strong>condensate fraction</strong> is $n_0/n=N_0/N$, the fraction of particles in the $k=0$ mode. In the Bogoliubov ground state the total number is
+$$
+N=N_0+\sum_{k\ne0}\langle a_k^\dagger a_k\rangle=N_0+\sum_{k\ne0}v_k^2,
+$$
+with
+$$
+v_k^2=\frac12\Bigl(\frac{\varepsilon_k+\mu}{E_k}-1\Bigr)\sim\frac{\mu^2}{4\varepsilon_k^2}\quad(k\to\infty),
+$$
+so the sum over $k$ converges in three dimensions. The <strong>depletion</strong> at leading order is
+$$
+\frac{N-N_0}{N}=\frac{1}{V}\int\frac{d^3k}{(2\pi)^3}v_k^2=\frac{8}{3\sqrt\pi}\sqrt{n a^3}
+$$
+(standard literature, Bogoliubov; cited), so the condensate fraction is $1-O(\sqrt{na^3})$: the depletion is small when the gas is dilute. The exact value of the condensate fraction at finite $na^3$ is a question; the Bogoliubov formula is the leading-order prediction and not an exact statement.</p>
+<h2 id="the-momentum-distribution">The Momentum Distribution</h2>
+<p>The same ground state gives the one-body momentum distribution
+$$
+n(k)=\langle a_k^\dagger a_k\rangle=v_k^2=\frac12\Bigl(\frac{\varepsilon_k+\mu}{E_k}-1\Bigr),
+$$
+with the $k^{-4}$ tail at large $k$ (standard literature, cited). The tail is the signature of the contact interaction: the $k^{-4}$ decay is the standard short-distance behaviour produced by the pseudopotential, and the contact $a^2$ sets its coefficient (the Tan relation — standard literature, cited). The article states the distribution at the Bogoliubov level; the exact momentum distribution of the interacting gas is a question.</p>
+<h2 id="the-hard-sphere-model-and-what-the-algebra-supplies">The Hard-Sphere Model and What the Algebra Supplies</h2>
+<p>The hard-sphere gas is the model in which the contact coupling is fixed by the diameter; the scattering length of a hard sphere of diameter $a$ is $a$, and the dilute parameter is $\sqrt{na^3}$. The perturbation series in $\sqrt{na^3}$ has a non-analytic term $\frac{128}{15\sqrt\pi}(na^3)^{3/2}$ in the energy (Lee–Huang–Yang; standard literature, cited); the series at higher orders is known only in part (question).</p>
+<p>What the biquaternion algebra supplies is the transformation: the Bogoliubov transformation is an element of the algebra in the corpus's reading, and the mode mixing $a_k\mapsto u_k a_k+v_k a_{-k}^\dagger$ is its action. What the algebra imports is the Hamiltonian, the quadratic approximation, the contact coupling and the scattering length. The translation between the two is the content of <em>Bogoliubov Transformations in Biquaternionic Form</em>; the article records the boundary between them.</p>
+<h2 id="summary">Summary</h2>
+<p>The microscopic Hamiltonian of a dilute repulsive Bose gas, in contact form with $g=4\pi a/m$, is approximated quadratically around the condensate; the Bogoliubov transformation diagonalises the quadratic part with dispersion $E_k=\sqrt{\varepsilon_k(\varepsilon_k+2\mu)}$. The depletion is $\frac{8}{3\sqrt\pi}\sqrt{na^3}$ at leading order and the momentum distribution is $v_k^2$ with its $k^{-4}$ tail. The condensate fraction at finite density and the exact momentum distribution are questions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\psi,\psi^\dagger$</td>
+<td>bosonic field operators</td>
+</tr>
+<tr>
+<td>$a_k$</td>
+<td>annihilation operator of mode $k$</td>
+</tr>
+<tr>
+<td>$n$, $n_0$</td>
+<td>total and condensate density</td>
+</tr>
+<tr>
+<td>$a$</td>
+<td>scattering length (hard-sphere diameter)</td>
+</tr>
+<tr>
+<td>$g=4\pi a/m$</td>
+<td>contact coupling</td>
+</tr>
+<tr>
+<td>$\mu=gn$</td>
+<td>chemical potential of the condensate</td>
+</tr>
+<tr>
+<td>$E_k$</td>
+<td>Bogoliubov dispersion</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Nikolay Bogoliubov, <em>On the Theory of Superfluidity</em>, for the transformation and the depletion.</li>
+<li>Elliott H. Lieb, Robert Seiringer, Jan Philip Solovej and Jakob Yngvason, <em>The Mathematics of the Bose Gas and Its Condensation</em> (Birkhäuser, 2005), for the rigorous dilute-gas results.</li>
+<li>Tsung-Dao Lee, Chen-Ning Yang and Kerson Huang, <em>Eigenvalues and Eigenfunctions of a Bose System of Hard Spheres and Its Low-Temperature Properties</em>, for the hard-sphere expansion.</li>
+<li>Shina Tan, <em>Energetics of a Strongly Correlated Fermi System</em>, for the contact relations.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mass–Area Inequalities for a Horizon — Biquaternion Universe</title>
+  <meta name="description" content="Black-Hole Thermodynamics in Biquaternionic Form states that the entropy of a horizon is its area and that the first law and the Smarr relation hold; its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="massarea-inequalities-for-a-horizon"><strong>Mass–Area Inequalities for a Horizon</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/mass-area-inequalities-for-a-horizon_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><em>Black-Hole Thermodynamics in Biquaternionic Form</em> states that the entropy of a horizon is its area and that the first law and the Smarr relation hold; its <em>Open Questions</em> record the mass–area comparison as a gap. The present article writes the comparison: the vocabulary (initial data set, ADM mass, apparent horizon, outermost minimal surface, enclosing surface) and the standard inequalities, with the hypotheses and the equality cases. The geometric analysis is the corpus's <em>Mean-Curvature Flow and the Mass–Area Inequality</em> and <em>Minimal Surfaces</em>; the horizon ledger is <em>Horizons Without a Global Structure</em>. No inequality is proved here.</p>
+<h2 id="the-vocabulary">The Vocabulary</h2>
+<p>An <strong>initial data set</strong> for the Einstein equations is a triple $(M,g,K)$: a Riemannian three-manifold, a metric $g$ and a symmetric second fundamental form $K$, satisfying the constraint equations. The data set is <strong>asymptotically flat</strong> when, outside a compact set, $g$ approaches the Euclidean metric up to a decay
+$$
+g_{ij}=\delta_{ij}+O(r^{-1}),\qquad \partial g_{ij}=O(r^{-2}),
+$$
+and the ADM mass is the limit
+$$
+m_{\mathrm{ADM}}=\frac{1}{16\pi}\lim_{r\to\infty}\int_{S_r}\bigl(g_{ij,i}-g_{ii,j}\bigr)n^j\,dA .
+$$
+A surface $\Sigma$ is an <strong>apparent horizon</strong> when the outgoing null expansion vanishes on it; the outermost minimal surface $\Sigma_0$ is the outermost minimal surface of the initial data set. The horizon ledger of <em>Horizons Without a Global Structure</em> records the area as the integral of the frame field over the surface and the event horizon as out of reach of the local objects; the minimal surface is the object on the initial-data side.</p>
+<h2 id="the-riemannian-inequality">The Riemannian Inequality</h2>
+<p>When $K=0$, the Riemannian Penrose inequality states
+$$
+m_{\mathrm{ADM}}\ge\sqrt{\frac{|\Sigma_0|}{16\pi}},
+$$
+for an asymptotically flat three-dimensional initial data set with nonnegative scalar curvature and outermost minimal surface $\Sigma_0$; equality holds if and only if the data set is the Schwarzschild slice outside $\Sigma_0$ (Huisken–Ilmanen; Bray; standard literature, cited). The proof is the inverse-mean-curvature-flow and conformal-flow argument of <em>Mean-Curvature Flow and the Mass–Area Inequality</em>. The charged and rotating cases are not the Riemannian inequality; they are the spacetime versions.</p>
+<h2 id="the-spacetime-version">The Spacetime Version</h2>
+<p>For a general initial data set with $K\ne0$, the <strong>spacetime Penrose inequality</strong> compares the mass of the data set with the area of a <strong>trapped surface</strong> $\Sigma$: a two-surface on which every outgoing null normal and every ingoing null normal has non-positive expansion (standard literature, cited for the definition). The inequality is
+$$
+m_{\mathrm{ADM}}\ge\sqrt{\frac{|\Sigma|}{16\pi}}
+$$
+for the trapped surface of a spacetime satisfying the dominant energy condition; the inequality is not a theorem of the general three-dimensional initial-data theory, and the standard literature states it as a conjecture with a long list of exceptions and local versions (cited). The article states it as a question.</p>
+<h2 id="the-charged-version">The Charged Version</h2>
+<p>For the charged case, the comparison includes the charge $Q$ of the surface:
+$$
+m_{\mathrm{ADM}}\ge\frac12\sqrt{\frac{|\Sigma|}{4\pi}}\Bigl(\sqrt{\frac{|\Sigma|}{4\pi}}+\frac{Q^2}{\sqrt{|\Sigma|/(4\pi)}}\Bigr)
+$$
+in the Reissner–Nordström case, and the charged inequality is the statement that the same comparison holds for general charged initial data (standard literature, cited). The equality case is the Reissner–Nordström slice; the body of the theorem and its hypotheses are the standard literature's, not quoted in full here.</p>
+<h2 id="asymptotically-hyperbolic-and-cosmological-versions">Asymptotically Hyperbolic and Cosmological Versions</h2>
+<p>The <strong>asymptotically hyperbolic</strong> version has a different mass (the hyperbolic ADM mass) and a different area term, because the reference geometry is hyperbolic space; the <strong>cosmological-constant</strong> version has a positive $\Lambda$ term in the inequality. Both are questions in this corpus: the standard literature contains results and partial versions (cited), and the article states the questions and does not claim the inequalities.</p>
+<h2 id="the-local-version">The Local Version</h2>
+<p>The <strong>local</strong> (small-perturbation) version asks for the inequality for a surface close to a round sphere in a Schwarzschild slice, in terms of the perturbation. It is the version in which the analytic estimates are weakest and the hypotheses are fewest; the standard literature has a linearised statement (cited). The article records it as a question.</p>
+<h2 id="summary">Summary</h2>
+<p>The mass–area comparison is: the ADM mass of an asymptotically flat initial data set is at least the horizon area scale $\sqrt{|\Sigma_0|/16\pi}$. The Riemannian inequality with equality iff Schwarzschild is a theorem (Huisken–Ilmanen, Bray). The charged, spacetime, asymptotically hyperbolic, cosmological and local versions are stated as questions or are the standard literature's, with the hypotheses named.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(M,g,K)$</td>
+<td>initial data set</td>
+</tr>
+<tr>
+<td>$m_{\mathrm{ADM}}$</td>
+<td>ADM mass</td>
+</tr>
+<tr>
+<td>$\Sigma_0$</td>
+<td>outermost minimal surface</td>
+</tr>
+<tr>
+<td>$\Sigma$</td>
+<td>trapped surface</td>
+</tr>
+<tr>
+<td>$Q$</td>
+<td>charge of the surface</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Gerhard Huisken and Tom Ilmanen, <em>The Inverse Mean Curvature Flow and the Riemannian Penrose Inequality</em>, and Hubert Bray, <em>Proof of the Riemannian Penrose Inequality Using the Positive Mass Theorem</em>, for the Riemannian case.</li>
+<li>Pieter Blue and the Penrose-inequality literature, and the reviews of the Riemannian Penrose inequality, for the spacetime statement.</li>
+<li>Robert M. Wald, <em>General Relativity</em> (Chicago, 1984), for the initial-data vocabulary and the ADM mass.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

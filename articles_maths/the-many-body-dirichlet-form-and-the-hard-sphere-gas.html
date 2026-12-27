@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Many-Body Dirichlet Form and the Hard-Sphere Gas — Biquaternion Universe</title>
+  <meta name="description" content="A Dirichlet form on one register is the object of Dirichlet Forms and the Hermitian Dirichlet Principle: a closed, coercive, Markovian Hermitian form on a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-many-body-dirichlet-form-and-the-hard-sphere-gas"><strong>The Many-Body Dirichlet Form and the Hard-Sphere Gas</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A Dirichlet form on one register is the object of <em>Dirichlet Forms and the Hermitian Dirichlet Principle</em>: a closed, coercive, Markovian Hermitian form on a Hilbert space, its generator a self-adjoint positive operator. The present article writes the form on the configuration space of $N$ identical particles instead of on one register. The punctures of the configuration space — the coincidence sets — are the hard-core condition, and the form is the quadratic form of the hard-sphere gas. The article is definitional: it writes the space, the form, the ground state and the occupation questions, and cites the standard literature for the analysis.</p>
+<h2 id="the-configuration-space-and-its-punctures">The Configuration Space and Its Punctures</h2>
+<p>Let $N\ge1$ and let the one-particle space be $L^2(\mathbb R^3)$. The configuration space of $N$ labelled particles is
+$$
+\Omega_N=\mathbb R^{3N}\setminus \Delta_N,\qquad \Delta_N=\{(x_1,\dots,x_N):x_i=x_j\ \text{for some }i\ne j\},
+$$
+the set of collision configurations removed. The symmetric group $S_N$ acts on $\Omega_N$ by permuting the labels; the bosonic sector is the symmetric subspace, the fermionic sector the antisymmetric one. The bosonic sector is the $L^2$-space of the quotient $\Omega_N/S_N$.</p>
+<p>The symmetric $N$-particle space is constructed from the one-particle space by the symmetric power of <em>Symmetric Powers</em>; the antisymmetric sector by the exterior power of <em>Exterior Powers</em>. The tensor product and the partial trace of <em>Registers: Tensor Products, Partial Trace and Entanglement</em> give the two-sector decomposition.</p>
+<h2 id="the-dirichlet-form">The Dirichlet Form</h2>
+<p>Let $\mathfrak{q}_0$ be the free one-particle form, $\mathfrak{q}_0(f)=\int|\nabla f|^2$. For a symmetric function $\Psi$ on $\Omega_N$, define
+$$
+\mathfrak{q}_N(\Psi)=\int_{\Omega_N}\sum_{i=1}^N|\nabla_{x_i}\Psi(x)|^2\,dx .
+$$
+The form domain is the closure of the smooth compactly supported functions vanishing near $\Delta_N$ in the norm $\mathfrak{q}_N+\|\cdot\|^2$. By <em>Closed Forms and the Associated Operator</em>, the form is closed and positive and determines a self-adjoint operator $H_N$, the $N$-particle hard-sphere Laplacian: the free Laplacian on $\Omega_N$ with Dirichlet boundary conditions on the collision set. The boundary condition is the hard-core condition: wave functions vanish when two particles coincide.</p>
+<p>The form is Markovian (the truncation $(0\vee\Psi)\wedge1$ contracts the form in the sense of <em>The Markov Property and the Semigroup</em>), so $T_t=\exp(-tH_N)$ is a contraction semigroup and the associated process is the symmetric $N$-particle diffusion killed on the collision set.</p>
+<h2 id="the-ground-state-and-the-occupation-question">The Ground State and the Occupation Question</h2>
+<p>A ground state is a self-adjoint projection $P_0$ onto the lowest spectral value of $H_N$; the min–max principle of <em>The Spectra of Self-Adjoint Operators of the Form</em> identifies the lowest value with the infimum of the Rayleigh quotient,
+$$
+E_0(N)=\inf_{\Psi\in\mathcal D(\mathfrak{q}_N),\,\Psi\ne0}\frac{\mathfrak{q}_N(\Psi)}{\|\Psi\|^2}.
+$$
+The question the article records is the occupation of this ground state: whether a fixed one-particle orbital is macroscopically occupied, in the sense of the $N$-particle — cold-atom or Bose-gas — literature. For the free hard-sphere gas the ground state is known only through its variational character; the occupation question is stated here as a question, not as a theorem.</p>
+<h2 id="the-mean-field-reading-and-the-dilute-limit">The Mean-Field Reading and the Dilute Limit</h2>
+<p>For large $N$ the interaction region — the diagonal — is thin relative to the volume of the box, and the form scales. The mean-field reading replaces the $N$-particle form by the nonlinear one-particle functional of the Gross–Pitaevskii type; this is standard literature (cited) and is imported, not derived. The dilute limit, in which the particle diameter tends to zero while the scattering length is fixed, is the second question of the article: whether the $N$-particle form converges to the mean-field functional, and in which topology. The literature's answers are cited; the corpus states the question.</p>
+<h2 id="summary">Summary</h2>
+<p>The $N$-particle hard-sphere gas is the Dirichlet form $\mathfrak{q}_N$ on the punctured configuration space $\Omega_N$, closed and Markovian, with a self-adjoint generator $H_N$. The bosonic sector is the symmetric power of the one-particle space. The ground state has a variational characterisation; the occupation question and the dilute-limit convergence are open questions stated here and answered only in the cases the standard literature records.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>particle number</td>
+</tr>
+<tr>
+<td>$\Omega_N$</td>
+<td>configuration space with the collision set removed</td>
+</tr>
+<tr>
+<td>$\Delta_N$</td>
+<td>the collision (coincidence) set</td>
+</tr>
+<tr>
+<td>$\mathfrak{q}_N$</td>
+<td>the many-body Dirichlet form</td>
+</tr>
+<tr>
+<td>$H_N$</td>
+<td>its associated self-adjoint operator</td>
+</tr>
+<tr>
+<td>$E_0(N)$</td>
+<td>ground-state energy</td>
+</tr>
+<tr>
+<td>$\mathcal D(\mathfrak{q}_N)$</td>
+<td>form domain</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Masatoshi Fukushima, Yoichi Oshima and Masayoshi Takeda, <em>Dirichlet Forms and Symmetric Markov Processes</em> (De Gruyter, 2nd ed. 2011), for the single-register theory.</li>
+<li>Sergio Albeverio, Yuri Kondratiev and Michael Röckner, <em>Analysis and Geometry on Configuration Spaces</em>, for Dirichlet forms on configuration spaces.</li>
+<li>Elliott H. Lieb, Robert Seiringer, Jan Philip Solovej and Jakob Yngvason, <em>The Mathematics of the Bose Gas and Its Condensation</em> (Birkhäuser, 2005), for the hard-sphere gas and the dilute limit.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

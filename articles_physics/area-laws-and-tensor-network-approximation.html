@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Area Laws and Tensor-Network Approximation — Biquaternion Universe</title>
+  <meta name="description" content="A local Hamiltonian on a lattice has a ground state whose entanglement across a cut is expected to grow with the area of the cut and not with the volume…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="area-laws-and-tensor-network-approximation"><strong>Area Laws and Tensor-Network Approximation</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/area-laws-and-tensor-network-approximation_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A local Hamiltonian on a lattice has a ground state whose entanglement across a cut is expected to grow with the area of the cut and not with the volume of either side. The statement is the <strong>area law</strong>; the approximation class that captures it is the tensor network — matrix-product states in one dimension, projected-entangled-pair states in higher dimension. The corpus's <em>Replica Moments and the Area Law on a Register</em> writes the area law for a register and its replica; the present article writes the lattice version, the gap hypothesis, and the approximation question. No theorem is claimed beyond the standard literature.</p>
+<h2 id="the-lattice-hamiltonian-and-its-ground-state">The Lattice Hamiltonian and Its Ground State</h2>
+<p>Let $\Lambda$ be a finite lattice of $N$ sites, each with a local space $\mathbb C^s$, and let
+$$
+H=\sum_{X\subset\Lambda} \Phi_X
+$$
+be a local Hamiltonian: $\Phi_X$ acts on the sites of $X$ and the interaction range is bounded. The ground state $|\Omega\rangle$ is a unit vector in $\bigotimes_{x\in\Lambda}\mathbb C^s$; when it is unique it is the eigenvector of the lowest eigenvalue. The reduced state of a region $A\subset\Lambda$ is $\rho_A=\operatorname{tr}_{\bar A}|\Omega\rangle\langle\Omega|$, and the entanglement is $S(\rho_A)$.</p>
+<h2 id="the-area-law">The Area Law</h2>
+<p>The <strong>area law</strong> is the bound
+$$
+S(\rho_A)\le c\,\lvert\partial A\rvert ,
+$$
+where $\partial A$ is the boundary of the region and $c$ a constant independent of the size of $\Lambda$. The statement is false in general and is the theorem of the literature under hypotheses; the two standard hypotheses are the <strong>gap</strong> (a uniform spectral gap above the ground state) and the <strong>local dimension and interaction range</strong> bounded independently of the lattice size.</p>
+<p>In one dimension the area law is a theorem: a gapped local chain has ground-state entanglement bounded uniformly in the length (Hastings; standard literature, cited). In dimension $d\ge2$ the area law is proved only under additional assumptions, or for specific families (standard literature, cited); whether the gap alone implies it in $d\ge2$ is a question. This article states the question.</p>
+<h2 id="the-matrix-product-state">The Matrix-Product State</h2>
+<p>In one dimension a <strong>matrix-product state</strong> is
+$$
+|\Psi\rangle=\sum_{i_1,\dots,i_N}\operatorname{tr}\bigl(A^{i_1}\cdots A^{i_N}\bigr)\,|i_1\cdots i_N\rangle ,
+$$
+with $A^{i}$ matrices of bond dimension $D$. The state has the entanglement bound $S(\rho_A)\le\log D$ across any cut; it is therefore the natural class for a state satisfying the area law. The standard theorem (Verstraete–Cirac; Hastings; Schuch–Wolf–Verstraete–Cirac; standard literature, cited) says that a gapped ground state on a chain is approximable in trace norm by a matrix-product state of bond dimension $\operatorname{poly}(N)$ to accuracy $\varepsilon$. The corpus's <em>Structured-Read Matrix-Product Circuits: The Model and the Hypotheses</em> is the circuit-side reading of the same class; the <em>Spectral Bounds for Matrix Products</em> supplies the spectral tool.</p>
+<h2 id="the-projected-entangled-pair-state">The Projected-Entangled-Pair State</h2>
+<p>In two dimensions the <strong>projected-entangled-pair state</strong> (PEPS) is the tensor network built from local tensors at the vertices, with one virtual leg per lattice edge and a bond dimension $D$ on each leg. The state has the area-law form by construction, with $S(\rho_A)\le c\lvert\partial A\rvert\log D$.</p>
+<p><strong>Question.</strong> Is every gapped ground state in two dimensions approximable in trace norm by a PEPS of bond dimension polynomial in the inverse accuracy and the lattice size? The one-dimensional theorem is the model; the two-dimensional statement is open. The question is recorded as a question; the article cites the standard literature for the positive cases.</p>
+<h2 id="what-the-register-area-law-does-and-does-not-give">What the Register Area Law Does and Does Not Give</h2>
+<p>The corpus's register area law is a statement about a bipartite register with a finite-dimensional algebra: it bounds an entropy of a cut by the boundary data of the register. It does <strong>not</strong> supply the lattice statement: the lattice has a volume, a local dimension and a gap, and the register article has none of these. The register article supplies the entropy inequality in the biquaternion letters; the area law of this article is the lattice-side theorem and its gap hypothesis.</p>
+<h2 id="summary">Summary</h2>
+<p>For a gapped local Hamiltonian on a lattice, the ground state's entanglement across a cut is expected to satisfy the area law $S(\rho_A)\le c|\partial A|$. The statement is a theorem in one dimension and a hypothesis in higher dimension; the matrix-product state approximates the one-dimensional case to polynomial bond dimension, and the two-dimensional PEPS approximation is open. The register area law is a different statement and does not give the lattice one.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda$, $N$, $s$</td>
+<td>lattice, number of sites, local dimension</td>
+</tr>
+<tr>
+<td>$H$</td>
+<td>local Hamiltonian</td>
+</tr>
+<tr>
+<td>$\partial A$</td>
+<td>boundary of the region $A$</td>
+</tr>
+<tr>
+<td>$S(\rho_A)$</td>
+<td>entanglement entropy of the region</td>
+</tr>
+<tr>
+<td>$A^i$</td>
+<td>matrix-product tensors</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>bond dimension</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Matthew B. Hastings, <em>An Area Law for One-Dimensional Quantum Systems</em>, Journal of Statistical Mechanics (2007), for the one-dimensional theorem.</li>
+<li>Frank Verstraete and J. Ignacio Cirac, <em>Matrix Product States Represent Ground States Faithfully</em>, Physical Review B (2006), and Norbert Schuch, Michael Wolf, Frank Verstraete and J. Ignacio Cirac, <em>Entropy Scaling and Complexity of the Ground State</em>, for the approximation statements.</li>
+<li>J. Ignacio Cirac and Frank Verstraete, <em>Renormalization and Tensor Product States in Spin Chains and Lattices</em>, for the PEPS construction.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

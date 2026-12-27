@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Heisenberg Ferromagnet in Biquaternionic Form — Biquaternion Universe</title>
+  <meta name="description" content="The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework writes the spin-one operators and their state space; Thermality: KMS States and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-heisenberg-ferromagnet-in-biquaternionic-form"><strong>The Heisenberg Ferromagnet in Biquaternionic Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-heisenberg-ferromagnet-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><em>The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</em> writes the spin-one operators and their state space; <em>Thermality: KMS States and the Modular Flow in Biquaternionic Form</em> and <em>Gibbs States and the Modular Hamiltonian in Biquaternionic Form</em> write the Gibbs and KMS layer. The exchange interaction and the spin-wave law are absent from the corpus. This article writes the Heisenberg ferromagnet on a lattice with the corpus's spin operators: the exchange Hamiltonian, the ferromagnetic ground state, the spin-wave dispersion and the $T^{3/2}$ law, the spherical model, and the question of spontaneous magnetisation where the standard results do not decide it.</p>
+<h2 id="the-exchange-hamiltonian">The Exchange Hamiltonian</h2>
+<p>Let $\Lambda$ be a finite lattice (hypercubic, nearest-neighbour) and let $\vec S_x$ be the spin operator at the site $x$; for spin $s$, $\vec S_x^2=s(s+1)$ and the components obey $[S_x^a,S_y^b]=i\epsilon_{abc}S_x^c\,\delta_{xy}$. The <strong>Heisenberg ferromagnet</strong> is
+$$
+H=-J\sum_{\langle x,y\rangle}\vec S_x\cdot\vec S_y,\qquad J&gt;0,
+$$
+the sum over nearest-neighbour pairs. The exchange interaction $\vec S_x\cdot\vec S_y$ is the same spin operator of <em>The Generalized Bloch Ball for Spin 1 in the Biquaternion Framework</em> contracted at two sites; the Hamiltonian commutes with the total spin $\vec S_{\mathrm{tot}}=\sum_x\vec S_x$ and with the translation group of the lattice.</p>
+<h2 id="the-ferromagnetic-ground-state">The Ferromagnetic Ground State</h2>
+<p>For $J&gt;0$ the ground state is the fully polarised state
+$$
+|\Omega\rangle=\bigotimes_{x\in\Lambda}|s,s\rangle_x ,
+$$
+with the energy $E_0=-J\,s^2\,|\langle x,y\rangle|$; the ferromagnetic state is an eigenvector of every $\vec S_x\cdot\vec S_y$ with eigenvalue $s^2$. The state is in the symmetric sector of the spin-one (or spin-$s$) register at every site; the state space and the operators are those of the Bloch-ball article. The ground state of the ferromagnetic sign is the standard one (standard literature, cited); the antiferromagnetic sign $J&lt;0$ is a different model and is not treated here.</p>
+<h2 id="spin-wave-theory">Spin-Wave Theory</h2>
+<p>The <strong>Holstein–Primakoff</strong> representation writes the spin operators in terms of bosonic creation and annihilation operators on each site, $S_x^+=(\sqrt{2s}\,a_x^\dagger+\dots)$, and truncates at quadratic order about the polarised state. The quadratic Hamiltonian is diagonal in the Fourier modes,
+$$
+H=E_0+\sum_k \omega_k\,b_k^\dagger b_k,\qquad
+\omega_k=2\,J\,s\,z\Bigl(1-\frac{1}{z}\sum_{\delta}e^{ik\cdot\delta}\Bigr)\ \approx\ J\,s\sum_\delta\bigl(k\cdot\delta\bigr)^2 ,
+$$
+with $z$ the number of nearest neighbours and $\delta$ the neighbour vectors. The <strong>spin waves</strong> are the bosonic excitations with this dispersion; the modes are the Fock modes of <em>Fock Space and Creation/Annihilation Operators in Biquaternionic Form</em>, and the diagonalising transformation is a Bogoliubov-type transformation of <em>Bogoliubov Transformations in Biquaternionic Form</em>. The quadratic truncation is the imported step (standard literature, cited).</p>
+<h2 id="the-math21-magnetisation-law">The $T^{3/2}$ Magnetisation Law</h2>
+<p>The spin-wave calculation gives the low-temperature magnetisation
+$$
+\frac{M(T)}{M(0)}=1-c\Bigl(\frac{k_BT}{Js}\Bigr)^{3/2}
+$$
+in three dimensions, with $c$ the positive constant of the standard spin-wave computation (proportional to $\zeta(3/2)/s$, with the prefactor fixed by the lattice and the convention of $J$) — the <strong>Bloch $T^{3/2}$ law</strong> (standard literature, cited). The exponent is read off the quadratic dispersion: the number of thermal spin waves is $\int d^3k\,(e^{\omega_k/k_BT}-1)^{-1}\propto T^{3/2}$ because $\omega_k\sim k^2$. The law is the low-temperature prediction of spin-wave theory; its correction from interactions is the standard subject of the higher-order spin-wave theory (cited). In one and two dimensions the integral diverges at small $k$, which is the analytic face of the absence of order (next section).</p>
+<h2 id="the-spherical-model">The Spherical Model</h2>
+<p>The <strong>spherical model</strong> (Berlin–Kac) replaces the constraint $\vec S_x^2=s(s+1)$ at each site by a single global constraint $\sum_x\vec S_x^2=Ns(s+1)$, making the model solvable in every dimension: the partition function is a Gaussian integral with one Lagrange multiplier, the saddle-point fixes the multiplier, and the model has a phase transition in $d&gt;2$. Its critical exponents differ from the Heisenberg model's in $d=3$; the spherical model is the exactly solvable comparison, not a reading of the Heisenberg model (standard literature, cited). The article records it as the solvable reference point.</p>
+<h2 id="spontaneous-magnetisation">Spontaneous Magnetisation</h2>
+<p>The question is whether the Gibbs state of the Heisenberg ferromagnet on an infinite lattice has long-range order, $m=\lim_{|x-y|\to\infty}\langle\vec S_x\cdot\vec S_y\rangle\ne0$.</p>
+<ul>
+<li><strong>One dimension.</strong> $m=0$ at every $T&gt;0$ (standard literature, cited).</li>
+<li><strong>Two dimensions, isotropic.</strong> $m=0$ at every $T&gt;0$ by the Mermin–Wagner theorem: a continuous symmetry cannot be broken in $d\le2$ at $T&gt;0$ (standard literature, cited).</li>
+<li><strong>Three dimensions.</strong> $m\ne0$ at low temperature (standard literature: the infrared-bound and reflection-positivity arguments of Fröhlich–Simon–Spencer; cited).</li>
+<li><strong>Remaining cases.</strong> The critical temperature in $d=3$ is not known in closed form; the two-dimensional anisotropic or long-range cases have partial results (cited) and open questions; the exact $T_c$ and the nature of the transition are questions.</li>
+</ul>
+<h2 id="the-gibbs-and-kms-reading">The Gibbs and KMS Reading</h2>
+<p>The finite-volume Gibbs state is the one of <em>Gibbs States and the Modular Hamiltonian in Biquaternionic Form</em>, $\rho=e^{-\beta H}/Z$, and its modular Hamiltonian is $\beta H$ up to the constant. The thermodynamic limit of the Gibbs states is the KMS state of <em>Thermality: KMS States and the Modular Flow in Biquaternionic Form</em>; the absence of spontaneous magnetisation in $d\le2$ is the statement that the KMS state is unique at every $\beta$, and the ordered phase in $d=3$ is the statement that the KMS state is not. The article records the dictionary and claims no new result.</p>
+<h2 id="summary">Summary</h2>
+<p>The Heisenberg ferromagnet is $H=-J\sum_{\langle x,y\rangle}\vec S_x\cdot\vec S_y$ with the corpus's spin operators. Its ground state is the fully polarised state; spin-wave theory gives the quadratic dispersion and the $T^{3/2}$ Bloch law; the spherical model is the exactly solvable comparison. Spontaneous magnetisation is absent in $d\le2$ at $T&gt;0$, present in $d=3$ at low temperature, and the critical temperature and the remaining cases are questions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J&gt;0$</td>
+<td>exchange coupling</td>
+</tr>
+<tr>
+<td>$\vec S_x$</td>
+<td>spin operator at site $x$</td>
+</tr>
+<tr>
+<td>$z$, $\delta$</td>
+<td>coordination number, neighbour vectors</td>
+</tr>
+<tr>
+<td>$\omega_k$</td>
+<td>spin-wave dispersion</td>
+</tr>
+<tr>
+<td>$M(T)$</td>
+<td>magnetisation</td>
+</tr>
+<tr>
+<td>$m$</td>
+<td>long-range order parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Charles Kittel, <em>Quantum Theory of Solids</em> (Wiley, 1963), for the spin-wave calculation of the $T^{3/2}$ law.</li>
+<li>Freeman Dyson, <em>General Theory of Spin-Wave Interactions</em>, for the interaction corrections.</li>
+<li>Theodore H. Berlin and Max Kac, <em>The Spherical Model of a Ferromagnet</em>, for the spherical model.</li>
+<li>Jürg Fröhlich, Elliott H. Lieb and Thomas Spencer, <em>Phase Transitions and Reflection Positivity</em>, for the three-dimensional order.</li>
+<li>N. David Mermin and Herbert Wagner, <em>Absence of Ferromagnetism or Antiferromagnetism in One- or Two-Dimensional Isotropic Heisenberg Models</em>, for the two-dimensional statement.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

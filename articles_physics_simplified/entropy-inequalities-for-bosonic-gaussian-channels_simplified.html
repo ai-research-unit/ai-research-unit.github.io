@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entropy Inequalities for Bosonic Gaussian Channels (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Two independent bosonic inputs combined at a beam splitter of transmissivity have an output entropy bounded below in terms of the input entropies…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entropy-inequalities-for-bosonic-gaussian-channels-simplified"><strong>Entropy Inequalities for Bosonic Gaussian Channels (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/entropy-inequalities-for-bosonic-gaussian-channels.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Two independent bosonic inputs combined at a beam splitter of transmissivity $\eta$ have an output entropy bounded below in terms of the input entropies and mean photon numbers. The entropy power inequality is a theorem; the entropy photon-number inequality is a question in general and a theorem in the regimes the standard literature records. Both are stated on finite-energy Gaussian states.</p>
+<p><strong>Symbols:</strong> $a,a^\dagger$ mode operators; $N=a^\dagger a$; $\eta$ transmissivity; $S$ von Neumann entropy; $h$ differential entropy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gaussian-state">1. The Gaussian state</h3>
+<p>A bosonic state on the Fock space of <em>Fock Space and Creation/Annihilation Operators in Biquaternionic Form</em>; the Gaussian ones are the thermal state under displacement and symplectic transformation, fixed by the covariance matrix.</p>
+<h3 id="2-the-beam-splitter">2. The beam splitter</h3>
+<p>$U_\eta=\exp(\theta(a^\dagger b-ab^\dagger))$ with $\cos^2\theta=\eta$; the output $\Phi_\eta(\rho\otimes\sigma)$ has correlations even for independent inputs.</p>
+<h3 id="3-the-two-inequalities">3. The two inequalities</h3>
+<p>The entropy power inequality is $\exp(2h(X+Y))\ge\exp(2h(X))+\exp(2h(Y))$ classically, and its quantum form replaces $h$ by $S$. The entropy photon-number inequality bounds the beam-splitter output entropy by the input entropies and mean photon numbers.</p>
+<h3 id="4-the-convexity-route">4. The convexity route</h3>
+<p>The data-processing inequality for the relative entropy gives convexity of the entropy bounds; the finite-energy hypothesis makes the entropies finite.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not prove the entropy photon-number inequality in general, and it does not extend the finite-dimensional qubit channel family to the bosonic mode.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>At a beam splitter, the entropy power inequality is a theorem and the entropy photon-number inequality is the conjecture the standard literature records.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

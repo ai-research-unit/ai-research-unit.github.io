@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parallel Repetition for Entangled Games — Biquaternion Universe</title>
+  <meta name="description" content="A two-player game has a value: the largest probability with which two players, who see their own questions, can produce answers that satisfy the rule. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="parallel-repetition-for-entangled-games"><strong>Parallel Repetition for Entangled Games</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A two-player game has a <strong>value</strong>: the largest probability with which two players, who see their own questions, can produce answers that satisfy the rule. The game can be repeated $n$ times, and the question is the value of the repetition. The classical answer is Raz's parallel repetition theorem for one-round games; the entangled case, in which the players share a quantum state, is the subject of this article. The corpus's rate-function language in <em>Large Deviations on an Informational Sector</em> and the tensor-product registers of <em>Registers: Tensor Products, Partial Trace and Entanglement</em> supply the vocabulary; the results are the standard literature's, and the questions are stated as questions.</p>
+<h2 id="two-player-games-and-their-values">Two-Player Games and Their Values</h2>
+<p>A one-round two-player game $G$ has question sets $\mathcal X,\mathcal Y$, answer sets $\mathcal A,\mathcal B$, a question distribution $\pi$ and a predicate $V(x,y,a,b)\in\{0,1\}$. The <strong>classical value</strong> is
+$$
+\omega(G)=\max_{p,q}\ \Pr_{x,y\sim\pi}\bigl[V(x,y,a(x),b(y))=1\bigr],
+$$
+where the maximum is over deterministic functions $a:\mathcal X\to\mathcal A$, $b:\mathcal Y\to\mathcal B$. The <strong>entangled value</strong> allows the players to share a state $|\Psi\rangle\in\mathcal H_A\otimes\mathcal H_B$ and to apply a measurement depending on the question:
+$$
+\omega^*(G)=\sup_{|\Psi\rangle,\ \{A^a_x\},\ \{B^b_y\}}\ \Pr\bigl[V(x,y,a,b)=1\bigr].
+$$
+It is immediate that $\omega(G)\le\omega^*(G)$. The value of the CHSH game, $1/2+1/\sqrt8$, is the standard example of strict inequality.</p>
+<h2 id="the-math13-fold-repetition">The $n$-Fold Repetition</h2>
+<p>The $n$-fold repetition $G^{\otimes n}$ is the game in which the questions are $n$ independent samples $(x_1,y_1),\dots,(x_n,y_n)$ and the predicate is satisfied when every coordinate is satisfied. The <strong>parallel repetition question</strong> asks for a relation between $\omega(G^{\otimes n})$ and $\omega(G)$; the <strong>strong parallel repetition</strong> conjecture asserted $\omega(G^{\otimes n})=\omega(G)^n$, and it is false: there are classical games whose repetition value decays more slowly (Feige–Verbitsky; standard literature, cited).</p>
+<p><strong>Classical theorem (Raz, standard literature, cited).</strong> For a one-round two-player game with $\omega(G)&lt;1$ and answer sets of bounded size, there is a constant $c&gt;0$ such that
+$$
+\omega(G^{\otimes n})\le \bigl(1-c(1-\omega(G))\bigr)^{\Omega(n)} ,
+$$
+and Holenstein's theorem removes the answer-size restriction for the same conclusion. The proof is an information-theoretic argument; the sampling without replacement and the conditioning on a transcript are the standard steps.</p>
+<h2 id="the-entangled-case">The Entangled Case</h2>
+<p>The entangled value behaves differently. The inequality $\omega^*(G^{\otimes n})\ge\omega^*(G)^n$ is trivial (the players repeat the strategy), and the question is whether the reverse holds up to a slack. The known counterexamples show that strong parallel repetition fails for entangled games as it fails classically; exponential decay has been proved in the cases that the standard literature records (Kempe–Vidick; standard literature, cited). The finite-dimension hypothesis — that the shared state lives in a fixed finite dimension $d$, possibly with $d$ depending on the game but not on $n$ — is the standard hypothesis of the theorems; without it, the answer can fail, because entanglement of unbounded dimension can be reused across the $n$ copies (standard literature, cited).</p>
+<h2 id="questions">Questions</h2>
+<ul>
+<li>Does the entangled value of every finite-dimensional two-player one-round game decay exponentially under parallel repetition?</li>
+<li>What is the dependence on the local dimension $d$?</li>
+<li>Is there a threshold theorem — a value below which the repetition decays exponentially and above which it does not — and where is the threshold?</li>
+<li>Which sampling-without-replacement arguments survive in the entangled case?</li>
+</ul>
+<p>These are stated as questions; the article claims no theorem beyond those quoted.</p>
+<h2 id="summary">Summary</h2>
+<p>The value of a two-player one-round game is defined classically and with shared entanglement. Classical parallel repetition is Raz's theorem; strong parallel repetition fails. The entangled case has exponential-decay results under finite dimension, counterexamples above the hypotheses, and the questions stated above.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G$</td>
+<td>a two-player one-round game</td>
+</tr>
+<tr>
+<td>$\omega(G)$</td>
+<td>classical value</td>
+</tr>
+<tr>
+<td>$\omega^*(G)$</td>
+<td>entangled value</td>
+</tr>
+<tr>
+<td>$G^{\otimes n}$</td>
+<td>$n$-fold repetition</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>local dimension of the shared state</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ran Raz, <em>A Parallel Repetition Theorem</em>, SIAM Journal on Computing (1998), for the classical theorem.</li>
+<li>Thomas Holenstein, <em>Parallel Repetition: Simplification and Some Consequences</em>, for the simplification of the proof.</li>
+<li>Julia Kempe and Thomas Vidick, <em>Parallel Repetition of Entangled Games</em>, for the entangled case.</li>
+<li>Uriel Feige and Moshe Verbitsky, <em>Error Reduction by Parallel Repetition — A Negative Result</em>, for the failure of strong parallel repetition.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

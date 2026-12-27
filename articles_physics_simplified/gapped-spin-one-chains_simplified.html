@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gapped Spin-One Chains (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The spin-one AKLT chain has an exact valence-bond ground state — a bond-dimension-2 matrix-product state — with a positive gap and spin- edge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="gapped-spin-one-chains-simplified"><strong>Gapped Spin-One Chains (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/gapped-spin-one-chains.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The spin-one AKLT chain has an exact valence-bond ground state — a bond-dimension-2 matrix-product state — with a positive gap and spin-$\tfrac12$ edge modes; the isotropic spin-one Heisenberg chain's gap is Haldane's conjecture, and the rigorous status of the isotropic chain is a question.</p>
+<p><strong>Symbols:</strong> $\vec S_x$ spin-one operators; $H_{\mathrm{AKLT}}$ the AKLT Hamiltonian; $A^i$ matrix-product tensors; $M$ transfer matrix; $\Delta$ gap.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-aklt-hamiltonian">1. The AKLT Hamiltonian</h3>
+<p>$H_{\mathrm{AKLT}}=\sum_x(\vec S_x\cdot\vec S_{x+1}+\tfrac13(\vec S_x\cdot\vec S_{x+1})^2)$, which up to a constant is the projector onto the spin-2 channel of a neighbour pair (standard literature, cited).</p>
+<h3 id="2-the-exact-state">2. The exact state</h3>
+<p>Valence-bond solid: bond-dimension-2 matrix-product state with $A^\pm$, $A^0$; unique ground state for periodic boundary conditions; gap positive (standard literature, cited); open chain has a spin-$\tfrac12$ edge at each end (four-fold degeneracy).</p>
+<h3 id="3-haldanes-conjecture-and-its-status">3. Haldane's conjecture and its status</h3>
+<p>Gapped for integer spin, gapless for half-integer spin (Haldane; cited as a conjecture); Lieb–Schultz–Mattis rules out a unique gapped ground state for half-integer spin; the rigorous gap status of the isotropic spin-one chain is a question.</p>
+<h3 id="4-transfer-matrix-boundary-fields-index">4. Transfer matrix, boundary fields, index</h3>
+<p>The transfer matrix $M$ reads correlations; boundary fields act on the edge spin-$\tfrac12$; the index of <em>The Index Theorem and the Zero-Mode Count in Biquaternionic Form</em> counts the unpaired edge modes.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It claims no gap value and no certified gap theorem for the isotropic chain; the gap is stated as a question.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The AKLT chain is exactly gapped with a matrix-product ground state and edge spin-$\tfrac12$; the isotropic spin-one chain's gap is Haldane's conjecture and is a question.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
