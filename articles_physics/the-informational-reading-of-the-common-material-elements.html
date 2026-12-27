@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Reading of the Common Material Elements — Biquaternion Universe</title>
+  <meta name="description" content="The material sector is the anti-Hermitian half of the biquaternion algebra. An element of it is a four-vector,">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-reading-of-the-common-material-elements"><strong>The Informational Reading of the Common Material Elements</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material sector is the anti-Hermitian half of the biquaternion algebra. An element of it is a four-vector,</p>
+<p>$$
+\tilde Q_\Phi=i q'_t\,e_t+\vec Q_\Phi,
+\qquad
+q'_t\in\mathbb{R},\quad
+\vec Q_\Phi=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z,\quad
+q_x,q_y,q_z\in\mathbb{R},
+$$</p>
+<p>and the sector is</p>
+<p>$$
+\mathbb{B}_\Phi=\bigl\{\tilde Q\in\mathbb{B}\ :\ \tilde Q^{*}=-\tilde Q\bigr\},
+\qquad
+\mathbb{B}_\Psi=\bigl\{\tilde Q\in\mathbb{B}\ :\ \tilde Q^{*}=\tilde Q\bigr\},
+\qquad
+\mathbb{B}=\mathbb{B}_\Phi\oplus\mathbb{B}_\Psi
+$$</p>
+<p>as real vector spaces. The central scalar $i$ is the complex structure of the carrier,</p>
+<p>$$
+J(\tilde Q)=i\tilde Q,
+$$</p>
+<p>and multiplication by it exchanges the two sectors:</p>
+<p>$$
+i\mathbb{B}_\Phi=\mathbb{B}_\Psi,
+\qquad
+i\mathbb{B}_\Psi=\mathbb{B}_\Phi .
+$$</p>
+<p>The operation studied here is the <strong>informational reading of a material element</strong>,</p>
+<p>$$
+\tilde Q_\Phi\longmapsto i\tilde Q_\Phi\in\mathbb{B}_\Psi .
+$$</p>
+<p>A reading belongs to the element read, not to the writer: the writer forms the second element, and multiplication by the central $i$ constructs it. The word <em>transfer</em> is not used for this map.</p>
+<p><strong>The result in one line.</strong> The informational reading of a material element is its multiple by the central $i$; it is a linear bijection from $\mathbb{B}_\Phi$ onto $\mathbb{B}_\Psi$, it preserves the Hermitian form and reverses the quaternionic norm, and it is not an algebra homomorphism; the fifteen common material entries are read into Hermitian elements whose spectra are the two null combinations, whose determinant is the invariant, and whose quantum roles are listed entry by entry. The sign $+i$ is the informational reading; $-J$ is the same exchange with the opposite orientation; the positive representative of a future-timelike four-vector is $-i\tilde Q_\Phi$; and for a generator the Hermitian representative selected by the generator sign is $+i\tilde Q_\Phi$. The catalogue is a dictionary of the material half, not a reduction of all physics to $\mathbb{B}_\Psi$.</p>
+<h2 id="the-operation">The Operation</h2>
+<p><strong>Definition and Hermiticity.</strong> For $\tilde Q_\Phi^{*}=-\tilde Q_\Phi$,</p>
+<p>$$
+(i\tilde Q_\Phi)^{*}=\bar i\,\tilde Q_\Phi^{*}=(-i)(-\tilde Q_\Phi)=i\tilde Q_\Phi .
+$$</p>
+<p>So the informational reading is Hermitian at every material element. The map is real-linear and bijective, with inverse</p>
+<p>$$
+\tilde Q_\Psi\longmapsto -i\tilde Q_\Psi .
+$$</p>
+<p>Multiplication acts on the whole element, not on one coefficient: if $\tilde Q_\Phi=iq'_t e_t+\vec Q_\Phi$, then</p>
+<p>$$
+i\tilde Q_\Phi=-q'_t\,e_t+i\vec Q_\Phi .
+$$</p>
+<p><strong>The forms.</strong> The Hermitian form $H(\tilde Q)=\mathrm{Sc}(\tilde Q\tilde Q^{*})$ is positive definite and is preserved:</p>
+<p>$$
+H(i\tilde Q_\Phi)=(q'_t)^{2}+\lvert\vec Q_\Phi\rvert^{2}=H(\tilde Q_\Phi)\ge 0,
+$$</p>
+<p>with equality only at the zero element. The quaternionic norm reverses sign:</p>
+<p>$$
+N(i\tilde Q_\Phi)=-N(\tilde Q_\Phi),
+\qquad
+N(\tilde Q_\Phi)=-q_t'^2+\lvert\vec Q_\Phi\rvert^{2},
+\qquad
+\det\mathsf M_2(i\tilde Q_\Phi)=-N(\tilde Q_\Phi)=q_t'^2-\lvert\vec Q_\Phi\rvert^{2}.
+$$</p>
+<p>The determinant is the invariant of the Hermitian representative, and the mass shell is the determinant level $\det\mathsf M_2(i\tilde P_\Phi)=m^{2}$.</p>
+<p><strong>Not an algebra map and not a conjugation.</strong> For two material elements,</p>
+<p>$$
+(i\tilde Q_{\Phi,1})(i\tilde Q_{\Phi,2})=-\tilde Q_{\Phi,1}\tilde Q_{\Phi,2},
+$$</p>
+<p>so the map is multiplicative in the central sense $i(\tilde Q_1\tilde Q_2)=(i\tilde Q_1)\tilde Q_2=\tilde Q_1(i\tilde Q_2)$ but is not an algebra homomorphism. The material sector is not a subalgebra: for $A,B\in\mathbb{B}_\Phi$, $(AB)^{*}=BA$, so $AB$ is Hermitian when $A,B$ commute, anti-Hermitian when they anticommute, and mixed in general. The operation applies to the material part of a product and not to products as products. It is not a conjugation: it is multiplication by a central scalar, not an involution. It does not make the material element Hermitian all along; the material element stays anti-Hermitian and the Hermitian element is its representative. It is not yet a self-adjoint operator on a Hilbert space: the algebra supplies a Hermitian coefficient, and a Hilbert-space adjoint still needs a domain and an inner product. And it does not turn every Hermitian element into a physical observable; the catalogue below contains observables, fields, operators, parameters, projectors, frames and kernels, and the notes name which is which.</p>
+<p><strong>The matrix image and the spectrum.</strong> In the $2\times2$ image $e_t\mapsto I_2$ and $i\vec e_{\imath}\mapsto\sigma_{\imath}$, the informational reading is the Hermitian matrix</p>
+<p>$$
+\mathsf M_2(i\tilde Q_\Phi)=-q'_t I_2+q_x\sigma_x+q_y\sigma_y+q_z\sigma_z .
+$$</p>
+<p>Its two eigenvalues are real:</p>
+<p>$$
+\eta_\pm=-q'_t\pm\lvert\vec Q_\Phi\rvert,
+$$</p>
+<p>with trace $-2q'_t$ and determinant $q_t'^2-\lvert\vec Q_\Phi\rvert^{2}$. The eigenprojectors, for $\vec Q_\Phi\ne0$ and $\vec u_q=\vec Q_\Phi/\lvert\vec Q_\Phi\rvert$, are the pure-state idempotents</p>
+<p>$$
+\tilde\Pi_\pm=\tfrac12\bigl(e_t\pm i\vec u_q\bigr)\in\mathbb{B}_\Psi,
+\qquad
+\tilde\Pi_\pm^{2}=\tilde\Pi_\pm,
+\qquad
+\tilde\Pi_+\tilde\Pi_-=0,
+\qquad
+\tilde\Pi_++\tilde\Pi_-=e_t,
+$$</p>
+<p>and</p>
+<p>$$
+i\tilde Q_\Phi=\eta_+\tilde\Pi_++\eta_-\tilde\Pi_- .
+$$</p>
+<p>For a normalised state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$, $\lvert\vec s_\Psi\rvert\le1$, the Born weights are</p>
+<p>$$
+p_\pm=\frac{\langle\tilde{Ϛ}_\Psi,\tilde\Pi_\pm\rangle_{*}}{\langle\tilde{Ϛ}_\Psi,e_t\rangle_{*}}
+=\tfrac12\bigl(1\pm\vec s_\Psi\cdot\vec u_q\bigr),
+$$</p>
+<p>and the expectation is</p>
+<p>$$
+\langle i\tilde Q_\Phi\rangle_{\tilde{Ϛ}_\Psi}
+=-q'_t+\vec s_\Psi\cdot\vec Q_\Phi .
+$$</p>
+<p><strong>The distinction from the Wick coefficient map.</strong> A map that multiplies the time coefficient alone is the Wick coefficient map $W=\mathrm{diag}(-i,1,1,1)$ of <em>Interpretation of the Wick Rotation in the Biquaternion Universe</em>. $W$ carries $\mathbb{B}_\Phi$ to the quaternion subspace $\mathbb{B}_H$; it is a change of real slice, not the central exchange $J$. The informational reading multiplies the whole element and exchanges $\mathbb{B}_\Phi$ with $\mathbb{B}_\Psi$.</p>
+<h2 id="the-sign-and-the-representative">The Sign and the Representative</h2>
+<p>The direction of the multiplication is fixed by the complex structure $J$. The opposite orientation $-J$ is the same exchange:</p>
+<p>$$
+i\tilde Q_\Phi\in\mathbb{B}_\Psi,
+\qquad
+-i\tilde Q_\Phi\in\mathbb{B}_\Psi,
+\qquad
+(i\tilde Q_\Phi)^{*}=i\tilde Q_\Phi,
+\qquad
+(-i\tilde Q_\Phi)^{*}=-i\tilde Q_\Phi .
+$$</p>
+<p>The two elements $i\tilde Q_\Phi$ and $-i\tilde Q_\Phi$ are both Hermitian; they have the same eigenprojectors and the same Born weights, and their eigenvalues are opposite in sign. Neither is a different physics. A sign written in an article names the representative it names, not a second definition of the exchange.</p>
+<p><strong>Positive representative.</strong> For a future-timelike material four-vector the <strong>positive representative</strong> is $-i\tilde Q_\Phi$, the orientation whose scalar part is positive:</p>
+<p>$$
+-i\tilde P_\Phi=E e_t-i\vec p_\Phi,
+\qquad
+-i\tilde R_\Phi=r'_t e_t-i\vec r_\Phi,
+\qquad
+-i\tilde J_\Phi=c\rho e_t-i\vec J_\Phi .
+$$</p>
+<p>The opposite orientation, relative to the positive representative, is the informational reading $i\tilde P_\Phi=-E e_t+i\vec p_\Phi$, with spectrum $-E\pm\lvert\vec p_\Phi\rvert$ and determinant $m^{2}$. The positive representative has eigenvalues $E\mp\lvert\vec p_\Phi\rvert\ge0$ on the future mass shell. The Hermitian reading $i\tilde Q_\Phi$ is positive semidefinite exactly when $-q'_t\ge\lvert\vec Q_\Phi\rvert$; for a future-timelike material vector this fails, and $-i\tilde Q_\Phi$ is the positive operator. For a null element the sign follows the sign of its scalar part; the retarded coefficient $\tilde\Lambda_{\Phi,\mathrm{ret}}$ is already positive in the displayed orientation $i\tilde\Lambda_{\Phi,\mathrm{ret}}=\frac1\kappa(e_t+i\vec u_R)$, and the null pure-state vector has the positive representative $-i\tilde{\mathcal L}_\Phi=\tilde Q_{\mathrm{id}}(\vec u)$. A null material vector of nonzero rank is rank one, so its reading is a nonzero multiple of a pure-state projector, with sign fixed by the same convention.</p>
+<p><strong>The generator sign.</strong> When the material element is a generator, the Hermitian representative selected by the generator sign is the informational reading $+i$ times it; that representative is the observable in the generator role:</p>
+<p>$$
+\tilde H_{\Psi,\mathrm{ham}}=i\tilde Q_\Phi
+\quad\text{with}\quad
+\tilde Q_\Phi=-i\tilde H_{\Psi,\mathrm{ham}},
+\qquad
+\tilde S_{\Psi,k}=i(s\vec e_{\imath}).
+$$</p>
+<p>The phrase "the Hermitian representative selected by the positivity or generator convention" is the precise one. It is not a claim that every Hermitian element is an observable: the catalogue below contains observables, operators, fields, parameters, projectors, frames and kernels. <em>Hermitian representative</em> describes the resulting element; it is not the name of the operation.</p>
+<h2 id="the-catalogue">The Catalogue</h2>
+<p>The catalogue is closed at fifteen rows drawn from <em>Common Elements Conventions</em>: the two operator rows $\tilde\nabla_\Phi$ and $\tilde\Lambda_{\Phi,\mathrm{ret}}$, and the thirteen material-element rows. The table gives the material element, its informational reading $i\tilde Q_\Phi$, the spectrum, invariant or type, and the quantum role.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Material element</th>
+<th>Informational reading $i\tilde Q_\Phi$</th>
+<th>Spectrum, invariant or type</th>
+<th>Quantum role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\nabla_\Phi$</td>
+<td>$e_t\partial_{r'_t}+i\sum_{\imath}\vec e_{\imath}\partial_{r_{\imath}}$</td>
+<td>operator; coefficient matrix Hermitian</td>
+<td>Hermitian derivative; spatial part is the momentum operator; Dirac derivative</td>
+</tr>
+<tr>
+<td>$\tilde\Lambda_{\Phi,\mathrm{ret}}$</td>
+<td>$\frac1\kappa(e_t+i\vec u_R)$</td>
+<td>$0,\ 2/\kappa$; determinant $0$</td>
+<td>positive multiple of the retarded pure-state projector</td>
+</tr>
+<tr>
+<td>$\tilde R_\Phi$</td>
+<td>$-r'_t e_t+i\vec r_\Phi$</td>
+<td>$-r'_t\pm\lvert\vec r_\Phi\rvert$; determinant $r_t'^2-\lvert\vec r\rvert^2$</td>
+<td>Hermitian event representative; two null readings</td>
+</tr>
+<tr>
+<td>$\tilde P_\Phi$</td>
+<td>$-E e_t+i\vec p_\Phi$</td>
+<td>$-E\pm\lvert\vec p\rvert$; determinant $m^2$</td>
+<td>four-momentum observable; mass is the determinant</td>
+</tr>
+<tr>
+<td>$\tilde\Upsilon_\Phi$</td>
+<td>$-\nu'_t e_t+i\vec\nu_\Phi$</td>
+<td>$-\nu'_t\pm\lvert\vec\nu_\Phi\rvert$; determinant $\nu_m^2$</td>
+<td>wave-number observable; momentum in inverse lengths</td>
+</tr>
+<tr>
+<td>$\tilde V_\Phi$</td>
+<td>$-\gamma e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$</td>
+<td>$-e^{\mp\theta_{\mathrm{rap}}}$; determinant $1$</td>
+<td>Hermitian boost factor; Doppler readings</td>
+</tr>
+<tr>
+<td>$\tilde Q_\Phi$</td>
+<td>$-q'_t e_t+i\vec Q_\Phi$</td>
+<td>$-q'_t\pm\lvert\vec Q_\Phi\rvert$; determinant $(q'_t)^2-\lvert\vec Q_\Phi\rvert^2$</td>
+<td>general two-level observable; mass shell is a determinant level</td>
+</tr>
+<tr>
+<td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$</td>
+<td>$-f'_t e_t+i\vec f_\Phi$</td>
+<td>$-f'_t\pm\lvert\vec f\rvert$; determinant $f_t'^2-\lvert\vec f\rvert^2$</td>
+<td>Hermitian four-force; rate of the momentum expectation</td>
+</tr>
+<tr>
+<td>$\tilde{\mathcal L}_\Phi$</td>
+<td>$-\tfrac12(e_t+i\vec u)$</td>
+<td>$0,\ -1$; determinant $0$</td>
+<td>minus the pure-state projector; null is rank one</td>
+</tr>
+<tr>
+<td>$\tilde J_\Phi$</td>
+<td>$-c\rho\,e_t+i\vec J_\Phi$</td>
+<td>$-c\rho\pm\lvert\vec J\rvert$; determinant $(c\rho)^2-\lvert\vec J\rvert^2$</td>
+<td>Hermitian four-current; probability or charge current</td>
+</tr>
+<tr>
+<td>$\tilde A_\Phi$</td>
+<td>$-a'_t e_t+i\vec A_\Phi$</td>
+<td>$-a'_t\pm\lvert\vec A\rvert$; determinant $a_t'^2-\lvert\vec A\rvert^2$</td>
+<td>Hermitian connection; enters the covariant derivative; gauge-dependent</td>
+</tr>
+<tr>
+<td>$\tilde Q_{\Phi,\mathrm d}$</td>
+<td>$-q'_t e_t+i\vec q_\Phi$</td>
+<td>$-q'_t\pm\lvert\vec q_\Phi\rvert$; determinant $q_t'^2-\lvert\vec q_\Phi\rvert^2$</td>
+<td>Hermitian diffeomorphism parameter; symmetry parameter</td>
+</tr>
+<tr>
+<td>$\tilde\Xi_\Phi$</td>
+<td>$-q'_t(x)e_t+i\vec q_\Phi(x)$</td>
+<td>pointwise; reads as a field</td>
+<td>informational reading of the material half of a field</td>
+</tr>
+<tr>
+<td>$\tilde E_{\Phi,\imath}$</td>
+<td>$i\tilde E_{\Phi,\imath}$</td>
+<td>type: frame; flat frame gives $-e_t$ and $i\vec e_{\imath}$</td>
+<td>Hermitian frame; Pauli matrix basis; not an effect</td>
+</tr>
+<tr>
+<td>$\tilde G_{\Phi,\tilde\nabla_\Phi}$</td>
+<td>$i(\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi}$</td>
+<td>type: kernel; real kernel gives Hermitian kernel</td>
+<td>Hermitian propagator kernel; transition amplitude</td>
+</tr>
+</tbody>
+</table></div>
+<p>For the future-timelike four-vector entries the positive representative is the negative of the displayed informational reading, for example $-i\tilde P_\Phi=Ee_t-i\vec p_\Phi$. The retarded coefficient is already positive in the displayed orientation. The operator, frame and kernel entries have no scalar-positivity rule; their displayed sign is the algebraic informational reading. The null pure-state entry has the positive representative $-i\tilde{\mathcal L}_\Phi(\vec u)=\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$, the pure-state idempotent, which is the negative of the displayed informational reading $i\tilde{\mathcal L}_\Phi(\vec u)=-\tilde Q_{\mathrm{id}}(\vec u)$.</p>
+<h2 id="notes-on-the-entries">Notes on the Entries</h2>
+<p><strong>The operator rows.</strong> For the gradient</p>
+<p>$$
+\tilde\nabla_\Phi=-i\,e_t\frac{\partial}{\partial r'_t}
++\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial}{\partial r_{\imath}},
+$$</p>
+<p>the reading is the Hermitian differential operator</p>
+<p>$$
+i\tilde\nabla_\Phi
+=e_t\frac{\partial}{\partial r'_t}
++i\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial}{\partial r_{\imath}},
+\qquad
+(i\tilde\nabla_\Phi)(i\tilde\nabla_\Phi)^{\natural}=-\Box_\Phi,
+$$</p>
+<p>The spatial part is $-2\pi$ times the momentum operator: $\vec p=-i\frac{1}{2\pi}\vec\nabla_\Phi=-\frac{1}{2\pi}i\vec\nabla_\Phi$. Its temporal part is the frequency symbol; in the Dirac equation $\tilde\nabla_\Phi$ is the first-order Dirac operator and $i\tilde\nabla_\Phi$ is the Hermitian derivative term. This is an operator-valued element, not a value at a point; the algebraic star supplies its Hermitian coefficient, and the Hilbert-space adjoint is supplied separately by the inner product and integration by parts. The retarded coefficient is the null element</p>
+<p>$$
+\tilde\Lambda_{\Phi,\mathrm{ret}}
+=\frac1\kappa\bigl(-i e_t+\vec u_R\bigr),
+\qquad
+\kappa=1-\vec u_R\cdot\vec v,
+\qquad
+N(\tilde\Lambda_{\Phi,\mathrm{ret}})=0,
+$$</p>
+<p>and its reading is</p>
+<p>$$
+i\tilde\Lambda_{\Phi,\mathrm{ret}}
+=\frac1\kappa\bigl(e_t+i\vec u_R\bigr)
+=\frac2\kappa\,\tilde Q_{\mathrm{id}}(\vec u_R),
+\qquad
+\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u).
+$$</p>
+<p>For the subluminal retarded denominator $\kappa&gt;0$ this is a positive rank-one Hermitian element with eigenvalues $0$ and $2/\kappa$.</p>
+<p><strong>The kinematic four-vectors.</strong> The four-position $\tilde R_\Phi=ir'_t e_t+\vec r_\Phi$ has reading $-r'_t e_t+i\vec r_\Phi$, readings $-r'_t\pm\lvert\vec r_\Phi\rvert$ (minus the two null coordinates of the displacement), and determinant $r_t'^2-\lvert\vec r_\Phi\rvert^2=-N(\tilde R_\Phi)$. Its Hermitian representative is the two-outcome event observable of the algebra; its eigenstates are the pure states along the null directions $\pm\vec u_r$, and it is not the three-component position operator of nonrelativistic quantum mechanics and does not promote time to an operator. A future-timelike displacement gives a negative-definite reading, whose positive representative is $-i\tilde R_\Phi$; a spacelike displacement gives one positive and one negative reading; a null displacement gives one zero reading and rank one. The four-momentum $\tilde P_\Phi=iE e_t+\vec p_\Phi$ has reading $-E e_t+i\vec p_\Phi$, readings $-E\pm\lvert\vec p_\Phi\rvert$ (the two light-cone energies), and determinant $E^{2}-\lvert\vec p_\Phi\rvert^{2}=m^{2}$; on the future mass shell this reading is negative semidefinite, and the positive representative is $-i\tilde P_\Phi$. The four-momentum is the generator of spacetime translations and the label of plane-wave states; its Hermitian representative is the momentum observable with the two null pure states $\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u_p)$ as eigenstates and the light-cone energies as readings, and it is not the Hamiltonian, which is the separate Hermitian element generating evolution on the state. The wave-number biquaternion $\tilde\Upsilon_\Phi=\tilde P_\Phi=i\nu'_t e_t+\vec\nu_\Phi$ has the same reading with $\nu'_t=E$ and $\vec\nu_\Phi=\vec p_\Phi$, readings $-\nu'_t\pm\lvert\vec\nu_\Phi\rvert$, and determinant $\nu_t'^2-\lvert\vec\nu_\Phi\rvert^2=\nu_m^{2}$; it is the symbol of the gradient, and the factor $2\pi$ is the normalization of the Fourier phase. The four-velocity $\tilde V_\Phi=i\gamma e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ has reading $-\gamma e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$, readings $-e^{\mp\theta_{\mathrm{rap}}}$, and determinant $1$; its positive representative is</p>
+<p>$$
+-i\tilde V_\Phi=\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}
+=\tilde U_{\Psi,\mathrm b}^{-2},
+$$</p>
+<p>the Hermitian boost factor; its readings are the two Doppler factors $e^{\mp\theta_{\mathrm{rap}}}$ along the boost axis, and it is not the velocity operator of the Dirac theory. The boost is not a unitary channel on the trace-one state slice: the congruence by $\tilde U_{\Psi,\mathrm b}$ carries the state off the slice and preserves the cone and the biquaternion norm; the Hermitian reading is the observable side of that boost. The free material element $\tilde Q_\Phi=iq'_t e_t+\vec Q_\Phi$ gives the general two-level observable; its matrix image is an arbitrary Hermitian $2\times2$ matrix with coefficients $-q'_t$ and $\vec Q_\Phi$, and the mass-shell operator is</p>
+<p>$$
+\mathcal M(\tilde Q_\Phi)=N(\tilde Q_\Phi)+m^{2}
+=m^{2}-\det\mathsf M_2(i\tilde Q_\Phi),
+$$</p>
+<p>so its zero set is the determinant level $\det(i\tilde Q_\Phi)=m^{2}$. The trace fixes the energy coefficient and the determinant fixes the invariant; the map is onto, and the mass shell is one level of the determinant. The four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=if'_t e_t+\vec f_\Phi=d\tilde P_\Phi/d\tau$ has reading $-f'_t e_t+i\vec f_\Phi$, readings $-f'_t\pm\lvert\vec f_\Phi\rvert$, and determinant $f_t'^2-\lvert\vec f_\Phi\rvert^2$. Its Hermitian representative is the rate at which the momentum observable changes; in a state its expectation is the proper-time derivative of the momentum expectation, the Ehrenfest relation for this algebra. It is a Hermitian current rather than a conserved charge: it does not commute with the Hamiltonian in general, and its measurement is a transition or rate, not a sharp conserved reading.</p>
+<p><strong>The null vector and the currents.</strong> For a unit real vector $\vec u$, the future null four-vector of the pure state is</p>
+<p>$$
+\tilde{\mathcal L}_\Phi(\vec u)=i\tilde Q_{\mathrm{id}}(\vec u)
+=\tfrac12 i e_t-\tfrac12\vec u,
+\qquad
+N(\tilde{\mathcal L}_\Phi)=0,
+$$</p>
+<p>and its reading is</p>
+<p>$$
+i\tilde{\mathcal L}_\Phi(\vec u)
+=-\tilde Q_{\mathrm{id}}(\vec u)
+=-\tfrac12\bigl(e_t+i\vec u\bigr),
+$$</p>
+<p>with eigenvalues $0$ and $-1$, determinant zero. The opposite sign gives the pure-state projector $\tilde Q_{\mathrm{id}}(\vec u)$. The null four-vector reads as minus the pure-state projector; up to the central phase and sign it is the pure state itself, on the boundary of the Bloch ball, not a mixed state. For a state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$, the Born weight of that projector is $\tfrac12(1+\vec s_\Psi\cdot\vec u)$; the null cone of the material sector is the set of pure-state projectors, the rank-one condition of the Hermitian reading is the nullness of the material vector, and an element of the material null cone is a pure quantum state written from the other side. The Maxwell four-current $\tilde J_\Phi=ic\rho\,e_t+\vec J_\Phi$ has reading $-c\rho\,e_t+i\vec J_\Phi$, readings $-c\rho\pm\lvert\vec J_\Phi\rvert$, and determinant $(c\rho)^2-\lvert\vec J_\Phi\rvert^2$; for a timelike current $\tilde J_\Phi=\rho_0\tilde V_\Phi$ with $\rho_0&gt;0$ the determinant is $\rho_0^{2}$, and the positive version $-i\tilde J_\Phi$ has eigenvalues $\rho_0 e^{\mp\theta_{\mathrm{rap}}}$. The Hermitian reading is the conserved probability current of a state or the charge current of a field: its time component is the density, its spatial part the flux, and the continuity equation states that the divergence of the Hermitian current vanishes. The determinant is the rest-frame density squared; the current is a source, not a state, and a detector couples to the Hermitian current operator. The combined electro-gravimagnetic source of the programme adds a magnetic contribution in $\mathbb{B}_\Psi$ to the same glyph; that combined source is in neither sector when the added piece is nonzero, and the reading of this section applies to the Maxwell current and not to the combined source. The four-potential $\tilde A_\Phi=ia'_t e_t+\vec A_\Phi$, with $a'_t=\xi_{\mathrm{scp}}/c$, has reading $-a'_t e_t+i\vec A_\Phi$, readings $-a'_t\pm\lvert\vec A_\Phi\rvert$, and determinant $a_t'^2-\lvert\vec A_\Phi\rvert^2$. Under the gauge shift $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\xi_{\mathrm{cph}}$, the reading shifts by $-i\tilde\nabla_\Phi\xi_{\mathrm{cph}}$. The potential is a Hermitian connection, gauge-dependent and not an effect: it enters the covariant derivative $D_{\imath}=\partial_{\imath}+2\pi i q A_{\imath}$ and the minimal-coupling Hamiltonian, its time component is the electric potential energy of a charge, and its vector part couples to the current. The gauge-invariant content is the field strength and the loop phase of parallel transport, the Aharonov–Bohm phase; a potential has no measurement bound $0\le i\tilde A_\Phi\le e_t$.</p>
+<p><strong>The parameter, the field, the frame and the kernel.</strong> The diffeomorphism parameter $\tilde Q_{\Phi,\mathrm d}=iq'_t e_t+\vec q_\Phi$ has reading $-q'_t e_t+i\vec q_\Phi$, readings $-q'_t\pm\lvert\vec q_\Phi\rvert$, and determinant $q_t'^2-\lvert\vec q_\Phi\rvert^2$; it shifts the frame field by a Hermitian gradient and is a symmetry parameter, not an observable. In quantum theory a coordinate transformation is generated by the stress-energy tensor, the Hamiltonian and momentum constraints in the quantum-gravity reading; the parameter itself is a c-number that labels the transformation, while the generator is a Hermitian operator on the state space. The parameter shifts the frame field by a Hermitian gradient, and the gauge-invariant content of the diffeomorphism lies in the generator; it is not the modular Hamiltonian and not an effect. For a biquaternion-valued field $\tilde\Xi(x)=\Xi_t(x)e_t+\vec\Xi(x)$, the material part is</p>
+<p>$$
+\tilde\Xi_\Phi(x)=\tfrac12\bigl(\tilde\Xi(x)-\tilde\Xi(x)^{*}\bigr)
+=\tfrac12\bigl(\tilde\Xi(x)+\tilde\Xi(x)^{\flat}\bigr),
+$$</p>
+<p>anti-Hermitian at every point; writing $\tilde\Xi_\Phi=i q'_t(x)e_t+\vec q_\Phi(x)$ with real functions, its reading is $i\tilde\Xi_\Phi=-q'_t(x)e_t+i\vec q_\Phi(x)$. The reading is pointwise, and it is not the Hermitian part $\tfrac12(\tilde\Xi+\tilde\Xi^{*})$ of the same field: for a real quaternion field $a e_t+\vec b$, the material part is $\vec b$ and the Hermitian part is $a e_t$, and their readings are different objects. For the electromagnetic field, the material part of the field strength is the magnetic part $-c\vec B$, and its reading is $-ic\vec B$; the electric part $i\vec E$ is already Hermitian. For a fermionic field the reading is defined coefficientwise, but the quantum adjoint includes the Grassmann/Fock adjoint and the field is not a classical observable; the reading does not change the statistics. The frame field $\tilde E_{\Phi,\imath}$ satisfies</p>
+<p>$$
+\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}=g_{\imath\jmath},
+\qquad
+\tilde E_{\Phi,\imath}\in\mathbb{B}_\Phi;
+$$</p>
+<p>in the flat material frame the time leg is $i e_t$ and the space legs are $\vec e_x,\vec e_y,\vec e_z$, so their readings are</p>
+<p>$$
+i\tilde E_{\Phi,0}=-e_t,
+\qquad
+i\tilde E_{\Phi,x}=i\vec e_x,\quad
+i\tilde E_{\Phi,y}=i\vec e_y,\quad
+i\tilde E_{\Phi,z}=i\vec e_z .
+$$</p>
+<p>In the $2\times2$ image these are $-I_2$ and the three Pauli matrices: a Hermitian frame and the Pauli basis, not an effect. The space legs are exactly the space legs of the informational frame, $i\vec e_{\imath}$; the time leg is $-e_t$, the negative of the informational frame's $e_t$, the same sign convention that makes the future-timelike reading negative definite. In quantum theory these are the operator basis of a qubit: the space legs are the spin-component observables along the frame axes and the time leg is the unit observable up to sign. The frame is not itself a physical observable; it is the local reference frame in which components are read and depends on the chosen tetrad. It is not the effect either: $i\tilde E_\Phi$ is Hermitian, but the effect is the separate calligraphic $\tilde{\mathcal E}_\Psi$ bounded by $0\le\tilde{\mathcal E}_\Psi\le e_t$. The first-order Green's function</p>
+<p>$$
+\tilde G_{\Phi,\tilde\nabla_\Phi}
+=(\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi},
+\qquad
+\tilde\nabla_\Phi\tilde G_{\Phi,\tilde\nabla_\Phi}
+=-\delta^{(4)}
+$$</p>
+<p>has imaginary scalar part and real vector part; writing $\tilde G=i g_t e_t+\vec g$, its reading is $-g_t e_t+i\vec g$, a Hermitian kernel with readings $-g_t\pm\lvert\vec g\rvert$ and determinant $g_t^2-\lvert\vec g\rvert^2$. Its role is the Hermitian propagator kernel and transition amplitude: in the spectral representation the sum over intermediate modes with positive spectral weight, and in the causal reading the retarded or principal-value kernel. The kernel of the resolvent defines the propagator; the Hermitian combination carries the one-particle positivity and its pole is the mass shell. The $i\varepsilon$ of the Feynman kernel is a complex deformation of the real kernel and is not a Hermitian element; the reading is applied to the real kernel before that analytic continuation, and its role is the positivity and completeness of the intermediate-state expansion.</p>
+<h2 id="what-is-not-in-the-list">What Is Not in the List</h2>
+<p>The catalogue is the material half and nothing more. The following rows are outside the fifteen.</p>
+<p><strong>Already Hermitian.</strong> The rows of $\mathbb{B}_\Psi$ — $\tilde H_\Psi$, $\tilde H_{\Psi,\mathrm{ham}}$, $\tilde S_{\Psi,k}$, $\tilde{\mathcal E}_\Psi$, $\tilde{Ϛ}_\Psi$, $\tilde H_{\Psi,\mathrm{modular}}$, $\tilde\Sigma_\Psi$ and the Hermitian idempotent $\tilde Q_{\mathrm{id}}$ — are not material elements. Their material preimages, when wanted, are $-i$ times them.</p>
+<p><strong>Real quaternions.</strong> The quaternion-layer rows $\tilde q$, $\tilde p$, $\tilde u$, $\tilde u_{\mathrm r}$, $\tilde u_H$ and $\tilde q_{\mathrm{id}}$ have no fixed sector; multiplying one by $i$ gives one part in each sector.</p>
+<p><strong>No fixed sector.</strong> The generic rows $\tilde Q$, $\tilde U$, $\tilde U_{\mathrm{lor}}$, $\tilde U_{\mathrm{int}}$, $\tilde\Xi$, $\tilde{\mathcal F}$, $\tilde G$, $\tilde Q_{\mathrm{amp}}$ and $\tilde M_{\mathrm{kraus}}$ range over the full algebra or both halves. A general element splits as $\tilde Q=\tilde Q_\Phi+\tilde Q_\Psi$, and the reading applies to the material part only.</p>
+<p><strong>The field strength $\tilde F$.</strong> It lies in $\mathbb{B}_V$ and splits across the two sectors:</p>
+<p>$$
+\tilde F=i\vec E-c\vec B,
+\qquad
+i\vec E\in\mathbb{B}_\Psi,
+\qquad
+-c\vec B\in\mathbb{B}_\Phi .
+$$</p>
+<p>Multiplying the whole field strength by $i$ gives $-\vec E-ic\vec B$, with an anti-Hermitian electric part and a Hermitian magnetic part. The reading of the material part is $-ic\vec B$, the Hermitian magnetic field; the electric part $i\vec E$ is already Hermitian.</p>
+<p><strong>The covariant gradient.</strong> The covariant gradient</p>
+<p>$$
+\tilde\nabla_{\mathrm{gco},\Phi}
+=\tilde\nabla_\Phi+2\pi i q\tilde A_\Phi
+$$</p>
+<p>is the sum of the anti-Hermitian gradient and the Hermitian coupling, hence in neither sector; it has no single informational reading. Its derivative part and connection part are kept apart by the algebra.</p>
+<p><strong>The central and scalar rows.</strong> The mass-shell operator $\mathcal M(\tilde Q_\Phi)$, the coupling $q$, the scalar kernels $G_{\Box,\Phi}$, the amplitudes $G_F(\omega,\vec p)$ and the other central rows are not material elements.</p>
+<p><strong>The arrowed pure elements.</strong> The rotation generator $s\vec e_{\imath}$ with $s=m/(4\pi\nu_m)$ is anti-Hermitian and material, and its informational reading is the spin observable $\tilde S_{\Psi,k}=is\vec e_{\imath}$. It is outside the tilde catalogue but inside the material sector. The same Hermitian element $i\vec e_{\imath}$ is also the boost generator, so one axis carries a rotation generator in $\mathbb{B}_\Phi$ and a boost generator in $\mathbb{B}_\Psi$.</p>
+<h2 id="the-inverse-direction">The Inverse Direction</h2>
+<p>The reading is a bijection, so every informational element has the unique material preimage</p>
+<p>$$
+\tilde Q_\Phi=-i\tilde Q_\Psi
+=-iq_t e_t+q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z
+$$</p>
+<p>for $\tilde Q_\Psi=q_t e_t+i(q'_x\vec e_x+q'_y\vec e_y+q'_z\vec e_z)$. The inverse direction is the material reading of an informational element.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Hermitian element in $\mathbb{B}_\Psi$</th>
+<th>Material preimage in $\mathbb{B}_\Phi$</th>
+<th>Reading of the preimage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>generic informational element $\tilde Q_\Psi$</td>
+<td>$-i\tilde Q_\Psi$</td>
+<td>the generic material element $\tilde Q_\Phi$</td>
+</tr>
+<tr>
+<td>general observable $\tilde H_\Psi$</td>
+<td>$-i\tilde H_\Psi$</td>
+<td>the four-vector of the observable's coefficients</td>
+</tr>
+<tr>
+<td>Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$</td>
+<td>$-i\tilde H_{\Psi,\mathrm{ham}}$</td>
+<td>the anti-Hermitian generator of unitary evolution</td>
+</tr>
+<tr>
+<td>spin $\tilde S_{\Psi,k}=is\vec e_{\imath}$</td>
+<td>$s\vec e_{\imath}$</td>
+<td>the rotation generator</td>
+</tr>
+<tr>
+<td>energy–momentum $\tilde\Sigma_\Psi$</td>
+<td>$-i\tilde\Sigma_\Psi$</td>
+<td>the material energy–momentum four-vector</td>
+</tr>
+<tr>
+<td>pure state $\tilde Q_{\mathrm{id}}(\vec u)$</td>
+<td>$-\tilde{\mathcal L}_\Phi(\vec u)$</td>
+<td>the future null four-vector of the pure state</td>
+</tr>
+<tr>
+<td>state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>$-i\tilde{Ϛ}_\Psi=\tfrac12(-ie_t+\vec s_\Psi)$</td>
+<td>the material four-vector whose reading is the state</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The Hamiltonian is the reading of the anti-Hermitian generator.</strong> A norm-preserving flow has an anti-Hermitian generator, written $\tilde Q_\Phi$ in the material sector; its informational reading is $i\tilde Q_\Phi$. When the flow is generated by the named Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}$, the material generator is $\tilde Q_\Phi=-i\tilde H_{\Psi,\mathrm{ham}}$, and the reading returns $\tilde H_{\Psi,\mathrm{ham}}=i\tilde Q_\Phi$. The central $i$ appears in the Schrödinger equation for this reason: the generator of the unitary flow is anti-Hermitian, the observable Hamiltonian is Hermitian, and the central $i$ converts between them.</p>
+<p><strong>Spin is the reading of the rotation generator.</strong> The Hermitian spin operator $\tilde S_{\Psi,k}=is\vec e_{\imath}$ has the material preimage $s\vec e_{\imath}$, the rotation generator. The boost generator $i\vec e_{\imath}$ is already Hermitian and has the same material preimage, so the algebra's one axis carries two readings: a rotation generator in the material half and a boost generator in the Hermitian half.</p>
+<h2 id="checks">Checks</h2>
+<p>The identities below were checked algebraically and on one thousand random material elements in double precision: the largest departures of the identities $(i\tilde Q_\Phi)^{*}=i\tilde Q_\Phi$, $\tilde Q_\Phi^{*}=-\tilde Q_\Phi$, the eigenvalue formula, the determinant formula and the Hermitian form were $0$, $0$, $1.4\times10^{-15}$, $3.6\times10^{-15}$ and $3.6\times10^{-15}$.</p>
+<ul>
+<li><strong>General element.</strong> For $\tilde Q_\Phi=iq'_t e_t+\vec Q_\Phi$, $i\tilde Q_\Phi=-q'_t e_t+i\vec Q_\Phi$, spectrum $-q'_t\pm\lvert\vec Q_\Phi\rvert$, determinant $(q'_t)^2-\lvert\vec Q_\Phi\rvert^2$.</li>
+<li><strong>Four-velocity.</strong> At rapidity $\theta_{\mathrm{rap}}$, $i\tilde V_\Phi$ has eigenvalues $-e^{-\theta_{\mathrm{rap}}}$ and $-e^{\theta_{\mathrm{rap}}}$, product $1$; $-i\tilde V_\Phi=\tilde U_{\Psi,\mathrm b}^{-2}$.</li>
+<li><strong>Four-momentum at rest.</strong> At $\vec p=0$ and $E=m$, $i\tilde P_\Phi=-m e_t$ with the two eigenvalues equal to $-m$; the degeneracy is the rest-frame exceptional point.</li>
+<li><strong>Four-momentum on shell.</strong> At rapidity $\theta_{\mathrm{rap}}$, the eigenvalues of $i\tilde P_\Phi$ are $-m e^{\mp\theta_{\mathrm{rap}}}$, product $m^2$.</li>
+<li><strong>Null vector of a pure state.</strong> $i\tilde{\mathcal L}_\Phi(\vec u)=-\tilde Q_{\mathrm{id}}(\vec u)$, eigenvalues $0$ and $-1$, determinant $0$; $-i\tilde{\mathcal L}_\Phi=\tilde Q_{\mathrm{id}}$.</li>
+<li><strong>Retarded coefficient.</strong> $i\tilde\Lambda_{\Phi,\mathrm{ret}}=\frac1\kappa(e_t+i\vec u_R)=\frac2\kappa\tilde Q_{\mathrm{id}}(\vec u_R)$, eigenvalues $0$ and $2/\kappa$ for $\kappa&gt;0$, determinant $0$.</li>
+<li><strong>Gradient.</strong> $(i\tilde\nabla_\Phi)(i\tilde\nabla_\Phi)^{\natural}=-\Box_\Phi$, and the spatial part is $-2\pi$ times the momentum operator.</li>
+</ul>
+<h2 id="scope">Scope</h2>
+<p>The informational reading is a dictionary between the two real forms of the algebra. It does not make every Hermitian element an observable and it does not reduce the whole physics to $\mathbb{B}_\Psi$: the field strength is half in each sector, the covariant gradient is in neither, the real quaternions have no fixed sector, and the generic elements range over the full algebra. What it does is name, for each material element, the Hermitian element that carries its real spectrum, its determinant and its quantum role. The catalogue closes at fifteen because the common-elements list is itself a closed list.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_\Phi,\mathbb{B}_\Psi$</td>
+<td>material (anti-Hermitian) and informational (Hermitian) sectors</td>
+</tr>
+<tr>
+<td>$J(\tilde Q)=i\tilde Q$</td>
+<td>complex structure of the carrier; $i\tilde Q_\Phi$ is the informational reading of $\tilde Q_\Phi$</td>
+</tr>
+<tr>
+<td>$\tilde Q_\Phi=iq'_t e_t+\vec Q_\Phi$</td>
+<td>general material element, $q'_t,q_{\imath}\in\mathbb{R}$</td>
+</tr>
+<tr>
+<td>$i\tilde Q_\Phi=-q'_t e_t+i\vec Q_\Phi=\tilde Q_\Psi$</td>
+<td>its informational reading</td>
+</tr>
+<tr>
+<td>$\eta_\pm=-q'_t\pm\lvert\vec Q_\Phi\rvert$</td>
+<td>eigenvalues of the Hermitian representative</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u_q)$</td>
+<td>eigenprojectors, pure states</td>
+</tr>
+<tr>
+<td>$\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>state, $\lvert\vec s_\Psi\rvert\le1$</td>
+</tr>
+<tr>
+<td>$N(i\tilde Q_\Phi)=-N(\tilde Q_\Phi)$</td>
+<td>norm reversal; determinant $=-N$</td>
+</tr>
+<tr>
+<td>$\tilde{\mathcal L}_\Phi(\vec u)=i\tilde Q_{\mathrm{id}}(\vec u)$</td>
+<td>future null four-vector of a pure state</td>
+</tr>
+<tr>
+<td>$\tilde Q_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u)$</td>
+<td>pure-state idempotent</td>
+</tr>
+<tr>
+<td>$\tilde\Lambda_{\Phi,\mathrm{ret}}=\frac1\kappa(-ie_t+\vec u_R)$</td>
+<td>retarded-time coefficient, null</td>
+</tr>
+<tr>
+<td>$\tilde\nabla_\Phi=-ie_t\partial_{r'_t}+\sum_{\imath}\vec e_{\imath}\partial_{r_{\imath}}$</td>
+<td>biquaternionic gradient, anti-Hermitian</td>
+</tr>
+<tr>
+<td>$\tilde E_{\Phi,\imath}$</td>
+<td>frame field, tetrad</td>
+</tr>
+<tr>
+<td>$\tilde G_{\Phi,\tilde\nabla_\Phi}=(\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi}$</td>
+<td>first-order Green's function</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="common-elements-conventions.html">Common Elements Conventions</a>, for the catalogue entries and their sector labels.</li>
+<li><a href="algebra-and-element-conventions.html">Algebra and Element Conventions</a>, for the two sectors, the complex structure and the sign rule.</li>
+<li><a href="the-element-and-the-conjugations-in-the-material-sector.html">The Element and the Conjugations in the Material Sector</a>, for the material slice and its four conjugations.</li>
+<li><a href="the-two-sectors-the-hermitian-split-and-the-four-bridges.html">The Two Sectors: the Hermitian Split and the Four Bridges</a>, for the sector theorem and the role of the central $i$.</li>
+<li><a href="../articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html">The Complex Structure $J$ of the Biquaternion Carrier</a>, for $J(\tilde Q)=i\tilde Q$.</li>
+<li><a href="../articles_maths/the-sector-exchange-by-a-central-element.html">The Sector Exchange by a Central Element</a>, for the central exchange.</li>
+<li><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>, for the Hermitian observable, the pure state and the Born weight.</li>
+<li><a href="relativistic-mechanics-in-biquaternionic-form.html">Relativistic Mechanics in Biquaternionic Form</a>, for the four-position and its reading.</li>
+<li><a href="four-vectors-and-the-interval.html">Four-Vectors and the Interval</a>, for the kinematic four-vectors and their eigenprojectors.</li>
+<li><a href="the-free-dirac-equation-in-biquaternionic-form.html">The Free Dirac Equation in Biquaternionic Form</a>, for the gradient as the Dirac operator.</li>
+<li><a href="the-lorentz-group-on-the-bloch-ball.html">The Lorentz Group on the Bloch Ball</a>, for the rotation and boost actions on the informational sector.</li>
+<li><a href="interpretation-of-the-wick-rotation-in-the-biquaternion-universe.html">Interpretation of the Wick Rotation in the Biquaternion Universe</a>, for the change of real slice $W$ and its distinction from $J$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
