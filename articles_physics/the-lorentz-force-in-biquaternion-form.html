@@ -443,7 +443,7 @@ $$</p>
 $$</p>
 <p>the field strength of <em>The Magnetic-Charge–Mass Hypothesis</em>, in that article's sign convention. The programme's <strong>power–force biquaternion</strong> is the product</p>
 <p>$$
-\tilde{\mathcal F} = i\,\epsilon\,\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2
+\tilde Q_{\mathrm{pwf}} = i\,\epsilon\,\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2
 = \frac{i}{c}\,\tilde J_{\Phi,\mathrm{eg}}\circ\left(c\,\epsilon\,\tilde F_2\right),
 \qquad
 c\,\epsilon\,\tilde F_2 = i\,c\,\vec D_2 - \vec H_2 ,
@@ -453,21 +453,21 @@ $$</p>
 <p>The factor $\epsilon$ is what the densities divide out, and it is put outside rather than inside so that each entry above stays a field over a length. Written with $c$, the same factor gives $c\,\epsilon\,\tilde F_2 = i\,c\,\vec D_2-\vec H_2$: the electric slot is the displacement and the magnetic slot is the magnetic field, so the product pairs the source with $\vec D_2$ and $\vec H_2$ directly.</p>
 <p>Its scalar and vector parts were recomputed here and are</p>
 <p>$$
-\mathrm{Sc}\big(\tilde{\mathcal F}\big)
+\mathrm{Sc}\big(\tilde Q_{\mathrm{pwf}}\big)
 = \frac{1}{c}\left(\vec E_2\cdot\vec j_E + \vec H_2\cdot\vec j_H\right)
 + i\left(\vec B_2\cdot\vec j_E - \vec D_2\cdot\vec j_H\right),
 \qquad
-\mathrm{Vect}\big(\tilde{\mathcal F}\big) = -\,\epsilon\,\rho\,\tilde F_2 - i\,\epsilon\,\big[\tilde F_2,\vec J\big],
+\mathrm{Vect}\big(\tilde Q_{\mathrm{pwf}}\big) = -\,\epsilon\,\rho\,\tilde F_2 - i\,\epsilon\,\big[\tilde F_2,\vec J\big],
 $$</p>
 <p>where $(\cdot,\cdot)$ is the general plain bilinear form $\sum_{\imath\in\{x,y,z\}} F_{\imath} G_{\imath}$. The scalar part is a <strong>power density</strong>: its real part is the rate at which the electric and gravimagnetic fields do work on their currents, and its imaginary part is the corresponding magnetic-charge quantity.</p>
 <p>The vector part is the <strong>force density</strong>, and its relation to the two halves named below carries a factor of $i$:</p>
 <p>$$
-\mathrm{Vect}\big(\tilde{\mathcal F}\big) = -\,i\left(\vec F_H + i\,\vec F_E\right),
+\mathrm{Vect}\big(\tilde Q_{\mathrm{pwf}}\big) = -\,i\left(\vec F_H + i\,\vec F_E\right),
 \qquad
-\vec F_H + i\,\vec F_E = i\,\mathrm{Vect}\big(\tilde{\mathcal F}\big)
+\vec F_H + i\,\vec F_E = i\,\mathrm{Vect}\big(\tilde Q_{\mathrm{pwf}}\big)
 = -\,i\,\epsilon\,\rho\,\tilde F_2 - \epsilon\,\vec J\times\tilde F_2 ,
 $$</p>
-<p>so that $\vec F_E = \mathrm{Re}\,\mathrm{Vect}(\tilde{\mathcal F})$ and $\vec F_H = -\mathrm{Im}\,\mathrm{Vect}(\tilde{\mathcal F})$. Expanding with the definitions above gives the four terms of the first half with their coefficients,</p>
+<p>so that $\vec F_E = \mathrm{Re}\,\mathrm{Vect}(\tilde Q_{\mathrm{pwf}})$ and $\vec F_H = -\mathrm{Im}\,\mathrm{Vect}(\tilde Q_{\mathrm{pwf}})$. Expanding with the definitions above gives the four terms of the first half with their coefficients,</p>
 <p>$$
 \vec F_H = \rho_E\,\vec E_2 + \rho_H\,\vec H_2 + \vec j_E\times\vec B_2 - \vec j_H\times\vec D_2 .
 $$</p>
@@ -475,7 +475,7 @@ $$</p>
 <p>$$
 \vec F_E = c\,\rho_E\,\vec B_2 - c\,\rho_H\,\vec D_2 + \frac{1}{c}\,\vec E_2\times\vec j_E + \frac{1}{c}\,\vec H_2\times\vec j_H .
 $$</p>
-<p>The density $\tilde{\mathcal F}$ is not the per-particle $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ and the two must not be identified: $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ is the four-force on one charge, $\tilde{\mathcal F}$ is a force per unit volume on a continuous distribution, and only the latter carries the power–force pairing in one element.</p>
+<p>The density $\tilde Q_{\mathrm{pwf}}$ is not the per-particle $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ and the two must not be identified: $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ is the four-force on one charge, $\tilde Q_{\mathrm{pwf}}$ is a force per unit volume on a continuous distribution, and only the latter carries the power–force pairing in one element.</p>
 <p><strong>Status.</strong> The object, the split and the coefficients above are algebra, and all were verified numerically: the scalar part against its component form, and both halves of the force against the direct expansion, with residuals at machine precision. The source's own expansions of the two halves do not close against the vector part as it stands; the reconciliation is the factor of $i$ displayed above, which the source suppresses. Reading $\vec F_H$ as the real part of the vector part rather than as $-\mathrm{Im}$ of it produces the apparent mismatch; with the factor placed correctly the source's two expansions close term by term. One exception remains: the source prints $-\rho_H\vec D_2$ where the derivation gives $-c\,\rho_H\vec D_2$, a factor of the speed of light in that single term, and the derived form is the one carried above. The coefficient-level expansion is hypothesis-dependent through the magnetic-charge–mass identification, so the individual terms remain the programme's rather than the corpus's; what the corpus certifies is that they are what the programme's own product yields. The programme's third-law relation, $\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2 = -\tilde J_{\Phi,\mathrm{eg},2}\circ\tilde F$, is the statement that the two power densities are equal, and the author compares it to Betti's reciprocity identity; that comparison, and the hypothesis, are the programme's, not the corpus's. See <em>The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis</em> for the provenance.</p>
 <h2 id="the-lamb-vector-reading-of-the-force-law">The Lamb-Vector Reading of the Force Law</h2>
 <p>The force law of this article is a relativistic fact: $\vec f = q(\vec E+\vec v\times\vec B)$ is what the field does to a charge, and the derivation above takes that law as given. A second interpretation of its <em>form</em> comes from fluid physics, and it belongs next to the first, because the corpus's magnetic-field material explains magnetism as a relativistic effect of the electric field, while the fluid correspondence offers an independent interpretation in which magnetism is vorticity.</p>
@@ -499,11 +499,11 @@ $$</p>
 <li><strong>The rest case.</strong> At $\vec v=0$, $\tilde V_\Phi=ic$ and $-\tfrac{i\mathrm{q}}{2}(\tilde F+\tilde F^*)=-\tfrac{i\mathrm{q}}{2}(2i\vec E)=\mathrm{q}\vec E$, with vanishing scalar part.</li>
 <li><strong>The pure magnetic case.</strong> With $\vec E=0$, $\tilde F^*=-\tilde F=c\vec B$ and $-\tfrac{\mathrm{q}}{2c}(-c\tilde V_\Phi\vec B+c\vec B\tilde V_\Phi)=\mathrm{q}\gamma(\vec v\times\vec B)$, with vanishing scalar part.</li>
 <li><strong>The numerical identity.</strong> $-\mathrm{q}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)/c$ was checked against the component form at random configurations, with maximum relative discrepancy of order $10^{-15}$.</li>
-<li><strong>The mass shell.</strong> $\tilde V_\Phi\tilde V_\Phi^\natural=-c^2$ and $\tilde P_\Phi\tilde P_\Phi^\natural=-m^2$; differentiation gives $\tilde{\mathcal F}\tilde P_\Phi^\natural+\tilde P_\Phi\tilde{\mathcal F}^\natural=0$, whose components are $-\gamma^2mP_{\text{mech}}+\gamma^2m\vec f\cdot\vec v=0$ since $\vec f\cdot\vec v=P_{\text{mech}}$.</li>
+<li><strong>The mass shell.</strong> $\tilde V_\Phi\tilde V_\Phi^\natural=-c^2$ and $\tilde P_\Phi\tilde P_\Phi^\natural=-m^2$; differentiation gives $\tilde Q_{\mathrm{pwf}}\tilde P_\Phi^\natural+\tilde P_\Phi\tilde Q_{\mathrm{pwf}}^\natural=0$, whose components are $-\gamma^2mP_{\text{mech}}+\gamma^2m\vec f\cdot\vec v=0$ since $\vec f\cdot\vec v=P_{\text{mech}}$.</li>
 <li><strong>The field types in the force.</strong> In the electric frame the force is $i\gamma\mathrm{q}(\vec E\cdot\vec v)/c\,e_t+\gamma\mathrm{q}\vec E$; in the magnetic frame it is $\gamma\mathrm{q}\vec v\times\vec B$ with no work; in the generic frame $E_0^2=(I_1+\sqrt{I_1^2+4c^2I_2^2})/2$ and $B_0=I_2/E_0$.</li>
 <li><strong>The eigenvalues.</strong> $\det(\eta\mathbb{1}-F)=\eta^4-(I_1)\eta^2-I_2^{2}$ and $\eta_\pm^2=(I_1\pm\sqrt{I_1^2+4c^2I_2^2})/(2c^2)$; a pure magnetic field gives $\pm iB$ with $\omega=\mathrm{q}B/m$, a pure electric field $\pm E/c$.</li>
 <li><strong>The null invariant.</strong> A null field has $\sum_{\imath}\nu_{\Phi,\imath}F_{\imath\jmath}=0$, and then $d(k\cdot P)/d\tau=(\mathrm{q}/m)\sum_{\imath,\jmath}2\pi\nu_{\Phi,\imath}F_{\imath\jmath}P_{\jmath}=0$, so $k\cdot P$ is constant precisely when $I_1=I_2=0$.</li>
-<li><strong>The boost law.</strong> $K_{2,0}=\gamma_b(K_0-i\vec v_b\cdot\vec K/c)$ and $\vec K_2=\vec K+\frac{\gamma_b-1}{v_b^2}(\vec v_b\cdot\vec K)\vec v_b-\gamma_b\frac{K_0}{c}\vec v_b$ agree with the components of $\tilde U\tilde{\mathcal F}\tilde U^*$ to order $10^{-15}$.</li>
+<li><strong>The boost law.</strong> $K_{2,0}=\gamma_b(K_0-i\vec v_b\cdot\vec K/c)$ and $\vec K_2=\vec K+\frac{\gamma_b-1}{v_b^2}(\vec v_b\cdot\vec K)\vec v_b-\gamma_b\frac{K_0}{c}\vec v_b$ agree with the components of $\tilde U\tilde Q_{\mathrm{pwf}}\tilde U^*$ to order $10^{-15}$.</li>
 <li><strong>The field's rank-two law.</strong> $\tilde F_2=\tilde U^\natural\tilde F\tilde U$ reproduces the bivector transformation and leaves $I_1$ and $I_2$ fixed; it is not the vector rule, which is why the field strength is not a four-vector.</li>
 </ol>
 <h2 id="summary">Summary</h2>
@@ -518,7 +518,7 @@ $$</p>
 $$</p>
 <p>Equivalently, $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = -\frac{q}{2c}(\tilde{V}_{\Phi}\tilde{F} + \tilde{F}^{*}\tilde{V}_{\Phi})$; and since $\tilde{F}^{*} = -\bar{\tilde F}$, the formula may be written $-\frac{q}{2c}(\tilde{V}_{\Phi}\tilde{F} - \bar{\tilde F}\tilde{V}_{\Phi})$. The conjugate field is essential: it carries the anti-self-dual half of the field tensor, and the electric and magnetic contributions can be separated only by combining the two halves. This resolves the open question recorded in the relativistic-mechanics article, and fixes the force notation: the four-force is written $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$, while $\tilde{F}$ is reserved for the field strength.</p>
 <p>The structural consequences are these. The four-force is orthogonal to the four-momentum, $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$, so the mass shell $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$ is preserved and the rest mass is unchanged by the Lorentz force. The force's biquaternion norm $\langle\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\rangle_{\natural}$ is a Lorentz scalar equal to $q^2\vec E_{\text{rest}}^2$, the squared electric field in the particle's rest frame. The field invariants $I_1 = \vec E^2 - c^2\vec B^2$ and $I_2 = \vec E\cdot\vec B$ classify the field as null, electric, magnetic, or generic, and thereby fix the simplest possible shape of the force and, for a uniform field, the characteristic rates of the motion: the eigenvalues of the field matrix solve $\eta^4 - (I_1)\eta^2 - I_2^{2} = 0$. In the null case a null eigenvector $\vec\nu_\Phi$ of the field matrix gives one further invariant of the motion, $k\cdot P$. Finally, under boosts the four-force transforms in the vector representation, $\tilde{\mathcal F}_{\mathrm{frc},2} = \tilde U\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde U^{*}$, while the field transforms in the bivector representation, $\tilde{F}_2 = \tilde U^{\natural}\tilde{F}\tilde U$, and the product formula is covariant under the pair.</p>
-<p>At the level of densities the companion programme replaces the per-particle force by the power–force biquaternion $\tilde{\mathcal F} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, whose scalar part is a power density and whose vector part splits into a Coulomb, a gravitational, a Lorentz and an electromass term; it is the density counterpart of the same product, with the per-particle $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ and the per-volume $\tilde{\mathcal F}$ kept strictly apart.</p>
+<p>At the level of densities the companion programme replaces the per-particle force by the power–force biquaternion $\tilde Q_{\mathrm{pwf}} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, whose scalar part is a power density and whose vector part splits into a Coulomb, a gravitational, a Lorentz and an electromass term; it is the density counterpart of the same product, with the per-particle $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ and the per-volume $\tilde Q_{\mathrm{pwf}}$ kept strictly apart.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -621,7 +621,7 @@ $$</p>
 <td>Charge–current biquaternion of a field</td>
 </tr>
 <tr>
-<td>$\tilde{\mathcal F} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$</td>
+<td>$\tilde Q_{\mathrm{pwf}} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$</td>
 <td>Power–force density biquaternion (per unit volume; not $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$)</td>
 </tr>
 <tr>
