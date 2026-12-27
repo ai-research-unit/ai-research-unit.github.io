@@ -18,11 +18,15 @@
 
 <a href="../articles_maths/the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>
 
+<a href="../articles_maths/the-primal-face-of-the-two-error-bound-decompositions-and-the-achievability-question.html">The Primal Face of the Two-Error Bound: Decompositions and the Achievability Question</a>
+
 <a href="../articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html">Modular Spectral Flats and Cube-Exclusion Acceleration</a>
 
 <a href="../articles_maths/distance-changes-forced-by-probes.html">Distance Changes Forced by Probes</a>
 
 <a href="../articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>
+
+<a href="../articles_maths/the-object-bridge-what-a-map-from-number-theory-to-tensor-placements-must-supply.html">The Object Bridge: What a Map from Number Theory to Tensor Placements Must Supply</a>
 
 <a href="../articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a>
 
@@ -31,3 +35,5 @@
 ### Operator Theory
 
 <a href="../articles_maths/spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a>
+
+<a href="../articles_maths/structured-read-matrix-product-circuits-the-model-and-the-hypotheses.html">Structured-Read Matrix-Product Circuits: The Model and the Hypotheses</a>

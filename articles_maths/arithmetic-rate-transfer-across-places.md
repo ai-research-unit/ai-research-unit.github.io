@@ -82,3 +82,4 @@ A number-field tensor that approximates a shared-index target at one embedding a
 - John von Neumann, *Collected Works*, for the analytic background on traces and lattices.
 - Wojciech Banaszczyk, "Inequalities for convex bodies and polar reciprocal lattices in $\mathbb R^n$", *Discrete & Computational Geometry* 13 (1995), 217–231.
 - The corpus articles *Algebraic Number Theory* (lattices and discriminants) and *Geometric Measure Theory* (Brunn–Minkowski and convex geometry) for the lattice-covering background.
+- The corpus article [The Object Bridge: What a Map from Number Theory to Tensor Placements Must Supply](the-object-bridge-what-a-map-from-number-theory-to-tensor-placements-must-supply.html), for the input data a transfer theorem needs and the obstructions per conjecture.

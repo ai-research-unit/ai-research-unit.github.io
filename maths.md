@@ -4709,6 +4709,9 @@
 <a href="articles_maths/the-modular-two-error-bound-and-cube-exclusion.html">The Modular Two-Error Bound and Cube-Exclusion Compression</a>
 <!-- modular $k$-flats; the pointwise supremum; rational versus real and complex values; cube-exclusion compression; the high-precision lower bound for shared indices. -->
 
+<a href="articles_maths/the-primal-face-of-the-two-error-bound-decompositions-and-the-achievability-question.html">The Primal Face of the Two-Error Bound: Decompositions and the Achievability Question</a>
+<!-- the primal object as a decomposition into simple tensors; the decomposition bound $P(T)\le\Delta(S)\log_2R(T)$ and its asymptotic form; equality on shared indices; sums of wire products; the primal value of a two-error decomposition; exact value at zero error; the open achievability questions. -->
+
 <a href="articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html">Modular Spectral Flats and Cube-Exclusion Acceleration</a>
 <!-- modular spectral lines and flats; trivalent programs; acceleration under cube exclusion; compression, tagged routing and iteration; existence of modular spectral $k$-flats. -->
 
@@ -4717,6 +4720,9 @@
 
 <a href="articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>
 <!-- places of a number field; the product formula; the field trace with a multiplier; place-wise budgets; archimedean transfer and transfer through a finite prime; the modular obstruction, the covering lemma and the line versions. -->
+
+<a href="articles_maths/the-object-bridge-what-a-map-from-number-theory-to-tensor-placements-must-supply.html">The Object Bridge: What a Map from Number Theory to Tensor Placements Must Supply</a>
+<!-- the receiving data of the transfer theorems; the definition and logical shape of an object bridge; necessary conditions and the covering budget; the obstructions for the Riemann hypothesis, ABC and Schanuel's conjecture; the checklist. -->
 
 <a href="articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a>
 <!-- the trace pairing and the dual lattice; the different and the discriminant; the covering radius and the covering lemma; the number-field covering input. -->
@@ -4728,6 +4734,9 @@
 
 <a href="articles_maths/spectral-bounds-for-matrix-products.html">Spectral Bounds for Matrix Products</a>
 <!-- the strict-inequality criterion; the copy-basis-index-to-output-point construction; the two-phase circuit criterion; the certificate bound below the geometric value. -->
+
+<a href="articles_maths/structured-read-matrix-product-circuits-the-model-and-the-hypotheses.html">Structured-Read Matrix-Product Circuits: The Model and the Hypotheses</a>
+<!-- the memory and coordinate split; the two read forms; the slice formula; the correction and relative rank; the two phase budgets; the parameter list and the inequalities of Lemma 17.1. -->
 
 ## Fractal Geometry
 

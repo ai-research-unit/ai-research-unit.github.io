@@ -80,3 +80,4 @@ The boundary-flux lemma and the lattice-box replication give the two-error bound
 
 - Volker Strassen, "The asymptotic spectrum of tensors", *Journal für die reine und angewandte Mathematik* 384 (1988), 102–152.
 - The corpus articles *Wire Capacity and the Two-Error Bound* and *Distance Changes Forced by Probes*.
+- The corpus article [The Primal Face of the Two-Error Bound: Decompositions and the Achievability Question](the-primal-face-of-the-two-error-bound-decompositions-and-the-achievability-question.html), for the primal value and the exact zero-error value.

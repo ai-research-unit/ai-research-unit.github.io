@@ -89,3 +89,4 @@ For a product $Y$ of shared indices with cost $w(Y)$, a decomposition $Y=Z+G+L$ 
 
 - Volker Strassen, "The asymptotic spectrum of tensors", *Journal für die reine und angewandte Mathematik* 384 (1988), 102–152.
 - The corpus articles *Wire Capacity and the Two-Error Bound* and *The Modular Two-Error Bound and Cube-Exclusion Compression*.
+- The corpus article [The Primal Face of the Two-Error Bound: Decompositions and the Achievability Question](the-primal-face-of-the-two-error-bound-decompositions-and-the-achievability-question.html), for the primal value and the achievability questions.

@@ -38,7 +38,7 @@ All matrix entries as independent variables therefore give a certificate with bo
 
 ## Structured reads and the gap
 
-The memory splits into two controllers $C,D$, two followers $E,F$ (lists of scalars in finite cyclic groups), and an auxiliary factor with a slot coordinate. In **phase A** the read preserves the slot and its action may depend only on $(k,E+\mu(k,C),F+\tau(k,C,D))$; in **phase B** it may depend only on $(C,E)$ and may mix slots.
+The memory splits into two controllers $C,D$, two followers $E,F$ (lists of scalars in finite cyclic groups), and an auxiliary factor with a slot coordinate. In **phase A** the read preserves the slot and its action may depend only on $(k,E+\mu(k,C),F+\tau(k,C,D))$; in **phase B** it may depend only on $(C,E)$ and may mix slots. The formal model is fixed in [Structured-Read Matrix-Product Circuits: The Model and the Hypotheses](structured-read-matrix-product-circuits-the-model-and-the-hypotheses.html).
 
 **Lemma 17.1 (spectral bound for structured matrix products).** Suppose the circuit parameters satisfy
 
@@ -86,4 +86,5 @@ A matrix-product circuit produces slices of the form $L_{\mathrm{out}}P_r(y_r)M_
 ## Further Reading
 
 - The corpus article *Arithmetic Rate Transfer Across Places*.
+- The corpus article [Structured-Read Matrix-Product Circuits: The Model and the Hypotheses](structured-read-matrix-product-circuits-the-model-and-the-hypotheses.html).
 - Volker Strassen, "The asymptotic spectrum of tensors", *Journal für die reine und angewandte Mathematik* 384 (1988), 102–152, for the algebraic theory of tensor rank and matrix-product flattenings.
