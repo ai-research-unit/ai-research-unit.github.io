@@ -16,7 +16,7 @@
 
 **The overlap, declared.** The table, the ten statements and several of the properties below overlap *The Plain Bilinear Product* and the doubling article. A construction must produce the object those articles use. What this article adds is the order of the argument, the associativity proof inside the coefficient display, the derivation of the tensor product, and the accounting of what is chosen and what is forced.
 
-**Boundaries.** The algebra as a structure, with its scalar extension, is *The Plain Bilinear Product*, above this article in this category; its centre is *Centre, Invertibles, Zero Divisors and Division Algebras*, and the absence of division is *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the annihilators and the unit criterion are *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*; the forms and their algebraic norms are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the square of an element and its roots are *The Squaring Map of the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
+**Boundaries.** The algebra as a structure, with its scalar extension, is *The Plain Bilinear Product*, above this article in this category; its centre is *Centre, Invertibles, Zero Divisors and Division Algebras*, and the absence of division is *N-Null Elements in the Biquaternion Algebra: the Zero Divisors*. The stack of three layers is *The Cayley–Dickson Construction of the Biquaternion Algebra*, beside this one. The element and its three coordinate systems are *The Complex Four-Dimensional Space*; the four conjugations are *The Four Conjugations*; the annihilators and the unit criterion are *N-Null Elements in the Biquaternion Algebra: the Zero Divisors*; the forms and their algebraic norms are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the square of an element and its roots are *The Squaring Map of the Biquaternion Algebra*. The real case of this construction is *The Axis-Free Construction of the Quaternion Algebra*, in the Quaternions category.
 
 ## The Data
 
@@ -271,7 +271,7 @@ $$
 
 **The centre of the display.** The matrix $L(\tilde Q)$ has trace $4Q_t$ and determinant $\langle\tilde Q\rangle_{\natural}^{2}$, the square of the norm of §*The Norm*, so the display separates the scalar part from the rest by its trace and detects the zero divisors by its determinant.
 
-**The check.** The trace identity held exactly on one hundred random complex elements, and the determinant identity to $7.7\times10^{-14}$. The rank of $L(\tilde Q)$ was $4$ on an invertible element and $2$ on the zero divisor $e_t+i\vec e_x$, which is the rank statement behind the annihilator dimension of *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*.
+**The check.** The trace identity held exactly on one hundred random complex elements, and the determinant identity to $7.7\times10^{-14}$. The rank of $L(\tilde Q)$ was $4$ on an invertible element and $2$ on the zero divisor $e_t+i\vec e_x$, which is the rank statement behind the annihilator dimension of *N-Null Elements in the Biquaternion Algebra: the Zero Divisors*.
 
 ## The First Properties
 
@@ -361,8 +361,8 @@ because $\vec u^2=-e_t$ and $i^2=-e_t$, so both factors are nonzero and both are
 
 | class | equation | the set |
 |---|---|---|
-| units | $\langle\tilde Q\rangle_{\natural}\neq0$ | the complement of the null cone |
-| zero divisors | $\langle\tilde Q\rangle_{\natural}=0$ | the null cone, of real dimension six |
+| units | $\langle\tilde Q\rangle_{\natural}\neq0$ | the complement of the N-null cone |
+| zero divisors | $\langle\tilde Q\rangle_{\natural}=0$ | the N-null cone, of real dimension six |
 | idempotents | $\tilde Q^2=\tilde Q$ | a sphere of Hermitian idempotents, and more |
 | roots of $-e_t$ | $\tilde Q^2=-e_t$ | $\{\pm ie_t\}$ and the quadric $B^2=1$ |
 | roots of $+e_t$ | $\tilde Q^2=+e_t$ | $\{\pm e_t\}$ and the quadric $B^2=-1$ |
@@ -484,7 +484,7 @@ Two bits are left over and both are absorbed: the orientation of the three vecto
 - [The Cayley–Dickson Construction of the Biquaternion Algebra](the-cayley-dickson-construction-of-the-biquaternion-algebra.html), for the stack of three layers and the proof that the third is a scalar extension.
 - [The Axis-Free Construction of the Quaternion Algebra](the-axis-free-construction-of-the-quaternion-algebra.html), for the real case, the ten statements and the associativity proof this article repeats.
 - [The Four Conjugations](the-four-conjugations.html), for the four conjugations, their group and the three coordinate systems.
-- [Zero Divisors and Invertibles](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the annihilators, their dimension two, and the unit criterion.
+- [Zero Divisors and Invertibles](n-null-elements-in-the-biquaternion-algebra-zero-divisors.html), for the annihilators, their dimension two, and the unit criterion.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the norm as a form, its conjugates and its vanishing set.
 - [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square, and [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the classification of the idempotents.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the axis-free array and the reason the coefficient basis is the one that names no direction.

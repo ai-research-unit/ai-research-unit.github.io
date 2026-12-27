@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The isometry classes of non-degenerate quadratic forms over a field carry two operations: the orthogonal sum, which adds dimensions, and the tensor product, which multiplies them. Witt cancellation makes the first operation invertible, and the second distributes over it, so the isometry classes form a ring. Quotienting by the forms that are sums of hyperbolic planes removes the part of a form that carries no anisotropic information and produces the **Witt ring** $W(F)$, the home of the classical invariants of a quadratic form. This article constructs the ring, the **Grothendieck–Witt ring** $GW(F)$ from which it descends, the invariants — dimension, discriminant, signature, Hasse invariant — the ideal filtration whose successive quotients are the Milnor K-theory groups, and the **Albert form** of a biquaternion algebra, whose anisotropy is the division criterion for that algebra.
+The isometry classes of non-degenerate quadratic forms over a field carry two operations: the orthogonal sum, which adds dimensions, and the tensor product, which multiplies them. Witt cancellation makes the first operation invertible, and the second distributes over it, so the isometry classes form a ring. Quotienting by the forms that are sums of hyperbolic planes removes the part of a form that carries no null-free information and produces the **Witt ring** $W(F)$, the home of the classical invariants of a quadratic form. This article constructs the ring, the **Grothendieck–Witt ring** $GW(F)$ from which it descends, the invariants — dimension, discriminant, signature, Hasse invariant — the ideal filtration whose successive quotients are the Milnor K-theory groups, and the **Albert form** of a biquaternion algebra, whose anisotropy is the division criterion for that algebra.
 
 The base is a field $F$ of characteristic not $2$ throughout, since every construction uses the cancellation theorem of *Witt's Theorems*. The isometry class, the discriminant and the signed discriminant are from *Bilinear Forms* and *The Rotation Group and Orientation*; the Witt index and the decomposition $V \cong V_0 \perp m\,H$ are from *Witt's Theorems*; the tensor product of quadratic forms uses the tensor product of vector spaces from category 04. The characteristic classes are stated as standard results and the final identification with Milnor K-theory is cited.
 
@@ -87,13 +87,13 @@ which is hyperbolic of dimension $2\dim q$, hence a sum of $\dim q$ hyperbolic p
 
 ## The Witt Ring
 
-### Isometry Classes of Anisotropic Forms
+### Isometry Classes of Null-freec Forms
 
-**Theorem.** Every class in $W(F)$ has a unique representative that is anisotropic, and $[q] = 0$ in $W(F)$ if and only if $q$ is hyperbolic, that is $q \cong m\,H$ for some $m$.
+**Theorem.** Every class in $W(F)$ has a unique representative that is null-free, and $[q] = 0$ in $W(F)$ if and only if $q$ is hyperbolic, that is $q \cong m\,H$ for some $m$.
 
-**Proof.** By the decomposition theorem of *Witt's Theorems*, $q \cong q_t \perp m\,H$ with $q_t$ anisotropic. In $W(F)$ the hyperbolic part is zero, so $[q] = [q_t]$; conversely if $[q]=0$ then $q$ differs from a hyperbolic form by a hyperbolic summand, and cancellation of hyperbolic planes removes it. Uniqueness of $q_t$ up to isometry is the uniqueness statement of the decomposition theorem.
+**Proof.** By the decomposition theorem of *Witt's Theorems*, $q \cong q_t \perp m\,H$ with $q_t$ null-free. In $W(F)$ the hyperbolic part is zero, so $[q] = [q_t]$; conversely if $[q]=0$ then $q$ differs from a hyperbolic form by a hyperbolic summand, and cancellation of hyperbolic planes removes it. Uniqueness of $q_t$ up to isometry is the uniqueness statement of the decomposition theorem.
 
-So $W(F)$ is generated, as an additive group, by the isometry classes of anisotropic forms; two orthogonal sums of anisotropic forms are equal exactly when their anisotropic parts are isometric, and a relation appears whenever an anisotropic form splits as an orthogonal sum of two smaller forms, so the group is a quotient of the free abelian group on those classes and is not free in general.
+So $W(F)$ is generated, as an additive group, by the isometry classes of null-free forms; two orthogonal sums of null-free forms are equal exactly when their null-free parts are isometric, and a relation appears whenever a null-free form splits as an orthogonal sum of two smaller forms, so the group is a quotient of the free abelian group on those classes and is not free in general.
 
 ### The Dimension and the Sign
 
@@ -151,23 +151,23 @@ a form of dimension $2^n$. Thus $\langle\!\langle a \rangle\!\rangle = \langle 1
 
 **Proof.** The classes $[\langle a\rangle]$ of the one-dimensional forms generate $W(F)$ as an abelian group, because a diagonal form satisfies $[\langle a_1, \ldots, a_m\rangle] = \sum_i[\langle a_i\rangle]$, the orthogonal sum being the sum in $W(F)$, and because $[\langle -1\rangle] = -[\langle 1\rangle]$, the relation $[\langle 1\rangle] + [\langle -1\rangle] = [H] = 0$ holding since $\langle 1\rangle \perp \langle -1\rangle = H$. The augmentation is onto with kernel $I$, so $I$ is generated by the classes $[\langle 1\rangle] - [\langle a\rangle] = [\langle 1, -a\rangle] = \langle\!\langle a\rangle\!\rangle$. An element of $I^n$ is a sum of products of $n$ elements of $I$, each an integral combination of one-fold Pfister forms; expanding a product of such combinations gives an integral combination of products of $n$ one-fold Pfister forms, and a product of Pfister forms is the Pfister form of the concatenated list by the first part of the proposition.
 
-**Theorem (Pfister).** An $n$-fold Pfister form is either anisotropic, or hyperbolic; in the second case it is the orthogonal sum of $2^{n-1}$ hyperbolic planes.
+**Theorem (Pfister).** An $n$-fold Pfister form is either null-free, or hyperbolic; in the second case it is the orthogonal sum of $2^{n-1}$ hyperbolic planes.
 
-**Proof for $n = 1$.** The form $\langle 1, -a\rangle$ represents zero exactly when $a = x^2$ for some $x \in F^\times$, that is exactly when $a$ is a square; then $\langle 1, -a\rangle \cong \langle 1, -1\rangle = H$, and otherwise the equation $x^2 = ay^2$ has only the trivial solution, so the form is anisotropic.
+**Proof for $n = 1$.** The form $\langle 1, -a\rangle$ represents zero exactly when $a = x^2$ for some $x \in F^\times$, that is exactly when $a$ is a square; then $\langle 1, -a\rangle \cong \langle 1, -1\rangle = H$, and otherwise the equation $x^2 = ay^2$ has only the trivial solution, so the form is null-free.
 
-**Proof for $n = 2$.** The form $\langle\!\langle a, b\rangle\!\rangle = \langle 1, -a, -b, ab\rangle$ is the norm of the quaternion algebra $(a, b)_F$ with basis $1, i, j, ij$ satisfying $i^2 = a$, $j^2 = b$ and $ij = -ji$; by the norm theory of *Quadratic Forms over Algebras and Norms*, the norm is isotropic exactly when the algebra is not a division algebra. In that case the algebra is $M_2(F)$, and the norm becomes the determinant, which is isometric to $2H$ by the identity
+**Proof for $n = 2$.** The form $\langle\!\langle a, b\rangle\!\rangle = \langle 1, -a, -b, ab\rangle$ is the norm of the quaternion algebra $(a, b)_F$ with basis $1, i, j, ij$ satisfying $i^2 = a$, $j^2 = b$ and $ij = -ji$; by the norm theory of *Quadratic Forms over Algebras and Norms*, the norm is null exactly when the algebra is not a division algebra. In that case the algebra is $M_2(F)$, and the norm becomes the determinant, which is isometric to $2H$ by the identity
 
 $$
 xw - yz = \Bigl(\frac{x + w}{2}\Bigr)^2 - \Bigl(\frac{x - w}{2}\Bigr)^2 - \Bigl(\frac{y + z}{2}\Bigr)^2 + \Bigl(\frac{y - z}{2}\Bigr)^2
 $$
 
-for the four matrix entries, the change of variables being invertible when $2 \neq 0$. Hence an isotropic $2$-fold Pfister form is hyperbolic.
+for the four matrix entries, the change of variables being invertible when $2 \neq 0$. Hence a null $2$-fold Pfister form is hyperbolic.
 
 The general case is the classical theorem of Pfister and is cited as standard; it is proved by induction on $n$, the inductive step using the two structural properties of Pfister forms recorded next.
 
-**Remark.** Let $\pi$ be an $n$-fold Pfister form. Then $\pi \otimes \pi \cong 2^n \pi$, and $\pi$ is **round**: if $\pi$ represents $x \in F^\times$, then $\pi \otimes \langle 1, -x\rangle \cong \pi$. The first identity says that $\pi$ is a group form, and the second is what makes an isotropic Pfister form collapse to a sum of hyperbolic planes. Both are standard consequences of the multiplicativity of the Pfister construction.
+**Remark.** Let $\pi$ be an $n$-fold Pfister form. Then $\pi \otimes \pi \cong 2^n \pi$, and $\pi$ is **round**: if $\pi$ represents $x \in F^\times$, then $\pi \otimes \langle 1, -x\rangle \cong \pi$. The first identity says that $\pi$ is a group form, and the second is what makes a null Pfister form collapse to a sum of hyperbolic planes. Both are standard consequences of the multiplicativity of the Pfister construction.
 
-**Corollary.** The two-fold Pfister form $\langle\!\langle a, b\rangle\!\rangle$ is the norm of the quaternion algebra $(a, b)_F$; Pfister's theorem in that case states that the norm of a quaternion algebra is anisotropic exactly when the algebra is a division algebra, and hyperbolic exactly when the algebra splits.
+**Corollary.** The two-fold Pfister form $\langle\!\langle a, b\rangle\!\rangle$ is the norm of the quaternion algebra $(a, b)_F$; Pfister's theorem in that case states that the norm of a quaternion algebra is null-free exactly when the algebra is a division algebra, and hyperbolic exactly when the algebra splits.
 
 ### The Albert Form
 
@@ -189,19 +189,19 @@ $$
 
 *Proof.* The product of the six entries is $(-1)^3 (abcd)^2$, so the discriminant is the square class of $-1$ whatever the parameters; the signed discriminant is $d(q) = (-1)^{n(n-1)/2}\Delta(q)$ of the section above, with $n = 6$, so $d(\digamma_{\mathrm{map},B}) = (-1)^{15}\cdot(-1) = 1$.
 
-**Theorem (Albert).** The biquaternion algebra $B = (a, b)_F \otimes_F (c, d)_F$ is a division algebra if and only if its Albert form $\digamma_{\mathrm{map},B}$ is anisotropic over $F$.
+**Theorem (Albert).** The biquaternion algebra $B = (a, b)_F \otimes_F (c, d)_F$ is a division algebra if and only if its Albert form $\digamma_{\mathrm{map},B}$ is null-free over $F$.
 
 The statement is the dimension-$6$ companion of the corollary above, and its proof matches a zero divisor of $B$ with a nontrivial zero of $\digamma_{\mathrm{map},B}$; it is cited as standard (Lam, *Introduction to Quadratic Forms over Fields*, III, Theorem 4.8). The criterion by which the anisotropy is decided over a local field is Springer's theorem, in *Local Fields*.
 
-**Remark (the index, read from the form).** When $\digamma_{\mathrm{map},B}$ is isotropic, the index of $B$ is read from the type of isotropy, and the three cases exhaust the values the index can take:
+**Remark (the index, read from the form).** When $\digamma_{\mathrm{map},B}$ is null, the index of $B$ is read from the kind of null element, and the three cases exhaust the values the index can take:
 
 1. $B \cong M_4(F)$, of index $1$, exactly when $\digamma_{\mathrm{map},B}$ is hyperbolic, that is $\digamma_{\mathrm{map},B} \cong \langle 1, -1, 1, -1, 1, -1\rangle$;
-2. $B \cong \mathsf{M}_2(D)$ for a quaternion division algebra $D$, of index $2$, exactly when $\digamma_{\mathrm{map},B}$ is isotropic but not hyperbolic, equivalently $\digamma_{\mathrm{map},B} \cong \langle 1, -1, e, f, g, h\rangle$ with the four-dimensional form $\langle e, f, g, h\rangle$ anisotropic;
-3. $B$ is a division algebra, of index $4$, exactly when $\digamma_{\mathrm{map},B}$ is anisotropic.
+2. $B \cong \mathsf{M}_2(D)$ for a quaternion division algebra $D$, of index $2$, exactly when $\digamma_{\mathrm{map},B}$ is null but not hyperbolic, equivalently $\digamma_{\mathrm{map},B} \cong \langle 1, -1, e, f, g, h\rangle$ with the four-dimensional form $\langle e, f, g, h\rangle$ null-free;
+3. $B$ is a division algebra, of index $4$, exactly when $\digamma_{\mathrm{map},B}$ is null-free.
 
 **Remark (isomorphism).** Two biquaternion algebras over $F$ are isomorphic as $F$-algebras if and only if their Albert forms are **similar**, that is, isometric up to multiplication by a scalar from $F^\times$. This is the dimension-$6$ companion of the statement that two quaternion algebras are isomorphic exactly when their norm forms are isometric.
 
-**Example (over $\mathbb{R}$).** Over $\mathbb{R}$ the quaternion algebra $(a, b)_\mathbb{R}$ is split, that is $M_2(\mathbb{R})$, exactly when $a > 0$ or $b > 0$, and it is $\mathbb{H}$ otherwise; so the Brauer group $\operatorname{Br}(\mathbb{R}) \cong \mathbb{Z}/2$ has two elements, and the two factors of $B$ represent the same element exactly when both are split or both are $\mathbb{H}$. The Albert form over $\mathbb{R}$ is hyperbolic, of signature $(3, 3)$, exactly in that case, and it has signature $(5, 1)$ or $(1, 5)$ otherwise. It is therefore isotropic for every choice of $a, b, c, d$, and no real biquaternion algebra is a division algebra, in agreement with the computation $\operatorname{Br}(\mathbb{R}) \cong \mathbb{Z}/2$ of *Central Simple Algebras and the Brauer Group* and with the real case of *Division Algebras*.
+**Example (over $\mathbb{R}$).** Over $\mathbb{R}$ the quaternion algebra $(a, b)_\mathbb{R}$ is split, that is $M_2(\mathbb{R})$, exactly when $a > 0$ or $b > 0$, and it is $\mathbb{H}$ otherwise; so the Brauer group $\operatorname{Br}(\mathbb{R}) \cong \mathbb{Z}/2$ has two elements, and the two factors of $B$ represent the same element exactly when both are split or both are $\mathbb{H}$. The Albert form over $\mathbb{R}$ is hyperbolic, of signature $(3, 3)$, exactly in that case, and it has signature $(5, 1)$ or $(1, 5)$ otherwise. It is therefore null for every choice of $a, b, c, d$, and no real biquaternion algebra is a division algebra, in agreement with the computation $\operatorname{Br}(\mathbb{R}) \cong \mathbb{Z}/2$ of *Central Simple Algebras and the Brauer Group* and with the real case of *Division Algebras*.
 
 ### The Higher Ideal Quotients
 
@@ -253,13 +253,13 @@ the product over all orderings of $F$, is a ring homomorphism, and its image is 
 
 **Example (real closed field).** If $F$ is real closed it has a unique ordering and is its own real closure, so $W(F) \cong \mathbb{Z}$, generated by $[\langle 1\rangle]$, and the fundamental ideal is $I = 2\mathbb{Z}$, with $I^n = 2^n\mathbb{Z}$. The quotient $I^n/I^{n+1} \cong \mathbb{Z}/2\mathbb{Z}$ is generated by the class of the $n$-fold Pfister form, in agreement with the Milnor–Voevodsky statement.
 
-**Example ($\mathbb{R}$ and $\mathbb{Q}$).** For $\mathbb{R}$ there is a single ordering and the signature is the difference of the numbers of positive and negative squares in a diagonal form, so $W(\mathbb{R}) \cong \mathbb{Z}$ and a form is hyperbolic exactly when its signature vanishes. The field $\mathbb{Q}$ also has a single ordering, but the signature $W(\mathbb{Q}) \to \mathbb{Z}$ is far from injective: the form $\langle 1, -2\rangle$ has signature $1 - 1 = 0$ and is not hyperbolic, because $2$ is not a square in $\mathbb{Q}$ and the form is anisotropic of dimension $2$. The same form exhibits $2$-torsion in $W(\mathbb{Q})$, since
+**Example ($\mathbb{R}$ and $\mathbb{Q}$).** For $\mathbb{R}$ there is a single ordering and the signature is the difference of the numbers of positive and negative squares in a diagonal form, so $W(\mathbb{R}) \cong \mathbb{Z}$ and a form is hyperbolic exactly when its signature vanishes. The field $\mathbb{Q}$ also has a single ordering, but the signature $W(\mathbb{Q}) \to \mathbb{Z}$ is far from injective: the form $\langle 1, -2\rangle$ has signature $1 - 1 = 0$ and is not hyperbolic, because $2$ is not a square in $\mathbb{Q}$ and the form is null-free of dimension $2$. The same form exhibits $2$-torsion in $W(\mathbb{Q})$, since
 
 $$
 2\langle 1, -2\rangle \cong \langle 1, 1, -2, -2\rangle \cong \langle\!\langle 2, 2\rangle\!\rangle
 $$
 
-is isotropic — in the middle form the vector $(2, 0, 1, 1)$ satisfies $q = 4 + 0 - 2 - 2 = 0$, because $4 = 2 + 2$ — and an isotropic twofold Pfister form is hyperbolic; hence $2[\langle 1, -2\rangle] = 0$ while $[\langle 1, -2\rangle] \neq 0$. So the total signature sees only part of $W(F)$, and over $\mathbb{Q}$ the arithmetic of the anisotropic forms is not visible to the single ordering.
+is null — in the middle form the vector $(2, 0, 1, 1)$ satisfies $q = 4 + 0 - 2 - 2 = 0$, because $4 = 2 + 2$ — and a null twofold Pfister form is hyperbolic; hence $2[\langle 1, -2\rangle] = 0$ while $[\langle 1, -2\rangle] \neq 0$. So the total signature sees only part of $W(F)$, and over $\mathbb{Q}$ the arithmetic of the null-free forms is not visible to the single ordering.
 
 ## Examples
 
@@ -297,9 +297,9 @@ $$
 \boxed{\;W(\mathbb{F}_q) \cong \begin{cases} \mathbb{Z}/4\mathbb{Z}, & q \equiv 3 \pmod 4, \\ \mathbb{Z}/2\mathbb{Z} \times \mathbb{Z}/2\mathbb{Z}, & q \equiv 1 \pmod 4. \end{cases}\;}
 $$
 
-The generator in the first case is the class of $\langle 1\rangle$, of order four, with $2[\langle 1\rangle] = [\langle 1, 1\rangle]$ the nonzero class of the anisotropic plane; in the second case $-1$ is a square, the form $\langle 1, 1\rangle$ is hyperbolic so $2[\langle 1\rangle] = 0$, and the second generator is the class of the anisotropic plane $\langle 1, a\rangle$ for any nonsquare $a$.
+The generator in the first case is the class of $\langle 1\rangle$, of order four, with $2[\langle 1\rangle] = [\langle 1, 1\rangle]$ the nonzero class of the null-free plane; in the second case $-1$ is a square, the form $\langle 1, 1\rangle$ is hyperbolic so $2[\langle 1\rangle] = 0$, and the second generator is the class of the null-free plane $\langle 1, a\rangle$ for any nonsquare $a$.
 
-**Example.** For $\mathbb{F}_3$ the square classes are $\{1, -1\}$ with $-1$ a nonsquare; the form $x^2 + y^2$ is anisotropic, so $[\langle 1, 1\rangle] \neq 0$ and $[\langle 1\rangle]$ has order four, giving $W(\mathbb{F}_3) \cong \mathbb{Z}/4\mathbb{Z}$.
+**Example.** For $\mathbb{F}_3$ the square classes are $\{1, -1\}$ with $-1$ a nonsquare; the form $x^2 + y^2$ is null-free, so $[\langle 1, 1\rangle] \neq 0$ and $[\langle 1\rangle]$ has order four, giving $W(\mathbb{F}_3) \cong \mathbb{Z}/4\mathbb{Z}$.
 
 ## Summary
 
@@ -307,11 +307,11 @@ The isometry classes of non-degenerate quadratic forms over a field $F$ of chara
 
 The **tensor product** of quadratic forms is characterised by $(q\otimes q')(v \otimes w) = \mathfrak{Q}(v)q'(w)$ and $B_{q\otimes q'} = B\otimes B'$, and in diagonal bases it multiplies entries: $\langle a_i\rangle \otimes \langle b_j\rangle = \langle a_ib_j\rangle$. Addition and tensor product make $GW(F)$ a commutative ring; the subgroup generated by the hyperbolic plane is the ideal $\mathbb{Z}[H]$ (because $H\otimes q \cong q\perp(-q)$ is hyperbolic), and the quotient is the **Witt ring** $W(F)$.
 
-Every class in $W(F)$ has a unique anisotropic representative, and a form is zero in $W(F)$ exactly when it is hyperbolic. The dimension modulo $2$ is the augmentation $W(F) \to \mathbb{Z}/2$, whose kernel is the **fundamental ideal** $I$. The **signed discriminant** $d(q) = (-1)^{n(n-1)/2}\Delta(q)$ descends to $W(F)$ and induces an isomorphism $I/I^2 \cong F^\times/(F^\times)^2$, vanishing on $I^2$. The **Hasse invariant** $\vec e_y$ embeds $I^2/I^3$ into the two-torsion of the Brauer group, and **Milnor's conjecture**, proved by Voevodsky, identifies $I^n/I^{n+1} \cong k_n^M(F)/2$ with Milnor K-theory modulo $2$. The basic computations are $W(\mathbb{C}) \cong \mathbb{Z}/2$, $W(\mathbb{R}) \cong \mathbb{Z}$ via the signature, and $W(\mathbb{F}_q) \cong \mathbb{Z}/4$ for $q \equiv 3 \pmod 4$ and $\mathbb{Z}/2 \times \mathbb{Z}/2$ for $q \equiv 1 \pmod 4$.
+Every class in $W(F)$ has a unique null-free representative, and a form is zero in $W(F)$ exactly when it is hyperbolic. The dimension modulo $2$ is the augmentation $W(F) \to \mathbb{Z}/2$, whose kernel is the **fundamental ideal** $I$. The **signed discriminant** $d(q) = (-1)^{n(n-1)/2}\Delta(q)$ descends to $W(F)$ and induces an isomorphism $I/I^2 \cong F^\times/(F^\times)^2$, vanishing on $I^2$. The **Hasse invariant** $\vec e_y$ embeds $I^2/I^3$ into the two-torsion of the Brauer group, and **Milnor's conjecture**, proved by Voevodsky, identifies $I^n/I^{n+1} \cong k_n^M(F)/2$ with Milnor K-theory modulo $2$. The basic computations are $W(\mathbb{C}) \cong \mathbb{Z}/2$, $W(\mathbb{R}) \cong \mathbb{Z}$ via the signature, and $W(\mathbb{F}_q) \cong \mathbb{Z}/4$ for $q \equiv 3 \pmod 4$ and $\mathbb{Z}/2 \times \mathbb{Z}/2$ for $q \equiv 1 \pmod 4$.
 
-The **Pfister forms** $\langle\!\langle a_1, \ldots, a_n\rangle\!\rangle = \bigotimes_i \langle 1, -a_i\rangle$ have dimension $2^n$, have discriminant $1$ for $n \geq 2$, and lie in $I^n$; the group $I^n$ is generated by the $n$-fold Pfister forms, and **Pfister's theorem** states that an $n$-fold Pfister form is either anisotropic or hyperbolic, in the second case being the sum of $2^{n-1}$ hyperbolic planes. The twofold case is the norm of the quaternion algebra $(a, b)_F$, so the theorem there says that the norm is anisotropic exactly when the algebra is a division algebra. The **Albert form** $\langle a, b, -ab, -c, -d, cd\rangle$ of the biquaternion algebra $(a,b)_F \otimes_F (c,d)_F$ is the analogous object one level up: of dimension $6$, of trivial signed discriminant, not a Pfister form, and anisotropic exactly when the biquaternion algebra is a division algebra, with the type of isotropy reading off the index $1$, $2$ or $4$. A Pfister form satisfies $\pi \otimes \pi \cong 2^n\pi$ and is round: it satisfies $\pi \otimes \langle 1, -x\rangle \cong \pi$ for every nonzero value $x$ that it represents.
+The **Pfister forms** $\langle\!\langle a_1, \ldots, a_n\rangle\!\rangle = \bigotimes_i \langle 1, -a_i\rangle$ have dimension $2^n$, have discriminant $1$ for $n \geq 2$, and lie in $I^n$; the group $I^n$ is generated by the $n$-fold Pfister forms, and **Pfister's theorem** states that an $n$-fold Pfister form is either null-free or hyperbolic, in the second case being the sum of $2^{n-1}$ hyperbolic planes. The twofold case is the norm of the quaternion algebra $(a, b)_F$, so the theorem there says that the norm is null-free exactly when the algebra is a division algebra. The **Albert form** $\langle a, b, -ab, -c, -d, cd\rangle$ of the biquaternion algebra $(a,b)_F \otimes_F (c,d)_F$ is the analogous object one level up: of dimension $6$, of trivial signed discriminant, not a Pfister form, and null-free exactly when the biquaternion algebra is a division algebra, with the kind of null element reading off the index $1$, $2$ or $4$. A Pfister form satisfies $\pi \otimes \pi \cong 2^n\pi$ and is round: it satisfies $\pi \otimes \langle 1, -x\rangle \cong \pi$ for every nonzero value $x$ that it represents.
 
-For a formally real field and an ordering $P$, extension to the real closure gives the **signature** ring homomorphism $\operatorname{sign}_P : W(F) \to \mathbb{Z}$, and the total signature is a ring homomorphism of $W(F)$ into a product of copies of $\mathbb{Z}$, so its kernel contains the nilradical of $W(F)$. Over $\mathbb{R}$ the signature is an isomorphism onto $\mathbb{Z}$ and detects hyperbolicity; over $\mathbb{Q}$ it does not, since $\langle 1, -2\rangle$ has signature $0$ and is anisotropic, and $W(\mathbb{Q})$ even has $2$-torsion, $2[\langle 1, -2\rangle] = 0$, because the isotropic twofold Pfister form $\langle 1, 1, -2, -2\rangle$ is hyperbolic.
+For a formally real field and an ordering $P$, extension to the real closure gives the **signature** ring homomorphism $\operatorname{sign}_P : W(F) \to \mathbb{Z}$, and the total signature is a ring homomorphism of $W(F)$ into a product of copies of $\mathbb{Z}$, so its kernel contains the nilradical of $W(F)$. Over $\mathbb{R}$ the signature is an isomorphism onto $\mathbb{Z}$ and detects hyperbolicity; over $\mathbb{Q}$ it does not, since $\langle 1, -2\rangle$ has signature $0$ and is null-free, and $W(\mathbb{Q})$ even has $2$-torsion, $2[\langle 1, -2\rangle] = 0$, because the null twofold Pfister form $\langle 1, 1, -2, -2\rangle$ is hyperbolic.
 
 ## Summary of Notation
 

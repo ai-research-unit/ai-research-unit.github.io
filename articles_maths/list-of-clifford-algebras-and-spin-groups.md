@@ -76,12 +76,12 @@ Inside the invertibles of the Clifford algebra sit the Clifford group, the Pin g
 
 ## The Spinor Modules
 
-A Clifford module is a module over the Clifford algebra, and the spinor module is the irreducible one, built explicitly from a maximal isotropic subspace; its parity splitting is the grading that defines the half-spinors.
+A Clifford module is a module over the Clifford algebra, and the spinor module is the irreducible one, built explicitly from a maximal null subspace; its parity splitting is the grading that defines the half-spinors.
 
 | Object or property | The statement | Introduced in |
 |---|---|---|
 | a Clifford module | a left module over $\mathrm{Cl}(V,\mathfrak{Q})$, with the $\mathbb{Z}/2$-grading it inherits | *Spin Representations and Clifford Modules with Inner Conjugation* |
-| the spinor module from a maximal isotropic subspace | $\Delta = \Lambda^\bullet W$ for $V = W \oplus W'$; the Clifford action $c(w + w') = \varepsilon(w) + \iota(w')$ | *Spin Representations and Clifford Modules with Inner Conjugation* |
+| the spinor module from a maximal null subspace | $\Delta = \Lambda^\bullet W$ for $V = W \oplus W'$; the Clifford action $c(w + w') = \varepsilon(w) + \iota(w')$ | *Spin Representations and Clifford Modules with Inner Conjugation* |
 | the dimension of $\Delta$ | $2^m$ over $\mathbb{C}$ for $n = 2m$ or $2m+1$; the module is $D^k$ in the real cases | *Spin Representations and Clifford Modules with Inner Conjugation*; *Bott Periodicity and the Classification* |
 | the grading and the half-spin representations | in even dimension $\Delta = \Delta_+ \oplus \Delta_-$ by the volume element; the half-spin representations $\rho_\pm$ | *Spin Representations and Clifford Modules with Inner Conjugation* |
 | the infinitesimal spin representation | $d\rho(v \wedge w) = \tfrac14[c(v),c(w)]$ on $\mathrm{SO}(V,\mathfrak{Q}) \cong \Lambda^2V$ | *Spin Representations and Clifford Modules with Inner Conjugation* |

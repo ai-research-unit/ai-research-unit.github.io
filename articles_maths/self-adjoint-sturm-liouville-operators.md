@@ -46,7 +46,7 @@ $$
 \mathrm{dom}\,T = \Bigl\{y\in L^2_w : y,y'\in AC_{\mathrm{loc}},\ \ell y\in L^2_w,\ \text{the conditions hold at } a,b\Bigr\} .
 $$
 
-*Proof.* The bracket $[p(y\bar v'-y'\bar v)]_a^b$ is the sum of the two endpoint forms; a separated condition at each endpoint makes each endpoint form vanish because the pair $(y,(py'))$ is parallel to $(\alpha_2,-\alpha_1)$, so the assembled vector is isotropic, and a coupled condition with a Lagrangian matrix makes the whole form vanish. The self-adjointness is the preceding theorem, and the domain is the maximal domain cut down by the conditions.
+*Proof.* The bracket $[p(y\bar v'-y'\bar v)]_a^b$ is the sum of the two endpoint forms; a separated condition at each endpoint makes each endpoint form vanish because the pair $(y,(py'))$ is parallel to $(\alpha_2,-\alpha_1)$, so the assembled vector is null, and a coupled condition with a Lagrangian matrix makes the whole form vanish. The self-adjointness is the preceding theorem, and the domain is the maximal domain cut down by the conditions.
 
 **Theorem (compact resolvent and the eigenfunction expansion).** Let the problem be regular and let $T$ be a self-adjoint extension. Then $T$ has a compact resolvent, its spectrum is discrete, real and simple, the eigenvalues $\lambda_1<\lambda_2<\cdots$ tend to infinity, and the eigenfunctions $\digamma_{\mathrm{map},n}$ are complete in $L^2_w(a,b)$:
 

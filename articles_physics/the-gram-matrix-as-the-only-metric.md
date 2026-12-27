@@ -98,7 +98,7 @@ Two corollaries are worth naming, because they are usually left implicit.
 
 The framework cannot produce a metric of another signature by this route. A Riemannian $(4,0)$ metric or a split $(2,2)$ metric is not available, and not because of a defect in the frames. $\mathbb{B}_{\Phi}$'s form has inertia $(3,1)$; a congruence preserves it; so $(3,1)$ is all that comes out. A Euclidean metric would need a different sector, and the corpus has one: $\mathbb{B}_{H}$ carries the quaternionic norm with all four coefficients $+1$, which is $(4,0)$. The sector is what fixes the signature, and this is the precise sense in which the choice of sector is a physical choice and not a notation.
 
-The null cone of the metric is the zero-divisor cone. A vector is null for the metric exactly when its biquaternion norm vanishes, and the elements of $\mathbb{B}_{\Phi}$ with vanishing norm are exactly the zero divisors of the algebra together with the origin. So the light cone is not imported: it is the singular set the algebra already has, and the frame carries it to the manifold point by point.
+The N-null cone of the metric is the zero-divisor cone. A vector is null for the metric exactly when its biquaternion norm vanishes, and the elements of $\mathbb{B}_{\Phi}$ with vanishing norm are exactly the zero divisors of the algebra together with the origin. So the light cone is not imported: it is the singular set the algebra already has, and the frame carries it to the manifold point by point.
 
 ## One Minus, One Substitution
 
@@ -176,8 +176,8 @@ The count reconciles: sixteen frame functions, six local rotor parameters, ten m
 - [Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html), for the three routes to a curved metric and the boundary of the programme.
 - [The Two-Sided Derivative and the Star Eigenvalue](the-two-sided-derivative-and-the-star-eigenvalue.html), for the connection that the frame still needs before any derivative can be taken.
 - [The Curved Dirac Operator and Its Square](the-curved-dirac-operator-and-its-square.html), for the one place where the missing measure bites.
-- [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the material sector, its form, and the identification of its null cone with the zero divisors.
-- [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html), for the singular set that the metric's null cone reproduces point by point.
+- [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the material sector, its form, and the identification of its N-null cone with the zero divisors.
+- [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html), for the singular set that the metric's N-null cone reproduces point by point.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the rule that the sector fixes the signs and for the status of a frame as an unpreferred concept.
 - Robert M. Wald, *General Relativity* (Chicago, 1984), for Sylvester's law of inertia, orthonormal frames, and the tetrad formulation.
 - Charles W. Misner, Kip S. Thorne, and John A. Wheeler, *Gravitation* (Freeman, 1973), for the vierbein as the object that carries a metric between coordinate and orthonormal descriptions.

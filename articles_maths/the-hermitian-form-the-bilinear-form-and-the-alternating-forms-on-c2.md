@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This article treats the three canonical forms on $\mathbb C^{2}$: the Hermitian form $H$, the complex bilinear form $B$, and the alternating forms. It records its Gram matrices, the identity $\Lambda^{2}(\mathbb C^{2})^{\ast}=(\Lambda^{2})^{\ast}$ one-dimensional, the area form $\omega=dQ_{1}\wedge dQ_{2}$ and the Pfaffian, the Hodge star, the isotropic cone of $B$, and the behaviour under $J$. The space is *The Complex Two-Dimensional Space*; the subgroups preserving the forms are *The Classical Groups of $\mathbb{C}^{2}$*; the general theory is *Hermitian Forms*, *Bilinear Forms* and *Exterior Algebra*.
+This article treats the three canonical forms on $\mathbb C^{2}$: the Hermitian form $H$, the complex bilinear form $B$, and the alternating forms. It records its Gram matrices, the identity $\Lambda^{2}(\mathbb C^{2})^{\ast}=(\Lambda^{2})^{\ast}$ one-dimensional, the area form $\omega=dQ_{1}\wedge dQ_{2}$ and the Pfaffian, the Hodge star, the null cone of $B$, and the behaviour under $J$. The space is *The Complex Two-Dimensional Space*; the subgroups preserving the forms are *The Classical Groups of $\mathbb{C}^{2}$*; the general theory is *Hermitian Forms*, *Bilinear Forms* and *Exterior Algebra*.
 
-**On $\mathbb C^{2}$ the Hermitian form $H$ and the bilinear form $B$ both have identity Gram matrices; the space $\Lambda^{2}(\mathbb C^{2})^{\ast}$ of alternating $2$-forms is one-dimensional, spanned by $\omega$, and the Pfaffian of an alternating form is its single coefficient. The isotropic cone of $B$ is a pair of complex lines.**
+**On $\mathbb C^{2}$ the Hermitian form $H$ and the bilinear form $B$ both have identity Gram matrices; the space $\Lambda^{2}(\mathbb C^{2})^{\ast}$ of alternating $2$-forms is one-dimensional, spanned by $\omega$, and the Pfaffian of an alternating form is its single coefficient. The null cone of $B$ is a pair of complex lines.**
 
 ## The Hermitian and Bilinear Forms
 
@@ -20,7 +20,7 @@ Their Gram matrices in the standard basis are both $I_{2}$.
 
 *Proof.* All the assertions for $H$ are immediate from the definition and the properties of the complex modulus: $H(U,U)=U\bar U\ge0$ with equality iff $U=0$; symmetry up to conjugation is the identity $\overline{U_{j}\bar V_{j}}=V_{j}\bar U_{j}$. For $B$, symmetry and bilinearity are clear, and nondegeneracy follows from the identity matrix. The relation $H(U,V)=\sum U_{j}\bar V_{j}=B(U,\tau V)$ holds by definition.
 
-**Proposition (isotropic lines of $B$).** The **isotropic cone** of $B$ is
+**Proposition (null lines of $B$).** The **null cone** of $B$ is
 $$
 \{Q\in\mathbb C^{2}:Q_{1}^{2}+Q_{2}^{2}=0\}=\mathbb C(1,i)\cup\mathbb C(1,-i),
 $$
@@ -56,7 +56,7 @@ where $\alpha_{ij}=\alpha(e_{i},e_{j})$ is the skew-symmetric matrix of $\alpha$
 ## Summary
 
 - $H(U,V)=\sum U_{j}\bar V_{j}$ and $B(U,V)=\sum U_{j}V_{j}$ have Gram matrices $I_{2}$; $H$ is positive definite Hermitian and $B$ is nondegenerate symmetric.
-- The isotropic cone of $B$ is the union of the two complex lines $\mathbb C(1,i)$ and $\mathbb C(1,-i)$.
+- The null cone of $B$ is the union of the two complex lines $\mathbb C(1,i)$ and $\mathbb C(1,-i)$.
 - $\Lambda^{2}(\mathbb C^{2})^{\ast}=\mathbb C\omega$ is one-dimensional, with $\operatorname{Pf}(c\omega)=c$ and $\operatorname{Pf}(\alpha)^{2}=\det(\alpha_{ij})$; the Hodge star is the identity on $\Lambda^{2}$.
 - $H$ is invariant under $J$, while $\omega$ and $B$ change sign.
 

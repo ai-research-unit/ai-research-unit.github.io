@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The split-quaternion algebra is $M_2(\mathbb R)$ with the symplectic involution. Its material sector is $\mathfrak{sl}_2(\mathbb R)$ of dimension three, on which the algebra norm is the determinant of inertia $(1,2)$. Because the trace vanishes on the material sector, the discriminant is proportional to the norm, so the regularity and radiality conditions coincide on $A^{-}$: only two of the four strata are non-empty, and the non-regular stratum is the null cone with non-zero nilpotents. This is the contrast with the quaternion case and the biquaternion case.
+The split-quaternion algebra is $M_2(\mathbb R)$ with the symplectic involution. Its material sector is $\mathfrak{sl}_2(\mathbb R)$ of dimension three, on which the algebra norm is the determinant of inertia $(1,2)$. Because the trace vanishes on the material sector, the discriminant is proportional to the norm, so the N-regularity and radiality conditions coincide on $A^{-}$: only two of the four strata are non-empty, and the N-null stratum is the null cone with non-zero nilpotents. This is the contrast with the quaternion case and the biquaternion case.
 
 **Conventions.** $A=M_2(\mathbb R)$, $J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, and $\sigma(X)=JX^{\mathsf T}J^{-1}$. The algebra norm is $N(X)=\det X$. Recall that for a central simple algebra the reduced norm is the determinant and the reduced trace is the trace.
 
@@ -39,7 +39,7 @@ $$
 \Sigma_{00}^{-}=\{X\in\mathfrak{sl}_2(\mathbb R):\det X=0\},\qquad
 \Sigma_{10}^{-}=\Sigma_{01}^{-}=\varnothing.
 $$
-The non-regular stratum $\Sigma_{00}^{-}$ is the null cone of $\det$. If $X\in\Sigma_{00}^{-}$, then $\chi_X(\eta)=\eta^{2}$, so $X^{2}=0$ by Cayley–Hamilton; conversely every non-zero square-zero matrix has $\det X=0$. Hence $\Sigma_{00}^{-}$ is exactly the nilpotent cone (including $0$), and every non-zero element of it is square-zero. In particular $E_{12}=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ lies in $\Sigma_{00}^{-}$. If $X\in\Sigma_{11}^{-}$, then $\chi_X(\eta)=\eta^{2}+\det X$ has two distinct roots (their product is $\det X\neq0$), so $X$ is apotent. The classification of the four strata therefore reduces to two non-empty strata: $\Sigma_{11}^{-}$ apotent and $\Sigma_{00}^{-}$ nilpotent; the classes of scaled unipotent and scaled idempotent do not occur.
+The N-null stratum $\Sigma_{00}^{-}$ is the null cone of $\det$. If $X\in\Sigma_{00}^{-}$, then $\chi_X(\eta)=\eta^{2}$, so $X^{2}=0$ by Cayley–Hamilton; conversely every non-zero square-zero matrix has $\det X=0$. Hence $\Sigma_{00}^{-}$ is exactly the nilpotent cone (including $0$), and every non-zero element of it is square-zero. In particular $E_{12}=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ lies in $\Sigma_{00}^{-}$. If $X\in\Sigma_{11}^{-}$, then $\chi_X(\eta)=\eta^{2}+\det X$ has two distinct roots (their product is $\det X\neq0$), so $X$ is apotent. The classification of the four strata therefore reduces to two non-empty strata: $\Sigma_{11}^{-}$ apotent and $\Sigma_{00}^{-}$ nilpotent; the classes of scaled unipotent and scaled idempotent do not occur.
 
 The material idempotent corollary is visible: $\mathfrak{sl}_2(\mathbb R)$ contains no non-zero idempotent, because the trace of a rank-one idempotent is $1$ and the trace of $0$ is $0$, while every element of $A^{-}$ has trace zero. The scaled idempotents are absent because $\Sigma_{01}^{-}$ is empty.
 
@@ -75,5 +75,5 @@ For $A=M_2(\mathbb R)$ with the symplectic involution, $A^{+}=\mathbb R I$ and $
 
 - [Split-Quaternion Algebra](split-quaternion-algebra.html). The algebra and its matrix model.
 - [The Quaternion Material Sector](the-quaternion-material-sector.html). The definite companion.
-- [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). The general definitions.
+- [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html). The general definitions.
 - [The Matrix Algebras Material Sector](the-matrix-algebras-material-sector.html). The $M_n(\mathbb R)$ family.

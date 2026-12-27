@@ -92,7 +92,7 @@ The two infinities cancel, and the cancellation is the theorem: as $N\to0$, $-\t
 
 Unattainability itself is imported, and honestly so: "in a finite number of operations" quantifies over operations, and no algebraic identity constrains how many are allowed or what they cost. What the algebra supplies is the geometric half — the boundary $N=0$ is a level set of $N$, every reversible motion preserves $N$, so no reversible process moves along the thermal curve at all (the Gibbs path lying on no orbit of the reversible group) — making unattainability here equivalent to "the thermal path is not an orbit", the resource bound that turns it into a law about engines being added from outside.
 
-The absolute-entropy form fails, and the algebra makes the failure exact. Take $\tilde H_{\Psi,\mathrm{ham}}=h_te_t$, a pure central element with no vector part: the levels coincide, the spectrum is doubly degenerate, and
+The absolute-entropy form fails, and the algebra makes the failure exact. Take $\tilde H_{\Psi,\mathrm{ham}}=h_te_t$, a pure central element with no vector part: the levels coincide, the spectrum is doubly N-null, and
 
 $$
 Z=2e^{-\beta h_t},\quad \tilde{Ϛ}_{\Psi,\beta}=\tfrac12e_t,\quad \vec s_{\Psi}=0,\quad r=0,\quad N=\tfrac14,\quad S=\log2

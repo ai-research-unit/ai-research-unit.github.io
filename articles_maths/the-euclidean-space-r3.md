@@ -28,7 +28,7 @@ with orientation-preserving subgroup $E^{+}(3)=\mathbb{R}^{3}\rtimes\mathrm{SO}(
 
 **The classification of the opposite isometries.** The orientation-reversing isometries are: a **reflection in a plane** (a plane of fixed points); a **glide reflection** (reflection in a plane composed with a translation in the plane, no fixed point); a **rotoreflection** (a rotation composed with a reflection in a plane perpendicular to the axis of the rotation); and the central inversion $-I$ (the case of the reflection composed with the rotation by $\pi$).
 
-**The structure.** The translations form a normal abelian subgroup; $E(3)$ is the symmetry group of Euclidean geometry, homogeneous and isotropic; the stabiliser of the origin is $\mathrm{O}(3)$, and the homogeneous space is $E(3)/\mathrm{O}(3)=\mathbb{R}^{3}$.
+**The structure.** The translations form a normal abelian subgroup; $E(3)$ is the symmetry group of Euclidean geometry, homogeneous and null; the stabiliser of the origin is $\mathrm{O}(3)$, and the homogeneous space is $E(3)/\mathrm{O}(3)=\mathbb{R}^{3}$.
 
 ## The Geodesics, the Spheres and the Geometry
 

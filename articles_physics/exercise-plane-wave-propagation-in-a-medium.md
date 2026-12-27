@@ -46,7 +46,7 @@ and then $\vec H_0 = Z^{-1}\,\vec u_\Phi\times\vec E_0$, with $\vec u_\Phi = 2\p
 $$
 \langle\tilde{F}_0\rangle_{\natural} = \sum_{\imath\in\{x,y,z\}}(F_{tk})^2 = 0,
 $$
-so a free plane wave in a medium is Non-Regular, a zero divisor of $\mathbb{B}$, exactly as the parent states.
+so a free plane wave in a medium is N-Null, a zero divisor of $\mathbb{B}$, exactly as the parent states.
 
 An exercise built on parents tests them. The parent states the conditions above and the nullness without deriving them, so the exercise derives them from $\tilde\nabla_\Phi\tilde{F}=0$ and then checks them on cases the parent did not use: oblique propagation, elliptical polarisation, and media with $\epsilon \neq \mu$. The parent's plane-wave results survive all of them. The exercise also records what the parent leaves open: a restricted real normalisation, an energy expression that is non-dispersive, and a label — "Lorentz invariants" — that the parent's own medium setting does not establish. These are collected in the section *Where the Parent Leaves a Gap*, and none of them is smoothed over.
 
@@ -142,7 +142,7 @@ So both classical invariants of the amplitude vanish, $I_1 = \vec E_0^2 - c^2\ve
 
 ## Problem 2: The Null Amplitude and the Wave Biquaternion
 
-**Statement.** (a) Show that the field-strength amplitude is null, $\langle\tilde{F}_0\rangle_{\natural} = 0$, hence that $\tilde{F}_0$ is Non-Regular, a zero divisor of $\mathbb{B}$. (b) Show that $\tilde P_{\Phi}$ is itself null and that it annihilates $\tilde{F}_0$ from the left. (c) Show by contrast that a standing wave in the same medium is not null, so that nullness is a property of the single running plane wave rather than of the Maxwell field in general.
+**Statement.** (a) Show that the field-strength amplitude is null, $\langle\tilde{F}_0\rangle_{\natural} = 0$, hence that $\tilde{F}_0$ is N-Null, a zero divisor of $\mathbb{B}$. (b) Show that $\tilde P_{\Phi}$ is itself null and that it annihilates $\tilde{F}_0$ from the left. (c) Show by contrast that a standing wave in the same medium is not null, so that nullness is a property of the single running plane wave rather than of the Maxwell field in general.
 
 **Solution (a).** Factor out the electric half. From $\vec H_0 = Z^{-1}\vec u_\Phi\times\vec E_0$ and $c\mu = Z$,
 $$
@@ -172,11 +172,11 @@ Since $\tilde{F}_0$ is a pure vector, $\tilde{F}_0^2 = -\vec F_0\cdot\vec F_0 = 
 $$
 \langle\tilde P_{\Phi}\rangle_{\natural} = \left(\frac{i\omega}{c}\right)^2 + 4\pi^{2}\nu_{\Phi}^{2} = -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^2 = 0
 $$
-by the dispersion relation of Problem 1. So $\tilde P_{\Phi}$ is a nonzero null element, hence a zero divisor, and Problem 1 established that
+by the dispersion relation of Problem 1. So $\tilde P_{\Phi}$ is a nonzero N-null element, hence a zero divisor, and Problem 1 established that
 $$
 \tilde P_{\Phi}\tilde{F}_0 = 0 .
 $$
-The statement has a clean interpretation: the field-strength amplitude is annihilated by the four-wavevector of the wave. Both objects lie on the zero-divisor cone, and their product vanishes. This is the algebraic content of the parent's sentence that a free plane wave is a zero divisor, made explicit: neither the nullness of $\tilde P_{\Phi}$ nor the nullness of $\tilde{F}_0$ alone is the whole statement — it is the annihilation $\tilde P_{\Phi}\tilde{F}_0 = 0$ of one null element by another. Since $\tilde P_{\Phi} \in \mathbb{B}_{\Phi}$ and $\tilde{F}_0$ is a pure vector with one Hermitian and one anti-Hermitian half, the product mixes the sectors; its two parts vanishing separately is exactly the transversality condition and the two curl relations.
+The statement has a clean interpretation: the field-strength amplitude is annihilated by the four-wavevector of the wave. Both objects lie on the zero-divisor cone, and their product vanishes. This is the algebraic content of the parent's sentence that a free plane wave is a zero divisor, made explicit: neither the nullness of $\tilde P_{\Phi}$ nor the nullness of $\tilde{F}_0$ alone is the whole statement — it is the annihilation $\tilde P_{\Phi}\tilde{F}_0 = 0$ of one N-null element by another. Since $\tilde P_{\Phi} \in \mathbb{B}_{\Phi}$ and $\tilde{F}_0$ is a pure vector with one Hermitian and one anti-Hermitian half, the product mixes the sectors; its two parts vanishing separately is exactly the transversality condition and the two curl relations.
 
 **Solution (c).** Superpose two counter-propagating waves of the same frequency in the same medium, choosing a linear polarisation:
 $$
@@ -258,7 +258,7 @@ Finally, the biquaternion norm of $\tilde\Sigma_{\Psi}$ is
 $$
 \langle\tilde\Sigma_{\Psi}\rangle_{\natural} = \frac{W^2}{\epsilon^2}\left(1 + (i\vec u_\Phi)^2\right) = \frac{W^2}{\epsilon^2}\left(1 - \vec u_\Phi\cdot\vec u_\Phi\right) = \frac{W^2}{\epsilon^2}\left(1 - 1\right) = 0 .
 $$
-So the energy–momentum biquaternion of the wave is itself a **zero divisor**, on the null cone of $\mathbb{B}_{\Psi}$. The wave is null in the field strength and null in its energy–momentum simultaneously, and this is a consequence of the single null direction $\vec u_\Phi$ that the plane wave carries.
+So the energy–momentum biquaternion of the wave is itself a **zero divisor**, on the N-null cone of $\mathbb{B}_{\Psi}$. The wave is null in the field strength and null in its energy–momentum simultaneously, and this is a consequence of the single null direction $\vec u_\Phi$ that the plane wave carries.
 
 ## Problem 4: Dispersion and the Spectral Complex Structure
 

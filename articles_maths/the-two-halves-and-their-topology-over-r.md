@@ -74,7 +74,7 @@ $$
 2s(n-s)-s=s(2n-2s-1).
 $$
 
-*Proof.* The rank of an antisymmetric matrix is even. An alternating form has $x^{\mathsf T}Kx=0$ for every $x$, so every vector is isotropic; the restriction to a line is zero, the form descends to the quotient by that line with the same alternating type, and induction on the dimension gives the evenness. For the dimension, an antisymmetric matrix of rank at most $2s$ is an alternating form whose radical contains a fixed $(n-2s)$-plane: it is determined by its values on $W\times W$, of number $2s(2s-1)/2$, and on $W\times W^{\perp}$, of number $2s(n-2s)$, and it vanishes on $W^{\perp}\times W^{\perp}$. Hence
+*Proof.* The rank of an antisymmetric matrix is even. An alternating form has $x^{\mathsf T}Kx=0$ for every $x$, so every vector is null; the restriction to a line is zero, the form descends to the quotient by that line with the same alternating type, and induction on the dimension gives the evenness. For the dimension, an antisymmetric matrix of rank at most $2s$ is an alternating form whose radical contains a fixed $(n-2s)$-plane: it is determined by its values on $W\times W$, of number $2s(2s-1)/2$, and on $W\times W^{\perp}$, of number $2s(n-2s)$, and it vanishes on $W^{\perp}\times W^{\perp}$. Hence
 
 $$
 \frac{2s(2s-1)}{2}+2s(n-2s)=2s(n-s)-s .

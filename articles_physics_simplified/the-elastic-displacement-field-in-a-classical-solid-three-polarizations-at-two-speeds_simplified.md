@@ -23,7 +23,7 @@ The count is $3\otimes3=1\oplus3\oplus5$: nine gradient components, one scalar, 
 
 ### 2. The energy sees two of the three
 
-The isotropic elastic energy density is $\mathcal E=\frac12\lambda\theta^{2}+\mu\,\varepsilon_{\imath\jmath}\varepsilon_{\imath\jmath}=\frac12K\theta^{2}+\mu\,\Sigma_{\imath\jmath}\Sigma_{\imath\jmath}$; the cross term between shear and trace vanishes because $\Sigma$ is traceless, and the local rotation does not appear at all. The energy is the price of volume change plus the price of shape change at fixed volume, the bulk modulus pricing the spin-zero piece and the shear modulus the spin-two piece; the spin-one piece is free, since a body rotated as a whole stores nothing. The stress $\sigma_{\imath\jmath}=K\theta\delta_{\imath\jmath}+2\mu\Sigma_{\imath\jmath}$ inherits the same absence: no term carries $\Omega$. The claim is not that three components give three modes — a three-component field can be constrained to two as Maxwell's is, or keep three as Proca's does; rather, the elastic field takes the massive route and keeps all three.
+The null elastic energy density is $\mathcal E=\frac12\lambda\theta^{2}+\mu\,\varepsilon_{\imath\jmath}\varepsilon_{\imath\jmath}=\frac12K\theta^{2}+\mu\,\Sigma_{\imath\jmath}\Sigma_{\imath\jmath}$; the cross term between shear and trace vanishes because $\Sigma$ is traceless, and the local rotation does not appear at all. The energy is the price of volume change plus the price of shape change at fixed volume, the bulk modulus pricing the spin-zero piece and the shear modulus the spin-two piece; the spin-one piece is free, since a body rotated as a whole stores nothing. The stress $\sigma_{\imath\jmath}=K\theta\delta_{\imath\jmath}+2\mu\Sigma_{\imath\jmath}$ inherits the same absence: no term carries $\Omega$. The claim is not that three components give three modes — a three-component field can be constrained to two as Maxwell's is, or keep three as Proca's does; rather, the elastic field takes the massive route and keeps all three.
 
 ### 3. The equation of motion and the two speeds
 
@@ -34,7 +34,7 @@ Momentum balance $\rho\ddot u_{\imath}=\sum_{\jmath}\partial_{\jmath}\sigma_{\im
 | Transverse | $\vec\epsilon\cdot\vec k=0$ | $\rho\omega^{2}=\mu k^{2}$ | $c_T=\sqrt{\mu/\rho}$ | $2$ |
 | Longitudinal | $\vec\epsilon\parallel\vec k$ | $\rho\omega^{2}=(K+\frac43\mu)k^{2}$ | $c_L=\sqrt{(K+\frac43\mu)/\rho}$ | $1$ |
 
-The transverse branch is doubly degenerate and the longitudinal single: three polarisations in total, at two speeds; the triad $\{\vec u_k,e_1,e_2\}$ is an orthonormal basis of the adjoint, and the transverse pair is degenerate because rotations about $\vec u_k$ leave the wavevector fixed.
+The transverse branch is doubly N-null and the longitudinal single: three polarisations in total, at two speeds; the triad $\{\vec u_k,e_1,e_2\}$ is an orthonormal basis of the adjoint, and the transverse pair is degenerate because rotations about $\vec u_k$ leave the wavevector fixed.
 
 ### 4. One number sets the split, and one limit removes the third polarisation
 

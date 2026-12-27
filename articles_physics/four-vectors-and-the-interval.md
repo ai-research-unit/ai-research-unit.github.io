@@ -33,7 +33,7 @@ The strongest objection is that this is the standard four-vector formalism with 
 
 A second objection is that the interval has been placed in the algebra by hand, through the factor $i$ on the time coordinate. The factor is not free: the sector is defined as the fixed space of the reversal, and on that fixed space the coefficient of $e_t$ is imaginary by definition. The alternative convention, the Hermitian sector, gives the negative of the same form and the same geometry. What is not available is a real four-plane on which the norm is real and positive definite *and* indefinite somewhere else; the signs are distributed by the involution, not chosen per element.
 
-The interpretation labels continue the category's sequence. *The Polar Decomposition of a Biquaternion* carries I.8.a to I.8.k, *The Complete Polar Decomposition of a Regular Biquaternion* carries I.9.a to I.9.l, the five entries from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder* carry I.10.a to I.10.bd, and *Kr-Regularity and Degeneracy in the Biquaternion Algebra* carries I.11.a to I.11.l. The first entry of this section, *The Two Sectors: The Hermitian Split and the Four Bridges*, is a catalogue and carries no labels. This entry carries I.12.a to I.12.l.
+The interpretation labels continue the category's sequence. *The Polar Decomposition of a Biquaternion* carries I.8.a to I.8.k, *The Complete Polar Decomposition of an N-Regular Biquaternion* carries I.9.a to I.9.l, the five entries from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder* carry I.10.a to I.10.bd, and *Kr-Regularity and Degeneracy in the Biquaternion Algebra* carries I.11.a to I.11.l. The first entry of this section, *The Two Sectors: The Hermitian Split and the Four Bridges*, is a catalogue and carries no labels. This entry carries I.12.a to I.12.l.
 
 The readings are readings. Every physical name below is attached to an algebraic object defined without it, and §*The Limits* states what the readings do not carry. No field equation, no dynamics, no statistics and no curved metric are supplied here.
 
@@ -42,7 +42,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the sector, its basis, its coordinate blocks and its position among the six subspaces | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html), [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
-| the norm, its signs, the inverse formula, the invertibles and the zero-divisor cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the norm, its signs, the inverse formula, the invertibles and the zero-divisor cone | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the four forms, their Gram matrices and their inertia on the sector | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the products, the symmetric and antisymmetric decomposition and the cross-product formula | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the bracket, the anticommutator and the Lie algebra of the sector | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
@@ -51,7 +51,7 @@ The readings are readings. Every physical name below is attached to an algebraic
 | the eigenvalue decomposition, the eigenprojectors and the degenerate case | [The Biquaternion Eigenvalue Decomposition](../articles_maths/the-biquaternion-eigenvalue-decomposition.html) |
 | the spectrum, the centraliser and the semisimple–nilpotent split | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the K norm and the coincidence of the two null sets on this sector | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
-| the rank of the one-sided multiplications and the polar decomposition | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the rank of the one-sided multiplications and the polar decomposition | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 
 Two physics companions are quoted and not rebuilt. The reading of the eigenpair is *The Spectral Reading of a Four-Vector*. The indefinite form and the two null sets are *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, the previous section of this series. The dictionary of the seven four-vectors, the interval and the Lorentz action is this entry's own. What this entry adds to those two is the position of the sector in the category: which of its properties are inherited from the algebra, which are inherited from the involution that defines it, and which are the sector's alone.
 
@@ -174,7 +174,7 @@ $$
 
 and the right-hand side is a real quadratic form with one negative direction, the temporal one, and three positive ones, the spatial ones.
 
-The signs are produced by the square of the central imaginary. The temporal coordinate enters the display as $ir'_t$, and $(ir'_t)^{2}=-r_t'{}^{2}$. With a real temporal coefficient the form would be $r_t'{}^{2}+\lvert\vec r\rvert^{2}$, positive definite, with no null set and no cone. The Lorentzian sign pattern is therefore a consequence of the placement of $i$ in the definition of the sector, and the placement is a consequence of the involution that defines the sector. Nothing is added.
+The signs are produced by the square of the central imaginary. The temporal coordinate enters the display as $ir'_t$, and $(ir'_t)^{2}=-r_t'{}^{2}$. With a real temporal coefficient the form would be $r_t'{}^{2}+\lvert\vec r\rvert^{2}$, positive definite, with no N-null set and no cone. The Lorentzian sign pattern is therefore a consequence of the placement of $i$ in the definition of the sector, and the placement is a consequence of the involution that defines the sector. Nothing is added.
 
 The inverse formula fails exactly on the cone. For a unit-norm element the inverse is $\tilde R_{\Phi}^{-1}=\tilde R_{\Phi}^{\natural}/N(\tilde R_{\Phi})$, and for zero norm there is no inverse. The zero set of the norm is therefore the boundary of the set of invertibles, and on it the element is a zero divisor:
 
@@ -197,7 +197,7 @@ The four forms on the sector are all real, and their signs are the four combinat
 
 The identities that relate them are two. The first is $N=-\mathrm{Kr}$, which is the statement that the two indefinite forms on the sector are negatives of each other. The second is $H=-P$, which is the same statement for the two definite ones. Both hold because the star acts as minus the identity on the sector, and both fail on the informational sector, where the star acts as plus the identity and the two indefinite forms coincide with opposite orientation.
 
-The consequences of $N=-\mathrm{Kr}$ are the whole of the coincidence of the two null sets. A material element is null for one if and only if it is null for the other, so a lightlike four-vector is a zero divisor and a zero-divisor four-vector is lightlike. That is *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The Six Restrictions*, and the entry records it here because it is the reason a four-vector's null set has one name rather than two.
+The consequences of $N=-\mathrm{Kr}$ are the whole of the coincidence of the two null sets. A material element is null for one if and only if it is null for the other, so a lightlike four-vector is a zero divisor and a zero-divisor four-vector is lightlike. That is *Kr-Regularity and Degeneracy in the Biquaternion Algebra*, §*The Six Restrictions*, and the entry records it here because it is the reason a four-vector's N-null set has one name rather than two.
 
 The interval is multiplicative, and that is not true of the other three forms. For any two elements of the algebra, $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, because the norm is the determinant of the $2\times2$ image. The K form is not multiplicative, the Hermitian form is not multiplicative, and the plain form is multiplicative only on the quaternionic layer. On the sector the multiplicativity of $N$ has a consequence that the other forms do not have: the sign of the interval of a product is the product of the signs of the factors.
 
@@ -205,14 +205,14 @@ That consequence is the algebra's version of a composition law for causal charac
 
 The temporal sign convention is a convention and the entry names it once. In this corpus a timelike element has negative interval and a spacelike element positive. The opposite convention is obtained by reading the informational sector instead, or by exchanging $\tilde Q$ with $i\tilde Q$, and the geometry is the same. Every statement about "future" and "past" below is a statement about the sign of $r'_t$, and it is stated in the branch where the temporal coordinate is positive for a future-pointing vector.
 
-**The proper time is the square root of minus the interval, and it exists exactly off the null set.** For a timelike displacement one writes
+**The proper time is the square root of minus the interval, and it exists exactly off the N-null set.** For a timelike displacement one writes
 
 $$
 d\tau=\sqrt{-N(d\tilde R_{\Phi})}
 =\sqrt{dr_t'{}^{2}-dr_x^{2}-dr_y^{2}-dr_z^{2}},
 $$
 
-and the parameter is defined where the interval is negative. On the null set the proper time vanishes and the worldline is a light ray. The formula is a consequence of the norm and not an independent axiom, and it is the only place where the speed of light would enter the sector: as the constant that converts the spatial coordinates into the invertibles of the temporal one, equal to one in these units.
+and the parameter is defined where the interval is negative. On the N-null set the proper time vanishes and the worldline is a light ray. The formula is a consequence of the norm and not an independent axiom, and it is the only place where the speed of light would enter the sector: as the constant that converts the spatial coordinates into the invertibles of the temporal one, equal to one in these units.
 
 The conversion is local because it is a choice of coordinates. The speed of light does not appear in the algebra; it appears in the identification of the temporal coordinate with a length, and there it equals one in vacuum. In a medium, $c=1/\sqrt{\epsilon\mu}$ varies, so the cone varies from point to point and the identification varies with it. The vacuum value is the case in which the conversion is the same everywhere. The sector carries the kinematic structure; the variation of the conversion is a statement about a medium and not about the algebra.
 
@@ -334,7 +334,7 @@ Rotations are inside the sector: $\tilde u_{\mathrm r}$ is a material element of
 
 The action is transitive on each class of four-vector and preserves the class. A timelike four-vector is carried to any other timelike four-vector of the same interval, a null one to any null one of the same temporal sign, and a spacelike one to any spacelike one of the same interval. The invariant that separates the orbits is the norm, and it is the only one, because the group is large enough to move any direction into any other direction of the same length. The statement is the orbit classification of *Biquaternion Rotations and Lorentz Transformations*, §*Orbits and the Invariants*, restricted to the sector.
 
-The two sheets of the timelike region are not exchanged. The action preserves the sign of the temporal component of a timelike or null element, so the future and past hyperboloids are separate orbits and not one orbit in two pieces. The statement is the proper orthochronous condition, and it is a property of the group of invertibles as defined by a continuous path from the identity: a single reflection would exchange the sheets, and a reflection is not in the connected component.
+The two sheets of the timelike region are not exchanged. The action preserves the sign of the temporal component of a timelike or N-null element, so the future and past hyperboloids are separate orbits and not one orbit in two pieces. The statement is the proper orthochronous condition, and it is a property of the group of invertibles as defined by a continuous path from the identity: a single reflection would exchange the sheets, and a reflection is not in the connected component.
 
 The action is what the word frame means in this entry. A frame is an orbit point; a change of frame is a rotor; the invariants of a four-vector are the quantities constant on the orbit. Nothing in that sentence is a new assumption, and nothing in it is specific to the material sector: the same three sentences describe an observable in the informational sector, with the same group acting.
 
@@ -386,7 +386,7 @@ and the two frequencies are the rest frequency $m$ scaled by the two reciprocal 
 
 Only the product is invariant, and the entry insists on the difference. The sum is twice the energy, the difference is twice the momentum, the ratio is the squared Doppler factor, and each of the three changes under a boost. The product is the mass shell. A reading that takes one of the two factors as *the* frequency of the particle has confused the pair with one of its members.
 
-The degenerate cases are two and they are different. At $\vec p=0$ the two eigenvalues coincide at $iE$ and the element is a scalar multiple of the identity on the sector; the two-projector writing is not unique, and any pair of orthogonal Hermitian idempotents summing to $e_t$ will do. At $E=\lvert\vec p\rvert$ the element is null, one frequency vanishes, and the element stays semisimple: it is a zero divisor, but its spectrum is a pair with a zero member and not a repeated root. The first case is a Non-Radiality without a null element; the second is a null element without a Non-Radiality.
+The degenerate cases are two and they are different. At $\vec p=0$ the two eigenvalues coincide at $iE$ and the element is a scalar multiple of the identity on the sector; the two-projector writing is not unique, and any pair of orthogonal Hermitian idempotents summing to $e_t$ will do. At $E=\lvert\vec p\rvert$ the element is null, one frequency vanishes, and the element stays semisimple: it is a zero divisor, but its spectrum is a pair with a zero member and not a repeated root. The first case is a Non-Radiality without an N-null element; the second is an N-null element without a Non-Radiality.
 
 The two cases are the exceptional point and the massless point, and they are not the same point. The first is the rest frame, where the two modes coincide; the second is the light ray, where one mode is absent. The corpus treats them in *The Rest Frame and the Exceptional Point* and *The Massless Regime* respectively, and the distinction is exactly the one between a repeated eigenvalue and a vanishing one.
 
@@ -416,7 +416,7 @@ $$
 
 and the element reconstructs as $\tilde P_{\Phi}=\eta_{+}\tilde\Pi_{\mathrm{id},++}+\eta_{-}\tilde\Pi_{\mathrm{id},--}$. The projectors satisfy $\tilde P_{\Phi}\tilde\Pi_{\mathrm{id},++}=\eta_{+}\tilde\Pi_{\mathrm{id},++},\quad \tilde P_{\Phi}\tilde\Pi_{\mathrm{id},--}=\eta_{-}\tilde\Pi_{\mathrm{id},--}$, so they are right eigenprojectors, and the reconstruction is exact.
 
-Each projector is a null element, and that is the whole point of the display. A pure state is a null element of the algebra, so the two pieces into which a massive momentum splits are lightlike. The momentum is not null; its two spectral components are. The mass is the product of the two eigenvalues, which are scalars, and the null set is not closed under addition: the sum of two null elements need not be null, and that is why a massive momentum can be written as a sum of two lightlike pieces.
+Each projector is an N-null element, and that is the whole point of the display. A pure state is an N-null element of the algebra, so the two pieces into which a massive momentum splits are lightlike. The momentum is not null; its two spectral components are. The mass is the product of the two eigenvalues, which are scalars, and the N-null set is not closed under addition: the sum of two N-null elements need not be null, and that is why a massive momentum can be written as a sum of two lightlike pieces.
 
 The projectors lie in the informational sector while the momentum lies in the material one. Two statements are involved and only the second is specific to this element. First, there is no non-zero anti-Hermitian idempotent: if $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}^{*}=-\tilde Q_{\mathrm{id}}$, then $\tilde Q_{\mathrm{id}}^{*}=(\tilde Q_{\mathrm{id}}^{2})^{*}=\tilde Q_{\mathrm{id}}^{*}\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$, so $\tilde Q_{\mathrm{id}}=0$. The projectors therefore cannot be material. Second, they are exactly the Hermitian ones, because the spectral projectors of a semisimple element are polynomials in it,
 
@@ -464,7 +464,7 @@ The seven entries are one object in seven costumes, and the costume is the invar
 
 Read: the sector definition, the basis $\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$ and the norm of §*The Interval*.
 
-The element $ir'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ is an event. Its four coordinates are the coordinates of a point of flat spacetime, and its norm is the squared interval, negative for timelike, zero for null, positive for spacelike. The three cases are the three regions of the null set, and the null set is the boundary between them.
+The element $ir'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ is an event. Its four coordinates are the coordinates of a point of flat spacetime, and its norm is the squared interval, negative for timelike, zero for null, positive for spacelike. The three cases are the three regions of the N-null set, and the N-null set is the boundary between them.
 
 The interval is the norm itself and not the square of a separate norm. There is no additional quadratic form to introduce and no metric matrix to write down: the form is $N$, and the fact that $N$ has one negative direction is the fact that the sector has one imaginary coordinate. The Lorentzian sign pattern is the arithmetic of $i^{2}=-1$ placed on the temporal coefficient.
 
@@ -516,7 +516,7 @@ The two spectral projectors of a momentum are Hermitian idempotents, so they lie
 
 An idempotent cannot be anti-Hermitian. If $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{id}}^{*}=-\tilde Q_{\mathrm{id}}$, then $\tilde Q_{\mathrm{id}}^{*}=(\tilde Q_{\mathrm{id}}^{2})^{*}=\tilde Q_{\mathrm{id}}^{*}\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$, hence $\tilde Q_{\mathrm{id}}=0$. There is therefore no material idempotent and no decomposition of a four-vector inside its own sector. The projectors that do occur are the Hermitian ones, obtained as the interpolation of the element at its two eigenvalues; the algebra also contains non-Hermitian idempotents, which are not the spectral projectors of anything in this entry.
 
-The modes are null elements. A pure state is a null element, and the projectors of a massive momentum are pure states. The two pieces of a massive momentum are lightlike even though the momentum is not, which is why the mass can be a product of two lightlike eigenvalues while the momentum is timelike.
+The modes are N-null elements. A pure state is an N-null element, and the projectors of a massive momentum are pure states. The two pieces of a massive momentum are lightlike even though the momentum is not, which is why the mass can be a product of two lightlike eigenvalues while the momentum is timelike.
 
 Boundary. The projectors are a basis of a two-dimensional complex space and not two particles. The reading does not double the particle content of a momentum.
 
@@ -564,7 +564,7 @@ A null four-vector has no inverse and annihilates a non-zero element. The first 
 
 The apex is the one null point that is not a zero divisor. It annihilates nothing non-zero, and it is the only point where the geometric and the algebraic descriptions differ. The cone without the apex is a smooth three-manifold with two components; with the apex it is a single singular set.
 
-A null momentum therefore has no rest frame, and the reason is algebraic. A rest frame would be a congruence carrying the momentum to a multiple of $ie_t$, and the orbit of a null element under the proper orthochronous group is the set of null elements of the same temporal sign and never contains a timelike one. The absence of a rest frame is the statement that the orbit does not meet the temporal axis.
+A null momentum therefore has no rest frame, and the reason is algebraic. A rest frame would be a congruence carrying the momentum to a multiple of $ie_t$, and the orbit of an N-null element under the proper orthochronous group is the set of N-null elements of the same temporal sign and never contains a timelike one. The absence of a rest frame is the statement that the orbit does not meet the temporal axis.
 
 Boundary. The identity is between two sets and not between two theories. It says that the set on which the interval vanishes is the set on which invertibility fails; it does not say that every zero divisor is a light ray in a physical spacetime.
 
@@ -656,9 +656,9 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 | the group | $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO_{+}(1,3)$, $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$ |
 | the factorisation | $\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, boost informational, rotation material |
 | the spectrum | $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$; $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rap}}}$; $f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}$ |
-| the projectors | $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t- i\vec u_p),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t+ i\vec u_p)$, Hermitian idempotents, null elements, in $\mathbb{B}_{\Psi}$ |
-| the degeneracies | $\vec p=0$: repeated eigenvalue; $E=\lvert\vec p\rvert$: null element, one zero eigenvalue |
-| the null set | the zero-divisor cone, real dimension three, apex excluded from the divisors |
+| the projectors | $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t- i\vec u_p),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t+ i\vec u_p)$, Hermitian idempotents, N-null elements, in $\mathbb{B}_{\Psi}$ |
+| the degeneracies | $\vec p=0$: repeated eigenvalue; $E=\lvert\vec p\rvert$: N-null element, one zero eigenvalue |
+| the N-null set | the zero-divisor cone, real dimension three, apex excluded from the divisors |
 | the multiplicativity | $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, so causal character composes |
 
 ## Summary of Notation
@@ -691,8 +691,8 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 
 The indefinite form. [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) is the previous entry of the series, and its §*The Six Restrictions* is where the coincidence of the two null sets is proved.
 
-The partition. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) places the momentum among the four strata of the norm and the spectrum.
+The partition. [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) places the momentum among the four strata of the norm and the spectrum.
 
-The group of invertibles. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) reads the complement of the cone as the set of reversible processes.
+The group of invertibles. [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) reads the complement of the cone as the set of reversible processes.
 
-The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) owns the norm, the invertibles and the cone.
+The mathematics. [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) owns the double covers and the orbit classification, and [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) owns the norm, the invertibles and the cone.

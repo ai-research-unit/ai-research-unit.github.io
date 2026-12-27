@@ -141,7 +141,7 @@ $$
 
 with $n = \dim V$, and the exactness of this complex — the statement that the Koszul complex of a regular sequence is a resolution, the algebraic content of the theorem that the polynomial algebra is Cohen–Macaulay — is exactly the Koszulity of $\operatorname{sym}(V)$. This is the origin of the name.
 
-**Example (a non-Koszul quadratic algebra).** The algebra $A = k[x,y]/(xy)$ has $\mathrm{Hilb}_A(t) = (1+t)/(1-t)$, while its quadratic dual has $\dim_k A^!_2 = 4 - \dim_k R^\perp$ with $\dim_k R^\perp = 3$, so $\dim_kA^!_2 = 1$; the required identity would force $\dim_kA^!_2 = 2$, so the numerical test fails and $A$ is not Koszul. The algebra is a monomial quadratic algebra whose Koszulity is decided by the criterion of Backelin and Fröberg for monomial algebras, and the failure reflects the presence of the zerodivisor $x$: the algebra is the quotient of the polynomial algebra by a non-regular element.
+**Example (a non-Koszul quadratic algebra).** The algebra $A = k[x,y]/(xy)$ has $\mathrm{Hilb}_A(t) = (1+t)/(1-t)$, while its quadratic dual has $\dim_k A^!_2 = 4 - \dim_k R^\perp$ with $\dim_k R^\perp = 3$, so $\dim_kA^!_2 = 1$; the required identity would force $\dim_kA^!_2 = 2$, so the numerical test fails and $A$ is not Koszul. The algebra is a monomial quadratic algebra whose Koszulity is decided by the criterion of Backelin and Fröberg for monomial algebras, and the failure reflects the presence of the zerodivisor $x$: the algebra is the quotient of the polynomial algebra by an N-null element.
 
 ## Koszul Duality as an Equivalence of Derived Categories
 

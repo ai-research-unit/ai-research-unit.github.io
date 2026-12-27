@@ -9,7 +9,7 @@ These are the conventions of the norms and of the pairings. The norm of a form i
 
 The order follows the reading. The four norms are named by one letter each, with two arities; the qualified words regular and degenerate are fixed; the unitary convention fixes what norm one means in each layer and separates it from the star-unitary condition. The polar word follows, with its four factors and its domain, the two norms it is read against, the four objects called a boost, the four-momentum, the trace and the normalised state, and the three pairings with their non-nested domains.
 
-The article states conventions only; the existence and uniqueness of the word are proved in *The Complete Polar Decomposition of a Regular Biquaternion*, and the pairings in *The Complete Polar Decomposition of a Regular Biquaternion*.
+The article states conventions only; the existence and uniqueness of the word are proved in *The Complete Polar Decomposition of an N-Regular Biquaternion*, and the pairings in *The Complete Polar Decomposition of an N-Regular Biquaternion*.
 
 No contravariant index appears in this article, and none appears anywhere in the series. The one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_{\imath}\varepsilon_{\imath}$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
 
@@ -83,7 +83,7 @@ $$
 
 This factor is the dimension of the carrier and nothing else. It is the reason the matrix norm is written with the bracket: the bar belongs to the element, where the scalar part is the one half of the trace.
 
-The qualified regular and the qualified degenerate. For a letter $Ξ$ of the four, a biquaternion is **$Ξ$-regular** when $Ξ(\tilde{Q})\neq0$ and **$Ξ$-degenerate** when $Ξ(\tilde{Q})=0$. Only $N$ decides invertibility: $\{N=0\}$ is the origin together with the zero divisors, so Regular is the group of invertibles and Non-Regular the non-invertibles. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *regular* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is never omitted.
+The qualified regular and the qualified degenerate. For a letter $Ξ$ of the four, a biquaternion is **$Ξ$-regular** when $Ξ(\tilde{Q})\neq0$ and **$Ξ$-degenerate** when $Ξ(\tilde{Q})=0$. Only $N$ decides invertibility: $\{N=0\}$ is the origin together with the zero divisors, so N-Regular is the group of invertibles and N-Null the non-invertibles. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *Radial* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is never omitted when the norm bit is meant.
 
 ### The Unitary Convention
 
@@ -153,7 +153,7 @@ The series writes one polar word and reads it in three bracketings. The word, it
 
 ### The Word and Its Factors
 
-**The domain.** The word exists on the complement of the zero-divisor cone, $\langle\tilde Q\rangle_{\natural}\neq0$, and on no larger set. The existence and uniqueness are those of *The Complete Polar Decomposition of a Regular Biquaternion*.
+**The domain.** The word exists on the complement of the zero-divisor cone, $\langle\tilde Q\rangle_{\natural}\neq0$, and on no larger set. The existence and uniqueness are those of *The Complete Polar Decomposition of an N-Regular Biquaternion*.
 
 **The word.** Every element off the cone is the ordered product
 
@@ -285,7 +285,7 @@ The tangent equation on the domain of the word. The equation $\tan\theta_{\mathr
 
 ## Summary
 
-Each form has a norm, and each norm takes one letter, $P$, $N$, $H$ or $\mathrm{Kr}$, used with two arguments for the form and with one for the norm. Regular and degenerate are qualified by the letter, because only the $N$ pair gives the unit partition, and the unqualified word regular is spectral. Norm one is fixed layer by layer by the unitary convention, and for the biquaternion layer it is $N$ and no other; the star-unitary condition is a different condition, and only $N$ decides invertibility. The letter $u$ names a unit element and nothing else.
+Each form has a norm, and each norm takes one letter, $P$, $N$, $H$ or $\mathrm{Kr}$, used with two arguments for the form and with one for the norm. N-Regular and degenerate are qualified by the letter, because only the $N$ pair gives the unit partition, and the unqualified word Radial is the spectral one. Norm one is fixed layer by layer by the unitary convention, and for the biquaternion layer it is $N$ and no other; the star-unitary condition is a different condition, and only $N$ decides invertibility. The letter $u$ names a unit element and nothing else.
 
 The polar word is $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ on the complement of the zero-divisor cone. It is a section of the word map, not of the exponential. The modulus is the square root of the quaternionic norm, not of the Hermitian one; the Hermitian norm is the topological norm and never enters the existence condition. Four objects carry the word *boost*, and the factor of two between the frame rotor and the four-vector factor is the most common error in the corpus; for a four-momentum $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rap}}$ and the word parameter is $\theta_{\mathrm{rap},w}=2\theta_{\mathrm{rap}}$.
 
@@ -311,4 +311,4 @@ The trace of the $2\times2$ image is $2\,\mathrm{Sc}\tilde Q=2Q_t$, and the fact
 - [Conventions of the Products and the Forms](product-and-form-conventions.html), for the four forms whose diagonals are these norms.
 - [Conventions of the Matrix Models](matrix-representations-conventions.html), for the $2\times2$ image whose trace is used here.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the domains and the proofs.
-- [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the existence and uniqueness of the word.
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the existence and uniqueness of the word.

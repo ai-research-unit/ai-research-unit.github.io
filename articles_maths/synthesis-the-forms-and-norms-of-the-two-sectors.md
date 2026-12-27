@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The four forms of the biquaternion algebra restrict differently to the Hermitian and anti-Hermitian sectors. This article collects the restriction table, the signs and the inertias, and compares the null sets and the positive cone.
+The four forms of the biquaternion algebra restrict differently to the Hermitian and anti-Hermitian sectors. This article collects the restriction table, the signs and the inertias, and compares the N-null sets and the positive cone.
 
 ## The Source Table
 
@@ -73,7 +73,7 @@ N(\tilde Q_1,\tilde Q_2)=-q'_{1t}q'_{2t}+\vec q_1\cdot\vec q_2,\qquad
 \mathrm{Kr}(\tilde Q_1,\tilde Q_2)=-N(\tilde Q_1,\tilde Q_2).
 $$
 
-## Inertias and Null Sets
+## Inertias and N-Null Sets
 
 The inertias on the two sectors are:
 
@@ -84,7 +84,7 @@ The inertias on the two sectors are:
 | $N$ | $(1,3)$ | $(3,1)$ |
 | $\mathrm{Kr}$ | $(1,3)$ | $(1,3)$ |
 
-The definite form $H$ has null set $\{0\}$ on both sectors. On $\mathbb{B}_\Psi$ the null set of $N$ (and of $\mathrm{Kr}$) is the light cone $\{q_t^2=\lvert\vec q'\rvert^2\}$. On $\mathbb{B}_\Phi$ the null set of $N$ (and of $\mathrm{Kr}$) is the material null cone $\{q'_t{}^2=\lvert\vec q\rvert^2\}$. Both null sets contain the origin and have two non-zero sheets; the central $i$ maps one null set onto the other. The common zero set of all four forms is $\{0\}$ on both sectors.
+The definite form $H$ has null set $\{0\}$ on both sectors. On $\mathbb{B}_\Psi$ the N-null set of $N$ (and of $\mathrm{Kr}$) is the light cone $\{q_t^2=\lvert\vec q'\rvert^2\}$. On $\mathbb{B}_\Phi$ the N-null set of $N$ (and of $\mathrm{Kr}$) is the material N-null cone $\{q'_t{}^2=\lvert\vec q\rvert^2\}$. Both null sets contain the origin and have two non-zero sheets; the central $i$ maps one N-null set onto the other. The common zero set of all four forms is $\{0\}$ on both sectors.
 
 ## Gram Matrices and the Whole-Algebra Table
 
@@ -149,17 +149,17 @@ $$
 
 with boundary the forward sheet $\{q_t=\lvert\vec q'\rvert\}$ and apex the origin. Equivalently, $C$ is the set where $N\ge0$ and $q_t\ge0$: the forward light cone of the quaternionic norm. Its dual cone with respect to the trace pairing is itself, and its interior is the set of positive-definite Hermitian matrices. The normalised states are the slice $2\,\mathrm{Sc}\,\tilde\rho=1$, that is $q_t=\tfrac12$, meeting $C$ in the Bloch ball $\{q_t=\tfrac12,\ \lvert\vec q'\rvert\le\tfrac12\}$; the boundary sphere is the set of rank-one positive matrices. The cone is a pointed closed convex cone with non-empty interior, and it contains no line because $H$ is positive definite. The square of an element of $\mathbb{B}_\Psi$ stays in $\mathbb{B}_\Psi$ and is positive; every element of $C$ has a positive semidefinite square root, the Jordan spectral theorem in the two-dimensional matrix model.
 
-On $\mathbb{B}_\Phi$ there is no analogous positive cone: $N$ has inertia $(3,1)$, and the square of an anti-Hermitian element lies in $\mathbb{B}_\Psi$, so no cone of squares stays in $\mathbb{B}_\Phi$. The plain product of two elements of $\mathbb{B}_\Phi$ has scalar part $-H$, which is strictly negative on the non-zero elements, and its symmetric part has no ray on which the sign is uniformly non-negative; thus no pointed cone closed under the symmetrised product exists in $\mathbb{B}_\Phi$. What replaces it is the pair of null sets and the four strata of [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html), which are defined by the signs of $N$ and by the radiality predicate rather than by a positivity order.
+On $\mathbb{B}_\Phi$ there is no analogous positive cone: $N$ has inertia $(3,1)$, and the square of an anti-Hermitian element lies in $\mathbb{B}_\Psi$, so no cone of squares stays in $\mathbb{B}_\Phi$. The plain product of two elements of $\mathbb{B}_\Phi$ has scalar part $-H$, which is strictly negative on the non-zero elements, and its symmetric part has no ray on which the sign is uniformly non-negative; thus no pointed cone closed under the symmetrised product exists in $\mathbb{B}_\Phi$. What replaces it is the pair of null sets and the four strata of [The Four Strata of N-Regularity and Radiality in the Material Sector](material-theory-four-strata-of-n-regularity-and-radiality.html), which are defined by the signs of $N$ and by the radiality predicate rather than by a positivity order.
 
 A comparison of the two sectors is therefore a comparison of a cone with a signature. On $\mathbb{B}_\Psi$ the two quadratics are $H$ (positive definite) and $N$ (Lorentzian); on $\mathbb{B}_\Phi$ the two quadratics are $H$ (positive definite) and $N$ (Lorentzian with the opposite time direction). The common positive-definite form is the same $H$; what changes is the sign of the time-like coordinate and, consequently, the direction of the light cone and the absence of the cone of squares. This is the exact sense in which the material sector carries the same four forms but not the same order.
 
 ## Limits
 
-The article compares the restrictions of the forms and their null sets. It does not use a physical metric, physical light cone, energy, mass or probability interpretation.
+The article compares the restrictions of the forms and their N-null sets. It does not use a physical metric, physical light cone, energy, mass or probability interpretation.
 
 ## Summary
 
-On $\mathbb{B}_\Psi$, $P=H$ and $N=\mathrm{Kr}$; on $\mathbb{B}_\Phi$, $P=-H$ and $\mathrm{Kr}=-N$. The definite form is $H$ on both sectors. The indefinite form is $N$ with inertia $(1,3)$ on $\mathbb{B}_\Psi$ and $(3,1)$ on $\mathbb{B}_\Phi$. The null cones are $\{q_t^2=\lvert\vec q'\rvert^2\}$ and $\{q'_t{}^2=\lvert\vec q\rvert^2\}$; only $\mathbb{B}_\Psi$ has the positive cone $C=\{q_t\ge\lvert\vec q'\rvert\}$.
+On $\mathbb{B}_\Psi$, $P=H$ and $N=\mathrm{Kr}$; on $\mathbb{B}_\Phi$, $P=-H$ and $\mathrm{Kr}=-N$. The definite form is $H$ on both sectors. The indefinite form is $N$ with inertia $(1,3)$ on $\mathbb{B}_\Psi$ and $(3,1)$ on $\mathbb{B}_\Phi$. The N-null cones are $\{q_t^2=\lvert\vec q'\rvert^2\}$ and $\{q'_t{}^2=\lvert\vec q\rvert^2\}$; only $\mathbb{B}_\Psi$ has the positive cone $C=\{q_t\ge\lvert\vec q'\rvert\}$.
 
 ## Summary of Notation
 

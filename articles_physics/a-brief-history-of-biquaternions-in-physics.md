@@ -123,7 +123,7 @@ $$
 \langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath\in\{t,x,y,z\}} Q_{\imath}^2 ,
 $$
 
-whose indefinite signs on $\mathbb{B}_{\Phi}$ arises algebraically from $i^2 = -1$ in the imaginary temporal coordinate $i r'_t$. The null elements $\langle\tilde{Q}\rangle_{\natural} = 0$, $\tilde{Q} \neq 0$, are the zero divisors; on $\mathbb{B}_{\Phi}$ they are the light cone.
+whose indefinite signs on $\mathbb{B}_{\Phi}$ arises algebraically from $i^2 = -1$ in the imaginary temporal coordinate $i r'_t$. The N-null elements $\langle\tilde{Q}\rangle_{\natural} = 0$, $\tilde{Q} \neq 0$, are the zero divisors; on $\mathbb{B}_{\Phi}$ they are the light cone.
 
 The single structural fact that organizes the whole subsequent history is the isomorphism
 

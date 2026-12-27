@@ -82,7 +82,7 @@ $$
 $$
 so the two sides differ. This failure is exactly the failure of one of De Morgan's laws in intuitionistic logic, and it is the algebraic content of the non-derivability of $\neg(\digamma_{\mathrm{fml}} \wedge \digamma_{\mathrm{fml}}) \to \neg\digamma_{\mathrm{fml}} \vee \neg\digamma_{\mathrm{fml}}$.
 
-## Regular Elements and the Booleanization
+## N-Regular Elements and the Booleanization
 
 **Definition.** An element $\alpha$ of a Heyting algebra is **regular** if $\neg\neg \alpha = \alpha$. The set of regular elements is written $H_{\neg\neg}$.
 

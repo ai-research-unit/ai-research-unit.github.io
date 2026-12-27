@@ -128,7 +128,7 @@ Following [The Standing Hypotheses](the-standing-hypotheses.html), a hypothesis 
 |---|---|---|---|
 | (H-iso) | $H(\sigma x,\sigma y)=H(x,y)$ | $\sigma={}^{*}$ is an isometry of the Euclidean form | $H$ is invariant under the star and under $J_0={}^{\natural}$ |
 | (N-iso) | $N(\sigma x)=\overline{N(x)}$ | $N$ is real on the real form and $\overline{N}=N$; for $\sigma={}^{*}$, $N(x^{*})=\overline{N(x)}$ | $N$ maps the sectors to the real line with the sector sign |
-| (N-mult) | $N(xy)=N(x)N(y)$ | determinant multiplicativity in $M_2(\mathbb C)$ | $N(\tilde Q^2)=N(\tilde Q)^2$; invertibility by $N\ne0$ on the regular strata |
+| (N-mult) | $N(xy)=N(x)N(y)$ | determinant multiplicativity in $M_2(\mathbb C)$ | $N(\tilde Q^2)=N(\tilde Q)^2$; invertibility by $N\ne0$ on the N-regular strata |
 | (H-compat) | $H(xy,z)=H(y,\sigma(x)z)$ | cyclicity of $\mathrm{Sc}$ and $\sigma(x)={x}^{*}$ | $H$ is invariant under the left action of the unitary group |
 | (trace) | $\tau$ cyclic, real on $\mathbb B_\Psi$ | $\tau=2\,\mathrm{Sc}=2\tau_{0}$, $\tau(xy)=\tau(yx)$ | $P(x,y)=\tau_{0}(xy)=\tfrac12\tau(xy)$ is a symmetric bilinear form |
 | (fs) | $J_0$ is a fundamental symmetry for $H$ | $J_0={}^{\natural}$, $J_0^2=\mathrm{id}$, $J_0$ is $H$-orthogonal | $\mathrm{Kr}(x,y)=H(J_0x,y)=H(x,J_0y)$ |

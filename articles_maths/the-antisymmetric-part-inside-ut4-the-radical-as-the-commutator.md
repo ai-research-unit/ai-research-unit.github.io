@@ -4,7 +4,7 @@
 
 **Inside the Borel $\mathfrak{b}=\mathfrak{h}\oplus\mathfrak{n}_+$ the radical of the trace form is $\mathfrak{n}_+$, of dimension $6$, and it is also the derived algebra $[\mathfrak{b},\mathfrak{b}]$; but the antisymmetric matrices inside $\mathfrak{b}$ are only the zero matrix, so the identification is between the radical and the commutator, not between the radical and $\operatorname{Skew}_4$.**
 
-The article computes the restricted form, proves that an antisymmetric upper triangular matrix is zero, proves $[\mathfrak{b},\mathfrak{b}]=\mathfrak{n}_+$ and that the radical is $\mathfrak{n}_+$, and then states exactly what the coincidence means: $\mathfrak{n}_+$ is the totally isotropic part of the Borel, the place where the form is alternating, and it is a six-dimensional subspace that is not the antisymmetric half.
+The article computes the restricted form, proves that an antisymmetric upper triangular matrix is zero, proves $[\mathfrak{b},\mathfrak{b}]=\mathfrak{n}_+$ and that the radical is $\mathfrak{n}_+$, and then states exactly what the coincidence means: $\mathfrak{n}_+$ is the totally null part of the Borel, the place where the form is alternating, and it is a six-dimensional subspace that is not the antisymmetric half.
 
 It assumes *The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_4(\mathbb{C})$* and *$UT_4$ as the Complement of the Antisymmetric Part*. The case $n=2$ is *The Antisymmetric Part inside $UT_2$: the Radical as the Commutator*; the form itself is *The Trace Form and Its Inertia on the Two Halves of $M_4(\mathbb{C})$*; the Killing form of the same algebra is *The Killing Form, Its Radical and the Triangular Case*.
 
@@ -28,7 +28,7 @@ It assumes *The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_4(\mathbb
 
 **Proof.** The rank is the dimension minus the radical, $10-6=4$, and the diagonal part is $\sum_i h_ih_i'$ since $\operatorname{tr}(E_{ii}E_{jj})=\delta_{ij}$.
 
-**The totally isotropic part.** $\mathfrak{n}_+$ is totally isotropic: $\beta(N,N')=0$ for all $N,N'\in\mathfrak{n}_+$.
+**The totally null part.** $\mathfrak{n}_+$ is totally null: $\beta(N,N')=0$ for all $N,N'\in\mathfrak{n}_+$.
 
 **Proof.** The product of two strictly upper triangular matrices is strictly upper triangular, hence has zero diagonal, hence zero trace.
 
@@ -78,9 +78,9 @@ It assumes *The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_4(\mathbb
 
 **Proof.** The first is the count of pairs $i<j$; the second is the proposition of the previous section.
 
-**Corollary.** The two six-dimensional spaces are complementary inside the twelve-dimensional off-diagonal part, and each is totally isotropic or totally non-isotropic in a different sense: $\mathfrak{n}_+$ is isotropic for $\beta$, while $\operatorname{Skew}_4$ is negative definite for it.
+**Corollary.** The two six-dimensional spaces are complementary inside the twelve-dimensional off-diagonal part, and each is totally null or totally non-null in a different sense: $\mathfrak{n}_+$ is null for $\beta$, while $\operatorname{Skew}_4$ is negative definite for it.
 
-**Proof.** $\mathfrak{n}_+$ is isotropic by the trace argument; on $\operatorname{Skew}_4$ the form is $-2\sum_{i<j}k_{ij}^{2}$, negative definite; the sum has dimension $12$ and both lie in the off-diagonal part.
+**Proof.** $\mathfrak{n}_+$ is null by the trace argument; on $\operatorname{Skew}_4$ the form is $-2\sum_{i<j}k_{ij}^{2}$, negative definite; the sum has dimension $12$ and both lie in the off-diagonal part.
 
 **The measurement that separates them.** $\beta(N,N)=0$ for $N\in\mathfrak{n}_+$ and $\beta(K,K)<0$ for $K\in\operatorname{Skew}_4$ nonzero; the two spaces are therefore distinguished by the sign of the form and not by the dimension.
 
@@ -96,7 +96,7 @@ It assumes *The Triangular Decomposition $h\oplus n_+\oplus n_-$ of $M_4(\mathbb
 
 **Proof.** The first is $\operatorname{Skew}_4\cap\mathfrak{b}=0$, the second is the computation of the radical and of the commutator.
 
-**Why the two are easily confused.** In the whole algebra the antisymmetric half is the negative definite part of the form, so "the part where the form is negative" and "the antisymmetric part" name the same subspace. Inside the Borel the form degenerates, its radical is six-dimensional, and the radical is isotropic — the opposite sign — so the identification breaks down at exactly the place where the form stops being nondegenerate.
+**Why the two are easily confused.** In the whole algebra the antisymmetric half is the negative definite part of the form, so "the part where the form is negative" and "the antisymmetric part" name the same subspace. Inside the Borel the form degenerates, its radical is six-dimensional, and the radical is null — the opposite sign — so the identification breaks down at exactly the place where the form stops being nondegenerate.
 
 **Proof.** On $\operatorname{Skew}_4$ the form is negative definite; on the radical it is identically zero; the two properties cannot hold on the same nonzero subspace.
 
@@ -110,7 +110,7 @@ Inside the Borel of dimension $10$ the trace form has radical $\mathfrak{n}_+$ o
 
 The antisymmetric matrices inside the Borel are only zero, so the antisymmetric half is not the radical and the two spaces are disjoint; they share the dimension $6$ because both are indexed by the unordered pairs of indices.
 
-The title's identification holds for the radical and the commutator and fails for the antisymmetric matrices. The reason is the degeneration of the form: on the whole algebra the negative definite part and the antisymmetric part coincide, and inside the Borel the form's radical is isotropic, which is the opposite sign. What carries over is that the radical is an ideal, that the form vanishes on it, and that the quotient is the nondegenerate part.
+The title's identification holds for the radical and the commutator and fails for the antisymmetric matrices. The reason is the degeneration of the form: on the whole algebra the negative definite part and the antisymmetric part coincide, and inside the Borel the form's radical is null, which is the opposite sign. What carries over is that the radical is an ideal, that the form vanishes on it, and that the quotient is the nondegenerate part.
 
 ## Summary of Notation
 

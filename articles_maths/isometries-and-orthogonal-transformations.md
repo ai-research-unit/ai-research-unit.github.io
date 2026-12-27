@@ -3,7 +3,7 @@
 
 ## Introduction
 
-An **isometry** of a quadratic space is a linear isomorphism that preserves the quadratic form. The isometries of a fixed form organise themselves into the orthogonal group, and the reflections — the isometries that fix a hyperplane pointwise — generate it. This article develops that circle of ideas: the orthogonal group and the similarity group, the reflection in a non-isotropic vector, the equal-norm lemma, the theorem of Cartan–Dieudonné that every isometry is a product of reflections, and the special orthogonal group of determinant one.
+An **isometry** of a quadratic space is a linear isomorphism that preserves the quadratic form. The isometries of a fixed form organise themselves into the orthogonal group, and the reflections — the isometries that fix a hyperplane pointwise — generate it. This article develops that circle of ideas: the orthogonal group and the similarity group, the reflection in a non-null vector, the equal-norm lemma, the theorem of Cartan–Dieudonné that every isometry is a product of reflections, and the special orthogonal group of determinant one.
 
 The base is a field $F$ of characteristic not $2$ unless stated otherwise, and the space $V$ is finite-dimensional, so that every isometry is a linear automorphism with an inverse and a determinant. The vocabulary of quadratic forms is that of *Quadratic Forms and Polarisation*: a quadratic form $\mathfrak{Q}$, its polar form $B$ with $\mathfrak{Q}(v) = B(v, v)$, the radical, and non-degeneracy. The orientation of a space, the determinant map as a map of groups, the notion of angle, and the rotation groups of the plane and of space are not covered here; here the determinant is used only to define the special orthogonal group and to count reflections. The orthogonal Lie algebra is treated, and the corresponding matrix groups.
 
@@ -95,7 +95,7 @@ in which the middle arrow is $T \mapsto c$. For odd $n$ the group $\mu$ consists
 
 ## Reflections
 
-### The Reflection in a Non-Isotropic Vector
+### The Reflection in a Non-Null Vector
 
 **Definition.** Let $v \in V$ with $\mathfrak{Q}(v) \neq 0$. The **reflection** in $v$ is the linear map
 
@@ -103,7 +103,7 @@ $$
 \tau_v(x) = x - \frac{2B(x, v)}{\mathfrak{Q}(v)}\,v.
 $$
 
-The vector $v$ is **non-isotropic**, and the reflection is well defined because $\mathfrak{Q}(v) \neq 0$.
+The vector $v$ is **non-null**, and the reflection is well defined because $\mathfrak{Q}(v) \neq 0$.
 
 **Proposition.** The map $\tau_v$ is an isometry with $\tau_v(v) = -v$, $\tau_v(x) = x$ whenever $B(x, v) = 0$, and $\tau_v^2 = \mathrm{id}$. Its fixed subspace is the hyperplane $v^\perp$, and its determinant is $-1$.
 
@@ -117,7 +117,7 @@ $$
 
 **Example (the Euclidean case).** For $V = \mathbb{R}^n$ with $\mathfrak{Q}(x) = \sum_i x_i^2$ and $v$ a unit vector, $\tau_v(x) = x - 2\langle x, v\rangle v$ is the usual mirror reflection in the hyperplane perpendicular to $v$. For $n = 2$ and $v = (1, 0)$ it is $\tau(x, y) = (-x, y)$.
 
-**Example (the hyperbolic case).** Let $V = F^2$ with $\mathfrak{Q}(x, y) = x^2 - y^2$ and $v = (1, 0)$. Then $\mathfrak{Q}(v) = 1$ and the reflection in $v$ is $\tau_v(x, y) = (-x, y)$; it negates the line $\{(t, 0)\}$ and interchanges the two isotropic lines $\{(t, t)\}$ and $\{(t, -t)\}$, so it does not preserve an isotropic line.
+**Example (the hyperbolic case).** Let $V = F^2$ with $\mathfrak{Q}(x, y) = x^2 - y^2$ and $v = (1, 0)$. Then $\mathfrak{Q}(v) = 1$ and the reflection in $v$ is $\tau_v(x, y) = (-x, y)$; it negates the line $\{(t, 0)\}$ and interchanges the two null lines $\{(t, t)\}$ and $\{(t, -t)\}$, so it does not preserve a null line.
 
 ### The Equal-Norm Lemma
 
@@ -143,23 +143,23 @@ The bound $n$ is sharp: the isometry $-\mathrm{id}$ is not a product of fewer th
 
 ### Proof
 
-The theorem is standard; we give the inductive reduction on which its proof rests. The key point is that an isometry fixing a non-isotropic vector preserves that vector's orthogonal complement, which is again a non-degenerate quadratic space of dimension one less.
+The theorem is standard; we give the inductive reduction on which its proof rests. The key point is that an isometry fixing a non-null vector preserves that vector's orthogonal complement, which is again a non-degenerate quadratic space of dimension one less.
 
-**Proof sketch.** Let $\dim V = n$ and argue by induction on $n$. Let $T \in \operatorname{O}(V, \mathfrak{Q})$. If $T = \mathrm{id}$ there is nothing to prove. Otherwise choose $x$ with $Tx \neq x$. Suppose first that $x$ is non-isotropic and $\mathfrak{Q}(Tx - x) \neq 0$; by the computation in the proof of the equal-norm lemma, the reflection $\tau_{Tx-x}$ sends $Tx$ to $x$, so $\tau_{Tx-x}T$ fixes the non-isotropic vector $x$. Since $B(x, Sw) = B(Sx, Sw) = B(x, w) = 0$ for $w \in x^\perp$ whenever $S$ fixes $x$, such an $S$ preserves the non-degenerate hyperplane $x^\perp$ and restricts to an isometry there; by induction the restriction is a product of at most $n - 1$ reflections of $x^\perp$, each extended by the identity on $Fx$ to a reflection of $V$. Together with the single reflection $\tau_{Tx-x}$ this expresses $T$ as a product of at most $n$ reflections.
+**Proof sketch.** Let $\dim V = n$ and argue by induction on $n$. Let $T \in \operatorname{O}(V, \mathfrak{Q})$. If $T = \mathrm{id}$ there is nothing to prove. Otherwise choose $x$ with $Tx \neq x$. Suppose first that $x$ is non-null and $\mathfrak{Q}(Tx - x) \neq 0$; by the computation in the proof of the equal-norm lemma, the reflection $\tau_{Tx-x}$ sends $Tx$ to $x$, so $\tau_{Tx-x}T$ fixes the non-null vector $x$. Since $B(x, Sw) = B(Sx, Sw) = B(x, w) = 0$ for $w \in x^\perp$ whenever $S$ fixes $x$, such an $S$ preserves the non-degenerate hyperplane $x^\perp$ and restricts to an isometry there; by induction the restriction is a product of at most $n - 1$ reflections of $x^\perp$, each extended by the identity on $Fx$ to a reflection of $V$. Together with the single reflection $\tau_{Tx-x}$ this expresses $T$ as a product of at most $n$ reflections.
 
-When $\mathfrak{Q}(Tx - x) = 0$ for the chosen non-isotropic $x$, one looks for another non-isotropic vector: if $\mathfrak{Q}(Ty - y) \neq 0$ for some non-isotropic $y$, the argument above applies with $y$ in place of $x$ and the bound holds again. The case then left for separate analysis, and the one in which the counting of reflections is delicate, is the case in which $\mathfrak{Q}(Ty - y) = 0$ for every non-isotropic $y$. Its extreme subcase, in which the vanishing holds for every $y \in V$, is analysed as follows. Then $N = T - \mathrm{id}$ satisfies $\mathfrak{Q}(Ny) = 0$ for all $y$; polarising gives $B(Nu, Nv) = 0$ for all $u, v$, and expanding $B(Tu, Tv) = B(u, v)$ with $T = \mathrm{id} + N$ gives $B(Nu, v) + B(u, Nv) + B(Nu, Nv) = 0$, so that $B(Nu, v) = -B(u, Nv)$ and
+When $\mathfrak{Q}(Tx - x) = 0$ for the chosen non-null $x$, one looks for another non-null vector: if $\mathfrak{Q}(Ty - y) \neq 0$ for some non-null $y$, the argument above applies with $y$ in place of $x$ and the bound holds again. The case then left for separate analysis, and the one in which the counting of reflections is delicate, is the case in which $\mathfrak{Q}(Ty - y) = 0$ for every non-null $y$. Its extreme subcase, in which the vanishing holds for every $y \in V$, is analysed as follows. Then $N = T - \mathrm{id}$ satisfies $\mathfrak{Q}(Ny) = 0$ for all $y$; polarising gives $B(Nu, Nv) = 0$ for all $u, v$, and expanding $B(Tu, Tv) = B(u, v)$ with $T = \mathrm{id} + N$ gives $B(Nu, v) + B(u, Nv) + B(Nu, Nv) = 0$, so that $B(Nu, v) = -B(u, Nv)$ and
 
 $$
 B(N^2u, v) = B\bigl(N(Nu), v\bigr) = -B(Nu, Nv) = 0 \qquad (u, v \in V),
 $$
 
-whence $N^2 = 0$ because the form is non-degenerate. If $N \neq 0$ then $U = \operatorname{Im}N$ is a nonzero totally isotropic subspace, because $\mathfrak{Q}(Ny) = 0$ for every $y$, and anti-self-adjointness of $N$ gives $(\operatorname{Im}N)^\perp = \ker N$. A product $\tau_a\tau_b$ of two reflections fixes $(Fa + Fb)^\perp$ pointwise and preserves the plane $Fa + Fb$; in the subcase at hand the product is unipotent, and the restriction of a unipotent endomorphism to an invariant subspace is unipotent, so the restriction to that plane is unipotent; a unipotent endomorphism of a two-dimensional space has minimal polynomial dividing $(x - 1)^2$, so $(T - \mathrm{id})^2 = 0$ on that plane and the rank there is at most one, so $\operatorname{rank}(T - \mathrm{id}) \leq 1$ for such a product. Hence a unipotent $T$ with $\operatorname{rank}(T - \mathrm{id}) \geq 2$ is not a product of two reflections, and since $\det T = 1$ and $T \neq \mathrm{id}$ it is not a product of fewer than four. If the form is anisotropic then $q$ vanishes only at $0$, so $N = 0$ and $T = \mathrm{id}$, which the hypothesis $T \neq \mathrm{id}$ excludes. The counting of reflections for the unipotent isometries of this subcase, including those with $\operatorname{rank}(T - \mathrm{id}) = 1$, is the delicate step of the theorem and is carried out in the standard sources, where it is shown to stay within the bound $n$. The intermediate case, in which $\mathfrak{Q}(Ty - y) = 0$ for every non-isotropic $y$ but $\mathfrak{Q}(Tx - x) \neq 0$ for some isotropic $x$, is reduced in the standard sources to the subcase just analysed by extending the isotropic $x$ to a hyperbolic pair and replacing $x$ by a non-isotropic vector of the hyperbolic plane it spans. The reader is referred to those sources for the detailed case analysis; the statement and the bound $n$ are exactly as cited there.
+whence $N^2 = 0$ because the form is non-degenerate. If $N \neq 0$ then $U = \operatorname{Im}N$ is a nonzero totally null subspace, because $\mathfrak{Q}(Ny) = 0$ for every $y$, and anti-self-adjointness of $N$ gives $(\operatorname{Im}N)^\perp = \ker N$. A product $\tau_a\tau_b$ of two reflections fixes $(Fa + Fb)^\perp$ pointwise and preserves the plane $Fa + Fb$; in the subcase at hand the product is unipotent, and the restriction of a unipotent endomorphism to an invariant subspace is unipotent, so the restriction to that plane is unipotent; a unipotent endomorphism of a two-dimensional space has minimal polynomial dividing $(x - 1)^2$, so $(T - \mathrm{id})^2 = 0$ on that plane and the rank there is at most one, so $\operatorname{rank}(T - \mathrm{id}) \leq 1$ for such a product. Hence a unipotent $T$ with $\operatorname{rank}(T - \mathrm{id}) \geq 2$ is not a product of two reflections, and since $\det T = 1$ and $T \neq \mathrm{id}$ it is not a product of fewer than four. If the form is null-free then $q$ vanishes only at $0$, so $N = 0$ and $T = \mathrm{id}$, which the hypothesis $T \neq \mathrm{id}$ excludes. The counting of reflections for the unipotent isometries of this subcase, including those with $\operatorname{rank}(T - \mathrm{id}) = 1$, is the delicate step of the theorem and is carried out in the standard sources, where it is shown to stay within the bound $n$. The intermediate case, in which $\mathfrak{Q}(Ty - y) = 0$ for every non-null $y$ but $\mathfrak{Q}(Tx - x) \neq 0$ for some null $x$, is reduced in the standard sources to the subcase just analysed by extending the null $x$ to a hyperbolic pair and replacing $x$ by a non-null vector of the hyperbolic plane it spans. The reader is referred to those sources for the detailed case analysis; the statement and the bound $n$ are exactly as cited there.
 
 **Remark.** The theorem is a statement about generation by reflections; it does not claim that the number of reflections is an invariant of the isometry, only that it can be chosen at most $n$. The parity of the number is an invariant, and it is the subject of the next section.
 
 ### The Degenerate Case
 
-If $q$ is degenerate the situation changes: a reflection in a non-isotropic vector $v$ acts trivially on the radical, since $B(r, v) = 0$ for $r \in \operatorname{rad}(q)$, and hence so does every product of reflections, while a general isometry of a degenerate space may act nontrivially on the radical. What survives is the reduction to the non-degenerate quotient.
+If $q$ is degenerate the situation changes: a reflection in a non-null vector $v$ acts trivially on the radical, since $B(r, v) = 0$ for $r \in \operatorname{rad}(q)$, and hence so does every product of reflections, while a general isometry of a degenerate space may act nontrivially on the radical. What survives is the reduction to the non-degenerate quotient.
 
 **Proposition.** An isometry $T$ of $(V, \mathfrak{Q})$ preserves $\operatorname{rad}(q)$ and induces an isometry $\bar{T}$ of the reduced space $(V/\operatorname{rad}(q), \bar{q})$, and every reflection of the reduced space is induced by a reflection of $V$. Hence $T$ is a product of at most $\dim V - \dim\operatorname{rad}(q)$ reflections of $V$ followed by an isometry inducing the identity on $V/\operatorname{rad}(q)$.
 
@@ -278,7 +278,7 @@ $$
 H(u) = \begin{pmatrix} \cosh u & \sinh u \\ \sinh u & \cosh u\end{pmatrix}, \qquad H(u)H(v) = H(u + v),
 $$
 
-which fix no nonzero vector when $u \neq 0$ and preserve the two isotropic lines spanned by $(1, 1)$ and $(1, -1)$; they form a subgroup isomorphic to $\mathbb{R}$, and $\operatorname{SO}(1, 1) \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{R}$ with the second factor the hyperbolic rotations and the first generated by $-\mathrm{id}$.
+which fix no nonzero vector when $u \neq 0$ and preserve the two null lines spanned by $(1, 1)$ and $(1, -1)$; they form a subgroup isomorphic to $\mathbb{R}$, and $\operatorname{SO}(1, 1) \cong \mathbb{Z}/2\mathbb{Z} \times \mathbb{R}$ with the second factor the hyperbolic rotations and the first generated by $-\mathrm{id}$.
 
 **Proof of the group law.** Multiplying the two matrices and using $\cosh(u + v) = \cosh u\cosh v + \sinh u\sinh v$ and $\sinh(u+v) = \sinh u\cosh v + \cosh u\sinh v$ gives $H(u+v)$; the inverse of $H(u)$ is $H(-u)$, so the map $u \mapsto H(u)$ is a homomorphism from $\mathbb{R}$ with kernel $\{0\}$.
 
@@ -286,7 +286,7 @@ which fix no nonzero vector when $u \neq 0$ and preserve the two isotropic lines
 
 A **linear isometry** of a quadratic space $(V, \mathfrak{Q})$ is a linear isomorphism $T$ with $\mathfrak{Q}(Tv) = \mathfrak{Q}(v)$ for all $v$, equivalently $B(Tu, Tv) = B(u, v)$ when $2$ is invertible. The isometries form the **orthogonal group** $\operatorname{O}(V, \mathfrak{Q})$, a subgroup of $GL(V)$; it depends only on the isometry class of $q$. A **similarity** is an isomorphism with $\mathfrak{Q}(Tv) = c\,\mathfrak{Q}(v)$ for a unique multiplier $c \in F^\times$ when $q \neq 0$; the similarities form $GO(V, \mathfrak{Q})$ with kernel $\operatorname{O}(V, \mathfrak{Q})$, and for a non-degenerate form they satisfy $(\det T)^2 = c^{\,n}$.
 
-For a **non-isotropic** vector $v$, the **reflection** $\tau_v(x) = x - \frac{2B(x, v)}{\mathfrak{Q}(v)}v$ is an isometry with $\tau_v(v) = -v$, fixed hyperplane $v^\perp$, $\tau_v^2 = \mathrm{id}$, and $\det \tau_v = -1$. The **equal-norm lemma** says that vectors $x, y$ with $\mathfrak{Q}(x) = \mathfrak{Q}(y) \neq 0$ are related by at most two reflections. **Cartan–Dieudonné's theorem** states that over a field of characteristic not $2$ and for a non-degenerate form, every isometry is a product of at most $n = \dim V$ reflections.
+For a **non-null** vector $v$, the **reflection** $\tau_v(x) = x - \frac{2B(x, v)}{\mathfrak{Q}(v)}v$ is an isometry with $\tau_v(v) = -v$, fixed hyperplane $v^\perp$, $\tau_v^2 = \mathrm{id}$, and $\det \tau_v = -1$. The **equal-norm lemma** says that vectors $x, y$ with $\mathfrak{Q}(x) = \mathfrak{Q}(y) \neq 0$ are related by at most two reflections. **Cartan–Dieudonné's theorem** states that over a field of characteristic not $2$ and for a non-degenerate form, every isometry is a product of at most $n = \dim V$ reflections.
 
 The **special orthogonal group** $\operatorname{SO}(V, \mathfrak{Q})$ is the group of isometries of determinant $+1$. It is normal in $\operatorname{O}(V, \mathfrak{Q})$, and over a field of characteristic not $2$ the quotient is $\mathbb{Z}/2\mathbb{Z}$ whenever a hyperplane reflection exists. The determinant of a product of $k$ reflections is $(-1)^k$, so the parity of the reflection length of an isometry is well defined and equals its determinant; the even products are exactly the elements of $\operatorname{SO}(V, \mathfrak{Q})$. Over a general commutative ring the determinant may take values in a larger group of solutions of $d^2 = 1$, and the quotient can be larger than $\mathbb{Z}/2\mathbb{Z}$.
 
@@ -313,7 +313,7 @@ In low dimensions the groups are completely explicit. On a line $\operatorname{O
 | $R(\theta)$, $S(\theta)$ | Rotation and reflection matrices of the definite plane |
 | $H(u)$ | Hyperbolic rotation of the plane $x^2 - y^2$ |
 | $\operatorname{O}(1, 1)$, $\operatorname{SO}(1, 1)$ | Orthogonal group of the hyperbolic plane, and its rotations |
-| $\tau_v$ | Reflection in the non-isotropic vector $v$ |
+| $\tau_v$ | Reflection in the non-null vector $v$ |
 | $v^\perp$ | Hyperplane orthogonal to $v$ |
 | $\det T$ | Determinant of $T$ |
 | $\operatorname{rad}(q)$ | Radical of $q$ |

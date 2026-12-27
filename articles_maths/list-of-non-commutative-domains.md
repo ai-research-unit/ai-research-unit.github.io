@@ -79,7 +79,7 @@ A division ring is a domain in which every nonzero element is invertible; the cl
 | Ring | The zero divisor that excludes it | Introduced in |
 |---|---|---|
 | $M_n(\mathbb{R})$, $n \geq 2$ | the matrix units $E_{11}E_{22} = 0$ | *Matrix Algebras* |
-| $\mathbb{B}$, the biquaternions | nilpotent elements; not a division ring | *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors* |
+| $\mathbb{B}$, the biquaternions | nilpotent elements; not a division ring | *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors* |
 | $\mathbb{B}_{\mathrm{spl}}$, the split-biquaternions | the idempotents $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ satisfy $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--} = 0$ | *Split-Biquaternion Zero Divisors* |
 | $k[C_2]$ over a field of characteristic $\neq 2$ | $k[C_2] \cong k \times k$ | *Examples of Rings and Fields* |
 | $\mathbb{C}_{\mathrm{spl}}$, the split-complex numbers | $\Pi_1\Pi_2 = 0$; commutative, so an integral-domain failure | *Split-Complex Algebra* |

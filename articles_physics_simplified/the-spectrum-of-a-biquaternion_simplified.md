@@ -34,7 +34,7 @@ $$
 B^2\neq0\iff\eta_{+}\neq\eta_{-}\iff\tilde Q\ \text{semisimple}\iff L_{\tilde Q}\ \text{diagonalisable}.
 $$
 
-The condition is not multiplicative, and the two witnesses are $(\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2i\vec e_z$, taking two cone elements off the cone, and $(e_t+\vec e_x)(e_t-\vec e_x)=2e_t$, taking two regular elements onto it. The regular case is therefore not a subgroup, and the spectral condition is preserved by multiplication in neither direction.
+The condition is not multiplicative, and the two witnesses are $(\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2i\vec e_z$, taking two cone elements off the cone, and $(e_t+\vec e_x)(e_t-\vec e_x)=2e_t$, taking two N-regular elements onto it. The N-regular case is therefore not a subgroup, and the spectral condition is preserved by multiplication in neither direction.
 
 The characteristic polynomial has two coefficients; the minimal polynomial separates what it cannot. The distinct-spectrum and defective cases share $p=(X-Q_t)^{2}+B^{2}$ versus $(X-Q_t)^{2}$, separated only by $m$; the defective and nilpotent rows share $m=(X-Q_t)^{2}$ versus $X^{2}$ up to the scalar shift, separated only by the scalar part. No single invariant does both jobs. On the operators the same discriminant decides between a complex structure and a nilpotent:
 
@@ -87,9 +87,9 @@ $$
 \mathcal S=\{B^2=0\}=\{\vec Q^2=0\}=\{\operatorname{disc}p_{\tilde Q}=0\}
 $$
 
-— the vector part isotropic, algebraically square-zero, spectrally the two eigenvalues coalesced. It is a cone, not a subspace, and its singular locus is the whole central line: $\mathcal S=\mathbb{C}e_t\times\{\vec Q:\vec Q^{2}=0\}$, of complex dimension $3$ and real dimension $6$, with disjoint exhaustive conditions — $\vec Q=0$, $\vec Q\neq0$ with $Q_t=0$, and $\vec Q\neq0$ with $Q_t\neq0$.
+— the vector part null, algebraically square-zero, spectrally the two eigenvalues coalesced. It is a cone, not a subspace, and its singular locus is the whole central line: $\mathcal S=\mathbb{C}e_t\times\{\vec Q:\vec Q^{2}=0\}$, of complex dimension $3$ and real dimension $6$, with disjoint exhaustive conditions — $\vec Q=0$, $\vec Q\neq0$ with $Q_t=0$, and $\vec Q\neq0$ with $Q_t\neq0$.
 
-The cone contains units: on it the quaternionic norm is the square of the scalar part, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}$, with $\tilde Q^{-1}=Q_t^{-1}(e_t-\vec Q/Q_t)$ when $Q_t\neq0$. The isotropic line admits no canonical complement; it flags the space instead, $0\subset\mathbb{C}\vec Q\subset\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}\subset\mathbb{B}$ and $0\subset\mathbb{C}\vec Q\subset\vec Q^{\perp}\subset\mathbb{C}^{3}$; a frame adapted to the element splits the flag and the definite Hermitian form selects one such frame, which is a choice of metric and not a consequence of the algebra. The Jordan basis is a pair of blocks, $L_{\tilde Q}=\operatorname{diag}(J_2(Q_t),J_2(Q_t))$ with $J_2(Q_t)=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}$, and the exponential truncates so there is no frequency: $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, the exponential of every cone element lying in the unit half $\Sigma_{10}$.
+The cone contains units: on it the quaternionic norm is the square of the scalar part, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}$, with $\tilde Q^{-1}=Q_t^{-1}(e_t-\vec Q/Q_t)$ when $Q_t\neq0$. The null line admits no canonical complement; it flags the space instead, $0\subset\mathbb{C}\vec Q\subset\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}\subset\mathbb{B}$ and $0\subset\mathbb{C}\vec Q\subset\vec Q^{\perp}\subset\mathbb{C}^{3}$; a frame adapted to the element splits the flag and the definite Hermitian form selects one such frame, which is a choice of metric and not a consequence of the algebra. The Jordan basis is a pair of blocks, $L_{\tilde Q}=\operatorname{diag}(J_2(Q_t),J_2(Q_t))$ with $J_2(Q_t)=\begin{pmatrix}Q_t&1\\0&Q_t\end{pmatrix}$, and the exponential truncates so there is no frequency: $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, the exponential of every cone element lying in the unit half $\Sigma_{10}$.
 
 ### 6. Object and reading: norm and spectrum are independent
 

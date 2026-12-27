@@ -103,7 +103,7 @@ $$
 \tilde\Upsilon_{\Phi}=i\,\nu_t^{\prime}e_t+\vec\nu_{\Phi} .
 $$
 
-The symbol of the d'Alembertian is a scalar and its zero set distinguishes the two operators: $-(2\pi)^2(\omega_0^2+\omega_1^2+\omega_2^2+\omega_3^2)$ vanishes only at the origin, so the elliptic operator has no propagating mode, while $-4\pi^2(\omega_0^2-\omega_1^2-\omega_2^2-\omega_3^2)$ vanishes on the null cone, and the transform of a solution is supported there. A field equation becomes a polynomial equation on the dual, and its solution set on the dual is the mass shell. For a carrier of mass wave number $\nu_m$ the polynomial is
+The symbol of the d'Alembertian is a scalar and its zero set distinguishes the two operators: $-(2\pi)^2(\omega_0^2+\omega_1^2+\omega_2^2+\omega_3^2)$ vanishes only at the origin, so the elliptic operator has no propagating mode, while $-4\pi^2(\omega_0^2-\omega_1^2-\omega_2^2-\omega_3^2)$ vanishes on the N-null cone, and the transform of a solution is supported there. A field equation becomes a polynomial equation on the dual, and its solution set on the dual is the mass shell. For a carrier of mass wave number $\nu_m$ the polynomial is
 
 $$
 -\nu_t^{\prime\,2}+\nu_{\Phi}^{2}=-\nu_m^{2},
@@ -182,7 +182,7 @@ Labels restrict, and that is the branching rule. The series' groups are nested, 
 
 It gives a diagonal symbol. The equation in position space becomes a polynomial equation on the dual, and the polynomial is the algebra's quadratic form evaluated on the wave-number element. Where the corpus says the dispersion relation is the mass shell, this is the operation that produces the statement.
 
-It gives the zero set. The solutions that propagate are the zeros of the symbol, the elliptic operators have none, and the hyperbolic ones have the null cone. A rank statement at a point of the dual is a count of the amplitude directions the symbol can reach, which the corpus reads as a polarisation count: three off the cone and two on it, the branch that crosses being one circular polarisation.
+It gives the zero set. The solutions that propagate are the zeros of the symbol, the elliptic operators have none, and the hyperbolic ones have the N-null cone. A rank statement at a point of the dual is a count of the amplitude directions the symbol can reach, which the corpus reads as a polarisation count: three off the cone and two on it, the branch that crosses being one circular polarisation.
 
 It gives the basis the quantisation consumes. The Fock space is built on the one-particle space, and the one-particle space is spanned by the modes. Nothing in the promotion to a commutator is meaningful without the basis, and the reason the quantisation articles can be written once per carrier and not once per group is that the basis exists in both expansions.
 

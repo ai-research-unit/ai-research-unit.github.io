@@ -130,7 +130,7 @@ Commutation, and the anticommutation a reader will expect. On $\mathbb{B}$ the b
 
 ## Two Chirality Words, and Why Only One Is Basis-Invariant
 
-**The corpus uses one word for two objects, and the difference is exactly the difference between a basis and a structure.** An operator is chiral *by its side*: a basis operator $L_aR_b$ multiplies on the left, on the right, or on both, and that label is a property of the operator and of nothing else. A field is chiral *by its light-cone component*: the projection onto one of the two isotropic parts of a null direction. The two are constantly identified, and they are not the same kind of object.
+**The corpus uses one word for two objects, and the difference is exactly the difference between a basis and a structure.** An operator is chiral *by its side*: a basis operator $L_aR_b$ multiplies on the left, on the right, or on both, and that label is a property of the operator and of nothing else. A field is chiral *by its light-cone component*: the projection onto one of the two null parts of a null direction. The two are constantly identified, and they are not the same kind of object.
 
 **The light basis is a basis of zero divisors.** Take a right-handed triad $(\vec A,\vec B,\vec u)$ with $\vec A\perp\vec B$, $\lvert\vec A\rvert=\lvert\vec B\rvert$, $\vec A\times\vec B=\vec u$, and form
 
@@ -144,7 +144,7 @@ $$
 \vec q\,\vec q^{*}=N,\qquad \vec q^{*}\vec q=\bar N,\qquad \vec q^{2}=(\vec q^{*})^{2}=0,\qquad N^{2}=N,\qquad \bar N^{2}=\bar N,\qquad N\bar N=\bar N N=0 .
 $$
 
-Four null elements, two of them idempotents annihilating each other. **In this basis the algebra's product is nothing but a table of which coordinate multiplies which** — and that is the honest content of the "four multiplication types" of the literature: four *pairings* of the same four coordinates, of which only one (the ordinary product, there called outer) is the algebra's product, the others being constructions that happen to be useful (one for spin, one for the correspondence with two-by-two arrays). They are not four algebras.
+Four N-null elements, two of them idempotents annihilating each other. **In this basis the algebra's product is nothing but a table of which coordinate multiplies which** — and that is the honest content of the "four multiplication types" of the literature: four *pairings* of the same four coordinates, of which only one (the ordinary product, there called outer) is the algebra's product, the others being constructions that happen to be useful (one for spin, one for the correspondence with two-by-two arrays). They are not four algebras.
 
 **The load-bearing sentence.** A change of basis can exchange $\vec q$ with $\vec q^{*}$ and $N$ with $\bar N$; it can rotate the null direction; it can move every light-cone label. **It cannot move a side.** Left and right multiplication are defined before any basis is chosen and are preserved by every change of it, so operator chirality is a structural invariant while light-cone chirality is a coordinate. **A statement about "the chiral part of the field" is therefore either a statement about a side — basis-free, and the one the mass term uses — or a statement about a null projection, which a basis change can undo.** The corpus's field equations use the first; the literature's Weyl language usually uses the second; and reading one as the other is the single most common error in this neighbourhood.
 

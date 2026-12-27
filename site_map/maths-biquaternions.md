@@ -91,25 +91,25 @@
 
 <a href="../articles_maths/non-radial-elements-in-the-biquaternion-algebra.html">Non-Radial Elements in the Biquaternion Algebra</a>
 
-#### Regularity in the Biquaternion Algebra
+#### N-Regularity in the Biquaternion Algebra
 <a href="../articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/regular-elements-in-the-biquaternion-algebra.html">Regular Elements in the Biquaternion Algebra</a>
+<a href="../articles_maths/n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>
 
-<a href="../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors</a>
+<a href="../articles_maths/n-null-elements-in-the-biquaternion-algebra-zero-divisors.html">N-Null Elements in the Biquaternion Algebra: the Zero Divisors</a>
 
-#### The Four Strata of Regularity and Radiality
-<a href="../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>
+#### The Four Strata of N-Regularity and Radiality
+<a href="../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html">Introduction to the Four Strata of N-Regularity and Radiality</a>
 
 <a href="../articles_maths/the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>
 
-<a href="../articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
+<a href="../articles_maths/the-n-regular-radial-stratum-apotent-elements.html">The N-Regular Radial Stratum: Apotent Elements</a>
 
-<a href="../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
+<a href="../articles_maths/the-n-regular-non-radial-stratum-scaled-unipotent-elements.html">The N-Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
 
-<a href="../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
+<a href="../articles_maths/the-n-null-radial-stratum-scaled-idempotent-elements.html">The N-Null Radial Stratum: Scaled Idempotent Elements</a>
 
-<a href="../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
+<a href="../articles_maths/the-n-null-non-radial-stratum-nilpotent-elements.html">The N-Null Non-Radial Stratum: Nilpotent Elements</a>
 
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
@@ -161,35 +161,35 @@
 
 #### Peirce Data of the Four Strata
 
-<a href="../articles_maths/the-peirce-data-of-the-regular-radial-stratum.html">The Peirce Data of the Regular Radial Stratum</a>
+<a href="../articles_maths/the-peirce-data-of-the-n-regular-radial-stratum.html">The Peirce Data of the N-Regular Radial Stratum</a>
 
-<a href="../articles_maths/the-peirce-data-of-the-regular-non-radial-stratum.html">The Peirce Data of the Regular Non-Radial Stratum</a>
+<a href="../articles_maths/the-peirce-data-of-the-n-regular-non-radial-stratum.html">The Peirce Data of the N-Regular Non-Radial Stratum</a>
 
-<a href="../articles_maths/the-peirce-data-of-the-non-regular-radial-stratum.html">The Peirce Data of the Non-Regular Radial Stratum</a>
+<a href="../articles_maths/the-peirce-data-of-the-n-null-radial-stratum.html">The Peirce Data of the N-Null Radial Stratum</a>
 
-<a href="../articles_maths/the-peirce-data-of-the-non-regular-non-radial-stratum.html">The Peirce Data of the Non-Regular Non-Radial Stratum</a>
+<a href="../articles_maths/the-peirce-data-of-the-n-null-non-radial-stratum.html">The Peirce Data of the N-Null Non-Radial Stratum</a>
 
 #### Polar Decomposition of Biquaternions
 
 <a href="../articles_maths/the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>
 
-<a href="../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Complete Polar Decomposition of an N-Regular Biquaternion</a>
 
-<a href="../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 
-<a href="../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Quaternion Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 
-<a href="../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 
-<a href="../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 
-<a href="../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html">Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion</a>
+<a href="../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html">Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion</a>
 
-<a href="../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion</a>
+<a href="../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-n-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion</a>
 
-<a href="../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html">The Complete Polar Decomposition of a Non-Regular Biquaternion</a>
+<a href="../articles_maths/the-complete-polar-decomposition-of-an-n-null-biquaternion.html">The Complete Polar Decomposition of an N-Null Biquaternion</a>
 
-<a href="../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces.html">The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces</a>
+<a href="../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion-and-remarkable-subspaces.html">The Complete Polar Decomposition of an N-Regular Biquaternion and Remarkable Subspaces</a>
 
 #### Algebra with the K Norm
 
@@ -283,13 +283,13 @@
 
 <a href="../articles_maths/introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>
 
-<a href="../articles_maths/one-sided-operators-on-the-regular-stratum.html">One-Sided Operators on the Regular stratum</a>
+<a href="../articles_maths/one-sided-operators-on-the-n-regular-stratum.html">One-Sided Operators on the N-Regular stratum</a>
 
-<a href="../articles_maths/two-sided-operators-on-the-regular-stratum.html">Two-Sided Operators on the Regular stratum</a>
+<a href="../articles_maths/two-sided-operators-on-the-n-regular-stratum.html">Two-Sided Operators on the N-Regular stratum</a>
 
-<a href="../articles_maths/one-sided-operators-on-the-non-regular-stratum.html">One-Sided Operators on the Non-Regular stratum</a>
+<a href="../articles_maths/one-sided-operators-on-the-n-null-stratum.html">One-Sided Operators on the N-Null stratum</a>
 
-<a href="../articles_maths/two-sided-operators-on-the-non-regular-stratum.html">Two-Sided Operators on the Non-Regular stratum</a>
+<a href="../articles_maths/two-sided-operators-on-the-n-null-stratum.html">Two-Sided Operators on the N-Null stratum</a>
 
 ##### Rotors, Spins, Carriers and Closures
 <a href="../articles_maths/the-spin-group-via-4x4-real-matrices.html">The Spin Group via $4\times4$ Real Matrices</a>
@@ -308,11 +308,11 @@
 
 <a href="../articles_maths/the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>
 
-<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html">The Spin-Zero Centre Subspace and the Regular Split</a>
+<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-split.html">The Spin-Zero Centre Subspace and the N-Regular Split</a>
 
 <a href="../articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html">The Spin-Zero Centre Subspace and the Radial Split</a>
 
-<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata</a>
+<a href="../articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-and-radial-strata.html">The Spin-Zero Centre Subspace and the N-Regular and Radial Strata</a>
 
 ###### The Spin-Half Biquaternion Space
 
@@ -322,11 +322,11 @@
 
 <a href="../articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants</a>
 
-<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html">The Spin-Half Biquaternion Space and the Regular Split</a>
+<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split.html">The Spin-Half Biquaternion Space and the N-Regular Split</a>
 
 <a href="../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html">The Spin-Half Biquaternion Space and the Radial Split</a>
 
-<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata</a>
+<a href="../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the N-Regular and Radial Strata</a>
 
 <a href="../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
 
@@ -334,11 +334,11 @@
 
 <a href="../articles_maths/the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>
 
-<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html">The Spin-One Anti-Hermitian Subspace and the Regular Split</a>
+<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-split.html">The Spin-One Anti-Hermitian Subspace and the N-Regular Split</a>
 
 <a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html">The Spin-One Anti-Hermitian Subspace and the Radial Split</a>
 
-<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata</a>
+<a href="../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the N-Regular and Radial Strata</a>
 
 <a href="../articles_maths/the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>
 
@@ -630,15 +630,15 @@
 
 <a href="../articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
 
-##### Regularity and Radiality
+##### N-Regularity and Radiality
 
-<a href="../articles_maths/the-regular-radial-stratum-in-the-informational-sector-apotent-elements.html">The Regular Radial Stratum in the Informational Sector: Apotent Elements</a>
+<a href="../articles_maths/the-n-regular-radial-stratum-in-the-informational-sector-apotent-elements.html">The N-Regular Radial Stratum in the Informational Sector: Apotent Elements</a>
 
-<a href="../articles_maths/the-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Informational Sector: Scaled Unipotent Elements</a>
+<a href="../articles_maths/the-n-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html">The N-Regular Non-Radial Stratum in the Informational Sector: Scaled Unipotent Elements</a>
 
-<a href="../articles_maths/the-non-regular-radial-stratum-in-the-informational-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Informational Sector: Scaled Idempotent Elements</a>
+<a href="../articles_maths/the-n-null-radial-stratum-in-the-informational-sector-scaled-idempotent-elements.html">The N-Null Radial Stratum in the Informational Sector: Scaled Idempotent Elements</a>
 
-<a href="../articles_maths/the-non-regular-non-radial-stratum-in-the-informational-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Informational Sector: Nilpotent Elements</a>
+<a href="../articles_maths/the-n-null-non-radial-stratum-in-the-informational-sector-nilpotent-elements.html">The N-Null Non-Radial Stratum in the Informational Sector: Nilpotent Elements</a>
 
 ##### Channels and Measurements
 
@@ -698,19 +698,19 @@
 
 <a href="../articles_maths/material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
 
-##### Regularity and Radiality
+##### N-Regularity and Radiality
 
 <a href="../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector</a>
 
-<a href="../articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
+<a href="../articles_maths/material-theory-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>
 
-<a href="../articles_maths/the-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The Regular Radial Stratum in the Material Sector: Apotent Elements</a>
+<a href="../articles_maths/the-n-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The N-Regular Radial Stratum in the Material Sector: Apotent Elements</a>
 
-<a href="../articles_maths/the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a>
+<a href="../articles_maths/the-n-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The N-Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a>
 
-<a href="../articles_maths/the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements</a>
+<a href="../articles_maths/the-n-null-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The N-Null Radial Stratum in the Material Sector: Scaled Idempotent Elements</a>
 
-<a href="../articles_maths/the-non-regular-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Material Sector: Nilpotent Elements</a>
+<a href="../articles_maths/the-n-null-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The N-Null Non-Radial Stratum in the Material Sector: Nilpotent Elements</a>
 
 ##### Congruence and Orbits
 
@@ -746,7 +746,7 @@
 
 ##### Cones, Idempotents and Squaring
 
-<a href="../articles_maths/synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
+<a href="../articles_maths/synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html">The N-Null Cones, the Idempotents and the Squaring Map</a>
 
 ##### Transfer and Limits
 

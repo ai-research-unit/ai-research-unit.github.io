@@ -8,9 +8,9 @@
 
 **Why it is the same statement.** This is the in-depth matrix reading of [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html). The source's second predicate is $B^2=Q_x^2+Q_y^2+Q_z^2\neq0$; in the display it is $\Delta=\tau^2-4\det=-4B^2\neq0$, and the carrier is $\mathbb{C}P$. The statements are the same statements, and only the writing is new.
 
-**What the article proves.** In this order. That $B^2(\lambda P)=-\lambda^2/4$, so the plane is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. That the spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$. That every element of an ideal has spectrum $\{0,\tau\}$, that the degenerate elements are those of trace zero, that they form a complex line, and that they are exactly the square-zero elements. The comparison with the centre and the vector part.
+**What the article proves.** In this order. That $B^2(\lambda P)=-\lambda^2/4$, so the plane is Radial ($B^2=Q_x^2+Q_y^2+Q_z^2\neq0$) away from the origin. That the spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$. That every element of an ideal has spectrum $\{0,\tau\}$, that the non-radial elements are those of trace zero, that they form a complex line, and that they are exactly the square-zero elements. The comparison with the centre and the vector part.
 
-**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the same spaces, which is [The Spin-Half Biquaternion Space and the N-Regular Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-n-regular-split-in-m2c.html); it does not treat the sector table in full, which is [The Spin-Half Biquaternion Space and the N-Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata-in-m2c.html).
 
 **Conventions.** $Q_t=\tfrac12\operatorname{tr}A$, $N=\det A$, $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$, $\Delta=-4B^2$. The eigenvalues are $\lambda_\pm=\tfrac12\tau\pm\tfrac12\sqrt{\Delta}$. The basis of the ideal is $(P,E_2P)$ with $E_2=-i\sigma_2$, and $E_2P$ at the axis $e_3$ is the matrix with the single entry $i$ in position $(2,1)$.
 
@@ -59,47 +59,47 @@ $$
 \operatorname{spec}(Y)=\{0,\tau(Y)\}.
 $$
 
-**The degenerate elements.** An element of the ideal is Non-Radial exactly when $\tau(Y)=0$, since $\Delta=\tau^2$.
+**The non-radial elements.** An element of the ideal is Non-Radial exactly when $\tau(Y)=0$, since $\Delta=\tau^2$.
 
-**The degenerate locus is a complex line.** In the basis $(P,\nu)$ of the ideal, with $\nu=E_2P$,
+**The non-radial locus is a complex line.** In the basis $(P,\nu)$ of the ideal, with $\nu=E_2P$,
 $$
 Y=\alpha P+\beta\nu,\qquad \tau(Y)=\alpha,
 $$
-because $\tau(\nu)=0$. So the degenerate elements are the multiples of $\nu$:
+because $\tau(\nu)=0$. So the non-radial elements are the multiples of $\nu$:
 $$
 S_+\cap\{\Delta=0\}=\mathbb{C}\nu,\qquad \nu=\begin{pmatrix}0&0\\ i&0\end{pmatrix}\ (n=e_3),
 $$
 a real plane, verified: $\tau(\nu)=0$, $\nu^2=0$, $\det\nu=0$.
 
-**The degenerate elements are exactly the square-zero elements.** On the ideal the quadratic relation reduces to $Y^2=\tau(Y)Y$, so $Y^2=0$ exactly when $\tau(Y)=0$. Verified on a hundred random elements of the ideal: the residual of $Y^2-\tau(Y)Y$ is below $9\cdot10^{-16}$.
+**The non-radial elements are exactly the square-zero elements.** On the ideal the quadratic relation reduces to $Y^2=\tau(Y)Y$, so $Y^2=0$ exactly when $\tau(Y)=0$. Verified on a hundred random elements of the ideal: the residual of $Y^2-\tau(Y)Y$ is below $9\cdot10^{-16}$.
 
-**The carrier is not the degenerate locus.** $\mathbb{C}P$ is spanned by an element of trace one, $\mathbb{C}\nu$ by an element of trace zero, so the two lines meet only at the origin.
+**The carrier is not the non-radial locus.** $\mathbb{C}P$ is spanned by an element of trace one, $\mathbb{C}\nu$ by an element of trace zero, so the two lines meet only at the origin.
 
-**One line per axis, two families.** The carriers and the degenerate lines are different families, both indexed by the axis; the generator of the degenerate line is nilpotent and the generator of the carrier is a projection.
+**One line per axis, two families.** The carriers and the non-radial lines are different families, both indexed by the axis; the generator of the non-radial line is nilpotent and the generator of the carrier is a projection.
 
 ## The Whole Algebra
 
 **The predicate.** $X$ is Non-Radial exactly when $\Delta(X)=0$. This is one complex equation in the four complex coordinates, hence two real equations, and its zero set has real dimension $6$ in the real eight.
 
-**The degenerate set is not small.** It contains both ideals, every element with a vanishing part, and the nilpotent cone. What it does not contain is a generic element of $M_2$.
+**The non-radial set is not small.** It contains both ideals, every element with a vanishing part, and the nilpotent cone. What it does not contain is a generic element of $M_2$.
 
-**The regular case is the whole algebra.** For a generic matrix the two eigenvalues differ, and that is the case the full algebra supplies.
+**The radial case is the whole algebra.** For a generic matrix the two eigenvalues differ, and that is the case the full algebra supplies.
 
 ## The Three Carriers Compared
 
-| carrier | $\Delta$ on it | degenerate locus in it |
+| carrier | $\Delta$ on it | non-radial locus in it |
 |---|---|---|
 | centre $\mathbb{C}\mathrm I_2$ | $0$ | the whole centre |
 | plane $\mathbb{C}P$ | $\lambda^2$ | $\{0\}$ |
 | skew-adjoint part $\mathfrak{su}(2)$, real $v$ | $-4\lvert v\rvert^2$ | $\{0\}$ |
 
-**Where the carriers sit.** The plane away from the origin is the scaled idempotent stratum $\Sigma_{01}$, the centre is the scaled unipotent stratum $\Sigma_{10}$, the vector part is the apotent stratum $\Sigma_{11}$. The stratum $\Sigma_{00}$ is met by no carrier except at the origin, but the degenerate line of each ideal lies in it, except at the origin.
+**Where the carriers sit.** The plane away from the origin is the scaled idempotent stratum $\Sigma_{01}$, the centre is the scaled unipotent stratum $\Sigma_{10}$, the vector part is the apotent stratum $\Sigma_{11}$. The stratum $\Sigma_{00}$ is met by no carrier except at the origin, but the non-radial line of each ideal lies in it, except at the origin.
 
 ## Worked Example
 
 **The axis $e_3$.** $\nu=E_2P=\begin{pmatrix}0&0\\ i&0\end{pmatrix}$, and $Y=2P+3\nu=\begin{pmatrix}2&0\\3i&0\end{pmatrix}$: $\tau=2$, $\det=0$, spectrum $\{0,2\}$, Radial.
 
-**The degenerate element.** $Y=3\nu$: $\tau=0$, $\det=0$, spectrum $\{0,0\}$, and $Y^2=0$.
+**The non-radial element.** $Y=3\nu$: $\tau=0$, $\det=0$, spectrum $\{0,0\}$, and $Y^2=0$.
 
 **An element of the algebra.** $X=\operatorname{diag}(2,3)$: $\tau=5$, $\det=6$, $\Delta=1$, distinct eigenvalues $2$ and $3$.
 
@@ -107,7 +107,7 @@ a real plane, verified: $\tau(\nu)=0$, $\nu^2=0$, $\det\nu=0$.
 
 **The number of eigenvalues.** At $n=2$ there are two eigenvalues and $\Delta$ is a single complex number. At order $n$ there are $n$ eigenvalues, the discriminant is replaced by the full characteristic polynomial, and "Radial" becomes "distinct roots", a condition of codimension one in the coefficient space but of a different nature: the discriminant is the resultant of the polynomial and its derivative.
 
-**The degenerate locus of an ideal.** At $n=2$ the elements of an ideal with $\tau=0$ are exactly the square-zero ones, because the ideal has dimension two and one eigenvalue is always zero. At order $n$ an element of a minimal left ideal has rank one, so $n-1$ eigenvalues vanish, and the remaining one is the trace; the square-zero condition is again $\tau=0$, and the degenerate locus has complex dimension $n-1$.
+**The non-radial locus of an ideal.** At $n=2$ the elements of an ideal with $\tau=0$ are exactly the square-zero ones, because the ideal has dimension two and one eigenvalue is always zero. At order $n$ an element of a minimal left ideal has rank one, so $n-1$ eigenvalues vanish, and the remaining one is the trace; the square-zero condition is again $\tau=0$, and the non-radial locus has complex dimension $n-1$.
 
 **What does not differ.** On the plane $\Delta=\lambda^2$ at every order: a rank-one projection scaled by $\lambda$ has eigenvalues $\lambda$ and zeros.
 
@@ -115,7 +115,7 @@ a real plane, verified: $\tau(\nu)=0$, $\nu^2=0$, $\det\nu=0$.
 
 On the plane $B^2=-\lambda^2/4$ and $\Delta=\lambda^2$, so the plane is Radial at every point except the origin, while its determinant vanishes everywhere. The spectrum of $\lambda P$ is $\{0,\lambda\}$ and that of $P$ is $\{0,1\}$.
 
-Inside an ideal every element has spectrum $\{0,\tau\}$; the degenerate elements are those with $\tau=0$, they form the complex line $\mathbb{C}E_2P$ (a real plane), and they are exactly the square-zero elements, since on the ideal $Y^2=\tau(Y)Y$. The carrier and the degenerate line meet only at the origin.
+Inside an ideal every element has spectrum $\{0,\tau\}$; the non-radial elements are those with $\tau=0$, they form the complex line $\mathbb{C}E_2P$ (a real plane), and they are exactly the square-zero elements, since on the ideal $Y^2=\tau(Y)Y$. The carrier and the non-radial line meet only at the origin.
 
 ## Summary of Notation
 
@@ -124,13 +124,13 @@ Inside an ideal every element has spectrum $\{0,\tau\}$; the degenerate elements
 | $\tau(A)$ | the trace, twice the scalar coordinate |
 | $\Delta=\tau^2-4\det$ | the discriminant, $-4B^2$ |
 | $P,\ P_{\perp}$ | a rank-one projection and its complement |
-| $\nu=E_2P$ | the nilpotent generator of the degenerate line of $S_+$ |
+| $\nu=E_2P$ | the nilpotent generator of the non-radial line of $S_+$ |
 | $\alpha,\beta$ | coordinates in the basis $(P,\nu)$ |
 
 ## Further Reading
 
 - [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html), for the source's eigenvalue computation.
-- [The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html), for the determinant on the same spaces.
-- [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html), for the sector table.
+- [The Spin-Half Biquaternion Space and the N-Regular Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-n-regular-split-in-m2c.html), for the determinant on the same spaces.
+- [The Spin-Half Biquaternion Space and the N-Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata-in-m2c.html), for the sector table.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the quadratic relation in the biquaternion algebra.
-- [The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html), for the opposite extreme, where the whole carrier is degenerate.
+- [The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html), for the opposite extreme, where the whole carrier is non-radial.

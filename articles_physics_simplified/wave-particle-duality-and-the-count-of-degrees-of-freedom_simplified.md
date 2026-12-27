@@ -54,7 +54,7 @@ On the cone the second eigenvalue is $-2\nu_\Phi$, so exactly one circular direc
 
 The conjugate symbol kills the other direction: on the cone $i\tilde\Upsilon_\Phi^{\natural}\varepsilon_{\mathrm{fop},-}=0$ and $i\tilde\Upsilon_\Phi^{\natural}\varepsilon_{\mathrm{fop},+}=-2\nu_\Phi\varepsilon_{\mathrm{fop},+}$, with residual $3.6\times10^{-16}$ over the hundred sample points. So the two conjugate symbols have complementary one-dimensional kernels on the cone and their direct sum is the transverse plane; an equation written with $\tilde\nabla_\Phi$ and one with $(\tilde\nabla_\Phi)^{\natural}$ do not select the same circular direction.
 
-The two circular directions are null in the algebra's own sense: $\varepsilon_{\mathrm{fop},+}^2=\varepsilon_{\mathrm{fop},-}^2=0$ to a residual of $2.4\times10^{-16}$ over the hundred sample points — the algebra's form of the isotropic circular polarisation vector. A null element of the vector part is a zero divisor there, and the zero-divisor cone is the object the quantum articles use as the state module, which is why the annihilated direction sits on the corpus's state cone.
+The two circular directions are null in the algebra's own sense: $\varepsilon_{\mathrm{fop},+}^2=\varepsilon_{\mathrm{fop},-}^2=0$ to a residual of $2.4\times10^{-16}$ over the hundred sample points — the algebra's form of the null circular polarisation vector. A null element of the vector part is a zero divisor there, and the zero-divisor cone is the object the quantum articles use as the state module, which is why the annihilated direction sits on the corpus's state cone.
 
 ### 5. The lost direction is circular, not longitudinal
 

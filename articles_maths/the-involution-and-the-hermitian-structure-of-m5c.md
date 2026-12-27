@@ -34,7 +34,7 @@ $$
 \langle A\rangle_*=\operatorname{tr}(A^*A)=\sum_{i,j}|A_{ij}|^2 .
 $$
 
-This is the Hilbert space structure on $M_5(\mathbb{C})\cong\mathbb{C}^{25}\cong\mathbb{R}^{50}$; it is positive definite, and it has **no null cone**. The complex bilinear trace pairing $\operatorname{tr}(AB)$ of *The Element, the Coordinates and the Trace of $M_5(\mathbb{C})$* is a different object; it is indefinite, and its isotropic cone is not the metric.
+This is the Hilbert space structure on $M_5(\mathbb{C})\cong\mathbb{C}^{25}\cong\mathbb{R}^{50}$; it is positive definite, and it has **no null cone**. The complex bilinear trace pairing $\operatorname{tr}(AB)$ of *The Element, the Coordinates and the Trace of $M_5(\mathbb{C})$* is a different object; it is indefinite, and its null cone is not the metric.
 
 The **singular set** of the algebra is the zero locus of the determinant,
 
@@ -287,9 +287,9 @@ $$
 
 **Proof.** $\langle A,A\rangle_F=\sum_{i,j}|A_{ij}|^2=0$ iff every entry is zero. The set $\Sigma$ is the zero locus of the determinant, a complex hypersurface; it contains nonzero matrices, so it is not the null set of the positive definite form.
 
-**Corollary.** The complex bilinear trace pairing $\operatorname{tr}(AB)$ has an isotropic cone $\{A:\operatorname{tr}(A^2)=0\}$, but that cone is not the metric and is not the singular set. The positive definite form and the indefinite pairing must not be confused.
+**Corollary.** The complex bilinear trace pairing $\operatorname{tr}(AB)$ has a null cone $\{A:\operatorname{tr}(A^2)=0\}$, but that cone is not the metric and is not the singular set. The positive definite form and the indefinite pairing must not be confused.
 
-**Proof.** The nilpotent matrices satisfy $\operatorname{tr}(A^2)=0$; the trace pairing is indefinite. The Frobenius form is positive definite, so it has no isotropic vectors.
+**Proof.** The nilpotent matrices satisfy $\operatorname{tr}(A^2)=0$; the trace pairing is indefinite. The Frobenius form is positive definite, so it has no null vectors.
 
 **Remark.** **The singular set is $\det=0$, of real codimension $2$, and it is not a null cone.** The phrase "null cone" belongs to an indefinite bilinear form; the Frobenius form is positive definite and has none. The complex hypersurface $\det=0$ is a codimension-two real obstacle, and the complement $GL_5$ is connected. This is the metric picture of *The Forms, the Norms and the Singular Set of $M_5(\mathbb{C})$*, where the determinant and the norm are treated algebraically.
 

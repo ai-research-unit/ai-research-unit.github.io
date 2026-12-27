@@ -78,9 +78,9 @@ the group $G$ is the identity component, the compact dual is the compact real fo
 - **A III**: $\mathfrak{n}\cong\mathbb{C}^{pq}$ with the multiplication by $i$ on the entries of the matrix $Z$; the domain is the matrix unit ball of *The Unitary Group and the Hermitian Symmetric Space*.
 - **B D I**: $\mathfrak{n}\cong\mathbb{C}^{n}$ with the complex structure of $\mathbb{C}^n$; the domain is the tube over the Lorentz cone, $\{z : \operatorname{Im} z \in \Omega\}$ with $\Omega$ the positive cone of a form of signature $(1,n-1)$.
 - **C I**: $\mathfrak{n}\cong\mathbb{C}^{n(n+1)/2}$ with the complex structure of the symmetric matrices; the domain is the Siegel upper half space $\{Z = Z^{t} : \operatorname{Im} Z > 0\}$.
-- **D III**: $\mathfrak{n}\cong\mathbb{C}^{n(n-1)/2}$; the compact dual $SO(2n)/\mathrm{U}(n)$ is the manifold of orthogonal complex structures on $\mathbb{R}^{2n}$, the **isotropic Grassmannian**, and the noncompact dual is the same manifold with the opposite complex structure.
+- **D III**: $\mathfrak{n}\cong\mathbb{C}^{n(n-1)/2}$; the compact dual $SO(2n)/\mathrm{U}(n)$ is the manifold of orthogonal complex structures on $\mathbb{R}^{2n}$, the **iull Grassmannian**, and the noncompact dual is the same manifold with the opposite complex structure.
 
-**Proof.** In each case the central element $Z \in \mathfrak{z}(\mathfrak{k})$ is exhibited and the adjoint action on $\mathfrak{n}$ is computed; the identification of the domain is the Harish-Chandra embedding of *Riemannian Symmetric Spaces and the Involution* for the type. The isotropic Grassmannian is the quotient $SO(2n)/\mathrm{U}(n)$, whose points are the complex structures on $\mathbb{R}^{2n}$ compatible with the metric; the Grassmannians and the flag manifolds as homogeneous spaces are the subject of *Geometry on Linear Spaces*, below this Part.
+**Proof.** In each case the central element $Z \in \mathfrak{z}(\mathfrak{k})$ is exhibited and the adjoint action on $\mathfrak{n}$ is computed; the identification of the domain is the Harish-Chandra embedding of *Riemannian Symmetric Spaces and the Involution* for the type. The iull Grassmannian is the quotient $SO(2n)/\mathrm{U}(n)$, whose points are the complex structures on $\mathbb{R}^{2n}$ compatible with the metric; the Grassmannians and the flag manifolds as homogeneous spaces are the subject of *Geometry on Linear Spaces*, below this Part.
 
 ## Worked Cases
 
@@ -90,7 +90,7 @@ the group $G$ is the identity component, the compact dual is the compact real fo
 
 **Example (the tube domain).** Type B D I, $SO(2,n)/(SO(2)\times SO(n))$, realises the tube $\{z \in \mathbb{C}^{n} : \operatorname{Im} z \in \Omega\}$ over the Lorentz cone $\Omega = \{x : x_1^2 > x_2^2 + \cdots + x_n^2,\ x_1 > 0\}$ of a form of signature $(1,n-1)$; it has dimension $2n$ and rank two, and its complex structure is the complex structure of $\mathbb{C}^n$. For $n = 2$ the tube is the product of two discs, and for $n = 3$ it is the tube over the cone of positive-definite $2\times 2$ matrices.
 
-**Example (the isotropic Grassmannian).** Type D III, with compact dual $SO(2n)/\mathrm{U}(n)$, is the manifold of complex structures $J$ on $\mathbb{R}^{2n}$ with $J^2 = -\mathrm{id}$ and $J \in SO(2n)$; the involution is the conjugation by such a $J$, the isotropy $\mathrm{U}(n)$ is the stabiliser of one complex structure, and the rank is $\lfloor n/2\rfloor$. The space is the only classical Hermitian symmetric space whose compact dual is a quotient of the rotation group by the unitary group.
+**Example (the iull Grassmannian).** Type D III, with compact dual $SO(2n)/\mathrm{U}(n)$, is the manifold of complex structures $J$ on $\mathbb{R}^{2n}$ with $J^2 = -\mathrm{id}$ and $J \in SO(2n)$; the involution is the conjugation by such a $J$, the isotropy $\mathrm{U}(n)$ is the stabiliser of one complex structure, and the rank is $\lfloor n/2\rfloor$. The space is the only classical Hermitian symmetric space whose compact dual is a quotient of the rotation group by the unitary group.
 
 **Example (the exceptional spaces).** Types E III and E VII are the two exceptional Hermitian symmetric spaces, of dimensions $32$ and $54$ and ranks $2$ and $3$, with isotropy groups $Spin(10)\times \mathrm{U}(1)$ and $E_6\times \mathrm{U}(1)$; they have no classical description as a Grassmannian and their domains are the exceptional bounded symmetric domains. They show that the Hermitian condition is not a property of the classical families alone.
 
@@ -110,7 +110,7 @@ A symmetric space $G/K$ is Hermitian exactly when its Cartan involution is inner
 | A III, B D I, C I, D III | the four infinite families of Hermitian symmetric spaces |
 | E III, E VII | the two exceptional Hermitian symmetric spaces |
 | $\mathfrak{H}_n = \{Z = Z^{t} : \operatorname{Im} Z > 0\}$ | the Siegel upper half space; type C I |
-| $SO(2n)/\mathrm{U}(n)$ | the isotropic Grassmannian; the compact dual of D III |
+| $SO(2n)/\mathrm{U}(n)$ | the iull Grassmannian; the compact dual of D III |
 | $\Omega$ | the Lorentz cone of a form of signature $(1,n-1)$ |
 | $\lfloor n/2\rfloor$ | the rank of type D III |
 

@@ -102,6 +102,6 @@ so a vanishing determinant is a vanishing eigenvalue, and a vanishing eigenvalue
 
 - [The Spin-Three Carrier and the Spectral Strata](the-spin-three-carrier-and-the-spectral-strata.html), for the finer stratification.
 - [Introduction to the Spin-Three Carrier: the Top of the Chain](introduction-to-the-spin-three-carrier-the-top-of-the-chain.html), for the carrier and the weight string.
-- [The Spin-Three Carrier and the Hermitian Form](the-spin-three-carrier-and-the-hermitian-form.html), for the form and its isotropic vectors.
+- [The Spin-Three Carrier and the Hermitian Form](the-spin-three-carrier-and-the-hermitian-form.html), for the form and its null vectors.
 - [The Spin-Two Carrier and the Rank Strata](the-spin-two-carrier-and-the-rank-strata.html), for the middle carrier.
 - [The Four Ranks of the Two-Sided Operators](the-four-ranks-of-the-two-sided-operators.html), for the rank of a product.

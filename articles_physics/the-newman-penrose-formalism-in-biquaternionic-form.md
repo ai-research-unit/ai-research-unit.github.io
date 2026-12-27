@@ -55,7 +55,7 @@ The tetrad legs are labelled in the order $(e_1, e_2, e_3, e_4) = (l, n, m, \bar
 
 ## The Null Tetrad as a Frame of Zero Divisors
 
-The framework's criterion for a zero divisor is a statement about the biquaternion norm: Non-Regularity. A nonzero biquaternion $\tilde Q$ is a zero divisor if and only if it is Non-Regular, $\langle\tilde Q\rangle_{\natural}=0$, and under the isomorphism $\mathsf{M}_2$ the nonzero zero divisors are exactly the rank-one matrices (*Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*). Restricted to the material sector, $\langle\tilde Q\rangle_{\natural} = -1(r'_t)^2+r_x^2+r_y^2+r_z^2$, so a nonzero element of $\mathbb{B}_{\Phi}$ is a zero divisor exactly when its four-vector is null. The Newman–Penrose construction asks for four null vectors; the framework has a name for them already.
+The framework's criterion for a zero divisor is a statement about the biquaternion norm: Non-Regularity. A nonzero biquaternion $\tilde Q$ is a zero divisor if and only if it is N-Null, $\langle\tilde Q\rangle_{\natural}=0$, and under the isomorphism $\mathsf{M}_2$ the nonzero zero divisors are exactly the rank-one matrices (*Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors*). Restricted to the material sector, $\langle\tilde Q\rangle_{\natural} = -1(r'_t)^2+r_x^2+r_y^2+r_z^2$, so a nonzero element of $\mathbb{B}_{\Phi}$ is a zero divisor exactly when its four-vector is null. The Newman–Penrose construction asks for four null vectors; the framework has a name for them already.
 
 Take the tetrad
 
@@ -175,7 +175,7 @@ $$
 \langle\tilde\Pi_{\mathrm{id},++}\rangle_{\natural}=\langle\vec\Pi_{\mathrm{nil},+-}\rangle_{\natural}=0 .
 $$
 
-So the metric on the Peirce grading is two hyperbolic planes: one spanned by $(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ and one by $(\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+})$. The corners are the eigenspaces of an idempotent, the form is a duality between complementary corners, and a duality between complementary eigenspaces forces a null basis — it cannot be diagonalised in the corner basis, because each corner is isotropic. That is the structural reason a null tetrad exists at all, and it is stronger than the observation that four null vectors can be found: **the algebra's multiplication basis is null for its own norm, by construction.**
+So the metric on the Peirce grading is two hyperbolic planes: one spanned by $(\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--})$ and one by $(\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+})$. The corners are the eigenspaces of an idempotent, the form is a duality between complementary corners, and a duality between complementary eigenspaces forces a null basis — it cannot be diagonalised in the corner basis, because each corner is null. That is the structural reason a null tetrad exists at all, and it is stronger than the observation that four null vectors can be found: **the algebra's multiplication basis is null for its own norm, by construction.**
 
 ## The Trace Separates Idempotents from Nilpotents
 
@@ -192,7 +192,7 @@ the second of which is the nilpotency criterion of *The Square Roots of Zero in 
 
 This is what rules out four arbitrary null directions. Given four null vectors, nothing forces two of them to be idempotents and two nilpotents; the Peirce basis is the sub-case in which the traces are $(1,1,0,0)$, and that is a condition on the frame, not a consequence of nullity.
 
-## The Sphere of Idempotents, and the Link of the Null Cone
+## The Sphere of Idempotents, and the Link of the N-Null Cone
 
 The idempotents have a shape, and the shape is the sphere. Every primitive idempotent of $\mathbb{B}$ is
 
@@ -202,13 +202,13 @@ $$
 
 and $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$, $\mathrm{tr}\,\tilde Q_{\mathrm{id}}=1$, $\mathrm{rank}\,\tilde Q_{\mathrm{id}}=1$ hold for every unit $\vec u$; this was checked on three directions, including a non-axis one. So the idempotents are a two-sphere, the transverse direction is a circle, and a Peirce basis is a point of $S^{2}\times S^{1}$ — axis and transverse phase. The full null tetrad has six parameters, so the Peirce bases form a three-dimensional slice inside the six-dimensional space of tetrads.
 
-The cone statement follows, and the article has so far only cited it. The null cone $\mathcal N=\{\tilde Q:\langle\tilde Q\rangle_{\natural}=0\}$, with the origin adjoined, is exactly the zero-divisor set; it has real dimension six, and its link on the Euclidean seven-sphere is
+The cone statement follows, and the article has so far only cited it. The N-null cone $\mathcal N=\{\tilde Q:\langle\tilde Q\rangle_{\natural}=0\}$, with the origin adjoined, is exactly the zero-divisor set; it has real dimension six, and its link on the Euclidean seven-sphere is
 
 $$
 L=\mathcal N\cap S^{7}_{E}\cong S^{2}\times S^{3},
 $$
 
-by *The Topology of the Zero-Divisor Cone*. Read against the previous paragraph, that identification is not a curiosity: the $S^{2}$ factor is the sphere of idempotents, and the $S^{3}$ factor is the spinor frame that produces the dyad. **The fibre of a null frame field is the link of the algebraic null cone.** That is the precise sense in which light-cone structure is native here rather than imposed: the cone of the algebra's own norm is the cone the physics uses, and its link is the space of null frames up to scale.
+by *The Topology of the Zero-Divisor Cone*. Read against the previous paragraph, that identification is not a curiosity: the $S^{2}$ factor is the sphere of idempotents, and the $S^{3}$ factor is the spinor frame that produces the dyad. **The fibre of a null frame field is the link of the algebraic N-null cone.** That is the precise sense in which light-cone structure is native here rather than imposed: the cone of the algebra's own norm is the cone the physics uses, and its link is the space of null frames up to scale.
 
 ## Which Sector the Tetrad Lives In
 
@@ -273,7 +273,7 @@ The construction is not tied to the basis dyad. For any dyad with $\varepsilon(o
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null direction of the tetrad's flagpole, and the projection read is the spin weight. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the flagpole is one of them, and the axis alone does not choose which, so the sign the tetrad carries is the index of the projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the null direction of the tetrad's flagpole, and the projection read is the spin weight. The two future rays along that axis are the N-null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the flagpole is one of them, and the axis alone does not choose which, so the sign the tetrad carries is the index of the projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Oriented Orthonormal Basis
 
@@ -296,8 +296,8 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 - [The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$](../articles_maths/the-forms-the-norms-and-the-singular-set-of-m4c.html), and [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html), for the rank-one description, the factorization of null biquaternions into mixed spinors, and the link $S^{2}\times S^{3}$.
 - [The Companion Nilpotents of the Biquaternion Algebra](../articles_maths/the-companion-nilpotents-of-the-biquaternion-algebra.html), for the corner decomposition of the algebra into matrix units, the square-zero off-diagonal corners, and the multiplication table on which this article's table is the physics normalisation.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the nilpotency criterion $Q_t=0$ with vanishing norm that separates the nilpotent legs from the idempotent ones.
-- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for the biquaternion-norm criterion and the classification of zero divisors used throughout.
+- [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the biquaternion-norm criterion and the classification of zero divisors used throughout.
 - [Helicity in Biquaternionic Form](helicity-in-biquaternionic-form.html), for the factorization of a null momentum into a spinor bilinear, of which the null tetrad is the four-legged version.
-- [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the material sector, its biquaternion norm, and the identification of its null cone with the zero divisors.
+- [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the material sector, its biquaternion norm, and the identification of its N-null cone with the zero divisors.
 - [The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations, and the Two That Force Geodesy and Shear-Freeness](the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness.html), for the four complex Maxwell equations in the tetrad this article builds, and for the two that force $\kappa=0$ and $\sigma=0$.
 - *Spinors*, for the two-component spinor conventions.

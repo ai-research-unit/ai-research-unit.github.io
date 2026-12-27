@@ -63,7 +63,7 @@ The definition contains no carrier; the reading of its zeroth moment does. At th
 - Proca rung: the product is already a number and the content sits one rank higher — the bilinear $A^{*}_{\imath}A_{\jmath}$, whose $\varepsilon$-weighted trace is the density and whose antisymmetric part the polarization, carried in the *first* moment, the opposite of the Dirac rung; a reader who transposes the entry gets the wrong rank.
 - Matrix rung: $\tilde\Xi$ Hermitian, $\tilde\Xi^{*}\tilde\Xi=\Xi^{2}$ a $4\times4$ matrix whose trace is the total density and whose eigenvalues are the four partial densities; negativity is then a statement per eigenvalue, and Hudson's theorem has no single-matrix form.
 
-The consequence the fluid articles need: the second moment is an internal tensor whose scalar part is the quantum pressure, the anisotropic part a separate observable the one-component column cannot see. Not claimed: that the matrix-valued positivity has been characterised (it has not), or that the Dirac or Proca Wigner element has been constructed in these letters (neither has); what is claimed is the rank and location of the internal content at each rung.
+The consequence the fluid articles need: the second moment is an internal tensor whose scalar part is the quantum pressure, the null-free part a separate observable the one-component column cannot see. Not claimed: that the matrix-valued positivity has been characterised (it has not), or that the Dirac or Proca Wigner element has been constructed in these letters (neither has); what is claimed is the rank and location of the internal content at each rung.
 
 ### 4. The element splits into two quadratures
 

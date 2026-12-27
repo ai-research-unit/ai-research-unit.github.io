@@ -74,7 +74,7 @@ so the restriction is degenerate and its radical is the line $n_+=\mathbb{R}E_{1
 
 **Proof.** The radical of the restriction is $UT_2\cap UT_2^{\perp}$; the orthogonal complement is computed from $\operatorname{tr}(E_{11}X)=\operatorname{tr}(E_{22}X)=\operatorname{tr}(E_{12}X)=0$, which force $x_{11}=x_{22}=x_{21}=0$.
 
-**Corollary.** $UT_2$ is not isotropic, and it is not a maximal isotropic subspace either.
+**Corollary.** $UT_2$ is not null, and it is not a maximal null subspace either.
 
 **The radical is the nilradical.** The two notions agree at this order: the radical of the trace form on $UT_2$ is the nilpotent radical $n_+$, the largest nilpotent ideal, which is the content of *The Antisymmetric Part inside $UT_2$: the Radical as the Commutator*.
 

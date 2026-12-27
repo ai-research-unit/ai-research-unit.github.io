@@ -23,7 +23,7 @@ $$
 P(Q_1,Q_1)=Q_1^{2}, \qquad H(Q_1,Q_1)=Q_1\bar Q_1=\langle Q_1\rangle_{*},
 $$
 
-the first complex and anisotropic and the second real, positive definite and multiplicative. The form $\langle\cdot,\cdot\rangle$ is the plain bilinear one and $\langle\cdot,\cdot\rangle_{*}$ the sesquilinear one, so $P=\langle\cdot,\cdot\rangle$ and $H=\langle\cdot,\cdot\rangle_{*}$, which is the reason the two diagonal norms are written $Q_1^{2}$ and $\langle Q_1\rangle_{*}$.
+the first complex and null-free and the second real, positive definite and multiplicative. The form $\langle\cdot,\cdot\rangle$ is the plain bilinear one and $\langle\cdot,\cdot\rangle_{*}$ the sesquilinear one, so $P=\langle\cdot,\cdot\rangle$ and $H=\langle\cdot,\cdot\rangle_{*}$, which is the reason the two diagonal norms are written $Q_1^{2}$ and $\langle Q_1\rangle_{*}$.
 
 Both forms are complex-valued, and a real function is obtained from each by realification. In the real basis $1$, $i$, with $Q_1=q_1+iq'_1$ and $Q_2=q_2+iq'_2$,
 

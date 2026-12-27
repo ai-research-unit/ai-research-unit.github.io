@@ -25,7 +25,7 @@ $$
 N(\tilde{Ϛ}_\Psi)=\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr),
 $$
 
-verified on a hundred states to $2.8\times10^{-17}$: the impurity is a quarter of that squared form. The state space is a *section*: $N>0$ cuts the cone's interior, $h_t>0$ selects its future half, $h_t=\frac12$ cuts that half by a hyperplane, and the result is the open ball $\lvert\vec s_\Psi\rvert<1$ whose centre is the maximally mixed state and whose boundary — not part of the ball, never reached — is the null cone where $N=0$ (the pure states). Two states differ by their direction and by nothing else; a four-momentum is a different object, with imaginary temporal coefficient and fixed negative norm $-m^{2}$.
+verified on a hundred states to $2.8\times10^{-17}$: the impurity is a quarter of that squared form. The state space is a *section*: $N>0$ cuts the cone's interior, $h_t>0$ selects its future half, $h_t=\frac12$ cuts that half by a hyperplane, and the result is the open ball $\lvert\vec s_\Psi\rvert<1$ whose centre is the maximally mixed state and whose boundary — not part of the ball, never reached — is the N-null cone where $N=0$ (the pure states). Two states differ by their direction and by nothing else; a four-momentum is a different object, with imaginary temporal coefficient and fixed negative norm $-m^{2}$.
 
 ### 3. The congruence is a Lorentz transformation and does not preserve the slice
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The material sector is the anti-Hermitian slice $\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\}$ of the biquaternion algebra. This article fixes the element, the four conjugations and the four real coordinate blocks, the six remarkable subspaces and their intersections with the slice, the product rules that leave and re-enter the slice, the Lie algebra structure $\mathbb{B}_\Phi\cong\mathfrak{u}(2)$, and the adjoint action, the weights and the carriers of that Lie algebra. It ends with the four strata of regularity and radiality and the scaled idempotents on the null cone: in particular the slice has no non-zero idempotent and no non-zero square-zero element, while every non-zero lightlike material element is the imaginary multiple of a rank-one Hermitian idempotent.
+The material sector is the anti-Hermitian slice $\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\}$ of the biquaternion algebra. This article fixes the element, the four conjugations and the four real coordinate blocks, the six remarkable subspaces and their intersections with the slice, the product rules that leave and re-enter the slice, the Lie algebra structure $\mathbb{B}_\Phi\cong\mathfrak{u}(2)$, and the adjoint action, the weights and the carriers of that Lie algebra. It ends with the four strata of n-regularity and radiality and the scaled idempotents on the N-null cone: in particular the slice has no non-zero idempotent and no non-zero square-zero element, while every non-zero lightlike material element is the imaginary multiple of a rank-one Hermitian idempotent.
 
 The article is the merge of the former element/conjugations article and the former representations/adjoint-action article. The representation sources are the spin-representation and carrier articles of the Biquaternions Algebra category, in particular [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html), [Spin Representations of the Orthogonal Lie Algebra with Inner Conjugation](spin-representations-of-the-orthogonal-lie-algebra-with-inner-conjugation.html) and [From the Spin to the Carriers and the Closures](from-the-spin-to-the-carriers-and-the-closures.html). The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 
@@ -17,7 +17,7 @@ The article is the merge of the former element/conjugations article and the form
 | the spin-one carrier and the anti-Hermitian split | [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html) |
 | the spin carrier and its closure | [From the Spin to the Carriers and the Closures](from-the-spin-to-the-carriers-and-the-closures.html) |
 | the potency classes and the four strata | [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html) |
-| the scaled idempotent stratum | [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) |
+| the scaled idempotent stratum | [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html) |
 
 ## The Element and the Coordinate Blocks
 
@@ -104,14 +104,14 @@ Every non-zero material square therefore has strictly negative real scalar part,
 $$
 N(\tilde Q_1)=-q'_{1t}{}^2+|\vec q_1|^2,\qquad B^2(\tilde Q_1)=|\vec q_1|^2
 $$
-cut the slice into the four strata of regularity and radiality, and the potency theorem of the biquaternion category assigns the shape of each stratum:
+cut the slice into the four strata of n-regularity and radiality, and the potency theorem of the biquaternion category assigns the shape of each stratum:
 
 | stratum | condition on $(q'_{1t},\vec q_1)$ | potency |
 |---|---|---|
-| $\Sigma_{11}$ regular radial | $N\neq0,\ \vec q_1\neq0$ | apotent |
-| $\Sigma_{10}$ regular non-radial | $q'_{1t}\neq0,\ \vec q_1=0$ | scaled unipotent |
-| $\Sigma_{01}$ non-regular radial | $q'_{1t}{}^2=|\vec q_1|^2,\ \vec q_1\neq0$ | scaled idempotent |
-| $\Sigma_{00}$ non-regular non-radial | $q'_{1t}=0,\ \vec q_1=0$ | nilpotent |
+| $\Sigma_{11}$ N-regular radial | $N\neq0,\ \vec q_1\neq0$ | apotent |
+| $\Sigma_{10}$ N-regular non-radial | $q'_{1t}\neq0,\ \vec q_1=0$ | scaled unipotent |
+| $\Sigma_{01}$ N-null radial | $q'_{1t}{}^2=|\vec q_1|^2,\ \vec q_1\neq0$ | scaled idempotent |
+| $\Sigma_{00}$ N-null non-radial | $q'_{1t}=0,\ \vec q_1=0$ | nilpotent |
 
 The relevant shape in the material slice is the **scaled idempotent**. For every $\tilde Q_1\in\mathbb{B}_\Phi$,
 $$
@@ -119,13 +119,13 @@ $$
 \qquad\text{hence}\qquad
 \tilde Q_1^2=2iq'_{1t}\tilde Q_1\ \Longleftrightarrow\ N(\tilde Q_1)=0 .
 $$
-If $\tilde Q_1\neq0$ lies on the null cone $\mathcal{N}_\Phi=\{\tilde Q_1\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q_1)=0\}$, then $q'_{1t}=\pm|\vec q_1|\neq0$ and $\vec n=\vec q_1/q'_{1t}\in S^2$, so
+If $\tilde Q_1\neq0$ lies on the N-null cone $\mathcal{N}_\Phi=\{\tilde Q_1\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q_1)=0\}$, then $q'_{1t}=\pm|\vec q_1|\neq0$ and $\vec n=\vec q_1/q'_{1t}\in S^2$, so
 $$
 \tilde Q_1=2iq'_{1t}\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad
 \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n),\qquad
 \tilde\Pi_{\mathrm{id},--}(\vec n)^2=\tilde\Pi_{\mathrm{id},--}(\vec n).
 $$
-The shape $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent of the informational sector; the coefficient $\alpha=2iq'_{1t}$ is purely imaginary and non-zero, and the rescaling scalar is $\alpha^{-1}=1/(2iq'_{1t})$. Thus the non-zero lightlike material elements are exactly the scaled idempotents $\alpha\tilde\Pi_{\mathrm{id},--}(\vec n)$: they form the non-regular radial stratum $\Sigma_{01}=\mathcal{N}_\Phi$, the double null cone with apex removed, with the two sheets distinguished by the sign of $q'_{1t}$.
+The shape $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent of the informational sector; the coefficient $\alpha=2iq'_{1t}$ is purely imaginary and non-zero, and the rescaling scalar is $\alpha^{-1}=1/(2iq'_{1t})$. Thus the non-zero lightlike material elements are exactly the scaled idempotents $\alpha\tilde\Pi_{\mathrm{id},--}(\vec n)$: they form the N-null radial stratum $\Sigma_{01}=\mathcal{N}_\Phi$, the double N-null cone with apex removed, with the two sheets distinguished by the sign of $q'_{1t}$.
 
 The two plain absences follow directly from the same square formula. There is no non-zero idempotent and no non-zero square-zero element in $\mathbb{B}_\Phi$: the vector part of $\tilde Q_1^2=\tilde Q_1$ forces $\vec q_1=0$ and the scalar part then gives $q'_{1t}=0$, while $\tilde Q_1^2=0$ forces $q'_{1t}=0$ and $\vec q_1=0$, so $\Sigma_{00}=\{0\}$. The idempotent shapes are not absent from the algebra; they lie in the informational sector, and their imaginary multiples are the scaled idempotents of $\Sigma_{01}$.
 
@@ -181,7 +181,7 @@ The material slice takes the spin-one carrier $\mathfrak{k}$ and adjoins the cen
 
 ## Limits
 
-This article is algebraic: it defines the slice, the four conjugations, the product split, the Lie algebra, the adjoint action, the weights and the carriers, and it records the stratum partition and the scaled idempotents of the null cone. It does not develop the forms on the slice (the forms article), the full stratum geometry (the four-strata article) or the congruence action (the congruence-and-orbits article); the potency classification is quoted from the biquaternion category. The representations are real Lie-algebra representations of the four-dimensional real Lie algebra $\mathbb{B}_\Phi$: no quantum mechanics, no particle multiplets, no spin-statistics and no unitary or positive structure is assumed. The weights are eigenvalues of a real-linear operator after complexification and carry no probabilistic reading. The word "material" is the sector name and does not import any physical interpretation; the statement that the four conjugations preserve the slice is a statement about the algebra, and no reading of the slice as a physical space is used or claimed.
+This article is algebraic: it defines the slice, the four conjugations, the product split, the Lie algebra, the adjoint action, the weights and the carriers, and it records the stratum partition and the scaled idempotents of the N-null cone. It does not develop the forms on the slice (the forms article), the full stratum geometry (the four-strata article) or the congruence action (the congruence-and-orbits article); the potency classification is quoted from the biquaternion category. The representations are real Lie-algebra representations of the four-dimensional real Lie algebra $\mathbb{B}_\Phi$: no quantum mechanics, no particle multiplets, no spin-statistics and no unitary or positive structure is assumed. The weights are eigenvalues of a real-linear operator after complexification and carry no probabilistic reading. The word "material" is the sector name and does not import any physical interpretation; the statement that the four conjugations preserve the slice is a statement about the algebra, and no reading of the slice as a physical space is used or claimed.
 
 
 
@@ -200,7 +200,7 @@ In the Lie-algebra structure, $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfr
 | ${}^{*},{}^{\natural},\bar{\cdot}$ | Hermitian, quaternion and coefficient conjugation |
 | $\mathbb{B}_\Phi$ | material sector $A_2\oplus B_1$ |
 | $N$ | quaternionic norm $\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$; signature $(3,1)$ on $\mathbb{B}_\Phi$ |
-| $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata of regularity and radiality |
+| $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata of n-regularity and radiality |
 | $\tilde\Pi_{\mathrm{id},--}(\vec n)$ | $\tfrac12(e_t-i\vec n)$, rank-one Hermitian idempotent |
 | $\mathfrak{u}(2)$ | the material Lie algebra under the commutator |
 | $\mathfrak{z}=i\mathbb{R}e_t$ | the centre |
@@ -216,7 +216,7 @@ In the Lie-algebra structure, $\mathbb{B}_\Phi$ is $\mathfrak{u}(1)\oplus\mathfr
 - [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html). The Lie and Jordan axioms and the admissibility conditions on the halves.
 - [Operators Acting on One Side](operators-acting-on-one-side.html). One-sided multiplications and their failure to preserve a slice.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html). The potency classes and their match with the four strata.
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html). The scaled idempotents and their parametrisation.
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html). The scaled idempotents and their parametrisation.
 - [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html). The four forms on the slice.
 - [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html). The carrier roster and the spin-one carrier.
 - [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html). The group action on the slice.

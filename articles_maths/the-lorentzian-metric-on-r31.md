@@ -12,7 +12,7 @@ $$
 $$
 the symmetric form of inertia $(3,1)$; the bilinear form is $\langle x,y\rangle_{\eta}=-x_{1}y_{1}+x_{2}y_{2}+x_{3}y_{3}+x_{4}y_{4}$, of signature $(3,1)$. The vectors are classified as **timelike** ($\eta<0$), **lightlike** or **null** ($\eta=0$), and **spacelike** ($\eta>0$), with the reverse convention for the sign of the time coordinate.
 
-**The null cone.** The isotropic cone $\{x:\eta(x,x)=0\}$ is the **null cone**, the union of the two nappes of the cone over $S^{2}$: the future and the past light cones; its projectivisation is the sphere $S^{2}$ in $\mathbb{RP}^{3}$.
+**The null cone.** The null cone $\{x:\eta(x,x)=0\}$ is the **null cone**, the union of the two nappes of the cone over $S^{2}$: the future and the past light cones; its projectivisation is the sphere $S^{2}$ in $\mathbb{RP}^{3}$.
 
 **The hyperboloid.** The two-sheeted hyperboloid $\{x:\eta(x,x)=-1\}$ is the hyperbolic $3$-space $\mathbb{H}^{3}$; the one-sheeted hyperboloid $\{x:\eta(x,x)=1\}$ is the de Sitter space $dS^{3}$; the metric restricted to the hyperboloid is the hyperbolic metric of constant curvature $-1$.
 

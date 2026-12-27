@@ -7,7 +7,7 @@ This article lists the forms of the corpus — the bilinear, quadratic, sesquili
 
 Every entry points to the article that introduces the form or the invariant. The article introduces nothing and proves nothing: it records the classifying data the introducing article establishes, and it neither restates a definition nor gives a proof.
 
-The article records examples and non-examples side by side. Beside the forms that the classification separates it lists the cases in which the classification collapses or the correspondence fails: the quadratic forms and the symmetric bilinear forms, which are in bijection only when $2$ is invertible in the base ring; the alternating forms, which are not the antisymmetric forms in characteristic $2$; the split octonions, whose norm is isotropic although the octonion norm of the division algebra is not; and the forms over $\mathbb{Q}$ and over a number field, whose classification needs the local invariants and is not read from the signature alone, each with the failure named and the article that records it.
+The article records examples and non-examples side by side. Beside the forms that the classification separates it lists the cases in which the classification collapses or the correspondence fails: the quadratic forms and the symmetric bilinear forms, which are in bijection only when $2$ is invertible in the base ring; the alternating forms, which are not the antisymmetric forms in characteristic $2$; the split octonions, whose norm is null although the octonion norm of the division algebra is not; and the forms over $\mathbb{Q}$ and over a number field, whose classification needs the local invariants and is not read from the signature alone, each with the failure named and the article that records it.
 
 ## The Bilinear and Sesquilinear Forms
 
@@ -38,7 +38,7 @@ A quadratic form is homogeneous of degree two, and it is recovered from its pola
 | Sylvester's law of inertia | over $\mathbb{R}$ a form is classified by its signature $(p,r)$; the indices are invariant | *Quadratic Forms and Polarisation* |
 | the signature $\sigma(q) = p - r$ and the rank $p + r$ | the real classification; the complex classification is the rank alone | *Quadratic Forms and Polarisation*; *Pseudo-Riemannian and Lorentzian Geometry* |
 | the discriminant $\Delta(q)$ | $a_1\cdots a_n \in F^\times/(F^\times)^2$; an invariant of the isometry class | *Quadratic Forms and Polarisation*; *Bilinear Forms* |
-| the hyperbolicity and the isotropic vectors | a form is isotropic when $\mathfrak{Q}(v) = 0$ for some $v \neq 0$; the hyperbolic plane is the model | *Witt's Theorems* |
+| the hyperbolicity and the null vectors | a form is null when $\mathfrak{Q}(v) = 0$ for some $v \neq 0$; the hyperbolic plane is the model | *Witt's Theorems* |
 | the norms of the algebras | $N(x) = x\bar x$ on $\mathbb{C}$, $\mathbb{H}$, $\mathbb{B}$ and $\mathbb{O}$; a composition law $N(xy) = N(x)N(y)$ only in dimensions $1$, $2$, $4$, $8$ | *Quadratic Forms over Algebras and Norms* |
 | a Pfister form $\langle\!\langle a_1,\ldots,a_n\rangle\!\rangle$ | the norm of a composition algebra of dimension $2^n$; the tensor product $\bigotimes_i\langle 1,-a_i\rangle$ | *Quadratic Forms over Algebras and Norms*; *The Witt Group and the Grothendieck–Witt Ring* |
 
@@ -54,7 +54,7 @@ An alternating form satisfies $\omega(u,u) = 0$, which over a field of character
 | a symplectic form | a non-degenerate alternating form on a finite-dimensional space; the dimension is even | *Symplectic Forms and Poisson Brackets* |
 | the linear Darboux normal form | the symplectic basis $e_1,\ldots,e_n,f_1,\ldots,f_n$ with $\omega(e_i,f_j) = \delta_{ij}$; $\omega_0$ has matrix $J$ | *Symplectic Forms and Poisson Brackets* |
 | the symplectic group $Sp(V,\omega)$ | the isometries of $\omega$; $A^TJA = J$; contained in $SL(V)$ by the Pfaffian | *Symplectic Forms and Poisson Brackets*; *The Unitary and Symplectic Groups* |
-| the Lagrangians | the maximal totally isotropic subspaces; the Lagrangian Grassmannian | *Symplectic Forms and Poisson Brackets*; *Symplectic Geometry* |
+| the Lagrangians | the maximal totally null subspaces; the Lagrangian Grassmannian | *Symplectic Forms and Poisson Brackets*; *Symplectic Geometry* |
 
 ## The Classification Theorems and Their Invariants
 
@@ -63,11 +63,11 @@ The classification of quadratic forms over a field is governed by Witt's theorem
 | Theorem or invariant | Its statement or classifying data | Introduced in |
 |---|---|---|
 | the Witt extension theorem | every isometry between subspaces of a non-degenerate quadratic space extends to the whole space; complements exist | *Witt's Theorems* |
-| the Witt index $m$ | the common dimension of the maximal totally isotropic subspaces; $V \cong V_0 \perp mH$ with $V_0$ anisotropic | *Witt's Theorems* |
+| the Witt index $m$ | the common dimension of the maximal totally null subspaces; $V \cong V_0 \perp mH$ with $V_0$ null-free | *Witt's Theorems* |
 | the Witt cancellation theorem | $q \perp q_1 \cong q \perp q_2 \Rightarrow q_1 \cong q_2$ for non-degenerate forms; the basis of the Witt ring | *Witt's Theorems* |
 | the classification over $\mathbb{R}$ | the signature $(p,r)$ by Sylvester's law; rank and signature | *Quadratic Forms and Polarisation* |
 | the classification over $\mathbb{C}$ | the rank alone; every non-degenerate complex form is $\langle 1,\ldots,1\rangle$ | *Quadratic Forms and Polarisation*; *Witt's Theorems* |
-| the classification over $\mathbb{F}_q$, $q$ odd | the dimension and the discriminant; the number of maximal totally isotropic subspaces of $mH$ is $\prod_{i=0}^{m-1}(q^i+1)$ | *Witt's Theorems* |
+| the classification over $\mathbb{F}_q$, $q$ odd | the dimension and the discriminant; the number of maximal totally null subspaces of $mH$ is $\prod_{i=0}^{m-1}(q^i+1)$ | *Witt's Theorems* |
 | the Hasse–Minkowski principle | the classification over a number field by the completions; the local invariants determine the global form | *Witt's Theorems* |
 | the Witt ring $W(F)$ | the isometry classes modulo the hyperbolic forms, under $\perp$ and $\otimes$; the Grothendieck–Witt ring $GW(F)$ above it | *The Witt Group and the Grothendieck–Witt Ring* |
 | the invariants $\dim$, $\Delta$, $\operatorname{sign}$ | the dimension, the discriminant and the total signature $W(F) \to \prod_P\mathbb{Z}$ | *The Witt Group and the Grothendieck–Witt Ring* |
@@ -80,11 +80,11 @@ The norms of the number systems are the examples through which the general theor
 | Space and form | The form and its properties | Introduced in |
 |---|---|---|
 | $\mathbb{C}$ with $N(z) = z\bar z$ | the positive definite norm of dimension $2$; a composition law | *Quadratic Forms over Algebras and Norms*; *The Complex Numbers* |
-| $\mathbb{H}$ with $N(q) = q\bar q$ | the positive definite quaternion norm of dimension $4$; a composition law; anisotropic | *Quadratic Forms over Algebras and Norms*; *Quaternion Algebra* |
+| $\mathbb{H}$ with $N(q) = q\bar q$ | the positive definite quaternion norm of dimension $4$; a composition law; null-free | *Quadratic Forms over Algebras and Norms*; *Quaternion Algebra* |
 | $\mathbb{B}$ with $N(q) = q\bar q$ | the complex-valued biquaternion norm; the real part and imaginary part are forms of signature $(4,4)$ | *Quadratic Forms over Algebras and Norms*; *The Realification and the Effect of the Change of Scalars* |
-| the split biquaternions $\mathbb{B}_{\mathrm{spl}}$ | a norm that is isotropic; the split form of the quaternion norm | *Quadratic Forms over Algebras and Norms*; *Split-Biquaternions and Hyperbolic Geometry* |
-| $\mathbb{O}$ with $N(x) = x\bar x$ | the octonion norm of dimension $8$; a composition law; anisotropic | *Quadratic Forms over Algebras and Norms* |
-| the split octonions | the isotropic norm of dimension $8$; the $\mu = +1$ double of $\mathbb{B}_{\mathrm{spl}}$ | *Quadratic Forms over Algebras and Norms* |
+| the split biquaternions $\mathbb{B}_{\mathrm{spl}}$ | a norm that is null; the split form of the quaternion norm | *Quadratic Forms over Algebras and Norms*; *Split-Biquaternions and Hyperbolic Geometry* |
+| $\mathbb{O}$ with $N(x) = x\bar x$ | the octonion norm of dimension $8$; a composition law; null-free | *Quadratic Forms over Algebras and Norms* |
+| the split octonions | the null norm of dimension $8$; the $\mu = +1$ double of $\mathbb{B}_{\mathrm{spl}}$ | *Quadratic Forms over Algebras and Norms* |
 | the quadric $\mathcal{Q}(Q)$ | the projective quadric $\{[x] : \mathfrak{Q}(x) = 0\}$ of an $A$-valued form | *Quadratic Forms over Algebras and Norms*; *Projective Geometry* |
 
 ## Non-examples and Warnings
@@ -93,7 +93,7 @@ The norms of the number systems are the examples through which the general theor
 |---|---|---|
 | a quadratic form over $\mathbb{F}_2$ | the polar form does not determine the quadratic form when $2$ is not invertible; the correspondence is an obstruction, not a bijection | *Quadratic Forms and Polarisation* |
 | an alternating form in characteristic $2$ | it is not the same as an antisymmetric form; antisymmetry with $\omega(u,u) = 0$ is the condition available over every ring | *The Determinant and Alternating Forms*; *Symplectic Forms and Poisson Brackets* |
-| the split octonions | their norm is isotropic, unlike the norm of the division algebra $\mathbb{O}$; the two are different forms of the same dimension | *Quadratic Forms over Algebras and Norms* |
+| the split octonions | their norm is null, unlike the norm of the division algebra $\mathbb{O}$; the two are different forms of the same dimension | *Quadratic Forms over Algebras and Norms* |
 | the classification over $\mathbb{Q}$ | it is not read from the signature alone; the Hasse–Minkowski principle needs the local invariants at the completions | *Witt's Theorems* |
 | the Hermitian form over a non-commutative ring | the diagonal $\mathfrak{Q}(x) = s(x,x)$ is a quadratic form over the fixed ring and not over the base; the transfer is part of the theory | *Hilbert Algebras* |
 | a degenerate form, $\langle 0\rangle$ | its matrix is not invertible and there is no discriminant in $F^\times/(F^\times)^2$; the radical is the whole space | *Bilinear Forms* |
@@ -111,7 +111,7 @@ Objects that a reader may expect in a list of geometric forms, and does not find
 
 ## Summary
 
-This article has listed the forms of the corpus: the bilinear forms with their Gram matrices, radicals and discriminants; the sesquilinear and Hermitian forms with an involution, their trace forms and reduced norms; the quadratic forms with their polar forms, diagonalisations, signatures and discriminants, and the norms of $\mathbb{C}$, $\mathbb{H}$, $\mathbb{B}$, the split biquaternions and $\mathbb{O}$; the alternating and symplectic forms with the Pfaffian, the Darboux normal form and the Lagrangians; and the classification theorems — Witt's extension, index and cancellation, Sylvester's law, the classifications over $\mathbb{C}$ and $\mathbb{F}_q$, the Hasse–Minkowski principle, and the Witt and Grothendieck–Witt rings with their invariants. Beside the examples stand the non-examples: the characteristic-$2$ failures of the polar correspondence and of alternation, the isotropic split octonion norm, the forms over $\mathbb{Q}$ that need their local invariants, and the degenerate forms without a discriminant. The list introduces and proves nothing; it is the index of the forms of the corpus.
+This article has listed the forms of the corpus: the bilinear forms with their Gram matrices, radicals and discriminants; the sesquilinear and Hermitian forms with an involution, their trace forms and reduced norms; the quadratic forms with their polar forms, diagonalisations, signatures and discriminants, and the norms of $\mathbb{C}$, $\mathbb{H}$, $\mathbb{B}$, the split biquaternions and $\mathbb{O}$; the alternating and symplectic forms with the Pfaffian, the Darboux normal form and the Lagrangians; and the classification theorems — Witt's extension, index and cancellation, Sylvester's law, the classifications over $\mathbb{C}$ and $\mathbb{F}_q$, the Hasse–Minkowski principle, and the Witt and Grothendieck–Witt rings with their invariants. Beside the examples stand the non-examples: the characteristic-$2$ failures of the polar correspondence and of alternation, the null split octonion norm, the forms over $\mathbb{Q}$ that need their local invariants, and the degenerate forms without a discriminant. The list introduces and proves nothing; it is the index of the forms of the corpus.
 
 ## Summary of Notation
 

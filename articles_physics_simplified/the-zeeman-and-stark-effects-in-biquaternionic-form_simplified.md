@@ -5,13 +5,13 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** Both effects are one algebraic object — a scalar-free Hermitian element $i\vec h_\Psi$ of $\mathbb B_\Psi$ — and they differ only in where that element sits in the energy eigenbasis: the magnetic coupling $\tilde H_{\Psi,\mathrm{ham},Z}=-\frac{f_{\mathrm{frq},L}}{2}i\vec u$ is diagonal there because a spin-$\frac12$ carries a permanent magnetic dipole, giving a linear, isotropic splitting $\frac{1}{2\pi}\lvert\gamma\rvert B$, while the electric coupling $\tilde H_{\Psi,\mathrm{ham},S}=-Ed\,i\vec e_x$ is off-diagonal because definite parity forbids a diagonal dipole, giving linear splitting $\pm dE$ only at degeneracy and a quadratic shift $-\frac12\alpha E^{2}$ with $\alpha=\frac{2d^{2}}{f_{\mathrm{frq},0}}$ otherwise.
+**Claim.** Both effects are one algebraic object — a scalar-free Hermitian element $i\vec h_\Psi$ of $\mathbb B_\Psi$ — and they differ only in where that element sits in the energy eigenbasis: the magnetic coupling $\tilde H_{\Psi,\mathrm{ham},Z}=-\frac{f_{\mathrm{frq},L}}{2}i\vec u$ is diagonal there because a spin-$\frac12$ carries a permanent magnetic dipole, giving a linear, null splitting $\frac{1}{2\pi}\lvert\gamma\rvert B$, while the electric coupling $\tilde H_{\Psi,\mathrm{ham},S}=-Ed\,i\vec e_x$ is off-diagonal because definite parity forbids a diagonal dipole, giving linear splitting $\pm dE$ only at degeneracy and a quadratic shift $-\frac12\alpha E^{2}$ with $\alpha=\frac{2d^{2}}{f_{\mathrm{frq},0}}$ otherwise.
 
 **Symbols:** $\vec\mu=\gamma\vec S$ the magnetic moment; $\gamma$ the gyromagnetic ratio; $\vec B=B\vec u$ the field with $\vec u=\vec B/B$; $\omega_L=\gamma B$ the Larmor frequency; $\tilde S_\Psi(\vec u)=\frac{1}{4\pi}i\vec u$; $\tilde\Pi_{\mathrm{id},++}(\vec u)=\frac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)=\frac12(e_t- i\vec u)$; $\vec d$ the electric dipole, $d$ its off-diagonal matrix element; $\vec E$ the electric field; $f_{\mathrm{frq},0}$ the unperturbed splitting; $\alpha$ the static polarizability; $g_{ij}$ the g-tensor.
 
 ## The Load-Bearing Ideas
 
-### 1. The Zeeman coupling and its isotropic linear splitting
+### 1. The Zeeman coupling and its null linear splitting
 
 $\tilde H_{\Psi,\mathrm{ham},Z}=-\gamma\vec B\cdot\tilde S_\Psi=-\frac{f_{\mathrm{frq},L}}{2}i\vec u$, which under the isomorphism goes to $-\frac{f_{\mathrm{frq},L}}{2}\vec u\cdot\boldsymbol\sigma$, and decomposes as $-\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},++}(\vec u)+\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},--}(\vec u)$ since $\vec u\cdot\tilde S_\Psi\tilde\Pi_{\mathrm{id},++}=+\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},++},\quad \vec u\cdot\tilde S_\Psi\tilde\Pi_{\mathrm{id},--}=-\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},--}$. The eigenvalues are $E_\pm=\pm\frac{f_{\mathrm{frq},L}}{2}$, so the Zeeman splitting is $\frac{1}{2\pi}\lvert\omega_L\rvert=\frac{1}{2\pi}\lvert\gamma\rvert B$ — linear in the field and independent of its direction. The direction enters only through the eigenstates: rotating the field rotates the eigenbasis on the Bloch sphere and leaves the two levels fixed. For an electron $\gamma=-2\pi g_e\mu_B$ with $g_e\approx2.0023$, so the splitting is $g_e\mu_BB$; the magnitude and $\gamma$ itself are external data the algebra does not determine.
 
@@ -46,7 +46,7 @@ The magnetic coupling is diagonal because the two spin states carry definite opp
 ## Five-Sentence Summary
 
 1. The Zeeman and Stark couplings are both scalar-free Hermitian elements of $\mathbb B_\Psi$, differing by position in the energy eigenbasis.
-2. The magnetic coupling is diagonal, giving the isotropic linear splitting $\frac{1}{2\pi}\lvert\gamma\rvert B$, or $\mu_B\lvert g\vec B\rvert$ with a g-tensor.
+2. The magnetic coupling is diagonal, giving the null linear splitting $\frac{1}{2\pi}\lvert\gamma\rvert B$, or $\mu_B\lvert g\vec B\rvert$ with a g-tensor.
 3. The electric coupling is off-diagonal, so first-order shifts vanish except at degeneracy, where the linear Stark splitting is $\pm dE$.
 4. Away from degeneracy the shift is quadratic, $-\frac12\alpha E^{2}$ with $\alpha=\frac{2d^{2}}{f_{\mathrm{frq},0}}$, the truncation of the standard polarizability tensor.
 5. The selection rule and the avoided crossing follow from the same commutator and level-repulsion algebra.

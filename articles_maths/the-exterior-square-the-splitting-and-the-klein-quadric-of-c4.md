@@ -117,9 +117,9 @@ in the bases $\omega_i,\eta_i$; the two summands are orthogonal for the quadrati
 
 *Proof.* This is the same computation as for the alternating forms: in the coordinates $(w_{tx},w_{ty},w_{tz},w_{xy},w_{xz},w_{yz})$ the Pfaffian is $x_1x_6-x_2x_5+x_3x_4$, which diagonalises to $\sum a_i^2-\sum b_i^2$ in the self-dual and anti-self-dual bases. Orthogonality follows because the star is an $B$-isometry and an involution.
 
-**Theorem (the Pfaffian zero set and the two conics).** The intersection of the Klein quadric $\mathcal{K}$ with each of the projective planes $\mathbb{P}(\Lambda^2_\pm)$ is a smooth conic. The two conics are the two families of maximal $B$-isotropic planes: each point of a conic represents a decomposable self-dual (respectively anti-self-dual) element, that is a maximal $B$-isotropic plane in the corresponding family.
+**Theorem (the Pfaffian zero set and the two conics).** The intersection of the Klein quadric $\mathcal{K}$ with each of the projective planes $\mathbb{P}(\Lambda^2_\pm)$ is a smooth conic. The two conics are the two families of maximal $B$-null planes: each point of a conic represents a decomposable self-dual (respectively anti-self-dual) element, that is a maximal $B$-null plane in the corresponding family.
 
-*Proof.* On $\mathbb{P}(\Lambda^2_+)$, $\operatorname{Pf}$ restricts to the nondegenerate quadratic form $\sum a_i^2$ in three variables, whose zero set in $\mathbb{P}^2$ is a smooth conic; the same on $\Lambda^2_-$. A decomposable $w=u\wedge v$ that is self-dual corresponds to a $B$-isotropic plane: $B(u,u)=B(v,v)=B(u,v)=0$. The self-dual and anti-self-dual isotropic planes are the two families of the quadric of isotropic planes of $B$ computed in *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$*.
+*Proof.* On $\mathbb{P}(\Lambda^2_+)$, $\operatorname{Pf}$ restricts to the nondegenerate quadratic form $\sum a_i^2$ in three variables, whose zero set in $\mathbb{P}^2$ is a smooth conic; the same on $\Lambda^2_-$. A decomposable $w=u\wedge v$ that is self-dual corresponds to a $B$-null plane: $B(u,u)=B(v,v)=B(u,v)=0$. The self-dual and anti-self-dual null planes are the two families of the quadric of null planes of $B$ computed in *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$*.
 
 ## The Lie Algebra and the Splitting
 
@@ -175,7 +175,7 @@ Conventions follow *Algebra and Element Conventions* and *Operator and Calculus 
 ## Further Reading
 
 - [The Complex Four-Dimensional Space](the-complex-four-dimensional-space.html), for the space and the element.
-- [The Subspaces of $\mathbb{C}^4$](the-subspaces-of-c4.html), for $\operatorname{Gr}(2,4)$ and the isotropic subspaces.
+- [The Subspaces of $\mathbb{C}^4$](the-subspaces-of-c4.html), for $\operatorname{Gr}(2,4)$ and the null subspaces.
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html), for the alternating forms and the Pfaffian.
 - [The Tensor Square of $\mathbb{C}^4$](the-tensor-square-of-c4.html), for the tensor square and the decomposition into symmetric and alternating parts.
 - [The Classical Groups of $\mathbb{C}^4$](the-classical-groups-of-c4.html), for $\mathrm{SO}(4,\mathbb{C})$ and the spin groups.

@@ -4,7 +4,7 @@
 
 The Non-Radial cone is $\mathcal S=\{B^2=0\}$. On the elements with $\vec Q\neq0$ the Jordan basis below is the basis in which the element is a single Jordan block $J_2(Q_t)$; when $Q_t=0$ these are the non-zero nilpotents. The central elements with $\vec Q=0$ (including the origin) have every basis and select none: no Jordan basis is constructed there. On $\vec Q\neq0$ the flag replaces the root, the frame is chosen, and the Jordan form does not depend on the choice. In the Peirce reading of *The Spectral Bases as Peirce Bases*, the frame is a complete orthogonal pair with $\vec Q\in\mathbb B_{+-}$, equivalently a root $\tilde\zeta$ of $+1$ with $\tilde\zeta\vec Q=\vec Q$ and $\vec Q\tilde\zeta=-\vec Q$; the Jordan basis is the Peirce basis of that pair in the normalisation $\vec\Pi_{\mathrm{nil},+-}=\vec Q$.
 
-The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the null cone. The second is the square of the vector part,
+The biquaternion algebra carries many quadratic conditions. Two of them organise this article. The first is the determinant $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$, whose zero set is the N-null cone. The second is the square of the vector part,
 
 $$
 B^2=Q_x^2+Q_y^2+Q_z^2,
@@ -70,7 +70,7 @@ $$
 
 and the spectrum is the single point $\{Q_t\}$: the two roots have merged, so no symmetric function of them can separate them.
 
-**Remark (three readings of one equation).** The equation is **geometric** — the vector part is isotropic, $\vec Q\cdot\vec Q=0$ for the complex dot product of the vector subspace; **algebraic** — the vector part is square-zero, hence nilpotent of index two when it is non-zero; and **spectral** — the discriminant vanishes. The three readings are those of *The Spectrum of a Biquaternion*, §*The Non-Radial Cone*, where the proofs are given; the conditions inside the cone are §*The Conditions inside the Non-Radial Cone* below.
+**Remark (three readings of one equation).** The equation is **geometric** — the vector part is null, $\vec Q\cdot\vec Q=0$ for the complex dot product of the vector subspace; **algebraic** — the vector part is square-zero, hence nilpotent of index two when it is non-zero; and **spectral** — the discriminant vanishes. The three readings are those of *The Spectrum of a Biquaternion*, §*The Non-Radial Cone*, where the proofs are given; the conditions inside the cone are §*The Conditions inside the Non-Radial Cone* below.
 
 **Remark (a closed cone, not a subspace).** The sector is a complex cone: it is closed under multiplication by scalars, since $B^2$ is homogeneous of degree two. It is not closed under addition, since $\vec e_x+i\vec e_y$ and $\vec e_x-i\vec e_y$ both lie in it while their sum $2\vec e_x$ does not. It is a proper algebraic subset, of empty interior in $\mathbb{B}$.
 
@@ -152,7 +152,7 @@ $$
 
 ## Geometry
 
-**Theorem (the sector as a product).** Let $C=\{\vec Q\in\mathbb{B}_{V}:\vec Q^2=0\}$ be the isotropic cone of the vector subspace. Then
+**Theorem (the sector as a product).** Let $C=\{\vec Q\in\mathbb{B}_{V}:\vec Q^2=0\}$ be the N-null cone of the vector subspace. Then
 
 $$
 \mathcal S=\mathbb{C}e_t\times C.
@@ -170,9 +170,9 @@ which vanishes exactly when $\vec Q=0$. Off the central line the gradient is non
 
 **Proposition (connectedness).** The sector is connected and path-connected. So are its two halves $\{Q_t\neq0\}$ and $\{Q_t=0\}$.
 
-*Proof.* The isotropic cone $C$ of $\mathbb{C}^3$ is the affine cone over the smooth conic $Q_x^2+Q_y^2+Q_z^2=0$ of $\mathbb{P}^2$, which is isomorphic to $\mathbb{P}^1$; a cone over a connected projective variety, with the apex adjoined, is connected and path-connected. A product of connected sets is connected, and $\{Q_t\neq0\}\times C$ and $\{0\}\times C$ are connected for the same reason. ∎
+*Proof.* The N-null cone $C$ of $\mathbb{C}^3$ is the affine cone over the smooth conic $Q_x^2+Q_y^2+Q_z^2=0$ of $\mathbb{P}^2$, which is isomorphic to $\mathbb{P}^1$; a cone over a connected projective variety, with the apex adjoined, is connected and path-connected. A product of connected sets is connected, and $\{Q_t\neq0\}\times C$ and $\{0\}\times C$ are connected for the same reason. ∎
 
-**The isotropic line and the flag.** Let $(\vec X,\vec Y)=X_xY_x+X_yY_y+X_zY_z$ be the symmetric form of the vector subspace, so that $(\vec Q,\vec Q)=B^2$. Off the sector the line $\mathbb{C}\vec Q$ is non-isotropic and $\mathbb{C}^3=\mathbb{C}\vec Q\oplus\vec Q^{\perp}$ is a direct sum of non-degenerate summands. On the sector, for $\vec Q\neq0$, the line is isotropic and $\vec Q\in\vec Q^{\perp}$, so $\mathbb{C}\vec Q+\vec Q^{\perp}=\vec Q^{\perp}$ and the sum is not direct. No complement of the line is determined by $\vec Q$: the canonical objects are the line, the plane $\vec Q^{\perp}$ that contains it, and the flag
+**The null line and the flag.** Let $(\vec X,\vec Y)=X_xY_x+X_yY_y+X_zY_z$ be the symmetric form of the vector subspace, so that $(\vec Q,\vec Q)=B^2$. Off the sector the line $\mathbb{C}\vec Q$ is non-null and $\mathbb{C}^3=\mathbb{C}\vec Q\oplus\vec Q^{\perp}$ is a direct sum of non-degenerate summands. On the sector, for $\vec Q\neq0$, the line is null and $\vec Q\in\vec Q^{\perp}$, so $\mathbb{C}\vec Q+\vec Q^{\perp}=\vec Q^{\perp}$ and the sum is not direct. No complement of the line is determined by $\vec Q$: the canonical objects are the line, the plane $\vec Q^{\perp}$ that contains it, and the flag
 
 $$
 0\subset\mathbb{C}\vec Q\subset\vec Q^{\perp}\subset\mathbb{C}^3.
@@ -184,7 +184,7 @@ $$
 0\subset\mathbb{C}\vec Q\subset\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}\subset\mathbb{B}.
 $$
 
-A Jordan basis of $L_{\vec Q}$ needs two vectors outside the kernel whose images span it; the quotient $\mathbb{B}/\ker L_{\vec Q}$ is two-dimensional, but no splitting of it is determined by $\vec Q$ alone. This is the structural reason the eigenbasis fails on the defective part: the isotropic line admits no canonical complement, so there is no spectral second direction. The obstruction is not removed by the product; §*The Frame on the Sector* records the choice that replaces it.
+A Jordan basis of $L_{\vec Q}$ needs two vectors outside the kernel whose images span it; the quotient $\mathbb{B}/\ker L_{\vec Q}$ is two-dimensional, but no splitting of it is determined by $\vec Q$ alone. This is the structural reason the eigenbasis fails on the defective part: the null line admits no canonical complement, so there is no spectral second direction. The obstruction is not removed by the product; §*The Frame on the Sector* records the choice that replaces it.
 
 ## The Matrix Picture
 
@@ -207,7 +207,7 @@ Under $\mathsf{M}_2$ of *$M_2(\mathbb{C})$ Pauli Representation* the sector beco
 
 ### The Obstruction
 
-The vector part is isotropic, $(\vec Q,\vec Q)=B^2=0$, so $\vec Q\in\vec Q^{\perp}$ and the line $\mathbb{C}\vec Q$ lies in its own orthogonal plane. On the algebra,
+The vector part is null, $(\vec Q,\vec Q)=B^2=0$, so $\vec Q\in\vec Q^{\perp}$ and the line $\mathbb{C}\vec Q$ lies in its own orthogonal plane. On the algebra,
 
 $$
 \operatorname{im}L_{\vec Q}=\ker L_{\vec Q}=\vec Q\mathbb{B},
@@ -645,7 +645,7 @@ according as neither eigenvalue or one eigenvalue is zero.
 
 On the Radial set the eigenvalues are distinct, the discriminant is non-zero, the root $\vec{Ζ}=-i\vec Q/B$ exists, and the eigenbasis of *The Eigenbasis of a Radial Biquaternion* is constructed. The root and the eigenbasis do not cross the boundary; the defective part of the Non-Radial cone has the Jordan basis instead, selected by an adapted frame. The two constructions are separated by the single equation $B^2=0$, and the passage from one to the other is the collapse of the two eigenvalues. In the Peirce reading they are the same construction at two different complete orthogonal pairs: the eigenbasis is the Peirce basis of the spectral root $\vec{Ζ}$, the Jordan basis is the Peirce basis of a chosen adapted root (see *The Spectral Bases as Peirce Bases*).
 
-The Radial article reads its basis in a root-adapted Fourier form. There is no such reading here: the Fourier form needs the pure root $\rho=i\vec{Ζ}$ with $\rho^2=-1$, and the isotropic vector part is nilpotent. The counterpart is the truncated exponential, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, of §*Multiplication, Inversion, and the Exponential*.
+The Radial article reads its basis in a root-adapted Fourier form. There is no such reading here: the Fourier form needs the pure root $\rho=i\vec{Ζ}$ with $\rho^2=-1$, and the null vector part is nilpotent. The counterpart is the truncated exponential, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, of §*Multiplication, Inversion, and the Exponential*.
 
 The two sets and the determinant are collected in the table.
 
@@ -661,7 +661,7 @@ The two sets and the determinant are collected in the table.
 ## Consequences
 
 - **No splitting, no root, no frequency.** The two eigenvalues coincide at $Q_t$; the discriminant $-4B^2$ vanishes; the root $\vec{Ζ}=-i\vec Q/B$ and the frequency $B$ are undefined; the spectral projectors and the two-term spectral decomposition do not exist.
-- **No eigenbasis off the central line.** The eigenspace has complex dimension two, the minimal polynomial is $(X-Q_t)^2$, and the isotropic line admits no canonical complement. Only the central line is diagonalisable, and there every basis is admissible and none is selected.
+- **No eigenbasis off the central line.** The eigenspace has complex dimension two, the minimal polynomial is $(X-Q_t)^2$, and the null line admits no canonical complement. Only the central line is diagonalisable, and there every basis is admissible and none is selected.
 - **A flag survives, and a complement is chosen.** The canonical objects are the line $\mathbb{C}\vec Q$, the plane $\vec Q^{\perp}$, the kernel–image space $\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}$, and the two flags they form. A complement of the line inside the kernel is not canonical; an adapted frame supplies one.
 - **A Jordan basis replaces the eigenbasis.** An adapted frame supplies two idempotents and two generators, and the quadruple $\mathcal{J}(\tilde Q)$ is determined by the frame. In it the left and the right actions are each two Jordan blocks $J_2(Q_t)$, with different pairings, and every biquaternion has a unique expansion.
 - **The truncated exponential survives.** On the sector the exponential is polynomial, $e^{\theta\tilde Q}=e^{\theta Q_t}(e_t+\theta\vec Q)$, and it maps the whole sector into its unit half $\{Q_t\neq0\}$.
@@ -706,7 +706,7 @@ Here $\lambda_\pm=Q_t\pm iB$ are the two eigenvalues, $J_2(Q_t)=\begin{pmatrix}Q
 
 ## Summary
 
-The Non-Radial cone $\mathcal S$ is the set $\{B^2=0\}$ on which the two eigenvalues of a biquaternion coincide. It is a complex cone of complex dimension three and real dimension six, the product of the central line and the isotropic cone of the vector subspace, singular exactly along the central line and smooth off it. It is connected, closed, of empty interior, and it is the boundary of the open set on which the eigenbasis exists; it is also the domain of the Jordan basis.
+The Non-Radial cone $\mathcal S$ is the set $\{B^2=0\}$ on which the two eigenvalues of a biquaternion coincide. It is a complex cone of complex dimension three and real dimension six, the product of the central line and the N-null cone of the vector subspace, singular exactly along the central line and smooth off it. It is connected, closed, of empty interior, and it is the boundary of the open set on which the eigenbasis exists; it is also the domain of the Jordan basis.
 
 The determinant restricted to the Non-Radial cone is the square of the scalar part, $\det\mathsf{M}_2(\tilde Q)=Q_t^2$. This one identity separates the half $Q_t\neq0$ from the half $Q_t=0$, and it shows that Non-Radiality and the zero-divisor condition are independent: the elements with $\vec Q\neq0$ and $Q_t\neq0$ are invertibles with a repeated eigenvalue, while the idempotent $\tfrac12(e_t+i\vec u)$ is a zero divisor with distinct eigenvalues.
 
@@ -725,7 +725,7 @@ The two constructions are compared in the table.
 | spectrum | two distinct eigenvalues | one eigenvalue, minimal polynomial $(X-Q_t)^2$ |
 | dependence | the direction $[\vec Q]\in\mathbb{P}^2$ | the vector $\vec Q$ |
 
-The Jordan basis is not the limit of the eigenbasis. The spectral idempotents diverge as $B\to0$; the new pair is selected by the definite Hermitian form, and the two constructions meet through the flag of the isotropic line.
+The Jordan basis is not the limit of the eigenbasis. The spectral idempotents diverge as $B\to0$; the new pair is selected by the definite Hermitian form, and the two constructions meet through the flag of the null line.
 
 ## Summary of Notation
 
@@ -737,7 +737,7 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 | $\det\mathsf{M}_2(\tilde Q)=Q_t^2+B^2$ | the determinant of the image |
 | $\mathcal S=\{B^2=0\}$ | the Non-Radial cone |
 | $\mathbb{B}\setminus\mathcal S=\{B^2\neq0\}$ | the Radial set |
-| $\mathcal N=\{\det\mathsf{M}_2(\tilde Q)=0\}$ | the null cone, the zero-divisor set |
+| $\mathcal N=\{\det\mathsf{M}_2(\tilde Q)=0\}$ | the N-null cone, the zero-divisor set |
 | $\{Q_t\neq0\}$ | the unit half of the Non-Radial cone |
 | $\{Q_t=0\}$ | the zero-divisor half of the Non-Radial cone |
 | $\vec Q=0$ | the central elements, the vertex |
@@ -758,7 +758,7 @@ The Jordan basis is not the limit of the eigenbasis. The spectral idempotents di
 - [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the Jordan basis as the Peirce basis of a chosen adapted pair, and the comparison with the eigenbasis
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the Peirce basis, the frame group and the matrix-unit reading
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the complementary Radial set, the eigenbasis construction and the matrix reading
-- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), for the chain as the limit of a rescaled eigenbasis
+- [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), for the chain as the limit of a rescaled eigenbasis
 - [Worked Examples of an Eigenbasis of a Biquaternion](worked-examples-of-an-eigenbasis-of-a-biquaternion.html), for the six Radial cases in coordinates
 - [Worked Examples of the Jordan Basis of a Non-Radial Biquaternion](worked-examples-of-the-jordan-basis-of-a-non-radial-biquaternion.html), for the explicit Jordan-basis constructions in coordinates
 - [The Biquaternion Algebra](the-plain-bilinear-product.html), for the algebra, its coordinates and its conjugations

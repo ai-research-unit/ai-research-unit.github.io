@@ -106,7 +106,7 @@
 
 ## The Projective Carrier
 
-**The quadric.** The carrier is five-dimensional and its projective space is four-dimensional; the isotropic cone of the trace form cuts the projective space in a quadric of dimension three, and the quadric carries the rank-two elements, one direction for each point.
+**The quadric.** The carrier is five-dimensional and its projective space is four-dimensional; the null cone of the trace form cuts the projective space in a quadric of dimension three, and the quadric carries the rank-two elements, one direction for each point.
 
 ## Summary
 

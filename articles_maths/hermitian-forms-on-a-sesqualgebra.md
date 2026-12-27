@@ -226,9 +226,9 @@ the matrix Hermitian with the positive diagonal $(1,5)$. The verdict: the $A$-va
 
 ### The Field and the Split Algebra
 
-**Example (the field with an involution, verdict: nondegenerate and anisotropic).** Let $A = K$ be a field with an involution $\varsigma$ and let $* = \varsigma$ on $K$. Then $\digamma_{\mathrm{sesq,l}}(x,y) = \varsigma(y)x$, the diagonal is $\varsigma(x)x \in K^{\varsigma}$, and the form is nondegenerate: the radical is $\{x : Kx = 0\} = 0$, since $K$ is a field and $y \mapsto \varsigma(y)$ is a bijection. The form is anisotropic as well, $\varsigma(x)x = 0$ forcing $x = 0$, because $\varsigma(x)x = 0$ with $x \neq 0$ would exhibit $x$ as a zero divisor; for $\mathbb{C}$ with the conjugation the diagonal is $\lvert x\rvert^{2}$, and the scalar reductions are $h_{\ell}(x,y) = \ell(\varsigma(y)x)$. The verdict: on a field the $A$-valued form is nondegenerate and anisotropic at once, in contrast with the split algebra below, where the two properties separate.
+**Example (the field with an involution, verdict: nondegenerate and null-free).** Let $A = K$ be a field with an involution $\varsigma$ and let $* = \varsigma$ on $K$. Then $\digamma_{\mathrm{sesq,l}}(x,y) = \varsigma(y)x$, the diagonal is $\varsigma(x)x \in K^{\varsigma}$, and the form is nondegenerate: the radical is $\{x : Kx = 0\} = 0$, since $K$ is a field and $y \mapsto \varsigma(y)$ is a bijection. The form is null-free as well, $\varsigma(x)x = 0$ forcing $x = 0$, because $\varsigma(x)x = 0$ with $x \neq 0$ would exhibit $x$ as a zero divisor; for $\mathbb{C}$ with the conjugation the diagonal is $\lvert x\rvert^{2}$, and the scalar reductions are $h_{\ell}(x,y) = \ell(\varsigma(y)x)$. The verdict: on a field the $A$-valued form is nondegenerate and null-free at once, in contrast with the split algebra below, where the two properties separate.
 
-**Example (the split algebra, verdict: nondegenerate and isotropic, the two conditions differ).** Let $A = R \times R$ with the componentwise product and the swap involution $(a,b)^{*} = (b,a)$. Then
+**Example (the split algebra, verdict: nondegenerate and null, the two conditions differ).** Let $A = R \times R$ with the componentwise product and the swap involution $(a,b)^{*} = (b,a)$. Then
 
 $$
 \digamma_{\mathrm{sesq,l}}\bigl((a,b),(c,d)\bigr) = (d,c)(a,b) = (da, cb),
@@ -240,7 +240,7 @@ $$
 \digamma_{\mathrm{sesq,l}}\bigl((a,b),(a,b)\bigr) = (b,a)(a,b) = (ab, ab)
 $$
 
-vanishes for every zero divisor, $a = 0$ or $b = 0$. The verdict: an $A$-valued form can be nondegenerate and carry nonzero isotropic vectors, so nondegeneracy and anisotropy are different conditions already on the smallest algebra, and the isotropic set is the union of the two coordinate axes, the zero divisors of the split algebra.
+vanishes for every zero divisor, $a = 0$ or $b = 0$. The verdict: an $A$-valued form can be nondegenerate and carry nonzero null vectors, so nondegeneracy and anisotropy are different conditions already on the smallest algebra, and the N-null set is the union of the two coordinate axes, the zero divisors of the split algebra.
 
 ### The Biquaternion Algebra
 

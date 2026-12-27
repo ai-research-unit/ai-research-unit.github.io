@@ -24,7 +24,7 @@ The single idea is that the spectrum is two numbers and the element is eight par
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the characteristic quadratic, its constant term and discriminant, the four strata and the quadratic of the square | [The Characteristic Quadratic of the Biquaternion Algebra](../articles_maths/the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
-| the spectral criterion, the eigenvalues and eigenspaces, the characteristic and minimal polynomials, the four strata, the non-radial cone, the isotropic flag, the similarity classification, the restrictions on the remarkable subspaces | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
+| the spectral criterion, the eigenvalues and eigenspaces, the characteristic and minimal polynomials, the four strata, the non-radial cone, the null flag, the similarity classification, the restrictions on the remarkable subspaces | [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) |
 | the centraliser, its type on the four strata, the double centraliser, the uniqueness of the semisimple–nilpotent split | [The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html) |
 | the Jordan–Chevalley decomposition, the four types, the corner form, the multiplicative form, five worked examples | [The Semisimple–Nilpotent Split of a Biquaternion](../articles_maths/the-semisimple-nilpotent-split-of-a-biquaternion.html) |
 | the root, the spectral idempotents, the spectral corners, the nilpotent pair, the normalisation, the eigenbasis, the Fourier reading, the four labels, the matrix model, the expansion theorem, the dependence on the line, spinors and the corner index | [The Eigenbasis of a Radial Biquaternion](../articles_maths/the-eigenbasis-of-a-radial-biquaternion.html) |
@@ -90,7 +90,7 @@ $$
 (\vec e_x+i\vec e_y)(\vec e_x-i\vec e_y)=-2i\vec e_z,\qquad (e_t+\vec e_x)(e_t-\vec e_x)=2e_t ,
 $$
 
-the first taking two cone elements off the cone and the second taking two regular elements onto it. The regular case is therefore not a subgroup, and the spectral condition is not preserved by multiplication in either direction.
+the first taking two cone elements off the cone and the second taking two N-regular elements onto it. The N-regular case is therefore not a subgroup, and the spectral condition is not preserved by multiplication in either direction.
 
 ### The Minimal Polynomial on the Four Strata
 
@@ -264,7 +264,7 @@ $$
 \mathcal S=\{B^2=0\}=\{\vec Q^2=0\}=\{\operatorname{disc}p_{\tilde Q}=0\} .
 $$
 
-Geometrically the vector part is isotropic; algebraically it is square-zero; spectrally the two eigenvalues have coalesced.
+Geometrically the vector part is null; algebraically it is square-zero; spectrally the two eigenvalues have coalesced.
 
 **It is a cone, not a subspace, and its singular locus is the whole central line.**
 
@@ -284,7 +284,7 @@ $$
 \langle\tilde Q\rangle_{\natural}=Q_t^2,\qquad \tilde Q^{-1}=Q_t^{-1}\Bigl(e_t-\frac{\vec Q}{Q_t}\Bigr)\ (Q_t\neq0) .
 $$
 
-The isotropic line admits no canonical complement; it flags the space instead.
+The null line admits no canonical complement; it flags the space instead.
 
 $$
 0\subset\mathbb{C}\vec Q\subset\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}\subset\mathbb{B},\qquad 0\subset\mathbb{C}\vec Q\subset\vec Q^{\perp}\subset\mathbb{C}^3 .
@@ -652,6 +652,6 @@ In the mathematics corpus. The six articles of the source table, and inside them
 
 In this category. *The Regular Module in the Biquaternion Algebra* supplies the right ideals that are the eigenspaces and the two spinor spaces that are the columns. *The Table of the Four Algebraic Norms* supplies the norm whose vanishing is the cone $\Sigma_{01}$ and the positivity the cone lacks. *The H Norm* and *The N Norm* carry the two conditions that the sector table keeps apart.
 
-The sources of this entry. Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum is the diabolic–exceptional table and the square-root law. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the Doppler pair and the warning that two eigenvalues are not two particles. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) is the independence of the cone from invertibility. [Biorthogonal Quantum Mechanics and the Biquaternion Spectrum](biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html) treats the non-Hermitian projectors and the Petermann factor. The gap, the three rates and the non-radial conditions are stated here.
+The sources of this entry. Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum is the diabolic–exceptional table and the square-root law. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the Doppler pair and the warning that two eigenvalues are not two particles. [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) is the independence of the cone from invertibility. [Biorthogonal Quantum Mechanics and the Biquaternion Spectrum](biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum.html) treats the non-Hermitian projectors and the Petermann factor. The gap, the three rates and the non-radial conditions are stated here.
 
 *The synthesis.* [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](../articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html) reads the spectrum on the two sectors.

@@ -16,7 +16,7 @@ The article fixes the scalar product $\langle X,Y\rangle=\operatorname{tr}(XY)$,
 
 **So the algebra is a pseudo-Euclidean space with a preferred orthogonal splitting into a definite positive and a definite negative part.** The splitting is exactly the splitting into the two halves, and it is the only natural one.
 
-**The cone of isotropic vectors is worth naming.** $X$ is isotropic when $\operatorname{tr}(X^{2})=0$. For a symmetric $X$ that happens only at $X=0$, since the form is definite there; for an antisymmetric $X$ likewise. So every isotropic vector has both halves nonzero, and the isotropic cone is the union of the lines on which the two quadratic forms cancel.
+**The cone of null vectors is worth naming.** $X$ is null when $\operatorname{tr}(X^{2})=0$. For a symmetric $X$ that happens only at $X=0$, since the form is definite there; for an antisymmetric $X$ likewise. So every null vector has both halves nonzero, and the null cone is the union of the lines on which the two quadratic forms cancel.
 
 **The form is not the Hilbert–Schmidt form.** $\operatorname{tr}(X^{\mathsf T}X)$ is definite and equal to the Euclidean norm; $\operatorname{tr}(X^{2})$ is indefinite and equal to the difference of the norms of the two halves:
 
@@ -34,7 +34,7 @@ $$
 
 **The intrinsic geometry of $\operatorname{Skew}_n$ is Euclidean with the opposite sign.** Distances are the same numbers, $\|K-K'\|_{2}$, computed from $-\operatorname{tr}((K-K')^{2})$, but the squared length of a vector is negative, so the half is a negative definite pseudo-Riemannian manifold and not a Riemannian one. Its geodesics are still the affine lines.
 
-**Consequence: the algebra is the orthogonal direct sum of a Euclidean and an anti-Euclidean space.** Every vector has a positive length, a negative length, or zero, and the sign is the sign of $\|S\|_{2}^{2}-\|K\|_{2}^{2}$. The three regions are the two parts of the isotropic cone and the cone itself.
+**Consequence: the algebra is the orthogonal direct sum of a Euclidean and an anti-Euclidean space.** Every vector has a positive length, a negative length, or zero, and the sign is the sign of $\|S\|_{2}^{2}-\|K\|_{2}^{2}$. The three regions are the two parts of the null cone and the cone itself.
 
 ## The Two Exponentials
 
@@ -58,7 +58,7 @@ $$
 
 **The exponential is not the Riemannian exponential at other points.** At a point $A\ne\mathrm{I}$ the geodesics are the curves $Ae^{tX}$, not the curves $e^{A+tX}$; the metric is left-invariant, so it sees only the left-translated structure.
 
-**The inertia is indefinite, so the metric has null directions.** The left-invariant vector fields with $X$ isotropic are null, and the light cone at each point is the left translate of the isotropic cone of the algebra.
+**The inertia is indefinite, so the metric has null directions.** The left-invariant vector fields with $X$ null are null, and the light cone at each point is the left translate of the null cone of the algebra.
 
 ## Curvature
 

@@ -10,7 +10,7 @@ Hamiltonian mechanics is symplectic geometry. The phase space carries a closed, 
 The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ carries two canonical quadratic structures: the **Hermitian form** $\vec Z^{*}\vec W$ with its scalar part $\mathrm{Sc}(\vec Z^{*}\vec W)$, and the **holomorphic biquaternion norm** $\langle\vec Z\rangle_{\natural} = \langle\vec Z,\vec Z\rangle_{\natural}=\vec Z\vec Z^{\natural}=\sum_{\imath} Z_{\imath}^2$. The first is positive definite; the second is a general plain bilinear form whose vanishing set is a complex cone — the **biquaternion-norm cone**. The thesis of this article is that these two structures are the two faces of one object:
 
 1. The Hermitian pairing, read on the phase-space biquaternion $\vec Z=\vec q+i\vec p$, has a real part that is the Euclidean metric $g$ and an imaginary part that is the symplectic form $\omega$. The algebra's complex structure $i$ is the Kähler $J$.
-2. The holomorphic biquaternion norm is the symmetric general plain bilinear form of the same complex structure; its isotropic cone is the biquaternion-norm cone. On the material sector that cone is the light cone, and it is the characteristic cone of the d'Alembertian.
+2. The holomorphic biquaternion norm is the symmetric general plain bilinear form of the same complex structure; its null cone is the biquaternion-norm cone. On the material sector that cone is the light cone, and it is the characteristic cone of the d'Alembertian.
 3. On the coadjoint orbit of the companion articles, the symplectic form is the Souriau form and the orbit is a level set of the biquaternion norm; the cone is the degenerate orbit at zero level.
 
 The article is classical throughout. The Hermitian pairing is the form that the companion articles on $\mathbb{B}_{\Psi}$ write as the Born pairing; here it is read as a phase-space metric and a symplectic form, and no measurement postulate is involved. No commutator appears.
@@ -29,7 +29,7 @@ The companion articles are:
 | --- | --- |
 | the complex structure of the carrier, the central $i$ as the compatible $J$, and the forms it fixes | [The Complex Structure $J$ of the Biquaternion Carrier](../articles_maths/the-complex-structure-j-of-the-biquaternion-carrier.html) |
 | the standard Hermitian and standard bilinear forms on the carrier and their comparison | [The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier](../articles_maths/the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html) |
-| the four forms, their Gram matrices, their inertias and their null sets | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
+| the four forms, their Gram matrices, their inertias and their N-null sets | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the general plain bilinear product, its symmetric form and the algebra as a JB-algebra | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the algebraic norm of the quaternionic bilinear product, the zero-divisor cone and its level sets | [The Algebraic Norm of the Quaternionic Bilinear Product](../articles_maths/the-algebraic-norm-of-the-quaternionic-bilinear-product.html) |
 | the Hermitian and the anti-Hermitian subspaces, the two planes and their forms | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
@@ -203,7 +203,7 @@ $$
 d\vec Z\wedge d\vec Z=0 ,
 $$
 
-because the quaternion units anticommute while the wedge is antisymmetric, so the terms with distinct indices cancel pairwise and the terms with equal indices vanish. The one-form $d\vec Z$ is **isotropic** for the wedge product; it is the biquaternion form of the statement that a complex coordinate differential is closed under the wedge.
+because the quaternion units anticommute while the wedge is antisymmetric, so the terms with distinct indices cancel pairwise and the terms with equal indices vanish. The one-form $d\vec Z$ is **null** for the wedge product; it is the biquaternion form of the statement that a complex coordinate differential is closed under the wedge.
 
 ### The Poisson Bracket from the Pairing
 
@@ -233,7 +233,7 @@ The conjugate here must be the **Hermitian** one, $(\tilde\nabla_\Phi f)^{*}$, a
 
 ## The Biquaternion Norm and Its Cone
 
-The vanishing set of this norm is the null cone, and in the potency vocabulary it is the scaled idempotent stratum together with the nilpotent one; on either real slice only the first survives away from the apex.
+The vanishing set of this norm is the N-null cone, and in the potency vocabulary it is the scaled idempotent stratum together with the nilpotent one; on either real slice only the first survives away from the apex.
 
 ### The Holomorphic Form
 
@@ -257,7 +257,7 @@ $$
 +i\bigl(\vec q\cdot\vec s+\vec p\cdot\vec r\bigr),
 $$
 
-which is symmetric, $\langle\vec Z,\vec W\rangle=\langle\vec W,\vec Z\rangle$, and complex-valued. The Hermitian pairing and the holomorphic form are the two natural pairings of a complex structure: the first is sesquilinear and positive definite, the second is bilinear and isotropic.
+which is symmetric, $\langle\vec Z,\vec W\rangle=\langle\vec W,\vec Z\rangle$, and complex-valued. The Hermitian pairing and the holomorphic form are the two natural pairings of a complex structure: the first is sesquilinear and positive definite, the second is bilinear and null.
 
 ### The Cone
 
@@ -279,7 +279,7 @@ $$
 |\vec q|^2-|\vec p|^2=0,\qquad \vec q\cdot\vec p=0 .
 $$
 
-The cone is the locus where the configuration and momentum magnitudes are equal and the two vectors are orthogonal; it is isotropic for the holomorphic form, $\langle\vec Z,\vec Z\rangle=\langle\vec Z\rangle_{\natural}=0$. Two remarks are needed. First, the condition equates the magnitudes of $\vec q$ and $\vec p$, which carry different physical dimensions unless a scale is fixed; the cone is therefore a statement about the complexified phase space after a symplectic normalization, and it is not by itself a physically invariant locus. Second, the cone meets the real phase space $\vec q,\vec p$ real only at $\vec Z=0$: the general plain bilinear form is definite there, and its real zero set is a single point. The cone is a genuinely complex object.
+The cone is the locus where the configuration and momentum magnitudes are equal and the two vectors are orthogonal; it is null for the holomorphic form, $\langle\vec Z,\vec Z\rangle=\langle\vec Z\rangle_{\natural}=0$. Two remarks are needed. First, the condition equates the magnitudes of $\vec q$ and $\vec p$, which carry different physical dimensions unless a scale is fixed; the cone is therefore a statement about the complexified phase space after a symplectic normalization, and it is not by itself a physically invariant locus. Second, the cone meets the real phase space $\vec q,\vec p$ real only at $\vec Z=0$: the general plain bilinear form is definite there, and its real zero set is a single point. The cone is a genuinely complex object.
 
 The algebra's reason for caring about the cone is that its points are the **zero divisors**: the biquaternions with $\langle\tilde Q\rangle_{\natural} = \langle\tilde Q,\tilde Q\rangle_{\natural}=0$ are exactly the elements $\tilde Q\neq0$ for which multiplication by $\tilde Q$ is not invertible, so the biquaternion norm's cone is the singular locus of the algebra's product. This is the same cone that the companion articles identify as the boundary of the idempotent (state) manifold in $\mathbb{B}_{\Psi}$ and as the light cone of the material sector.
 
@@ -360,7 +360,7 @@ The symplectic form and the biquaternion-norm cone are the two canonical quadrat
 - The Poisson bracket is the imaginary part of the same pairing: $\{f,g\}=\mathrm{Im}\,\mathrm{Sc}((\tilde\nabla_\Phi f)^{*}\tilde\nabla_\Phi g)$ with $\tilde\nabla_\Phi f=\sum_{\imath} e_{\imath}(\partial/\partial q_{\imath}\,f+i\partial/\partial p_{\imath}\,f)$.
 - The holomorphic companion of the Hermitian pairing is the biquaternion norm $\langle\vec Z\rangle_{\natural} = \langle\vec Z,\vec Z\rangle_{\natural}=\sum_{\imath} Z_{\imath}^2$, whose zero set is the biquaternion-norm cone. On the material sector the cone is the light cone $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=0$ and the characteristic cone $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ of the d'Alembertian; in the algebra it is the zero-divisor cone; on the coadjoint orbit it is the degenerate level $S=0$ of a family whose non-degenerate members carry the Souriau form.
 
-The symplectic form is the antisymmetric (imaginary) part of one Hermitian pairing, the metric is its symmetric (real) part, the algebra's complex structure is the compatible $J$, and the biquaternion-norm cone is the isotropic cone of the holomorphic form of the same complex structure. Nothing in this article is quantum: the Hermitian pairing is read as a classical phase-space form, and the cone is the classical light and wave cone.
+The symplectic form is the antisymmetric (imaginary) part of one Hermitian pairing, the metric is its symmetric (real) part, the algebra's complex structure is the compatible $J$, and the biquaternion-norm cone is the N-null cone of the holomorphic form of the same complex structure. Nothing in this article is quantum: the Hermitian pairing is read as a classical phase-space form, and the cone is the classical light and wave cone.
 
 ## Summary of Notation
 

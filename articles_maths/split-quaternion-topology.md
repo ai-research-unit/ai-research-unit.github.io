@@ -3,7 +3,7 @@
 
 ## Introduction
 
-The split-quaternion algebra $\mathbb{H}_{\mathrm{spl}}$ is a four-dimensional real vector space with an indefinite norm $\langle\tilde q\rangle_{\natural} = q_t^2 + q_x^2 - q_y^2 - q_z^2$. Its topology is therefore simple wherever it is the topology of the underlying vector space, and interesting only where the split-quaternion norm cuts out the group of invertibles, the norm-one group and the null cone. This article collects those topological facts: the contractibility of the algebra, the two components of the group of invertibles, the circle that the norm-one group retracts onto, the torus that is the link of the null cone, the two families of isotropic lines, and the radial structure of the algebra near the null cone.
+The split-quaternion algebra $\mathbb{H}_{\mathrm{spl}}$ is a four-dimensional real vector space with an indefinite norm $\langle\tilde q\rangle_{\natural} = q_t^2 + q_x^2 - q_y^2 - q_z^2$. Its topology is therefore simple wherever it is the topology of the underlying vector space, and interesting only where the split-quaternion norm cuts out the group of invertibles, the norm-one group and the null cone. This article collects those topological facts: the contractibility of the algebra, the two components of the group of invertibles, the circle that the norm-one group retracts onto, the torus that is the link of the null cone, the two families of null lines, and the radial structure of the algebra near the null cone.
 
 The article owns the topological statements of the category. It relies on *Split-Quaternion Norm and Invertibility* for the group of invertibles, on *Split-Quaternion Exponential and Lie Group Structure* for the norm-one group and the Lorentz double cover, and on *Split-Quaternion Null Quadric and Projective Geometry* for the ruling of the null quadric. All the invariants below are standard; the signs of the indefinite form and the reality of the algebra are what distinguish the picture from the biquaternion one. No physics is invoked.
 
@@ -67,25 +67,25 @@ Hence $\mathcal{N}\setminus\{0\}$ is homotopy equivalent to $T^2$, with $\pi_x(\
 
 The cone is singular at the origin, and the singularity is the vertex of the cone on the torus; away from the origin the cone is a smooth three-manifold.
 
-## The Two Families of Isotropic Lines
+## The Two Families of Null Lines
 
-Inside the null cone sit the **maximal isotropic subspaces** of the form, of dimension $2$. They fall into two families, each parametrised by a projective line.
+Inside the null cone sit the **maximal null subspaces** of the form, of dimension $2$. They fall into two families, each parametrised by a projective line.
 
-**Theorem.** The maximal isotropic subspaces of $\langle\cdot\rangle_{\natural}$ are the two families of two-dimensional planes
+**Theorem.** The maximal null subspaces of $\langle\cdot\rangle_{\natural}$ are the two families of two-dimensional planes
 
 $$
 \mathcal{L} = \{\, L_\lambda \,\}, \qquad \mathcal{M} = \{\, M_\mu \,\},
 $$
 
-each parametrised by a projective line and each consisting of totally isotropic planes; the two families are disjoint, their union fills the null cone, and each maximal isotropic plane belongs to exactly one of them. In the projective space $\mathbb{P}^3$ the two families are the two rulings of the smooth quadric surface $\mathcal{Q} = \{\langle\tilde q\rangle_{\natural} = 0\}$, which is $\cong \mathbb{P}^1 \times \mathbb{P}^1$.
+each parametrised by a projective line and each consisting of totally null planes; the two families are disjoint, their union fills the null cone, and each maximal null plane belongs to exactly one of them. In the projective space $\mathbb{P}^3$ the two families are the two rulings of the smooth quadric surface $\mathcal{Q} = \{\langle\tilde q\rangle_{\natural} = 0\}$, which is $\cong \mathbb{P}^1 \times \mathbb{P}^1$.
 
-**Proof.** The form has inertia $(2,2)$, so a maximal isotropic subspace has dimension $2$ and the Witt index is $2$. A concrete maximal isotropic plane is
+**Proof.** The form has inertia $(2,2)$, so a maximal null subspace has dimension $2$ and the Witt index is $2$. A concrete maximal null plane is
 
 $$
 L = \operatorname{span}\Bigl\{ \tfrac12(1+\vec e_y),\; \vec e_x + \vec e_z \Bigr\},
 $$
 
-whose generators are null — $\langle\tfrac12(1+\vec e_y)\rangle_{\natural} = \tfrac14 \langle 1+\vec e_y\rangle_{\natural} = 0$ and $\langle \vec e_x+\vec e_z\rangle_{\natural} = 1 - 1 = 0$ — and mutually $B$-orthogonal, $B\bigl(\tfrac12(1+\vec e_y), \vec e_x+\vec e_z\bigr) = 0$; it is therefore totally isotropic. The isometry group $O(2,2)$ acts transitively on each family, and the two families are exchanged by the reflection $\vec e_y \mapsto -\vec e_y$; each family is the set of images of $L$ under the two connected components of $O(2,2)$, a copy of $\mathrm{SO}^{+}(2,2)/P$ for a maximal parabolic $P$, hence a projective line. The identification of the projectivised cone with $\mathbb{P}^1\times\mathbb{P}^1$ and its two rulings is the standard description of a smooth quadric surface, developed in *Split-Quaternion Null Quadric and Projective Geometry*.
+whose generators are null — $\langle\tfrac12(1+\vec e_y)\rangle_{\natural} = \tfrac14 \langle 1+\vec e_y\rangle_{\natural} = 0$ and $\langle \vec e_x+\vec e_z\rangle_{\natural} = 1 - 1 = 0$ — and mutually $B$-orthogonal, $B\bigl(\tfrac12(1+\vec e_y), \vec e_x+\vec e_z\bigr) = 0$; it is therefore totally null. The isometry group $O(2,2)$ acts transitively on each family, and the two families are exchanged by the reflection $\vec e_y \mapsto -\vec e_y$; each family is the set of images of $L$ under the two connected components of $O(2,2)$, a copy of $\mathrm{SO}^{+}(2,2)/P$ for a maximal parabolic $P$, hence a projective line. The identification of the projectivised cone with $\mathbb{P}^1\times\mathbb{P}^1$ and its two rulings is the standard description of a smooth quadric surface, developed in *Split-Quaternion Null Quadric and Projective Geometry*.
 
 The link of the null cone and the two rulings are the same object seen twice: the two families of lines of the quadric pull back to the two families of circles of the torus $T^2 = S^1 \times S^1$, one circle of each factor for each ruling.
 
@@ -111,7 +111,7 @@ The biquaternion article *The Topology of the Zero-Divisor Cone* treats the eigh
 
 ## Summary
 
-The split-quaternion algebra is $\mathbb{R}^4$ and is contractible, so its only interesting topology is that of the level sets of the split-quaternion norm. The group of invertibles $\{\langle\tilde q\rangle_{\natural} \neq 0\}$ has two components, $\{\langle\tilde q\rangle_{\natural}>0\}$ and $\{\langle\tilde q\rangle_{\natural}<0\}$, each homotopy equivalent to a circle; the norm-one group $\mathrm{U} = \mathrm{SL}_2(\mathbb{R})$ is connected, diffeomorphic to $S^1 \times \mathbb{R}^2$ and homotopy equivalent to $S^1$, with $\pi_x = \mathbb{Z}$, so the double cover $\mathrm{U} \to \mathrm{SO}^{+}(2,1)$ is not the universal cover. The null cone $\mathcal{N} = \{q_t^2+q_x^2=q_y^2+q_z^2\}$ is a cone on its link, which is the torus $T^2 = S^1\times S^1$, and its maximal isotropic subspaces are the two families of planes, each parametrised by a circle and each corresponding to one ruling of the smooth projective quadric. The radial decomposition $\tilde q = \rho\tilde u$ is a homeomorphism from the punctured algebra onto $\mathbb{R}_{>0}$ times the two-sheeted unit slice, and its boundary is the null cone, where the modulus vanishes and the unit part escapes to infinity. Compared with the biquaternion topology the dimension drops by four, the group of invertibles splits into two components, the norm-one group acquires infinite cyclic fundamental group, and the Euclidean sphere is $S^3$ in place of $S^7$.
+The split-quaternion algebra is $\mathbb{R}^4$ and is contractible, so its only interesting topology is that of the level sets of the split-quaternion norm. The group of invertibles $\{\langle\tilde q\rangle_{\natural} \neq 0\}$ has two components, $\{\langle\tilde q\rangle_{\natural}>0\}$ and $\{\langle\tilde q\rangle_{\natural}<0\}$, each homotopy equivalent to a circle; the norm-one group $\mathrm{U} = \mathrm{SL}_2(\mathbb{R})$ is connected, diffeomorphic to $S^1 \times \mathbb{R}^2$ and homotopy equivalent to $S^1$, with $\pi_x = \mathbb{Z}$, so the double cover $\mathrm{U} \to \mathrm{SO}^{+}(2,1)$ is not the universal cover. The null cone $\mathcal{N} = \{q_t^2+q_x^2=q_y^2+q_z^2\}$ is a cone on its link, which is the torus $T^2 = S^1\times S^1$, and its maximal null subspaces are the two families of planes, each parametrised by a circle and each corresponding to one ruling of the smooth projective quadric. The radial decomposition $\tilde q = \rho\tilde u$ is a homeomorphism from the punctured algebra onto $\mathbb{R}_{>0}$ times the two-sheeted unit slice, and its boundary is the null cone, where the modulus vanishes and the unit part escapes to infinity. Compared with the biquaternion topology the dimension drops by four, the group of invertibles splits into two components, the norm-one group acquires infinite cyclic fundamental group, and the Euclidean sphere is $S^3$ in place of $S^7$.
 
 ## Summary of Notation
 
@@ -124,7 +124,7 @@ The split-quaternion algebra is $\mathbb{R}^4$ and is contractible, so its only 
 | $\mathcal{N} = \{\langle\tilde q\rangle_{\natural}=0\}$ | the null cone / zero-divisor set | *Split-Quaternion Zero Divisors* |
 | $\mathcal{N} \cap \Sigma^3 = T^2$ | the link of the null cone, a torus | this article |
 | $\Sigma^3$, $\lvert\tilde q\rvert_E$ | the Euclidean unit sphere and norm of $\mathbb{R}^4$ | this article |
-| $L_{(s:t)}, M_{(u:v)}$ | the two families of maximal isotropic planes | *Split-Quaternion Null Quadric and Projective Geometry* |
+| $L_{(s:t)}, M_{(u:v)}$ | the two families of maximal null planes | *Split-Quaternion Null Quadric and Projective Geometry* |
 | $\mathcal{Q} \subset \mathbb{P}^3$ | the projective null quadric, $\cong \mathbb{P}^1\times\mathbb{P}^1$ | *Split-Quaternion Null Quadric and Projective Geometry* |
 | $\rho \tilde u$ | the radial decomposition; boundary the null cone | this article |
 | $\mathrm{SO}^{+}(2,1)$ | the Lorentz group double-covered by $\mathrm{U}$ | *Split-Quaternion Rotations and the Lorentz Group* |
@@ -135,4 +135,4 @@ The split-quaternion algebra is $\mathbb{R}^4$ and is contractible, so its only 
 - Morris W. Hirsch, *Differential Topology*, Graduate Texts in Mathematics 33 (Springer, 1976), for level sets of regular values and the link of a cone singularity.
 - John Stillwell, *Naive Lie Theory* (Springer, 2008), for the deformation retractions of the classical matrix groups onto their maximal compact subgroups.
 - Joe Harris, *Algebraic Geometry: A First Course*, Graduate Texts in Mathematics 133 (Springer, 1992), for the two rulings of a smooth quadric surface and the Segre embedding.
-- Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the isotropic subspaces and the quadric of an indefinite form.
+- Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the null subspaces and the quadric of an indefinite form.

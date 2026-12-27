@@ -115,7 +115,7 @@ $$
 \mathfrak{Q}(x, y) = x^2 - y^2
 $$
 
-is quadratic, with polar form $B((x_1, y_1), (x_2, y_2)) = x_1 x_2 - y_1 y_2$. It is non-degenerate over a field, and it is isotropic: $\mathfrak{Q}(1, 1) = 0$.
+is quadratic, with polar form $B((x_1, y_1), (x_2, y_2)) = x_1 x_2 - y_1 y_2$. It is non-degenerate over a field, and it is null: $\mathfrak{Q}(1, 1) = 0$.
 
 ### The Gram Matrix and Congruence
 
@@ -295,7 +295,7 @@ and for real forms the indices and the nullity add, so $\sigma(m \perp m') = \si
 
 **Proof.** The map $(x, x') \mapsto (x', x)$ is an isometry $m \perp m' \to m' \perp m$, and $(M \oplus M') \oplus M'' \to M \oplus (M' \oplus M'')$ is an isometry for the two bracketings; the radical statement is the vanishing of $B(x,y) + B'(x',y')$ for all $y, y'$, which forces $x \in \operatorname{rad}(m)$ and $x' \in \operatorname{rad}(m')$. The Gram matrix of $m \perp m'$ in the union of orthogonal bases is block diagonal, so it is diagonalisable and the rank and discriminant are as claimed; for the indices, diagonalising both real forms gives a diagonal basis of the sum whose positive, negative and zero entries are the combined entries of the two forms, and by Sylvester's law below the index of a real form is the number of positive entries of any diagonal basis, so the indices and the nullity add.
 
-**Example.** With the diagonal notation, $\langle a \rangle \perp \langle b \rangle \cong \langle a, b\rangle$, and the hyperbolic plane of the example above is $\langle 1 \rangle \perp \langle -1\rangle$, written $\langle 1, -1\rangle$; it is the smallest non-degenerate isotropic real form, and it is the elementary block of the Witt theory.
+**Example.** With the diagonal notation, $\langle a \rangle \perp \langle b \rangle \cong \langle a, b\rangle$, and the hyperbolic plane of the example above is $\langle 1 \rangle \perp \langle -1\rangle$, written $\langle 1, -1\rangle$; it is the smallest non-degenerate null real form, and it is the elementary block of the Witt theory.
 
 ## Sylvester's Law of Inertia
 
@@ -345,15 +345,15 @@ A real form is **positive definite** if $\mathfrak{Q}(v) > 0$ for all $v \neq 0$
 
 The positive definite forms are exactly the inner products of Euclidean geometry; the existence of a positive definite form on a real space is the algebraic content of the choice of a Euclidean structure, and the orthogonal group of such a form is the classical group of *Isometries and Orthogonal Transformations* in Part IV.
 
-### Isotropic Vectors and Anisotropy
+### Null Vectors and Anisotropy
 
-**Definition.** A nonzero vector $v$ with $\mathfrak{Q}(v) = 0$ is **isotropic**, and $m$ is **isotropic** if such a vector exists. A form with no isotropic vector is **anisotropic**. The set of isotropic vectors, projectivised, is the **quadric** of $m$, treated.
+**Definition.** A nonzero vector $v$ with $\mathfrak{Q}(v) = 0$ is **null**, and $m$ is **null** if such a vector exists. A form with no null vector is **null-free**. The set of null vectors, projectivised, is the **quadric** of $m$, treated.
 
-**Proposition.** A non-degenerate real form with $n, r > 0$ is isotropic, and a non-degenerate real form with $r = 0$ or $n = 0$ is anisotropic. A non-degenerate complex form of dimension at least $2$ is isotropic.
+**Proposition.** A non-degenerate real form with $n, r > 0$ is null, and a non-degenerate real form with $r = 0$ or $n = 0$ is null-free. A non-degenerate complex form of dimension at least $2$ is null.
 
-**Proof.** If $n, r > 0$ choose $u$ with $\mathfrak{Q}(u) = 1$ in the positive part and $w$ with $\mathfrak{Q}(w) = -1$ in the negative part; then $\mathfrak{Q}(u + w) = 1 - 1 = 0$ and $u + w \neq 0$. If $r = 0$ then $m$ is positive definite and vanishes only at $0$. For a complex form of dimension at least $2$, in a diagonal basis $a_1 x_1^2 + a_2 x_2^2$ with all $a_i \neq 0$, the vector with $x_1^2 = -a_2/a_1$, $x_2 = 1$ is isotropic.
+**Proof.** If $n, r > 0$ choose $u$ with $\mathfrak{Q}(u) = 1$ in the positive part and $w$ with $\mathfrak{Q}(w) = -1$ in the negative part; then $\mathfrak{Q}(u + w) = 1 - 1 = 0$ and $u + w \neq 0$. If $r = 0$ then $m$ is positive definite and vanishes only at $0$. For a complex form of dimension at least $2$, in a diagonal basis $a_1 x_1^2 + a_2 x_2^2$ with all $a_i \neq 0$, the vector with $x_1^2 = -a_2/a_1$, $x_2 = 1$ is null.
 
-The hyperbolic plane $\mathfrak{Q}(x, y) = x^2 - y^2$ is the smallest isotropic non-degenerate real form. Its role as the elementary building block of Witt theory — the hyperbolic planes that split off, the index and cancellation — is in *Witt's Theorems*.
+The hyperbolic plane $\mathfrak{Q}(x, y) = x^2 - y^2$ is the smallest null non-degenerate real form. Its role as the elementary building block of Witt theory — the hyperbolic planes that split off, the index and cancellation — is in *Witt's Theorems*.
 
 ## The Bezoutian Form
 
@@ -363,7 +363,7 @@ $$
 m_{f,g} : F[t]/(g) \longrightarrow F, \qquad m_{f,g}(x) = s_g\big(f(\theta)x^2\big),
 $$
 
-where $\theta$ is the class of $t$ and $s_g$ is the coefficient functional of $\theta^{\deg g-1}$; it is non-degenerate exactly when $f$ is coprime to $g$, and its class $B(f/g)$ is an element of the Witt group of *The Witt Group and the Grothendieck–Witt Ring* computed from the pair by two rules, one decomposing the modulus into coprime factors and one exchanging the numerator with the modulus. The construction, the rules and the criterion by which a non-trivial Bezoutian obstructs the representability of a ramification sequence by a single symbol are the subject of *Ramification Sequences and Bezoutian Forms*. It is there that the worked example over $\mathbb{Q}$ computes the sequence of degree four of the class $\{g_1,2\}+\{g_2,6\}$ and its Bezoutian, a scalar multiple of the anisotropic Pfister form $\langle\!\langle 2,3\rangle\!\rangle$ — the form-theoretic face of the biquaternion division algebras of *Division Algebras*.
+where $\theta$ is the class of $t$ and $s_g$ is the coefficient functional of $\theta^{\deg g-1}$; it is non-degenerate exactly when $f$ is coprime to $g$, and its class $B(f/g)$ is an element of the Witt group of *The Witt Group and the Grothendieck–Witt Ring* computed from the pair by two rules, one decomposing the modulus into coprime factors and one exchanging the numerator with the modulus. The construction, the rules and the criterion by which a non-trivial Bezoutian obstructs the representability of a ramification sequence by a single symbol are the subject of *Ramification Sequences and Bezoutian Forms*. It is there that the worked example over $\mathbb{Q}$ computes the sequence of degree four of the class $\{g_1,2\}+\{g_2,6\}$ and its Bezoutian, a scalar multiple of the null-free Pfister form $\langle\!\langle 2,3\rangle\!\rangle$ — the form-theoretic face of the biquaternion division algebras of *Division Algebras*.
 ## Summary
 
 A **quadratic form** on an $R$-module $M$ is a function $m$ with $\mathfrak{Q}(rv) = r^2 \mathfrak{Q}(v)$ whose **polar form** $B(u, v) = \tfrac{1}{2}(\mathfrak{Q}(u + v) - \mathfrak{Q}(u) - \mathfrak{Q}(v))$ is bilinear. When $2$ is invertible in $R$ the assignments $m \leftrightarrow B$ with $\mathfrak{Q}(v) = B(v, v)$ are mutually inverse bijections between quadratic forms and symmetric bilinear forms, and the **polarisation identities** recover $B$ from $m$:
@@ -378,7 +378,7 @@ When $2$ is not invertible the correspondence fails. The associated bilinear for
 
 Over a field of characteristic not $2$, every finite-dimensional quadratic form **diagonalises**: $m \cong \langle a_1, \ldots, a_n\rangle$, with $\mathfrak{Q}(x) = \sum_i a_i x_i^2$. The entries are determined up to permutation and up to multiplication by squares, and the product $a_1 \cdots a_n$ modulo squares is the **discriminant**.
 
-Over $\mathbb{R}$ every form has a unique normal form $n\langle 1\rangle \perp r\langle -1\rangle \perp z\langle 0\rangle$. The integers $n, r$ are the positive and negative indices, $z$ is the nullity, and $\sigma(m) = n - r$ is the **signature**; by **Sylvester's law of inertia** they are isometry invariants, and they classify real quadratic forms completely. A non-degenerate real form is positive definite when $r = 0$, negative definite when $n = 0$, indefinite when $n, r > 0$, and it is isotropic exactly in the indefinite case. Over $\mathbb{C}$ every nonzero coefficient is a square, so a form is determined by its rank, and every non-degenerate complex form of dimension $n$ is isometric to $n\langle 1\rangle$. A nonzero vector with $\mathfrak{Q}(v) = 0$ is **isotropic**, and the isotropic vectors form the **quadric** of $m$.
+Over $\mathbb{R}$ every form has a unique normal form $n\langle 1\rangle \perp r\langle -1\rangle \perp z\langle 0\rangle$. The integers $n, r$ are the positive and negative indices, $z$ is the nullity, and $\sigma(m) = n - r$ is the **signature**; by **Sylvester's law of inertia** they are isometry invariants, and they classify real quadratic forms completely. A non-degenerate real form is positive definite when $r = 0$, negative definite when $n = 0$, indefinite when $n, r > 0$, and it is null exactly in the indefinite case. Over $\mathbb{C}$ every nonzero coefficient is a square, so a form is determined by its rank, and every non-degenerate complex form of dimension $n$ is isometric to $n\langle 1\rangle$. A nonzero vector with $\mathfrak{Q}(v) = 0$ is **null**, and the null vectors form the **quadric** of $m$.
 
 The **Bezoutian form** of a pair of polynomials, with $g$ monic and square-free and $f$ coprime to $g$, is a quadratic form on the space $F[t]/(g)$, non-degenerate exactly when $f$ is invertible in $F[t]/(g)$ and computed from the pair by two rules; it is the object through which the representability of a ramification sequence by a symbol is expressed as a statement about the Witt group, and it is the subject of *Ramification Sequences and Bezoutian Forms*.
 

@@ -128,7 +128,7 @@ because $h(x,y_{j})=0$ for $j\neq i$ by orthogonality and $h(x,y_{i})=0$ by the 
 
 ### The Distinction from the Corner
 
-The corner $e_{i}Ae_{i}$ is a subspace of the non-degenerate left ideal $Ae_{i}$, but it need not be non-degenerate itself: a subspace of a non-degenerate space can be degenerate. The projector $e_{i}$ is the unit of the corner, and $h(e_{i},e_{i})$ can vanish. When it does, the spectral idempotent is **isotropic**; the corner itself may nevertheless be non-degenerate, as the example below shows. The left ideal $Ae_{i}$ is still non-degenerate, and the eigenvalue is still visible on the vectors of $Ae_{i}$ of nonzero norm; only the projector itself fails to have nonzero norm.
+The corner $e_{i}Ae_{i}$ is a subspace of the non-degenerate left ideal $Ae_{i}$, but it need not be non-degenerate itself: a subspace of a non-degenerate space can be degenerate. The projector $e_{i}$ is the unit of the corner, and $h(e_{i},e_{i})$ can vanish. When it does, the spectral idempotent is **null**; the corner itself may nevertheless be non-degenerate, as the example below shows. The left ideal $Ae_{i}$ is still non-degenerate, and the eigenvalue is still visible on the vectors of $Ae_{i}$ of nonzero norm; only the projector itself fails to have nonzero norm.
 
 **Example.** Let $A=M_{2}(\mathbb{C})$ with the form $h(X,Y)=\tau(XGY^{*})$, $G=\operatorname{diag}(1,-1)$, and the conjugate transpose as involution. The identity $1$ is a Hermitian idempotent, and
 
@@ -136,7 +136,7 @@ $$
 h(1,1)=\tau(G)=1-1=0 .
 $$
 
-The scalar element $a=1$ has the one-term resolution $1=1\cdot1$, with the eigenprojector $1$ isotropic. The eigenspace $A1=A$ is the whole algebra, which is non-degenerate, and the eigenvalue $1$ is visible at any $X$ with $h(X,X)\neq0$, for instance $X=E_{11}$, where $h(E_{11},E_{11})=1$ and the Rayleigh quotient is $1$. The example shows that the non-degeneracy of the eigenspaces does not force the projectors to be non-isotropic.
+The scalar element $a=1$ has the one-term resolution $1=1\cdot1$, with the eigenprojector $1$ null. The eigenspace $A1=A$ is the whole algebra, which is non-degenerate, and the eigenvalue $1$ is visible at any $X$ with $h(X,X)\neq0$, for instance $X=E_{11}$, where $h(E_{11},E_{11})=1$ and the Rayleigh quotient is $1$. The example shows that the non-degeneracy of the eigenspaces does not force the projectors to be non-null.
 
 ## The Eigenvalue Formula
 
@@ -212,9 +212,9 @@ $$
 
 The left ideal $Ae_{i}$ is the direct sum of the Peirce spaces $e_{j}Ae_{i}$ over $j$; the eigenspace is not a single corner. The form is non-degenerate on the whole left ideal, but its restrictions to the individual corners need not be. The diagonal corner $e_{i}Ae_{i}$ is the part of the eigenspace on which the right multiplication by $e_{i}$ acts as the identity. Its form is the restriction of $h$ to the corner.
 
-**Remark.** The corner and the projector carry two different notions of non-degeneracy. The corner is non-degenerate when its radical vanishes; the projector is non-isotropic when $h(e_{i},e_{i})\neq0$. Neither condition implies the other in general. A non-degenerate corner can contain the isotropic vector $e_{i}$, as a hyperbolic plane contains an isotropic line; an isotropic projector can sit in a corner whose form is otherwise non-degenerate. What the spectral theorem uses is the non-degeneracy of the left ideal $Ae_{i}$, which is the corollary of §*The Eigenspaces as Left Ideals*, not the non-degeneracy of the corner.
+**Remark.** The corner and the projector carry two different notions of non-degeneracy. The corner is non-degenerate when its radical vanishes; the projector is non-null when $h(e_{i},e_{i})\neq0$. Neither condition implies the other in general. A non-degenerate corner can contain the null vector $e_{i}$, as a hyperbolic plane contains a null line; a null projector can sit in a corner whose form is otherwise non-degenerate. What the spectral theorem uses is the non-degeneracy of the left ideal $Ae_{i}$, which is the corollary of §*The Eigenspaces as Left Ideals*, not the non-degeneracy of the corner.
 
-**Example.** In the matrix algebra of §*The Distinction from the Corner*, the corner of the identity is the whole algebra, which is non-degenerate, and the projector $1$ is isotropic. The example separates the two notions: the corner is non-degenerate, and the projector is not.
+**Example.** In the matrix algebra of §*The Distinction from the Corner*, the corner of the identity is the whole algebra, which is non-degenerate, and the projector $1$ is null. The example separates the two notions: the corner is non-degenerate, and the projector is not.
 
 ## The Positive Definite Case
 
@@ -239,7 +239,7 @@ $$
 
 *Proof.* Positive definiteness makes $H(A)$ formally real: for Hermitian $x$, $h(x^{2},1)=h(x,x^{*})=h(x,x)$, so a vanishing sum of squares has every term zero. The positivity criterion is then the positive-cone corollary of *The Eigenvalue Decomposition in a Jordan Algebra*, read in $H(A)$. The norm identity is the standard consequence of the orthogonal diagonalisation: the operator is multiplication by $\lambda_{i}$ on the orthogonal summand $Ae_{i}$, and the norm of the direct sum is the maximum of the norms of the summands.
 
-**Remark.** The positive definite case is the case in which the form and the spectral resolution are in complete harmony: the projectors are non-isotropic, the diagonal form on $F_{0}[a]$ is positive definite, and the eigenspaces are positive definite. The indefinite case loses the first and the third clauses but keeps the orthogonal decomposition and the non-degeneracy of the eigenspaces; the difference is the subject of §*The Indefinite Case*.
+**Remark.** The positive definite case is the case in which the form and the spectral resolution are in complete harmony: the projectors are non-null, the diagonal form on $F_{0}[a]$ is positive definite, and the eigenspaces are positive definite. The indefinite case loses the first and the third clauses but keeps the orthogonal decomposition and the non-degeneracy of the eigenspaces; the difference is the subject of §*The Indefinite Case*.
 
 ### The Hermitian Matrices
 
@@ -263,7 +263,7 @@ the $L^{2}$ form of *Group Algebras*. It is positive definite, and a self-adjoin
 
 ## The Indefinite Case
 
-### The Isotropic Projector
+### The Null Projector
 
 **Example.** Let $A=M_{2}(\mathbb{C})$ with the form $h(X,Y)=\tau(XGY^{*})$, $G=\operatorname{diag}(1,-1)$, and the conjugate transpose as involution. The form is non-degenerate and compatible, but it is indefinite. The identity is a Hermitian idempotent with
 
@@ -271,9 +271,9 @@ $$
 h(1,1)=\tau(G)=0,
 $$
 
-so the eigenprojector of the scalar element $a=1$ is isotropic. The one-term resolution $1=1\cdot1$ is the spectral resolution, the eigenspace $A1=A$ is non-degenerate, and the eigenvalue $1$ is visible at $X=E_{11}$, where $h(E_{11},E_{11})=1$ and the Rayleigh quotient is $1$. The diagonal form on $F_{0}[a]=\mathbb{C}1$ is $q(X1)=h(1,1)X^{2}=0$: it is identically zero, although the ambient form is non-degenerate. The example shows that the restriction of a non-degenerate form to the algebra generated by a Hermitian element can be degenerate, and that the eigenvalue need not be visible at the projector.
+so the eigenprojector of the scalar element $a=1$ is null. The one-term resolution $1=1\cdot1$ is the spectral resolution, the eigenspace $A1=A$ is non-degenerate, and the eigenvalue $1$ is visible at $X=E_{11}$, where $h(E_{11},E_{11})=1$ and the Rayleigh quotient is $1$. The diagonal form on $F_{0}[a]=\mathbb{C}1$ is $q(X1)=h(1,1)X^{2}=0$: it is identically zero, although the ambient form is non-degenerate. The example shows that the restriction of a non-degenerate form to the algebra generated by a Hermitian element can be degenerate, and that the eigenvalue need not be visible at the projector.
 
-**Remark.** The eigenspaces $Ae_{i}$ remain non-degenerate in the indefinite case; the corollary of §*The Eigenspaces as Left Ideals* uses only the non-degeneracy of $h$ and the orthogonality of the spectral resolution. What fails is the non-isotropy of the projectors and the positive definiteness of the diagonal form. The eigenvalue is reconstructed from any vector of the eigenspace of nonzero norm, not necessarily from the projector.
+**Remark.** The eigenspaces $Ae_{i}$ remain non-degenerate in the indefinite case; the corollary of §*The Eigenspaces as Left Ideals* uses only the non-degeneracy of $h$ and the orthogonality of the spectral resolution. What fails is that the projectors are not null and the positive definiteness of the diagonal form. The eigenvalue is reconstructed from any vector of the eigenspace of nonzero norm, not necessarily from the projector.
 
 ### The Signature of the Form
 
@@ -313,7 +313,7 @@ $$
 q|_{F_{0}[a]}=\sum_{i}h(e_{i},e_{i})X_{i}^{2},
 $$
 
-and the spectral resolution diagonalises both the multiplication by $a$ and the form. The diagonal entries may vanish even when $h$ is non-degenerate; the projector is then isotropic, although the eigenspace remains non-degenerate. In the positive definite case the projectors are non-isotropic, the eigenspaces are positive definite, the eigenvalues are the Rayleigh quotients at the projectors, and the resolution is the classical spectral theorem. In the indefinite case the signatures of the eigenspaces add to the signature of $h$, and the eigenvalues and the signatures are independent data. In the degenerate case the radical is a left ideal, and the form sees only the quotient.
+and the spectral resolution diagonalises both the multiplication by $a$ and the form. The diagonal entries may vanish even when $h$ is non-degenerate; the projector is then null, although the eigenspace remains non-degenerate. In the positive definite case the projectors are non-null, the eigenspaces are positive definite, the eigenvalues are the Rayleigh quotients at the projectors, and the resolution is the classical spectral theorem. In the indefinite case the signatures of the eigenspaces add to the signature of $h$, and the eigenvalues and the signatures are independent data. In the degenerate case the radical is a left ideal, and the form sees only the quotient.
 
 The compatibility and the radical are *Sesqualgebras with a Form*; the Hermitian idempotents and the Peirce decomposition are *Hermitian Idempotents and the Peirce Decomposition*; the Hermitian spectral resolution is *The Eigenvalue Decomposition of a Hermitian Element*; the Jordan spectral theorem is *The Eigenvalue Decomposition in a Jordan Algebra*; and the positive definite topological layer is Part II.
 

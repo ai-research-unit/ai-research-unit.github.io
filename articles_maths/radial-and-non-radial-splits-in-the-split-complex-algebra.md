@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]/(j^2-1)$ is commutative, two-dimensional and reduced. For $q=t+bj$ left multiplication has matrix $\begin{pmatrix}t&b\\b&t\end{pmatrix}$ in the basis $1,j$. Its characteristic polynomial is $p_q(X)=X^2-2tX+t^2-b^2=(X-t)^2-b^2$, of discriminant $4b^2$. The discriminant is a square: the eigenvalues $t\pm b$ are real and coincide exactly when $b=0$. This article defines the eigenvalue problem, proves the criterion, and separates $\mathbb{C}_{\mathrm{spl}}$ into the Radial case $b\neq0$ and the Non-Radial case $b=0$, the real axis. The degenerate case is scalar, every element is semisimple, and no element is defective.
+The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]/(j^2-1)$ is commutative, two-dimensional and reduced. For $q=t+bj$ left multiplication has matrix $\begin{pmatrix}t&b\\b&t\end{pmatrix}$ in the basis $1,j$. Its characteristic polynomial is $p_q(X)=X^2-2tX+t^2-b^2=(X-t)^2-b^2$, of discriminant $4b^2$. The discriminant is a square: the eigenvalues $t\pm b$ are real and coincide exactly when $b=0$. This article defines the eigenvalue problem, proves the criterion, and separates $\mathbb{C}_{\mathrm{spl}}$ into the Radial case $b\neq0$ and the Non-Radial case $b=0$, the real axis. The non-radial case is scalar, every element is semisimple, and no element is defective.
 
 **Notation.** An element is $q=t+bj$ with $t,b\in\mathbb{R}$; $t$ is the scalar part and $b$ the split-imaginary part. The conjugation is $\bar q=t-bj$, the **split norm** is $q\bar q=t^2-b^2$, and the idempotents are $e_\pm=\tfrac12(1\pm j)$, with $e_+^2=e_+$, $e_-^2=e_-$, $e_+e_-=0$ and $e_++e_-=1$. The idempotent coordinates of $q$ are $t+b$ and $t-b$:
 
@@ -91,7 +91,7 @@ $$
 
 ## The Spectral Criterion
 
-**Definition (Radial and degenerate).** The element $q$ is **Radial** if $b\neq0$ and **Non-Radial** if $b=0$. The **non-radial locus** is therefore the real axis
+**Definition (Radial and non-radial).** The element $q$ is **Radial** if $b\neq0$ and **Non-Radial** if $b=0$. The **non-radial locus** is therefore the real axis
 
 $$
 \mathcal{S}=\{q:\ b=0\}=\mathbb{R}.
@@ -110,7 +110,7 @@ $$
 
 For (1)$\iff$(6): if $b\neq0$, the polynomial $(X-t-b)(X-t+b)$ annihilates $q$ and has two distinct roots; a degree-one annihilator would make $q$ a scalar, so the minimal polynomial has degree two. Conversely, a scalar has minimal polynomial $X-t$ of degree one.
 
-**Remark (degenerate is not defective).** For a non-scalar biquaternion the criterion equates regularity with semisimplicity and diagonalisability. In $\mathbb{C}_{\mathrm{spl}}$ those equivalences fail: $L_q$ is diagonalisable for every $q$, because it is a real symmetric matrix, and every element is semisimple. The discriminant decides whether the diagonal form is scalar, not whether a diagonal form exists.
+**Remark (non-radial is not defective).** For a non-scalar biquaternion the criterion equates radiality with semisimplicity and diagonalisability. In $\mathbb{C}_{\mathrm{spl}}$ those equivalences fail: $L_q$ is diagonalisable for every $q$, because it is a real symmetric matrix, and every element is semisimple. The discriminant decides whether the diagonal form is scalar, not whether a diagonal form exists.
 
 ## Eigenspaces and the Eigenbasis
 
@@ -162,17 +162,17 @@ has equal coefficients and is a refinement, not a spectral decomposition, which 
 
 *Proof.* In idempotent coordinates $q=ue_++ve_-$, so $q^2=u^2e_++v^2e_-$. This vanishes exactly when $u=v=0$, that is $q=0$. Equivalently, $\mathbb{C}_{\mathrm{spl}}\cong\mathbb{R}\times\mathbb{R}$ is a product of fields.
 
-In the biquaternion algebra the non-radial cone carries central elements and defective elements in its two strata; in $\mathbb{C}_{\mathrm{spl}}$ the degenerate locus is central and semisimple. Degeneracy here is a coalescence of eigenvalues, not a defect.
+In the biquaternion algebra the non-radial cone carries central elements and defective elements in its two strata; in $\mathbb{C}_{\mathrm{spl}}$ the non-radial locus is central and semisimple. Degeneracy here is a coalescence of eigenvalues, not a defect.
 
 ## Contrast with the Complex, Split-Quaternion and Biquaternion Cases
 
 **The complex case.** For $z=t+bi$, $L_z$ has matrix $\begin{pmatrix}t&-b\\b&t\end{pmatrix}$, characteristic polynomial $(X-t)^2+b^2$ and discriminant $-4b^2$, with eigenvalues $t\pm ib$. The criterion is again $b\neq0$, but the eigenvalues leave $\mathbb{R}$ when $b\neq0$; the sign of $j^2$ reverses the discriminant and moves the spectrum to the complex plane.
 
-**The split-quaternion case.** The algebra $\mathbb{H}_{\mathrm{spl}}\cong M_2(\mathbb{R})$ is non-commutative; its spectrum is taken over $\mathbb{C}$, and the discriminant is $-4\langle\vec v\rangle_{\natural}$ for the vector part $\vec v$. The degenerate locus is the cone $\langle\vec v\rangle_{\natural}=0$, where a non-zero null vector part is nilpotent and the element is defective. The locus has real dimension three; the locus in $\mathbb{C}_{\mathrm{spl}}$ is a line.
+**The split-quaternion case.** The algebra $\mathbb{H}_{\mathrm{spl}}\cong M_2(\mathbb{R})$ is non-commutative; its spectrum is taken over $\mathbb{C}$, and the discriminant is $-4\langle\vec v\rangle_{\natural}$ for the vector part $\vec v$. The non-radial locus is the cone $\langle\vec v\rangle_{\natural}=0$, where a non-zero null vector part is nilpotent and the element is defective. The locus has real dimension three; the locus in $\mathbb{C}_{\mathrm{spl}}$ is a line.
 
-**The biquaternion case.** The algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has characteristic polynomial $X^2-2Q_tX+Q_t^2+B^2$, of discriminant $-4B^2$ and eigenvalues $Q_t\pm iB$. Its degenerate locus is the cone $B^2=0$, with central elements and defective elements in the two Non-Radial strata. In $\mathbb{C}_{\mathrm{spl}}$ the quadratic condition has one variable, the cone collapses to the line $b=0$, and the defective strata disappear.
+**The biquaternion case.** The algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has characteristic polynomial $X^2-2Q_tX+Q_t^2+B^2$, of discriminant $-4B^2$ and eigenvalues $Q_t\pm iB$. Its non-radial locus is the cone $B^2=0$, with central elements and defective elements in the two Non-Radial strata. In $\mathbb{C}_{\mathrm{spl}}$ the quadratic condition has one variable, the cone collapses to the line $b=0$, and the defective strata disappear.
 
-| algebra | discriminant | eigenvalues | degenerate locus | defective elements |
+| algebra | discriminant | eigenvalues | non-radial locus | defective elements |
 |---|---|---|---|---|
 | $\mathbb{C}$ | $-4b^2$ | $t\pm ib$ | real axis | none |
 | $\mathbb{C}_{\mathrm{spl}}$ | $4b^2$ | $t\pm b$ | real axis | none |
@@ -186,9 +186,9 @@ The dual numbers show that a vanishing discriminant can coexist with defect: the
 
 The split-complex algebra $\mathbb{C}_{\mathrm{spl}}=\mathbb{R}[j]/(j^2-1)$ is commutative and reduced, and $L_q$ has matrix $\begin{pmatrix}t&b\\b&t\end{pmatrix}$ in the basis $1,j$. The characteristic polynomial is $p_q(X)=X^2-2tX+t^2-b^2=(X-t)^2-b^2$, of trace $2t$, determinant $q\bar q=t^2-b^2$ and discriminant $4b^2$. The eigenvalues $t\pm b$ are always real and coincide exactly when $b=0$.
 
-The spectral criterion is $b\neq0$: the spectrum has two elements exactly when the element is not scalar, the discriminant does not vanish, and the minimal polynomial has degree two. The regular locus is the plane minus the real axis; the degenerate locus is the real axis, and each of its elements is scalar. Every element is semisimple. The eigenbasis is $(e_+,e_-)$ for $b\neq0$, unique up to scaling and order, and every basis for $b=0$. The spectral decomposition is $q=(t+b)e_++(t-b)e_-$ for $b\neq0$ and the one-term writing $q=t\cdot1$ for $b=0$.
+The spectral criterion is $b\neq0$: the spectrum has two elements exactly when the element is not scalar, the discriminant does not vanish, and the minimal polynomial has degree two. The radial locus is the plane minus the real axis; the non-radial locus is the real axis, and each of its elements is scalar. Every element is semisimple. The eigenbasis is $(e_+,e_-)$ for $b\neq0$, unique up to scaling and order, and every basis for $b=0$. The spectral decomposition is $q=(t+b)e_++(t-b)e_-$ for $b\neq0$ and the one-term writing $q=t\cdot1$ for $b=0$.
 
-The comparison isolates the plane: in $\mathbb{C}$ the eigenvalues leave $\mathbb{R}$ when $b\neq0$; in $\mathbb{H}_{\mathrm{spl}}$ and $\mathbb{B}$ the degenerate locus is a cone with defective strata; in $\mathbb{C}_{\mathrm{spl}}$ it is the real axis, and its elements are scalars. The two conditions are compared in *Relations between the Split Norm and the Regular and Radial Strata*, and their four combinations are the subject of *The four strata of the Split-Complex Algebra*.
+The comparison isolates the plane: in $\mathbb{C}$ the eigenvalues leave $\mathbb{R}$ when $b\neq0$; in $\mathbb{H}_{\mathrm{spl}}$ and $\mathbb{B}$ the non-radial locus is a cone with defective strata; in $\mathbb{C}_{\mathrm{spl}}$ it is the real axis, and its elements are scalars. The two conditions are compared in *Relations between the Split Norm and the N-Regular and Radial Strata*, and their four combinations are the subject of *The four strata of the Split-Complex Algebra*.
 
 ## Summary of Notation
 
@@ -216,7 +216,7 @@ The comparison isolates the plane: in $\mathbb{C}$ the eigenvalues leave $\mathb
 - [Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number](eigenvalue-decomposition-and-eigenbasis-of-a-split-complex-number.html), for the eigenprojections and the regimes.
 - [$M_2(\mathbb{R})$ Hyperbolic Representation](m2r-hyperbolic-representation.html), for the matrix models.
 - [Worked Examples of Eigenbasis of a Split-Complex Number](worked-examples-of-eigenbasis-of-a-split-complex-number.html), for the eight cases.
-- [Relations between the Split Norm and the Regular and Radial Strata](relations-between-the-split-norm-and-the-regular-and-radial-strata.html), for the two conditions.
+- [Relations between the Split Norm and the N-Regular and Radial Strata](relations-between-the-split-norm-and-the-n-regular-and-radial-strata.html), for the two conditions.
 - [The four strata of the Split-Complex Algebra](the-four-strata-of-the-split-complex-algebra.html), for the four combinations.
 - [Split-Complex Algebra](split-complex-algebra.html), for the product and the idempotents.
 - [Norm and Invertibility in the General Split-Complex Algebra](norm-and-invertibility-in-the-general-split-complex-algebra.html), for the split norm.

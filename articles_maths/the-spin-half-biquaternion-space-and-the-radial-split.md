@@ -10,9 +10,9 @@ On the plane the norm vanishes everywhere and the two eigenvalues are separated 
 
 The two eigenvalues of an element of the plane are $0$ and $\lambda$, so the spectrum is the pair of the coordinate and zero, and the separation is exactly the nonvanishing of the coordinate. The idempotent itself has spectrum $\{0,1\}$, which is the idempotent relation read as a statement about eigenvalues, and that is where the two values come from.
 
-Inside the ideal the statement is finer. Every element has a vanishing eigenvalue, because the norm vanishes and the product of the two eigenvalues is the norm. The other eigenvalue is twice the scalar coordinate, and the degenerate elements are those whose scalar coordinate vanishes. They form a real plane inside the ideal, and they are exactly the elements of the ideal whose square vanishes. So the degenerate locus inside an ideal is neither empty nor the whole space: it is a plane of square-zero elements.
+Inside the ideal the statement is finer. Every element has a vanishing eigenvalue, because the norm vanishes and the product of the two eigenvalues is the norm. The other eigenvalue is twice the scalar coordinate, and the non-radial elements are those whose scalar coordinate vanishes. They form a real plane inside the ideal, and they are exactly the elements of the ideal whose square vanishes. So the non-radial locus inside an ideal is neither empty nor the whole space: it is a plane of square-zero elements.
 
-The companion article is *The Spin-Half Biquaternion Space and the Regular Split*, where the first predicate is computed and the answer is degenerate everywhere. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The predicates and the four strata are defined in *Introduction to the Four Strata of Regularity and Radiality*.
+The companion article is *The Spin-Half Biquaternion Space and the N-Regular Split*, where the first predicate is computed and the answer is N-null everywhere. The spaces themselves are *Introduction to the Spin-Half Biquaternion Space*. The predicates and the four strata are defined in *Introduction to the Four Strata of N-Regularity and Radiality*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. A unit real axis is written $\vec u_{\mathrm r}$, and $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ is an oriented orthonormal pair completing it.
 
@@ -26,7 +26,7 @@ $$
 \lambda_{\pm}=Q_t\pm iB,\qquad B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2},
 $$
 
-with $B$ a fixed square root of $B^{2}$. The element is **Radial** when $B^{2}\neq0$ and **Non-Radial** when $B^{2}=0$. The degenerate locus is the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
+with $B$ a fixed square root of $B^{2}$. The element is **Radial** when $B^{2}\neq0$ and **Non-Radial** when $B^{2}=0$. The non-radial locus is the **non-radial cone** $\mathcal S=\{B^{2}=0\}$.
 
 **Remark (the sum and the product).** The two eigenvalues are determined by their sum $2Q_t$ and their product $N(X)$, and the predicate asks whether the product equals the square of half the sum. Two complex numbers with a given sum and product coincide exactly when the product equals the square of half the sum, and that is the condition $B^{2}=0$.
 
@@ -60,7 +60,7 @@ and the two eigenvalues are distinct.
 
 *Proof.* The two eigenvalues are $Q_t\pm iB$ with $Q_t=\tfrac12\lambda$ and $iB=\pm\tfrac12\lambda$, so the pair is $\{\lambda,0\}$.
 
-**Corollary (the plane is null and Radial).** Every nonzero element of the carrier is Non-Regular and Radial, so the plane away from the origin lies in the stratum $\Sigma_{01}$.
+**Corollary (the plane is null and Radial).** Every nonzero element of the carrier is N-Null and Radial, so the plane away from the origin lies in the stratum $\Sigma_{01}$.
 
 **Remark (why this is the sharp case).** On the centre the norm separated and the spectrum did not. On the plane the spectrum separates and the norm does not, and the two failures are at the same elements. Neither predicate controls the other, and the plane is the cleanest demonstration of it.
 
@@ -86,19 +86,19 @@ $$
 
 *Proof.* The norm vanishes on the ideal, and the two eigenvalues have product $N(Y)=0$ and sum $2Q_t(Y)$. A pair of complex numbers with vanishing product contains a zero, so the pair is $\{0,2Q_t(Y)\}$.
 
-**Corollary (the degenerate elements of the ideal).** An element $Y$ of the ideal is Non-Radial exactly when
+**Corollary (the non-radial elements of the ideal).** An element $Y$ of the ideal is Non-Radial exactly when
 
 $$
 Q_t(Y)=0 .
 $$
 
-**Theorem (the degenerate locus is a real plane).** In the complex basis $\tilde\Pi_{\mathrm{id},++}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}$ of the ideal, the scalar coordinate is the coefficient of the first basis element, since
+**Theorem (the non-radial locus is a real plane).** In the complex basis $\tilde\Pi_{\mathrm{id},++}$ and $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}$ of the ideal, the scalar coordinate is the coefficient of the first basis element, since
 
 $$
 \vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr),\qquad Q_t\bigl(\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})\bigr)=0 .
 $$
 
-So the degenerate elements are the complex multiples of $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$, a real plane:
+So the non-radial elements are the complex multiples of $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$, a real plane:
 
 $$
 S_+(\vec u_{\mathrm r})\cap\mathcal S=\mathbb{C}\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr),\qquad \dim_\mathbb{R}=2 .
@@ -106,7 +106,7 @@ $$
 
 *Proof.* The first display uses $\vec u_{\mathrm r2}\vec u_{\mathrm r}=-\vec u_{\mathrm r3}$, which follows from the multiplication of the pure units. The coefficient of $\tilde\Pi_{\mathrm{id},++}$ in $\alpha\tilde\Pi_{\mathrm{id},++}+\beta\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}$ is $\alpha$, and $Q_t$ reads half of it, so $Q_t=0$ is $\alpha=0$.
 
-**Theorem (the degenerate elements are the square-zero elements).** For $Y$ in the ideal,
+**Theorem (the non-radial elements are the square-zero elements).** For $Y$ in the ideal,
 
 $$
 Y^{2}=0\iff Y\ \text{is Non-Radial}.
@@ -114,15 +114,15 @@ $$
 
 *Proof.* On the ideal the quadratic relation reduces to $Y^{2}=2Q_t(Y)Y$, since the norm vanishes. If $Q_t(Y)=0$ then $Y^{2}=0$. Conversely if $Y^{2}=0$ and $Y\neq0$ then $2Q_t(Y)Y=0$, so $Q_t(Y)=0$.
 
-**Remark (the plane is not the degenerate locus).** The degenerate locus of the ideal is a real plane, and it is not the carrier. The carrier is $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$, spanned by the idempotent; the degenerate locus is $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, spanned by a square-zero element. The two planes meet only at the origin, since the two spanning elements are not proportional: one has $Q_t=\tfrac12$ and the other $Q_t=0$.
+**Remark (the plane is not the non-radial locus).** The non-radial locus of the ideal is a real plane, and it is not the carrier. The carrier is $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$, spanned by the idempotent; the non-radial locus is $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, spanned by a square-zero element. The two planes meet only at the origin, since the two spanning elements are not proportional: one has $Q_t=\tfrac12$ and the other $Q_t=0$.
 
-**Remark (one plane per axis, one degenerate plane per axis).** The two planes move with the axis, and the degenerate plane of one axis is the carrier plane of no axis, since its generator is not an idempotent. The family of carriers and the family of degenerate planes are two different families, both indexed by the axis.
+**Remark (one plane per axis, one non-radial plane per axis).** The two planes move with the axis, and the non-radial plane of one axis is the carrier plane of no axis, since its generator is not an idempotent. The family of carriers and the family of non-radial planes are two different families, both indexed by the axis.
 
 ## The Algebra
 
-**The predicate on the algebra.** An element $X=X_++X_-$ is Non-Radial exactly when $B^{2}(X)=0$. The quantity $B^{2}$ is a quadratic form in the eight real coordinates of $X$, and the equation is complex, so it is two real equations; the degenerate elements form a set of real dimension $6$ and the regular ones are its complement, of real dimension $8$ minus that set.
+**The predicate on the algebra.** An element $X=X_++X_-$ is Non-Radial exactly when $B^{2}(X)=0$. The quantity $B^{2}$ is a quadratic form in the eight real coordinates of $X$, and the equation is complex, so it is two real equations; the non-radial elements form a set of real dimension $6$ and the regular ones are its complement, of real dimension $8$ minus that set.
 
-**Remark (the degenerate set is not small).** The cone is not a subspace and not empty. The element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is in it, and so is every element whose splitting has a vanishing component, since each ideal is entirely degenerate. What is not in it is a generic element of the algebra, and that is the sense in which the case of the whole algebra is the regular one.
+**Remark (the non-radial set is not small).** The cone is not a subspace and not empty. The element $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ is in it, and so is every element whose splitting has a vanishing component, since each ideal is entirely non-radial. What is not in it is a generic element of the algebra, and that is the sense in which the case of the whole algebra is the regular one.
 
 ## The Three Carriers Compared
 
@@ -132,11 +132,11 @@ $$
 | plane $\Sigma$ | $-\lambda^{2}/4$ | $\{0\}$ |
 | vector part $\mathfrak{k}$ | $\lvert\vec v\rvert^{2}$ | $\{0\}$ |
 
-**Where the carrier sits.** The plane away from the origin is Non-Regular and Radial, hence in the scaled idempotent stratum $\Sigma_{01}$; the centre is in the scaled unipotent stratum $\Sigma_{10}$; the vector part is in the apotent stratum $\Sigma_{11}$. The fourth stratum $\Sigma_{00}$ is met by no carrier except at the origin, though the closure of the plane meets it on the degenerate plane of the ideal.
+**Where the carrier sits.** The plane away from the origin is N-Null and Radial, hence in the scaled idempotent stratum $\Sigma_{01}$; the centre is in the scaled unipotent stratum $\Sigma_{10}$; the vector part is in the apotent stratum $\Sigma_{11}$. The fourth stratum $\Sigma_{00}$ is met by no carrier except at the origin, though the closure of the plane meets it on the non-radial plane of the ideal.
 
 ## Summary
 
-The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is Radial at every point except the origin, while its norm vanishes everywhere. The spectrum of $\lambda\tilde\Pi_{\mathrm{id},++}$ is $\{0,\lambda\}$, and the idempotent itself has spectrum $\{0,1\}$. Inside the ideal every element has spectrum $\{0,2Q_t\}$, the degenerate elements are those with vanishing scalar coordinate, they form the real plane $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, and they are exactly the elements whose square vanishes. The plane away from the origin lies in the stratum $\Sigma_{01}$: null and Radial.
+The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is Radial at every point except the origin, while its norm vanishes everywhere. The spectrum of $\lambda\tilde\Pi_{\mathrm{id},++}$ is $\{0,\lambda\}$, and the idempotent itself has spectrum $\{0,1\}$. Inside the ideal every element has spectrum $\{0,2Q_t\}$, the non-radial elements are those with vanishing scalar coordinate, they form the real plane $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, and they are exactly the elements whose square vanishes. The plane away from the origin lies in the stratum $\Sigma_{01}$: null and Radial.
 
 ## The Boxed Summary
 
@@ -148,9 +148,9 @@ The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is 
 | the answer on the plane | The plane is Radial everywhere except at the origin, although its norm vanishes everywhere. |
 | the spectrum | An element of the plane has the spectrum made of zero and its own coordinate. The generator of the plane has spectrum zero and one. |
 | inside an ideal | Every element of an ideal has the spectrum made of zero and twice its scalar coordinate. |
-| the degenerate part of an ideal | The elements whose scalar coordinate vanishes form a real plane, and they are exactly the elements whose square vanishes. |
+| the non-radial part of an ideal | The elements whose scalar coordinate vanishes form a real plane, and they are exactly the elements whose square vanishes. |
 | the moral | The two halves behave oppositely. The norm sees nothing, the spectral condition sees almost everything. |
-| the sector | Away from the origin the plane lies in the sector that is Non-Regular and Radial. |
+| the sector | Away from the origin the plane lies in the sector that is N-Null and Radial. |
 
 ## Summary of Notation
 
@@ -166,15 +166,15 @@ The square of the vector part on the plane is $-\lambda^{2}/4$, so the plane is 
 | $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})=\tfrac12(e_t- i\vec u_{\mathrm r})$ | the two idempotents of the axis |
 | $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ | the plane, the carrier |
 | $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ | the ideals |
-| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the degenerate plane of $S_+$ |
+| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the non-radial plane of $S_+$ |
 | $\Sigma_{ij}$ | the sector with $N\neq0$ for $i=1$ and $B^{2}\neq0$ for $j=1$ |
 
 ## Further Reading
 
 - [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals and the family of splittings of the algebra
-- [The Spin-Half Biquaternion Space and the Regular Split](the-spin-half-biquaternion-space-and-the-regular-split.html), for the other predicate on the same spaces
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the sector in which the plane away from the origin lies
+- [The Spin-Half Biquaternion Space and the N-Regular Split](the-spin-half-biquaternion-space-and-the-n-regular-split.html), for the other predicate on the same spaces
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html), for the sector in which the plane away from the origin lies
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and the quadratic relation
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents, the ideals and the splitting
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

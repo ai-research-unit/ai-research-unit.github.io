@@ -23,8 +23,8 @@ Three things are collected in this article, and they are the three that decide h
 | the spin-one carrier, its closure and the generator | [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html) |
 | the two-sided operators, their composition, adjoint and isometries | [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html) |
 | the one-sided operators and their adjoints | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
-| the zero divisors, the annihilators and the invertibles | [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |
-| the norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the zero divisors, the annihilators and the invertibles | [N-Null Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/n-null-elements-in-the-biquaternion-algebra-zero-divisors.html) |
+| the norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the involution group and the block decomposition | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 
 ## The Three Carriers and the Carrier of the Material Sector
@@ -174,7 +174,7 @@ The element $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempot
 
 - the material light cone, minus the origin, is the set $\{2i p_0\tilde\Pi_{\mathrm{id},--}(\vec n): p_0\in\mathbb{R}\setminus\{0\},\ \lvert\vec n\rvert=1\}$;
 - the two sheets $p_0>0$ and $p_0<0$ are the two signs of the factor;
-- the null cone is the imaginary-scaled pure-state sphere, and the map $\tilde Q\mapsto-i\tilde Q$ carries a lightlike four-momentum to a positive multiple of a pure-state projector (up to orientation).
+- the N-null cone is the imaginary-scaled pure-state sphere, and the map $\tilde Q\mapsto-i\tilde Q$ carries a lightlike four-momentum to a positive multiple of a pure-state projector (up to orientation).
 
 This is the sharpest sense in which the material and informational sectors meet: not through a symmetry of one sector, but through the identity $i\mathbb{B}_\Phi=\mathbb{B}_\Psi$, which carries the light cone onto the cone over the pure-state sphere. The pure states themselves are in the informational slice; the lightlike momenta are their imaginary multiples. The bridge and the direction of the map are in [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html).
 

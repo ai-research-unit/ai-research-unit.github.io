@@ -84,7 +84,7 @@ $$
 p=\tfrac13\bigl(\epsilon-m\Omega\bigr).
 $$
 
-This is the whole equation of state the framework supplies, and it is partial. It fixes the isotropic part of the spatial block. It says nothing about the shear, so a dissipative theory still needs its transport coefficients, and it says nothing about the pressure unless the energy density is known separately. What it adds is a constraint that a general fluid does not have: the pressure is not independent of the energy density once the mass density is given.
+This is the whole equation of state the framework supplies, and it is partial. It fixes the null part of the spatial block. It says nothing about the shear, so a dissipative theory still needs its transport coefficients, and it says nothing about the pressure unless the energy density is known separately. What it adds is a constraint that a general fluid does not have: the pressure is not independent of the energy density once the mass density is given.
 
 Three consequences follow at once. At $m=0$ the scalar bilinear vanishes identically and the trace is zero, so $\epsilon=3p$: the field is conformal at zero mass, and at $m\neq0$ the trace vanishes only where the interference cancels the scalar bilinear. The sign of the trace is the particle content, because $\Omega$ changes sign under charge conjugation while $\rho$ does not. And the magnitude is bounded by $m\rho$, since $\lvert\Omega\rvert=\rho\lvert\cos\theta\rvert\le\rho$.
 
@@ -102,7 +102,7 @@ with $u$ the unit flow. Its rest frame is the mode's own frame, and there $\epsi
 
 *Check.* Boosted to the rest frame of its own current, the spatial block has largest entry $8\times10^{-16}$, for either spin, for the rest frame and for two waves of one momentum, at three events of each field. Two waves of one momentum and opposite spins give $\epsilon=4$ at the momentum $m$ with $\bar u\,u=2m$ per wave, $p=0$ and shear $0$: the energies add and no stress appears. So the spin does not enter the symmetric part at fixed momentum, and the dust character belongs to the momentum alone.
 
-A massless mode is a null dust. At $m=0$ the trace identity forces $\Omega=0$ and the single-mode tensor is $\epsilon \nu_{\imath} \nu_{\jmath}$ with $k$ null. In the frame of the mode the spatial block is $\epsilon n_jn_{\imath}$: one eigenvalue $\epsilon$ along the direction of motion and two zero across it. The isotropised pressure is $\epsilon/3$, so the radiation equation of state is what tracelessness gives; the stress is nevertheless uniaxial, and the equation of state does not make it isotropic.
+A massless mode is a null dust. At $m=0$ the trace identity forces $\Omega=0$ and the single-mode tensor is $\epsilon \nu_{\imath} \nu_{\jmath}$ with $k$ null. In the frame of the mode the spatial block is $\epsilon n_jn_{\imath}$: one eigenvalue $\epsilon$ along the direction of motion and two zero across it. The isotropised pressure is $\epsilon/3$, so the radiation equation of state is what tracelessness gives; the stress is nevertheless uniaxial, and the equation of state does not make it null.
 
 *Check.* At $m=10^{-8}$ with the momentum $(0.9,-0.4,0.3)$: $\sum_{\imath}\varepsilon_{\imath} P_{\imath} P_{\imath}=2\times10^{-16}$, $T_{jj}/\epsilon=1.000000$, the three eigenvalues of $T_{j\imath}$ are $(0,0,1)\epsilon$, and the trace is $3\times10^{-16}\epsilon$, for either spin.
 
@@ -213,7 +213,7 @@ The spin tensor's twenty-four components are cut to twelve by the Frenkel condit
 
 The pair of laws is the rotor's equation read twice: the energy–momentum law constrains the symmetric part's divergence, and the spin law equates the spin current's divergence to a torque built from the rotor connection and the spin. The torque vanishes exactly when the connection turns about the spin's own axis, which is the free rotor's conservation law.
 
-The trace of the symmetric part is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\Omega$, so the pressure is $\tfrac13(\epsilon-m\Omega)$: the equation of state is one line, it fixes the isotropic part, and it leaves the shear to the transport coefficients. A single massive mode is a pressureless dust and a massless one a null dust, so the part of the pressure that varies from event to event is interference and not spin.
+The trace of the symmetric part is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\Omega$, so the pressure is $\tfrac13(\epsilon-m\Omega)$: the equation of state is one line, it fixes the null part, and it leaves the shear to the transport coefficients. A single massive mode is a pressureless dust and a massless one a null dust, so the part of the pressure that varies from event to event is interference and not spin.
 
 ## Summary of Notation
 

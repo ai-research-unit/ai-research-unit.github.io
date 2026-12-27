@@ -80,7 +80,7 @@
 
 **Against the carrier introduction.** That article identifies the carrier and its weights; this one computes its two forms.
 
-**Against the trace form of the quintet.** The quintet's trace form is hyperbolic, and its isotropic cone is the nilpotent cone; the septet's Hermitian form is positive definite.
+**Against the trace form of the quintet.** The quintet's trace form is hyperbolic, and its null cone is the nilpotent cone; the septet's Hermitian form is positive definite.
 
 **Against the module.** The module has no invariant symmetric form at all, so no Hermitian form of this kind is available on it.
 
@@ -98,7 +98,7 @@
 
 **The comparison with the quintet.** On the quintet the Hermitian slice is five-real-dimensional and the trace form has the spectrum $\{\pm a,\pm a,0\}$, so it is degenerate there; on the septet no zero eigenvalue occurs, and the slice is strictly positive.
 
-**The reading.** The positivity of the septet's two forms on its real slice is the sharpest difference between the top carrier and the quintet, whose real slice is isotropic along a line.
+**The reading.** The positivity of the septet's two forms on its real slice is the sharpest difference between the top carrier and the quintet, whose real slice is null along a line.
 
 ## Summary
 

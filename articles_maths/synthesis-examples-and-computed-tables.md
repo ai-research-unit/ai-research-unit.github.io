@@ -11,7 +11,7 @@ This article supplies explicit elements in both sectors, their images under the 
 | the two sectors | [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
 | the four forms | [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the spectrum | [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
-| the squaring map | [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html) |
+| the squaring map | [The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html) |
 | the exchange | [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html) |
 | the two group actions and orbits | [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html) |
 | the forms and norms compared | [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html) |
@@ -59,7 +59,7 @@ The characteristic quadratic $\eta^2-2Q_t\eta+N=0$ gives:
 | $\tilde Q_5=\vec e_z$ | $0$ | $1$ | $-i,i$ |
 | $\tilde Q_6=ie_t+\vec e_z$ | $i$ | $1$ | $0,2i$ |
 
-The Hermitian null example $\tilde Q_2$ has real roots including $0$, and the material null example $\tilde Q_6$ has purely imaginary roots including $0$.
+The Hermitia null example $\tilde Q_2$ has real roots including $0$, and the material null example $\tilde Q_6$ has purely imaginary roots including $0$.
 
 ## The Exchange and the Square
 
@@ -115,5 +115,5 @@ The six representative elements show the four restriction rules, the two types o
 
 - [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html). The restriction table used above.
 - [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html). The exchange computations.
-- [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html). The squaring map and its image.
+- [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The squaring map and its image.
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html). The spectral formula used above.

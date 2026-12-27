@@ -28,13 +28,13 @@
 
 ### Cones, Idempotents and Squaring
 
-<a href="../articles_maths/the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
+<a href="../articles_maths/the-n-null-cones-idempotents-and-the-squaring-map.html">The N-Null Cones, the Idempotents and the Squaring Map</a>
 
-<a href="../articles_maths/the-null-cones-of-the-two-sectors.html">The Null Cones of the Two Sectors</a>
+<a href="../articles_maths/the-n-null-cones-of-the-two-sectors.html">The N-Null Cones of the Two Sectors</a>
 
 <a href="../articles_maths/the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a>
 
-<a href="../articles_maths/the-idempotents-of-the-informational-sector-and-the-material-null-cone.html">The Idempotents of the Informational Sector and the Material Null Cone</a>
+<a href="../articles_maths/the-idempotents-of-the-informational-sector-and-the-material-n-null-cone.html">The Idempotents of the Informational Sector and the Material N-Null Cone</a>
 
 ### Transfer and Limits
 

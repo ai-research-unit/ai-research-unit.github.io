@@ -135,7 +135,7 @@ $$
 
 ### The Null Line
 
-**Definition.** The **null line** (or isotropic line) is $N^{-1}(0) = \mathrm{M}$, the vanishing locus of the norm; the **zero-divisor set** $\mathcal{Z} = \mathrm{M} \setminus \{0\}$ is the null line punctured at the origin.
+**Definition.** The **null line** (or null line) is $N^{-1}(0) = \mathrm{M}$, the vanishing locus of the norm; the **zero-divisor set** $\mathcal{Z} = \mathrm{M} \setminus \{0\}$ is the null line punctured at the origin.
 
 **Proposition.** The null line is a closed algebraic cone with apex $0$, and it is the radical of the norm. The zero-divisor set $\mathcal{Z}$ is neither open nor closed; its closure is $\mathrm{M}$ and its complement is dense.
 
@@ -149,27 +149,27 @@ $$
 L = \mathrm{M} \cap S^1_E = \{+\varepsilon,\, -\varepsilon\} \cong S^0.
 $$
 
-**Proposition.** Every nonzero element of $\mathrm{M}$ is uniquely $t\,u$ with $t = \|Q\| > 0$ and $u \in L$, so the null line is the cone on its link. The link has two points, reflecting that the isotropic line is the *double* line $q^2 = 0$: its intersection with the unit circle is double-counted.
+**Proposition.** Every nonzero element of $\mathrm{M}$ is uniquely $t\,u$ with $t = \|Q\| > 0$ and $u \in L$, so the null line is the cone on its link. The link has two points, reflecting that the null line is the *double* line $q^2 = 0$: its intersection with the unit circle is double-counted.
 
 **Proof.** $\varepsilon q' = |q'|\operatorname{sgn}(q')\varepsilon$ with $\|\varepsilon q'\| = |q'|$; the two unit points are $\pm\varepsilon$. The equation $q^2 = 0$ is the square of the linear equation $q = 0$, so its projective solution is a single point of multiplicity two, met twice by the circle.
 
-This is the topological face of the degeneracy. For a non-degenerate indefinite form in two variables the isotropic cone is a pair of lines, of real dimension one, and its link is the four-point set of normalized null directions, as in the split complex case. For the degenerate dual form the cone is a single line, but the form is the square $q^2$ of the linear form $q$, so the line is met with multiplicity two: the link is the two-point space $\{\pm\varepsilon\}$, which counts the one projective null direction twice.
+This is the topological face of the degeneracy. For a non-degenerate indefinite form in two variables the null cone is a pair of lines, of real dimension one, and its link is the four-point set of normalized null directions, as in the split complex case. For the degenerate dual form the cone is a single line, but the form is the square $q^2$ of the linear form $q$, so the line is met with multiplicity two: the link is the two-point space $\{\pm\varepsilon\}$, which counts the one projective null direction twice.
 
 ## Comparison with the Topology of the Other Systems
 
 The topology of the dual numbers sits at the degenerate end of the family.
 
-| System | Ambient space | Group of invertibles | Norm-one set | Link of the isotropic set |
+| System | Ambient space | Group of invertibles | Norm-one set | Link of the null set |
 |---|---|---|---|---|
 | $\mathbb{C}$ | $\mathbb{R}^2$, contractible | $\mathbb{C}^\times \simeq S^1$ | circle $S^1$ | $\varnothing$ (no null directions) |
 | $\mathbb{C}_{\mathrm{spl}} = \mathbb{R}[j]$ | $\mathbb{R}^2$, contractible | $4$ contractible components, $\simeq S^0 \times S^0$ | hyperbola, two branches, $\simeq S^0$ | four points (two null lines) |
 | $\mathbb{C}_{\mathrm{dln}}$ | $\mathbb{R}^2$, contractible | $2$ contractible components, $\simeq S^0$ | two parallel lines, $\simeq S^0$ | two points (a doubled pair) |
 
-Three features distinguish the dual row. First, the group of invertibles has exactly two components, one fewer than the split complex case, because the norm has rank one rather than two; in both cases the components are contractible, so all higher homotopy is trivial. Second, the norm-one set is a pair of parallel lines, the degenerate limit of the hyperbola, with the same homotopy type $S^0$. Third, the isotropic set is a line whose link is two points rather than a sphere; the projective isotropic set is a single point of multiplicity two, so the link counts it twice.
+Three features distinguish the dual row. First, the group of invertibles has exactly two components, one fewer than the split complex case, because the norm has rank one rather than two; in both cases the components are contractible, so all higher homotopy is trivial. Second, the norm-one set is a pair of parallel lines, the degenerate limit of the hyperbola, with the same homotopy type $S^0$. Third, the null set is a line whose link is two points rather than a sphere; the projective null set is a single point of multiplicity two, so the link counts it twice.
 
 ## Summary
 
-The dual-number algebra $\mathbb{C}_{\mathrm{dln}}$, with its Euclidean topology, is a contractible topological algebra homeomorphic to $\mathbb{R}^2$, with all homotopy groups trivial. The Euclidean unit sphere is the circle $S^1 \cong S^1_E$, on which the zero divisor $\varepsilon$ lies, so the sphere is not contained in the group of invertibles, and the Euclidean form is not multiplicative. The norm-one set is the pair of parallel lines $q = \pm 1$, with identity component the shear line $1 + \mathrm{M}$; it has the homotopy type of $S^0$. The group of invertibles is the complement of the maximal ideal, two contractible open half-planes, with homotopy type $S^0$, fundamental group trivial, and maximal compact subgroup $\{\pm 1\}$. The maximal ideal is a closed nilpotent direction, homeomorphic to $\mathbb{R}$, contractible, of empty interior, and it is the null line of the norm; its link in the Euclidean sphere is the two-point space $\{\pm\varepsilon\}$, the double count of the degenerate isotropic line. The maximal ideal is exactly the boundary of the group of invertibles. In the family of the corpus's number systems the dual row is the degenerate member: two contractible unit-group components against the split complex's four, and a doubled point link.
+The dual-number algebra $\mathbb{C}_{\mathrm{dln}}$, with its Euclidean topology, is a contractible topological algebra homeomorphic to $\mathbb{R}^2$, with all homotopy groups trivial. The Euclidean unit sphere is the circle $S^1 \cong S^1_E$, on which the zero divisor $\varepsilon$ lies, so the sphere is not contained in the group of invertibles, and the Euclidean form is not multiplicative. The norm-one set is the pair of parallel lines $q = \pm 1$, with identity component the shear line $1 + \mathrm{M}$; it has the homotopy type of $S^0$. The group of invertibles is the complement of the maximal ideal, two contractible open half-planes, with homotopy type $S^0$, fundamental group trivial, and maximal compact subgroup $\{\pm 1\}$. The maximal ideal is a closed nilpotent direction, homeomorphic to $\mathbb{R}$, contractible, of empty interior, and it is the null line of the norm; its link in the Euclidean sphere is the two-point space $\{\pm\varepsilon\}$, the double count of the degenerate null line. The maximal ideal is exactly the boundary of the group of invertibles. In the family of the corpus's number systems the dual row is the degenerate member: two contractible unit-group components against the split complex's four, and a doubled point link.
 
 ## Summary of Notation
 
@@ -195,5 +195,5 @@ The dual-number algebra $\mathbb{C}_{\mathrm{dln}}$, with its Euclidean topology
 - Allen Hatcher, *Algebraic Topology* (Cambridge University Press, Cambridge, 2002), for homotopy groups, deformation retractions, and the links of cones.
 - Glen E. Bredon, *Topology and Geometry* (Graduate Texts in Mathematics 139, Springer, New York, 1993), for the topology of algebraic varieties and the link of a cone.
 - John Milnor and James D. Stasheff, *Characteristic Classes* (Annals of Mathematics Studies 76, Princeton University Press, 1974), for the topology of $\mathbb{R}^n \setminus \{0\}$ and sphere bundles, as the comparison objects.
-- Max-Albert Knus, *Quadratic and Hermitian Forms over Rings* (Grundlehren der mathematischen Wissenschaften 294, Springer, Berlin, 1991), for the radical of a degenerate quadratic form and its isotropic part.
+- Max-Albert Knus, *Quadratic and Hermitian Forms over Rings* (Grundlehren der mathematischen Wissenschaften 294, Springer, Berlin, 1991), for the radical of a degenerate quadratic form and its null part.
 - Vladimir V. Kisil, *Geometry of Möbius Transformations: Elliptic, Parabolic and Hyperbolic Actions of $SL(2,\mathbb{R})$* (Imperial College Press, London, 2012), for the parabolic case in the elliptic–parabolic–hyperbolic trichotomy of the groups of invertibles.

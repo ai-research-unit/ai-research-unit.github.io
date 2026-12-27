@@ -166,7 +166,7 @@ $$
 
 one mixed and one pure, and both are zero divisors there. The first reads the source as a conservation law; the second reads it as a selection rule. Off the cone neither circular direction satisfies the condition: the residual of $\varepsilon_L\,2\pi i\tilde\Upsilon_\Phi$, measured in the coefficient norm and relative to $\varepsilon_L$, is zero to machine precision on the cone and of order one off it.
 
-**A degeneracy worth naming once.** On the cone the pairing is degenerate, and $\varepsilon_L$ lies in the image as well as in the annihilator. There is no contradiction: a null element defines the zero functional, and the condition it states is a condition on the source, not the exclusion of a subspace.
+**A degeneracy worth naming once.** On the cone the pairing is degenerate, and $\varepsilon_L$ lies in the image as well as in the annihilator. There is no contradiction: an N-null element defines the zero functional, and the condition it states is a condition on the source, not the exclusion of a subspace.
 
 ### The component form on the cone
 

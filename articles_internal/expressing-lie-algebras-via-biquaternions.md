@@ -87,10 +87,10 @@ By the theorem, a complex subspace $W\subset\mathbb{B}_V$ is a complex Lie subal
 
 - **Dimension $0$:** $W=0$.
 - **Dimension $1$:** any complex line. A line is closed, because the cross product of two proportional vectors vanishes. This is the abelian algebra $\mathbb{C}$.
-- **Dimension $2$:** a plane is closed exactly when it contains its own normal. For two independent $\vec u,\vec v$ in a plane $P$ the cross product $\vec u\times\vec v$ is orthogonal to both, so it lies along the normal $\vec n$ of $P$; the bracket is in $P$ exactly when $\vec n\in P$. Such a plane is **isotropic**, $\vec n\cdot\vec n=0$. Computed on one hundred random complex planes, every one fails closure, with a smallest defect of $0.71$; the plane spanned by $\vec e_x+i\vec e_y$ and $\vec e_z$ is closed, with $[\vec e_x+i\vec e_y,\vec e_z]=i(\vec e_x+i\vec e_y)$ and defect $9\times10^{-16}$.
+- **Dimension $2$:** a plane is closed exactly when it contains its own normal. For two independent $\vec u,\vec v$ in a plane $P$ the cross product $\vec u\times\vec v$ is orthogonal to both, so it lies along the normal $\vec n$ of $P$; the bracket is in $P$ exactly when $\vec n\in P$. Such a plane is **null**, $\vec n\cdot\vec n=0$. Computed on one hundred random complex planes, every one fails closure, with a smallest defect of $0.71$; the plane spanned by $\vec e_x+i\vec e_y$ and $\vec e_z$ is closed, with $[\vec e_x+i\vec e_y,\vec e_z]=i(\vec e_x+i\vec e_y)$ and defect $9\times10^{-16}$.
 - **Dimension $3$:** all of $\mathbb{B}_V$, which is $\mathfrak{so}(3,\mathbb{C})$.
 
-The isotropic plane is the Borel subalgebra. Under $\mathsf{M}_2$ it is the set of upper-triangular traceless matrices: the condition is $Q_y=iQ_x$ with $Q_t=0$, and the two free complex parameters are $Q_x$ and $Q_z$.
+The null plane is the Borel subalgebra. Under $\mathsf{M}_2$ it is the set of upper-triangular traceless matrices: the condition is $Q_y=iQ_x$ with $Q_t=0$, and the two free complex parameters are $Q_x$ and $Q_z$.
 
 ### The Eight Classes
 
@@ -101,10 +101,10 @@ Combining the two parts gives eight complex subalgebras, and the table is the wh
 | $0$ | $0$ | $0$ | the zero algebra |
 | $0$ | a line | $1$ | $\mathfrak{gl}(1,\mathbb{C})$ |
 | $\mathbb{C}e_t$ | $0$ | $1$ | the centre, $\mathfrak{gl}(1,\mathbb{C})$ |
-| $0$ | an isotropic plane | $2$ | a Borel of $\mathfrak{sl}(2,\mathbb{C})$ |
+| $0$ | a null plane | $2$ | a Borel of $\mathfrak{sl}(2,\mathbb{C})$ |
 | $\mathbb{C}e_t$ | a line | $2$ | abelian |
 | $0$ | $\mathbb{B}_V$ | $3$ | $\mathfrak{sl}(2,\mathbb{C})$ |
-| $\mathbb{C}e_t$ | an isotropic plane | $3$ | a Borel of $\mathfrak{gl}(2,\mathbb{C})$ |
+| $\mathbb{C}e_t$ | a null plane | $3$ | a Borel of $\mathfrak{gl}(2,\mathbb{C})$ |
 | $\mathbb{C}e_t$ | $\mathbb{B}_V$ | $4$ | $\mathfrak{gl}(2,\mathbb{C})$ |
 
 **The verdict on the complex side.** There is no new complex Lie algebra here, and the reason is structural rather than accidental: $\mathbb{B}$ is $M_2(\mathbb{C})$, and the classification above is the classification of the subalgebras of $\mathfrak{gl}(2,\mathbb{C})$ written in the coefficient basis. The count of eight agrees with that classification: the traceless part has the zero algebra, the lines, the Borels and the whole, and the scalar line can be adjoined or not.

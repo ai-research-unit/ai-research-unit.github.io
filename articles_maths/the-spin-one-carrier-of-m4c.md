@@ -64,7 +64,7 @@
 
 **Proposition.** The nilpotent elements of the carrier are the nonzero multiples of $J_+$ and $J_-$ up to conjugation, all of rank three, and they form the cone $\lambda=0$.
 
-*Proof.* The cone $\lambda^{2}=0$ is the isotropic cone of the quadratic form $a^{2}+b^{2}+c^{2}$, and its nonzero elements are conjugate to $J_+$; the rank of a single Jordan block of size four is three.
+*Proof.* The cone $\lambda^{2}=0$ is the null cone of the quadratic form $a^{2}+b^{2}+c^{2}$, and its nonzero elements are conjugate to $J_+$; the rank of a single Jordan block of size four is three.
 
 **Corollary.** The semisimple elements are those with $\lambda\neq0$, and each is conjugate to a real multiple of $J_z$.
 
@@ -104,17 +104,17 @@
 
 **The Cartan form.** On the triplet the trace form is five times the Euclidean form in the generator basis, so the form is the Cartan form of the copy up to the factor five; the factor is the trace of the square of the identity on the module divided by the dimension, and it carries no structural information.
 
-**The isotropic lines.** The complex triplet contains two isotropic lines for the form, and they are the lines of the two nilpotent combinations of the raising and lowering generators; the lines are exchanged by conjugation, and their union is the complexified nilpotent cone.
+**The null lines.** The complex triplet contains two null lines for the form, and they are the lines of the two nilpotent combinations of the raising and lowering generators; the lines are exchanged by conjugation, and their union is the complexified nilpotent cone.
 
 **The real picture.** The real span of the generators is positive definite, and its orthogonal complement in the real carrier is the space of the two imaginary directions; the trace form is negative definite there, which is the content of the signature $(3,3)$.
 
-**The reading.** The triplet carries the Cartan form of the copy, with the isotropic lines of the complexification cutting the carrier along the nilpotent directions.
+**The reading.** The triplet carries the Cartan form of the copy, with the null lines of the complexification cutting the carrier along the nilpotent directions.
 
 ## Summary
 
 The carrier of label one is spanned by the three generators, is closed under the commutator, and is isomorphic to $\mathfrak{sl}_2(\mathbb{C})$; its Killing form is eight times its trace form.
 
-An element $aJ_x+bJ_y+cJ_z$ has the eigenvalues $\pm3\lambda/2,\pm\lambda/2$, of rank four when $\lambda\neq0$; the nilpotent elements form the isotropic cone and have rank three.
+An element $aJ_x+bJ_y+cJ_z$ has the eigenvalues $\pm3\lambda/2,\pm\lambda/2$, of rank four when $\lambda\neq0$; the nilpotent elements form the null cone and have rank three.
 
 The carrier is the only one that is a Lie algebra, and its spectrum has the fixed ratio three.
 

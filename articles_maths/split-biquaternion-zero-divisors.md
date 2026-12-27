@@ -47,7 +47,7 @@ $$
 
 **Proof.** In the idempotent basis the product is $\tilde{Q}_1 \tilde{Q}_2 = \tilde{Q}_{1+} \tilde{Q}_{2+} \tilde\Pi_{\mathrm{id},++} + \tilde{Q}_{1-} \tilde{Q}_{2-} \tilde\Pi_{\mathrm{id},--}$, so $\tilde{Q}_1 \tilde{Q}_2 = 0$ if and only if $\tilde{Q}_{1+} \tilde{Q}_{2+} = 0$ and $\tilde{Q}_{1-} \tilde{Q}_{2-} = 0$. If $\tilde{Q}_{1+} = 0$ and $\tilde{Q}_1 \neq 0$, then $\tilde{Q}_{1-} \neq 0$, and $\tilde{Q}_2 = \tilde\Pi_{\mathrm{id},++} \neq 0$ satisfies $\tilde{Q}_1 \tilde{Q}_2 = 0$, so $\tilde{Q}_1$ is a zero divisor. Conversely, if $\tilde{Q}_1 \tilde{Q}_2 = 0$ with $\tilde{Q}_2 \neq 0$, then $\tilde{Q}_{2+} \neq 0$ or $\tilde{Q}_{2-} \neq 0$; in the first case $\tilde{Q}_{1+} \tilde{Q}_{2+} = 0$ with $\tilde{Q}_{2+} \neq 0$ forces $\tilde{Q}_{1+} = 0$, since $\mathbb{H}$ is a division algebra, and in the second case $\tilde{Q}_{1-} = 0$.
 
-**Remark.** The split-biquaternion norm is not the criterion: it is anisotropic, so $\langle\tilde{Q}\rangle_{\natural} = 0$ forces $\tilde{Q} = 0$ (this is proved in *Split-Biquaternion Norm and Invertibility*). The zero divisor condition is **linear** in the idempotent basis.
+**Remark.** The split-biquaternion norm is not the criterion: it is null-free, so $\langle\tilde{Q}\rangle_{\natural} = 0$ forces $\tilde{Q} = 0$ (this is proved in *Split-Biquaternion Norm and Invertibility*). The zero divisor condition is **linear** in the idempotent basis.
 
 ### The Criterion in the Idempotent Basis
 
@@ -150,7 +150,7 @@ The analogy is exact:
 | Intersection | $\{0\}$ | $\{0\}$ |
 | Shape | X (two lines) | Two transverse four-spaces |
 
-In the split complex case the zero divisor set is exactly the **null cone** of the norm $r^2 - s^2$, a union of two lines. In the split biquaternion case this is no longer so: the split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural}$ is anisotropic, so its null set is the origin, and the zero divisor set is instead the zero set of the **reduced norm** $\langle\tilde{Q}_+\rangle_{\natural} \langle\tilde{Q}_-\rangle_{\natural}$, a quartic that vanishes exactly on $Z_+ \cup Z_-$. The name "cone" is appropriate in the sense that the set is invariant under scaling, but the set is not the zero set of a quadratic form: it is a union of two four-dimensional subspaces, which is a special feature of the split inertia.
+In the split complex case the zero divisor set is exactly the **null cone** of the norm $r^2 - s^2$, a union of two lines. In the split biquaternion case this is no longer so: the split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural}$ is null-free, so its null set is the origin, and the zero divisor set is instead the zero set of the **reduced norm** $\langle\tilde{Q}_+\rangle_{\natural} \langle\tilde{Q}_-\rangle_{\natural}$, a quartic that vanishes exactly on $Z_+ \cup Z_-$. The name "cone" is appropriate in the sense that the set is invariant under scaling, but the set is not the zero set of a quadratic form: it is a union of two four-dimensional subspaces, which is a special feature of the split inertia.
 
 ## Comparison with the Biquaternion Case
 
@@ -192,7 +192,7 @@ In $\mathbb{B}_{\mathrm{spl}}$, the zero divisors are the elements with $\tilde{
 The key difference is the sign of the extra unit: $i^2 = -1$ in $\mathbb{B}$ and $j^2 = +1$ in $\mathbb{B}_{\mathrm{spl}}$. This sign change has the following consequences:
 
 - In $\mathbb{B}$, the norm is complex-valued, and its vanishing is a quadratic condition; since $\mathbb{C}$ is a field, that condition is the zero divisor criterion, and the zero divisor set is a cone.
-- In $\mathbb{B}_{\mathrm{spl}}$, the split-biquaternion norm is split-complex-valued and anisotropic, so its vanishing is **not** the zero divisor criterion: it forces $\tilde{Q} = 0$. The criterion is instead the linear vanishing of one idempotent component, and the zero divisor set is a union of two linear subspaces.
+- In $\mathbb{B}_{\mathrm{spl}}$, the split-biquaternion norm is split-complex-valued and null-free, so its vanishing is **not** the zero divisor criterion: it forces $\tilde{Q} = 0$. The criterion is instead the linear vanishing of one idempotent component, and the zero divisor set is a union of two linear subspaces.
 
 The biquaternion zero divisor set is larger in dimension (6 out of 8) and conical. The split biquaternion zero divisor set is smaller in dimension (4 out of 8 per component) and linear.
 
@@ -310,7 +310,7 @@ The union $Z_+ \cup Z_-$ is a real algebraic variety: it is the union of the two
 
 ### The Set Is Not Defined by the Split-Biquaternion Norm
 
-The zero divisor set is not detected by the split-biquaternion norm: the split-biquaternion norm $\langle\cdot\rangle_{\natural}$ is anisotropic, so $\langle\tilde{Q}\rangle_{\natural} = 0$ forces $\tilde{Q} = 0$ and the zero divisor set is not the null set of $\langle\cdot\rangle_{\natural}$. The reason is that $\langle\cdot\rangle_{\natural}$ takes values in $\mathbb{C}_{\mathrm{spl}}$, which is not a field: the element $\tilde{Q} = \tilde\Pi_{\mathrm{id},++}$ has $\langle\tilde{Q}\rangle_{\natural} = \tilde\Pi_{\mathrm{id},++}$, a nonzero zero divisor of $\mathbb{C}_{\mathrm{spl}}$, yet $\tilde{Q}\tilde\Pi_{\mathrm{id},--} = 0$ makes $\tilde{Q}$ a zero divisor of $\mathbb{B}_{\mathrm{spl}}$. The defining form of the set, the reduced norm, and the proof of the anisotropy are in *Split-Biquaternion Norm and Invertibility*.
+The zero divisor set is not detected by the split-biquaternion norm: the split-biquaternion norm $\langle\cdot\rangle_{\natural}$ is null-free, so $\langle\tilde{Q}\rangle_{\natural} = 0$ forces $\tilde{Q} = 0$ and the zero divisor set is not the null set of $\langle\cdot\rangle_{\natural}$. The reason is that $\langle\cdot\rangle_{\natural}$ takes values in $\mathbb{C}_{\mathrm{spl}}$, which is not a field: the element $\tilde{Q} = \tilde\Pi_{\mathrm{id},++}$ has $\langle\tilde{Q}\rangle_{\natural} = \tilde\Pi_{\mathrm{id},++}$, a nonzero zero divisor of $\mathbb{C}_{\mathrm{spl}}$, yet $\tilde{Q}\tilde\Pi_{\mathrm{id},--} = 0$ makes $\tilde{Q}$ a zero divisor of $\mathbb{B}_{\mathrm{spl}}$. The defining form of the set, the reduced norm, and the proof of the anisotropy are in *Split-Biquaternion Norm and Invertibility*.
 
 ### The Set Is Not a Quadric
 
@@ -324,7 +324,7 @@ $$
 $$
 The condition is **linear** in the idempotent basis, and the zero divisor set is the union of the two four-dimensional real subspaces $Z_+$ and $Z_-$, which meet only at the origin. Each is a two-sided ideal of $\mathbb{B}_{\mathrm{spl}}$, and the annihilator of a nonzero element of one component is the other component on both sides. The solutions of $p^2=p$ are $0$, $\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},--}$, and $e_t$; the two nontrivial ones are the potency idempotents and are zero divisors, and there are no nonzero nilpotents.
 
-The criterion is not the vanishing of the split-biquaternion norm. The split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ is anisotropic, so it vanishes only at the origin and does not detect the zero divisors; the detecting quantity is the **reduced norm**
+The criterion is not the vanishing of the split-biquaternion norm. The split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ is null-free, so it vanishes only at the origin and does not detect the zero divisors; the detecting quantity is the **reduced norm**
 $$
 \Delta(\tilde{Q}) = \langle\tilde{Q}_+\rangle_{\natural} \langle\tilde{Q}_-\rangle_{\natural} = \langle\tilde{Q}\rangle_{\natural} \langle\tilde{Q}\rangle_{\natural}^* \in \mathbb{R},
 $$

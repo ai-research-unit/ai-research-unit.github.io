@@ -99,7 +99,7 @@ subject to $s\le g$ when the real locus is nonseparating, and every such value i
 
 ### The Genus Zero and One
 
-**Example (the genus zero).** A real curve of genus $g=0$ is a form of the projective line, and Harnack gives $s\le1$. The split form is $\mathbb{P}^1_{\mathbb{R}}$, whose real locus is the copy of $S^1$ and $s=1$, $a=0$; the twisted form is the anisotropic conic $x^2+y^2+z^2=0$, whose real locus is empty, $s=0$, $a=0$. The two real forms of the projective line have been met in *Real Structures on Varieties and Galois Descent*.
+**Example (the genus zero).** A real curve of genus $g=0$ is a form of the projective line, and Harnack gives $s\le1$. The split form is $\mathbb{P}^1_{\mathbb{R}}$, whose real locus is the copy of $S^1$ and $s=1$, $a=0$; the twisted form is the null-free conic $x^2+y^2+z^2=0$, whose real locus is empty, $s=0$, $a=0$. The two real forms of the projective line have been met in *Real Structures on Varieties and Galois Descent*.
 
 **Example (the genus one).** A real curve of genus $g=1$ is a real elliptic curve, a form of a complex torus, and Harnack gives $s\le2$ with the nonseparating refinement $s\le1$ in the nonseparating case. All three values occur: $s=0$ for a curve with no real points, $s=1$ with the real locus a single component and $a=1$, and $s=2$ with two components and $a=0$; the last two are the two topological types of the real elliptic curves, distinguished by the separating invariant. The traces of the Frobenius and the zeta function of the curve over a finite field are the arithmetic of *The Frobenius Operator*.
 

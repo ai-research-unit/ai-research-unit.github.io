@@ -111,7 +111,7 @@ It is a normal subgroup of $\operatorname{O}(V, \mathfrak{Q})$ of index two over
 
 By the Cartan–Dieudonné theorem every isometry is a product of reflections, and by the parity statement the elements of $\operatorname{SO}(V, \mathfrak{Q})$ are exactly the products of an even number of reflections. Two reflections generate a rotation, and the composition rule for two reflections in the plane is the composition rule for angles, developed below. The decomposition is not unique: a rotation of the plane is a product of two reflections in many ways, related by the freedom in choosing the first mirror.
 
-**Proposition.** Let $\tau_u$ and $\tau_v$ be reflections in non-isotropic vectors $u, v$ that span a non-degenerate plane. Then $\tau_u \tau_v$ acts as the identity on the hyperplane $u^\perp \cap v^\perp$ and is a rotation on the plane $\operatorname{span}\{u, v\}$.
+**Proposition.** Let $\tau_u$ and $\tau_v$ be reflections in non-null vectors $u, v$ that span a non-degenerate plane. Then $\tau_u \tau_v$ acts as the identity on the hyperplane $u^\perp \cap v^\perp$ and is a rotation on the plane $\operatorname{span}\{u, v\}$.
 
 **Proof.** Both reflections fix $u^\perp \cap v^\perp$ pointwise, so the product does; the plane $\operatorname{span}\{u, v\}$ is invariant because each reflection preserves it, and the restriction has determinant $(-1)^2 = 1$ on that plane. Since the plane is non-degenerate, $\operatorname{span}\{u,v\}$ and $u^\perp \cap v^\perp$ are complementary.
 
@@ -287,7 +287,7 @@ Orientation has a coordinate-free form: an orientation is a choice of one of the
 | $\operatorname{O}(V, \mathfrak{Q})$ | Orthogonal group of $m$ |
 | $\operatorname{O}^\pm(V, \mathfrak{Q})$ | Cosets of determinant $\pm 1$ |
 | $\operatorname{SO}(V, \mathfrak{Q})$ | Rotation group, isometries of determinant $+1$ |
-| $\tau_v$ | Reflection in the non-isotropic vector $v$ |
+| $\tau_v$ | Reflection in the non-null vector $v$ |
 | $\omega_m$ | Volume element $\sqrt{|\det G|}\,e_1 \wedge \cdots \wedge e_n$ |
 | $\Delta(m)$ | Discriminant $\det G \in F^\times/(F^\times)^2$ |
 | $d(m)$ | Signed discriminant $(-1)^{n(n-1)/2}\Delta(m)$ |

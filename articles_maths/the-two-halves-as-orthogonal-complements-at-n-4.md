@@ -38,9 +38,9 @@ It assumes *The Two Halves over $\mathbb{R}$: Symmetric and Antisymmetric at $n=
 
 **Proof.** The two displays are sums of squares with a sign, and the halves are orthogonal.
 
-**Corollary (the indefinite reading over $\mathbb{C}$).** Over $\mathbb{C}$ the form $\beta$ is nondegenerate on each half but definite on neither, and it has isotropic vectors.
+**Corollary (the indefinite reading over $\mathbb{C}$).** Over $\mathbb{C}$ the form $\beta$ is nondegenerate on each half but definite on neither, and it has null vectors.
 
-**Proof.** Nondegeneracy: if $\beta(X,Y)=0$ for all symmetric $Y$ then taking $Y=E_{ii}$ and $Y=E_{ij}+E_{ji}$ kills every entry of $X$. Isotropy: the symmetric matrix $X=E_{11}+iE_{12}+iE_{21}-E_{22}$ has $\beta(X,X)=1+i^{2}+i^{2}+1=0$.
+**Proof.** Nondegeneracy: if $\beta(X,Y)=0$ for all symmetric $Y$ then taking $Y=E_{ii}$ and $Y=E_{ij}+E_{ji}$ kills every entry of $X$. Null element: the symmetric matrix $X=E_{11}+iE_{12}+iE_{21}-E_{22}$ has $\beta(X,X)=1+i^{2}+i^{2}+1=0$.
 
 **What this shows.** Orthogonality is a statement about cross terms and holds over $\mathbb{C}$ as well; definiteness is a statement about signs and holds only on the real slice. Writing "the halves are orthogonal for the definite form but not for the indefinite one" is a confusion: they are orthogonal for both, and the indefinite form merely ceases to be definite on each half. The correct dichotomy is: orthogonal always, definite only over $\mathbb{R}$.
 
@@ -84,7 +84,7 @@ with $+4$ on the ten symmetric elements and $-4$ on the six antisymmetric ones. 
 
 For symmetric $S$ and antisymmetric $K$ the trace $\operatorname{tr}(SK)$ equals its own negative, so the two halves are orthogonal for the trace pairing and for the Hilbert–Schmidt form, and each is the other's orthogonal complement because the algebra is $10+6=16$ and the trace pairing is nondegenerate.
 
-On the symmetric half the trace form is the sum of the squares of the entries, on the antisymmetric half minus twice the sum over the upper triangle; over $\mathbb{R}$ that makes the form positive definite on one half and negative definite on the other, of inertia $(10,6)$, and over $\mathbb{C}$ it makes the form nondegenerate but isotropic on each half. Orthogonality is field-independent; definiteness is not.
+On the symmetric half the trace form is the sum of the squares of the entries, on the antisymmetric half minus twice the sum over the upper triangle; over $\mathbb{R}$ that makes the form positive definite on one half and negative definite on the other, of inertia $(10,6)$, and over $\mathbb{C}$ it makes the form nondegenerate but null on each half. Orthogonality is field-independent; definiteness is not.
 
 Neither half is an ideal and neither is closed under the product; the symmetric half is a Jordan algebra and the antisymmetric half a Lie algebra. In the axis-free basis the split is a split of coordinates with a sign of $4$ attached to each element, and the orthogonality is the vanishing of every cross pairing.
 

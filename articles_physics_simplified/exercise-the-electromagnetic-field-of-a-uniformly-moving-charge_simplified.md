@@ -34,7 +34,7 @@ The true field points along $\vec d$, which tempts a Coulomb formula about the p
 
 | limit | value of $\lvert\vec E\rvert/E_C$ at fixed direction | character |
 | --- | --- | --- |
-| $\tanh\theta_{\mathrm{rap}}\to0$ | $1+\tanh^{2}\theta_{\mathrm{rap}}(\frac32\sin^2\theta-1)$ | Coulomb plus anisotropic $\tanh^{2}\theta_{\mathrm{rap}}$ |
+| $\tanh\theta_{\mathrm{rap}}\to0$ | $1+\tanh^{2}\theta_{\mathrm{rap}}(\frac32\sin^2\theta-1)$ | Coulomb plus null-free $\tanh^{2}\theta_{\mathrm{rap}}$ |
 | $\theta=\pi/2$, any $\tanh\theta_{\mathrm{rap}}$ | $\cosh\theta_{\mathrm{rap}}$ | transverse enhancement |
 | $\theta=0$, any $\tanh\theta_{\mathrm{rap}}$ | $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ | axial suppression |
 | $\tanh\theta_{\mathrm{rap}}\to1$, fixed impact parameter | pancake, half-width $0.766/\cosh\theta_{\mathrm{rap}}$ | longitudinal part $0.3849/\cosh\theta_{\mathrm{rap}}$ below peak |
@@ -55,7 +55,7 @@ Checks: the closed form and the parent's retarded formula agreed componentwise t
 2. The identity $\vec u_R-\vec v=\vec d/R$ turns the retarded velocity field into $\frac{q}{\epsilon}(\operatorname{sech}^{2}\theta_{\mathrm{rap}})\vec d/D^3$, radial from the present position, with $\vec B=\vec v\times\vec E/c^2$.
 3. The non-relativistic limit is Coulomb with an anisotropic correction of order $\tanh^{2}\theta_{\mathrm{rap}}$ and no linear term.
 4. The ultrarelativistic limit concentrates the field into a pancake of half-width $0.766/\cosh\theta_{\mathrm{rap}}$, enhanced by $\cosh\theta_{\mathrm{rap}}$ transverse and suppressed by $\operatorname{sech}^{2}\theta_{\mathrm{rap}}$ axial, with the longitudinal part $0.3849/\cosh\theta_{\mathrm{rap}}$ below the peak at fixed impact parameter.
-5. The field is of electric type with $I_1>0$ and $I_2=0$, so it is not null and carries no radiation, and a present-position Coulomb formula is off by the anisotropic factor $\Lambda(\theta)$.
+5. The field is of electric type with $I_1>0$ and $I_2=0$, so it is not null and carries no radiation, and a present-position Coulomb formula is off by the null-free factor $\Lambda(\theta)$.
 
 ## One-Sentence Version
 

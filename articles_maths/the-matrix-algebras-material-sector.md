@@ -47,7 +47,7 @@ $$
 \Sigma_{00}^{-}=\{0\},\qquad
 \Sigma_{11}^{-}=\Sigma_{10}^{-}=\varnothing.
 $$
-This is the pattern opposite to the quaternion case: every non-zero skew matrix is non-regular but radial, and only $0$ is non-radial.
+This is the pattern opposite to the quaternion case: every non-zero skew matrix is N-null but radial, and only $0$ is non-radial.
 
 **n=4.** $A^{-}=\mathfrak{so}(4)$ has dimension $6$ and parameters $\mu_1,\mu_2\ge0$. Here $\det X=\mu_1^{2}\mu_2^{2}$ and $\chi_X=(\eta^{2}+\mu_1^{2})(\eta^{2}+\mu_2^{2})$. The strata are:
 - $\Sigma_{11}^{-}$: $\mu_1,\mu_2>0$ and $\mu_1\neq\mu_2$;
@@ -59,9 +59,9 @@ Thus for $n=4$ the strata $\Sigma_{11}^{-},\Sigma_{10}^{-},\Sigma_{00}^{-}$ are 
 
 ## The General Pattern
 
-- For odd $n$, every skew-symmetric matrix is singular, so $N=0$ on all of $A^{-}$. Therefore $\Sigma_{11}^{-}=\Sigma_{10}^{-}=\varnothing$, and the two non-regular strata $\Sigma_{01}^{-}$ and $\Sigma_{00}^{-}$ partition $A^{-}$. For $n=3$ only $0$ lies in $\Sigma_{00}^{-}$; for odd $n\ge5$ the condition $\Delta_M=0$ is non-trivial (some $\mu_j=0$ or two $\mu_j$ equal), so $\Sigma_{00}^{-}$ is larger than $\{0\}$.
+- For odd $n$, every skew-symmetric matrix is singular, so $N=0$ on all of $A^{-}$. Therefore $\Sigma_{11}^{-}=\Sigma_{10}^{-}=\varnothing$, and the two N-null strata $\Sigma_{01}^{-}$ and $\Sigma_{00}^{-}$ partition $A^{-}$. For $n=3$ only $0$ lies in $\Sigma_{00}^{-}$; for odd $n\ge5$ the condition $\Delta_M=0$ is non-trivial (some $\mu_j=0$ or two $\mu_j$ equal), so $\Sigma_{00}^{-}$ is larger than $\{0\}$.
 - For even $n=2k$, $\det X=\prod\mu_j^{2}$ can be non-zero. Then $\Sigma_{01}^{-}$ is empty (singularity forces some $\mu_j=0$, hence a repeated root and $\Delta_M=0$), while $\Sigma_{11}^{-}$, $\Sigma_{10}^{-}$ and $\Sigma_{00}^{-}$ are non-empty for $k\ge2$; for $k=1$ ($n=2$) the stratum $\Sigma_{10}^{-}$ is empty because there is only one $\mu$.
-- The material sector contains no non-zero idempotent, by the general corollary [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html). It contains no non-zero nilpotent: a skew-symmetric matrix is normal over $\mathbb C$ with purely imaginary eigenvalues, so $X^{m}=0$ forces $X=0$. Nevertheless $\Sigma_{00}^{-}$ can contain non-zero elements that are not nilpotent (for even $n\ge4$ with $\det X=0$, or for odd $n\ge5$ with repeated non-zero $\mu_j$); outside the degree-two case the non-regular non-radial stratum is not the nilpotent cone.
+- The material sector contains no non-zero idempotent, by the general corollary [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html). It contains no non-zero nilpotent: a skew-symmetric matrix is normal over $\mathbb C$ with purely imaginary eigenvalues, so $X^{m}=0$ forces $X=0$. Nevertheless $\Sigma_{00}^{-}$ can contain non-zero elements that are not nilpotent (for even $n\ge4$ with $\det X=0$, or for odd $n\ge5$ with repeated non-zero $\mu_j$); outside the degree-two case the N-null non-radial stratum is not the nilpotent cone.
 
 ## Norm, Discriminant and the Quadratic Case
 
@@ -69,7 +69,7 @@ For $n\ge3$ the determinant is a homogeneous polynomial of degree $n$, not a qua
 
 ## Summary
 
-For $A=M_n(\mathbb R)$ with the transpose involution, $A^{+}=\mathrm{Sym}_n$ and $A^{-}=\mathfrak{so}(n)$. The norm is $N=\det$ and the reduced polynomial is the characteristic polynomial; radiality is the non-vanishing of its discriminant. A skew-symmetric matrix has purely imaginary eigenvalues $\pm i\mu_j$ (and $0$ if $n$ is odd). For odd $n$, $\det=0$ identically, so only the two non-regular strata occur; for $n=3$, $\Sigma_{01}^{-}=\mathfrak{so}(3)\setminus\{0\}$ and $\Sigma_{00}^{-}=\{0\}$. For even $n$, $\Sigma_{01}^{-}$ is empty; for $n=4$ the strata $\Sigma_{11}^{-},\Sigma_{10}^{-},\Sigma_{00}^{-}$ are non-empty. There are no non-zero idempotents and no non-zero nilpotents in $\mathfrak{so}(n)$, but $\Sigma_{00}^{-}$ can contain non-nilpotent elements for $n\ge4$ (even) or $n\ge5$ (odd).
+For $A=M_n(\mathbb R)$ with the transpose involution, $A^{+}=\mathrm{Sym}_n$ and $A^{-}=\mathfrak{so}(n)$. The norm is $N=\det$ and the reduced polynomial is the characteristic polynomial; radiality is the non-vanishing of its discriminant. A skew-symmetric matrix has purely imaginary eigenvalues $\pm i\mu_j$ (and $0$ if $n$ is odd). For odd $n$, $\det=0$ identically, so only the two N-null strata occur; for $n=3$, $\Sigma_{01}^{-}=\mathfrak{so}(3)\setminus\{0\}$ and $\Sigma_{00}^{-}=\{0\}$. For even $n$, $\Sigma_{01}^{-}$ is empty; for $n=4$ the strata $\Sigma_{11}^{-},\Sigma_{10}^{-},\Sigma_{00}^{-}$ are non-empty. There are no non-zero idempotents and no non-zero nilpotents in $\mathfrak{so}(n)$, but $\Sigma_{00}^{-}$ can contain non-nilpotent elements for $n\ge4$ (even) or $n\ge5$ (odd).
 
 ## Summary of Notation
 

@@ -357,7 +357,7 @@ a complex hypersurface of real codimension two. The invertible elements are exac
 
 **Proof.** This is *The Forms, the Norms and the Singular Set of $M_6(\mathbb{C})$*.
 
-**Remark (what is absent).** **The absence of zero divisors is a property of the field, not of the algebra.** The scalar field $\mathbb{C}$ is an integral domain, and this is what makes the ordinary linear algebra and the holomorphic functional calculus work. The algebra $M_6(\mathbb{C})$ has zero divisors; the nilpotents are the simplest, and they are the source of the Jordan decomposition and the non-semisimple spectral theory. There is no null cone of an indefinite form: the trace form is definite, and its only isotropic vector is $0$.
+**Remark (what is absent).** **The absence of zero divisors is a property of the field, not of the algebra.** The scalar field $\mathbb{C}$ is an integral domain, and this is what makes the ordinary linear algebra and the holomorphic functional calculus work. The algebra $M_6(\mathbb{C})$ has zero divisors; the nilpotents are the simplest, and they are the source of the Jordan decomposition and the non-semisimple spectral theory. There is no null cone of an indefinite form: the trace form is definite, and its only null vector is $0$.
 
 ### The Ordinary Matrix Analysis
 

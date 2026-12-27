@@ -290,7 +290,7 @@ $$
 \{\tilde Z:\tilde Z\tilde Z^{*}=0\}=\{0\}.
 $$
 
-The cone appears one power further out. For the sesquilinear product the left-nested powers are $\tilde Q^{\star k}=\tilde Q(\tilde Q^{*})^{k-1}$, and the nilpotents are the elements of index three: $\tilde Q_{\mathrm{nil}}^{\star3}=0$ exactly when $\tilde Q_{\mathrm{nil}}$ is pure with isotropic vector part, which is the parent's nilpotent cone. The nilpotent squares to nothing in the parent and squares to a pure state here:
+The cone appears one power further out. For the sesquilinear product the left-nested powers are $\tilde Q^{\star k}=\tilde Q(\tilde Q^{*})^{k-1}$, and the nilpotents are the elements of index three: $\tilde Q_{\mathrm{nil}}^{\star3}=0$ exactly when $\tilde Q_{\mathrm{nil}}$ is pure with null vector part, which is the parent's nilpotent cone. The nilpotent squares to nothing in the parent and squares to a pure state here:
 
 $$
 \tilde Q_{\mathrm{nil}}=\vec e_x+i\vec e_y,\qquad
@@ -427,7 +427,7 @@ The sharpest case is the Jacobi failure of that bracket. It is invisible on real
 
 The boundary. The twelve are the operations of the complex space. A real form carries ten of them, and every statement of the source articles is a statement about the complex space unless it says otherwise.
 
-### I.6.m — In the Indefinite Band an Idempotent Is Regular
+### I.6.m — In the Indefinite Band an Idempotent Is N-Regular
 
 Read: the equation $\tilde Q_{\mathrm{id}}\star\tilde Q_{\mathrm{id}}=\tilde Q_{\mathrm{id}}$ is relative to the product, so the word *idempotent* names a different set in each band; and in one of them the elements of that set are invertible.
 
@@ -531,4 +531,4 @@ In the mathematics corpus. The five articles of the source table, and inside the
 
 In this category. *The Spectrum of a Biquaternion* supplies the two squares as spectral objects: the interval is the discriminant of the quaternionic square, and the mass shell is a level set of the causal value. *The Regular Module in the Biquaternion Algebra* supplies the left multiplications that are the monoid of the composition reading. *Peirce Decompositions of the Biquaternion Algebra* supplies the minimal Hermitian idempotents that are the pure states of the probability reading.
 
-The sources of this entry. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) is the no-clock theorem, the third-power cone and the geometric phase. [Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form](pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form.html) is the loop phase of the probability reading. The four labels with the $4\times3$ mnemonic table, and the eight labels with the four columns of three, are stated here.
+The sources of this entry. [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) is the no-clock theorem, the third-power cone and the geometric phase. [Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form](pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form.html) is the loop phase of the probability reading. The four labels with the $4\times3$ mnemonic table, and the eight labels with the four columns of three, are stated here.

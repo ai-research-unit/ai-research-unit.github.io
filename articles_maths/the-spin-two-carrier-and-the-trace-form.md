@@ -59,7 +59,7 @@ $$
 
 *Proof.* The form $h$ is invariant and the weight vectors have distinct weights, so distinct weight vectors are orthogonal for $h$; the normalisation makes the diagonal one. The form $\beta$ is invariant and complex bilinear, so it can pair only weights summing to zero, which leaves the diagonal and the two opposite pairs. The values follow from the ladder action: moving one weight vector to its opposite costs the ladder coefficient twice, and the signs alternate with the weight, which gives $(-1)^{m}$ at the pair $(m,-m)$.
 
-**Corollary.** Every weight vector of odd weight is isotropic for $\beta$, and the weight-zero vector is not.
+**Corollary.** Every weight vector of odd weight is null for $\beta$, and the weight-zero vector is not.
 
 *Proof.* The pairing of $v_m$ with itself vanishes unless $2m=0$, that is unless $m=0$; at $m=0$ the value is one.
 
@@ -81,7 +81,7 @@ and a symmetric form of this shape has one positive and one negative eigenvalue 
 
 **Corollary.** The maximal subspaces on which the trace form is definite have real dimensions three and two, and the form is indefinite.
 
-*Proof.* The count of the theorem, and the existence of an isotropic vector, namely any weight vector of nonzero weight.
+*Proof.* The count of the theorem, and the existence of a null vector, namely any weight vector of nonzero weight.
 
 **Corollary.** The Hermitian form is positive definite on the same real form, so the carrier is a Hilbert space of real dimension five for $h$ and a space of neutral type for $\beta$.
 
@@ -104,7 +104,7 @@ and a symmetric form of this shape has one positive and one negative eigenvalue 
 ## Further Reading
 
 - [Introduction to the Spin-Two Carrier: the Alternating Square](introduction-to-the-spin-two-carrier-the-alternating-square.html), for the carrier and its weights.
-- [The Spin-Two Carrier and the Rank Strata](the-spin-two-carrier-and-the-rank-strata.html), for the isotropic cone of the form.
+- [The Spin-Two Carrier and the Rank Strata](the-spin-two-carrier-and-the-rank-strata.html), for the null cone of the form.
 - [The Spin-Three Carrier and the Hermitian Form](the-spin-three-carrier-and-the-hermitian-form.html), for the form on the septet.
 - [The Symmetric and Antisymmetric Parts of the Operator Space](the-symmetric-and-antisymmetric-parts-of-the-biquaternion-operator-space.html), for the star and the two halves.
 - [The Two-Sided Operators and the Segre Cone](the-two-sided-operators-and-the-segre-cone.html), for the trace of a product.

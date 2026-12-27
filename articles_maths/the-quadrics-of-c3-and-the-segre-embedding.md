@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article treats the quadrics of $\mathbb{C}^{3}$ by rank and signature, the rank stratification of the bilinear forms on $\mathbb C^{3}$, the smooth conic in $\mathbb{CP}^{2}$ as $\mathbb{CP}^{1}$, and the Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$ together with the Veronese embedding of $\mathbb{CP}^{1}$ into $\mathbb{CP}^{2}$. The space is *The Complex Three-Dimensional Space*; the bilinear forms are *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$*; the conic is *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$*; the tensor square is *The Tensor Square of $\mathbb{C}^{3}$*. The general theory is *Quadrics* and *Segre and Veronese Embeddings*.
+This article treats the quadrics of $\mathbb{C}^{3}$ by rank and signature, the rank stratification of the bilinear forms on $\mathbb C^{3}$, the smooth conic in $\mathbb{CP}^{2}$ as $\mathbb{CP}^{1}$, and the Segre embedding $\mathbb{CP}^{1}\times\mathbb{CP}^{1}\hookrightarrow\mathbb{CP}^{3}$ together with the Veronese embedding of $\mathbb{CP}^{1}$ into $\mathbb{CP}^{2}$. The space is *The Complex Three-Dimensional Space*; the bilinear forms are *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$*; the conic is *The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$*; the tensor square is *The Tensor Square of $\mathbb{C}^{3}$*. The general theory is *Quadrics* and *Segre and Veronese Embeddings*.
 
 **A quadratic form on $\mathbb C^{3}$ is classified by its rank $r$; the smooth conic in $\mathbb{CP}^{2}$ is the projectivisation of a nondegenerate form and is a copy of $\mathbb{CP}^{1}$; the Segre embedding realises $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$ as a smooth quadric surface in $\mathbb{CP}^{3}$.**
 
@@ -47,6 +47,6 @@ embeds $\mathbb{CP}^{1}$ as the smooth conic $XZ-Y^{2}=0$; this is the dual pict
 ## Further Reading
 
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html), for the forms.
-- [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$](the-isotropic-cone-of-the-bilinear-form-on-c3.html), for the rank-3 cone.
+- [The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$](the-null-cone-of-the-bilinear-form-on-c3.html), for the rank-3 cone.
 - [The Tensor Square of $\mathbb{C}^{3}$](the-tensor-square-of-c3.html), for the Veronese source.
 - *Quadrics*, for the general theory.

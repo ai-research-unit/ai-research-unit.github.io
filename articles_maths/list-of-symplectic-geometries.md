@@ -20,9 +20,9 @@ A symplectic manifold is a smooth manifold with a closed nondegenerate two-form,
 | the standard form $\omega_0 = \sum_i dx_i\wedge dy_i$ | the symplectic form of $\mathbb{R}^{2m}$, the local model | *Symplectic Geometry* |
 | the symplectic volume form $\omega^{\wedge m}/m!$ | the volume the form defines; a symplectic manifold is orientable | *Symplectic Geometry* |
 | the cotangent bundle $T^*Q$ with $\omega = -d\varpi$ | the phase space of a mechanical system, a symplectic manifold | *Symplectic Geometry*; *Lagrangian and Hamiltonian Systems* |
-| a Lagrangian submanifold | an isotropic submanifold of the maximal dimension $m$ | *Symplectic Geometry* |
+| a Lagrangian submanifold | a null submanifold of the maximal dimension $m$ | *Symplectic Geometry* |
 | the conormal bundle $\nu^*N$ of a submanifold | a Lagrangian submanifold of $T^*Q$ | *Symplectic Geometry* |
-| an isotropic or coisotropic submanifold | $\omega\vert_L = 0$, or $TL^{\perp}\subseteq TL$ | *Symplectic Geometry* |
+| a null or coisotropic submanifold | $\omega\vert_L = 0$, or $TL^{\perp}\subseteq TL$ | *Symplectic Geometry* |
 | a compatible almost complex structure $J$ | $J$ with $\omega(JX,JY) = \omega(X,Y)$ and $g_J$ positive definite | *Symplectic Geometry* |
 | a Kähler form $\Omega$ | a symplectic form that is closed and of type $(1,1)$ with respect to an integrable $J$ | *Kähler Geometry* |
 

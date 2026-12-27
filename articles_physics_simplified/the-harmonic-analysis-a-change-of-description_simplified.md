@@ -47,7 +47,7 @@ $$
 \Box_\Phi\mapsto-(2\pi)^{2}\bigl(\omega_0^{2}+\omega_1^{2}+\omega_2^{2}+\omega_3^{2}\bigr),
 $$
 
-and the hyperbolic $\partial_t^{2}-\Delta_\Phi$ has symbol $-4\pi^{2}(\omega_0^{2}-\lvert\vec\omega\rvert^{2})$, which vanishes on the null cone; the transform of a solution of an operator equation is a distribution supported on the zero set of the symbol. This is the licence for every wave-number transcription in the corpus, and the licence has a condition: the coefficients must be constant — where they are not, the transform is a change of variables and not a change of basis, and the corpus says so instead of using it silently.
+and the hyperbolic $\partial_t^{2}-\Delta_\Phi$ has symbol $-4\pi^{2}(\omega_0^{2}-\lvert\vec\omega\rvert^{2})$, which vanishes on the N-null cone; the transform of a solution of an operator equation is a distribution supported on the zero set of the symbol. This is the licence for every wave-number transcription in the corpus, and the licence has a condition: the coefficients must be constant — where they are not, the transform is a change of variables and not a change of basis, and the corpus says so instead of using it silently.
 
 ### 4. Inversion is two contours, not one
 
@@ -83,7 +83,7 @@ The Tomita operator of the left regular image at the unit is the star, its polar
 
 1. One root of the unit and one frequency generate the kernel, which closes into a cosine plus a sine, is invertible at every root and phase with unit norm, and is a conjugate pair of unit complex numbers on the two ideals.
 2. Inversion is unconditional — four scalar transforms, $O(N\log N)$, checked at $5.2\times10^{-14}$ — while isometry holds only at the Hermitian roots, with the deficit measured by $\lVert\tilde Z\rVert^{2}=1+2\lVert\vec p\rVert^{2}$.
-3. The change of description turns differentiation into multiplication by $2\pi i\tilde Z\omega$, so $(\partial_t^{2}-\Delta_\Phi)$ acquires the symbol $-4\pi^{2}(\omega_0^{2}-\lvert\vec\omega\rvert^{2})$, vanishing on the null cone, and a solution becomes a distribution on a zero set — provided the coefficients are constant.
+3. The change of description turns differentiation into multiplication by $2\pi i\tilde Z\omega$, so $(\partial_t^{2}-\Delta_\Phi)$ acquires the symbol $-4\pi^{2}(\omega_0^{2}-\lvert\vec\omega\rvert^{2})$, vanishing on the N-null cone, and a solution becomes a distribution on a zero set — provided the coefficients are constant.
 4. Inversion needs two contours because the conjugate kernel splits over the two ideals, so a one-variable propagator is two-sided with exponential type $2\pi\rho$ and, in more than one variable, a codimension-two singular set that no contour encircles.
 5. Of the three placements the two two-sided ones each fix one half at the price of its frequency and double the other's, and the modular pair is trivial because the unit's vector state is the trace.
 

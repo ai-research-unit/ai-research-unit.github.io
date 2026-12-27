@@ -13,9 +13,9 @@ $$
 \tilde u_{\mathrm r}=\exp\Bigl(\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}\Bigr)\;}
 $$
 
-The first claim is that the complete polar decomposition is a coordinate chart on the group of invertibles and nothing more. Eight real parameters, matching the real dimension of the algebra: one for the scale, one for the phase, and two for each of the two exponentials, which are a rapidity with an axis and an angle with an axis. Every element off the null cone has exactly one word up to the degenerate directions where an axis is undefined. This is a statement about a group of transformations and not about a process: the word says what an element is at one instant and not how it got there.
+The first claim is that the complete polar decomposition is a coordinate chart on the group of invertibles and nothing more. Eight real parameters, matching the real dimension of the algebra: one for the scale, one for the phase, and two for each of the two exponentials, which are a rapidity with an axis and an angle with an axis. Every element off the N-null cone has exactly one word up to the degenerate directions where an axis is undefined. This is a statement about a group of transformations and not about a process: the word says what an element is at one instant and not how it got there.
 
-The second claim is that the word survives both walls and only one of them is fatal. At the null cone $N=0$ the scale collapses and the rapidity diverges in the same breath, and the product has a finite limit that is a null element. At the spectral cone $B^{2}=0$ the word has a finite limit and the eigenbasis does not: the two eigenvalues coalesce, the minimal polynomial becomes a square, and the idempotents diverge while the Cartan factors converge. The polar decomposition is continuous across the spectral wall and the spectral decomposition is not, and that asymmetry is the sharpest mathematical statement in the section.
+The second claim is that the word survives both walls and only one of them is fatal. At the N-null cone $N=0$ the scale collapses and the rapidity diverges in the same breath, and the product has a finite limit that is an N-null element. At the spectral cone $B^{2}=0$ the word has a finite limit and the eigenbasis does not: the two eigenvalues coalesce, the minimal polynomial becomes a square, and the idempotents diverge while the Cartan factors converge. The polar decomposition is continuous across the spectral wall and the spectral decomposition is not, and that asymmetry is the sharpest mathematical statement in the section.
 
 The third claim is that there are exactly three pairings because there are exactly three ways to bracket four factors. The quaternion pairing groups the scale with the rotor; the Hamilton pairing groups the scale with the phase; the Cartan pairing groups the scale with the boost. Each produces a first factor of a different kind — a real quaternion, a complex scalar, a Hermitian positive element — and each carries the norm differently. The three are not equivalent: two of them are partial and one is total, and the witnesses that separate their domains are single elements that can be written down.
 
@@ -33,7 +33,7 @@ The third objection is that the degenerate stratum is empty of content because i
 
 The letters. The algebra is $\mathbb{B}$; the element is $\tilde Q=Q_te_t+\vec Q$; the norms are $N=\langle\tilde Q\rangle_{\natural}=Q_t^{2}+B^{2}$ and $B^{2}=\langle\vec Q,\vec Q\rangle_{\natural}$; the modulus is $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\mathrm{pha}}}$; the unit factor is $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$. The two unit factors are the boost $\tilde U_{\mathrm b}$ of rapidity $\theta_{\mathrm{rap}}$ and the rotor $\tilde u_{\mathrm r}$ of angle $\theta_{\mathrm{rot}}$. The eigenvalues are $\eta_{\pm}=Q_t\pm iB$. The sectors are $\Sigma_{11}$ (the apotent stratum) for $N\neq0$, $B^{2}\neq0$ and $\Sigma_{10}$ for $N\neq0$, $B^{2}=0$. The three pairings are named by their first factor: quaternion, Hamilton, Cartan.
 
-Boundaries. The complete polar decomposition, with its four factors, is the subject of *The Complete Polar Decomposition of a Regular Biquaternion*; the exponential and the logarithm are *Biquaternion Elementary Functions*; the spectrum is *Radial and Non-Radial Splits in the Biquaternion Algebra*; the sectors are the four sector articles. The physical dictionary of the pairings is the companion entry *The Complete Polar Decomposition of a Regular Biquaternion*, and the readings below are carried at length in the archived articles named with each. This entry states the decomposition, its two sectors, its three pairings and its two actions. It does not select a pairing, it does not derive a dynamics, and it does not claim that the word is conserved.
+Boundaries. The complete polar decomposition, with its four factors, is the subject of *The Complete Polar Decomposition of an N-Regular Biquaternion*; the exponential and the logarithm are *Biquaternion Elementary Functions*; the spectrum is *Radial and Non-Radial Splits in the Biquaternion Algebra*; the sectors are the four sector articles. The physical dictionary of the pairings is the companion entry *The Complete Polar Decomposition of an N-Regular Biquaternion*, and the readings below are carried at length in the archived articles named with each. This entry states the decomposition, its two sectors, its three pairings and its two actions. It does not select a pairing, it does not derive a dynamics, and it does not claim that the word is conserved.
 
 ## The Source Table
 
@@ -41,16 +41,16 @@ The seven articles cover one sector, $N\neq0$, in both of its spectral halves: e
 
 | the block: $N\neq0$ | what it owns |
 | --- | --- |
-| [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) | the word, the seven data, existence and uniqueness, the logarithm, the group law, the matrix picture, the two walls; on the wall the normal form, the rigidity, the closed form and the truncated logarithm |
-| [Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html) | the numerical cases of the word, eight off the wall and eight on it |
-| [The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html) | the scale-with-rotor bracketing, its construction, its domain, and the orthogonal modulus at the wall |
-| [The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html) | the scale-with-phase bracketing, the root of $-1$, the eigenbasis and the two spinor spaces; and the failure of the root at the wall, where the axis is defined and the angle is pinned |
-| [The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html) | the scale-with-boost bracketing, the two involutive kinds, the total domain, and the unipotent product at the wall |
-| [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html) | the comparison of the polar frame with the eigenbasis, the normal case, the non-normal gap; and the Jordan chain where the eigenbasis fails |
-| [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html) | the numerical cases of the comparison and of the failure of the eigenbasis |
+| [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) | the word, the seven data, existence and uniqueness, the logarithm, the group law, the matrix picture, the two walls; on the wall the normal form, the rigidity, the closed form and the truncated logarithm |
+| [Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) | the numerical cases of the word, eight off the wall and eight on it |
+| [The Quaternion Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) | the scale-with-rotor bracketing, its construction, its domain, and the orthogonal modulus at the wall |
+| [The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) | the scale-with-phase bracketing, the root of $-1$, the eigenbasis and the two spinor spaces; and the failure of the root at the wall, where the axis is defined and the angle is pinned |
+| [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) | the scale-with-boost bracketing, the two involutive kinds, the total domain, and the unipotent product at the wall |
+| [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html) | the comparison of the polar frame with the eigenbasis, the normal case, the non-normal gap; and the Jordan chain where the eigenbasis fails |
+| [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-n-regular-biquaternion.html) | the numerical cases of the comparison and of the failure of the eigenbasis |
 
 
-The shape of the table is the shape of the section. Seven articles for the sector with two eigenvalues and nine for the sector with one, and the two sets are parallel in their core: the word, its relation to the eigenbasis, its numbers with the eigenbasis, and the three pairings. The two actions are no longer separate articles: the one-sided and the two-sided exponentials are §*The Exponential of the One-Sided Operator* of *One-Sided Operators on the Regular stratum* and §*The Exponential of the Two-Sided Operator* of *Two-Sided Operators on the Regular stratum*. The parallelism is the section's claim: the polar decomposition does not care whether the element is semisimple, and every other decomposition in the algebra does.
+The shape of the table is the shape of the section. Seven articles for the sector with two eigenvalues and nine for the sector with one, and the two sets are parallel in their core: the word, its relation to the eigenbasis, its numbers with the eigenbasis, and the three pairings. The two actions are no longer separate articles: the one-sided and the two-sided exponentials are §*The Exponential of the One-Sided Operator* of *One-Sided Operators on the N-Regular stratum* and §*The Exponential of the Two-Sided Operator* of *Two-Sided Operators on the N-Regular stratum*. The parallelism is the section's claim: the polar decomposition does not care whether the element is semisimple, and every other decomposition in the algebra does.
 
 The two articles that carry the most weight are the first of each block, which prove the word and its uniqueness. Everything else in the section is either a reading of the word (the three pairings), a comparison of the word with another structure (the eigenbasis relations), or an analytic consequence of it (the two exponentials, now read inside the operator articles). The worked examples exist because the gap between the polar frame and the eigenframe is numerical before it is conceptual.
 
@@ -72,13 +72,13 @@ The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec Q_{
 
 The three pairings. Quaternion: $\tilde Q=\tilde q\exp(i\tilde\Theta)$ with $\tilde q=\varrho\tilde u_{\mathrm r}$ a real quaternion. Hamilton: $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\vec U\Theta)$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ central and $\vec U$ a root of $-e_t$. Cartan: $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$ Hermitian positive and $\tilde Q_0$ $*$-unitary.
 
-The domains. The Cartan pairing and the word exist on the whole complement of the null cone. Hamilton needs $B^{2}\neq0$ as well. The quaternion factorisation needs $N\neq0$ and its construction needs the real quaternion part of $\tilde Q$ invertible.
+The domains. The Cartan pairing and the word exist on the whole complement of the N-null cone. Hamilton needs $B^{2}\neq0$ as well. The quaternion factorisation needs $N\neq0$ and its construction needs the real quaternion part of $\tilde Q$ invertible.
 
 One slot and two. $\exp(tL_{\tilde Q})=L_{\exp(t\tilde Q)}$ with eigenvalues $e^{t\eta_{\pm}}$ twice each, determinant $e^{4tQ_t}$ and trace $4e^{tQ_t}\cos(tB)$. The two-sided operator has eigenvalues $\eta_i\bar\eta_j$, determinant $e^{4t|Q_t|^{2}}$, and no element identity.
 
 The doubling. The scale doubles its exponent, the phase produces nothing, the boost and the rotor double theirs. A boost of rapidity $\theta_{\mathrm{rap}}$ has one-slot eigenvalues $e^{\pm\theta_{\mathrm{rap}}/2}$ and two-slot eigenvalues $e^{\pm\theta_{\mathrm{rap}}}$.
 
-The logarithm. The exponential is onto the group of invertibles and its image excludes exactly the null cone; a logarithm exists on the invertibles and only there, and the fibre is the kernel, a lattice on the diagonal part and continuous off it.
+The logarithm. The exponential is onto the group of invertibles and its image excludes exactly the N-null cone; a logarithm exists on the invertibles and only there, and the fibre is the kernel, a lattice on the diagonal part and continuous off it.
 
 ## The Word and Its Domain
 
@@ -92,9 +92,9 @@ $$
 
 The first is the reduced product $\tilde Q\tilde Q^{\natural}$ and the second is the quadratic form of the vector part. Each carries one complex condition, so the pair cuts the algebra into four strata, and the word behaves differently in each. The two conditions are independent: $e_t+i\vec e_x$ has $N=0$ and $B^{2}=-1$, and $e_t+\vec e_x+i\vec e_y$ has $N=2$ and $B^{2}=0$.
 
-The sector of this entry is the union of two of the four. On $\Sigma_{11}$ and $\Sigma_{10}$ the norm does not vanish, so the element is invertible and a modulus exists; the two sectors differ in whether the vector part is null. The other two sectors have $N=0$: the element is a zero divisor, there is no modulus, and no word exists. The entry's boundary is therefore the null cone, and the spectral cone $B^{2}=0$ is an internal wall.
+The sector of this entry is the union of two of the four. On $\Sigma_{11}$ and $\Sigma_{10}$ the norm does not vanish, so the element is invertible and a modulus exists; the two sectors differ in whether the vector part is null. The other two sectors have $N=0$: the element is a zero divisor, there is no modulus, and no word exists. The entry's boundary is therefore the N-null cone, and the spectral cone $B^{2}=0$ is an internal wall.
 
-Five descriptions of the regular sector. $N\neq0$ with $B^{2}\neq0$ is equivalent to each of: the two eigenvalues $Q_t\pm iB$ distinct and nonzero; the minimal polynomial $X^{2}-2Q_tX+N$ squarefree with nonzero constant term; the element an invertible element with two spectral points; and, with $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, the scalar part of $\tilde U$ not equal to $\pm1$. The last is the one that separates the two sectors most clearly: they are the two sides of the pair of hyperplanes $\operatorname{Sc}\tilde U=\pm1$ in the group of invertibles.
+Five descriptions of the N-regular sector. $N\neq0$ with $B^{2}\neq0$ is equivalent to each of: the two eigenvalues $Q_t\pm iB$ distinct and nonzero; the minimal polynomial $X^{2}-2Q_tX+N$ squarefree with nonzero constant term; the element an invertible element with two spectral points; and, with $\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})$, the scalar part of $\tilde U$ not equal to $\pm1$. The last is the one that separates the two sectors most clearly: they are the two sides of the pair of hyperplanes $\operatorname{Sc}\tilde U=\pm1$ in the group of invertibles.
 
 The parameter count is the chart's dimension. The data are $\ln \varrho$, $\theta_{\mathrm{pha}}$, the rapidity with a point of $S^{2}$, and the angle with a point of $S^{2}$, which is $1+1+3+3=8$, the real dimension of the algebra. The word is therefore a coordinate system on the group of invertibles and not a constraint on the element.
 
@@ -118,16 +118,16 @@ The word is a chart, so it says nothing about time. A chart of a group describes
 
 | wall | equation | stratum | what happens to the word | what happens to the eigenbasis |
 | --- | --- | --- | --- | --- |
-| null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$, the scaled idempotent and the nilpotent stratums | $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$ | none exists |
+| N-null cone | $N=0$ | $\Sigma_{01}\cup\Sigma_{00}$, the scaled idempotent and the nilpotent stratums | $\varrho\to0$, $\theta_{\mathrm{rap}}\to\infty$ | none exists |
 | spectral cone | $B^{2}=0$ | $\Sigma_{10}\cup\Sigma_{00}$, the scaled unipotent and the nilpotent stratums | finite limit, the word of the limit | idempotents diverge |
 
-The two walls fail in opposite directions. Approaching the null cone along the standard family
+The two walls fail in opposite directions. Approaching the N-null cone along the standard family
 
 $$
 \tilde Q(\theta_{\mathrm{rap}})=R e^{-\theta_{\mathrm{rap}}/2}\,\omega\exp\Bigl(i\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\Bigr)\tilde u_{\mathrm r},
 $$
 
-the modulus falls as $e^{-\theta_{\mathrm{rap}}/2}$ and the boost grows as $e^{+\theta_{\mathrm{rap}}/2}$, and the product converges to $\frac{R\omega}{2}(e_t+i\vec u_{\mathrm b})\tilde u_{\mathrm r}$, a null element of rank one. The word diverges in both of its parameters and the element has a limit: the chart breaks and the group does not.
+the modulus falls as $e^{-\theta_{\mathrm{rap}}/2}$ and the boost grows as $e^{+\theta_{\mathrm{rap}}/2}$, and the product converges to $\frac{R\omega}{2}(e_t+i\vec u_{\mathrm b})\tilde u_{\mathrm r}$, an N-null element of rank one. The word diverges in both of its parameters and the element has a limit: the chart breaks and the group does not.
 
 Which stratum the limit lands on is decided by the rotor and not by the rate. Write $\tilde u_{\mathrm r}=a\,e_t+b\,\vec u_{\mathrm b}+\tilde u_\perp$ with $a,b\in\mathbb{R}$ and $\tilde u_\perp$ orthogonal to $\vec u_{\mathrm b}$, and put $L$ for the limit. Then
 
@@ -145,13 +145,13 @@ The spectral wall is the reverse. The modulus is continuous in $N$ away from zer
 
 The exception is the scalar line. At $\tilde Q_0=Q_0e_t$ the root is $0/0$ and its limit depends on the path: the family $Q_{\imath}=1+\epsilon_{\imath}\vec e_x$ has $\vec Z_{\imath}=-i\vec e_x$ for every $k$, so the idempotents converge to nonzero idempotents of the ambient algebra although the limit is scalar. The divergence of the eigenbasis is therefore a statement about the non-scalar part of the wall and not about the whole of it.
 
-## The Regular Case: The Two-Mode Flow
+## The N-Regular Case: The Two-Mode Flow
 
 ### The Two Eigenvalues and the Two Modes
 
 The element has two spectral points and the flow has two rates. $\eta_{\pm}=Q_t\pm iB$, and the unit factor's eigenvalues are $\mu_\pm=\eta_{\pm}/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ with $\mu_+\mu_-=1$. The exponents of the two modes are opposite, because the product of the eigenvalues is the norm and the norm of the unit factor is one: whatever one mode gains in modulus the other loses.
 
-A flow with two opposite rates is a boost, a rotation, or a mixture. When $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is real the two eigenvalues are complex conjugates of unit modulus and the flow is a rotation; when $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is real and greater than one the eigenvalues are real reciprocals and the flow is a boost; in general the two eigenvalues have both a modulus ratio and an argument difference, and the flow is a rotation composed with a dilation. The three cases are the three types of the regular sector, and the type is fixed by a single complex number.
+A flow with two opposite rates is a boost, a rotation, or a mixture. When $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is real the two eigenvalues are complex conjugates of unit modulus and the flow is a rotation; when $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is real and greater than one the eigenvalues are real reciprocals and the flow is a boost; in general the two eigenvalues have both a modulus ratio and an argument difference, and the flow is a rotation composed with a dilation. The three cases are the three types of the N-regular sector, and the type is fixed by a single complex number.
 
 The pair of exponents is the two-mode description. One mode advances and one retreats, at rates that are equal in magnitude exactly when the element is normal. The difference of the rates is the rapidity and the sum of the argument changes is the rotation; the equality of the magnitudes is the Hermitian condition on the unit factor. This is why a single exponential can carry only a boost or only a rotation and not both: a single exponential has one axis, and two independent rates need two.
 
@@ -319,7 +319,7 @@ The first factor is Hermitian and positive, the second is $*$-unitary, and the t
 
 Verified. On random elements $\tilde Q_H$ is Hermitian to $0$, $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$ to $8.9\times10^{-16}$, $\tilde Q_0\tilde Q_0^{*}=e_t$ to $6.6\times10^{-16}$ and the product reproduces $\tilde Q$ to $4.0\times10^{-16}$.
 
-The pairing is total on the complement of the null cone. Both factors are functions of the element alone, both are defined wherever the modulus is, and neither requires a non-null vector part. The second factor is a partial isometry on the cone itself and a $*$-unitary element off it, which is why the pairing extends where the word does not.
+The pairing is total on the complement of the N-null cone. Both factors are functions of the element alone, both are defined wherever the modulus is, and neither requires a non-null vector part. The second factor is a partial isometry on the cone itself and a $*$-unitary element off it, which is why the pairing extends where the word does not.
 
 The two exponents are in the two sectors and the two factors are not. $\tilde Q_H$ is Hermitian and positive, which places it in the informational sector only in the sense that its logarithm is there; $\tilde Q_0$ is $*$-unitary and its logarithm is anti-Hermitian, which places it in the material sector. The factors themselves are typed by their involutions and not by their logarithms, and conflating the two typings is the error that the sector articles warn against.
 
@@ -333,9 +333,9 @@ The two exponents are in the two sectors and the two factors are not. $\tilde Q_
 | $i$ | $-1$ | $0$ | no | no | no | yes |
 | $e_t+i\vec e_x$ | $0$ | $-1$ | yes | no word | no word | no word |
 
-Five elements separate the cases and no theorem is needed to see it. The first line is generic and all three pairings exist. The second separates Hamilton: the vector part is null so the root is undefined. The third separates the quaternion construction: the norm is nonzero so the factorisation exists and the real part is zero so the construction does not. The fourth is missed by both partial pairings and caught by Cartan. The fifth lies on the null cone and no pairing exists.
+Five elements separate the cases and no theorem is needed to see it. The first line is generic and all three pairings exist. The second separates Hamilton: the vector part is null so the root is undefined. The third separates the quaternion construction: the norm is nonzero so the factorisation exists and the real part is zero so the construction does not. The fourth is missed by both partial pairings and caught by Cartan. The fifth lies on the N-null cone and no pairing exists.
 
-The domains are not nested. The Hamilton domain and the quaternion-construction domain are disjoint on the third and fourth lines in opposite directions, and the Cartan domain contains both. The complement of the null cone is exactly covered by Cartan plus the two partial constructions, and the cover is what makes the Cartan pairing the reference rather than a favourite.
+The domains are not nested. The Hamilton domain and the quaternion-construction domain are disjoint on the third and fourth lines in opposite directions, and the Cartan domain contains both. The complement of the N-null cone is exactly covered by Cartan plus the two partial constructions, and the cover is what makes the Cartan pairing the reference rather than a favourite.
 
 ### The Three Splits Are Not the Three Pairings
 
@@ -432,7 +432,7 @@ $$
 \langle\exp\tilde Q\rangle_{\natural}=\exp(2Q_t)\neq0,
 $$
 
-the norm identity being the multiplicativity of $N$ applied to $\exp(Q_t e_t)\exp(\vec Q)$. The image excludes exactly the null cone, and the exclusion is sharp: every invertible element has a logarithm, because $\mathbb{B}\cong M_2(\mathbb{C})$ and every invertible complex matrix has a logarithm.
+the norm identity being the multiplicativity of $N$ applied to $\exp(Q_t e_t)\exp(\vec Q)$. The image excludes exactly the N-null cone, and the exclusion is sharp: every invertible element has a logarithm, because $\mathbb{B}\cong M_2(\mathbb{C})$ and every invertible complex matrix has a logarithm.
 
 The two regimes of the closed form are the two sectors.
 
@@ -457,9 +457,9 @@ The non-uniqueness is a physical statement and not a defect. Two generators that
 
 The object. $\tilde Q=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$, and the three bracketings of its four factors.
 
-The warrant. The four factors are unique off the null cone, the parameter count is the real dimension of the group, and the three bracketings exhaust the ways of pairing four ordered factors.
+The warrant. The four factors are unique off the N-null cone, the parameter count is the real dimension of the group, and the three bracketings exhaust the ways of pairing four ordered factors.
 
-The reading. A flow has a rate and a frame: the rate says how fast the parameter advances and the frame says along which axis and in which orientation. The word separates them, and the three pairings are three ways of drawing the line between them. The Hamilton pairing puts the rate entirely in the first factor and leaves the frame as the second; the Cartan pairing puts the scale in the first factor and the frame data in both; the quaternion pairing puts the spatial frame in the first factor and the rate in the second. No pairing is canonical because the algebra has no canonical line between rate and frame, which is why three of them exist. The archive's *The Complete Polar Decomposition of a Regular Biquaternion* carries this reading at length, and *The Exponential, the Logarithm and the Generator* adds the third term: the generator is the element whose exponential is the flow, and the word is what the generator produces.
+The reading. A flow has a rate and a frame: the rate says how fast the parameter advances and the frame says along which axis and in which orientation. The word separates them, and the three pairings are three ways of drawing the line between them. The Hamilton pairing puts the rate entirely in the first factor and leaves the frame as the second; the Cartan pairing puts the scale in the first factor and the frame data in both; the quaternion pairing puts the spatial frame in the first factor and the rate in the second. No pairing is canonical because the algebra has no canonical line between rate and frame, which is why three of them exist. The archive's *The Complete Polar Decomposition of an N-Regular Biquaternion* carries this reading at length, and *The Exponential, the Logarithm and the Generator* adds the third term: the generator is the element whose exponential is the flow, and the word is what the generator produces.
 
 The limit. The word says nothing about dynamics. It is a chart of a group, so it describes a flow at one parameter value, and a statement about how the factors evolve requires an equation that the word does not supply.
 
@@ -479,7 +479,7 @@ The object. $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N=\varrho e^{i\theta_{\ma
 
 The warrant. $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is central, so it commutes with every element and is untouched by a conjugation; the quaternion and Cartan first factors are not central and do change under conjugation; and $\eta_{+}\eta_{-}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=N$.
 
-The reading. The pairing that isolates the invariant is the one whose first factor is central, and it is the only one. For a four-momentum the modulus is the mass: the product of the two light-cone combinations, the one number that a change of frame cannot move. The energy is not that number — it is a component, it is the trace, and the trace is frame-dependent. The phase of the modulus carries the causal character when the norm is real: $0$ for a spacelike element, $\pi/2$ for a timelike one, undefined for a null one; and $\tfrac12\arg N$ in general. *The Hamilton Pairing: Mass as Modulus and the Complex Angle* carries the reading and its boundaries, and *The Complete Polar Decomposition of a Regular Biquaternion* supplies the norm's own dictionary.
+The reading. The pairing that isolates the invariant is the one whose first factor is central, and it is the only one. For a four-momentum the modulus is the mass: the product of the two light-cone combinations, the one number that a change of frame cannot move. The energy is not that number — it is a component, it is the trace, and the trace is frame-dependent. The phase of the modulus carries the causal character when the norm is real: $0$ for a spacelike element, $\pi/2$ for a timelike one, undefined for a null one; and $\tfrac12\arg N$ in general. *The Hamilton Pairing: Mass as Modulus and the Complex Angle* carries the reading and its boundaries, and *The Complete Polar Decomposition of an N-Regular Biquaternion* supplies the norm's own dictionary.
 
 **The limit. The identification of a modulus with a mass is an input of the corpus, not a theorem of the algebra.** The algebra supplies a central invariant and its phase; the name *mass*, the factor $m$ and the assignment of units are physical choices, and the entry states them as choices.
 
@@ -487,7 +487,7 @@ The reading. The pairing that isolates the invariant is the one whose first fact
 
 The object. $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H=\sqrt{\tilde Q\tilde Q^{*}}$ Hermitian positive and $\tilde Q_0$ $*$-unitary.
 
-The warrant. $\tilde Q_H$ is the unique Hermitian positive square root, both factors are functions of the element, and the pairing is defined on the whole complement of the null cone.
+The warrant. $\tilde Q_H$ is the unique Hermitian positive square root, both factors are functions of the element, and the pairing is defined on the whole complement of the N-null cone.
 
 The reading. The Hermitian positive factor is the part that changes lengths and not phases; the $*$-unitary factor is the part that preserves the inner product. That is the matrix polar decomposition read in the algebra, and it is the only pairing that survives the spectral wall, which makes it the pairing of choice whenever the element may be defective. The corpus reads the first factor as an amplitude and the pair as the amplitude–frame split: *The Polar Decomposition of a Biquaternion* derives the amplitude as the measure that survives the largest group of motions, and *The General Polar Decomposition, the Amplitude and the Operator-to-State Map* reads the positive factor as the unnormalised amplitude of a state.
 
@@ -509,7 +509,7 @@ The object. $\Sigma_{10}$ with the normal form $Q_t(e_t+\vec Q_{\mathrm{nil}})$,
 
 The warrant. The minimal polynomial is a square, the eigenvalues coincide, the root does not exist, and the two angles of the word satisfy one equation instead of being free.
 
-The reading. A flow that cannot be split into rate and frame is a flow with one freedom instead of two. On this sector the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is a scalar times a unipotent written in an orthogonal frame. The physical content is a lock: fixing the spin angle fixes the speed, and the lock is not a choice but the condition $B^{2}=0$. At one end of the range the field is at rest; at the other the rapidity diverges and the velocity tends to the speed of light. *Spin-Velocity Locking on the Regular Non-Radial Stratum* reads the lock for a fluid, and *The Rest Frame and the Exceptional Point* reads the two strata as a rest frame and an exceptional point.
+The reading. A flow that cannot be split into rate and frame is a flow with one freedom instead of two. On this sector the rapidity is a function of the spin angle, the two axes are orthogonal, and the element is a scalar times a unipotent written in an orthogonal frame. The physical content is a lock: fixing the spin angle fixes the speed, and the lock is not a choice but the condition $B^{2}=0$. At one end of the range the field is at rest; at the other the rapidity diverges and the velocity tends to the speed of light. *Spin-Velocity Locking on the N-Regular Non-Radial Stratum* reads the lock for a fluid, and *The Rest Frame and the Exceptional Point* reads the two strata as a rest frame and an exceptional point.
 
 The limit. The lock holds exactly on $B^{2}=0$ and on no neighbourhood of it, because the two conditions that produce it are equalities. A statement about an approximate lock is a statement about a perturbation and requires an estimate that the sector does not supply.
 
@@ -529,7 +529,7 @@ The object. The doubling rule, and the four objects that the corpus calls a boos
 
 The warrant. The scale doubles its exponent, the phase produces nothing, the boost and the rotor double theirs; and for a four-vector element the word's rapidity is twice the kinematic rapidity.
 
-The reading. A factor that appears in three of four rows and in both actions is a factor that will be dropped. The corpus states the three characteristic errors and their checks: reading a four-vector's word rapidity as its kinematic rapidity doubles it; using the frame rotor where the four-vector factor belongs halves it; and identifying the Lorentz factor with $\cosh\theta_{\mathrm{rap},w}$ instead of $\cosh(\theta_{\mathrm{rap},w}/2)$ overstates the energy. Each error is a factor two and each is invisible in a single exponential. *The Complete Polar Decomposition of a Regular Biquaternion*, §*The Factor of Two*, and *Norm and Pairing Conventions*, §*The Four Objects Called a Boost*, are the corpus's bookkeeping; *Exercise: Boosting a Four-Velocity and Rapidity Composition* is the worked case.
+The reading. A factor that appears in three of four rows and in both actions is a factor that will be dropped. The corpus states the three characteristic errors and their checks: reading a four-vector's word rapidity as its kinematic rapidity doubles it; using the frame rotor where the four-vector factor belongs halves it; and identifying the Lorentz factor with $\cosh\theta_{\mathrm{rap},w}$ instead of $\cosh(\theta_{\mathrm{rap},w}/2)$ overstates the energy. Each error is a factor two and each is invisible in a single exponential. *The Complete Polar Decomposition of an N-Regular Biquaternion*, §*The Factor of Two*, and *Norm and Pairing Conventions*, §*The Four Objects Called a Boost*, are the corpus's bookkeeping; *Exercise: Boosting a Four-Velocity and Rapidity Composition* is the worked case.
 
 The limit. The bookkeeping fixes the relation between the word's parameters and the kinematic ones; it does not fix which object a given article means. That is a matter of convention, and the convention must be read off the article rather than inferred.
 
@@ -541,7 +541,7 @@ No preferred pairing. The three pairings are three dictionaries with three domai
 
 **The gap is not removable.** Off the normal set the spectrum does not determine the word, and no additional spectral data repairs it, because the missing data are the relative orientation of two frames and not a spectral quantity.
 
-The degenerate stratum is rigid, not approximate. The locking relation is an equality. Nothing in the entry is a limit of the regular case, and the closed form on $\Sigma_{10}$ is exact.
+The degenerate stratum is rigid, not approximate. The locking relation is an equality. Nothing in the entry is a limit of the N-regular case, and the closed form on $\Sigma_{10}$ is exact.
 
 The exponentials are two objects. The one-sided exponential is the exponential of the element; the two-sided one is not, and its determinant involves $|Q_t|^{2}$ rather than $Q_t$. Any statement that transfers a formula from one to the other must be checked, and the central element is where the difference is smallest and still visible.
 
@@ -549,15 +549,15 @@ The readings are the archive's. Each of the eight is labelled, bounded, and carr
 
 ## Summary
 
-**The word is a coordinate chart on the group of invertibles.** $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with eight real parameters, unique up to the directions where an axis vanishes, verified to $1.5\times10^{-16}$ on random elements of the regular sector.
+**The word is a coordinate chart on the group of invertibles.** $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with eight real parameters, unique up to the directions where an axis vanishes, verified to $1.5\times10^{-16}$ on random elements of the N-regular sector.
 
 Two sectors, two shapes. On $\Sigma_{11}$ the element has two distinct eigenvalues and a two-mode flow with reciprocal exponents. On $\Sigma_{10}$ it is a scalar times a unipotent, the eigenvalues coincide, the angles are tied by $\cosh\frac{\theta_{\mathrm{rap}}}{2}\cos(\theta_{\mathrm{rot}}/2)=\varepsilon$, the axes are orthogonal, and the closed form reduces four parameters to one complex number, one angle and a frame.
 
-The two walls fail in opposite directions. At the null cone the word diverges and the element has a limit; at the spectral cone the word has a limit and the eigenbasis diverges. The polar decomposition crosses the spectral wall and the spectral decomposition does not.
+The two walls fail in opposite directions. At the N-null cone the word diverges and the element has a limit; at the spectral cone the word has a limit and the eigenbasis diverges. The polar decomposition crosses the spectral wall and the spectral decomposition does not.
 
 Normality is the collapse of the word. The polar factors commute with the element exactly when it is normal, and then the eigenbasis is a polar basis. Off that set the spectrum is one complex equation for three real unknowns, and the worked example shows a rapidity of $1.763$ where the normal-case formula would give $1.466$.
 
-Three pairings, three moduli, three domains. Quaternion: a real quaternion modulus and a real quaternion exponent, partial in its construction. Hamilton: a central modulus and a unit second factor, partial on the spectral cone. Cartan: a Hermitian positive amplitude and a $*$-unitary frame, total off the null cone.
+Three pairings, three moduli, three domains. Quaternion: a real quaternion modulus and a real quaternion exponent, partial in its construction. Hamilton: a central modulus and a unit second factor, partial on the spectral cone. Cartan: a Hermitian positive amplitude and a $*$-unitary frame, total off the N-null cone.
 
 The three splits are not the three pairings. A pairing brackets a product, a split decomposes the algebra. The real–imaginary split is not the sector split, and identifying them is the standard error.
 
@@ -565,7 +565,7 @@ One slot carries half the angle. $\exp(tL_{\tilde Q})=L_{\exp(t\tilde Q)}$ with 
 
 The doubling rule governs every factor. The scale doubles, the phase cancels, the boost and the rotor double. A boost of rapidity $0.9$ has one-slot eigenvalues $1.568312$ and $0.637628$ and two-slot eigenvalues $2.459603$, $0.406570$, $1$, $1$.
 
-The logarithm exists on the invertibles and nowhere else. The exponential is onto the group of invertibles with the null cone excluded, the fibre is the kernel, a lattice only on the diagonal part, and on the degenerate stratum the logarithm is exact and truncated.
+The logarithm exists on the invertibles and nowhere else. The exponential is onto the group of invertibles with the N-null cone excluded, the fibre is the kernel, a lattice only on the diagonal part, and on the degenerate stratum the logarithm is exact and truncated.
 
 Eight readings, each with a boundary. The word is a flow split into rate and frame; the two modes are the two directions of one flow; the mass is the modulus and the only invariant; the amplitude is the Hermitian factor; the quaternion modulus is the spatial frame; the degenerate case is the flow that cannot be split; the half-angle is the spinor and the full angle is the vector; the factor of two is where the errors live. Each is the archive's, each is bounded, and none is a new physical claim.
 
@@ -585,7 +585,7 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 | the rapidity | $\theta_{\mathrm{rap}}$ | real, non-negative, with axis $\vec u_{\mathrm b}\in S^{2}$ |
 | the rotor angle | $\theta_{\mathrm{rot}}$ | in $[0,2\pi]$, with axis $\vec u_{\mathrm r}\in S^{2}$ |
 | the eigenvalues | $\eta_{\pm}$ | $Q_t\pm iB$, distinct and nonzero on $\Sigma_{11}$ |
-| the regular sector | $\Sigma_{11}$ | $N\neq0$ and $B^{2}\neq0$ |
+| the N-regular sector | $\Sigma_{11}$ | $N\neq0$ and $B^{2}\neq0$ |
 | the degenerate stratum | $\Sigma_{10}$ | $N\neq0$ and $B^{2}=0$ |
 | the null vector | $\vec Q_{\mathrm{nil}}$ | $\vec Q/Q_t$ on $\Sigma_{10}$, with $\vec Q_{\mathrm{nil}}^{2}=0$ |
 | the sign | $\varepsilon$ | $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ on $\Sigma_{10}$ |
@@ -599,17 +599,17 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 
 ## Further Reading
 
-- [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html), the word, the seven data, existence and uniqueness, the normal form, the rigidity, the truncated logarithm and the two walls.
-- [The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html), the scale-with-rotor bracketing.
-- [The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html), the scale-with-phase bracketing and the eigenbasis.
-- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html), the scale-with-boost bracketing and its total domain.
-- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html), the normal case and the gap.
-- [One-Sided Operators on the Regular Stratum](../articles_maths/one-sided-operators-on-the-regular-stratum.html), §*The Exponential of the One-Sided Operator*, the representation identity and the half-angle.
-- [Two-Sided Operators on the Regular Stratum](../articles_maths/two-sided-operators-on-the-regular-stratum.html), §*The Exponential of the Two-Sided Operator* and §*The Doubling Rule*, the four products and the doubling.
-- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), the reading of the central modulus.
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), the word, the seven data, existence and uniqueness, the normal form, the rigidity, the truncated logarithm and the two walls.
+- [The Quaternion Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), the scale-with-rotor bracketing.
+- [The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), the scale-with-phase bracketing and the eigenbasis.
+- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), the scale-with-boost bracketing and its total domain.
+- [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html), the normal case and the gap.
+- [One-Sided Operators on the N-Regular Stratum](../articles_maths/one-sided-operators-on-the-n-regular-stratum.html), §*The Exponential of the One-Sided Operator*, the representation identity and the half-angle.
+- [Two-Sided Operators on the N-Regular Stratum](../articles_maths/two-sided-operators-on-the-n-regular-stratum.html), §*The Exponential of the Two-Sided Operator* and §*The Doubling Rule*, the four products and the doubling.
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), the reading of the central modulus.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), the amplitude as the measure that survives the largest group of motions.
-- [Spin-Velocity Locking on the Regular Non-Radial Stratum](spin-velocity-locking-on-the-regular-non-radial-stratum.html), the lock read for a fluid.
-- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), the two strata as two physical situations.
+- [Spin-Velocity Locking on the N-Regular Non-Radial Stratum](spin-velocity-locking-on-the-n-regular-non-radial-stratum.html), the lock read for a fluid.
+- [The N-Regular Non-Radial Stratum: Scaled Unipotent Elements](the-n-regular-non-radial-stratum-scaled-unipotent-elements.html), the two strata as two physical situations.
 - [The Eigenspinor: The Lorentz Rotor as a Function of Proper Time](the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), the half-angle attached to a worldline.
 - [Similitudes Between Biquaternion Rotors and Hamiltonian Flow](similitudes-between-biquaternion-rotors-and-hamiltonian-flow.html), the rotor's conjugation read as a flow.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html), §*The Four Objects Called a Boost*, the bookkeeping of the factor two.

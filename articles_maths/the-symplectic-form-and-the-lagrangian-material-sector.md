@@ -34,10 +34,10 @@ This is equivalent to $J$ anticommuting with $\sigma$: $J\sigma=-\sigma J$. Then
 
 ## Lagrangian Subspaces and the Exterior Square
 
-A subspace $L\subseteq A$ is **isotropic** for $\omega$ if $\omega|_{L\times L}=0$, and **Lagrangian** if in addition $\dim L=n=\tfrac12\dim A$; equivalently $L=L^{\perp_\omega}$.
+A subspace $L\subseteq A$ is **null** for $\omega$ if $\omega|_{L\times L}=0$, and **Lagrangian** if in addition $\dim L=n=\tfrac12\dim A$; equivalently $L=L^{\perp_\omega}$.
 
 - $A^{-}$ is Lagrangian precisely under the balanced hypothesis and the exchange condition above.
-- A Lagrangian subspace is maximal isotropic; every isotropic subspace extends to a Lagrangian one (after a choice of complement).
+- A Lagrangian subspace is maximal null; every null subspace extends to a Lagrangian one (after a choice of complement).
 - The symplectic form identifies $A$ with $A^{*}$; under this identification a Lagrangian subspace $L$ has annihilator $L^{\circ}=L$.
 
 The exterior square $\Lambda^{2}A$ decomposes under $A=A^{+}\oplus A^{-}$ as

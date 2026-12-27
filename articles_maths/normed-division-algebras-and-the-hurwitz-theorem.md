@@ -21,11 +21,11 @@ with the property lost at each step, the Hurwitz theorem and its equivalence wit
 
 That boundary is stated once and used throughout. The polarisation of a multiplicative norm, the associated bilinear form, its nondegeneracy and its signature, the classification of the composition algebras over a general field, and the Clifford algebras of a form are all treated in *Algebras with a degree-2 form*, the form category of Part I. The proofs below therefore use only the multiplicativity of $N$, the multiplication of $A$ and explicit computation in the doubling; where the classical argument of Hurwitz uses the polarised form, the article says so and defers. Likewise, the identification of the norm-one elements with spheres, the group structure of the invertibles of the norm and the topological restrictions on the dimension belong to this part and to Part III; what is established here is the algebraic chain, the algebraic restrictions and the sums-of-squares identities.
 
-Throughout, $k$ is a field of characteristic $\neq2$; $A$ is a finite-dimensional $k$-algebra with identity; an **involution** on $A$ is a $k$-linear map $x\mapsto x^{\natural}$ with $(xy)^{\natural} = y^{\natural} x^{\natural}$ and $\bar{x^{\natural}} = x$; a norm is **anisotropic** if $N(x) = 0$ only for $x = 0$; and $N$ is the corpus's norm $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde{Q}^{\natural}$ read as a multiplicative map, with the shift and the signature of the associated form left to *Algebras with a degree-2 form*.
+Throughout, $k$ is a field of characteristic $\neq2$; $A$ is a finite-dimensional $k$-algebra with identity; an **involution** on $A$ is a $k$-linear map $x\mapsto x^{\natural}$ with $(xy)^{\natural} = y^{\natural} x^{\natural}$ and $\bar{x^{\natural}} = x$; a norm is **null-free** if $N(x) = 0$ only for $x = 0$; and $N$ is the corpus's norm $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde{Q}^{\natural}$ read as a multiplicative map, with the shift and the signature of the associated form left to *Algebras with a degree-2 form*.
 
 ## Multiplicative Norms and Involutions
 
-**Definition.** Let $A$ be a finite-dimensional $k$-algebra with identity. A **multiplicative norm** is a non-zero $k$-linear map $N : A\to k$ with $N(xy) = N(x)N(y)$ for all $x,y$ and $N(1) = 1$. The algebra $A$ is **normed** if it carries a multiplicative norm, **anisotropic** if that norm satisfies $N(x)\neq0$ for $x\neq0$, and a **normed division algebra** if it is anisotropic for some multiplicative norm.
+**Definition.** Let $A$ be a finite-dimensional $k$-algebra with identity. A **multiplicative norm** is a non-zero $k$-linear map $N : A\to k$ with $N(xy) = N(x)N(y)$ for all $x,y$ and $N(1) = 1$. The algebra $A$ is **normed** if it carries a multiplicative norm, **null-free** if that norm satisfies $N(x)\neq0$ for $x\neq0$, and a **normed division algebra** if it is null-free for some multiplicative norm.
 
 **Proposition.** Let $N$ be a multiplicative norm on $A$ and let $V = \ker N$. Then $V$ is a subspace of codimension $1$, $A = k\cdot1\oplus V$, and no element of $V$ is invertible in $A$.
 
@@ -35,15 +35,15 @@ Throughout, $k$ is a field of characteristic $\neq2$; $A$ is a finite-dimensiona
 
 **Definition.** Let $A$ be normed with involution and norm $N$ satisfying $x x^{\natural} = x^{\natural}x = N(x)\,1$ for all $x$. The **norm-one elements** are the elements $u\in A$ with $N(u) = 1$; they form a set $A_1$ closed under multiplication and containing $1$, and if $A$ is associative they form a group, with $u^{-1} = u^{\natural}$.
 
-**Proposition.** Let $A$ be a normed algebra with involution, with $x x^{\natural} = x^{\natural}x = N(x)1$ and $N$ anisotropic, and let $A_1$ be its norm-one elements. Then:
+**Proposition.** Let $A$ be a normed algebra with involution, with $x x^{\natural} = x^{\natural}x = N(x)1$ and $N$ null-free, and let $A_1$ be its norm-one elements. Then:
 
 1. if $A$ is associative, $A_1$ is a group;
 2. if $A$ is alternative, $A_1$ is a **Moufang loop**: the multiplication is a loop, and the Moufang identities $u(v(uw)) = ((uv)u)w$ and $(uv)(wu) = u(vw)u$ hold;
 3. in either case the associativity of $A_1$ is exactly the associativity of $A$.
 
-*Proof.* Statement 1: $N(1) = 1$ gives $1\in A_1$, closure under multiplication is multiplicativity, and $u^{-1} = u^{\natural}$ satisfies $u u^{\natural} = 1$ and lies in $A_1$ because $N(u^{\natural}) = N(u) = 1$. Statement 2 is the standard theorem that the norm-one set of a normed algebra with an anisotropic multiplicative norm and an involution is a Moufang loop when the algebra is alternative; statement 3 is immediate from the definitions. The identification of $A_1$ with the unit sphere, and the Lie-theoretic and differential structure on it, requires the distance and is treated in this part and in Part III.
+*Proof.* Statement 1: $N(1) = 1$ gives $1\in A_1$, closure under multiplication is multiplicativity, and $u^{-1} = u^{\natural}$ satisfies $u u^{\natural} = 1$ and lies in $A_1$ because $N(u^{\natural}) = N(u) = 1$. Statement 2 is the standard theorem that the norm-one set of a normed algebra with a null-free multiplicative norm and an involution is a Moufang loop when the algebra is alternative; statement 3 is immediate from the definitions. The identification of $A_1$ with the unit sphere, and the Lie-theoretic and differential structure on it, requires the distance and is treated in this part and in Part III.
 
-**Example (the four real cases).** For $A = \mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ with the standard conjugation and $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde{Q}^{\natural}$ read as a multiplicative map, $A_1$ is the two-element group, the group of complex numbers of modulus one, and the group of quaternions of norm one. For the octonions $A_1$ is the Moufang loop of norm-one octonions, which is not a group. For the split systems $\mathbb{C}_{\mathrm{spl}}$ and $\mathbb{B}_{\mathrm{spl}}$ the standard involution still satisfies $x x^{\natural} = N(x)1$, but the norm is isotropic: for $\mathbb{C}_{\mathrm{spl}}$ one has $\pi_1\pi_2 = 0$ for the idempotents $\pi_{1,2} = \tfrac12(1\pm j)$, so $N(\pi_1) = N(\pi_2) = 0$ and the algebra is not anisotropic; for $\mathbb{B}_{\mathrm{spl}}$ the same failure occurs along the idempotent decomposition. The split systems are therefore normed but not normed division algebras, and *Dual Numbers Algebra* andrecord the corresponding degenerations.
+**Example (the four real cases).** For $A = \mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ with the standard conjugation and $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde{Q}^{\natural}$ read as a multiplicative map, $A_1$ is the two-element group, the group of complex numbers of modulus one, and the group of quaternions of norm one. For the octonions $A_1$ is the Moufang loop of norm-one octonions, which is not a group. For the split systems $\mathbb{C}_{\mathrm{spl}}$ and $\mathbb{B}_{\mathrm{spl}}$ the standard involution still satisfies $x x^{\natural} = N(x)1$, but the norm is null: for $\mathbb{C}_{\mathrm{spl}}$ one has $\pi_1\pi_2 = 0$ for the idempotents $\pi_{1,2} = \tfrac12(1\pm j)$, so $N(\pi_1) = N(\pi_2) = 0$ and the algebra is not null-free; for $\mathbb{B}_{\mathrm{spl}}$ the same failure occurs along the idempotent decomposition. The split systems are therefore normed but not normed division algebras, and *Dual Numbers Algebra* andrecord the corresponding degenerations.
 
 ## The Cayley–Dickson Doubling
 
@@ -102,7 +102,7 @@ $$
 (e_1e_2)e_4 = e_3e_4 = e_7, \qquad e_1(e_2e_4) = e_1e_6 = -e_7,
 $$
 
-so $[e_1,e_2,e_4] = 2e_7\neq0$ and the octonions are not associative. The alternative laws for a normed algebra with an anisotropic multiplicative norm and an involution are the classical theorem of the theory of the composition algebras; when the base is associative, as in the passage to the octonions, they follow from the doubling by a finite expansion of $[x,x,y]$ and $[y,x,x]$ on a generic element, both of which give zero. For flexibility: linearising the left alternative law in the first variable gives $[x,y,z] + [y,x,z] = 0$, so the associator is antisymmetric in its first two arguments, and linearising the right alternative law in the last variable gives $[x,y,z]+[x,z,y] = 0$, so it is antisymmetric in its last two; then
+so $[e_1,e_2,e_4] = 2e_7\neq0$ and the octonions are not associative. The alternative laws for a normed algebra with a null-free multiplicative norm and an involution are the classical theorem of the theory of the composition algebras; when the base is associative, as in the passage to the octonions, they follow from the doubling by a finite expansion of $[x,x,y]$ and $[y,x,x]$ on a generic element, both of which give zero. For flexibility: linearising the left alternative law in the first variable gives $[x,y,z] + [y,x,z] = 0$, so the associator is antisymmetric in its first two arguments, and linearising the right alternative law in the last variable gives $[x,y,z]+[x,z,y] = 0$, so it is antisymmetric in its last two; then
 
 $$
 [x,y,x] = -[x,x,y] = 0
@@ -110,11 +110,11 @@ $$
 
 by the two antisymmetries and the left alternative law, which is the flexible law. Power-associativity follows: the subalgebra generated by a single element $x$ is spanned by the powers of $x$, and the alternative laws give $(x^ix^j)x^k = x^i(x^jx^k)$ by induction on the total degree.
 
-**Remark.** The passage from the octonions to the sedenions loses the multiplicative norm, and with it the involution identity $x x^{\natural} = N(x)1$ as a statement about an anisotropic norm; the sedenions therefore have zero divisors. The chain of the doublings nevertheless continues indefinitely as a sequence of algebras, each a double of the previous one; what stops at the octonions is not the doubling but the multiplicative norm, hence the normed division algebras. The chain of the **finite-dimensional real division algebras** stops earlier if associativity is demanded: by **Frobenius' theorem** the associative ones are exactly $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$, as recorded in *Division Algebras*.
+**Remark.** The passage from the octonions to the sedenions loses the multiplicative norm, and with it the involution identity $x x^{\natural} = N(x)1$ as a statement about a null-free norm; the sedenions therefore have zero divisors. The chain of the doublings nevertheless continues indefinitely as a sequence of algebras, each a double of the previous one; what stops at the octonions is not the doubling but the multiplicative norm, hence the normed division algebras. The chain of the **finite-dimensional real division algebras** stops earlier if associativity is demanded: by **Frobenius' theorem** the associative ones are exactly $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$, as recorded in *Division Algebras*.
 
 ## The Hurwitz Theorem
 
-**Theorem (Hurwitz, standard).** Let $A$ be a finite-dimensional real algebra with identity carrying an anisotropic multiplicative norm. Then $\dim_{\mathbb R}A\in\{1,2,4,8\}$, and $A$ is isomorphic to one of
+**Theorem (Hurwitz, standard).** Let $A$ be a finite-dimensional real algebra with identity carrying a null-free multiplicative norm. Then $\dim_{\mathbb R}A\in\{1,2,4,8\}$, and $A$ is isomorphic to one of
 
 $$
 \boxed{\;\mathbb{R}\ (\dim1), \qquad \mathbb{C}\ (\dim2), \qquad \mathbb{H}\ (\dim4), \qquad \mathbb{O}\ (\dim8)\;} .
@@ -134,7 +134,7 @@ for all $a_i,b_j$ if and only if $n\in\{1,2,4,8\}$: the display is the multiplic
 
 **Corollary.** Let $A$ be a normed division algebra over $\mathbb{R}$ of dimension $n$ and let $A_1$ be its norm-one elements. Then $A$ is associative for $n\leq4$ and alternative for $n\leq8$; for $n = 8$ the loop $A_1$ is not a group; and for $n = 1,2$ the algebra is commutative. The left and right multiplications by a norm-one element are $k$-linear automorphisms of the additive group commuting with the norm, so that $A_1$ acts on $A$ by norm-preserving linear maps; the identification of that action with the orthogonal action on the unit sphere requires the form and the distance of this part, where *Algebras with a degree-2 form* and the geometry articles take it up.
 
-**Remark (the split and isotropic cases).** Dropping the anisotropy of the norm admits more algebras of the same dimensions: over $\mathbb{R}$, the two-dimensional split complex numbers $\mathbb{C}_{\mathrm{spl}}$ and the four-dimensional split quaternions $M_2(\mathbb{R})$, and the eight-dimensional **split octonions**, all normed with a multiplicative norm that is isotropic and all with zero divisors. The classification of the composition algebras by the signature of the polarised form is a statement about the form and belongs to *Algebras with a degree-2 form*; the algebraic point recorded here is that anisotropy, and not multiplicativity alone, is what forces the absence of zero divisors.
+**Remark (the split and null cases).** Dropping the anisotropy of the norm admits more algebras of the same dimensions: over $\mathbb{R}$, the two-dimensional split complex numbers $\mathbb{C}_{\mathrm{spl}}$ and the four-dimensional split quaternions $M_2(\mathbb{R})$, and the eight-dimensional **split octonions**, all normed with a multiplicative norm that is null and all with zero divisors. The classification of the composition algebras by the signature of the polarised form is a statement about the form and belongs to *Algebras with a degree-2 form*; the algebraic point recorded here is that anisotropy, and not multiplicativity alone, is what forces the absence of zero divisors.
 
 ## The Sums-of-Squares Identities
 
@@ -174,7 +174,7 @@ Summing up the application: the algebras are a linear space with a multiplicatio
 
 ## Summary
 
-A **multiplicative norm** on a finite-dimensional $k$-algebra $A$ with identity is a linear map $N : A\to k$ with $N(xy) = N(x)N(y)$ and $N(1) = 1$; it is **anisotropic** if $N(x)\neq0$ for $x\neq0$, and $A$ is a **normed division algebra** if it carries an anisotropic multiplicative norm together with the involution satisfying $x x^{\natural} = x^{\natural}x = N(x)1$. With the anisotropic norm the inverse is $x^{\natural}/N(x)$, the norm-one elements $A_1$ form a group when $A$ is associative and a Moufang loop when $A$ is merely alternative, and the split systems $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{B}_{\mathrm{spl}}$ and the split octonions are normed but isotropic, hence have zero divisors. The **Cayley–Dickson doubling** $\mathrm{CD}(A) = A\oplus A$ with $(a,b)(c,d) = (ac-d^{\natural}b,\,da+bc^{\natural})$, $\overline{(a,b)} = (a^{\natural},-b)$ and $N((a,b)) = N(a)+N(b)$ is a normed algebra whenever the criterion of associativity and commutativity of $A$ is met, and iterating it from $\mathbb{R}$ produces
+A **multiplicative norm** on a finite-dimensional $k$-algebra $A$ with identity is a linear map $N : A\to k$ with $N(xy) = N(x)N(y)$ and $N(1) = 1$; it is **null-free** if $N(x)\neq0$ for $x\neq0$, and $A$ is a **normed division algebra** if it carries a null-free multiplicative norm together with the involution satisfying $x x^{\natural} = x^{\natural}x = N(x)1$. With the null-free norm the inverse is $x^{\natural}/N(x)$, the norm-one elements $A_1$ form a group when $A$ is associative and a Moufang loop when $A$ is merely alternative, and the split systems $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{B}_{\mathrm{spl}}$ and the split octonions are normed but null, hence have zero divisors. The **Cayley–Dickson doubling** $\mathrm{CD}(A) = A\oplus A$ with $(a,b)(c,d) = (ac-d^{\natural}b,\,da+bc^{\natural})$, $\overline{(a,b)} = (a^{\natural},-b)$ and $N((a,b)) = N(a)+N(b)$ is a normed algebra whenever the criterion of associativity and commutativity of $A$ is met, and iterating it from $\mathbb{R}$ produces
 
 $$
 \mathbb{R}\to\mathbb{C}\to\mathbb{H}\to\mathbb{O}\to\mathbb{S},
@@ -191,12 +191,12 @@ with the multiplicativity of the norm holding through the octonions and failing 
 | $A_1$ | norm-one elements, $N(u)=1$ |
 | $x\mapsto x^{\natural}$ | involution, $x x^{\natural} = x^{\natural}x = N(x)1$ |
 | $x^{-1} = x^{\natural}/N(x)$ | inverse in a normed division algebra |
-| anisotropic | $N(x)\neq0$ for $x\neq0$ |
+| null-free | $N(x)\neq0$ for $x\neq0$ |
 | $\mathrm{CD}(A) = A\oplus A$ | Cayley–Dickson double |
 | $(a,b)(c,d) = (ac-d^{\natural}b,\ da+bc^{\natural})$ | multiplication in the double |
 | $N((a,b)) = N(a)+N(b)$ | norm in the double |
 | $\mathbb{R},\mathbb{C},\mathbb{H},\mathbb{O},\mathbb{S}$ | reals, complexes, quaternions, octonions, sedenions |
-| $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{B}_{\mathrm{spl}}$ | split complex numbers, split biquaternions (isotropic norm) |
+| $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{B}_{\mathrm{spl}}$ | split complex numbers, split biquaternions (null norm) |
 | $[x,y,z] = (xy)z - x(yz)$ | associator |
 | $\pi_{1,2} = \tfrac12(1\pm j)$ | idempotents of $\mathbb{C}_{\mathrm{spl}}$, with $\pi_1\pi_2 = 0$ |
 | $e_t=1$, $e_1,\dots,e_7$ | bases of $\mathbb{H}$ and $\mathbb{O}$, $e_k^2 = -e_t$ |

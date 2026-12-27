@@ -19,7 +19,7 @@ The classification is not a new invariant. The four classes are defined by the p
 
 Read along a line, the name says what a rescaling of the element reaches and the conditions say which of the two cones it misses. The two readings agree, and the article proves that they must.
 
-The article is a synthesis and belongs to the spectral-strata group. It repeats the short computation that makes the classification immediate, states the normal form and the coefficient of each class, proves the disjointness, and reads the classification on the two real slices. The norm $N=\langle\tilde Q\rangle_{\natural}$ and the dichotomy of $\mathcal N\cup\mathcal S$ and $\Sigma_{11}$ are *Introduction to the Four Strata of Regularity and Radiality* and *The Potencies of the Four Strata*; the four strata read through the two conditions are *Relations between the N Norm and the Regular and Radial Strata*; the shapes are *The Square Roots of Zero in the Biquaternion Algebra*, *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One* and *The Product of Two Unipotent Elements and Its Spectrum*; and each sector has its own article: *The Regular Radial Stratum: Apotent Elements*, *The Regular Non-Radial Stratum: Scaled Unipotent Elements*, *The Non-Regular Radial Stratum: Scaled Idempotent Elements* and *The Non-Regular Non-Radial Stratum: Nilpotent Elements*.
+The article is a synthesis and belongs to the spectral-strata group. It repeats the short computation that makes the classification immediate, states the normal form and the coefficient of each class, proves the disjointness, and reads the classification on the two real slices. The norm $N=\langle\tilde Q\rangle_{\natural}$ and the dichotomy of $\mathcal N\cup\mathcal S$ and $\Sigma_{11}$ are *Introduction to the Four Strata of N-Regularity and Radiality* and *The Potencies of the Four Strata*; the four strata read through the two conditions are *Relations between the N Norm and the N-Regular and Radial Strata*; the shapes are *The Square Roots of Zero in the Biquaternion Algebra*, *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One* and *The Product of Two Unipotent Elements and Its Spectrum*; and each sector has its own article: *The N-Regular Radial Stratum: Apotent Elements*, *The N-Regular Non-Radial Stratum: Scaled Unipotent Elements*, *The N-Null Radial Stratum: Scaled Idempotent Elements* and *The N-Null Non-Radial Stratum: Nilpotent Elements*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_{\imath}\in\mathbb{C}$, and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, and
 
@@ -27,7 +27,7 @@ $$
 N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2,\qquad B^2=Q_x^2+Q_y^2+Q_z^2,\qquad \vec Q^2=-B^2e_t .
 $$
 
-The conjugate product is $\tilde Q^{\natural}\tilde Q=\tilde Q\tilde Q^{\natural}=N(\tilde Q)e_t$. An element is **Regular** when $N\neq0$ and **Non-Regular** when $N=0$; it is **Radial** when $B^2\neq0$ and **Non-Radial** when $B^2=0$. The two cones are $\mathcal N=\{N=0\}$ and $\mathcal S=\{B^2=0\}$.
+The conjugate product is $\tilde Q^{\natural}\tilde Q=\tilde Q\tilde Q^{\natural}=N(\tilde Q)e_t$. An element is **N-Regular** when $N\neq0$ and **N-Null** when $N=0$; it is **Radial** when $B^2\neq0$ and **Non-Radial** when $B^2=0$. The two cones are $\mathcal N=\{N=0\}$ and $\mathcal S=\{B^2=0\}$.
 
 Two identities carry every proof below. The first is the Cayley--Hamilton identity of the characteristic polynomial $p_{\tilde Q}(X)=X^2-2Q_tX+N$,
 
@@ -43,8 +43,8 @@ There is a second set of names on the same four rows, mathematical rather than p
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| potency, the N norm and the Regular and Radial Strata | [The Potencies of the Four Strata](../articles_maths/the-potencies-of-the-four-strata.html) |
-| the four regimes and the two conditions | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| potency, the N norm and the N-Regular and Radial Strata | [The Potencies of the Four Strata](../articles_maths/the-potencies-of-the-four-strata.html) |
+| the four regimes and the two conditions | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 
 ## The Three Shapes
 
@@ -224,7 +224,7 @@ The one entry that needs a word is $\mathbb{B}_{\mathrm{spl}}$, read as the prod
 
 Read: the table of §*The four strata*, whose last column names each class after the part of it that matter reaches.
 
-A name is a compression of a regime, and it must be recoverable from the algebra. Mass in motion is invertible with two modes on a timelike or spacelike momentum with a non-zero spatial part. The rest frame is the semisimple face of the invertibles with one mode. The light ray is a null element with two modes and one vanishing eigenvalue. The vacuum is the square-zero set, of which matter reaches only the origin.
+A name is a compression of a regime, and it must be recoverable from the algebra. Mass in motion is invertible with two modes on a timelike or spacelike momentum with a non-zero spatial part. The rest frame is the semisimple face of the invertibles with one mode. The light ray is an N-null element with two modes and one vanishing eigenvalue. The vacuum is the square-zero set, of which matter reaches only the origin.
 
 The physical interpretation is that the four regimes are the four kinematic situations of a four-momentum, extended to the complex algebra. There is no fifth situation, because a quadratic has only four degeneration patterns: two distinct non-zero roots, a double non-zero root, two distinct roots with one at zero, and a double root at zero.
 
@@ -239,11 +239,11 @@ The rescaling scalar is a scale and not a dynamical role: the reciprocal $\alpha
 
 ## The Material Slice
 
-The material partition is read in [Introduction to the Four Strata of Regularity and Radiality in the Material Sector](introduction-to-the-regular-and-radial-strata-in-the-material-sector.html).
+The material partition is read in [Introduction to the Four Strata of N-Regularity and Radiality in the Material Sector](introduction-to-the-n-regular-and-radial-strata-in-the-material-sector.html).
 
 ## The Informational Slice
 
-The informational partition is read in [Introduction to the Four Strata of Regularity and Radiality in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html).
+The informational partition is read in [Introduction to the Four Strata of N-Regularity and Radiality in the Informational Sector](introduction-to-the-n-regular-and-radial-strata-in-the-informational-sector.html).
 
 ## Summary
 
@@ -263,7 +263,7 @@ On a real slice the four names collapse to three strata and an apex, and the two
 | $\tilde Q=Q_te_t+\vec Q$ | an element and its scalar--vector split |
 | $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | the quaternionic norm |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | the square of the vector part, $\vec Q^2=-B^2e_t$ |
-| $\mathcal N=\{N=0\}$, $\mathcal S=\{B^2=0\}$ | the null cone and the spectral cone |
+| $\mathcal N=\{N=0\}$, $\mathcal S=\{B^2=0\}$ | the N-null cone and the spectral cone |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata |
 | apotent | no non-zero multiple is nilpotent, idempotent or unipotent |
 | scaled unipotent | $\alpha u$ with $u$ unipotent, $\alpha\neq0$; the class $\Sigma_{10}$ |
@@ -274,14 +274,14 @@ On a real slice the four names collapse to three strata and an apex, and the two
 
 ## Further Reading
 
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the four strata, the two conditions and the chain of invariants.
-- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html), for the norm, its cone and the criterion of invertibility.
-- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the rescaling scalar, the apotent class and the dichotomy.
-- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$, the coefficient $Q_t$ and the rescaling scalar $1/Q_t$.
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$, the coefficient $2Q_t$ and the halving rescaling scalar $1/(2Q_t)$.
-- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotent cone.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the four strata, the two conditions and the chain of invariants.
+- [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the norm, its cone and the criterion of invertibility.
+- [The N-Regular Radial Stratum: Apotent Elements](the-n-regular-radial-stratum-apotent-elements.html), for the rescaling scalar, the apotent class and the dichotomy.
+- [The N-Regular Non-Radial Stratum: Scaled Unipotent Elements](the-n-regular-non-radial-stratum-scaled-unipotent-elements.html), for $\Sigma_{10}$, the coefficient $Q_t$ and the rescaling scalar $1/Q_t$.
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html), for $\Sigma_{01}$, the coefficient $2Q_t$ and the halving rescaling scalar $1/(2Q_t)$.
+- [The N-Null Non-Radial Stratum: Nilpotent Elements](the-n-null-non-radial-stratum-nilpotent-elements.html), for $\Sigma_{00}$ and the nilpotent cone.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the classification of the nilpotents.
 - [The Two Idempotents of a Root of One](../articles_maths/the-two-idempotents-of-a-root-of-one.html), for the classification of the idempotents.
-- [The Product of Two Unipotent Elements and Its Spectrum](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the unipotents $e_t+\vec Q_{\mathrm{nil}}$.
-- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two zero-divisor classes and the cone.
+- [The Product of Two Unipotent Elements and Its Spectrum](the-n-regular-non-radial-stratum-scaled-unipotent-elements.html), for the unipotents $e_t+\vec Q_{\mathrm{nil}}$.
+- [Idempotents and Nilpotents as the Two Strata of the Zero-Divisor Cone in the Biquaternion Algebra](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the two zero-divisor classes and the cone.
 - [The Three Strata of the Split-Biquaternion Algebra](../articles_maths/the-three-strata-of-the-split-biquaternion-algebra.html), for the algebra where the sector partition and the potency-tag partition disagree.

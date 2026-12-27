@@ -171,7 +171,7 @@ which is the Pythagorean theorem for the orthogonal decomposition $X = \mathbb{E
 
 ## Conditional Distributions
 
-### Regular Conditional Probability
+### N-Regular Conditional Probability
 
 **Definition.** Let $X$ be a random variable with values in a measurable space $(S,\mathcal{S})$ and let $\mathcal{G} \subseteq \mathcal{F}$ be a sub-$\sigma$-algebra. A **regular conditional probability** for $X$ given $\mathcal{G}$ is a map $\omega \mapsto \mu_\omega$ from $\Omega$ to the probability measures on $(S,\mathcal{S})$ such that $\omega \mapsto \mu_\omega(B)$ is $\mathcal{G}$-measurable for each $B$ and
 
@@ -211,7 +211,7 @@ The **optional stopping** theorem, the **maximal inequalities**, the **Doob deco
 
 A family of events is independent when the probability of every finite intersection is the product of the probabilities, a family of random variables is independent when their $\sigma$-algebras are, and independence is equivalent to the joint law being the product of the marginals, to the factorisation of expectations of products of bounded functions, and to the factorisation of the characteristic function. The product measure on two spaces is the measure-theoretic construction of independence, and the Kolmogorov extension theorem builds the countable product so that an infinite sequence of independent random variables exists; the sequence space with the coordinate process is the canonical model.
 
-The first Borel–Cantelli lemma states that summable probabilities imply finitely many occurrences, with no independence needed; the second states that independent events with divergent probability sum occur infinitely often, almost surely. Kolmogorov's zero–one law states that every tail event of an independent sequence has probability $0$ or $1$, and the Hewitt–Savage theorem extends this to the exchangeable events of an exchangeable sequence. The conditional expectation $\mathbb{E}[X\mid\mathcal{G}]$ is the a.s. unique integrable $\mathcal{G}$-measurable random variable with the same integral as $X$ on every set of $\mathcal{G}$; it exists by the Radon–Nikodym theorem, is the orthogonal projection of $X$ onto $L^2(\mathcal{G})$ when $X \in L^2$, satisfies linearity, positivity, the tower property, pull-out, invariance under independence, Jensen and the conditional convergence theorems, and it is a contraction on every $L^{n}$. Regular conditional probabilities exist on standard Borel spaces by disintegration, and they give the conditional distribution and the Bayes formula. A filtration is the record of the information available at each time, an adapted process is one known in time, and a martingale is an adapted integrable process whose conditional expectation one step ahead is its present value; the martingale theory is not covered here.
+The first Borel–Cantelli lemma states that summable probabilities imply finitely many occurrences, with no independence needed; the second states that independent events with divergent probability sum occur infinitely often, almost surely. Kolmogorov's zero–one law states that every tail event of an independent sequence has probability $0$ or $1$, and the Hewitt–Savage theorem extends this to the exchangeable events of an exchangeable sequence. The conditional expectation $\mathbb{E}[X\mid\mathcal{G}]$ is the a.s. unique integrable $\mathcal{G}$-measurable random variable with the same integral as $X$ on every set of $\mathcal{G}$; it exists by the Radon–Nikodym theorem, is the orthogonal projection of $X$ onto $L^2(\mathcal{G})$ when $X \in L^2$, satisfies linearity, positivity, the tower property, pull-out, invariance under independence, Jensen and the conditional convergence theorems, and it is a contraction on every $L^{n}$. N-Regular conditional probabilities exist on standard Borel spaces by disintegration, and they give the conditional distribution and the Bayes formula. A filtration is the record of the information available at each time, an adapted process is one known in time, and a martingale is an adapted integrable process whose conditional expectation one step ahead is its present value; the martingale theory is not covered here.
 
 ## Summary of Notation
 
@@ -229,7 +229,7 @@ The first Borel–Cantelli lemma states that summable probabilities imply finite
 | $\mathbb{P}(A\mid\mathcal{G})$ | $\mathbb{E}[\mathbf{1}_A\mid\mathcal{G}]$ |
 | $\mathbb{E}[X\mid Y]$ | $\mathbb{E}[X\mid\sigma(Y)]$ |
 | $\operatorname{Var}(X\mid\mathcal{G})$ | Conditional variance $\mathbb{E}[(X-\mathbb{E}[X\mid\mathcal{G}])^2\mid\mathcal{G}]$ |
-| $\mu_{X\mid Y}(y,dx)$ | Regular conditional distribution of $X$ given $Y$ |
+| $\mu_{X\mid Y}(y,dx)$ | N-Regular conditional distribution of $X$ given $Y$ |
 | $\{\mathcal{F}_n\}$, $\mathcal{F}_\infty$ | Filtration, $\sigma(\bigcup_n\mathcal{F}_n)$ |
 | adapted, predictable | $X_n$ is $\mathcal{F}_n$-measurable; $X_n$ is $\mathcal{F}_{n-1}$-measurable |
 | martingale | $\mathbb{E}[X_{n+1}\mid\mathcal{F}_n]=X_n$ a.s. |

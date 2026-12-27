@@ -169,7 +169,7 @@ temperature or a duration, all of which belong to articles below the matching sc
 
 **The quartic part is common.** At leading order in $T$ the thermal correction to the mass matrix is a tadpole,
 $\delta m^{2}_{ab}\propto\lambda\sum_{c}\langle\xi_{c}\xi_{c}\rangle\,\delta_{ab}$-like, and the
-plasma average $\langle\xi_{c}\xi_{c}\rangle$ is the same for every $c$ because the bath is isotropic in
+plasma average $\langle\xi_{c}\xi_{c}\rangle$ is the same for every $c$ because the bath is null in
 internal space. So all four quartics give a common shift: the quartics cannot split the sixteen at leading
 order, however they are chosen.
 

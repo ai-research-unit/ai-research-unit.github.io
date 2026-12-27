@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article classifies the subspaces of the complex four-dimensional space: the complex subspaces and their Grassmannians and flags, the dual and the annihilator, the real subspaces and the two kinds of real planes, the $J$-invariant and the totally real subspaces, and the isotropic subspaces of the bilinear and of an alternating form.
+This article classifies the subspaces of the complex four-dimensional space: the complex subspaces and their Grassmannians and flags, the dual and the annihilator, the real subspaces and the two kinds of real planes, the $J$-invariant and the totally real subspaces, and the null subspaces of the bilinear and of an alternating form.
 
 The space and the element are *The Complex Four-Dimensional Space*; the operator $J$ is *The Complex Structure $J$*; the forms are *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$*; the orthogonal complements and the projections are *The Adjoint and the Spectral Theorem on $\mathbb{C}^4$*; the dual is *The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing*. The general theory of Grassmannians is *Grassmannians and Stiefel Manifolds*.
 
@@ -91,21 +91,21 @@ equivalently the number of pairs $(a,b)$ with $1\leq a\neq b\leq4$ separated by 
 
 **Remark (the totally real $4$-planes).** A totally real $4$-plane $W$ satisfies $V=W\oplus JW$, so the map $w_1+Jw_2\mapsto w_1\otimes1+w_2\otimes i$ is an isomorphism of $W\otimes_{\mathbb{R}}\mathbb{C}$ with $V$; such a plane is a **real form** of $V$. The set of real forms is the space of antilinear involutions of *The Antilinear Maps on $\mathbb{C}^4$*; it is the homogeneous space $\mathrm{GL}_4(\mathbb{C})/\mathrm{GL}_4(\mathbb{R})$, of real dimension $32-16=16$. **The real span of the four basis vectors is one of them.**
 
-## The Isotropic Subspaces
+## The Null Subspaces
 
-**The isotropic subspaces of $B$ have dimension at most $2$ and come in two families; the isotropic subspaces of a nondegenerate alternating form have dimension at most $2$ and are the Lagrangian subspaces.**
+**The null subspaces of $B$ have dimension at most $2$ and come in two families; the null subspaces of a nondegenerate alternating form have dimension at most $2$ and are the Lagrangian subspaces.**
 
-**Definition.** Let $B$ be the standard bilinear form $B(Q,R)=\sum_\mu Q_\mu R_\mu$. A subspace $W$ is **$B$-isotropic** when $B(Q,R)=0$ for all $Q,R\in W$; equivalently $B(Q,Q)=0$ for all $Q\in W$.
+**Definition.** Let $B$ be the standard bilinear form $B(Q,R)=\sum_\mu Q_\mu R_\mu$. A subspace $W$ is **$B$-null** when $B(Q,R)=0$ for all $Q,R\in W$; equivalently $B(Q,Q)=0$ for all $Q\in W$.
 
 *Proof of the equivalence.* In characteristic not two, $B(Q,R)=\tfrac12\bigl(B(Q+R,Q+R)-B(Q,Q)-B(R,R)\bigr)$ for the symmetric form $B$.
 
-**Theorem (the isotropic subspaces of $B$).** The maximal $B$-isotropic subspaces have complex dimension $2$. They form two families, each parametrised by $\mathbb{CP}^1$; a subspace of one family meets every subspace of the other in a complex line, and two distinct subspaces of the same family meet only at the origin. Every isotropic subspace of dimension at most $2$ is contained in a maximal one; there are no isotropic subspaces of dimension $3$ or $4$.
+**Theorem (the null subspaces of $B$).** The maximal $B$-null subspaces have complex dimension $2$. They form two families, each parametrised by $\mathbb{CP}^1$; a subspace of one family meets every subspace of the other in a complex line, and two distinct subspaces of the same family meet only at the origin. Every null subspace of dimension at most $2$ is contained in a maximal one; there are no null subspaces of dimension $3$ or $4$.
 
-*Proof.* An isotropic subspace of dimension $k$ is a totally isotropic subspace of a nondegenerate symmetric form of rank $4$; by Witt's theorem the maximal dimension is the Witt index $2$. The two families and the incidence are computed in *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$*, where the isotropic cone is the smooth quadric $\mathbb{CP}^1\times\mathbb{CP}^1$ and the two families are its two rulings.
+*Proof.* A null subspace of dimension $k$ is a totally null subspace of a nondegenerate symmetric form of rank $4$; by Witt's theorem the maximal dimension is the Witt index $2$. The two families and the incidence are computed in *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$*, where the null cone is the smooth quadric $\mathbb{CP}^1\times\mathbb{CP}^1$ and the two families are its two rulings.
 
-**Definition.** Let $\omega$ be a nondegenerate alternating form on $V$. A subspace $W$ is **$\omega$-isotropic** when $\omega(Q,R)=0$ for all $Q,R\in W$; a maximal isotropic subspace is a **Lagrangian** subspace.
+**Definition.** Let $\omega$ be a nondegenerate alternating form on $V$. A subspace $W$ is **$\omega$-null** when $\omega(Q,R)=0$ for all $Q,R\in W$; a maximal null subspace is a **Lagrangian** subspace.
 
-**Theorem (the Lagrangian subspaces).** For a nondegenerate alternating form $\omega$ on $\mathbb{C}^4$, every isotropic subspace has complex dimension at most $2$, and the Lagrangian subspaces have complex dimension $2$. They form the Lagrangian Grassmannian
+**Theorem (the Lagrangian subspaces).** For a nondegenerate alternating form $\omega$ on $\mathbb{C}^4$, every null subspace has complex dimension at most $2$, and the Lagrangian subspaces have complex dimension $2$. They form the Lagrangian Grassmannian
 $$
 \Lambda(2,4)=\{W:\dim_{\mathbb{C}}W=2,\ \omega(W,W)=0\},
 $$
@@ -121,7 +121,7 @@ The form $H$ is positive definite, so $W\cap W^{\perp}=\{0\}$ and $V=W\oplus W^{
 
 *Proof.* This is *The Sesquilinear Forms on $\mathbb{C}^4$* and *The Adjoint and the Spectral Theorem on $\mathbb{C}^4$*. Positivity gives $W\cap W^{\perp}=\{0\}$: if $Q$ is in both, $H(Q,Q)=0$ with $Q\in W$, hence $Q=0$.
 
-**Remark (three notions of isotropic).** The three are not the same: $B$-isotropic refers to the symmetric form and gives the quadric of the previous paragraph; $\omega$-isotropic refers to a chosen alternating form; $H$-orthogonality is a positive definite complement and has no isotropic vectors. **A complex subspace can be $B$-isotropic and not $\omega$-isotropic for a chosen $\omega$**, and conversely; the two spaces of forms are linked only by the Hodge star and the Pfaffian.
+**Remark (three notions of null).** The three are not the same: $B$-null refers to the symmetric form and gives the quadric of the previous paragraph; $\omega$-null refers to a chosen alternating form; $H$-orthogonality is a positive definite complement and has no null vectors. **A complex subspace can be $B$-null and not $\omega$-null for a chosen $\omega$**, and conversely; the two spaces of forms are linked only by the Hodge star and the Pfaffian.
 
 ## Summary
 
@@ -129,7 +129,7 @@ The form $H$ is positive definite, so $W\cap W^{\perp}=\{0\}$ and $V=W\oplus W^{
 - The complex subspaces form a lattice of height four; complete flags have complex dimension $6$, and a complete flag is a chain of orthogonal projections; the flag variety is $\mathrm{U}(4)/\mathrm{U}(1)^4$.
 - A real subspace is $J$-invariant exactly when complex, totally real when $W\cap JW=\{0\}$ (dimension at most $4$), and mixed otherwise; in real dimension $2$ there are two kinds, in dimension $3$ two kinds, in dimension $4$ three kinds.
 - The totally real $4$-planes are the real forms, forming $\mathrm{GL}_4(\mathbb{C})/\mathrm{GL}_4(\mathbb{R})$ of real dimension $16$.
-- The maximal $B$-isotropic subspaces have complex dimension $2$ and form two families of $\mathbb{CP}^1$; the Lagrangian subspaces of a nondegenerate alternating form have dimension $2$ and form a complex threefold.
+- The maximal $B$-null subspaces have complex dimension $2$ and form two families of $\mathbb{CP}^1$; the Lagrangian subspaces of a nondegenerate alternating form have dimension $2$ and form a complex threefold.
 - The $H$-orthogonal complement has dimension $4-\dim W$ and $V=W\oplus W^{\perp}$.
 
 ## Summary of Notation
@@ -149,6 +149,6 @@ Conventions follow *Algebra and Element Conventions* and *Operator and Calculus 
 
 - [The Complex Four-Dimensional Space](the-complex-four-dimensional-space.html), for the space and the element.
 - [The Complex Structure $J$](the-complex-structure-j.html), for the commutation rule and the real forms.
-- [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html), for the isotropic cone and the Lagrangian subspaces.
+- [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html), for the null cone and the Lagrangian subspaces.
 - [The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing](the-dual-of-c4-and-the-sesquilinear-pairing.html), for the annihilator and the dual.
 - [The Adjoint and the Spectral Theorem on $\mathbb{C}^4$](the-adjoint-and-the-spectral-theorem-on-c4.html), for the orthogonal projections.

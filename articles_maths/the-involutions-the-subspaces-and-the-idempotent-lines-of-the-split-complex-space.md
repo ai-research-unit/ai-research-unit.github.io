@@ -124,23 +124,23 @@ So the real line is a subalgebra, in fact the smallest one, and the split imagin
 
 The two lines together generate the algebra. The unital subalgebras are therefore $\mathbb{R}$ and $\mathbb{C}_{\mathrm{spl}}$ alone, since a unital subalgebra containing an element off the real line is two-dimensional. The non-unital ones are $\{0\}$ and the two idempotent lines $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$, which are closed because $\Pi_{\mathrm{id},++}^2=\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}^2=\Pi_{\mathrm{id},--}$; the split imaginary line is not among them. The classification of the subalgebras is the split instance of the general theory of *Commutative Algebras with an Involution*.
 
-## The Two Isotropic Idempotent Lines
+## The Two Null Idempotent Lines
 
-The two idempotent lines are isotropic for the Hermitian form and for the split norm, and this is the property the complex field cannot reproduce.
+The two idempotent lines are null for the Hermitian form and for the split norm, and this is the property the complex field cannot reproduce.
 
 **Proposition.** $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=0$ and $H(\lambda\Pi_{\mathrm{id},--},\mu\Pi_{\mathrm{id},--})=0$ for all real $\lambda,\mu$, where $H(A,C)=A\bar C$, and $\langle\lambda\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\rangle_*=\lambda^2\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\bar\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}=0$.
 
 **Proof.** $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\overline{\Pi_{\mathrm{id},++}}=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$; the computation for $\Pi_{\mathrm{id},--}$ is the same with the two labels exchanged. The split norm $\langle Q\rangle_*=Q\bar Q$ agrees with $H(Q,Q)$, so it vanishes on the same lines.
 
-### The Isotropic Lines
+### The Null Lines
 
-A line is **isotropic** for $H$ when the form vanishes on its square. The two idempotent lines are isotropic, and they are the only ones: $H(Q,Q)=q^2-q'{}^2$ vanishes exactly when $q^2=q'{}^2$, which is $Q\in\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ (*Zero Divisors of the Split-Complex Algebra*). The isotropic set is therefore a pair of lines and not a point, and it is exactly the set of non-invertibles with the origin adjoined.
+A line is **null** for $H$ when the form vanishes on its square. The two idempotent lines are null, and they are the only ones: $H(Q,Q)=q^2-q'{}^2$ vanishes exactly when $q^2=q'{}^2$, which is $Q\in\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ (*Zero Divisors of the Split-Complex Algebra*). The null set is therefore a pair of lines and not a point, and it is exactly the set of non-invertibles with the origin adjoined.
 
-The lines are also the two Peirce components, so the isotropic set is the union of the two minimal ideals. This coincidence is special to dimension two: in a higher-dimensional algebra the null set is larger than the union of the minimal ideals.
+The lines are also the two Peirce components, so the null set is the union of the two minimal ideals. This coincidence is special to dimension two: in a higher-dimensional algebra the null set is larger than the union of the minimal ideals.
 
 ### The Comparison with the Complex Field
 
-Over $\mathbb{C}$ with the conjugation $i\mapsto-i$ the group is again $V_2$, the fixed space is the real line and the anti-fixed space the imaginary line, and the Hermitian form $A\bar C$ is positive definite. Its isotropic set is therefore the origin alone, and neither of the two eigenspaces is isotropic: the whole phenomenon of the last proposition is absent. What the split ring adds is not a second involution but a second isotropic line, and the two come from one fact, the sign $j^2=+1$, which makes the anti-fixed line fall out of the subring of fixed elements.
+Over $\mathbb{C}$ with the conjugation $i\mapsto-i$ the group is again $V_2$, the fixed space is the real line and the anti-fixed space the imaginary line, and the Hermitian form $A\bar C$ is positive definite. Its null set is therefore the origin alone, and neither of the two eigenspaces is null: the whole phenomenon of the last proposition is absent. What the split ring adds is not a second involution but a second null line, and the two come from one fact, the sign $j^2=+1$, which makes the anti-fixed line fall out of the subring of fixed elements.
 
 ## Summary
 
@@ -148,7 +148,7 @@ The split-complex ring has exactly two involutions, the identity and the conjuga
 
 The identity gives the degenerate decomposition $\mathbb{C}_{\mathrm{spl}}\oplus\{0\}$, the conjugation the eigenspace decomposition $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}\oplus j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$, and the idempotents the split $\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--}$ into the two minimal ideals, which is the finest decomposition into ideals and is neither finer nor coarser than the bar split.
 
-The only non-zero subspace fixed by both involutions is the real line, and the two anti-fixed spaces meet in $\{0\}$. The real line is closed under the product and the split imaginary line is not, because $j^2=1$, so the fixed part of the involution is a subring and the anti-fixed part is only a module. The two idempotent lines are isotropic for the Hermitian form and for the split norm, and they are the only isotropic lines; over the complex field the fixed and anti-fixed lines are the real and imaginary axes and neither is isotropic, since the Hermitian form is definite there.
+The only non-zero subspace fixed by both involutions is the real line, and the two anti-fixed spaces meet in $\{0\}$. The real line is closed under the product and the split imaginary line is not, because $j^2=1$, so the fixed part of the involution is a subring and the anti-fixed part is only a module. The two idempotent lines are null for the Hermitian form and for the split norm, and they are the only null lines; over the complex field the fixed and anti-fixed lines are the real and imaginary axes and neither is null, since the Hermitian form is definite there.
 
 ## Summary of Notation
 
@@ -169,4 +169,4 @@ The only non-zero subspace fixed by both involutions is the real line, and the t
 - Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, *The Book of Involutions* (American Mathematical Society, Colloquium Publications 44, 1998), for algebras with involution, the first and the second kind, and the split case.
 - Nathan Jacobson, *Basic Algebra I* (Freeman, 2nd ed. 1985), for the automorphisms of a polynomial quotient and the ordered-field argument that fixes the base.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2nd ed. 2001), for $\mathbb{C}_{\mathrm{spl}}$ as the Clifford algebra $\mathrm{Cl}_{1,0}$ and its involutions read as grade signs.
-- Isaak Yaglom, *Complex Numbers in Geometry* (Academic Press, 1968), for the isotropic lines of the split plane and their role in the hyperbolic geometry.
+- Isaak Yaglom, *Complex Numbers in Geometry* (Academic Press, 1968), for the null lines of the split plane and their role in the hyperbolic geometry.

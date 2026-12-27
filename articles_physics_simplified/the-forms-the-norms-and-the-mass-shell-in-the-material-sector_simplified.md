@@ -37,7 +37,7 @@ so $(H,N)$ determine energy and momentum separately.
 | $N$ | $(-1,1,1,1)$ | $(3,1)$ | the light cone |
 | $\mathrm{Kr}=-N$ | $(1,-1,-1,-1)$ | $(1,3)$ | the light cone |
 
-The indefinite pair has the light cone as null set; the definite pair vanishes only at the origin.
+The indefinite pair has the light cone as N-null set; the definite pair vanishes only at the origin.
 
 ### 3. Norm or multiplicative form
 

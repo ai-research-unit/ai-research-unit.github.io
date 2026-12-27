@@ -148,7 +148,7 @@ with zeros $f_{\mathrm{frq}}=-w_z\pm\sqrt{E^{2}-w_\perp^{2}}$, real exactly on t
 | --- | --- | --- | --- | --- |
 | scalar | $1$ | $1$ | $0$ | $1$ |
 
-**The element-valued table had more rows and they were a carrier's, not the equation's.** There the zero was double because each of two eigenvalues was doubly degenerate, the rank at the zero was $0$ or $2$, and the off-shell rank was $4$. **Every one of those numbers counted the dimension of the space the symbol acted on; with a number acting on a number the count is one, and that is the whole of the difference.**
+**The element-valued table had more rows and they were a carrier's, not the equation's.** There the zero was double because each of two eigenvalues was doubly N-null, the rank at the zero was $0$ or $2$, and the off-shell rank was $4$. **Every one of those numbers counted the dimension of the space the symbol acted on; with a number acting on a number the count is one, and that is the whole of the difference.**
 
 **The off-shell value is nonzero.** The symbol is invertible at every frequency that is not the eigenvalue, which is the statement that the free propagator exists.
 

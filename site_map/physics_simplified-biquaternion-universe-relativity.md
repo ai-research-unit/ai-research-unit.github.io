@@ -104,7 +104,7 @@
 
 <a href="../articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form (simplified)</a>
 
-<a href="../articles_physics_simplified/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
+<a href="../articles_physics_simplified/the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase_simplified.html">The Celestial Sphere of the N-Null Cone: Null Directions, Chirality and the Phase (simplified)</a>
 
 <a href="../articles_physics_simplified/aberration-and-the-sky-the-boost-as-a-mobius-flow_simplified.html">Aberration and the Sky: The Boost as a Möbius Flow (simplified)</a>
 
@@ -168,4 +168,4 @@
 
 <a href="../articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html">Two Readings of One Transformation: A Comparison (simplified)</a>
 
-<a href="../articles_physics_simplified/the-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html">The Null Cone Read Twice: The Speed Limit and the Third Law (simplified)</a>
+<a href="../articles_physics_simplified/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html">The N-Null Cone Read Twice: The Speed Limit and the Third Law (simplified)</a>

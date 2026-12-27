@@ -55,7 +55,7 @@ which is the replacement that turns Hamilton's rule into the paper's: on vectors
 
 **The norm.** The paper's square modulus, $\mathcal{B}\bar{\mathcal{B}} = s^2 - \vec q^2$, is **indefinite** in the paper's convention: the "$*$-unitary" biquaternions, $\mathcal{B}\bar{\mathcal{B}} = 1$, are those with $s^2 - \lvert\vec q\rvert^2 = 1$, not those on a sphere. In the corpus's Hamilton basis the same expression would read $s^2 + \lvert\vec q\rvert^2$, because the vector units square to $-e_t$ there; the sign is the dictionary's, and the caution is repeated here because the paper's Lorentz group is built on the indefinite form.
 
-The algebra is $\mathbb{C}\otimes\mathbb{H}$, isomorphic to the $2\times2$ complex matrices and therefore carrying zero divisors; the corpus's *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors* and *The Null Cone* treat them, and the null field $F^2 = 0$ of the twisting section is one of them.
+The algebra is $\mathbb{C}\otimes\mathbb{H}$, isomorphic to the $2\times2$ complex matrices and therefore carrying zero divisors; the corpus's *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors* and *The N-Null Cone* treat them, and the null field $F^2 = 0$ of the twisting section is one of them.
 
 ### The Field, and the Lorentz Action
 
@@ -187,7 +187,7 @@ The equation is not linear, so solutions do not add. Two plane waves of differen
 
 One case must be separated from that, or the counting misleads. A sum of two **Maxwell** plane waves *is* a solution, and trivially so, because such a sum is itself a Maxwell field and every Maxwell field is a solution. What fails is the sum of two arbitrary plane waves, where the amplitudes have no reason to be transverse or null: the residual was $4.8 \times 10^{1}$ for arbitrary amplitudes and $2.5 \times 10^{1}$ for amplitudes that are null but otherwise arbitrary, while for the Maxwell pair it was zero. So the non-additivity is genuine, and the one case where it appears to fail is the embedding rather than superposition.
 
-## Regular Currents
+## N-Regular Currents
 
 The definitions (7.3) coincide in form with Maxwell's equations in the symmetric electrodynamics that allows both electric and magnetic charge, and the paper is careful to say that they are not the macroscopic densities of a medium. Its (7.2) gathers them into one biquaternion, its (7.4) writes the nonlinear equation as $\mathrm{Re}\{F^{*}J\} = 0$, and its (7.5) expands that into the two lines quoted above. The first line then says that the free field does no work on its regular currents, and the second that the total force of the field on its own regular charges and currents vanishes. Both readings are the paper's; the algebra behind them is the identity already checked.
 
@@ -438,7 +438,7 @@ The corpus keeps the corpus's own formulation. What the paper contributes that t
 | $d\Sigma = \tfrac12F^{*}dZF$ | The energy–momentum flow differential (3.1) |
 | $W$, $\vec S$ | Energy density $\tfrac12(E^2 + H^2)$ and Umov–Poynting vector $\vec E\times\vec H$ |
 | $\sigma_{\alpha\beta}$ | Maxwell stress, $T_{\alpha\beta} = -\sigma_{\alpha\beta}$ |
-| $e_t, g_0, \vec J_0, \vec I_0$ | Regular electric and magnetic charge and current densities (7.3) |
+| $e_t, g_0, \vec J_0, \vec I_0$ | N-Regular electric and magnetic charge and current densities (7.3) |
 | $J = (e_t + ig_0,\ \vec J_0 + i\vec I_0)$ | The regular 4-current biquaternion (7.2) |
 | $\Omega = \vec\nabla_\Phi\times\vec S$ | The twist of the energy flow (11.1) |
 | $f$, $\theta_{\mathrm{pha}}$ | Amplitude and phase of a flat normal field (11.2) |

@@ -90,7 +90,7 @@ It defers the Hermitian idempotents and the sphere to *The Spectral Theorem: the
 
 **Corollary.** The four-dimensional trace form is the sum of a two-dimensional form on the mixed block and a form on the diagonal pair, and the second is degenerate.
 
-**Proof.** The mixed block carries the hyperbolic form with the two isotropic lines $A_{12}$ and $A_{21}$, and the diagonal pair carries the form $\operatorname{diag}(1,0)$ in the basis $e,f$.
+**Proof.** The mixed block carries the hyperbolic form with the two null lines $A_{12}$ and $A_{21}$, and the diagonal pair carries the form $\operatorname{diag}(1,0)$ in the basis $e,f$.
 
 ## Summary
 

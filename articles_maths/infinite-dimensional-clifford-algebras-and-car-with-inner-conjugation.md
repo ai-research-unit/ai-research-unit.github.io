@@ -51,7 +51,7 @@ and for $\lambda\in\mathbb{C}$ one has $c(\lambda f)=\operatorname{Re}\lambda\,c
 
 **Proof.** Expanding $c(f)c(g)+c(g)c(f)$ gives $a(f)a(g)+a(f)a(g)^{*}+a(f)^{*}a(g)+a(f)^{*}a(g)^{*}$, together with the same four terms for $g,f$; the terms $aa$ and $a^*a^*$ cancel in pairs, and the mixed terms combine by the defining relation to $\langle f,g\rangle+\langle g,f\rangle=2\operatorname{Re}\langle f,g\rangle$. The square follows from $g=f$. The last statement is the complexification of the real Clifford algebra, since $c(f)$ is real-linear in $f$ only through the real structure and the operators $c(f),c(if)$ together generate the complexified algebra.
 
-**Remark.** The CAR relations are therefore the Clifford relations in operator form. The two descriptions differ in bookkeeping: the Clifford description uses the real Hilbert space and its quadratic form, and the CAR description splits the complexification into the $\pm i$-eigenspaces of the complex structure, so that the creation operators correspond to one maximal isotropic subspace and the annihilation operators to the other. This is the infinite-dimensional form of the splitting $V=W\oplus W'$ of the spinor construction.
+**Remark.** The CAR relations are therefore the Clifford relations in operator form. The two descriptions differ in bookkeeping: the Clifford description uses the real Hilbert space and its quadratic form, and the CAR description splits the complexification into the $\pm i$-eigenspaces of the complex structure, so that the creation operators correspond to one maximal null subspace and the annihilation operators to the other. This is the infinite-dimensional form of the splitting $V=W\oplus W'$ of the spinor construction.
 
 ## The Fock Representation
 

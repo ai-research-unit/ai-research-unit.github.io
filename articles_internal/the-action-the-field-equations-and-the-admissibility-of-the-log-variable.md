@@ -8,7 +8,7 @@
 |---|---|---|
 | is the action the route to the equations? | **yes, and the only one used here** | §1, §2 |
 | does the variation still produce equations after the substitution? | **yes** — stationarity is invariant under a diffeomorphism of the field space | §4 |
-| is there a substitution at all? | **yes on the invertibles, no on the null cone** — and $\exp$ maps onto the invertibles | §5 |
+| is there a substitution at all? | **yes on the invertibles, no on the N-null cone** — and $\exp$ maps onto the invertibles | §5 |
 | which closures admit it? | centre **yes**, first/second closure of spin one half **no**, material sector **yes but the variable leaves the sector** | §6, §7 |
 | does the density stay admissible? | **no** — it leaves the quadratic class | §7.3 |
 | are the equations the same? | **no** — a quadratic term appears in each | §6 |
@@ -75,7 +75,7 @@ $$
 \exp:\mathbb{B}\longrightarrow \mathbb{B}^{\times}=\{\tilde Q:N(\tilde Q)\neq0\}
 $$
 
-is surjective, and its image misses exactly the null cone. Verified on four random Regular elements: $\lVert\exp(\log\tilde Q)-\tilde Q\rVert$ at $3.1\times10^{-15}$ or better.
+is surjective, and its image misses exactly the N-null cone. Verified on four random Regular elements: $\lVert\exp(\log\tilde Q)-\tilde Q\rVert$ at $3.1\times10^{-15}$ or better.
 
 **The trace is the logarithm of the norm.** Since $N$ is the determinant of the matrix model, $\det\exp=\exp\operatorname{tr}$, so for $\tilde\Xi=\exp\tilde\Sigma$,
 
@@ -85,7 +85,7 @@ $$
 
 Verified: $N(\exp\tilde\Sigma)=-0.5056475608+2.1673377606i$ against $\exp(\operatorname{tr}\tilde\Sigma)=-0.5056475608+2.1673377606i$; and $\operatorname{tr}\log\tilde Q$ equal to $\log N(\tilde Q)$ on three of four random elements, the fourth differing by $2\pi i$ in the imaginary part, which is the branch.
 
-**The consequence for the domain.** $\lvert N(\exp\tilde\Sigma)\rvert=e^{\operatorname{Re}\operatorname{tr}\tilde\Sigma}\neq0$ always, so no exponential is null. The log chart is therefore defined exactly on the complement of the null cone, which is the Regular locus — and that is the locus on which the complete polar decomposition is stated. **The log chart and the polar decomposition have the same domain and fail together.**
+**The consequence for the domain.** $\lvert N(\exp\tilde\Sigma)\rvert=e^{\operatorname{Re}\operatorname{tr}\tilde\Sigma}\neq0$ always, so no exponential is null. The log chart is therefore defined exactly on the complement of the N-null cone, which is the Regular locus — and that is the locus on which the complete polar decomposition is stated. **The log chart and the polar decomposition have the same domain and fail together.**
 
 **The split the trace gives.** Writing $\tilde\Sigma$ as its trace part and its traceless part is the polar decomposition of $\tilde\Xi$:
 
@@ -138,9 +138,9 @@ whose Hermitian defect is $\pi$ — it is not anti-Hermitian. Verified: $\exp\ti
 
 ## 6. The Four Conditions the Substitution Must Meet
 
-### 6.1 Invertibility: the null cone is excluded
+### 6.1 Invertibility: the N-null cone is excluded
 
-$\exp$ misses the null cone and nothing else. Per closure:
+$\exp$ misses the N-null cone and nothing else. Per closure:
 
 | closure | null cone | what the chart misses |
 |---|---|---|
@@ -191,7 +191,7 @@ a linear term in the exponent and not a constant. Under the corpus's canonical q
 | equation | linear | quadratic in the derivatives of the variable |
 | density admissible | yes | **no**: infinite tower |
 | parameter count | closed | not closed |
-| chart global | yes on the closure | **no**: null cone excluded |
+| chart global | yes on the closure | **no**: N-null cone excluded |
 | sector label of the field | carried by the field | **lost**: variable leaves the sector |
 | scale | $\varrho$ free | $\varrho$ free in $\mathbb{C}e_t$; **frozen at $1$** if confined to $\mathbb{B}_\Phi$ |
 | polar decomposition | a product | **a sum**: trace plus traceless |

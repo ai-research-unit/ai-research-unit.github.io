@@ -78,7 +78,7 @@ The regular bimodule ${}_\mathbb{H}\mathbb{H}_\mathbb{H}$ carries the two commut
 
 | Symbol | Meaning |
 |---|---|
-| ${}_\mathbb{H}\mathbb{H}$, $\mathbb{H}_\mathbb{H}$ | Regular left and right modules |
+| ${}_\mathbb{H}\mathbb{H}$, $\mathbb{H}_\mathbb{H}$ | N-Regular left and right modules |
 | ${}_\mathbb{H}\mathbb{H}_\mathbb{H}$ | Regular bimodule |
 | $\mathbb{H}_{\mathrm{opp}}$ | Opposite algebra |
 | $\mathbb{H}^{\mathrm{e}}=\mathbb{H}\otimes_\mathbb{R}\mathbb{H}_{\mathrm{opp}}$ | Enveloping algebra |

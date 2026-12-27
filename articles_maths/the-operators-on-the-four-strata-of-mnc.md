@@ -16,7 +16,7 @@ and no norm is needed; the norm enters only when the strata are read over a real
 
 **Boundaries.** The stratum partition of the reduced algebra is *The four strata of the Reduced Biquaternion Algebra*; the fine stratification by eigenvalue multiplicity is *The spectral strata and the Operators of $M_n(\mathbb{C})$*; the algebra is *The Matrix Algebra $M_n(\mathbb{C})$*.
 
-**Conventions.** $\Delta(X)=\prod_{i<j}(\lambda_i-\lambda_j)^2$ is the discriminant of the characteristic polynomial, with the eigenvalues counted with multiplicity. A matrix is *Regular* when $\det X\neq0$ and *Radial* when $\Delta(X)\neq0$.
+**Conventions.** $\Delta(X)=\prod_{i<j}(\lambda_i-\lambda_j)^2$ is the discriminant of the characteristic polynomial, with the eigenvalues counted with multiplicity. A matrix is *N-Regular* when $\det X\neq0$ and *Radial* when $\Delta(X)\neq0$.
 
 ## The Two Predicates
 

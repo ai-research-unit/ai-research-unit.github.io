@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A bilinear form on $\mathbb{R}^{2}$ is a $2\times2$ matrix; the symmetric forms are classified by inertia $(2,0)$, $(1,1)$ or $(0,2)$, and the alternating forms are the multiples of the determinant. This article treats the classification at $n=2$, the quadratic forms, the isotropic lines of the indefinite form and the matrices of the forms. The space is *The n-Dimensional Real Vector Space* at $n=2$; the general theory is *Bilinear Forms* and *Quadratic Forms and Polarisation*; the alternating form is *The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$*.
+A bilinear form on $\mathbb{R}^{2}$ is a $2\times2$ matrix; the symmetric forms are classified by inertia $(2,0)$, $(1,1)$ or $(0,2)$, and the alternating forms are the multiples of the determinant. This article treats the classification at $n=2$, the quadratic forms, the null lines of the indefinite form and the matrices of the forms. The space is *The n-Dimensional Real Vector Space* at $n=2$; the general theory is *Bilinear Forms* and *Quadratic Forms and Polarisation*; the alternating form is *The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$*.
 
 ## Bilinear Forms
 
@@ -32,14 +32,14 @@ with the degenerate cases of rank $1$ (inertia $(1,0)$ or $(0,1)$) and rank $0$.
 
 ## Quadratic Forms
 
-**Definition.** A **quadratic form** on $\mathbb{R}^{2}$ is $q(x)=b(x,x)$ for a symmetric bilinear form $b$; by polarisation $b(x,y)=\tfrac12(q(x+y)-q(x)-q(y))$. The set $\{q=0\}$ is the **isotropic cone**; when $q$ is indefinite it is the union of two lines.
+**Definition.** A **quadratic form** on $\mathbb{R}^{2}$ is $q(x)=b(x,x)$ for a symmetric bilinear form $b$; by polarisation $b(x,y)=\tfrac12(q(x+y)-q(x)-q(y))$. The set $\{q=0\}$ is the **null cone**; when $q$ is indefinite it is the union of two lines.
 
 **The classification by inertia.**
-- $(2,0)$: $q>0$ on $\mathbb{R}^{2}\setminus\{0\}$, no isotropic lines;
+- $(2,0)$: $q>0$ on $\mathbb{R}^{2}\setminus\{0\}$, no null lines;
 - $(1,1)$: $q=0$ on the two lines $x_{1}=\pm x_{2}$ in the normal form, the **null directions**;
 - $(0,2)$: $q<0$ on $\mathbb{R}^{2}\setminus\{0\}$.
 
-**The hyperbolic form.** The form $q=x_{1}x_{2}$ of inertia $(1,1)$ is the simplest hyperbolic form; its isotropic lines are the coordinate axes, and a hyperbolic quadratic form is determined by its two isotropic lines up to a scalar.
+**The hyperbolic form.** The form $q=x_{1}x_{2}$ of inertia $(1,1)$ is the simplest hyperbolic form; its null lines are the coordinate axes, and a hyperbolic quadratic form is determined by its two null lines up to a scalar.
 
 **The polar form and the gradient.** The gradient of $q$ with respect to a metric is the application of the symmetric matrix $B$; the quadratic form is the potential of the linear map $B$. The metric cases are *The Euclidean Plane* and *The Lorentzian Plane*.
 
@@ -47,4 +47,4 @@ with the degenerate cases of rank $1$ (inertia $(1,0)$ or $(0,1)$) and rank $0$.
 
 **The congruence orbits.** The orbits of $\mathrm{GL}_{2}(\mathbb{R})$ on the symmetric forms are given by the inertia; on the alternating forms the orbits are $\{0\}$ and the two half-lines $c>0$ and $c<0$. The form $c\det$ and $-c\det$ are congruent only by a map of negative determinant.
 
-**Summary.** On $\mathbb{R}^{2}$ the bilinear forms are $2\times2$ matrices (dimension $4$), split into the symmetric forms (dimension $3$) and the alternating forms (dimension $1$, the multiples of $\det$); the symmetric forms are classified by inertia $(2,0)$, $(1,1)$, $(0,2)$ with the rank-one and zero degenerate cases; the indefinite case $(1,1)$ has two isotropic lines; the quadratic forms are the diagonal values and are classified the same way.
+**Summary.** On $\mathbb{R}^{2}$ the bilinear forms are $2\times2$ matrices (dimension $4$), split into the symmetric forms (dimension $3$) and the alternating forms (dimension $1$, the multiples of $\det$); the symmetric forms are classified by inertia $(2,0)$, $(1,1)$, $(0,2)$ with the rank-one and zero degenerate cases; the indefinite case $(1,1)$ has two null lines; the quadratic forms are the diagonal values and are classified the same way.

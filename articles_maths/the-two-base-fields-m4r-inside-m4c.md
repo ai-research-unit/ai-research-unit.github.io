@@ -111,7 +111,7 @@ On the real slice this is a real identity: the transpose of a real matrix is rea
 
 **The spectrum leaves the base field.** A real matrix has a characteristic polynomial with real coefficients, so its nonreal eigenvalues occur in conjugate pairs and its Jordan form carries $2\times2$ rotation blocks. The block of angle $\theta$ has the eigenvalues $e^{\pm i\theta}$ and no real eigenvector unless $\theta\in\pi\mathbb{Z}$.
 
-**The quaternionic norm becomes Euclidean.** Over $\mathbb{C}$ the form $\langle\tilde Q\rangle_{\natural}$ is isotropic: the element with $Q_t=1$ and $Q_x=i$ has norm $1-1=0$, and its left matrix is a nonzero zero divisor. On the real slice the same form is a sum of four real squares, and its zero set collapses to the origin. One formula, a Lorentzian form in one reading and a Euclidean norm in the other.
+**The quaternionic norm becomes Euclidean.** Over $\mathbb{C}$ the form $\langle\tilde Q\rangle_{\natural}$ is null: the element with $Q_t=1$ and $Q_x=i$ has norm $1-1=0$, and its left matrix is a nonzero zero divisor. On the real slice the same form is a sum of four real squares, and its zero set collapses to the origin. One formula, a Lorentzian form in one reading and a Euclidean norm in the other.
 
 ## Summary
 

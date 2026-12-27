@@ -74,7 +74,7 @@ $$
 T_{\imath\jmath}\propto k_{\imath}k_{\jmath},
 $$
 
-with constant exactly $W$ and no sign pattern: for $k$ the all-low wave covector $(-1,\vec u_n)$ of a wave with $\omega=1$, amplitude $0.7$ and $B=\vec u_n\times E$, the array $T-Wk_{\imath}k_{\jmath}$ has largest entry $6\times10^{-17}$, the eigenvalues of $T$ are $(0,0,0,2W)$ and its rank is $1$. So the local electromagnetic stress of radiation has pressure $\rho$ along the propagation direction and zero across it, and its trace vanishes. The familiar $p=\rho/3$ is the average over an isotropic ensemble of such null dusts, not a property of any one of them. This matters for the corpus's trace-collapse discussion, which speaks of "a radiation fluid with $p=\rho/3$": that fluid is the isotropised one, and the local stress it replaces is anisotropic.
+with constant exactly $W$ and no sign pattern: for $k$ the all-low wave covector $(-1,\vec u_n)$ of a wave with $\omega=1$, amplitude $0.7$ and $B=\vec u_n\times E$, the array $T-Wk_{\imath}k_{\jmath}$ has largest entry $6\times10^{-17}$, the eigenvalues of $T$ are $(0,0,0,2W)$ and its rank is $1$. So the local electromagnetic stress of radiation has pressure $\rho$ along the propagation direction and zero across it, and its trace vanishes. The familiar $p=\rho/3$ is the average over a null ensemble of such null dusts, not a property of any one of them. This matters for the corpus's trace-collapse discussion, which speaks of "a radiation fluid with $p=\rho/3$": that fluid is the isotropised one, and the local stress it replaces is null-free.
 
 ## The Same Construction on a Frame
 
@@ -133,7 +133,7 @@ The corpus's electromagnetic stress is a bigeneral quaternionic bilinear, and on
 
 On a frame it fails, and the failure is measurable. The bilinear is degree two in the legs and has no inverse metric; the legs are units only on an orthonormal frame; so the ratio to the stress spreads over moduli $1.10$ to $1.65$ for leg scales near unity and $0.43$ to $1.94$ on a general frame, and the bilinear's $g$-trace is $2W$ where the stress's is identically zero. The transporting object is the metric formula, which needs the inverse Gram matrix and is therefore a frame statement and not an element statement.
 
-The physics that survives the passage is worth more than the algebra that does not: the local stress of radiation is a null dust, rank one and anisotropic, and the radiation equation of state is its isotropic average. The Maxwell sector is thus the clearest case in which the corpus's algebraic packaging and its geometric content come apart, and the direction of the repair — from one element to a frame — is the same direction the source dictionary already took.
+The physics that survives the passage is worth more than the algebra that does not: the local stress of radiation is a null dust, rank one and null-free, and the radiation equation of state is its isotropic average. The Maxwell sector is thus the clearest case in which the corpus's algebraic packaging and its geometric content come apart, and the direction of the repair — from one element to a frame — is the same direction the source dictionary already took.
 
 ## Summary of Notation
 

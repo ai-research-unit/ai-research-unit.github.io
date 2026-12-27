@@ -35,7 +35,7 @@ $$
 \tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},++}^{\natural}=\tfrac14(e_{t}+i\vec u_{\mathrm r})(e_{t}-i\vec u_{\mathrm r})=\tfrac14(e_{t}-e_{t})=0,
 $$
 
-so $\langle\tilde Q_{\mathrm{id}}(\vec u)\rangle_{\natural}=0$ for every unit vector $\vec u$, the same holding for the complement: every minimal idempotent is a null element, lying on the cone $\langle\tilde Q\rangle_{\natural}=0$ that is the zero-divisor cone and the framework's light cone, equivalently $\det\mathsf{M}_{2}(\tilde Q_{\mathrm{id}}(\vec u))=0$ since the biquaternion norm is that determinant. This is not an accident of the state but the algebra's statement about rank: a rank-one projector is singular, a singular matrix is a zero divisor, and the determinant-norm detects exactly that. Two readings follow: since $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t}$ with both null, the identity is written as the sum of two elements of vanishing norm — a positive-norm element decomposed along two null directions whose sum is timelike, the algebraic shape of a light-cone frame — and, since the null condition holds for every unit $\vec u$, the cone is the union of the one-dimensional rays the idempotents single out, so choosing a vacuum is choosing a null direction.
+so $\langle\tilde Q_{\mathrm{id}}(\vec u)\rangle_{\natural}=0$ for every unit vector $\vec u$, the same holding for the complement: every minimal idempotent is an N-null element, lying on the cone $\langle\tilde Q\rangle_{\natural}=0$ that is the zero-divisor cone and the framework's light cone, equivalently $\det\mathsf{M}_{2}(\tilde Q_{\mathrm{id}}(\vec u))=0$ since the biquaternion norm is that determinant. This is not an accident of the state but the algebra's statement about rank: a rank-one projector is singular, a singular matrix is a zero divisor, and the determinant-norm detects exactly that. Two readings follow: since $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_{t}$ with both null, the identity is written as the sum of two elements of vanishing norm — a positive-norm element decomposed along two null directions whose sum is timelike, the algebraic shape of a light-cone frame — and, since the null condition holds for every unit $\vec u$, the cone is the union of the one-dimensional rays the idempotents single out, so choosing a vacuum is choosing a null direction.
 
 ### 4. The minimal left ideal is the one-particle module
 
@@ -88,7 +88,7 @@ by the vanishing of the scalar part of a commutator, whereas $2\,\mathrm{Sc}(e_{
 
 ## One-Sentence Version
 
-The one-mode vacuum is literally a minimal Hermitian idempotent of the biquaternion algebra, a null element on the light cone that generates the one-particle module and ranges over a two-sphere of possible vacua, while a field's vacuum lies outside the algebra altogether.
+The one-mode vacuum is literally a minimal Hermitian idempotent of the biquaternion algebra, an N-null element on the light cone that generates the one-particle module and ranges over a two-sphere of possible vacua, while a field's vacuum lies outside the algebra altogether.
 
 ## What This Simplification Omits
 

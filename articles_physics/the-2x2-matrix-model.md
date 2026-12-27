@@ -129,7 +129,7 @@ $$
 \det\mathsf{M}_2(\tilde Q)=\varrho^{2}e^{2i\theta_{\mathrm{pha}}},
 $$
 
-and the determinant of the matrix is the square of the modulus. This is the reason the model computes every norm in the series: the determinant is multiplicative, so the modulus of a product is the product of the moduli, and the whole polar machinery of *The Complete Polar Decomposition of a Regular Biquaternion* runs on one determinant.
+and the determinant of the matrix is the square of the modulus. This is the reason the model computes every norm in the series: the determinant is multiplicative, so the modulus of a product is the product of the moduli, and the whole polar machinery of *The Complete Polar Decomposition of an N-Regular Biquaternion* runs on one determinant.
 
 ### The Singular Values as the Two Scales
 
@@ -161,9 +161,9 @@ and they are the subject of *The Spectrum of a Lorentz Rotor: What Two Eigenvalu
 
 ## The Images of the Two Walls
 
-### The Null Cone
+### The N-Null Cone
 
-The null cone is $N=0$. Its image is
+The N-null cone is $N=0$. Its image is
 
 $$
 \{\mathsf{M}_2(\tilde Q):\det\mathsf{M}_2(\tilde Q)=0\},
@@ -195,7 +195,7 @@ So each wall has **one** image, and each image is a single condition on the elem
 
 | wall | algebraic condition | condition on the image |
 |---|---|---|
-| null cone | $N=0$ | $\det M=0$ |
+| N-null cone | $N=0$ | $\det M=0$ |
 | spectral wall | $B^{2}=0$, $N\neq0$ | $(\operatorname{tr}M)^{2}=4\det M$, $\det M\neq0$ |
 
 Two numbers decide which wall an element is on, and they are $\operatorname{tr}M$ and $\det M$. That is the whole of what the model shows about the walls.
@@ -204,7 +204,7 @@ Two numbers decide which wall an element is on, and they are $\operatorname{tr}M
 
 ### The First Hidden Thing: The Interior of Each Wall
 
-The condition says *that* an element is on the wall. It does not say *where*. The null cone is a three-dimensional cone and its image is a three-dimensional hypersurface; the map is injective, so no element is lost, but no scalar reading of the image distinguishes two points of the wall either. A reader who wants to know which null direction an element carries must look at the matrix's null space, and a reader who wants the phase along the wall must look at the entries.
+The condition says *that* an element is on the wall. It does not say *where*. The N-null cone is a three-dimensional cone and its image is a three-dimensional hypersurface; the map is injective, so no element is lost, but no scalar reading of the image distinguishes two points of the wall either. A reader who wants to know which null direction an element carries must look at the matrix's null space, and a reader who wants the phase along the wall must look at the entries.
 
 The practical form of the warning: a computation that classifies a frame transformation by $\operatorname{tr}$ and $\det$ alone classifies it only up to the two walls. Two different frames with the same trace and determinant are indistinguishable to that computation, and *The Spectrum of a Lorentz Rotor: What Two Eigenvalues Leave Undetermined* is the sharp statement of how much is lost.
 

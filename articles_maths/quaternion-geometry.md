@@ -33,7 +33,7 @@ The radial geometry is therefore the geometry of the sphere together with the mu
 
 ## The Absence of the Null Cone
 
-Here the quaternion norm $\langle\tilde q\rangle_{\natural} = \sum_{\mu\in\{t,x,y,z\}} q_\mu^2$ is positive definite: it vanishes only at $\tilde q = 0$. There is therefore no null cone, no isotropic subspace and no real projective quadric to rule, and the geometry below is the definite geometry of $\mathbb{R}^4$ and of its unit sphere.
+Here the quaternion norm $\langle\tilde q\rangle_{\natural} = \sum_{\mu\in\{t,x,y,z\}} q_\mu^2$ is positive definite: it vanishes only at $\tilde q = 0$. There is therefore no null cone, no null subspace and no real projective quadric to rule, and the geometry below is the definite geometry of $\mathbb{R}^4$ and of its unit sphere.
 
 ## The Metric and Group Geometry of the Unit Sphere
 

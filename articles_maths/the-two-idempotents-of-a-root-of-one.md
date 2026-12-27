@@ -295,7 +295,7 @@ The idempotents fall into the two following families; the two scalar solutions $
 | Non-trivial Hermitian idempotents | $\tfrac12(e_t\pm i\vec u)$, with $\vec u^2=-e_t$ | two | two-parameter family | $\mathbb{B}_{\Psi}$ | yes |
 | Non-Hermitian idempotents | $\tfrac12(e_t+\vec\zeta+i\vec\zeta')$, with $\vec\zeta\neq0$ and the two real conditions | four | four-parameter family | none of the four four-dimensional subspaces | no |
 
-Since $i\vec u$ is Hermitian for a real vector $\vec u$ with $\vec u^2=-e_t$, these are the non-trivial Hermitian idempotents, and they lie in the Hermitian subspace $\mathbb{B}_{\Psi}$. They are the idempotents attached to the Hermitian elements of the algebra. A Hermitian idempotent satisfies $\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$, and two idempotents are orthogonal when their product vanishes. For the non-Hermitian root the vector part $\tfrac12(\vec\zeta+i\vec\zeta')$ carries both a nonzero real part $\vec\zeta$ and a nonzero imaginary part $\vec\zeta'$, so the idempotent lies in none of the four four-dimensional subspaces $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$. The halving map is a bijection on the non-trivial roots, so the purely imaginary roots give the two-real-parameter family of Hermitian idempotents, and the non-Hermitian roots give the four-real-parameter family of non-Hermitian idempotents. Every idempotent is a zero divisor, as §*Idempotents and the Zero Divisors* shows, so the idempotents lie in the zero-divisor set of *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*; the excluded scalars $0$ and $e_t$ are outside it, $e_t$ being invertible and $0$ excluded by the zero-divisor convention.
+Since $i\vec u$ is Hermitian for a real vector $\vec u$ with $\vec u^2=-e_t$, these are the non-trivial Hermitian idempotents, and they lie in the Hermitian subspace $\mathbb{B}_{\Psi}$. They are the idempotents attached to the Hermitian elements of the algebra. A Hermitian idempotent satisfies $\tilde Q_{\mathrm{id}}^{*}=\tilde Q_{\mathrm{id}}$, and two idempotents are orthogonal when their product vanishes. For the non-Hermitian root the vector part $\tfrac12(\vec\zeta+i\vec\zeta')$ carries both a nonzero real part $\vec\zeta$ and a nonzero imaginary part $\vec\zeta'$, so the idempotent lies in none of the four four-dimensional subspaces $\mathbb{B}_{H}$, $\mathbb{B}_{iH}$, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$. The halving map is a bijection on the non-trivial roots, so the purely imaginary roots give the two-real-parameter family of Hermitian idempotents, and the non-Hermitian roots give the four-real-parameter family of non-Hermitian idempotents. Every idempotent is a zero divisor, as §*Idempotents and the Zero Divisors* shows, so the idempotents lie in the zero-divisor set of *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors*; the excluded scalars $0$ and $e_t$ are outside it, $e_t$ being invertible and $0$ excluded by the zero-divisor convention.
 
 ### Idempotents and the Zero Divisors
 
@@ -322,9 +322,9 @@ The two kinds of zero divisor are collected in the table.
 | Non-pure | $\tilde Q=2Q_t\tilde Q_{\mathrm{id}}$, $Q_t\neq0$ | a complex multiple of a non-trivial idempotent |
 | Pure | separate family | not of this form |
 
-The derivation, from the square relation $\tilde Q^2=2Q_t\tilde Q$ that the non-pure family satisfies, together with the structure of the two families of the zero-divisor set and their distribution among the remarkable subspaces, is *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*.
+The derivation, from the square relation $\tilde Q^2=2Q_t\tilde Q$ that the non-pure family satisfies, together with the structure of the two families of the zero-divisor set and their distribution among the remarkable subspaces, is *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors*.
 
-**The norm and the spectrum.** A non-trivial idempotent has $Q_t=\tfrac12$ and $B^2=-\tfrac14$, so its norm is $N(\tilde Q_{\mathrm{id}})=\tfrac14-\tfrac14=0$. It is therefore Non-Regular, non-invertible and a point of the null cone. Its spectrum is $\{1,0\}$, with minimal polynomial $X(X-1)$; it is Radial. The non-pure family therefore consists of zero divisors that are Radial, while the pure family has $B^2=0$ and is Non-Radial. The status table for both classes is *Introduction to the Four Strata of Regularity and Radiality*.
+**The norm and the spectrum.** A non-trivial idempotent has $Q_t=\tfrac12$ and $B^2=-\tfrac14$, so its norm is $N(\tilde Q_{\mathrm{id}})=\tfrac14-\tfrac14=0$. It is therefore N-Null, non-invertible and a point of the N-null cone. Its spectrum is $\{1,0\}$, with minimal polynomial $X(X-1)$; it is Radial. The non-pure family therefore consists of zero divisors that are Radial, while the pure family has $B^2=0$ and is Non-Radial. The status table for both classes is *Introduction to the Four Strata of N-Regularity and Radiality*.
 
 ### Idempotents and the Involutions
 
@@ -423,7 +423,7 @@ N(\tilde\Pi_{\mathrm{id},++})=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},+
 N(\tilde\Pi_{\mathrm{id},--})=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},--}^{\natural}=\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0 .
 $$
 
-The quaternionic norm vanishes on the whole family: the projectors are Non-Regular, and no statement about them can be a statement about a norm.
+The quaternionic norm vanishes on the whole family: the projectors are N-Null, and no statement about them can be a statement about a norm.
 
 ## The Mixed Elements of a Hermitian Peirce Basis
 
@@ -602,5 +602,5 @@ The idempotents of $\mathbb{B}$ are the non-trivial solutions of $\tilde Q_{\mat
 
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the classification of the roots of $+1$ and $-1$, and for the roots of $0$ and the nilpotent cone.
 - [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the fibre classification and the fibre over the scaled idempotent stratum $\Sigma_{01}$.
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the stratum of the scaled idempotents.
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html), for the stratum of the scaled idempotents.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce decomposition attached to an idempotent.

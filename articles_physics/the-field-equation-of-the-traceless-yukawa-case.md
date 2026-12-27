@@ -113,7 +113,7 @@ which contains no second time derivative of $A_{a,t}$: it fixes the longitudinal
 
 **The scalar alone.** Set $A=\xi=0$. The equation is the matrix wave equation with the potential's gradient and no Yukawa source. It is exact and nonlinear, and it has one closed reduction — the trace line — because the quartics couple the trace to the traceless part through $\operatorname{tr}\Xi_{0}^{2}$ and $\operatorname{tr}\Xi_{0}^{3}$.
 
-**The fermions in a prescribed scalar.** Take $\Xi$ as a fixed background and solve $(\mathbf{D}+y\Xi_{0})\xi=0$. This is exact, because the equation is linear in $\xi$; what it omits is the back-reaction of $\xi$ on $\Xi$, which is the source term of the scalar equation. In the case the omission is smaller than in the parent in one precise sense: the back-reaction is the traceless part of $\xi\bar\xi$, so a fermion distribution that is flavour-isotropic in the trace sense exerts no force on the trace direction at all.
+**The fermions in a prescribed scalar.** Take $\Xi$ as a fixed background and solve $(\mathbf{D}+y\Xi_{0})\xi=0$. This is exact, because the equation is linear in $\xi$; what it omits is the back-reaction of $\xi$ on $\Xi$, which is the source term of the scalar equation. In the case the omission is smaller than in the parent in one precise sense: the back-reaction is the traceless part of $\xi\bar\xi$, so a fermion distribution that is flavour-null in the trace sense exerts no force on the trace direction at all.
 
 **The coupled system.** It is never exact in closed form, and the reason is the same in both theories: the source is quadratic in the fermion field and the potential is quartic in the scalar, so no superposition principle survives.
 

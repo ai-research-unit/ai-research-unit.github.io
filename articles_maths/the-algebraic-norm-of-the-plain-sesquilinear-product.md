@@ -58,7 +58,7 @@ where $\lVert\cdot\rVert$ is the Euclidean norm of $\mathbb{B}\cong\mathbb{R}^{8
 
 *Proof.* $H(\tilde Q)=\lvert\tilde Q\rvert_{\mathbb{R}}^{2}$ is the squared radius; the level sets of the radius are the spheres, empty for negative squared radius. A unitary matrix preserves the Hermitian inner product and acts transitively on the vectors of a fixed norm with stabiliser the unitary group of the orthogonal complement; the quotient of the unit sphere by the scalar phase is the complex projective space.
 
-**Proposition (there is no Hermitian null cone).** The null set of the Hermitian norm is $\{0\}$ alone; there is no non-zero isotropic vector and no null cone. The complement $\{\tilde Q:H(\tilde Q)\neq0\}$ is the punctured space $\mathbb{B}\setminus\{0\}$, connected, and the positive region is the whole of it.
+**Proposition (there is no Hermitia null cone).** The null set of the Hermitian norm is $\{0\}$ alone; there is no non-zero null vector and no null cone. The complement $\{\tilde Q:H(\tilde Q)\neq0\}$ is the punctured space $\mathbb{B}\setminus\{0\}$, connected, and the positive region is the whole of it.
 
 *Proof.* $H$ is a sum of non-negative squares, and a vanishing sum of squares forces every coefficient to vanish; so the zero set is the origin. The punctured real eight-dimensional space is connected.
 

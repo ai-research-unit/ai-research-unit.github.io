@@ -194,7 +194,7 @@ $$
 
 **Proof.** The whole form is nondegenerate, and the two summands are orthogonal; the restriction to each is therefore nondegenerate.
 
-**Remark (the trace form is not definite).** Over $\mathbb{C}$ the trace pairing is a complex bilinear form; it has isotropic vectors. For example, $E_{12}$ is isotropic: $\operatorname{tr}(E_{12}^2)=\operatorname{tr}(0)=0$. The positive definite form is the Hermitian form $\operatorname{tr}(A^*B)$ of *The Involution and the Hermitian Structure of $M_6(\mathbb{C})$*, not the complex bilinear trace pairing.
+**Remark (the trace form is not definite).** Over $\mathbb{C}$ the trace pairing is a complex bilinear form; it has null vectors. For example, $E_{12}$ is null: $\operatorname{tr}(E_{12}^2)=\operatorname{tr}(0)=0$. The positive definite form is the Hermitian form $\operatorname{tr}(A^*B)$ of *The Involution and the Hermitian Structure of $M_6(\mathbb{C})$*, not the complex bilinear trace pairing.
 
 ## The Element as a Linear Map
 

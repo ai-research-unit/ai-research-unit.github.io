@@ -55,7 +55,7 @@ $$
 
 **Remark (the nilpotents are not in the ideals they generate).** $\vec\Pi_{\mathrm{nil},+-}$ lies in $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and $\vec\Pi_{\mathrm{nil},-+}$ lies in $S_{+}=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$; the two nilpotents are the second vector of the two bases of *The Minimal Left Ideals of the Biquaternion Algebra*, and neither is a multiple of an idempotent.
 
-**Remark (the isotropic reading).** The four elements $\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}$ all have vanishing norm, since each is a rank-one matrix in the model and the norm is the determinant; the two nilpotents are nilpotent in the algebra itself, $(\cdot)^{2}=0$, while the two idempotents are not. The isotropic cone therefore contains the whole Peirce basis, and the nilpotency separates the two pairs inside it.
+**Remark (the null reading).** The four elements $\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+},\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}$ all have vanishing norm, since each is a rank-one matrix in the model and the norm is the determinant; the two nilpotents are nilpotent in the algebra itself, $(\cdot)^{2}=0$, while the two idempotents are not. The N-null cone therefore contains the whole Peirce basis, and the nilpotency separates the two pairs inside it.
 
 ## The Multiplication Table of the Four Corners
 
@@ -162,7 +162,7 @@ Every biquaternion has a unique Peirce expansion, with the scalar part and the a
 | $\vec a,\vec b$ | unit real vectors completing the axis to a right-handed triple |
 | $Q_{++},Q_{-+},Q_{+-},Q_{--}$ | the Peirce coordinates in the four corners |
 | $\lambda_{\tilde Q_{\mathrm{id}}}(\tilde Q)$ | the Peirce functional, defined by $\tilde Q_{\mathrm{id}}\tilde Q\tilde Q_{\mathrm{id}}=\lambda\tilde Q_{\mathrm{id}}$ |
-| $i\tilde\Pi_{\mathrm{id},++},\quad i\tilde\Pi_{\mathrm{id},--}$ | the isotropic elements of the pair, $(i\tilde\Pi_{\mathrm{id},++})^{2}=0,\quad (i\tilde\Pi_{\mathrm{id},--})^{2}=0$ |
+| $i\tilde\Pi_{\mathrm{id},++},\quad i\tilde\Pi_{\mathrm{id},--}$ | the N-null elements of the pair, $(i\tilde\Pi_{\mathrm{id},++})^{2}=0,\quad (i\tilde\Pi_{\mathrm{id},--})^{2}=0$ |
 
 ## Further Reading
 

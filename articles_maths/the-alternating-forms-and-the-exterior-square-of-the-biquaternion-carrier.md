@@ -57,7 +57,7 @@ The Pfaffian is a nondegenerate quadratic form on the six-dimensional space; $\o
 - rank $2$ is $\det\omega=0$ with $\omega\neq0$, equivalently $\omega=\alpha\wedge\beta$ for two independent linear forms;
 - rank $4$ is $\operatorname{Pf}(\omega)\neq0$, the nondegenerate case.
 
-**The Klein quadric.** The zero locus $\operatorname{Pf}(\omega)=0$ in $\mathbb{CP}^{5}$ is the Klein quadric, the Grassmannian of lines in $\mathbb{CP}^{3}$. Its smooth points are the rank-$2$ nonzero alternating forms, equivalently the decomposable forms $\alpha\wedge\beta$; its two families of maximal linear subspaces correspond to the points and the planes of $\mathbb{CP}^{3}$. The smooth quadric of isotropic vectors in $\mathbb{CP}^{3}$ from *The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier* is a different quadric and is not this one.
+**The Klein quadric.** The zero locus $\operatorname{Pf}(\omega)=0$ in $\mathbb{CP}^{5}$ is the Klein quadric, the Grassmannian of lines in $\mathbb{CP}^{3}$. Its smooth points are the rank-$2$ nonzero alternating forms, equivalently the decomposable forms $\alpha\wedge\beta$; its two families of maximal linear subspaces correspond to the points and the planes of $\mathbb{CP}^{3}$. The smooth quadric of null vectors in $\mathbb{CP}^{3}$ from *The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier* is a different quadric and is not this one.
 
 ## The Hodge Star and the $3+3$ Split
 

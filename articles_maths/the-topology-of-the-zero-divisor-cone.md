@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The biquaternion algebra is not a division algebra, and its zero divisors are not scattered through it: with the origin adjoined they form the **null cone** $\mathcal{N}=\{N=0\}$, a complex cone of real dimension six. This article reads the topology of that cone.
+The biquaternion algebra is not a division algebra, and its zero divisors are not scattered through it: with the origin adjoined they form the **N-null cone** $\mathcal{N}=\{N=0\}$, a complex cone of real dimension six. This article reads the topology of that cone.
 
 The cone is a closed subset of a contractible space, and it is itself a cone, so its own homotopy is trivial. The object that is not trivial is its **link** $L=\mathcal{N}\cap S^{7}_{E}$, the intersection with the Euclidean unit sphere. The link is a closed connected real $5$-manifold, and it is explicitly
 
@@ -12,20 +12,20 @@ $$
 
 That identification is the result of the article. It also proves that the apex is a genuine singular point: if $0$ were a manifold point of $\mathcal{N}$, its link would be a $5$-sphere, and $\pi_2(S^{2}\times S^{3})\cong\mathbb{Z}\neq0$.
 
-Nothing below is read from the four forms as forms. The cone is selected by the failure of invertibility alone, and the only metric input is the Euclidean norm of the underlying real space (*Topology in the Space of Biquaternions*). The algebraic norm and its multiplicativity are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the zero-divisor criterion and the two strata are *Introduction to the Four Strata of Regularity and Radiality*; the ambient Euclidean structure, the sphere and the contractibility of the algebra are *The Euclidean Topology of the Biquaternion Algebra*; and the complement, with its group structure, is *The Biquaternion Group of Invertibles as a Topological Group*.
+Nothing below is read from the four forms as forms. The cone is selected by the failure of invertibility alone, and the only metric input is the Euclidean norm of the underlying real space (*Topology in the Space of Biquaternions*). The algebraic norm and its multiplicativity are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the zero-divisor criterion and the two strata are *Introduction to the Four Strata of N-Regularity and Radiality*; the ambient Euclidean structure, the sphere and the contractibility of the algebra are *The Euclidean Topology of the Biquaternion Algebra*; and the complement, with its group structure, is *The Biquaternion Group of Invertibles as a Topological Group*.
 
-## The Null Cone and Its Link
+## The N-Null Cone and Its Link
 
-**Definition (null cone, zero-divisor set).** With $\langle\tilde Q\rangle_{\natural}=\langle\tilde Q,\tilde Q\rangle_{\natural}=\sum_{\mu}Q_\mu^{2}$,
+**Definition (N-null cone, zero-divisor set).** With $\langle\tilde Q\rangle_{\natural}=\langle\tilde Q,\tilde Q\rangle_{\natural}=\sum_{\mu}Q_\mu^{2}$,
 
 $$
 \mathcal{N}=\{\tilde Q\in\mathbb{B}:\langle\tilde Q\rangle_{\natural}=0\},\qquad
 \mathcal Z=\mathcal{N}\setminus\{0\}.
 $$
 
-The set $\mathcal Z$ is the **zero-divisor set**; adding the apex gives the **null cone** $\mathcal{N}$.
+The set $\mathcal Z$ is the **zero-divisor set**; adding the apex gives the **N-null cone** $\mathcal{N}$.
 
-**Proposition (quoted).** $\mathcal{N}$ is closed, of empty interior and of real dimension $6$; it is a complex cone; and $\mathbb{B}^{\times}=\mathbb{B}\setminus\mathcal{N}$ (*Introduction to the Four Strata of Regularity and Radiality*, §*The Regular Case: The Group of Invertibles*, §*The Zero Divisors*).
+**Proposition (quoted).** $\mathcal{N}$ is closed, of empty interior and of real dimension $6$; it is a complex cone; and $\mathbb{B}^{\times}=\mathbb{B}\setminus\mathcal{N}$ (*Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Regular Case: The Group of Invertibles*, §*The Zero Divisors*).
 
 **Definition (link).** The **link** of the cone is
 
@@ -51,7 +51,7 @@ $$
 Z_0=Q_t-iQ_z,\qquad Z_1=-iQ_x-Q_y,\qquad Z_2=-iQ_x+Q_y,\qquad Z_3=Q_t+iQ_z,
 $$
 
-the norm is $N=Z_0Z_3-Z_1Z_2$ and $\lvert Z\rvert^{2}=2\|\tilde Q\|^{2}$. A nonzero null element is
+the norm is $N=Z_0Z_3-Z_1Z_2$ and $\lvert Z\rvert^{2}=2\|\tilde Q\|^{2}$. A nonzero N-null element is
 
 $$
 (Z_0,Z_1,Z_2,Z_3)=(\alpha\gamma,\alpha\delta,\beta\gamma,\beta\delta)
@@ -124,11 +124,11 @@ $$
 \mathbb{B}_{\Phi}=\{Q_t\in i\mathbb{R},\ Q_x,Q_y,Q_z\in\mathbb{R}\},
 $$
 
-the Hermitian and anti-Hermitian subspaces of inertias $(1,3)$ and $(3,1)$ (*Remarkable Subspaces and the Four General Products, Forms and Norms*, §*The Four Algebraic Norms*). Thus $P_-\subset\mathbb{B}_{\Psi}$ and $P_+\subset\mathbb{B}_{\Phi}$: each Lorentzian slice contains a definite plane, and the cone meets that plane only at the apex; the rest of the slice carries a genuine null cone.
+the Hermitian and anti-Hermitian subspaces of inertias $(1,3)$ and $(3,1)$ (*Remarkable Subspaces and the Four General Products, Forms and Norms*, §*The Four Algebraic Norms*). Thus $P_-\subset\mathbb{B}_{\Psi}$ and $P_+\subset\mathbb{B}_{\Phi}$: each Lorentzian slice contains a definite plane, and the cone meets that plane only at the apex; the rest of the slice carries a genuine N-null cone.
 
-**Proposition (the Lorentzian link).** On $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the cone cuts the three-dimensional null cone of the slice, whose link in $S^{7}_{E}$ is $S^{2}\sqcup S^{2}$, one sphere per nappe.
+**Proposition (the Lorentzian link).** On $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the cone cuts the three-dimensional N-null cone of the slice, whose link in $S^{7}_{E}$ is $S^{2}\sqcup S^{2}$, one sphere per nappe.
 
-*Proof.* On $\mathbb{B}_{\Psi}$ write $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^{3}$. Then $N=q_t^{2}-\lvert\vec q'\rvert^{2}$, so the null cone is $q_t=\pm\lvert\vec q'\rvert$; intersecting it with the unit sphere $q_t^{2}+\lvert\vec q'\rvert^{2}=1$ gives $q_t=\pm1/\sqrt2$ and $\lvert\vec q'\rvert=1/\sqrt2$, that is two copies of $S^{2}$. The slice $\mathbb{B}_{\Phi}$ is the image of $\mathbb{B}_{\Psi}$ under multiplication by $i$, and the argument is the same.
+*Proof.* On $\mathbb{B}_{\Psi}$ write $\tilde Q=q_te_t+i\vec q'$ with $q_t\in\mathbb{R}$ and $\vec q'\in\mathbb{R}^{3}$. Then $N=q_t^{2}-\lvert\vec q'\rvert^{2}$, so the N-null cone is $q_t=\pm\lvert\vec q'\rvert$; intersecting it with the unit sphere $q_t^{2}+\lvert\vec q'\rvert^{2}=1$ gives $q_t=\pm1/\sqrt2$ and $\lvert\vec q'\rvert=1/\sqrt2$, that is two copies of $S^{2}$. The slice $\mathbb{B}_{\Phi}$ is the image of $\mathbb{B}_{\Psi}$ under multiplication by $i$, and the argument is the same.
 
 **Proposition (the sphere of real roots of $-1$).** The unit sphere of $P_+$ is
 
@@ -142,23 +142,23 @@ the sphere of **real roots of $-1$**; it is compact, connected and simply connec
 
 ## Summary
 
-- The **null cone** $\mathcal{N}=\{N=0\}$ is closed, of empty interior, of real dimension $6$, and its complement is the group of invertibles $\mathbb{B}^{\times}$; the **zero-divisor set** is $\mathcal Z=\mathcal{N}\setminus\{0\}$.
+- The **N-null cone** $\mathcal{N}=\{N=0\}$ is closed, of empty interior, of real dimension $6$, and its complement is the group of invertibles $\mathbb{B}^{\times}$; the **zero-divisor set** is $\mathcal Z=\mathcal{N}\setminus\{0\}$.
 - The apex is the only singular point of $\mathcal{N}$; the punctured cone $\mathcal Z$ is a smooth complex $3$-manifold.
 - $\mathcal{N}$ is the cone on its **link** $L=\mathcal{N}\cap S^{7}_{E}$, hence contractible; the interesting topology is that of $L$.
 - The link is $L\cong S^{2}\times S^{3}\cong V_{2}(\mathbb{R}^{4})$, a closed connected $5$-manifold with $\pi_1=0$, $\pi_2\cong\mathbb{Z}$ and $\pi_3\cong\mathbb{Z}\oplus\mathbb{Z}$; it is not $S^{5}$, so the apex is genuinely singular.
-- The cone meets the definite planes $P_+$ and $P_-$ of the pure subspace only at the apex, while on the Lorentzian slices $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ it cuts a three-dimensional null cone with link $S^{2}\sqcup S^{2}$. The unit sphere of $P_+$ is the sphere of real roots of $-1$, $S^{2}$, the base of the Hopf fibration.
+- The cone meets the definite planes $P_+$ and $P_-$ of the pure subspace only at the apex, while on the Lorentzian slices $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ it cuts a three-dimensional N-null cone with link $S^{2}\sqcup S^{2}$. The unit sphere of $P_+$ is the sphere of real roots of $-1$, $S^{2}$, the base of the Hopf fibration.
 
 ## Summary of Notation
 
-One rule governs the letters: $\mathcal{N}$ is the null cone, and no other cone uses it. The positive cone of the reduced algebra is $\mathcal C_{+}$, the Krein cone is $\mathcal K$, and the quadratic cone of the spectral analysis, the zero set of $B^{2}$, is $\mathcal S$.
+One rule governs the letters: $\mathcal{N}$ is the N-null cone, and no other cone uses it. The positive cone of the reduced algebra is $\mathcal C_{+}$, the Krein cone is $\mathcal K$, and the quadratic cone of the spectral analysis, the zero set of $B^{2}$, is $\mathcal S$.
 
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B}\cong\mathbb{R}^{8}$ | Biquaternion algebra as a real space; contractible |
 | $\lVert\tilde Q\rVert=\bigl(\sum_\mu\lvert Q_\mu\rvert^{2}\bigr)^{1/2}$ | Euclidean norm; defines the topology and the unit sphere |
 | $S^{7}_{E}=\{\lVert\tilde Q\rVert=1\}$ | Euclidean unit sphere |
-| $\langle\tilde Q\rangle_{\natural}=\langle\tilde Q,\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^{2}$ | Algebraic norm; its null set is $\mathcal{N}$ |
-| $\mathcal{N}=\{N=0\}$ | Null cone; closed, real dimension $6$, contractible |
+| $\langle\tilde Q\rangle_{\natural}=\langle\tilde Q,\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^{2}$ | Algebraic norm; its N-null set is $\mathcal{N}$ |
+| $\mathcal{N}=\{N=0\}$ | N-Null cone; closed, real dimension $6$, contractible |
 | $\mathcal Z=\mathcal{N}\setminus\{0\}$ | Zero-divisor set; smooth complex $3$-manifold |
 | $L=\mathcal{N}\cap S^{7}_{E}$ | Link of the cone; $L\cong S^{2}\times S^{3}\cong V_{2}(\mathbb{R}^{4})$ |
 | $\pi_1(L)=0$, $\pi_2(L)\cong\mathbb{Z}$, $\pi_3(L)\cong\mathbb{Z}\oplus\mathbb{Z}$ | Homotopy of the link |
@@ -173,7 +173,7 @@ One rule governs the letters: $\mathcal{N}$ is the null cone, and no other cone 
 - [Topology in the Space of Biquaternions](topology-in-the-space-of-biquaternions.html), for the topology and the norm used here
 - [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html), for the ambient Euclidean structure and the contractibility of the algebra
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the algebraic norm and its multiplicativity
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the criterion and the strata
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the criterion and the strata
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the complement of the cone and its group structure
 - [Remarkable Subspaces and the Four General Products, Forms and Norms](remarkable-subspaces-and-the-four-general-products-forms-and-norms.html), for the inertias of the Lorentzian slices
 - [Quaternion Geometry](quaternion-geometry.html), for the Hopf fibration and the homogeneous sphere $S^{2}$

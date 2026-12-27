@@ -61,11 +61,11 @@ The theorem is the rigidity of the conformal maps in dimension at least three, a
 
 **Theorem.** The Möbius group of the sphere $S^n$ is the group $O(n+1,1)/\{\pm 1\}$ of the pseudo-orthogonal transformations of the form of signature $(n+1,1)$, and the Möbius group of $\mathbb{R}^n$ is the subgroup of the transformations of $S^n$ fixing the point at infinity; the conformal group of the sphere is a Lie group of dimension $(n+1)(n+2)/2$, containing the isometries $O(n+1)$ of the round sphere as a maximal compact subgroup.
 
-**Proof sketch.** The action is constructed on the model of the next section: the sphere $S^n$ is the projectivised null cone of $\mathbb{R}^{n+1,1}$, the group $O(n+1,1)$ acts linearly on the cone and hence on its projectivisation, and the induced transformations are the Möbius transformations; the kernel of the action is the centre $\{\pm 1\}$, the dimension count is $\dim O(n+1,1) = (n+1)(n+2)/2$, and the stabiliser of an isotropic line is the conformal group of the point, isomorphic to the similarity group of $\mathbb{R}^n$. The details are in the references.
+**Proof sketch.** The action is constructed on the model of the next section: the sphere $S^n$ is the projectivised null cone of $\mathbb{R}^{n+1,1}$, the group $O(n+1,1)$ acts linearly on the cone and hence on its projectivisation, and the induced transformations are the Möbius transformations; the kernel of the action is the centre $\{\pm 1\}$, the dimension count is $\dim O(n+1,1) = (n+1)(n+2)/2$, and the stabiliser of a null line is the conformal group of the point, isomorphic to the similarity group of $\mathbb{R}^n$. The details are in the references.
 
 ### The Conformal Compactification
 
-**Definition.** The **conformal compactification** of the Euclidean space $\mathbb{R}^n$ is the sphere $S^n$, with the embedding $\mathbb{R}^n \hookrightarrow S^n$ given by the inverse of the stereographic projection; the **model of the conformal sphere** is the projectivised null cone of the space $\mathbb{R}^{n+1,1} = \mathbb{R}^{n+1} \oplus \mathbb{R}$ with the form $|u|^2 - v^2$. The null cone is
+**Definition.** The **conformal compactification** of the Euclidean space $\mathbb{R}^n$ is the sphere $S^n$, with the embedding $\mathbb{R}^n \hookrightarrow S^n$ given by the inverse of the stereographic projection; the **model of the conformal sphere** is the projectivised null cone of the space $\mathbb{R}^{n+1,1} = \mathbb{R}^{n+1} \oplus \mathbb{R}$ with the form $|u|^2 - v^2$. The N-null cone is
 $$
 \mathcal{N} = \{(u,v) \in \mathbb{R}^{n+1,1} \setminus \{0\} : |u|^2 = v^2\},
 $$
@@ -158,7 +158,7 @@ A **conformal structure** on a manifold is the class of metrics $g' = \Omega^2 g
 | $\mathcal{L}_X g = \lambda g$ | Conformal Killing equation |
 | $\mathrm{CONF}(M,g) \subseteq \mathrm{SO}(n+1,1)$ | Conformal algebra, dimension $\leq (n+1)(n+2)/2$ |
 | $\mathbb{R}^{n+1,1}$ | Conformal model space, signature $(n+1,1)$ |
-| $\mathcal{N}$ | Null cone; Möbius sphere = projectivised null cone |
+| $\mathcal{N}$ | N-Null cone; Möbius sphere = projectivised N-null cone |
 | $\operatorname{Pin}(n+1,1)$, $\operatorname{Spin}(n+1,1)$ | Pin and Spin groups of the conformal form |
 | $\mathrm{Cl}_{0,n}$ | Clifford algebra of the Vahlen matrices |
 | $L_g = \Delta_g + \frac{n-2}{4(n-1)}\operatorname{scal}_g$ | Conformal Laplacian (Yamabe operator) |

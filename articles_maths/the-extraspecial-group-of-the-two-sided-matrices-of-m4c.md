@@ -132,9 +132,9 @@ $$
 
 **Proof.** $L_{\vec e_x}$ and $R_{\vec e_x}$ commute, $L_{\vec e_x}$ has order four, and $L_{\vec e_x}R_{\vec e_x}$ has order two, because $(L_{\vec e_x}R_{\vec e_x})^{2}=L_{\vec e_x}^{2}R_{\vec e_x}^{2}=(-I)(-I)=I$. Every element of the subgroup is $L_{\vec e_x}^{a}(L_{\vec e_x}R_{\vec e_x})^{b}$ with $a\in\{0,1,2,3\}$ and $b\in\{0,1\}$, and these eight elements are distinct; the subgroup is abelian of order $8$, isomorphic to $\mathbb{Z}/4\times\mathbb{Z}/2$.
 
-**The maximal abelian subgroups.** Every abelian subgroup $A$ has $A\cap\{\pm I\}$ of order at most two, and its image in $G/\{\pm I\}$ is a totally isotropic subspace for the commutator form, of dimension at most two. Hence $|A|\le 2\cdot4=8$, and the bound is attained. The maximal abelian subgroups are therefore the inverse images of the maximal totally isotropic planes of $G/\{\pm I\}$, of order $8$.
+**The maximal abelian subgroups.** Every abelian subgroup $A$ has $A\cap\{\pm I\}$ of order at most two, and its image in $G/\{\pm I\}$ is a totally null subspace for the commutator form, of dimension at most two. Hence $|A|\le 2\cdot4=8$, and the bound is attained. The maximal abelian subgroups are therefore the inverse images of the maximal totally null planes of $G/\{\pm I\}$, of order $8$.
 
-**The count.** A maximal totally isotropic plane in a four-dimensional symplectic space over $\mathbb{F}_2$ has $3$ nonzero vectors, and there are $15$ nonzero vectors; the number of such planes is $15\cdot 6/(3\cdot 2)=15$. The group has fifteen maximal abelian subgroups, matching the fifteen non-central conjugacy classes below.
+**The count.** A maximal totally null plane in a four-dimensional symplectic space over $\mathbb{F}_2$ has $3$ nonzero vectors, and there are $15$ nonzero vectors; the number of such planes is $15\cdot 6/(3\cdot 2)=15$. The group has fifteen maximal abelian subgroups, matching the fifteen non-central conjugacy classes below.
 
 ## The Conjugacy Classes and the Representations
 

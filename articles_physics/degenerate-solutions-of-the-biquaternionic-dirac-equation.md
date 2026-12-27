@@ -7,7 +7,7 @@ Throughout, the boost factor $\tilde U_{\Psi,\mathrm b}$ is the rotor of the rap
 
 ## Introduction
 
-*The Dirac Equation in Biquaternionic Polar Variables* reads the Dirac equation through the complete polar decomposition of the field, and that decomposition exists exactly on the Regular elements. Its domain is the open set $N\neq0$ and its boundary is the cone $N=0$. This article takes the boundary as its subject. It asks what a solution of the Dirac equation looks like when the norm of the field vanishes at a point, and what the equation has to say about such a field.
+*The Dirac Equation in Biquaternionic Polar Variables* reads the Dirac equation through the complete polar decomposition of the field, and that decomposition exists exactly on the N-Regular elements. Its domain is the open set $N\neq0$ and its boundary is the cone $N=0$. This article takes the boundary as its subject. It asks what a solution of the Dirac equation looks like when the norm of the field vanishes at a point, and what the equation has to say about such a field.
 
 Three results organise the answer, and each corrects a guess that comes naturally.
 
@@ -45,7 +45,7 @@ $$
 
 **Definition.** A solution is **degenerate** at a point when $N\bigl(\tilde\Xi\bigr)=0$ there. It is degenerate when the condition holds at every point of its domain.
 
-The norm here is the quaternionic norm $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$, the corpus's $\langle\cdot\rangle_{\natural}$, which is the determinant of the matrix model and is multiplicative (*Introduction to the Four Strata of Regularity and Radiality*, §*The Quaternionic Norm*). Its value is $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and its zero set is the cone $\mathcal N$, of real dimension six inside the algebra's eight, singular at the apex and smooth elsewhere.
+The norm here is the quaternionic norm $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$, the corpus's $\langle\cdot\rangle_{\natural}$, which is the determinant of the matrix model and is multiplicative (*Introduction to the Four Strata of N-Regularity and Radiality*, §*The Quaternionic Norm*). Its value is $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and its zero set is the cone $\mathcal N$, of real dimension six inside the algebra's eight, singular at the apex and smooth elsewhere.
 
 Two facts about the cone are used throughout, and both are proved in the companion. On the cone the scalar part decides the spectral type: with $\tilde Q=Q_te_t+\vec Q$ and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$, the identity $N=Q_t^{2}+B^{2}$ makes $Q_t\neq0$ equivalent to $B^{2}\neq0$. And on the cone the non-zero elements fall into the two sectors
 
@@ -331,7 +331,7 @@ $$
 \tilde F^{2}=\Bigl[\lvert\vec V\rvert^{2}-\lvert\vec W\rvert^{2}+2i\,\vec V\cdot\vec W\Bigr]e_t ,
 $$
 
-so the field is a nilpotent exactly when the two real vectors are perpendicular with equal lengths, which is the radiative field with both invariants zero. The second is the complex isotropic model of a null direction, the algebraic form of a direction whose representative erases itself in one composition; a real lightlike displacement has $Q_t=ict\neq0$ and $B^2=\lvert\vec r\rvert^2\neq0$ away from the origin, so it lies in $\Sigma_{01}$ and not here.
+so the field is a nilpotent exactly when the two real vectors are perpendicular with equal lengths, which is the radiative field with both invariants zero. The second is the complex null model of a null direction, the algebraic form of a direction whose representative erases itself in one composition; a real lightlike displacement has $Q_t=ict\neq0$ and $B^2=\lvert\vec r\rvert^2\neq0$ away from the origin, so it lies in $\Sigma_{01}$ and not here.
 
 The sector has a plane and no weight. Its one complex invariant is the direction of the nilpotent, and a direction is what a null line carries. That is the difference in one sentence: $\Sigma_{01}$ keeps a plane and a complex number, and $\Sigma_{00}$ keeps a plane and no number.
 
@@ -347,7 +347,7 @@ $$
 \tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0,L}=0 .
 $$
 
-A non-zero solution requires $\tilde\Upsilon_{\Phi}$ to be a zero divisor, that is a null element, which is the massless dispersion relation $\nu_t^{\prime\,2}=\vec\nu_\Phi^{2}$. When it holds, each kernel is of complex dimension two.
+A non-zero solution requires $\tilde\Upsilon_{\Phi}$ to be a zero divisor, that is an N-null element, which is the massless dispersion relation $\nu_t^{\prime\,2}=\vec\nu_\Phi^{2}$. When it holds, each kernel is of complex dimension two.
 
 *Proposition.* Every non-zero solution of either one-sided equation is degenerate.
 
@@ -415,7 +415,7 @@ The degenerate solutions of the biquaternionic Dirac equation are the solutions 
 
 For a massive plane wave the polarization biquaternion is free. Every element of the algebra is the polarization of exactly one solution, the pair fixes only the split into its two components, and the factor $A=e_t+(i/\nu_m)\tilde\Upsilon_{\Phi}$ carries the field to its right component with $N(A)=2(1-\gamma)$. The degenerate massive plane waves are therefore exactly the polarizations on the cone, of real codimension two, carried along by a momentum of three parameters.
 
-The cone has two non-zero sectors. $\Sigma_{01}$ is $\tilde\Xi^{2}=\eta\tilde\Xi$ with $\eta\neq0$, a rank-one matrix with non-zero trace, in components $Q_x^{2}+Q_y^{2}+Q_z^{2}=-Q_t^{2}$ at $Q_t\neq0$, of six real parameters; its image and kernel under left multiplication are complementary, and it keeps a plane and a weight. $\Sigma_{00}$ is $\tilde\Xi^{2}=0$ with $\tilde\Xi\neq0$, a rank-one matrix with zero trace, in components an isotropic vector part at $Q_t=0$, of four real parameters; its image equals its kernel, and it keeps a plane and no weight.
+The cone has two non-zero sectors. $\Sigma_{01}$ is $\tilde\Xi^{2}=\eta\tilde\Xi$ with $\eta\neq0$, a rank-one matrix with non-zero trace, in components $Q_x^{2}+Q_y^{2}+Q_z^{2}=-Q_t^{2}$ at $Q_t\neq0$, of six real parameters; its image and kernel under left multiplication are complementary, and it keeps a plane and a weight. $\Sigma_{00}$ is $\tilde\Xi^{2}=0$ with $\tilde\Xi\neq0$, a rank-one matrix with zero trace, in components a null vector part at $Q_t=0$, of four real parameters; its image equals its kernel, and it keeps a plane and no weight.
 
 The polar word fails on both sectors, because its scale is read from the norm and the norm has vanished. What survives is the trace: the amplitude and the phase of a degenerate field are the modulus and the argument of $\eta=2Q_t$, a linear object where the word's reading was quadratic.
 
@@ -448,7 +448,7 @@ The letters $L$ and $R$ are the pair's two components and are fixed by the equat
 
 - *The Free Dirac Equation in Biquaternionic Form*, for the chiral pair, the one-sided and two-sided forms, and the argument that the pair's letters name two components and not two values. This article takes the equation from there and adds no term to it.
 - *The Dirac Equation in Biquaternionic Polar Variables*, for the word whose domain this article leaves, and for the two families of fields on the cone, the parts of definite value and the one-sided plane waves.
-- *Introduction to the Four Strata of Regularity and Radiality*, for the cone, its two strata, its two sectors, and the component forms of $\Sigma_{01}$ and $\Sigma_{00}$ that this article restates.
+- *Introduction to the Four Strata of N-Regularity and Radiality*, for the cone, its two strata, its two sectors, and the component forms of $\Sigma_{01}$ and $\Sigma_{00}$ that this article restates.
 - *Operator Chirality on the Biquaternion Algebra*, for the operator label, for the decomposition by a declared scalar-free unit, and for the list of objects that are offered as a home for chirality and are not one.
 - David Hestenes, *Space-Time Algebra* (Gordon and Breach, 1966; second edition Birkhäuser, 2015), for the null fields of the algebra and the reading of a degenerate spinor as a direction without a frame.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, second edition 2001), for the structure of the zero divisors of a Clifford algebra and the rank-one idempotents that this article's two sectors are.

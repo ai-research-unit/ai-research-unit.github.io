@@ -220,7 +220,7 @@ $$
 \{\tilde q:\det\mathsf{M}_2(\tilde q)=0\}=\{0\}.
 $$
 
-There is no null cone, no isotropic line and no zero divisor. The rank of the matrix is therefore two for every nonzero quaternion and zero only at the origin, and the rank stratification of the split-quaternion category collapses to two strata.
+There is no null cone, no null line and no zero divisor. The rank of the matrix is therefore two for every nonzero quaternion and zero only at the origin, and the rank stratification of the split-quaternion category collapses to two strata.
 
 | condition | stratum | dimension | elements |
 |---|---|---|---|
@@ -394,7 +394,7 @@ so the Hermitian part is the scalar part, of dimension one, and the anti-Hermiti
 2. There is no faithful real model of degree two, and the least real degree is four; the image has real dimension four inside eight.
 3. Left and right multiplication stay inside the image and are two commuting copies of the algebra in $M_4(\mathbb{R})$, related by $R_{\tilde q}=C L_{\tilde q^{*}}C$ with $C$ the conjugate transpose, intersecting in the scalars.
 4. The trace is $2q_t$ and the traceless part is the three-dimensional space of anti-Hermitian matrices.
-5. The determinant is the norm $N$, positive definite, with no null cone; every nonzero element is invertible and the rank is two or zero.
+5. The determinant is the norm $N$, positive definite, with no N-null cone; every nonzero element is invertible and the rank is two or zero.
 6. The discriminant is $-4\lVert\vec v\rVert^{2}$, so the eigenvalues are the conjugate pair $q_t\pm i\lVert\vec v\rVert$ and every non-scalar element is diagonalisable.
 7. The spectral projectors are $\tfrac12(I_2\mp i\mathsf{M}_2(u))$, Hermitian, rank one, orthogonal, they are the images of the idempotents $\tfrac12(e_t\mp iu)$ of the complexified algebra, and $P_\pm$ belongs to $\lambda_\pm$.
 8. The adjugate is the conjugate transpose, every element of the image is conformal normal, and $\mathsf{M}_2(\mathbb{H})\setminus\{0\}=\mathbb{R}_{>0}\cdot SU(2)$.

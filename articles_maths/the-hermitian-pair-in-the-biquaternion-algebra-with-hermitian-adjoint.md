@@ -39,7 +39,7 @@ $$
 \boxed{\;\mathrm{Hp}_{\tilde{Q}_1}(x) = \tilde{Q}_1\,x\,\tilde{Q}_1^{*}\;}
 $$
 
-of *Two-Sided Operators on the Regular stratum*, §*The Two-Sided Operator of the Word*. Its two general laws read in this algebra as the composition
+of *Two-Sided Operators on the N-Regular stratum*, §*The Two-Sided Operator of the Word*. Its two general laws read in this algebra as the composition
 
 $$
 \mathrm{Hp}_{\tilde{Q}_1\tilde Q_2} = \mathrm{Hp}_{\tilde{Q}_1}\circ\mathrm{Hp}_{\tilde Q_2},
@@ -72,7 +72,7 @@ $$
 \langle\mathrm{Hp}_{\tilde{Q}_1}(x)\rangle_{\natural} = |\langle\tilde{Q}_1\rangle_{\natural}|^{2}\,\langle x\rangle_{\natural}
 $$
 
-is the general similarity statement of *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint* in its biquaternion form. The operator is *Two-Sided Operators on the Regular stratum*, §*The Two-Sided Operator of the Word*; the Lorentzian application is *Biquaternion Rotations and Lorentz Transformations*.
+is the general similarity statement of *The Hermitian Pair of Operators on a Hermitian Algebra with Hermitian Adjoint* in its biquaternion form. The operator is *Two-Sided Operators on the N-Regular stratum*, §*The Two-Sided Operator of the Word*; the Lorentzian application is *Biquaternion Rotations and Lorentz Transformations*.
 
 **Corollary (the operator is not an automorphism off the slice).** $\mathrm{Hp}_{\tilde{Q}_1}(xy) = \mathrm{Hp}_{\tilde{Q}_1}(x)\mathrm{Hp}_{\tilde{Q}_1}(y)$ holds exactly when $\tilde{Q}_1^{*}\tilde{Q}_1 = 1$, which is the general unitality and automorphism theorem of *Completely Positive Maps of a Hermitian Algebra with Hermitian Adjoint*; the insertion between $x$ and $y$ is the defect $\tilde{Q}_1^{*}\tilde{Q}_1$, and the Hermitian pair is an automorphism only on the slice.
 
@@ -97,7 +97,7 @@ $$
 
 so the scalar form of the dagger is the standard Hermitian form of $\mathbb{C}^{4}$ and the blade form is the coefficient form twisted by the signature of the quaternion units, as in *The Blade Form and the Hermitian Structure with Hermitian Adjoint*.
 
-**Corollary (the cone in coordinates).** The Hermitian cone of $\mathbb{B}$ is the image of $x \mapsto x^{\dagger}x$; over the positive involution it is the cone of the $C^{*}$-algebra $M_2(\mathbb{C})$, whose scalar part is $\sum_\mu|Q_{1,\mu}|^{2}$ and whose boundary elements are the singular matrices; its restriction to the Hermitian subspace has the Lorentzian cone of $\mathbb{B}_{\Psi}$ on its diagonal, which is the null cone of *The Topology of the Zero-Divisor Cone*.
+**Corollary (the cone in coordinates).** The Hermitian cone of $\mathbb{B}$ is the image of $x \mapsto x^{\dagger}x$; over the positive involution it is the cone of the $C^{*}$-algebra $M_2(\mathbb{C})$, whose scalar part is $\sum_\mu|Q_{1,\mu}|^{2}$ and whose boundary elements are the singular matrices; its restriction to the Hermitian subspace has the Lorentzian cone of $\mathbb{B}_{\Psi}$ on its diagonal, which is the N-null cone of *The Topology of the Zero-Divisor Cone*.
 
 ## Summary
 

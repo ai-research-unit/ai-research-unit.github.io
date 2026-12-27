@@ -29,13 +29,13 @@ The halving map is a bijection between the roots of $+1$ and the idempotents: ev
 
 At $\vec u=\vec e_z$ the pair is the diagonal matrix units, orthogonal, complete and primitive.
 
-A nilpotent is an element of vanishing square, necessarily pure and isotropic:
+A nilpotent is an element of vanishing square, necessarily pure and null:
 
 $$
 \tilde Q_{\mathrm{nil}}^{2}=0\iff Q_t=0\ \text{and}\ (\vec Q,\vec Q)=0,
 $$
 
-with $Q_t$ the scalar coefficient and $\vec Q$ the vector part. The index is two and there is no other — a vanishing cube already forces a vanishing square — and the nilpotents form a real four-dimensional cone in the vector subspace. In real coordinates $\tilde Q_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$ with $r>0$ and $\vec u_p,\vec u_{p'}$ orthogonal real unit vectors: the two real parts of a nilpotent are orthogonal and of equal length, which is the whole content of the complex isotropy condition.
+with $Q_t$ the scalar coefficient and $\vec Q$ the vector part. The index is two and there is no other — a vanishing cube already forces a vanishing square — and the nilpotents form a real four-dimensional cone in the vector subspace. In real coordinates $\tilde Q_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$ with $r>0$ and $\vec u_p,\vec u_{p'}$ orthogonal real unit vectors: the two real parts of a nilpotent are orthogonal and of equal length, which is the whole content of the complex null condition.
 
 ### 2. The minimal left ideals and the chirality operator
 
@@ -135,7 +135,7 @@ The nilpotent cone is not the light cone. A material element $\tilde R_\Phi=ir'_
 
 ## Five-Sentence Summary
 
-1. An idempotent is a root of $+1$ halved and the halving map is a bijection, with three families — the trivial pair, the Hermitian ones over $S^{2}$, and a four-real-parameter non-Hermitian family — while a nilpotent is pure and isotropic of index two and forms a real four-dimensional cone.
+1. An idempotent is a root of $+1$ halved and the halving map is a bijection, with three families — the trivial pair, the Hermitian ones over $S^{2}$, and a four-real-parameter non-Hermitian family — while a nilpotent is pure and null of index two and forms a real four-dimensional cone.
 2. An idempotent generates a minimal left ideal of complex dimension two, the algebra is the direct sum of the two ideals at an axis, and being simple it has no two-sided carrier, so every carrier is a plane whose first closure is a minimal left ideal, and the axis is a parameter.
 3. The four corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$ with a parity grading, and the corner functional $Q_t-iQ_z$ is linear but not multiplicative because the algebra is simple.
 4. The Hermitian idempotents are the pure states, sitting exactly on the $N$-cone, and the Hermitian roots of $+1$ are the two-outcome observables — though not every observable is a root.

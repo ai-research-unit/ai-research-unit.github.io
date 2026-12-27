@@ -4,7 +4,7 @@
 
 This article inverts the biquaternion Fourier transform at the frequencies where the symbol is **not an invertible element**, and it does so inside the algebra. **The work is done inside the algebra and nowhere else**: no two-by-two array appears, no array of operators is written, and no statement is carried by a determinant or an adjugate of an array. The objects are elements of $\mathbb{B}$, the operator of left multiplication, and subspaces of the algebra read as a module over itself. The word *coordinates* is used in one sense only, the four Peirce components of an element, and those components stay in their four subspaces and are never assembled into an array.
 
-**Status.** §*The Algebra, the Conjugate and the Norm* and §*The Degenerate Set and the Rank of Left Multiplication* are proved from the eight-coordinate product; the determinant of the regular representation and the three values of the rank are quoted from *The Fourier Transform and the Symbol of a Differential Operator*, where they are proved. §*Inversion in the Algebra* is proved, quoting Plancherel with its constant from *The Inverse Fourier Transform of a Symbol*. §*Two Generalised Inverses* is proved, the existence of the Moore–Penrose inverse in a finite-dimensional inner-product space being standard and quoted as such. §*The Exponential on the Degenerate Set* quotes the three closed forms of *Biquaternion Elementary Functions* with their hypotheses and proves everything else. §*Inversion When the Symbol Is Nowhere Invertible* is proved for the two families whose null element is fixed up to a scalar, and the remaining case is labelled **open** with its obstacle named. **No part of the article is a programme.**
+**Status.** §*The Algebra, the Conjugate and the Norm* and §*The Degenerate Set and the Rank of Left Multiplication* are proved from the eight-coordinate product; the determinant of the regular representation and the three values of the rank are quoted from *The Fourier Transform and the Symbol of a Differential Operator*, where they are proved. §*Inversion in the Algebra* is proved, quoting Plancherel with its constant from *The Inverse Fourier Transform of a Symbol*. §*Two Generalised Inverses* is proved, the existence of the Moore–Penrose inverse in a finite-dimensional inner-product space being standard and quoted as such. §*The Exponential on the Degenerate Set* quotes the three closed forms of *Biquaternion Elementary Functions* with their hypotheses and proves everything else. §*Inversion When the Symbol Is Nowhere Invertible* is proved for the two families whose N-null element is fixed up to a scalar, and the remaining case is labelled **open** with its obstacle named. **No part of the article is a programme.**
 
 **The equation.** Let $P(D)=\sum_{\lvert\alpha\rvert\le m}a_\alpha D^\alpha$ have constant coefficients in $\mathbb{B}$ and symbol $\sigma_P(\zeta)=\sum a_\alpha(i\zeta)^\alpha$, with $\zeta\in\mathbb{R}^n$ and $n$ the number of variables, as in *The Fourier Transform and the Symbol of a Differential Operator*. The equation to invert is
 
@@ -137,11 +137,11 @@ $$
 N(Q)=\lvert q_0\rvert^{2}-\lvert q_1\rvert^{2}+2i\langle q_0,q_1\rangle ,
 $$
 
-so $Q$ is null exactly when $\lvert q_0\rvert=\lvert q_1\rvert$ and $\langle q_0,q_1\rangle=0$; and every nonzero null element has the form $Q=q_0(e_t+ir)$ with $r$ a real pure unit, that is $Q=2q_0\tilde Q_{\mathrm{id},r}$ with $\tilde Q_{\mathrm{id},r}=\tfrac12(e_t+ir)$ an idempotent.
+so $Q$ is null exactly when $\lvert q_0\rvert=\lvert q_1\rvert$ and $\langle q_0,q_1\rangle=0$; and every nonzero N-null element has the form $Q=q_0(e_t+ir)$ with $r$ a real pure unit, that is $Q=2q_0\tilde Q_{\mathrm{id},r}$ with $\tilde Q_{\mathrm{id},r}=\tfrac12(e_t+ir)$ an idempotent.
 
 *Proof.* Expanding $N(Q)=\sum_\mu(a_\mu+ib_\mu)^{2}$ gives the two parts as stated. If $q_0\neq0$ the two conditions give that $r=q_0^{-1}q_1$ is real, pure and of unit norm; and $q_0=0$ forces $q_1=0$. Finally $(e_t+ir)^{2}=e_t+2ir-r^{2}=2(e_t+ir)$, since $r^{2}=-e_t$.
 
-**Remark (the dimension, and the one thing the reading does not say).** The parameters are four in $q_0$ and two in $r$, so the null set has **real dimension six in eight**, the codimension two of *The Fourier Transform and the Symbol of a Differential Operator*. **The reading is a factorisation and not a product decomposition**: $q_0$ and $r$ do not commute in general, and $Q=2q_0\tilde Q_{\mathrm{id},r}$ is a left multiple of an idempotent, not a scalar multiple of one.
+**Remark (the dimension, and the one thing the reading does not say).** The parameters are four in $q_0$ and two in $r$, so the N-null set has **real dimension six in eight**, the codimension two of *The Fourier Transform and the Symbol of a Differential Operator*. **The reading is a factorisation and not a product decomposition**: $q_0$ and $r$ do not commute in general, and $Q=2q_0\tilde Q_{\mathrm{id},r}$ is a left multiple of an idempotent, not a scalar multiple of one.
 ## Inversion in the Algebra
 
 ### The Inverse Is the Conjugate Over the Norm
@@ -247,11 +247,11 @@ $$
 
 *Proof.* The norm is multiplicative, so $N(\exp S)=\exp(2S_t)N(\exp\vec S)$ and it remains to compute the second factor. In the first case $N(\vec U)=-1$ for a pure unit and the closed form gives $\cos^{2}B+\sin^{2}B=1$. In the second case $\vec S^{2}=0$, so $N(e_t+\vec S)=(e_t+\vec S)(e_t-\vec S)=e_t$, the conjugate of a pure element being its negative. In the third case the factor is $N(e_t)=1$.
 
-### No Nonzero Null Element Is an Exponential
+### No Nonzero N-Null Element Is an Exponential
 
 **Theorem (the degenerate set is outside the image of the exponential).** Let $\sigma\neq0$ with $N(\sigma)=0$. Then there is no $S\in\mathbb{B}$ with $\exp S=\sigma$.
 
-*Proof.* The image of the exponential is the group of invertibles, a statement of *Biquaternion Elementary Functions* whose hypothesis is that the element be one biquaternion and whose proof is the surjectivity of the logarithm onto the invertibles. A nonzero null element is not invertible by the unit criterion, so it is not in the image. The three closed forms give the same conclusion a second way, each of them producing an invertible element.
+*Proof.* The image of the exponential is the group of invertibles, a statement of *Biquaternion Elementary Functions* whose hypothesis is that the element be one biquaternion and whose proof is the surjectivity of the logarithm onto the invertibles. A nonzero N-null element is not invertible by the unit criterion, so it is not in the image. The three closed forms give the same conclusion a second way, each of them producing an invertible element.
 
 **Remark (why the inversion is done in the algebra).** The inverse kernel of the transform is an exponential because the frequency enters it through an invertible element, and the inversion of *Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set* is a residue calculus in the variable that carries that exponential. **At a point where the symbol is not invertible there is no exponential to take a residue of**, so the calculus has no object to act on; that is not a defect of that article but the reason this one works with the element and its conjugate.
 
@@ -261,8 +261,8 @@ $$
 
 | Case of the closed form | Condition | Intersection with the null set | Why the closed form misses it |
 |---|---|---|---|
-| $B^{2}\neq0$ | the vector part is not isotropic | $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$, one eigenvalue $0$ | $\exp$ of it has eigenvalues $\exp(2\sigma_t)$ and $1$, neither zero |
-| $B^{2}=0$, $\vec S\neq0$ | the vector part is isotropic and nonzero | $\sigma_t=0$, so $\sigma^{2}=0$ | $\exp$ of a nilpotent is unipotent, hence an invertible element |
+| $B^{2}\neq0$ | the vector part is not null | $\sigma=2\sigma_t\tilde Q_{\mathrm{id}}$, one eigenvalue $0$ | $\exp$ of it has eigenvalues $\exp(2\sigma_t)$ and $1$, neither zero |
+| $B^{2}=0$, $\vec S\neq0$ | the vector part is null and nonzero | $\sigma_t=0$, so $\sigma^{2}=0$ | $\exp$ of a nilpotent is unipotent, hence an invertible element |
 | $\vec S=0$ | the element is central | $\sigma=0$ only | the scalar exponential never vanishes |
 
 **Corollary (the nilpotent ray is carried to a line of invertibles).** For $\vec S\neq0$ with $\vec S^{2}=0$ and $S_t=0$ the element $\vec S$ is nilpotent and $\exp\vec S=e_t+\vec S$ is unipotent: An invertible element, the identity plus the nilpotent. **The exponential therefore never returns to the nilpotent half**, which is the exact sense in which its parametrisation cannot reach the half on which the inversion has to be done.
@@ -295,13 +295,13 @@ $$
 
 ### What Remains Open
 
-**The open case, stated precisely.** Let $N(\sigma_P)\equiv0$ with the null element $\sigma_P(\zeta)$ **not** of the form $\mu(\zeta)S$ for a fixed null $S$. The image of $L_{\sigma_P(\zeta)}$ is then a four-dimensional subspace depending on $\zeta$, and solvability requires $\mathcal{F}[g](\zeta)$ to lie in it for almost every $\zeta$. **The following are open here.**
+**The open case, stated precisely.** Let $N(\sigma_P)\equiv0$ with the N-null element $\sigma_P(\zeta)$ **not** of the form $\mu(\zeta)S$ for a fixed null $S$. The image of $L_{\sigma_P(\zeta)}$ is then a four-dimensional subspace depending on $\zeta$, and solvability requires $\mathcal{F}[g](\zeta)$ to lie in it for almost every $\zeta$. **The following are open here.**
 
 - Whether the pointwise conditions are simultaneously satisfiable by the transform of one function, that is, whether the range of $P(D)$ is closed in $L^2$.
 - Whether the projection $\sigma_P(\zeta)\sigma_P(\zeta)^{+}$ onto that image varies measurably in $\zeta$, and whether the resulting family defines a bounded projection on $L^2$.
-- The kernel of $P(D)$ when the null element varies, which is infinite-dimensional in the two model families and undescribed in general.
+- The kernel of $P(D)$ when the N-null element varies, which is infinite-dimensional in the two model families and undescribed in general.
 
-**Remark (why the constant-coefficient case is not a formality).** In the two families the projection is constant, so the pointwise conditions assemble into one condition on $g$. **When the null element varies, so does the projection, and a family of projections that does not commute with the multiplier need not integrate to a projection on $L^2$**; that is the obstacle, not a gap in technique.
+**Remark (why the constant-coefficient case is not a formality).** In the two families the projection is constant, so the pointwise conditions assemble into one condition on $g$. **When the N-null element varies, so does the projection, and a family of projections that does not commute with the multiplier need not integrate to a projection on $L^2$**; that is the obstacle, not a gap in technique.
 
 **Remark (what the algebra does and does not settle).** Every statement about a single frequency is a statement about one element and its conjugate, settled completely above. **It does not turn a family of frequencies into one problem in the algebra**: the elements $\sigma_P(\zeta)$ vary with $\zeta$, and the projections at the null frequencies need not be the idempotents met above.
 
@@ -313,9 +313,9 @@ On the idempotent half the image and the kernel of left multiplication are compl
 
 The generalised inverse on the set is a single formula, $\sigma^{+}=\sigma^{*}/(2\lVert\sigma\rVert^{2})$, valid on both halves, and it is the Moore–Penrose inverse of left multiplication: its two products $\sigma\sigma^{+}$ and $\sigma^{+}\sigma$ are the orthogonal projections onto the image and onto the orthogonal complement of the kernel. The Drazin inverse answers the other question and kills the nilpotent direction. **When the norm is not identically zero the set costs uniqueness and boundedness but not existence**, because it has measure zero.
 
-The route through the exponential closes before it reaches the set: each of the three closed forms produces an invertible element, so no nonzero null element is an exponential, and a residue calculus has no object at a null frequency.
+The route through the exponential closes before it reaches the set: each of the three closed forms produces an invertible element, so no nonzero N-null element is an exponential, and a residue calculus has no object at a null frequency.
 
-When the norm vanishes identically the obstruction is real: the range is proper at every frequency, the condition is $SS^{+}g=g$, and the inversion is a scalar inversion after a fixed projection. That is proved for the two families whose null element is fixed up to a scalar; a null element varying with the frequency is open, with the failure of the pointwise projections to integrate named as the obstacle.
+When the norm vanishes identically the obstruction is real: the range is proper at every frequency, the condition is $SS^{+}g=g$, and the inversion is a scalar inversion after a fixed projection. That is proved for the two families whose N-null element is fixed up to a scalar; an N-null element varying with the frequency is open, with the failure of the pointwise projections to integrate named as the obstacle.
 
 ## Summary of Notation
 
@@ -351,7 +351,7 @@ When the norm vanishes identically the obstruction is real: the range is proper 
 | $\sigma^{D}$ | The Drazin inverse |
 | $T^{+}$, $T^{D}$ | The Moore–Penrose and Drazin inverses of a linear map |
 | $k$ | The index of a linear map, the least $k$ with $\operatorname{rank}T^{k+1}=\operatorname{rank}T^{k}$ |
-| $S$, $N_0$ | Fixed nonzero null elements used as model coefficients |
+| $S$, $N_0$ | Fixed nonzero N-null elements used as model coefficients |
 | $\mu$ | A scalar polynomial multiplier in the model families |
 | $\Delta$ | The Laplacian, the scalar factor of the two families |
 | $B$ | The value with $B^{2}=S_x^{2}+S_y^{2}+S_z^{2}$ in the closed forms |
@@ -362,11 +362,11 @@ When the norm vanishes identically the obstruction is real: the range is proper 
 
 ## Further Reading
 
-- *The Fourier Transform and the Symbol of a Differential Operator*, for the operator and its symbol, the determinant $\lvert N\rvert^{4}$ of the regular representation, the three values of the rank, and the codimension of the null cone.
+- *The Fourier Transform and the Symbol of a Differential Operator*, for the operator and its symbol, the determinant $\lvert N\rvert^{4}$ of the regular representation, the three values of the rank, and the codimension of the N-null cone.
 - *The Inverse Fourier Transform of a Symbol*, for the transform and its glyph, for Plancherel with its constant, and for the distinction between the pole order and the degree.
 - *Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set*, for the residue inversion in a plane of the root, which is the route that closes before the degenerate set.
 - *Biquaternion Elementary Functions*, for the three closed forms of the exponential and for the image of the exponential, both quoted with hypotheses.
 - *The Three Kernel Placements of the Biquaternion Fourier Transform*, for the left placement, which transposes every formula of §*Inversion in the Algebra*.
 - *Special Element and Peirce Conventions*, for the Peirce vocabulary and for the statement that no pair of idempotents is preferred.
 - *Primitive Idempotents and Minimal Left Ideals* and *Off-Diagonal Peirce Components and Noncentral Idempotents*, for the division property of a diagonal corner and the product rule of the corners.
-- *Norm and Unitary Conventions* and *Product and Form Conventions*, for the forms of the algebra and their letters, and for why the positive definite form and the isotropic norm must not be identified.
+- *Norm and Unitary Conventions* and *Product and Form Conventions*, for the forms of the algebra and their letters, and for why the positive definite form and the null norm must not be identified.

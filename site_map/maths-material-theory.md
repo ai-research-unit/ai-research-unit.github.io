@@ -54,15 +54,15 @@
 
 <a href="../articles_maths/the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>
 
-<a href="../articles_maths/the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>
+<a href="../articles_maths/the-n-null-cone-and-the-level-sets-of-the-norm.html">The N-Null Cone and the Level Sets of the Norm</a>
 
 <a href="../articles_maths/the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>
 
-#### Regularity and Radiality
+#### N-Regularity and Radiality
 
-<a href="../articles_maths/regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a>
+<a href="../articles_maths/n-regularity-and-radiality-the-two-quadratic-conditions.html">N-Regularity and Radiality: The Two Quadratic Conditions</a>
 
-<a href="../articles_maths/the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>
+<a href="../articles_maths/the-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality</a>
 
 <a href="../articles_maths/potency-classes-and-the-four-strata.html">Potency Classes and the Four Strata</a>
 
@@ -78,9 +78,9 @@
 
 <a href="../articles_maths/the-carriers-and-the-zero-divisor-cone.html">The Carriers and the Zero-Divisor Cone</a>
 
-<a href="../articles_maths/the-annihilators-of-a-non-regular-element.html">The Annihilators of a Non-Regular Element</a>
+<a href="../articles_maths/the-annihilators-of-an-n-null-element.html">The Annihilators of an N-Null Element</a>
 
-<a href="../articles_maths/the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>
+<a href="../articles_maths/the-topology-of-the-n-null-cone.html">The Topology of the N-Null Cone</a>
 
 #### Analysis on a Material Sector
 

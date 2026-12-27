@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The biquaternion carrier carries two preferred forms: the standard Hermitian form $H$ and the standard complex-bilinear form $B_{\mathrm{std}}$. This article fixes their definitions, Gram matrices, symmetry or sesquilinearity, actions under $J$, positivity or isotropy, and isometry groups. It uses no product.
+The biquaternion carrier carries two preferred forms: the standard Hermitian form $H$ and the standard complex-bilinear form $B_{\mathrm{std}}$. This article fixes their definitions, Gram matrices, symmetry or sesquilinearity, actions under $J$, positivity or null vectors, and isometry groups. It uses no product.
 
 The carrier is *The Complex Four-Dimensional Space of the Biquaternion Carrier*; the operator $J$ is *The Complex Structure $J$ of the Biquaternion Carrier*; the real and imaginary parts of the forms are computed in *The Realification of the Biquaternion Carrier*. The fuller C4 treatment is *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{4}$*. The general space of sesquilinear forms on the carrier is *The Sesquilinear Forms on the Biquaternion Carrier* when present, and *The Sesquilinear Forms on $\mathbb{C}^{4}$*.
 
@@ -55,12 +55,12 @@ B_{\mathrm{std}}(J\tilde Q,J\tilde R)=-B_{\mathrm{std}}(\tilde Q,\tilde R).
 $$
 Thus $J$ is $B_{\mathrm{std}}$-self-adjoint and $B_{\mathrm{std}}$ is anti-invariant under $J$: $B_{\mathrm{std}}(J\tilde Q,\tilde R)=B_{\mathrm{std}}(\tilde Q,J\tilde R)$ and $B_{\mathrm{std}}(J\tilde Q,J\tilde R)=-B_{\mathrm{std}}(\tilde Q,\tilde R)$.
 
-**Nondegeneracy and the isotropic set.** $B_{\mathrm{std}}$ is symmetric and nondegenerate. Its isotropic set is
+**Nondegeneracy and the null set.** $B_{\mathrm{std}}$ is symmetric and nondegenerate. Its null set is
 $$
 \mathcal{Q}=\{\tilde Q\in\mathbb{C}^{4}:B_{\mathrm{std}}(\tilde Q,\tilde Q)=0\}
 =\{\tilde Q:Q_t^2+Q_x^2+Q_y^2+Q_z^2=0\}.
 $$
-Its projectivisation is a smooth quadric in $\mathbb{CP}^{3}$, isomorphic to $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$; the maximal $B_{\mathrm{std}}$-isotropic subspaces have complex dimension $2$ and form two rulings.
+Its projectivisation is a smooth quadric in $\mathbb{CP}^{3}$, isomorphic to $\mathbb{CP}^{1}\times\mathbb{CP}^{1}$; the maximal $B_{\mathrm{std}}$-null subspaces have complex dimension $2$ and form two rulings.
 
 **Isometry group.** The $\mathbb{C}$-linear operators preserving $B_{\mathrm{std}}$ form the complex orthogonal group
 $$
@@ -92,7 +92,7 @@ The other two product forms, the plain form $P$ and the Krein form $\mathrm{Kr}$
 - The standard Hermitian form $H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$ is sesquilinear, positive definite, conjugate-symmetric, of Gram matrix $I_4$, with isometry group $\mathrm{U}(4)$ of real dimension $16$.
 - The standard bilinear form $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$ is complex-bilinear, symmetric, nondegenerate, of Gram matrix $I_4$, with isometry group $\mathrm{O}(4,\mathbb{C})$ of complex dimension $6$.
 - $H$ is $J$-invariant with the two complementary signs; $B_{\mathrm{std}}$ is $J$-anti-invariant.
-- The isotropic set of $B_{\mathrm{std}}$ is the smooth quadric $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ with two rulings of maximal isotropic planes.
+- The null set of $B_{\mathrm{std}}$ is the smooth quadric $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$ with two rulings of maximal null planes.
 - Once products are introduced, $H$ is the scalar part of the plain sesquilinear product and $B_{\mathrm{std}}$ that of the quaternionic bilinear product; no product is defined here.
 
 ## Summary of Notation
@@ -103,7 +103,7 @@ The other two product forms, the plain form $P$ and the Krein form $\mathrm{Kr}$
 | $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$ | the standard bilinear form; not the biquaternion $B$ |
 | $\mathrm{U}(4)$ | the isometry group of $H$ |
 | $\mathrm{O}(4,\mathbb{C})$ | the isometry group of $B_{\mathrm{std}}$ |
-| $\mathcal{Q}$ | the isotropic cone of $B_{\mathrm{std}}$ |
+| $\mathcal{Q}$ | the null cone of $B_{\mathrm{std}}$ |
 
 Conventions follow *Algebra and Element Conventions* and *Product and Form Conventions*.
 

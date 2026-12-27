@@ -98,7 +98,7 @@ $$
 \mathcal{S}(\tilde{Ϛ}_{\Psi,D}) = h\!\left(\sqrt{1 - 4\,\mathrm{Sc}\,\langle\tilde{Ϛ}_{\Psi,D}\rangle_{\natural}}\right) = h\!\left(|p_+ - p_-|\right) \le \ln 2 ,
 $$
 
-so a biased record is cheaper to erase than a uniform one. Conditioned on a single outcome, on the other hand, the record is **pure**: $\tilde{Ϛ}_{\Psi,D} = \tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde{Ϛ}_{\Psi,D} = \tilde\Pi_{\mathrm{id},--}(\vec u)$, an element of the null cone, with $\langle\tilde{Ϛ}_{\Psi,D}\rangle_{\natural} = 0$ and $\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) = 0$. The record is pure when the demon conditions on its knowledge and mixed when the demon averages over it, and the erasure cost is set by the mixture — a distinction that the biquaternion norm makes visible, since it is maximal on the mixed record and vanishes on the conditioned one.
+so a biased record is cheaper to erase than a uniform one. Conditioned on a single outcome, on the other hand, the record is **pure**: $\tilde{Ϛ}_{\Psi,D} = \tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde{Ϛ}_{\Psi,D} = \tilde\Pi_{\mathrm{id},--}(\vec u)$, an element of the N-null cone, with $\langle\tilde{Ϛ}_{\Psi,D}\rangle_{\natural} = 0$ and $\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) = 0$. The record is pure when the demon conditions on its knowledge and mixed when the demon averages over it, and the erasure cost is set by the mixture — a distinction that the biquaternion norm makes visible, since it is maximal on the mixed record and vanishes on the conditioned one.
 
 ### The Definite Record and the Idempotent Projection
 

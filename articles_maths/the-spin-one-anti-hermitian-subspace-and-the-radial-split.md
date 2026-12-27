@@ -12,7 +12,7 @@ The spectrum has a shape of its own here. Both eigenvalues are purely imaginary,
 
 The article ends by comparing the degenerate loci of the three carriers. On the centre the spectrum is degenerate everywhere and the norm is regular; on the plane the norm is degenerate everywhere and the spectrum is regular; on the vector part both are regular away from the origin. On the closure the two degenerate loci are disjoint except at the origin, which is a sharper statement than the carrier comparison and is proved below.
 
-The companion article is *The Spin-One Anti-Hermitian Subspace and the Regular Split*, where the first predicate is computed: the norm there is indefinite of inertia $(3,1)$ with a cone of real dimension $3$. The subspace itself is *Introduction to the Spin-One Anti-Hermitian Subspace*. The predicates and the four strata are defined in *Introduction to the Four Strata of Regularity and Radiality*.
+The companion article is *The Spin-One Anti-Hermitian Subspace and the N-Regular Split*, where the first predicate is computed: the norm there is indefinite of inertia $(3,1)$ with a cone of real dimension $3$. The subspace itself is *Introduction to the Spin-One Anti-Hermitian Subspace*. The predicates and the four strata are defined in *Introduction to the Four Strata of N-Regularity and Radiality*.
 
 Nothing below is a statement of physics. The algebra $\mathbb{B}$ is real, of dimension $8$, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_k^{2}=-e_t$, and with $i$ an element commuting with the units and $i^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu=q_\mu+iq'_\mu$ complex. The pure part is $\mathfrak{k}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\}$, an element of it is written $\vec v$ with $\lvert\vec v\rvert^{2}=v_x^{2}+v_y^{2}+v_z^{2}$, and the star is the Hermitian conjugation.
 
@@ -123,11 +123,11 @@ $$
 \bigl(\mathcal N\cap\mathbb{B}_{\Phi}\bigr)\cap\bigl(\mathcal S\cap\mathbb{B}_{\Phi}\bigr)=\{0\}.
 $$
 
-*Proof.* An element of the closure is Non-Regular when $\lvert\vec v\rvert^{2}=\lambda^{2}$ and Non-Radial when $\lvert\vec v\rvert^{2}=0$. Both hold only when $\lambda=0$ and $\vec v=0$.
+*Proof.* An element of the closure is N-Null when $\lvert\vec v\rvert^{2}=\lambda^{2}$ and Non-Radial when $\lvert\vec v\rvert^{2}=0$. Both hold only when $\lambda=0$ and $\vec v=0$.
 
-**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is Non-Regular ($N=0$) and the non-radial locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
+**Remark (the contrast with the plane).** On the spinor plane the opposite happens: every element is N-Null ($N=0$) and the non-radial locus is the origin alone, so the two loci coincide in one point of a plane that is entirely in the first of them. On the closure of the vector part the two loci are a cone and a line, and they meet in one point without one containing the other. On the centre they are the whole centre and the origin, and the second is contained in the first.
 
-**Remark (the four combinations inside the closure).** The closure contains elements of three of the four strata. The elements with a nonzero vector part off the null cone are in $\Sigma_{11}$; the elements of the line away from the origin are in $\Sigma_{10}$; the elements of the null cone with a nonzero vector part are in $\Sigma_{01}$; and the origin is the only element of $\Sigma_{00}$. So the closure is a space in which all four strata are represented, which is not true of any of the three carriers.
+**Remark (the four combinations inside the closure).** The closure contains elements of three of the four strata. The elements with a nonzero vector part off the N-null cone are in $\Sigma_{11}$; the elements of the line away from the origin are in $\Sigma_{10}$; the elements of the N-null cone with a nonzero vector part are in $\Sigma_{01}$; and the origin is the only element of $\Sigma_{00}$. So the closure is a space in which all four strata are represented, which is not true of any of the three carriers.
 
 ## The Partner Half
 
@@ -155,7 +155,7 @@ and its two eigenvalues are $\lambda\pm\lvert\vec v\rvert$, real and symmetric a
 
 ## Summary
 
-On the anti-Hermitian closure the square of the vector part is $\lvert\vec v\rvert^{2}$, a non-negative real number, so the degenerate locus of the closure is the line $\mathbb{R}(ie_t)$ and the spectrum of $i\lambda+\vec v$ is the purely imaginary pair $i(\lambda\pm\lvert\vec v\rvert)$. On the carrier the spectrum is $\pm i\lvert\vec v\rvert$, distinct for every nonzero $\vec v$, so the carrier is Radial away from the origin and avoids the degenerate cone entirely. On the closure the degenerate cone and the null cone are disjoint except at the origin, and the closure meets all four strata while no carrier meets more than one.
+On the anti-Hermitian closure the square of the vector part is $\lvert\vec v\rvert^{2}$, a non-negative real number, so the degenerate locus of the closure is the line $\mathbb{R}(ie_t)$ and the spectrum of $i\lambda+\vec v$ is the purely imaginary pair $i(\lambda\pm\lvert\vec v\rvert)$. On the carrier the spectrum is $\pm i\lvert\vec v\rvert$, distinct for every nonzero $\vec v$, so the carrier is Radial away from the origin and avoids the degenerate cone entirely. On the closure the degenerate cone and the N-null cone are disjoint except at the origin, and the closure meets all four strata while no carrier meets more than one.
 
 ## The Boxed Summary
 
@@ -167,7 +167,7 @@ On the anti-Hermitian closure the square of the vector part is $\lvert\vec v\rve
 | the spectrum of the closure | Purely imaginary: the scalar coordinate plus and minus the vector length. |
 | the spectrum of the carrier | Plus and minus the imaginary vector length, distinct for every nonzero vector. |
 | the answer on the carrier | Radial everywhere except at the origin, and it avoids the degenerate locus entirely. |
-| the two loci | On the closure the degenerate locus and the null cone meet only at the origin. |
+| the two loci | On the closure the degenerate locus and the N-null cone meet only at the origin. |
 | the moral | The closure meets all four strata, while no individual carrier meets more than one. |
 
 ## Summary of Notation
@@ -190,9 +190,9 @@ On the anti-Hermitian closure the square of the vector part is $\lvert\vec v\rve
 ## Further Reading
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier, the closure and the action on it
-- [The Spin-One Anti-Hermitian Subspace and the Regular Split](the-spin-one-anti-hermitian-subspace-and-the-regular-split.html), for the other predicate on the same space
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
+- [The Spin-One Anti-Hermitian Subspace and the N-Regular Split](the-spin-one-anti-hermitian-subspace-and-the-n-regular-split.html), for the other predicate on the same space
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the definitions of the two predicates and the four strata
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and the quadratic relation
-- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the sector in which the carrier away from the origin lies
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the sector containing the null cone of the closure
+- [The N-Regular Radial Stratum: Apotent Elements](the-n-regular-radial-stratum-apotent-elements.html), for the sector in which the carrier away from the origin lies
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html), for the sector containing the N-null cone of the closure
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers taken together

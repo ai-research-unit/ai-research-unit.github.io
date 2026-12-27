@@ -57,7 +57,7 @@ vanishing at $r^{2}=2\sigma^{2}$ and negative beyond; in three dimensions the br
 
 ### 4. Why it is called a pressure, and the caution that must travel with the name
 
-The identification $p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$ is the corpus's, and the reason for the name is the trace of the stress rather than the force: in the isotropic case the quantum part of the stress has a scalar part equal to this product, and the scalar part of a stress is a pressure — that is the whole of the identification. What it is not is the object whose gradient is the quantum force:
+The identification $p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$ is the corpus's, and the reason for the name is the trace of the stress rather than the force: in the null case the quantum part of the stress has a scalar part equal to this product, and the scalar part of a stress is a pressure — that is the whole of the identification. What it is not is the object whose gradient is the quantum force:
 
 $$
 \text{force density}=-\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}},\qquad \partial_{\imath}p_{\mathrm{qnt}}=\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}}+Q_{\mathrm{qnt}}\partial_{\imath}\rho_{\mathrm{num}},

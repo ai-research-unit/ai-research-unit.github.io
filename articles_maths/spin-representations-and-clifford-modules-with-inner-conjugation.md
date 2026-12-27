@@ -27,11 +27,11 @@ which is the module form of the fundamental relation. Conversely, any assignment
 
 **Remark.** For a simple Clifford algebra the module theory is as simple as possible: there is exactly one simple module, every module is a direct sum of copies of it, and the module category is the category of vector spaces over the division algebra $D$ with $A\cong M_k(D)$. This is the content of the structure theorem for modules over a simple algebra, imported from the module theory of the corpus; what the Clifford setting adds is the identification of $D$ and $k$ from the quadratic form, which is the classification of the previous articles.
 
-## The Spinor Module from a Maximal Isotropic Subspace
+## The Spinor Module from a Maximal Null Subspace
 
-The irreducible module can be written down from the form itself. The construction is due to Chevalley and proceeds through a maximal isotropic subspace.
+The irreducible module can be written down from the form itself. The construction is due to Chevalley and proceeds through a maximal null subspace.
 
-Let $V_{\mathbb{C}}=V\otimes_F\bar F$ be the scalar extension to an algebraic closure, or suppose first that $q$ is split, so that $V$ has a **maximal isotropic subspace** $W$ — a subspace on which $q$ vanishes identically — of the largest possible dimension. For a non-degenerate form of dimension $n=2m$ or $2m+1$ over an algebraically closed field, a maximal isotropic subspace has dimension $m$. Choose a second maximal isotropic subspace $W'$ with $V=W\oplus W'$ and with the pairing
+Let $V_{\mathbb{C}}=V\otimes_F\bar F$ be the scalar extension to an algebraic closure, or suppose first that $q$ is split, so that $V$ has a **maximal null subspace** $W$ — a subspace on which $q$ vanishes identically — of the largest possible dimension. For a non-degenerate form of dimension $n=2m$ or $2m+1$ over an algebraically closed field, a maximal null subspace has dimension $m$. Choose a second maximal null subspace $W'$ with $V=W\oplus W'$ and with the pairing
 
 $$
 W\times W'\longrightarrow F, \qquad (w,w')\longmapsto \beta(w,w')=\mathfrak{Q}(w+w')=2g(w,w')
@@ -47,7 +47,7 @@ $$
 
 Its dimension is $2^m$.
 
-The Clifford action is defined on the two summands separately. For $w\in W$, let $\varepsilon(w)\colon\Lambda^{\bullet}W\to\Lambda^{\bullet}W$ be exterior multiplication, $\varepsilon(w)\zeta=w\wedge\zeta$. For $w'\in W'$, let $\iota(w')\colon\Lambda^{\bullet}W\to\Lambda^{\bullet}W$ be the contraction characterised by the pairing, $\iota(w')(w_1\wedge\cdots\wedge w_k)=\sum_{j}(-1)^{j-1}\beta(w_j,w')w_1\wedge\cdots\widehat{w_j}\cdots\wedge w_k$; the form $\beta=2g$ rather than $g$ is the pairing that carries the Clifford relation, because $\mathfrak{Q}(w+w')=2g(w,w')$ for $w,w'$ isotropic. Extend to all of $V$ by
+The Clifford action is defined on the two summands separately. For $w\in W$, let $\varepsilon(w)\colon\Lambda^{\bullet}W\to\Lambda^{\bullet}W$ be exterior multiplication, $\varepsilon(w)\zeta=w\wedge\zeta$. For $w'\in W'$, let $\iota(w')\colon\Lambda^{\bullet}W\to\Lambda^{\bullet}W$ be the contraction characterised by the pairing, $\iota(w')(w_1\wedge\cdots\wedge w_k)=\sum_{j}(-1)^{j-1}\beta(w_j,w')w_1\wedge\cdots\widehat{w_j}\cdots\wedge w_k$; the form $\beta=2g$ rather than $g$ is the pairing that carries the Clifford relation, because $\mathfrak{Q}(w+w')=2g(w,w')$ for $w,w'$ null. Extend to all of $V$ by
 
 $$
 c(w+w')=\varepsilon(w)+\iota(w').
@@ -57,9 +57,9 @@ $$
 
 **Proof.** For $v=w+w'$ one computes $c(v)^2=\varepsilon(w)^2+\varepsilon(w)\iota(w')+\iota(w')\varepsilon(w)+\iota(w')^2$. Exterior multiplication squares to zero, $\varepsilon(w)^2=0$, and contraction squares to zero, $\iota(w')^2=0$; the mixed terms satisfy the Clifford relation $\varepsilon(w)\iota(w')+\iota(w')\varepsilon(w)=\beta(w,w')=2g(w,w')$, the sign $(-1)^{j-1}$ in the contraction being exactly the one that pairs the $j$-th contraction slot with the $j$-th exterior slot in the expansion of the mixed terms. Hence $c(w+w')^2=2g(w,w')=\mathfrak{Q}(w+w')$, the cross term $g(w,w'')$ vanishing for $w,w''\in W$ and the pairing of two elements of $W'$ vanishing as well. So the relations hold. The dimension is $2^m$ and the module is irreducible when the algebra is simple of the appropriate size; the two cases $n=2m$ and $n=2m+1$ are distinguished by the action of the volume element, computed below.
 
-**Terminology.** The elements of $\Delta$ are **spinors**; the operator $\varepsilon$ creates a vector and the operator $\iota$ annihilates one, so that $W$ acts by creation and $W'$ by annihilation. This is the algebraic origin of the creation and annihilation operators of the exterior algebra, and it makes the spinor module the exterior algebra of a maximal isotropic subspace. The construction is the Clifford-algebra model of the exterior algebra, the two being related by the symbol of the Clifford multiplication.
+**Terminology.** The elements of $\Delta$ are **spinors**; the operator $\varepsilon$ creates a vector and the operator $\iota$ annihilates one, so that $W$ acts by creation and $W'$ by annihilation. This is the algebraic origin of the creation and annihilation operators of the exterior algebra, and it makes the spinor module the exterior algebra of a maximal null subspace. The construction is the Clifford-algebra model of the exterior algebra, the two being related by the symbol of the Clifford multiplication.
 
-**Remark.** Over $\mathbb{R}$ with a definite form there are no nonzero isotropic vectors, so a maximal isotropic subspace of $V$ itself does not exist. The construction is performed on the complexification $V_{\mathbb{C}}$, and the real spinor module is then obtained by a reality condition: the complex module $\Delta$ carries an antilinear structure, and the real spinors are the fixed points or the eigenspaces of that structure. This is not covered here. Over a field where the form is split — for instance over $\mathbb{C}$, or over $\mathbb{R}$ with a form of signature $(m,m)$ — the construction is already defined over the ground field.
+**Remark.** Over $\mathbb{R}$ with a definite form there are no nonzero null vectors, so a maximal null subspace of $V$ itself does not exist. The construction is performed on the complexification $V_{\mathbb{C}}$, and the real spinor module is then obtained by a reality condition: the complex module $\Delta$ carries an antilinear structure, and the real spinors are the fixed points or the eigenspaces of that structure. This is not covered here. Over a field where the form is split — for instance over $\mathbb{C}$, or over $\mathbb{R}$ with a form of signature $(m,m)$ — the construction is already defined over the ground field.
 
 ## The Complex Spin Representation
 
@@ -178,7 +178,7 @@ The two-dimensional complex spinor module is especially transparent for the biqu
 
 ## Summary
 
-A Clifford module is a module over $\mathrm{Cl}(V,\mathfrak{Q})$; equivalently, it is a vector space with operators $c(v)$ satisfying $c(v)^2=\mathfrak{Q}(v)$ and the anticommutation relations. The irreducible Clifford module can be constructed from the form: after choosing a maximal isotropic subspace $W$ of the complexified (or split) space and a complementary isotropic $W'$, the spinor space is the exterior algebra $\Delta=\Lambda^{\bullet}W$, of dimension $2^m$ for $n=2m$ or $2m+1$, with $W$ acting by exterior multiplication and $W'$ by contraction. The construction is Chevalley's.
+A Clifford module is a module over $\mathrm{Cl}(V,\mathfrak{Q})$; equivalently, it is a vector space with operators $c(v)$ satisfying $c(v)^2=\mathfrak{Q}(v)$ and the anticommutation relations. The irreducible Clifford module can be constructed from the form: after choosing a maximal null subspace $W$ of the complexified (or split) space and a complementary null $W'$, the spinor space is the exterior algebra $\Delta=\Lambda^{\bullet}W$, of dimension $2^m$ for $n=2m$ or $2m+1$, with $W$ acting by exterior multiplication and $W'$ by contraction. The construction is Chevalley's.
 
 Over an algebraically closed field, $\mathbb{C}\mathrm{l}_{2m}\cong M_{2^m}(\mathbb{C})$ has a unique irreducible module of dimension $2^m$, and $\mathbb{C}\mathrm{l}_{2m+1}\cong M_{2^m}(\mathbb{C})\times M_{2^m}(\mathbb{C})$ has two, each of dimension $2^m$. In even dimension the volume element acts as an involution on the spinor module and splits it into half-spinor spaces $\Delta_\pm$ of dimension $2^{m-1}$, exchanged by the vectors and preserved by the even subalgebra; in odd dimension it gives instead the two inequivalent spin modules. Restricting the module to $\mathrm{Spin}(V,\mathfrak{Q})\subset\mathrm{Cl}^0$ gives the spin representation, faithful up to the double cover and irreducible on each half in even dimension; its differential on $\mathrm{SO}(V,\mathfrak{Q})\cong\Lambda^2V$ is $d\rho(v\wedge w)=\tfrac14[c(v),c(w)]$.
 
@@ -194,11 +194,11 @@ Over $\mathbb{R}$ the spinor module is a module over $\mathbb{R}$, $\mathbb{C}$ 
 | $\alpha$ | Grade involution |
 | $S=S^0\oplus S^1$ | Graded Clifford module and its parity |
 | $c(v)\in\operatorname{End}_F(S)$ | Clifford action of a vector, $c(v)^2=\mathfrak{Q}(v)$ |
-| $V=W\oplus W'$ | Splitting into maximal isotropic subspaces, $n=2m$ or $2m+1$ |
+| $V=W\oplus W'$ | Splitting into maximal null subspaces, $n=2m$ or $2m+1$ |
 | $\Delta=\Lambda^{\bullet}W$ | Spinor space, dimension $2^m$ |
 | $\varepsilon(w)$ | Exterior multiplication by $w\in W$ |
 | $\iota(w')$ | Contraction by $w'\in W'$ |
-| $\beta(w,w')=\mathfrak{Q}(w+w')=2g(w,w')$ | Pairing of $W$ with $W'$ for $w,w'$ isotropic |
+| $\beta(w,w')=\mathfrak{Q}(w+w')=2g(w,w')$ | Pairing of $W$ with $W'$ for $w,w'$ null |
 | $c(w+w')=\varepsilon(w)+\iota(w')$ | Clifford action on $\Delta$ |
 | $\mathbb{C}\mathrm{l}_n$ | Complex Clifford algebra, $\mathbb{C}\mathrm{l}_{2m}=M_{2^m}(\mathbb{C})$, $\mathbb{C}\mathrm{l}_{2m+1}=M_{2^m}(\mathbb{C})\times M_{2^m}(\mathbb{C})$ |
 | $\omega$ | Volume element, chirality operator |
@@ -212,7 +212,7 @@ Over $\mathbb{R}$ the spinor module is a module over $\mathbb{R}$, $\mathbb{C}$ 
 
 ## Further Reading
 
-- Claude Chevalley, *The Algebraic Theory of Spinors and Clifford Algebras*, Collected Works vol. 2 (Springer, 1997), for the construction of the spinor module from a maximal isotropic subspace.
+- Claude Chevalley, *The Algebraic Theory of Spinors and Clifford Algebras*, Collected Works vol. 2 (Springer, 1997), for the construction of the spinor module from a maximal null subspace.
 - H. Blaine Lawson and Marie-Louise Michelsohn, *Spin Geometry* (Princeton University Press, 1989), for the complex and real spin representations, chirality and the half-spin representations.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2nd ed. 2001), for explicit Clifford actions and the Pauli-matrix models.
 - Michael F. Atiyah, Raoul Bott and Arnold Shapiro, "Clifford modules," *Topology* **3** (1964), supplement 1, 3–38, for the classification of Clifford modules and the eightfold way.

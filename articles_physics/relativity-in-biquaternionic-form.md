@@ -80,7 +80,7 @@ $$
 \langle\tilde R_\Phi\rangle_\natural=\tilde R_\Phi\tilde R_\Phi^{\natural}=i r'_t\cdot i r'_t+\vec r_\Phi\cdot\vec r_\Phi=-{r'_t}^2+\lvert\vec r_\Phi\rvert^2=ds^2 .
 $$
 
-The three signs of the interval are therefore the three signs of the norm. A point is **timelike** when $\langle\tilde R_\Phi\rangle_\natural<0$, **spacelike** when it is positive, and **null** when the norm vanishes. The null elements are the zero divisors of the algebra: they are nonzero, and their product with their conjugate vanishes, $\tilde R_\Phi\tilde R_\Phi^{\natural}=0$. Their square does not: $\tilde R_\Phi^{2}=2i r'_t\,\vec r_\Phi-({r'_t}^{2}+\lvert\vec r_\Phi\rvert^{2})e_t$, which is nonzero unless the element is zero, so the vanishing is a property of the norm and not of the product. The light cone of the origin is the zero-divisor cone of $\mathbb{B}_{\Phi}$, and this is why the cone plays the same role here as the light cone in the standard formulation.
+The three signs of the interval are therefore the three signs of the norm. A point is **timelike** when $\langle\tilde R_\Phi\rangle_\natural<0$, **spacelike** when it is positive, and **null** when the norm vanishes. The N-null elements are the zero divisors of the algebra: they are nonzero, and their product with their conjugate vanishes, $\tilde R_\Phi\tilde R_\Phi^{\natural}=0$. Their square does not: $\tilde R_\Phi^{2}=2i r'_t\,\vec r_\Phi-({r'_t}^{2}+\lvert\vec r_\Phi\rvert^{2})e_t$, which is nonzero unless the element is zero, so the vanishing is a property of the norm and not of the product. The light cone of the origin is the zero-divisor cone of $\mathbb{B}_{\Phi}$, and this is why the cone plays the same role here as the light cone in the standard formulation.
 
 A displacement is a difference of two elements and transforms as one does, because the conjugation is linear:
 
@@ -206,7 +206,7 @@ $$
 
 Three standard effects are read off the rotor of the previous section without further input. They are checks that the rotor is the Lorentz transformation, not new results.
 
-**The Doppler factor is a rescaling of a null vector.** A ray along the boost direction is the null element $\tilde R_\Phi=i r'_t e_t-r'_t\vec e_x$ with $r'_t>0$, of norm zero. Its image is
+**The Doppler factor is a rescaling of a null vector.** A ray along the boost direction is the N-null element $\tilde R_\Phi=i r'_t e_t-r'_t\vec e_x$ with $r'_t>0$, of norm zero. Its image is
 
 $$
 \tilde R_{\Phi,2}=e^{-\theta_{\mathrm{rap}}}\,\tilde R_\Phi ,
@@ -309,7 +309,7 @@ $$
 \langle\tilde P_\Phi\rangle_\natural=-E^2+\lvert\vec p_\Phi\rvert^2=-m^2 ,
 $$
 
-so the mass shell is the level set of the norm. A null momentum has vanishing norm, and then $E=\lvert\vec p_\Phi\rvert$: the null cone of the norm is the massless cone. The wave-number biquaternion $\tilde\Upsilon_\Phi$ is $\tilde P_\Phi$ read in inverse lengths, with $\nu_m=m$, and its norm is $-\nu_m^2$.
+so the mass shell is the level set of the norm. A null momentum has vanishing norm, and then $E=\lvert\vec p_\Phi\rvert$: the N-null cone of the norm is the massless cone. The wave-number biquaternion $\tilde\Upsilon_\Phi$ is $\tilde P_\Phi$ read in inverse lengths, with $\nu_m=m$, and its norm is $-\nu_m^2$.
 
 **Potential.** $\tilde A_\Phi=i\xi e_t+\vec A_\Phi$ is the element the transformation of the previous section acts on, and the gauge move $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$ shifts it by a gradient, which is the part the field strength does not read. The potential is defined up to that shift, and this is the one place the word gauge is spent here.
 
@@ -361,7 +361,7 @@ The interval survives because the norm is multiplicative: the transformation mul
 
 A boost is the rotor $\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$; a rotation is the same display with a real vector part. The factor $i$ is the whole difference, and it is why the boosts do not close: the bracket of two boosts is a rotation, and the product of two boosts is a boost together with the Thomas–Wigner rotation.
 
-The four-vectors are the elements of $\mathbb{B}_{\Phi}$ and their invariants are norms: the velocity has norm $-1$, the momentum norm $-m^2$ so that the mass shell is a level set, and the null cone of the norm is the light cone. The field strength is the exception, a pure vector with two invariants in the real and imaginary parts of its norm.
+The four-vectors are the elements of $\mathbb{B}_{\Phi}$ and their invariants are norms: the velocity has norm $-1$, the momentum norm $-m^2$ so that the mass shell is a level set, and the N-null cone of the norm is the light cone. The field strength is the exception, a pure vector with two invariants in the real and imaginary parts of its norm.
 
 Three effects follow as arithmetic: a null ray along the boost is scaled by $e^{\mp\theta_{\mathrm{rap}}}$, which is the Doppler factor; a transverse ray tilts by $\sin\alpha=\tanh\theta_{\mathrm{rap}}$, which is aberration; and collinear rapidities add, which is the velocity-addition law.
 

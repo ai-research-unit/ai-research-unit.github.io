@@ -16,7 +16,7 @@ The article assumes *The Six Generators and Their Commutators* for the table's d
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the product of two boosts, the two-sided action and the Thomas–Wigner rotation | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
-| the complete polar decomposition and the Wigner rotation | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the complete polar decomposition and the Wigner rotation | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 | the Cartan decomposition of a Lorentz transformation | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
 | the commutator of the generators and the real forms | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
 | the anti-Hermitian derivations and the bracket | [The Anti-Hermitian Derivations of the Biquaternion Algebra as $\mathfrak{su}(2)$](../articles_maths/the-anti-hermitian-derivations-of-the-biquaternion-algebra-as-su2.html) |

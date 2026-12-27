@@ -72,7 +72,7 @@ $$
 
 *Proof.* The four signs of the scalar row are positive and each second coordinate carries a bar, which is the definition of $H$. The diagonal value is a sum of four squares of moduli, and it vanishes only when all four coordinates vanish.
 
-**Remark (the definite column).** This is the only one of the four general products whose scalar part is positive definite. The plain product carries the split form, the general quaternionic bilinear product the anisotropic but indefinite norm form of $N$ over $\mathbb{C}$, and the general quaternionic sesquilinear product the indefinite Krein form. The consequence is immediate and it is used in the next sections: the product has no isotropic element, $\tilde Q\tilde Q^{*}=0$ forces $\tilde Q=0$.
+**Remark (the definite column).** This is the only one of the four general products whose scalar part is positive definite. The plain product carries the split form, the general quaternionic bilinear product the null-free but indefinite norm form of $N$ over $\mathbb{C}$, and the general quaternionic sesquilinear product the indefinite Krein form. The consequence is immediate and it is used in the next sections: the product has no null element, $\tilde Q\tilde Q^{*}=0$ forces $\tilde Q=0$.
 
 ### The Laws It Keeps and the Laws It Loses
 
@@ -131,7 +131,7 @@ and $\tilde Q\tilde Q^{*}$ lies in the Hermitian subspace. Its scalar part is th
 
 **Remark (the diagonal against the others).** The diagonal of the plain product fills the whole space; the diagonal of the general quaternionic bilinear product collapses onto the centre; the diagonal here fills a real four-dimensional subspace and carries a scalar part that is a genuine norm. The diagonal is the Hermitian square of the sesqualgebra, and the cone it generates is the algebraic positive cone of the algebraic positive cone, restricted to this algebra.
 
-**Proposition (no isotropic element).** $\tilde Q\tilde Q^{*}=0$ if and only if $\tilde Q=0$.
+**Proposition (no null element).** $\tilde Q\tilde Q^{*}=0$ if and only if $\tilde Q=0$.
 
 *Proof.* The scalar part of $\tilde Q\tilde Q^{*}$ is $H(\tilde Q,\tilde Q)$, a sum of four moduli, and it must vanish. Conversely $\tilde Q=0$ gives $0$.
 
@@ -208,7 +208,7 @@ with equality only at $\tilde Q=0$. The cone of squares is the ray $\mathbb{R}_{
 
 **Remark (a proper cone, and the smallest one).** The ray is closed, pointed, proper, and it has empty interior in $\mathbb{B}$; in the Hermitian subspace it is the ray of the positive multiples of $e_t$, which is the intersection of that subspace with the ray. The algebra is the only one of the four whose cone of squares is a ray, and it is also the only one whose norm is definite: the two facts are the same fact.
 
-**Remark (no isotropic elements).** The algebra has no element with a square equal to zero, and therefore no absolute zero divisor. The statement is stronger than the vanishing of the isotropic cone of $H$: it says that the diagonal map is injective on the ray, and it is the algebraic form of the definiteness of the form. The nilpotents of the algebra, which exist, are all of index three or more; they are read in [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html).
+**Remark (no null elements).** The algebra has no element with a square equal to zero, and therefore no absolute zero divisor. The statement is stronger than the vanishing of the null cone of $H$: it says that the diagonal map is injective on the ray, and it is the algebraic form of the definiteness of the form. The nilpotents of the algebra, which exist, are all of index three or more; they are read in [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html).
 
 **Remark (the comparison of the four cones).** The four cones of squares are the Lorentz cone for the symmetric plain product, the ray for this product, and the whole line for the two remaining ones. The two proper cones are therefore of different kinds: one is full-dimensional in the Hermitian subspace and the other is a ray, and the difference is the difference between a form of inertia $(3,1)$ and a definite form.
 

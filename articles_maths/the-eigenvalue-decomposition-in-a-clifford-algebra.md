@@ -179,7 +179,7 @@ The idempotents that occur in the spectral resolutions above are the standard on
     \pi_{\pm}=\tfrac12(1\pm\omega)
     $$
     is a central idempotent of grades $0$ and $n$. The two split the algebra, $\mathrm{Cl}=\mathrm{Cl}\pi_{+}\oplus\mathrm{Cl}\pi_{-}$, and each factor is an ideal.
-3. **The Witt idempotent.** For an orthogonal basis of isotropic vectors $a_{1},a_{1}^{\dagger},\dots,a_{m},a_{m}^{\dagger}$ with the Witt normalisation of *Peirce Carriers and Inner Conjugation*, §*The Witt Basis*, the product
+3. **The Witt idempotent.** For an orthogonal basis of null vectors $a_{1},a_{1}^{\dagger},\dots,a_{m},a_{m}^{\dagger}$ with the Witt normalisation of *Peirce Carriers and Inner Conjugation*, §*The Witt Basis*, the product
     $$
     \pi=a_{1}a_{1}^{\dagger}\cdots a_{m}a_{m}^{\dagger}
     $$

@@ -45,11 +45,11 @@ and the form is non-degenerate because its kernel is the annihilator of the stab
 
 ### The Polarisation
 
-**Definition.** Let $\zeta\in\mathfrak{g}^{*}$ and let $\mathfrak{g}_\zeta$ be its stabiliser. A **polarisation** of $\zeta$ is a subalgebra $\mathfrak{p}\subseteq\mathfrak{g}$ that is maximal among the isotropic subalgebras for the alternating form $B_\zeta(X,Y) = \langle\zeta,[X,Y]\rangle$ and contains $\mathfrak{g}_\zeta$; it is **real** when it is a real subalgebra, and there always exists a complex polarisation for the complexification.
+**Definition.** Let $\zeta\in\mathfrak{g}^{*}$ and let $\mathfrak{g}_\zeta$ be its stabiliser. A **polarisation** of $\zeta$ is a subalgebra $\mathfrak{p}\subseteq\mathfrak{g}$ that is maximal among the null subalgebras for the alternating form $B_\zeta(X,Y) = \langle\zeta,[X,Y]\rangle$ and contains $\mathfrak{g}_\zeta$; it is **real** when it is a real subalgebra, and there always exists a complex polarisation for the complexification.
 
 **Proposition.** A polarisation $\mathfrak{p}$ of $\zeta$ is a subalgebra with $\langle\zeta,[\mathfrak{p},\mathfrak{p}]\rangle = 0$, so the linear functional $\chi_\zeta(X) = 2\pi i\langle\zeta,X\rangle$ is a character of the group $P$ with algebra $\mathfrak{p}$; the dimension of $\mathfrak{p}$ satisfies $\dim\mathfrak{p} = \frac12(\dim\mathfrak{g}+\dim\mathfrak{g}_\zeta)$.
 
-*Proof.* The isotropy is the vanishing of the form on $\mathfrak{p}$; hence $\chi_\zeta$ is multiplicative on $P$ because the commutator of two elements of $\mathfrak{p}$ lies in the kernel of $\zeta$; the dimension formula is the maximality of the isotropic subspace and the inclusion of the stabiliser.
+*Proof.* The null condition is the vanishing of the form on $\mathfrak{p}$; hence $\chi_\zeta$ is multiplicative on $P$ because the commutator of two elements of $\mathfrak{p}$ lies in the kernel of $\zeta$; the dimension formula is the maximality of the null subspace and the inclusion of the stabiliser.
 
 ### The Corresponding Representation
 
@@ -143,7 +143,7 @@ For a semisimple group with a non-compact Cartan subgroup the orbit method is no
 
 ## Summary
 
-The **coadjoint action** of a Lie group on the dual of its Lie algebra has orbits that carry a canonical invariant symplectic form, the **KKS form**, defined by $\omega_\zeta(\operatorname{ad}^{*}_X\zeta,\operatorname{ad}^{*}_Y\zeta) = \langle\zeta,[X,Y]\rangle$; the inclusion of the orbit in the dual is a moment map, and the invariants of the enveloping algebra are constant on each orbit. A **polarisation** of $\zeta$ is a maximal isotropic subalgebra containing the stabiliser, and the functional $\chi_\zeta(X) = 2\pi i\langle\zeta,X\rangle$ is then a character of the corresponding subgroup, so the induced representation $\operatorname{Ind}_P^G\chi_\zeta$ is defined; the **orbit method** of Kirillov states that for a connected simply connected nilpotent group this representation is irreducible, independent of the polarisation, and that the assignment of the orbit to the representation is a bijection onto the unitary dual, with the **character formula** expressing the character as the Fourier transform of the Liouville measure of the orbit. The method is exact for the exponential solvable groups, where the Pukanszky condition decides the irreducibility, and for compact groups it becomes the Borel--Weil realisation of the irreducible representations on the integral orbits with the Weyl character formula; for a general group the method is not exact, and the failures are the orbits with no representation, the representations on several orbits and the representations on no orbit, the tempered dual being the part described by the orbits of maximal dimension. The symplectic and the quantisation geometry of the orbits as objects of study belong to Part IV.
+The **coadjoint action** of a Lie group on the dual of its Lie algebra has orbits that carry a canonical invariant symplectic form, the **KKS form**, defined by $\omega_\zeta(\operatorname{ad}^{*}_X\zeta,\operatorname{ad}^{*}_Y\zeta) = \langle\zeta,[X,Y]\rangle$; the inclusion of the orbit in the dual is a moment map, and the invariants of the enveloping algebra are constant on each orbit. A **polarisation** of $\zeta$ is a maximal null subalgebra containing the stabiliser, and the functional $\chi_\zeta(X) = 2\pi i\langle\zeta,X\rangle$ is then a character of the corresponding subgroup, so the induced representation $\operatorname{Ind}_P^G\chi_\zeta$ is defined; the **orbit method** of Kirillov states that for a connected simply connected nilpotent group this representation is irreducible, independent of the polarisation, and that the assignment of the orbit to the representation is a bijection onto the unitary dual, with the **character formula** expressing the character as the Fourier transform of the Liouville measure of the orbit. The method is exact for the exponential solvable groups, where the Pukanszky condition decides the irreducibility, and for compact groups it becomes the Borel--Weil realisation of the irreducible representations on the integral orbits with the Weyl character formula; for a general group the method is not exact, and the failures are the orbits with no representation, the representations on several orbits and the representations on no orbit, the tempered dual being the part described by the orbits of maximal dimension. The symplectic and the quantisation geometry of the orbits as objects of study belong to Part IV.
 
 ## Summary of Notation
 
@@ -154,7 +154,7 @@ The **coadjoint action** of a Lie group on the dual of its Lie algebra has orbit
 | $G_\zeta$, $\mathfrak{g}_\zeta$ | the stabiliser of $\zeta$ in the group and in the algebra |
 | $\omega_\zeta$ | the KKS symplectic form on the orbit |
 | $B_\zeta(X,Y) = \langle\zeta,[X,Y]\rangle$ | the alternating form of the polarisation |
-| $\mathfrak{p}$ | a polarisation, maximal isotropic containing $\mathfrak{g}_\zeta$ |
+| $\mathfrak{p}$ | a polarisation, maximal null containing $\mathfrak{g}_\zeta$ |
 | $\chi_\zeta(X) = 2\pi i\langle\zeta,X\rangle$ | the character of the polarisation subgroup |
 | $\pi_\zeta = \operatorname{Ind}_P^G\chi_\zeta$ | the representation of the orbit |
 | $\operatorname{tr}\pi_\zeta(f) = \int_{\mathcal{O}_\zeta}\mathcal F f\,d\beta/(2\pi)^n$ | the Kirillov character formula |

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-For a degree-two element $x$ the discriminant is $\Delta(x)=\tau(x)^{2}-4\nu(x)$; its vanishing is the non-radial condition of Material Theory. This article compares the non-radial set on the two sectors, computes the effect of a central exchange, relates the discriminant to regularity in the real case, and records the double-root loci of the biquaternion and low-dimensional instances. The single-sector theory is [The Discriminant and the Non-Radial Cone](the-discriminant-and-the-non-radial-cone.html); the strata are [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html); the matrix generalisation is [The Discriminant and the Spectral Strata of a Real Matrix](the-discriminant-and-the-spectral-strata-of-a-real-matrix.html) and [The Element: Rank, Trace, Determinant, Characteristic Polynomial over R](the-element-rank-trace-determinant-characteristic-polynomial-over-r.html).
+For a degree-two element $x$ the discriminant is $\Delta(x)=\tau(x)^{2}-4\nu(x)$; its vanishing is the non-radial condition of Material Theory. This article compares the non-radial set on the two sectors, computes the effect of a central exchange, relates the discriminant to regularity in the real case, and records the double-root loci of the biquaternion and low-dimensional instances. The single-sector theory is [The Discriminant and the Non-Radial Cone](the-discriminant-and-the-non-radial-cone.html); the strata are [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html); the matrix generalisation is [The Discriminant and the Spectral Strata of a Real Matrix](the-discriminant-and-the-spectral-strata-of-a-real-matrix.html) and [The Element: Rank, Trace, Determinant, Characteristic Polynomial over R](the-element-rank-trace-determinant-characteristic-polynomial-over-r.html).
 
 **Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{\pm}$ are its sectors, $N$ is a non-degenerate quadratic form and $H$ is positive definite. The reduced polynomial of a degree-two element is $\eta^{2}-\tau(x)\eta+\nu(x)$ and $\Delta(x)=\tau(x)^{2}-4\nu(x)$. The non-radial set of the sector $A^{s}$ is
 $$
@@ -25,7 +25,7 @@ $$
 $$
 On such a material sector the two mixed strata $\Sigma^{-}_{10}$ and $\Sigma^{-}_{01}$ are empty.
 
-*Proof.* The vanishing of $\tau$ on degree-two elements of $A^{-}$ is [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html). Substituting $\tau(x)=0$ gives $\Delta(x)=-4\nu(x)$; if $\nu=N$ then $\Delta=-4N$. The four strata are defined by $N\ne0$ or $N=0$ and $\Delta\ne0$ or $\Delta=0$; when $\Delta=-4N$ the two conditions are equivalent, so only $\Sigma^{-}_{11}$ (regular and radial) and $\Sigma^{-}_{00}$ (non-regular and non-radial) can be non-empty.
+*Proof.* The vanishing of $\tau$ on degree-two elements of $A^{-}$ is [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html). Substituting $\tau(x)=0$ gives $\Delta(x)=-4\nu(x)$; if $\nu=N$ then $\Delta=-4N$. The four strata are defined by $N\ne0$ or $N=0$ and $\Delta\ne0$ or $\Delta=0$; when $\Delta=-4N$ the two conditions are equivalent, so only $\Sigma^{-}_{11}$ (N-regular and radial) and $\Sigma^{-}_{00}$ (N-null and non-radial) can be non-empty.
 
 The proposition is the explanation of the sparse strata of the quaternion and split-quaternion algebras on their material sectors: in both, the reduced polynomial is quadratic with real coefficients and $\nu$ is the norm, so $\Delta=\pm4N$ and the strata collapse to two. In the complexified biquaternion instance the coefficient $\tau$ is non-zero on a part of $\mathbb B_\Phi$, the relation $\Delta=-4N$ fails, and all four strata can be non-empty. On the informational sector $A^{+}$ no relation between $\Delta$ and $N$ holds in general even with real coefficients: $\tau$ need not vanish there.
 
@@ -56,7 +56,7 @@ $$
 \Sigma^{s}_{01}=\{x\in A^{s}:N(x)=0,\ \Delta(x)\ne0\},\quad
 \Sigma^{s}_{00}=\{x\in A^{s}:N(x)=0,\ \Delta(x)=0\}.
 $$
-The material strata $\Sigma^{-}_{ij}$ are those of [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html); the informational strata $\Sigma^{+}_{ij}$ are defined by the same formulas with $A^{+}$ in place of $A^{-}$. The two families need not have the same non-emptiness pattern. In the real quadratic algebras with $\nu=N$ on $A^{-}$ the material family collapses to $\Sigma^{-}_{11}$ and $\Sigma^{-}_{00}$; on the informational sector the coefficient $\tau$ can be non-zero, so the discriminant need not be proportional to the norm and the mixed strata can be non-empty. In the biquaternion instance the material sector $\mathbb B_\Phi$ has all four strata non-empty; on the informational sector $\mathbb B_\Psi$, $\Delta(\tilde Q)=4|\vec q'|^{2}$ is non-negative and vanishes on the scalar line, while $N(\tilde Q)=q_t^{2}-|\vec q'|^{2}$ vanishes on the light cone, so the strata $\Sigma^{+}_{10}$ and $\Sigma^{+}_{01}$ are non-empty too (the scalar line and the light cone away from the axis are distinct subsets).
+The material strata $\Sigma^{-}_{ij}$ are those of [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html); the informational strata $\Sigma^{+}_{ij}$ are defined by the same formulas with $A^{+}$ in place of $A^{-}$. The two families need not have the same non-emptiness pattern. In the real quadratic algebras with $\nu=N$ on $A^{-}$ the material family collapses to $\Sigma^{-}_{11}$ and $\Sigma^{-}_{00}$; on the informational sector the coefficient $\tau$ can be non-zero, so the discriminant need not be proportional to the norm and the mixed strata can be non-empty. In the biquaternion instance the material sector $\mathbb B_\Phi$ has all four strata non-empty; on the informational sector $\mathbb B_\Psi$, $\Delta(\tilde Q)=4|\vec q'|^{2}$ is non-negative and vanishes on the scalar line, while $N(\tilde Q)=q_t^{2}-|\vec q'|^{2}$ vanishes on the light cone, so the strata $\Sigma^{+}_{10}$ and $\Sigma^{+}_{01}$ are non-empty too (the scalar line and the light cone away from the axis are distinct subsets).
 
 ## The Double-Root Loci and the Instances
 
@@ -72,7 +72,7 @@ The material strata $\Sigma^{-}_{ij}$ are those of [The Four Strata of Regularit
 
 ## Summary
 
-For a degree-two element the discriminant is $\Delta=\tau^{2}-4\nu$ and its zero set is the non-radial set of the sector. In the real standing setting, the material coefficient $\tau$ vanishes and $\Delta=-4\nu$; when $\nu=N$ the material non-radial set coincides with the material null cone and the material mixed strata are empty. A central exchange satisfies $\Delta(Jx)=-\Delta(x)$ and exchanges the non-radial sets of the two sectors; a general linear exchange does not. The double-root locus is the scalar line on each biquaternion sector, the nilpotent cone in the split quaternions, and $\{0\}$ in the quaternions.
+For a degree-two element the discriminant is $\Delta=\tau^{2}-4\nu$ and its zero set is the non-radial set of the sector. In the real standing setting, the material coefficient $\tau$ vanishes and $\Delta=-4\nu$; when $\nu=N$ the material non-radial set coincides with the material N-null cone and the material mixed strata are empty. A central exchange satisfies $\Delta(Jx)=-\Delta(x)$ and exchanges the non-radial sets of the two sectors; a general linear exchange does not. The double-root locus is the scalar line on each biquaternion sector, the nilpotent cone in the split quaternions, and $\{0\}$ in the quaternions.
 
 ## Summary of Notation
 
@@ -87,7 +87,7 @@ For a degree-two element the discriminant is $\Delta=\tau^{2}-4\nu$ and its zero
 
 - [The Discriminant and the Non-Radial Cone](the-discriminant-and-the-non-radial-cone.html). The single-sector discriminant and its zero set.
 - [The Discriminant and the Spectral Strata of a Real Matrix](the-discriminant-and-the-spectral-strata-of-a-real-matrix.html). The matrix case.
-- [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). The strata on the material sector.
+- [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html). The strata on the material sector.
 - [The Element: Rank, Trace, Determinant, Characteristic Polynomial over R](the-element-rank-trace-determinant-characteristic-polynomial-over-r.html). The polynomial and its discriminant.
 - [The Spectrum and the Symmetric Functions on the Two Sectors](the-spectrum-and-symmetric-functions-on-the-two-sectors.html). The coefficients and the roots.
 - [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html). The scaling of the coefficients under the central exchange.

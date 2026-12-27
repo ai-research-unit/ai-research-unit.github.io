@@ -29,7 +29,7 @@ The name *contact* records the opposite of tangency: the planes are not tangent 
 $$
 (\alpha\wedge\beta)(u,v,w) = \alpha(u)\,\beta(v,w) - \alpha(v)\,\beta(u,w) + \alpha(w)\,\beta(u,v),
 $$
-applied with $\beta = d\alpha$ and with $u, v \in \zeta$, gives $\alpha(w)\,d\alpha(u,v) = 0$ for every $w$, and choosing $w$ with $\alpha(w)\neq0$ gives $d\alpha(u,v)=0$; so $\zeta$ is integrable by Frobenius. Finally, if $\alpha\wedge(d\alpha)^{\wedge n} \neq 0$ then $d\alpha$ is nondegenerate on $\zeta_x$: a vector $u \in \zeta_x$ with $d\alpha(u, v) = 0$ for all $v \in \zeta_x$ could be used to contract the volume form to zero, contradicting the nonvanishing. Hence the maximal isotropic subspaces of the symplectic space $(\zeta_x, d\alpha_x)$ have dimension $n$, and a submanifold tangent to $\zeta$ has tangent spaces isotropic for $d\alpha$, so its dimension is at most $n$.
+applied with $\beta = d\alpha$ and with $u, v \in \zeta$, gives $\alpha(w)\,d\alpha(u,v) = 0$ for every $w$, and choosing $w$ with $\alpha(w)\neq0$ gives $d\alpha(u,v)=0$; so $\zeta$ is integrable by Frobenius. Finally, if $\alpha\wedge(d\alpha)^{\wedge n} \neq 0$ then $d\alpha$ is nondegenerate on $\zeta_x$: a vector $u \in \zeta_x$ with $d\alpha(u, v) = 0$ for all $v \in \zeta_x$ could be used to contract the volume form to zero, contradicting the nonvanishing. Hence the maximal null subspaces of the symplectic space $(\zeta_x, d\alpha_x)$ have dimension $n$, and a submanifold tangent to $\zeta$ has tangent spaces null for $d\alpha$, so its dimension is at most $n$.
 
 **Proposition.** Let $\alpha$ be a contact form and let $f \in C^\infty(M)$ be nowhere vanishing. Then $f\alpha$ is a contact form, and
 
@@ -123,11 +123,11 @@ $$
 
 ## Legendrian Submanifolds
 
-**Definition.** Let $(M, \zeta)$ be a contact manifold of dimension $2n+1$ and let $L \subseteq M$ be a submanifold. Then $L$ is **isotropic** if $T_xL \subseteq \zeta_x$ for every $x \in L$, equivalently if the defining form restricts to zero on $L$, in which case $d\alpha$ restricts to zero on $L$ as well, since $d\alpha|_L = d(\alpha|_L)$; it is **Legendrian** if it is isotropic and $\dim L = n$.
+**Definition.** Let $(M, \zeta)$ be a contact manifold of dimension $2n+1$ and let $L \subseteq M$ be a submanifold. Then $L$ is **null** if $T_xL \subseteq \zeta_x$ for every $x \in L$, equivalently if the defining form restricts to zero on $L$, in which case $d\alpha$ restricts to zero on $L$ as well, since $d\alpha|_L = d(\alpha|_L)$; it is **Legendrian** if it is null and $\dim L = n$.
 
-**Proposition.** An isotropic submanifold of a contact manifold of dimension $2n+1$ has dimension at most $n$, and a Legendrian submanifold has dimension exactly $n$; the tangent space of a Legendrian at each point is a Lagrangian subspace of the symplectic space $(\zeta_x, d\alpha_x)$.
+**Proposition.** A null submanifold of a contact manifold of dimension $2n+1$ has dimension at most $n$, and a Legendrian submanifold has dimension exactly $n$; the tangent space of a Legendrian at each point is a Lagrangian subspace of the symplectic space $(\zeta_x, d\alpha_x)$.
 
-**Proof.** For $x \in L$ the tangent space $T_xL$ is isotropic for $d\alpha_x$, which is a nondegenerate alternating form on the $2n$-dimensional space $\zeta_x$; the dimension bound and the equality $\dim T_xL = n$ for the maximal case are those of the isotropic subspaces of a symplectic vector space, as in *Symplectic Forms and Poisson Brackets*.
+**Proof.** For $x \in L$ the tangent space $T_xL$ is null for $d\alpha_x$, which is a nondegenerate alternating form on the $2n$-dimensional space $\zeta_x$; the dimension bound and the equality $\dim T_xL = n$ for the maximal case are those of the null subspaces of a symplectic vector space, as in *Symplectic Forms and Poisson Brackets*.
 
 **Example.** In the standard contact $\mathbb{R}^3$ with $\alpha = dz - y\,dx$, a Legendrian curve is a curve $\gamma(t) = (x(t), y(t), z(t))$ with $dz/dt = ydx/dt$; the Legendrian condition is a first-order equation on the curve, and it can always be integrated locally. In the standard contact $S^3$ the fibres of the Hopf fibration are the orbits of the Reeb field, hence transverse circles, while the standard Legendrians are the curves tangent to the contact planes; the classification of both families is part of *Symplectic and Contact Topology*.
 
@@ -173,7 +173,7 @@ A contact manifold is a manifold of odd dimension $2n+1$ carrying a hyperplane f
 
 The standard examples are $\mathbb{R}^{2n+1}$ with $\alpha_0 = dz + \sum_i x_i\,dy_i$, the sphere $S^{2n+1}$ with the restriction of the radial form, the spherical cotangent bundle $ST^*Q$ with the geodesic contact structure, and the jet space $J^1(N)$ with $\alpha = dz - \sum_i p_i\,dq_i$, in which the $1$-jets of functions are Legendrian. The Darboux theorem puts every contact form locally into the standard shape, and Gray's theorem shows that a deformation of contact forms on a closed manifold is realised by an isotopy; so a contact structure has no local invariants. Every contact form has a unique Reeb vector field $R_\alpha$ with $\alpha(R_\alpha) = 1$ and $\iota_{R_\alpha}d\alpha = 0$, transverse to the contact planes.
 
-Legendrian submanifolds are the isotropic submanifolds of dimension $n$, and a neighbourhood of a Legendrian is modelled on a neighbourhood of the zero section of a jet space. The symplectisation $M\times\mathbb{R}$ with $\omega = d(\exp(t)\alpha)$ is a symplectic manifold whose level sets are contact-type hypersurfaces, and Legendrians lift to Lagrangians; conversely, a hypersurface of contact type in a symplectic manifold inherits a contact structure. Finally, a strictly pseudoconvex hypersurface in a complex manifold is contact, the unit sphere in $\mathbb{C}^{n+1}$ being the model, and the compatible metric structures are the Sasakian ones.
+Legendrian submanifolds are the null submanifolds of dimension $n$, and a neighbourhood of a Legendrian is modelled on a neighbourhood of the zero section of a jet space. The symplectisation $M\times\mathbb{R}$ with $\omega = d(\exp(t)\alpha)$ is a symplectic manifold whose level sets are contact-type hypersurfaces, and Legendrians lift to Lagrangians; conversely, a hypersurface of contact type in a symplectic manifold inherits a contact structure. Finally, a strictly pseudoconvex hypersurface in a complex manifold is contact, the unit sphere in $\mathbb{C}^{n+1}$ being the model, and the compatible metric structures are the Sasakian ones.
 
 ## Summary of Notation
 
@@ -189,7 +189,7 @@ Legendrian submanifolds are the isotropic submanifolds of dimension $n$, and a n
 | $R_\alpha$ | Reeb vector field, $\alpha(R_\alpha)=1$, $\iota_{R_\alpha}d\alpha=0$ |
 | $TM = \zeta\oplus\mathbb{R}R_\alpha$ | Splitting by the Reeb field |
 | $J^1(N) = T^*N\times\mathbb{R}$ | Jet space, $\alpha = dz - \sum_i p_i\,dq_i$; $j^1f$ Legendrian |
-| Isotropic, Legendrian | $TL\subseteq\zeta$; isotropic of dimension $n$ |
+| Null, Legendrian | $TL\subseteq\zeta$; null of dimension $n$ |
 | $M\times\mathbb{R}$, $\omega = d(\exp(t)\alpha)$ | Symplectisation; contact manifold as a contact-type boundary |
 | $\Sigma = \rho^{-1}(0)$ strictly pseudoconvex | Hypersurface in a complex manifold; carries a contact form $-d^c\rho\vert_\Sigma$ |
 | Sasakian structure | Contact structure compatible with a metric, odd-dimensional analogue of Kähler |

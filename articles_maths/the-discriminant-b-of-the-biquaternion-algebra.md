@@ -106,7 +106,7 @@ $$
 \mathcal C=\{Q\in\mathbb{C}^{3}:\mathcal B(Q,Q)=0\}=\{Q_1^2+Q_2^2+Q_3^2=0\}
 $$
 
-of *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$*: an irreducible affine quadric cone of complex dimension $2$ and real dimension $4$, singular only at the origin, with projectivisation the smooth conic in $\mathbb{CP}^{2}$ isomorphic to $\mathbb{CP}^{1}$. Since $B^2$ does not depend on $Q_t$, the discriminant cone of the algebra is $\mathcal S=\mathbb{C}e_t\oplus\iota^{-1}(\mathcal C)$. Thus a biquaternion is Radial exactly when the image of its vector part lies off the null cone of $\mathcal B$ in $\mathbb{C}^{3}$, and Non-Radial exactly when it lies on it; every scalar element is Non-Radial.
+of *The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$*: an irreducible affine quadric cone of complex dimension $2$ and real dimension $4$, singular only at the origin, with projectivisation the smooth conic in $\mathbb{CP}^{2}$ isomorphic to $\mathbb{CP}^{1}$. Since $B^2$ does not depend on $Q_t$, the discriminant cone of the algebra is $\mathcal S=\mathbb{C}e_t\oplus\iota^{-1}(\mathcal C)$. Thus a biquaternion is Radial exactly when the image of its vector part lies off the null cone of $\mathcal B$ in $\mathbb{C}^{3}$, and Non-Radial exactly when it lies on it; every scalar element is Non-Radial.
 
 Writing $\vec Q=\vec q+i\vec q'$ with $\vec q,\vec q'\in\mathbb{R}^{3}$ gives
 
@@ -335,7 +335,7 @@ equivalently $\vec Q^2=-B^2e_t$. It depends only on the vector part, is homogene
 ## Further Reading
 
 - [The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$](the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html), for the dictionary with the bilinear form on $\mathbb{C}^{3}$.
-- [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$](the-isotropic-cone-of-the-bilinear-form-on-c3.html), for the cone of $B^2$ on the vector part.
+- [The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$](the-null-cone-of-the-bilinear-form-on-c3.html), for the cone of $B^2$ on the vector part.
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html), for the form $\mathcal B$.
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the spectrum and the characteristic quadratic, in the spectral category.
 - [Radial Elements in the Biquaternion Algebra](radial-elements-in-the-biquaternion-algebra.html), for the case $B\neq0$.

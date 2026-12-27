@@ -66,7 +66,7 @@ $$
 $$
 J^2=\sigma^2+\omega^2,\qquad J^2=-K^2,\qquad J\cdot K=0 .
 $$
-Verified on random elements: the three residuals are $0$ to machine precision, and the first identity is the one that makes $J$ timelike for a regular element and null for a singular one.
+Verified on random elements: the three residuals are $0$ to machine precision, and the first identity is the one that makes $J$ timelike for an N-regular element and null for a singular one.
 
 **The tensor identity.** With the dual $\tilde S_{\mu\nu}=\tfrac12\sum_{\rho,\sigma}\varepsilon_\rho\varepsilon_\sigma\epsilon_{\mu\nu\rho\sigma}S_{\rho\sigma}$ and $\epsilon_{0123}=+1$,
 $$
@@ -76,7 +76,7 @@ Verified on random elements to $0$ exactly; the opposite sign in the second term
 
 **Why the tensor identity holds.** It is the antisymmetric part of the product of two rank-one operators. In matrix terms $J_\mu K_\nu-J_\nu K_\mu$ is the antisymmetrisation of $\langleΞ_{\mathrm{wfn}},\Gamma_\muΞ_{\mathrm{wfn}}\rangle\langleΞ_{\mathrm{wfn}},\Gamma_5\Gamma_\nuΞ_{\mathrm{wfn}}\rangle$, and the Fierz rearrangement of four factors into two pairs gives the two scalars $\sigma$ and $\omega$ multiplying the two possible antisymmetric tensors, $S$ and its dual.
 
-**The reading.** For a regular element $\sigma^2+\omega^2=J^2\neq0$, so $S$ is determined by $J$ and $K$. For a singular element $J$ is null and the identity becomes $J_\mu K_\nu=J_\nu K_\mu$: the axial vector is parallel to the null vector whenever it does not vanish.
+**The reading.** For an N-regular element $\sigma^2+\omega^2=J^2\neq0$, so $S$ is determined by $J$ and $K$. For a singular element $J$ is null and the identity becomes $J_\mu K_\nu=J_\nu K_\mu$: the axial vector is parallel to the null vector whenever it does not vanish.
 
 ## The Fierz Aggregate
 

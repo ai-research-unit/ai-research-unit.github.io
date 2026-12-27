@@ -60,7 +60,7 @@ but one fixed space is a Jordan algebra and the other a Lie algebra. The fixed s
 
 ## What Complexification Does to the Two Halves
 
-**Complexification preserves the two halves but not their definiteness.** $\operatorname{Sym}_n\otimes\mathbb{C}=\operatorname{Sym}_n(\mathbb{C})$ and $\operatorname{Skew}_n\otimes\mathbb{C}=\operatorname{Skew}_n(\mathbb{C})$, so the splitting survives. What does not survive is the positivity: over $\mathbb{C}$ the form $\operatorname{tr}(X^{2})$ is complex-valued, so there is no positive and no negative half, only two isotropic halves.
+**Complexification preserves the two halves but not their definiteness.** $\operatorname{Sym}_n\otimes\mathbb{C}=\operatorname{Sym}_n(\mathbb{C})$ and $\operatorname{Skew}_n\otimes\mathbb{C}=\operatorname{Skew}_n(\mathbb{C})$, so the splitting survives. What does not survive is the positivity: over $\mathbb{C}$ the form $\operatorname{tr}(X^{2})$ is complex-valued, so there is no positive and no negative half, only two null halves.
 
 **Consequence: the cone disappears.** The positive definite cone is defined by $v^{\mathsf T}Xv>0$ for real $v$, and over $\mathbb{C}$ the same condition with $v\ne0$ defines the set of Hermitian matrices, which is a real vector space, not a complex one. So the cone is a real object attached to a complex algebra, and it is the cone of a real form.
 

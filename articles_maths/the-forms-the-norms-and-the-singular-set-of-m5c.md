@@ -40,7 +40,7 @@ $$
 
 are the dimensions of the adjoint summands of the principal $\mathfrak{sl}_2$.
 
-The Hermitian trace form $\operatorname{tr}(A^*B)$, the Frobenius form, is positive definite and has **no null cone**; the singular set is not a null cone of the metric. The complex bilinear pairing $\operatorname{tr}(AB)$ is indefinite, and its isotropic cone is a different set. The article assumes the matrix algebra, the trace and the involution; it uses the spectral theorem only through the definition of the operator norm, and it proves the basic inequalities directly.
+The Hermitian trace form $\operatorname{tr}(A^*B)$, the Frobenius form, is positive definite and has **no null cone**; the singular set is not a null cone of the metric. The complex bilinear pairing $\operatorname{tr}(AB)$ is indefinite, and its null cone is a different set. The article assumes the matrix algebra, the trace and the involution; it uses the spectral theorem only through the definition of the operator norm, and it proves the basic inequalities directly.
 
 ## The Determinant as a Form
 
@@ -98,11 +98,11 @@ $$
 
 **Definition.** The **trace pairing** is $\langle A,B\rangle_{\mathrm{tr}}=\operatorname{tr}(AB)$.
 
-**Proposition.** The trace pairing is complex bilinear, symmetric and nondegenerate; it is **indefinite**, with isotropic vectors: a nonzero nilpotent $A$ satisfies $\operatorname{tr}(A^2)=0$.
+**Proposition.** The trace pairing is complex bilinear, symmetric and nondegenerate; it is **indefinite**, with null vectors: a nonzero nilpotent $A$ satisfies $\operatorname{tr}(A^2)=0$.
 
 **Proof.** The bilinearity and symmetry are the trace identities; the nondegeneracy is the matrix-unit computation $\langle E_{ij},E_{ji}\rangle=1$; a nilpotent $A\ne0$ has $A^2=0$ and trace zero.
 
-**Corollary.** The trace pairing has an isotropic cone $\{A:\operatorname{tr}(A^2)=0\}$, a complex quadric hypersurface. The cone is not the singular set $\det=0$ and is not the null cone of the Frobenius form.
+**Corollary.** The trace pairing has a null cone $\{A:\operatorname{tr}(A^2)=0\}$, a complex quadric hypersurface. The cone is not the singular set $\det=0$ and is not the null cone of the Frobenius form.
 
 **Proof.** The equation $\operatorname{tr}(A^2)=0$ is a nonzero quadratic equation, hence a quadric hypersurface; the nilpotents give nonzero points; the determinant zero set is a different hypersurface.
 
@@ -215,7 +215,7 @@ and complex codimension $(5-r)^2$. The exact rank-$r$ stratum $M_5^{(r)}\setminu
 
 **Proof.** $\langle A,A\rangle_F=0$ implies $A=0$; $\Sigma$ contains nonzero matrices (the nilpotents), so it is not the null set.
 
-**Corollary.** The determinant zero set and the isotropic cone of the trace pairing are different hypersurfaces. The first is the set of non-invertibles; the second is the set of matrices with $\operatorname{tr}(A^2)=0$.
+**Corollary.** The determinant zero set and the null cone of the trace pairing are different hypersurfaces. The first is the set of non-invertibles; the second is the set of matrices with $\operatorname{tr}(A^2)=0$.
 
 **Proof.** The determinant vanishes on every singular matrix; $\operatorname{tr}(A^2)$ vanishes on the nilpotents and on many other matrices; the two equations are different.
 
@@ -229,7 +229,7 @@ and complex codimension $(5-r)^2$. The exact rank-$r$ stratum $M_5^{(r)}\setminu
 
 **Proof.** The multiplicativity and the zeros are the determinant properties; the positivity of the analytic norms is the sum of squares.
 
-**Remark.** **The singular set is $\det=0$, of real codimension $2$, and it is not a null cone.** The determinant norm is a multiplicative form of degree $5$; its zero set is the singular set. The positive definite forms have no null cone; the indefinite trace pairing has an isotropic cone, but that cone is a different object. The three notions — zeros of the determinant, isotropic vectors of the trace pairing, null vectors of the Frobenius form — must be kept apart.
+**Remark.** **The singular set is $\det=0$, of real codimension $2$, and it is not a null cone.** The determinant norm is a multiplicative form of degree $5$; its zero set is the singular set. The positive definite forms have no null cone; the indefinite trace pairing has a null cone, but that cone is a different object. The three notions — zeros of the determinant, null vectors of the trace pairing, null vectors of the Frobenius form — must be kept apart.
 
 ## Summary
 
@@ -239,7 +239,7 @@ $$
 \boxed{\ \det\text{ is a multiplicative form of degree }5;\quad \Sigma=\{\det=0\}\text{ has real codimension }2;\quad \text{no null cone.}\ }
 $$
 
-The singular set is the determinantal hypersurface of rank at most $4$, of complex dimension $24$ and real codimension $2$. The rank strata have complex dimensions $0,9,16,21,24$ and complex codimensions $25,16,9,4,1$; the successive codimensional differences are $9,7,5,3$, and the codimension of $\Sigma$ is $1$, so the odd numbers in reverse order are $9,7,5,3,1$. The singular locus of $\Sigma$ is the rank-at-most-$3$ variety. The Frobenius form is positive definite and has no null cone; the trace pairing is indefinite and has an isotropic cone; the determinant zero set is neither.
+The singular set is the determinantal hypersurface of rank at most $4$, of complex dimension $24$ and real codimension $2$. The rank strata have complex dimensions $0,9,16,21,24$ and complex codimensions $25,16,9,4,1$; the successive codimensional differences are $9,7,5,3$, and the codimension of $\Sigma$ is $1$, so the odd numbers in reverse order are $9,7,5,3,1$. The singular locus of $\Sigma$ is the rank-at-most-$3$ variety. The Frobenius form is positive definite and has no null cone; the trace pairing is indefinite and has a null cone; the determinant zero set is neither.
 
 | Object | Value |
 |---|---|

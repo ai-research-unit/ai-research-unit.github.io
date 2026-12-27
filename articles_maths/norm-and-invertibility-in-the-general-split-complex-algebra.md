@@ -302,7 +302,7 @@ $$
 \mathbb{R}\Pi_{\mathrm{id},++}=\mathbb{R}(1+j),\qquad \mathbb{R}\Pi_{\mathrm{id},--}=\mathbb{R}(1-j),
 $$
 
-on each of which $\langle\cdot\rangle_{*}$ vanishes identically. These lines are not fixed by the conjugation; it swaps them, $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$. They are the two isotropic lines of the form $g$, and their union is the null cone $\mathcal{N}$.
+on each of which $\langle\cdot\rangle_{*}$ vanishes identically. These lines are not fixed by the conjugation; it swaps them, $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$. They are the two null lines of the form $g$, and their union is the null cone $\mathcal{N}$.
 
 ### Summary of the Distribution
 
@@ -345,7 +345,7 @@ an abelian group with four connected components and non-compact, in contrast wit
 | $g(Q_1,Q_2)=q_1q_2-q'_1q'_2$ | Polarisation of $\langle\cdot\rangle_{*}$, the split bilinear form |
 | $Q_{\pm}=q\pm q'$ | Idempotent coordinates, $Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ |
 | $\Pi_{\mathrm{id},++}=\tfrac12(1+j),\quad \Pi_{\mathrm{id},--}=\tfrac12(1-j)$ | Idempotents |
-| $\mathcal{N}=\{\langle Q\rangle_{*}=0\}$ | Isotropic cone, the two null lines $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ |
+| $\mathcal{N}=\{\langle Q\rangle_{*}=0\}$ | Null cone, the two null lines $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ |
 | $\varrho=\sqrt{|\langle Q\rangle_{*}|}=\sqrt{|Q_+Q_-|}$ | Modulus, multiplicative and absolutely homogeneous |
 | $\|Q\|=\sqrt{q^{2}+q'{}^{2}}$ | Euclidean norm, the positive definite real norm |
 | $\langle Q,B\rangle_{E}=qb+q'b'$ | Euclidean inner product |

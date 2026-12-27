@@ -60,7 +60,7 @@ $$
 \boxed{\;\mathrm{Sd}_{\tilde Q}=\mathrm{Sd}_{\tilde Q_H}\circ\mathrm{Sd}_{\tilde Q_0}\;}
 $$
 
-The positive factor is the modulus of the operator: $\lvert\mathrm{Sd}_{\tilde Q}\rvert=\mathrm{Sd}_{\tilde Q_H}$. On the null cone the factor $\mathrm{Sd}_{\tilde Q_H}$ acts as the scalar $4a^{2}$ on the image of $\mathrm{Sd}_{\tilde Q_0}$, so the two-sided operator collapses to a scalar times a partial isometry. Off the null cone $\mathrm{Sd}_{\tilde Q_0}$ is invertible, and the collapse occurs exactly when $\tilde Q_H$ is a scalar, that is when the element is a scalar multiple of a $*$-unitary. This is the **scalar collapse**, and its value is the **doubling**: every quantity of the element is squared when it passes to the two-sided operator.
+The positive factor is the modulus of the operator: $\lvert\mathrm{Sd}_{\tilde Q}\rvert=\mathrm{Sd}_{\tilde Q_H}$. On the N-null cone the factor $\mathrm{Sd}_{\tilde Q_H}$ acts as the scalar $4a^{2}$ on the image of $\mathrm{Sd}_{\tilde Q_0}$, so the two-sided operator collapses to a scalar times a partial isometry. Off the N-null cone $\mathrm{Sd}_{\tilde Q_0}$ is invertible, and the collapse occurs exactly when $\tilde Q_H$ is a scalar, that is when the element is a scalar multiple of a $*$-unitary. This is the **scalar collapse**, and its value is the **doubling**: every quantity of the element is squared when it passes to the two-sided operator.
 
 | element | two-sided operator |
 |---|---|
@@ -68,7 +68,7 @@ The positive factor is the modulus of the operator: $\lvert\mathrm{Sd}_{\tilde Q
 | singular value $2a$ | $4a^{2}$ |
 | phase $e^{i\theta_{\mathrm{pha}}}$ | $1$ |
 
-The scale and the singular value double. The last row is the cancellation of the central phase: $\mathrm{Sd}_{\omega\tilde Q}=\mathrm{Sd}_{\tilde Q}$ for every central unit $\omega$, because $\omega$ commutes with $\tilde X$ and $\omega\omega^{*}=1$. The doubling of the exponents $\ln r$, $\theta/2$ and $Ξ_{\mathrm{wfn}}/2$ is in the operator-exponential companions. On the null cone the collapse is exact and reads
+The scale and the singular value double. The last row is the cancellation of the central phase: $\mathrm{Sd}_{\omega\tilde Q}=\mathrm{Sd}_{\tilde Q}$ for every central unit $\omega$, because $\omega$ commutes with $\tilde X$ and $\omega\omega^{*}=1$. The doubling of the exponents $\ln r$, $\theta/2$ and $Ξ_{\mathrm{wfn}}/2$ is in the operator-exponential companions. On the N-null cone the collapse is exact and reads
 
 $$
 \mathrm{Sd}_{\tilde Q}=4a^{2}\,\mathrm{Sd}_{\tilde Q_0},\qquad
@@ -97,7 +97,7 @@ the first index recording $N\neq0$ and the second $B^{2}\neq0$. On $\Sigma_{11}$
 | $\Sigma_{11}$ | $4$ | $\lambda_+,\lambda_-$, each twice | diagonal, $\operatorname{diag}(\lambda_+,\lambda_+,\lambda_-,\lambda_-)$ | $\mathbb{B}$ | $\mathbb{B}$ |
 | $\Sigma_{10}\cap\{\vec Q=0\}$ | $4$ | $Q_t$, algebraic multiplicity $4$, geometric $4$ | diagonal, $\operatorname{diag}(Q_t,Q_t,Q_t,Q_t)$ | $\mathbb{B}$ | $\mathbb{B}$ |
 | $\Sigma_{10}\cap\{\vec Q\neq0\}$ | $4$ | $Q_t$, algebraic multiplicity $4$, geometric $2$ | $J_2(Q_t)\oplus J_2(Q_t)$ | $\mathbb{B}$ | $\mathbb{B}$ |
-| $\Sigma_{01}$ | $2$ | $\alpha,0$, multiplicities $2,2$ | diagonal, $\operatorname{diag}(\alpha,\alpha,0,0)$ | the totally isotropic plane $\tilde Q\mathbb{B}$ | the totally isotropic plane $\mathbb{B}\tilde Q$ |
+| $\Sigma_{01}$ | $2$ | $\alpha,0$, multiplicities $2,2$ | diagonal, $\operatorname{diag}(\alpha,\alpha,0,0)$ | the totally null plane $\tilde Q\mathbb{B}$ | the totally null plane $\mathbb{B}\tilde Q$ |
 | $\Sigma_{00}$ | $2$ | $0$, algebraic multiplicity $4$, geometric $2$ | $J_2(0)\oplus J_2(0)$ | $\mathbb{C}\tilde q_{\mathrm{nil}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},++}=\ker L_{\tilde q_{\mathrm{nil}}}$ | $\mathbb{C}\tilde q_{\mathrm{nil}}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}=\ker R_{\tilde q_{\mathrm{nil}}}$ |
 
 The two image columns differ on the null strata. On $\Sigma_{01}$ the planes $\tilde Q\mathbb{B}$ and $\mathbb{B}\tilde Q$ are distinct and meet in $\mathbb{C}\tilde Q_{\mathrm{id}}$; on $\Sigma_{00}$ the two planes are distinct and meet in $\mathbb{C}\tilde q_{\mathrm{nil}}$. On $\Sigma_{11}$ and $\Sigma_{10}$ both images are the whole algebra.
@@ -131,13 +131,13 @@ The polar word carries three operators on the algebra: the left multiplication $
 | $\tilde Q=\alpha\tilde Q_{\mathrm{id}}$ | the form of the element on $\Sigma_{01}$ |
 | $\tilde Q=Q_t(e_t+\vec Q_{\mathrm{nil}})$ | the form of the element on $\Sigma_{10}$, $\vec Q_{\mathrm{nil}}^{2}=0$ |
 | $\Sigma_{10}\cap\{\vec Q=0\}$, $\Sigma_{10}\cap\{\vec Q\neq0\}$ | the scalar line $\vec Q_{\mathrm{nil}}=0$ and the non-scalar part $\vec Q_{\mathrm{nil}}\neq0$ of $\Sigma_{10}$ |
-| $a$ | the half singular value, $\tilde Q=2a\tilde Q_0$ on the null cone |
+| $a$ | the half singular value, $\tilde Q=2a\tilde Q_0$ on the N-null cone |
 
 ## Further Reading
 
-- [One-Sided Operators on the Regular stratum](one-sided-operators-on-the-regular-stratum.html) and [Two-Sided Operators on the Regular stratum](two-sided-operators-on-the-regular-stratum.html), for the unit case: the four factors, the half-spin, the doubling rule, the conformal image, and the wall $B^{2}=0$ with the Jordan types $2+2$ and $3+1$.
-- [One-Sided Operators on the Regular stratum](one-sided-operators-on-the-regular-stratum.html) and [Two-Sided Operators on the Regular stratum](two-sided-operators-on-the-regular-stratum.html), §*The Exponential of the One-Sided Operator* and §*The Exponential of the Two-Sided Operator*, for the one-parameter groups, the doubling of the exponents, and the shear and the null rotation at the wall.
-- [One-Sided Operators on the Non-Regular stratum](one-sided-operators-on-the-non-regular-stratum.html) and [Two-Sided Operators on the Non-Regular stratum](two-sided-operators-on-the-non-regular-stratum.html), for the null cone: the rank-one polar pair, the oblique projection on $\Sigma_{01}$ and the single chain on $\Sigma_{00}$.
+- [One-Sided Operators on the N-Regular stratum](one-sided-operators-on-the-n-regular-stratum.html) and [Two-Sided Operators on the N-Regular stratum](two-sided-operators-on-the-n-regular-stratum.html), for the unit case: the four factors, the half-spin, the doubling rule, the conformal image, and the wall $B^{2}=0$ with the Jordan types $2+2$ and $3+1$.
+- [One-Sided Operators on the N-Regular stratum](one-sided-operators-on-the-n-regular-stratum.html) and [Two-Sided Operators on the N-Regular stratum](two-sided-operators-on-the-n-regular-stratum.html), §*The Exponential of the One-Sided Operator* and §*The Exponential of the Two-Sided Operator*, for the one-parameter groups, the doubling of the exponents, and the shear and the null rotation at the wall.
+- [One-Sided Operators on the N-Null stratum](one-sided-operators-on-the-n-null-stratum.html) and [Two-Sided Operators on the N-Null stratum](two-sided-operators-on-the-n-null-stratum.html), for the N-null cone: the rank-one polar pair, the oblique projection on $\Sigma_{01}$ and the single chain on $\Sigma_{00}$.
 - [Operators Acting on One Side](operators-acting-on-one-side.html), for $L$ and $R$ frame-free, the two laws, the rank trichotomy $4,2,0$ and the commutant.
 - [The Hermitian Pair of Operators Acting on Two Sides](the-hermitian-pair-of-operators-acting-on-two-sides.html), for the two-sided operator as an operator, its multiplicativity, its norm and its parameter modulo the central phase.
 - [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html), for the polar word itself.

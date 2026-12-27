@@ -155,4 +155,4 @@ The cone of Hermitian squares of the complex space is the ray $[0,\infty)$, clos
 - Cho-Ho Chu, *Jordan Structures in Geometry and Analysis*, Cambridge Tracts in Mathematics 190 (Cambridge University Press, 2012), for cones of squares, symmetric cones and the order of a Jordan structure.
 - Kevin McCrimmon, *A Taste of Jordan Algebras* (Springer, 2004), for the cone of squares, its closure properties and its relation to the quadratic representation.
 - Tsit-Yuen Lam, *Introduction to Quadratic Forms over Fields*, Graduate Studies in Mathematics 67 (American Mathematical Society, 2005), for ordered fields, the positivity of squares and the obstruction $-1=x^{2}$.
-- Richard S. Pierce, *Associative Algebras*, Graduate Texts in Mathematics 88 (Springer, 1982), for the norm form of an algebra, its isotropy and the cones attached to a real algebra.
+- Richard S. Pierce, *Associative Algebras*, Graduate Texts in Mathematics 88 (Springer, 1982), for the norm form of an algebra, its null vectors and the cones attached to a real algebra.

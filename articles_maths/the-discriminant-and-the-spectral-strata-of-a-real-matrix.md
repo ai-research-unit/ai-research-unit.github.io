@@ -55,7 +55,7 @@ The formula is homogeneous of degree $4$ in $t,s,d$. On random real $3\times3$ m
 
 ## The Spectral Strata
 
-**The regular stratum is open and dense.** The set
+**The N-regular stratum is open and dense.** The set
 
 $$
 U=\{A:\text{the }n\text{ eigenvalues of }A\text{ are distinct}\}=\{A:\Delta(\chi_A)\ne0\}

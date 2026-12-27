@@ -22,7 +22,7 @@ The article assumes *The Group of Unit-Norm Biquaternions* for the group, the co
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the Cartan decomposition and the Krein involution | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
-| the complete polar decomposition of a regular biquaternion | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the complete polar decomposition of an N-regular biquaternion | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 | the polar decomposition of a biquaternion | [The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html) |
 | the Lorentz group and the two-sided action | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
 | the level sets and the hyperbolic ball | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |

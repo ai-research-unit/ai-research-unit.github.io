@@ -29,7 +29,7 @@ The standard representative matches: on two components $\mathcal T=i\sigma_yK$, 
 
 Theorem: for a bounded Hermitian $H$ on a complex Hilbert space with an antiunitary $\mathcal T$ satisfying $[\mathcal T,H]=0$ and $\mathcal T^2=-1$, every eigenvalue has even multiplicity. The partner is degenerate: applying $\mathcal T$ to $Hv=Ev$ and using $[\mathcal T,H]=0$ gives $H(\mathcal Tv)=E^*(\mathcal Tv)=E(\mathcal Tv)$, since $E$ is real. The partner is orthogonal: with $\mathcal T^2v=-v$, $\langle\mathcal Tv,v\rangle=\langle\mathcal Tv,-\mathcal T^2v\rangle=-\langle\mathcal Tv,\mathcal T(\mathcal Tv)\rangle=-\overline{\langle v,\mathcal Tv\rangle}=-\langle\mathcal Tv,v\rangle$, so $\langle\mathcal Tv,v\rangle=0$, and $\mathcal Tv$ is non-zero because $\|\mathcal Tv\|=\|v\|$.
 
-Three ingredients are used: antiunitarity (the definition of the class), $[\mathcal T,H]=0$ (the assumption of symmetry), and $\mathcal T^2=-1$ (the sign, and the framework's contribution). The pair $\{v,\mathcal Tv\}$ is a Kramers doublet; a system with an odd number of electrons has every level at least doubly degenerate.
+Three ingredients are used: antiunitarity (the definition of the class), $[\mathcal T,H]=0$ (the assumption of symmetry), and $\mathcal T^2=-1$ (the sign, and the framework's contribution). The pair $\{v,\mathcal Tv\}$ is a Kramers doublet; a system with an odd number of electrons has every level at least doubly N-null.
 
 What the theorem does not say: nothing about the size of the degeneracy beyond its parity, nothing about degeneracies that are not Kramers pairs, and nothing when the symmetry is approximate — and it requires $\mathcal T$ to be a symmetry of the Hamiltonian in question.
 
@@ -45,7 +45,7 @@ The commutant of $\mathcal T$ on $\mathbb{C}^2$ is real four-dimensional, hence 
 
 An antiunitary $J_{\mathrm q}$ with $J_{\mathrm q}^2=-1$ is a quaternionic structure: it lets the state space be a vector space over the quaternions. The algebra supplies one intrinsically — its imaginary units are precisely the elements squaring to $-e_t$, and $U=n\cdot e$ is a unit imaginary, so $J_{\mathrm q}=UK$ with $J_{\mathrm q}^2=UU^*=-e_t$.
 
-Two consequences: Kramers degeneracy is the quaternionic dimension, since a quaternionic line has complex dimension two and a state space of $\mathbb{C}$-dimension $2N$ has every level at least doubly degenerate; and the three imaginary units $\vec e_x,\vec e_y,\vec e_z$ are the three candidate axes, whose representatives are the three Pauli directions.
+Two consequences: Kramers degeneracy is the quaternionic dimension, since a quaternionic line has complex dimension two and a state space of $\mathbb{C}$-dimension $2N$ has every level at least doubly N-null; and the three imaginary units $\vec e_x,\vec e_y,\vec e_z$ are the three candidate axes, whose representatives are the three Pauli directions.
 
 | $\mathcal T^2$ | class | structure on the state space | enforced degeneracy |
 |---|---|---|---|

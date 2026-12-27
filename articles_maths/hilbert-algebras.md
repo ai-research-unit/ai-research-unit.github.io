@@ -189,7 +189,7 @@ The transpose that appears in the Gram matrix is $\bar{\cdot}$, not ${}^{\natura
 
 ### Positivity of the Trace Form
 
-**Example (the biquaternions).** For $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H} \cong M_2(\mathbb{C})$ the reduced norm is the determinant and the regular norm is its square; the norm $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde{Q}^{\natural} = \sum_\mu Q_\mu^2$ is the reduced norm. It is $\mathbb{C}$-valued and isotropic, and it vanishes on the zero divisors, its nonzero zeros being exactly the matrices of rank one.
+**Example (the biquaternions).** For $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H} \cong M_2(\mathbb{C})$ the reduced norm is the determinant and the regular norm is its square; the norm $\langle\tilde Q\rangle_{\natural} = \tilde Q\tilde{Q}^{\natural} = \sum_\mu Q_\mu^2$ is the reduced norm. It is $\mathbb{C}$-valued and null, and it vanishes on the zero divisors, its nonzero zeros being exactly the matrices of rank one.
 
 The dagger changes the picture completely. The form $\operatorname{Trd}(\tilde Q_1\bar{\tilde{Q}}_2)$ is complex-Hermitian with diagonal
 

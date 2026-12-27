@@ -2,11 +2,11 @@
 
 ## Introduction
 
-**The full matrix algebra carries a positive definite trace form, three unitarily invariant norms, and the determinantal singular set $\{\det=0\}$ of real codimension two; it has no null cone.** The trace form is $\langle A,B\rangle=\operatorname{tr}(A^*B)$; the norms are the Frobenius, operator and nuclear norms, read from the singular values; the singular set is a complex hypersurface of complex dimension $15$ and real dimension $30$. The zero divisors are the singular matrices, not the isotropic vectors of a form.
+**The full matrix algebra carries a positive definite trace form, three unitarily invariant norms, and the determinantal singular set $\{\det=0\}$ of real codimension two; it has no null cone.** The trace form is $\langle A,B\rangle=\operatorname{tr}(A^*B)$; the norms are the Frobenius, operator and nuclear norms, read from the singular values; the singular set is a complex hypersurface of complex dimension $15$ and real dimension $30$. The zero divisors are the singular matrices, not the null vectors of a form.
 
 The article defines the trace form and the three norms, proves the norm inequalities, describes the determinant and the singular set, stratifies the singular set by rank with the dimension of each stratum, and compares the definite case with the null cone of the biquaternion algebra and its link.
 
-The involution and the positive definite form are *The Involution and the Hermitian Structure of $M_4(\mathbb{C})$*; the polar decomposition is *The Polar Decomposition of $M_4(\mathbb{C})$*; the rank-one determinantal variety is *Introduction to the Four Strata of Regularity and Radiality*; the biquaternion null cone is *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*.
+The involution and the positive definite form are *The Involution and the Hermitian Structure of $M_4(\mathbb{C})$*; the polar decomposition is *The Polar Decomposition of $M_4(\mathbb{C})$*; the rank-one determinantal variety is *Introduction to the Four Strata of N-Regularity and Radiality*; the biquaternion null cone is *The Forms, the Norms and the Singular Set of $M_4(\mathbb{C})$*.
 
 ## The Forms
 
@@ -266,17 +266,17 @@ $$
 
 The stratification is the rank stratification; it is the algebraic stratification behind the singular set and the determinantal varieties.
 
-**The cone structure.** The singular set is a cone: if $A\in\Sigma$, then $\lambda A\in\Sigma$ for every $\lambda\in\mathbb{C}$. It is not the isotropic cone of the positive definite form; every nonzero matrix has positive Frobenius norm. The cone is the determinantal cone, not a null cone.
+**The cone structure.** The singular set is a cone: if $A\in\Sigma$, then $\lambda A\in\Sigma$ for every $\lambda\in\mathbb{C}$. It is not the null cone of the positive definite form; every nonzero matrix has positive Frobenius norm. The cone is the determinantal cone, not a null cone.
 
 ## The Absence of a Null Cone
 
-**The isotropic set.** The trace form is positive definite, so
+**The null set.** The trace form is positive definite, so
 
 $$
 \{A:\langle A,A\rangle=0\}=\{0\}.
 $$
 
-There is no nonzero isotropic vector and no null cone. The singular set $\Sigma$ is a cone in the algebraic sense, but it is not the zero set of the form: it is the zero set of the determinant.
+There is no nonzero null vector and no null cone. The singular set $\Sigma$ is a cone in the algebraic sense, but it is not the zero set of the form: it is the zero set of the determinant.
 
 **The zero divisors.** The zero divisors of $M_4$ are exactly the singular matrices:
 
@@ -286,7 +286,7 @@ AB=0\quad\text{with }A,B\ne0
 \operatorname{im}B\subseteq\ker A,
 $$
 
-which requires $\operatorname{rank}A+\operatorname{rank}B\le4$. The zero divisors form the singular set, a hypersurface, not the isotropic cone of a form.
+which requires $\operatorname{rank}A+\operatorname{rank}B\le4$. The zero divisors form the singular set, a hypersurface, not the null cone of a form.
 
 **The contrast with $\mathbb{B}$.** The biquaternion algebra $\mathbb{B}=M_2(\mathbb{C})$ carries the quaternionic norm
 
@@ -298,7 +298,7 @@ which is complex-valued and has a nonzero zero set. Its zero set is the **null c
 
 **The comparison of the links.** The null cone of $\mathbb{B}$ is a complex cone of complex dimension $3$ and real dimension $6$; its link in the unit sphere $S^7$ is a real algebraic variety of dimension $5$, a circle bundle over the quadric surface $\mathbb{P}^1\times\mathbb{P}^1$. The singular set $\Sigma$ of $M_4$ is a complex cone of complex dimension $15$ and real dimension $30$; its link in the unit sphere $S^{31}$ is a real algebraic hypersurface of dimension $29$, singular along the rank-at-most-two locus. The projectivised first link is the quadric surface; the link itself is a circle bundle over it. The second link is the link of the determinantal hypersurface, stratified by rank. The two cones are not homeomorphic, and the definite form of $M_4$ does not produce a null cone.
 
-**The regular model is not the full algebra.** The regular model's determinant is the square of the biquaternion norm, and its singular set is the null cone. The full algebra's determinant is the usual $4\times4$ determinant, and its singular set is the determinantal hypersurface. The positive definite form of the full algebra is not the quaternionic norm. The two singular sets have different dimensions and different links.
+**The regular model is not the full algebra.** The regular model's determinant is the square of the biquaternion norm, and its singular set is the N-null cone. The full algebra's determinant is the usual $4\times4$ determinant, and its singular set is the determinantal hypersurface. The positive definite form of the full algebra is not the quaternionic norm. The two singular sets have different dimensions and different links.
 
 ## Summary
 
@@ -308,7 +308,7 @@ $$
 \lVert A\rVert\le\langle A\rangle_*^{1/2}\le\lVert A\rVert_*\le2\langle A\rangle_*^{1/2}\le4\lVert A\rVert.
 $$
 
-The singular set $\Sigma=\{\det=0\}$ is an irreducible complex hypersurface of complex dimension $15$ and real dimension $30$, of real codimension $2$; its smooth part is the rank-$3$ stratum, and its singular locus is the rank-at-most-$2$ variety of complex dimension $12$. The rank strata have complex dimensions $0,7,12,15,16$ for ranks $0,1,2,3,4$. The singular set is a cone in the algebraic sense, but it is not the isotropic cone of the definite form; the only isotropic vector is $0$. The biquaternion algebra, by contrast, has a complex-valued norm and a genuine null cone; its projectivised null cone is a quadric surface and its link is a circle bundle over it, while the link of the $M_4$ singular set is the link of the determinantal hypersurface.
+The singular set $\Sigma=\{\det=0\}$ is an irreducible complex hypersurface of complex dimension $15$ and real dimension $30$, of real codimension $2$; its smooth part is the rank-$3$ stratum, and its singular locus is the rank-at-most-$2$ variety of complex dimension $12$. The rank strata have complex dimensions $0,7,12,15,16$ for ranks $0,1,2,3,4$. The singular set is a cone in the algebraic sense, but it is not the null cone of the definite form; the only null vector is $0$. The biquaternion algebra, by contrast, has a complex-valued norm and a genuine null cone; its projectivised null cone is a quadric surface and its link is a circle bundle over it, while the link of the $M_4$ singular set is the link of the determinantal hypersurface.
 
 $$
 \boxed{\ \lVert A\rVert\le\langle A\rangle_*^{1/2}\le\lVert A\rVert_*\le2\langle A\rangle_*^{1/2},\quad \dim_\mathbb{C}\Sigma=15,\quad \dim_\mathbb{R}\Sigma=30,\quad \operatorname{codim}_\mathbb{R}\Sigma=2. }

@@ -55,7 +55,7 @@ In particular $J$ is skew-Hermitian for $H$: $H(JQ,R)=-H(Q,JR)$.
 
 ## The Standard Bilinear Form
 
-**The standard bilinear form $B(Q,R)=\sum_\mu Q_\mu R_\mu$ is symmetric and nondegenerate, with identity matrix; its isotropic cone is a smooth quadric in $\mathbb{CP}^3$, and its maximal isotropic subspaces are two-dimensional and split into two families.**
+**The standard bilinear form $B(Q,R)=\sum_\mu Q_\mu R_\mu$ is symmetric and nondegenerate, with identity matrix; its null cone is a smooth quadric in $\mathbb{CP}^3$, and its maximal null subspaces are two-dimensional and split into two families.**
 
 **Definition.** The **standard bilinear form** is
 $$
@@ -79,23 +79,23 @@ of complex dimension $6$; the special orthogonal group $\mathrm{SO}(4,\mathbb{C}
 
 *Proof.* The condition $B(AQ,AR)=B(Q,R)$ for all $Q,R$ is $A^{\mathsf T}A=I_4$. The group is the complex orthogonal group, of complex dimension $4\cdot3/2=6$; the determinant on $\mathrm{O}(4,\mathbb{C})$ takes the two values $\pm1$, so $\mathrm{SO}(4,\mathbb{C})$ is an open subgroup of the same dimension.
 
-**Theorem (the isotropic cone).** The **isotropic cone** of $B$ is the set
+**Theorem (the null cone).** The **null cone** of $B$ is the set
 $$
 \mathcal{Q}=\{Q\in\mathbb{C}^4:B(Q,Q)=0\}=\{Q:Q_t^2+Q_x^2+Q_y^2+Q_z^2=0\}.
 $$
-Its projectivisation in $\mathbb{CP}^3$ is a smooth quadric surface, isomorphic to $\mathbb{CP}^1\times\mathbb{CP}^1$. The maximal $B$-isotropic subspaces have complex dimension $2$, and they form two families, each parametrised by a $\mathbb{CP}^1$; a subspace of one family meets every subspace of the other in one complex line, and two distinct subspaces of the same family meet only at the origin.
+Its projectivisation in $\mathbb{CP}^3$ is a smooth quadric surface, isomorphic to $\mathbb{CP}^1\times\mathbb{CP}^1$. The maximal $B$-null subspaces have complex dimension $2$, and they form two families, each parametrised by a $\mathbb{CP}^1$; a subspace of one family meets every subspace of the other in one complex line, and two distinct subspaces of the same family meet only at the origin.
 
 *Proof.* The quadratic $B(Q,Q)=\sum Q_\mu^2$ is nondegenerate, so its zero locus in $\mathbb{CP}^3$ is a smooth quadric. The change of coordinates
 $$
 u_1=Q_t+iQ_x,\quad v_1=Q_t-iQ_x,\quad u_2=Q_y+iQ_z,\quad v_2=Q_y-iQ_z
 $$
-writes $B=u_1v_1+u_2v_2$; the quadric is the image of $\mathbb{CP}^1\times\mathbb{CP}^1$ under the Segre map $([u_1:u_2],[v_1:v_2])\mapsto[u_1v_1:u_1v_2+u_2v_1:u_2v_2]$, equivalently the zero set of $u_1v_1+u_2v_2=0$. The maximal isotropic subspaces of a nondegenerate symmetric form in dimension $4$ have dimension $2$ (Witt index $2$); the two families are the two rulings of the quadric, and the incidence statement is the incidence of the two rulings.
+writes $B=u_1v_1+u_2v_2$; the quadric is the image of $\mathbb{CP}^1\times\mathbb{CP}^1$ under the Segre map $([u_1:u_2],[v_1:v_2])\mapsto[u_1v_1:u_1v_2+u_2v_1:u_2v_2]$, equivalently the zero set of $u_1v_1+u_2v_2=0$. The maximal null subspaces of a nondegenerate symmetric form in dimension $4$ have dimension $2$ (Witt index $2$); the two families are the two rulings of the quadric, and the incidence statement is the incidence of the two rulings.
 
-**Proposition (maximal isotropic subspaces in coordinates).** The two families are
+**Proposition (maximal null subspaces in coordinates).** The two families are
 $$
 L_{[a:b]}=\{(Q):\,u_1=a s,\ u_2=b s,\ v_1=b t,\ v_2=-a t\ \text{for some }s,t\}
 $$
-and the family with $u$ and $v$ exchanged; every maximal isotropic subspace belongs to exactly one of the two families.
+and the family with $u$ and $v$ exchanged; every maximal null subspace belongs to exactly one of the two families.
 
 *Proof.* A two-dimensional subspace on $u_1v_1+u_2v_2=0$ is a line in each of the two factors of $\mathbb{CP}^1\times\mathbb{CP}^1$; the two rulings are the two families of lines of the quadric. The equations are the Plücker description of the two rulings.
 
@@ -225,13 +225,13 @@ and similarly for the other two pairings. Each of the six forms is nondegenerate
 
 *Proof.* A nondegenerate alternating form has a symplectic basis $f_1,f_2,g_1,g_2$ in which it is $df_1\wedge dg_1+df_2\wedge dg_2$; any two such bases are related by $\mathrm{GL}_4(\mathbb{C})$, so the action is transitive. The stabiliser is the group preserving the form, the complex symplectic group, of dimension $2\cdot4^2-4^2-4^2=10$ (equivalently the dimension of $\mathfrak{sp}_4$, the symmetric square of the four-dimensional space, of dimension $10$). The orbit dimension is $\dim\mathrm{GL}_4-\dim\mathrm{Sp}_4=16-10=6$, which is the dimension of the space of nondegenerate forms.
 
-**Proposition (the Lagrangian subspaces).** Let $\omega$ be a nondegenerate alternating form on $\mathbb{C}^4$. A subspace $W$ is **$\omega$-isotropic** when $\omega(Q,R)=0$ for all $Q,R\in W$; the maximal isotropic subspaces are the **Lagrangian** subspaces and have complex dimension $2$. For the form $\omega_1=dQ_t\wedge dQ_x+dQ_y\wedge dQ_z$, one Lagrangian splitting is
+**Proposition (the Lagrangian subspaces).** Let $\omega$ be a nondegenerate alternating form on $\mathbb{C}^4$. A subspace $W$ is **$\omega$-null** when $\omega(Q,R)=0$ for all $Q,R\in W$; the maximal null subspaces are the **Lagrangian** subspaces and have complex dimension $2$. For the form $\omega_1=dQ_t\wedge dQ_x+dQ_y\wedge dQ_z$, one Lagrangian splitting is
 $$
 W=\operatorname{span}\{e_t,e_y\},\qquad W'=\operatorname{span}\{e_x,e_z\},
 $$
 and the two planes $W,W'$ are paired by $\omega_1$.
 
-*Proof.* On a $2k$-dimensional symplectic space the maximal isotropic subspaces have dimension $k=2$; the displayed planes are spanned by vectors paired by $\omega_1$ and are isotropic because the form pairs only a vector of $W$ with a vector of $W'$. The Lagrangian Grassmannian of $\mathrm{Sp}_4(\mathbb{C})$ has complex dimension $2\cdot3/2=3$.
+*Proof.* On a $2k$-dimensional symplectic space the maximal null subspaces have dimension $k=2$; the displayed planes are spanned by vectors paired by $\omega_1$ and are null because the form pairs only a vector of $W$ with a vector of $W'$. The Lagrangian Grassmannian of $\mathrm{Sp}_4(\mathbb{C})$ has complex dimension $2\cdot3/2=3$.
 
 **Remark (the choice).** The three pairings are permuted by the symmetry of the four labels, and **there is no reason to prefer one of them**; the space of nondegenerate alternating forms has dimension $6$, and every one of them is equivalent under the change of basis. The canonical objects are the space $\Lambda^2(\mathbb{C}^4)^{*}$, its Hodge star, its Pfaffian and its splitting; the individual nondegenerate form is a choice.
 
@@ -257,7 +257,7 @@ a real alternating form of rank $8$ not belonging to $\Lambda^2(\mathbb{C}^4)^{*
 
 - The three coordinate form families: the Hermitian forms (real dimension $16$), the complex-bilinear forms (complex dimension $16$), the alternating forms $\Lambda^2(\mathbb{C}^4)^{*}$ (complex dimension $6$).
 - The standard Hermitian form $H$ has matrix $I_4$, is positive definite, is $J$-invariant and has isometry group $\mathrm{U}(4)$ of real dimension $16$.
-- The standard bilinear form $B$ has matrix $I_4$, is symmetric and nondegenerate, is $J$-anti-invariant, has isometry group $\mathrm{O}(4,\mathbb{C})$ of complex dimension $6$, and has isotropic cone the smooth quadric $\mathbb{CP}^1\times\mathbb{CP}^1\subset\mathbb{CP}^3$; maximal isotropic subspaces have dimension $2$ and form two families.
+- The standard bilinear form $B$ has matrix $I_4$, is symmetric and nondegenerate, is $J$-anti-invariant, has isometry group $\mathrm{O}(4,\mathbb{C})$ of complex dimension $6$, and has null cone the smooth quadric $\mathbb{CP}^1\times\mathbb{CP}^1\subset\mathbb{CP}^3$; maximal null subspaces have dimension $2$ and form two families.
 - An alternating form has rank $0,2,4$; $\omega\wedge\omega=2\operatorname{Pf}(\omega)\mathrm{vol}$; $\operatorname{Pf}$ is a nondegenerate quadratic form on the six-dimensional space, and the nondegenerate forms are the open set $\operatorname{Pf}\neq0$, one $\mathrm{GL}_4(\mathbb{C})$-orbit with stabiliser $\mathrm{Sp}_4(\mathbb{C})$ of dimension $10$.
 - The Hodge star defined by $B$ and $\mathrm{vol}$ is an involution splitting $\Lambda^2$ into the self-dual and anti-self-dual forms of dimension $3+3$, with $\mathfrak{so}_4(\mathbb{C})\cong\mathfrak{sl}_2\oplus\mathfrak{sl}_2$.
 - No alternating form is canonical: the three pairings of the four labels give the six nondegenerate forms $\omega_i,\eta_i$.

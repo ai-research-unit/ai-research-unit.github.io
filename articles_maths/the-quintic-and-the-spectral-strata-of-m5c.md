@@ -168,9 +168,9 @@ in $M_5$ and in $PGL_5$. Its codimension in $M_5$ is $\sum_i m_i^2$, and its cod
 
 ### The Closure Order
 
-**Proposition.** The closure of the stratum of $\lambda$ contains the stratum of $\mu$ if and only if $\lambda$ is a coarsening of $\mu$ (equivalently, $\mu$ refines $\lambda$). In particular the regular stratum $(1,1,1,1,1)$ is open and dense, and the scalar stratum $(5)$ is the unique closed stratum.
+**Proposition.** The closure of the stratum of $\lambda$ contains the stratum of $\mu$ if and only if $\lambda$ is a coarsening of $\mu$ (equivalently, $\mu$ refines $\lambda$). In particular the N-regular stratum $(1,1,1,1,1)$ is open and dense, and the scalar stratum $(5)$ is the unique closed stratum.
 
-**Proof.** A diagonal matrix with eigenvalue multiplicities $\mu$ can be deformed to one with multiplicities $\lambda$ by letting groups of eigenvalues coalesce; the multiplicities can only merge under a limit, never split. The regular stratum is open because the discriminant is nonzero; the scalar stratum is a single point, hence closed.
+**Proof.** A diagonal matrix with eigenvalue multiplicities $\mu$ can be deformed to one with multiplicities $\lambda$ by letting groups of eigenvalues coalesce; the multiplicities can only merge under a limit, never split. The N-regular stratum is open because the discriminant is nonzero; the scalar stratum is a single point, hence closed.
 
 **Corollary.** The semisimple spectral strata form a stratification of the semisimple locus, with the refinement order. The root orbit $(1^5)$ is the open stratum; the strata $(2,1,1,1)$ and the others lie in its closure.
 

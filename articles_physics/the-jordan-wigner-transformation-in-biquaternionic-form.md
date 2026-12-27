@@ -208,7 +208,7 @@ $$
 =2J\bigl(\tilde C_1^{*}\tilde C_2+\tilde C_2^{*}\tilde C_1\bigr)
 $$
 
-are one element, with spectrum $\{-2J,0,0,+2J\}$ — a non-degenerate lowest value, a non-degenerate highest, and a doubly degenerate level at zero, which is the free spectrum of two modes with the hopping turned on. The whole-chain parity $\tilde Z_1\tilde Z_2$ commutes with the element, with commutator equal to the zero element, so the two parity values separate the spectrum. The zero level is even — it holds the empty configuration and the doubly occupied one — while the values $\mp2J$ are odd. The degeneracy at zero is therefore the particle–hole pairing of the free theory and not a parity degeneracy: the parity does not resolve it.
+are one element, with spectrum $\{-2J,0,0,+2J\}$ — a non-degenerate lowest value, a non-degenerate highest, and a doubly N-null level at zero, which is the free spectrum of two modes with the hopping turned on. The whole-chain parity $\tilde Z_1\tilde Z_2$ commutes with the element, with commutator equal to the zero element, so the two parity values separate the spectrum. The zero level is even — it holds the empty configuration and the doubly occupied one — while the values $\mp2J$ are odd. The degeneracy at zero is therefore the particle–hole pairing of the free theory and not a parity degeneracy: the parity does not resolve it.
 
 ### The String as a Cocycle
 

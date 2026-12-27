@@ -32,7 +32,7 @@ The one convention that matters is the order of the addition. $\vec u\oplus\vec 
 | the hyperbolic structure and the velocity space | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
 | the Cartan decomposition and the symmetric space | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
 | the exponential and the commutator bracket | [Biquaternion Lie Group and Exponential Structure](../articles_maths/biquaternion-lie-group-and-exponential-structure.html) |
-| the complete polar decomposition | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the complete polar decomposition | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 
 ## The Failure of Associativity
 

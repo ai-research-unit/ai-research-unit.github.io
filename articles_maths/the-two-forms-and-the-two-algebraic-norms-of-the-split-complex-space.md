@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The split-complex space carries two forms and two algebraic norms, one for each of its two products. This article writes the two forms on the coordinates, gives their Gram matrices, computes their realified inertias, and reads the two algebraic norms as the diagonals of the forms. It closes on the reversal: over the complex field the definite form is the sesquilinear one and its isotropic set is a point, and here the definite form is the plain one and the isotropic set is a pair of lines.
+The split-complex space carries two forms and two algebraic norms, one for each of its two products. This article writes the two forms on the coordinates, gives their Gram matrices, computes their realified inertias, and reads the two algebraic norms as the diagonals of the forms. It closes on the reversal: over the complex field the definite form is the sesquilinear one and its null set is a point, and here the definite form is the plain one and the null set is a pair of lines.
 
 The claim is a claim about which form is definite. **The plain form is definite and the Hermitian form is indefinite**, the opposite of the complex field. One sign, $j^2=+1$, does it: the reflection $J$ preserves the plain form and reverses the Hermitian one, so the realification rules exchange places.
 
@@ -42,7 +42,7 @@ since $\operatorname{Re}P(1,1)=1$, $\operatorname{Re}P(1,j)=0$ and $\operatornam
 
 ### The Positive Set Is the Whole Plane
 
-A definite form has no isotropic vector, so the set of $A$ with $\operatorname{Re}P(A,A)\ge0$ is the whole plane, the boundary of the set being empty. That is what "the positive set is the whole plane" means: the positivity of $P$ excludes nothing.
+A definite form has no null vector, so the set of $A$ with $\operatorname{Re}P(A,A)\ge0$ is the whole plane, the boundary of the set being empty. That is what "the positive set is the whole plane" means: the positivity of $P$ excludes nothing.
 
 The image of the diagonal of $P$ is a smaller set. The values $P(A,A)=A^2$ fill the forward cone $a^2\ge b^2$ and not the plane, because the squaring is not onto (*The Square Map of the Split-Complex Space*). The two statements are not in conflict: the **positive set** of a definite form is the plane, and the **image of its diagonal map** is the cone. The first is a property of the form, the second of the square.
 
@@ -70,9 +70,9 @@ since $\operatorname{Re}H(1,1)=1$, $\operatorname{Re}H(1,j)=0$ and $\operatornam
 
 **Proof.** $\operatorname{Re}H(A,A)$ is the real part of $A\bar A=a^2-b^2$, which is already real. The Gram matrix has the eigenvalues $1$ and $-1$, so the inertia is $(1,1)$; the form changes sign, so it is indefinite.
 
-### The Isotropic Set
+### The Null Set
 
-**Theorem.** The isotropic set of $H$ is the pair of null lines,
+**Theorem.** The null set of $H$ is the pair of null lines,
 
 $$
 \{A : H(A,A)=0\}=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--} .
@@ -80,7 +80,7 @@ $$
 
 **Proof.** $H(A,A)=a^2-b^2$ vanishes exactly when $a^2=b^2$, that is $a=\pm b$, which is the union of the two lines spanned by $1+j$ and $1-j$.
 
-The isotropic set is a pair of lines and not a point, it is closed under multiplication, and it consists of the zero divisors with the origin adjoined (*Zero Divisors of the Split-Complex Algebra*). The form is not definite: it is positive on the real line, negative on the split imaginary line, and zero on the two idempotent lines.
+The null set is a pair of lines and not a point, it is closed under multiplication, and it consists of the zero divisors with the origin adjoined (*Zero Divisors of the Split-Complex Algebra*). The form is not definite: it is positive on the real line, negative on the split imaginary line, and zero on the two idempotent lines.
 
 ## The Two Algebraic Norms
 
@@ -92,7 +92,7 @@ $$
 P(A)=A^2=(a^2+b^2)+2ab\,j ,
 $$
 
-$\mathbb{C}_{\mathrm{spl}}$-valued, multiplicative, anisotropic: $P(A)=0$ forces $a=b=0$, since $A^2=0$ reads $A_+^2=A_-^2=0$.
+$\mathbb{C}_{\mathrm{spl}}$-valued, multiplicative, null-free: $P(A)=0$ forces $a=b=0$, since $A^2=0$ reads $A_+^2=A_-^2=0$.
 
 It is not a real-valued object and it carries no order and no modulus. It is multiplicative in the strong sense, $P(AC)=P(A)P(C)$, because $(AC)^2=A^2C^2$ in a commutative ring.
 
@@ -134,16 +134,16 @@ $$
 
 and the two signs are exchanged over $\mathbb{C}$, where $i^2=-1$. The realification rules attach the inertia $(n,n)$ to the preserved form and the doubling to the reversed one, so the exchange of the signs is the exchange of the inertias.
 
-### The Isotropic Set Is a Point There
+### The Null Set Is a Point There
 
-Over $\mathbb{C}$ the isotropic set of the Hermitian form is the origin, since $A\bar A=0$ forces $A=0$; over $\mathbb{C}_{\mathrm{spl}}$ it is a pair of lines. The isotropic set of the plain form is the origin in both cases, the plain form being anisotropic in both. So the reversal is exact and total:
+Over $\mathbb{C}$ the null set of the Hermitian form is the origin, since $A\bar A=0$ forces $A=0$; over $\mathbb{C}_{\mathrm{spl}}$ it is a pair of lines. The null set of the plain form is the origin in both cases, the plain form being null-free in both. So the reversal is exact and total:
 
 | | over $\mathbb{C}$ | over $\mathbb{C}_{\mathrm{spl}}$ |
 |---|---|---|
 | the plain form $P$ | $(1,1)$, indefinite | $(2,0)$, definite |
 | the Hermitian form $H$ | $(2,0)$, definite | $(1,1)$, indefinite |
-| the isotropic set of $H$ | the origin | two lines |
-| the isotropic set of $P$ | the origin | the origin |
+| the null set of $H$ | the origin | two lines |
+| the null set of $P$ | the origin | the origin |
 
 ### The Two Norms Compared
 
@@ -153,9 +153,9 @@ Over $\mathbb{C}$ the norm $A\bar A$ is definite and gives the modulus, and the 
 
 The space carries two forms, the plain $P(A,C)=AC$ and the Hermitian $H(A,C)=A\bar C$, one for each product and no third. Both have the Gram matrix $[1]$ over the free module of rank one and are separated by symmetry, $P$ being symmetric and $H$ conjugate-symmetric.
 
-$P$ realifies with inertia $(2,0)$ and is positive definite, so its positive set is the whole plane; the image of its diagonal is the forward cone, because the square map is not onto. $H$ realifies with inertia $(1,1)$ and is indefinite, with isotropic set the pair of null lines $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$, which is the set of zero divisors with the origin adjoined.
+$P$ realifies with inertia $(2,0)$ and is positive definite, so its positive set is the whole plane; the image of its diagonal is the forward cone, because the square map is not onto. $H$ realifies with inertia $(1,1)$ and is indefinite, with null set the pair of null lines $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$, which is the set of zero divisors with the origin adjoined.
 
-The two algebraic norms are $P(A)=A^2$, $\mathbb{C}_{\mathrm{spl}}$-valued and anisotropic, and $H(A)=A\bar A=a^2-b^2$, real and indefinite, and both are multiplicative. Over the complex field the two forms exchange their inertias and $H$ has the origin alone for its isotropic set; the reversal is caused by the sign of the square of the generator, which makes $J$ preserve $P$ and reverse $H$ here and the other way round over $\mathbb{C}$.
+The two algebraic norms are $P(A)=A^2$, $\mathbb{C}_{\mathrm{spl}}$-valued and null-free, and $H(A)=A\bar A=a^2-b^2$, real and indefinite, and both are multiplicative. Over the complex field the two forms exchange their inertias and $H$ has the origin alone for its null set; the reversal is caused by the sign of the square of the generator, which makes $J$ preserve $P$ and reverse $H$ here and the other way round over $\mathbb{C}$.
 
 ## Summary of Notation
 
@@ -163,17 +163,17 @@ The two algebraic norms are $P(A)=A^2$, $\mathbb{C}_{\mathrm{spl}}$-valued and a
 |---|---|
 | $P(A,C)=AC$ | The plain form, symmetric, definite of inertia $(2,0)$ |
 | $H(A,C)=A\bar C$ | The Hermitian form, conjugate-symmetric, indefinite of inertia $(1,1)$ |
-| $P(A)=A^2$ | The plain algebraic norm, $\mathbb{C}_{\mathrm{spl}}$-valued, anisotropic |
+| $P(A)=A^2$ | The plain algebraic norm, $\mathbb{C}_{\mathrm{spl}}$-valued, null-free |
 | $H(A)=A\bar A=a^2-b^2$ | The Hermitian algebraic norm, real, indefinite |
 | $\operatorname{Re}P$, $\operatorname{Re}H$ | The realifications, with Gram matrices $\mathrm{diag}(1,1)$ and $\mathrm{diag}(1,-1)$ |
 | $g(A,C)=ac-bd$ | The polar form of $N$, of inertia $(1,1)$ |
-| $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | The isotropic set of $H$ |
+| $\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--}$ | The null set of $H$ |
 | $J$ | The multiplication by $j$, preserving $P$ and reversing $H$ |
 
 ## Further Reading
 
 - T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for symmetric bilinear forms, inertia and the classification of forms in dimension two.
-- János Bognár, *Indefinite Inner Product Spaces* (Springer, Ergebnisse der Mathematik 78, 1974), for indefinite forms, isotropic subspaces and the Krein form.
+- János Bognár, *Indefinite Inner Product Spaces* (Springer, Ergebnisse der Mathematik 78, 1974), for indefinite forms, null subspaces and the Krein form.
 - Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, *The Book of Involutions* (American Mathematical Society, Colloquium Publications 44, 1998), for forms over an algebra with an involution and the realification rules.
 - Richard S. Pierce, *Associative Algebras* (Springer, Graduate Texts in Mathematics 88, 1982), for the trace and norm forms of an associative algebra and their polarization.
-- Isaak Yaglom, *Complex Numbers in Geometry* (Academic Press, 1968), for the two forms of the split plane and the two isotropic lines.
+- Isaak Yaglom, *Complex Numbers in Geometry* (Academic Press, 1968), for the two forms of the split plane and the two null lines.

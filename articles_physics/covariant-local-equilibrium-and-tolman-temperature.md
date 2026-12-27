@@ -154,7 +154,7 @@ This is worth stating because a reader may expect the temperature to appear in t
 
 ### The local thermal state satisfies the condition
 
-A fluid at rest in the local frame is rigid wherever the medium is uniform, and the pointwise thermal state of that article is exactly a fluid at rest in its local frame. At an event $x$, let the frame be the one in which the medium is isotropic and the local complex structure takes the value $c(x)$ there. The frame is a choice of coordinates and it cannot remove a gradient of a scalar, so the gradients of $c$ survive in it; what the choice does is make the spatial current vanish. In that frame
+A fluid at rest in the local frame is rigid wherever the medium is uniform, and the pointwise thermal state of that article is exactly a fluid at rest in its local frame. At an event $x$, let the frame be the one in which the medium is null and the local complex structure takes the value $c(x)$ there. The frame is a choice of coordinates and it cannot remove a gradient of a scalar, so the gradients of $c$ survive in it; what the choice does is make the spatial current vanish. In that frame
 
 $$
 v_{\Phi,t}=ic,

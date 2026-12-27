@@ -2,11 +2,11 @@
 
 ## Introduction
 
-The complex two-dimensional space carry three canonical forms: the Hermitian form $H$, the complex bilinear symmetric form $B$ and the complex bilinear alternating form $\omega$. They are defined in *The Complex Two-Dimensional Space* and announced there; this article computes them. It gives their Gram matrices, their symmetry and nondegeneracy, their isotropic sets, their real and imaginary parts, the relations among them, and the distinction between $\operatorname{Im}H$ and $\omega$, which is the point at which the three are most often confused.
+The complex two-dimensional space carry three canonical forms: the Hermitian form $H$, the complex bilinear symmetric form $B$ and the complex bilinear alternating form $\omega$. They are defined in *The Complex Two-Dimensional Space* and announced there; this article computes them. It gives their Gram matrices, their symmetry and nondegeneracy, their null sets, their real and imaginary parts, the relations among them, and the distinction between $\operatorname{Im}H$ and $\omega$, which is the point at which the three are most often confused.
 
 The article treats the forms on the space alone. The isometry groups are *The Classical Groups of $\mathbb{C}^2$*; the Kähler structure they define is *The Flat Kähler Structure of $\mathbb{C}^2$*; the real inertias are also read in *The Realification of $\mathbb{C}^2$*, and the computations are repeated here only where the complex statement needs them. The general theory of bilinear and sesquilinear forms is *Bilinear Forms* and *The Sesquilinear Structure of the Endomorphism Algebra*; this article does not restate it.
 
-**The three forms are of three different kinds and are not three normalisations of one object.** $H$ is sesquilinear and definite; $B$ is symmetric and indefinite; $\omega$ is alternating and nondegenerate. The first carries the metric, the second the isotropic cone, the third the holomorphic symplectic structure. One table at the end of the article collects them. Their use does not stop at one system: carried to tensor powers the three become the metric, the norm and the entanglement pairing, which is the subject of [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence](the-three-forms-on-the-square-of-two-qubits.html). There the tensor square of $\omega$ evaluates on a two-factor state to $2\det c$, the determinant of the coefficient array, so the concurrence of two factors is the alternating form of this article applied to both factors.
+**The three forms are of three different kinds and are not three normalisations of one object.** $H$ is sesquilinear and definite; $B$ is symmetric and indefinite; $\omega$ is alternating and nondegenerate. The first carries the metric, the second the null cone, the third the holomorphic symplectic structure. One table at the end of the article collects them. Their use does not stop at one system: carried to tensor powers the three become the metric, the norm and the entanglement pairing, which is the subject of [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence](the-three-forms-on-the-square-of-two-qubits.html). There the tensor square of $\omega$ evaluates on a two-factor state to $2\det c$, the determinant of the coefficient array, so the concurrence of two factors is the alternating form of this article applied to both factors.
 
 ## The Hermitian Form
 
@@ -32,7 +32,7 @@ it is Hermitian, $H(Q',Q)=\overline{H(Q,Q')}$, and it is positive definite, $H(Q
 
 *Proof.* The two linearity rules are read on the definition. The Hermitian symmetry is the identity $\overline{Q_1\overline{Q'_1}}=Q'_1\overline{Q_1}$, and likewise for the descending triangle. The positivity is $\lvert Q_1\rvert^2+\lvert Q_2\rvert^2$, a sum of non-negative terms, zero only when both coordinates vanish.
 
-**Remark (the only definite form of the three).** The form $H$ is the only one of the three whose isotropic set is the origin. **Its inertia over $\mathbb{R}$ is $(4,0)$, and it is the form that defines the topology of the space.** The other two have non-trivial isotropic sets and indefinite real pictures; their role is geometric and not metric.
+**Remark (the only definite form of the three).** The form $H$ is the only one of the three whose null set is the origin. **Its inertia over $\mathbb{R}$ is $(4,0)$, and it is the form that defines the topology of the space.** The other two have non-trivial null sets and indefinite real pictures; their role is geometric and not metric.
 
 The real and imaginary parts of $H$ are computed in *The Realification of $\mathbb{C}^2$*: the real part is the Euclidean metric $g$ of inertia $(4,0)$ and the imaginary part is the symplectic form $-\Omega$, where $\Omega=dq_1\wedge dq'_1+dq_2\wedge dq'_2$ is the Kähler form. The relation is
 $$
@@ -42,7 +42,7 @@ and it is the reason the Hermitian form carries both the metric and the symplect
 
 ## The Complex Bilinear Form $B$
 
-**The complex bilinear form is symmetric and nondegenerate; its isotropic set is the union of two complex lines, and in suitable holomorphic coordinates its quadratic form is the product $uv$.**
+**The complex bilinear form is symmetric and nondegenerate; its null set is the union of two complex lines, and in suitable holomorphic coordinates its quadratic form is the product $uv$.**
 
 **Definition.** The **complex bilinear form** is
 $$
@@ -53,7 +53,7 @@ $$
 
 *Proof.* Bilinearity and symmetry are read on the definition. The Gram matrix is $B(e_j,e_k)=\delta_{jk}$, of determinant $1$, hence invertible, which is nondegeneracy.
 
-**Theorem (the isotropic cone).** The isotropic set of $B$ is the union of the two complex lines
+**Theorem (the null cone).** The null set of $B$ is the union of the two complex lines
 $$
 L_+=\{Q:Q_1=iQ_2\},\qquad L_-=\{Q:Q_1=-iQ_2\},
 $$
@@ -69,13 +69,13 @@ the form is
 $$
 B(Q,Q')=\tfrac12\bigl(u(Q)v(Q')+u(Q')v(Q)\bigr),
 $$
-its quadratic form is $B(Q,Q)=u(Q)v(Q)=Q_1^2+Q_2^2$, and the two isotropic lines are the coordinate axes $u(Q)=0$ and $v(Q)=0$.
+its quadratic form is $B(Q,Q)=u(Q)v(Q)=Q_1^2+Q_2^2$, and the two null lines are the coordinate axes $u(Q)=0$ and $v(Q)=0$.
 
 *Proof.* The change of coordinates is invertible, with $Q_1=\tfrac12(u(Q)+v(Q))$ and $Q_2=\tfrac{1}{2i}(u(Q)-v(Q))$, and $u(Q)v(Q)=(Q_1+iQ_2)(Q_1-iQ_2)=Q_1^2+Q_2^2$. The polarization of this quadratic form is the displayed symmetric expression. The axis $u(Q)=0$ is $Q_1=-iQ_2$, and the axis $v(Q)=0$ is $Q_1=iQ_2$.
 
-**Remark (a hyperbolic form in complex coordinates).** The normal form $B(Q,Q')=\tfrac12(u(Q)v(Q')+u(Q')v(Q))$ has the quadratic form $B(Q,Q)=u(Q)v(Q)$, the complex analogue of the hyperbolic form $x^2-y^2$ of the split-complex plane. **The form is indefinite in the strongest sense: over $\mathbb{C}$ it has no inertia, because a complex number is not ordered, and its realification has inertia $(2,2)$ for both the real and the imaginary part.** The absence of an inertia over $\mathbb{C}$ is not a defect of the computation: it is the statement that the form has isotropic vectors in abundance, and a definite form has none.
+**Remark (a hyperbolic form in complex coordinates).** The normal form $B(Q,Q')=\tfrac12(u(Q)v(Q')+u(Q')v(Q))$ has the quadratic form $B(Q,Q)=u(Q)v(Q)$, the complex analogue of the hyperbolic form $x^2-y^2$ of the split-complex plane. **The form is indefinite in the strongest sense: over $\mathbb{C}$ it has no inertia, because a complex number is not ordered, and its realification has inertia $(2,2)$ for both the real and the imaginary part.** The absence of an inertia over $\mathbb{C}$ is not a defect of the computation: it is the statement that the form has null vectors in abundance, and a definite form has none.
 
-The two isotropic lines are complex lines, hence $J$-invariant, but they are selected by $B$ and not by $J$: every complex line is $J$-invariant, and only two of them are isotropic. They are the two points of $\mathbb{CP}^1$ at which the quadric $B=0$ meets the line at infinity (*The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$*).
+The two null lines are complex lines, hence $J$-invariant, but they are selected by $B$ and not by $J$: every complex line is $J$-invariant, and only two of them are null. They are the two points of $\mathbb{CP}^1$ at which the quadric $B=0$ meets the line at infinity (*The Null Cone of the Bilinear Form on $\mathbb{C}^2$*).
 
 **Proposition (the behaviour under $J$).** The form is anti-invariant under the complex structure,
 $$
@@ -111,11 +111,11 @@ where $\Omega=dq_1\wedge dq'_1+dq_2\wedge dq'_2$ is the Kähler form.
 
 *Proof.* The evaluation of $dQ_1\wedge dQ_2$ on a pair $(Q,Q')$ is $Q_1Q'_2-Q_2Q'_1$. The square of a $2$-form in two complex variables vanishes because there are only two holomorphic directions. For the last identity, $dQ_1\wedge d\overline{Q}_1=-2i\,dq_1\wedge dq'_1$ and likewise for the descending triangle, and the product of the two gives the coefficient $4$ after the sign of the reordering; the computation is one line in the real basis.
 
-**Theorem (the isotropic subspaces).** For $Q\neq0$, $\omega(Q,Q')=0$ exactly when $Q'$ is a complex multiple of $Q$. Hence the complex subspaces isotropic for $\omega$ are exactly the complex lines, and every complex line is isotropic.
+**Theorem (the null subspaces).** For $Q\neq0$, $\omega(Q,Q')=0$ exactly when $Q'$ is a complex multiple of $Q$. Hence the complex subspaces null for $\omega$ are exactly the complex lines, and every complex line is null.
 
 *Proof.* If $Q'=\lambda Q$, the alternation gives $\omega(Q,\lambda Q)=\lambda\omega(Q,Q)=0$. Conversely, suppose $\omega(Q,Q')=0$ with $Q\neq0$. If $Q_2\neq0$, the equation reads $Q'_1=(Q_1/Q_2)Q'_2$, so $Q'=(Q'_2/Q_2)\,Q$; the case $Q_2=0$ gives $Q_1\neq0$ and $\omega(Q,Q')=Q_1Q'_2=0$, so $Q'_2=0$ and $Q'=(Q'_1/Q_1)\,Q$.
 
-**Remark (the Lagrangian lines).** A **Lagrangian** subspace of a symplectic space is an isotropic subspace of half the dimension. **In complex dimension two the Lagrangian subspaces of $\omega$ are exactly the complex lines**, and the space of them is $\mathbb{CP}^1$. This is the opposite of the behaviour of the Kähler form, on which the complex lines are symplectic and the Lagrangian planes are the totally real ones (*The Subspaces of $\mathbb{C}^2$*).
+**Remark (the Lagrangian lines).** A **Lagrangian** subspace of a symplectic space is a null subspace of half the dimension. **In complex dimension two the Lagrangian subspaces of $\omega$ are exactly the complex lines**, and the space of them is $\mathbb{CP}^1$. This is the opposite of the behaviour of the Kähler form, on which the complex lines are symplectic and the Lagrangian planes are the totally real ones (*The Subspaces of $\mathbb{C}^2$*).
 
 **Proposition (the behaviour under $J$).** The form is anti-invariant under the complex structure,
 $$
@@ -165,7 +165,7 @@ $$
 
 *Proof.* The first is the theorem of the previous section. For the second, $u(Q)v(Q')-v(Q)u(Q')=-2i(Q_1Q'_2-Q_2Q'_1)=-2i\,\omega(Q,Q')$. For the third, $u(Q)\overline{u(Q')}+v(Q)\overline{v(Q')}=2(Q_1\overline{Q'_1}+Q_2\overline{Q'_2})=2H(Q,Q')$.
 
-**Remark (the three forms in one coordinate system).** In the coordinates $u,v$ the three forms are the product, the symplectic form and the Euclidean metric, and the space is the product of two lines. **The coordinates $u,v$ are holomorphic, so the types of the forms are preserved: $B$ stays symmetric, $\omega$ stays alternating and $H$ stays Hermitian.** The normal form displays the isotropic cone as the union of the axes and the Lagrangian lines as the axes themselves.
+**Remark (the three forms in one coordinate system).** In the coordinates $u,v$ the three forms are the product, the symplectic form and the Euclidean metric, and the space is the product of two lines. **The coordinates $u,v$ are holomorphic, so the types of the forms are preserved: $B$ stays symmetric, $\omega$ stays alternating and $H$ stays Hermitian.** The normal form displays the null cone as the union of the axes and the Lagrangian lines as the axes themselves.
 
 ## The Distinction between $\operatorname{Im}H$ and $\omega$
 
@@ -183,7 +183,7 @@ The two are compared in the table below. The comparison is the answer to the mos
 | role | Kähler form, metric and symplectic structure | holomorphic volume form |
 | relation to the metric | $\Omega=-\operatorname{Im}H=g(J\cdot,\cdot)$ | $\omega\wedge\overline{\omega}=2\Omega^2$ |
 
-**Theorem (the two are not proportional).** There is no constant $\lambda\in\mathbb{C}$ with $\operatorname{Im}H=\lambda\omega$; the two forms have different values on the same pair and different isotropic subspaces.
+**Theorem (the two are not proportional).** There is no constant $\lambda\in\mathbb{C}$ with $\operatorname{Im}H=\lambda\omega$; the two forms have different values on the same pair and different null subspaces.
 
 *Proof.* On the pair $Q=(1,0)$, $Q'=(i,0)$ one has $\operatorname{Im}H(Q,Q')=-1$ and $\omega(Q,Q')=0$. On the pair $Q=(1,0)$, $Q'=(0,1)$ one has $\operatorname{Im}H(Q,Q')=0$ and $\omega(Q,Q')=1$. A proportional pair cannot take a zero and a non-zero value on the same pair, so no constant exists.
 
@@ -217,7 +217,7 @@ The real pictures are read in the real basis $e_1,ie_1,e_2,ie_2$, in this order.
 
 ## Summary
 
-The space $\mathbb{C}^2$ carries three canonical forms. The Hermitian form $H(Q,Q')=Q_1\overline{Q'_1}+Q_2\overline{Q'_2}$ is sesquilinear, positive definite, of Gram matrix $I_2$ and of real inertia $(4,0)$; it gives the Euclidean norm and, with the complex structure, the decomposition $H=g-i\Omega$ into the metric and the Kähler form. The complex bilinear form $B(Q,Q')=Q_1Q'_1+Q_2Q'_2$ is symmetric, nondegenerate and of Gram matrix $I_2$; its isotropic set is the union of the two complex lines $Q_1=\pm iQ_2$, and in the holomorphic coordinates $u(Q)=Q_1+iQ_2$, $v(Q)=Q_1-iQ_2$ it is the product $B=uv$. The holomorphic symplectic form $\omega(Q,Q')=Q_1Q'_2-Q_2Q'_1$ is alternating, nondegenerate and of Gram matrix $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$; it vanishes on every complex line, so the complex lines are its Lagrangian subspaces, and its square is zero while $\omega\wedge\overline{\omega}=2\Omega^2$.
+The space $\mathbb{C}^2$ carries three canonical forms. The Hermitian form $H(Q,Q')=Q_1\overline{Q'_1}+Q_2\overline{Q'_2}$ is sesquilinear, positive definite, of Gram matrix $I_2$ and of real inertia $(4,0)$; it gives the Euclidean norm and, with the complex structure, the decomposition $H=g-i\Omega$ into the metric and the Kähler form. The complex bilinear form $B(Q,Q')=Q_1Q'_1+Q_2Q'_2$ is symmetric, nondegenerate and of Gram matrix $I_2$; its null set is the union of the two complex lines $Q_1=\pm iQ_2$, and in the holomorphic coordinates $u(Q)=Q_1+iQ_2$, $v(Q)=Q_1-iQ_2$ it is the product $B=uv$. The holomorphic symplectic form $\omega(Q,Q')=Q_1Q'_2-Q_2Q'_1$ is alternating, nondegenerate and of Gram matrix $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$; it vanishes on every complex line, so the complex lines are its Lagrangian subspaces, and its square is zero while $\omega\wedge\overline{\omega}=2\Omega^2$.
 
 The three are related by $H(Q,Q')=B(Q,\overline{Q'})$, by the Lagrange identity $B(Q,Q')^2+\omega(Q,Q')^2=B(Q,Q)B(Q',Q')$, and by their normal forms in the coordinates $u,v$. The distinction between $\operatorname{Im}H$ and $\omega$ is the central one: $\operatorname{Im}H$ is real, of type $(1,1)$, invariant under $J$, nondegenerate on every complex line and equal to $-\Omega$; $\omega$ is complex, of type $(2,0)$, anti-invariant under $J$, zero on every complex line and related to $\Omega$ only by the quadratic identity $\omega\wedge\overline{\omega}=2\Omega^2$. The Kähler form is $\Omega=-\operatorname{Im}H$, never $\omega$.
 
@@ -229,7 +229,7 @@ The three are related by $H(Q,Q')=B(Q,\overline{Q'})$, by the Lagrange identity 
 | $g=\operatorname{Re}H$ | the Euclidean metric |
 | $\Omega=-\operatorname{Im}H=dq_1\wedge dq'_1+dq_2\wedge dq'_2$ | the Kähler form, positive on the complex lines |
 | $B(Q,Q')=Q_1Q'_1+Q_2Q'_2$ | the complex bilinear symmetric form, Gram matrix $I_2$ |
-| $L_\pm=\{Q:Q_1=\pm iQ_2\}$ | the two isotropic lines of $B$ |
+| $L_\pm=\{Q:Q_1=\pm iQ_2\}$ | the two null lines of $B$ |
 | $u(Q)=Q_1+iQ_2$, $v(Q)=Q_1-iQ_2$ | the holomorphic coordinates in which $B=uv$ |
 | $\omega(Q,Q')=Q_1Q'_2-Q_2Q'_1=dQ_1\wedge dQ_2$ | the holomorphic symplectic form, Gram matrix $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ |
 | $\omega\wedge\overline{\omega}=2\Omega^2$ | the relation between the holomorphic and the Kähler forms |
@@ -238,8 +238,8 @@ The three are related by $H(Q,Q')=B(Q,\overline{Q'})$, by the Lagrange identity 
 
 - [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), the previous article, for the definitions of the forms and the space.
 - [The Realification of $\mathbb{C}^2$](the-realification-of-c2.html), for the real and imaginary parts, the inertias and the dictionary.
-- [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the isotropic lines, the Lagrangian lines and the Lagrangian planes.
-- [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$](the-isotropic-cone-of-the-bilinear-form-on-c2.html), for the cone as a real object and its image in $\mathbb{CP}^1$.
+- [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the null lines, the Lagrangian lines and the Lagrangian planes.
+- [The Null Cone of the Bilinear Form on $\mathbb{C}^2$](the-null-cone-of-the-bilinear-form-on-c2.html), for the cone as a real object and its image in $\mathbb{CP}^1$.
 - [The Flat Kähler Structure of $\mathbb{C}^2$](the-flat-kahler-structure-of-c2.html), for the metric, the Kähler form and the isometries.
 - [The Classical Groups of $\mathbb{C}^2$](the-classical-groups-of-c2.html), for the groups that preserve each form.
 - [The Three Forms on the Square: Nine Pairings, Two Invariants, and the Multi-Factor Concurrence](the-three-forms-on-the-square-of-two-qubits.html), for the three forms carried to tensor powers, where $H$ gives the metric, $B$ the norm and $\omega$ the entanglement pairing.

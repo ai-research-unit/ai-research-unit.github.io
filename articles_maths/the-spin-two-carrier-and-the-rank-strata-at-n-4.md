@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**The subject.** The elements of the carrier of label two have rank zero, two or four, and never one or three. The article proves it from the characteristic polynomial, exhibits the rank-two elements, and reads them as the isotropic cone of the trace form.
+**The subject.** The elements of the carrier of label two have rank zero, two or four, and never one or three. The article proves it from the characteristic polynomial, exhibits the rank-two elements, and reads them as the null cone of the trace form.
 
 **The order of the article.** The first section proves the spectral rigidity. The second derives the three ranks and excludes one and three. The third exhibits the rank-two elements. The fourth computes the Jordan types and compares with the alternating square at order two. The fifth draws the boundary.
 
@@ -50,7 +50,7 @@
 
 *Proof.* Both are the projections onto the carrier of matrix units of the corresponding weight; the products are computed directly, since $E_{02}E_{13}=0$ and $E_{13}E_{02}=0$, and the diagonal element has the eigenvalues displayed.
 
-**Corollary.** The rank-two elements are exactly the nonzero elements of the isotropic cone $q=0$, and they form the cone over a quadric of complex dimension three.
+**Corollary.** The rank-two elements are exactly the nonzero elements of the null cone $q=0$, and they form the cone over a quadric of complex dimension three.
 
 *Proof.* The proposition and the spectral rigidity.
 
@@ -78,7 +78,7 @@
 
 ## The Boundary
 
-**Against the trace form article.** That article computes the form whose isotropic cone is the rank-two stratum.
+**Against the trace form article.** That article computes the form whose null cone is the rank-two stratum.
 
 **Against the rank law.** The quintet occupies the ranks two and four, so the middle carrier occupies the middle even ranks.
 
@@ -86,7 +86,7 @@
 
 ## A Final Observation
 
-**The cone and its rulings.** The rank-two elements form the isotropic cone of the trace form, a quadric cone of complex dimension four in the five-dimensional carrier; the cone is ruled by the two families of rank-one directions of the alternating square, and each ruling is a family of minimal left ideals.
+**The cone and its rulings.** The rank-two elements form the null cone of the trace form, a quadric cone of complex dimension four in the five-dimensional carrier; the cone is ruled by the two families of rank-one directions of the alternating square, and each ruling is a family of minimal left ideals.
 
 **The rigidity.** The absence of rank three is the sharpest sign of the rigidity of the quintet: in the septet the intermediate ranks occur, and in the triplet the intermediate rank two does not, so each carrier has its own pattern of realised ranks.
 
@@ -108,7 +108,7 @@
 
 Every element of the carrier of label two has the spectrum $\{\pm s,\pm s\}$ with $s^{2}=\operatorname{tr}(X^{2})/4$, so its rank is four when the trace of the square does not vanish, two when it vanishes at a nonzero element, and zero at the origin. Rank one and rank three are impossible, since each would require an eigenvalue of multiplicity one.
 
-The rank-two elements are the nilpotents of type $[2,2]$ and form the isotropic cone; the explicit element $E_{02}+E_{13}$ is one of them, and $\tfrac12\operatorname{diag}(1,-1,-1,1)$ is an element of rank four.
+The rank-two elements are the nilpotents of type $[2,2]$ and form the null cone; the explicit element $E_{02}+E_{13}$ is one of them, and $\tfrac12\operatorname{diag}(1,-1,-1,1)$ is an element of rank four.
 
 ## Summary of Notation
 

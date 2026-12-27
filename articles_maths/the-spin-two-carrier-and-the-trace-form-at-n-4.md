@@ -34,7 +34,7 @@
 
 *Proof.* The pairing is $\langle X,Y\rangle=\operatorname{tr}(XY)$, computed on products of matrix units; a weight-$m$ vector pairs only with a weight-$(-m)$ vector, and the direct computation gives $\operatorname{tr}((E_{02}+E_{13})(E_{20}+E_{31}))=1+1=2$, the same value for the weight-one pair, and $\operatorname{tr}(w_0^{2})=\tfrac14\cdot4=1$.
 
-**Corollary.** The positive-weight and negative-weight vectors are isotropic, and only the weight-zero vector has a nonzero square.
+**Corollary.** The positive-weight and negative-weight vectors are null, and only the weight-zero vector has a nonzero square.
 
 *Proof.* $\operatorname{tr}((E_{02}+E_{13})^{2})=0$, since the product of the two matrix units vanishes and each square vanishes.
 
@@ -54,11 +54,11 @@
 
 *Proof.* The proposition.
 
-**Corollary.** The isotropic cone of the form is the cone of the nilpotent elements.
+**Corollary.** The null cone of the form is the cone of the nilpotent elements.
 
 *Proof.* The spectrum is $\{\pm s,\pm s\}$ with $s^{2}=q/4$, so $q=0$ forces every eigenvalue to vanish.
 
-**The reading.** The form is indefinite with neutral real signature, and its isotropic cone is exactly the set of rank-two elements.
+**The reading.** The form is indefinite with neutral real signature, and its null cone is exactly the set of rank-two elements.
 
 ## The Form and the Spectrum
 
@@ -80,7 +80,7 @@
 
 **Against the carrier introduction.** That article identifies the carrier and its weights; this one computes the metric.
 
-**Against the rank article.** The isotropic cone is the rank-two stratum, and the form is the polynomial that cuts it out.
+**Against the rank article.** The null cone is the rank-two stratum, and the form is the polynomial that cuts it out.
 
 **Against the triplet.** The form on $V_1$ is positive definite in the generator basis, while the form on $V_2$ is hyperbolic.
 
@@ -96,7 +96,7 @@
 
 **The middle direction.** The weight-zero element of the carrier is traceless and diagonal, and its square is a multiple of the unit; the trace form takes the value one on it, and it is the unique direction on which the form is positive in the weight basis.
 
-**The signature.** Two hyperbolic pairs and one positive direction give the real signature $(5,5)$ for the complex carrier of dimension five, and the form is nondegenerate with the isotropic cone the nilpotent stratum.
+**The signature.** Two hyperbolic pairs and one positive direction give the real signature $(5,5)$ for the complex carrier of dimension five, and the form is nondegenerate with the null cone the nilpotent stratum.
 
 **The reading.** The trace form on the quintet is the Hodge pairing of the alternating square, and its signature records the two hyperbolic pairs and the one positive middle direction.
 
@@ -108,7 +108,7 @@
 
 The trace form on the carrier of label two is nondegenerate, invariant and unique up to a scalar. In the weight basis the two pairs of opposite weights pair with value two and the weight-zero vector has square one, so the Gram matrix in that basis has three positive and two negative eigenvalues and the real signature $(5,5)$; the form is positive definite on the Hermitian slice.
 
-The characteristic polynomial on the carrier is the square $(\lambda^{2}-q/4)^{2}$, so the spectrum depends only on the value of the form and the isotropic cone is the cone of the nilpotent elements.
+The characteristic polynomial on the carrier is the square $(\lambda^{2}-q/4)^{2}$, so the spectrum depends only on the value of the form and the null cone is the cone of the nilpotent elements.
 
 ## Summary of Notation
 
@@ -122,7 +122,7 @@ The characteristic polynomial on the carrier is the square $(\lambda^{2}-q/4)^{2
 ## Further Reading
 
 - [Introduction to the Spin-Two Carrier at $n=4$: the Alternating Square](introduction-to-the-spin-two-carrier-of-m4c.html), for the carrier.
-- [The Spin-Two Carrier and the Rank Strata at $n=4$](the-spin-two-carrier-and-the-rank-strata-at-n-4.html), for the isotropic cone.
+- [The Spin-Two Carrier and the Rank Strata at $n=4$](the-spin-two-carrier-and-the-rank-strata-at-n-4.html), for the null cone.
 - [The Spin-Three Carrier and the Hermitian Form at $n=4$](the-spin-three-carrier-and-the-hermitian-form-at-n-4.html), for the positive-definite Hermitian form.
 - [The Spin-One Carrier and the Trace Form at $n=4$](the-spin-one-carrier-and-the-trace-form-at-n-4.html), for the comparison.
 - [The Spin-Zero Carrier and the Determinant at $n=4$](the-spin-zero-carrier-and-the-determinant-at-n-4.html), for the scalar carrier.

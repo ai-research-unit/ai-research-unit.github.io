@@ -24,7 +24,7 @@ an isomorphism because $\mathbb{B}\cong M_2(\mathbb{C})$ is a central simple alg
 
 **The letters.** $\mathbb{B}$ is the biquaternion algebra with basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$ and $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$. The letters, the four families and the adjoint signs are those of *Operator Family Conventions*: $L$, $R$, $LR$ and $\Theta$. The sixteen basis products are $T_{\mu\nu}=L_{e_\mu}R_{e_\nu}$, with Greek indices running over $t,x,y,z$. The coefficient array is $c(M)$, the length is $\ell(M)$, $\natural$ is the quaternion conjugation, $\operatorname{Sc}$ the scalar part, and $\operatorname{rank}$ the rank of a family of vectors, hence of an array.
 
-**The order of the article.** The ambient and the two endomorphism algebras come first, because the word *endomorphism* has to be fixed before it is counted. The basis theorem follows, then the array, then the length, then the witnesses that make four sharp. The ladder of strata follows, and then the block structure of the array and the null cone of label two, which is the one place where the length changes inside a block. The comparison with the singular decomposition, the construction of a decomposition and the list of what the length is not close the argument. The real boundary and the split category are stated last, because they are statements about the scope of the theorem and not about the algebra.
+**The order of the article.** The ambient and the two endomorphism algebras come first, because the word *endomorphism* has to be fixed before it is counted. The basis theorem follows, then the array, then the length, then the witnesses that make four sharp. The ladder of strata follows, and then the block structure of the array and the N-null cone of label two, which is the one place where the length changes inside a block. The comparison with the singular decomposition, the construction of a decomposition and the list of what the length is not close the argument. The real boundary and the split category are stated last, because they are statements about the scope of the theorem and not about the algebra.
 
 ## The Ambient and the Two Endomorphism Algebras
 
@@ -156,7 +156,7 @@ of rank four: the determinant of this integer array is $-33124$, so the array, o
 
 **What the ladder forbids.** A bound of the form $\ell(M)\le f(\operatorname{rank}M)$ with $f(1)\le3$ is false: the projection onto the scalar line has image rank one and length four. No bound that grows with the image rank is available either, because the rank-one operators of length four are dense in the rank-one stratum, so the length is four on almost every rank-one operator.
 
-## The Null Cone of Label Two
+## The N-Null Cone of Label Two
 
 **The four blocks.** The left index of the array runs over the scalar line $e_t$ and the vector triple $e_x,e_y,e_z$, and so does the right index. The array therefore splits into four blocks: the corner $(t,t)$ of one entry, the two arms $(i,t)$ and $(t,j)$ of three entries each, and the vector square $(i,j)$ of nine.
 
@@ -195,7 +195,7 @@ and $\ell(M)=3$ otherwise.
 
 **Corollary (the skew part).** On the skew part the length is two: a nonzero skew $3\times3$ matrix has even rank, and rank two is the only possibility, since rank three is odd.
 
-**The cone.** The elements of length two are the null cone of the label, cut by the single cubic $\operatorname{tr}S^{3}$ in the five coefficients of $S$. The cone has dimension four in the five-dimensional space, and its complement, where the length is three, is dense and open. Length three is the rule and length two is the exception.
+**The cone.** The elements of length two are the N-null cone of the label, cut by the single cubic $\operatorname{tr}S^{3}$ in the five coefficients of $S$. The cone has dimension four in the five-dimensional space, and its complement, where the length is three, is dense and open. Length three is the rule and length two is the exception.
 
 **The reading.** The length is constant on each orbit and not on the label: label two carries both values, two on the cone and three off it, so the label alone does not determine the length. Nor is any label-two element a single product: length one would need a rank-one block, and the traceless condition forbids it, so the label costs one term at least. Over the real form $S$ is a traceless quadratic form on the vector triple, the cone is the set of the degenerate ones, and a rank-two point is a pair of planes.
 
@@ -276,7 +276,7 @@ Four is attained by the quaternion conjugation, which is $-\tfrac12\sum_\mu L_{e
 
 The theorem is about $\operatorname{End}_{\mathbb{C}}(\mathbb{B})=M_4(\mathbb{C})$ and not about the module endomorphisms $\mathbb{B}^{\mathrm{opp}}$, of dimension four; over the reals the products span thirty-two of sixty-four dimensions, and a general real-linear map needs eight terms.
 
-Inside a block of the array the length is the rank of that block, so no element supported in one block has length four; inside the vector square the length is the rank of a $3\times3$ matrix, and on the traceless symmetric part, the label two, it is two exactly on the null cone $\det S=0$ and three off it.
+Inside a block of the array the length is the rank of that block, so no element supported in one block has length four; inside the vector square the length is the rank of a $3\times3$ matrix, and on the traceless symmetric part, the label two, it is two exactly on the N-null cone $\det S=0$ and three off it.
 
 The four of this article is not the four of the singular decomposition. The two decompositions use two different arrays, and they disagree at the two most elementary operators: the identity is one product and four atoms, the projection onto the scalar line is four products and one atom.
 

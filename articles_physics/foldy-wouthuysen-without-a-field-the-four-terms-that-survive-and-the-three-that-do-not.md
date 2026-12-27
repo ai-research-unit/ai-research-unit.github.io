@@ -77,7 +77,7 @@ The first four terms are the ones the corner keeps; the fifth and beyond are the
 in principle. The word "four" in the title counts the terms through the order at which the plan stops, not a
 truncation of the exact square root.
 
-**The spectrum.** The eigenvalues are $\pm E$, each doubly degenerate. The degeneracy is the spin: the two spin
+**The spectrum.** The eigenvalues are $\pm E$, each doubly N-null. The degeneracy is the spin: the two spin
 states have the same energy at every order, because the Hamiltonian does not contain the operator that would split
 them. In a field the degeneracy is lifted by the spin–orbit and magnetic terms; here it is exact.
 

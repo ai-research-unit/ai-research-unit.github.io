@@ -30,7 +30,7 @@ with equality of algebraic multiplicities, and the root subspace at $\bar\lambda
 
 ## Real Eigenvalues and Their Types
 
-**Definition.** A real eigenvalue $\lambda$ of $T$ is of **positive type** when $[x,x] > 0$ for every eigenvector $x$ at $\lambda$, of **negative type** when $[x,x] < 0$, and of **neutral type** when the eigenvectors at $\lambda$ form an isotropic set; the type is a property of the eigenvalue and the operator.
+**Definition.** A real eigenvalue $\lambda$ of $T$ is of **positive type** when $[x,x] > 0$ for every eigenvector $x$ at $\lambda$, of **negative type** when $[x,x] < 0$, and of **neutral type** when the eigenvectors at $\lambda$ form a null set; the type is a property of the eigenvalue and the operator.
 
 **Proposition (the type is a spectral invariant).** The set of eigenvalues of positive type and of negative type are invariant under $J$-unitary equivalence, and the algebraic multiplicity of an eigenvalue of definite type is bounded by the rank of the space in the corresponding sign.
 

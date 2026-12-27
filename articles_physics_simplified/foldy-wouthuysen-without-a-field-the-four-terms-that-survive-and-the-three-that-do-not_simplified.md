@@ -47,7 +47,7 @@ Each is a product of a spin operator, a field strength and a power of $1/m$. The
 
 ### 4. The spectrum is exactly degenerate
 
-The eigenvalues are $\pm E$, each doubly degenerate, at every order. The degeneracy is the spin, and it is exact because the Hamiltonian contains no operator that would split it. In a field the spin–orbit and magnetic terms lift it; here nothing does.
+The eigenvalues are $\pm E$, each doubly N-null, at every order. The degeneracy is the spin, and it is exact because the Hamiltonian contains no operator that would split it. In a field the spin–orbit and magnetic terms lift it; here nothing does.
 
 ### 5. The order of two operations
 

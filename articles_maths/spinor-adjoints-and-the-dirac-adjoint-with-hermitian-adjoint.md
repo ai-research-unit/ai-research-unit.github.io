@@ -3,9 +3,9 @@
 
 ## Introduction
 
-A Hermitian Clifford module carries a form for which the Clifford action is self-adjoint. Attached to the form are two further structures that the physical literature names separately. The first is the **spinor adjoint**: the conjugate-linear identification of the module with its dual that the form induces, $s\mapsto(s,\cdot)$, which is the unique Clifford-equivariant pairing of the module with itself up to a scalar and is the algebraic object every spin-invariant bilinear form is built from. The second is the **Dirac adjoint**: the pairing of two spinors obtained by inserting a fixed vector $v$ before the form, $s,t\mapsto \mathrm{Sc}(s^{\dagger}v t)$, written in the physical normalisation as $Ξ_{\mathrm{wfn}}^{\dagger}v_0$, with $v_0$ the time-like vector, and whose scalar part $Ξ_{\mathrm{wfn}}^{\dagger}v_0Ξ_{\mathrm{wfn}}$ is the invariant mass term. This article treats both, together with the way they repair the isotropy of the naive scalar form on a spinor module and the way they interact with the self-adjointness of the Dirac operator.
+A Hermitian Clifford module carries a form for which the Clifford action is self-adjoint. Attached to the form are two further structures that the physical literature names separately. The first is the **spinor adjoint**: the conjugate-linear identification of the module with its dual that the form induces, $s\mapsto(s,\cdot)$, which is the unique Clifford-equivariant pairing of the module with itself up to a scalar and is the algebraic object every spin-invariant bilinear form is built from. The second is the **Dirac adjoint**: the pairing of two spinors obtained by inserting a fixed vector $v$ before the form, $s,t\mapsto \mathrm{Sc}(s^{\dagger}v t)$, written in the physical normalisation as $Ξ_{\mathrm{wfn}}^{\dagger}v_0$, with $v_0$ the time-like vector, and whose scalar part $Ξ_{\mathrm{wfn}}^{\dagger}v_0Ξ_{\mathrm{wfn}}$ is the invariant mass term. This article treats both, together with the way they repair the null elements of the naive scalar form on a spinor module and the way they interact with the self-adjointness of the Dirac operator.
 
-The two constructions are the resolution of a difficulty raised in *Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint*: the restriction of the scalar form $\mathrm{Sc}(s^{\dagger}t)$ to a minimal left ideal is invariant but **totally isotropic** whenever $\pi^{\dagger}\pi = 0$, so the naive form is not the Hermitian structure of a general spinor module. The spinor adjoint supplies the missing non-degeneracy: it is the choice of a self-adjoint idempotent, equivalently of a Hermitian form on the module of the correct type. The type — orthogonal, symplectic or unitary — is exactly the type of the involution of the algebra, and the classification of the possible forms is the classification of Hermitian forms over a division algebra with involution.
+The two constructions are the resolution of a difficulty raised in *Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint*: the restriction of the scalar form $\mathrm{Sc}(s^{\dagger}t)$ to a minimal left ideal is invariant but **totally null** whenever $\pi^{\dagger}\pi = 0$, so the naive form is not the Hermitian structure of a general spinor module. The spinor adjoint supplies the missing non-degeneracy: it is the choice of a self-adjoint idempotent, equivalently of a Hermitian form on the module of the correct type. The type — orthogonal, symplectic or unitary — is exactly the type of the involution of the algebra, and the classification of the possible forms is the classification of Hermitian forms over a division algebra with involution.
 
 The Clifford action and the module form are *Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint*; the adjoint of the one-sided action is *The Adjoint of the One-Sided Action with Hermitian Adjoint*; the Dirac operator and its Hermitian square are *Dirac Operators with Hermitian Adjoint*; the reality structures and the real, complex and quaternionic trichotomy are *Real Spinors and Reality Conditions with Inner Conjugation*; the Hermitian forms over an involution ring and the uniqueness of the invariant form are *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint* and *Hermitian Forms on a Hermitian Algebra with Hermitian Adjoint*; the spinor module and the idempotents are *Peirce Carriers and Inner Conjugation*; the unitary slice is *The Unitary Slice and the Compact Real Form with Hermitian Adjoint*; and the physical reading of the Dirac adjoint is in the companion menu.
 
@@ -49,15 +49,15 @@ and whose associated sesquilinear form is Hermitian, $J(s)(t) = \sigma\bigl(J(t)
 
 **Remark (the type of the involution).** The spinor adjoint $J$ and the form it defines have a **type**: the form is symmetric, alternating or Hermitian in the sense of *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint*, and the type is determined by the type of the involution of the algebra — orthogonal, symplectic or unitary — and by the division algebra over the module. Over $\mathbb{C}$ with an antilinear involution the type is the Hermitian one and the reality of the underlying module is the real/complex/quaternionic trichotomy of *Real Spinors and Reality Conditions with Inner Conjugation*; over $\mathbb{R}$ the three types are the three possibilities. The classification of the possible types is part of the classification of Hermitian forms over a division algebra with involution and is, as in the unitary Witt group, the invariant that makes the spinor form well defined.
 
-## The Isotropy of the Naive Form and Its Repair
+## The Null Elements of the Naive Form and Its Repair
 
-**Proposition (the naive restriction is isotropic).** Let $\pi$ be a primitive idempotent with $\pi^{\dagger}\pi = 0$, as for $\pi = \tfrac12(1+e)$ with $e^2 = 1$ in the standard convention. Then the restriction of $\mathrm{Sc}(s^{\dagger}t)$ to the minimal left ideal $\mathrm{Cl}\,\pi$ is zero, so the naive scalar form does not give the Hermitian structure of the module.
+**Proposition (the naive restriction is null).** Let $\pi$ be a primitive idempotent with $\pi^{\dagger}\pi = 0$, as for $\pi = \tfrac12(1+e)$ with $e^2 = 1$ in the standard convention. Then the restriction of $\mathrm{Sc}(s^{\dagger}t)$ to the minimal left ideal $\mathrm{Cl}\,\pi$ is zero, so the naive scalar form does not give the Hermitian structure of the module.
 
 **Proof.** This is the verified computation of *Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint* in $\mathrm{Cl}_{1,1}(\mathbb{R})$: the Gram matrix on the two-dimensional ideal is the zero matrix.
 
-**Theorem (the repair).** The Hermitian structure of a spinor module is obtained from the **spinor adjoint** of a self-adjoint idempotent, equivalently from a Hermitian form of the correct type on the irreducible module, and not from the naive restriction of the scalar form. In the definite case, where the dagger is a positive involution, the irreducible module of the full matrix algebra carries a positive definite Hermitian form and the spinor adjoint is a positive definite inner product; in the split case the invariant form is isotropic or hyperbolic and the idempotent is not self-adjoint.
+**Theorem (the repair).** The Hermitian structure of a spinor module is obtained from the **spinor adjoint** of a self-adjoint idempotent, equivalently from a Hermitian form of the correct type on the irreducible module, and not from the naive restriction of the scalar form. In the definite case, where the dagger is a positive involution, the irreducible module of the full matrix algebra carries a positive definite Hermitian form and the spinor adjoint is a positive definite inner product; in the split case the invariant form is null or hyperbolic and the idempotent is not self-adjoint.
 
-**Proof.** In the definite case the algebra is a full matrix algebra over a division algebra with a positive involution, its matrix units are self-adjoint, and the form $\mathrm{Sc}(s^{\dagger}t)$ is positive definite on the column module; this is the positivity theorem of *Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint* and the structure theory of *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint*. In the split case the involution is hyperbolic and the idempotent $\tfrac12(1+e)$ with $e^2=1$ satisfies $\pi^{\dagger}\pi=0$, so the restriction is isotropic; the invariant form exists but is not definite.
+**Proof.** In the definite case the algebra is a full matrix algebra over a division algebra with a positive involution, its matrix units are self-adjoint, and the form $\mathrm{Sc}(s^{\dagger}t)$ is positive definite on the column module; this is the positivity theorem of *Hermitian Modules over a Hermitian Algebra with Hermitian Adjoint* and the structure theory of *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint*. In the split case the involution is hyperbolic and the idempotent $\tfrac12(1+e)$ with $e^2=1$ satisfies $\pi^{\dagger}\pi=0$, so the restriction is null; the invariant form exists but is not definite.
 
 **Remark.** So the spinor adjoint is not an extra structure added to a spinor module; it is the same data as the Hermitian form, read as a map to the dual. The "choice" of spinor inner product is the choice of a self-adjoint idempotent, and the two are unique up to a scalar on an irreducible module.
 
@@ -65,7 +65,7 @@ and whose associated sesquilinear form is Hermitian, $J(s)(t) = \sigma\bigl(J(t)
 
 ### The Pairing with a Vector
 
-**Definition.** Let $v \in V$ be a non-isotropic vector. The **Dirac adjoint pairing** is
+**Definition.** Let $v \in V$ be a non-null vector. The **Dirac adjoint pairing** is
 
 $$
 \beta_{v}(s,t) = \mathrm{Sc}\bigl(s^{\dagger}\,v\,t\bigr) = \bigl\langle J(s), v\,t\bigr\rangle ,
@@ -79,11 +79,11 @@ $$
 \beta_{v}(t,s) = -\,\overline{\beta_{v}(s,t)} ,
 $$
 
-so $\beta_{v}$ is **anti-Hermitian** for every non-isotropic vector $v$, and $i\beta_{v}$ is Hermitian. If $v$ is central and self-adjoint, then $\beta_{v}$ is Hermitian; the sign is the sign of $v_{\dagger}v$.
+so $\beta_{v}$ is **anti-Hermitian** for every non-null vector $v$, and $i\beta_{v}$ is Hermitian. If $v$ is central and self-adjoint, then $\beta_{v}$ is Hermitian; the sign is the sign of $v_{\dagger}v$.
 
 **Proof.** $\overline{\beta_{v}(s,t)} = \mathrm{Sc}\bigl((s^{\dagger}v t)^{\dagger}\bigr) = \mathrm{Sc}\bigl(t^{\dagger}v_{\dagger} s\bigr) = -\mathrm{Sc}\bigl(t^{\dagger}v s\bigr) = -\beta_{v}(t,s)$, using $v_{\dagger} = -v$ and the cyclicity of the scalar part.
 
-**Theorem (non-degeneracy and invariance).** For non-isotropic $v$ the pairing $\beta_{v}$ is non-degenerate, and it is invariant under the stabiliser of $v$ in the unitary slice:
+**Theorem (non-degeneracy and invariance).** For non-null $v$ the pairing $\beta_{v}$ is non-degenerate, and it is invariant under the stabiliser of $v$ in the unitary slice:
 
 $$
 \boxed{\;u^{\dagger}v u = v \ \Longrightarrow \ \beta_{v}(u\cdot s, u\cdot t) = \beta_{v}(s,t)\;} .
@@ -111,13 +111,13 @@ In particular, an operator that is **anti-Hermitian**-adjoint for the module for
 
 ## Worked Cases
 
-### The Split Case: the Isotropy Repaired
+### The Split Case: the Null Elements Repaired
 
-In $\mathrm{Cl}_{1,1}(\mathbb{R})$ with $\vec e_x^{2} = 1$, $\vec e_y^{2} = -1$, let $\pi = \tfrac12(1+\vec e_x)$; the naive form $\mathrm{Sc}(s^{\dagger}t)$ on $\mathrm{Cl}\pi$ is zero, as computed, while the spinor adjoint of the module $\mathbb{R}^2$ with the hyperbolic form $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ is non-degenerate and isotropic: the module is a hyperbolic plane, its spinor adjoint pairs the two isotropic lines, and the "self-adjoint idempotent" is $E_{11}$ of the matrix model, which is self-adjoint for the **transpose** involution and not for the Clifford dagger. The example shows that the type of the involution, not the algebra alone, decides whether the spinor form is definite.
+In $\mathrm{Cl}_{1,1}(\mathbb{R})$ with $\vec e_x^{2} = 1$, $\vec e_y^{2} = -1$, let $\pi = \tfrac12(1+\vec e_x)$; the naive form $\mathrm{Sc}(s^{\dagger}t)$ on $\mathrm{Cl}\pi$ is zero, as computed, while the spinor adjoint of the module $\mathbb{R}^2$ with the hyperbolic form $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ is non-degenerate and null: the module is a hyperbolic plane, its spinor adjoint pairs the two null lines, and the "self-adjoint idempotent" is $E_{11}$ of the matrix model, which is self-adjoint for the **transpose** involution and not for the Clifford dagger. The example shows that the type of the involution, not the algebra alone, decides whether the spinor form is definite.
 
 ### The Definite Case: the Positive Spinor Form
 
-In $\mathrm{Cl}_{0,2}(\mathbb{R}) = \mathbb{H}$ with the dagger positive, the algebra is a division algebra and has no minimal left ideal; the regular module with the form $\mathrm{Sc}(x^{\dagger}y) = \sum_\mu|Q_\mu|^{2}$ is positive definite, the spinor adjoint is the identity identification of $\mathbb{H}$ with its dual for that form, and there is no isotropic idempotent. The Dirac operator built from the frame $\vec e_x,\vec e_y$ has $D^{*} = -D$ and $D^{*}D = 2\,\mathrm{id}$, so it is invertible with no harmonic spinors, as in *Dirac Operators with Hermitian Adjoint*.
+In $\mathrm{Cl}_{0,2}(\mathbb{R}) = \mathbb{H}$ with the dagger positive, the algebra is a division algebra and has no minimal left ideal; the regular module with the form $\mathrm{Sc}(x^{\dagger}y) = \sum_\mu|Q_\mu|^{2}$ is positive definite, the spinor adjoint is the identity identification of $\mathbb{H}$ with its dual for that form, and there is no null idempotent. The Dirac operator built from the frame $\vec e_x,\vec e_y$ has $D^{*} = -D$ and $D^{*}D = 2\,\mathrm{id}$, so it is invertible with no harmonic spinors, as in *Dirac Operators with Hermitian Adjoint*.
 
 ### The Lorentzian Case: the Dirac Adjoint
 
@@ -127,7 +127,7 @@ In $\mathrm{Cl}_{1,3}(\mathbb{R})$ with $\vec e_x^{2} = 1$ and $\vec e_y^{2} = \
 
 The **spinor adjoint** is the conjugate-linear map $J : S\to S^{*}$, $J(s) = (s,\cdot)$, induced by the Hermitian form of a Hermitian Clifford module; it intertwines the action with the adjoint action, $J(x\cdot s) = x\cdot J(s)$, and on an irreducible module it is unique up to a scalar by Schur's lemma. It is the same data as the form, read as a map to the dual, and it is the algebraic object every spin-invariant bilinear form is built from; its **type** — symmetric, alternating or Hermitian — is determined by the type of the involution of the algebra and by the division algebra over the module, which is the real/complex/quaternionic trichotomy in the complex case.
 
-The naive scalar form $\mathrm{Sc}(s^{\dagger}t)$ on a minimal left ideal with $\pi^{\dagger}\pi = 0$ is **totally isotropic**, as computed in $\mathrm{Cl}_{1,1}(\mathbb{R})$, and it is the **spinor adjoint of a self-adjoint idempotent** that repairs it: the definite case has a positive definite spinor form and the split case a hyperbolic one. The **Dirac adjoint** is the pairing $\beta_{v}(s,t) = \mathrm{Sc}(s^{\dagger}v t)$ with a non-isotropic vector $v$ inserted, written $\bar s = s^{\dagger}v$ in the physical normalisation; for a vector it is **anti-Hermitian** because $v_{\dagger} = -v$, so $i\beta_{v}$ is Hermitian, it is non-degenerate, and it is invariant under the stabiliser of $v$ in the unitary slice — in the Lorentzian case the maximal compact subgroup. The Dirac operator is formally self-adjoint for the spinor adjoint pairing and anti-self-adjoint for the $v$-twisted pairing, and the two pairings are the two faces of the Hermitian structure of a spinor module.
+The naive scalar form $\mathrm{Sc}(s^{\dagger}t)$ on a minimal left ideal with $\pi^{\dagger}\pi = 0$ is **totally null**, as computed in $\mathrm{Cl}_{1,1}(\mathbb{R})$, and it is the **spinor adjoint of a self-adjoint idempotent** that repairs it: the definite case has a positive definite spinor form and the split case a hyperbolic one. The **Dirac adjoint** is the pairing $\beta_{v}(s,t) = \mathrm{Sc}(s^{\dagger}v t)$ with a non-null vector $v$ inserted, written $\bar s = s^{\dagger}v$ in the physical normalisation; for a vector it is **anti-Hermitian** because $v_{\dagger} = -v$, so $i\beta_{v}$ is Hermitian, it is non-degenerate, and it is invariant under the stabiliser of $v$ in the unitary slice — in the Lorentzian case the maximal compact subgroup. The Dirac operator is formally self-adjoint for the spinor adjoint pairing and anti-self-adjoint for the $v$-twisted pairing, and the two pairings are the two faces of the Hermitian structure of a spinor module.
 
 ## Summary of Notation
 
@@ -140,7 +140,7 @@ The naive scalar form $\mathrm{Sc}(s^{\dagger}t)$ on a minimal left ideal with $
 | $\beta_{v}(t,s) = -\overline{\beta_{v}(s,t)}$ | Anti-Hermiticity for a vector $v$ |
 | $u^{\dagger}v u = v$ | Stabiliser of $v$, preserving $\beta_{v}$ |
 | $\bar s = s^{\dagger}v$ | Dirac adjoint (physical normalisation) |
-| $\pi^{\dagger}\pi = 0$ | Isotropy of the naive ideal form |
+| $\pi^{\dagger}\pi = 0$ | Null elements of the naive ideal form |
 
 ## Further Reading
 

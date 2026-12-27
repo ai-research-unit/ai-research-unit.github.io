@@ -83,4 +83,4 @@ The extra components that every biquaternion reformulation produces are to be re
 - The later uses of the criteria in the Dirac, Klein–Gordon, Proca and coupled-equation articles, and the full Higgs reading examined elsewhere.
 - The Summary of Notation and the Further Reading.
 
-Numbers and forms kept: the four-page 2001 source; spin-$\tfrac12$; $\vec e_x+i\vec e_y$ as a null element; $\sum_i q_i^{2}$; $EE^{\dagger}=m^{2}$ and $E\circ E=0$; $i\vec e_1$ with axis $\vec e_3$; and the sigma-model degeneracy $SU(2)_{L}\times SU(2)_{R}$.
+Numbers and forms kept: the four-page 2001 source; spin-$\tfrac12$; $\vec e_x+i\vec e_y$ as an N-null element; $\sum_i q_i^{2}$; $EE^{\dagger}=m^{2}$ and $E\circ E=0$; $i\vec e_1$ with axis $\vec e_3$; and the sigma-model degeneracy $SU(2)_{L}\times SU(2)_{R}$.

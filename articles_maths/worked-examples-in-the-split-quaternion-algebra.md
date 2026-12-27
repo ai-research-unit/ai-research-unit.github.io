@@ -199,4 +199,4 @@ The idempotents $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$ are veri
 - Pertti Lounesto, *Clifford Algebras and Spinors*, 2nd ed. (Cambridge University Press, 2001), for worked computations with the coquaternions and their matrix models.
 - John H. Conway and Derek A. Smith, *On Quaternions and Octonions* (A K Peters, 2003), for the explicit idempotents, zero divisors and split forms.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the action of $\mathrm{SL}_2(\mathbb{R})$ on the $(2,1)$-form and the Lorentz group.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for the isotropic forms and the geometry of their null cones.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for the null forms and the geometry of their null cones.

@@ -73,7 +73,7 @@ $$
 
 **Proof.** For real $X,U$ the trace $\operatorname{tr}(X\,iU)=i\operatorname{tr}(XU)$ is purely imaginary, since $\operatorname{tr}(XU)$ is real; its real part is zero. The two summands span the algebra, so the form is block diagonal in that decomposition.
 
-**The complex form is isotropic on the two parts.** The matrix $E_{12}+iE_{12}=(1+i)E_{12}$ is nonzero and its square is $(1+i)^{2}E_{12}^{2}=0$, so $\operatorname{tr}\bigl((1+i)^{2}E_{12}^{2}\bigr)=0$. The trace form is indefinite on the complex algebra, and its inertia on the real matrices is computed in *The Trace Form and Its Inertia on the Two Halves of $M_2(\mathbb{R})$*.
+**The complex form is null on the two parts.** The matrix $E_{12}+iE_{12}=(1+i)E_{12}$ is nonzero and its square is $(1+i)^{2}E_{12}^{2}=0$, so $\operatorname{tr}\bigl((1+i)^{2}E_{12}^{2}\bigr)=0$. The trace form is indefinite on the complex algebra, and its inertia on the real matrices is computed in *The Trace Form and Its Inertia on the Two Halves of $M_2(\mathbb{R})$*.
 
 ## The Two Real Forms
 

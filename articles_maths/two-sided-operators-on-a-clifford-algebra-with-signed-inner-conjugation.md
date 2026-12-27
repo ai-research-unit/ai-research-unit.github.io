@@ -157,7 +157,7 @@ which is the half-turn of the plane $\mathrm{span}(e_1,e_2)$: the rotation carri
 
 ### A Split Signature
 
-In $\mathrm{Cl}_{1,1}(\mathbb{R})\cong M_2(\mathbb{R})$ with $e_1^{2}=1$ and $e_2^{2}=-1$, take $x=e_1+e_2$, an odd element with $x^{2}=0$. Then $x$ is not invertible and no member of the family is defined at $x$; the isotropic vector $e_1+e_2$ is exactly the element that the reflection formula cannot use, since $\mathfrak{Q}(e_1+e_2)=0$. The example isolates the invertibility hypothesis, which is the only hypothesis that the two inverse members share.
+In $\mathrm{Cl}_{1,1}(\mathbb{R})\cong M_2(\mathbb{R})$ with $e_1^{2}=1$ and $e_2^{2}=-1$, take $x=e_1+e_2$, an odd element with $x^{2}=0$. Then $x$ is not invertible and no member of the family is defined at $x$; the null vector $e_1+e_2$ is exactly the element that the reflection formula cannot use, since $\mathfrak{Q}(e_1+e_2)=0$. The example isolates the invertibility hypothesis, which is the only hypothesis that the two inverse members share.
 
 ## Summary
 

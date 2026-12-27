@@ -13,7 +13,7 @@ For a non-scalar radicand, writing $\mathsf Z_t^{2}=x$ reduces the square-root e
 
 ### 2. The four fibres and the exceptional line
 
-On the non-scalar radicands the fibre has four roots on the regular radial stratum, two on the regular non-radial stratum, two on the non-regular radial stratum, and no root on the non-zero nilpotent stratum. The scalar line $\tilde Q=qe_t$ is exceptional: every root is scalar or pure. For $q\neq0$ there are the two scalar roots $\pm\sqrt q$ and a four-real-parameter pure family with $\vec{\mathsf Z}\cdot\vec{\mathsf Z}=-q$; for $q=0$ the fibre is the square-zero cone. The cases $q=+1$, $q=-1$ and $q=0$ are the roots of one, of minus one and of zero.
+On the non-scalar radicands the fibre has four roots on the N-regular radial stratum, two on the N-regular non-radial stratum, two on the N-null radial stratum, and no root on the non-zero nilpotent stratum. The scalar line $\tilde Q=qe_t$ is exceptional: every root is scalar or pure. For $q\neq0$ there are the two scalar roots $\pm\sqrt q$ and a four-real-parameter pure family with $\vec{\mathsf Z}\cdot\vec{\mathsf Z}=-q$; for $q=0$ the fibre is the square-zero cone. The cases $q=+1$, $q=-1$ and $q=0$ are the roots of one, of minus one and of zero.
 
 ### 3. The physical reading
 

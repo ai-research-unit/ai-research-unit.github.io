@@ -33,7 +33,7 @@ $$
 
 is the **null cone** of the product $\langle\cdot\rangle_{\natural}$. It is a cone: if $\langle\tilde q\rangle_{\natural} = 0$ then $\langle\lambda \tilde q\rangle_{\natural} = \lambda^2 \langle\tilde q\rangle_{\natural} = 0$ for every real $\lambda$. It has real dimension $3$, the expected dimension of one equation in four real variables. That it is closed, that its only singular point is the origin, and that the complement of $Z$ in $\mathbb{H}_{\mathrm{spl}} \setminus \{0\}$ is open, dense and of full measure are topological statements and belong to *Split-Quaternion Topology* and *Split-Quaternion Norm and Invertibility*, §*Distribution of the Invertible Elements*.
 
-That the zero divisor set is connected is a topological statement and belongs to *Split-Quaternion Topology*. What is used here is the algebraic parametrisation of *Split-Quaternion Norm and Invertibility*, §*Isotropy*: every zero divisor $\tilde q$ is a positive multiple of a vector $(\cos\alpha, \sin\alpha, \cos\beta, \sin\beta)$.
+That the zero divisor set is connected is a topological statement and belongs to *Split-Quaternion Topology*. What is used here is the algebraic parametrisation of *Split-Quaternion Norm and Invertibility*, §*Null Elements*: every zero divisor $\tilde q$ is a positive multiple of a vector $(\cos\alpha, \sin\alpha, \cos\beta, \sin\beta)$.
 
 ## The Annihilator of a Zero Divisor
 
@@ -111,7 +111,7 @@ $$
 
 where $\vec v^2 = -\langle \vec v\rangle_{\natural}$ is the identity for pure vectors recorded in (*Split-Quaternion Norm and Invertibility*, §*The Split-Quaternion Norm*). If $\tilde q^2 = 0$, then comparing the components in $S$ and in $V$ gives $2q_t\vec v = 0$, so $q_t = 0$ or $\vec v = 0$. If $\vec v = 0$ then $q_t^2 = 0$, so $q_t = 0$ and $\tilde q = 0$, excluded by hypothesis; hence $q_t = 0$ and $\tilde q = \vec v \in V$. Then $\tilde q^2 = -\langle\tilde q\rangle_{\natural}$, so $\tilde q^2 = 0$ exactly when $\langle\tilde q\rangle_{\natural} = 0$. Conversely every such $\tilde q$ has $\tilde q^2 = 0$. The computation for $\vec e_x + \vec e_z$ uses $\vec e_x \vec e_z = -\vec e_z \vec e_x$ and $\vec e_x^2 = -1$, $\vec e_z^2 = +1$. Every nilpotent satisfies $\langle\tilde q\rangle_{\natural}^2 = \langle\tilde q^2\rangle_{\natural} = 0$, hence $\langle\tilde q\rangle_{\natural} = 0$, so it is a zero divisor; the element $1 + \vec e_y$ is a zero divisor with $\langle 1+\vec e_y\rangle_{\natural} = 0$ but $(1+\vec e_y)^2 = 2(1+\vec e_y) \neq 0$, so the inclusion is proper.
 
-The nilpotent set is the level set $N = 0$ in $V$; by *Split-Quaternion Norm and Invertibility*, §*Isotropy*, its lines are the curve $\mathbb{R}(\vec e_x + \cos\theta\, \vec e_y + \sin\theta\, \vec e_z)$.
+The nilpotent set is the level set $N = 0$ in $V$; by *Split-Quaternion Norm and Invertibility*, §*Null Elements*, its lines are the curve $\mathbb{R}(\vec e_x + \cos\theta\, \vec e_y + \sin\theta\, \vec e_z)$.
 
 ### The Contrast with the Division Algebras
 
@@ -171,6 +171,6 @@ The algebra has nonzero nilpotents: a nonzero element is nilpotent exactly when 
 ## Further Reading
 
 - Pertti Lounesto, *Clifford Algebras and Spinors*, 2nd ed. (Cambridge University Press, 2001), for the coquaternions, their idempotents and their nilpotents.
-- Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for maximal isotropic subspaces and the ruling of the null quadric.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for isotropic forms, the inertia law and the geometry of the null cone.
+- Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for maximal null subspaces and the ruling of the null quadric.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for null forms, the inertia law and the geometry of the null cone.
 - John H. Conway and Derek A. Smith, *On Quaternions and Octonions* (A K Peters, 2003), for the split composition algebras and their zero divisors.

@@ -284,11 +284,11 @@ $$
 
 **Theorem (three readings of one equation).** The equation $B^2=0$ is simultaneously:
 
-- **geometric:** the vector part is isotropic, $Q_x^2+Q_y^2+Q_z^2=0$;
+- **geometric:** the vector part is null, $Q_x^2+Q_y^2+Q_z^2=0$;
 - **algebraic:** the vector part is square-zero, $\vec Q^2=0$, hence nilpotent of index two when it is non-zero;
 - **spectral:** the discriminant vanishes, and the two eigenvalues coalesce at $Q_t$.
 
-**Theorem (the geometry).** The non-radial cone is the product of the central line and the isotropic cone of the vector subspace,
+**Theorem (the geometry).** The non-radial cone is the product of the central line and the N-null cone of the vector subspace,
 
 $$
 \mathcal S=\mathbb{C}e_t\times\{\vec Q\in\mathbb{B}_{V}:\vec Q^2=0\}.
@@ -302,7 +302,7 @@ $$
 (0,\,2Q_x,\,2Q_y,\,2Q_z),
 $$
 
-which vanishes exactly when $\vec Q=0$. Off the vertex the gradient is non-zero and the equation cuts a smooth hypersurface, of complex dimension $4-1=3$ and real dimension $8-2=6$. On the vertex the non-radial cone is $\mathbb{C}e_t\times C$, with $C$ the isotropic cone of $\mathbb{C}^3$, which is singular at its apex; the product is singular along the whole line.
+which vanishes exactly when $\vec Q=0$. Off the vertex the gradient is non-zero and the equation cuts a smooth hypersurface, of complex dimension $4-1=3$ and real dimension $8-2=6$. On the vertex the non-radial cone is $\mathbb{C}e_t\times C$, with $C$ the null cone of $\mathbb{C}^3$, which is singular at its apex; the product is singular along the whole line.
 
 **The conditions inside the Non-Radial cone.** On $\mathcal S=\{B^2=0\}$ the condition $\vec Q=0$ gives the central elements (the vertex $\mathbb{C}e_t$), and $\vec Q\neq0$ gives the defective elements; the condition $Q_t=0$ separates the nilpotent elements from the scaled unipotents. These are conditions inside the Non-Radial cone, not new sets. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Cone*.
 
@@ -323,17 +323,17 @@ $$
 
 The spectrum is $\{1,0\}$ and the minimal polynomial is $X(X-1)$, which is squarefree: $\tilde Q_{\mathrm{id}}$ is a zero divisor and is Radial.
 
-### The Isotropic Line and the Flag
+### The Null Line and the Flag
 
-**A non-isotropic line splits the space; an isotropic line only flags it.**
+**A non-null line splits the space; a null line only flags it.**
 
-Let $(\vec X,\vec Y)=X_xY_x+X_yY_y+X_zY_z$ be the symmetric form on the vector subspace, so that $(\vec Q,\vec Q)=B^{2}$. If $B^{2}\neq0$, the line $\mathbb{C}\vec Q$ is non-isotropic and
+Let $(\vec X,\vec Y)=X_xY_x+X_yY_y+X_zY_z$ be the symmetric form on the vector subspace, so that $(\vec Q,\vec Q)=B^{2}$. If $B^{2}\neq0$, the line $\mathbb{C}\vec Q$ is non-null and
 
 $$
 \mathbb{C}^{3}=\mathbb{C}\vec Q\oplus\vec Q^{\perp}
 $$
 
-is a direct sum of non-degenerate summands, canonical in $\vec Q$. If $B^{2}=0$ and $\vec Q\neq0$, the line is isotropic and $\vec Q\in\vec Q^{\perp}$, so $\mathbb{C}\vec Q+\vec Q^{\perp}=\vec Q^{\perp}$ and the sum is not direct. No complement is determined by $\vec Q$: the canonical objects are the line, the plane $\vec Q^{\perp}$ that contains it, and the flag
+is a direct sum of non-degenerate summands, canonical in $\vec Q$. If $B^{2}=0$ and $\vec Q\neq0$, the line is null and $\vec Q\in\vec Q^{\perp}$, so $\mathbb{C}\vec Q+\vec Q^{\perp}=\vec Q^{\perp}$ and the sum is not direct. No complement is determined by $\vec Q$: the canonical objects are the line, the plane $\vec Q^{\perp}$ that contains it, and the flag
 
 $$
 0\subset\mathbb{C}\vec Q\subset\vec Q^{\perp}\subset\mathbb{C}^{3}.
@@ -345,7 +345,7 @@ $$
 0\subset\mathbb{C}\vec Q\subset\ker L_{\vec Q}=\operatorname{im}L_{\vec Q}\subset\mathbb{B}.
 $$
 
-The quotient $\mathbb{B}/\ker L_{\vec Q}$ is two-dimensional, but no splitting of it is determined by $\vec Q$ alone: the isotropic line admits no canonical complement. A canonical complement requires extra data, and the resulting Jordan basis is constructed in *The Jordan Basis of a Non-Radial Biquaternion*.
+The quotient $\mathbb{B}/\ker L_{\vec Q}$ is two-dimensional, but no splitting of it is determined by $\vec Q$ alone: the null line admits no canonical complement. A canonical complement requires extra data, and the resulting Jordan basis is constructed in *The Jordan Basis of a Non-Radial Biquaternion*.
 
 ## The Similarity Classification
 
@@ -367,13 +367,13 @@ The unordered spectrum therefore determines the similarity class off the non-rad
 | remarkable subspace | real basis | restriction of $B^2$ | elements with $B^2=0$ |
 |---|---|---|---|
 | $\mathbb{B}_{C}$, the centre | $e_t,\,ie_t$ | $0$ | the whole centre |
-| $\mathbb{B}_{V}$, the vector subspace | $\vec e_k,\,i\vec e_k$ | $\sum_kQ_k^2$ | the isotropic cone, complex dimension $2$ |
+| $\mathbb{B}_{V}$, the vector subspace | $\vec e_k,\,i\vec e_k$ | $\sum_kQ_k^2$ | the N-null cone, complex dimension $2$ |
 | $\mathbb{B}_{H}$, the quaternion subspace | $e_t,\vec e_x,\vec e_y,\vec e_z$ | $q_x^2+q_y^2+q_z^2$ | $\mathbb{R}e_t$ |
 | $\mathbb{B}_{iH}$, the anti-quaternion subspace | $ie_t,i\vec e_x,i\vec e_y,i\vec e_z$ | $-(q_x^2+q_y^2+q_z^2)$ | $\mathbb{R}ie_t$ |
 | $\mathbb{B}_{\Psi}$, the Hermitian subspace | $e_t,i\vec e_x,i\vec e_y,i\vec e_z$ | $-(a_x^2+a_y^2+a_z^2)$ | $\mathbb{R}e_t$ |
 | $\mathbb{B}_{\Phi}$, the anti-Hermitian subspace | $ie_t,\vec e_x,\vec e_y,\vec e_z$ | $a_x^2+a_y^2+a_z^2$ | $\mathbb{R}ie_t$ |
 
-**Corollary.** Every element of the centre is Non-Radial ($B^2=0$), and the centre is the only remarkable subspace contained in $\mathcal S$. On the quaternion and anti-Hermitian subspaces $B^2$ is a sum of squares, on the anti-quaternion and Hermitian subspaces it is the negative of a sum of squares; in each case the zero set is the real or the imaginary central line. Only on the vector subspace is the condition a genuine cone, the isotropic cone of complex dimension $2$ and real dimension $4$.
+**Corollary.** Every element of the centre is Non-Radial ($B^2=0$), and the centre is the only remarkable subspace contained in $\mathcal S$. On the quaternion and anti-Hermitian subspaces $B^2$ is a sum of squares, on the anti-quaternion and Hermitian subspaces it is the negative of a sum of squares; in each case the zero set is the real or the imaginary central line. Only on the vector subspace is the condition a genuine cone, the N-null cone of complex dimension $2$ and real dimension $4$.
 
 *Proof.* The values are read from the displayed real bases: on the centre all three vector coefficients vanish; on $\mathbb{B}_{H}$ and $\mathbb{B}_{iH}$ the coefficients $Q_k$ are real or purely imaginary; on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the scalar coefficient is real or purely imaginary and the vector coefficients are purely imaginary or real. Each non-central restriction is a sum of three squares with a sign, so its zero set is the central line of the subspace.
 
@@ -389,7 +389,7 @@ The eigenvalue problem is stated without a module and without an acting operator
 
 The Radial set $\{B^2\neq0\}$ is the complement of the Non-Radial cone. The eigenvalues are distinct, the element is semisimple, and its left multiplication is diagonalisable. The spectral idempotents are the Lagrange idempotents $\tilde\Pi_{\mathrm{id},++}=(\tilde Q-\lambda_- e_t)/(\lambda_+-\lambda_-),\quad \tilde\Pi_{\mathrm{id},--}=(\tilde Q-\lambda_+ e_t)/(\lambda_--\lambda_+)$, which coincide with $(e_t\pm\vec{Ζ})/2$ for $\vec{Ζ}=-i\vec Q/B$; the decomposition is unique.
 
-The Non-Radial cone is the set $B^2=0$, of complex dimension $3$ and real dimension $6$, the product of the central line and the isotropic cone of the vector subspace, smooth off the vertex. On it the two eigenvalues have coalesced at $Q_t$. On the non-radial cone the condition $\vec Q=0$ gives the central elements and $\vec Q\neq0$ the defective elements; the condition $Q_t=0$ separates the nilpotent elements from the scaled unipotents. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Cone*. The condition is blind to the scalar part, so the whole centre lies on the non-radial cone, and no condition is stable under multiplication. The radiality condition and the zero-divisor condition are independent: a Hermitian idempotent has $B^2=-\tfrac14$ and eigenvalue $0$.
+The Non-Radial cone is the set $B^2=0$, of complex dimension $3$ and real dimension $6$, the product of the central line and the N-null cone of the vector subspace, smooth off the vertex. On it the two eigenvalues have coalesced at $Q_t$. On the non-radial cone the condition $\vec Q=0$ gives the central elements and $\vec Q\neq0$ the defective elements; the condition $Q_t=0$ separates the nilpotent elements from the scaled unipotents. Their normal forms, minimal polynomials, ranks, centralisers and spectral data are in *The Jordan Basis of a Non-Radial Biquaternion*, §*The Conditions inside the Non-Radial Cone*. The condition is blind to the scalar part, so the whole centre lies on the non-radial cone, and no condition is stable under multiplication. The radiality condition and the zero-divisor condition are independent: a Hermitian idempotent has $B^2=-\tfrac14$ and eigenvalue $0$.
 
 ## Summary of Notation
 

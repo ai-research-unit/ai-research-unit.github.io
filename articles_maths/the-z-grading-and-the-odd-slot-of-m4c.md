@@ -24,7 +24,7 @@ The grade involution $\alpha$ is $+1$ on $\mathrm{Cl}^{0}$ and $-1$ on $\mathrm{
 $$
 \mathrm{Cl}^{0}\cong\mathbb{B}\cong M_2(\mathbb{C}),
 $$
-of real dimension eight; the odd part is a copy of it, $\mathrm{Cl}^{1}=\mathbb{B}u$ for any non-isotropic $u\in V$.
+of real dimension eight; the odd part is a copy of it, $\mathrm{Cl}^{1}=\mathbb{B}u$ for any non-null $u\in V$.
 
 **The filtration.** For $k=0,1,2,3,4$, let $\mathrm{Cl}^{\le k}$ be the span of the products of at most $k$ vectors. Then
 $$

@@ -166,7 +166,7 @@ $$
 \langle\tilde q,\tilde q\rangle = \tilde q \tilde{q}^{\natural} = q_t^2 + q_x^2 - q_y^2 - q_z^2,
 $$
 
-which lies in the centre $S$ and is multiplicative, $(\tilde q_1 \tilde q_2)((\tilde q_1 \tilde q_2))^{\natural} = (\tilde q_1\tilde q_1^{\natural})(\tilde q_2 \tilde q_2^{\natural})$, because $\tilde q_1\tilde q_1^{\natural}$ is central. The equation $\tilde q\tilde{q}^{\natural} = 0$, equivalently $\langle\tilde q,\tilde q\rangle = 0$, is the algebraic condition that decides the zero divisors, and the elements on which it holds are studied in *Split-Quaternion Zero Divisors*. No length, no sign and no orthogonal or orthonormal decomposition is read from the inner product in this article; the metrical reading — the inertia of the pairings, their isotropy, the resulting classification of the elements and the group of invertibles — is in *Split-Quaternion Norm and Invertibility*.
+which lies in the centre $S$ and is multiplicative, $(\tilde q_1 \tilde q_2)((\tilde q_1 \tilde q_2))^{\natural} = (\tilde q_1\tilde q_1^{\natural})(\tilde q_2 \tilde q_2^{\natural})$, because $\tilde q_1\tilde q_1^{\natural}$ is central. The equation $\tilde q\tilde{q}^{\natural} = 0$, equivalently $\langle\tilde q,\tilde q\rangle = 0$, is the algebraic condition that decides the zero divisors, and the elements on which it holds are studied in *Split-Quaternion Zero Divisors*. No length, no sign and no orthogonal or orthonormal decomposition is read from the inner product in this article; the metrical reading — the inertia of the pairings, their null vectors, the resulting classification of the elements and the group of invertibles — is in *Split-Quaternion Norm and Invertibility*.
 
 ## The Idempotents and the Split-Complex Subspaces
 
@@ -341,4 +341,4 @@ The system is not the eight-dimensional $\mathbb{B}_{\mathrm{spl}} = \mathbb{C}_
 - Pertti Lounesto, *Clifford Algebras and Spinors*, 2nd ed. (Cambridge University Press, 2001), for the low-dimensional classification $\mathrm{Cl}_{1,1} \cong M_2(\mathbb{R})$ and the coquaternion terminology.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the identification of the classical groups of the algebra with the matrix groups.
 - John H. Conway and Derek A. Smith, *On Quaternions and Octonions* (A K Peters, 2003), for the split forms of the composition algebras and the place of the algebra among them.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for the isotropic forms and their maximal totally isotropic subspaces.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for the null forms and their maximal totally null subspaces.

@@ -55,7 +55,7 @@ The Lorenz condition on a plane wave reads $\mathrm{Sc}(2\pi i\tilde\Upsilon_\Ph
 
 The amplitude data are the three real components of $\vec a$: the time component is not independent, and the dispersion relation fixes $\omega$ without reducing the amplitudes. Hence two transverse directions in the plane orthogonal to $\vec\nu_\Phi$ and one longitudinal along it; the counting is linear in the field, so a superposition of two independent plane waves suffices to test it.
 
-Massless, the same Lorenz condition still fixes $A_t$, but the system has the residual redundancy, which is why one further amplitude is lost. And the operator theorem reads on a plane wave as one sentence: an amplitude satisfying the Proca equation at $\nu_m$ satisfies the Maxwell equation at $\nu_m=0$ once the mass shell is set to the null cone.
+Massless, the same Lorenz condition still fixes $A_t$, but the system has the residual redundancy, which is why one further amplitude is lost. And the operator theorem reads on a plane wave as one sentence: an amplitude satisfying the Proca equation at $\nu_m$ satisfies the Maxwell equation at $\nu_m=0$ once the mass shell is set to the N-null cone.
 
 ### 5. Where the mass comes from: the Petiau wave and the quartic
 

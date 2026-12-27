@@ -116,7 +116,7 @@ $$
 
 *Proof.* The two idempotents are orthogonal and their sum is the unit, so the exponential acts on each by the scalar attached to it, $\exp(-2\pi i\theta\tilde{Ζ})\tilde\Pi_{\mathrm{id},++}=\exp(- 2\pi i\theta)\tilde\Pi_{\mathrm{id},++},\quad \exp(-2\pi i\theta\tilde{Ζ})\tilde\Pi_{\mathrm{id},--}=\exp(+ 2\pi i\theta)\tilde\Pi_{\mathrm{id},--}$, because $\tilde{Ζ}\tilde\Pi_{\mathrm{id},++}=+\tilde\Pi_{\mathrm{id},++},\quad \tilde{Ζ}\tilde\Pi_{\mathrm{id},--}=-\tilde\Pi_{\mathrm{id},--}$; the two terms add.
 
-Three consequences are read off at once. **The kernel is a pair of conjugate unit complex numbers**, $e^{-2\pi i n\ell/N}$ on the component of $\tilde\Pi_{\mathrm{id},++}$ and its conjugate on the component of $\tilde\Pi_{\mathrm{id},--}$, which is the form in which the transform factorizes. **The kernel is never a zero divisor**, since each of its two Peirce coordinates is a nonzero complex number: it stays an invertible element and never approaches the null cone, at any root and any index.
+Three consequences are read off at once. **The kernel is a pair of conjugate unit complex numbers**, $e^{-2\pi i n\ell/N}$ on the component of $\tilde\Pi_{\mathrm{id},++}$ and its conjugate on the component of $\tilde\Pi_{\mathrm{id},--}$, which is the form in which the transform factorizes. **The kernel is never a zero divisor**, since each of its two Peirce coordinates is a nonzero complex number: it stays an invertible element and never approaches the N-null cone, at any root and any index.
 
 ## The Roots of One
 
@@ -338,18 +338,18 @@ Under the same hypothesis, convolution in the index domain is **biquaternion mul
 
 A sample $f[n]$ with $\langle f[n]\rangle_{\natural}=0$ is a zero divisor, and by the inversion theorem of §*Invertibility* it is still recovered exactly. What the vanishing norm costs is arithmetic with the spectrum, not the transform.
 
-**The natural norm is a seminorm.** It vanishes on the null cone, a real quadric of codimension two, so it cannot measure a spectrum and no Parseval identity can be stated in it. A zero-divisor entry also has no inverse, so such a spectrum cannot be divided by pointwise.
+**The natural norm is a seminorm.** It vanishes on the N-null cone, a real quadric of codimension two, so it cannot measure a spectrum and no Parseval identity can be stated in it. A zero-divisor entry also has no inverse, so such a spectrum cannot be divided by pointwise.
 
 The kernel is never on the cone: its two Peirce coordinates are unit complex numbers, so the transform never loses rank for lack of a kernel, whatever the root.
 
 ### Consequences for the Transform
 
 - **The transform is a bijection, at every root and for every sequence.** The inverse formula is an identity in the algebra and uses no hypothesis on the samples.
-- **Pointwise division by the spectrum is defined exactly on the sequences whose spectrum avoids the null cone.** A convolution is undone by dividing the transform pointwise by the transform of the kernel, and that division exists at the frequency $\ell$ exactly when $F[\ell]$ is invertible.
+- **Pointwise division by the spectrum is defined exactly on the sequences whose spectrum avoids the N-null cone.** A convolution is undone by dividing the transform pointwise by the transform of the kernel, and that division exists at the frequency $\ell$ exactly when $F[\ell]$ is invertible.
 
 ### Structural Interpretation
 
-The vanishing norm is a genuinely biquaternionic feature: it does not arise in the complex or quaternion transforms, whose algebras are division algebras, and in $\mathbb{B}$ the invertibles are the complement of the null cone, so division is available off the cone and nowhere on it.
+The vanishing norm is a genuinely biquaternionic feature: it does not arise in the complex or quaternion transforms, whose algebras are division algebras, and in $\mathbb{B}$ the invertibles are the complement of the N-null cone, so division is available off the cone and nowhere on it.
 
 ### The Open Question
 
@@ -413,7 +413,7 @@ because quaternion conjugation reverses products and $(\tilde{Q}^{-1})^{\natural
 
 ### The Region of Convergence
 
-Two norms describe the size of a biquaternion, and the choice between them is the whole difficulty of the convergence question. The **Euclidean norm** $\lVert\tilde{Q}\rVert = \left(\sum_\mu \lvert Q_\mu\rvert^2\right)^{1/2}$ is the norm of the metric structure of *Biquaternion Analysis*; the **multiplicative real norm** $r(\tilde{Q}) = \sqrt{\lvert \langle\tilde{Q}\rangle_{\natural}\rvert}$ is the unique real norm that is multiplicative and normalised on the real scalars, by *Introduction to the Four Strata of Regularity and Radiality*. Only the second reduces the question to scalars, because only the second is multiplicative:
+Two norms describe the size of a biquaternion, and the choice between them is the whole difficulty of the convergence question. The **Euclidean norm** $\lVert\tilde{Q}\rVert = \left(\sum_\mu \lvert Q_\mu\rvert^2\right)^{1/2}$ is the norm of the metric structure of *Biquaternion Analysis*; the **multiplicative real norm** $r(\tilde{Q}) = \sqrt{\lvert \langle\tilde{Q}\rangle_{\natural}\rvert}$ is the unique real norm that is multiplicative and normalised on the real scalars, by *Introduction to the Four Strata of N-Regularity and Radiality*. Only the second reduces the question to scalars, because only the second is multiplicative:
 
 $$
 r(f_n \tilde{Q}^{-n}) = r(f_n)\,r(\tilde{Q})^{-n}.
@@ -536,7 +536,7 @@ The algebra is $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\ma
 
 The convolution theorem is the sharpest contrast with the theorem of this article. The convolution here is commutative, the kernel needs no side convention, and the product in the frequency domain is the transform of the convolution for either type; the paper reports that for the quaternion transform the corresponding identity holds only in a restricted one-side form, which is consistent with the one-sided theorem proved above for $\mathbb{B}$ and with its loss of commutativity.
 
-The price is the vanishing-norm phenomenon of the previous section, which the commutative algebra has as well: the norm is the determinant, it vanishes on two ideals, and the transform has no single magnitude to be stationary in. The applications the paper gives are to colour, where the four dimensions are matched to a three-dimensional colour space; the redundancy is removed by a **simplified polar form**, treated with the other polar forms of the family in *The Complete Polar Decomposition of a Regular Biquaternion*.
+The price is the vanishing-norm phenomenon of the previous section, which the commutative algebra has as well: the norm is the determinant, it vanishes on two ideals, and the transform has no single magnitude to be stationary in. The applications the paper gives are to colour, where the four dimensions are matched to a three-dimensional colour space; the redundancy is removed by a **simplified polar form**, treated with the other polar forms of the family in *The Complete Polar Decomposition of an N-Regular Biquaternion*.
 
 
 ## Open Questions
@@ -547,7 +547,7 @@ The price is the vanishing-norm phenomenon of the previous section, which the co
 
 3. **Non-commutative convolution.** What are the implications of the non-commutativity of the biquaternion product for the convolution theorem? Convolution is not commutative, and the classical convolution theorem assumes commutativity.
 
-4. **The spectrum and vanishing norms.** Whether a spectrum can meet the null cone is not settled here. The transform is a bijection regardless, so the question is whether a convolution can be undone pointwise, and it is a question about the zeros of one trigonometric polynomial, as §*The Open Question* states.
+4. **The spectrum and vanishing norms.** Whether a spectrum can meet the N-null cone is not settled here. The transform is a bijection regardless, so the question is whether a convolution can be undone pointwise, and it is a question about the zeros of one trigonometric polynomial, as §*The Open Question* states.
 
 5. **The relation to the continuous transform.** How does the discrete transform relate to the continuous transform of the companion article? The sampling and periodization theorems should be stated in the Peirce coordinates, where they are statements about two complex sequences.
 
@@ -559,7 +559,7 @@ The root is an idempotent pair. The halving map $\tilde{Ζ}\mapsto\tfrac12(e_t+\
 
 The transform is invertible at every root and for every sequence, by the orthogonality of the inverse kernel. That inverse is the kernel at the negated frequency index, at every root without exception; it is the natural conjugate for every pure root and the coefficient conjugate at the central roots $\pm e_t$. The conjugate symmetry for real scalar sequences carries the same dichotomy. The convolution theorem holds when the kernel commutes with the samples, in particular at the central root; for a genuine root no frequency-independent convolution reproduces the product of the transforms.
 
-The vanishing norm does not obstruct inversion; it obstructs division, and the sequences whose spectrum avoids the null cone are exactly those whose convolutions can be undone pointwise.
+The vanishing norm does not obstruct inversion; it obstructs division, and the sequences whose spectrum avoids the N-null cone are exactly those whose convolutions can be undone pointwise.
 
 ## Summary of Notation
 

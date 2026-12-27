@@ -10,7 +10,7 @@
 
 **What the article proves.** In this order. The Cayley–Hamilton relation and the two eigenvalues. That every central element has $\Delta=0$, one eigenvalue of algebraic multiplicity two, and that it is nevertheless diagonalisable. That the double eigenvalue is the multiplicity of the space, not a defect. That the degenerate locus is far larger than the centre, with the nilpotent example $A=-(\sigma_3+i\sigma_2)$. That the centre is exactly the part of the locus with zero traceless part. The carrier table and the sector of the centre.
 
-**What the article does not do.** It does not treat the determinant on the centre, which is [The Spin-Zero Centre Subspace and the Regular Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-regular-split-in-m2c.html); it does not treat the four strata in general, which is [The Spin-Zero Centre Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-regular-and-radial-strata-in-m2c.html).
+**What the article does not do.** It does not treat the determinant on the centre, which is [The Spin-Zero Centre Subspace and the N-Regular Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-n-regular-split-in-m2c.html); it does not treat the four strata in general, which is [The Spin-Zero Centre Subspace and the N-Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-n-regular-and-radial-strata-in-m2c.html).
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$, so $Q_t=\tfrac12\operatorname{tr}A$ and $B^2=\det A-\tfrac14(\operatorname{tr}A)^2$. The discriminant is $\Delta=(\operatorname{tr}A)^2-4\det A=-4B^2$. Radial means $\Delta\neq0$; non-radial means $\Delta=0$.
 
@@ -119,6 +119,6 @@ The degenerate locus $\{\Delta=0\}$ is a complex hypersurface, far larger than t
 
 - [The Spin-Zero Centre Subspace and the Radial Split](the-spin-zero-centre-subspace-and-the-radial-split.html), for the source's reading of the predicate on the centre.
 - [Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-in-m2c.html), for the carrier and the closure.
-- [The Spin-Zero Centre Subspace and the Regular Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-regular-split-in-m2c.html), for the other predicate on the same space.
-- [The Spin-Zero Centre Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-regular-and-radial-strata-in-m2c.html), for the stratum $\Sigma_{10}$.
+- [The Spin-Zero Centre Subspace and the N-Regular Split in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-n-regular-split-in-m2c.html), for the other predicate on the same space.
+- [The Spin-Zero Centre Subspace and the N-Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-zero-centre-subspace-and-the-n-regular-and-radial-strata-in-m2c.html), for the stratum $\Sigma_{10}$.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the characteristic polynomial of an element.

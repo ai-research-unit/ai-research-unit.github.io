@@ -76,7 +76,7 @@
 
 <a href="../articles_maths/the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^{2}$</a>
 
-<a href="../articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{2}$</a>
+<a href="../articles_maths/the-null-cone-of-the-bilinear-form-on-c2.html">The Null Cone of the Bilinear Form on $\mathbb{C}^{2}$</a>
 
 <a href="../articles_maths/the-complex-projective-space-cp1.html">The Complex Projective Space $\mathbb{CP}^{1}$</a>
 

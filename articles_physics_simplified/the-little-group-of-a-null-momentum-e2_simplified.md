@@ -55,13 +55,13 @@ $$
 T_1^{2}=0,\qquad T_2^{2}=0,\qquad N(T_1)=N(T_2)=0,
 $$
 
-so each is a null element and each is nilpotent of index two, both statements checked in the matrix model; and because $T^{2}=0$ the exponential terminates after one term,
+so each is an N-null element and each is nilpotent of index two, both statements checked in the matrix model; and because $T^{2}=0$ the exponential terminates after one term,
 
 $$
 \exp\bigl(sT_1\bigr)=e_t+sT_1,\qquad \exp\bigl(sT_2\bigr)=e_t+sT_2 .
 $$
 
-A finite null rotation is thus the identity plus a null element — the unipotent form of the parabolic element written without a limit — which is why these infinite-rapidity limits are the easiest to compute: their exponential is a polynomial. Acting on a spinor, $e_t+sT_1$ is the shear $\binom{\xi_1}{\xi_2}\mapsto\binom{\xi_1}{\xi_2+s\xi_1}$ up to the normalisation of the basis: one component is unchanged and the other is shifted by it, which is the matrix form of the single fixed null direction, with $s$ measuring how far the transverse plane has been dragged. So the three parameters of $E(2)$ are the rotation angle about the momentum and the two shear parameters — the same count as the massive little group, with two angles replaced by two shears.
+A finite null rotation is thus the identity plus an N-null element — the unipotent form of the parabolic element written without a limit — which is why these infinite-rapidity limits are the easiest to compute: their exponential is a polynomial. Acting on a spinor, $e_t+sT_1$ is the shear $\binom{\xi_1}{\xi_2}\mapsto\binom{\xi_1}{\xi_2+s\xi_1}$ up to the normalisation of the basis: one component is unchanged and the other is shifted by it, which is the matrix form of the single fixed null direction, with $s$ measuring how far the transverse plane has been dragged. So the three parameters of $E(2)$ are the rotation angle about the momentum and the two shear parameters — the same count as the massive little group, with two angles replaced by two shears.
 
 ### 4. Helicity is the one-dimensional representation
 

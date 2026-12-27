@@ -61,7 +61,7 @@ structure. The Hermitian Dirac operator is the one adapted to the Hermitian form
 section shows.
 
 **Remark (the splitting as a grading).** The splitting
-$\mathcal{D}=\partial/\partial\underline z+\partial/\partial\bar z$ is a decomposition into two **isotropic**
+$\mathcal{D}=\partial/\partial\underline z+\partial/\partial\bar z$ is a decomposition into two **null**
 parts: each part alone has square zero, so the operator is a sum of two anticommuting square-zero
 operators, and the algebra they generate is the exterior algebra on the Witt basis. This is the
 operator form of the bidegree decomposition of *The Hermitian Dirac Operator and the Fischer
@@ -114,7 +114,7 @@ $c(\sum_jf_j\zeta_{z_j})+c(\sum_jf_j^{*}\zeta_{\bar z_j})$ whose square is $\tfr
 
 *Proof.* The operator has constant coefficients and its symbol is real-linear and elliptic in the
 sense that its square is $\tfrac14|\zeta|^2$, so the Fourier transform diagonalises the closure and
-shows self-adjointness on $H^1$; the symbol takes all real values — it is a sum of two isotropic
+shows self-adjointness on $H^1$; the symbol takes all real values — it is a sum of two null
 parts — so the spectrum is the whole line, in contrast with a symmetric elliptic operator with
 positive square, whose spectrum is a half line if the square is positive. The argument is the
 standard one for a first-order constant-coefficient operator, and the statement is the Hermitian
@@ -149,7 +149,7 @@ generators, and the passage from the algebraic to the analytic statement is the 
 Fourier symbol to the operator by the spectral theorem.
 
 **Remark (the picture).** The article completes the operator-theoretic account of the Hermitian
-refinement: the two Hermitian Dirac operators are isotropic and anticommute, their sum is the
+refinement: the two Hermitian Dirac operators are null and anticommute, their sum is the
 Hermitian Dirac operator with square the Laplacian and with the Hermitian form's symmetry, their
 difference is the Euclidean operator with the antisymmetry and the formal adjoint $\bar D$, and the
 split of the Laplacian is the statement that the two square roots agree on the second power. The
@@ -187,7 +187,7 @@ Cauchy Integral and the Boundary Values* and *The Hermitian Cauchy Kernel as an 
 
 | Symbol | Meaning |
 |---|---|
-| $\partial/\partial\underline z,\partial/\partial\bar z$ | Hermitian Dirac operators; isotropic, anticommuting |
+| $\partial/\partial\underline z,\partial/\partial\bar z$ | Hermitian Dirac operators; null, anticommuting |
 | $\mathcal{D}=\partial/\partial\underline z+\partial/\partial\bar z$ | Hermitian Dirac operator; $\mathcal{D}^2=\tfrac14\Delta_{2n}$ |
 | $D=2(\partial/\partial\underline z-\partial/\partial\bar z)$ | Euclidean operator; $D^2=-\Delta_{2n}$; formal adjoint $D^{\dagger}=-\bar D$ |
 | $(\partial/\partial\underline z)^{\dagger}\sim\partial/\partial\bar z$, $(\partial/\partial\bar z)^{\dagger}\sim\partial/\partial\underline z$ | Conjugation interchanging the halves |

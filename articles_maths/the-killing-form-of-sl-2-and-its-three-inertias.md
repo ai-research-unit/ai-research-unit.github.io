@@ -98,7 +98,7 @@ $$
 
 **Corollary.** The compact form has no nonzero nilpotent element in its image under the trace form, while the split form has the nilpotent line of the strictly triangular matrices.
 
-**Proof.** On $\mathfrak{su}(2)$ the form is $-2$ times the identity, so every nonzero element has a nonzero square length; on $\mathfrak{sl}_2(\mathbb{R})$ the element $E_{12}$ is nilpotent and is isotropic for the form.
+**Proof.** On $\mathfrak{su}(2)$ the form is $-2$ times the identity, so every nonzero element has a nonzero square length; on $\mathfrak{sl}_2(\mathbb{R})$ the element $E_{12}$ is nilpotent and is null for the form.
 
 **Corollary.** The trace form of the algebra and the Killing form of the traceless part are proportional, so the sign difference between the two real forms is visible already in the elementary trace.
 

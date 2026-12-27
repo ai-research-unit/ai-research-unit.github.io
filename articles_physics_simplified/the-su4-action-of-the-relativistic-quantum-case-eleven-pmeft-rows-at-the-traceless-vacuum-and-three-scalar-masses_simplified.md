@@ -88,7 +88,7 @@ $$
 \mu^2=2\bigl(6\lambda_1+24\lambda_2\bigr)v^2+2\mu_{\Xi}.
 $$
 
-Three distinct masses, one of them doubly degenerate, and one mixing angle: four numbers from six coefficients. $\lambda_4$ does not reach the Hessian at a traceless $P_0$, its second derivative carrying $(\operatorname{tr}\Xi)^2$; and $\mu_s$ and $\lambda_3$ reach it only through the single combination $\mu_s+12\lambda_3v^2$ — four numbers, exactly what three masses and one angle can hold.
+Three distinct masses, one of them doubly N-null, and one mixing angle: four numbers from six coefficients. $\lambda_4$ does not reach the Hessian at a traceless $P_0$, its second derivative carrying $(\operatorname{tr}\Xi)^2$; and $\mu_s$ and $\lambda_3$ reach it only through the single combination $\mu_s+12\lambda_3v^2$ — four numbers, exactly what three masses and one angle can hold.
 
 Two things this is not: it is not the vector spectrum, since the six heavy vectors' masses are $g_4^2(\rho_k-\rho_l)^2$, with $v$ the condensate magnitude $v_C$, and come from row $3$'s weight, not from the Hessian; and it is not a prediction, since the six coefficients are free and the statement is which combinations of them the vacuum can see.
 
@@ -103,7 +103,7 @@ That is legitimate, because an action does not depend on the vacuum: the eleven 
 1. The action is the PMEFT display unchanged — eleven rows as seven printed terms, six scalar monomials as $-V$ — with six of eight ledger entries identical, one declared tie and one absent row.
 2. What differs is a point of field space, a value and a set of variables: the vacuum $\operatorname{diag}(v,v,v,-3v)$, the tie $y'=\tfrac14y$, and the polar chart $16=4+12$.
 3. The exact minimum carries a trace shift $c\,\mathbb{1}$ with $c=-2\lambda_1\langle\operatorname{tr}\Xi_0^3\rangle/B$, which moves no splitting, so the traceless slice is a legitimate chart losing only the trace direction's mass.
-4. Six coefficients give the Hessian at $P_0$: $h_{44}$, $h_{4\Sigma}$, $h_{\Sigma\Sigma}$ and a doubly degenerate $\mu^2$, that is three masses and one angle.
+4. Six coefficients give the Hessian at $P_0$: $h_{44}$, $h_{4\Sigma}$, $h_{\Sigma\Sigma}$ and a doubly N-null $\mu^2$, that is three masses and one angle.
 5. Neither expression contains terms above dimension four, a bare fermion mass, a vector mass, the cubic or fifth quartic, or a scale — and the middle phase has no complete-expression article, which is why PMEFT supplies it.
 
 ## One-Sentence Version

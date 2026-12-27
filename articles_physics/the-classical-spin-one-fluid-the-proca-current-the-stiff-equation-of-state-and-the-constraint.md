@@ -104,7 +104,7 @@ $$
 S[\tilde A_\Phi]=\int\mathrm{d}^{4}r\;\Bigl[\tfrac12\,\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\tfrac12\,4\pi^{2}\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural\Bigr].
 $$
 
-Its stress is isotropic and its coefficient is a function of $\varrho$ alone, so the stress is a perfect fluid's with
+Its stress is null and its coefficient is a function of $\varrho$ alone, so the stress is a perfect fluid's with
 
 $$
 \epsilon=p=\tfrac12m^{2}\varrho^{2},\qquad

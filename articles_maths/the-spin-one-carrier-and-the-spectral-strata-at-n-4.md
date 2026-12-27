@@ -34,13 +34,13 @@
 
 *Proof.* The spectrum depends on $\lambda^{2}$; for $\lambda\neq0$ the four eigenvalues are distinct unless $\lambda$ is such that $3\lambda/2=\pm\lambda/2$, which never happens.
 
-**Corollary.** The nilpotent cone is the isotropic cone of the quadratic form, of complex dimension two, and its nonzero elements form a single orbit under the copy up to scaling.
+**Corollary.** The nilpotent cone is the null cone of the quadratic form, of complex dimension two, and its nonzero elements form a single orbit under the copy up to scaling.
 
 *Proof.* The cone $a^{2}+b^{2}+c^{2}=0$ is two-dimensional and irreducible; the copy acts transitively on its nonzero points.
 
 **Corollary.** The semisimple stratum is open and dense, and it is the union of the level sets of $\lambda^{2}$.
 
-*Proof.* The complement of the isotropic cone is open and dense.
+*Proof.* The complement of the null cone is open and dense.
 
 **The reading.** The triplet has the smallest possible number of spectral types: two, one open and one of codimension one.
 
@@ -88,7 +88,7 @@
 
 **The eigenvalues in terms of the form.** The trace form gives $q(X)=\operatorname{tr}(X^{2})=5(a^{2}+b^{2}+c^{2})=5\lambda^{2}$, so $\lambda=\sqrt{q/5}$ and the spectrum is $\{\pm\tfrac32\sqrt{q/5},\pm\tfrac12\sqrt{q/5}\}$. The metric determines the spectrum completely, and the ratio three is the only remaining datum.
 
-**The nilpotent cone and the isotropic cone.** The cone $\lambda=0$ is the isotropic cone of the trace form, cut out by the single quadratic equation $q=0$ in a carrier of dimension three; the semisimple stratum is its complement.
+**The nilpotent cone and the null cone.** The cone $\lambda=0$ is the null cone of the trace form, cut out by the single quadratic equation $q=0$ in a carrier of dimension three; the semisimple stratum is its complement.
 
 **The comparison with the module.** The module has the weights $\pm\tfrac32,\pm\tfrac12$ under the same Cartan element, and the spectrum of the element $aJ_x+bJ_y+cJ_z$ on the module is what the eigenvalues above record: the triplet acts on the module through the same three generators, and the eigenvalues are the weights multiplied by the parameter.
 

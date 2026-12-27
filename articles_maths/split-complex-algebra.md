@@ -284,7 +284,7 @@ $$
 
 **Proof.** In the idempotent basis multiplication is componentwise, $QB = Q_+B_+\Pi_{\mathrm{id},++} + Q_-B_-\Pi_{\mathrm{id},--}$. If $Q_+ = 0$ then $Q\Pi_{\mathrm{id},++} = Q_-\Pi_{\mathrm{id},--}\Pi_{\mathrm{id},++} = 0$ with $\Pi_{\mathrm{id},++} \neq 0$, so $Q$ is a zero divisor, and symmetrically for $Q_- = 0$. If both coordinates are nonzero, the displayed formula gives $Q Q^{-1} = \Pi_{\mathrm{id},++} + \Pi_{\mathrm{id},--} = 1$, so $Q$ is invertible, and an invertible element is never a zero divisor.
 
-So the zero divisors are exactly the non-zero elements of the two idempotent lines $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$, and the non-invertibles of $\mathbb{C}_{\mathrm{spl}}$ are $0$ together with the zero divisors. The classification of the zero-divisor set, its two families and its relation to the isotropic cone are the subject of *Zero Divisors of the Split-Complex Algebra*; the criterion by the norm belongs to *Norm and Invertibility in the General Split-Complex Algebra*, where the norm, the Hermitian form and the inner product — a form and a distance — are treated.
+So the zero divisors are exactly the non-zero elements of the two idempotent lines $\mathbb{R}\Pi_{\mathrm{id},++}$ and $\mathbb{R}\Pi_{\mathrm{id},--}$, and the non-invertibles of $\mathbb{C}_{\mathrm{spl}}$ are $0$ together with the zero divisors. The classification of the zero-divisor set, its two families and its relation to the null cone are the subject of *Zero Divisors of the Split-Complex Algebra*; the criterion by the norm belongs to *Norm and Invertibility in the General Split-Complex Algebra*, where the norm, the Hermitian form and the inner product — a form and a distance — are treated.
 
 ## Summary
 

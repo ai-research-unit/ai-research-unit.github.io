@@ -91,7 +91,7 @@ with $G_{1},G_{2}$ holomorphic in one complex variable. The operator condition a
 
 **Constants.** A constant $f=C$ is regular on every domain, since both derivatives vanish.
 
-**The identity is regular.** $\bar\partial \breve Q=\Pi_{\mathrm{id},++}\partial/\partial\bar Q_+\,Q_++\Pi_{\mathrm{id},--}\partial/\partial\bar Q_-\,Q_-=0$, the component $Q_+$ being holomorphic in $Q_+$ and the component $Q_-$ in $Q_-$. The identity is therefore regular, in contrast with the Clifford case, where $\sum_{\mu}e_{\mu}^{2}\neq0$ makes the coordinate function non-regular.
+**The identity is regular.** $\bar\partial \breve Q=\Pi_{\mathrm{id},++}\partial/\partial\bar Q_+\,Q_++\Pi_{\mathrm{id},--}\partial/\partial\bar Q_-\,Q_-=0$, the component $Q_+$ being holomorphic in $Q_+$ and the component $Q_-$ in $Q_-$. The identity is therefore regular, in contrast with the Clifford case, where $\sum_{\mu}e_{\mu}^{2}\neq0$ makes the coordinate function N-null.
 
 **Powers and polynomials.** Since $\breve Q^{n}=Q_+^{n}\Pi_{\mathrm{id},++}+Q_-^{n}\Pi_{\mathrm{id},--}$, every power is regular, and so is every polynomial $\sum_{n}c_{n}\breve Q^{n}$ with constant coefficients; more generally $f=G_{1}(Q_+)\Pi_{\mathrm{id},++}+G_{2}(Q_-)\Pi_{\mathrm{id},--}$ is reduced-analytic and regular for every pair of holomorphic functions $G_{1},G_{2}$.
 

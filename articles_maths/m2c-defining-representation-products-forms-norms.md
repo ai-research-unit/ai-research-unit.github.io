@@ -11,7 +11,7 @@ H(u,v)=\operatorname{tr}(uv^{\dagger}),\qquad
 \omega(u,v)=B(u,J_2v).
 $$
 
-**Three pairings and not one.** There is no canonical isomorphism $V\cong V^{*}$, so a pairing of two columns is a choice; the carrier carries three, and the complex structure prefers none of them. The article keeps the three separate and gives each its Gram matrix, its isometry group and its isotropic set.
+**Three pairings and not one.** There is no canonical isomorphism $V\cong V^{*}$, so a pairing of two columns is a choice; the carrier carries three, and the complex structure prefers none of them. The article keeps the three separate and gives each its Gram matrix, its isometry group and its null set.
 
 **Every object here is a $2\times2$ complex matrix.** The carrier is a complex space of dimension two, an operator is a $2\times2$ complex matrix, a pairing is a $2\times2$ Gram matrix, and a norm is a quadratic function of the four entries. **No object of the article has size four**: the four entries $w_{11},w_{12},w_{21},w_{22}$ are the four coordinates that the whole computation uses, and nothing is read as a quadruple of real numbers.
 
@@ -27,7 +27,7 @@ and the operator space is $M_2(\mathbb{C})$ with the matrix units $E_{jk}=e_je_k
 
 **The order of the article.** The three pairings and their Gram matrices come first (§*The Three Pairings and Their Gram Matrices*), then the effect of conjugating one argument (§*The Pairings with a Conjugated Argument*) and the table of what each form sees (§*What Each Form Sees*). The pairings of two operators follow (§*The Pairings of Two Operators*), then the determinant as a quadratic form (§*The Determinant as a Quadratic Form*) and the four norms (§*The Four Norms*). The last two sections read the column pairings as traces of rank-one operators (§*The Factors*) and record what the size two buys (§*What the Module Size Gives*).
 
-**Boundaries.** The carrier, the bases and the five bases of the operator space are *$M_2(\mathbb{C})$ Defining Representation*; the properties of $H$, $B$ and $\omega$, their isometry groups and their isotropic sets are *The Three Canonical Forms on $\mathbb{C}^2$*; the two-sided family, its rank and its fibres are *$M_2(\mathbb{C})$ Defining Representation : Operators*. On the algebra side, *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms* carries the same four norms with the product inside.
+**Boundaries.** The carrier, the bases and the five bases of the operator space are *$M_2(\mathbb{C})$ Defining Representation*; the properties of $H$, $B$ and $\omega$, their isometry groups and their null sets are *The Three Canonical Forms on $\mathbb{C}^2$*; the two-sided family, its rank and its fibres are *$M_2(\mathbb{C})$ Defining Representation : Operators*. On the algebra side, *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms* carries the same four norms with the product inside.
 
 **Conventions.** The pairing $H$ is linear in the first slot and conjugate-linear in the second, the convention of the whole corpus; $B$ and $\omega$ are complex bilinear, with **no conjugation**. The transpose is $M^{\mathsf T}$, the dagger is $M^{\dagger}=\overline{M}^{\mathsf T}$, and $J_2=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ is the alternating matrix.
 
@@ -58,7 +58,7 @@ and each is invertible, of determinant $1$.
 
 *Proof.* Read the pairings at the basis vectors: $B(e_j,e_k)=\delta_{jk}$ because $e_j^{\mathsf T}e_k$ is the product of the two coordinate columns; $\omega(e_1,e_2)=1$ and $\omega(e_2,e_1)=-1$ by the display; $H(e_j,e_k)=\delta_{jk}$ because $e_j^{\dagger}e_k$ is the same product with a conjugate that does nothing on the entries of the basis. ∎
 
-**Remark (the same matrix twice, and the difference is elsewhere).** The Gram matrices of $B$ and of $H$ are the same array. **The two pairings differ only in the conjugation of the second argument, and the difference shows in the isotropic set and in the isometry group and nowhere in the Gram matrix.** The matrix of $B$ is symmetric and that of $\omega$ is alternating, and those are the two symmetry types that a complex bilinear form can have.
+**Remark (the same matrix twice, and the difference is elsewhere).** The Gram matrices of $B$ and of $H$ are the same array. **The two pairings differ only in the conjugation of the second argument, and the difference shows in the null set and in the isometry group and nowhere in the Gram matrix.** The matrix of $B$ is symmetric and that of $\omega$ is alternating, and those are the two symmetry types that a complex bilinear form can have.
 
 **Proposition (the three identifications with the dual).** Each nondegenerate pairing identifies $V$ with $V^{*}$, and the three identifications are
 $$
@@ -95,7 +95,7 @@ $$
 
 **One table, and the three readings of the pair are one line each of it.**
 
-| Form | Isometry group | Isotropic set | The reading |
+| Form | Isometry group | Null set | The reading |
 |---|---|---|---|
 | $H$ | $\mathrm{U}(2)$ | $\{0\}$ | the two-level state model, with the pure states as the rank-one projectors |
 | $B$ | $\mathrm{O}(2,\mathbb{C})$ | two complex lines | the bilinear cone $u\digamma_{\mathrm{map}}^{\mathsf T}$ |
@@ -103,7 +103,7 @@ $$
 
 **The three groups are not the same group and the three geometries are not the same geometry.** The first is compact, the second is the complex orthogonal group $\mathrm{O}(2,\mathbb{C})$, and the third is the double cover of the Lorentz group. **The same carrier carries a compact geometry, a split geometry and a symplectic geometry, and the three pairings are what separates them.**
 
-**The isotropic sets separate the forms without any computation.** $H$ has no isotropic vector but $0$, $B$ has the two lines $u_1=\pm iu_2$, and $\omega$ has every line because it is alternating in dimension two. **The Gram matrix sees none of this and the isotropic set sees all of it.**
+**The null sets separate the forms without any computation.** $H$ has no null vector but $0$, $B$ has the two lines $u_1=\pm iu_2$, and $\omega$ has every line because it is alternating in dimension two. **The Gram matrix sees none of this and the null set sees all of it.**
 
 ## The Pairings of Two Operators
 
@@ -135,9 +135,9 @@ $$
 
 *Proof.* The symmetry of the first is the identity $\operatorname{tr}(X^{\mathsf T}Y)=\operatorname{tr}(Y^{\mathsf T}X)$, read on the entries above, which are four products in the same order in the two arguments. The nondegeneracy: if $\langle X,Y\rangle=0$ for all $Y$ then the four entries of $X$ vanish, because each of the four products appears alone at one of the four units. The conjugate symmetry of the second is $\overline{\langle Y,X\rangle_{H}}=\langle X,Y\rangle_{H}$, entry by entry, and the positivity is the displayed sum of four moduli. ∎
 
-**Remark (the two pairings are not the same pairing).** Both are nondegenerate and both have the four units as an orthogonal family, and **the first is complex bilinear with an isotropic set and the second is positive definite with no isotropic vector but $0$.** The first is the pairing a complex-bilinear computation uses, and the second is the one a Hilbert space uses.
+**Remark (the two pairings are not the same pairing).** Both are nondegenerate and both have the four units as an orthogonal family, and **the first is complex bilinear with a null set and the second is positive definite with no null vector but $0$.** The first is the pairing a complex-bilinear computation uses, and the second is the one a Hilbert space uses.
 
-**Remark (the isotropic set of the bilinear pairing).** Since $\langle X,X\rangle=\sum_{jk}w_{jk}^{2}$, the isotropic set is the cone $\sum_{jk}w_{jk}^{2}=0$ in the four coefficients. **It is not the rank-one cone** $\det X=0$, which is the isotropic set of the polar form of the determinant (§*The Determinant as a Quadratic Form*); the two cones meet: the matrix $\begin{pmatrix}1&i\\0&0\end{pmatrix}$ lies on both and is of rank one, while $E_{11}+iE_{22}$ lies on the first only.
+**Remark (the null set of the bilinear pairing).** Since $\langle X,X\rangle=\sum_{jk}w_{jk}^{2}$, the null set is the cone $\sum_{jk}w_{jk}^{2}=0$ in the four coefficients. **It is not the rank-one cone** $\det X=0$, which is the null set of the polar form of the determinant (§*The Determinant as a Quadratic Form*); the two cones meet: the matrix $\begin{pmatrix}1&i\\0&0\end{pmatrix}$ lies on both and is of rank one, while $E_{11}+iE_{22}$ lies on the first only.
 
 ## The Determinant as a Quadratic Form
 
@@ -152,9 +152,9 @@ $$
 $$
 b(X,Y)=\tfrac12\bigl(w_{11}z_{22}+z_{11}w_{22}-w_{12}z_{21}-z_{12}w_{21}\bigr),
 $$
-so the four products $w_{11}z_{22}$, $w_{22}z_{11}$, $-w_{12}z_{21}$ and $-w_{21}z_{12}$ are the whole form. **It is symmetric and complex bilinear, and the cone $\mathcal{C}=\{\det=0\}$ is its isotropic set.**
+so the four products $w_{11}z_{22}$, $w_{22}z_{11}$, $-w_{12}z_{21}$ and $-w_{21}z_{12}$ are the whole form. **It is symmetric and complex bilinear, and the cone $\mathcal{C}=\{\det=0\}$ is its null set.**
 
-*Proof.* Expand $\det(X+Y)=(w_{11}+z_{11})(w_{22}+z_{22})-(w_{12}+z_{12})(w_{21}+z_{21})$, subtract $\det X$ and $\det Y$, and halve: the two linear terms and the four cross terms are exactly the display. The symmetry is the symmetry of the four products under $X\leftrightarrow Y$, and the isotropy is $\det X=b(X,X)=0$. ∎
+*Proof.* Expand $\det(X+Y)=(w_{11}+z_{11})(w_{22}+z_{22})-(w_{12}+z_{12})(w_{21}+z_{21})$, subtract $\det X$ and $\det Y$, and halve: the two linear terms and the four cross terms are exactly the display. The symmetry is the symmetry of the four products under $X\leftrightarrow Y$, and the null condition is $\det X=b(X,X)=0$. ∎
 
 **Proposition (nondegeneracy, read on four functionals).** The form $b$ is nondegenerate, and the four functionals $b(I_2,\cdot)$, $b(E_{11}-E_{22},\cdot)$, $b(E_{12},\cdot)$ and $b(E_{21},\cdot)$ are independent and read
 $$
@@ -166,7 +166,7 @@ $$
 
 *Proof.* With $Y$ the four operators in turn, the display gives the four functionals; their common kernel is the set of $X$ with $w_{jk}=0$ for all four entries, because $\operatorname{tr}X$, $w_{22}-w_{11}$, $w_{21}$ and $w_{12}$ determine the four entries. ∎
 
-**Remark (the cone is not a linear subspace and it is not the pairing cone).** $\mathcal{C}$ is the set of operators of rank at most one, a cone of complex dimension three in the four-dimensional operator space, and it is the isotropic set of $b$. **The bilinear pairing of §*The Pairings of Two Operators* has a different isotropic cone**, $\sum_{jk}w_{jk}^{2}=0$, and the two are distinct: $E_{11}+iE_{22}$ lies on the second and has determinant $i\neq0$.
+**Remark (the cone is not a linear subspace and it is not the pairing cone).** $\mathcal{C}$ is the set of operators of rank at most one, a cone of complex dimension three in the four-dimensional operator space, and it is the null set of $b$. **The bilinear pairing of §*The Pairings of Two Operators* has a different null cone**, $\sum_{jk}w_{jk}^{2}=0$, and the two are distinct: $E_{11}+iE_{22}$ lies on the second and has determinant $i\neq0$.
 
 **Remark (the polar form and the adjugate).** On the two diagonal entries the form pairs $w_{11}$ with $w_{22}$, and on the two off-diagonal entries it pairs $w_{12}$ with $w_{21}$ and inserts a minus sign, which is the sign pattern of the adjugate $\operatorname{adj}X=\begin{pmatrix}w_{22}&-w_{12}\\-w_{21}&w_{11}\end{pmatrix}$. **The trace of $X\operatorname{adj}Y$ is twice the polar form**, $\operatorname{tr}(X\operatorname{adj}Y)=2b(X,Y)$, and that is the whole of the form.
 
@@ -202,7 +202,7 @@ $$
 H(u,u)=\lvert u_1\rvert^{2}+\lvert u_2\rvert^{2},\qquad
 B(u,u)=u_1^{2}+u_2^{2},
 $$
-of which the first is definite and the second has the isotropic lines $u_1=\pm iu_2$. **The column has two and the operator has four**, and the extra two of the operator are the two off-diagonal invariants.
+of which the first is definite and the second has the null lines $u_1=\pm iu_2$. **The column has two and the operator has four**, and the extra two of the operator are the two off-diagonal invariants.
 
 ## The Factors
 
@@ -234,11 +234,11 @@ $$
 
 ## Summary
 
-The carrier carries three pairings — the symmetric $B$, the alternating $\omega$ and the Hermitian $H$ — with the Gram matrices $I_2$, $J_2$ and $I_2$ in the basis $(e_1,e_2)$; $B$ and $H$ have the same array and differ in the conjugation of the second argument, which separates them by their isotropic sets, $\{0\}$ for $H$ and two lines for $B$. Every one of the objects is a $2\times2$ complex matrix or a quadratic function of its four entries.
+The carrier carries three pairings — the symmetric $B$, the alternating $\omega$ and the Hermitian $H$ — with the Gram matrices $I_2$, $J_2$ and $I_2$ in the basis $(e_1,e_2)$; $B$ and $H$ have the same array and differ in the conjugation of the second argument, which separates them by their null sets, $\{0\}$ for $H$ and two lines for $B$. Every one of the objects is a $2\times2$ complex matrix or a quadratic function of its four entries.
 
-The operator space carries the bilinear pairing $\operatorname{tr}(X^{\mathsf T}Y)$ and the Hermitian pairing $\operatorname{tr}(X^{\dagger}Y)$, both read as sums of the four products of entries, the second with the conjugate of the first factor; the first is nondegenerate with the isotropic cone $\sum w_{jk}^{2}=0$, and the second is positive definite.
+The operator space carries the bilinear pairing $\operatorname{tr}(X^{\mathsf T}Y)$ and the Hermitian pairing $\operatorname{tr}(X^{\dagger}Y)$, both read as sums of the four products of entries, the second with the conjugate of the first factor; the first is nondegenerate with the null cone $\sum w_{jk}^{2}=0$, and the second is positive definite.
 
-An operator carries four quadratic invariants, of which only the Hilbert–Schmidt norm is positive definite; a column carries two, of which only $H$ is definite. The column pairings are the traces of the rank-one operators, $B(u,v)=\operatorname{tr}(uv^{\mathsf T})$ and $H(u,v)=\operatorname{tr}(uv^{\dagger})$, and the determinant's polar form has the cone of rank-one operators as its isotropic set.
+An operator carries four quadratic invariants, of which only the Hilbert–Schmidt norm is positive definite; a column carries two, of which only $H$ is definite. The column pairings are the traces of the rank-one operators, $B(u,v)=\operatorname{tr}(uv^{\mathsf T})$ and $H(u,v)=\operatorname{tr}(uv^{\dagger})$, and the determinant's polar form has the cone of rank-one operators as its null set.
 
 ## Summary of Notation
 
@@ -259,7 +259,7 @@ An operator carries four quadratic invariants, of which only the Hilbert–Schmi
 
 *$M_2(\mathbb{C})$ Defining Representation* is the first article of the trio: the two basis vectors, the four matrix units, the five bases of the operator space and the four readings. *$M_2(\mathbb{C})$ Defining Representation : Operators* is the third: the two-sided family $u\digamma_{\mathrm{map}}^{\mathsf T}$, its rank and its fibres.
 
-*The Three Canonical Forms on $\mathbb{C}^2$* proves the properties of $H$, $B$ and $\omega$, their isometry groups and their isotropic sets. *The Complex Two-Dimensional Space* fixes the space, its two scalar structures, the standard complex basis and the complex structure and norm, and is the article of the category that this trio reads through matrices.
+*The Three Canonical Forms on $\mathbb{C}^2$* proves the properties of $H$, $B$ and $\omega$, their isometry groups and their null sets. *The Complex Two-Dimensional Space* fixes the space, its two scalar structures, the standard complex basis and the complex structure and norm, and is the article of the category that this trio reads through matrices.
 
 On the algebra side, *$M_2(\mathbb{C})$ Pauli Representation : Products, Forms and Norms* carries the same four norms and the same four forms on the algebra $\mathbb{B}\cong M_2(\mathbb{C})$, with the product inside.
 

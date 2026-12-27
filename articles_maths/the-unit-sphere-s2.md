@@ -57,6 +57,6 @@ is a homeomorphism and a biholomorphism for the complex structure $J$. The spher
 
 **No Lie group.** $S^{2}$ is not a Lie group: the only spheres that are Lie groups are $S^{0}$, $S^{1}$ and $S^{3}$; the nonvanishing field of the hairy ball theorem is the obstruction.
 
-**The homogeneous space.** $S^{2}$ is homogeneous, isotropic and of constant curvature $1$; the stabiliser of the equator is $\mathrm{O}(2)$, and the sphere is a symmetric space $\mathrm{SO}(3)/\mathrm{SO}(2)$.
+**The homogeneous space.** $S^{2}$ is homogeneous, null and of constant curvature $1$; the stabiliser of the equator is $\mathrm{O}(2)$, and the sphere is a symmetric space $\mathrm{SO}(3)/\mathrm{SO}(2)$.
 
 **Summary.** $S^{2}\subset\mathbb{R}^{3}$ is the compact simply connected surface of dimension $2$, with the round metric of curvature $1$, area $4\pi$, Euler characteristic $2$ and the homology of the $2$-sphere; the cross product with $x$ gives the standard complex structure and $S^{2}\cong\mathbb{CP}^{1}$; it is $\mathrm{SO}(3)/\mathrm{SO}(2)$; it has no nonvanishing vector field; the Hopf fibration over it is owned by the $S^{3}$ article.

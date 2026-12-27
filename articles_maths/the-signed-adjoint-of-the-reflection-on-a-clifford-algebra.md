@@ -9,7 +9,7 @@ $$
 \Sigma^{\alpha}_{a,a^{-1}}(x)=a\,\alpha(x)\,a^{-1} , \qquad a\,\alpha(a)=1 ,
 $$
 
-the parameter $a$ satisfying the reflection condition; for a non-isotropic vector $u$ it is the geometric reflection $\rho_u$ of the quadratic space, and the family generates the orthogonal group by *Reflections as Signed The Family of Two-Sided Operators on a Clifford Algebra*. The adjoint formula of *The Signed Adjoint Two-Sided Operator on a Clifford Algebra* gives
+the parameter $a$ satisfying the reflection condition; for a non-null vector $u$ it is the geometric reflection $\rho_u$ of the quadratic space, and the family generates the orthogonal group by *Reflections as Signed The Family of Two-Sided Operators on a Clifford Algebra*. The adjoint formula of *The Signed Adjoint Two-Sided Operator on a Clifford Algebra* gives
 
 $$
 \bigl(\Sigma^{\alpha}_{a,a^{-1}}\bigr)^{*}=\Sigma^{\alpha}_{\alpha(a^{-1}),\alpha(a)} ,
@@ -63,7 +63,7 @@ $$
 \boxed{\;\Sigma^{\alpha}_{a,a}\circ\Sigma^{\alpha}_{a,a}=\Sigma_{a\alpha(a),\,\alpha(a)a}\;} ,
 $$
 
-which is the zero operator when $a\alpha(a)=0$. For an isotropic vector $u$, $\mathfrak{Q}(u)=0$ and $u^2=0$, the operator $\Sigma^{\alpha}_{u,u}$ is square-zero, a degenerate limiting case of a reflection and not a reflection; the self-adjointness question does not arise because the reflection itself is not defined.
+which is the zero operator when $a\alpha(a)=0$. For a null vector $u$, $\mathfrak{Q}(u)=0$ and $u^2=0$, the operator $\Sigma^{\alpha}_{u,u}$ is square-zero, a degenerate limiting case of a reflection and not a reflection; the self-adjointness question does not arise because the reflection itself is not defined.
 
 ## The Eigenspace Decomposition
 
@@ -97,7 +97,7 @@ In $\mathrm{Cl}_4$ with the negative-definite form and the even unit $a=1+e_1e_2
 
 ## Summary
 
-A **signed reflection** $\Sigma^{\alpha}_{a,a^{-1}}$ with the reflection condition $a\alpha(a)=1$ has adjoint $\Sigma^{\alpha}_{\alpha(a^{-1}),\alpha(a)}$, which equals the reflection itself because $\alpha(a)=a^{-1}$; therefore **every reflection is self-adjoint** for the standard form. More generally, a reflection-shaped two-sided operator is self-adjoint exactly when the product $\alpha(a)a$ is **central**, the centrality being the relaxation of the reflection normalisation, and in the central-simple case the criterion reads $\alpha(a)a\in F\cdot1$. The **degenerate** case in which $\alpha(a)a$ is not central gives a reflection-shaped two-sided operator that is not self-adjoint; the explicit example is the conjugation by the even unit $a=1+e_1e_2$ in $\mathrm{Cl}_4$ with the negative-definite form, whose adjoint is the conjugation by $a^{-1}$ and which differs from it on $e_1$. The **totally degenerate** case, in which $a$ is not invertible, produces no reflection; the operator $\Sigma^{\alpha}_{a,a}$ has square $\Sigma_{a\alpha(a),\alpha(a)a}$, which is zero for an isotropic vector $u$ and makes $\Sigma^{\alpha}_{u,u}$ square-zero. The $\pm1$-eigenspace decomposition of a reflection is its spectral decomposition, the fixed part being $\alpha(x)=a^{-1}xa$ and, on the quadratic space, the hyperplane $u^{\perp}$. The analytic spectral theory of the self-adjoint reflections belongs to a later Part.
+A **signed reflection** $\Sigma^{\alpha}_{a,a^{-1}}$ with the reflection condition $a\alpha(a)=1$ has adjoint $\Sigma^{\alpha}_{\alpha(a^{-1}),\alpha(a)}$, which equals the reflection itself because $\alpha(a)=a^{-1}$; therefore **every reflection is self-adjoint** for the standard form. More generally, a reflection-shaped two-sided operator is self-adjoint exactly when the product $\alpha(a)a$ is **central**, the centrality being the relaxation of the reflection normalisation, and in the central-simple case the criterion reads $\alpha(a)a\in F\cdot1$. The **degenerate** case in which $\alpha(a)a$ is not central gives a reflection-shaped two-sided operator that is not self-adjoint; the explicit example is the conjugation by the even unit $a=1+e_1e_2$ in $\mathrm{Cl}_4$ with the negative-definite form, whose adjoint is the conjugation by $a^{-1}$ and which differs from it on $e_1$. The **totally degenerate** case, in which $a$ is not invertible, produces no reflection; the operator $\Sigma^{\alpha}_{a,a}$ has square $\Sigma_{a\alpha(a),\alpha(a)a}$, which is zero for a null vector $u$ and makes $\Sigma^{\alpha}_{u,u}$ square-zero. The $\pm1$-eigenspace decomposition of a reflection is its spectral decomposition, the fixed part being $\alpha(x)=a^{-1}xa$ and, on the quadratic space, the hyperplane $u^{\perp}$. The analytic spectral theory of the self-adjoint reflections belongs to a later Part.
 
 ## Summary of Notation
 
@@ -108,7 +108,7 @@ A **signed reflection** $\Sigma^{\alpha}_{a,a^{-1}}$ with the reflection conditi
 | $a\alpha(a)=1$ | Reflection condition; $\alpha(a)=a^{-1}$ |
 | $\bigl(\Sigma^{\alpha}_{a,a^{-1}}\bigr)^{*}=\Sigma^{\alpha}_{a,a^{-1}}$ | Self-adjointness of every reflection |
 | $\alpha(a)a$ central | Criterion for self-adjointness of a reflection-shaped two-sided operator |
-| $\Sigma^{\alpha}_{u,u}$, $\Sigma_{0,0}=0$ | Square-zero limit for an isotropic vector |
+| $\Sigma^{\alpha}_{u,u}$, $\Sigma_{0,0}=0$ | Square-zero limit for a null vector |
 | $A_{\pm}$ | $\pm1$-eigenspaces of a reflection |
 | $u^{\perp}$, $Fu$ | Fixed hyperplane and anti-fixed line of a geometric reflection |
 

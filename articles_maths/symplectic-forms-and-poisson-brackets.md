@@ -3,7 +3,7 @@
 
 ## Introduction
 
-Among the alternating bilinear forms on a module, the nondegenerate ones occupy a distinguished place. A **symplectic form** is a nondegenerate alternating form on a finite-dimensional vector space, and the space on which it lives is necessarily even-dimensional and, after a change of basis, looks like the standard form on $K^{2n}$ that pairs $n$ coordinates with $n$ others. This normal form is the linear Darboux theorem; the automorphisms preserving the form constitute the **symplectic group** $Sp(2n, K)$, which is contained in the special linear group because the Pfaffian forces the determinant to be one. The isotropic subspaces of a symplectic space, and the maximal ones, the Lagrangians, form one of the basic families of classical geometry.
+Among the alternating bilinear forms on a module, the nondegenerate ones occupy a distinguished place. A **symplectic form** is a nondegenerate alternating form on a finite-dimensional vector space, and the space on which it lives is necessarily even-dimensional and, after a change of basis, looks like the standard form on $K^{2n}$ that pairs $n$ coordinates with $n$ others. This normal form is the linear Darboux theorem; the automorphisms preserving the form constitute the **symplectic group** $Sp(2n, K)$, which is contained in the special linear group because the Pfaffian forces the determinant to be one. The null subspaces of a symplectic space, and the maximal ones, the Lagrangians, form one of the basic families of classical geometry.
 
 A symplectic form also makes the commutative algebra of functions on the space into a Lie algebra: the **Poisson bracket** $\{f, g\}$ is a derivation in each argument, so it is a bracket on a commutative algebra, and the Jacobi identity for it is the single identity that makes the bracket a Lie bracket. The Hamiltonian vector fields are the derivations produced by the bracket, the map $f \mapsto X_f$ is a homomorphism of Lie algebras onto them, and its kernel is the constants. Finally, the Poisson bracket is the first-order term of the commutator of a formal deformation of the commutative product, the star product; in this precise sense a symplectic space is the classical shadow of a noncommutative associative algebra.
 
@@ -151,21 +151,21 @@ and the exponent is $\sum_{i=1}^n (2n - 2i + 1) = n^2$.
 
 **Example.** For $n = 1$, $Sp(2, \mathbb{F}_q) = SL_2(\mathbb{F}_q)$, and the formula gives $q(q^2 - 1)$, which is the order of $SL_2(\mathbb{F}_q)$. Indeed every $2 \times 2$ matrix of determinant $1$ preserves the alternating form up to scalar, and the scalar is fixed to $1$ by the determinant.
 
-## Isotropic and Lagrangian Subspaces
+## Null and Lagrangian Subspaces
 
-### Isotropic Subspaces
+### Null Subspaces
 
-**Definition.** Let $(V, \omega)$ be a symplectic space. A subspace $W \subseteq V$ is **isotropic** if $\omega(u, v) = 0$ for all $u, v \in W$; it is **coisotropic** if $W^{\perp} \subseteq W$, where $W^{\perp} = \{u : \omega(u, w) = 0 \text{ for all } w \in W\}$; and it is **Lagrangian** if it is isotropic and $\dim W = \tfrac{1}{2}\dim V$.
+**Definition.** Let $(V, \omega)$ be a symplectic space. A subspace $W \subseteq V$ is **null** if $\omega(u, v) = 0$ for all $u, v \in W$; it is **coisotropic** if $W^{\perp} \subseteq W$, where $W^{\perp} = \{u : \omega(u, w) = 0 \text{ for all } w \in W\}$; and it is **Lagrangian** if it is null and $\dim W = \tfrac{1}{2}\dim V$.
 
-**Proposition.** For every subspace $W$ of a symplectic space $V$ one has $\dim W + \dim W^{\perp} = \dim V$. If $W$ is isotropic then $\dim W \leq \tfrac{1}{2}\dim V$.
+**Proposition.** For every subspace $W$ of a symplectic space $V$ one has $\dim W + \dim W^{\perp} = \dim V$. If $W$ is null then $\dim W \leq \tfrac{1}{2}\dim V$.
 
-**Proof.** The linear map $V \to W^*$, $v \mapsto \omega(v, \cdot)|_W$, has kernel $W^{\perp}$; it is onto, because a linear functional on $W$ extends to $V$ and is represented by an element of $V$ by nondegeneracy of $\omega$. Hence $\dim W^{\perp} = \dim V - \dim W$. If $W$ is isotropic then $W \subseteq W^{\perp}$, so $\dim W \leq \dim W^{\perp} = \dim V - \dim W$.
+**Proof.** The linear map $V \to W^*$, $v \mapsto \omega(v, \cdot)|_W$, has kernel $W^{\perp}$; it is onto, because a linear functional on $W$ extends to $V$ and is represented by an element of $V$ by nondegeneracy of $\omega$. Hence $\dim W^{\perp} = \dim V - \dim W$. If $W$ is null then $W \subseteq W^{\perp}$, so $\dim W \leq \dim W^{\perp} = \dim V - \dim W$.
 
 ### Lagrangian Subspaces
 
-**Theorem.** Let $(V, \omega)$ be symplectic of dimension $2n$. A subspace $W$ is Lagrangian if and only if it is isotropic of dimension $n$, and Lagrangian subspaces exist.
+**Theorem.** Let $(V, \omega)$ be symplectic of dimension $2n$. A subspace $W$ is Lagrangian if and only if it is null of dimension $n$, and Lagrangian subspaces exist.
 
-**Proof.** An isotropic subspace of dimension $n$ is Lagrangian by definition. Conversely a Lagrangian is isotropic of dimension $n$. For existence, the span $\langle e_1, \ldots, e_n\rangle$ of the first half of a symplectic basis is isotropic, since $\omega(e_i, e_j) = 0$.
+**Proof.** A null subspace of dimension $n$ is Lagrangian by definition. Conversely a Lagrangian is null of dimension $n$. For existence, the span $\langle e_1, \ldots, e_n\rangle$ of the first half of a symplectic basis is null, since $\omega(e_i, e_j) = 0$.
 
 **Example.** In $(K^{2n}, \omega_0)$ the subspaces $\langle e_1, \ldots, e_n\rangle$ and $\langle f_1, \ldots, f_n\rangle$ are Lagrangian, and so is the diagonal $\langle e_i + f_i : i = 1, \ldots, n\rangle$.
 
@@ -175,7 +175,7 @@ and the exponent is $\sum_{i=1}^n (2n - 2i + 1) = n^2$.
 
 **Proposition.** $\operatorname{Lag}(V)$ is a projective variety of dimension $\tfrac{1}{2} n(n+1)$. Over $\mathbb{F}_q$ its cardinality is $\prod_{i=1}^{n}(q^i + 1)$.
 
-**Proof.** The count over $\mathbb{F}_q$ is obtained by counting the ordered isotropic tuples: the number of ordered symplectic bases whose first $n$ vectors span a given Lagrangian is $|P|$, and dividing $|Sp(2n, \mathbb{F}_q)|$ by $|P|$ gives $\prod_{i=1}^{n}(q^i + 1)$ by a direct computation. The leading power of $q$ in that product is $q^{n(n+1)/2}$, which is the dimension of the variety.
+**Proof.** The count over $\mathbb{F}_q$ is obtained by counting the ordered null tuples: the number of ordered symplectic bases whose first $n$ vectors span a given Lagrangian is $|P|$, and dividing $|Sp(2n, \mathbb{F}_q)|$ by $|P|$ gives $\prod_{i=1}^{n}(q^i + 1)$ by a direct computation. The leading power of $q$ in that product is $q^{n(n+1)/2}$, which is the dimension of the variety.
 
 ## The Pfaffian and the Volume Form
 
@@ -327,7 +327,7 @@ so the Poisson bracket is the leading term of the commutator of the deformed pro
 
 A symplectic form on a finite-dimensional vector space $V$ over a field $K$ of characteristic different from $2$ is a nondegenerate alternating bilinear form $\omega$. Its matrix in a basis is an invertible alternating matrix, and nondegeneracy is equivalent to the radical being zero. Every symplectic space of dimension $2n$ admits a symplectic basis $e_1, \ldots, e_n, f_1, \ldots, f_n$ with $\omega(e_i, f_j) = \delta_{ij}$ and all other pairings zero; hence the dimension is even and every symplectic form is equivalent to the standard form $\omega_0$ on $K^{2n}$, the linear Darboux normal form.
 
-The symplectic group $Sp(V, \omega) = \{A \in GL(V) : \omega(Au, Av) = \omega(u, v)\}$ preserve the form; every element has determinant one, by the Pfaffian identity $\operatorname{Pf}(A^{\mathsf{T}}\Omega A) = \det(A)\operatorname{Pf}(\Omega)$, and the Lie algebra is $\mathrm{Sp}(2n, K) = \{X : X^{\mathsf{T}}J + JX = 0\}$ of dimension $n(2n+1)$. Isotropic subspaces have dimension at most $n$; the Lagrangians are the isotropic subspaces of dimension $n$, they form the Lagrangian Grassmannian of dimension $\tfrac{1}{2}n(n+1)$, and the Pfaffian is the square root of the determinant of an alternating matrix, so the Liouville form $\omega^{\wedge n}/n!$ is preserved by symplectic maps.
+The symplectic group $Sp(V, \omega) = \{A \in GL(V) : \omega(Au, Av) = \omega(u, v)\}$ preserve the form; every element has determinant one, by the Pfaffian identity $\operatorname{Pf}(A^{\mathsf{T}}\Omega A) = \det(A)\operatorname{Pf}(\Omega)$, and the Lie algebra is $\mathrm{Sp}(2n, K) = \{X : X^{\mathsf{T}}J + JX = 0\}$ of dimension $n(2n+1)$. Null subspaces have dimension at most $n$; the Lagrangians are the null subspaces of dimension $n$, they form the Lagrangian Grassmannian of dimension $\tfrac{1}{2}n(n+1)$, and the Pfaffian is the square root of the determinant of an alternating matrix, so the Liouville form $\omega^{\wedge n}/n!$ is preserved by symplectic maps.
 
 On the commutative algebra of functions on a symplectic space, the Poisson bracket is a bilinear, alternating, derivation-like bracket satisfying the Jacobi identity; it makes the functions a Lie algebra, the Hamiltonian vector fields a Lie subalgebra of the derivations, and the map $f \mapsto X_f$ a Lie algebra homomorphism with kernel the constants. Finally, the star product is an associative deformation of the commutative product whose commutator has the Poisson bracket as its leading term, so the bracket is the classical shadow of a commutator algebra.
 
@@ -348,7 +348,7 @@ On the commutative algebra of functions on a symplectic space, the Poisson brack
 | $Sp(V, \omega)$, $Sp(2n, K)$ | Symplectic group; $A^{\mathsf{T}} J A = J$; contained in $SL$ |
 | $\mathrm{Sp}(2n, K)$ | Symplectic Lie algebra, $X^{\mathsf{T}} J + J X = 0$, dimension $n(2n+1)$ |
 | $W^{\perp}$ | Orthogonal complement, $\{u : \omega(u, w) = 0 \ \forall w \in W\}$ |
-| Isotropic, Lagrangian | $\omega\vert_W = 0$; maximal isotropic, of dimension $n$ |
+| Null, Lagrangian | $\omega\vert_W = 0$; maximal null, of dimension $n$ |
 | $\operatorname{Lag}(V)$ | Lagrangian Grassmannian, dimension $\tfrac{1}{2}n(n+1)$ |
 | $\operatorname{Pf}(\Omega)$ | Pfaffian; $\operatorname{Pf}(A^{\mathsf{T}}\Omega A) = \det(A)\operatorname{Pf}(\Omega)$, $\det\Omega = \operatorname{Pf}(\Omega)^2$ |
 | $\omega^{\wedge n}/n!$ | Liouville form, the symplectic volume form |
@@ -367,6 +367,6 @@ On the commutative algebra of functions on a symplectic space, the Poisson brack
 - Dusa McDuff and Dietmar Salamon, *Introduction to Symplectic Topology* (Oxford University Press, 3rd ed. 2017), for symplectic vector spaces, Lagrangian subspaces, and the linear Darboux theorem.
 - Larry C. Grove, *Classical Groups and Geometric Algebra* (American Mathematical Society, 2002), for the symplectic group, its order over a finite field, and its Lie algebra.
 - V. I. Arnold and Alexander B. Givental, *Symplectic Geometry*, in *Dynamical Systems IV* (Springer, 2001), for symplectic forms, the Poisson bracket, and Hamiltonian vector fields.
-- Paulette Libermann and Charles-Michel Marle, *Symplectic Geometry and Analytical Mechanics* (Reidel, 1987), for the Darboux theorem and isotropic subspaces.
+- Paulette Libermann and Charles-Michel Marle, *Symplectic Geometry and Analytical Mechanics* (Reidel, 1987), for the Darboux theorem and null subspaces.
 - Maxim Kontsevich, "Deformation Quantization of Poisson Manifolds", *Letters in Mathematical Physics* 66 (2003), for the star product and the deformation of a Poisson algebra.
 - Simone Gutt, "An Explicit Construction of the Weyl Quantization" (in *Deformation Theory of Algebras and Structures*, Kluwer, 1995), for the Weyl–Moyal product and its associativity.

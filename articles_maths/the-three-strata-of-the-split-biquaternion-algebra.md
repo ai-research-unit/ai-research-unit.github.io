@@ -67,7 +67,7 @@ $$
 
 The fourth stratum is empty, so the partition has three members.
 
-## The stratum $\Sigma_{11}$: Reduced-Regular Radial
+## The stratum $\Sigma_{11}$: Reduced-N-Regular Radial
 
 **Description.** $\Sigma_{11}$ consists of the invertibles whose two halves are both non-scalar and whose half-spectra are disjoint. It is the complement of the set where one half is scalar or the two spectra meet.
 
@@ -89,7 +89,7 @@ The first two sets are linear subspaces of dimension $5$. The third contains a $
 
 *Proof.* Take $\tilde Q_{+}=\vec e_x$ and $\tilde Q_{-}=2\vec e_z$, an element of $\Sigma_{11}$. Its square has halves $\vec e_x^2=-1$ and $(2\vec e_z)^2=-4$, both non-zero real scalars. It is invertible with a repeated root, hence lies in $\Sigma_{10}$.
 
-## The stratum $\Sigma_{10}$: Reduced-Regular Non-Radial
+## The stratum $\Sigma_{10}$: Reduced-N-Regular Non-Radial
 
 **Description.** $\Sigma_{10}$ consists of the invertibles with a repeated root. The repetition has two causes: one half is scalar, or the two non-scalar half-spectra meet.
 
@@ -113,7 +113,7 @@ It is neither open nor closed.
 
 *Proof.* This is the semisimplicity theorem of *[Radial and Non-Radial Splits in the Split-Biquaternion Algebra](radial-and-non-radial-splits-in-the-split-biquaternion-algebra.html)*: each half lies in the division algebra $\mathbb{H}$, hence is semisimple, and a direct sum of semisimple elements is semisimple. On the scalar pieces the minimal polynomial of the scalar half is linear; on the meeting piece the shared root occurs in two different summands and is recorded once.
 
-## The stratum $\Sigma_{00}$: Reduced-Non-Regular
+## The stratum $\Sigma_{00}$: Reduced-N-Null
 
 **Description.** $\Sigma_{00}$ consists of the zero divisors together with the origin. It is the union of the two four-dimensional subspaces
 
@@ -131,7 +131,7 @@ which meet only at $0$.
 
 *Proof.* The zero half has $t=0$ and $\vec q=0$, so its reduced polynomial is $\lambda^2$; the repeated-root criterion applies. The displayed spectrum is the union formula of the spectral article.
 
-**Remark (the defining equation).** The set $\Sigma_{00}$ is not the zero set of the split-biquaternion norm: that norm is anisotropic and vanishes only at $0$. It is the zero set of the reduced norm $\Delta$, a real quartic that factors as $|\tilde Q_{+}|^2|\tilde Q_{-}|^2$.
+**Remark (the defining equation).** The set $\Sigma_{00}$ is not the zero set of the split-biquaternion norm: that norm is null-free and vanishes only at $0$. It is the zero set of the reduced norm $\Delta$, a real quartic that factors as $|\tilde Q_{+}|^2|\tilde Q_{-}|^2$.
 
 ## The Absence of a Defective Stratum
 

@@ -71,7 +71,7 @@ together with the identity involution on every local field. The quadratic unrami
 
 **Proof.** The case analysis is the classification theorem for the isometric involutions; the parametrisation of the quadratic extensions of a local field by square classes is local class field theory, quoted from *Local Fields*, which also gives the existence of the extensions in each class. The archimedean case is the corollary above.
 
-**Corollary (functions of the classification).** The involutive local fields of case (2) have an unramified fixed field and a nontrivial residue involution; those of case (3) have a ramified fixed field and a trivial residue involution; the norm form is anisotropic over $\mathbb{R}$ in case (1), and in cases (2) and (3) it is the norm of the quadratic extension, which is the standard Hermitian form over the local field.
+**Corollary (functions of the classification).** The involutive local fields of case (2) have an unramified fixed field and a nontrivial residue involution; those of case (3) have a ramified fixed field and a trivial residue involution; the norm form is null-free over $\mathbb{R}$ in case (1), and in cases (2) and (3) it is the norm of the quadratic extension, which is the standard Hermitian form over the local field.
 
 **Proof.** Read off the ramification dichotomy and the norm form computed above; the Hermitian interpretation is the norm form of the quadratic extension regarded as a form over the fixed field.
 

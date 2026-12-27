@@ -93,7 +93,7 @@ Not a weak-coupling limit: a limit takes $g_4\to0$ along a trajectory and keeps 
 
 ### 9. What is untouched
 
-$V$ is the same six-term truncation with the same six constants and the same invariants, so the potential, the equation of state $V(\rho_1,\dots,\rho_4)$, the four pressures $\partial V/\partial\rho_k$, the three sound speeds with one doubly degenerate and the one mixing angle survive entire, with no substitution made — the label chart is the one place where the fluid keeps its full content, because the potential never contained $g_4$. The source stays attached to the condensate through the Yukawa block and detached from the vorticity; and it is massless in the vacuum, $\mathbb{M}(0)=0$, so above VR the fermions are free even though the Yukawa is not zero — the primary split is always two, {the fifteen connections} against {everything else}, and in the vacuum that second block splits again.
+$V$ is the same six-term truncation with the same six constants and the same invariants, so the potential, the equation of state $V(\rho_1,\dots,\rho_4)$, the four pressures $\partial V/\partial\rho_k$, the three sound speeds with one doubly N-null and the one mixing angle survive entire, with no substitution made — the label chart is the one place where the fluid keeps its full content, because the potential never contained $g_4$. The source stays attached to the condensate through the Yukawa block and detached from the vorticity; and it is massless in the vacuum, $\mathbb{M}(0)=0$, so above VR the fermions are free even though the Yukawa is not zero — the primary split is always two, {the fifteen connections} against {everything else}, and in the vacuum that second block splits again.
 
 ## Five-Sentence Summary
 

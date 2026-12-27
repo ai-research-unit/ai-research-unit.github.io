@@ -14,7 +14,7 @@ The synthesis does not introduce a third slice. It compares the two existing sec
 2. [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html)
 3. [The Four Sector Invariants and the Two Norms on Biquaternions](synthesis-the-four-sector-invariants-and-the-two-norms.html)
 4. [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html)
-5. [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html)
+5. [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html)
 6. [What Transfers Between the Two Theories and What Does Not](synthesis-what-transfers-and-what-does-not.html)
 7. [The Sign of the Norm on the Two Sectors](synthesis-the-sign-of-the-norm-on-the-two-sectors.html)
 8. [Examples and Computed Tables for the Two Sectors](synthesis-examples-and-computed-tables.html)
@@ -66,7 +66,7 @@ Two maps move between the sectors, and they are not interchangeable:
 | linear exchange $J$ | real-linear, complex-linear, invertible | $\tilde Q\mapsto i\tilde Q$ | $-\mathrm{id}$ | $N(J\tilde Q)=-N(\tilde Q)$ | all of $\mathbb B_\Psi$ |
 | squaring $S$ | quadratic, not additive | $\tilde Q\mapsto\tilde Q^2$ | not an iteration | $N(S\tilde Q)=N(\tilde Q)^2$ | negative Lorentz cone $-C$ |
 
-The exchange is a bijection and an isometry of $H$ and $\mathrm{Kr}$; squaring is neither injective nor linear and maps the material null cone to $0$. The exchange is the common setting and belongs to [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html); the squaring map, its fibres, its critical set and its image are in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) and [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The distinction is one of the principal points of the comparison: a linear map can exchange the sectors and preserve the norm up to sign, while the natural passage from an anti-Hermitian element to a Hermitian one is the square and is non-linear.
+The exchange is a bijection and an isometry of $H$ and $\mathrm{Kr}$; squaring is neither injective nor linear and maps the material N-null cone to $0$. The exchange is the common setting and belongs to [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html); the squaring map, its fibres, its critical set and its image are in [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html) and [The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The distinction is one of the principal points of the comparison: a linear map can exchange the sectors and preserve the norm up to sign, while the natural passage from an anti-Hermitian element to a Hermitian one is the square and is non-linear.
 
 ## The Four Core Questions
 

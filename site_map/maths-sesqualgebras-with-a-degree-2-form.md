@@ -14,7 +14,7 @@
 
 <a href="../articles_maths/polarisation-and-the-hermitian-square.html">Polarisation and the Hermitian Square</a>
 
-<a href="../articles_maths/orthogonality-isotropy-and-the-radical.html">Orthogonality, Isotropy and the Radical</a>
+<a href="../articles_maths/orthogonality-null-elements-and-the-radical.html">Orthogonality, Null Elements and the Radical</a>
 
 <a href="../articles_maths/isometries-and-the-unitary-group-of-a-form.html">Isometries and the Unitary Group of a Form</a>
 

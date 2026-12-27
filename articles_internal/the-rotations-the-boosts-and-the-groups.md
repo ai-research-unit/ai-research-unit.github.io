@@ -49,7 +49,7 @@ The six articles fall into two pairs and two singletons. The first pair is the g
 | The Clifford envelope $\mathrm{Cl}_{1,3}=\mathbb{B}\oplus\mathbb{B}\zeta$; the parity of the length as the reflection count; $\mathrm{Pin}(1,3)\not\subseteq\mathbb{B}$ and $\mathrm{Spin}(1,3)\cong\mathbb{B}^{\times}_1$; the four components and the two discrete operations; the volume element; the two involutions | [Biquaternion Versors and the Orthogonal Group](../articles_maths/biquaternion-versors-and-the-orthogonal-group.html) |
 | $\mathrm{U}(\mathbb{B})=\{\tilde U^{*}\tilde U=e_t\}\cong\mathrm{U}(2)$; the normal form; $S^{1}\cdot S^{3}$ and the flag variety; the two retractions; the homotopy groups and the universal cover; $\mathrm{U}(\mathbb{B})/U(1)\cong SO(3)$ | [The Unitary Group of the Biquaternion Algebra](../articles_maths/the-unitary-group-of-the-biquaternion-algebra.html) |
 | $U_{J}(\mathbb{B})\cong\mathrm{U}(1,3)$; the criterion $T^{*}ET=E$; the isometries among the three families; the boosts and their spectrum; the Krein and Cartan involutions; the symmetric space and the contractions | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
-| The positive, negative and null level sets and their homotopy types; the positive region and the positive lines; $\mathbb{CH}^{3}$ and the Bergman metric; the isotropic boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
+| The positive, negative and null level sets and their homotopy types; the positive region and the positive lines; $\mathbb{CH}^{3}$ and the Bergman metric; the null boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
 
 ## The Results in Brief
 
@@ -79,7 +79,7 @@ The six articles fall into two pairs and two singletons. The first pair is the g
 
 **The indefinite group.** $U_{J}(\mathbb{B})\cong\mathrm{U}(1,3)$, of real dimension sixteen, non-compact, with centre $\mathrm{U}(1)$ and maximal compact subgroup $\mathrm{U}(1)\times\mathrm{U}(3)$ of dimension ten. The central phases and the unitary two-sided operators generate $\mathrm{U}(1)\times PU(2)\cong\mathrm{U}(1)\times SO(3)$, of dimension four; the norm-one congruences form $PSL_2(\mathbb{C})\cong SO_{+}(1,3)$, of dimension six. The boosts $T_t$ have spectrum $\{e^{t},e^{-t},1,1\}$ and restrict to the Lorentz boost of rapidity $t$ on the quaternionic slice.
 
-**The level sets.** The levels read here are those of the indefinite form: $\{\langle\tilde Q,\tilde Q\rangle_{\natural*}=1\}\cong S^{1}\times\mathbb{R}^{6}$, $\{\langle\tilde Q,\tilde Q\rangle_{\natural*}=-1\}\cong S^{5}\times\mathbb{R}^{2}$, and the null set a cone on $S^{1}\times S^{5}$, contractible. The positive lines form the open unit ball of $\mathbb{C}^{3}$, which is $\mathbb{CH}^{3}=\mathrm{U}(1,3)/(\mathrm{U}(1)\times\mathrm{U}(3))$, with boundary the isotropic sphere $S^{5}$.
+**The level sets.** The levels read here are those of the indefinite form: $\{\langle\tilde Q,\tilde Q\rangle_{\natural*}=1\}\cong S^{1}\times\mathbb{R}^{6}$, $\{\langle\tilde Q,\tilde Q\rangle_{\natural*}=-1\}\cong S^{5}\times\mathbb{R}^{2}$, and the N-null set a cone on $S^{1}\times S^{5}$, contractible. The positive lines form the open unit ball of $\mathbb{C}^{3}$, which is $\mathbb{CH}^{3}=\mathrm{U}(1,3)/(\mathrm{U}(1)\times\mathrm{U}(3))$, with boundary the null sphere $S^{5}$.
 
 ## The Chain of Groups
 
@@ -470,15 +470,15 @@ $$
 \mathrm{Cl}(V)=\mathbb{B}\oplus\mathbb{B}\zeta,\qquad \mathrm{Cl}_{+}=\mathbb{B},
 $$
 
-for any non-isotropic $\zeta\in V$, with the odd slot a second copy of the algebra of real dimension eight. The Lorentzian space $V$ on which the orthogonal group acts is odd: no element of the algebra is a Lorentzian vector. The algebra does contain a second copy of the same quadratic space, the Hermitian sector $\mathbb{B}_{\Psi}$, and the dictionary between the two copies is what lets a statement about one be read as a statement about the other.
+for any non-null $\zeta\in V$, with the odd slot a second copy of the algebra of real dimension eight. The Lorentzian space $V$ on which the orthogonal group acts is odd: no element of the algebra is a Lorentzian vector. The algebra does contain a second copy of the same quadratic space, the Hermitian sector $\mathbb{B}_{\Psi}$, and the dictionary between the two copies is what lets a statement about one be read as a statement about the other.
 
 This is the structural reason the reach of the algebra is limited. Every operator the algebra supplies is built from one element on each side, so it is an even element of the envelope, and an even element composes an even number of reflections. The isometries it realises *on its own Hermitian copy by the congruence* are the proper orthochronous ones and no others; on the Lorentzian space of the envelope the same elements act by the inner automorphism and reach one component more, which is the subject of §*The Dagger and the Inverse Give Different Reach*.
 
 ### The Parity of the Length
 
-A versor is a product of non-isotropic vectors, and its length is its number of factors. The reflection in the hyperplane orthogonal to a vector $\zeta$ is $\rho_\zeta(\eta)=-\zeta\eta\zeta^{-1}$, of determinant $-1$; a product of $k$ reflections has determinant $(-1)^{k}$; and Cartan–Dieudonné writes every isometry of the space as such a product. Hence the parity of the length of a versor is the parity of the determinant of the isometry it induces.
+A versor is a product of non-null vectors, and its length is its number of factors. The reflection in the hyperplane orthogonal to a vector $\zeta$ is $\rho_\zeta(\eta)=-\zeta\eta\zeta^{-1}$, of determinant $-1$; a product of $k$ reflections has determinant $(-1)^{k}$; and Cartan–Dieudonné writes every isometry of the space as such a product. Hence the parity of the length of a versor is the parity of the determinant of the isometry it induces.
 
-The products of even length lie in the algebra and the products of odd length lie in the odd slot. Since a non-isotropic vector can be rescaled to a vector of square $\pm1$, such a vector is an element of $\mathrm{Pin}$ and is odd, so it is not an element of $\mathbb{B}$. Therefore
+The products of even length lie in the algebra and the products of odd length lie in the odd slot. Since a non-null vector can be rescaled to a vector of square $\pm1$, such a vector is an element of $\mathrm{Pin}$ and is odd, so it is not an element of $\mathbb{B}$. Therefore
 
 $$
 \mathrm{Pin}(1,3)\not\subseteq\mathbb{B},
@@ -739,7 +739,7 @@ $$
 $$
 \{\langle\tilde Q,\tilde Q\rangle_{\natural*}=0\}=C\bigl(S^{1}\times S^{5}\bigr),
 $$
-the cone on $S^{1}\times S^{5}$, with apex at the origin. All three are of real dimension seven. The first is homotopy equivalent to a circle, the second to a five-sphere, and the third is contractible; the complement of the apex in the null set is $S^{1}\times S^{5}\times\mathbb{R}_{>0}$.
+the cone on $S^{1}\times S^{5}$, with apex at the origin. All three are of real dimension seven. The first is homotopy equivalent to a circle, the second to a five-sphere, and the third is contractible; the complement of the apex in the N-null set is $S^{1}\times S^{5}\times\mathbb{R}_{>0}$.
 
 Verified on the base points: $\langle e_t,e_t\rangle_{\natural*}=1$, $\langle\vec e_x,\vec e_x\rangle_{\natural*}=-1$, $\langle e_t+\vec e_x,e_t+\vec e_x\rangle_{\natural*}=0$, $\langle\vec e_x+\vec e_y,\vec e_x+\vec e_y\rangle_{\natural*}=-2$, and $\langle e_t+\tfrac12 i\vec e_x,e_t+\tfrac12 i\vec e_x\rangle_{\natural*}=0.75$.
 
@@ -769,16 +769,16 @@ $$
 $$
 and a principal bundle over a contractible base is trivial, which is the diffeomorphism $S^{1}\times\mathbb{R}^{6}$ of the first theorem.
 
-The boundary of the ball is the set of isotropic lines, the representatives with $\lVert\tilde Q_1\rVert=1$, a copy of $S^{5}$. The closure of the ball adds the boundary, and the boundary is exactly the set of null lines. Real scaling by $s>0$ relates the level $t$ to the level $s^{2}t$, so the positive region is the union of the positive levels, and the cone is the union over $t\ge0$ including the apex.
+The boundary of the ball is the set of null lines, the representatives with $\lVert\tilde Q_1\rVert=1$, a copy of $S^{5}$. The closure of the ball adds the boundary, and the boundary is exactly the set of null lines. Real scaling by $s>0$ relates the level $t$ to the level $s^{2}t$, so the positive region is the union of the positive levels, and the cone is the union over $t\ge0$ including the apex.
 
 | object | dimension | homotopy type | reading |
 | --- | --- | --- | --- |
 | positive level set | $7$ | $S^{1}$ | a phase circle over a contractible fibre |
 | negative level set | $7$ | $S^{5}$ | a direction sphere over a contractible fibre |
-| null set | $7$ | a point | the cone, contractible |
+| N-null set | $7$ | a point | the cone, contractible |
 | positive region | $8$ | $S^{1}$ | the cone over the positive level |
 | positive lines | $6$ | a point | the ball, $\mathbb{CH}^{3}$ |
-| isotropic boundary | $5$ | $S^{5}$ | the unit sphere of $\mathbb{C}^{3}$ |
+| null boundary | $5$ | $S^{5}$ | the unit sphere of $\mathbb{C}^{3}$ |
 
 The table is the geometry of the fourth form in one page. The definite form gives spheres; the indefinite form gives a circle, a five-sphere and a ball, and the three are the three ways a nonzero element can sit with respect to the cone.
 
@@ -823,7 +823,7 @@ The table also explains the naming of the entry. The rotations are the intersect
 
 **The indefinite group is larger than the algebra.** The isometry group of the fourth form has dimension sixteen, and the algebra's elements reach seven. Interpreted physically, a theory built on the indefinite form has a symmetry group larger than its own algebra, and the nine extra dimensions are isometries that no product or conjugate of the algebra can generate. The gap is where an indefinite sector's extra symmetry lives, and the reciprocal eigenvalues of the boost are the mark of the indefinite metric. The boundary: that the extra isometries are physically realised is not claimed; the entry states only the dimension of the gap.
 
-**The level sets are the shells and the state space at once.** The positive level set is a phase circle over a contractible base, the negative one is a direction sphere, the null one is contractible, and the positive lines form the complex hyperbolic ball. Interpreted physically, a massive state carries a phase and a massless one does not, and the projective state space is the ball with the isotropic sphere as its boundary. The boundary: the level sets of the fourth form are not the level sets of the algebraic norm; the algebraic norm's zero set is a different cone, and the two must not be identified.
+**The level sets are the shells and the state space at once.** The positive level set is a phase circle over a contractible base, the negative one is a direction sphere, the null one is contractible, and the positive lines form the complex hyperbolic ball. Interpreted physically, a massive state carries a phase and a massless one does not, and the projective state space is the ball with the null sphere as its boundary. The boundary: the level sets of the fourth form are not the level sets of the algebraic norm; the algebraic norm's zero set is a different cone, and the two must not be identified.
 
 **The boundary of the interpretations.** The two actions act on the algebra and on its Hermitian copy, not on a Hilbert space of states. The rotations act on the finite-dimensional sectors and the boosts act on the same sectors, but a boost is not $*$-unitary, so it does not preserve the dagger form and therefore does not act unitarily on a state space built from that form. A unitary representation of the full Lorentz group on a finite-dimensional space does not exist, and the algebra does not supply one: it supplies a congruence on the Hermitian forms, which is a representation on the forms and not on the states. The gap between the two is the gap between the covariant action and the unitary representation, and the entry does not close it.
 

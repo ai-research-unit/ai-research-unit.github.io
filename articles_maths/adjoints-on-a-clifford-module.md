@@ -97,10 +97,10 @@ Hilbert Algebra with Hermitian Adjoint*, and the regular-module formula is the c
 $\mathrm{Sc}(s^{*}t)=\sum_\mu\lvert s_\mu\rvert^2$ of that article.
 
 **Remark (the two forms are not interchangeable).** The Clifford-valued pairing is non-degenerate
-but **isotropic**: there are nonzero $s$ with $(s,s)_A=0$, because the algebra contains zero
+but **null**: there are nonzero $s$ with $(s,s)_A=0$, because the algebra contains zero
 divisors. The scalar form is **definite**: $(s,s)_{\mathbb{K}}>0$ for $s\neq0$. The two therefore
 behave differently wherever positivity or a norm is used, and they lead to two different adjoints.
-The isotropy of the Clifford pairing and the repair of the scalar form by the spinor adjoint are the
+The null elements of the Clifford pairing and the repair of the scalar form by the spinor adjoint are the
 subject of *Spinor Adjoints and the Dirac Adjoint with Hermitian Adjoint*.
 
 ## The Clifford-Adjoint
@@ -287,7 +287,7 @@ senses in which that symbol is self-adjoint.
 
 A Clifford module carries two natural pairings: the **Clifford-valued pairing**
 $(\cdot,\cdot)_A:\mathcal{S}\times\mathcal{S}\to A$, left $A$-linear and Hermitian for the
-conjugation $x\mapsto x^{*}$, non-degenerate on a definite module but isotropic; and the **scalar
+conjugation $x\mapsto x^{*}$, non-degenerate on a definite module but null; and the **scalar
 Hermitian form** $(\cdot,\cdot)_{\mathbb{K}}=\mathrm{Sc}\circ(\cdot,\cdot)_A$, positive definite
 when the Clifford pairing is positive. Each gives an adjoint: the **Clifford-adjoint**
 $T^{\mathrm{Cl}}$, defined by $(Ts,t)_A=(s,T^{\mathrm{Cl}}t)_A$, an anti-linear involution with
@@ -315,7 +315,7 @@ Hermitian Dirac Operator* and *The Hermitian Cauchy Kernel as an Adjoint*.
 |---|---|
 | $A=\mathrm{Cl}_{0,m}$, $x\mapsto x^{*}$ | Clifford algebra and the conjugation on its elements |
 | $\mathcal{S}$ | Left Clifford module; $\mathrm{Cl}_{0,m}$-module of values |
-| $(\cdot,\cdot)_A$ | Clifford-valued pairing; left $A$-linear, Hermitian for the star, isotropic |
+| $(\cdot,\cdot)_A$ | Clifford-valued pairing; left $A$-linear, Hermitian for the star, null |
 | $(\cdot,\cdot)_{\mathbb{K}}=\mathrm{Sc}\circ(\cdot,\cdot)_A$ | Scalar Hermitian form; positive definite |
 | $T^{\mathrm{Cl}}$ | Clifford-adjoint; $(Ts,t)_A=(s,T^{\mathrm{Cl}}t)_A$ |
 | $T^{\dagger}$ | Hermitian-adjoint; $\langle Tf,g\rangle=\langle f,T^{\dagger}g\rangle$ |

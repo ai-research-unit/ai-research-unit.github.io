@@ -58,7 +58,7 @@ Two readings of one word, kept apart: a mass shell, a dispersion relation or a p
 
 ### 5. Two words for one operator, and only one is basis-invariant
 
-An operator is chiral **by its side** (left, right, both). A field is chiral **by its light-cone component**. The light basis is four null elements $\vec q,\vec q^{*},N,\bar N$ with $\vec q\vec q^{*}=N$, $\vec q^{*}\vec q=\bar N$, $N^2=N$, $N\bar N=0$ — a basis of zero divisors, in which the product is a table of coordinate pairings. **A change of basis can exchange $\vec q$ with $\vec q^{*}$ and rotate the null direction; it cannot move a side.** So operator chirality is a structural invariant and light-cone chirality is a coordinate, and "the chiral part of the field" means one of two different things depending on which is meant.
+An operator is chiral **by its side** (left, right, both). A field is chiral **by its light-cone component**. The light basis is four N-null elements $\vec q,\vec q^{*},N,\bar N$ with $\vec q\vec q^{*}=N$, $\vec q^{*}\vec q=\bar N$, $N^2=N$, $N\bar N=0$ — a basis of zero divisors, in which the product is a table of coordinate pairings. **A change of basis can exchange $\vec q$ with $\vec q^{*}$ and rotate the null direction; it cannot move a side.** So operator chirality is a structural invariant and light-cone chirality is a coordinate, and "the chiral part of the field" means one of two different things depending on which is meant.
 
 ### 6. The eleven objects the physics does not need
 

@@ -4,7 +4,7 @@
 
 The biquaternion algebra $\mathbb{B}$ is a real vector space of dimension eight, and its topology is the one its linear structure forces; every topological statement of the corpus is made in that topology. The topology and the Euclidean metric belong to the space and not to any product: there is one of each, and no product carries a metric of its own. This article develops the Euclidean structure of that space: the linear isometry onto $\mathbb{R}^{8}$ and the flat Riemannian metric; the norm, which is the one that defines the topology; the normed-algebra inequality with its sharp constant; the contractibility of the algebra and of its remarkable subspaces; and the Euclidean unit sphere $S^{7}_{E}$, which is a genuine sphere but is not a group and contains zero divisors.
 
-The topology itself — the definitions, the equivalence of norms and the uniqueness of the topology in finite dimension — is built in *Topology in the Space of Biquaternions*. The group of invertibles as a topological group is *The Biquaternion Group of Invertibles as a Topological Group*; the zero divisors and the null cone are *Introduction to the Four Strata of Regularity and Radiality*, and the topology of the cone is *The Topology of the Zero-Divisor Cone*; and the matrix reading of the Euclidean norm is *The Matrix Element Representation and the Biquaternion Dynamics*.
+The topology itself — the definitions, the equivalence of norms and the uniqueness of the topology in finite dimension — is built in *Topology in the Space of Biquaternions*. The group of invertibles as a topological group is *The Biquaternion Group of Invertibles as a Topological Group*; the zero divisors and the N-null cone are *Introduction to the Four Strata of N-Regularity and Radiality*, and the topology of the cone is *The Topology of the Zero-Divisor Cone*; and the matrix reading of the Euclidean norm is *The Matrix Element Representation and the Biquaternion Dynamics*.
 
 ## The Euclidean Norm and the Isometry onto $\mathbb{R}^{8}$
 
@@ -80,7 +80,7 @@ $$
 
 **Proof.** Each is a linear subspace of $\mathbb{B}$, and the homotopy above preserves it. The dimensions are those of *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*.
 
-**Corollary.** Every map into $\mathbb{B}$ is null-homotopic, and $\mathbb{B}$ carries no topological obstruction of its own; the topology of the algebra is entirely the topology of its distinguished subsets — the group of invertibles, the null cone and the spheres.
+**Corollary.** Every map into $\mathbb{B}$ is null-homotopic, and $\mathbb{B}$ carries no topological obstruction of its own; the topology of the algebra is entirely the topology of its distinguished subsets — the group of invertibles, the N-null cone and the spheres.
 
 **Proof.** Immediate from the theorem.
 
@@ -100,9 +100,9 @@ $$
 
 and $\tilde{Q}_0$ is non-invertible, a zero divisor. Hence $S^{7}_{E}\not\subseteq\mathbb{B}^{\times}$ and $S^{7}_{E}$ is not a subgroup of $\mathbb{B}^{\times}$.
 
-**Proposition (the sphere meets the null cone in a compact $5$-manifold).** The intersection $S^{7}_{E}\cap\mathcal{N}$, with $\mathcal{N}$ the null cone, is a compact real $5$-manifold without boundary, the link of the cone; it is homeomorphic to $S^{2}\times S^{3}$ (*The Topology of the Zero-Divisor Cone*).
+**Proposition (the sphere meets the N-null cone in a compact $5$-manifold).** The intersection $S^{7}_{E}\cap\mathcal{N}$, with $\mathcal{N}$ the N-null cone, is a compact real $5$-manifold without boundary, the link of the cone; it is homeomorphic to $S^{2}\times S^{3}$ (*The Topology of the Zero-Divisor Cone*).
 
-**Proof.** The null cone is a real algebraic cone of real dimension $6$ with its only singular point at the origin (*The Topology of the Zero-Divisor Cone*); intersecting the smooth part with the transverse unit sphere and removing the origin gives a compact smooth manifold of dimension $6-1=5$, the link. The identification of the link with $S^{2}\times S^{3}$ is the theorem of *The Topology of the Zero-Divisor Cone*.
+**Proof.** The N-null cone is a real algebraic cone of real dimension $6$ with its only singular point at the origin (*The Topology of the Zero-Divisor Cone*); intersecting the smooth part with the transverse unit sphere and removing the origin gives a compact smooth manifold of dimension $6-1=5$, the link. The identification of the link with $S^{2}\times S^{3}$ is the theorem of *The Topology of the Zero-Divisor Cone*.
 
 **Remark (the one sphere the topological norm defines).** The Euclidean sphere $S^{7}_{E}$ is the only sphere the topological norm of the space defines. The level sets of the algebra that carry a group structure — the compact subgroup $\mathrm{U}(\mathbb{B})\cong \mathrm{U}(2)$ of the $*$-unitary elements and the group developed in *The Biquaternion Group of Invertibles as a Topological Group* — are not level sets of the topological norm, and their topology is proved in *The Unitary Group of the Biquaternion Algebra*.
 
@@ -136,5 +136,5 @@ The Euclidean norm is $\|\tilde{Q}\|=(\sum_\mu|Q_\mu|^{2})^{1/2}$, and the coeff
 - [Topology in the Space of Biquaternions](topology-in-the-space-of-biquaternions.html), for the definitions, the equivalence of norms and the uniqueness of the topology used here
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the zero divisors, their cone and the link used here
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for the group of the $*$-unitary elements and the retraction of the group of invertibles onto it
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the invertibility criterion and the group of invertibles
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the invertibility criterion and the group of invertibles
 - John B. Conway, *A Course in Functional Analysis*, 2nd edition (Springer, 1990), for the finite-dimensional inner-product-space facts used here

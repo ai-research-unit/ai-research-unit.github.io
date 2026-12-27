@@ -67,9 +67,9 @@ $$
 $$
 \mathrm{Sc}\bigl(\tilde Q_1^{\natural}\tilde Q_2^{*}\bigr)=Q_{1t}\overline{Q_{2t}}-Q_{1x}\overline{Q_{2x}}-Q_{1y}\overline{Q_{2y}}-Q_{1z}\overline{Q_{2z}}=K(\tilde Q_1,\tilde Q_2),
 $$
-the Hermitian form of Gram matrix $\operatorname{diag}(1,-1,-1,-1)$: indefinite, of inertia $(1,3)$, nondegenerate, and isotropic on a cone of complex dimension three.
+the Hermitian form of Gram matrix $\operatorname{diag}(1,-1,-1,-1)$: indefinite, of inertia $(1,3)$, nondegenerate, and null on a cone of complex dimension three.
 
-*Proof.* The first display with the signs of the three vector coordinates negative and each second coordinate barred. The inertia is that of the diagonal matrix, and the isotropic cone is the set $K(\tilde Q,\tilde Q)=0$, which is the union of the two isotropic quadrics $\lvert Q_t\rvert^2=\lvert\vec Q\rvert^2$.
+*Proof.* The first display with the signs of the three vector coordinates negative and each second coordinate barred. The inertia is that of the diagonal matrix, and the null cone is the set $K(\tilde Q,\tilde Q)=0$, which is the union of the two null quadrics $\lvert Q_t\rvert^2=\lvert\vec Q\rvert^2$.
 
 **Remark (the definite and the indefinite).** The two sesquilinear products of the batch carry the two Hermitian forms $H$ and $K$; the two bilinear products carry the two symmetric forms $P$ and $N$. The Krein form is the one that appears in the unitary group of inertia $(1,3)$, and the product here is its derived operation. The indefiniteness is not a defect of the product: it is the reason the radical computed below is not zero while the form is nondegenerate.
 
@@ -131,7 +131,7 @@ and the two parts are orthogonal for the Krein form, $K(h,a)=0$.
 
 **Remark (the diagonal image is the whole space).** The diagonal of this product is the only one of the four whose image is four-dimensional and whose values are not confined to a real form. The hermitian square of the sesqualgebra and the quaternionic square of the bilinear product both land in a proper subspace; the double conjugation lands everywhere, and the split above is the reason: the two parts range independently over the Hermitian and anti-Hermitian subspaces.
 
-**Remark (the isotropic elements).** The diagonal vanishes on the cone $\tilde Q^{\natural}\tilde Q^{*}=0$, which is nonempty: $\tilde Q=e_t+\vec e_x$ gives $0$. The product has isotropic elements on both sides, unlike the plain sesquilinear product, and the cone is the union of two quadrics read from $K$.
+**Remark (the null elements).** The diagonal vanishes on the cone $\tilde Q^{\natural}\tilde Q^{*}=0$, which is nonempty: $\tilde Q=e_t+\vec e_x$ gives $0$. The product has null elements on both sides, unlike the plain sesquilinear product, and the cone is the union of two quadrics read from $K$.
 
 ### The Two Halves of This Product
 
@@ -208,7 +208,7 @@ $$
 
 **Remark (the same cone as the quaternionic central product).** The two cones coincide, and the reason is that on the Hermitian subspace the two products have the same square, $K(\tilde H,\tilde H)e_t$. The two algebras differ in everything else: the image, the defect, the Jordan eigenspace structure, and the behaviour off the Hermitian subspace, where the square of this product has a vector part and the square of the central product has none.
 
-**Remark (the isotropic cone and the nilpotents).** The square vanishes exactly on the isotropic cone of $K$, the set $t^2=\lvert\vec s\rvert^2$ in the Hermitian subspace, and the elements of that cone are nilpotents of index two. The element $\tfrac12(e_t+i\vec e_x)$ is one of them, computed exactly. The algebra therefore has absolute zero divisors on the Hermitian subspace, as the quaternionic central product does and as the two plain products do not.
+**Remark (the null cone and the nilpotents).** The square vanishes exactly on the null cone of $K$, the set $t^2=\lvert\vec s\rvert^2$ in the Hermitian subspace, and the elements of that cone are nilpotents of index two. The element $\tfrac12(e_t+i\vec e_x)$ is one of them, computed exactly. The algebra therefore has absolute zero divisors on the Hermitian subspace, as the quaternionic central product does and as the two plain products do not.
 
 #### The Jordan Eigenspace Decomposition of the Symmetrised Product
 

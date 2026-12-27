@@ -348,7 +348,7 @@ so the product of the images is $i$ times the image of the product. **No scalar 
 | $2\,\mathrm{Sc}$ | multiplied by $i$ | $2\,\mathrm{Sc}(i\tilde Q)=i\,2\,\mathrm{Sc}\tilde Q$ |
 | $N=\langle\cdot\rangle_{\natural}$ | **sign-reversed** | $\langle i\tilde Q\rangle_{\natural}=-\langle\tilde Q\rangle_{\natural}$ |
 | $\langle\cdot\rangle_{*}$ | preserved | $\langle i\tilde Q\rangle_{*}=\langle\tilde Q\rangle_{*}$ |
-| the interval / null cone | setwise preserved, halves exchanged | $N$ changes sign, $N=0$ does not move |
+| the interval / N-null cone | setwise preserved, halves exchanged | $N$ changes sign, $N=0$ does not move |
 | the corners of a Peirce basis | **each preserved** | $i\tilde X\in A_{ij}$ for $\tilde X\in A_{ij}$ |
 | the two diagonal corners, as sector lines | $\mathbb{B}_{\Psi}$-line $\leftrightarrow$ $\mathbb{B}_{\Phi}$-line | $\tilde\Pi_{\mathrm{id},++}\mapsto i\tilde\Pi_{\mathrm{id},++}\in\mathbb{B}_{\Phi},\quad \tilde\Pi_{\mathrm{id},--}\mapsto i\tilde\Pi_{\mathrm{id},--}\in\mathbb{B}_{\Phi}$ |
 | the off-diagonal corners | preserved as corners, **emptied of sectors** | $\mathbb{B}_{\Psi}\cap A_{10}=\{0\}$ |

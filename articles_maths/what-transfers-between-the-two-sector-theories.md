@@ -28,7 +28,7 @@ The general theory of the two sectors contains statements of four kinds: those t
 
 **(T3) Present on one sector only.**
 - The unit $1$ lies in $A^{+}$ and $A^{-}$ is not unital.
-- The idempotents: $0$, $1$ and possibly non-trivial idempotents lie in $A^{+}$; $A^{-}$ has no non-zero idempotent (proved in [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html)).
+- The idempotents: $0$, $1$ and possibly non-trivial idempotents lie in $A^{+}$; $A^{-}$ has no non-zero idempotent (proved in [The Idempotents of the Informational Sector and the Material N-Null Cone](the-idempotents-of-the-informational-sector-and-the-material-n-null-cone.html)).
 - The positive cone $C_+$ is a subset of $A^{+}$ and its order is an order on $A^{+}$; $A^{-}$ carries no cone of sums $a\sigma(a)$, and $C_+\cap A^{-}=\{0\}$.
 - The symmetrised product closes on $A^{+}$ and maps $A^{-}\times A^{-}$ into $A^{+}$; the Jordan-type structure with the cone is on $A^{+}$. The commutator closes only on $A^{-}$ (while $[A^{+},A^{+}]\subseteq A^{-}$ and $[A^{+},A^{-}]\subseteq A^{+}$); the Lie-theoretic reading of $A^{-}$ is the one used in Material Theory.
 - The correspondence between scaled idempotents and the null cone involves $A^{-}$ and $A^{+}$ together and requires the anti-fixed central scalar (complexified case).
@@ -36,13 +36,13 @@ The general theory of the two sectors contains statements of four kinds: those t
 
 **(T4) Special to an instance and not transferring.**
 - The identities $P=\pm H$ and $\mathrm{Kr}=\pm N$ on the sectors are consequences of the collapse hypotheses, not general theorems; the split quaternion algebra gives $P$ not proportional to $H$ on $A^{-}$ (the trace form has signature $(2,1)$ while $H$ is positive definite), and the quaternion algebra has no exchange at all while the biquaternion algebra has one.
-- The rank-one parametrisation of the material null cone by Hermitian projections requires a rank-two matrix structure and a complexified centre; in the quaternion algebra the material null cone is empty (positive definite norm), and in the matrix algebras the cones are empty for the trace form.
+- The rank-one parametrisation of the material N-null cone by Hermitian projections requires a rank-two matrix structure and a complexified centre; in the quaternion algebra the material N-null cone is empty (positive definite norm), and in the matrix algebras the cones are empty for the trace form.
 - The anti-fixed (purely imaginary) linear coefficient on $A^{-}$ is special to a complexified centre; in the quaternion and split-quaternion material sectors the coefficients are real and the linear coefficient vanishes there (the quaternion roots are nevertheless purely imaginary).
 - The Lorentz-cone identification of the positive cone is special to the biquaternion instance.
 - The non-existence of non-zero nilpotents in $A^{-}$ is special to the quaternion and biquaternion material sectors; the split quaternion algebra has non-zero square-zero matrices in its material sector.
 - The claim that the positive cone is pointed is not general: the split quaternion algebra has $C_+=\mathbb R I$.
 
-*Proof.* (T1): each item is proved for a general sector in the article cited in the text or in the corresponding article of the series; the proofs use only the involution and the named hypotheses. (T2): the central exchange computations are in [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html) and [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html). (T3): the unit and idempotent statements are in [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html), the cone statements in [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). (T4): the counterexamples are the quaternion, split-quaternion and matrix computations of the instance articles of this series.
+*Proof.* (T1): each item is proved for a general sector in the article cited in the text or in the corresponding article of the series; the proofs use only the involution and the named hypotheses. (T2): the central exchange computations are in [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html) and [The Discriminant on the Two Sectors](the-discriminant-on-the-two-sectors.html). (T3): the unit and idempotent statements are in [The Idempotents of the Informational Sector and the Material N-Null Cone](the-idempotents-of-the-informational-sector-and-the-material-n-null-cone.html), the cone statements in [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). (T4): the counterexamples are the quaternion, split-quaternion and matrix computations of the instance articles of this series.
 
 ## The Comparison Table
 
@@ -83,5 +83,5 @@ The statements valid on both sectors are those proved from the involution and th
 - [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html). The sector decomposition and the product split.
 - [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html). The sign changes under the central exchange.
 - [The Positive Cone of the Informational Sector](the-positive-cone-of-the-informational-sector.html). The one-sided cone.
-- [The Idempotents of the Informational Sector and the Material Null Cone](the-idempotents-of-the-informational-sector-and-the-material-null-cone.html). The one-sided idempotents and the scaling correspondence.
+- [The Idempotents of the Informational Sector and the Material N-Null Cone](the-idempotents-of-the-informational-sector-and-the-material-n-null-cone.html). The one-sided idempotents and the scaling correspondence.
 - [What Transfers and What Does Not](synthesis-what-transfers-and-what-does-not.html). The biquaternion instance.

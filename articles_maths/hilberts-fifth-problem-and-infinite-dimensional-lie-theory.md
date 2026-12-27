@@ -226,7 +226,7 @@ In infinite dimensions the model space replaces local compactness. For Banach–
 | $\mathrm{X}(M)$ | Lie algebra of smooth vector fields on $M$; bracket $[X,Y] = X\circ Y - Y\circ X$ |
 | $\operatorname{Diff}(M)$ | Fréchet–Lie group of diffeomorphisms of a compact manifold $M$ |
 | $\exp(X) = \digamma_{\mathrm{opg},X}^1$ | Exponential of a vector field: time-one map of its flow |
-| Regular Lie group | The BCH product is defined and smooth; the group law is determined by the algebra |
+| N-Regular Lie group | The BCH product is defined and smooth; the group law is determined by the algebra |
 | Tame Fréchet space, tame map | Fréchet space and map with quantified loss-of-derivative estimates |
 | Nash–Moser | Inverse function theorem for tame maps; the Fréchet replacement for the classical theorem |
 | $\varprojlim G_i$ | Projective limit of an inverse system of Lie groups |

@@ -155,7 +155,7 @@ $$
 \tau(\tilde q_1,\tilde q_2)=\mathrm{Sc}\bigl(\tilde q_1^{\natural}\tilde q_2\bigr)=q_{1t}q_{2t}+(\vec q_1,\vec q_2)=\langle\tilde q_1,\tilde q_2\rangle_{\natural}.
 $$
 
-**Theorem (the form is the quaternion form).** The form is symmetric, positive definite, of Gram matrix $I_4$ in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, with radical $0$ and no isotropic element but $0$; its quadratic form is $N$; and it is recovered from the product by $\tilde q_1\bullet_{\natural}\tilde q_2=\tau(\tilde q_1,\tilde q_2)e_t$.
+**Theorem (the form is the quaternion form).** The form is symmetric, positive definite, of Gram matrix $I_4$ in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$, with radical $0$ and no null element but $0$; its quadratic form is $N$; and it is recovered from the product by $\tilde q_1\bullet_{\natural}\tilde q_2=\tau(\tilde q_1,\tilde q_2)e_t$.
 
 *Proof.* The scalar part of $\tilde q_1^{\natural}\tilde q_2$ is the display, symmetric because the mixed terms and the cross term have no scalar part. The Gram matrix is read on the basis, where $\tau(e_t,e_t)=1$ and $\tau(\vec e_k,\vec e_k)=1$ and the mixed entries vanish. The polar form of $N$ is $\tfrac12(N(\tilde q_1+\tilde q_2)-N(\tilde q_1)-N(\tilde q_2))$, which is the display.
 

@@ -110,7 +110,7 @@ a cone over a circle of lines, and every nonzero element of it is a nonzero nilp
 | class | condition | norm |
 |---|---|---|
 | timelike | $q_x^2 > q_y^2 + q_z^2$ | $N > 0$ |
-| lightlike (isotropic) | $q_x^2 = q_y^2 + q_z^2$ | $N = 0$ |
+| lightlike (null) | $q_x^2 = q_y^2 + q_z^2$ | $N = 0$ |
 | spacelike | $q_x^2 < q_y^2 + q_z^2$ | $N < 0$ |
 
 The lightlike class is exactly the null cone, the spacelike class is its outside, and the timelike class is its inside; the three are the orbit-types of the indefinite form, and they are the reason the geometry on $V$ is Lorentzian rather than Euclidean.
@@ -210,5 +210,5 @@ The split-quaternion norm restricts to $\langle q_t\rangle_{\natural} = q_t^2$ o
 
 - Pertti Lounesto, *Clifford Algebras and Spinors*, 2nd ed. (Cambridge University Press, 2001), for the vector subspace of a Clifford algebra and its identification with $\mathrm{SL}_2(\mathbb{R})$.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for the Lie algebra of traceless matrices and its action on the Minkowski form.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for isotropic forms, the inertia law and the Minkowski trichotomy.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for null forms, the inertia law and the Minkowski trichotomy.
 - John H. Conway and Derek A. Smith, *On Quaternions and Octonions* (A K Peters, 2003), for the split forms and their vector parts.

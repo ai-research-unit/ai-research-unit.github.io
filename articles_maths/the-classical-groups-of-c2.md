@@ -126,7 +126,7 @@ $$
 
 ## The Actions on $S^3$ and $\mathbb{CP}^1$
 
-**The unitary groups act transitively on the sphere and on the projective line; the complex groups act transitively on the projective line, and on the nonzero vectors of $\mathbb{C}^2$, but not by isometries; the orthogonal group preserves the two isotropic points of the projective line.**
+**The unitary groups act transitively on the sphere and on the projective line; the complex groups act transitively on the projective line, and on the nonzero vectors of $\mathbb{C}^2$, but not by isometries; the orthogonal group preserves the two null points of the projective line.**
 
 **Proposition (the action on $S^3$).** The groups $U(2)$ and $SU(2)$ act transitively on $S^3$. The stabiliser of a point in $U(2)$ is a circle $U(1)$, so $S^3=U(2)/U(1)$; the stabiliser in $SU(2)$ is trivial, so $SU(2)\to S^3$ is a diffeomorphism.
 
@@ -142,7 +142,7 @@ z\longmapsto\frac{az+b}{cz+d},\qquad ad-bc\neq0.
 $$
 **The group is sharply $3$-transitive**: any three distinct points are sent to any three distinct points by a unique element, and the stabiliser of a point is the Borel subgroup of upper triangular matrices. The subgroup $PU(2)\cong SO(3)$ is the group of the round metric of $S^2=\mathbb{CP}^1$.
 
-**Remark (the orthogonal group and the isotropic points).** The group $O(2,\mathbb{C})$ preserves the bilinear form $B$, hence preserves the two isotropic points $[\pm i:1]$ of *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$*. **It acts on $\mathbb{CP}^1$ by permuting the two points and preserving the pair**, so its image in $PGL_2(\mathbb{C})$ is the normaliser of the diagonal torus, of dimension $1$; it does not act transitively.
+**Remark (the orthogonal group and the null points).** The group $O(2,\mathbb{C})$ preserves the bilinear form $B$, hence preserves the two null points $[\pm i:1]$ of *The Null Cone of the Bilinear Form on $\mathbb{C}^2$*. **It acts on $\mathbb{CP}^1$ by permuting the two points and preserving the pair**, so its image in $PGL_2(\mathbb{C})$ is the normaliser of the diagonal torus, of dimension $1$; it does not act transitively.
 
 ## The Decompositions
 
@@ -201,10 +201,10 @@ with $SU(2)\cong S^3$ as the common compact core. The unitary groups act transit
 
 - [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space and the forms.
 - [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html), for $H$, $B$ and $\omega$ and the groups they define.
-- [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the lines, the Lagrangian planes and the isotropic lines.
+- [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the lines, the Lagrangian planes and the null lines.
 - [The Endomorphisms of $\mathbb{C}^2$](the-endomorphisms-of-c2.html), for $M_2(\mathbb{C})$, $GL_2$ and $PGL_2$.
 - [The Flat Kähler Structure of $\mathbb{C}^2$](the-flat-kahler-structure-of-c2.html), for $\mathbb{C}^2\rtimes U(2)$ and the holomorphic isometries.
-- [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$](the-isotropic-cone-of-the-bilinear-form-on-c2.html), the previous article, for the two isotropic points and the orthogonal action.
+- [The Null Cone of the Bilinear Form on $\mathbb{C}^2$](the-null-cone-of-the-bilinear-form-on-c2.html), the previous article, for the two null points and the orthogonal action.
 - [The Unit Sphere and the Hopf Fibration](the-unit-sphere-and-the-hopf-fibration.html), for $S^3\cong SU(2)$ and the Hopf fibration.
 - [The Ball and the Bicylinder in $\mathbb{C}^2$](the-ball-and-the-bicylinder-in-c2.html), for $PU(2,1)$ and the automorphisms of the ball.
 - [Lie Groups](lie-groups.html), for the general theory of the groups and their Lie algebras.

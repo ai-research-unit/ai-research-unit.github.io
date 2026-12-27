@@ -135,7 +135,7 @@ $$
 \;},
 $$
 
-which blows up as the denominator tends to zero, and the limit depends on the direction of approach: along a null direction the inverse is unbounded, and along the split-complex subalgebra directions the denominator vanishes on the isotropic lines.
+which blows up as the denominator tends to zero, and the limit depends on the direction of approach: along a null direction the inverse is unbounded, and along the split-complex subalgebra directions the denominator vanishes on the null lines.
 
 **Proof.** The formula for the inverse is that of *Split-Quaternion Norm and Invertibility*, §*The Invertibility Criterion*; the denominator is $\langle\tilde q\rangle_{\natural}$, which vanishes exactly on the zero divisor set by *Split-Quaternion Norm and Invertibility*, §*The Invertibility Criterion*; the unboundedness along the null directions is immediate from the formula, since the numerator does not vanish there.
 
@@ -194,10 +194,10 @@ which are the two eigenvalues of the diagonal projections, $\tilde\pi_{\mathrm{i
 | | $\mathbb{H}$ | $\mathbb{H}_{\mathrm{spl}}$ | $\mathbb{C}_{\mathrm{spl}}$ |
 |---|---|---|---|
 | norm | definite, multiplicative | indefinite, not multiplicative | indefinite, not multiplicative |
-| zero divisors | none | the null cone | the isotropic lines |
+| zero divisors | none | the null cone | the null lines |
 | naive derivative | fails for squares | fails for squares | fails for squares |
 | natural operator | the Cauchy–Riemann operator, elliptic | the wave operator, hyperbolic | the wave operator in one variable |
-| characteristic variety | none (elliptic) | the null cone | the isotropic lines |
+| characteristic variety | none (elliptic) | the null cone | the null lines |
 | regularity | elliptic (monogenic) | hyperbolic, no elliptic regularity | hyperbolic |
 | identity theorem | holds on connected domains | fails | fails |
 

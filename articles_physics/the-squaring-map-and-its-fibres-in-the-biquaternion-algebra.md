@@ -7,7 +7,7 @@
 
 This entry reads the mathematics of *The Squaring Map and Its Fibres in the Biquaternion Algebra* and *The Square Roots of a Complex Scalar in the Biquaternion Algebra*. The squaring map is the first nonlinear operation of the algebra. Its coordinate formula determines the image, the square-root equation, the four non-scalar fibres and the exceptional scalar line.
 
-The physics reading is the composition of one operation with itself. **Squaring is doing the same thing twice; a square root is a half-step.** The four strata of regularity and radiality classify the fibres, and the scalar line is exceptional because the reduction divides by the vector part.
+The physics reading is the composition of one operation with itself. **Squaring is doing the same thing twice; a square root is a half-step.** The four strata of n-regularity and radiality classify the fibres, and the scalar line is exceptional because the reduction divides by the vector part.
 
 ## The Source Table
 
@@ -20,7 +20,7 @@ The physics reading is the composition of one operation with itself. **Squaring 
 
 - For $\tilde Q=Q_te_t+\vec Q$, the square is $\tilde Q^{2}=(Q_t^{2}-B^{2})e_t+2Q_t\vec Q$ with $B^{2}=\vec Q\cdot\vec Q$.
 - The image of the squaring map and the square-root equation reduce to the root quadratic $4x^{2}-4Q_tx-B^{2}=0$; its discriminant is $16N(\tilde Q)$. The characteristic quadratic has constant term $N$ and discriminant $-4B^{2}$: the two invariants exchange roles.
-- Over the non-scalar radicands, the fibre has four roots on the regular radial stratum, two roots on the regular non-radial stratum, two roots on the non-regular radial stratum, and is empty over the non-zero nilpotent stratum. The root and its square lie in the potency classes matched by the two quadratics.
+- Over the non-scalar radicands, the fibre has four roots on the N-regular radial stratum, two roots on the N-regular non-radial stratum, two roots on the N-null radial stratum, and is empty over the non-zero nilpotent stratum. The root and its square lie in the potency classes matched by the two quadratics.
 - The scalar line is exceptional: for $qe_t$ every root is either scalar or pure. For $q\neq0$ the scalar roots are $\pm\sqrt q$ and there is a four-real-parameter pure family with $\vec{\mathsf Z}\cdot\vec{\mathsf Z}=-q$; for $q=0$ the fibre is the square-zero cone.
 - The three special scalar values are the roots of one, of minus one and of zero. The roots of one are the trivial $\pm e_t$ and the pure family $\vec{\mathsf Z}^{\,2}=-1$; the roots of minus one are the pure family $\vec{\mathsf Z}^{\,2}=1$ and their scalar-line bijection with the roots of $+1$; the roots of zero are the nilpotent cone.
 
@@ -34,7 +34,7 @@ $$
 
 For a non-scalar radicand the equation $\tilde{\mathsf Z}^{2}=\tilde Q$ reduces to a quadratic in the scalar square $x=\mathsf Z_t^{2}$, whose roots determine the four, two or zero square roots. The scalar line is not covered by the reduction because it divides by $\vec Q$; it is solved separately and is the only place where the fibre is positive-dimensional over a complex scalar.
 
-The physical statement of the fibre classification is that the number of half-steps is fixed by the two invariants. **The regular radial stratum has four square roots; the walls have two or none.** The two quadratics exchange constant term and discriminant, so the potency of the square and the potency of the root are read from the same pair $(N,B^{2})$.
+The physical statement of the fibre classification is that the number of half-steps is fixed by the two invariants. **The N-regular radial stratum has four square roots; the walls have two or none.** The two quadratics exchange constant term and discriminant, so the potency of the square and the potency of the root are read from the same pair $(N,B^{2})$.
 
 ## Physical Interpretations
 
@@ -58,7 +58,7 @@ The boundary: square-zero is not the same as the whole zero-divisor cone. The co
 
 ### S.4 — Four roots as four half-steps
 
-On the regular radial open stratum a square root has four choices: the two signs of the scalar part and the two signs of the direction. **The four half-steps are the two orientations of the frame times the two signs of the time/phase part.** On the walls the choices collapse: two roots remain on the regular non-radial and non-regular radial strata, and the nilpotent radicands have no root.
+On the N-regular radial open stratum a square root has four choices: the two signs of the scalar part and the two signs of the direction. **The four half-steps are the two orientations of the frame times the two signs of the time/phase part.** On the walls the choices collapse: two roots remain on the N-regular non-radial and N-null radial strata, and the nilpotent radicands have no root.
 
 The boundary: the count is a property of the complex algebra. On a real material slice some roots are not real; the entry does not claim that all four roots are available as real four-vectors or real transformations.
 
@@ -72,4 +72,4 @@ The boundary: the count is a property of the complex algebra. On a real material
 
 ## Further Reading
 
-*The series this entry reads.* [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html) is the material-sector article on the same map.
+*The series this entry reads.* [The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector](../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html) is the material-sector article on the same map.

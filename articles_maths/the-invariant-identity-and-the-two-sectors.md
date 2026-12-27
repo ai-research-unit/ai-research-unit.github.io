@@ -77,7 +77,7 @@ For $A=\mathbb B$ with $\sigma={}^{*}$, the involution group is $U_\sigma=\{\til
 $$
 2\,\mathrm{Sc}(\tilde U\tilde Q\tilde U^{*})=2\,\mathrm{Sc}(\tilde Q),\qquad N(\tilde U\tilde Q\tilde U^{*})=N(\tilde Q),
 $$
-and the four restrictions are the scalar part and the norm on each sector. The cone $C_+$ of $\mathbb B_\Psi$ is preserved by the action, as is the null cone of $N$ on each sector. The identity for the larger congruence group $G_N=\{\tilde Q\in\mathbb B:\tilde Q\text{ invertible},|N(\tilde Q)|=1\}$ is not available: its elements need not satisfy $\sigma(g)g=1$, and $C_g$ does not preserve the trace in general; the distinction is the subject of [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html).
+and the four restrictions are the scalar part and the norm on each sector. The cone $C_+$ of $\mathbb B_\Psi$ is preserved by the action, as is the N-null cone of $N$ on each sector. The identity for the larger congruence group $G_N=\{\tilde Q\in\mathbb B:\tilde Q\text{ invertible},|N(\tilde Q)|=1\}$ is not available: its elements need not satisfy $\sigma(g)g=1$, and $C_g$ does not preserve the trace in general; the distinction is the subject of [Unitary Similarity and Congruence on the Two Sectors](unitary-similarity-and-congruence-on-the-two-sectors.html).
 
 ## Summary
 

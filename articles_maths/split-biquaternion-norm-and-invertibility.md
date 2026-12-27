@@ -46,7 +46,7 @@ where $\tilde{Q}^{\natural}$ is the quaternion conjugate.
 **Basic properties.**
 
 - $\langle\tilde{Q}\rangle_{\natural}$ is a split complex number in general. It is real when $\tilde{Q}$ lies in the quaternion subspace $\mathbb{H}_{\mathbb{B}_{\mathrm{spl}}}$ or in the imaginary translate $j \mathbb{H}_{\mathbb{B}_{\mathrm{spl}}}$, and outside their union it need not be real.
-- $\langle\tilde{Q}\rangle_{\natural}$ is **anisotropic**: it vanishes only when $\tilde{Q} = 0$, so the split-biquaternion norm does not by itself detect the zero divisors. Those are described by the idempotent criterion below, and are studied in the article on split biquaternion zero divisors.
+- $\langle\tilde{Q}\rangle_{\natural}$ is **null-free**: it vanishes only when $\tilde{Q} = 0$, so the split-biquaternion norm does not by itself detect the zero divisors. Those are described by the idempotent criterion below, and are studied in the article on split biquaternion zero divisors.
 - $\langle\tilde{Q}\rangle_{\natural}$ is invariant under quaternion conjugation: $\langle\tilde{Q}^{\natural}\rangle_{\natural} = \langle\tilde{Q}\rangle_{\natural}$.
 - $\langle\tilde{Q}\rangle_{\natural}$ is not invariant under split complex conjugation: $\langle\bar{\tilde{Q}}\rangle_{\natural} = \langle\tilde{Q}\rangle_{\natural}^*$.
 - $\langle\tilde{Q}\rangle_{\natural}$ is not invariant under Hermitian conjugation: $\langle\tilde{Q}^{*}\rangle_{\natural} = \langle\tilde{Q}\rangle_{\natural}^*$.
@@ -113,7 +113,7 @@ $$
 \langle\tilde Q_1 + \tilde Q_2\rangle_{\natural} - \langle\tilde Q_1\rangle_{\natural} - \langle\tilde Q_2\rangle_{\natural} = 2 \langle\tilde Q_1,\tilde Q_2\rangle_{\natural}.
 $$
 
-In the corpus notation it is $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, the quaternionic form of the layer. The **quadratic space** so defined is the split complex quadratic space of dimension $4$ whose form is anisotropic: $\langle\tilde{Q},\tilde{Q}\rangle_{\natural} = 0$ forces $\tilde{Q} = 0$, since the real part of $\langle\tilde{Q}\rangle_{\natural}$ is a sum of squares of the eight real coordinates. This is the same construction as in the biquaternion case, with the split complex algebra in place of the complex field and $j^2 = +1$ in place of $i^2 = -1$.
+In the corpus notation it is $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, the quaternionic form of the layer. The **quadratic space** so defined is the split complex quadratic space of dimension $4$ whose form is null-free: $\langle\tilde{Q},\tilde{Q}\rangle_{\natural} = 0$ forces $\tilde{Q} = 0$, since the real part of $\langle\tilde{Q}\rangle_{\natural}$ is a sum of squares of the eight real coordinates. This is the same construction as in the biquaternion case, with the split complex algebra in place of the complex field and $j^2 = +1$ in place of $i^2 = -1$.
 
 **Proposition.** The polarisation $\langle\cdot,\cdot\rangle_{\natural}$ is $\mathbb{C}_{\mathrm{spl}}$-bilinear, symmetric and non-degenerate, and the unit basis is orthonormal:
 
@@ -235,7 +235,7 @@ The four forms are one pattern, $\langle X_1,X_2\rangle_{\sigma_1\sigma_2}=\math
 | Hermitian | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ | $\langle\tilde Q\rangle_{*}$ | $\sum_\mu Q_\mu\bar Q_\mu$ |
 | Krein | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})$ | $\langle\tilde Q\rangle_{\natural*}$ | $Q_t\bar Q_t-\sum_k Q_k\bar Q_k$ |
 
-The plain and the quaternionic norms are split complex-valued; the Hermitian and the Krein norms are real of inertia $(4,4)$. **Only the quaternionic norm is multiplicative**, and it is the split-biquaternion norm: it is anisotropic, vanishes only at the origin, and its value being an invertible element of $\mathbb{C}_{\mathrm{spl}}$ is the invertibility criterion. The plain norm is the scalar part of the plain product and is not multiplicative. The Hermitian and the Krein norms are neither multiplicative nor anisotropic. The zero divisors are not a condition on the split-biquaternion norm; they are the vanishing of an idempotent component. The Hermitian form does not control the topological structure either; the Euclidean norm, defined separately, does.
+The plain and the quaternionic norms are split complex-valued; the Hermitian and the Krein norms are real of inertia $(4,4)$. **Only the quaternionic norm is multiplicative**, and it is the split-biquaternion norm: it is null-free, vanishes only at the origin, and its value being an invertible element of $\mathbb{C}_{\mathrm{spl}}$ is the invertibility criterion. The plain norm is the scalar part of the plain product and is not multiplicative. The Hermitian and the Krein norms are neither multiplicative nor null-free. The zero divisors are not a condition on the split-biquaternion norm; they are the vanishing of an idempotent component. The Hermitian form does not control the topological structure either; the Euclidean norm, defined separately, does.
 
 ## The Euclidean Norm
 
@@ -265,7 +265,7 @@ The Euclidean norm is defined separately, and it is the ordinary Euclidean norm 
 
 The Euclidean norm is **not** multiplicative with respect to the split biquaternion product. This is the same situation as in the biquaternion case, where the Euclidean norm is not multiplicative because the Hermitian norm is not multiplicative.
 
-The split-biquaternion norm, which is multiplicative, is split complex-valued and anisotropic: it is the idempotent components, not the value of the split-biquaternion norm, that detect the zero divisors. The Euclidean norm, which is positive-definite, is not multiplicative, and it does not detect the zero divisors.
+The split-biquaternion norm, which is multiplicative, is split complex-valued and null-free: it is the idempotent components, not the value of the split-biquaternion norm, that detect the zero divisors. The Euclidean norm, which is positive-definite, is not multiplicative, and it does not detect the zero divisors.
 
 ## Invertibility
 
@@ -565,7 +565,7 @@ Of the four fixed-point subspaces:
 
 ## Summary
 
-The split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q} \tilde{Q}^{\natural}$ is the quaternionic norm of the layer, a split complex-valued multiplicative quadratic form on the split biquaternion algebra. It is anisotropic: it vanishes only at the origin, so it does not detect the zero divisors. In the idempotent basis, it is the pair of ordinary quaternion norms of the two idempotent components, which is the cleanest form of the split-biquaternion norm. Its polarisation is the symmetric split-complex-bilinear quaternionic form $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural} = \sum_\mu Q_{1\mu} Q_{2\mu}$.
+The split-biquaternion norm $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q} \tilde{Q}^{\natural}$ is the quaternionic norm of the layer, a split complex-valued multiplicative quadratic form on the split biquaternion algebra. It is null-free: it vanishes only at the origin, so it does not detect the zero divisors. In the idempotent basis, it is the pair of ordinary quaternion norms of the two idempotent components, which is the cleanest form of the split-biquaternion norm. Its polarisation is the symmetric split-complex-bilinear quaternionic form $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural} = \sum_\mu Q_{1\mu} Q_{2\mu}$.
 
 The four forms are the plain, the quaternionic, the Hermitian and the Krein, and the four norms are their values at equal arguments. The Hermitian norm $\langle\tilde Q\rangle_{*} = \sum_\mu Q_\mu\bar Q_\mu$ is real of inertia $(4,4)$, and the Krein norm $\langle\tilde Q\rangle_{\natural*} = Q_t\bar Q_t-\sum_k Q_k\bar Q_k$ is real of the same inertia; the plain norm $Q_t^2-\sum_k Q_k^2$ is split complex-valued. Only the quaternionic norm is multiplicative. None of the four defines a Euclidean norm; the Euclidean norm is defined separately and is positive-definite but not multiplicative.
 

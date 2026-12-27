@@ -236,7 +236,7 @@ $$
 
 **Remark (definiteness is what the theorem uses).** The proof uses the Cauchy–Schwarz inequality and the equality case, and both need positive definiteness. The direction of steepest ascent is therefore a theorem about inner products and not about nondegenerate forms. **Nondegeneracy gives a gradient; definiteness gives it a meaning as a direction.**
 
-**Proposition (the indefinite case has no steepest ascent).** Let the form be nondegenerate, symmetric and indefinite, and let $DF(a)\neq0$. Then some null vector $n$ satisfies $DF(a)[n]\neq0$, and the derivative is unbounded on the null cone.
+**Proposition (the indefinite case has no steepest ascent).** Let the form be nondegenerate, symmetric and indefinite, and let $DF(a)\neq0$. Then some null vector $n$ satisfies $DF(a)[n]\neq0$, and the derivative is unbounded on the N-null cone.
 
 *Proof.* By Sylvester's law the form has a basis $e_1,\dots,e_m$ with $\langle e_i,e_i\rangle=\pm1$ and $\langle e_i,e_j\rangle=0$ for $i\neq j$, and both signs occur. For a positive index $k$ and a negative index $l$ the vector $e_k+e_l$ is null, and so is $e_k-e_l$. If $DF(a)$ vanished on every null vector, applying it to $e_k\pm e_l$ gives $DF(a)[e_k]=DF(a)[e_l]=0$; applying it to $e_j\pm e_l$ for every positive $j$ gives $DF(a)[e_j]=0$, and applying it to $e_k\pm e_{l'}$ for every negative $l'$ gives $DF(a)[e_{l'}]=0$. Every basis vector is therefore annihilated, so $DF(a)=0$, against the hypothesis. Along $h=tn$ the square is $t^{2}\langle n,n\rangle=0$ for every real $t$, and the derivative is $t\,DF(a)[n]$, which is unbounded.
 

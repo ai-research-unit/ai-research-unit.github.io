@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The subspaces of $\mathbb{R}^{4}$ are $\{0\}$, the lines, the planes, the hyperplanes and $\mathbb{R}^{4}$; the lines and the hyperplanes are parametrised by $\mathbb{RP}^{3}$, and the planes by the four-dimensional Grassmannian $\operatorname{Gr}(2,4)$. This article treats the lattice, the incidence of the subspaces, the Grassmannians, the orthogonal and isotropic subspaces. The space is *The Real Vector Space $\mathbb{R}^{4}$*; the general theory is *The Subspaces of $\mathbb{R}^{n}$*.
+The subspaces of $\mathbb{R}^{4}$ are $\{0\}$, the lines, the planes, the hyperplanes and $\mathbb{R}^{4}$; the lines and the hyperplanes are parametrised by $\mathbb{RP}^{3}$, and the planes by the four-dimensional Grassmannian $\operatorname{Gr}(2,4)$. This article treats the lattice, the incidence of the subspaces, the Grassmannians, the orthogonal and null subspaces. The space is *The Real Vector Space $\mathbb{R}^{4}$*; the general theory is *The Subspaces of $\mathbb{R}^{n}$*.
 
 ## The Lattice of Subspaces
 
@@ -31,16 +31,16 @@ The subspaces of $\mathbb{R}^{4}$ are $\{0\}$, the lines, the planes, the hyperp
 
 **Flags.** A **full flag** is $0\subset L\subset P\subset H\subset\mathbb{R}^{4}$ with $L$ a line in a plane in a hyperplane; the flag manifold has dimension $1+1+1=3$.
 
-## The Grassmannians, Orthogonality and Isotropy
+## The Grassmannians, Orthogonality and Null Elements
 
 **The Grassmannians.** $\operatorname{Gr}(1,4)=\mathbb{RP}^{3}$ (dimension $3$); $\operatorname{Gr}(2,4)$ (dimension $4$); $\operatorname{Gr}(3,4)=\mathbb{RP}^{3}$ (dimension $3$, dual to $\operatorname{Gr}(1,4)$); $\operatorname{Gr}(4,4)$ a point.
 
-**The orthogonal complement.** For the Euclidean form of inertia $(4,0)$ the complement $U^{\perp}$ has dimension $4-\dim U$: a line $\leftrightarrow$ hyperplane, a plane $\leftrightarrow$ plane; $\mathbb{R}^{4}=U\oplus U^{\perp}$ for every subspace; no nonzero isotropic vectors.
+**The orthogonal complement.** For the Euclidean form of inertia $(4,0)$ the complement $U^{\perp}$ has dimension $4-\dim U$: a line $\leftrightarrow$ hyperplane, a plane $\leftrightarrow$ plane; $\mathbb{R}^{4}=U\oplus U^{\perp}$ for every subspace; no nonzero null vectors.
 
-**The Lorentzian form of inertia $(3,1)$.** The isotropic vectors form the **null cone** over $S^{2}$; the maximal totally isotropic subspaces are the null lines (dimension $1$, since $\min(3,1)=1$); the null (degenerate) planes are the $2$-planes containing a null line, and the null hyperplanes are those containing a null line.
+**The Lorentzian form of inertia $(3,1)$.** The null vectors form the **null cone** over $S^{2}$; the maximal totally null subspaces are the null lines (dimension $1$, since $\min(3,1)=1$); the null (degenerate) planes are the $2$-planes containing a null line, and the null hyperplanes are those containing a null line.
 
-**The split form of inertia $(2,2)$.** The maximal totally isotropic subspaces have dimension $2$: the **null planes**, which form two families (the two rulings of the quadric); every null line lies in one plane of each family. The form has isotropic subspaces of every dimension up to $2$.
+**The split form of inertia $(2,2)$.** The maximal totally null subspaces have dimension $2$: the **null planes**, which form two families (the two rulings of the quadric); every null line lies in one plane of each family. The form has null subspaces of every dimension up to $2$.
 
-**The Euclidean forms of inertia $(4,0)$.** No nonzero isotropic subspace; the $G$-orthogonal complement of a plane is a plane, and the decomposition $\mathbb{R}^{4}=P\oplus P^{\perp}$ holds for every plane.
+**The Euclidean forms of inertia $(4,0)$.** No nonzero null subspace; the $G$-orthogonal complement of a plane is a plane, and the decomposition $\mathbb{R}^{4}=P\oplus P^{\perp}$ holds for every plane.
 
-**Summary.** The subspaces of $\mathbb{R}^{4}$ are $\{0\}$, the lines ($\mathbb{RP}^{3}$), the planes ($\operatorname{Gr}(2,4)$, dimension $4$, the Klein quadric in $\mathbb{P}^{5}$), the hyperplanes ($\mathbb{RP}^{3}$) and $\mathbb{R}^{4}$; two planes can be disjoint; for the Euclidean form the complement of a plane is a plane with no isotropic vectors; for $(3,1)$ the maximally isotropic subspaces are the null lines; for $(2,2)$ the null planes form two families.
+**Summary.** The subspaces of $\mathbb{R}^{4}$ are $\{0\}$, the lines ($\mathbb{RP}^{3}$), the planes ($\operatorname{Gr}(2,4)$, dimension $4$, the Klein quadric in $\mathbb{P}^{5}$), the hyperplanes ($\mathbb{RP}^{3}$) and $\mathbb{R}^{4}$; two planes can be disjoint; for the Euclidean form the complement of a plane is a plane with no null vectors; for $(3,1)$ the maximally null subspaces are the null lines; for $(2,2)$ the null planes form two families.

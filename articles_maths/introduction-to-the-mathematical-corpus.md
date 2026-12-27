@@ -243,7 +243,7 @@ The same boundary governs the **inner product**. In Part I an inner product may 
 **The isometry of a form, and the Clifford theory built on it, are algebra.** The word *isometry* names an equation, not a distance, and the same test settles the whole cluster. A Part I article may carry, with no distance anywhere:
 
 - the **orthogonality** of two vectors, $B(x,y)=0$;
-- the **reflection** in the hyperplane orthogonal to a non-isotropic vector, $x\mapsto x-2B(x,a)B(a,a)^{-1}a$;
+- the **reflection** in the hyperplane orthogonal to a non-null vector, $x\mapsto x-2B(x,a)B(a,a)^{-1}a$;
 - the **isometry group** of the form, defined as the set of solutions of $B(Tx,Ty)=B(x,y)$ — a system of polynomial equations over the ring, so the group is an algebraic group and a Part I object;
 - $\mathrm{SO}$ as the determinant-one part of that set;
 - the **versors**, the rotors and the two-sided operator $x\mapsto uxu^{-1}$, with $\mathrm{Pin}$ and $\mathrm{Spin}$ as subgroups of the Clifford algebra;
@@ -332,7 +332,7 @@ A system carries those of them that exist for it, which is a fact about the syst
 | split-complex $\mathbb{C}_{\mathrm{spl}}$ | a hyperbola rather than a circle |
 | dual numbers $\mathbb{C}_{\mathrm{dln}}$ | a nilpotent direction |
 | $\mathbb{H}$ | non-commutativity |
-| split-quaternions $\mathbb{H}_{\mathrm{spl}}$ | a matrix model; isotropic vectors |
+| split-quaternions $\mathbb{H}_{\mathrm{spl}}$ | a matrix model; null vectors |
 | $\mathbb{B}$ (biquaternions) | complexification; zero divisors |
 | split-biquaternions $\mathbb{B}_{\mathrm{spl}}$ | an indefinite form |
 | octonions $\mathbb{O}$ | non-associativity |
@@ -393,7 +393,7 @@ The rule is not that mathematical concepts with a physical origin are forbidden.
 
 The clearest case is the **Lorentz group**. The Lorentz group is the group of linear transformations preserving a quadratic form of signature $(3,1)$. That is a complete definition in pure algebra, and the group is treated as such: its structure, its subgroups, its one-parameter subgroups and its relation to the split-biquaternions are ordinary mathematics. What the corpus does not write is *spacetime*, *the speed of light*, *an observer*, *a clock* or *a measurement*.
 
-The same discipline applies to vocabulary that carries a physical flavour more strongly than its mathematical content. Where a mathematical synonym exists it is preferred: a **hyperbolic rotation** rather than a *boost*, the **null cone of a quadratic form** rather than a *null cone*, and **signature** rather than any metrical vocabulary from relativity. A reader coming from physics will recognise these objects; the corpus describes them as the algebra and the geometry that they are.
+The same discipline applies to vocabulary that carries a physical flavour more strongly than its mathematical content. Where a mathematical synonym exists it is preferred: a **hyperbolic rotation** rather than a *boost*, the **null cone of a quadratic form** rather than a *N-null cone*, and **signature** rather than any metrical vocabulary from relativity. A reader coming from physics will recognise these objects; the corpus describes them as the algebra and the geometry that they are.
 
 Where a physical interpretation exists and is worth stating, it belongs to the broader corpus. The mathematical article says so with a forward reference and stops.
 

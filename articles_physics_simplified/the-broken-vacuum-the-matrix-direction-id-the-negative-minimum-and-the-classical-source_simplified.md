@@ -103,7 +103,7 @@ $$
 \rho\equiv\Theta_{00}=V_{\min},\qquad p\equiv\Theta_{\imath\imath}=-V_{\min},\qquad w\equiv\frac{p}{\rho}=-1 .
 $$
 
-The energy density is negative, the pressure positive, and the equation of state the cosmological-constant one: the stress is a negative cosmological constant — isotropic, Lorentz-invariant, of magnitude equal to the depth of the potential. The trace is
+The energy density is negative, the pressure positive, and the equation of state the cosmological-constant one: the stress is a negative cosmological constant — null, Lorentz-invariant, of magnitude equal to the depth of the potential. The trace is
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=-\Theta_{00}+\sum_k\Theta_{kk}=-V_{\min}+3(-V_{\min})=-4V_{\min}>0,
@@ -115,7 +115,7 @@ There are two matrices here and they are not the same matrix: $\Xi$ is the inter
 
 ### 5. The direction is in the spectrum, not in the stress
 
-The background stress is isotropic, so the direction cannot be in it: a constant vacuum value has no gradient, the stress is $g_{\imath\jmath}\mathcal L_{\mathrm{vac}}$, the metric is Lorentz-invariant, and the internal direction is contracted away in $\mathcal L_{\mathrm{vac}}$ — $iD$ is invisible to the background stress and visible in the masses and the fluctuations, which is where the article reads it.
+The background stress is null, so the direction cannot be in it: a constant vacuum value has no gradient, the stress is $g_{\imath\jmath}\mathcal L_{\mathrm{vac}}$, the metric is Lorentz-invariant, and the internal direction is contracted away in $\mathcal L_{\mathrm{vac}}$ — $iD$ is invisible to the background stress and visible in the masses and the fluctuations, which is where the article reads it.
 
 ### 6. The ledger and the sharp statement
 
@@ -137,7 +137,7 @@ The prose that says the phases "have different gravitating objects" is weaker th
 
 ### 7. What the classical source does and does not do
 
-It does source gravity: a nonzero $\Theta_{\imath\jmath}$ on the right-hand side of the frame equation is a source, and the vacuum is not empty of stress — isotropic, negative in energy, positive in pressure, of the cosmological-constant type.
+It does source gravity: a nonzero $\Theta_{\imath\jmath}$ on the right-hand side of the frame equation is a source, and the vacuum is not empty of stress — null, negative in energy, positive in pressure, of the cosmological-constant type.
 
 It does not solve the cosmological-constant problem: the classical term is negative and huge, the zero-point sum is cutoff-dependent with sign by species, and the measured vacuum energy is positive and tiny — the classical term shifts the problem, it does not cancel it.
 

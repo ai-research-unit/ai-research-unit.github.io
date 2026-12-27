@@ -19,7 +19,7 @@ $$
 $$
 The article defines the three norms, proves the inequalities and the singular-value description, describes the singular set and its rank strata, and compares the definite trace form with the null cone of the biquaternion algebra.
 
-The comparison is the point of the article. The trace form $\operatorname{tr}(A^{*}B)$ of *The Involution and the Hermitian Structure of $M_3(\mathbb{C})$* is positive definite, so its only isotropic vector is $0$ and it has no null cone. The biquaternion algebra has a quadratic form with nonzero isotropic vectors, a genuine null cone, and a link. The determinant zero set of $M_{3}$ is a cone, because the determinant is homogeneous, but it is not the null cone of the trace form: it is a cubic hypersurface, not a quadratic cone, and the form that defines it is not the positive definite one.
+The comparison is the point of the article. The trace form $\operatorname{tr}(A^{*}B)$ of *The Involution and the Hermitian Structure of $M_3(\mathbb{C})$* is positive definite, so its only null vector is $0$ and it has no null cone. The biquaternion algebra has a quadratic form with nonzero null vectors, a genuine null cone, and a link. The determinant zero set of $M_{3}$ is a cone, because the determinant is homogeneous, but it is not the null cone of the trace form: it is a cubic hypersurface, not a quadratic cone, and the form that defines it is not the positive definite one.
 
 The article assumes the trace form and the Frobenius norm of *The Involution and the Hermitian Structure of $M_3(\mathbb{C})$*, the determinant of *The Matrix Algebra $M_{3}(\mathbb{C})$*, and the rank of *The Element, the Coordinates and the Trace of $M_3(\mathbb{C})$*.
 
@@ -47,7 +47,7 @@ $$
 $$
 using $U^{*}U=I$ and the cyclic property of the trace. The polarisation is the standard one for a Hermitian form.
 
-**The trace form.** The form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ is positive definite, with only isotropic vector $0$. The Frobenius norm is the norm it defines. The complex bilinear trace pairing $\operatorname{tr}(AB)$ is a different form: it is indefinite, and its isotropic vectors are the nonzero matrices with $\operatorname{tr}(A^{2})=0$, such as $E_{12}$. The two forms agree on real symmetric matrices but not in general.
+**The trace form.** The form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ is positive definite, with only null vector $0$. The Frobenius norm is the norm it defines. The complex bilinear trace pairing $\operatorname{tr}(AB)$ is a different form: it is indefinite, and its null vectors are the nonzero matrices with $\operatorname{tr}(A^{2})=0$, such as $E_{12}$. The two forms agree on real symmetric matrices but not in general.
 
 **The unit sphere.** The set $\{A:\langle A\rangle_*^{1/2}=1\}$ is the unit sphere $S^{17}\subset\mathbb{R}^{18}$, compact and smooth. The Frobenius distance between two matrices is the Euclidean distance of their coordinate vectors; the algebra is a Euclidean space of real dimension $18$ with this norm.
 
@@ -152,7 +152,7 @@ of complex dimension $5$. At a rank-one matrix all $2\times2$ minors vanish, and
 
 **The determinant is not a norm.** The determinant is homogeneous of degree three, $\det(\lambda A)=\lambda^{3}\det A$, and it is complex-valued; it vanishes on the singular set and is negative on some invertible matrices (for example, a permutation matrix with an odd permutation). The Frobenius norm is homogeneous of degree one, nonnegative, and vanishes only at zero. The two functions have different geometries: the unit ball of the norm is bounded, while the set $|\det A|\leq1$ is unbounded.
 
-**The determinant cone.** The singular set is a cone: if $\det A=0$, then $\det(\lambda A)=\lambda^{3}\det A=0$ for every $\lambda\in\mathbb{C}$. It is the affine cone over the projective hypersurface of singular matrices in $\mathbb{P}^{8}$. The cone is cubic, not quadratic; it is not the null cone of a quadratic form. The trace form is positive definite and has no nonzero isotropic vectors, so the isotropic set of the form is the single point $0$, not the hypersurface $\Sigma$.
+**The determinant cone.** The singular set is a cone: if $\det A=0$, then $\det(\lambda A)=\lambda^{3}\det A=0$ for every $\lambda\in\mathbb{C}$. It is the affine cone over the projective hypersurface of singular matrices in $\mathbb{P}^{8}$. The cone is cubic, not quadratic; it is not the null cone of a quadratic form. The trace form is positive definite and has no nonzero null vectors, so the null set of the form is the single point $0$, not the hypersurface $\Sigma$.
 
 ## The Rank Stratification
 
@@ -202,20 +202,20 @@ has rank one, lies in the singular locus of $\Sigma$, and has singular values $\
 
 ## The Absence of a Null Cone
 
-**The definite form.** The trace form $\langle A,A\rangle=\operatorname{tr}(A^{*}A)$ is positive definite. Its isotropic set is
+**The definite form.** The trace form $\langle A,A\rangle=\operatorname{tr}(A^{*}A)$ is positive definite. Its null set is
 $$
 \{A:\langle A,A\rangle=0\}=\{0\}.
 $$
-There is no nonzero null vector and no null cone of this form; the link of its isotropic set is empty.
+There is no nonzero null vector and no null cone of this form; the link of its null set is empty.
 
 **The determinant cone is not the null cone.** The determinant zero set $\Sigma$ is a cone, because the determinant is homogeneous, but it is the zero set of a cubic polynomial, not of the quadratic form $\operatorname{tr}(A^{*}A)$. The two cones are different:
 $$
 \Sigma=\{A:\det A=0\},\qquad
 \{A:\operatorname{tr}(A^{*}A)=0\}=\{0\}.
 $$
-The determinant vanishes on a hypersurface of real codimension two; the trace form vanishes only at the origin. The singular set is not the set of isotropic vectors of the form.
+The determinant vanishes on a hypersurface of real codimension two; the trace form vanishes only at the origin. The singular set is not the set of null vectors of the form.
 
-**The biquaternion null cone.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has a quadratic form with nonzero isotropic vectors. In the basis $e_{t},\vec e_{x},\vec e_{y},\vec e_{z}$,
+**The biquaternion null cone.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ has a quadratic form with nonzero null vectors. In the basis $e_{t},\vec e_{x},\vec e_{y},\vec e_{z}$,
 $$
 Q(z)=z_{t}^{2}+z_{x}^{2}+z_{y}^{2}+z_{z}^{2},
 \qquad
@@ -232,13 +232,13 @@ is a genuine cone of complex dimension three, with a link: its intersection with
 | Object | $M_{3}(\mathbb{C})$ | $\mathbb{B}$ |
 |---|---|---|
 | Defining form | $\operatorname{tr}(A^{*}B)$, positive definite | $Q$, indefinite |
-| Isotropic vectors | $0$ only | nonzero null vectors |
+| Null vectors | $0$ only | nonzero null vectors |
 | Null cone | none ($\{0\}$ only) | genuine cone |
 | Link | empty | real dimension five |
 | Singular set | $\det=0$, real codimension two | $Q=0$, the null cone |
 | Zero divisors | singular matrices | nonzero null vectors |
 
-The singular set of $M_{3}$ is a cubic hypersurface; the null cone of $\mathbb{B}$ is a quadratic cone. The trace form of $M_{3}$ is definite, so the only isotropic vector is zero; the biquaternion form is indefinite, so its null cone has a link. The determinant zero set is not the null cone of the trace form; it is a different cone, of a different degree and a different dimension.
+The singular set of $M_{3}$ is a cubic hypersurface; the null cone of $\mathbb{B}$ is a quadratic cone. The trace form of $M_{3}$ is definite, so the only null vector is zero; the biquaternion form is indefinite, so its null cone has a link. The determinant zero set is not the null cone of the trace form; it is a different cone, of a different degree and a different dimension.
 
 **Why the difference is structural.** The biquaternion algebra is not a division algebra: it is isomorphic to $M_{2}(\mathbb{C})$, and its quadratic form is the determinant, which is indefinite on the complexification and has nonzero zero divisors. The algebra $M_{3}(\mathbb{C})$ is simple, and the trace form $\operatorname{tr}(A^{*}B)$ is the positive definite form of the complex vector space; the determinant is a separate invariant of degree three. The definite form is the Euclidean geometry of the nine coordinates; the determinant is the algebraic condition of invertibility. The two are not the same, and the category keeps them separate.
 
@@ -266,7 +266,7 @@ $$
 $$
 in the complex reading, and $18,16,10,0$ in the real reading.
 
-The trace form is positive definite, with isotropic set $\{0\}$; there is no null cone. The determinant zero set is a cubic cone, not the null cone of the trace form. The biquaternion algebra has an indefinite quadratic form, a genuine null cone and a nonzero link; the comparison is the structural difference between the definite Euclidean geometry of $M_{3}$ and the indefinite geometry of $\mathbb{B}$.
+The trace form is positive definite, with null set $\{0\}$; there is no null cone. The determinant zero set is a cubic cone, not the null cone of the trace form. The biquaternion algebra has an indefinite quadratic form, a genuine null cone and a nonzero link; the comparison is the structural difference between the definite Euclidean geometry of $M_{3}$ and the indefinite geometry of $\mathbb{B}$.
 
 | Quantity | Value for $M_{3}(\mathbb{C})$ |
 |---|---|
@@ -276,7 +276,7 @@ The trace form is positive definite, with isotropic set $\{0\}$; there is no nul
 | Determinant | product of singular values up to phase |
 | Singular set | $\det=0$, complex dimension $8$, real codimension $2$ |
 | Rank strata | $9,8,5,0$ complex |
-| Isotropic vectors | $0$ only |
+| Null vectors | $0$ only |
 | Null cone | none |
 | Biquaternion null cone | genuine, with a link |
 

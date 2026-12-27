@@ -264,7 +264,7 @@ $$
 e^{\theta\tilde Q}=e^{\theta(1+i)}(e_t+\theta\vec Q).
 $$
 
-The vector part is null, but $N=2i\neq0$: the element is invertible. A null vector part is not a null element.
+The vector part is null, but $N=2i\neq0$: the element is invertible. A null vector part is not an N-null element.
 
 ### Case 4: A Non-Zero Nilpotent
 

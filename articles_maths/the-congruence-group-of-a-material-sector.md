@@ -53,7 +53,7 @@ which is the form's isometry subgroup intersected with the congruence maps. In t
 
 ## The Degenerate Parameters
 
-Let $g\in A$ be non-zero with $N(g)=0$, so $g$ is a zero divisor when $N$ is the algebra norm. The map $C_g$ is still defined and still maps $A^{-}$ into itself, but it is not invertible: its image is contained in the subset of $A^{-}$ obtained by multiplying a null element of $A$ on both sides, and its rank is strictly smaller than $\dim A^{-}$. In the biquaternion instance $g$ has rank one in the matrix image $M_2(\mathbb C)$ and $C_g$ has rank one on $\mathbb B_\Phi$; its image is the null line associated with $g$, and its kernel is a three-dimensional subspace. In general the drop of rank is governed by the left and right annihilators of $g$ and $\sigma(g)$; the annihilator geometry is [The Annihilators of a Non-Regular Element](the-annihilators-of-a-non-regular-element.html). The degenerate parameters are not elements of $G_N$ and are not used to define orbits.
+Let $g\in A$ be non-zero with $N(g)=0$, so $g$ is a zero divisor when $N$ is the algebra norm. The map $C_g$ is still defined and still maps $A^{-}$ into itself, but it is not invertible: its image is contained in the subset of $A^{-}$ obtained by multiplying a null element of $A$ on both sides, and its rank is strictly smaller than $\dim A^{-}$. In the biquaternion instance $g$ has rank one in the matrix image $M_2(\mathbb C)$ and $C_g$ has rank one on $\mathbb B_\Phi$; its image is the null line associated with $g$, and its kernel is a three-dimensional subspace. In general the drop of rank is governed by the left and right annihilators of $g$ and $\sigma(g)$; the annihilator geometry is [The Annihilators of an N-Null Element](the-annihilators-of-an-n-null-element.html). The degenerate parameters are not elements of $G_N$ and are not used to define orbits.
 
 ## The Biquaternion Instance
 
@@ -80,6 +80,6 @@ The congruence $C_g(x)=gx\sigma(g)$ maps $A^{-}$ into itself for every $g\in A$ 
 ## Further Reading
 
 - [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html). The orbits of the group on the level sets.
-- [The Annihilators of a Non-Regular Element](the-annihilators-of-a-non-regular-element.html). The rank drop of the degenerate parameters.
+- [The Annihilators of an N-Null Element](the-annihilators-of-an-n-null-element.html). The rank drop of the degenerate parameters.
 - [Congruence and the Stabiliser of a Form](congruence-and-the-stabiliser-of-a-form.html). The congruence action in the general form theory.
 - [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The biquaternion instance.

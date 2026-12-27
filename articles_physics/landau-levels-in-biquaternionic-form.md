@@ -282,7 +282,7 @@ introduced by Moshinsky and Szczepaniak. It is non-minimal in the precise sense 
 
 **2. Does the guiding-centre algebra have a sector interpretation?** The guiding-centre operators are central and commute with the Hamiltonian; their relation to the material and informational sectors is not explored.
 
-**3. What happens at the zero divisor cone?** The mechanical momenta are central Hermitian operators, and their eigenvalues are real; the null cone of $\mathbb{B}_{\Phi}$ is not reached. Whether a limiting field or a critical point brings the algebra closer to the cone is open.
+**3. What happens at the zero divisor cone?** The mechanical momenta are central Hermitian operators, and their eigenvalues are real; the N-null cone of $\mathbb{B}_{\Phi}$ is not reached. Whether a limiting field or a critical point brings the algebra closer to the cone is open.
 
 **4. Empirical content.** Nothing in the Landau-level reformulation distinguishes it from scalar Landau-level quantum physics.
 

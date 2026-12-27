@@ -50,13 +50,13 @@ so the three generators have the common norm $5$ and are mutually orthogonal.
 
 **Definition.** The **compact real form** of the triplet is the real space spanned by the three generators over the real numbers, $V_{1,\mathbb{R}}=\mathbb{R}J_x\oplus\mathbb{R}J_y\oplus\mathbb{R}J_z$, and its elements are the anti-Hermitian ones.
 
-**Proposition.** On the compact real form the restriction is positive definite, so its signature is $(3,0)$; on the complexified triplet it is split, and it admits isotropic vectors.
+**Proposition.** On the compact real form the restriction is positive definite, so its signature is $(3,0)$; on the complexified triplet it is split, and it admits null vectors.
 
-*Proof.* For a real combination $S=\sum c_kJ_k$ the value $g(S,S)=5\sum c_k^2$ is a sum of squares, which is positive unless all the coefficients vanish. On the complexification the element $J_x+iJ_y$ has $g$-square $5(1+i^2)=0$, so the form is isotropic and the complexified space is a hyperbolic plane orthogonal to the line of $J_z$.
+*Proof.* For a real combination $S=\sum c_kJ_k$ the value $g(S,S)=5\sum c_k^2$ is a sum of squares, which is positive unless all the coefficients vanish. On the complexification the element $J_x+iJ_y$ has $g$-square $5(1+i^2)=0$, so the form is null and the complexified space is a hyperbolic plane orthogonal to the line of $J_z$.
 
 **Corollary.** The complexified triplet decomposes as a hyperbolic plane and an orthogonal line, and the orthogonal group of the form is the complex rotation group of three dimensions.
 
-*Proof.* A non-degenerate symmetric form in three complex dimensions with an isotropic vector splits off a hyperbolic plane and leaves a line, and the isometry group of such a form is the rotation group.
+*Proof.* A non-degenerate symmetric form in three complex dimensions with a null vector splits off a hyperbolic plane and leaves a line, and the isometry group of such a form is the rotation group.
 
 **The reading.** The signature depends on the real form chosen: the compact form is definite, the complexification is split, and the passage between them is the passage from the group to its complexification.
 

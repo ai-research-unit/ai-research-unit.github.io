@@ -50,7 +50,7 @@
 
 *Proof.* A nilpotent element of the carrier is an element whose characteristic polynomial is $\lambda^{4}$, that is an element with $\operatorname{tr}(X^{2})=0$ and $\det X=0$; these are two independent conditions in the carrier of dimension seven, so the stratum has dimension five. The unit $E_{03}$ satisfies both and has rank one; the elements found by solving the two conditions from random starts have rank three and a single Jordan block.
 
-**Corollary.** The nilpotent stratum is the intersection of the isotropic cone of the trace form with the determinant hypersurface, and it is strictly smaller than either.
+**Corollary.** The nilpotent stratum is the intersection of the null cone of the trace form with the determinant hypersurface, and it is strictly smaller than either.
 
 *Proof.* $\operatorname{tr}(X^{2})=0$ alone does not force the determinant to vanish: the quadric carries elements of rank four with nonzero determinant, as the numerical sample shows.
 

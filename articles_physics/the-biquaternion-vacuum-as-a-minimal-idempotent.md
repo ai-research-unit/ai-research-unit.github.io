@@ -164,7 +164,7 @@ So
 $$
 \boxed{\,\langle\tilde Q_{\mathrm{id}}(\vec u)\rangle_{\natural} = 0 \quad\text{for every invertible element vector } \vec u}
 $$
-and the same computation with $\tilde\Pi_{\mathrm{id},--}$ gives $\langle\tilde\Pi_{\mathrm{id},--}\rangle_{\natural}=0$. In the language of the biquaternion norm, every minimal idempotent of $\mathbb{B}$ is a **null element**: it lies on the cone $\langle\tilde Q\rangle_{\natural}=0$, which is the zero-divisor cone and the framework's light cone. Equivalently, $\det\mathsf{M}_2(\tilde Q_{\mathrm{id}}(\vec u))=0$, since the biquaternion norm is $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)$.
+and the same computation with $\tilde\Pi_{\mathrm{id},--}$ gives $\langle\tilde\Pi_{\mathrm{id},--}\rangle_{\natural}=0$. In the language of the biquaternion norm, every minimal idempotent of $\mathbb{B}$ is a **N-null element**: it lies on the cone $\langle\tilde Q\rangle_{\natural}=0$, which is the zero-divisor cone and the framework's light cone. Equivalently, $\det\mathsf{M}_2(\tilde Q_{\mathrm{id}}(\vec u))=0$, since the biquaternion norm is $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)$.
 
 This is not an accident of the vacuum state; it is the algebra's statement about rank. A rank-one projector is a matrix of rank one, a rank-one matrix is singular, a singular matrix is a zero divisor, and the determinant-biquaternion norm detects exactly that. The vacuum is the simplest element of the algebra that has this property.
 
@@ -248,7 +248,7 @@ The minimal-idempotent interpretation is not a diminution of the field vacuum. I
 **Open.**
 - Whether a dynamics inside the framework selects a particular minimal idempotent, and by what mechanism, is not addressed by the algebra.
 - Whether the zero-divisor property of the vacuum has consequences for the framework's treatment of superselection sectors or of the theta vacuum is taken up in the companion articles on those subjects. What the zero-divisor property does to the *classical* reading of the field — the polar word fails on exactly this set, and the
-fields of definite value are the ones that sit on it with a density that never vanishes — is [The Domain of the Polar Decomposition: Regular Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-regular-elements-and-the-zero-divisor-cone.html), in
+fields of definite value are the ones that sit on it with a density that never vanishes — is [The Domain of the Polar Decomposition: N-Regular Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-n-regular-elements-and-the-zero-divisor-cone.html), in
 the fluid-physics block.
 
 ## The Zero-Point Sum, and Why Its Coefficient Is $2$ and Not $4$

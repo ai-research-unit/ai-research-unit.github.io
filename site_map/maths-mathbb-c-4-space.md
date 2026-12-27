@@ -62,7 +62,7 @@
 
 <a href="../articles_maths/the-flat-kahler-structure-of-c4.html">The Flat Kähler Structure of $\mathbb{C}^{4}$</a>
 
-<a href="../articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c4.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{4}$</a>
+<a href="../articles_maths/the-null-cone-of-the-bilinear-form-on-c4.html">The Null Cone of the Bilinear Form on $\mathbb{C}^{4}$</a>
 
 <a href="../articles_maths/the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^{3}$</a>
 

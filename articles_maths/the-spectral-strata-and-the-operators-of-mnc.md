@@ -8,7 +8,7 @@
 $$
 \dim S_\mu=n^2-\sum_i\mu_i^2+k,
 $$
-where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zariski open, and conjugation preserves every stratum.
+where $k$ is the number of parts; the N-regular stratum $\mu=(1,\dots,1)$ is Zariski open, and conjugation preserves every stratum.
 
 **Why the article is needed.** The four-stratum picture is the coarsest spectral partition. It is enough for the biquaternion algebra, where $n=2$ and there are two multiplicity patterns. It is not enough for $n=4$, where there are five patterns and the strata have five different dimensions. An article that speaks of "the Non-Radial set" as one object hides the five-fold refinement.
 
@@ -52,7 +52,7 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 
 ## The Zariski Topology
 
-**Proposition.** The regular stratum $S_{(1,\dots,1)}$ is Zariski open and dense, and its complement is the hypersurface $\Delta=0$.
+**Proposition.** The N-regular stratum $S_{(1,\dots,1)}$ is Zariski open and dense, and its complement is the hypersurface $\Delta=0$.
 
 *Proof.* The complement is the zero locus of the single polynomial $\Delta$, which is not identically zero.
 
@@ -70,7 +70,7 @@ where $k$ is the number of parts; the regular stratum $\mu=(1,\dots,1)$ is Zaris
 
 **The one-sided family.** $L_A$ preserves the stratification only when $A$ is a scalar, and otherwise it does not map strata to strata in a controlled way: the multiplicity pattern of $AX$ is not determined by those of $A$ and $X$.
 
-*Proof.* $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the regular stratum to the scalar locus.
+*Proof.* $\operatorname{rank}(AX)\le\operatorname{rank}A$, and the eigenvalues of $AX$ are not functions of those of $A$ and $X$. The example $X=\operatorname{diag}(1,2)$, $A=\operatorname{diag}(1,\tfrac12)$ sends the N-regular stratum to the scalar locus.
 
 **The two-sided family.** $T_{A,B}$ has the same freedom, with $\operatorname{rank}(AXB)\le\min(\operatorname{rank}A,\operatorname{rank}B)$ and no control over the multiplicities.
 
@@ -90,7 +90,7 @@ The homogeneity and the two invariances were checked at $n=2,3,4,5$: $\Delta(tX)
 
 The orbit dimensions were computed from the rank of the conjugation map: at $n=3$ the ranks are $6,4,0$ for the patterns $1+1+1$, $2+1$, $3$, matching $n^2-\sum\mu_i^2=6,4,0$; at $n=4$ the ranks are $12,10,0$ for $1+1+1+1$, $2+1+1$, $4$, matching $12,10,0$. Adding $k$ gives the stratum dimensions in the table.
 
-The two examples were computed: $\operatorname{diag}(1,2)$ lies in the regular stratum and $\operatorname{diag}(1,1)=\operatorname{diag}(1,\tfrac12)\operatorname{diag}(1,2)$ lies in the scalar locus, so $L_A$ crosses the stratification.
+The two examples were computed: $\operatorname{diag}(1,2)$ lies in the N-regular stratum and $\operatorname{diag}(1,1)=\operatorname{diag}(1,\tfrac12)\operatorname{diag}(1,2)$ lies in the scalar locus, so $L_A$ crosses the stratification.
 
 ## The Poset
 
@@ -114,17 +114,17 @@ The two examples were computed: $\operatorname{diag}(1,2)$ lies in the regular s
 
 **The reading.** The spectral stratification is preserved by the group of similarity transformations and by the transpose, and by nothing else in the two-sided family. The determinant stratification is preserved by the much larger group of the left and right multiplications with invertible parameters.
 
-## The Closure of the Regular Set
+## The Closure of the N-Regular Set
 
 **The statement.** The Radial set is the complement of the discriminant hypersurface, hence is Zariski open and dense, and its complement is a single irreducible hypersurface for $n\ge2$.
 
-**The consequence.** Every spectral stratum other than the regular one lies in the closure of the regular stratum, and the stratification is the one induced by the vanishing of one polynomial.
+**The consequence.** Every spectral stratum other than the regular one lies in the closure of the N-regular stratum, and the stratification is the one induced by the vanishing of one polynomial.
 
 **The reading.** The discriminant is the only equation of the coarse picture, which is why the four-stratum split has two levels and the four-stratum picture has four.
 
 ## The Open Stratum
 
-**The statement.** The regular stratum is open and dense, and every other stratum is a proper closed subset of its closure.
+**The statement.** The N-regular stratum is open and dense, and every other stratum is a proper closed subset of its closure.
 
 **The consequence.** A random matrix is Radial with probability one, and a random one-parameter family meets the discriminant in isolated values of the parameter.
 
@@ -132,7 +132,7 @@ The two examples were computed: $\operatorname{diag}(1,2)$ lies in the regular s
 
 ## Summary
 
-The spectral partition refines the four strata by the multiplicity pattern, with dimensions $n^2-\sum\mu_i^2+k$ and one stratum per partition of $n$. The regular stratum is Zariski open and its complement is the discriminant hypersurface. Conjugation and the transpose preserve every stratum; the one-sided and two-sided families preserve none of them in general. The refinement survives from the biquaternion algebra, and the dimensions do not.
+The spectral partition refines the four strata by the multiplicity pattern, with dimensions $n^2-\sum\mu_i^2+k$ and one stratum per partition of $n$. The N-regular stratum is Zariski open and its complement is the discriminant hypersurface. Conjugation and the transpose preserve every stratum; the one-sided and two-sided families preserve none of them in general. The refinement survives from the biquaternion algebra, and the dimensions do not.
 
 ## Summary of Notation
 

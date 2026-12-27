@@ -104,7 +104,7 @@
 
 <a href="../articles_physics/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html">Velocity Space as Hyperbolic Geometry in Biquaternionic Form</a>
 
-<a href="../articles_physics/the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html">The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase</a>
+<a href="../articles_physics/the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase.html">The Celestial Sphere of the N-Null Cone: Null Directions, Chirality and the Phase</a>
 
 <a href="../articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html">Aberration and the Sky: The Boost as a Möbius Flow</a>
 
@@ -168,4 +168,4 @@
 
 <a href="../articles_physics/two-readings-of-one-transformation-a-comparison.html">Two Readings of One Transformation: A Comparison</a>
 
-<a href="../articles_physics/the-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The Null Cone Read Twice: The Speed Limit and the Third Law</a>
+<a href="../articles_physics/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law.html">The N-Null Cone Read Twice: The Speed Limit and the Third Law</a>

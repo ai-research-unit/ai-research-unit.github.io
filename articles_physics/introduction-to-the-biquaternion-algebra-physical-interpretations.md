@@ -38,7 +38,7 @@ Five rules, and the last one is the load-bearing one.
 | R4 | every mathematics article of the subsection is visible in its physics entry: as a link, as a stated result, or as an interpretation |
 | R5 | no derived article exists without at least one interpretation; the three articles taken whole from the archive are the only exceptions |
 
-**The exceptions, named.** Eight subsections of the first section take more than one entry, and each has a reason a physicist reads it as more than one object. *The Four-Dimensional Complex Space* takes the introduction and the algebraic vocabulary: the vocabulary is the ledger of what the framework posits and what it derives, and it is read before any other entry. *Matrix Representations* takes the AXF matrices and the Pauli pair: the axis-free integer display and the $2\times2$ image with its gamma frame are two displays of one algebra, and a reader chooses between them. *The Four Strata of Regularity and Radiality* takes six: the introduction, which carries the partition and the four regimes, the two indefinite slices, and the group of invertibles with the cone and the orders; the potency names; and the four strata themselves. The four strata are four regimes that a physicist names and uses — mass in motion, the rest frame, the light ray, the vacuum — and the other entries name a slice, a computation or a cone that the rest of the menu cites by name; folding any two into one file would lose the name. The two readings of the zero-divisor cone and the product of two unipotents are carried inside the partition, the two indefinite slices and the regular non-radial entry, and take no entry of their own. *The Biquaternion Spectral Theory* takes the spectrum and the biorthogonal reading: the spectral decomposition and the loss of orthogonality of its two pieces. *Polar Decomposition of Biquaternions* takes the H norm and the N norm: amplitude with frame, mass with angle. *The two ledgers* takes the two conservation identities, each a ledger of its own. *The operators* takes the operator entry of the algebra and the companion on operator chirality. *The analysis, the transform and the singular sets* takes five: the derivative and the transform, the harmonic reading of the transform, the exponential and its pairings, the symplectic form with the norm cone, and the quadratic map with its singular sets. Every other subsection takes one entry.
+**The exceptions, named.** Eight subsections of the first section take more than one entry, and each has a reason a physicist reads it as more than one object. *The Four-Dimensional Complex Space* takes the introduction and the algebraic vocabulary: the vocabulary is the ledger of what the framework posits and what it derives, and it is read before any other entry. *Matrix Representations* takes the AXF matrices and the Pauli pair: the axis-free integer display and the $2\times2$ image with its gamma frame are two displays of one algebra, and a reader chooses between them. *The Four Strata of N-Regularity and Radiality* takes six: the introduction, which carries the partition and the four regimes, the two indefinite slices, and the group of invertibles with the cone and the orders; the potency names; and the four strata themselves. The four strata are four regimes that a physicist names and uses — mass in motion, the rest frame, the light ray, the vacuum — and the other entries name a slice, a computation or a cone that the rest of the menu cites by name; folding any two into one file would lose the name. The two readings of the zero-divisor cone and the product of two unipotents are carried inside the partition, the two indefinite slices and the N-regular non-radial entry, and take no entry of their own. *The Biquaternion Spectral Theory* takes the spectrum and the biorthogonal reading: the spectral decomposition and the loss of orthogonality of its two pieces. *Polar Decomposition of Biquaternions* takes the H norm and the N norm: amplitude with frame, mass with angle. *The two ledgers* takes the two conservation identities, each a ledger of its own. *The operators* takes the operator entry of the algebra and the companion on operator chirality. *The analysis, the transform and the singular sets* takes five: the derivative and the transform, the harmonic reading of the transform, the exponential and its pairings, the symplectic form with the norm cone, and the quadratic map with its singular sets. Every other subsection takes one entry.
 
 One companion sits beside an entry, and a companion is not an exception. A companion reads a construction or a general statement that belongs to an entry but is not a subsection of the mathematics, so it takes no subsection of its own and changes no count of subsections. It is *Biquaternion Physical Interpretation of Operator Chirality*.
 
@@ -46,7 +46,7 @@ Every other subsection takes one entry, and the entry reads all of its mathemati
 
 ## The Order Is the Order of the Mathematics
 
-The mathematics orders its own category by dependency, and the restructure of its *Algebra* block has made that order a sequence of subsections: *The Four-Dimensional Complex Space* first, because it is the carrier every later subsection lives in; *The Four Products, their forms and their halves*, because a product is a rule on elements and a form is what a product preserves; *The Biquaternion Algebra Built with the Plain Bilinear Product*, the first product named; *Matrix Representations*, which are readings of the same algebra; *Subspaces of the Biquaternion Algebra*; *Algebraic Norms of the Biquaternions*; *Radiality* and *Regularity*, the two predicates on the spectrum and the norm; *The Four Strata of Regularity and Radiality*, the two predicates read together; *The Squaring Map and Its Fibres* and *The Peirce Decompositions*, the two constructions an element is reached by; *The Biquaternion Spectral Theory*; *Polar Decomposition of Biquaternions*; *Algebra with the K Norm*; *The Modules in the Biquaternion Algebra*; and *The Structures of the Biquaternion Algebra*, which classifies the algebra among its neighbours. The operators and the tensor products close the block. The topology, the analysis and the geometry come last, because each is a structure *on* the algebra.
+The mathematics orders its own category by dependency, and the restructure of its *Algebra* block has made that order a sequence of subsections: *The Four-Dimensional Complex Space* first, because it is the carrier every later subsection lives in; *The Four Products, their forms and their halves*, because a product is a rule on elements and a form is what a product preserves; *The Biquaternion Algebra Built with the Plain Bilinear Product*, the first product named; *Matrix Representations*, which are readings of the same algebra; *Subspaces of the Biquaternion Algebra*; *Algebraic Norms of the Biquaternions*; *Radiality* and *Regularity*, the two predicates on the spectrum and the norm; *The Four Strata of N-Regularity and Radiality*, the two predicates read together; *The Squaring Map and Its Fibres* and *The Peirce Decompositions*, the two constructions an element is reached by; *The Biquaternion Spectral Theory*; *Polar Decomposition of Biquaternions*; *Algebra with the K Norm*; *The Modules in the Biquaternion Algebra*; and *The Structures of the Biquaternion Algebra*, which classifies the algebra among its neighbours. The operators and the tensor products close the block. The topology, the analysis and the geometry come last, because each is a structure *on* the algebra.
 
 The spin comes last inside the geometry. In the mathematics the carrier articles sit in *Geometry → Spin Geometry*, after the rotations, the Lorentz group, the unitary group and the Krein groups. That position is not an accident of filing. A spin is a weight of a representation of the rotation, and the rotation is a geometric object, so the spin cannot precede the rotation. Read from the algebra, the spin looks like a property of the module, which is why a physics list built from the algebra files it there.
 
@@ -71,7 +71,7 @@ Every interpretation carries its boundary. The boundary says what it does not cl
 
 An interpretation does not derive the physics from the algebra. It identifies which physical object the algebraic structure is. The dynamics belongs to the other physics categories of the corpus.
 
-Five entries carry their source table under the older heading *The Results It Uses*: the two archive survivors — *The Two Sectors: The Hermitian Split and the Four Bridges* and *Introduction to the Four Strata of Regularity and Radiality* — *The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis*, *Biorthogonal Quantum Mechanics and the Biquaternion Spectrum*, and the companion *Biquaternion Physical Interpretation of Operator Chirality*. In the biorthogonal entry, the normality criterion and the spectral theorem for a normal element are proved in *The Biquaternion Eigenvalue Decomposition*, a mathematics article outside the *Biquaternions* category, because no article of that block states them. Two further articles of the corpus predate the template in other categories — *Wave–Particle Duality and the Fourier Transform* and *The Fubini–Study Geometry and the Biquaternion Norm* — and link their sources in prose. Every other entry of the derived sections follows the four-part form.
+Five entries carry their source table under the older heading *The Results It Uses*: the two archive survivors — *The Two Sectors: The Hermitian Split and the Four Bridges* and *Introduction to the Four Strata of N-Regularity and Radiality* — *The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis*, *Biorthogonal Quantum Mechanics and the Biquaternion Spectrum*, and the companion *Biquaternion Physical Interpretation of Operator Chirality*. In the biorthogonal entry, the normality criterion and the spectral theorem for a normal element are proved in *The Biquaternion Eigenvalue Decomposition*, a mathematics article outside the *Biquaternions* category, because no article of that block states them. Two further articles of the corpus predate the template in other categories — *Wave–Particle Duality and the Fourier Transform* and *The Fubini–Study Geometry and the Biquaternion Norm* — and link their sources in prose. Every other entry of the derived sections follows the four-part form.
 
 Labels are used where an entry is long enough to need them. The long algebra entries label every reading, with a letter after the section label; the carriers entry labels its readings in bold; the three spin entries number theirs from one. A reader citing a spin reading cites the number, and a reader citing a companion cites a section.
 
@@ -79,7 +79,7 @@ Labels are used where an entry is long enough to need them. The long algebra ent
 
 Four sections and twenty-one subsections. The category holds fifty-six articles, this introduction included: the physical reading of the algebra in the first two sections, and the readings of the algebraic strata on the material slice and on the informational slice in the last two.
 
-Fourteen subsections of the first section carry the names and the order of fourteen subsections of the mathematics *Algebra* block, as that block stands after its restructure: *The Four-Dimensional Complex Space*, *The Four Products, their forms and their halves*, *Matrix Representations*, *Algebraic Norms of the Biquaternions*, *Radiality in the Biquaternion Algebra*, *Regularity in the Biquaternion Algebra*, *The Four Strata of Regularity and Radiality*, *The Squaring Map and Its Fibres in the Biquaternion Algebra*, *The Peirce Decompositions of the Biquaternion Algebra*, *The Biquaternion Spectral Theory*, *Polar Decomposition of Biquaternions*, *Algebra with the K Norm*, *The Modules in the Biquaternion Algebra*, and *The Structures of the Biquaternion Algebra*. The remaining Algebra subsections are read inside these entries, as rule R4 records. Three subsections of this side read no Algebra subsection: *The two ledgers*, which holds the two conservation identities that read the scalar part and the norm together, *The operators*, which reads *Operators on the Algebra of Biquaternions* and *Operators on the Operators of the Biquaternion Algebra*, and *The analysis, the transform and the singular sets*, which reads the *Analysis* block and the singular sets of the quadratic map.
+Fourteen subsections of the first section carry the names and the order of fourteen subsections of the mathematics *Algebra* block, as that block stands after its restructure: *The Four-Dimensional Complex Space*, *The Four Products, their forms and their halves*, *Matrix Representations*, *Algebraic Norms of the Biquaternions*, *Radiality in the Biquaternion Algebra*, *N-Regularity in the Biquaternion Algebra*, *The Four Strata of N-Regularity and Radiality*, *The Squaring Map and Its Fibres in the Biquaternion Algebra*, *The Peirce Decompositions of the Biquaternion Algebra*, *The Biquaternion Spectral Theory*, *Polar Decomposition of Biquaternions*, *Algebra with the K Norm*, *The Modules in the Biquaternion Algebra*, and *The Structures of the Biquaternion Algebra*. The remaining Algebra subsections are read inside these entries, as rule R4 records. Three subsections of this side read no Algebra subsection: *The two ledgers*, which holds the two conservation identities that read the scalar part and the norm together, *The operators*, which reads *Operators on the Algebra of Biquaternions* and *Operators on the Operators of the Biquaternion Algebra*, and *The analysis, the transform and the singular sets*, which reads the *Analysis* block and the singular sets of the quadratic map.
 
 ### The Biquaternion Universe and Its Objects — 32 articles
 
@@ -90,12 +90,12 @@ Fourteen subsections of the first section carry the names and the order of fourt
 | Matrix Representations | 2 | $M_4(\mathbb{C})$ Axis-Free Representation; $M_4(\mathbb{C})$ Pauli Representation |
 | Algebraic Norms of the Biquaternions | 1 | The Table of the Four Algebraic Norms |
 | Radiality in the Biquaternion Algebra | 1 | Radial Elements in the Biquaternion Algebra |
-| Regularity in the Biquaternion Algebra | 1 | Regular Elements in the Biquaternion Algebra |
-| The Four Strata of Regularity and Radiality | 6 | Introduction to the Four Strata of Regularity and Radiality; The Potencies of the Four Strata; The Regular Radial Stratum: Apotent Elements; The Regular Non-Radial Stratum: Scaled Unipotent Elements; The Non-Regular Radial Stratum: Scaled Idempotent Elements; The Non-Regular Non-Radial Stratum: Nilpotent Elements |
+| N-Regularity in the Biquaternion Algebra | 1 | N-Regular Elements in the Biquaternion Algebra |
+| The Four Strata of N-Regularity and Radiality | 6 | Introduction to the Four Strata of N-Regularity and Radiality; The Potencies of the Four Strata; The N-Regular Radial Stratum: Apotent Elements; The N-Regular Non-Radial Stratum: Scaled Unipotent Elements; The N-Null Radial Stratum: Scaled Idempotent Elements; The N-Null Non-Radial Stratum: Nilpotent Elements |
 | The Squaring Map and Its Fibres in the Biquaternion Algebra | 1 | The Squaring Map and Its Fibres in the Biquaternion Algebra |
 | The Peirce Decompositions of the Biquaternion Algebra | 1 | Peirce Decompositions of the Biquaternion Algebra |
 | The Biquaternion Spectral Theory | 2 | The Spectrum of a Biquaternion; Biorthogonal Quantum Mechanics and the Biquaternion Spectrum |
-| Polar Decomposition of Biquaternions | 2 | The Polar Decomposition of a Biquaternion; The Complete Polar Decomposition of a Regular Biquaternion |
+| Polar Decomposition of Biquaternions | 2 | The Polar Decomposition of a Biquaternion; The Complete Polar Decomposition of an N-Regular Biquaternion |
 | Algebra with the K Norm | 1 | Kr-Regularity and Degeneracy in the Biquaternion Algebra |
 | The Modules in the Biquaternion Algebra | 1 | The Regular Module in the Biquaternion Algebra |
 | The Structures of the Biquaternion Algebra | 1 | Classification of the Structures of the Biquaternion Algebra |
@@ -112,14 +112,14 @@ No subsection. The entries: The Two Sectors: The Hermitian Split and the Four Br
 | subsection | articles | the entries |
 | --- | ---: | --- |
 | The Material Sector: Element, Forms, Carriers and Analysis | 4 | The Element and the Conjugations in the Material Sector; The Forms, the Norms and the Mass Shell in the Material Sector; The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector; The Analysis, the Transform and the Singular Sets in the Material Sector |
-| The Four Strata of Regularity and Radiality in the Material Sector | 5 | Introduction to the Four Strata of Regularity and Radiality in the Material Sector; The Regular Radial Stratum in the Material Sector: Mass in Motion; The Regular Non-Radial Stratum in the Material Sector: Mass at Rest; The Non-Regular Radial Stratum in the Material Sector: Massless in Motion; The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum |
+| The Four Strata of N-Regularity and Radiality in the Material Sector | 5 | Introduction to the Four Strata of N-Regularity and Radiality in the Material Sector; The N-Regular Radial Stratum in the Material Sector: Mass in Motion; The N-Regular Non-Radial Stratum in the Material Sector: Mass at Rest; The N-Null Radial Stratum in the Material Sector: Massless in Motion; The N-Null Non-Radial Stratum in the Material Sector: The Vacuum |
 
 ### Biquaternion Universe Algebra in the Informational Sector — 9 articles
 
 | subsection | articles | the entries |
 | --- | ---: | --- |
 | The Informational Sector: Element, Forms, Carriers and Analysis | 4 | The Element and the Conjugations in the Informational Sector; The Forms, the Norms and the State Slice in the Informational Sector; The Carriers, the Operators and the Zero-Divisor Cone in the Informational Sector; The Analysis, the Transform and the Singular Sets in the Informational Sector |
-| The Four Strata of Regularity and Radiality in the Informational Sector | 5 | Introduction to the Four Strata of Regularity and Radiality in the Informational Sector; The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States; The Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State; The Non-Regular Radial Stratum in the Informational Sector: Pure States; The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element |
+| The Four Strata of N-Regularity and Radiality in the Informational Sector | 5 | Introduction to the Four Strata of N-Regularity and Radiality in the Informational Sector; The N-Regular Radial Stratum in the Informational Sector: Mixed and Polarised States; The N-Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State; The N-Null Radial Stratum in the Informational Sector: Pure States; The N-Null Non-Radial Stratum in the Informational Sector: The Zero Element |
 
 **Cross-category pointers.** Entries that an older reading of this category carried live elsewhere: *Four-Vectors and the Interval* and the material-sector Lorentz reading are in *Biquaternion Universe Relativity*; *States, Observables and the Born Weight* and *The Fubini–Study Geometry and the Biquaternion Norm* are in *Biquaternion Universe Quantum Physics*. The general Lorentz transformation is in *Biquaternion Universe Relativity*, in *The Lorentz Transformation*. The cross-category pointers are cited and are not entries of this category.
 
@@ -189,20 +189,20 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [Radial Elements in the Biquaternion Algebra](../articles_maths/radial-elements-in-the-biquaternion-algebra.html)
 - [Non-Radial Elements in the Biquaternion Algebra](../articles_maths/non-radial-elements-in-the-biquaternion-algebra.html)
 
-#### Regularity in the Biquaternion Algebra
+#### N-Regularity in the Biquaternion Algebra
 
 - [The Scalar $N$ and the Annihilators in the Biquaternion Algebra](../articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html)
-- [Regular Elements in the Biquaternion Algebra](../articles_maths/regular-elements-in-the-biquaternion-algebra.html)
-- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html)
+- [N-Regular Elements in the Biquaternion Algebra](../articles_maths/n-regular-elements-in-the-biquaternion-algebra.html)
+- [N-Null Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/n-null-elements-in-the-biquaternion-algebra-zero-divisors.html)
 
-#### The Four Strata of Regularity and Radiality
+#### The Four Strata of N-Regularity and Radiality
 
-- [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html)
+- [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html)
 - [The Potencies of the Four Strata](../articles_maths/the-potencies-of-the-four-strata.html)
-- [The Regular Radial Stratum: Apotent Elements](../articles_maths/the-regular-radial-stratum-apotent-elements.html)
-- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html)
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html)
-- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html)
+- [The N-Regular Radial Stratum: Apotent Elements](../articles_maths/the-n-regular-radial-stratum-apotent-elements.html)
+- [The N-Regular Non-Radial Stratum: Scaled Unipotent Elements](../articles_maths/the-n-regular-non-radial-stratum-scaled-unipotent-elements.html)
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](../articles_maths/the-n-null-radial-stratum-scaled-idempotent-elements.html)
+- [The N-Null Non-Radial Stratum: Nilpotent Elements](../articles_maths/the-n-null-non-radial-stratum-nilpotent-elements.html)
 
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
@@ -236,23 +236,23 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 #### Peirce Data of the Four Strata
 
-- [The Peirce Data of the Regular Radial Stratum](../articles_maths/the-peirce-data-of-the-regular-radial-stratum.html)
-- [The Peirce Data of the Regular Non-Radial Stratum](../articles_maths/the-peirce-data-of-the-regular-non-radial-stratum.html)
-- [The Peirce Data of the Non-Regular Radial Stratum](../articles_maths/the-peirce-data-of-the-non-regular-radial-stratum.html)
-- [The Peirce Data of the Non-Regular Non-Radial Stratum](../articles_maths/the-peirce-data-of-the-non-regular-non-radial-stratum.html)
+- [The Peirce Data of the N-Regular Radial Stratum](../articles_maths/the-peirce-data-of-the-n-regular-radial-stratum.html)
+- [The Peirce Data of the N-Regular Non-Radial Stratum](../articles_maths/the-peirce-data-of-the-n-regular-non-radial-stratum.html)
+- [The Peirce Data of the N-Null Radial Stratum](../articles_maths/the-peirce-data-of-the-n-null-radial-stratum.html)
+- [The Peirce Data of the N-Null Non-Radial Stratum](../articles_maths/the-peirce-data-of-the-n-null-non-radial-stratum.html)
 
 #### Polar Decomposition of Biquaternions
 
 - [The Polar Decomposition of a Biquaternion](../articles_maths/the-polar-decomposition-of-a-biquaternion.html)
-- [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html)
-- [Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
-- [The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
-- [The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
-- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html)
-- [Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html)
-- [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html)
-- [The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html)
-- [The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces.html)
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)
+- [Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)
+- [The Quaternion Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)
+- [The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)
+- [The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)
+- [Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion](../articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html)
+- [Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion](../articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-n-regular-biquaternion.html)
+- [The Complete Polar Decomposition of an N-Null Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-null-biquaternion.html)
+- [The Complete Polar Decomposition of an N-Regular Biquaternion and Remarkable Subspaces](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion-and-remarkable-subspaces.html)
 
 #### Algebra with the K Norm
 
@@ -322,10 +322,10 @@ The headings are the menu's headings, not this category's. Where a menu section 
 ##### Operators on the four strata
 
 - [Introduction to the Operators on the four strata](../articles_maths/introduction-to-the-operators-on-the-four-strata.html)
-- [One-Sided Operators on the Regular stratum](../articles_maths/one-sided-operators-on-the-regular-stratum.html)
-- [Two-Sided Operators on the Regular stratum](../articles_maths/two-sided-operators-on-the-regular-stratum.html)
-- [One-Sided Operators on the Non-Regular stratum](../articles_maths/one-sided-operators-on-the-non-regular-stratum.html)
-- [Two-Sided Operators on the Non-Regular stratum](../articles_maths/two-sided-operators-on-the-non-regular-stratum.html)
+- [One-Sided Operators on the N-Regular stratum](../articles_maths/one-sided-operators-on-the-n-regular-stratum.html)
+- [Two-Sided Operators on the N-Regular stratum](../articles_maths/two-sided-operators-on-the-n-regular-stratum.html)
+- [One-Sided Operators on the N-Null stratum](../articles_maths/one-sided-operators-on-the-n-null-stratum.html)
+- [Two-Sided Operators on the N-Null stratum](../articles_maths/two-sided-operators-on-the-n-null-stratum.html)
 
 ##### Rotors, Spins, Carriers and Closures
 
@@ -339,26 +339,26 @@ The headings are the menu's headings, not this category's. Where a menu section 
 ###### The Spin-Zero Centre Subspace
 
 - [Introduction to the Spin-Zero Centre Subspace](../articles_maths/the-spin-zero-centre-subspace.html)
-- [The Spin-Zero Centre Subspace and the Regular Split](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html)
+- [The Spin-Zero Centre Subspace and the N-Regular Split](../articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-split.html)
 - [The Spin-Zero Centre Subspace and the Radial Split](../articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html)
-- [The Spin-Zero Centre Subspace and the Regular and Radial Strata](../articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html)
+- [The Spin-Zero Centre Subspace and the N-Regular and Radial Strata](../articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-and-radial-strata.html)
 
 ###### The Spin-Half Biquaternion Space
 
 - [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html)
 - [The Three Levels of the Spin-Half Carrier](../articles_maths/the-three-levels-of-the-spin-half-carrier.html)
 - [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](../articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html)
-- [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html)
+- [The Spin-Half Biquaternion Space and the N-Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split.html)
 - [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html)
-- [The Spin-Half Biquaternion Space and the Regular and Radial Strata](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html)
+- [The Spin-Half Biquaternion Space and the N-Regular and Radial Strata](../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata.html)
 - [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
 
 ###### The Spin-One Anti-Hermitian Subspace
 
 - [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_maths/the-spin-one-anti-hermitian-subspace.html)
-- [The Spin-One Anti-Hermitian Subspace and the Regular Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html)
+- [The Spin-One Anti-Hermitian Subspace and the N-Regular Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-split.html)
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html)
-- [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html)
+- [The Spin-One Anti-Hermitian Subspace and the N-Regular and Radial Strata](../articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-and-radial-strata.html)
 - [The Peirce Coordinates of the Vector Part](../articles_maths/the-peirce-coordinates-of-the-vector-part.html)
 - [The Own Axis of an Element of the Vector Part](../articles_maths/the-own-axis-of-an-element-of-the-vector-part.html)
 
@@ -618,10 +618,10 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 - [The Forms, the Polarizations and the Norms in the Material Sector](../articles_maths/material-theory-forms-polarizations-and-norms.html)
 
-##### Regularity and Radiality
+##### N-Regularity and Radiality
 
-- [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html)
-- [The Four Strata of Regularity and Radiality in the Material Sector](../articles_maths/material-theory-four-strata-of-regularity-and-radiality.html)
+- [The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector](../articles_maths/material-theory-squaring-map-and-level-sets-of-n.html)
+- [The Four Strata of N-Regularity and Radiality in the Material Sector](../articles_maths/material-theory-four-strata-of-n-regularity-and-radiality.html)
 
 ##### Congruence and Orbits
 
@@ -653,7 +653,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 ##### Cones, Idempotents and Squaring
 
-- [The Null Cones, the Idempotents and the Squaring Map](../articles_maths/synthesis-the-null-cones-idempotents-and-the-squaring-map.html)
+- [The N-Null Cones, the Idempotents and the Squaring Map](../articles_maths/synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html)
 
 ##### Transfer and Limits
 
@@ -667,7 +667,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 
 The articles that the category carried before this derivation were retired as their readings were carried into the entries. No ARCHIVE subsection remains in the menu: the menu carries the fifty-six articles of the four sections above, this introduction included.
 
-Two articles survive whole: *The Two Sectors: The Hermitian Split and the Four Bridges*, in *The sectors and the carriers*, and *Introduction to the Four Strata of Regularity and Radiality*, in *The Four Strata of Regularity and Radiality*. This introduction is rewritten in place, because its subject is unchanged and its content is the new structure.
+Two articles survive whole: *The Two Sectors: The Hermitian Split and the Four Bridges*, in *The sectors and the carriers*, and *Introduction to the Four Strata of N-Regularity and Radiality*, in *The Four Strata of N-Regularity and Radiality*. This introduction is rewritten in place, because its subject is unchanged and its content is the new structure.
 
 ## The Limits of the Category
 

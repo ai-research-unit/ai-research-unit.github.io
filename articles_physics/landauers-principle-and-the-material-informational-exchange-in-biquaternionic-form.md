@@ -212,7 +212,7 @@ $$
 \boxed{\;Q \ge T\,\mathcal{S}(\tilde{Ϛ}_{\Psi})\;},
 $$
 
-so the cost is the entropy functional of the erased state, read in units of $T$. The material cost is thus controlled by the biquaternion norm that controls the entropy: a state near the null cone is cheap to erase, and the maximally mixed state is the most expensive, at $T\ln 2$.
+so the cost is the entropy functional of the erased state, read in units of $T$. The material cost is thus controlled by the biquaternion norm that controls the entropy: a state near the N-null cone is cheap to erase, and the maximally mixed state is the most expensive, at $T\ln 2$.
 
 ### A Worked Model
 

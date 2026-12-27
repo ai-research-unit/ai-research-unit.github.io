@@ -108,7 +108,7 @@ H(J\tilde Q)=H(\tilde Q),\qquad
 P(J\tilde Q)=-P(\tilde Q),\qquad
 N(J\tilde Q)=-N(\tilde Q).
 $$
-The signs come from the central factor: $H$ and $\mathrm{Kr}$ are insensitive to it, while $P$ and $N$ are quadratic in a complex-linear slot and change sign under $i^2=-1$. The map $J$ preserves the null sets of $N$ and of $\mathrm{Kr}$; on the sectors, where $P$ and $N$ are real, it interchanges their positive and negative values. The same computation on the polarizations gives, for $\tilde Q_1,\tilde Q_2\in\mathbb B$,
+The signs come from the central factor: $H$ and $\mathrm{Kr}$ are insensitive to it, while $P$ and $N$ are quadratic in a complex-linear slot and change sign under $i^2=-1$. The map $J$ preserves the N-null sets of $N$ and of $\mathrm{Kr}$; on the sectors, where $P$ and $N$ are real, it interchanges their positive and negative values. The same computation on the polarizations gives, for $\tilde Q_1,\tilde Q_2\in\mathbb B$,
 $$
 H(J\tilde Q_1,J\tilde Q_2)=H(\tilde Q_1,\tilde Q_2),\qquad
 \mathrm{Kr}(J\tilde Q_1,J\tilde Q_2)=\mathrm{Kr}(\tilde Q_1,\tilde Q_2),
@@ -141,7 +141,7 @@ The null cone of $\mathbb B_\Phi$ meets the rank-one idempotents of $\mathbb B_\
 $$
 \tilde Q=2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad |\vec n|=1,
 $$
-where $\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n\cdot\mathbf e)$ is the rank-one Hermitian idempotent of the opposite orientation. The identity is proved in the material and synthesis articles; this common-setting article only records it and points to [The Null Cones, Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) and to [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The squaring map sends $\mathbb B_\Phi$ to $\mathbb B_\Psi$ with image the negative cone, and the null cone is precisely the set where the square vanishes; the full computation is not repeated here.
+where $\tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n\cdot\mathbf e)$ is the rank-one Hermitian idempotent of the opposite orientation. The identity is proved in the material and synthesis articles; this common-setting article only records it and points to [The Null Cones, Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html) and to [The Four Strata of N-Regularity and Radiality in the Material Sector](material-theory-four-strata-of-n-regularity-and-radiality.html). The squaring map sends $\mathbb B_\Phi$ to $\mathbb B_\Psi$ with image the negative cone, and the null cone is precisely the set where the square vanishes; the full computation is not repeated here.
 
 ## Limits
 
@@ -170,5 +170,5 @@ The star splits $\mathbb B$ into $\mathbb B_\Psi=\{q_te_t+i\vec q'\}$ and $\math
 - [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html). The Jordan and Lie structures of the sectors.
 - [The Exchange Between the Two Sectors](the-exchange-between-the-two-sectors.html). The general linear exchange.
 - [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The general multiplicative exchange.
-- [The Null Cones, Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html). The idempotent bridge.
-- [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The material strata.
+- [The Null Cones, Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The idempotent bridge.
+- [The Four Strata of N-Regularity and Radiality in the Material Sector](material-theory-four-strata-of-n-regularity-and-radiality.html). The material strata.

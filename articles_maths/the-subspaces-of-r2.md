@@ -35,8 +35,8 @@ gives the cases at $n=2$: two distinct lines have $U\cap W=\{0\}$ and $U+W=\math
 
 **Flags.** A **full flag** is $0\subset U_{1}\subset\mathbb{R}^{2}$ with $U_{1}$ a line; the set of full flags is the space of lines, $\mathbb{RP}^{1}$.
 
-**The orthogonal complement.** Given a nondegenerate symmetric form $G$ of inertia $(2,0)$ or $(1,1)$, the $G$-orthogonal complement of a line $U=\mathbb{R}u$ is $U^{\perp}=\{x:b_{G}(x,u)=0\}$, a line; $U\perp U$ exactly when $u$ is **isotropic**, $q_{G}(u)=0$.
-- Inertia $(2,0)$: no nonzero isotropic vector, $U\cap U^{\perp}=\{0\}$ and $\mathbb{R}^{2}=U\oplus U^{\perp}$ for every line; the orthogonal complement is the Euclidean perpendicular (*The Euclidean Plane*).
-- Inertia $(1,1)$: two isotropic lines, the **null directions**, each equal to its own orthogonal complement; for a non-null line $U$, $\mathbb{R}^{2}=U\oplus U^{\perp}$ still holds, and for $U$ null, $U=U^{\perp}$ and $U$ is the only line orthogonal to itself (*The Lorentzian Plane*).
+**The orthogonal complement.** Given a nondegenerate symmetric form $G$ of inertia $(2,0)$ or $(1,1)$, the $G$-orthogonal complement of a line $U=\mathbb{R}u$ is $U^{\perp}=\{x:b_{G}(x,u)=0\}$, a line; $U\perp U$ exactly when $u$ is **null**, $q_{G}(u)=0$.
+- Inertia $(2,0)$: no nonzero null vector, $U\cap U^{\perp}=\{0\}$ and $\mathbb{R}^{2}=U\oplus U^{\perp}$ for every line; the orthogonal complement is the Euclidean perpendicular (*The Euclidean Plane*).
+- Inertia $(1,1)$: two null lines, the **null directions**, each equal to its own orthogonal complement; for a non-null line $U$, $\mathbb{R}^{2}=U\oplus U^{\perp}$ still holds, and for $U$ null, $U=U^{\perp}$ and $U$ is the only line orthogonal to itself (*The Lorentzian Plane*).
 
 **Summary.** The subspaces of $\mathbb{R}^{2}$ are $\{0\}$, the lines and $\mathbb{R}^{2}$; the lines form $\mathbb{RP}^{1}\cong S^{1}$ and are the kernels of the nonzero functionals; the dimension formula governs the lattice; for a form of inertia $(2,0)$ the orthogonal complement is a line transverse to the given one for every line, while for inertia $(1,1)$ the two null lines are self-orthogonal.

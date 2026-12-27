@@ -27,13 +27,13 @@ The decomposition into the positive and negative definite parts is not canonical
 
 ## The Witt Index
 
-A **totally isotropic** subspace is a subspace $W$ with $N|_W=0$ (equivalently $b_N|_W=0$). The **Witt index** of $V$ is the maximal dimension of a totally isotropic subspace. For a non-degenerate real quadratic form of signature $(p,q)$,
+A **totally null** subspace is a subspace $W$ with $N|_W=0$ (equivalently $b_N|_W=0$). The **Witt index** of $V$ is the maximal dimension of a totally null subspace. For a non-degenerate real quadratic form of signature $(p,q)$,
 $$
 \operatorname{Wit}(V,N)=\min(p,q).
 $$
-The isotropic cone $\{N=0\}$ is the union of the maximal isotropic subspaces; its topology is [The Topology of the Null Cone](the-topology-of-the-null-cone.html).
+The null cone $\{N=0\}$ is the union of the maximal null subspaces; its topology is [The Topology of the N-Null Cone](the-topology-of-the-n-null-cone.html).
 
-**Witt's theorem.** Two isometric subspaces of a non-degenerate quadratic space are carried to each other by an isometry of the whole space; the isometry group is transitive on the maximal isotropic subspaces and on the non-degenerate subspaces of a given type. The orthogonal group and the orbits are [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html).
+**Witt's theorem.** Two isometric subspaces of a non-degenerate quadratic space are carried to each other by an isometry of the whole space; the isometry group is transitive on the maximal null subspaces and on the non-degenerate subspaces of a given type. The orthogonal group and the orbits are [The Orthogonal Group and the Orbits on the Level Sets](the-orthogonal-group-and-the-orbits-on-the-level-sets.html).
 
 ## The Two Forms Together
 

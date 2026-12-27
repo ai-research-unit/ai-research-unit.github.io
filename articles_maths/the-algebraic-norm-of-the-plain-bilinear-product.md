@@ -66,9 +66,9 @@ carries the zero-divisor cone $\mathcal N=\{N=0\}$ onto the complex cone $\mathc
 
 **Remark (the complement has no sign partition).** The plain norm is complex-valued, so it does not divide the complement of its null set by sign. The zero set is a complex hypersurface, of real codimension $2$ in the real eight-dimensional algebra, and its complement is the connected open dense set $\{\tilde Q:P(\tilde Q)\neq0\}$. The sign partition appears only on real slices: on the real quaternion subspace $\mathbb{B}_{H}$, where $P$ is real with inertia $(1,3)$, the complement is the union of the two open sets $\{P>0\}$ and $\{P<0\}$.
 
-**Proposition (the cone on the real slices).** The complex cone meets a real slice of definite sign only at the origin; on the real quaternion subspace $\mathbb{B}_{H}$ it cuts the Lorentzian null cone of inertia $(1,3)$, of real dimension $3$, whose link in the unit sphere $S^{3}$ is $S^{2}\sqcup S^{2}$. On the vector subspace $\mathbb{B}_{V}=\mathbb{C}^{3}$ it cuts the isotropic cone $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, of complex dimension $2$ and real dimension $4$.
+**Proposition (the cone on the real slices).** The complex cone meets a real slice of definite sign only at the origin; on the real quaternion subspace $\mathbb{B}_{H}$ it cuts the Lorentzia null cone of inertia $(1,3)$, of real dimension $3$, whose link in the unit sphere $S^{3}$ is $S^{2}\sqcup S^{2}$. On the vector subspace $\mathbb{B}_{V}=\mathbb{C}^{3}$ it cuts the null cone $Q_x^{2}+Q_y^{2}+Q_z^{2}=0$, of complex dimension $2$ and real dimension $4$.
 
-*Proof.* On $\mathbb{B}_{\Psi}$ the norm is positive definite and on $\mathbb{B}_{\Phi}$ it is negative definite, so the zero set there is the origin. On $\mathbb{B}_{H}$ the equation is the quadratic cone of Lorentz signature $(1,3)$. On $\mathbb{B}_{V}$ the scalar coordinate is absent and the equation is the isotropic cone of $\mathbb{C}^{3}$.
+*Proof.* On $\mathbb{B}_{\Psi}$ the norm is positive definite and on $\mathbb{B}_{\Phi}$ it is negative definite, so the zero set there is the origin. On $\mathbb{B}_{H}$ the equation is the quadratic cone of Lorentz signature $(1,3)$. On $\mathbb{B}_{V}$ the scalar coordinate is absent and the equation is the null cone of $\mathbb{C}^{3}$.
 
 ## The Level Sets
 

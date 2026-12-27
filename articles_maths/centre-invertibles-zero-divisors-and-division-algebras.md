@@ -162,7 +162,7 @@ $$
 (a + bj)(a - bj) = a^2 - b^2 = z\bar z.
 $$
 
-If $a = \pm b$ and $z \neq 0$ then $z\bar z = 0$ and $z$ is a zero divisor. The two generators of the null cone are the idempotent-related elements $1 \pm j$:
+If $a = \pm b$ and $z \neq 0$ then $z\bar z = 0$ and $z$ is a zero divisor. The two generators of the N-null cone are the idempotent-related elements $1 \pm j$:
 
 $$
 (1 + j)(1 - j) = 1 - j^2 = 0.
@@ -194,7 +194,7 @@ Finite dimension is used at the step where injectivity of $\lambda_a$ is convert
 
 **Remark (where finite dimension enters).** Only in the last step: a non-surjective endomorphism of a finite-dimensional space has a non-zero kernel. Over an infinite-dimensional algebra the statement fails. On $\ell^2(\mathbb{N})$ the diagonal operator $D = \operatorname{diag}(1/2, 1/3, 1/4, \dots)$ is injective with dense but proper range, so it is not surjective and not an invertible element; yet $Dx = 0$ forces $x = 0$, and $xD = 0$ forces $x = 0$ because the adjoint $D^{*}$ is injective too. It is therefore a non-invertible that is neither a left nor a right zero divisor. The right shift is not a witness: it has the non-zero left inverse $T(y) = y_0 e_0$, so $TS = 0$ and $S$ is a right zero divisor.
 
-**Corollary (the biquaternion instance).** In $\mathbb{B}$ the invertibles are the elements with $\langle \tilde{Q} \rangle_{\natural} \neq 0$ and the non-invertibles are $\{0\} \cup \{\tilde{Q} \neq 0 : \langle \tilde{Q} \rangle_{\natural} = 0\}$, which is *Introduction to the Four Strata of Regularity and Radiality*, §*The Two Cases*.
+**Corollary (the biquaternion instance).** In $\mathbb{B}$ the invertibles are the elements with $\langle \tilde{Q} \rangle_{\natural} \neq 0$ and the non-invertibles are $\{0\} \cup \{\tilde{Q} \neq 0 : \langle \tilde{Q} \rangle_{\natural} = 0\}$, which is *Introduction to the Four Strata of N-Regularity and Radiality*, §*The Two Cases*.
 
 ## The Regular Module and Division Algebras
 
@@ -243,7 +243,7 @@ A unital associative algebra $A$ is a **division algebra** exactly when every no
 | $A^\times$ | Group of invertibles of $A$ |
 | $u^{-1}$ | Inverse of an invertible element $u$ |
 | $\operatorname{Ann}_\ell(z)$, $\operatorname{Ann}_r(z)$ | Left and right annihilator of $z$ |
-| $A_A$, ${}_A A$ | Regular right and left module |
+| $A_A$, ${}_A A$ | N-Regular right and left module |
 | $\mathbb{R}, \mathbb{C}, \mathbb{H}$ | The finite-dimensional division algebras over $\mathbb{R}$ |
 | $\mathbb{C}_{\mathrm{spl}}$ | Split complex numbers, zero divisors $\mathbb{R}(1\pm j)$ |
 | $\mathbb{C}_{\mathrm{dln}}$ | Dual numbers, zero divisors the maximal ideal $(\varepsilon)$ |

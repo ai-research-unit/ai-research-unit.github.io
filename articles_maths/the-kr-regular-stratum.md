@@ -22,7 +22,7 @@ so that $\langle\tilde Q\rangle_{\natural*}=|Q_t|^2-\lVert\vec Q\rVert^2$ is the
 
 ## Definition and Characterisation
 
-**Definition.** The **KreiN-regular stratum** is
+**Definition.** The **Krein-regular stratum** is
 
 $$
 \mathbb{B}^{\natural*}=\{\tilde Q:\langle\tilde Q\rangle_{\natural*}\neq0\}
@@ -51,7 +51,7 @@ the union of the **positive region** $\mathbb{B}^{\natural*}_+=\{\langle\tilde Q
 
 *Proof.* $|Q_t|>\lVert\vec Q\rVert\ge0$ gives $Q_t\neq0$; $|Q_t|<\lVert\vec Q\rVert$ gives $\vec Q\neq0$. The origin has value $0$ and lies in neither region.
 
-**Remark (the stratum is the set of non-isotropic elements).** An element is isotropic when its line is totally isotropic, that is, when the form vanishes identically on the line; the stratum is exactly the complement of that set. The word regular is used in the metric sense of the main article, not in the ring-theoretic sense of a non-zero-divisor.
+**Remark (the stratum is the set of non-null elements).** An element is null when its line is totally null, that is, when the form vanishes identically on the line; the stratum is exactly the complement of that set. The word regular is used in the metric sense of the main article, not in the ring-theoretic sense of a non-zero-divisor.
 
 ## The Two Signs
 
@@ -179,10 +179,10 @@ The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natura
 | components | two, $\mathbb{B}^{\natural*}_+$ and $\mathbb{B}^{\natural*}_-$ | one |
 | smoothness | open submanifold | smooth off the origin, apex at the origin |
 | homotopy type | $S^1\uplus S^5$ | $S^1\times S^5$ up to homotopy |
-| line $\mathbb{C}\tilde Q$ | non-degenerate, definite | totally isotropic |
+| line $\mathbb{C}\tilde Q$ | non-degenerate, definite | totally null |
 | algebraic classes | units and zero divisors | units and zero divisors |
 | closed under products | no | no |
-| closed under inversion | on the invertibles | on the isotropic units |
+| closed under inversion | on the invertibles | on the null units |
 
 **The two strata exhaust the algebra.** $\mathbb{B}=\mathbb{B}^{\natural*}\uplus\mathcal K$, and the partition is by the value alone. The comparison of the algebraic classes inside each stratum is the content of the two articles: here the classes are separated by the sign, there by the algebraic norm.
 
@@ -190,9 +190,9 @@ The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natura
 
 **Left multiplication.** If $\tilde Q$ is positive it is invertible, and $L_{\tilde Q}$ is a bijection of complex rank $4$. If $\tilde Q$ is negative, $L_{\tilde Q}$ has rank $4$ when $\tilde Q$ is invertible and rank $2$ when it is a zero divisor, by *The Relations of the Four Products*, §*The Annihilators*. The rank therefore follows the algebraic norm and not the Krein sign.
 
-**The two-sided operator.** The operator $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ is singular exactly on the algebraic null cone, by *Introduction to the Four Strata of Regularity and Radiality*, §*The Two Operator Loci*. On the positive region it is invertible throughout; on the negative region it is invertible exactly on the negative units and singular on the negative zero divisors.
+**The two-sided operator.** The operator $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ is singular exactly on the algebraic null cone, by *Introduction to the Four Strata of N-Regularity and Radiality*, §*The Two Operator Loci*. On the positive region it is invertible throughout; on the negative region it is invertible exactly on the negative units and singular on the negative zero divisors.
 
-**The polar decomposition.** The modulus–unit decomposition $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ requires $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, so it exists exactly on the group of invertibles. It therefore exists throughout the positive region, and on the negative region exactly off the zero divisors. The decomposition itself is *The Complete Polar Decomposition of a Regular Biquaternion*.
+**The polar decomposition.** The modulus–unit decomposition $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ requires $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, so it exists exactly on the group of invertibles. It therefore exists throughout the positive region, and on the negative region exactly off the zero divisors. The decomposition itself is *The Complete Polar Decomposition of an N-Regular Biquaternion*.
 
 **The adjoint.** The Krein adjoint is defined for every element, because the form is non-degenerate, so the stratum imposes no restriction on it; the operator theory is *J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra*.
 
@@ -203,7 +203,7 @@ The pair is $(\langle\tilde Q\rangle_{\natural*},\langle\tilde Q\rangle_{\natura
 | question | answer |
 |---|---|
 | definition | $\mathbb{B}^{\natural*}=\{\langle\tilde Q\rangle_{\natural*}\neq0\}=\{|Q_t|\neq\lVert\vec Q\rVert\}$ |
-| descriptions | complement of $\mathcal K$; non-isotropic line; non-degenerate real plane; definite restriction to the line |
+| descriptions | complement of $\mathcal K$; non-null line; non-degenerate real plane; definite restriction to the line |
 | components | positive region, homotopy $S^1$; negative region, homotopy $S^5$ |
 | parametrisations | $Q_t(e_t+W)$ with $Q_t\neq0$, $\lVert W\rVert<1$; $r(we_t+W)$ with $r>0$, $w\in D^2$, $W\in S^5$ |
 | homogeneity | level sets are the orbits $\mathrm{U}(1,3)/\mathrm{U}(3)$ and $\mathrm{U}(1,3)/\mathrm{U}(1,2)$ |
@@ -218,7 +218,7 @@ The stratum is the metric interior and exterior of the null set, taken together.
 
 | symbol | meaning |
 |---|---|
-| $\mathbb{B}^{\natural*}$ | the KreiN-regular stratum, the complement of $\mathcal K$ |
+| $\mathbb{B}^{\natural*}$ | the Krein-regular stratum, the complement of $\mathcal K$ |
 | $\mathbb{B}^{\natural*}_+$ | the positive region, $\langle\tilde Q\rangle_{\natural*}>0$ |
 | $\mathbb{B}^{\natural*}_-$ | the negative region, $\langle\tilde Q\rangle_{\natural*}<0$ |
 | $\mathcal K$ | the null set, $\langle\tilde Q\rangle_{\natural*}=0$ |
@@ -234,13 +234,13 @@ The stratum is the metric interior and exterior of the null set, taken together.
 
 ## Further Reading
 
-- [The Kr-degenerate stratum](the-kr-degenerate-stratum.html), for the null set, the doubly null Peirce lines and the isotropic units.
+- [The Kr-degenerate stratum](the-kr-degenerate-stratum.html), for the null set, the doubly null Peirce lines and the null units.
 - [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html), for the partition, the Krein cone, the two partitions of the algebra, and the four reasons why no spectral split is available.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the form, its Gram matrix and its inertia.
 - [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html), for the line criterion and the two partitions of the algebra.
 - [The Fundamental Symmetry of the Form](the-fundamental-symmetry-of-the-form.html), for the fundamental symmetry and the bridge.
 - [The Krein Level Sets and the Hyperbolic Structure](the-krein-level-sets-and-the-hyperbolic-structure.html), for the level sets, their topology and the complex hyperbolic ball.
 - [The Krein Isometry Group and Its Cartan Decomposition](the-krein-isometry-group-and-its-cartan-decomposition.html), for the group $\mathrm{U}(1,3)$ and its action.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the multiplicative norm, the group of invertibles and the zero-divisor cone.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two-sided operator, the rank of left multiplication and the polar decomposition.
-- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ and its failure at the algebraic null cone.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the multiplicative norm, the group of invertibles and the zero-divisor cone.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the two-sided operator, the rank of left multiplication and the polar decomposition.
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ and its failure at the algebraic null cone.

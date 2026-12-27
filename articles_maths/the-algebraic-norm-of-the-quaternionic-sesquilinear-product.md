@@ -80,7 +80,7 @@ is closed, invariant under multiplication by positive real scalars and star-shap
 
 **Theorem (transitivity on the cone).** The isometry group $\mathrm{U}(1,3)$ of the Krein form acts transitively on $\mathcal K\setminus\{0\}$.
 
-*Proof.* This is the theorem of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*: first transitivity on the isotropic complex lines by Witt's extension theorem, then rescaling along a line by the stabiliser.
+*Proof.* This is the theorem of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*: first transitivity on the null complex lines by Witt's extension theorem, then rescaling along a line by the stabiliser.
 
 **Remark (the cone meets units and zero divisors alike).** The Krein cone is not the algebraic null cone: it contains the unit $e_t+\vec e_x$ with value $0$ and the zero divisor $e_t+i\vec e_x$ with value $0$. The positive region contains only invertible elements, and the zero-divisor set is contained in the closed set $\{\mathrm{Kr}\le0\}$, but neither inclusion is an equality: there are negative units, negative zero divisors, null units and null zero divisors. On the null set the algebraic norm $N$ is onto $\mathbb{C}$ (and onto $\mathbb{C}^{\times}$ on the punctured null set), so $N$ is not a function of $\mathrm{Kr}$ (*Kr-Regularity and Degeneracy in the Biquaternion Algebra*).
 
@@ -104,7 +104,7 @@ $$
 \mathbb{CH}^{3}=\mathrm{U}(1,3)\,/\,\bigl(\mathrm{U}(1)\times\mathrm{U}(3)\bigr).
 $$
 
-The phase circle acts freely on the positive level set, and its quotient is $\mathbb{CH}^{3}$; the isotropic boundary of the ball is the copy of $S^{5}$ of isotropic lines.
+The phase circle acts freely on the positive level set, and its quotient is $\mathbb{CH}^{3}$; the null boundary of the ball is the copy of $S^{5}$ of null lines.
 
 *Proof.* For the representative $e_t+\tilde Q_1$, $\mathrm{Kr}(e_t+\tilde Q_1)=1-\lVert\tilde Q_1\rVert^{2}$, so positivity is exactly $\lVert\tilde Q_1\rVert<1$; the boundary is $\lVert\tilde Q_1\rVert=1$, a copy of $S^{5}$ in $\mathbb{C}^{3}$; the stabiliser of the line $\mathbb{C}e_t$ is $\mathrm{U}(1)\times\mathrm{U}(3)$, giving the homogeneous space (*The Krein Level Sets and the Hyperbolic Structure*).
 
@@ -120,7 +120,7 @@ $$
 \mathrm{Kr}(\tilde Q_2)=\mathrm{Kr}(\tilde Q)=0,\qquad \tilde Q_2\tilde Q=2e_t,\qquad \mathrm{Kr}(\tilde Q_2\tilde Q)=4.
 $$
 
-*Proof.* $\tilde Q_2\tilde Q=e_t^{2}-\vec e_x^{2}=2e_t$; the values are $1-1=0$ and $\lvert 2\rvert^{2}=4$. The product of two null elements is regular in the Krein norm, and the product of two regular elements can be null, so no multiplicative law survives in either direction.
+*Proof.* $\tilde Q_2\tilde Q=e_t^{2}-\vec e_x^{2}=2e_t$; the values are $1-1=0$ and $\lvert 2\rvert^{2}=4$. The product of two null elements is Krein-regular, and the product of two Krein-regular elements can be null, so no multiplicative law survives in either direction.
 
 **Theorem (what the Krein norm decides).** The Krein norm does not decide invertibility: the positive region is contained in the invertible group and the zero-divisor set in $\{\mathrm{Kr}\le0\}$, but the cones overlap the two algebraic classes, as the examples of §*The Krein Cone* show. It is not definite and is not the topological norm; the topological norm is the square root of $H$. It is the indefinite real norm whose level sets carry the complex hyperbolic geometry and the Lorentzian hyperboloids.
 

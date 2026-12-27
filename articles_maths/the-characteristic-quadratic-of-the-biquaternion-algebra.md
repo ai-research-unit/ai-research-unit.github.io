@@ -148,7 +148,7 @@ For $\tilde Q=Q_te_t+\vec Q$ with $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2
 | $B^2=Q_x^2+Q_y^2+Q_z^2=(\vec Q,\vec Q)$ | Square of the vector part; $\operatorname{disc}p_{\tilde Q}=-4B^2$ |
 | $p_{\tilde Q}(X)=X^2-2Q_tX+N=(X-Q_t)^2+B^2$ | The characteristic quadratic |
 | $\lambda_\pm=Q_t\pm iB$ | Its roots, the eigenvalues of $\tilde Q$ |
-| $\mathcal N=\{N=0\}$ | The null cone, the locus of non-invertible elements |
+| $\mathcal N=\{N=0\}$ | The N-null cone, the locus of non-invertible elements |
 | $\mathcal S=\{B^2=0\}$ | The non-radial cone, the Non-Radial locus |
 | scalar line | The elements $Q_te_t$ with $\vec Q=0$ |
 

@@ -116,9 +116,9 @@ of inertia $(4,0)$.
 
 **Proof.** Substituting $Q_t = q_t$ and $Q_k = j q'_k$ in $\langle\tilde{Q}\rangle_{\natural} = \sum_\mu Q_\mu^2$ gives $q_t^2 + \sum_k (q'_k)^2$, because $(j q'_k)^2 = j^2 (q'_k)^2 = +(q'_k)^2$ — the sign is positive because the split complex unit satisfies $j^2 = +1$.
 
-This is the first structural difference from the biquaternion Hermitian subspace, where the split-biquaternion norm is the indefinite form $q_t^2 - \sum_k (q'_k)^2$ of inertia $(1,3)$, because the central unit there satisfies $i^2 = -1$. In the split algebra the split-biquaternion norm is definite on the sector, and there is **no isotropic cone of the split-biquaternion norm**.
+This is the first structural difference from the biquaternion Hermitian subspace, where the split-biquaternion norm is the indefinite form $q_t^2 - \sum_k (q'_k)^2$ of inertia $(1,3)$, because the central unit there satisfies $i^2 = -1$. In the split algebra the split-biquaternion norm is definite on the sector, and there is **no null cone of the split-biquaternion norm**.
 
-### The Hermitian Norm and Its Isotropic Cone
+### The Hermitian Norm and Its Null Cone
 
 The indefinite form on the sector is the **Hermitian norm** $\langle\tilde Q\rangle_{*} = \sum_\mu (q_\mu^2 - q'{}^2_\mu)$. On $\mathbb{B}_{\Psi}$ this is
 
@@ -126,7 +126,7 @@ $$
 \sum_{\mu\in\{t,x,y,z\}} (q_\mu^2 - q'{}^2_\mu) = q_t^2 - \left((q'_x)^2 + (q'_y)^2 + (q'_z)^2\right),
 $$
 
-of inertia $(1,3)$. Its isotropic cone is the three-dimensional cone
+of inertia $(1,3)$. Its null cone is the three-dimensional cone
 
 $$
 q_t^2 = (q'_x)^2 + (q'_y)^2 + (q'_z)^2,
@@ -140,7 +140,7 @@ the split analogue of the biquaternion null cone, but carried by the Hermitian f
 
 **Proof.** The split-biquaternion norm is positive definite on the subspace, so it vanishes only at the origin and every nonzero element is invertible, with $\tilde{Q}^{-1} = \tilde{Q}^{\natural}/\langle\tilde{Q}\rangle_{\natural}$. A nilpotent satisfies $\tilde{Q}^2 = 0$; by the square formula this forces $q_t^2 = |\vec q|^2$ and $q_t\vec q = 0$, hence $\vec q = 0$ and $q_t = 0$.
 
-So the isotropic cone of the Hermitian form is **not** the zero divisor set: every nonzero point of the cone is invertible. This is the sharpest difference from the biquaternion Hermitian subspace, where the isotropic cone and the zero divisors of the sector coincide. The absence of nilpotents holds here as it does there.
+So the null cone of the Hermitian form is **not** the zero divisor set: every nonzero point of the cone is invertible. This is the sharpest difference from the biquaternion Hermitian subspace, where the null cone and the zero divisors of the sector coincide. The absence of nilpotents holds here as it does there.
 
 ### The Idempotents
 
@@ -204,11 +204,11 @@ The Hermitian subspace is not a subalgebra, so it carries no intrinsic multiplic
 
 ## The Geometry of the Hermitian Subspace
 
-The Hermitian subspace is the fixed space of Hermitian conjugation, the positive eigenspace of the involution ${}^{*}$ of the algebra, and geometrically the invariant four-plane of the corresponding linear involution of $\mathbb{R}^8$. It is a Lorentzian subspace for the Hermitian scalar form: $g$ restricts to the real form $q_t^2 - \sum_k q'{}^2_k$ of inertia $(1,3)$ of *Split-Biquaternion Rotations and the Lorentz Group*, while the split-biquaternion norm restricts to the positive definite form $q_t^2 + \sum_k q'{}^2_k$ of inertia $(4,0)$ recorded in the notation table above. The null cone of $g$ is the cone $q_t^2 = \sum_k q'{}^2_k$; the restricted form being indefinite of inertia $(1,3)$, it has isotropic lines, and their projectivisation in $\mathbb{P}(\mathbb{B}_{\Psi})$ is a two-sphere. The motions it carries are the Lorentz group $SO(1,3)$ induced by the algebra units, the hyperbolic rotations of *Split-Biquaternions and Hyperbolic Geometry*.
+The Hermitian subspace is the fixed space of Hermitian conjugation, the positive eigenspace of the involution ${}^{*}$ of the algebra, and geometrically the invariant four-plane of the corresponding linear involution of $\mathbb{R}^8$. It is a Lorentzian subspace for the Hermitian scalar form: $g$ restricts to the real form $q_t^2 - \sum_k q'{}^2_k$ of inertia $(1,3)$ of *Split-Biquaternion Rotations and the Lorentz Group*, while the split-biquaternion norm restricts to the positive definite form $q_t^2 + \sum_k q'{}^2_k$ of inertia $(4,0)$ recorded in the notation table above. The null cone of $g$ is the cone $q_t^2 = \sum_k q'{}^2_k$; the restricted form being indefinite of inertia $(1,3)$, it has null lines, and their projectivisation in $\mathbb{P}(\mathbb{B}_{\Psi})$ is a two-sphere. The motions it carries are the Lorentz group $SO(1,3)$ induced by the algebra units, the hyperbolic rotations of *Split-Biquaternions and Hyperbolic Geometry*.
 
 ## Summary
 
-The Hermitian subspace $\mathbb{B}_{\Psi}$ is the fixed space of Hermitian conjugation, the set of elements $\tilde{Q} = q_t e_t + j q'_x \vec e_x + j q'_y \vec e_y + j q'_z \vec e_z$ with real scalar part and purely split-imaginary vector part; it is a real vector space of dimension $4$ with basis $e_t, j\vec e_x, j\vec e_y, j\vec e_z$. It is **not** a subalgebra, since $(j\vec e_x)(j\vec e_y) = \vec e_z$ leaves the subspace; but it is closed under the symmetrized product, which gives it the structure of a **Jordan algebra**, and the square of a Hermitian vector is a real scalar. The commutator of two Hermitian elements is $2\,\vec q_1\times\vec q_2$, an anti-Hermitian element, so the bracket lands in $\mathbb{B}_{\Phi}$. The split-biquaternion norm restricts to the positive definite form $N = q_t^2 + (q'_x)^2 + (q'_y)^2 + (q'_z)^2$ of inertia $(4,0)$, and consequently $\mathbb{B}_{\Psi}$ contains no zero divisor and no nilpotent; the indefinite form is the Hermitian form, of inertia $(1,3)$ and isotropic cone $q_t^2 = (q'_x)^2+(q'_y)^2+(q'_z)^2$, whose nonzero points are all units. The only idempotents in the subspace are $0$ and $e_t$; unlike the biquaternion case the nontrivial idempotents are not Hermitian. The image under $\digamma_{\mathrm{map}}$ is the set of conjugate pairs $(h, h^{\natural})$ in $\mathbb{H} \oplus \mathbb{H}$. Of the four involutions, Hermitian conjugation fixes the subspace pointwise, quaternion and split complex conjugations both negate its vector part, and anti-Hermitian conjugation is minus the identity; the subspace is complementary to $\mathbb{B}_{\Phi}$.
+The Hermitian subspace $\mathbb{B}_{\Psi}$ is the fixed space of Hermitian conjugation, the set of elements $\tilde{Q} = q_t e_t + j q'_x \vec e_x + j q'_y \vec e_y + j q'_z \vec e_z$ with real scalar part and purely split-imaginary vector part; it is a real vector space of dimension $4$ with basis $e_t, j\vec e_x, j\vec e_y, j\vec e_z$. It is **not** a subalgebra, since $(j\vec e_x)(j\vec e_y) = \vec e_z$ leaves the subspace; but it is closed under the symmetrized product, which gives it the structure of a **Jordan algebra**, and the square of a Hermitian vector is a real scalar. The commutator of two Hermitian elements is $2\,\vec q_1\times\vec q_2$, an anti-Hermitian element, so the bracket lands in $\mathbb{B}_{\Phi}$. The split-biquaternion norm restricts to the positive definite form $N = q_t^2 + (q'_x)^2 + (q'_y)^2 + (q'_z)^2$ of inertia $(4,0)$, and consequently $\mathbb{B}_{\Psi}$ contains no zero divisor and no nilpotent; the indefinite form is the Hermitian form, of inertia $(1,3)$ and null cone $q_t^2 = (q'_x)^2+(q'_y)^2+(q'_z)^2$, whose nonzero points are all units. The only idempotents in the subspace are $0$ and $e_t$; unlike the biquaternion case the nontrivial idempotents are not Hermitian. The image under $\digamma_{\mathrm{map}}$ is the set of conjugate pairs $(h, h^{\natural})$ in $\mathbb{H} \oplus \mathbb{H}$. Of the four involutions, Hermitian conjugation fixes the subspace pointwise, quaternion and split complex conjugations both negate its vector part, and anti-Hermitian conjugation is minus the identity; the subspace is complementary to $\mathbb{B}_{\Phi}$.
 
 ## Summary of Notation
 
@@ -224,7 +224,7 @@ The Hermitian subspace $\mathbb{B}_{\Psi}$ is the fixed space of Hermitian conju
 | $\tilde{Q}_1 \bullet \tilde{Q}_2 = \tfrac{1}{2}(\tilde{Q}_1\tilde{Q}_2 + \tilde{Q}_2\tilde{Q}_1)$ | Symmetrized (Jordan) product |
 | $[\tilde{Q}_1, \tilde{Q}_2] = 2\,\vec q_1\times\vec q_2$ | Commutator, an element of $\mathbb{B}_{\Phi}$ |
 | $\digamma_{\mathrm{map}}(\tilde{Q}) = (\tilde{Q}_+, \tilde{Q}_-)$ | Image in $\mathbb{H} \oplus \mathbb{H}$; $(h,h^{\natural})$ on $\mathbb{B}_{\Psi}$ |
-| $q_t^2 = (q'_x)^2 + (q'_y)^2 + (q'_z)^2$ | Isotropic cone of the Hermitian norm |
+| $q_t^2 = (q'_x)^2 + (q'_y)^2 + (q'_z)^2$ | Null cone of the Hermitian norm |
 | $SO(1,3)$ | Lorentz group acting on the Hermitian subspace |
 
 ## Further Reading

@@ -58,7 +58,7 @@ The corpus contains the eikonal twice already, in two different roles. *The Schr
 
 *Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free* carries the eikonal in its **exact complex** form, and it is the closer comparison. Bateman's representation writes a null Maxwell field as $C=d\alpha\wedge d\beta$ from two complex functions that are **required**, as a hypothesis, to obey $\partial\alpha\cdot\partial\alpha=\partial\beta\cdot\partial\beta=\partial\alpha\cdot\partial\beta=0$ in the complexified metric — which is the companion article's eikonal, written for two functions instead of one. Nothing forces it there: it is an assumption on the data, made so that the field built from them is null and duality-pure.
 
-Two differences from the WKB case have to be kept, because without them the two passages read as a contradiction. The corpus's Hamilton–Jacobi equation squares the gradient with the Hermitian form, $\vec\nabla_\Phi S\,\vec\nabla_\Phi S^{\natural}$, which is positive definite on a real gradient and therefore never vanishes — the WKB article says as much, remarking that the null cone is not reached by a phase gradient. The primary eikonal squares it with the complex quadratic form $N$, which is indefinite and does vanish, on the cone. And the Hamilton–Jacobi equation carries a right-hand side, twice the kinetic energy, where the primary eikonal is homogeneous.
+Two differences from the WKB case have to be kept, because without them the two passages read as a contradiction. The corpus's Hamilton–Jacobi equation squares the gradient with the Hermitian form, $\vec\nabla_\Phi S\,\vec\nabla_\Phi S^{\natural}$, which is positive definite on a real gradient and therefore never vanishes — the WKB article says as much, remarking that the N-null cone is not reached by a phase gradient. The primary eikonal squares it with the complex quadratic form $N$, which is indefinite and does vanish, on the cone. And the Hamilton–Jacobi equation carries a right-hand side, twice the kinetic energy, where the primary eikonal is homogeneous.
 
 In the derivation route the eikonal is **exact and primary**, and the wave equation is not a separate postulate but a consequence. The consequence is not the one usually expected. Both equations hold for the same function: every solution the programme constructs satisfies the eikonal *and* $\Box_\Phi\Sigma=0$, and neither is a limit of the other. The two relations that the algebraic constraint imposes on the solution multiply to the eikonal and cross-differentiate to the wave equation, which is the whole of the mechanism; the mathematics article carries the derivation and the checks.
 
@@ -74,7 +74,7 @@ The point for this article is the direction of the implication. In the corpus's 
 
 ## The Three Corpus Objects the Gradient Meets
 
-A null element of the algebra is not a new object in this corpus, and the three objects that the gradient lands on are already owned. What the derivation adds is that they are met **necessarily** rather than by choice.
+An N-null element of the algebra is not a new object in this corpus, and the three objects that the gradient lands on are already owned. What the derivation adds is that they are met **necessarily** rather than by choice.
 
 ### The Zero-Divisor Cone
 
@@ -82,7 +82,7 @@ The gradient is null in the sense of the biquaternion norm, so it lies on the ze
 
 ### The Celestial Sphere
 
-A null gradient has a direction, and the direction is a point of the celestial sphere, with the phase of the little group attached to it (*The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase*). In the corpus the sphere is the geometry of the massless shell, imported from the relativity of the null cone. In the derivation route it appears as the space in which the gradient of a differentiable function takes its values: the primary equation is a map from the domain into the null directions, and the phase is the freedom the direction leaves open.
+A null gradient has a direction, and the direction is a point of the celestial sphere, with the phase of the little group attached to it (*The Celestial Sphere of the N-Null Cone: Null Directions, Chirality and the Phase*). In the corpus the sphere is the geometry of the massless shell, imported from the relativity of the N-null cone. In the derivation route it appears as the space in which the gradient of a differentiable function takes its values: the primary equation is a map from the domain into the null directions, and the phase is the freedom the direction leaves open.
 
 ### The Shear-Free Congruence
 
@@ -189,7 +189,7 @@ Three agreements are worth naming, because they are what makes the derivation wo
 
 **The same cone.** The characteristic set of the corpus's four-dimensional gradient is the zero-divisor cone, since the determinant of its symbol matrix is the norm, and the primary equation says the gradient lies on that cone. The two frameworks are built on the same quadratic form; they differ in degree, not in cone.
 
-**The same locus of states.** The null cone on which the gradient lives is the locus on which the corpus's pure states sit. A theory whose fields live on the state locus is not a foreign body in this corpus, whatever its vocabulary.
+**The same locus of states.** The N-null cone on which the gradient lives is the locus on which the corpus's pure states sit. A theory whose fields live on the state locus is not a foreign body in this corpus, whatever its vocabulary.
 
 ## Summary
 
@@ -226,7 +226,7 @@ The last is the fork. Conjugation first gives the two strata and the corpus's qu
 - [The Algebrodynamical Programme: Nonlinear Cauchy–Riemann Conditions, Self-Quantized Charge, and Induced Causal Geometry](the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html), for the generating system, the self-duality, the quantised charge and the induced geometry.
 - [Null Electromagnetic Fields: Two Eikonals Force the Principal Direction to Be Geodesic and Shear-Free](null-electromagnetic-fields-two-eikonals-force-the-principal-direction-to-be-geodesic-and-shear-free.html), for Bateman's representation, the Mariot–Robinson theorem and the static null field.
 - [The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations, and the Two That Force Geodesy and Shear-Freeness](the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness.html), for the derivation of the two products $\kappa\digamma_{\mathrm{mxw},2}=0$ and $\sigma\digamma_{\mathrm{mxw},2}=0$ in the null tetrad, which is the link this article uses.
-- [The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase](the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html), for the sphere of null directions and the little-group phase.
+- [The Celestial Sphere of the N-Null Cone: Null Directions, Chirality and the Phase](the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase.html), for the sphere of null directions and the little-group phase.
 - [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html), for the cone as a topological object and its Lorentzian slices.
 - [The Schrödinger equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), for the eikonal as the short-wavelength limit, the relation this article inverts.
 - [Introduction to the Biquaternion Universe](introduction-to-the-biquaternion-universe.html), for the framework's own test of a structural hypothesis and its list of open questions.

@@ -34,7 +34,7 @@ Every item is sorted into established, obstacle with a known route, or obstacle 
 | Wilsonian running of the vacuum energy | no route; the target's shape is known |
 | de Sitter stability of a carried background | no route; needs $H$ and $U(\phi,H)$ |
 
-The Friedmann equations are $H^{2}=(8\pi/3)\rho-k/a^{2}+\Lambda/3$ and $a^{-1}d^{2}a/dt'^{2}=-(4\pi/3)(\rho+3p)+\Lambda/3$, and they are the Einstein equations on a homogeneous and isotropic ansatz, inheriting whatever status those have — no more. Because the framework has not derived the Einstein equations, it has not derived the Friedmann equations, and no cosmological result can be reported as a framework result while that ceiling holds.
+The Friedmann equations are $H^{2}=(8\pi/3)\rho-k/a^{2}+\Lambda/3$ and $a^{-1}d^{2}a/dt'^{2}=-(4\pi/3)(\rho+3p)+\Lambda/3$, and they are the Einstein equations on a homogeneous and null ansatz, inheriting whatever status those have — no more. Because the framework has not derived the Einstein equations, it has not derived the Friedmann equations, and no cosmological result can be reported as a framework result while that ceiling holds.
 
 ### 4. The two rank-two obstacles: the source and the thermodynamics
 

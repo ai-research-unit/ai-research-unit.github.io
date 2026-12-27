@@ -15,7 +15,7 @@ $$
 \Sigma_{10}=\{Q_+=Q_-\neq0\},\qquad
 \Sigma_{00}=\{Q_+=Q_-=0\}=\{0\}.
 $$
-The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no stratum has a defective stratum. The spectral criterion is *Radial and Non-Radial Splits in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and the Regular and Radial Strata*.
+The first index is the reduced norm ($1$ regular, $0$ degenerate), and the second is the spectrum ($1$ regular, $0$ degenerate). The article proves that all four are nonempty, describes each, computes its dimension and closure, and shows that no stratum has a defective stratum. The spectral criterion is *Radial and Non-Radial Splits in the Reduced Biquaternion Algebra*; the comparison of the conditions is *Relations between the Reduced Norm and the N-Regular and Radial Strata*.
 
 **Notation.** The element is $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $(i\vec u_{\mathrm r})^{2}=+1$, $i\vec u_{\mathrm r}=\vec u_{\mathrm r}i$ and $i^{2}=-1$; $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$; $Q_{\pm} = Q_t \mp iQ_r$; and $\breve Q=Q_+\Pi_{\mathrm{id},++} +Q_-\Pi_{\mathrm{id},--}$. The algebra, the unit criterion and the zero divisors are *Reduced Biquaternion Space*, *Norm and Invertibility in the Algebra of the Reduced Biquaternions* and *Zero Divisors of the Algebra of the Reduced Biquaternions*.
 
@@ -69,7 +69,7 @@ $$
 $$
 the union of the two full lines, which contains the origin $\Sigma_{00}$.
 
-*Proof.* The product $Q_+Q_-$ vanishes only when one factor vanishes. The condition $Q_+\neq Q_-$ excludes the origin, so exactly one factor is zero and the other is nonzero. If $Q_-=0$, then $\breve Q=Q_+\Pi_{\mathrm{id},++}$ with $Q_+\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},++}$; if $Q_+=0$, then $\breve Q=Q_-\Pi_{\mathrm{id},--}$ with $Q_-\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},--}$. The two lines meet only at the origin, which is excluded, so the components are disjoint. Each punctured line is homeomorphic to $\mathbb{C}^{\times}$ and is connected. The spectral decomposition is that of *Relations between the Reduced Norm and the Regular and Radial Strata*, §*The Zero Divisors Are Radial*. The closure adds the origin to each line.
+*Proof.* The product $Q_+Q_-$ vanishes only when one factor vanishes. The condition $Q_+\neq Q_-$ excludes the origin, so exactly one factor is zero and the other is nonzero. If $Q_-=0$, then $\breve Q=Q_+\Pi_{\mathrm{id},++}$ with $Q_+\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},++}$; if $Q_+=0$, then $\breve Q=Q_-\Pi_{\mathrm{id},--}$ with $Q_-\neq0$, which is $\mathbb{C}^{\times}\Pi_{\mathrm{id},--}$. The two lines meet only at the origin, which is excluded, so the components are disjoint. Each punctured line is homeomorphic to $\mathbb{C}^{\times}$ and is connected. The spectral decomposition is that of *Relations between the Reduced Norm and the N-Regular and Radial Strata*, §*The Zero Divisors Are Radial*. The closure adds the origin to each line.
 
 ## The stratum $\Sigma_{10}$: The Punctured Central Line
 
@@ -89,7 +89,7 @@ which contains the origin $\Sigma_{00}$.
 
 ## The stratum $\Sigma_{00}$: The Origin
 
-**Theorem (the doubly degenerate point).** The stratum $\Sigma_{00}$ is the singleton $\{0\}$, of complex dimension zero, and it is closed. It is the only element in both zero sets. Its spectrum is $\{0\}$, its characteristic polynomial is $X^{2}$, its minimal polynomial is $X$, its eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and its spectral decomposition is the one-term writing $0=0\cdot1$. It is the only nilpotent of the algebra, and it lies in the closure of every other stratum.
+**Theorem (the doubly N-null point).** The stratum $\Sigma_{00}$ is the singleton $\{0\}$, of complex dimension zero, and it is closed. It is the only element in both zero sets. Its spectrum is $\{0\}$, its characteristic polynomial is $X^{2}$, its minimal polynomial is $X$, its eigenspace is all of $\mathbb{B}_{\mathrm{red}}$, and its spectral decomposition is the one-term writing $0=0\cdot1$. It is the only nilpotent of the algebra, and it lies in the closure of every other stratum.
 
 *Proof.* The conditions $Q_+=Q_-=0$ give $Q_t = 0$ and $Q_r = 0$, hence $\breve Q=0$; conversely $0$ satisfies both. The spectrum, the polynomials and the eigenspace are the scalar formulas at $Q_t = 0$. If $\breve N^{k}=0$, then $N_+^{k}=0$ and $N_-^{k}=0$ in the field $\mathbb{C}$, so $N_+=N_-=0$; hence $0$ is the only nilpotent. The origin lies in the closure of $\Sigma_{11}$ because $\Sigma_{11}$ is dense, and in the closures of $\Sigma_{01}$ and $\Sigma_{10}$ by the two closure theorems.
 
@@ -163,8 +163,8 @@ No stratum has a defective stratum. Every element is semisimple: the minimal pol
 ## Further Reading
 
 - [Radial and Non-Radial Splits in the Reduced Biquaternion Algebra](radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html), for the spectral criterion, the eigenspaces and the scalar part.
-- [Relations between the Reduced Norm and the Regular and Radial Strata](relations-between-the-reduced-norm-and-the-regular-and-radial-strata.html), for the independence of the two conditions and the chain of invariants.
+- [Relations between the Reduced Norm and the N-Regular and Radial Strata](relations-between-the-reduced-norm-and-the-n-regular-and-radial-strata.html), for the independence of the two conditions and the chain of invariants.
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html), for the reduced norm and the unit criterion.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the two punctured idempotent lines.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the defective cone and the conditions inside the Non-Radial strata that are absent here.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the non-commutative four strata and the refinement by the minimal polynomial.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the non-commutative four strata and the refinement by the minimal polynomial.

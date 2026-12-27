@@ -92,7 +92,7 @@ $$
 \tilde q^2=\bigl[q_t^2-|\vec q|^2\bigr]e_t+2q_t\vec q,
 $$
 
-and the two coefficients cannot vanish together off the origin — the vector term forces the scalar part to vanish, and the central term then forces the vector part to vanish. The complexified block, where the central coefficient is a difference of *complex* squares, does the opposite, and its nilpotents fill the pure isotropic cone of real dimension four, the *pure* family of its zero divisors, the other family being the multiples of the nontrivial idempotents. Over $\mathbb{R}$ both families are empty.
+and the two coefficients cannot vanish together off the origin — the vector term forces the scalar part to vanish, and the central term then forces the vector part to vanish. The complexified block, where the central coefficient is a difference of *complex* squares, does the opposite, and its nilpotents fill the pure null cone of real dimension four, the *pure* family of its zero divisors, the other family being the multiples of the nontrivial idempotents. Over $\mathbb{R}$ both families are empty.
 
 ### The Definition
 
@@ -110,7 +110,7 @@ Were the class not empty, it would be a conjugation-stable class; as it is, the 
 
 ### The Criterion
 
-**An element is square-zero exactly when it is the origin: the criterion is $q_t=0$ and $\vec q=0$, that is $\tilde q=0$, and over $\mathbb{R}$ the pure elements with isotropic vector part reduce to the origin alone.**
+**An element is square-zero exactly when it is the origin: the criterion is $q_t=0$ and $\vec q=0$, that is $\tilde q=0$, and over $\mathbb{R}$ the pure elements with null vector part reduce to the origin alone.**
 
 **Theorem (the criterion for a square-zero element).** For $\tilde q\in\mathbb{H}$ the following are equivalent: $\tilde q^2=0$; the scalar part and the vector part both vanish, $q_t=0$ and $\vec q=0$; and $\tilde q=0$.
 
@@ -118,7 +118,7 @@ Were the class not empty, it would be a conjugation-stable class; as it is, the 
 
 **Corollary.** The square-zero set of the algebra is the singleton $\{0\}$, and the nilpotent class — the nonzero square-zero elements — is the empty set. The algebra therefore carries no nilpotent whatever, of index two or of any higher index.
 
-Over the complexified block the same computation passes through the complex bilinear form $(\vec Q,\vec Q)=Q_x^2+Q_y^2+Q_z^2$: the criterion there is $Q_t=0$ and $(\vec Q,\vec Q)=0$, a complex vector part on the isotropic cone, and the nilpotents are the nonzero elements of that cone, of real dimension four. The difference is exactly the passage from the sum of three real squares, which is positive definite, to the sum of three complex squares, which is isotropic on a cone.
+Over the complexified block the same computation passes through the complex bilinear form $(\vec Q,\vec Q)=Q_x^2+Q_y^2+Q_z^2$: the criterion there is $Q_t=0$ and $(\vec Q,\vec Q)=0$, a complex vector part on the null cone, and the nilpotents are the nonzero elements of that cone, of real dimension four. The difference is exactly the passage from the sum of three real squares, which is positive definite, to the sum of three complex squares, which is null on a cone.
 
 ### Index Two
 
@@ -134,7 +134,7 @@ If $\vec q=0$ then $\tilde q^3=q_t^3e_t$ vanishes only for $q_t=0$; if $\vec q\n
 
 ### The Nilpotent Cone Is Empty
 
-The set of square-zero elements is $\{0\}$, so the **nilpotent cone is the empty set**: there is no parametrisation of it, no real dimension to give, and no family of isotropic pure elements, the sum of squares of the vector subspace being definite. The emptiness is also the **criterion for an empty class**: a nonzero square-zero element would be a zero divisor, and the quaternion algebra has none (*Algebras: A General Introduction*). Over the complexified block the pure square $\vec Q^2=-(\vec Q,\vec Q)e_t$ is indefinite, the isotropic pure elements form a cone of complex dimension two, and the nilpotents fill it; the real block has none of them.
+The set of square-zero elements is $\{0\}$, so the **nilpotent cone is the empty set**: there is no parametrisation of it, no real dimension to give, and no family of null pure elements, the sum of squares of the vector subspace being definite. The emptiness is also the **criterion for an empty class**: a nonzero square-zero element would be a zero divisor, and the quaternion algebra has none (*Algebras: A General Introduction*). Over the complexified block the pure square $\vec Q^2=-(\vec Q,\vec Q)e_t$ is indefinite, the null pure elements form a cone of complex dimension two, and the nilpotents fill it; the real block has none of them.
 
 ### The Nilpotents and the Zero Divisors
 
@@ -160,7 +160,7 @@ Over $\mathbb{R}$ the disjointness is total: the idempotents are $0$ and $e_t$, 
 
 ### The Square-Zero Set and the Remarkable Subspaces
 
-A square-zero element of the complexified block is pure, and its vector part is isotropic. Over $\mathbb{R}$ the square-zero set is the origin, and the statement is that neither remarkable subspace contributes anything beyond it.
+A square-zero element of the complexified block is pure, and its vector part is null. Over $\mathbb{R}$ the square-zero set is the origin, and the statement is that neither remarkable subspace contributes anything beyond it.
 
 | Remarkable subspace | Square-zero elements |
 |---|---|
@@ -185,7 +185,7 @@ The square of the algebra is the square, and the criterion is $\tilde q^2=0$ if 
 
 The roots of $0$ are the origin alone, and they are the degeneracy of the general square-root problem at the central value $0$: the scalar branch gives $\zeta_t=0$ and the pure branch gives $\vec\zeta=0$, both returning the origin. This is the opposite of the roots of $+e_t$, which are invertible; a nonzero root of $0$ would be a nilpotent and a zero divisor.
 
-The nilpotent class is empty: there is no nilpotent cone, the set of square-zero elements is $\{0\}$, and the emptiness is the definiteness of the sum of squares, a nonzero pure element having the non-positive square $-|\vec q|^2e_t$ and a nonzero scalar the positive square $s^2e_t$. A nonzero nilpotent would be a zero divisor with itself, and the zero-divisor set of the algebra is empty; the two emptinesses are the same seen from two sides; no element is both an idempotent and a nonzero nilpotent, the two classes meeting only at the origin. The square-zero set meets neither the centre nor the vector subspace except at the origin. This is the opposite of the complexified block, whose nilpotents form the pure isotropic cone of real dimension four, and it is the folding recorded in *The Specificities of the Quaternion Algebra*.
+The nilpotent class is empty: there is no nilpotent cone, the set of square-zero elements is $\{0\}$, and the emptiness is the definiteness of the sum of squares, a nonzero pure element having the non-positive square $-|\vec q|^2e_t$ and a nonzero scalar the positive square $s^2e_t$. A nonzero nilpotent would be a zero divisor with itself, and the zero-divisor set of the algebra is empty; the two emptinesses are the same seen from two sides; no element is both an idempotent and a nonzero nilpotent, the two classes meeting only at the origin. The square-zero set meets neither the centre nor the vector subspace except at the origin. This is the opposite of the complexified block, whose nilpotents form the pure null cone of real dimension four, and it is the folding recorded in *The Specificities of the Quaternion Algebra*.
 
 ## Summary of Notation
 
@@ -211,7 +211,7 @@ The nilpotent class is empty: there is no nilpotent cone, the set of square-zero
 - [Square Roots of a General Element in the Quaternion Algebra](square-roots-of-a-general-element-in-the-quaternion-algebra.html), for the roots of the general quadratic $\tilde\zeta^2=\tilde q$, of which the roots of $0$ here are the degenerate case.
 - [Zero Divisors of the Quaternion Algebra](zero-divisors-of-the-quaternion-algebra.html), for the empty zero-divisor set and the two families of the complexified block.
 - [The Specificities of the Quaternion Algebra](the-specificities-of-the-quaternion-algebra.html), for the folding of the empty classes.
-- [Nilpotents](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), the complexified counterpart, for the pure isotropic cone, its real dimension four and the index-two theorem.
+- [Nilpotents](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), the complexified counterpart, for the pure null cone, its real dimension four and the index-two theorem.
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for nilpotents and their place in the structure of a finite-dimensional algebra.
 - T. Y. Lam, *A First Course in Noncommutative Rings* (Springer, 2nd ed. 2001), for nilpotents, units and the division property.
 - John H. Conway and Derek A. Smith, *On Quaternions and Octonions* (A K Peters, 2003), for the square of a quaternion and the behaviour of its vector part.

@@ -302,7 +302,7 @@ $$
 
 the right Peirce row of $\tilde\Pi_{\mathrm{id},++}$, not $S_{-}=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$. The two spaces are different subspaces: the row contains $\mathbb{B}_{++}\oplus\mathbb{B}_{+-}$ and $S_{-}$ contains $\mathbb{B}_{+-}\oplus\mathbb{B}_{--}$. They share the mixed line $\mathbb{B}_{+-}$ but are not equal. Chirality belongs to the left grouping, not to the involution.
 
-**The row is the co-spinor space.** The row $\chi\in\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ acts on the spinor $Ξ_{\mathrm{wfn}}\in S_{+}$ by the product $\chiΞ_{\mathrm{wfn}}$, which lands in $\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$; the coefficient is a bilinear form with no conjugation, and it is the scalar part of the product in the other order. The products $Ξ_{\mathrm{wfn}}\chi$ in turn fill the null cone, and the two strata of the cone are the two positions of the line $[Ξ_{\mathrm{wfn}}]$ relative to the hyperplane $\ker\chi$. The factorization is developed in §*The Cone as a Spinor–Co-Spinor Product* below.
+**The row is the co-spinor space.** The row $\chi\in\tilde\Pi_{\mathrm{id},++}\mathbb{B}$ acts on the spinor $Ξ_{\mathrm{wfn}}\in S_{+}$ by the product $\chiΞ_{\mathrm{wfn}}$, which lands in $\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$; the coefficient is a bilinear form with no conjugation, and it is the scalar part of the product in the other order. The products $Ξ_{\mathrm{wfn}}\chi$ in turn fill the N-null cone, and the two strata of the cone are the two positions of the line $[Ξ_{\mathrm{wfn}}]$ relative to the hyperplane $\ker\chi$. The factorization is developed in §*The Cone as a Spinor–Co-Spinor Product* below.
 
 **Left multiplication preserves the second index.** By the corner rule in the other order, $\mathbb{B}_{uv}\mathbb{B}_{st}\subseteq\delta_{vs}\mathbb{B}_{ut}$, so a corner is carried into the two corners of its **column**,
 
@@ -338,7 +338,7 @@ $$
 
 with complex coefficients. The products needed below are $\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++}$, $\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},++}=\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and the two vanishing products $\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_{\mathrm{id},++}=0$.
 
-**Proposition (the cone is the product set).** The set $\{Ξ_{\mathrm{wfn}}\chi:Ξ_{\mathrm{wfn}}\in S_{+},\chi\in S_{+}^{\vee}\}$ is exactly the null cone $\mathcal N$.
+**Proposition (the cone is the product set).** The set $\{Ξ_{\mathrm{wfn}}\chi:Ξ_{\mathrm{wfn}}\in S_{+},\chi\in S_{+}^{\vee}\}$ is exactly the N-null cone $\mathcal N$.
 
 *Proof.* Multiplying out, the Peirce coordinates of $Q=Ξ_{\mathrm{wfn}}\chi$ are
 
@@ -370,7 +370,7 @@ the same identity as $2Q_t=v^{\mathsf{T}}u$ of the rank-one model. **The trace o
 
 **Theorem (the pure stratum is the incidence).** For $Q=Ξ_{\mathrm{wfn}}\chi\neq0$ the spinor line $[Ξ_{\mathrm{wfn}}]$ lies in the hyperplane $\ker\chi$ exactly when $Q$ is pure.
 
-*Proof.* The condition $[Ξ_{\mathrm{wfn}}]\subset\ker\chi$ is $\varepsilon(\chi,Ξ_{\mathrm{wfn}})=0$, that is $Q_{t}=0$, that is the purity of $Q$ in the null cone. Off the pure stratum the two are transverse: the line and the hyperplane meet only in the zero vector.
+*Proof.* The condition $[Ξ_{\mathrm{wfn}}]\subset\ker\chi$ is $\varepsilon(\chi,Ξ_{\mathrm{wfn}})=0$, that is $Q_{t}=0$, that is the purity of $Q$ in the N-null cone. Off the pure stratum the two are transverse: the line and the hyperplane meet only in the zero vector.
 
 **Corollary (the quadric is a product of two projective lines).** The assignment $[Q]\mapsto([Ξ_{\mathrm{wfn}}],[\chi])$ is a bijection
 

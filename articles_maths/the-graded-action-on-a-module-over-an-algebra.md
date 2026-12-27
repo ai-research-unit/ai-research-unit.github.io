@@ -120,7 +120,7 @@ $$
 
 **Remark.** There is no general commutator relation between the twisted action and the original one, and none is claimed: the two actions agree on $A^+$ and satisfy $\rho(\alpha(a)) = \rho(a)$ for even $a$, while for odd $a$ the twisted operator is $-\rho(a)$. The sign rule of the article is the graded bracket of the single action, not a bracket between the two actions. The module-level form of the signed two-sided operator is the operator $L(a)\alpha$ of *The Signed Left Multiplication on an Algebra*, which is the regular action with the involution inserted in the middle of the operator.
 
-## The Regular and the Trivial Gradings
+## The N-Regular and the Trivial Gradings
 
 ### The Regular Module
 

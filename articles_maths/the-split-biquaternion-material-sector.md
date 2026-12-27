@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The split-biquaternion algebra $\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb H$ is the tensor product of the split complex algebra with the quaternions; equivalently it is $\mathbb H\oplus\mathbb H$ via the idempotents of $\mathbb C_{\mathrm{spl}}$. With the involution combining split conjugation and quaternion conjugation, both the material and the informational sectors have real dimension four and their algebra norm restricts to the same positive definite quadratic form. The four strata are therefore controlled entirely by the discriminant: the regular-radial and regular-non-radial strata are non-empty, the non-regular-radial stratum is empty, and the non-regular-non-radial stratum is the origin. This is the contrast with the biquaternion case, where $N$ is indefinite on the material sector and all four strata occur.
+The split-biquaternion algebra $\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb H$ is the tensor product of the split complex algebra with the quaternions; equivalently it is $\mathbb H\oplus\mathbb H$ via the idempotents of $\mathbb C_{\mathrm{spl}}$. With the involution combining split conjugation and quaternion conjugation, both the material and the informational sectors have real dimension four and their algebra norm restricts to the same positive definite quadratic form. The four strata are therefore controlled entirely by the discriminant: the N-regular-radial and N-regular-non-radial strata are non-empty, the N-null-radial stratum is empty, and the N-null-non-radial stratum is the origin. This is the contrast with the biquaternion case, where $N$ is indefinite on the material sector and all four strata occur.
 
 **Conventions.** $\mathbb C_{\mathrm{spl}}=\mathbb R\cdot1+\mathbb R\cdot j$ with $j^{2}=+1$; the split idempotents are $e_{\pm}=\tfrac12(1\pm j)$, $e_+^{2}=e_+$, $e_-^{2}=e_-$, $e_+e_-=0$, $e_++e_-=1$. The algebra is $\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb H$, with quaternion units $e_t=1,\vec e_x,\vec e_y,\vec e_z$ satisfying $\vec e_x^{2}=\vec e_y^{2}=\vec e_z^{2}=-e_t$ and commuting with $j$. The quaternion conjugation ${}^{\natural}$ flips the quaternion vector part and fixes the scalar part and the split coefficients; the split conjugation flips $j$ and fixes the quaternion units. The involution is
 $$
@@ -39,7 +39,7 @@ which is real, positive definite, and vanishes only at $0$. On $A^{+}$ one has $
 $$
 N(ae_t+j\vec q')=a^{2}+|\vec q'|^{2},
 $$
-again positive definite. Thus the split-biquaternion norm is anisotropic on each sector even though, on the full algebra, it takes split-complex values and is not positive definite in the real sense.
+again positive definite. Thus the split-biquaternion norm is null-free on each sector even though, on the full algebra, it takes split-complex values and is not positive definite in the real sense.
 
 **The norm in the idempotent basis.** If $\tilde Q=\tilde Q_+e_+ + \tilde Q_-e_-$, then $N(\tilde Q)=|\tilde Q_+|^{2}e_+ + |\tilde Q_-|^{2}e_-$ where $|\cdot|$ is the quaternion norm. On $A^{-}$ one has $|\tilde Q_+|^{2}=|\tilde Q_-|^{2}=a^{2}+|\vec q|^{2}$, so the two coefficients of the split complex norm are equal and $N$ is the real scalar $a^{2}+|\vec q|^{2}$.
 
@@ -68,7 +68,7 @@ Combining $N=a^{2}+r^{2}$ and $\Delta=4096\,a^{4}r^{4}(a^{2}+r^{2})^{2}$, we obt
 | $\Sigma_{01}^{-}$ | $N=0$, $\Delta\neq0$ | empty |
 | $\Sigma_{00}^{-}$ | $N=0$, $\Delta=0$ | $\{0\}$ |
 
-Thus the material sector has non-zero regular-non-radial elements (the pure split scalar $aje_t$ and the pure vectors $\vec q$), but no non-regular radial elements; the only non-regular non-radial element is $0$. The four potency classes of the degree-two theorem do not apply here because the reduced polynomial is quartic; the strata are still defined by the same two predicates $N\neq0$ and $\Delta\neq0$.
+Thus the material sector has non-zero N-regular-non-radial elements (the pure split scalar $aje_t$ and the pure vectors $\vec q$), but no N-null radial elements; the only N-null non-radial element is $0$. The four potency classes of the degree-two theorem do not apply here because the reduced polynomial is quartic; the strata are still defined by the same two predicates $N\neq0$ and $\Delta\neq0$.
 
 ## Products and the Lie Structure
 
@@ -106,4 +106,4 @@ For $\mathbb B_{\mathrm{spl}}=\mathbb C_{\mathrm{spl}}\otimes_{\mathbb R}\mathbb
 - [Split-Biquaternion Norm and Invertibility](split-biquaternion-norm-and-invertibility.html). The four forms and norms.
 - [The Biquaternion Material Sector](the-biquaternion-material-sector.html). The complex companion.
 - [The Matrix Algebras Material Sector](the-matrix-algebras-material-sector.html). The matrix family.
-- [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). The general definitions.
+- [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html). The general definitions.

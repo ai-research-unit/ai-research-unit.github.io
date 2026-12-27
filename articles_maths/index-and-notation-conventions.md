@@ -200,7 +200,7 @@ which for a matrix is $\bigl(\operatorname{tr}(X^{*}X)\bigr)^{1/2}$, the norm th
 | $\mathrm{imp}$ | the improvement term of the tensor |
 | $\mathrm{ind}$ | the induced character |
 | $\mathrm{inv}$ | the invariant measure |
-| $\mathrm{iso}$ | the maximal isotropic real plane |
+| $\mathrm{iso}$ | the maximal null real plane |
 | $\mathrm{lin}$ | the linearisation |
 | $\mathrm{lor}$ | the Lorentz object, the group or the Green function |
 | $\mathrm{mat}$ | the matrix imaginary, the image of the scalar imaginary |

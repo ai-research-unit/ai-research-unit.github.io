@@ -4,7 +4,7 @@
 
 This is the lead of the Finite-Dimensional Theory wing of **Material Theory**. $A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra with its positive involution ${}^{*}$; $A^{+}=\{a:a^{*}=a\}$ is the informational sector, with positive cone $C_+=\{\sum_j a_j^{*}a_j\}$ and canonical positive trace $\tau$, and $A^{-}=\{a:a^{*}=-a\}$ is the **material sector**. The material sector is derived from the finite-dimensional informational hypotheses in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the parent lead is [Material Theory: The General and the Finite-Dimensional Cases](material-theory-general-and-finite-dimensional.html) and the dimension-free wing is [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The biquaternion series [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html) is the instance at $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ and $\sigma={}^{*}$.
 
-The finite-dimensional theory is the material counterpart of [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html) in the same Part V. Its object is not a physical substance and not a state space: it is the pair $(A,{}^{*})$, the derived anti-Hermitian Lie algebra $A^{-}$, the restrictions of the quadratic forms of $A$, the two predicates of regularity and radiality, the four strata, the null cone and level sets, the congruence action, and the analysis of the sector. It does not define matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
+The finite-dimensional theory is the material counterpart of [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html) in the same Part V. Its object is not a physical substance and not a state space: it is the pair $(A,{}^{*})$, the derived anti-Hermitian Lie algebra $A^{-}$, the restrictions of the quadratic forms of $A$, the two predicates of N-regularity and radiality, the four strata, the null cone and level sets, the congruence action, and the analysis of the sector. It does not define matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
 
 The finite-dimensional articles below supply the definitions and the general statements that the biquaternion material series specialises; the dimension-free statements are in [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). Neither defines matter, energy, momentum, a mass shell, a spacetime metric, a wave equation, a gauge field, a state, a channel, a measurement, an entropy or a probability; those belong to the relevant physics and informational articles and are not hypotheses of this series.
 
@@ -53,7 +53,7 @@ The two quadratics carry the two predicates of the theory: $N$ decides regularit
 
 ## Regularity, Radiality and the Four Strata
 
-**Definition.** Let $x\in A^{-}$. The element is **regular** when $N(x)\neq0$; when $N$ is an algebra norm whose zero set is the non-units (the division and central simple cases) this is equivalent to invertibility of $x$ in $A$, while in a product algebra such as the split-biquaternion algebra $N$ can be anisotropic and does not detect all zero divisors. The element is **radial** when its reduced polynomial has distinct roots; when the reduced polynomial is the quadratic polynomial above this is the condition $\Delta(x)\neq0$.
+**Definition.** Let $x\in A^{-}$. The element is **regular** when $N(x)\neq0$; when $N$ is an algebra norm whose zero set is the non-units (the division and central simple cases) this is equivalent to invertibility of $x$ in $A$, while in a product algebra such as the split-biquaternion algebra $N$ can be null-free and does not detect all zero divisors. The element is **radial** when its reduced polynomial has distinct roots; when the reduced polynomial is the quadratic polynomial above this is the condition $\Delta(x)\neq0$.
 
 The two conditions give the four strata
 $$
@@ -62,7 +62,7 @@ $$
 \Sigma_{01}=\{N=0,\ \Delta\neq0\},\quad
 \Sigma_{00}=\{N=0,\ \Delta=0\}.
 $$
-They are disjoint and exhaust $A^{-}$ by the two-valued definition. Which of the four is empty and what their dimensions and components are depends on $A$, $\sigma$ and the signature of $N$. The definitions, the closure properties and the general discussion are in [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html); the development of regularity as invertibility and radiality as the quadratic discriminant is in [Regularity and Radiality: The Two Quadratic Conditions](regularity-and-radiality-the-two-quadratic-conditions.html).
+They are disjoint and exhaust $A^{-}$ by the two-valued definition. Which of the four is empty and what their dimensions and components are depends on $A$, $\sigma$ and the signature of $N$. The definitions, the closure properties and the general discussion are in [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html); the development of regularity as invertibility and radiality as the quadratic discriminant is in [N-Regularity and Radiality: The Two Quadratic Conditions](n-regularity-and-radiality-the-two-quadratic-conditions.html).
 
 ## The Null Cone and the Level Sets
 
@@ -70,7 +70,7 @@ The **null cone** of the material sector is
 $$
 \mathcal N^{-}=\{x\in A^{-}\setminus\{0\}:N(x)=0\}.
 $$
-The complement of $\mathcal N^{-}\cup\{0\}$ is the set of regular elements, when $N$ is the algebra norm; the point $0$ is non-regular and lies in $\Sigma_{00}$. The level sets $N^{-1}(c)$ for $c\neq0$ are smooth hypersurfaces because $N$ is non-degenerate; in an orthonormal basis of signature $(p,q)$ they are the hyperboloids $u\cdot u-v\cdot v=c$, of dimensions $\dim A^{-}-1$. The cone, its components, its link at the apex and its singular locus are treated in [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html) and [The Topology of the Null Cone](the-topology-of-the-null-cone.html).
+The complement of $\mathcal N^{-}\cup\{0\}$ is the set of N-regular elements, when $N$ is the algebra norm; the point $0$ is N-null and lies in $\Sigma_{00}$. The level sets $N^{-1}(c)$ for $c\neq0$ are smooth hypersurfaces because $N$ is non-degenerate; in an orthonormal basis of signature $(p,q)$ they are the hyperboloids $u\cdot u-v\cdot v=c$, of dimensions $\dim A^{-}-1$. The cone, its components, its link at the apex and its singular locus are treated in [The N-Null Cone and the Level Sets of the Norm](the-n-null-cone-and-the-level-sets-of-the-norm.html) and [The Topology of the N-Null Cone](the-topology-of-the-n-null-cone.html).
 
 ## The Congruence Action
 
@@ -102,8 +102,8 @@ The core is the lead and six articles:
 
 1. [The Material Sector of an Algebra with Involution](the-material-sector-of-an-algebra-with-involution.html)
 2. [Quadratic Forms on a Material Sector](quadratic-forms-on-a-material-sector.html)
-3. [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html)
-4. [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html)
+3. [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html)
+4. [The N-Null Cone and the Level Sets of the Norm](the-n-null-cone-and-the-level-sets-of-the-norm.html)
 5. [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html)
 6. [The Derivative and the Wave Operator on a Material Sector](the-derivative-and-the-wave-operator-on-a-material-sector.html)
 
@@ -130,7 +130,7 @@ The object of Finite-Dimensional Material Theory is a finite-dimensional unital 
 | $[x,y],x\bullet y$ | commutator and symmetrised product |
 | $p_x,\Delta(x)$ | reduced polynomial of $x$ and its discriminant |
 | $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$ | the four strata |
-| $\mathcal N^{-}$ | the material null cone |
+| $\mathcal N^{-}$ | the material N-null cone |
 | $C_g$ | $x\mapsto gx\sigma(g)$ |
 | $\Box_N$ | wave operator of signature $(p,q)$ |
 

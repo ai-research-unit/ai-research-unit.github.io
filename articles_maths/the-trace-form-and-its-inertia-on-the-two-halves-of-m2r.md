@@ -4,7 +4,7 @@
 
 **The form $\langle X,Y\rangle=\operatorname{tr}(XY)$ on $M_2(\mathbb{R})$ is symmetric, nondegenerate and of inertia $(3,1)$, positive definite on the symmetric half and negative definite on the antisymmetric line, so the real matrix algebra carries the geometry of a four-dimensional Minkowski space.**
 
-The article polarises the quadratic form $\operatorname{tr}(X^{2})$, exhibits an orthogonal basis with the signs $+1,+1,+1,-1$, describes the isotropic cone and its cone of light, reads the form through Cayley–Hamilton as $(\operatorname{tr}X)^{2}-2\det X$, and identifies the Lie algebra of the isometry group with the image of the adjoint action. It assumes *The Two Halves as Orthogonal Complements at $n=2$*, *The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form* and *The Elementary Symmetric Functions: $\operatorname{tr}$ and $\det$ in Dimension Two*.
+The article polarises the quadratic form $\operatorname{tr}(X^{2})$, exhibits an orthogonal basis with the signs $+1,+1,+1,-1$, describes the null cone and its cone of light, reads the form through Cayley–Hamilton as $(\operatorname{tr}X)^{2}-2\det X$, and identifies the Lie algebra of the isometry group with the image of the adjoint action. It assumes *The Two Halves as Orthogonal Complements at $n=2$*, *The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form* and *The Elementary Symmetric Functions: $\operatorname{tr}$ and $\det$ in Dimension Two*.
 
 It defers the Killing form to *The Killing Form of $\mathfrak{sl}_2$ and Its Three Inertias*, the Hilbert–Schmidt form to *The Hilbert–Schmidt Form at $n=2$*, and the four forms with their norms to *The Four Forms and Their Algebraic Norms at $n=2$*.
 
@@ -38,17 +38,17 @@ It defers the Killing form to *The Killing Form of $\mathfrak{sl}_2$ and Its Thr
 
 **Proof.** The restriction of the form to $\operatorname{Sym}_2$ is positive definite with eigenvalues $1,1,2$ in the Pauli basis, as computed in *The Two Halves as Orthogonal Complements at $n=2$*, and the restriction to the line is $-2c^{2}$ at $cJ$.
 
-## The Isotropic Cone
+## The Null Cone
 
-**Theorem.** A matrix $X=S+cJ$ with $S$ symmetric is isotropic for the trace form exactly when $\operatorname{tr}(S^{2})=2c^{2}$.
+**Theorem.** A matrix $X=S+cJ$ with $S$ symmetric is null for the trace form exactly when $\operatorname{tr}(S^{2})=2c^{2}$.
 
 **Proof.** $\operatorname{tr}((S+cJ)^{2})=\operatorname{tr}(S^{2})+2c\operatorname{tr}(SJ)+c^{2}\operatorname{tr}(J^{2})=\operatorname{tr}(S^{2})-2c^{2}$, since $SJ$ is antisymmetric and traceless.
 
-**Corollary.** The isotropic cone is a double cone over the ellipsoid $\operatorname{tr}(S^{2})=2$ in the symmetric half, and its two nappes are separated by the sign of $c$.
+**Corollary.** The null cone is a double cone over the ellipsoid $\operatorname{tr}(S^{2})=2$ in the symmetric half, and its two nappes are separated by the sign of $c$.
 
 **Proof.** The equation is $c^{2}=\tfrac12\operatorname{tr}(S^{2})$, which gives two values of $c$ for each direction $S$ and one point $S=0$, $c=0$.
 
-**Corollary.** The cone contains no nonzero symmetric matrix, and every nonzero isotropic matrix has a nonzero antisymmetric part.
+**Corollary.** The cone contains no nonzero symmetric matrix, and every nonzero null matrix has a nonzero antisymmetric part.
 
 **Proof.** On the symmetric half the form is positive definite, so $\operatorname{tr}(S^{2})=0$ only for $S=0$, and the equation then forces $c=0$.
 
@@ -104,7 +104,7 @@ $$
 
 The trace form $\langle X,Y\rangle=\operatorname{tr}(XY)$ on $M_2(\mathbb{R})$ is symmetric and nondegenerate, with Gram matrix $\operatorname{diag}(1,1,1,-1)$ in the normalised Pauli basis, hence of inertia $(3,1)$: positive definite on the symmetric half and negative definite on the antisymmetric line.
 
-The form is the polar form of $\operatorname{tr}(X^{2})$, which Cayley–Hamilton writes as $(\operatorname{tr}X)^{2}-2\det X$; its isotropic cone is the double cone $c^{2}=\tfrac12\operatorname{tr}(S^{2})$ over the ellipsoid in the symmetric half, and the isometry group is $\mathrm{O}(3,1)$ of dimension $6$, whose Lie algebra receives the adjoint action of the algebra.
+The form is the polar form of $\operatorname{tr}(X^{2})$, which Cayley–Hamilton writes as $(\operatorname{tr}X)^{2}-2\det X$; its null cone is the double cone $c^{2}=\tfrac12\operatorname{tr}(S^{2})$ over the ellipsoid in the symmetric half, and the isometry group is $\mathrm{O}(3,1)$ of dimension $6$, whose Lie algebra receives the adjoint action of the algebra.
 
 ## Summary of Notation
 
@@ -119,7 +119,7 @@ The form is the polar form of $\operatorname{tr}(X^{2})$, which Cayley–Hamilto
 
 ## Further Reading
 
-- Barrett O'Neill, *Semi-Riemannian Geometry* (Academic Press, 1983), for forms of inertia $(3,1)$ and their isotropic cones.
+- Barrett O'Neill, *Semi-Riemannian Geometry* (Academic Press, 1983), for forms of inertia $(3,1)$ and their null cones.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (Cambridge University Press, 2013), for the trace form and the Cayley–Hamilton identity.
 - [The Two Halves as Orthogonal Complements at $n=2$](the-two-halves-as-orthogonal-complements-at-n-2.html), for the Gram matrices of the two halves.
 - [The Derivation $X\mapsto[A,X]$ and Its Anti-Self-Adjointness for the Trace Form](the-derivation-commutator-and-its-anti-self-adjointness-for-the-trace-form.html), for the anti-self-adjoint endomorphisms of the form.

@@ -8,7 +8,7 @@ $$
 $$
 a commutative product with a one-dimensional image. It is as close to a scalar product as an algebra can be, and for that very reason it is as far from a Jordan algebra: it has no unit, its multiplication operators are rank one, and it fails the Jordan identity by a defect of one dimension. The failure is not an accident of the quaternions; it is the exact statement that the vector subspace multiplies into the scalar line.
 
-The article is the real mirror of [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product): the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Jordan eigenspace theory, the operators, and the radical and the isotropic set, which are trivial here because the form is definite and are not trivial in the biquaternion block.
+The article is the real mirror of [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product): the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Jordan eigenspace theory, the operators, and the radical and the null set, which are trivial here because the form is definite and are not trivial in the biquaternion block.
 
 The parent is [The General Quaternionic Bilinear Product of the Quaternions](the-general-quaternionic-bilinear-product-of-the-quaternions.html); the product read as a form is the symmetrisation of the quaternionic form, whose matrix is $I_4$, cited and not restated.
 
@@ -119,13 +119,13 @@ $$
 
 **Remark (the derivations).** The derivations of the algebra are the maps $\tilde q\mapsto2\,\vec w\times\vec q$ extended by zero on the real line, and they form a three-dimensional $\mathfrak{so}(3)$: the computation on the $16$ entries of $D$ gives a solution space of dimension three. Every derivation kills $e_t$, because $D(e_t)=D(e_t\bullet_{\natural}e_t)=2e_t\bullet_{\natural}De_t=2De_t$, and on the vector subspace it is anti-self-adjoint for the definite form. The algebra therefore has the same derivation algebra as the symmetric plain product, and it is the only structure the two symmetrisations share.
 
-## The Radical and the Isotropic Set
+## The Radical and the Null Set
 
-**Proposition (the trace form is definite).** The trace form is $\tau=\langle\cdot,\cdot\rangle_{\natural}$, positive definite, of Gram matrix $I_4$; its radical is $\{0\}$ and its isotropic set is $\{0\}$.
+**Proposition (the trace form is definite).** The trace form is $\tau=\langle\cdot,\cdot\rangle_{\natural}$, positive definite, of Gram matrix $I_4$; its radical is $\{0\}$ and its null set is $\{0\}$.
 
-*Proof.* The Gram matrix is read on the basis, where $\tau(e_t,e_t)=1$ and $\tau(\vec e_k,\vec e_k)=1$ with all mixed entries zero, and a positive definite form has no isotropic vector. The computation was made on the basis and on random elements.
+*Proof.* The Gram matrix is read on the basis, where $\tau(e_t,e_t)=1$ and $\tau(\vec e_k,\vec e_k)=1$ with all mixed entries zero, and a positive definite form has no null vector. The computation was made on the basis and on random elements.
 
-**Remark (the contrast with the biquaternion block).** In the biquaternion block the same construction gives a form of inertia $(4,0)$ over $\mathbb{C}$, hence a form with a non-trivial isotropic cone over $\mathbb{C}$: the cone $t^2+\lvert\vec s\rvert^2=0$ has complex dimension three, and the algebra has a rich isotropic structure, with nilpotents, zero divisors and an isotropic plane. Over $\mathbb{R}$ the cone is the origin alone, the radical is zero for a trivial reason, and the isotropic structure of the quaternionic algebra is empty. **The definiteness is not a detail: it is the whole difference between a form and a form with a cone.**
+**Remark (the contrast with the biquaternion block).** In the biquaternion block the same construction gives a form of inertia $(4,0)$ over $\mathbb{C}$, hence a form with a non-trivial null cone over $\mathbb{C}$: the cone $t^2+\lvert\vec s\rvert^2=0$ has complex dimension three, and the algebra has a rich null structure, with nilpotents, zero divisors and a null plane. Over $\mathbb{R}$ the cone is the origin alone, the radical is zero for a trivial reason, and the null structure of the quaternionic algebra is empty. **The definiteness is not a detail: it is the whole difference between a form and a form with a cone.**
 
 **Remark (the radical is not the defect).** The radical of the trace form is zero and the Jordan defect is not: the two notions are independent, and the example shows it in the smallest possible way. A nondegenerate form does not make an algebra a Jordan algebra, and a Jordan algebra does not need a nondegenerate form: the other symmetrisation has a form of inertia $(1,3)$ and defect zero.
 
@@ -141,7 +141,7 @@ $$
 | idempotents | $0,e_t$ | $0,e_t$ |
 | spectrum of $L(e_t)$ | $1,1,1,1$ | $1,0,0,0$ |
 | cone of squares | $\mathbb{H}$ | $\mathbb{R}_{\geq0}e_t$ |
-| trace form | $(1,3)$, isotropic cone of dimension $3$ | $(4,0)$, isotropic set $\{0\}$ |
+| trace form | $(1,3)$, null cone of dimension $3$ | $(4,0)$, null set $\{0\}$ |
 | radical | $0$ | $0$ |
 | derivations | $\mathfrak{so}(3)$ | $\mathfrak{so}(3)$ |
 
@@ -159,7 +159,7 @@ It fails the Jordan identity, with the one-dimensional defect $N(\tilde q_1)(\ve
 
 Its square is $N(\tilde q)e_t$, so the cone of squares is the ray $\mathbb{R}_{\geq0}e_t$; the idempotents are $0$ and $e_t$; the Jordan eigenspace decomposition is two lines with no off-diagonal space; and the multiplication operators satisfy $L_{\tilde X}^2=X_0L_{\tilde X}$ with rank one.
 
-The trace form is the quaternion form, positive definite, with radical $\{0\}$ and isotropic set $\{0\}$: the degenerate isotropic structure of the biquaternion block has no real analogue. The algebra is a symmetric bilinear form carried on a line, and its Jordan failure and its trivial isotropy are the two faces of the same definiteness.
+The trace form is the quaternion form, positive definite, with radical $\{0\}$ and null set $\{0\}$: the degenerate null structure of the biquaternion block has no real analogue. The algebra is a symmetric bilinear form carried on a line, and its Jordan failure and its trivial isotropy are the two faces of the same definiteness.
 
 ## Summary of Notation
 
@@ -178,5 +178,5 @@ The trace form is the quaternion form, positive definite, with radical $\{0\}$ a
 
 - [The General Quaternionic Bilinear Product of the Quaternions](the-general-quaternionic-bilinear-product-of-the-quaternions.html), for the parent product.
 - [The Jordan Structure of the Symmetric Plain Product of the Quaternions](the-jordan-structure-of-the-symmetric-plain-product-of-the-quaternions.html), for the other symmetrisation, which satisfies the identity.
-- [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product), for the biquaternion counterpart and its isotropic structure.
+- [The Jordan Structure of the Symmetric Quaternionic Product](the-quaternionic-bilinear-product.html#the-jordan-structure-of-the-symmetric-quaternionic-product), for the biquaternion counterpart and its null structure.
 - [The Lie Structure of the Antisymmetric Quaternionic Product of the Quaternions](the-lie-structure-of-the-antisymmetric-quaternionic-product-of-the-quaternions.html), for the other half of the same parent.

@@ -77,7 +77,7 @@ Interpretation, marked as such in the articles that offer it: that the corpus ha
 6. The nodal solutions' dynamics — existence, stability and interaction are open; the kinematic statements are proved, the dynamical ones left.
 7. The type of the field algebra — the finite model is type I$_2$, the field's type is not settled, and without it the modular flow's outer character and with it the Hawking route are not available.
 8. The condensate's thermodynamics — whether the $T\to0$ limit is the only pure-state limit, and whether a pure state can carry a pressure without a temperature, is stated as a limit and not a theorem.
-9. The quantum potential's thermodynamic reading — five negatives (no temperature, no free energy, either sign, anisotropic, second derivatives), and whether any can be lifted is open.
+9. The quantum potential's thermodynamic reading — five negatives (no temperature, no free energy, either sign, null-free, second derivatives), and whether any can be lifted is open.
 10. The shelf — the second modular-Hamiltonian article's placement, recorded and not changed; the first law of entanglement is the thermal statement closest to the fluid layer's Gibbs–Duhem relation, and a reader following the chain will not find it — a shelf arrangement and not a mathematical gap, recorded as the category's one structural debt.
 
 ## Five-Sentence Summary

@@ -211,7 +211,7 @@ $$
 
 The convention is the one with $\eta=\operatorname{diag}(-1,1,1,1)$. A reader whose $T_{00}=-\rho$ has taken the other signature; $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$ is what fixes the signs here, and $w=-1$ does not depend on the choice.
 
-The energy density is negative, the pressure is positive, and the equation of state is the cosmological-constant one. The stress is a negative cosmological constant: it is isotropic, it is Lorentz-invariant, and its magnitude is the depth of the potential. **The trace is**
+The energy density is negative, the pressure is positive, and the equation of state is the cosmological-constant one. The stress is a negative cosmological constant: it is null, it is Lorentz-invariant, and its magnitude is the depth of the potential. **The trace is**
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}
@@ -242,7 +242,7 @@ There are two matrices in this section, and they are not the same matrix. $\Xi$ 
 
 ## The Direction Is in the Spectrum, Not in the Stress
 
-The background stress is isotropic, so the direction cannot be in it. A constant vacuum value has no gradient, and the stress is $g_{\imath\jmath}\mathcal L_{\mathrm{vac}}$; the metric is Lorentz-invariant and the internal direction is contracted away in $\mathcal L_{\mathrm{vac}}$. The direction $iD$ is invisible to the background stress. It is visible in the masses and in the fluctuations, and that is where the article reads it.
+The background stress is null, so the direction cannot be in it. A constant vacuum value has no gradient, and the stress is $g_{\imath\jmath}\mathcal L_{\mathrm{vac}}$; the metric is Lorentz-invariant and the internal direction is contracted away in $\mathcal L_{\mathrm{vac}}$. The direction $iD$ is invisible to the background stress. It is visible in the masses and in the fluctuations, and that is where the article reads it.
 
 The masses are the direction's spectrum. The mass matrix is
 
@@ -296,7 +296,7 @@ The source at the vacuum is the sum of a classical term and a quantum term below
 
 ## What the Classical Source Does and Does Not Do
 
-**It does source gravity.** A nonzero $\Theta_{\imath\jmath}$ on the right-hand side of the frame equation is a source; the vacuum is not empty of stress. The source is isotropic and negative in energy, positive in pressure, and of the cosmological-constant type.
+**It does source gravity.** A nonzero $\Theta_{\imath\jmath}$ on the right-hand side of the frame equation is a source; the vacuum is not empty of stress. The source is null and negative in energy, positive in pressure, and of the cosmological-constant type.
 
 It does not solve the cosmological-constant problem. The classical term is negative and huge; the zero-point sum is cutoff-dependent and its sign is by species; the measured vacuum energy is positive and tiny. The classical term shifts the problem, it does not cancel it. The corpus's numbers make the size plain:
 

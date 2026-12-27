@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The biquaternion algebra carries four forms, and on the material slice the four restrict to two quadratics and their signs: the Euclidean form $H$, the plain form $P=-H$, the quaternionic form $N$, and the Krein form $\mathrm{Kr}=-N$. This article states the restriction rule, the polarizations, the Gram matrices and inertias, the null sets, the identities that recover the coordinates $q'_{1t}$ and $\vec q_1$ from $H$ and $N$, and the contrast between the multiplicative indefinite form $N$ and the non-multiplicative definite form $H$. It closes with the invariance groups and the comparison with the informational slice.
+The biquaternion algebra carries four forms, and on the material slice the four restrict to two quadratics and their signs: the Euclidean form $H$, the plain form $P=-H$, the quaternionic form $N$, and the Krein form $\mathrm{Kr}=-N$. This article states the restriction rule, the polarizations, the Gram matrices and inertias, the N-null sets, the identities that recover the coordinates $q'_{1t}$ and $\vec q_1$ from $H$ and $N$, and the contrast between the multiplicative indefinite form $N$ and the non-multiplicative definite form $H$. It closes with the invariance groups and the comparison with the informational slice.
 
 The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 
@@ -64,14 +64,14 @@ Hence the inertias are
 |---|---|---|---|
 | $H$ | $q'_{1t}{}^2+\lvert\vec q_1\rvert^2$ | $(4,0)$ | $\{0\}$ |
 | $P=-H$ | $-q'_{1t}{}^2-\lvert\vec q_1\rvert^2$ | $(0,4)$ | $\{0\}$ |
-| $N$ | $-q'_{1t}{}^2+\lvert\vec q_1\rvert^2$ | $(3,1)$ | the null cone |
-| $\mathrm{Kr}=-N$ | $q'_{1t}{}^2-\lvert\vec q_1\rvert^2$ | $(1,3)$ | the null cone |
+| $N$ | $-q'_{1t}{}^2+\lvert\vec q_1\rvert^2$ | $(3,1)$ | the N-null cone |
+| $\mathrm{Kr}=-N$ | $q'_{1t}{}^2-\lvert\vec q_1\rvert^2$ | $(1,3)$ | the N-null cone |
 
 The negative direction of $N$ is the imaginary scalar line $i\mathbb{R}e_t$; the three positive directions are the vector block $B_1=\mathbb{R}^3$.
 
-## The Null Sets
+## The N-Null Sets
 
-The null set of $H$ and of $P$ is the origin alone, since $H$ is positive definite. The null set of $N$ and of $\mathrm{Kr}$ is the material null cone
+The null set of $H$ and of $P$ is the origin alone, since $H$ is positive definite. The N-null set of $N$ and of $\mathrm{Kr}$ is the material N-null cone
 $$
 \mathcal{N}_\Phi=\{\tilde Q_1\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q_1)=0\}=\{iq'_{1t}e_t+\vec q_1:q'_{1t}{}^2=|\vec q_1|^2\},
 $$
@@ -122,7 +122,7 @@ The article is about the four forms restricted to $\mathbb{B}_\Phi$; it defines 
 
 ## Summary
 
-On the material slice the four forms collapse to $H(\tilde Q)=q'_{1t}{}^2+|\vec q_1|^2$ with inertia $(4,0)$, $P=-H$ with inertia $(0,4)$, $N(\tilde Q)=-q'_{1t}{}^2+|\vec q_1|^2$ with inertia $(3,1)$ and $\mathrm{Kr}=-N$ with inertia $(1,3)$. The identities $H+N=2|\vec q_1|^2$ and $H-N=2q'_{1t}{}^2$ recover the coordinates squared. $N$ is multiplicative and defines the null cone and invertibility; $H$ is positive definite and not multiplicative. The congruence preserves $N$ when $|N(\tilde Q)|=1$ and the unitary subgroup preserves $H$.
+On the material slice the four forms collapse to $H(\tilde Q)=q'_{1t}{}^2+|\vec q_1|^2$ with inertia $(4,0)$, $P=-H$ with inertia $(0,4)$, $N(\tilde Q)=-q'_{1t}{}^2+|\vec q_1|^2$ with inertia $(3,1)$ and $\mathrm{Kr}=-N$ with inertia $(1,3)$. The identities $H+N=2|\vec q_1|^2$ and $H-N=2q'_{1t}{}^2$ recover the coordinates squared. $N$ is multiplicative and defines the N-null cone and invertibility; $H$ is positive definite and not multiplicative. The congruence preserves $N$ when $|N(\tilde Q)|=1$ and the unitary subgroup preserves $H$.
 
 ## Summary of Notation
 
@@ -140,4 +140,4 @@ On the material slice the four forms collapse to $H(\tilde Q)=q'_{1t}{}^2+|\vec 
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html). The norm table.
 - [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). The zero-divisor cone and its level sets.
 - [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html). The slice and its blocks.
-- [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The strata cut out by $N$.
+- [The Four Strata of N-Regularity and Radiality in the Material Sector](material-theory-four-strata-of-n-regularity-and-radiality.html). The strata cut out by $N$.

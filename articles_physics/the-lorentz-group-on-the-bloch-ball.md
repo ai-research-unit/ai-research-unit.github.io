@@ -91,7 +91,7 @@ The state space is a section of the cone, and that is the whole of the difficult
 $$
 \mathbb{B}^{3}=\{\vec s_{\Psi}\in\mathbb{R}^{3}:\lvert\vec s_{\Psi}\rvert<1\},
 $$
-the centre is the maximally mixed state, and the boundary is the set of pure states. The boundary is not part of the ball and is not reached: it is the null cone of the sector, where $N=0$.
+the centre is the maximally mixed state, and the boundary is the set of pure states. The boundary is not part of the ball and is not reached: it is the N-null cone of the sector, where $N=0$.
 
 The element of a state is therefore a future-pointing timelike element normalised by $h_t=\tfrac12$. The factor $\tfrac12$ is the normalisation, the direction is the state, and the norm is read from the coefficients. Nothing else in the sector carries information: two states differ by their direction and by nothing else.
 
@@ -303,7 +303,7 @@ What the sharing buys is a dictionary with a fixed grammar. The group tells whic
 
 ## Further Reading
 
-- [The Null Cone Read Twice: The Speed Limit and the Third Law](the-null-cone-read-twice-the-speed-limit-and-the-third-law.html) — the same ball in both sectors, the geodesic distance as the rapidity, and the two prices of approaching the absolute.
+- [The N-Null Cone Read Twice: The Speed Limit and the Third Law](the-n-null-cone-read-twice-the-speed-limit-and-the-third-law.html) — the same ball in both sectors, the geodesic distance as the rapidity, and the two prices of approaching the absolute.
 - F. Klein, "Über die sogenannte Nicht-Euklidische Geometrie", *Mathematische Annalen* 4 (1871) — the ball model, its chords as geodesics and its isometry group
 - L. P. Eisenhart, *Non-Riemannian Geometry*, American Mathematical Society, 1927 — the Klein model and the projective reading of the hyperbolic group
 - A. A. Ungar, *Analytic Hyperbolic Geometry and Albert Einstein's Special Theory of Relativity*, World Scientific, 2008 — the gyrogroup structure, the velocity ball and the Wigner rotation as its defect

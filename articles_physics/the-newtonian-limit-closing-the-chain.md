@@ -205,7 +205,7 @@ The coefficient $16\pi$ is calibrated by the chain and not chosen by it: the pot
 
 The parameter $\gamma$ comes out one, forced by the same trace reversal that produces the potential, which means the framework reproduces the static weak field identically to general relativity and predicts no deviation in it.
 
-Both frames are exhibited: the weak-field isotropic frame and the exact Schwarzschild frame with a free radial leg, the second checked to a relative $4\times10^{-17}$ in its off-diagonal entries.
+Both frames are exhibited: the weak-field null frame and the exact Schwarzschild frame with a free radial leg, the second checked to a relative $4\times10^{-17}$ in its off-diagonal entries.
 
 The head of the chain is the break. The field equation is transcribed, and no action for the frame exists in the corpus to derive it from. Everything downstream of that break is closed, and everything upstream of it is the section's remaining work.
 

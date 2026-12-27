@@ -39,7 +39,7 @@ and the anti-invariant operators form the complementary summand $\operatorname{H
 
 **Theorem (the natural operators of the homology are equivariant up to degree).** The following operators of the theory are equivariant for an orientation-preserving involution and equivariant up to the degree sign for an orientation-reversing one:
 
-**(a)** the Poincaré duality isomorphism $D : H^k(M)\to H_{n-k}(M)$, which intertwines the two actions and preserves the isotropy parts for an orientation-preserving involution and exchanges them for an orientation-reversing one;
+**(a)** the Poincaré duality isomorphism $D : H^k(M)\to H_{n-k}(M)$, which intertwines the two actions and preserves the null parts for an orientation-preserving involution and exchanges them for an orientation-reversing one;
 
 **(b)** the cup product $\smile : H^p\times H^q\to H^{p+q}$, which satisfies $T^{*}(\alpha\smile\beta) = T^{*}\alpha\smile T^{*}\beta$;
 

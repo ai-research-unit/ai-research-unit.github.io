@@ -156,7 +156,7 @@ $$
 
 with $A^{*}=\bar A^{\mathsf T}$, and it is the subject of *The Involution and the Hermitian Structure of $M_3(\mathbb{C})$*. The two forms agree on Hermitian matrices, where $A^{*}=A$, and differ by a sign on anti-Hermitian matrices, where $A^{*}=-A$; the trace form of this article is the complex bilinear one.
 
-**No null cone.** The form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ is positive definite, so its only isotropic vector is $0$. The singular set $\{\det A=0\}$ is a complex hypersurface of real codimension two, not the null cone of a quadratic form. At $n=2$ the algebra is the biquaternion algebra $\mathbb{B}\cong M_{2}(\mathbb{C})$, where the determinant is the N-norm, an indefinite quadratic form with a genuine null cone; that cone is a feature of the two-dimensional case and is not imported here.
+**No null cone.** The form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ is positive definite, so its only null vector is $0$. The singular set $\{\det A=0\}$ is a complex hypersurface of real codimension two, not the null cone of a quadratic form. At $n=2$ the algebra is the biquaternion algebra $\mathbb{B}\cong M_{2}(\mathbb{C})$, where the determinant is the N-norm, an indefinite quadratic form with a genuine N-null cone; that cone is a feature of the two-dimensional case and is not imported here.
 
 ## The Centre and Simplicity
 

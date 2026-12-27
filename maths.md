@@ -1476,7 +1476,7 @@
 <!-- quadratic forms, the polar form, diagonalisation, Sylvester's law of inertia, signature, classification over $\mathbb{R}$ and $\mathbb{C}$. -->
 
 <a href="articles_maths/symplectic-forms-and-poisson-brackets.html">Symplectic Forms and Poisson Brackets</a>
-<!-- alternating bilinear forms and their non-degeneracy; the standard symplectic form on $k^{2n}$ and the Darboux normal form; the symplectic group $Sp(2n,k)$ and the preservation of the form; Lagrangian and isotropic subspaces; the relation to the determinant, to volume and to the Pfaffian; the Poisson bracket on the functions of a symplectic space, its derivation properties and the Jacobi identity; the bracket as a Lie algebra structure on the algebra of functions; the formal deformation of that algebra to a commutator algebra. -->
+<!-- alternating bilinear forms and their non-degeneracy; the standard symplectic form on $k^{2n}$ and the Darboux normal form; the symplectic group $Sp(2n,k)$ and the preservation of the form; Lagrangian and null subspaces; the relation to the determinant, to volume and to the Pfaffian; the Poisson bracket on the functions of a symplectic space, its derivation properties and the Jacobi identity; the bracket as a Lie algebra structure on the algebra of functions; the formal deformation of that algebra to a commutator algebra. -->
 
 <a href="articles_maths/symplectic-reflection-algebras.html">Symplectic Reflection Algebras</a>
 <!-- symplectic reflection algebras and their representations; the symplectic form is a structure of this part, which is why the article belongs here. -->
@@ -1582,7 +1582,7 @@
 <!-- Clifford modules, the spinor module, the complex spin representation and its dimension, the grading and the half-spin representations. -->
 
 <a href="articles_maths/peirce-carriers-and-inner-conjugation.html">Peirce Carriers and Inner Conjugation</a>
-<!-- The spinor module of *Spin Representations and Clifford Modules with Inner Conjugation* was constructed there from a quadratic form, through a maximal isotropic subspace and an exterior algebra. This article gives the other description of the same object, the one that makes a spinor an element of the algebra. The carrier comes first: an idempotent $\pi$ singles out the subspace -->
+<!-- The spinor module of *Spin Representations and Clifford Modules with Inner Conjugation* was constructed there from a quadratic form, through a maximal null subspace and an exterior algebra. This article gives the other description of the same object, the one that makes a spinor an element of the algebra. The carrier comes first: an idempotent $\pi$ singles out the subspace -->
 
 <a href="articles_maths/spin-representations-of-the-orthogonal-lie-algebra-with-inner-conjugation.html">Spin Representations of the Orthogonal Lie Algebra with Inner Conjugation</a>
 <!-- the bivectors as the orthogonal Lie algebra acting on the spinor module; the infinitesimal homomorphism and its compatibility with the vector representation; the Cartan subalgebra, the half-integral weights and the highest weights $\tfrac12(\epsilon_1+\cdots+\epsilon_m)$ and $(\tfrac12,\dots,\tfrac12)$; the dimensions and the grading splitting; the branching rule under the passage from $n$ to $n-1$ dimensions; the worked cases in three, four, five and six dimensions. -->
@@ -1666,8 +1666,8 @@
 <a href="articles_maths/polarisation-and-the-hermitian-square.html">Polarisation and the Hermitian Square</a>
 <!-- the diagonal $q(x)=h(x,x)$ and the polarisation identity $q(x+y)-q(x)-q(y)=h_{\mathrm{tr}}(x,y)$; the trace form, the anti-Hermitian part the diagonal never sees, and $h=\tfrac12h_{\mathrm{tr}}+\tfrac12h_{\mathrm{sk}}$ when $2$ is invertible; the Hermitian square $xx^{*}$ with $q(x)=\digamma_{\mathrm{map}}(xx^{*})$ and the quadratic form of the algebra; the degeneration in characteristic two and the quadratic refinement. -->
 
-<a href="articles_maths/orthogonality-isotropy-and-the-radical.html">Orthogonality, Isotropy and the Radical</a>
-<!-- orthogonality and the two orthogonal complements, with $W\subseteq W^{\perp\perp}$ and equality exactly for a non-degenerate restriction; the decomposition $A=W\oplus W^{\perp}$; isotropy, the null set and its difference from the radical; the radical as the total orthogonal complement $A^{\perp}$, the non-degenerate descent to $A/\operatorname{rad}$ and the Witt index. -->
+<a href="articles_maths/orthogonality-null-elements-and-the-radical.html">Orthogonality, Null Elements and the Radical</a>
+<!-- orthogonality and the two orthogonal complements, with $W\subseteq W^{\perp\perp}$ and equality exactly for a non-degenerate restriction; the decomposition $A=W\oplus W^{\perp}$; null elements, the null set and its difference from the radical; the radical as the total orthogonal complement $A^{\perp}$, the non-degenerate descent to $A/\operatorname{rad}$ and the Witt index. -->
 
 <a href="articles_maths/isometries-and-the-unitary-group-of-a-form.html">Isometries and the Unitary Group of a Form</a>
 <!-- the isometry set and the unitary group of the form; the equation $T^{*}T=1$, the determinant condition $\det(T)\varsigma(\det T)=1$ and the inversion $T^{-1}=T^{*}$ on the group; the embedding of the unitary slice by left multiplication; the polynomial nature of the equations and the algebraic-group reading. -->
@@ -1710,13 +1710,13 @@
 <!-- the self-adjoint operators with the symmetrised product as a special Jordan algebra and the two eigenspaces of the adjoint involution; the correspondence with the Hermitian forms $Q_T(x)=h(Tx,x)$; the quadratic representation equal to the two-sided operator exactly for self-adjoint parameters; the action of the unitary group and its infinitesimal derivation; the positivity and the cone deferred to Part II. -->
 
 <a href="articles_maths/the-eigenvalue-decomposition-with-respect-to-a-degree-2-form.html">The Eigenvalue Decomposition with respect to a Degree-2 Form</a>
-<!-- the eigenvalue decomposition of a Hermitian element with respect to a compatible Hermitian form: the orthogonality of the projectors and of the eigenspaces, the non-degeneracy of the eigenspaces, the Rayleigh quotient, the diagonalisation of the quadratic form on $F_0[a]$, the positive definite and indefinite cases, the isotropic projector, the signature; the Peirce corners and the form. -->
+<!-- the eigenvalue decomposition of a Hermitian element with respect to a compatible Hermitian form: the orthogonality of the projectors and of the eigenspaces, the non-degeneracy of the eigenspaces, the Rayleigh quotient, the diagonalisation of the quadratic form on $F_0[a]$, the positive definite and indefinite cases, the null projector, the signature; the Peirce corners and the form. -->
 
 <a href="articles_maths/real-forms-and-the-signature.html">Real Forms and the Signature</a>
 <!-- the descent from a Hermitian form to a real symmetric form, the compatible real structures and the real forms of the layer; the signature as the complete invariant over an ordered field (Sylvester); the complex congruence class fixed by the dimension and the family of real forms inside it classified by the signature; the transfer and the norm in the arithmetic reading; the biquaternion signatures as examples. -->
 
 <a href="articles_maths/the-hyperbolic-form-and-the-witt-index.html">The Hyperbolic Form and the Witt Index</a>
-<!-- the hyperbolic plane and the hyperbolic forms; the existence of a hyperbolic plane through every isotropic vector; the Witt decomposition into hyperbolic planes plus an anisotropic part; the index and the anisotropic part as invariants by Witt's cancellation; the Clifford algebra of a hyperbolic form as a full matrix algebra. -->
+<!-- the hyperbolic plane and the hyperbolic forms; the existence of a hyperbolic plane through every null vector; the Witt decomposition into hyperbolic planes plus a null-free part; the index and the null-free part as invariants by Witt's cancellation; the Clifford algebra of a hyperbolic form as a full matrix algebra. -->
 
 ### * Theory, Two-Sided Operator with Hermitian Adjoint
 
@@ -1783,7 +1783,7 @@
 <!-- the Dirac operator as a Hermitian operator: the product of the anti-self-adjoint Clifford action and a formally anti-self-adjoint first-order operator; its self-adjointness with respect to the module form, the positivity of the Hermitian square, the reality of the spectrum, the orthogonality of the eigenspinors and the splitting of the module by the kernel. -->
 
 <a href="articles_maths/spinor-adjoints-and-the-dirac-adjoint-with-hermitian-adjoint.html">Spinor Adjoints and the Dirac Adjoint with Hermitian Adjoint</a>
-<!-- the spinor adjoint $s\mapsto(s,\cdot)$ as the Clifford-equivariant identification of the module with its dual, and the Dirac adjoint $\Xi_{\mathrm{wfn}}^{\dagger}\gamma_0$ with the invariant $\Xi_{\mathrm{wfn}}^{\dagger}\gamma_0\Xi_{\mathrm{wfn}}$; the repair of the isotropy of the scalar form and the interaction with the self-adjointness of the Dirac operator. -->
+<!-- the spinor adjoint $s\mapsto(s,\cdot)$ as the Clifford-equivariant identification of the module with its dual, and the Dirac adjoint $\Xi_{\mathrm{wfn}}^{\dagger}\gamma_0$ with the invariant $\Xi_{\mathrm{wfn}}^{\dagger}\gamma_0\Xi_{\mathrm{wfn}}$; the repair of the null elements of the scalar form and the interaction with the self-adjointness of the Dirac operator. -->
 
 ### * Theory, Two-Sided Operator with Signed Hermitian Adjoint
 
@@ -5158,19 +5158,19 @@
 <a href="articles_maths/the-signature-and-the-orthogonal-decomposition.html">The Signature and the Orthogonal Decomposition</a>
 <!-- the inertia $(p,q)$ of the quadratic form; Sylvester's law; the orthogonal decomposition into definite lines and hyperbolic planes; the Witt index. -->
 
-<a href="articles_maths/the-null-cone-and-the-level-sets-of-the-norm.html">The Null Cone and the Level Sets of the Norm</a>
+<a href="articles_maths/the-n-null-cone-and-the-level-sets-of-the-norm.html">The N-Null Cone and the Level Sets of the Norm</a>
 <!-- the null cone $\{N=0\}$ and the level sets $\{N=c\}$; the hyperboloids and the cone; the radial and the non-radial parts. -->
 
 <a href="articles_maths/the-krein-form-and-the-fundamental-symmetry.html">The Krein Form and the Fundamental Symmetry</a>
 <!-- the Krein companion $\mathrm{Kr}_J(x,y)=H(Jx,y)$ of a positive definite form $H$ and a self-adjoint involution $J$; its signature and its relation to the algebra norm. -->
 
-#### Regularity and Radiality
+#### N-Regularity and Radiality
 
-<a href="articles_maths/regularity-and-radiality-the-two-quadratic-conditions.html">Regularity and Radiality: The Two Quadratic Conditions</a>
+<a href="articles_maths/n-regularity-and-radiality-the-two-quadratic-conditions.html">N-Regularity and Radiality: The Two Quadratic Conditions</a>
 <!-- regularity $N(x)\neq0$ and radiality $B(x)^2=Q_x^2+Q_y^2+Q_z^2=0$; the two quadratic conditions; their interaction on the slices. -->
 
-<a href="articles_maths/the-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality</a>
-<!-- the four cells defined by regularity and radiality; their dimensions, components and boundaries; the lightlike idempotent formulas. -->
+<a href="articles_maths/the-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality</a>
+<!-- the four cells defined by N-regularity and radiality; their dimensions, components and boundaries; the lightlike idempotent formulas. -->
 
 <a href="articles_maths/potency-classes-and-the-four-strata.html">Potency Classes and the Four Strata</a>
 <!-- the potency of an element, the reduced polynomial and the square; the four strata read through the potency classes and the square map. -->
@@ -5192,10 +5192,10 @@
 <a href="articles_maths/the-carriers-and-the-zero-divisor-cone.html">The Carriers and the Zero-Divisor Cone</a>
 <!-- the zero-divisor cone; the carriers and the Peirce decomposition; the geometry of the singular locus and the rank strata. -->
 
-<a href="articles_maths/the-annihilators-of-a-non-regular-element.html">The Annihilators of a Non-Regular Element</a>
+<a href="articles_maths/the-annihilators-of-an-n-null-element.html">The Annihilators of an N-Null Element</a>
 <!-- the left and right annihilators of a zero divisor; their ideal properties, dimensions and relation to the involution; the matrix and biquaternion computations. -->
 
-<a href="articles_maths/the-topology-of-the-null-cone.html">The Topology of the Null Cone</a>
+<a href="articles_maths/the-topology-of-the-n-null-cone.html">The Topology of the N-Null Cone</a>
 <!-- the punctured null cone and its link $S^{p-1}\times S^{q-1}$; the singular locus and the components of the complement; the Lorentzian case. -->
 
 #### Analysis on a Material Sector
@@ -5272,16 +5272,16 @@
 
 ### Cones, Idempotents and Squaring
 
-<a href="articles_maths/the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
+<a href="articles_maths/the-n-null-cones-idempotents-and-the-squaring-map.html">The N-Null Cones, the Idempotents and the Squaring Map</a>
 <!-- overview: the null cones $\mathcal N^\pm=\{x\in A^\pm\setminus\{0\}:N(x)=0\}$; the squaring map $S:A^-\to A^+$; the idempotents of $A^+$ and the absence of idempotents in $A^-$; the links to the three detailed articles. -->
 
-<a href="articles_maths/the-null-cones-of-the-two-sectors.html">The Null Cones of the Two Sectors</a>
+<a href="articles_maths/the-n-null-cones-of-the-two-sectors.html">The N-Null Cones of the Two Sectors</a>
 <!-- the sets $\mathcal N^+$ and $\mathcal N^-$; the exchange and the squaring map between them; dimensions, links, components; the instances. -->
 
 <a href="articles_maths/the-squaring-map-between-the-sectors.html">The Squaring Map Between the Sectors</a>
 <!-- $S(x)=x^2$ from $A^-$ to $A^+$: the differential $xh+hx$, the critical set, the fibres, the image cone and $-C_+$; $N(Sx)=N(x)^2$; the comparison with the exchange; the instances. -->
 
-<a href="articles_maths/the-idempotents-of-the-informational-sector-and-the-material-null-cone.html">The Idempotents of the Informational Sector and the Material Null Cone</a>
+<a href="articles_maths/the-idempotents-of-the-informational-sector-and-the-material-n-null-cone.html">The Idempotents of the Informational Sector and the Material N-Null Cone</a>
 <!-- the idempotents of $A^+$; the absence of non-zero idempotents in $A^-$; the scaled idempotents and the degree-two correspondence with the anti-fixed scalar; the rank-one parametrisation of the biquaternion null cone. -->
 
 ### Transfer and Limits
@@ -5717,7 +5717,7 @@
 <!-- $(\mathbb{R}^{2})^{*}$ of dimension $2$; the evaluation pairing; the transpose; the adjoint $T^{*}=G^{-1}T^{\mathsf T}G$ for the Euclidean form $I_{2}$ and the hyperbolic form $\operatorname{diag}(1,-1)$; the dual line and the orthogonal complement. -->
 
 <a href="articles_maths/the-bilinear-and-quadratic-forms-on-r2.html">The Bilinear and Quadratic Forms on $\mathbb{R}^{2}$</a>
-<!-- $\operatorname{Bil}(\mathbb{R}^{2})$ of dimension $4=3+1$; the symmetric forms classified by inertia $(2,0)$, $(1,1)$, $(0,2)$; the alternating forms $c\det$; the isotropic lines of the hyperbolic case. -->
+<!-- $\operatorname{Bil}(\mathbb{R}^{2})$ of dimension $4=3+1$; the symmetric forms classified by inertia $(2,0)$, $(1,1)$, $(0,2)$; the alternating forms $c\det$; the null lines of the hyperbolic case. -->
 
 <a href="articles_maths/the-alternating-forms-the-determinant-and-the-oriented-area-on-r2.html">The Alternating Forms, the Determinant and the Oriented Area on $\mathbb{R}^{2}$</a>
 <!-- $\Lambda^{2}(\mathbb{R}^{2})^{*}$ one-dimensional, spanned by $\det$; the determinant of two vectors as oriented area; $\det(Au,Av)=(\det A)\det(u,v)$; the two orientations. -->
@@ -5780,7 +5780,7 @@
 <!-- the computed case: the two involutions and their fixed-point subspaces; the idempotents and the two minimal ideals; explicit zero-divisor pairs $Q_1Q_2=0$ with $Q_1,Q_2\neq0$; worked hyperbolic and parabolic elements. The norm criterion is a form and a distance and belongs to *Norm and Invertibility in the General Split-Complex Algebra*. -->
 
 <a href="articles_maths/the-involutions-the-subspaces-and-the-idempotent-lines-of-the-split-complex-space.html">The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space</a>
-<!-- the involution group of the split-complex ring, the identity and the conjugation $j\mapsto-j$, which coincides here with the idempotent conjugation, of order two; the two decompositions, the degenerate one of the identity and $\mathbb{C}^{\mathrm{spl}}=\mathbb{R}_{\mathbb{C}^{\mathrm{spl}}}\oplus j\mathbb{R}_{\mathbb{C}^{\mathrm{spl}}}$ of the conjugation; the finer idempotent split $\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$, the finest of all; the one non-zero intersection, the real line; the closure of the real line and the failure of closure of the split imaginary line; and the two isotropic idempotent lines, which have no counterpart in the complex algebra. -->
+<!-- the involution group of the split-complex ring, the identity and the conjugation $j\mapsto-j$, which coincides here with the idempotent conjugation, of order two; the two decompositions, the degenerate one of the identity and $\mathbb{C}^{\mathrm{spl}}=\mathbb{R}_{\mathbb{C}^{\mathrm{spl}}}\oplus j\mathbb{R}_{\mathbb{C}^{\mathrm{spl}}}$ of the conjugation; the finer idempotent split $\mathbb{R}\Pi_+\oplus\mathbb{R}\Pi_-$, the finest of all; the one non-zero intersection, the real line; the closure of the real line and the failure of closure of the split imaginary line; and the two null idempotent lines, which have no counterpart in the complex algebra. -->
 
 <a href="articles_maths/the-spectrum-and-the-two-point-structure-of-the-split-complex-numbers-over-r.html">The Spectrum and the Two-Point Structure of $\mathbb{C}^{\mathrm{spl}}$ over $\mathbb{R}$</a>
 <!-- $\mathbb{C}^{\mathrm{spl}}$ over $\mathbb{R}$ read through its spectrum: the algebra $\mathbb{R}\times\mathbb{R}$, its two characters, which are the evaluation at the two idempotents $Q\mapsto Q_\pm$, and the two points of the spectrum; the etale structure, the algebra being a product of two copies of the base and not a field; the exchange $j\mapsto-j$ acting on the two points as the only automorphism; the form the Galois correspondence takes here, a discrete two-point space instead of a degree-two extension; and the comparison with *Galois Theory of $\mathbb{C}/\mathbb{R}$, of which this is the split counterpart with the opposite conclusion. -->
@@ -5824,10 +5824,10 @@
 <!-- the rows $(Q_+,0)$ and $(0,Q_-)$; a spinor as a single real scalar; no frame freedom because the basis is canonical; no graded split, the two rows being the two factors; no half-angle, the family having no continuous parameter. -->
 
 <a href="articles_maths/the-two-forms-and-the-two-algebraic-norms-of-the-split-complex-space.html">The Two Forms and the Two Algebraic Norms of the Split-Complex Space</a>
-<!-- $P(A,C)=AC$ and $H(A,C)=A\bar C$, one for each product and no third; $P$ symmetric and definite of inertia $(2,0)$, positive on the whole plane; $H$ conjugate-symmetric and indefinite of inertia $(1,1)$, with the null pair of lines as its isotropic set; the two algebraic norms $A^{2}$, $\mathbb{C}^{\mathrm{spl}}$-valued and anisotropic, and $N(A)=a^{2}-b^{2}$, real and indefinite; and the reversal of the complex case, where the definite form is the sesquilinear one and the isotropic set is a point. -->
+<!-- $P(A,C)=AC$ and $H(A,C)=A\bar C$, one for each product and no third; $P$ symmetric and definite of inertia $(2,0)$, positive on the whole plane; $H$ conjugate-symmetric and indefinite of inertia $(1,1)$, with the null pair of lines as its null set; the two algebraic norms $A^{2}$, $\mathbb{C}^{\mathrm{spl}}$-valued and null-free, and $N(A)=a^{2}-b^{2}$, real and indefinite; and the reversal of the complex case, where the definite form is the sesquilinear one and the null set is a point. -->
 
 <a href="articles_maths/the-hermitian-form-the-double-cone-and-the-reversed-cauchy-schwarz-inequality.html">The Hermitian Form, the Double Cone and the Reversed Cauchy-Schwarz Inequality</a>
-<!-- the indefinite positivity of $H$: the cone of $H$-positivity, the double cone $a^{2}\ge b^{2}$ with its two components, its interior of units and its boundary of zero divisors; the vanishing of $H$ on both idempotent lines, so that the form is totally isotropic there and the algebra is not a Hilbert algebra; the reversed Cauchy-Schwarz and triangle inequalities the indefiniteness forces; the order the cone defines, partial and not total; the unitary group of the module of rank one, which is the group of norm-one elements, the two branches of the hyperbola; and the comparison with the ray of the complex case. -->
+<!-- the indefinite positivity of $H$: the cone of $H$-positivity, the double cone $a^{2}\ge b^{2}$ with its two components, its interior of units and its boundary of zero divisors; the vanishing of $H$ on both idempotent lines, so that the form is totally null there and the algebra is not a Hilbert algebra; the reversed Cauchy-Schwarz and triangle inequalities the indefiniteness forces; the order the cone defines, partial and not total; the unitary group of the module of rank one, which is the group of norm-one elements, the two branches of the hyperbola; and the comparison with the ray of the complex case. -->
 
 #### The Forms and the Split Norm
 
@@ -5862,8 +5862,8 @@
 <a href="articles_maths/worked-examples-of-eigenbasis-of-a-split-complex-number.html">Worked Examples of Eigenbasis of a Split-Complex Number</a>
 <!-- This article computes the eigenvalue decomposition and the eigenbasis of eight split-complex numbers, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Split-Complex Numbers*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*; no definition or proof is repeated. -->
 
-<a href="articles_maths/relations-between-the-split-norm-and-the-regular-and-radial-strata.html">Relations between the Split Norm and the Regular and Radial Strata</a>
-<!-- the split norm $t^2-b^2$ and the discriminant $4b^2$; their independence; the null lines as the zero divisors with distinct eigenvalues; the real axis minus the origin as the Regular and Non-Radial set. -->
+<a href="articles_maths/relations-between-the-split-norm-and-the-n-regular-and-radial-strata.html">Relations between the Split Norm and the N-Regular and Radial Strata</a>
+<!-- the split norm $t^2-b^2$ and the discriminant $4b^2$; their independence; the null lines as the zero divisors with distinct eigenvalues; the real axis minus the origin as the N-Regular and Non-Radial set. -->
 
 <a href="articles_maths/the-four-strata-of-the-split-complex-algebra.html">The four strata of the Split-Complex Algebra</a>
 <!-- the four strata cut by the two conditions; all four nonempty; the null lines, the real half-lines and the origin; the absence of a defective stratum. -->
@@ -5887,7 +5887,7 @@
 #### The Plain Algebraic Norm, a Contrast
 
 <a href="articles_maths/norm-and-invertibility-in-the-split-complex-algebra.html">Norm and Invertibility in the Split-Complex Algebra</a>
-<!-- the algebraic norm of the plain product, $\langle Q\rangle=Q^2=(q^2+q'^2)+2qq'j$, $\mathbb{C}^{\mathrm{spl}}$-valued and anisotropic, of realified Gram matrix $\operatorname{diag}(1,1)$; multiplicativity and invariance under conjugation; its real part the Euclidean form and its imaginary part $2qq'$; not a real norm; it does not decide invertibility, the zero divisor $1+j$ being the witness; the unit and the group of invertibles named but not read from this norm. The criterion is *Norm and Invertibility in the General Split-Complex Algebra*. -->
+<!-- the algebraic norm of the plain product, $\langle Q\rangle=Q^2=(q^2+q'^2)+2qq'j$, $\mathbb{C}^{\mathrm{spl}}$-valued and null-free, of realified Gram matrix $\operatorname{diag}(1,1)$; multiplicativity and invariance under conjugation; its real part the Euclidean form and its imaginary part $2qq'$; not a real norm; it does not decide invertibility, the zero divisor $1+j$ being the witness; the unit and the group of invertibles named but not read from this norm. The criterion is *Norm and Invertibility in the General Split-Complex Algebra*. -->
 
 #### The Modules
 
@@ -5895,7 +5895,7 @@
 <!-- the modules over the split-complex ring, which is not a field: the two simple modules $S_+=\mathbb{R}\Pi_+$ and $S_-=\mathbb{R}\Pi_-$, the minimal ideals of *Ideals and Peirce Decomposition of the Split-Complex Algebra*; the finitely generated modules, which are pairs of real vector spaces through the isomorphism $\mathbb{C}^{\mathrm{spl}}\cong\mathbb{R}\oplus\mathbb{R}$, and their classification; the projective modules, $S_+$ being projective and not free, the sharpest difference from the field case; the submodules of the regular module; and the comparison with the complex algebra, where every module is free. -->
 
 <a href="articles_maths/the-hermitian-modules-and-the-hyperbolic-witt-group-over-the-split-complex-ring.html">The Hermitian Modules and the Hyperbolic Witt Group over the Split-Complex Ring</a>
-<!-- the Hermitian forms over the split-complex ring: a module read as a pair, a form as a pair of real forms, and the inertia read as the pair of signs; the hyperbolic plane, its totally isotropic lines and its unitary group; the classification by rank, the pair of inertias collapsing because the conjugation exchanges the two components; the Witt group trivial, the naive $\mathbb{Z}\oplus\mathbb{Z}$ failing for the same reason, against the single $\mathbb{Z}$ of the complex case; the two totally isotropic idempotent lines, which have no counterpart in the field; and the comparison with the definite case, where an isotropic vector does not exist. -->
+<!-- the Hermitian forms over the split-complex ring: a module read as a pair, a form as a pair of real forms, and the inertia read as the pair of signs; the hyperbolic plane, its totally null lines and its unitary group; the classification by rank, the pair of inertias collapsing because the conjugation exchanges the two components; the Witt group trivial, the naive $\mathbb{Z}\oplus\mathbb{Z}$ failing for the same reason, against the single $\mathbb{Z}$ of the complex case; the two totally null idempotent lines, which have no counterpart in the field; and the comparison with the definite case, where a null vector does not exist. -->
 
 #### Operators
 
@@ -5953,7 +5953,7 @@
 ### Geometry
 
 <a href="articles_maths/split-complex-null-quadric-and-projective-geometry.html">Split-Complex Null Quadric and Projective Geometry</a>
-<!-- the isotropic cone as the pair of null lines; the real projective line and the two points at infinity it carries; the hyperbolic one-parameter group as the projectivity fixing them; the relation to the hyperbolic geometry of Part IV. The split complex norm and its polarisation are a form and a distance and belong to *Norm and Invertibility in the General Split-Complex Algebra*. -->
+<!-- the null cone as the pair of null lines; the real projective line and the two points at infinity it carries; the hyperbolic one-parameter group as the projectivity fixing them; the relation to the hyperbolic geometry of Part IV. The split complex norm and its polarisation are a form and a distance and belong to *Norm and Invertibility in the General Split-Complex Algebra*. -->
 
 <a href="articles_maths/hyperbolic-rotations.html">Hyperbolic Rotations</a>
 <!-- the hyperbolic rotation $x\mapsto ux$ with $N(u)=1$ and the identification with $SO(1,1)$; rapidity and the parametrisation $\cosh\theta_{\mathrm{hpa}}+j\sinh\theta_{\mathrm{hpa}}$; the unit hyperbola and its two branches; the idempotents $\tfrac{1\pm j}{2}$ and the null directions; the null cone as the zero-divisor cone. The split complex algebra, the split norm $N(a+bj)=a^2-b^2$ and the group of invertibles are the algebra and a form and a distance, in *Split-Complex Algebra* and *Norm and Invertibility in the General Split-Complex Algebra*. -->
@@ -6019,7 +6019,7 @@
 <!-- the maximal ideal minus the origin as the defective set; the real axis as the semisimple degenerate stratum; the Jordan form; the failure of an eigenbasis off the real axis. -->
 
 <a href="articles_maths/relations-between-the-dual-norm-and-non-radiality.html">Relations between the Dual Norm and Non-Radiality</a>
-<!-- the norm $a^2$ and the defect; every unit is Regular, and a unit is defective exactly when $b\neq0$; the two conditions are independent in the only direction the algebra allows. -->
+<!-- the norm $a^2$ and the defect; every unit is N-Regular, and a unit is defective exactly when $b\neq0$; the two conditions are independent in the only direction the algebra allows. -->
 
 #### Element Representations
 
@@ -6059,7 +6059,7 @@
 ### Geometry
 
 <a href="articles_maths/dual-numbers-null-quadric-and-projective-geometry.html">Dual-Numbers Null Quadric and Projective Geometry</a>
-<!-- the degenerate isotropic cone, the line of purely infinitesimal elements counted twice; the projective line and its single ramified point; the parabolic one-parameter group as the projectivity fixing it; the relation to the null quadric of $\mathbb{B}$ and to the geometry of Part IV. The dual norm and its polarisation are a form and a distance and belong to *Dual-Numbers Norm and Invertibility*. -->
+<!-- the degenerate null cone, the line of purely infinitesimal elements counted twice; the projective line and its single ramified point; the parabolic one-parameter group as the projectivity fixing it; the relation to the null quadric of $\mathbb{B}$ and to the geometry of Part IV. The dual norm and its polarisation are a form and a distance and belong to *Dual-Numbers Norm and Invertibility*. -->
 
 <a href="articles_maths/shears-and-parabolic-rotations.html">Shears and Parabolic Rotations</a>
 <!-- the dual numbers $\mathbb{R}[\epsilon]$, $\epsilon^2=0$; the units $a+b\epsilon$ with $a\neq0$; multiplication by a unit as a shear $v\mapsto v+sv_\perp$; the parabolic angle and the absence of a compact rotation group; the group of invertibles modulo scaling and its identification with the additive line; Galilean velocity addition as the parabolic analogue; why the geometry degenerates at $\epsilon^2=0$. -->
@@ -6094,7 +6094,7 @@
 <!-- $(\mathbb{R}^{3})^{*}$ of dimension $3$; the evaluation pairing; the transpose; the adjoint $T^{*}=G^{-1}T^{\mathsf T}G$ for $(3,0)$ and $(2,1)$; the self-adjoint space of dimension $6$ and the skew $\mathfrak{so}(3)$ of dimension $3$; the volume form and the cross product as identifications. -->
 
 <a href="articles_maths/the-bilinear-and-quadratic-forms-on-r3.html">The Bilinear and Quadratic Forms on $\mathbb{R}^{3}$</a>
-<!-- $\operatorname{Bil}(\mathbb{R}^{3})$ of dimension $9=6+3$; the symmetric forms classified by inertia $(3,0)$, $(2,1)$, $(1,2)$, $(0,3)$; the alternating forms identified with the vectors through the volume form; the isotropic cones: $\{0\}$, the null cone, a pair of planes. -->
+<!-- $\operatorname{Bil}(\mathbb{R}^{3})$ of dimension $9=6+3$; the symmetric forms classified by inertia $(3,0)$, $(2,1)$, $(1,2)$, $(0,3)$; the alternating forms identified with the vectors through the volume form; the null cones: $\{0\}$, the null cone, a pair of planes. -->
 
 <a href="articles_maths/the-alternating-forms-the-volume-form-and-the-cross-product-on-r3.html">The Alternating Forms, the Volume Form and the Cross Product on $\mathbb{R}^{3}$</a>
 <!-- $\Lambda^{2}(\mathbb{R}^{3})^{*}$ of dimension $3$; the isomorphism with $\mathbb{R}^{3}$ given by the metric and the orientation; the cross product $u\times v=\star(u\wedge v)$; the triple product and the volume form. -->
@@ -6157,13 +6157,13 @@
 <!-- $\mathbb{R}^{4}$ of dimension $4$: the standard basis, the coordinates, the dual of dimension $4$, the forms of dimension $16=10+6$, the endomorphisms $M_{4}(\mathbb{R})$ of dimension $16$, the tensor square $16=10+6$, the exterior algebra of dimension $16$; the Plücker form and the star split cited. -->
 
 <a href="articles_maths/the-subspaces-of-r4.html">The Subspaces of $\mathbb{R}^{4}$</a>
-<!-- the lattice $\{0\}$, the lines ($\mathbb{RP}^{3}$), the planes ($\operatorname{Gr}(2,4)$ of dimension $4$, the Klein quadric in $\mathbb{P}^{5}$), the hyperplanes ($\mathbb{RP}^{3}$), $\mathbb{R}^{4}$; two planes can be disjoint; the orthogonal complements and the isotropic planes of $(3,1)$ and $(2,2)$. -->
+<!-- the lattice $\{0\}$, the lines ($\mathbb{RP}^{3}$), the planes ($\operatorname{Gr}(2,4)$ of dimension $4$, the Klein quadric in $\mathbb{P}^{5}$), the hyperplanes ($\mathbb{RP}^{3}$), $\mathbb{R}^{4}$; two planes can be disjoint; the orthogonal complements and the null planes of $(3,1)$ and $(2,2)$. -->
 
 <a href="articles_maths/the-dual-pairing-and-the-adjoint-on-r4.html">The Dual Pairing and the Adjoint on $\mathbb{R}^{4}$</a>
 <!-- $(\mathbb{R}^{4})^{*}$ of dimension $4$; the evaluation pairing; the transpose; the adjoint $T^{*}=G^{-1}T^{\mathsf T}G$ for $(4,0)$, $(3,1)$, $(2,2)$; the self-adjoint space of dimension $10$ and the skew $\mathfrak{so}(4)$ of dimension $6$; the skew maps as $2$-forms and the star split. -->
 
 <a href="articles_maths/the-bilinear-and-quadratic-forms-on-r4.html">The Bilinear and Quadratic Forms on $\mathbb{R}^{4}$</a>
-<!-- $\operatorname{Bil}(\mathbb{R}^{4})$ of dimension $16=10+6$; the symmetric forms classified by inertia $(4,0)$, $(3,1)$, $(2,2)$, $(1,3)$, $(0,4)$; the $2$-forms of rank $2$ and $4$ and the Pfaffian; the isotropic cones: $\{0\}$, over $S^{2}$, over $S^{1}\times S^{1}$. -->
+<!-- $\operatorname{Bil}(\mathbb{R}^{4})$ of dimension $16=10+6$; the symmetric forms classified by inertia $(4,0)$, $(3,1)$, $(2,2)$, $(1,3)$, $(0,4)$; the $2$-forms of rank $2$ and $4$ and the Pfaffian; the null cones: $\{0\}$, over $S^{2}$, over $S^{1}\times S^{1}$. -->
 
 <a href="articles_maths/the-exterior-square-of-r4-the-plucker-form-and-the-klein-quadric.html">The Exterior Square of $\mathbb{R}^{4}$, the Plücker Form and the Klein Quadric</a>
 <!-- $\Lambda^{2}\mathbb{R}^{4}$ of dimension $6$; the Plücker quadratic form of signature $(3,3)$, the metric-independent structure; $\operatorname{Gr}(2,4)$ as the Klein quadric in $\mathbb{P}^{5}$; the Lie algebra isomorphism $\mathfrak{so}(4)\cong\mathfrak{so}(3)\oplus\mathfrak{so}(3)$. -->
@@ -6268,7 +6268,7 @@
 <!-- The symmetrisation of the plain product, The model is The Jordan Structure of the Symmetric Plain Product, the biquaternion article of the same name, section by section. Over $\mathbb{C}$ the symmetrisation is a formally real Jordan algebra of degree two, with a Lorentz cone and a four-parameter family of rank-one idempotents; over $\mathbb{R}$ it has no potency idempotent (the only solutions of $p^2=p$ are the scalar solutions), a cone of squares that is the whole space, and no Peirce calculus at all. The two columns differ as a division algebra differs from a split one. -->
 
 <a href="articles_maths/the-jordan-structure-of-the-symmetric-quaternionic-product-of-the-quaternions.html">The Jordan Structure of the Symmetric Quaternionic Product of the Quaternions</a>
-<!-- The symmetrisation of the quaternionic product is The article is the real mirror of The Jordan Structure of the Symmetric Quaternionic Product: the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Peirce theory, the operators, and the radical and the isotropic set, which are trivial here because the form is definite and are not trivial in the biquaternion block. -->
+<!-- The symmetrisation of the quaternionic product is The article is the real mirror of The Jordan Structure of the Symmetric Quaternionic Product: the symmetrisation, the closed form, the absent unit, the identity $L_{\tilde X}^2=X_0L_{\tilde X}$, the failure of the Jordan identity and its closed defect, the cone of squares, the Peirce theory, the operators, and the radical and the null set, which are trivial here because the form is definite and are not trivial in the biquaternion block. -->
 
 
 <a href="articles_maths/the-lie-structure-of-the-antisymmetric-plain-product-of-the-quaternions.html">The Lie Structure of the Antisymmetric Plain Product of the Quaternions</a>
@@ -6321,7 +6321,7 @@
 <!-- The algebra is that of Norm and Invertibility in the Quaternion Algebra, and the form is the one of Quaternion Metrics, where it appears as the member $g=e_t$ of the one-parameter family $\mathrm{Sc}(g\tilde xg\tilde x)$. The sectors it cuts are the subject of the four following articles. -->
 
 <a href="articles_maths/the-p-regular-stratum-of-the-quaternion-algebra.html">The P-regular stratum of the Quaternion Algebra</a>
-<!-- the non-null half $\{P\neq0\}$: its two connected components, the positive one and the negative one, of real dimension four, open and dense, and the description of each by the sign of $q_t^2-|\vec q|^2$; the hyperbolic reading of each; the level set $P=\pm1$ as a two-sheeted and a one-sheeted hyperboloid and the group acting on it; the intersection with the group of invertibles, which is the whole sector; the intersection with the spectral strata; the retraction onto the level sets; and the comparison with the Regular stratum, which is the complement of a single point where this is the complement of a cone. -->
+<!-- the non-null half $\{P\neq0\}$: its two connected components, the positive one and the negative one, of real dimension four, open and dense, and the description of each by the sign of $q_t^2-|\vec q|^2$; the hyperbolic reading of each; the level set $P=\pm1$ as a two-sheeted and a one-sheeted hyperboloid and the group acting on it; the intersection with the group of invertibles, which is the whole sector; the intersection with the spectral strata; the retraction onto the level sets; and the comparison with the N-Regular stratum, which is the complement of a single point where this is the complement of a cone. -->
 
 <a href="articles_maths/the-p-degenerate-stratum-of-the-quaternion-algebra.html">The P-degenerate stratum of the Quaternion Algebra</a>
 <!-- The null set of the plain algebraic norm, The article proves the dimension and the smoothness, exhibits the ruling and the parametrisation, computes the quaternion norm on the cone, and separates the two readings of the same set: as the sector between the two open halves, and as the zero level set of an indefinite form, whose induced metric is degenerate along the rulings. -->
@@ -6337,11 +6337,11 @@
 <a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-quaternion.html">Eigenvalue Decomposition and Eigenbasis of a Quaternion</a>
 <!-- the eigenbasis of a non-real quaternion; the centraliser as a copy of $\mathbb{C}$; the diagonal form over $\mathbb{C}$; the scalar case; worked examples. -->
 
-<a href="articles_maths/relations-between-the-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Quaternion Norm and the Regular and Radial Strata</a>
-<!-- the norm $t^2+|\vec q|^2$ and the discriminant $-4|\vec q|^2$; their independence; the real axis minus the origin; the origin as the only doubly degenerate point; the absence of a nonzero Non-Regular set. -->
+<a href="articles_maths/relations-between-the-quaternion-norm-and-the-n-regular-and-radial-strata.html">Relations between the Quaternion Norm and the N-Regular and Radial Strata</a>
+<!-- the norm $t^2+|\vec q|^2$ and the discriminant $-4|\vec q|^2$; their independence; the real axis minus the origin; the origin as the only doubly N-null point; the absence of a nonzero N-Null set. -->
 
 <a href="articles_maths/the-three-strata-of-the-quaternion-algebra.html">The three strata of the Quaternion Algebra</a>
-<!-- the sectors cut by the two conditions; the non-real quaternions; the real axis minus the origin; the origin; the absence of a Non-Regular nonzero sector and of a defective stratum. -->
+<!-- the sectors cut by the two conditions; the non-real quaternions; the real axis minus the origin; the origin; the absence of an N-Null nonzero sector and of a defective stratum. -->
 
 #### Remarkable Subspaces
 
@@ -6472,7 +6472,7 @@
 #### Worked Examples of Polar Decomposition of Quaternions
 
 <a href="articles_maths/worked-examples-of-polar-decomposition-of-quaternions.html">Worked Examples of Polar Decomposition of Quaternions</a>
-<!-- This article computes the polar decomposition of eight quaternions, one after another. It is the computational companion of *Polar Decomposition of Quaternions*. The decomposition, its existence and uniqueness, the logarithm and the matrix picture are established there and in *Quaternion Special Functions*; the proofs are not repeated. The layout follows *Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion*: a method section, eight cases, a boundary family, and summary tables. The differences are forced by the algebra. -->
+<!-- This article computes the polar decomposition of eight quaternions, one after another. It is the computational companion of *Polar Decomposition of Quaternions*. The decomposition, its existence and uniqueness, the logarithm and the matrix picture are established there and in *Quaternion Special Functions*; the proofs are not repeated. The layout follows *Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion*: a method section, eight cases, a boundary family, and summary tables. The differences are forced by the algebra. -->
 
 ### Geometry
 
@@ -6538,7 +6538,7 @@
 <!-- the computed case: the basis products and the matrix model; the three involutions and their eigenspaces; the idempotents and the two minimal left ideals; explicit zero-divisor pairs; the unit criterion on the determinant. The norm and determinant criterion and the Lorentz action are a form and a motion and belong to *Split-Quaternion Norm and Invertibility* and *Split-Quaternion Rotations and the Lorentz Group*. -->
 
 <a href="articles_maths/split-quaternion-scalar-and-vector-subspaces.html">Split-Quaternion Scalar and Vector Subspaces</a>
-<!-- the scalar subspace and the vector subspace; basis and dimension; the failure of closure of the vector subspace and its Lie algebra structure; the norm restricted to the vector subspace, of Minkowski inertia; the relation to the Lorentz group of the geometry slot; the matrix image of the vector subspace as the traceless matrices. The analysis on the vector subspace: the operators acting on the vector coordinates and their integration, and the isotropic cone that carries the zero divisors of the subspace. -->
+<!-- the scalar subspace and the vector subspace; basis and dimension; the failure of closure of the vector subspace and its Lie algebra structure; the norm restricted to the vector subspace, of Minkowski inertia; the relation to the Lorentz group of the geometry slot; the matrix image of the vector subspace as the traceless matrices. The analysis on the vector subspace: the operators acting on the vector coordinates and their integration, and the null cone that carries the zero divisors of the subspace. -->
 
 <a href="articles_maths/split-quaternion-split-complex-subspaces.html">Split-Quaternion Split-Complex Subspaces</a>
 <!-- the two copies of the split complex algebra, and the planes they span; the idempotents of the algebra as the idempotents of the first; the zero divisors they carry; the module structure over the split complex algebra with a twisted multiplication; the comparison with the subspaces of $\mathbb{B}$. The analysis on the split-complex subspaces: the operators restricted to them and the functions that the idempotent decomposition reduces to the split complex case; the zero divisors they carry. -->
@@ -6564,12 +6564,12 @@
 <!-- the classification of the solutions of $\xi^2=-1$; their identification with the complex structures of $\mathbb{R}^2$; the root set as a single conjugacy class and as a homogeneous space; the relation to the idempotents and to the zero divisors; comparison with the quaternion and biquaternion cases. -->
 
 <a href="articles_maths/split-quaternion-zero-divisors.html">Split-Quaternion Zero Divisors</a>
-<!-- definition and criterion; the zero divisor set as the null cone; the rank-one matrices and the isotropic lines; the structure of the two families; the existence of nonzero nilpotents, in contrast with $\mathbb{H}$ and with $\mathbb{B}^{\mathrm{spl}}$; the distribution of the zero divisors. The determinant form is a form and a distance and belongs to *Split-Quaternion Norm and Invertibility*. -->
+<!-- definition and criterion; the zero divisor set as the null cone; the rank-one matrices and the null lines; the structure of the two families; the existence of nonzero nilpotents, in contrast with $\mathbb{H}$ and with $\mathbb{B}^{\mathrm{spl}}$; the distribution of the zero divisors. The determinant form is a form and a distance and belongs to *Split-Quaternion Norm and Invertibility*. -->
 
 #### The Forms and the Split-Quaternion Norm
 
 <a href="articles_maths/split-quaternion-norm-and-invertibility.html">Split-Quaternion Norm and Invertibility</a>
-<!-- the split-quaternion norm and the determinant form of inertia $(2,2)$; isotropy; the invertibility criterion $\det\neq0$; the group of invertibles and its relation to $GL_2(\mathbb{R})$; the three-way classification of the elements; the distribution of the invertible elements; comparison with the quaternion and split-biquaternion cases. -->
+<!-- the split-quaternion norm and the determinant form of inertia $(2,2)$; null vectors; the invertibility criterion $\det\neq0$; the group of invertibles and its relation to $GL_2(\mathbb{R})$; the three-way classification of the elements; the distribution of the invertible elements; comparison with the quaternion and split-biquaternion cases. -->
 
 #### Algebra with the Split-Quaternion Norm
 
@@ -6581,7 +6581,7 @@
 <a href="articles_maths/radial-and-non-radial-splits-in-the-split-quaternion-algebra.html">Radial and Non-Radial Splits in the Split-Quaternion Algebra</a>
 <!-- the characteristic polynomial $(\lambda-t)^2-S$ with $S=-x^2+y^2+z^2$; the eigenvalues $t\pm\sqrt S$; the non-radial cone $S=0$; defective non-scalars off the scalar line; the matrix picture and the singular locus. -->
 
-<a href="articles_maths/relations-between-the-split-quaternion-norm-and-the-regular-and-radial-strata.html">Relations between the Split-Quaternion Norm and the Regular and Radial Strata</a>
+<a href="articles_maths/relations-between-the-split-quaternion-norm-and-the-n-regular-and-radial-strata.html">Relations between the Split-Quaternion Norm and the N-Regular and Radial Strata</a>
 <!-- the norm $t^2-S$ and the discriminant $4S$; their independence; the zero divisors with $t^2=S\neq0$ are Radial; the chain of invariants. -->
 
 <a href="articles_maths/the-four-strata-of-the-split-quaternion-algebra.html">The four strata of the Split-Quaternion Algebra</a>
@@ -6609,7 +6609,7 @@
 ### Topology
 
 <a href="articles_maths/split-quaternion-topology.html">Split-Quaternion Topology</a>
-<!-- the topology of the algebra as $\mathbb{R}^4$; contractibility; the group of invertibles and its components; the null cone, the link it carries and the two families of isotropic lines; comparison with the topology of $\mathbb{B}$. -->
+<!-- the topology of the algebra as $\mathbb{R}^4$; contractibility; the group of invertibles and its components; the null cone, the link it carries and the two families of null lines; comparison with the topology of $\mathbb{B}$. -->
 
 ### Analysis
 
@@ -6643,7 +6643,7 @@
 ### Geometry
 
 <a href="articles_maths/split-quaternion-null-quadric-and-projective-geometry.html">Split-Quaternion Null Quadric and Projective Geometry</a>
-<!-- the null cone and the two families of isotropic lines; the Segre embedding and the projective null quadric; the rank-one description; the relation to the projective geometry of $\mathbb{B}$ and to the Lorentzian geometry of Part IV. The determinant form and its polarisation are a form and a distance and belong to *Split-Quaternion Norm and Invertibility*. -->
+<!-- the null cone and the two families of null lines; the Segre embedding and the projective null quadric; the rank-one description; the relation to the projective geometry of $\mathbb{B}$ and to the Lorentzian geometry of Part IV. The determinant form and its polarisation are a form and a distance and belong to *Split-Quaternion Norm and Invertibility*. -->
 
 <a href="articles_maths/split-quaternion-rotations-and-the-lorentz-group.html">Split-Quaternion Rotations and the Lorentz Group</a>
 <!-- the unit split-quaternions, their two components and the group $\mathrm{SL}_2(\mathbb{R})$; the adjoint action on the vector subspace and the double cover $\mathrm{SL}_2(\mathbb{R})\to\mathrm{SO}^+(2,1)$; the three-dimensional Lorentz group of inertia $(2,1)$; hyperbolic rotations and the trichotomy of timelike, lightlike and spacelike elements; comparison with the quaternion and split-biquaternion cases. -->
@@ -6693,10 +6693,10 @@
 <!-- the fixed space of split complex conjugation; the real form, a copy of the real quaternion algebra; basis and dimension; the subalgebra and division property; the positive definite norm; the sphere of roots of minus one; the commutator; the four involutions; the intersections. The analysis on the quaternion subspace: the functions and the operators on it, against the quaternion subspace of the biquaternion algebra. -->
 
 <a href="articles_maths/split-biquaternion-hermitian-subspace.html">Split-Biquaternion Hermitian Subspace</a>
-<!-- the fixed space of Hermitian conjugation; basis and dimension; the failure of closure; the symmetrized product and the Jordan structure; the norm and its inertia; the isotropic cone, the zero divisors and the absence of nilpotents; the idempotents; the four involutions; the intersections. The analysis on the Hermitian subspace: the functions and the operators on it, against the Hermitian subspace of the biquaternion algebra. -->
+<!-- the fixed space of Hermitian conjugation; basis and dimension; the failure of closure; the symmetrized product and the Jordan structure; the norm and its inertia; the null cone, the zero divisors and the absence of nilpotents; the idempotents; the four involutions; the intersections. The analysis on the Hermitian subspace: the functions and the operators on it, against the Hermitian subspace of the biquaternion algebra. -->
 
 <a href="articles_maths/split-biquaternion-anti-hermitian-subspace.html">Split-Biquaternion Anti-Hermitian Subspace</a>
-<!-- the fixed space of the anti-Hermitian conjugation; basis and dimension; the failure of closure; the symmetrized product landing in the Hermitian subspace; the Lie algebra structure under the commutator; the norm and its inertia; the isotropic cone and the zero divisors; the roots of minus one; the four involutions; the intersections. The analysis on the anti-Hermitian subspace: the functions and the operators on it, against the anti-Hermitian subspace of the biquaternion algebra. -->
+<!-- the fixed space of the anti-Hermitian conjugation; basis and dimension; the failure of closure; the symmetrized product landing in the Hermitian subspace; the Lie algebra structure under the commutator; the norm and its inertia; the null cone and the zero divisors; the roots of minus one; the four involutions; the intersections. The analysis on the anti-Hermitian subspace: the functions and the operators on it, against the anti-Hermitian subspace of the biquaternion algebra. -->
 
 <a href="articles_maths/split-biquaternion-relations-between-subspaces.html">Split-Biquaternion Relations Between Subspaces</a>
 <!-- the decompositions; the four distinguished subspaces at a glance with their defining conditions, bases, dimensions, closure properties and norms; the coordinate blocks and the block decomposition of each subspace; the tables of the intersections and the sums; the four involutions as sign patterns; the behaviour of the product, the commutator and the symmetrized product; the reduction from the remarkable subspaces of $\mathbb{B}$ to the four here and the reason. The comparison of the four subspaces, the relation between them, the idempotent decomposition and the summary of the operators. -->
@@ -6734,10 +6734,10 @@
 <!-- the componentwise characteristic polynomial $p_+p_-$ with $p_\pm=(\lambda-t_\pm)^2+|\vec q_\pm|^2$; a repeated root exactly when one half is scalar or the two spectra meet; every element semisimple; the comparison with the biquaternion cone. -->
 
 <a href="articles_maths/the-reduced-norm-and-non-radiality-in-the-split-biquaternion-algebra.html">The Reduced Norm and Non-Radiality in the Split-Biquaternion Algebra</a>
-<!-- the reduced norm $|Q_+|^2|Q_-|^2$ and the component spectra; a reduced-Non-Regular element has a scalar zero half, hence is Non-Radial; the absence of the mixed sector; the chain of invariants. -->
+<!-- the reduced norm $|Q_+|^2|Q_-|^2$ and the component spectra; a reduced-N-Null element has a scalar zero half, hence is Non-Radial; the absence of the mixed sector; the chain of invariants. -->
 
 <a href="articles_maths/the-three-strata-of-the-split-biquaternion-algebra.html">The three strata of the Split-Biquaternion Algebra</a>
-<!-- the three nonempty sectors; the reduced-Regular and Radial stratum; the reduced-Regular and Non-Radial stratum; the reduced-Non-Regular and Non-Radial stratum; the empty fourth sector and its cause. -->
+<!-- the three nonempty sectors; the reduced-N-Regular and Radial stratum; the reduced-N-Regular and Non-Radial stratum; the reduced-N-Null and Non-Radial stratum; the empty fourth sector and its cause. -->
 
 #### Element Representations
 
@@ -6903,7 +6903,7 @@
 #### The Forms
 
 <a href="articles_maths/the-trace-form-and-its-indefinite-inertia.html">The Trace Form and Its Indefinite Inertia</a>
-<!-- the form $\operatorname{tr}(XY)$ as symmetric and nondegenerate, with inertia $\bigl(n(n+1)/2,\,n(n-1)/2\bigr)$ measured as $(3,1),(6,3),(10,6),(15,10)$ at $n=2,3,4,5$; the two halves as the positive and negative definite parts; invariance under conjugation and the induced adjoint anti-invariance; the isotropic cone and the absence of any definite invariant form on $M_n(\mathbb{R})$, with the contrast to $\operatorname{tr}(A^{*}B)$ over $\mathbb{C}$. -->
+<!-- the form $\operatorname{tr}(XY)$ as symmetric and nondegenerate, with inertia $\bigl(n(n+1)/2,\,n(n-1)/2\bigr)$ measured as $(3,1),(6,3),(10,6),(15,10)$ at $n=2,3,4,5$; the two halves as the positive and negative definite parts; invariance under conjugation and the induced adjoint anti-invariance; the null cone and the absence of any definite invariant form on $M_n(\mathbb{R})$, with the contrast to $\operatorname{tr}(A^{*}B)$ over $\mathbb{C}$. -->
 
 <a href="articles_maths/the-hilbert-schmidt-form-definite-but-not-invariant.html">The Hilbert–Schmidt Form: Definite but Not Invariant</a>
 <!-- the form $\operatorname{tr}(X^{\mathsf T}Y)$ as a positive definite inner product making $M_n(\mathbb{R})$ euclidean of dimension $n^{2}$; the failure of invariance, with the ratio $\langle AX,AY\rangle/\langle X,Y\rangle$ constant only for orthogonal $A$; the adjoint of left multiplication computed for it, $X\mapsto A^{\mathsf T}X$; the representation-theoretic reading: the definite form is invariant under $\mathrm{O}(n)$ and not under the algebra. -->
@@ -7095,7 +7095,7 @@
 <!-- The scalar extension of the complex field by itself is the tensor product $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, taken over the reals, with four real dimensions. It is not a field. It is the product $\mathbb{C}\oplus\mathbb{C}$ of two copies of the field, and the two copies are visible inside the tensor as two elements $u$ and $v$ that multiply to zero and add to the tensor unit. -->
 
 <a href="articles_maths/the-two-forms-and-the-two-algebraic-norms-of-the-complex-space.html">The Two Forms and the Two Algebraic Norms of the Complex Space</a>
-<!-- the two forms the two products carry, $P(Q_1,Q_2)=Q_1Q_2$ and $H(Q_1,Q_2)=Q_1\bar Q_2$, one for each product and no third; $P$ symmetric and isotropic of realified inertia $(1,1)$, with no positive cone and no order; $H$ conjugate-symmetric, positive definite and multiplicative, of inertia $(2,0)$; the two algebraic norms $A^{2}$ and $A\bar A$, the second the only one real, definite and multiplicative; the two forms on the real and on the imaginary line, where they coincide and are opposite; and the one function $H$ that is at once a form, a norm and a square. -->
+<!-- the two forms the two products carry, $P(Q_1,Q_2)=Q_1Q_2$ and $H(Q_1,Q_2)=Q_1\bar Q_2$, one for each product and no third; $P$ symmetric and null of realified inertia $(1,1)$, with no positive cone and no order; $H$ conjugate-symmetric, positive definite and multiplicative, of inertia $(2,0)$; the two algebraic norms $A^{2}$ and $A\bar A$, the second the only one real, definite and multiplicative; the two forms on the real and on the imaginary line, where they coincide and are opposite; and the one function $H$ that is at once a form, a norm and a square. -->
 
 <a href="articles_maths/the-positivity-and-the-ray-of-squares-of-the-complex-space.html">The Positivity and the Ray of Squares of the Complex Space</a>
 <!-- the positivity of the Hermitian side: $H\ge0$ with equality only at the origin; the cone of Hermitian squares, which is the ray of the non-negative reals and not a cone with interior, against the real line of Hermitian squares and the double cone of $H$-positive elements of $\mathbb{C}^{\mathrm{spl}}$; the order it defines, total on the ray and complete; the algebra as the Hilbert algebra of rank one; the Cauchy-Schwarz inequality and the case of equality, the proportionality by a real ray; the unitary group $U(1)$; and the Witt group of the Hermitian forms, which is $\mathbb{Z}$. -->
@@ -7121,8 +7121,8 @@
 <a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-complex-number.html">Eigenvalue Decomposition and Eigenbasis of a Complex Number</a>
 <!-- the eigenbasis of $t+bi$ for $b\neq0$; the two complex eigenvectors and the diagonal form; the scalar case $b=0$; the matrix picture; worked examples. -->
 
-<a href="articles_maths/relations-between-the-modulus-and-the-regular-and-radial-strata.html">Relations between the Modulus and the Regular and Radial Strata</a>
-<!-- the two invariants $|z|^2$ and $b^2$; their independence; the unit circle meeting the real axis at $\pm1$; the origin as the only doubly degenerate point; the place of the relation in the chain of invariants. -->
+<a href="articles_maths/relations-between-the-modulus-and-the-n-regular-and-radial-strata.html">Relations between the Modulus and the N-Regular and Radial Strata</a>
+<!-- the two invariants $|z|^2$ and $b^2$; their independence; the unit circle meeting the real axis at $\pm1$; the origin as the only doubly N-null point; the place of the relation in the chain of invariants. -->
 
 <a href="articles_maths/the-three-strata-of-the-complex-algebra.html">The three strata of the Complex Algebra</a>
 <!-- the sectors cut by the two conditions; the modulus-regular and Radial stratum; the real axis minus the origin, modulus-regular and Non-Radial; the origin; the absence of a nonzero modulus-degenerate stratum. -->
@@ -7235,7 +7235,7 @@
 <!-- the complex vector space $\mathbb{C}^{2}$ with basis $e_1,e_2$ and the generic element $Q=Q_1e_1+Q_2e_2$; the two scalar structures and the dimensions $2$ over $\mathbb{C}$ and $4$ over $\mathbb{R}$; the coordinate conjugation; no product. -->
 
 <a href="articles_maths/the-three-canonical-forms-on-c2.html">The Three Canonical Forms on $\mathbb{C}^2$</a>
-<!-- the Hermitian form $H$, the complex bilinear form $B$ and the holomorphic symplectic form $\omega$; the Gram matrices; symmetry and alternation; the isotropic cone of $B$ and the Lagrangian lines of $\omega$; the real and imaginary parts of each; and the distinction between $\operatorname{Im}H$, whose negative is the Kähler form and which is $J$-invariant, and $\omega$, which is holomorphic and $J$-anti-invariant. -->
+<!-- the Hermitian form $H$, the complex bilinear form $B$ and the holomorphic symplectic form $\omega$; the Gram matrices; symmetry and alternation; the null cone of $B$ and the Lagrangian lines of $\omega$; the real and imaginary parts of each; and the distinction between $\operatorname{Im}H$, whose negative is the Kähler form and which is $J$-invariant, and $\omega$, which is holomorphic and $J$-anti-invariant. -->
 
 <a href="articles_maths/the-complex-structure-j-on-c2.html">The Complex Structure $J$ on $\mathbb{C}^{2}$</a>
 <!-- $J(Q)=iQ$, $J^2=-I$; a real-linear map is $\mathbb{C}$-linear if and only if $TJ=JT$, and antilinear if and only if $TJ=-JT$; the linear–antilinear decomposition; the real reading and the real form. -->
@@ -7244,7 +7244,7 @@
 <!-- the complex lines, the plane and the flags; the lattice of subspaces; the real subspaces, the $J$-invariant and totally real subspaces; the intersection with the real form. -->
 
 <a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c2.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{2}$</a>
-<!-- $H$ and $B$ with identity Gram matrices; the one-dimensional space $\Lambda^{2}(\mathbb{C}^{2})^{*}$; the area form and the Pfaffian; the isotropic cone of $B$; the behaviour under $J$. -->
+<!-- $H$ and $B$ with identity Gram matrices; the one-dimensional space $\Lambda^{2}(\mathbb{C}^{2})^{*}$; the area form and the Pfaffian; the null cone of $B$; the behaviour under $J$. -->
 
 <a href="articles_maths/the-dual-of-c2-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{2}$ and the Sesquilinear Pairing</a>
 <!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
@@ -7331,7 +7331,7 @@
 <a href="articles_maths/the-flat-kahler-structure-of-c2.html">The Flat Kähler Structure of $\mathbb{C}^{2}$</a>
 <!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{2}\rtimes\mathrm{U}(2)$. -->
 
-<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c2.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{2}$</a>
+<a href="articles_maths/the-null-cone-of-the-bilinear-form-on-c2.html">The Null Cone of the Bilinear Form on $\mathbb{C}^{2}$</a>
 <!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the union of two complex lines; its image in $\mathbb{CP}^{1}$, two points; the real picture; the comparison with the null quadric of the split-complex numbers. -->
 
 <a href="articles_maths/the-complex-projective-space-cp1.html">The Complex Projective Space $\mathbb{CP}^{1}$</a>
@@ -7505,8 +7505,8 @@
 <a href="articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>
 <!-- This article computes the eigenvalue decomposition and the eigenbasis of eight reduced biquaternions, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Reduced Biquaternions*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; no definition or proof is repeated. -->
 
-<a href="articles_maths/relations-between-the-reduced-norm-and-the-regular-and-radial-strata.html">Relations between the Reduced Norm and the Regular and Radial Strata</a>
-<!-- the reduced norm $Q_+Q_-$ and the discriminant $(Q_+-Q_-)^2$; their independence; the zero divisors $Q_+=0$ or $Q_-=0$ are Radial; the central line as the Regular and Non-Radial set. -->
+<a href="articles_maths/relations-between-the-reduced-norm-and-the-n-regular-and-radial-strata.html">Relations between the Reduced Norm and the N-Regular and Radial Strata</a>
+<!-- the reduced norm $Q_+Q_-$ and the discriminant $(Q_+-Q_-)^2$; their independence; the zero divisors $Q_+=0$ or $Q_-=0$ are Radial; the central line as the N-Regular and Non-Radial set. -->
 
 <a href="articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
 <!-- the four strata in idempotent coordinates; all four nonempty; the two punctured hyperplanes, the central line and the origin; the absence of a defective stratum. -->
@@ -7714,7 +7714,7 @@
 <!-- the complex lines, planes and hyperplanes, the flags and the lattice of subspaces; the dual; the real subspaces; the $J$-invariant and totally real subspaces; the intersection with the real form; $\operatorname{Gr}(1,3)=\mathbb{CP}^{2}$ and $\operatorname{Gr}(2,3)=\mathbb{CP}^{2}$. -->
 
 <a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$</a>
-<!-- $H$ and $B$ with identity Gram matrices; the three-dimensional space $\Lambda^{2}(\mathbb{C}^{3})^{*}$; the Hodge star using the volume form, which identifies $\Lambda^{2}(\mathbb{C}^{3})^{*}$ with $(\mathbb{C}^{3})^{*}$ and with $\mathbb{C}^{3}$; no Pfaffian in odd dimension; the isotropic cone of $B$; the behaviour under $J$. -->
+<!-- $H$ and $B$ with identity Gram matrices; the three-dimensional space $\Lambda^{2}(\mathbb{C}^{3})^{*}$; the Hodge star using the volume form, which identifies $\Lambda^{2}(\mathbb{C}^{3})^{*}$ with $(\mathbb{C}^{3})^{*}$ and with $\mathbb{C}^{3}$; no Pfaffian in odd dimension; the null cone of $B$; the behaviour under $J$. -->
 
 <a href="articles_maths/the-dual-of-c3-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^{3}$ and the Sesquilinear Pairing</a>
 <!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
@@ -7789,11 +7789,11 @@
 <a href="articles_maths/the-flat-kahler-structure-of-c3.html">The Flat Kähler Structure of $\mathbb{C}^{3}$</a>
 <!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{3}\rtimes\mathrm{U}(3)$. -->
 
-<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c3.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
+<a href="articles_maths/the-null-cone-of-the-bilinear-form-on-c3.html">The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
 <!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the quadric cone in $\mathbb{C}^{3}$; its image in $\mathbb{CP}^{2}$, a smooth conic $\mathbb{CP}^{1}$; the real picture; the comparison with the null quadric of the split-complex and split-quaternion algebras. -->
 
 <a href="articles_maths/the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html">The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$</a>
-<!-- the vector subspace of the biquaternion algebra identified with $\mathbb{C}^{3}$; the discriminant square $B^2$ as the diagonal of the standard bilinear form; the discriminant cone as the isotropic cone; Radial and Non-Radial as complement and cone; the real and imaginary parts; the sign under $J$ and the contrast with the Hermitian form. -->
+<!-- the vector subspace of the biquaternion algebra identified with $\mathbb{C}^{3}$; the discriminant square $B^2$ as the diagonal of the standard bilinear form; the discriminant cone as the null cone; Radial and Non-Radial as complement and cone; the real and imaginary parts; the sign under $J$ and the contrast with the Hermitian form. -->
 
 <a href="articles_maths/the-complex-projective-space-cp2.html">The Complex Projective Space $\mathbb{CP}^{2}$</a>
 <!-- the homogeneous coordinates; the charts and the cell decomposition; the hyperplane bundle; $\mathbb{CP}^{2}$ as the space of complex lines in $\mathbb{C}^{3}$; the Fubini–Study metric and its Kähler form. -->
@@ -7830,7 +7830,7 @@
 <!-- the complex lines, hyperplanes, flags and the lattice of subspaces; the real subspaces; the $J$-invariant and totally real subspaces; the intersection with the real form. -->
 
 <a href="articles_maths/the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c4.html">The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^4$</a>
-<!-- $H$ and $B$ with identity Gram matrices; the six-dimensional space $\Lambda^{2}(\mathbb{C}^{4})^{*}$; the Hodge star and the $3+3$ split; the Pfaffian; the three pairings; the isotropic sets; the behaviour under $J$. -->
+<!-- $H$ and $B$ with identity Gram matrices; the six-dimensional space $\Lambda^{2}(\mathbb{C}^{4})^{*}$; the Hodge star and the $3+3$ split; the Pfaffian; the three pairings; the null sets; the behaviour under $J$. -->
 
 <a href="articles_maths/the-dual-of-c4-and-the-sesquilinear-pairing.html">The Dual of $\mathbb{C}^4$ and the Sesquilinear Pairing</a>
 <!-- the dual and the dual basis; the natural pairing; the conjugate dual; the Hermitian identification; the transpose and the adjoint. -->
@@ -7897,7 +7897,7 @@
 <a href="articles_maths/the-flat-kahler-structure-of-c4.html">The Flat Kähler Structure of $\mathbb{C}^{4}$</a>
 <!-- $J$, the Hermitian metric, the Kähler form $\Omega=\frac{i}{2}\sum_\mu dQ_\mu\wedge d\overline{Q}_\mu$; zero curvature; the holomorphic isometries $\mathbb{C}^{4}\rtimes\mathrm{U}(4)$. -->
 
-<a href="articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c4.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{4}$</a>
+<a href="articles_maths/the-null-cone-of-the-bilinear-form-on-c4.html">The Null Cone of the Bilinear Form on $\mathbb{C}^{4}$</a>
 <!-- $B(Q)=\sum_\mu Q_\mu^{2}$; the quadric in $\mathbb{CP}^{3}$; the real picture; the comparison with the null quadric of the split-quaternions. -->
 
 <a href="articles_maths/the-complex-projective-space-cp3.html">The Complex Projective Space $\mathbb{CP}^{3}$</a>
@@ -7928,7 +7928,7 @@
 <!-- the scalar line $\mathbb{C}e_t$, the vector subspace $\mathbb{C}\vec e_x\oplus\mathbb{C}\vec e_y\oplus\mathbb{C}\vec e_z$, the totally real span $V_{\mathbb{R}}$ and its $i$-multiple, the quaternion and $i$-quaternion subspaces, and the three splittings; no product, ideal or axis. -->
 
 <a href="articles_maths/the-standard-hermitian-and-bilinear-forms-on-the-biquaternion-carrier.html">The Standard Hermitian and Bilinear Forms on the Biquaternion Carrier</a>
-<!-- the standard Hermitian form $H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$ and the standard bilinear form $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$; Gram matrices, action of $J$, positivity and isotropy, isometry groups $\mathrm{U}(4)$ and $\mathrm{O}(4,\mathbb{C})$, and a forward pointer to the products; no product. -->
+<!-- the standard Hermitian form $H(\tilde Q,\tilde R)=\sum_\mu Q_\mu\bar R_\mu$ and the standard bilinear form $B_{\mathrm{std}}(\tilde Q,\tilde R)=\sum_\mu Q_\mu R_\mu$; Gram matrices, action of $J$, positivity and null vectors, isometry groups $\mathrm{U}(4)$ and $\mathrm{O}(4,\mathbb{C})$, and a forward pointer to the products; no product. -->
 
 <a href="articles_maths/the-alternating-forms-and-the-exterior-square-of-the-biquaternion-carrier.html">The Alternating Forms and the Exterior Square of the Biquaternion Carrier</a>
 <!-- $\Lambda^{2}(\mathbb{C}^{4})^{*}$ and $\Lambda^{2}\mathbb{C}^{4}$, the identification by $B_{\mathrm{std}}$, the Pfaffian, ranks $0,2,4$, the Klein quadric, the Hodge star and the $3+3$ split; forward pointers to the product brackets; no product. -->
@@ -8034,34 +8034,34 @@
 <a href="articles_maths/non-radial-elements-in-the-biquaternion-algebra.html">Non-Radial Elements in the Biquaternion Algebra</a>
 <!-- The condition $B=0$, equivalently $Q_x^2+Q_y^2+Q_z^2=0$, equivalently the vector part has square zero, the discriminant cone, the scalar line and the non-scalar null cone, the six remarkable subspaces, and the matrix readings. -->
 
-#### Regularity in the Biquaternion Algebra
+#### N-Regularity in the Biquaternion Algebra
 <a href="articles_maths/the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html">The Scalar $N$ and the Annihilators in the Biquaternion Algebra</a>
 <!-- The scalar $N=Q_t^2+B^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$, its identity $\tilde Q\tilde Q^{\natural}=\tilde Q^{\natural}\tilde Q=Ne_t$, its multiplicativity and scaling, its zero cone, the right and left annihilators, their explicit bases in all cases, their dimensions $0$ or $2$, the two-sided annihilator, and the relation between the two one-sided annihilators. -->
 
-<a href="articles_maths/regular-elements-in-the-biquaternion-algebra.html">Regular Elements in the Biquaternion Algebra</a>
+<a href="articles_maths/n-regular-elements-in-the-biquaternion-algebra.html">N-Regular Elements in the Biquaternion Algebra</a>
 <!-- The condition $N\neq0$, equivalently $Q_t^2+B^2\neq0$, with the invertibility criterion, the inverse $\tilde Q^{-1}=\tilde Q^{\natural}/N$, the group of invertibles, products and sums, the Hermitian and anti-Hermitian slices, and the readings in the matrix representations. -->
 
-<a href="articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html">Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors</a>
+<a href="articles_maths/n-null-elements-in-the-biquaternion-algebra-zero-divisors.html">N-Null Elements in the Biquaternion Algebra: the Zero Divisors</a>
 <!-- The condition $N=0$, equivalently $Q_t^2+B^2=0$, with the origin and the zero divisors, the pure and non-pure families, their parametrisations, annihilators, dimensions and products, the zero cone, the Hermitian and anti-Hermitian slices, and the matrix readings. -->
 
-#### The Four Strata of Regularity and Radiality
-<a href="articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html">Introduction to the Four Strata of Regularity and Radiality</a>
+#### The Four Strata of N-Regularity and Radiality
+<a href="articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html">Introduction to the Four Strata of N-Regularity and Radiality</a>
 <!-- The two quadratic conditions $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ and $B^2=Q_x^2+Q_y^2+Q_z^2$, the null and non-radial cones, the partition into the four strata, and the geometry of the arrangement. -->
 
 <a href="articles_maths/the-potencies-of-the-four-strata.html">The Potencies of the Four Strata</a>
 <!-- Potency in general: the shapes, the idempotents, the nilpotents, the unipotents, their scaled versions and the apotent elements, and the proof of the potency of each of the four strata. -->
 
-<a href="articles_maths/the-regular-radial-stratum-apotent-elements.html">The Regular Radial Stratum: Apotent Elements</a>
-<!-- The Regular Radial Stratum, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$: the apotent elements, the potency, coordinate, spectral and root parametrisations, elements and Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
+<a href="articles_maths/the-n-regular-radial-stratum-apotent-elements.html">The N-Regular Radial Stratum: Apotent Elements</a>
+<!-- The N-Regular Radial Stratum, $\Sigma_{11}=\{N\neq0,\ B^2\neq0\}$: the apotent elements, the potency, coordinate, spectral and root parametrisations, elements and Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
 
-<a href="articles_maths/the-regular-non-radial-stratum-scaled-unipotent-elements.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
-<!-- The Regular Non-Radial Stratum, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$: the scaled unipotents, the scalar and non-scalar elements, parametrisation, Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
+<a href="articles_maths/the-n-regular-non-radial-stratum-scaled-unipotent-elements.html">The N-Regular Non-Radial Stratum: Scaled Unipotent Elements</a>
+<!-- The N-Regular Non-Radial Stratum, $\Sigma_{10}=\{N\neq0,\ B^2=0\}$: the scaled unipotents, the scalar and non-scalar elements, parametrisation, Peirce data, multiplication and inversion, the six subspaces, and the three matrix representations. -->
 
-<a href="articles_maths/the-non-regular-radial-stratum-scaled-idempotent-elements.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements</a>
-<!-- The Non-Regular Radial Stratum, $\Sigma_{01}=\{N=0,\ B^2\neq0\}$: the scaled idempotents, the idempotent line, parametrisation, elements and Peirce data, multiplication, the six subspaces, and the three matrix representations. -->
+<a href="articles_maths/the-n-null-radial-stratum-scaled-idempotent-elements.html">The N-Null Radial Stratum: Scaled Idempotent Elements</a>
+<!-- The N-Null Radial Stratum, $\Sigma_{01}=\{N=0,\ B^2\neq0\}$: the scaled idempotents, the idempotent line, parametrisation, elements and Peirce data, multiplication, the six subspaces, and the three matrix representations. -->
 
-<a href="articles_maths/the-non-regular-non-radial-stratum-nilpotent-elements.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements</a>
-<!-- The Non-Regular Non-Radial Stratum, $\Sigma_{00}=\{N=0,\ B^2=0\}$: the nilpotent elements, the index, parametrisation, elements and Peirce data, the origin, multiplication, the six subspaces, and the three matrix representations. -->
+<a href="articles_maths/the-n-null-non-radial-stratum-nilpotent-elements.html">The N-Null Non-Radial Stratum: Nilpotent Elements</a>
+<!-- The N-Null Non-Radial Stratum, $\Sigma_{00}=\{N=0,\ B^2=0\}$: the nilpotent elements, the index, parametrisation, elements and Peirce data, the origin, multiplication, the six subspaces, and the three matrix representations. -->
 
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
@@ -8124,7 +8124,7 @@
 <!-- The Radial construction on the Radial set $\{B^2\neq0\}$: the root $\vec{Ζ}=-i\vec Q/B$, the spectral idempotents, the spectral corners, the nilpotent pair, the normalisation, the eigenbasis, the expansion of every biquaternion, the frame attached to the direction, the spinors and the corner index. -->
 
 <a href="articles_maths/the-jordan-basis-of-a-non-radial-biquaternion.html">The Jordan Basis of a Non-Radial Biquaternion</a>
-<!-- The Non-Radial construction on the Non-Radial cone $\mathcal S=\{B^2=0\}$: the conditions $\vec Q=0$ and $\vec Q\neq0$ on the cone, the isotropic flag, the adapted and canonical frames, the two mixed generators, the Jordan basis, the expansion of every biquaternion, the spinors and the truncated exponential. -->
+<!-- The Non-Radial construction on the Non-Radial cone $\mathcal S=\{B^2=0\}$: the conditions $\vec Q=0$ and $\vec Q\neq0$ on the cone, the null flag, the adapted and canonical frames, the two mixed generators, the Jordan basis, the expansion of every biquaternion, the spinors and the truncated exponential. -->
 
 <a href="articles_maths/worked-examples-of-an-eigenbasis-of-a-biquaternion.html">Worked Examples of an Eigenbasis of a Biquaternion</a>
 <!-- Radial worked examples: five with two non-zero eigenvalues and one with a zero eigenvalue, computing the spectrum, the eigenprojections, the corner nilpotents, the eigenbasis, the spinors and the $2\times2$ matrix; companion to the Jordan-basis examples. -->
@@ -8134,18 +8134,18 @@
 
 #### Peirce Data of the Four Strata
 
-<a href="articles_maths/the-peirce-data-of-the-regular-radial-stratum.html">The Peirce Data of the Regular Radial Stratum</a>
+<a href="articles_maths/the-peirce-data-of-the-n-regular-radial-stratum.html">The Peirce Data of the N-Regular Radial Stratum</a>
 <!-- The Peirce data of $\Sigma_{11}$ relative to the spectral pair: the pair $	ilde\Pi_{\mathrm{id},\pm}=	frac12(e_t\pm
 ec{Ζ})$, the eigenvalues $\lambda_\pm=Q_t\pm iB$, the diagonal Peirce form with both coefficients non-zero, the Peirce matrix $\operatorname{diag}(\lambda_+,\lambda_-)$, the two non-zero mixed corners and their nilpotents, the eigenbasis, no exceptions. -->
 
-<a href="articles_maths/the-peirce-data-of-the-regular-non-radial-stratum.html">The Peirce Data of the Regular Non-Radial Stratum</a>
-<!-- The Peirce data of $\Sigma_{10}$: the central line where every pair is a Peirce pair and the matrix is $Q_tI$; the non-scalar part where no idempotent commutes with $	ilde Q$, the adapted pair from a nilpotent, the matrix $J_2(Q_t)$, no eigenbasis; the Peirce coordinates as the transverse isotropic cone. -->
+<a href="articles_maths/the-peirce-data-of-the-n-regular-non-radial-stratum.html">The Peirce Data of the N-Regular Non-Radial Stratum</a>
+<!-- The Peirce data of $\Sigma_{10}$: the central line where every pair is a Peirce pair and the matrix is $Q_tI$; the non-scalar part where no idempotent commutes with $	ilde Q$, the adapted pair from a nilpotent, the matrix $J_2(Q_t)$, no eigenbasis; the Peirce coordinates as the transverse null cone. -->
 
-<a href="articles_maths/the-peirce-data-of-the-non-regular-radial-stratum.html">The Peirce Data of the Non-Regular Radial Stratum</a>
+<a href="articles_maths/the-peirce-data-of-the-n-null-radial-stratum.html">The Peirce Data of the N-Null Radial Stratum</a>
 <!-- The Peirce data of $\Sigma_{01}$: the spectral pair $(e_+,e_-)=(	ilde Q_{\mathrm{id}},	ilde Q_{\mathrm{id}}')$, both non-trivial, the eigenvalues $lpha=2Q_t
 eq0$ and $0$, the Peirce form $\operatorname{diag}(lpha,0)$ with the zero coefficient a value and not a missing idempotent, the $++$ corner, the eigenbasis, the Peirce coordinates. -->
 
-<a href="articles_maths/the-peirce-data-of-the-non-regular-non-radial-stratum.html">The Peirce Data of the Non-Regular Non-Radial Stratum</a>
+<a href="articles_maths/the-peirce-data-of-the-n-null-non-radial-stratum.html">The Peirce Data of the N-Null Non-Radial Stratum</a>
 <!-- The Peirce data of $\Sigma_{00}$: the non-zero nilpotents with no idempotent commuting with $	ilde Q$, the purely off-diagonal Peirce form, the mixed corner $\mathbb{B}_{+-}$, the matrix $J_2(0)$, no eigenbasis; the origin with the zero Peirce matrix in every Peirce basis. -->
 
 #### Polar Decomposition of Biquaternions
@@ -8153,31 +8153,31 @@ eq0$ and $0$, the Peirce form $\operatorname{diag}(lpha,0)$ with the zero coeff
 <a href="articles_maths/the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>
 <!-- Every biquaternion $\tilde Q$ has a polar decomposition The two factors carry different data. $\tilde Q_H$ is the Hermitian square root of $\tilde Q\tilde Q^{*}$: it is Hermitian, it lies in the Hermitian cone, and it satisfies $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$. $\tilde Q_0$ is what remains of the element once the Hermitian factor is removed; it is a partial isometry, $\tilde Q_0\tilde Q_0^{*}\tilde Q_0=\tilde Q_0$, and its two projections are the two ideals generated by $\tilde Q$. -->
 
-<a href="articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Complete Polar Decomposition of an N-Regular Biquaternion</a>
 <!-- The names. The article works on $\Sigma_{11}\cup\Sigma_{10}$, the apotent and the scaled unipotent stratums, the two on which the element is invertible. The general polar decomposition writes every biquaternion as a Hermitian positive factor times a partial isometry, and it is the subject of *The Polar Decomposition of a Biquaternion*: -->
 
-<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 <!-- sixteen cases with the recipe, the checks and the tables: off the wall the rotor, the boost, the parallel complex angle, the quarter-turn, the two non-normal elements, the phase times a rotor and the pure vector, with the true and formal logarithms and the spectral gap; on the wall the three scalar cases and the five Jordan cases, with the exact logarithms, the orthogonal frames, the constraints and the cross-term defects. -->
 
-<a href="articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Quaternion Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="articles_maths/the-quaternion-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Quaternion Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 <!-- the regrouping $\tilde Q=\tilde q\exp(i\tilde\Theta)$ with a real quaternion modulus and a real quaternion angle over the whole sector: the construction from the parts, the domain, the comparison with the other two pairings, the behaviour under the three conjugations and the two degenerate limits off the wall; at the wall the orthogonal modulus and exponent, the rigidity $\cosh\frac{\theta_{\mathrm{rap}}}{2}\operatorname{Sc}\tilde u_{\mathrm r}=\varepsilon$, the worked example and the contrast with the open sector. -->
 
-<a href="articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Hamilton Root Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="articles_maths/the-hamilton-root-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Hamilton Root Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 <!-- the regrouping $\tilde Q=\Rho\exp(\vec U\Theta)$ with the complex modulus and the root $\vec U=\vec Q/B$ over the whole sector: the domain, the correlated non-uniqueness, the comparison with the partial pairings and the roots of one; at the wall the failure of the root and its exact replacement $\tilde Q=\Rho\exp(\vec\Pi_{\mathrm{nil}}+i\pi(1-\varepsilon)/2)$, the limit from the open sector, the examples and the contrast. -->
 
-<a href="articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html">The Cartan Hermitian Pairing of the Complete Polar Decomposition of a Regular Biquaternion</a>
+<a href="articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-an-n-regular-biquaternion.html">The Cartan Hermitian Pairing of the Complete Polar Decomposition of an N-Regular Biquaternion</a>
 <!-- the pairing $\tilde Q=\tilde H\tilde V$ with a positive Hermitian factor and a $*$-unitary factor over the whole sector: the single equation $\tilde Q\tilde Q^{*}=\tilde H^{2}$, the exponent split, the comparison with the partial pairings and the full domain; at the wall the unipotent product, the two signs, the worked example and the contrast with the other pairings. -->
 
-<a href="articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-a-regular-biquaternion.html">Relations between the Complete Polar Decomposition and Eigenbasis of a Regular Biquaternion</a>
+<a href="articles_maths/relations-between-the-complete-polar-decomposition-and-eigenbasis-of-an-n-regular-biquaternion.html">Relations between the Complete Polar Decomposition and Eigenbasis of an N-Regular Biquaternion</a>
 <!-- the dictionary between the polar word and the eigenvalue data on the whole sector: the scalar factor and the unit-factor eigenvalues, the one-parameter freedom, the eigenprojectors, the Cartan square root, the parallel-axis case, the regimes and the boundary; and at the wall the Jordan chain, the flag, the matrix picture and the three constraints. -->
 
-<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-a-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of a Regular Biquaternion</a>
+<a href="articles_maths/worked-examples-of-the-complete-polar-decomposition-in-the-eigenbasis-of-an-n-regular-biquaternion.html">Worked Examples of the Complete Polar Decomposition in the Eigenbasis of an N-Regular Biquaternion</a>
 <!-- the same sixteen cases in the spectral basis: off the wall $\lambda_\pm$, $\vec{Ζ}=-i\vec Q/B$, $\tilde\Pi_\pm$, the unit eigenvalues $\mu_\pm=\lambda_\pm/\Rho$, the normal factorisation and the non-normal spectral gap; on the wall the Jordan chain, the block $Q_t\begin{pmatrix}1&1\\0&1\end{pmatrix}$, the chain $v=Nw$ and the full matrices of the polar factors. -->
 
-<a href="articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html">The Complete Polar Decomposition of a Non-Regular Biquaternion</a>
+<a href="articles_maths/the-complete-polar-decomposition-of-an-n-null-biquaternion.html">The Complete Polar Decomposition of an N-Null Biquaternion</a>
 <!-- the polar decomposition on the null cone $N(\tilde Q)=0$, where the modulus vanishes and the modulus–unit form and the four-factor word do not exist: the surviving two-factor decomposition $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H$ Hermitian positive semidefinite of rank at most one and $\tilde Q_0$ a partial isometry; the closed formulas $\tilde Q_H=a e_t+i\vec W/(2a)$, $\tilde Q_H^{+}=\tilde Q_H/(4a^{2})$ and $\tilde Q_0=\tilde Q_H\tilde Q/(4a^{2})$ with $a=\sqrt{\langle\tilde Q\rangle_{*}/2}$ and $\lvert\vec W\rvert=2a^{2}$; the two strata $\Sigma_{01}$ and $\Sigma_{00}$, the latter split into the origin and the nilpotents; and the four worked examples. -->
 
-<a href="articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion-and-remarkable-subspaces.html">The Complete Polar Decomposition of a Regular Biquaternion and Remarkable Subspaces</a>
+<a href="articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion-and-remarkable-subspaces.html">The Complete Polar Decomposition of an N-Regular Biquaternion and Remarkable Subspaces</a>
 <!-- The complete polar decomposition read against the six remarkable subspaces: the four exponents in the coordinate blocks, their incidence with the subspaces, the polar data each subspace carries, the action on the two halves, the conjugations, the preservation criterion and the worked examples. -->
 
 #### Algebra with the K Norm
@@ -8326,16 +8326,16 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/introduction-to-the-operators-on-the-four-strata.html">Introduction to the Operators on the four strata</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
-<a href="articles_maths/one-sided-operators-on-the-regular-stratum.html">One-Sided Operators on the Regular stratum</a>
+<a href="articles_maths/one-sided-operators-on-the-n-regular-stratum.html">One-Sided Operators on the N-Regular stratum</a>
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
 
-<a href="articles_maths/two-sided-operators-on-the-regular-stratum.html">Two-Sided Operators on the Regular stratum</a>
+<a href="articles_maths/two-sided-operators-on-the-n-regular-stratum.html">Two-Sided Operators on the N-Regular stratum</a>
 <!-- The two projectors of the algebra. Two endomorphisms of $\mathbb{B}$ are not of the polar family and are worth naming at the start, because they act on every sector: $P_{0}=\tfrac12(\mathrm{id}+\natural)$ and $P_{1}=\tfrac12(\mathrm{id}-\natural)$, with $P_{0}^{2}=P_{0}$, $P_{1}^{2}=P_{1}$, $P_{0}P_{1}=0$ and $P_{0}+P_{1}=\mathrm{id}$. Their images are the centre $\mathbb{C}e_t$ and the complexified vector part $\mathbb{C}\mathfrak{k}$, the two summands of the Clebsch–Gordan series $V_{1/2}\otimes V_{1/2}=V_{1}\oplus V_{0}$ of the algebra. -->
 
-<a href="articles_maths/one-sided-operators-on-the-non-regular-stratum.html">One-Sided Operators on the Non-Regular stratum</a>
+<a href="articles_maths/one-sided-operators-on-the-n-null-stratum.html">One-Sided Operators on the N-Null stratum</a>
 <!-- The names. The sector is the union of two potency names: $\Sigma_{01}$, the scaled idempotents $\tilde Q=2Q_t\tilde\Pi$, and $\Sigma_{00}$, the nilpotents. The operators below are computed on both. Where a scalar multiple of a shape is written, the scale is the coefficient $\alpha$ and the reciprocal rescaling is the potency $\alpha^{-1}$. -->
 
-<a href="articles_maths/two-sided-operators-on-the-non-regular-stratum.html">Two-Sided Operators on the Non-Regular stratum</a>
+<a href="articles_maths/two-sided-operators-on-the-n-null-stratum.html">Two-Sided Operators on the N-Null stratum</a>
 <!-- the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
 
 ##### Rotors, Spins, Carriers and Closures
@@ -8362,13 +8362,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-zero-centre-subspace.html">Introduction to the Spin-Zero Centre Subspace</a>
 <!-- the smallest carrier, the real line $\mathbb{R}e_t$ of real dimension $1$; the conjugation by a unit as the action and the proof that the fixed space is exactly the centre $\mathbb{C}e_t$ of real dimension $2$; the zero generator, the spectrum $\{0\}$, the spin $0$ and the identity $2s+1=\dim_{\mathbb{R}}$ in its degenerate form; the full turn acting as $+1$; the centre as a space of multiplicity two over a one-dimensional module; the intersection $\mathbb{C}e_t\cap\mathbb{B}_\Phi=\mathbb{R}(ie_t)$; and why the centre of real dimension $2$ is not a Peirce corner. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-split.html">The Spin-Zero Centre Subspace and the Regular Split</a>
-<!-- the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-split.html">The Spin-Zero Centre Subspace and the N-Regular Split</a>
+<!-- the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element N-Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two null lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-radial-split.html">The Spin-Zero Centre Subspace and the Radial Split</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata</a>
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-and-radial-strata.html">The Spin-Zero Centre Subspace and the N-Regular and Radial Strata</a>
 <!-- The spin-zero carrier is the real line $\mathbb{R}e_t$, and its closure is the centre $\mathbb{C}e_t$. This article places the centre in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
 
 ###### The Spin-Half Biquaternion Space
@@ -8382,30 +8382,30 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants</a>
 <!-- An element of the algebra carries, besides itself, a collection of tensor components built from it and from the Hermitian form: a scalar, a pseudoscalar, a vector, an axial vector and an antisymmetric tensor. These are the bilinear covariants, sixteen real components in all. They are not independent. They satisfy a system of quadratic relations — the Fierz–Kofink identities, also called the Fierz–Penrose–Kofink or FPK identities — which are the four-dimensional completion of the internal Fierz identity of *Bilinear Operators on the General Plain Sesqualgebra of Biquaternions*. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html">The Spin-Half Biquaternion Space and the Regular Split</a>
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split.html">The Spin-Half Biquaternion Space and the N-Regular Split</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html">The Spin-Half Biquaternion Space and the Radial Split</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata</a>
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the N-Regular and Radial Strata</a>
 <!-- The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four strata. -->
 
 <a href="articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
-<!-- A particular spatial direction is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is isotropic, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences. -->
+<!-- A particular spatial direction is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is null, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences. -->
 
 ###### The Spin-One Anti-Hermitian Subspace
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>
 <!-- The carrier of spin $1$ is the vector part of the algebra, of real dimension $3$, and its closure is the anti-Hermitian half, of real dimension $4$. This article introduces both: the triple, the action on it, the three weights, and the reason the closure is the anti-Hermitian half and not the Hermitian one. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split.html">The Spin-One Anti-Hermitian Subspace and the Regular Split</a>
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-split.html">The Spin-One Anti-Hermitian Subspace and the N-Regular Split</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split.html">The Spin-One Anti-Hermitian Subspace and the Radial Split</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata</a>
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-and-radial-strata.html">The Spin-One Anti-Hermitian Subspace and the N-Regular and Radial Strata</a>
 <!-- The spin-one carrier is the vector part $\mathfrak{k}=\mathbb{R}\vec e_x\oplus\mathbb{R}\vec e_y\oplus\mathbb{R}\vec e_z$, of real dimension $3$, and its closure is the anti-Hermitian space $\mathbb{B}_\Phi=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of real dimension $4$. This article places both in the four strata cut by the two predicates $N\neq0$ and $B^{2}\neq0$. -->
 
 <a href="articles_maths/the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>
@@ -8811,19 +8811,19 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>
 <!-- the general-theory instance article: $\mathbb B\cong M_2(\mathbb C)$, $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$, the trace $2\,\mathrm{Sc}$, the qubit reading and the carrier coordinates. -->
 
-##### Regularity and Radiality
+##### N-Regularity and Radiality
 
-<a href="articles_maths/the-regular-radial-stratum-in-the-informational-sector-apotent-elements.html">The Regular Radial Stratum in the Informational Sector: Apotent Elements</a>
+<a href="articles_maths/the-n-regular-radial-stratum-in-the-informational-sector-apotent-elements.html">The N-Regular Radial Stratum in the Informational Sector: Apotent Elements</a>
 <!-- the cell $\Sigma_{11}\cap\mathbb B_\Psi$: open dense complement of the null cone and the real scalar line; three components; real spectrum and orthogonal eigenbasis; the positive cone, the trace-one section and the state ball; the adjoint action; squaring; the exchange. -->
 
-<a href="articles_maths/the-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Informational Sector: Scaled Unipotent Elements</a>
+<a href="articles_maths/the-n-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html">The N-Regular Non-Radial Stratum in the Informational Sector: Scaled Unipotent Elements</a>
 <!-- the punctured real scalar line; positive regular throughout; scaled unipotent with shape $e_t$; the trace-one point $\tfrac12 e_t$; the boundary; squaring; the exchange. -->
 
-<a href="articles_maths/the-non-regular-radial-stratum-in-the-informational-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Informational Sector: Scaled Idempotent Elements</a>
+<a href="articles_maths/the-n-null-radial-stratum-in-the-informational-sector-scaled-idempotent-elements.html">The N-Null Radial Stratum in the Informational Sector: Scaled Idempotent Elements</a>
 <!-- the punctured Hermitian cone; two sheets; rank one; the idempotents of the sector; the pure boundary sphere on the trace-one hyperplane; the congruence; squaring; the exchange. -->
 
-<a href="articles_maths/the-non-regular-non-radial-stratum-in-the-informational-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Informational Sector: Nilpotent Elements</a>
-<!-- the origin alone; the complex quadric cone and its isotropic lines; trace zero and not a state; fixed by the congruence, the squaring and the exchange. -->
+<a href="articles_maths/the-n-null-non-radial-stratum-in-the-informational-sector-nilpotent-elements.html">The N-Null Non-Radial Stratum in the Informational Sector: Nilpotent Elements</a>
+<!-- the origin alone; the complex quadric cone and its null lines; trace zero and not a state; fixed by the congruence, the squaring and the exchange. -->
 
 ##### Channels and Measurements
 
@@ -8903,25 +8903,25 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/material-theory-forms-polarizations-and-norms.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
 <!-- the restriction of the four forms to $\mathbb{B}_\Phi$: $H$, $P=-H$, $N$ and $-N$; Gram matrices and inertias; null sets; polarizations; the identities $H\pm N$. -->
 
-##### Regularity and Radiality
+##### N-Regularity and Radiality
 
 <a href="articles_maths/material-theory-squaring-map-and-level-sets-of-n.html">The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector</a>
 <!-- the squaring map into $\mathbb{B}_\Psi$, image, fibres and singular set; the level sets of $N$; the chart $(H,N)$; the double cone, its link, homotopy type and complement. -->
 
-<a href="articles_maths/material-theory-four-strata-of-regularity-and-radiality.html">The Four Strata of Regularity and Radiality in the Material Sector</a>
+<a href="articles_maths/material-theory-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>
 <!-- the predicates $N$ and $B^2$; the four cells, dimensions and components; boundaries; the map by the central $i$; the idempotent bridge; the detailed spectrum, orbits and boundaries of each cell. -->
 
-<a href="articles_maths/the-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The Regular Radial Stratum in the Material Sector: Apotent Elements</a>
+<a href="articles_maths/the-n-regular-radial-stratum-in-the-material-sector-apotent-elements.html">The N-Regular Radial Stratum in the Material Sector: Apotent Elements</a>
 <!-- the cell $\Sigma_{11}\cap\mathbb B_\Phi$: open dense complement of the null cone and the imaginary scalar line; three components; purely imaginary distinct spectrum; the sign split; the congruence; squaring; the exchange. -->
 
-<a href="articles_maths/the-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a>
+<a href="articles_maths/the-n-regular-non-radial-stratum-in-the-material-sector-scaled-unipotent-elements.html">The N-Regular Non-Radial Stratum in the Material Sector: Scaled Unipotent Elements</a>
 <!-- the punctured imaginary scalar line; negative regular throughout; scaled unipotent with shape $e_t$ in the other sector; boundary; the congruence orbit; squaring; the exchange. -->
 
-<a href="articles_maths/the-non-regular-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The Non-Regular Radial Stratum in the Material Sector: Scaled Idempotent Elements</a>
+<a href="articles_maths/the-n-null-radial-stratum-in-the-material-sector-scaled-idempotent-elements.html">The N-Null Radial Stratum in the Material Sector: Scaled Idempotent Elements</a>
 <!-- the punctured material null cone; two sheets; rank one; the rank-one Hermitian idempotents in the other sector; the congruence; squaring; the exchange. -->
 
-<a href="articles_maths/the-non-regular-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The Non-Regular Non-Radial Stratum in the Material Sector: Nilpotent Elements</a>
-<!-- the origin alone; the complex quadric cone and its isotropic lines; the zero spectrum and the many-valued rescaling scalar; fixed by the congruence, the squaring and the exchange. -->
+<a href="articles_maths/the-n-null-non-radial-stratum-in-the-material-sector-nilpotent-elements.html">The N-Null Non-Radial Stratum in the Material Sector: Nilpotent Elements</a>
+<!-- the origin alone; the complex quadric cone and its null lines; the zero spectrum and the many-valued rescaling scalar; fixed by the congruence, the squaring and the exchange. -->
 
 ##### Congruence and Orbits
 
@@ -8968,7 +8968,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 ##### Cones, Idempotents and Squaring
 
-<a href="articles_maths/synthesis-the-null-cones-idempotents-and-the-squaring-map.html">The Null Cones, the Idempotents and the Squaring Map</a>
+<a href="articles_maths/synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html">The N-Null Cones, the Idempotents and the Squaring Map</a>
 <!-- the material null cone as $2ip_0\tilde\Pi_{\mathrm{id},--}(\vec n)$; the squaring map into $\mathbb B_\Psi$; $N(X^2)=N(X)^2$; image, fibres, critical set and the two maps compared. -->
 
 ##### Transfer and Limits
@@ -8979,7 +8979,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 ##### The Sign of the Norm
 
 <a href="articles_maths/synthesis-the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>
-<!-- the inertias of $N$ on the two sectors; the sign rule of the exchange; the refined partition into five cells and eight components; the sign-pure regular non-radial cells; the positive cone on the informational sector only; squaring loses the sign; the exchange of the cone. -->
+<!-- the inertias of $N$ on the two sectors; the sign rule of the exchange; the refined partition into five cells and eight components; the sign-pure N-regular non-radial cells; the positive cone on the informational sector only; squaring loses the sign; the exchange of the cone. -->
 
 ##### Instances and Examples
 
@@ -9219,7 +9219,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the four strata defined by invertibility and the Radial Split, all four nonempty for $n\ge2$ with dimensions $n^{2},n^{2}-1,n^{2}-1,n^{2}-2$; the determination of each sector by the other; the operators that preserve or move between them; why the picture needs no norm at general $n$. -->
 
 <a href="articles_maths/the-spectral-strata-and-the-operators-of-mnc.html">The spectral strata and the Operators of $M_n(\mathbb{C})$</a>
-<!-- the strata $S_\mu$ of $M_n$ by eigenvalue multiplicity; the discriminant as the single equation; the Zariski openness of the regular stratum and the frontier condition; the poset of partitions of $n$ with its two maximal chains at $n=4$; the five dimensions at $n=4$; the operators that preserve the stratification. -->
+<!-- the strata $S_\mu$ of $M_n$ by eigenvalue multiplicity; the discriminant as the single equation; the Zariski openness of the N-regular stratum and the frontier condition; the poset of partitions of $n$ with its two maximal chains at $n=4$; the five dimensions at $n=4$; the operators that preserve the stratification. -->
 
 #### The Representations and the Spin Content
 
@@ -9543,16 +9543,16 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/introduction-to-the-operators-on-the-four-strata-in-m2c.html">Introduction to the Operators on the four strata in $M_2(\mathbb{C})$</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the four strata are the apotent, the scaled idempotent, the scaled unipotent and the nilpotent ones, in the order $\Sigma_{11},\Sigma_{01},\Sigma_{10},\Sigma_{00}$. -->
 
-<a href="articles_maths/one-sided-operators-on-the-regular-stratum-in-m2c.html">One-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/one-sided-operators-on-the-n-regular-stratum-in-m2c.html">One-Sided Operators on the N-Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- On the invertible locus $\det A\neq0$ the two one-sided operators $L_A(Y)=AY$ and $R_A(Y)=YA$ are bijections of $M_2(\mathbb{C})$. What are their arrays, their spectra, their behaviour on the two Hermitian sectors, and their one-parameter groups? -->
 
-<a href="articles_maths/two-sided-operators-on-the-regular-stratum-in-m2c.html">Two-Sided Operators on the Regular stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/two-sided-operators-on-the-n-regular-stratum-in-m2c.html">Two-Sided Operators on the N-Regular stratum in $M_2(\mathbb{C})$</a>
 <!-- On the invertible locus the operator $\mathrm{Sd}_A(Y)=AYA^{\dagger}$ is a bijection of $M_2(\mathbb{C})$. What is its array, what is its spectrum, what does each factor of the polar word do to it, and what is its group of images? -->
 
-<a href="articles_maths/one-sided-operators-on-the-non-regular-stratum-in-m2c.html">One-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/one-sided-operators-on-the-n-null-stratum-in-m2c.html">One-Sided Operators on the N-Null stratum in $M_2(\mathbb{C})$</a>
 <!-- The names. The sector is the union of the scaled idempotents $\Sigma_{01}$ and the nilpotents $\Sigma_{00}$; in the matrix picture they are the rank-one projections at scale and the square-zero matrices. The scale is the coefficient $\alpha$ and the reciprocal rescaling is the potency $\alpha^{-1}$. -->
 
-<a href="articles_maths/two-sided-operators-on-the-non-regular-stratum-in-m2c.html">Two-Sided Operators on the Non-Regular stratum in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/two-sided-operators-on-the-n-null-stratum-in-m2c.html">Two-Sided Operators on the N-Null stratum in $M_2(\mathbb{C})$</a>
 <!-- read in the $2\times2$ display: the two-sided operator on the null cone: the closed form $\lvert c\rvert^2\mathrm{Sd}_{\tilde\Pi}$, the rank one, the image the null line $\mathbb{C}P$ and the kernel hyperplane, the scalar collapse $\mathrm{Sd}_{\tilde Q}=4a^2\mathrm{Sd}_{\tilde Q_0}$ and the cancellation of the phase; on $\Sigma_{01}$ the spectrum $\{\lvert c\rvert^2,0,0,0\}$ and the ratio $\cos^2\theta$; on $\Sigma_{00}$ the square-zero operator, the single chain $\tilde\Pi_-\mapsto4a^2\tilde\Pi_+\mapsto0$, the Jordan form $J_2(0)\oplus0\oplus0$ and the unipotent Lorentz flow. -->
 
 ##### Rotors, Spins, Carriers and Closures
@@ -9574,13 +9574,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-zero-centre-subspace-in-m2c.html">Introduction to the Spin-Zero Centre Subspace in $M_2(\mathbb{C})$</a>
 <!-- read in the $2\times2$ display: the smallest carrier, the real line $\mathbb{R}e_t$ of real dimension $1$; the conjugation by a unit as the action and the proof that the fixed space is exactly the centre $\mathbb{C}e_t$ of real dimension $2$; the zero generator, the spectrum $\{0\}$, the spin $0$ and the identity $2s+1=\dim_{\mathbb{R}}$ in its degenerate form; the full turn acting as $+1$; the centre as a space of multiplicity two over a one-dimensional module; the intersection $\mathbb{C}e_t\cap\mathbb{B}_\Phi=\mathbb{R}(ie_t)$; and why the centre of real dimension $2$ is not a Peirce corner. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-split-in-m2c.html">The Spin-Zero Centre Subspace and the Regular Split in $M_2(\mathbb{C})$</a>
-<!-- read in the $2\times2$ display: the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-split-in-m2c.html">The Spin-Zero Centre Subspace and the N-Regular Split in $M_2(\mathbb{C})$</a>
+<!-- read in the $2\times2$ display: the $N$ norm on the centre $\mathbb{C}e_t$, $N(\lambda e_t)=\lambda^{2}$, with $\lambda=a+ib$: the square, the null cone meeting the centre at the origin alone, and every nonzero element N-Regular and invertible with inverse $\lambda^{-1}e_t$; the two real forms $(a^{2}-b^{2})+2iab$ of inertia $(1,1)$ with the two null lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero; the polar form $\lambda\mu$, complex-bilinear and nondegenerate, so that $B(\lambda e_t,\lambda e_t)=\lambda^{2}$ is not a squared modulus; and the centre against the plane and the vector part, where the norm separates nothing and separates positively. -->
 
 <a href="articles_maths/the-spin-zero-centre-subspace-and-the-radial-split-in-m2c.html">The Spin-Zero Centre Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the centre meets only two sectors: the scaled unipotent one, in the punctured scalar line, and the nilpotent one, at the origin alone. -->
 
-<a href="articles_maths/the-spin-zero-centre-subspace-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Zero Centre Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-zero-centre-subspace-and-the-n-regular-and-radial-strata-in-m2c.html">The Spin-Zero Centre Subspace and the N-Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 <!-- $\mathbb{C}\mathrm I_2\cap\Sigma_{11}=\varnothing$, since $\Delta=0$ at every central matrix, the identity included. The identity of the algebra is not a generic element: it has a double eigenvalue. $\mathbb{C}\mathrm I_2\cap\Sigma_{10}=\mathbb{C}^{\times}\mathrm I_2$. -->
 
 ###### The Spin-Half Biquaternion Space
@@ -9594,13 +9594,13 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html">The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$</a>
 <!-- An element of the algebra here is a matrix. Which operators of the module does it see, how many real numbers do they produce, which identities do those numbers satisfy, and how many types of element do the identities allow? -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-split-in-m2c.html">The Spin-Half Biquaternion Space and the Regular Split in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split-in-m2c.html">The Spin-Half Biquaternion Space and the N-Regular Split in $M_2(\mathbb{C})$</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-radial-split-in-m2c.html">The Spin-Half Biquaternion Space and the Radial Split in $M_2(\mathbb{C})$</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the plane lies in the scaled idempotent stratum $\Sigma_{01}$: the fixed element of the plane is a non-zero multiple of a projector. -->
 
-<a href="articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html">The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata-in-m2c.html">The Spin-Half Biquaternion Space and the N-Regular and Radial Strata in $M_2(\mathbb{C})$</a>
 <!-- The first index is $\det X=2B(X_+,X_-)$ and the second is $\Delta(X)$. Three pairs of witnesses. $P$ and $3\nu$ have the same first index (zero) and different second ($1$ and $0$). $\mathrm I_2$ and $\mathrm I_2+2E_1$ have the same first index (non-zero) and different second ($0$ and $-16$). -->
 
 ###### The Spin-One Anti-Hermitian Subspace
@@ -9608,14 +9608,14 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-in-m2c.html">Introduction to the Spin-One Anti-Hermitian Subspace in $M_2(\mathbb{C})$</a>
 <!-- Which three-dimensional real subspace of $M_2(\mathbb{C})$ is carried onto itself by every unitary conjugation, which four-dimensional space contains it, and why is that space the skew-adjoint half rather than the Hermitian one? -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Regular Split in $M_2(\mathbb{C})$</a>
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the N-Regular Split in $M_2(\mathbb{C})$</a>
 <!-- The names. In the potency vocabulary of *The Potencies of the Four Strata*, the anti-Hermitian space meets all four strata: apotent $\Sigma_{11}$, scaled idempotent $\Sigma_{01}$, scaled unipotent $\Sigma_{10}$ and nilpotent $\Sigma_{00}$. -->
 
 <a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-radial-split-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Radial Split in $M_2(\mathbb{C})$</a>
 <!-- On the skew space the singular locus is $|v|=|\lambda|$ and the degenerate locus is $v=0$: $$ \{|v|=|\lambda|\}\cap\{v=0\}=\{0\}. $$ The reading. The singular elements of the skew space are the rank-one skew matrices with a non-zero trace $2i\lambda$; the Non-Radial ones are the multiples of $i\mathrm I_2$. The two families meet only at the origin. -->
 
-<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata in $M_2(\mathbb{C})$</a>
-<!-- Which of the four strata does the carrier $\mathfrak{su}(2)$ meet, and which does its closure $\mathfrak{u}(2)$ meet? Why it is the same statement. This is the in-depth matrix reading of The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata. There the closures are $\mathfrak{k}$ and $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ with the predicates $N$ and $B^2$; here they are $\mathfrak{su}(2)$ and $\mathfrak{u}(2)$ with the predicates $\det$ and $\Delta$. The statements are the same statements, and only the writing is new. -->
+<a href="articles_maths/the-spin-one-anti-hermitian-subspace-and-the-n-regular-and-radial-strata-in-m2c.html">The Spin-One Anti-Hermitian Subspace and the N-Regular and Radial Strata in $M_2(\mathbb{C})$</a>
+<!-- Which of the four strata does the carrier $\mathfrak{su}(2)$ meet, and which does its closure $\mathfrak{u}(2)$ meet? Why it is the same statement. This is the in-depth matrix reading of The Spin-One Anti-Hermitian Subspace and the N-Regular and Radial Strata. There the closures are $\mathfrak{k}$ and $\mathbb{R}(ie_t)\oplus\mathfrak{k}$ with the predicates $N$ and $B^2$; here they are $\mathfrak{su}(2)$ and $\mathfrak{u}(2)$ with the predicates $\det$ and $\Delta$. The statements are the same statements, and only the writing is new. -->
 ### Topology
 
 <a href="articles_maths/the-topology-of-m2c.html">The Topology of $M_2(\mathbb{C})$</a>
@@ -9673,7 +9673,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the $9$ complex coordinates and the split into the scalar part $\tfrac13\operatorname{tr}$ and the traceless part; the coordinate rule for the product; the Jordan decomposition into commuting semisimple and nilpotent parts; the real and imaginary parts of the coordinates; the element as a linear map and as a bilinear form; the trace pairing. -->
 
 <a href="articles_maths/the-involution-and-the-hermitian-structure-of-m3c.html">The Involution and the Hermitian Structure of $M_3(\mathbb{C})$</a>
-<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(3)$ and $\mathfrak{su}(3)$ of dimensions $9$ and $8$; the definite form and its single isotropic vector $0$, against the null cone of the biquaternion algebra. -->
+<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(3)$ and $\mathfrak{su}(3)$ of dimensions $9$ and $8$; the definite form and its single null vector $0$, against the null cone of the biquaternion algebra. -->
 
 <a href="articles_maths/the-m2-corner-of-m3c.html">The $M_2$ Corner of $M_3(\mathbb{C})$</a>
 <!-- the compression $PM_3(\mathbb{C})P$ for a rank-two projection $P$, isomorphic to $M_2(\mathbb{C})$ with unit $P$; the corner as a unital $*$-algebra exactly when $P=P^{*}=P^2$, and the failure for a non-Hermitian idempotent; the inherited trace, the determinant of the compression, and the embedding $M_2\to M_3$; the complement $\mathbb{C}(I-P)$; the involution of $\mathbb{B}$ not descending to the corner. -->
@@ -9794,10 +9794,10 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the transpose as an involution and the algebra as the direct sum of its two eigenspaces, of complex dimensions $10$ and $6$, with the unique projections $\tfrac12(A\pm A^{\mathsf T})$; neither half an algebra; the parity rule for the anticommutator and the commutator and the failure at order four of the statement that a product of two antisymmetric matrices is symmetric; the vanishing of the trace on the antisymmetric half and on every mixed pairing; the trace form positive on one half and negative on the other, of inertia $(10,6)$ over $\mathbb{R}$; and the axis-free reading, with the ten symmetric and six antisymmetric elements. -->
 
 <a href="articles_maths/the-involution-and-the-hermitian-structure-of-m4c.html">The Involution and the Hermitian Structure of $M_4(\mathbb{C})$</a>
-<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(4)$ and $\mathfrak{su}(4)$ of dimensions $16$ and $15$; the definite form and its single isotropic vector $0$, against the null cone of the biquaternion algebra. -->
+<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(4)$ and $\mathfrak{su}(4)$ of dimensions $16$ and $15$; the definite form and its single null vector $0$, against the null cone of the biquaternion algebra. -->
 
 <a href="articles_maths/the-two-halves-as-orthogonal-complements-at-n-4.html">The Two Halves as Orthogonal Complements at $n=4$</a>
-<!-- the vanishing of $\operatorname{tr}(SK)$ for symmetric $S$ and antisymmetric $K$, and the two halves as mutual orthogonal complements of the non-degenerate trace pairing in dimension $10+6=16$; the form as the sum of the squares of the entries on one half and minus twice the sum over the upper triangle on the other, hence $(10,6)$ over $\mathbb{R}$ and isotropic halves over $\mathbb{C}$; orthogonality field-independent and definiteness not; neither half an ideal and neither closed, the one a Jordan algebra and the other a Lie algebra; and the splitting of the Hilbert–Schmidt form on the same pair. -->
+<!-- the vanishing of $\operatorname{tr}(SK)$ for symmetric $S$ and antisymmetric $K$, and the two halves as mutual orthogonal complements of the non-degenerate trace pairing in dimension $10+6=16$; the form as the sum of the squares of the entries on one half and minus twice the sum over the upper triangle on the other, hence $(10,6)$ over $\mathbb{R}$ and null halves over $\mathbb{C}$; orthogonality field-independent and definiteness not; neither half an ideal and neither closed, the one a Jordan algebra and the other a Lie algebra; and the splitting of the Hilbert–Schmidt form on the same pair. -->
 
 <a href="articles_maths/the-fine-decomposition-against-the-diagonal-at-n-4.html">The Fine Decomposition against the Diagonal at $n=4$</a>
 <!-- the split by the position of the indices into the strictly lower part of dimension $6$, the diagonal of dimension $4$ and the strictly upper part of dimension $6$, the three direct; the diagonal as a Cartan subalgebra, abelian and self-centralising, with twelve one-dimensional weight spaces; the symmetric half of dimension $10$ meeting the diagonal in four and the antisymmetric half meeting it in zero; the two sixes of the fine split and the six of the antisymmetric half as different subspaces of the same dimension; the transpose position of the symmetric half; and "fine" as the split by position and not the root-space split. -->
@@ -10255,7 +10255,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the $25$ complex coordinates and the split into the scalar part $\tfrac15\operatorname{tr}$ and the traceless part; the coordinate rule for the product; the Jordan decomposition into commuting semisimple and nilpotent parts; the real and imaginary parts of the coordinates; the element as a linear map and as a bilinear form; the trace pairing. -->
 
 <a href="articles_maths/the-involution-and-the-hermitian-structure-of-m5c.html">The Involution and the Hermitian Structure of $M_5(\mathbb{C})$</a>
-<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(5)$ and $\mathfrak{su}(5)$ of dimensions $25$ and $24$; the definite form and its single isotropic vector $0$, against the null cone of the biquaternion algebra. -->
+<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(5)$ and $\mathfrak{su}(5)$ of dimensions $25$ and $24$; the definite form and its single null vector $0$, against the null cone of the biquaternion algebra. -->
 
 <a href="articles_maths/the-m2-m3-corner-of-m5c.html">The $M_2\oplus M_3$ Corner of $M_5(\mathbb{C})$</a>
 <!-- the recursion $M_5(\mathbb{C})\supset M_2(\mathbb{C})\oplus M_3(\mathbb{C})$ from a rank-two projection; the frame group $1+2+1=4$, the two corner tori and the relative scale; the block embedding and the off-diagonal block; the reading of the $M_2$ and $M_3$ articles inside the algebra. -->
@@ -10348,7 +10348,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- the $36$ complex coordinates and the split into the scalar part $\tfrac16\operatorname{tr}$ and the traceless part; the coordinate rule for the product; the Jordan decomposition into commuting semisimple and nilpotent parts; the real and imaginary parts of the coordinates; the element as a linear map and as a bilinear form; the trace pairing. -->
 
 <a href="articles_maths/the-involution-and-the-hermitian-structure-of-m6c.html">The Involution and the Hermitian Structure of $M_6(\mathbb{C})$</a>
-<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(6)$ and $\mathfrak{su}(6)$ of dimensions $36$ and $35$; the definite form and its single isotropic vector $0$, against the null cone of the biquaternion algebra. -->
+<!-- the conjugate transpose, the Hermitian, anti-Hermitian and unitary elements; the positive definite trace form $\langle A,B\rangle=\operatorname{tr}(A^{*}B)$ and the Frobenius norm it defines; the real forms $\mathfrak{u}(6)$ and $\mathfrak{su}(6)$ of dimensions $36$ and $35$; the definite form and its single null vector $0$, against the null cone of the biquaternion algebra. -->
 
 <a href="articles_maths/the-m3-m3-and-m2-m4-corners-of-m6c.html">The $M_3\oplus M_3$ and $M_2\oplus M_4$ Corners of $M_6(\mathbb{C})$</a>
 <!-- the two recursions in one algebra, $M_3\oplus M_3$ and $M_2\oplus M_4$; the frame group $2+2+1=3+1+1=5$, the two corner tori and the relative scale; the block embeddings; the reading of the previous categories inside $M_6$. -->

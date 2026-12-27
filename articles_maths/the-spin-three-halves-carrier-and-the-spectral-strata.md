@@ -26,7 +26,7 @@ $$
 
 so the spectrum is $\lambda_+,\lambda_+,\lambda_-,\lambda_-$, where $\lambda_\pm=a_t\pm\sqrt{a_t^2-N(a)}$; its sum is $4a_t$ and its product is $N(a)^2$.
 
-*Proof.* Left multiplication commutes with the right multiplication by the same element, and the two together generate, at a regular element, the full commutant of the algebra in its own endomorphisms. The element satisfies its own quadratic equation $a^2-2a_ta+N(a)=0$, which is the statement that the polynomial $t^2-2a_tt+N(a)$ annihilates $L_a$. That polynomial has degree two and the algebra has dimension four, so its square annihilates $L_a$; both are monic of degree four, hence they are equal. The sum and the product are read from the two coefficients.
+*Proof.* Left multiplication commutes with the right multiplication by the same element, and the two together generate, at a radial element, the full commutant of the algebra in its own endomorphisms. The element satisfies its own quadratic equation $a^2-2a_ta+N(a)=0$, which is the statement that the polynomial $t^2-2a_tt+N(a)$ annihilates $L_a$. That polynomial has degree two and the algebra has dimension four, so its square annihilates $L_a$; both are monic of degree four, hence they are equal. The sum and the product are read from the two coefficients.
 
 **Corollary.** The four values counted with multiplicity are the two values of the element itself, each taken twice. The spectrum has at most two distinct entries, and it has two exactly when $B^2(a)\neq0$.
 
@@ -50,7 +50,7 @@ of complex dimensions $0$, $3$ and $4$, with spectrum $(0,0,0,0)$, $(\lambda,\la
 
 *Proof.* A non-zero polynomial does not vanish on an open dense set, and its zero locus in a four-dimensional space is a hypersurface of dimension three.
 
-**The reading.** The generic carrier element is regular, with two distinct values each twice. The two singular strata are the origin and the cone of elements with an isotropic vector part, and the cone is the non-radial cone of the row of the elements, seen here through the operator.
+**The reading.** The generic carrier element is radial, with two distinct values each twice. The two singular strata are the origin and the cone of elements with a null vector part, and the cone is the non-radial cone of the row of the elements, seen here through the operator.
 
 ## The Discriminant
 
@@ -108,7 +108,7 @@ It is a non-zero scalar plus a square-zero operator, and it is semisimple only w
 
 *Proof.* Conjugation preserves the spectrum with multiplicity. An element of the group carries $a$ to $gag^{-1}$, whose left multiplication is a conjugate of $L_a$ by the invertible operator of conjugation, and conjugate operators have equal characteristic polynomials.
 
-**Corollary.** The regular stratum is open and is a union of orbits labelled by the two invariants $a_t$ and $B^2$, and the cone is the union of the orbits on which $N(a)=a_t^2$.
+**Corollary.** The N-regular stratum is open and is a union of orbits labelled by the two invariants $a_t$ and $B^2$, and the cone is the union of the orbits on which $N(a)=a_t^2$.
 
 *Proof.* The group acts transitively on the elements with given scalar part and given square of the vector part, and the cone is the locus of the equality of the two invariants.
 
@@ -119,5 +119,5 @@ It is a non-zero scalar plus a square-zero operator, and it is semisimple only w
 - [The Spin-$\tfrac32$ Carrier and the Rank Strata](the-spin-three-halves-carrier-and-the-rank-strata.html), for the coarser invariant and the two values it takes
 - [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html), for the two eigenvalues of an element and their coincidences
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals.html), for the ideals that the strata cut
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the cone of the degenerate norm
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the cone of the non-radial norm
 - [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants](the-fierz-kofink-identities-and-the-classification-of-the-operators.html), for the five classes of the whole operator space

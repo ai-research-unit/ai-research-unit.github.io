@@ -46,7 +46,7 @@ $$
 
 Multiplicativity is the single feature that makes the quaternion norm the algebraic centre of gravity of the subject. It holds over any commutative base in which the computation makes sense, and in particular over any field.
 
-**Corollary.** If $\langle\tilde q_1\rangle_{\natural} = 0$ then $\langle\tilde q_1\tilde q_2\rangle_{\natural} = \langle\tilde q_2\tilde q_1\rangle_{\natural} = 0$ for every $\tilde q_2$, so a vanishing norm propagates and neither $\tilde q_1$ nor any multiple of it is invertible; over a field over which the quaternion norm is anisotropic, that is $\langle\tilde q_3\rangle_{\natural} = 0$ only for $\tilde q_3 = 0$, this middle case is empty and every non-zero element is invertible.
+**Corollary.** If $\langle\tilde q_1\rangle_{\natural} = 0$ then $\langle\tilde q_1\tilde q_2\rangle_{\natural} = \langle\tilde q_2\tilde q_1\rangle_{\natural} = 0$ for every $\tilde q_2$, so a vanishing norm propagates and neither $\tilde q_1$ nor any multiple of it is invertible; over a field over which the quaternion norm is null-free, that is $\langle\tilde q_3\rangle_{\natural} = 0$ only for $\tilde q_3 = 0$, this middle case is empty and every non-zero element is invertible.
 
 ### Positive Definiteness and the Real Case
 
@@ -176,7 +176,7 @@ Thus every invertible element is the product of a positive scale and a unit quat
 
 *Proof.* Take norms: $\langle\tilde q_1\tilde q_2\rangle_{\natural} = \langle\tilde q_1\rangle_{\natural}\langle\tilde q_2\rangle_{\natural}$ and $\langle\tilde q_1\tilde q_2\rangle_{\natural} = 0$, so $\langle\tilde q_1\rangle_{\natural}\langle\tilde q_2\rangle_{\natural} = 0$ in the field $\mathbb{R}$, hence $\langle\tilde q_1\rangle_{\natural} = 0$ or $\langle\tilde q_2\rangle_{\natural} = 0$, and by positive definiteness $\tilde q_1 = 0$ or $\tilde q_2 = 0$.
 
-The same argument shows that over any field in which the quaternion norm is anisotropic — that is, vanishes only at the origin — there are no zero divisors. The failure of anisotropy is exactly the failure of the algebra to be a division algebra: if $\langle\tilde q\rangle_{\natural} = 0$ for some $\tilde q\neq 0$, then $\tilde{q}^{\natural}$ is a non-zero element annihilating $\tilde q$.
+The same argument shows that over any field in which the quaternion norm is null-free — that is, vanishes only at the origin — there are no zero divisors. The failure of anisotropy is exactly the failure of the algebra to be a division algebra: if $\langle\tilde q\rangle_{\natural} = 0$ for some $\tilde q\neq 0$, then $\tilde{q}^{\natural}$ is a non-zero element annihilating $\tilde q$.
 
 ## The Three-Way Classification
 
@@ -227,6 +227,6 @@ Invertibility is decided by the quaternion norm: $\tilde q$ is invertible exactl
 - William Rowan Hamilton, *Lectures on Quaternions* (Hodges and Smith, Dublin, 1853), for the origin of the quaternion norm and its multiplicativity.
 - Leonard Dickson, *Algebras and Their Arithmetics* (University of Chicago Press, 1923), for the quaternion norm and the division property of the quaternion algebra.
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for the reduced norm and the group of invertibles of a central simple algebra.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for multiplicative quadratic forms and the anisotropic case.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for multiplicative quadratic forms and the null-free case.
 - John H. Conway and Derek A. Smith, *On Quaternions and Octonions* (A K Peters, 2003), for the quaternion norm, the unit sphere and the division algebras.
 - Pertti Lounesto, *Clifford Algebras and Spinors* (Cambridge University Press, 2nd ed. 2001), for the identification of the quaternion norm with a Clifford norm.

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article classifies the subspaces of the complex two-dimensional space: the complex subspaces, the real subspaces, the subspaces selected by the three canonical forms, and the Grassmannians that parametrise them. It is the place where the forms of the previous article acquire a geometric meaning: the isotropic lines of $B$ and the Lagrangian planes of $\omega$ and $\Omega$ are subspaces, and their classification is the first geometric statement of the category.
+This article classifies the subspaces of the complex two-dimensional space: the complex subspaces, the real subspaces, the subspaces selected by the three canonical forms, and the Grassmannians that parametrise them. It is the place where the forms of the previous article acquire a geometric meaning: the null lines of $B$ and the Lagrangian planes of $\omega$ and $\Omega$ are subspaces, and their classification is the first geometric statement of the category.
 
 The article treats the subspaces as sets and as points of a Grassmannian. It does not treat the topology of the Grassmannians beyond their dimension and their identification, which are *Grassmannians and Stiefel Manifolds* and *Projective Geometry*; it does not treat the group actions, which are *The Classical Groups of $\mathbb{C}^2$*; and it does not treat the projective compactification, which is *The Compactifications of $\mathbb{C}^2$*.
 
@@ -107,9 +107,9 @@ The real subspaces are collected below. The two middle rows are the content of t
 
 **Remark (the two families of planes).** The complex lines form a $2$-parameter family inside the $4$-parameter family of real $2$-planes; the totally real planes form the complement, an open dense set. **A real $2$-plane is therefore either complex or totally real, with no intermediate case, and the condition is read on the single number $\dim(W\cap JW)$.**
 
-## The Isotropic Lines of $B$
+## The Null Lines of $B$
 
-**The isotropic cone of $B$ is the union of two complex lines; the two lines are real $2$-planes whose links in the unit sphere are two linked circles, and the only point of the cone with real coordinates is the origin.**
+**The null cone of $B$ is the union of two complex lines; the two lines are real $2$-planes whose links in the unit sphere are two linked circles, and the only point of the cone with real coordinates is the origin.**
 
 **Theorem (the cone is two lines).** The set $\{Q:B(Q,Q)=0\}$ is $L_+\cup L_-$, where
 $$
@@ -125,7 +125,7 @@ and the two lines meet only at the origin.
 
 **Remark (the two circles are linked).** The circles $L_+\cap S^3$ and $L_-\cap S^3$ are two fibres of the Hopf fibration, over the two points $[i:1]$ and $[-i:1]$ of $\mathbb{CP}^1$. **Two distinct fibres of the Hopf fibration have linking number $1$**, so the two circles are linked despite being disjoint (*The Unit Sphere and the Hopf Fibration*).
 
-**Remark (the real and imaginary parts are two quadrics).** The equation $B(Q,Q)=0$ is one complex equation and therefore two real equations, $\operatorname{Re}B(Q,Q)=0$ and $\operatorname{Im}B(Q,Q)=0$. Each defines a real quadric of inertia $(2,2)$, a cone over a torus in $S^3$. **Their intersection is the isotropic cone $B=0$, the union of the two complex lines $L_+\cup L_-$**, which meets $S^3$ in the two linked circles above. The complex cone is not the zero set of a single real quadratic form: it is the intersection of the two real cones, not their union.
+**Remark (the real and imaginary parts are two quadrics).** The equation $B(Q,Q)=0$ is one complex equation and therefore two real equations, $\operatorname{Re}B(Q,Q)=0$ and $\operatorname{Im}B(Q,Q)=0$. Each defines a real quadric of inertia $(2,2)$, a cone over a torus in $S^3$. **Their intersection is the null cone $B=0$, the union of the two complex lines $L_+\cup L_-$**, which meets $S^3$ in the two linked circles above. The complex cone is not the zero set of a single real quadratic form: it is the intersection of the two real cones, not their union.
 
 **Remark (the image in $\mathbb{CP}^1$).** The projectivisation of the cone is the set of its complex lines, that is the two points
 $$
@@ -139,11 +139,11 @@ of $\mathbb{CP}^1$. **The quadric $B=0$ meets the line at infinity in these two 
 
 **The Lagrangian subspaces of the two alternating forms are of two different kinds: the complex lines for the holomorphic form and the $\Omega$-Lagrangian planes, a $3$-parameter family inside the $4$-parameter family of totally real planes, for the Kähler form.**
 
-**Definition.** Let $\sigma$ be a nondegenerate alternating form on a real vector space of dimension $2n$. A subspace $W$ is **isotropic** when $\sigma|_{W}=0$, and **Lagrangian** when it is isotropic of dimension $n$.
+**Definition.** Let $\sigma$ be a nondegenerate alternating form on a real vector space of dimension $2n$. A subspace $W$ is **null** when $\sigma|_{W}=0$, and **Lagrangian** when it is null of dimension $n$.
 
 **Theorem ($\omega$-Lagrangian lines).** For the holomorphic symplectic form $\omega$, the Lagrangian subspaces are exactly the complex lines, and the space of them is $\mathbb{CP}^1$.
 
-*Proof.* The complex dimension is $2$, so a Lagrangian complex subspace has complex dimension $1$, and every complex line is isotropic because $\omega$ is alternating and $\mathbb{C}$-bilinear. The classification of the isotropic subspaces is the theorem of *The Three Canonical Forms on $\mathbb{C}^2$*.
+*Proof.* The complex dimension is $2$, so a Lagrangian complex subspace has complex dimension $1$, and every complex line is null because $\omega$ is alternating and $\mathbb{C}$-bilinear. The classification of the null subspaces is the theorem of *The Three Canonical Forms on $\mathbb{C}^2$*.
 
 **Definition.** The **Kähler form** is $\Omega=-\operatorname{Im}H=dq_1\wedge dq'_1+dq_2\wedge dq'_2$, a real symplectic form on $\mathbb{R}^4$.
 
@@ -195,7 +195,7 @@ The dimensions are collected below. The complex Grassmannian of complex dimensio
 
 The complex subspaces of $\mathbb{C}^2$ are the origin, the complex lines and the whole space; the lines form $\mathbb{CP}^1\cong S^2$, and a flag $0\subset L\subset\mathbb{C}^2$ is determined by its line. The dual space has dimension $2$, the annihilator satisfies $\dim W+\dim W^{\circ}=2$, and it exchanges lines and hyperplanes; there is no canonical isomorphism $V\cong V^{*}$ without a bilinear form.
 
-The real subspaces have dimensions $0$ to $4$. A real $2$-plane is either a complex line or a totally real plane, according as $\dim(W\cap JW)$ is $2$ or $0$; a real $3$-plane always contains a complex line and is never totally real; a real line is always totally real. The isotropic cone of $B$ is the union of the two complex lines $Q_1=\pm iQ_2$, which meet only at the origin; its only point with real coordinates is the origin, its two components meet $S^3$ in two linked great circles, and its projectivisation is the two points $[i:1]$ and $[-i:1]$ of $\mathbb{CP}^1$. The Lagrangian subspaces are the complex lines for $\omega$, forming $\mathbb{CP}^1$, and the $\Omega$-Lagrangian planes, the $3$-parameter family $\mathrm{U}(2)/\mathrm{O}(2)$ of totally real planes, for $\Omega$; no plane is Lagrangian for both. The Grassmannians are $\mathrm{Gr}_0$ a point, $\mathrm{Gr}_1=\mathbb{CP}^1$, $\mathrm{Gr}_2$ a point in the complex case, and $\mathbb{RP}^3$, the Klein quadric and $\mathbb{RP}^3$ in the real case.
+The real subspaces have dimensions $0$ to $4$. A real $2$-plane is either a complex line or a totally real plane, according as $\dim(W\cap JW)$ is $2$ or $0$; a real $3$-plane always contains a complex line and is never totally real; a real line is always totally real. The null cone of $B$ is the union of the two complex lines $Q_1=\pm iQ_2$, which meet only at the origin; its only point with real coordinates is the origin, its two components meet $S^3$ in two linked great circles, and its projectivisation is the two points $[i:1]$ and $[-i:1]$ of $\mathbb{CP}^1$. The Lagrangian subspaces are the complex lines for $\omega$, forming $\mathbb{CP}^1$, and the $\Omega$-Lagrangian planes, the $3$-parameter family $\mathrm{U}(2)/\mathrm{O}(2)$ of totally real planes, for $\Omega$; no plane is Lagrangian for both. The Grassmannians are $\mathrm{Gr}_0$ a point, $\mathrm{Gr}_1=\mathbb{CP}^1$, $\mathrm{Gr}_2$ a point in the complex case, and $\mathbb{RP}^3$, the Klein quadric and $\mathbb{RP}^3$ in the real case.
 
 ## Summary of Notation
 
@@ -208,7 +208,7 @@ The real subspaces have dimensions $0$ to $4$. A real $2$-plane is either a comp
 | $W^{\circ}$ | the annihilator of $W$, of dimension $2-\dim W$ |
 | $JW$ | the image of $W$ under the complex structure |
 | totally real | $W\cap JW=\{0\}$ |
-| $L_\pm=\{Q:Q_1=\pm iQ_2\}$ | the two isotropic lines of $B$ |
+| $L_\pm=\{Q:Q_1=\pm iQ_2\}$ | the two null lines of $B$ |
 | $\Omega=dq_1\wedge dq'_1+dq_2\wedge dq'_2$ | the Kähler form |
 | $\mathrm{Gr}_k(F^n)$ | the Grassmannian of $k$-subspaces of $F^n$ |
 | $\Lambda_2=\mathrm{U}(2)/\mathrm{O}(2)$ | the Lagrangian Grassmannian of $\Omega$, of dimension $3$ |
@@ -216,9 +216,9 @@ The real subspaces have dimensions $0$ to $4$. A real $2$-plane is either a comp
 ## Further Reading
 
 - [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space, the bases and the complex structure.
-- [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html), for the definitions of $B$, $\omega$ and $\Omega$ and the isotropic and Lagrangian computations.
+- [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html), for the definitions of $B$, $\omega$ and $\Omega$ and the null and Lagrangian computations.
 - [The Realification of $\mathbb{C}^2$](the-realification-of-c2.html), for the real reading of the subspaces and the map $J$.
-- [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$](the-isotropic-cone-of-the-bilinear-form-on-c2.html), for the cone, its real picture and its projective image.
+- [The Null Cone of the Bilinear Form on $\mathbb{C}^2$](the-null-cone-of-the-bilinear-form-on-c2.html), for the cone, its real picture and its projective image.
 - [The Unit Sphere and the Hopf Fibration](the-unit-sphere-and-the-hopf-fibration.html), for the two linked circles and the fibration of $S^3$.
 - [The Classical Groups of $\mathbb{C}^2$](the-classical-groups-of-c2.html), for the group actions on the lines and on the Lagrangian planes.
 - [Grassmannians and Stiefel Manifolds](grassmannians-and-stiefel-manifolds.html), for the general theory of the Grassmannians and the Plücker embedding.

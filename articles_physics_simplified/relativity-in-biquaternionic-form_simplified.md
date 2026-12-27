@@ -21,7 +21,7 @@ $$
 \langle\tilde R_\Phi\rangle_\natural=-{r'_t}^2+\lvert\vec r_\Phi\rvert^2=ds^2 .
 $$
 
-Timelike is a negative norm, spacelike a positive one, null a vanishing one; the null elements are the zero divisors, so the light cone is the zero-divisor cone. A displacement is a difference of two elements, and the conjugation is linear, so preserving all intervals is preserving the norm of every element.
+Timelike is a negative norm, spacelike a positive one, null a vanishing one; the N-null elements are the zero divisors, so the light cone is the zero-divisor cone. A displacement is a difference of two elements, and the conjugation is linear, so preserving all intervals is preserving the norm of every element.
 
 ### 3. A change of frame is one rotor
 
@@ -63,7 +63,7 @@ The minus in the third bracket is the Lorentzian sign pattern read on the genera
 
 ### 7. The four-vectors and their norms
 
-Every four-vector is an element of $\mathbb{B}_{\Phi}$ and every invariant is its norm: $\langle\tilde V_\Phi\rangle_\natural=-1$ with $\tilde V_\Phi=\gamma(i e_t+\vec v_b)$ and $\tilde U_{\mathrm b}=\sqrt{-i\tilde V_\Phi^{\natural}}$; $\langle\tilde P_\Phi\rangle_\natural=-m^2$ with $\tilde P_\Phi=m\tilde V_\Phi=iEe_t+\vec p_\Phi$, so the mass shell is a level set of the norm and the null cone of the norm is the massless cone; $\tilde A_\Phi=i\xi e_t+\vec A_\Phi$ transforms by the same rotor as the position. The field strength is the exception: a pure vector $\tilde F=i\vec E-c\vec B$ of vanishing scalar part, where $c=1/\sqrt{\epsilon\mu}$ is the speed in the medium and the vacuum value is $c_0=1$, so that in vacuum the field prints as $i\vec E-\vec B$; it transforms in the antisymmetric-tensor representation and its two invariants are $\langle\tilde F\rangle_\natural=-[\vec E^2-c^2\vec B^2]-2ic\,\vec E\cdot\vec B$.
+Every four-vector is an element of $\mathbb{B}_{\Phi}$ and every invariant is its norm: $\langle\tilde V_\Phi\rangle_\natural=-1$ with $\tilde V_\Phi=\gamma(i e_t+\vec v_b)$ and $\tilde U_{\mathrm b}=\sqrt{-i\tilde V_\Phi^{\natural}}$; $\langle\tilde P_\Phi\rangle_\natural=-m^2$ with $\tilde P_\Phi=m\tilde V_\Phi=iEe_t+\vec p_\Phi$, so the mass shell is a level set of the norm and the N-null cone of the norm is the massless cone; $\tilde A_\Phi=i\xi e_t+\vec A_\Phi$ transforms by the same rotor as the position. The field strength is the exception: a pure vector $\tilde F=i\vec E-c\vec B$ of vanishing scalar part, where $c=1/\sqrt{\epsilon\mu}$ is the speed in the medium and the vacuum value is $c_0=1$, so that in vacuum the field prints as $i\vec E-\vec B$; it transforms in the antisymmetric-tensor representation and its two invariants are $\langle\tilde F\rangle_\natural=-[\vec E^2-c^2\vec B^2]-2ic\,\vec E\cdot\vec B$.
 
 ### 8. Three effects that are arithmetic
 

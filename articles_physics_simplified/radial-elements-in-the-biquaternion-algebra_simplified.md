@@ -15,11 +15,11 @@ $$
 B^{2}=\vec Q\cdot\vec Q=Q_x^{2}+Q_y^{2}+Q_z^{2},\qquad \vec Q^{2}=-B^{2}e_t .
 $$
 
-The scalar part does not enter: adding $be_t$ changes neither $B^{2}$ nor radiality. The characteristic quadratic has discriminant $-4B^{2}$ and eigenvalues $Q_t\pm iB$. Radial elements are those with $B^{2}\neq0$; the Non-Radial set is the discriminant cone $\mathcal S=\{B^{2}=0\}$, which contains the scalar line and the non-scalar isotropic cone.
+The scalar part does not enter: adding $be_t$ changes neither $B^{2}$ nor radiality. The characteristic quadratic has discriminant $-4B^{2}$ and eigenvalues $Q_t\pm iB$. Radial elements are those with $B^{2}\neq0$; the Non-Radial set is the discriminant cone $\mathcal S=\{B^{2}=0\}$, which contains the scalar line and the non-scalar N-null cone.
 
 ### 2. Normal form and the two modes
 
-Every Radial element is $Q_te_t+B\vec\zeta$ with $\vec\zeta^{\,2}=e_t$. The two modes are the two eigenvalues; Radial means they are distinct, so the spectral idempotents and an eigenbasis exist, while Non-Radial means they have coalesced. The condition is blind to $N$: a massive rest frame is regular and non-radial, and a light ray is non-regular and radial.
+Every Radial element is $Q_te_t+B\vec\zeta$ with $\vec\zeta^{\,2}=e_t$. The two modes are the two eigenvalues; Radial means they are distinct, so the spectral idempotents and an eigenbasis exist, while Non-Radial means they have coalesced. The condition is blind to $N$: a massive rest frame is regular and non-radial, and a light ray is N-null and radial.
 
 ### 3. Physical readings
 

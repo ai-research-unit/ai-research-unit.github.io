@@ -30,7 +30,7 @@ The quadratic map $\tilde Q\mapsto\tilde Q^{2}$ is singular exactly on the zero-
 
 ### 4. The symplectic reading
 
-The Hermitian pairing has real part the Euclidean metric and imaginary part the symplectic form; the holomorphic norm has isotropic cone the same cone, the characteristic cone of the derivative.
+The Hermitian pairing has real part the Euclidean metric and imaginary part the symplectic form; the holomorphic norm has N-null cone the same cone, the characteristic cone of the derivative.
 
 ## What This Simplification Omits
 

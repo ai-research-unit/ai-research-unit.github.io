@@ -19,7 +19,7 @@ The single idea is that a measurement is a cut of the algebra and not an operato
 
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
-| the roots of zero, the reduction, the null cone, the nilpotents, the criterion, the nilpotent cone, index two, the conjugations, the matrix model | [The Square Roots of a Complex Scalar in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html) |
+| the roots of zero, the reduction, the N-null cone, the nilpotents, the criterion, the nilpotent cone, index two, the conjugations, the matrix model | [The Square Roots of a Complex Scalar in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html) |
 | the roots of one, the trivial and non-trivial roots, the roots of minus one, the idempotents and their classification, the halving map, the families, the idempotents in the six subspaces | [The Square Roots of a Complex Scalar in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), [The Square Roots of a Complex Scalar in the Biquaternion Algebra](../articles_maths/the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html) and [The Two Idempotents of a Root of One](../articles_maths/the-two-idempotents-of-a-root-of-one.html) |
 | the idempotents at an axis, the two ideals, minimality, the decomposition of the algebra, the lattice of left ideals, simplicity, the sphere of axes | [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html) |
 | the corner decompositions, the biquaternion case, the corner rule, the two indices, the mixed components, the grading | [Peirce Decompositions of the Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-biquaternion-algebra.html) |
@@ -66,7 +66,7 @@ The standard pair is the one at an axis. At $\vec u=\vec e_z$ the two idempotent
 
 ### The Roots of Zero and the Nilpotents
 
-**A nilpotent is an element of vanishing square, and it is necessarily pure and isotropic.**
+**A nilpotent is an element of vanishing square, and it is necessarily pure and null.**
 
 $$
 \tilde Q_{\mathrm{nil}}^{2}=0\iff Q_t=0\ \text{and}\ (\vec Q,\vec Q)=0 .
@@ -80,7 +80,7 @@ $$
 \tilde Q_{\mathrm{nil}}=r\bigl(\vec u_p+i\vec u_{p'}\bigr),\qquad r>0,\qquad \vec u_p\cdot\vec u_p=\vec u_{p'}\cdot\vec u_{p'}=1,\qquad \vec u_p\cdot\vec u_{p'}=0 .
 $$
 
-The two real parts of a nilpotent are orthogonal and of equal length. That is the whole content of the complex isotropy condition $(\vec Q,\vec Q)=0$, written in real coordinates.
+The two real parts of a nilpotent are orthogonal and of equal length. That is the whole content of the complex null condition $(\vec Q,\vec Q)=0$, written in real coordinates.
 
 Every nilpotent is a zero divisor, and the star and the quaternion conjugation preserve nilpotency.
 
@@ -152,7 +152,7 @@ $$
 \vec\Pi_{\mathrm{nil},-+}^{2}=\vec\Pi_{\mathrm{nil},+-}^{2}=0,\qquad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad \vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++} .
 $$
 
-The whole basis has vanishing norm. All four elements are rank-one in the matrix model, the norm is the determinant, so the idempotent basis lies entirely on the isotropic cone.
+The whole basis has vanishing norm. All four elements are rank-one in the matrix model, the norm is the determinant, so the idempotent basis lies entirely on the N-null cone.
 
 The bases of one family form a torsor under a one-parameter complex representative.
 
@@ -309,7 +309,7 @@ The physical reading is the population-and-coherence split. The diagonal corners
 
 The boundary. The four corners are four complex lines of the algebra and not four numbers of a particular state. The names population and coherence belong to the reading of one element in one basis, and a change of root mixes them.
 
-### I.3.h — The Corner Algebra Is Degenerate, and That Is Why a Value Has No Regular
+### I.3.h — The Corner Algebra Is Degenerate, and That Is Why a Value Has No N-Regular
 
 Read: inside one ideal the product collapses to a scalar.
 
@@ -343,9 +343,9 @@ The boundary. This is one complex parameter and not the whole unitary freedom of
 
 ### I.3.j — The Nilpotent Is a Mode With No Rest Frame, and a Null Momentum Is Not a Nilpotent
 
-Read: a nilpotent is pure and isotropic, so it has no scalar part and no length. It cannot be a frame, a scale or a mass.
+Read: a nilpotent is pure and null, so it has no scalar part and no length. It cannot be a frame, a scale or a mass.
 
-The two real parts are orthogonal and of equal length. That is the whole geometry: a nilpotent is a pair of real vectors of the same length at right angles, $\tilde Q_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$. Such a pair has no invariant direction singled out, and the isotropic condition is exactly the statement that no rest frame can be erected on it.
+The two real parts are orthogonal and of equal length. That is the whole geometry: a nilpotent is a pair of real vectors of the same length at right angles, $\tilde Q_{\mathrm{nil}}=r(\vec u_p+i\vec u_{p'})$. Such a pair has no invariant direction singled out, and the null condition is exactly the statement that no rest frame can be erected on it.
 
 The physical reading is the massless mode. A nilpotent squares to zero, so it is annihilated by its own action; it cannot mediate a mass, because a mass is a bijection between the two values and a nilpotent is a one-way map. The mode is the object that a mass term is not.
 
@@ -404,13 +404,13 @@ Two readings are labelled and not proved. The identification of the Hermitian id
 - Two equations govern the section: $\tilde Q_{\mathrm{id}}^{2}=\tilde Q_{\mathrm{id}}$ and $\tilde Q_{\mathrm{nil}}^{2}=0$.
 - Every idempotent is one root of $+1$ halved, and the halving map is a bijection, so root and idempotent are one vocabulary.
 - There are three families of idempotents: the trivial pair, the Hermitian ones over $S^{2}$, and a four-real-parameter non-Hermitian family.
-- A nilpotent is pure and isotropic, of index two, and the nilpotents form a real four-dimensional cone.
+- A nilpotent is pure and null, of index two, and the nilpotents form a real four-dimensional cone.
 - An idempotent generates a minimal left ideal of complex dimension two, and the algebra is the direct sum of the two ideals at an axis.
 - The algebra is simple, so every module is a minimal left ideal and the algebra itself is never a module.
 - The axis is a parameter, not a datum: all minimal left ideals have one type and the unit real quaternions are transitive on them.
 - The corners are four complex lines obeying $\mathbb{B}_{st}\mathbb{B}_{uv}\subseteq\delta_{tu}\mathbb{B}_{sv}$, and they are graded by parity.
 - The diagonal functional $\varsigma_{\mathrm{prc}}(\tilde Q)=Q_t-iQ_z$ is linear and not multiplicative, and its failure is the simplicity of the algebra.
-- The whole idempotent basis lies on the isotropic cone.
+- The whole idempotent basis lies on the N-null cone.
 - A idempotent basis is fixed up to a one-parameter complex representative, and the fixing condition is the ray freedom of the module vector.
 - Every element factorises as $\tilde U(re_t+s\tilde Z)\tilde V^{*}$ with $r,s$ its singular values, independent of the root.
 - The two-outcome observables are the Hermitian roots; the pure states are the Hermitian idempotents; the mixed states are neither.
@@ -438,4 +438,4 @@ In the mathematics corpus. The seven articles of the source table, and *The Latt
 
 In this category. *The Regular Module in the Biquaternion Algebra* takes the carrier that this entry constructs and asks what acts on it. *The Spectrum of a Biquaternion* takes the idempotent pair of a general element, which this entry gives only for a root. *States, Observables and the Born Weight* reads the pairing that turns a pair of idempotents into a probability.
 
-The sources of this entry. [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) reads one minimal idempotent as a one-mode vacuum. [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html) is the long treatment of the nilpotent, with the ladder, the BRST complex and the excluded null momentum. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) tests how far the projection reading of a channel can be pushed, and where it fails. The observable and state readings, with their boundaries, are stated here.
+The sources of this entry. [The Biquaternion Vacuum as a Minimal Idempotent](the-biquaternion-vacuum-as-a-minimal-idempotent.html) reads one minimal idempotent as a one-mode vacuum. [The N-Null Non-Radial Stratum: Nilpotent Elements](the-n-null-non-radial-stratum-nilpotent-elements.html) is the long treatment of the nilpotent, with the ladder, the BRST complex and the excluded null momentum. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) tests how far the projection reading of a channel can be pushed, and where it fails. The observable and state readings, with their boundaries, are stated here.

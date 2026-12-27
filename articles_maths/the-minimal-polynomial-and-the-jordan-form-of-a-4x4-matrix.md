@@ -94,7 +94,7 @@ $$
 
 **Corollary (only two shapes occur).** A one-sided matrix is diagonalisable when $B\neq0$, with the type $1+1+1+1$; it has the type $2+2$ with the single eigenvalue $Q_t$ when $B=0$ and $\tilde Q\neq Q_te_t$; and it is a scalar when $\tilde Q=Q_te_t$.
 
-**Proof.** Distinct roots give simple blocks. In the isotropic case $B=0$ with $\vec v\neq0$ one has $\vec v^{\,2}=0$, so $L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I+L_{\mathrm{axf}}(\vec v)$ with $L_{\mathrm{axf}}(\vec v)^{2}=0$ and rank $2$; a nilpotent of rank two and square zero on a space of dimension four has two blocks of size two.
+**Proof.** Distinct roots give simple blocks. In the null case $B=0$ with $\vec v\neq0$ one has $\vec v^{\,2}=0$, so $L_{\mathrm{axf}}(\tilde Q)=Q_t\mathrm I+L_{\mathrm{axf}}(\vec v)$ with $L_{\mathrm{axf}}(\vec v)^{2}=0$ and rank $2$; a nilpotent of rank two and square zero on a space of dimension four has two blocks of size two.
 
 **The comparison.** A general matrix of $M_4(\mathbb{C})$ can realise all five types, and the type $3+1$ and the type $4$ are the ones a one-sided matrix never has. This is the structural reason the length of an operator, not the rank of a matrix, is the invariant that separates the two-sided world from the one-sided one; the count is *The Length and the Two Ranks at $n=4$*.
 

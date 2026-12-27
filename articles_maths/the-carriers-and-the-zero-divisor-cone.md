@@ -23,7 +23,7 @@ It is a cone: $\lambda\in\mathbb R^\times$ and $x\in\mathcal Z$ imply $\lambda x
 $$
 \mathcal Z=\{N=0\}=\mathcal N,
 $$
-the null cone of $N$. This is not a general theorem: in the split-biquaternion algebra $\mathbb C_{\mathrm{spl}}\otimes\mathbb H$, the norm $N$ is a split-complex quadratic form which is anisotropic (it vanishes only at $0$), yet the algebra is isomorphic to $\mathbb H\oplus\mathbb H$ and has non-trivial zero divisors, namely the elements supported in one of the two factors. There the zero-divisor cone is strictly larger than the norm null cone, and it must be computed from the algebra's idempotent decomposition rather than from $N$.
+the N-null cone of $N$. This is not a general theorem: in the split-biquaternion algebra $\mathbb C_{\mathrm{spl}}\otimes\mathbb H$, the norm $N$ is a split-complex quadratic form which is null-free (it vanishes only at $0$), yet the algebra is isomorphic to $\mathbb H\oplus\mathbb H$ and has non-trivial zero divisors, namely the elements supported in one of the two factors. There the zero-divisor cone is strictly larger than the norm null cone, and it must be computed from the algebra's idempotent decomposition rather than from $N$.
 
 ## The Carriers
 
@@ -46,7 +46,7 @@ $$
 $$
 where $\mathcal Z_r$ is a smooth manifold of dimension $2nr-r^{2}$ over $F$ for $0<r<n$, and the singular locus of $\mathcal Z$ is the union of the lower rank strata; the cone is singular along the strata of corank at least two. The top stratum $\mathcal Z_{n-1}$ is smooth in the ambient space (it is the smooth part of the determinant hypersurface), and the apex $0$ is the most singular point.
 
-## Annihilators and the Geometry of a Non-Regular Element
+## Annihilators and the Geometry of an N-Null Element
 
 For $x\in\mathcal Z$ the annihilators measure the deficiency:
 - $\operatorname{Ann}_R(x)=\ker L_x$ is the kernel of left multiplication by $x$; its dimension is the nullity of $L_x$;
@@ -59,20 +59,20 @@ $$
 \dim_F\operatorname{Ann}_L(x)=n(n-r),\qquad
 \dim_F\operatorname{Ann}(x)=(n-r)^{2}.
 $$
-Thus the two-sided annihilator is the space of matrices with support in the kernel and cokernel of $x$, of dimension $(n-r)^{2}$. The generic non-regular element has rank $n-1$ and one-dimensional kernels; the zero element has rank $0$ and annihilator all of $A$.
+Thus the two-sided annihilator is the space of matrices with support in the kernel and cokernel of $x$, of dimension $(n-r)^{2}$. The generic N-null element has rank $n-1$ and one-dimensional kernels; the zero element has rank $0$ and annihilator all of $A$.
 
-**The involution relation.** If $x\in A^{-}$ is non-regular and $y\in\operatorname{Ann}_L(x)$, so $yx=0$, then $\sigma(yx)=\sigma(x)\sigma(y)=(-x)\sigma(y)=0$, hence $x\sigma(y)=0$ and $\sigma(y)\in\operatorname{Ann}_R(x)$. Thus $\sigma$ maps the left annihilator of a material non-regular element into the right annihilator; when $\sigma$ is an involution and $x\in A^{-}$, this gives $\dim\operatorname{Ann}_L(x)=\dim\operatorname{Ann}_R(x)$ for material elements.
+**The involution relation.** If $x\in A^{-}$ is N-null and $y\in\operatorname{Ann}_L(x)$, so $yx=0$, then $\sigma(yx)=\sigma(x)\sigma(y)=(-x)\sigma(y)=0$, hence $x\sigma(y)=0$ and $\sigma(y)\in\operatorname{Ann}_R(x)$. Thus $\sigma$ maps the left annihilator of a material N-null element into the right annihilator; when $\sigma$ is an involution and $x\in A^{-}$, this gives $\dim\operatorname{Ann}_L(x)=\dim\operatorname{Ann}_R(x)$ for material elements.
 
 ## Instances
 
 - **Quaternion algebra.** $N$ is positive definite, so $\mathcal Z=\{0\}$ and the annihilator of $0$ is all of $\mathbb H$.
 - **Split quaternions / $M_2(\mathbb R)$.** $\mathcal Z=\{N=\det=0\}$ is the rank-one cone in $M_2(\mathbb R)$, of dimension $3$ in the ambient dimension $4$; a non-zero rank-one matrix has a one-dimensional left and right annihilator, and two-sided annihilator of dimension $1$.
-- **Biquaternion algebra.** $\mathbb B\cong M_2(\mathbb C)$ as a complex algebra, so the zero-divisor cone is the complex rank-one cone of complex dimension $3$ (real dimension $6$) in the real dimension $8$ algebra; on the material sector $\mathbb B_\Phi$ the non-regular elements are the null cone of $N$, and a non-zero null element has complex rank one with complex annihilator dimensions $2$ on each side and $1$ for the intersection. The biquaternion series uses the word carrier also in a representation-theoretic sense, with spin-$0$, spin-$\tfrac12$ and spin-$1$ carrier spaces; the material sector meets the spin-one carrier. This is not the Peirce decomposition, which is trivial for the simple biquaternion algebra.
-- **Split-biquaternion algebra.** $N$ is anisotropic but the algebra is $\mathbb H\oplus\mathbb H$; the zero-divisor cone is the union of the two carrier spaces $\mathbb H e_+$ and $\mathbb H e_-$, each of dimension $4$, and an element supported in one carrier annihilates the other. Thus the zero-divisor cone is strictly larger than $\mathcal N=\{0\}$.
+- **Biquaternion algebra.** $\mathbb B\cong M_2(\mathbb C)$ as a complex algebra, so the zero-divisor cone is the complex rank-one cone of complex dimension $3$ (real dimension $6$) in the real dimension $8$ algebra; on the material sector $\mathbb B_\Phi$ the N-null elements are the N-null cone of $N$, and a non-zero null element has complex rank one with complex annihilator dimensions $2$ on each side and $1$ for the intersection. The biquaternion series uses the word carrier also in a representation-theoretic sense, with spin-$0$, spin-$\tfrac12$ and spin-$1$ carrier spaces; the material sector meets the spin-one carrier. This is not the Peirce decomposition, which is trivial for the simple biquaternion algebra.
+- **Split-biquaternion algebra.** $N$ is null-free but the algebra is $\mathbb H\oplus\mathbb H$; the zero-divisor cone is the union of the two carrier spaces $\mathbb H e_+$ and $\mathbb H e_-$, each of dimension $4$, and an element supported in one carrier annihilates the other. Thus the zero-divisor cone is strictly larger than $\mathcal N=\{0\}$.
 
 ## Summary
 
-The zero-divisor cone $\mathcal Z$ is the set of non-units of $A$; it is a closed cone. In the central simple and division cases with a multiplicative norm it coincides with the null cone $\mathcal N=\{N=0\}$; in the split-biquaternion algebra it is strictly larger, being the union of the two carriers of the decomposition $\mathbb H\oplus\mathbb H$. The carriers are the Peirce spaces of a complete set of orthogonal idempotents. The norm cone is smooth away from the origin in the non-degenerate case; the zero-divisor cone of $M_n$ is stratified by rank, with singular locus of corank at least two. The annihilators of a non-regular element have dimensions governed by rank-nullity; for rank-$r$ matrices they are $n(n-r)$ on each side and $(n-r)^{2}$ for the two-sided annihilator. For a material non-regular element, the involution maps the left annihilator into the right annihilator.
+The zero-divisor cone $\mathcal Z$ is the set of non-units of $A$; it is a closed cone. In the central simple and division cases with a multiplicative norm it coincides with the null cone $\mathcal N=\{N=0\}$; in the split-biquaternion algebra it is strictly larger, being the union of the two carriers of the decomposition $\mathbb H\oplus\mathbb H$. The carriers are the Peirce spaces of a complete set of orthogonal idempotents. The norm cone is smooth away from the origin in the non-degenerate case; the zero-divisor cone of $M_n$ is stratified by rank, with singular locus of corank at least two. The annihilators of an N-null element have dimensions governed by rank-nullity; for rank-$r$ matrices they are $n(n-r)$ on each side and $(n-r)^{2}$ for the two-sided annihilator. For a material N-null element, the involution maps the left annihilator into the right annihilator.
 
 ## Summary of Notation
 
@@ -87,7 +87,7 @@ The zero-divisor cone $\mathcal Z$ is the set of non-units of $A$; it is a close
 ## Further Reading
 
 - [Material Theory: Carriers and the Zero-Divisor Cone](material-theory-carriers-and-the-zero-divisor-cone.html). The biquaternion carrier roster.
-- [The Annihilators of a Non-Regular Element](the-annihilators-of-a-non-regular-element.html). Annihilator dimensions and ideals.
-- [The Topology of the Null Cone](the-topology-of-the-null-cone.html). The norm cone and its link.
+- [The Annihilators of an N-Null Element](the-annihilators-of-an-n-null-element.html). Annihilator dimensions and ideals.
+- [The Topology of the N-Null Cone](the-topology-of-the-n-null-cone.html). The norm cone and its link.
 - [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html). Congruence orbits on the cone.
-- [The Split-Biquaternion Material Sector](the-split-biquaternion-material-sector.html). The anisotropic norm with zero divisors.
+- [The Split-Biquaternion Material Sector](the-split-biquaternion-material-sector.html). The null-free norm with zero divisors.

@@ -176,7 +176,7 @@ $$
 
 **The consequences.**
 
-- The zero set of the determinant in the algebra is the single point $0$: there is no null cone and no isotropic direction.
+- The zero set of the determinant in the algebra is the single point $0$: there is no null cone and no null direction.
 - The determinant is positive on every nonzero element, so the image of $\mathbb{C}^{\times}$ lies in $GL_2^{+}(\mathbb{R})$, the component of the identity. The group of invertibles is connected, and it is not merely connected but a circle.
 - The unit criterion collapses: $Q$ is invertible $\iff N(Q)\neq0\iff\det\mathsf{M}_2(Q)\neq0\iff\mathsf{M}_2(Q)$ is invertible. All four statements are the same statement, and the model detects invertibility exactly.
 - The determinant is multiplicative, so the model carries the multiplicative property of the norm without correction: $\det(\mathsf{M}_2(Q)\mathsf{M}_2(P))=N(Q)N(P)=N(QP)$.
@@ -234,7 +234,7 @@ $$
 
 which is unitary and of determinant $i$, and which is the model's own discrete Fourier transform of order two.
 
-**What the diagonalising matrix is.** It is not an arbitrary unitary. Its two columns are the two eigenvectors, and they are the **isotropic lines** of the complexified norm: over $\mathbb{C}$ the quadratic form $q^{2}+q'{}^{2}=(q+iq')(q-iq')$ factors as a product of two linear forms, so the complexified plane is a split quadratic space and its two null lines are exactly the two eigenlines. The diagonalisation of a rotation is therefore the statement that the complexified Euclidean plane is a hyperbolic plane, that the two eigenvalues are the two coordinate functions in its null coordinates, and that the rotation acts as a scaling in those coordinates.
+**What the diagonalising matrix is.** It is not an arbitrary unitary. Its two columns are the two eigenvectors, and they are the **null lines** of the complexified norm: over $\mathbb{C}$ the quadratic form $q^{2}+q'{}^{2}=(q+iq')(q-iq')$ factors as a product of two linear forms, so the complexified plane is a split quadratic space and its two null lines are exactly the two eigenlines. The diagonalisation of a rotation is therefore the statement that the complexified Euclidean plane is a hyperbolic plane, that the two eigenvalues are the two coordinate functions in its null coordinates, and that the rotation acts as a scaling in those coordinates.
 
 **Two readings of the same matrix.** Over $\mathbb{R}$, $U$ is an orthogonal matrix of $\mathbb{R}^{4}$: it is the real matrix of the complex-linear map $(z_1,z_2)\mapsto\bigl((z_1+z_2)/\sqrt2,\ i(z_2-z_1)/\sqrt2\bigr)$, and it is the change of basis from the coordinate frame to the frame of the two points of the spectrum. Over $\mathbb{C}$ it is the matrix of the isomorphism $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\to\mathbb{C}\times\mathbb{C}$ that the two idempotents define. The two readings are one matrix, and the second is the reason the first exists.
 
@@ -351,7 +351,7 @@ of dimension one, and it is the level set of the determinant. The model realises
 3. The left and right multiplications coincide, the centraliser of the image is the image, and the image is a maximal commutative subalgebra of $M_2(\mathbb{R})$.
 4. The trace is $2q$, the traceless part is the imaginary line, and the trace form is the Minkowski form of inertia $(1,1)$ with Gram $\operatorname{diag}(2,-2)$.
 5. The determinant is the norm $q^{2}+q'{}^{2}$, positive definite, with zero set the single point $0$; the unit criterion is the same as the invertibility criterion and the same as the non-vanishing of the determinant.
-6. There is no idempotent but $0$ and $I_2$, so there is no Peirce frame over $\mathbb{R}$; over $\mathbb{C}$ the frame exists, with the two idempotents $P_{\pm}=\tfrac12(I_2\mp iJ)$ and the two isotropic eigenlines.
+6. There is no idempotent but $0$ and $I_2$, so there is no Peirce frame over $\mathbb{R}$; over $\mathbb{C}$ the frame exists, with the two idempotents $P_{\pm}=\tfrac12(I_2\mp iJ)$ and the two null eigenlines.
 7. The eigenvalues are $\lambda=q+iq'$ and $\bar\lambda$, the diagonalising matrix is the unitary $U$ of the second-order Fourier transform, and it is a rotation by $-45^{\circ}$ on the real plane.
 8. The adjugate, the transpose and the Cayley matrix of the conjugate are one matrix, so $\mathsf{M}_2(Q)^{\mathsf T}\mathsf{M}_2(Q)=N I_2$; every member of the image is a conformal normal matrix, and the invertibles are $SO(2)$.
 9. The image carries the determinant form, positive definite, and the trace form, Lorentzian; the two are inequivalent, and there is no further invariant form.

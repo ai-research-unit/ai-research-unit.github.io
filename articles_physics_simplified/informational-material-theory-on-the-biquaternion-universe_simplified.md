@@ -46,7 +46,7 @@ Of the informational series' nine lifts of Part V results, three are adapted in 
 
 ### 6. The scope limits
 
-The series covers $d=2$ and $d=2^n$ registers; the general-dimension theorems and the qutrit boundary sit outside the algebra. The block is algebraic — no probability, no dynamics, no time. The asymmetry is structural: the positive cone, the order unit and the real spectral resolution lie in $\mathbb B_\Psi$ and not in $\mathbb B_\Phi$, so the material theory is the weaker (forms, strata, null cone, congruence action) and no material information theory is proposed. The mathematics never depends on the physics.
+The series covers $d=2$ and $d=2^n$ registers; the general-dimension theorems and the qutrit boundary sit outside the algebra. The block is algebraic — no probability, no dynamics, no time. The asymmetry is structural: the positive cone, the order unit and the real spectral resolution lie in $\mathbb B_\Psi$ and not in $\mathbb B_\Phi$, so the material theory is the weaker (forms, strata, N-null cone, congruence action) and no material information theory is proposed. The mathematics never depends on the physics.
 
 ## Five-Sentence Summary
 

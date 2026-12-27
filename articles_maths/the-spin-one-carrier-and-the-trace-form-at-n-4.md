@@ -82,7 +82,7 @@
 
 *Proof.* The form is invariant and positive definite on the slice, so the action preserves it.
 
-**Corollary.** The orbits of the copy on the Hermitian slice are the spheres of the metric, and the nilpotent cone is the isotropic cone of the complexified form.
+**Corollary.** The orbits of the copy on the Hermitian slice are the spheres of the metric, and the nilpotent cone is the null cone of the complexified form.
 
 *Proof.* The orbits are the level sets of the invariant quadratic form, which are the spheres on the positive-definite slice.
 
@@ -96,17 +96,17 @@
 
 **The Gram matrix of the generators.** The three generators are pairwise orthogonal for the trace form, and each has the square five times the unit; in the real basis given by the generators the form is five times the Euclidean form, so the real span of the generators is positive definite.
 
-**The indefiniteness of the complex carrier.** The complex carrier contains the isotropic lines of the form, and the generators multiplied by $i$ have negative square; the complexification is therefore indefinite even though the real generator span is positive definite, and the real signature $(3,3)$ is the exact statement.
+**The indefiniteness of the complex carrier.** The complex carrier contains the null lines of the form, and the generators multiplied by $i$ have negative square; the complexification is therefore indefinite even though the real generator span is positive definite, and the real signature $(3,3)$ is the exact statement.
 
 **The invariance.** The form is invariant under the conjugation action, so the copy acts by isometries of the six-real-dimensional space and its complexification; the invariance is the reason the form can be computed on the generators alone.
 
-**The reading.** The trace form on the triplet is the Cartan form of the copy, positive definite on the real generators and indefinite on the complex carrier, with the isotropic lines cutting the carrier along the nilpotent directions.
+**The reading.** The trace form on the triplet is the Cartan form of the copy, positive definite on the real generators and indefinite on the complex carrier, with the null lines cutting the carrier along the nilpotent directions.
 
 ## The Check of the Values
 
 **On the generators.** The trace of the square of each generator is five, so the form takes the value five on each of the three real directions; the Gram matrix is five times the identity, and the determinant of the form is the cube of five.
 
-**On the complex combinations.** The combinations $J_x\pm iJ_y$ are isotropic, so the form vanishes on them and the complexification is indefinite; the two isotropic lines are the complexified nilpotent directions of the carrier.
+**On the complex combinations.** The combinations $J_x\pm iJ_y$ are null, so the form vanishes on them and the complexification is indefinite; the two null lines are the complexified nilpotent directions of the carrier.
 
 **The comparison with the quintet.** On the quintet the analogous Gram matrix has two hyperbolic pairs and one positive entry, so its determinant is negative and the form is indefinite already over the reals; the triplet is positive definite over the real generators and indefinite only after complexification.
 

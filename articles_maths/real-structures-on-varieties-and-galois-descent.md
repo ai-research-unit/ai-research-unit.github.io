@@ -160,7 +160,7 @@ and the real points of $X/G$ are the fixed points of the involution, $(X/G)(k) =
 
 **Example (a conic with a real point).** The affine conic $C : y^2 = x^2-1$ over $\mathbb{R}$, or its projective closure, has two real points at infinity and the real points of the affine piece consist of the two branches $y = \pm\sqrt{x^2-1}$; the complex conic is isomorphic to $\mathbb{P}^1_{\mathbb{C}}$ and its real structure is the one descended from the conjugation, the split case. The two points at infinity are exchanged by nothing and fixed individually, being the real solutions of $x^2=y^2$ at $z=0$.
 
-**Example (the anisotropic conic).** The projective conic $C : x^2+y^2+z^2 = 0$ over $\mathbb{R}$ has no real point: for real $x,y,z$ the form is a sum of squares and vanishes only at $x=y=z=0$, which is not a point of the projective plane. Its complex conic is again $\mathbb{P}^1_{\mathbb{C}}$, so the real structure is a twisted form of the projective line with empty real locus, the anisotropic form. The two examples have the same complexification and different real points, which is the content of the classification of the real forms of a conic; the classification by the genus of the real locus is the subject of *Real Structures on a Curve*, below in this group.
+**Example (the null-free conic).** The projective conic $C : x^2+y^2+z^2 = 0$ over $\mathbb{R}$ has no real point: for real $x,y,z$ the form is a sum of squares and vanishes only at $x=y=z=0$, which is not a point of the projective plane. Its complex conic is again $\mathbb{P}^1_{\mathbb{C}}$, so the real structure is a twisted form of the projective line with empty real locus, the null-free form. The two examples have the same complexification and different real points, which is the content of the classification of the real forms of a conic; the classification by the genus of the real locus is the subject of *Real Structures on a Curve*, below in this group.
 
 ## Summary
 
@@ -184,7 +184,7 @@ A **real structure** on a variety is an involution: $k$-linear on a $k$-variety,
 | $\mathrm{J}_\sigma$, $\mathrm{J}_{\sigma\tau}=\mathrm{J}_\sigma\mathrm{J}_\tau$ | a descent datum for the Galois group $G$ |
 | $X_0\mapsto X_0\times_kL$, $X\mapsto X^G$ | the equivalence of Galois descent |
 | $(X/G)\times_kL\cong X$ | the quotient is the descended variety |
-| split, twisted, anisotropic | the real structure is trivial, or not; no real points |
+| split, twisted, null-free | the real structure is trivial, or not; no real points |
 
 ## Further Reading
 

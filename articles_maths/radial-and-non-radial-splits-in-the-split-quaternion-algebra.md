@@ -8,7 +8,7 @@ $$
 S:=\vec v^2=-q_x^2+q_y^2+q_z^2,
 $$
 
-which involves no scalar term. The second is the split-quaternion norm $q\bar q=t^2-S$, which is multiplicative. This article studies the first condition: it defines left multiplication, proves the spectral polynomials, derives the eigenvalues $t\pm\sqrt S$, and separates the regular case $S\neq0$ from the degenerate cone $S=0$. On the cone, the scalar line is semisimple and its complement is defective with Jordan type $(2,2)$.
+which involves no scalar term. The second is the split-quaternion norm $q\bar q=t^2-S$, which is multiplicative. This article studies the first condition: it defines left multiplication, proves the spectral polynomials, derives the eigenvalues $t\pm\sqrt S$, and separates the radial case $S\neq0$ from the non-radial cone $S=0$. On the cone, the scalar line is semisimple and its complement is defective with Jordan type $(2,2)$.
 
 **Notation.** A general element is $q=t+\vec v$, with $t\in\mathbb R$ and $\vec v=q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$. The basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$, with $\vec e_x^2=-e_t$, $\vec e_y^2=\vec e_z^2=+e_t$ and $\vec e_x\vec e_y=\vec e_z$. The conjugation is $\bar q=t-\vec v$, and the split-quaternion norm is
 
@@ -80,7 +80,7 @@ For the Jordan type: at $S=0$, $\vec v\neq0$, $L_q=J_2(t)\oplus J_2(t)$ and the 
 
 *Proof.* Since $\vec v^2=S$, $q^2=t^2+2t\vec v+S=2tq-(t^2-S)$, and $q\bar q=\bar q q=t^2-S$.
 
-**Definition and criterion (spectrum, regular and degenerate).** The **spectrum** is $\sigma(q)=\{t+\sqrt S,\ t-\sqrt S\}$. The element is **Radial** when $S\neq0$ and **Non-Radial** when $S=0$. The regular case is equivalent to the distinctness of the two eigenvalues, to $4S\neq0$, and, for non-scalar $q$, to $p_q$ being the minimal polynomial and squarefree. For every non-scalar $q$ and every eigenvalue the eigenspace has dimension $2$ over $\mathbb C$; for the scalar, $\mathbb{H}_{\mathrm{spl}}$. A non-scalar $q$ has an eigenbasis over $\mathbb C$ exactly when $S\neq0$.
+**Definition and criterion (spectrum, radial and non-radial).** The **spectrum** is $\sigma(q)=\{t+\sqrt S,\ t-\sqrt S\}$. The element is **Radial** when $S\neq0$ and **Non-Radial** when $S=0$. The radial case is equivalent to the distinctness of the two eigenvalues, to $4S\neq0$, and, for non-scalar $q$, to $p_q$ being the minimal polynomial and squarefree. For every non-scalar $q$ and every eigenvalue the eigenspace has dimension $2$ over $\mathbb C$; for the scalar, $\mathbb{H}_{\mathrm{spl}}$. A non-scalar $q$ has an eigenbasis over $\mathbb C$ exactly when $S\neq0$.
 
 *Proof.* The roots of $p_q$ are distinct exactly when $4S\neq0$. In the block decomposition each block contributes one eigenvector per eigenvalue, giving dimension $2$; at $S=0$ and $\vec v\neq0$ the geometric multiplicity $2$ is smaller than the algebraic multiplicity $4$, so no eigenbasis exists. If $S\neq0$ the minimal polynomial has distinct roots, so an eigenbasis exists.
 
@@ -122,7 +122,7 @@ $$
 
 *Proof.* The spectral polynomial theorem gives the polynomials and Jordan type; the eigenspace is $\ker(L_q-t\,\mathrm{id})=\ker L_{\vec v}$, of dimension $2$. Since $2<4$, no eigenbasis exists.
 
-**Corollary (the cone is the scalar line plus the defect).** The spectral cone is the disjoint union of the scalar line $\{\vec v=0\}$ and $\mathcal D$. On the scalar line $L_q=t\,\mathrm{id}$ is semisimple with minimal polynomial $\lambda-t$; on $\mathcal D$ the element is defective. Non-Radiality is therefore not defect: the scalar line is degenerate and semisimple.
+**Corollary (the cone is the scalar line plus the defect).** The spectral cone is the disjoint union of the scalar line $\{\vec v=0\}$ and $\mathcal D$. On the scalar line $L_q=t\,\mathrm{id}$ is semisimple with minimal polynomial $\lambda-t$; on $\mathcal D$ the element is defective. Non-Radiality is therefore not defect: the scalar line is non-radial and semisimple.
 
 ## The 2×2 Matrix Model and the Singular Locus
 
@@ -175,9 +175,9 @@ The quaternion form is negative definite, so its spectral cone is the centre, ev
 
 ## Summary
 
-The split-quaternion algebra carries the condition $S=\vec v^2=-q_x^2+q_y^2+q_z^2$. Left multiplication by $q=t+\vec v$ has characteristic polynomial $((\lambda-t)^2-S)^2$ and, for non-scalar $q$, minimal polynomial $(\lambda-t)^2-S$; the eigenvalues are $t\pm\sqrt S$, real for $S>0$, conjugate for $S<0$, and coincident at $t$ for $S=0$. The spectral criterion is $S\neq0$: the eigenvalues are distinct, $L_q$ is semisimple and an eigenbasis exists. The degenerate case is the spectral cone $\{S=0\}=\mathbb R\times\{q_x^2=q_y^2+q_z^2\}$, of dimension $3$, smooth off the scalar line and singular along it. The scalar line is semisimple; off it the element is defective with minimal polynomial $(\lambda-t)^2$, eigenspace of dimension $2$ and Jordan type $(2,2)$.
+The split-quaternion algebra carries the condition $S=\vec v^2=-q_x^2+q_y^2+q_z^2$. Left multiplication by $q=t+\vec v$ has characteristic polynomial $((\lambda-t)^2-S)^2$ and, for non-scalar $q$, minimal polynomial $(\lambda-t)^2-S$; the eigenvalues are $t\pm\sqrt S$, real for $S>0$, conjugate for $S<0$, and coincident at $t$ for $S=0$. The spectral criterion is $S\neq0$: the eigenvalues are distinct, $L_q$ is semisimple and an eigenbasis exists. The non-radial case is the spectral cone $\{S=0\}=\mathbb R\times\{q_x^2=q_y^2+q_z^2\}$, of dimension $3$, smooth off the scalar line and singular along it. The scalar line is semisimple; off it the element is defective with minimal polynomial $(\lambda-t)^2$, eigenspace of dimension $2$ and Jordan type $(2,2)$.
 
-The matrix model $\mathbb{H}_{\mathrm{spl}}\cong M_2(\mathbb R)$ has determinant $t^2-S$ and trace $2t$; its singular (non-invertible) locus is the zero-divisor cone $t^2=S$, while its discriminant locus is the spectral cone $S=0$. The two loci differ: An invertible element can have a repeated eigenvalue and a zero divisor can have distinct eigenvalues. The comparison is *Relations between the Split-Quaternion Norm and the Regular and Radial Strata*; the four combinations are *The four strata of the Split-Quaternion Algebra*. The quaternion, biquaternion and split cases differ by the inertia of $\vec v^2$: negative definite, complex nondegenerate, and real of inertia $(2,1)$.
+The matrix model $\mathbb{H}_{\mathrm{spl}}\cong M_2(\mathbb R)$ has determinant $t^2-S$ and trace $2t$; its singular (non-invertible) locus is the zero-divisor cone $t^2=S$, while its discriminant locus is the spectral cone $S=0$. The two loci differ: An invertible element can have a repeated eigenvalue and a zero divisor can have distinct eigenvalues. The comparison is *Relations between the Split-Quaternion Norm and the N-Regular and Radial Strata*; the four combinations are *The four strata of the Split-Quaternion Algebra*. The quaternion, biquaternion and split cases differ by the inertia of $\vec v^2$: negative definite, complex nondegenerate, and real of inertia $(2,1)$.
 
 ## Summary of Notation
 
@@ -201,10 +201,10 @@ The matrix model $\mathbb{H}_{\mathrm{spl}}\cong M_2(\mathbb R)$ has determinant
 ## Further Reading
 
 - [Split-Quaternion Algebra](split-quaternion-algebra.html), for the algebra, its multiplication table, its conjugations and its idempotents.
-- [Split-Quaternion Norm and Invertibility](split-quaternion-norm-and-invertibility.html), for the norm $q\bar q=t^2-S$, its isotropy and the invertibility criterion.
+- [Split-Quaternion Norm and Invertibility](split-quaternion-norm-and-invertibility.html), for the norm $q\bar q=t^2-S$, its null vectors and the invertibility criterion.
 - [Split-Quaternion Zero Divisors](split-quaternion-zero-divisors.html), for the zero-divisor cone, its two families of minimal ideals and the non-zero nilpotents.
 - [Split-Quaternion Spectral Theory](split-quaternion-spectral-theory.html), for the spectrum, the left and right eigenvalue problems and the resolvent.
-- [Relations between the Split-Quaternion Norm and the Regular and Radial Strata](relations-between-the-split-quaternion-norm-and-the-regular-and-radial-strata.html), for the comparison of the two cones and the chain of invariants.
+- [Relations between the Split-Quaternion Norm and the N-Regular and Radial Strata](relations-between-the-split-quaternion-norm-and-the-n-regular-and-radial-strata.html), for the comparison of the two cones and the chain of invariants.
 - [The four strata of the Split-Quaternion Algebra](the-four-strata-of-the-split-quaternion-algebra.html), for the partition, the descriptions and the table of dimensions.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the complex analogue.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (2nd edition, Cambridge University Press, 2013), for the characteristic polynomial, diagonalisability and the Jordan form.

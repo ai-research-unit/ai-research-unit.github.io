@@ -49,7 +49,7 @@ and their product is nonzero by *The Peirce Basis of a Peirce Decomposition of t
 | Purely imaginary | $i\vec u$, $\lvert\vec u\rvert=1$ | $\tfrac12(e_t+i\vec u)$ | $\tfrac12(e_t-i\vec u)$ | nondegenerate, Hermitian | §*The Basis at a Purely Imaginary Root* |
 | Non-Hermitian | $\vec\zeta+i\vec\zeta'$, $\vec\zeta\ne0$ | $\tfrac12(e_t+\vec\zeta+i\vec\zeta')$ | $\tfrac12(e_t-\vec\zeta-i\vec\zeta')$ | nondegenerate, not Hermitian | §*The Basis at a Non-Hermitian Root* |
 
-The two columns of idempotents are the reason the two pure cases are treated apart. At a purely imaginary root both idempotents are Hermitian and the two mixed corners are the two isotropic lines of the complexified plane orthogonal to $\vec u$; at a non-Hermitian root neither idempotent is Hermitian, and the plane carrying the mixed corners is not real.
+The two columns of idempotents are the reason the two pure cases are treated apart. At a purely imaginary root both idempotents are Hermitian and the two mixed corners are the two null lines of the complexified plane orthogonal to $\vec u$; at a non-Hermitian root neither idempotent is Hermitian, and the plane carrying the mixed corners is not real.
 
 ## The Degenerate Pair at $\pm e_t$
 
@@ -124,7 +124,7 @@ $$
 
 because orthogonal pure vectors satisfy $\vec v\vec w=-\vec w\vec v=\vec v\times\vec w$ and $\vec v\times\vec w=\vec u$ by the definition of $\vec w$. The four hypotheses hold and the criterion gives the basis.
 
-**The construction uses the transverse plane twice.** Left multiplication by $i\vec u$ is a complex structure on the real plane orthogonal to $\vec u$; the cross product with $\vec u$ is the quarter turn of the same plane. The two mixed units are the two isotropic lines spanned by $i\vec v-\vec w$ and $i\vec v+\vec w$ in the complexified plane, and the only choice is the pair, that is a point of the circle of unit vectors orthogonal to $\vec u$.
+**The construction uses the transverse plane twice.** Left multiplication by $i\vec u$ is a complex structure on the real plane orthogonal to $\vec u$; the cross product with $\vec u$ is the quarter turn of the same plane. The two mixed units are the two null lines spanned by $i\vec v-\vec w$ and $i\vec v+\vec w$ in the complexified plane, and the only choice is the pair, that is a point of the circle of unit vectors orthogonal to $\vec u$.
 
 **The axis basis is this basis at $\mu=-i$.** *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*, writes the basis at the same root as $\tfrac12(\vec u_{\mathrm r,2}+i\vec u_{\mathrm r,3})$ and $\tfrac12(-\vec u_{\mathrm r,2}+i\vec u_{\mathrm r,3})$ over an orthonormal pair $\vec u_{\mathrm r,2},\vec u_{\mathrm r,3}$ in the transverse plane. With $\vec u_{\mathrm r,2}=\vec v$ and $\vec u_{\mathrm r,3}=\vec w$ the two bases differ by the frame parameter,
 

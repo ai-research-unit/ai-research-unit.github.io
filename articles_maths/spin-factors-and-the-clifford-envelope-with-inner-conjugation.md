@@ -76,7 +76,7 @@ $$
 J_1(u_+) = R\,u_+, \qquad J_0(u_+) = R\,u_-, \qquad J_{1/2}(u_+) = \exp(\perp) = \{v \in V : B(e, v) = 0\}.
 $$
 
-The middle space has dimension $\dim V - 1$, which is the degree-two shape: two lines plus the orthogonal complement of a non-isotropic vector. For $V = R^2$ the Peirce decomposition has $\dim J_{1/2} = 1$, and the spin factor is three-dimensional.
+The middle space has dimension $\dim V - 1$, which is the degree-two shape: two lines plus the orthogonal complement of a non-null vector. For $V = R^2$ the Peirce decomposition has $\dim J_{1/2} = 1$, and the spin factor is three-dimensional.
 
 **Example.** The smallest spin factor is $JSpin_2 = R \oplus R^2$, of dimension $3$, with the quadratic form $\mathfrak{Q}(v) = v_1^2 + v_2^2$. The idempotents $u_\pm = \tfrac12(1 \pm e_1)$ and the element $e_2$ satisfy $e_2 \bullet e_2 = 1$, $u_\pm \bullet e_2 = \tfrac12 e_2$, and $u_+ \bullet u_- = 0$; this is the three-dimensional algebra identified in *Jordan Algebras* as $H_2(\mathbb{R})$.
 

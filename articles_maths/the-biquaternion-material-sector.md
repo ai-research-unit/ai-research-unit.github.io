@@ -68,7 +68,7 @@ Explicitly:
 - $\Sigma_{01}$: $q'_t{}^2=|\vec q|^{2}$ and $\vec q\neq0$; the light cone minus the origin.
 - $\Sigma_{00}$: $q'_t=0$ and $\vec q=0$; the origin only.
 
-The two cones are the null cone $N=0$ and the non-radial cone $\Delta=0=\mathbb R\,ie_t$. Their intersection is the origin. The detailed biquaternion potency computations are [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html); the general strata are [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html).
+The two cones are the null cone $N=0$ and the non-radial cone $\Delta=0=\mathbb R\,ie_t$. Their intersection is the origin. The detailed biquaternion potency computations are [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html); the general strata are [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html).
 
 ## Products and Squares
 
@@ -115,7 +115,7 @@ For $\mathbb B$ with Hermitian conjugation, $A^{+}=\mathbb B_\Psi$ and $A^{-}=\m
 - [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
 
 - [The Four Forms and Their Algebraic Norms](the-four-forms-and-their-algebraic-norms.html). The four forms on $\mathbb B$.
-- [The Four Strata in the Biquaternion Algebra](material-theory-four-strata-of-regularity-and-radiality.html). The complete biquaternion strata.
+- [The Four Strata in the Biquaternion Algebra](material-theory-four-strata-of-n-regularity-and-radiality.html). The complete biquaternion strata.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html). The biquaternion potency classification.
 - [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html). Products of material elements.
 - [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The map $\tilde Q\mapsto i\tilde Q$.

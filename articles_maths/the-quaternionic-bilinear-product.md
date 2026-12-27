@@ -128,13 +128,13 @@ and the image of the diagonal is the centre $\mathbb{C}e_t$, of complex dimensio
 
 *Proof.* The scalar–vector form at the two equal arguments: the mixed terms cancel and the cross term vanishes, leaving the scalar row. The image is one-dimensional because every value is a multiple of $e_t$, and it is exactly the centre because $N$ takes every complex value, $N(\lambda e_t)=\lambda^2$. Verified on general elements.
 
-**Remark (what the collapse costs).** The diagonal of this product carries no vector information at all: it is a single quadratic form, and the map $\tilde Q\mapsto\tilde Q^{\natural}\tilde Q$ factors through the norm. Two consequences follow and both are used below. First, the square determines the norm and nothing else, so no power of an element can recover its vector part. Second, the zero set of the diagonal is the isotropic cone of $N$, the cone $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$, which is not trivial over $\mathbb{C}$: the element $e_t+i\vec e_x$ is isotropic and its square is zero.
+**Remark (what the collapse costs).** The diagonal of this product carries no vector information at all: it is a single quadratic form, and the map $\tilde Q\mapsto\tilde Q^{\natural}\tilde Q$ factors through the norm. Two consequences follow and both are used below. First, the square determines the norm and nothing else, so no power of an element can recover its vector part. Second, the zero set of the diagonal is the N-null cone of $N$, the cone $Q_t^2+Q_x^2+Q_y^2+Q_z^2=0$, which is not trivial over $\mathbb{C}$: the element $e_t+i\vec e_x$ is null and its square is zero.
 
-**Proposition (the singular left multiplications).** The left multiplication $\tilde Q_2\mapsto\tilde Q_1^{\natural}\tilde Q_2$ is invertible for a generic $\tilde Q_1$ and singular for an isotropic one. For $\tilde Q_1=e_t+i\vec e_x$ the singular values are $2,2,0,0$.
+**Proposition (the singular left multiplications).** The left multiplication $\tilde Q_2\mapsto\tilde Q_1^{\natural}\tilde Q_2$ is invertible for a generic $\tilde Q_1$ and singular for a null one. For $\tilde Q_1=e_t+i\vec e_x$ the singular values are $2,2,0,0$.
 
 *Proof.* The operator is the left multiplication of the algebra by $\tilde Q_1^{\natural}$, and the algebra has zero divisors: $(e_t-i\vec e_x)(e_t+i\vec e_x)=e_t+\vec e_x^2=0$. The singular values are computed from the matrix of the operator in the coefficient basis.
 
-**The scalar part.** The scalar part of the product is the form $N$; its Gram matrix, inertia and null cone are in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html).
+**The scalar part.** The scalar part of the product is the form $N$; its Gram matrix, inertia and N-null cone are in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html).
 
 ### The Two Halves of This Product
 
@@ -215,7 +215,7 @@ and the cone of squares of the Hermitian subspace is the whole line $\mathbb{R}e
 
 **Remark (an improper cone).** The cone of squares is a line, so it is not pointed and not proper: it contains $e_t$ and $-e_t$, and the preorder it defines is trivial. The algebra therefore carries no order, and the positive cone of [Hermitian Squares and the Algebraic Positive Cone](hermitian-squares-and-the-algebraic-positive-cone.html) is the whole line for this product. The comparison with the symmetric plain product is exact: there the square of a Hermitian element is $(t^2+\lvert\vec s\rvert^2)e_t+2t\,i\vec s$ and the cone is the Lorentz cone; here the vector part of the square is lost and the cone collapses with it.
 
-**Remark (the isotropic elements).** The square vanishes exactly on the isotropic cone of $N$, the set $t^2=\lvert\vec s\rvert^2$, which is a cone of real dimension three in $\mathbb{B}_{\Psi}$. Every element of that cone is a nilpotent of the algebra, and it is the reason the algebra has zero divisors that the form does not see.
+**Remark (the N-null elements).** The square vanishes exactly on the N-null cone of $N$, the set $t^2=\lvert\vec s\rvert^2$, which is a cone of real dimension three in $\mathbb{B}_{\Psi}$. Every element of that cone is a nilpotent of the algebra, and it is the reason the algebra has zero divisors that the form does not see.
 
 #### The Jordan Eigenspace Decomposition of the Symmetrised Product
 

@@ -132,7 +132,7 @@ $$
 | $\mathrm{Sc}\tilde Q_{\mathrm{id}}$ | $0.5$ | equal for both, which is what makes the pair a partition of the unit |
 | $N(\tilde Q_{\mathrm{id}})$ | $0$ to $10^{-17}$ | **the projector is null** |
 
-**Two entries of the table are worth naming now and using later.** $\mathrm{Sc}\tilde Q_{\mathrm{id}}=\tfrac12$ makes the resolution of the unit a partition of one; $N(\tilde Q_{\mathrm{id}})=0$ makes the projector a zero divisor, which is Step 4's "a pure state is a null element".
+**Two entries of the table are worth naming now and using later.** $\mathrm{Sc}\tilde Q_{\mathrm{id}}=\tfrac12$ makes the resolution of the unit a partition of one; $N(\tilde Q_{\mathrm{id}})=0$ makes the projector a zero divisor, which is Step 4's "a pure state is an N-null element".
 
 ### The projectors are a two-sphere, and that sphere is the state space's boundary
 
@@ -165,7 +165,7 @@ $$
 | "$N\ge0$ is positivity" | $\tilde H_\Psi=-e_t$: $N=1\ge0$, eigenvalues $-1,-1$ | the double cone, not the positive half |
 | "$2\,\mathrm{Sc}\ge0$ is positivity" | $\tilde H_\Psi=0.3e_t+0.4i\vec e_x$: $2\,\mathrm{Sc}=0.6>0$ but $N=-0.07$, eigenvalue $-0.1$ | the trace half-space, not the cone |
 | "positivity is $H\ge0$" | $H$ is positive definite on the whole sector, so every element passes | vacuous |
-| "$N=0$ is the boundary of positivity" | $N=0$ is the **whole** zero-divisor cone, of which only the half with $h_t\ge0$ is the boundary | past-pointing null elements are excluded |
+| "$N=0$ is the boundary of positivity" | $N=0$ is the **whole** zero-divisor cone, of which only the half with $h_t\ge0$ is the boundary | past-pointing N-null elements are excluded |
 
 **The second row is the one that catches readers, and it is worth a full worked case.**
 
@@ -225,7 +225,7 @@ The purity is usually written $2\langle\tilde{Ϛ}\rangle_{*}=\tfrac12(1+r^{2})$ 
 
 **The matrix column is the bridge to the standard formalism, and its two entries are the two forms**: the trace is $2\,\mathrm{Sc}$ and the determinant is $N$. A reader who knows the density matrix will recognise the table as $\varrho=\tfrac12(I+\vec s\cdot\vec\sigma)$ with $\operatorname{tr}\varrho=1$ and $\det\varrho=\tfrac14(1-\lvert\vec s\rvert^{2})$.
 
-### The pure states are the null elements, and this is why the state is a ray
+### The pure states are the N-null elements, and this is why the state is a ray
 
 **At $r=1$** the eigenvalues are $1$ and $0$, so $\tilde{Ϛ}_\Psi=\tilde\Pi_{\mathrm{id},++}(\vec u_s)$, an idempotent. Then $N=0$ and $\mathrm{Sc}=\tfrac12$: **the state of maximal information is annihilated by the quaternionic norm while the Hermitian norm is at its maximum**, $\langle\cdot\rangle_{*}=\tfrac12$. Both statements hold because the two forms are different, and confusing them produces the false claim that a pure state is "trivial".
 
@@ -235,7 +235,7 @@ The purity is usually written $2\langle\tilde{Ϛ}\rangle_{*}=\tfrac12(1+r^{2})$ 
 
 **Take** $\vec s_\Psi=(0.6,0.8,0)$, $r=1$.
 
-$N=\tfrac14(1-1)=0$ to $10^{-17}$; eigenvalues $1$ and $0$; $\tilde{Ϛ}_\Psi^{2}=\tilde{Ϛ}_\Psi$; $\mathrm{Sc}=\tfrac12$. **A pure state is simultaneously an idempotent, a projector, a null element, a zero divisor, an extreme point of the ball and a point of the two-sphere.** Six names, one element, and every one of them is a theorem about $N$ and $\mathrm{Sc}$.
+$N=\tfrac14(1-1)=0$ to $10^{-17}$; eigenvalues $1$ and $0$; $\tilde{Ϛ}_\Psi^{2}=\tilde{Ϛ}_\Psi$; $\mathrm{Sc}=\tfrac12$. **A pure state is simultaneously an idempotent, a projector, an N-null element, a zero divisor, an extreme point of the ball and a point of the two-sphere.** Six names, one element, and every one of them is a theorem about $N$ and $\mathrm{Sc}$.
 
 ### Worked case 5 — the state of a particle of definite velocity
 

@@ -27,7 +27,7 @@ e^{\theta\tilde Q}=e^{\theta Q_t}\,W\!\left(-\theta,\frac{B}{2\pi}\right)
 =e^{\theta Q_t}\bigl(\cos(B\theta)\,e_t+i\sin(B\theta)\,\tilde{Ζ}\bigr).
 $$
 
-The root is pure, the scalar $i$ carries the sign, and the idempotents are the standard pair $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Ζ})$. The eigenvalues are the exponents of the two characters, the eigenbasis is a Fourier basis, and the spectral idempotents are the algebraic projections onto the two frequency components. The kernel article has to fix $\tilde{Ζ}$ by hand because the algebra has no preferred root; a regular element supplies one, and this is the precise sense in which the two theories meet.
+The root is pure, the scalar $i$ carries the sign, and the idempotents are the standard pair $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\tilde{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\tilde{Ζ})$. The eigenvalues are the exponents of the two characters, the eigenbasis is a Fourier basis, and the spectral idempotents are the algebraic projections onto the two frequency components. The kernel article has to fix $\tilde{Ζ}$ by hand because the algebra has no preferred root; a radial element supplies one, and this is the precise sense in which the two theories meet.
 
 **The root of $1$ is the whole gain.** A root of $-1$ hides the sign inside the element, and every statement then carries a factor of $i$ that has to be tracked. Here the element carries only the square $e_t$, the sign sits in the scalar, and three results fall out without a case distinction: the idempotent pair is $\tfrac12(e_t\pm\tilde{Ζ})$ with no $i$, the transverse eigenvectors are $\tfrac12(\nu\pm\zeta)$ with no $i$ and no nilpotent, and the isometry criterion of the transform is exactly the normality criterion of the flow. What was a parametrised conic is a dichotomy, and what was a nilpotent pair is a pair of ordinary eigenvectors.
 
@@ -41,7 +41,7 @@ The article proves the bridge, the kernel identity, the two unitarity criteria a
 | --- | --- |
 | The closed form of the exponential, the oscillatory and truncated regimes | [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), §*The Exponential* |
 | The Hermitian norm of the flow, the norm deficit and the star-unitary and self-adjoint criteria | [Biquaternion Elementary Functions](biquaternion-elementary-functions.html), for the Hermitian norm of the flow and the two criteria |
-| The kernel as the exponential of a regular element | [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), §*The Kernel as the Exponential of an Element* |
+| The kernel as the exponential of a radial element | [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), §*The Kernel as the Exponential of an Element* |
 | The roots of $1$, the pure root and the Hermitian root | [Biquaternion Continuous Harmonic Analysis](biquaternion-continuous-harmonic-analysis.html), §*The Root of One* |
 | The Fourier reading of the normalised Peirce basis | [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), §*The Fourier Reading of the Basis* |
 | The truncated exponential on the spectral cone | [The Jordan Basis of a Non-Radial Biquaternion](the-jordan-basis-of-a-non-radial-biquaternion.html), §*Multiplication, Inversion, and the Exponential* |
@@ -98,7 +98,7 @@ and the inverse is $W(t,\omega)^{-1}=\cos(2\pi\omega t)\,e_t+i\sin(2\pi\omega t)
 
 **The root is chosen, not found.** The article fixes $\tilde{Ζ}$ because the algebra has none. The roots of $1$ are the central pair $\pm e_t$ and the pure elements $\vec{Ζ}$ with $(\vec{Ζ},\vec{Ζ})=-1$, and the classification is that of *Biquaternion Continuous Harmonic Analysis*, §*The Root of One*. The two families give two transforms, and the family decides whether the kernel is a complex scalar or a genuine biquaternion.
 
-**The root the element supplies is always pure.** The root $\tilde{Ζ}=-i\vec Q/B$ is a complex multiple of $\vec Q$, so it has no scalar part, and the central pair is therefore never the root of a regular element. The dictionary always lands in the pure family, and the exceptional case of the transform is never the one a regular element supplies.
+**The root the element supplies is always pure.** The root $\tilde{Ζ}=-i\vec Q/B$ is a complex multiple of $\vec Q$, so it has no scalar part, and the central pair is therefore never the root of a radial element. The dictionary always lands in the pure family, and the exceptional case of the transform is never the one a radial element supplies.
 
 ### The Root the Element Supplies
 
@@ -116,7 +116,7 @@ $$
 
 *Proof.* The vector part squares to $\vec Q^2=-B^2e_t$ by the quaternion rule, so $\tilde{Ζ}^{2}=(-i)^{2}\vec Q^{2}/B^{2}=(-1)(-1)e_t=e_t$. The element $\tilde{Ζ}$ is a multiple of $\vec Q$, so its scalar part vanishes. The last identity is $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=iB\tilde{Ζ}$.
 
-**The two branches.** The other square root $-B$ gives $-\tilde{Ζ}$ and exchanges $\lambda_+$ with $\lambda_-$. The identities below are invariant under the exchange, since $\cos$ is even and $\sin$ is odd, and the branch is a labelling and not a datum of the algebra. The root depends on the element: two regular elements generally supply different roots, and §*Global versus Element-Attached* states what is and what is not canonical.
+**The two branches.** The other square root $-B$ gives $-\tilde{Ζ}$ and exchanges $\lambda_+$ with $\lambda_-$. The identities below are invariant under the exchange, since $\cos$ is even and $\sin$ is odd, and the branch is a labelling and not a datum of the algebra. The root depends on the element: two radial elements generally supply different roots, and §*Global versus Element-Attached* states what is and what is not canonical.
 
 **The root is Hermitian exactly when the element is normal.** A pure root is Hermitian when its coefficients are purely imaginary, that is, when $\vec Q/B$ is real with a real $B$. That is the normality condition of §*Normality, Unitarity and the Hermitian Norm of the Flow*, so the criterion the transform states for its isometry and the criterion the algebra states for orthogonal diagonalisation are the same condition on the same element. This is the sharpest form of the bridge: §*The Plancherel Theorem* of *Biquaternion Continuous Harmonic Analysis* holds for exactly the flows that diagonalise orthogonally.
 
@@ -417,13 +417,13 @@ A central element is a central character with no direction. A nilpotent element 
 
 ## Global versus Element-Attached
 
-**What is canonical.** For a regular element, the pair of eigenspaces $\{E_+,E_-\}$ is unique, and the eigenvalues are determined up to the exchange of the two branches. The vectors inside each eigenspace are a frame group: multiplying a vector of $E_+$ by a non-zero scalar and a vector of $E_-$ by another leaves the eigenspaces unchanged. The normalised Peirce basis of *The Eigenbasis of a Radial Biquaternion* fixes that frame group; the root-adapted basis of §*The Eigenbasis Is a Fourier Basis* fixes it differently.
+**What is canonical.** For a radial element, the pair of eigenspaces $\{E_+,E_-\}$ is unique, and the eigenvalues are determined up to the exchange of the two branches. The vectors inside each eigenspace are a frame group: multiplying a vector of $E_+$ by a non-zero scalar and a vector of $E_-$ by another leaves the eigenspaces unchanged. The normalised Peirce basis of *The Eigenbasis of a Radial Biquaternion* fixes that frame group; the root-adapted basis of §*The Eigenbasis Is a Fourier Basis* fixes it differently.
 
-**Every element expands in the basis of a given regular element.** The four vectors of Proposition 2 form a basis of $\mathbb{B}$, so every biquaternion has coordinates in it; the spectral decomposition of the given element is diagonal in those coordinates. This is the sense in which a regular element supplies a frame for the whole algebra — a frame attached to the element, not a frame of the algebra.
+**Every element expands in the basis of a given radial element.** The four vectors of Proposition 2 form a basis of $\mathbb{B}$, so every biquaternion has coordinates in it; the spectral decomposition of the given element is diagonal in those coordinates. This is the sense in which a radial element supplies a frame for the whole algebra — a frame attached to the element, not a frame of the algebra.
 
 **No global eigenbasis.** A basis that diagonalized every $L_{\tilde Q}$ would make any two left multiplications diagonal in one basis, hence would make any two of them commute; then every two elements of $\mathbb{B}$ would commute, which is false. The obstruction is the noncommutativity, not the choice of root.
 
-**No canonical root.** A non-central root of $1$ is moved by an inner automorphism: if $U$ is invertible then $U\tilde{Ζ}U^{-1}$ is again a root of $1$, and it differs from $\tilde{Ζ}$ unless $U$ commutes with $\tilde{Ζ}$. The central roots $\pm e_t$ are fixed by every inner automorphism, but they are not pure and no regular element supplies them. The algebra therefore has no root that is both canonical and available to the dictionary.
+**No canonical root.** A non-central root of $1$ is moved by an inner automorphism: if $U$ is invertible then $U\tilde{Ζ}U^{-1}$ is again a root of $1$, and it differs from $\tilde{Ζ}$ unless $U$ commutes with $\tilde{Ζ}$. The central roots $\pm e_t$ are fixed by every inner automorphism, but they are not pure and no radial element supplies them. The algebra therefore has no root that is both canonical and available to the dictionary.
 
 **On the cone.** The central elements have every basis as an eigenbasis and none as a canonical one. The elements with $\vec Q\neq0$ have no eigenbasis. The global statement is the one of the introduction: the eigenbasis exists on the open dense set $B^2\neq0$, is attached to the element, and is not canonical as a global object.
 
@@ -459,11 +459,11 @@ It does not identify normality with unitarity, nor non-normality with damping. P
 
 The sign convention is conventional. The theorem is stated with the exponent $+\theta\tilde Q$ and the kernel $e^{-2\pi i\tilde{Ζ}\omega t}$; the other convention flips both signs and leaves the content unchanged.
 
-The cone is not a limit of the regular kernel in the ordinary sense. The closed form of the flow extends to $B=0$, and §*The Truncated Kernel* says exactly what extends and what does not: the formula extends, the root and the frequency do not.
+The cone is not a limit of the radial kernel in the ordinary sense. The closed form of the flow extends to $B=0$, and §*The Truncated Kernel* says exactly what extends and what does not: the formula extends, the root and the frequency do not.
 
 ## Summary
 
-A regular element $\tilde Q=Q_te_t+\vec Q$ supplies the root $\tilde{Ζ}=-i\vec Q/B$ of the Fourier kernel, and its exponential is the kernel at negative time:
+A radial element $\tilde Q=Q_te_t+\vec Q$ supplies the root $\tilde{Ζ}=-i\vec Q/B$ of the Fourier kernel, and its exponential is the kernel at negative time:
 
 $$
 e^{\theta\tilde Q}

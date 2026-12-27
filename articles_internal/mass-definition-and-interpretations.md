@@ -72,7 +72,7 @@ This is one element read in two sectors, the generator $\tilde P_{\Phi}$ and its
 
 **One article states the definition, and it now states its domain.** *The Null Four-Momentum* boxes $m^{2}=-\langle\tilde P_{\Phi}\rangle_{\natural}$, calls the mass the value of the invariant, and adds that the equality defines a mass only on $\mathbb{B}_{\Phi}$: on the mirror the same number appears with the opposite sign, and off both sectors there is no value to read. No other article writes the definition in that form, and none writes the positive root.
 
-**Two articles present the two signs as two conventions.** *The Null Cone* says the sign is the representative's, with $N=m^{2}$ on the Hermitian representative and $N=-m^{2}$ on the material one. *p-t and the Representation Labels* tabulates the same pair and works on the Hermitian side. Both are correct about $N$ and neither claims that the mass itself moves.
+**Two articles present the two signs as two conventions.** *The N-Null Cone* says the sign is the representative's, with $N=m^{2}$ on the Hermitian representative and $N=-m^{2}$ on the material one. *p-t and the Representation Labels* tabulates the same pair and works on the Hermitian side. Both are correct about $N$ and neither claims that the mass itself moves.
 
 **Three sites called a different object "the mass", and each has been corrected.** The table records the audit.
 
@@ -154,7 +154,7 @@ A real scalar is central and Hermitian, so it lies in $\mathbb{B}_{\Psi}$. An im
 | mass operator | $\tilde m_{\mathrm{fld}}$, masses $=$ eigenvalues of $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}$ | $\mathbb{B}$, no sector letter, real spectrum | *The Petiau System* |
 | modulus | $r=\lvert N\rvert^{1/2}$ | any element; the only reading that survives on $\mathbb{B}$ | *The N Norm* |
 | density | $\rho_{\mathrm{mass}}=m\,\rho_{\mathrm{num}}$ | a continuum field, real central coefficient | *The Euler and Continuity Equations* |
-| massless limit | $N=0$ on $\mathbb{B}_{\Phi}$, the light cone | $\mathbb{B}_{\Phi}$ | *The Null Cone*, *Conformal Invariance* |
+| massless limit | $N=0$ on $\mathbb{B}_{\Phi}$, the light cone | $\mathbb{B}_{\Phi}$ | *The N-Null Cone*, *Conformal Invariance* |
 
 **The mass operator is the only reading where mass is an element rather than a number.** In *The Petiau System* the scalar mass is promoted to a biquaternion $\tilde m_{\mathrm{fld}}$ acting on the field from the right, and the two masses of a doublet are the eigenvalues of $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}$. Its first case is $\tilde m_{\mathrm{fld}}=s\,e_t$: then $\tilde m_{\mathrm{fld}}\tilde m_{\mathrm{fld}}^{*}=s^{2}e_t$ is central and both eigenvalues equal $s^{2}$. A single mass is therefore the degenerate mass operator, and the operator reading contains the value reading as its central case.
 

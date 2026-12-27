@@ -12,7 +12,7 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 | --- | --- |
 | the carrier roster, the carriers and the closures | [From the Spin to the Carriers and the Closures](from-the-spin-to-the-carriers-and-the-closures.html) |
 | the spin-one carrier | [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html) |
-| the zero divisors, annihilators and invertibles | [Non-Regular Elements in the Biquaternion Algebra: Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |
+| the zero divisors, annihilators and invertibles | [N-Null Elements in the Biquaternion Algebra: Zero Divisors](n-null-elements-in-the-biquaternion-algebra-zero-divisors.html) |
 | the annihilators in the biquaternion algebra | [The Scalar $N$ and the Annihilators in the Biquaternion Algebra](the-scalar-n-and-the-annihilators-in-the-biquaternion-algebra.html) |
 | the topology of the zero-divisor cone | [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html) |
 | the algebraic norm of the quaternionic product | [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html) |
@@ -61,7 +61,7 @@ On the material slice $Q_t=iq'_t$, so $Q_t=0$ forces $q'_t=0$; then $N(\tilde Q)
 $$
 \mathcal{N}\cap\mathbb{B}_\Phi=\mathcal{N}_\Phi\cup\{0\},
 $$
-the material null cone, and the pure stratum meets the slice only at the origin. Every non-zero material zero divisor is of idempotent type. This is the cone-level form of the absence of non-zero square-zero material elements proved in [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html); the absence of material nilpotents is a consequence of the scalar part of a material square being non-positive, not a gap in the classification.
+the material N-null cone, and the pure stratum meets the slice only at the origin. Every non-zero material zero divisor is of idempotent type. This is the cone-level form of the absence of non-zero square-zero material elements proved in [The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector](material-theory-element-conjugations-and-the-lie-algebra.html); the absence of material nilpotents is a consequence of the scalar part of a material square being non-positive, not a gap in the classification.
 
 ## The Lightlike Idempotent Identity
 
@@ -69,7 +69,7 @@ For a non-zero lightlike element $\tilde Q=iq'_te_t+\vec q$, the equation $N(\ti
 $$
 \tilde Q=2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n),\qquad \tilde\Pi_{\mathrm{id},--}(\vec n)=\tfrac12(e_t-i\vec n).
 $$
-The element $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent with $N(\tilde\Pi_{\mathrm{id},--})=0$ and $\tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--}$; the other rank-one idempotent is $\tilde\Pi_{\mathrm{id},++}(\vec n)=\frac12(e_t+i\vec n)$. Thus the non-zero material null cone is the imaginary-scaled rank-one projective sphere:
+The element $\tilde\Pi_{\mathrm{id},--}(\vec n)$ is a rank-one Hermitian idempotent with $N(\tilde\Pi_{\mathrm{id},--})=0$ and $\tilde\Pi_{\mathrm{id},--}^{*}=\tilde\Pi_{\mathrm{id},--}$; the other rank-one idempotent is $\tilde\Pi_{\mathrm{id},++}(\vec n)=\frac12(e_t+i\vec n)$. Thus the non-zero material N-null cone is the imaginary-scaled rank-one projective sphere:
 $$
 \mathcal{N}_\Phi=\{2iq'_t\,\tilde\Pi_{\mathrm{id},--}(\vec n):q'_t\in\mathbb{R}^{\times},\ \vec n\in S^2\}.
 $$
@@ -97,7 +97,7 @@ The carrier roster has the line of spin $0$, the plane of spin $\frac12$ and the
 | --- | --- |
 | $\mathfrak{k}$ | the vector carrier $\mathbb{R}^3$ |
 | $\mathcal{N}$ | the zero-divisor cone $\{\tilde Q\in\mathbb{B}\setminus\{0\}:N(\tilde Q)=0\}$ |
-| $\mathcal{N}_\Phi$ | $\mathcal{N}\cap\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q)=0\}$, the punctured material null cone |
+| $\mathcal{N}_\Phi$ | $\mathcal{N}\cap\mathbb{B}_\Phi=\{\tilde Q\in\mathbb{B}_\Phi\setminus\{0\}:N(\tilde Q)=0\}$, the punctured material N-null cone |
 | $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$ | $\tfrac12(e_t\mp i\vec n)$, rank-one Hermitian idempotents |
 | $\operatorname{Ann}(\tilde Q)$ | the two-sided annihilator $\mathbb{C}\tilde Q^{\natural}$ |
 
@@ -106,5 +106,5 @@ The carrier roster has the line of spin $0$, the plane of spin $\frac12$ and the
 - [Material Theory: The Material Sector of a General Algebra](material-theory-the-material-sector-of-a-general-algebra.html). The general wing whose finite-dimensional sector theory this series instantiates.
 - [From the Spin to the Carriers and the Closures](from-the-spin-to-the-carriers-and-the-closures.html). The carrier roster and the closure dimensions.
 - [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html). The spin-one carrier and its generator.
-- [Non-Regular Elements in the Biquaternion Algebra: Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html). The cone, the annihilators and the invertibles.
+- [N-Null Elements in the Biquaternion Algebra: Zero Divisors](n-null-elements-in-the-biquaternion-algebra-zero-divisors.html). The cone, the annihilators and the invertibles.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html). The cone as a topological object.

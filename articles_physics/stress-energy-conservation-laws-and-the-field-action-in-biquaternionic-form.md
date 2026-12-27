@@ -374,7 +374,7 @@ Why that is the right bookkeeping and not merely a convenient one. The choice is
 | reader | what it requires | why the canonical tensor fails it |
 | --- | --- | --- |
 | gravity | the source of the Einstein equation is symmetric, because the Einstein tensor is | an asymmetric source would make the field equations inconsistent: the antisymmetric part of $T$ has nowhere to go |
-| the fluid | the stress across a surface is symmetric, and its isotropic part is the pressure | an antisymmetric stress is a couple stress, felt as a torque on a volume element and not as a pressure |
+| the fluid | the stress across a surface is symmetric, and its null part is the pressure | an antisymmetric stress is a couple stress, felt as a torque on a volume element and not as a pressure |
 | the algebra | a symmetric rank-two tensor has ten components; the biquaternion carries eight | only the time row — four components, one biquaternion in $\mathbb{B}_{\Psi}$ — can be displayed, and that row is well defined only for the symmetric tensor |
 
 The third reader is the corpus's own reason for packaging as it does. $\tilde\Sigma_{\Psi}=\mathcal H e_t+\frac{i}{c}\vec S$ is the time row of the symmetric tensor: $T_{00}=\mathcal H$ and $T_{0\imath}=S_{\imath}/c$. The reason a single biquaternion suffices for the field's energy is that the row has four independent entries, and the reason the row is the right object is that the tensor is symmetric. [The Noether article's](noethers-theorem-in-biquaternionic-form.html) table of sixteen, ten, eight and four is this paragraph in numbers.

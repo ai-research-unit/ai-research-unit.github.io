@@ -99,7 +99,7 @@ $$
 \boxed{\;\theta:O(V,\mathfrak{Q})\longrightarrow F^\times/F^{\times2}, \qquad \theta(\rho_u)=\mathfrak{Q}(u)\,(F^\times)^2\;}
 $$
 
-for the reflection $\rho_u$ in a non-isotropic vector $u$, and the image of the spin group under the signed inner conjugation action lies in the kernel $O'(V,\mathfrak{Q})=\ker\theta$.
+for the reflection $\rho_u$ in a non-null vector $u$, and the image of the spin group under the signed inner conjugation action lies in the kernel $O'(V,\mathfrak{Q})=\ker\theta$.
 
 **Proof.** This is the theorem of the cited entry: the homomorphism is defined on versors by $\theta(\mathrm{Ad}^{\alpha}_x)=(-1)^kN(x)(F^\times)^2$ for a versor of length $k$, which is well defined because a change of versor multiplies $N(x)$ by a square while the parity of the length is determined by the determinant; on a reflection, $k=1$ and $N(u)=-\mathfrak{Q}(u)$, so the value is $\mathfrak{Q}(u)$ modulo squares. A rotor has $N(R)=1$ and even length, so the image of the spin group lies in the kernel.
 

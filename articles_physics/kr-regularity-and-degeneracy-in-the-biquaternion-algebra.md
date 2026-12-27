@@ -15,7 +15,7 @@ $$
 
 The first claim is that this norm measures a different kind of thing from the other three. The Hermitian norm measures size. The quaternionic norm measures invertibility. The plain norm is the complex bilinear partner of the quaternionic one. The K norm measures a sign: it says whether the scalar part of the element dominates its vector part, or is dominated by it, or exactly balances it. It is real-valued, homogeneous of degree two, and it is multiplicative in neither direction.
 
-The second claim is that the sign cuts the algebra into two sectors and a wall. On one side the value is positive and the complex line that the element spans is positive definite. On the other side the value is negative and the line is negative definite. On the wall the value is zero and the line is totally isotropic: the element spans a null line, and the form vanishes on the whole line. The wall is a real cone of real dimension seven with a single point of singularity.
+The second claim is that the sign cuts the algebra into two sectors and a wall. On one side the value is positive and the complex line that the element spans is positive definite. On the other side the value is negative and the line is negative definite. On the wall the value is zero and the line is totally null: the element spans a null line, and the form vanishes on the whole line. The wall is a real cone of real dimension seven with a single point of singularity.
 
 The third claim is that the wall is not the massless set. The zero divisors of the plain product form a cone of real dimension six. Lightlike and massless are therefore different conditions in the full algebra: an element can be lightlike and massive, and it can be massless and not lightlike. The two conditions coincide on the material sector, and only there. That coincidence is the reason the two words are used as synonyms in physics, and the reason the synonym is a theorem about one sector rather than about the algebra.
 
@@ -27,7 +27,7 @@ The strongest objection is that a norm which can be negative is not a norm at al
 
 A second objection is that the entry renames a known object and calls the renaming a result. The Krein form is standard in operator theory, and its indefinite geometry is standard with it. The answer is that what is not standard is the pair of theorems that the algebra supplies and the general theory does not. The first is the coincidence of the two null sets on the material sector, which turns a physical synonym into a sector statement. The second is the transitivity of the isometry group on the null set, which forbids the spectral split that general theory would seem to allow.
 
-The interpretation labels continue the category's sequence. *The Polar Decomposition of a Biquaternion* carries I.8.a to I.8.k, *The Complete Polar Decomposition of a Regular Biquaternion* carries I.9.a to I.9.l, and the five entries from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder* carry I.10.a to I.10.bd. This entry carries I.11.a to I.11.l.
+The interpretation labels continue the category's sequence. *The Polar Decomposition of a Biquaternion* carries I.8.a to I.8.k, *The Complete Polar Decomposition of an N-Regular Biquaternion* carries I.9.a to I.9.l, and the five entries from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder* carry I.10.a to I.10.bd. This entry carries I.11.a to I.11.l.
 
 The readings are readings. Every physical name below is attached to an algebraic object that is defined without it, and §*The Limits* states what the readings do not carry. In particular no dynamics, no field equation and no statistics are supplied here, and the words *state*, *weight* and *light cone* name roles inside the algebra.
 
@@ -37,16 +37,16 @@ The readings are readings. Every physical name below is attached to an algebraic
 | --- | --- |
 | the norm, its homogeneity, its non-multiplicativity, the two sectors, the null set, the two partitions, the six restrictions, and the four reasons against a spectral split | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
 | the positive and the negative regions, their parametrisations, their topologies, their products and their inversion | [The Kr-Regular Stratum](../articles_maths/the-kr-regular-stratum.html) |
-| the null set, the doubly null corner lines, the isotropic units, the Witt index and the products of null elements | [The Kr-Degenerate Stratum](../articles_maths/the-kr-degenerate-stratum.html) |
+| the null set, the doubly null corner lines, the null units, the Witt index and the products of null elements | [The Kr-Degenerate Stratum](../articles_maths/the-kr-degenerate-stratum.html) |
 | the four forms, their Gram matrices, their inertia and the four algebraic norms | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](../articles_maths/the-table-of-the-four-algebraic-norms.html) |
 | the fundamental symmetry $J={}^{\natural}$ and the bridge to the definite form | [The Fundamental Symmetry of the Form](../articles_maths/the-fundamental-symmetry-of-the-form.html) |
 | the level sets, the complex hyperbolic ball, the real hyperbolic slice and the boundary | [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) |
 | the isometry group $\mathrm{U}(1,3)$, its boosts, its Cartan decomposition and its action | [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) |
-| the multiplicative norm, the group of invertibles and the zero-divisor cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
-| the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the multiplicative norm, the group of invertibles and the zero-divisor cone | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
+| the rank of the one-sided multiplications, the two-sided operator and the polar decomposition | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the four products and their relations, the annihilators and the two-sided operator | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the minimal Hermitian idempotents, the corner lines and their normal form | [Hermitian Idempotents and the Peirce Decomposition](../articles_maths/hermitian-idempotents-and-the-peirce-decomposition.html) |
-| the modulus, its branch and its failure at the algebraic null cone | [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
+| the modulus, its branch and its failure at the algebraic null cone | [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
 
 The first row owns the partition. The other rows supply what the entry uses and does not build: the topology of the two regions, the strata of the null set, the inertia of the form, the bridge to the definite companion, the group that preserves the value, the six restrictions, and the operator theory that follows the algebraic norm instead of the value.
 
@@ -65,7 +65,7 @@ The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sig
 ### The Two Sectors
 
 - The positive region is $\{|Q_t|>\lVert\vec Q\rVert\}$, the negative region $\{|Q_t|<\lVert\vec Q\rVert\}$, the null set the equality.
-- The line $\mathbb{C}\tilde Q$ is positive definite on the positive region, negative definite on the negative region, and totally isotropic on the null set; the value of the norm, its sign and the definiteness of the line are one datum.
+- The line $\mathbb{C}\tilde Q$ is positive definite on the positive region, negative definite on the negative region, and totally null on the null set; the value of the norm, its sign and the definiteness of the line are one datum.
 - The positive region is $\mathbb{C}^{\times}\times$ the open unit ball of $\mathbb{C}^{3}$, of homotopy type $S^{1}$; the negative region is $\mathbb{R}_{>0}\times D^{2}\times S^{5}$, of homotopy type $S^{5}$; the two are not homeomorphic.
 - The two regions are open and dense, and the null set is their common boundary; both regions are cones with the apex deleted, and neither is convex.
 - The Krein cone $P_K=\{\mathrm{Kr}\ge0\}$ is closed and star-shaped but neither convex nor pointed.
@@ -75,7 +75,7 @@ The potency names are those of the cited partition: $\Sigma_{11}$ apotent, $\Sig
 - $\mathcal K=\{\mathrm{Kr}=0\}=\mathbb{C}^{\times}\cdot(e_t+S^{5})$, of real dimension seven, smooth off the origin, homotopy equivalent to $S^{1}\times S^{5}$.
 - Every non-zero null element has $Q_t\neq0$; the null set meets the group of invertibles and the zero-divisor set, and its own origin is neither.
 - The isometry group $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$, so no continuous invariant survives inside the wall except the value, which is constant there.
-- The null set splits into the doubly null set $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, of real dimension four, and the isotropic units $\mathcal K_{\mathrm u}$, its open dense complement of real dimension seven.
+- The null set splits into the doubly null set $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, of real dimension four, and the null units $\mathcal K_{\mathrm u}$, its open dense complement of real dimension seven.
 - The doubly null set off the origin is exactly the union of the corner lines $\mathbb{C}(e_t+i\vec u)$, and every point of it is Radial, with $B^{2}=-Q_t^{2}\neq0$.
 
 ### The Two Partitions, in Brief
@@ -173,7 +173,7 @@ $$
 \mathbb{B}=\mathbb{B}^{\natural*}_{+}\uplus\mathcal K\uplus\mathbb{B}^{\natural*}_{-}.
 $$
 
-The three sets have five equivalent descriptions each, and the equivalence is the theorem. An element is positive exactly when $|Q_t|>\lVert\vec Q\rVert$, exactly when its complex line is non-degenerate and positive definite, exactly when its real plane $\operatorname{span}_{\mathbb{R}}\{\tilde Q,i\tilde Q\}$ is non-degenerate and positive definite. The same holds with the inequalities reversed, and the null set is the case in which the line is totally isotropic and lies in its own orthogonal complement.
+The three sets have five equivalent descriptions each, and the equivalence is the theorem. An element is positive exactly when $|Q_t|>\lVert\vec Q\rVert$, exactly when its complex line is non-degenerate and positive definite, exactly when its real plane $\operatorname{span}_{\mathbb{R}}\{\tilde Q,i\tilde Q\}$ is non-degenerate and positive definite. The same holds with the inequalities reversed, and the null set is the case in which the line is totally null and lies in its own orthogonal complement.
 
 **The value, the sign and the definiteness of the line are one datum.** On the line, homogeneity reduces the form to one number:
 
@@ -260,7 +260,7 @@ $$
 
 So a spectral subdivision of the doubly null stratum would have nothing to subdivide. Every point of the stratum is Radial, and the only Non-Radial point of the stratum is the origin, which lies in it as its apex and in no line.
 
-**No non-zero null element is nilpotent, and the two cones meet only at the apex of one of them.** A nilpotent has $Q_t=0$, and the null set off the origin has $Q_t\neq0$. The nilpotent cone is a different four-dimensional cone, and it lies entirely in the open negative region of the K norm: for a pure isotropic vector $\vec Q_{\mathrm{nil}}\neq0$,
+**No non-zero null element is nilpotent, and the two cones meet only at the apex of one of them.** A nilpotent has $Q_t=0$, and the null set off the origin has $Q_t\neq0$. The nilpotent cone is a different four-dimensional cone, and it lies entirely in the open negative region of the K norm: for a pure null vector $\vec Q_{\mathrm{nil}}\neq0$,
 
 $$
 \mathrm{Kr}(\vec Q_{\mathrm{nil}})=-\lVert\vec Q_{\mathrm{nil}}\rVert^{2}<0 .
@@ -278,7 +278,7 @@ $$
 (e_t+\vec e_x)(e_t+i\vec e_x)=(1-i)e_t+(1+i)\vec e_x\ \ (\mathrm{Kr}=0).
 $$
 
-The maximal totally isotropic subspace is a line over $\mathbb{C}$ and a plane over $\mathbb{R}$. The Witt index is one over $\mathbb{C}$, because a totally isotropic subspace meets the negative-definite vector space only at the origin and therefore injects into a one-dimensional quotient. Over $\mathbb{R}$ the index is two, the extra dimension being the realification of the complex line. A real isotropic plane is never a complex line, so it is never a corner line.
+The maximal totally null subspace is a line over $\mathbb{C}$ and a plane over $\mathbb{R}$. The Witt index is one over $\mathbb{C}$, because a totally null subspace meets the negative-definite vector space only at the origin and therefore injects into a one-dimensional quotient. Over $\mathbb{R}$ the index is two, the extra dimension being the realification of the complex line. A real null plane is never a complex line, so it is never a corner line.
 
 ## The Two Partitions
 
@@ -375,7 +375,7 @@ The fourth reason is that every stratum meets both spectral types, and one strat
 | positive region | $8$ | $e_t$, with $B^{2}=0$ | $e_t+\tfrac12\vec e_x$, with $B^{2}=\tfrac14$ |
 | negative region | $8$ | $\vec e_x+i\vec e_y$, with $B^{2}=0$ | $\vec e_x$, with $B^{2}=1$ |
 | doubly null set off the origin | $4$ | none | $e_t+i\vec e_x$, with $B^{2}=-1$ |
-| isotropic units | $7$ | $e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)$ | $e_t+\vec e_x$, with $B^{2}=1$ |
+| null units | $7$ | $e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)$ | $e_t+\vec e_x$, with $B^{2}=1$ |
 
 The third row is decisive. A spectral split would separate the origin from the corner lines, although the algebraic partition groups them, both being zero divisors and both being doubly null. It would also cut the null set into two pieces of dimensions five and seven, neither of which is invariant under the isometries. **The plane is definable and it groups the wrong things.**
 
@@ -491,7 +491,7 @@ The corpus already has the definite half, and it has it in one place. The state 
 
 The boundary. No Hilbert space is constructed here, no inner product is completed, and no dynamics is supplied. The statement is that the algebra contains one indefinite form with the right inertia and one definite form with the right positivity, and that the two are one object read through the parity. Whether a physical state space is built on them is a separate question.
 
-### I.11.c — Positive Implies Regular: a Timelike Element Is Never Massless
+### I.11.c — Positive Implies N-Regular: a Timelike Element Is Never Massless
 
 Read: the theorem that a positive element is invertible, its corollary that a zero divisor has non-positive value, and the three witnesses that the converses fail.
 
@@ -664,14 +664,14 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 | multiplicativity | none: $(e_t+\vec e_x)(e_t-\vec e_x)=2e_t$ of value $4$; $(e_t+\tfrac12\vec e_x)^{2}=\tfrac34\vec e_t+\vec e_x$ of value $-\tfrac{7}{16}$ |
 | the invariance | preserved by both conjugations; preserved by no algebra multiplication except a scalar of modulus one |
 | the three sets | $\mathbb{B}^{\natural*}_{+}$ of dimension $8$, $\mathcal K$ of dimension $7$, $\mathbb{B}^{\natural*}_{-}$ of dimension $8$ |
-| the line criterion | $\mathbb{C}\tilde Q$ is positive definite, negative definite or totally isotropic according to the sign of the value |
+| the line criterion | $\mathbb{C}\tilde Q$ is positive definite, negative definite or totally null according to the sign of the value |
 | the topologies | $\mathbb{B}^{\natural*}_{+}\simeq S^{1}\times B^{6}$, $\mathcal K\simeq S^{1}\times S^{5}$, $\mathbb{B}^{\natural*}_{-}\simeq S^{5}\times D^{2}$; no two are homeomorphic |
 | the parametrisations | $Q_t(e_t+W)$ with $\lVert W\rVert<1$; $r(we_t+W)$ with $\lvert w\rvert<1$ and $\lVert W\rVert=1$ |
 | the cone | $P_K=\{\lvert Q_t\rvert\ge\lVert\vec Q\rVert\}$; closed and star-shaped, neither convex nor pointed |
 | the transitivity | $\mathrm{U}(1,3)$ acts transitively on $\mathcal K\setminus\{0\}$ |
 | the doubly null set | $\mathcal K_{\mathrm d}=\mathbb{C}^{\times}\cdot(e_t+iS^{2})$, dimension $4$, the union of the corner lines $\mathbb{C}(e_t+i\vec u)$ |
 | the doubly null element | $\tilde\Pi_{\mathrm{id},\vec u}=\tfrac12(e_t+i\vec u)$, an idempotent; Radial, $B^{2}=-Q_t^{2}\neq0$ |
-| the isotropic units | $\mathcal K_{\mathrm u}$, dimension $7$, open and dense in $\mathcal K$; $N$ takes every non-zero value there |
+| the null units | $\mathcal K_{\mathrm u}$, dimension $7$, open and dense in $\mathcal K$; $N$ takes every non-zero value there |
 | positive implies invertible | no positive element is a zero divisor; every zero divisor has $\mathrm{Kr}\le0$, with equality on $\mathcal K_{\mathrm d}$ |
 | the converses | fail: $e_t+2\vec e_x$ negative unit, $e_t+\vec e_x$ null unit, $\vec e_x+i\vec e_y$ negative zero divisor |
 | inversion | $\mathrm{Kr}(\tilde Q^{-1})=\mathrm{Kr}(\tilde Q)/\lvert N(\tilde Q)\rvert^{2}$; the sign is preserved, the value rescaled |
@@ -706,7 +706,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 | the negative region | $\mathbb{B}^{\natural*}_{-}$ | $\{\mathrm{Kr}<0\}$, real dimension $8$ |
 | the null set | $\mathcal K$ | $\{\mathrm{Kr}=0\}$, real dimension $7$ |
 | the doubly null set | $\mathcal K_{\mathrm d}$ | $\mathcal K\cap\mathcal N$, real dimension $4$ |
-| the isotropic units | $\mathcal K_{\mathrm u}$ | $\mathcal K\setminus\mathcal K_{\mathrm d}$, real dimension $7$ |
+| the null units | $\mathcal K_{\mathrm u}$ | $\mathcal K\setminus\mathcal K_{\mathrm d}$, real dimension $7$ |
 | the algebraic null cone | $\mathcal N$ | $\{N=0\}$, real dimension $6$ |
 | the Krein cone | $P_K$ | $\{\mathrm{Kr}\ge0\}$ |
 | the distortion | $W$ | the vector part over the scalar part, of norm $<1$ on the positive region |
@@ -725,8 +725,8 @@ The form itself. [Comparison of the Four Products, Their Forms and Their Halves]
 
 The geometry of the level sets. [The Krein Level Sets and the Hyperbolic Structure](../articles_maths/the-krein-level-sets-and-the-hyperbolic-structure.html) carries the complex hyperbolic ball, its boundary and the real hyperbolic slice. [The Krein Isometry Group and Its Cartan Decomposition](../articles_maths/the-krein-isometry-group-and-its-cartan-decomposition.html) carries the group and its action.
 
-The algebraic partition. [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) carries the multiplicative norm and the zero-divisor cone. [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) carries the operator ranks. [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
+The algebraic partition. [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) carries the multiplicative norm and the zero-divisor cone. [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) carries the operator ranks. [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) carries the two-sided operator and the annihilators.
 
-The earlier entries of the category. *The Polar Decomposition of a Biquaternion* reads amplitude and frame. *The Complete Polar Decomposition of a Regular Biquaternion* reads mass, angle and the cone. The partition of the tenth section is read in five entries, from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder*. This entry is the fourth and last of the four norms and it closes the norm family.
+The earlier entries of the category. *The Polar Decomposition of a Biquaternion* reads amplitude and frame. *The Complete Polar Decomposition of an N-Regular Biquaternion* reads mass, angle and the cone. The partition of the tenth section is read in five entries, from *The Partition: Two Invariants and Four Regimes* to *The Vacuum and the Nilpotent Ladder*. This entry is the fourth and last of the four norms and it closes the norm family.
 
 What this entry changes. It keeps the mathematics of the earlier reading and changes the placement: the form is read as one of four norms, its partition is compared with the algebraic one, and the spectral split that the earlier reading leaves open is declined with four reasons.

@@ -451,13 +451,13 @@ and the determinant of the matrix is $\langle\tilde Q\rangle_{\natural}^2$. The 
 $$
 \beta(X,Y)=\operatorname{Sc}(XY^{\natural})
 $$
-has $\beta(X,X)=\langle X\rangle_{\natural}$ and Gram matrix $\mathrm I_4$ in the axis-free basis. It is the polar form of the norm, not the plain form $\operatorname{Sc}(XY)$ of §*The Plain Form*; it is symmetric and nondegenerate over $\mathbb{C}$. A linear subspace on which $\beta$ vanishes identically is totally isotropic; in a nondegenerate four-dimensional space over $\mathbb{C}$ such a subspace has dimension at most two.
+has $\beta(X,X)=\langle X\rangle_{\natural}$ and Gram matrix $\mathrm I_4$ in the axis-free basis. It is the polar form of the norm, not the plain form $\operatorname{Sc}(XY)$ of §*The Plain Form*; it is symmetric and nondegenerate over $\mathbb{C}$. A linear subspace on which $\beta$ vanishes identically is totally null; in a nondegenerate four-dimensional space over $\mathbb{C}$ such a subspace has dimension at most two.
 
 **The theorem.** The rank of $L_{\mathrm{axf}}(\tilde Q)$ is $4$ when $\langle\tilde Q\rangle_{\natural}\neq0$, it is $2$ when $\tilde Q\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$, and it is $0$ when $\tilde Q=0$. The same values hold for $R_{\mathrm{axf}}(\tilde Q)$.
 
 *Proof.* If $\langle\tilde Q\rangle_{\natural}\neq0$, the determinant of the matrix is $\langle\tilde Q\rangle_{\natural}^2\neq0$ and the rank is $4$. If $\tilde Q=0$, the matrix is zero. Suppose $\tilde Q\neq0$ and $\langle\tilde Q\rangle_{\natural}=0$.
 
-Let $X$ lie in the kernel of $L_{\mathrm{axf}}(\tilde Q)$, so that $\tilde QX=0$. If $X$ were an invertible element, then $\tilde Q=(\tilde QX)X^{-1}=0$, against the hypothesis; hence $X$ is not invertible and $\langle X\rangle_{\natural}=0$. The kernel is therefore a linear subspace of the null cone, hence totally isotropic for $\beta$, of dimension at most two. This gives $\operatorname{rank}L_{\mathrm{axf}}(\tilde Q)\ge2$.
+Let $X$ lie in the kernel of $L_{\mathrm{axf}}(\tilde Q)$, so that $\tilde QX=0$. If $X$ were an invertible element, then $\tilde Q=(\tilde QX)X^{-1}=0$, against the hypothesis; hence $X$ is not invertible and $\langle X\rangle_{\natural}=0$. The kernel is therefore a linear subspace of the null cone, hence totally null for $\beta$, of dimension at most two. This gives $\operatorname{rank}L_{\mathrm{axf}}(\tilde Q)\ge2$.
 
 For the other bound, split on $Q_t$. If $Q_t\neq0$, the relation reads $L(L-2Q_t\mathrm I_4)=0$, so the minimal polynomial divides $\lambda(\lambda-2Q_t)$, whose roots are distinct; the matrix is diagonalizable with eigenvalues $0$ and $2Q_t$. The trace is $4Q_t$, so $2Q_t$ has multiplicity two and $0$ has multiplicity two; the rank is $2$. If $Q_t=0$, the relation reads $L^2=0$, so the image lies in the kernel and $\operatorname{rank}L\le4-\operatorname{rank}L$, hence the rank is at most two. With the lower bound, the rank is two.
 

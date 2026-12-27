@@ -168,7 +168,7 @@ What the element is good for. Three lines, each a place where the three wave num
 
 - On the plane wave $\tilde{Ξ}=\tilde{Ξ}_{0}\exp\bigl(-i\theta_{\mathrm{pwp}})$ the exponent is $2\pi\,\mathrm{S}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})=2\pi\left(\vec\nu_{\Phi}\cdot\vec r_{\Phi}-\nu_t^{\prime}\,r'_t\right)$, the phase in inverse lengths and in no other unit.
 - The gradient acts by left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, $\tilde\nabla_\Phi\tilde{Ξ}=2\pi i\tilde\Upsilon_{\Phi}\tilde{Ξ}$, and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$, $\Box_\Phi\tilde{Ξ}=-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$, which is why the massive operator of the series is written $\Box_\Phi-4\pi^{2}\nu_m^{2}$.
-- On the null cone, where $\nu_m=0$ and $\nu_t^{\prime}=\nu_{\Phi}$, the element is null and therefore a zero divisor, and the equation $\tilde\Upsilon_{\Phi}\tilde{Ξ}_{0}=0$ has a two-dimensional kernel there. That is the massless case of §*The Massless Case*, and it exists because the norm has vanished, not because a limit was taken.
+- On the N-null cone, where $\nu_m=0$ and $\nu_t^{\prime}=\nu_{\Phi}$, the element is null and therefore a zero divisor, and the equation $\tilde\Upsilon_{\Phi}\tilde{Ξ}_{0}=0$ has a two-dimensional kernel there. That is the massless case of §*The Massless Case*, and it exists because the norm has vanished, not because a limit was taken.
 
 The angle is $\theta_{\mathrm{pwp}}=2\pi p\cdot x=2\pi\left(\vec\nu_{\Phi}\cdot\vec r_{\Phi}-\nu_t^{\prime}r'_t\right)$: a real four-momentum paired with a real position, so the angle is real.
 

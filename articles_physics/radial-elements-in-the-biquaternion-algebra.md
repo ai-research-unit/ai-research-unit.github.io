@@ -50,7 +50,7 @@ The boundary of the reading: the identification is exact on the real anti-Hermit
 
 ### P.2 — Bloch vector on the informational sector
 
-On the Hermitian state slice the element is the observable $\tilde H_\Psi=s_0e_t+i\vec s$ with $s_0$ and $\vec s$ real. Then $B^{2}=-|\vec s|^{2}$ and $N=s_0^{2}-|\vec s|^{2}$. **Radiality is the statement that the Bloch vector is non-zero; Non-Radiality is the maximally mixed point $\vec s=0$.** The pure states sit at $N=0$ with $\vec s\neq0$: they are radial and non-regular at once.
+On the Hermitian state slice the element is the observable $\tilde H_\Psi=s_0e_t+i\vec s$ with $s_0$ and $\vec s$ real. Then $B^{2}=-|\vec s|^{2}$ and $N=s_0^{2}-|\vec s|^{2}$. **Radiality is the statement that the Bloch vector is non-zero; Non-Radiality is the maximally mixed point $\vec s=0$.** The pure states sit at $N=0$ with $\vec s\neq0$: they are radial and N-null at once.
 
 The boundary: the reading is the Bloch-vector geometry of a two-level state, not a probability rule and not a density matrix construction. It does not identify $B$ with an entropy or a purity; it identifies only the zero set and the direction.
 
@@ -62,7 +62,7 @@ The boundary: the interpretation says nothing about the value of the frequencies
 
 ### P.4 — The rest frame and the light ray
 
-The two diagnostic cases are on the material sector. **The rest frame $\vec p=0$ is regular and non-radial**: the mass is non-zero and the two modes have coalesced. **A light ray $\vec p^{2}=E^{2}$ is non-regular and radial for non-zero $\vec p$**: the mass is zero and the two modes are distinct. The pair shows that neither predicate implies the other.
+The two diagnostic cases are on the material sector. **The rest frame $\vec p=0$ is regular and non-radial**: the mass is non-zero and the two modes have coalesced. **A light ray $\vec p^{2}=E^{2}$ is N-null and radial for non-zero $\vec p$**: the mass is zero and the two modes are distinct. The pair shows that neither predicate implies the other.
 
 The boundary: the names rest frame and light ray label the real material slice only. They are not derived from a dispersion law; the algebra supplies the two predicates and the slices supply the real coordinate readings.
 
@@ -70,5 +70,5 @@ The boundary: the names rest frame and light ray label the real material slice o
 
 - Radiality is not mass. $B^{2}$ is independent of $Q_t$ and therefore independent of the norm; the mass shell is a condition on $N$.
 - Radiality is not invertibility. The two conditions share no implication in either direction.
-- The complex discriminant cone is larger than the real momentum rest set: over complex coefficients $B^{2}=0$ includes the non-scalar isotropic cone, whose real material slice collapses to $\vec p=0$.
+- The complex discriminant cone is larger than the real momentum rest set: over complex coefficients $B^{2}=0$ includes the non-scalar N-null cone, whose real material slice collapses to $\vec p=0$.
 - Nothing in the entry depends on dynamics, on a metric signature or on a choice of time direction. Those enter only when a real slice is named.

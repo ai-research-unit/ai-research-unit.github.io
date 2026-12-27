@@ -27,23 +27,23 @@
 
 <a href="../articles_physics_simplified/radial-elements-in-the-biquaternion-algebra_simplified.html">Radial Elements in the Biquaternion Algebra (simplified)</a>
 
-#### Regularity in the Biquaternion Algebra
+#### N-Regularity in the Biquaternion Algebra
 
-<a href="../articles_physics_simplified/regular-elements-in-the-biquaternion-algebra_simplified.html">Regular Elements in the Biquaternion Algebra (simplified)</a>
+<a href="../articles_physics_simplified/n-regular-elements-in-the-biquaternion-algebra_simplified.html">N-Regular Elements in the Biquaternion Algebra (simplified)</a>
 
-#### The Four Strata of Regularity and Radiality
+#### The Four Strata of N-Regularity and Radiality
 
-<a href="../articles_physics_simplified/introduction-to-the-four-strata-of-regularity-and-radiality_simplified.html">Introduction to the Four Strata of Regularity and Radiality (simplified)</a>
+<a href="../articles_physics_simplified/introduction-to-the-four-strata-of-n-regularity-and-radiality_simplified.html">Introduction to the Four Strata of N-Regularity and Radiality (simplified)</a>
 
 <a href="../articles_physics_simplified/the-potencies-of-the-four-strata_simplified.html">The Potencies of the Four Strata (simplified)</a>
 
-<a href="../articles_physics_simplified/the-regular-radial-stratum-apotent-elements_simplified.html">The Regular Radial Stratum: Apotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-radial-stratum-apotent-elements_simplified.html">The N-Regular Radial Stratum: Apotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-regular-non-radial-stratum-scaled-unipotent-elements_simplified.html">The Regular Non-Radial Stratum: Scaled Unipotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-non-radial-stratum-scaled-unipotent-elements_simplified.html">The N-Regular Non-Radial Stratum: Scaled Unipotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-regular-radial-stratum-scaled-idempotent-elements_simplified.html">The Non-Regular Radial Stratum: Scaled Idempotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-null-radial-stratum-scaled-idempotent-elements_simplified.html">The N-Null Radial Stratum: Scaled Idempotent Elements (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-regular-non-radial-stratum-nilpotent-elements_simplified.html">The Non-Regular Non-Radial Stratum: Nilpotent Elements (simplified)</a>
+<a href="../articles_physics_simplified/the-n-null-non-radial-stratum-nilpotent-elements_simplified.html">The N-Null Non-Radial Stratum: Nilpotent Elements (simplified)</a>
 
 #### The Squaring Map and Its Fibres in the Biquaternion Algebra
 
@@ -67,7 +67,7 @@
 
 <a href="../articles_physics_simplified/the-polar-decomposition-of-a-biquaternion_simplified.html">The Polar Decomposition of a Biquaternion (simplified)</a>
 
-<a href="../articles_physics_simplified/the-complete-polar-decomposition-of-a-regular-biquaternion_simplified.html">The Complete Polar Decomposition of a Regular Biquaternion (simplified)</a>
+<a href="../articles_physics_simplified/the-complete-polar-decomposition-of-an-n-regular-biquaternion_simplified.html">The Complete Polar Decomposition of an N-Regular Biquaternion (simplified)</a>
 
 #### Algebra with the K Norm
 
@@ -131,17 +131,17 @@
 
 <a href="../articles_physics_simplified/the-analysis-the-transform-and-the-singular-sets-in-the-material-sector_simplified.html">The Analysis, the Transform and the Singular Sets in the Material Sector (simplified)</a>
 
-#### The Four Strata of Regularity and Radiality in the Material Sector
+#### The Four Strata of N-Regularity and Radiality in the Material Sector
 
-<a href="../articles_physics_simplified/introduction-to-the-regular-and-radial-strata-in-the-material-sector_simplified.html">Introduction to the Four Strata of Regularity and Radiality in the Material Sector (simplified)</a>
+<a href="../articles_physics_simplified/introduction-to-the-n-regular-and-radial-strata-in-the-material-sector_simplified.html">Introduction to the Four Strata of N-Regularity and Radiality in the Material Sector (simplified)</a>
 
-<a href="../articles_physics_simplified/the-regular-radial-stratum-in-the-material-sector-mass-in-motion_simplified.html">The Regular Radial Stratum in the Material Sector: Mass in Motion (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-radial-stratum-in-the-material-sector-mass-in-motion_simplified.html">The N-Regular Radial Stratum in the Material Sector: Mass in Motion (simplified)</a>
 
-<a href="../articles_physics_simplified/the-regular-non-radial-stratum-in-the-material-sector-mass-at-rest_simplified.html">The Regular Non-Radial Stratum in the Material Sector: Mass at Rest (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-non-radial-stratum-in-the-material-sector-mass-at-rest_simplified.html">The N-Regular Non-Radial Stratum in the Material Sector: Mass at Rest (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-regular-radial-stratum-in-the-material-sector-massless-in-motion_simplified.html">The Non-Regular Radial Stratum in the Material Sector: Massless in Motion (simplified)</a>
+<a href="../articles_physics_simplified/the-n-null-radial-stratum-in-the-material-sector-massless-in-motion_simplified.html">The N-Null Radial Stratum in the Material Sector: Massless in Motion (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-regular-non-radial-stratum-in-the-material-sector-the-vacuum_simplified.html">The Non-Regular Non-Radial Stratum in the Material Sector: The Vacuum (simplified)</a>
+<a href="../articles_physics_simplified/the-n-null-non-radial-stratum-in-the-material-sector-the-vacuum_simplified.html">The N-Null Non-Radial Stratum in the Material Sector: The Vacuum (simplified)</a>
 
 ### Biquaternion Universe Algebra in the Informational Sector
 
@@ -155,14 +155,14 @@
 
 <a href="../articles_physics_simplified/the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector_simplified.html">The Analysis, the Transform and the Singular Sets in the Informational Sector (simplified)</a>
 
-#### The Four Strata of Regularity and Radiality in the Informational Sector
+#### The Four Strata of N-Regularity and Radiality in the Informational Sector
 
-<a href="../articles_physics_simplified/introduction-to-the-regular-and-radial-strata-in-the-informational-sector_simplified.html">Introduction to the Four Strata of Regularity and Radiality in the Informational Sector (simplified)</a>
+<a href="../articles_physics_simplified/introduction-to-the-n-regular-and-radial-strata-in-the-informational-sector_simplified.html">Introduction to the Four Strata of N-Regularity and Radiality in the Informational Sector (simplified)</a>
 
-<a href="../articles_physics_simplified/the-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The Regular Radial Stratum in the Informational Sector: Mixed and Polarised States (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-radial-stratum-in-the-informational-sector-mixed-and-polarised-states_simplified.html">The N-Regular Radial Stratum in the Informational Sector: Mixed and Polarised States (simplified)</a>
 
-<a href="../articles_physics_simplified/the-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State (simplified)</a>
+<a href="../articles_physics_simplified/the-n-regular-non-radial-stratum-in-the-informational-sector-the-maximally-mixed-state_simplified.html">The N-Regular Non-Radial Stratum in the Informational Sector: The Maximally Mixed State (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-regular-radial-stratum-in-the-informational-sector-pure-states_simplified.html">The Non-Regular Radial Stratum in the Informational Sector: Pure States (simplified)</a>
+<a href="../articles_physics_simplified/the-n-null-radial-stratum-in-the-informational-sector-pure-states_simplified.html">The N-Null Radial Stratum in the Informational Sector: Pure States (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element_simplified.html">The Non-Regular Non-Radial Stratum in the Informational Sector: The Zero Element (simplified)</a>
+<a href="../articles_physics_simplified/the-n-null-non-radial-stratum-in-the-informational-sector-the-zero-element_simplified.html">The N-Null Non-Radial Stratum in the Informational Sector: The Zero Element (simplified)</a>

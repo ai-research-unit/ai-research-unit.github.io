@@ -62,7 +62,7 @@ $$
 v(\theta,\theta_{\mathrm{azm}}) = \bigotimes_{i=1}^N \left(\cos\frac{\theta}{2}e_{+,i} + \sin\frac{\theta}{2}\exp(i\theta_{\mathrm{azm}})e_{-,i}\right),
 $$
 
-where $e_{\pm,i}$ are the module basis vectors of spin $i$. Its state is the idempotent $\widetilde Q_{\mathrm{id}}(\theta,\theta_{\mathrm{azm}})=v(\theta,\theta_{\mathrm{azm}})v(\theta,\theta_{\mathrm{azm}})^{*}$, and $v(\theta,\theta_{\mathrm{azm}})$ equals the highest-weight module vector of the collective spin rotated to the direction $(\theta,\theta_{\mathrm{azm}})$. Its mean spin is $\langle\vec S_{\mathrm{tot}}\rangle  =\frac{N}{4\pi}\vec u(\theta,\theta_{\mathrm{azm}})$, and its transverse variance is isotropic,
+where $e_{\pm,i}$ are the module basis vectors of spin $i$. Its state is the idempotent $\widetilde Q_{\mathrm{id}}(\theta,\theta_{\mathrm{azm}})=v(\theta,\theta_{\mathrm{azm}})v(\theta,\theta_{\mathrm{azm}})^{*}$, and $v(\theta,\theta_{\mathrm{azm}})$ equals the highest-weight module vector of the collective spin rotated to the direction $(\theta,\theta_{\mathrm{azm}})$. Its mean spin is $\langle\vec S_{\mathrm{tot}}\rangle  =\frac{N}{4\pi}\vec u(\theta,\theta_{\mathrm{azm}})$, and its transverse variance is null,
 
 $$
 \langle  \tilde S_{\Psi,\mathrm{tot},\perp}^2\rangle  =\frac{N}{16\pi^{2}},

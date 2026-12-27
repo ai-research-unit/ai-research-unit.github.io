@@ -115,7 +115,7 @@ The Foundations entries have no series of their own, and their reading is distri
 
 - **Dimension.** The biquaternion series covers $d=2$ and $d=2^n$ registers. The general-dimension theorems and the qutrit boundary sit outside the algebra; the qutrit problem is treated in [The Qutrit Problem: Three-Level Systems Outside the Biquaternion Algebra](the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html).
 - **Algebra only.** The block is algebraic: no probability, no dynamics, no time. The biquaternion block has no probability and ergodic theory series, and the classical asymptotic theorems enter only as the nine lifts named above.
-- **The asymmetry is structural.** The positive cone, the order unit and the real spectral resolution lie in $\mathbb B_\Psi$ and not in $\mathbb B_\Phi$. The material theory is the weaker: the restrictions of the forms, the four strata, the null cone, the congruence action. No material information theory is proposed, and the asymmetry is stated rather than filled.
+- **The asymmetry is structural.** The positive cone, the order unit and the real spectral resolution lie in $\mathbb B_\Psi$ and not in $\mathbb B_\Phi$. The material theory is the weaker: the restrictions of the forms, the four strata, the N-null cone, the congruence action. No material information theory is proposed, and the asymmetry is stated rather than filled.
 - **Minimality is algebraic.** The classification says nothing about a physical state space beyond the finite-dimensional algebraic model.
 - **Independence.** The mathematics block links no physics article and is proved from the definitions; the reading is this corpus's, and no physics article is a hypothesis of the mathematics.
 
@@ -158,4 +158,4 @@ The Foundations entries have no series of their own, and their reading is distri
 - [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html). The split and the four bridges.
 - [The Switch and the Corners: Multiplication by $i$ and the Peirce Basis](the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html). The exchange at the corner level.
 - [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html) and [The Element and the Conjugations in the Informational Sector](the-element-and-the-conjugations-in-the-informational-sector.html). The element on the two slices.
-- [The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector](the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html). The material-sector carriers and the null cone.
+- [The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector](the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html). The material-sector carriers and the N-null cone.

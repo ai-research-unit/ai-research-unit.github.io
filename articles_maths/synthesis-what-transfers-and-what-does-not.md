@@ -13,7 +13,7 @@ The informational and material series use one algebra and two complementary slic
 | the spectrum | [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html) |
 | the invariant identity | [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html) |
 | the two group actions | [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html) |
-| the cones and the squaring map | [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) |
+| the cones and the squaring map | [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html) |
 
 ## Transfers Verbatim
 
@@ -49,7 +49,7 @@ The following structures exist on one sector and have no counterpart on the othe
 
 - **Positive cone and order.** $\mathbb{B}_\Psi$ carries the cone $C=\{q_t\ge\lvert\vec q'\rvert\}$, an order unit and a state space. $\mathbb{B}_\Phi$ carries no such positive cone; the square of an anti-Hermitian element leaves the sector.
 - **States and entropy.** The informational series defines positive Hermitian states and their entropy on $\mathbb{B}_\Psi$. There is no corresponding state or entropy on $\mathbb{B}_\Phi$ in this corpus.
-- **Non-zero idempotents.** $\mathbb{B}_\Psi$ has rank-one Hermitian idempotents $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$ and the material null cone is their imaginary-scaled set. $\mathbb{B}_\Phi$ has no non-zero idempotent: if $\tilde Q_1^2=\tilde Q_1$ and $\tilde Q_1^{*}=-\tilde Q_1$, then $\tilde Q_1=-\tilde Q_1$ and $\tilde Q_1=0$.
+- **Non-zero idempotents.** $\mathbb{B}_\Psi$ has rank-one Hermitian idempotents $\tilde\Pi_{\mathrm{id},\pm\pm}(\vec n)$ and the material N-null cone is their imaginary-scaled set. $\mathbb{B}_\Phi$ has no non-zero idempotent: if $\tilde Q_1^2=\tilde Q_1$ and $\tilde Q_1^{*}=-\tilde Q_1$, then $\tilde Q_1=-\tilde Q_1$ and $\tilde Q_1=0$.
 - **Commutator Lie algebra.** $\mathbb{B}_\Phi$ is closed under the commutator and is the real Lie algebra $\mathfrak{u}(2)$; $\mathbb{B}_\Psi$ is not closed under the commutator. The plain symmetrized product closes on $\mathbb{B}_\Psi$ (Jordan structure) and not on $\mathbb{B}_\Phi$.
 - **The forms on each side.** Both sectors have the definite form $H$; only $\mathbb{B}_\Psi$ has $P$ positive definite and $N$ with a positive cone. The material sector has the indefinite $N$ of inertia $(3,1)$ and the Krein form $-N$.
 
@@ -92,13 +92,13 @@ using cyclicity of $\mathrm{Sc}$ and multiplicativity of $N$; this is the one id
 
 **Sign changes.** The sign table is a restriction computation: on $\mathbb{B}_\Psi$ the coordinates $(q_t,\vec q')$ give $P=q_t^2+\lvert\vec q'\rvert^2=H$ and $N=q_t^2-\lvert\vec q'\rvert^2=\mathrm{Kr}$; on $\mathbb{B}_\Phi$ the coordinates $(q'_t,\vec q)$ give $P=-q_t'^2-\lvert\vec q\rvert^2=-H$ and $\mathrm{Kr}=q_t'^2-\lvert\vec q\rvert^2=-N$. The inertias are the numbers of positive and negative squares in these expressions: $(1,3)$ for $N$ on $\mathbb{B}_\Psi$ and $(3,1)$ on $\mathbb{B}_\Phi$.
 
-**Idempotents and the cone.** If $\tilde Q_1\in\mathbb{B}_\Phi$ satisfies $\tilde Q_1^2=\tilde Q_1$, then applying the involution gives $\tilde Q_1=-\tilde Q_1$, so $\tilde Q_1=0$; hence the material sector has no non-zero idempotent. In $\mathbb{B}_\Psi$ the rank-one idempotents exist and are the boundary of the state slice; their imaginary multiples are exactly the non-zero elements of the material null cone, as shown in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html). The positive cone $C$ consists of the Hermitian elements with $q_t\ge\lvert\vec q'\rvert$; the square of an element of $\mathbb{B}_\Phi$ lies in $\mathbb{B}_\Psi$ and is negative semidefinite, so it cannot stay in $\mathbb{B}_\Phi$ and no cone of squares exists there.
+**Idempotents and the cone.** If $\tilde Q_1\in\mathbb{B}_\Phi$ satisfies $\tilde Q_1^2=\tilde Q_1$, then applying the involution gives $\tilde Q_1=-\tilde Q_1$, so $\tilde Q_1=0$; hence the material sector has no non-zero idempotent. In $\mathbb{B}_\Psi$ the rank-one idempotents exist and are the boundary of the state slice; their imaginary multiples are exactly the non-zero elements of the material N-null cone, as shown in [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The positive cone $C$ consists of the Hermitian elements with $q_t\ge\lvert\vec q'\rvert$; the square of an element of $\mathbb{B}_\Phi$ lies in $\mathbb{B}_\Psi$ and is negative semidefinite, so it cannot stay in $\mathbb{B}_\Phi$ and no cone of squares exists there.
 
 **Squaring image.** For $\tilde Q=iq'_te_t+\vec q\in\mathbb{B}_\Phi$,
 $$
 \tilde Q^2=-(q_t'^2+\lvert\vec q\rvert^2)e_t+2iq'_t\vec q\in\mathbb{B}_\Psi,
 $$
-whose scalar part is $-(q_t'^2+\lvert\vec q\rvert^2)\le0$ and whose $N$-value is $N(\tilde Q)^2\ge0$; hence the image is the negative Lorentz cone $-C$, while on $\mathbb{B}_\Psi$ the square has non-negative scalar part and lies in $C$. The image, fibres and critical set are the subject of [The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html).
+whose scalar part is $-(q_t'^2+\lvert\vec q\rvert^2)\le0$ and whose $N$-value is $N(\tilde Q)^2\ge0$; hence the image is the negative Lorentz cone $-C$, while on $\mathbb{B}_\Psi$ the square has non-negative scalar part and lies in $C$. The image, fibres and critical set are the subject of [The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html).
 
 ## Limits
 
@@ -121,6 +121,6 @@ The algebra, the characteristic quadratic, the norm identities and the invariant
 
 - [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html). The sign table in full.
 - [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html). The spectral comparison.
-- [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html). The cone bridge and the idempotents.
+- [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The cone bridge and the idempotents.
 - [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The material series.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The informational series.

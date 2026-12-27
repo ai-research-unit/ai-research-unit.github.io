@@ -21,7 +21,7 @@ $$
 $$
 with the two factors the self-dual and anti-self-dual planes; the unoriented Grassmannian $\operatorname{Gr}(2,4)$ is the quotient by the simultaneous antipodal map $(x,y)\mapsto(-x,-y)$ (*Grassmannians and Stiefel Manifolds*).
 
-**The null planes at $(2,2)$ and $(3,1)$.** A $2$-plane is **null** when the metric restricted to it is degenerate. At $(2,2)$ the null $2$-planes are the maximal isotropic planes, the two rulings of the Klein quadric; at $(3,1)$ the null $2$-planes split into the two families of **$\alpha$-planes** and **$\beta$-planes** (the two rulings of the conformal quadric), each parametrised by the celestial sphere $S^{2}$, and exchanged by an orientation-reversing isometry. The real self-dual/anti-self-dual splitting of the $2$-forms does not exist at $(3,1)$, but the two families of null planes do; the twistor space of Minkowski space is the complex projective $3$-space $\mathbb{CP}^{3}$ (*Twistor Spaces*).
+**The null planes at $(2,2)$ and $(3,1)$.** A $2$-plane is **null** when the metric restricted to it is degenerate. At $(2,2)$ the null $2$-planes are the maximal null planes, the two rulings of the Klein quadric; at $(3,1)$ the null $2$-planes split into the two families of **$\alpha$-planes** and **$\beta$-planes** (the two rulings of the conformal quadric), each parametrised by the celestial sphere $S^{2}$, and exchanged by an orientation-reversing isometry. The real self-dual/anti-self-dual splitting of the $2$-forms does not exist at $(3,1)$, but the two families of null planes do; the twistor space of Minkowski space is the complex projective $3$-space $\mathbb{CP}^{3}$ (*Twistor Spaces*).
 
 ## The Twistor Reading
 
@@ -36,7 +36,7 @@ with the two factors the self-dual and anti-self-dual planes; the unoriented Gra
 | signature | $\star^{2}$ on $\Lambda^{2}$ | split | geometry |
 |---|---|---|---|
 | $(4,0)$ | $+1$ | $\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$, $3+3$ | two $S^{2}$'s of (anti-)self-dual planes; $\widetilde{\operatorname{Gr}}(2,4)=S^{2}\times S^{2}$ |
-| $(2,2)$ | $+1$ | $\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$, $3+3$ | two rulings of the Klein quadric; the two families of maximal isotropic $2$-planes |
+| $(2,2)$ | $+1$ | $\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$, $3+3$ | two rulings of the Klein quadric; the two families of maximal null $2$-planes |
 | $(3,1)$ | $-1$ | none real; complex $3+3$ | two families of null planes ($\alpha$ and $\beta$); complex twistor geometry |
 
-**Summary.** The Hodge star on $\Lambda^{2}$ of a metric and a volume form in dimension $4$ has square $+1$ for $(4,0)$ and $(2,2)$ and $-1$ for $(3,1)$; at $(4,0)$ the split $\Lambda^{2}=\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$ of dimension $3+3$ gives the self-dual and anti-self-dual planes, with $\widetilde{\operatorname{Gr}}(2,4)=S^{2}\times S^{2}$; at $(2,2)$ the split gives the two families of maximal isotropic $2$-planes, the rulings of the Klein quadric; at $(3,1)$ there is no real split, the two families of null planes remain, and the geometry is the complex twistor geometry cited to *Twistor Spaces*.
+**Summary.** The Hodge star on $\Lambda^{2}$ of a metric and a volume form in dimension $4$ has square $+1$ for $(4,0)$ and $(2,2)$ and $-1$ for $(3,1)$; at $(4,0)$ the split $\Lambda^{2}=\Lambda^{2}_{+}\oplus\Lambda^{2}_{-}$ of dimension $3+3$ gives the self-dual and anti-self-dual planes, with $\widetilde{\operatorname{Gr}}(2,4)=S^{2}\times S^{2}$; at $(2,2)$ the split gives the two families of maximal null $2$-planes, the rulings of the Klein quadric; at $(3,1)$ there is no real split, the two families of null planes remain, and the geometry is the complex twistor geometry cited to *Twistor Spaces*.

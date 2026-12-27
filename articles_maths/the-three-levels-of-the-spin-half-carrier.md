@@ -12,7 +12,7 @@ $\Sigma\subset S_+\subset\mathbb{B}$, and each is the closure of the one before.
 
 Each level answers the two questions of the section. The weight question is answered by the generator $\tfrac12 i\vec u_{\mathrm r}$ and gives the
 string $(\pm\tfrac12)$, of length $2=2s+1$. The sector question is answered by the two predicates $N\neq0$ and $B^{2}\neq0$, and it answers
-differently at each level: a nonzero element of the plane lies in $\Sigma_{01}$ and the zero element in $\Sigma_{00}$, so no element of the plane lies in a regular sector; an
+differently at each level: a nonzero element of the plane lies in $\Sigma_{01}$ and the zero element in $\Sigma_{00}$, so no element of the plane lies in an N-regular sector; an
 element of the ideal obeys the same rule; and an element of the algebra lies in any of the four. The reason for the difference is one theorem, *the plane is null*,
 and its analogue for the ideal: on the plane and on the ideal the norm vanishes everywhere, so the first index of the sector is fixed at zero, and only
 at the level of the whole algebra does the norm become the pairing of two parts and with it a free index.
@@ -21,7 +21,7 @@ The article also records what the two definitions do not need. They use no array
 parameter for the coupling of the two parts: the coupling is a right multiplication, the exchanges between the parts form a single complex line, and
 one complex number times a fixed exchange is the whole datum the pair costs.
 
-The predicates, the sectors and the strata are those of *Introduction to the Four Strata of Regularity and Radiality*, and they are defined
+The predicates, the sectors and the strata are those of *Introduction to the Four Strata of N-Regularity and Radiality*, and they are defined
 again below so that the article stands alone. The carriers are *From the Spin to the Carriers and the Closures*. The levels themselves
 are *Introduction to the Spin-Zero Centre Subspace*, *Introduction to the Spin-Half Biquaternion Space* and *Introduction to the Spin-One Anti-Hermitian
 Subspace*.
@@ -60,16 +60,16 @@ and substituting $N=Q_t^{2}+B^{2}$ gives $4Q_t^{2}-4Q_t^{2}-4B^{2}$.
 
 **Corollary (the spectral predicate is the coincidence of the eigenvalues).** $B^{2}(\tilde Q)=0$ exactly when the two eigenvalues coincide.
 
-**Definition (the two predicates and the four strata).** An element is **Regular** when $N(\tilde Q)\neq0$ and **Radial** when
-$B^{2}(\tilde Q)\neq0$. The zero loci are the **null cone** $\mathcal N=\{N=0\}$ and the **non-radial cone** $\mathcal S=\{B^{2}=0\}$. For
+**Definition (the two predicates and the four strata).** An element is **N-Regular** when $N(\tilde Q)\neq0$ and **Radial** when
+$B^{2}(\tilde Q)\neq0$. The zero loci are the **N-null cone** $\mathcal N=\{N=0\}$ and the **non-radial cone** $\mathcal S=\{B^{2}=0\}$. For
 $i,j\in\{0,1\}$ the stratum $\Sigma_{ij}$ is the set of elements with $N\neq0$ if $i=1$, and with $B^{2}\neq0$ if $j=1$.
 
 | sector | conditions | name |
 |---|---|---|
-| $\Sigma_{11}$ | $N\neq0$, $B^{2}\neq0$ | doubly regular |
-| $\Sigma_{10}$ | $N\neq0$, $B^{2}=0$ | Regular Non-Radial |
-| $\Sigma_{01}$ | $N=0$, $B^{2}\neq0$ | Non-Regular Radial |
-| $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | doubly degenerate |
+| $\Sigma_{11}$ | $N\neq0$, $B^{2}\neq0$ | doubly N-regular |
+| $\Sigma_{10}$ | $N\neq0$, $B^{2}=0$ | N-Regular Non-Radial |
+| $\Sigma_{01}$ | $N=0$, $B^{2}\neq0$ | N-Null Radial |
+| $\Sigma_{00}$ | $N=0$, $B^{2}=0$ | doubly N-null |
 
 ## The Three Levels of the Carrier
 
@@ -174,7 +174,7 @@ With $Q_t=\lambda/2$ the scalar coordinate of the plane element, the second disp
 sum to $2Q_t=\lambda$ and their product is $N=0$, so they are $0$ and $\lambda$; the discriminant identity then reads $\lambda^{2}=-4B^{2}$, whence
 $B^{2}=-\lambda^{2}/4$.
 
-**Theorem (the plane is neither invertible nor of norm one).** Every nonzero element of the plane is a zero divisor, so none is Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$) and none lies in
+**Theorem (the plane is neither invertible nor of norm one).** Every nonzero element of the plane is a zero divisor, so none is N-Regular ($N=\langle\tilde Q\rangle_{\natural}\neq0$) and none lies in
 $\Sigma_{11}$ or in $\Sigma_{10}$.
 
 *Proof.* An invertible element has $N\neq0$, and a unit element has $N=1$; the norm of every element of the plane vanishes.
@@ -228,7 +228,7 @@ $$
 N(Y)=0,\qquad B^{2}(Y)=-Q_t(Y)^{2}.
 $$
 
-So the ideal meets $\Sigma_{01}$ where $\alpha\neq0$ and $\Sigma_{00}$ where $\alpha=0$, and it meets the two regular sectors nowhere.
+So the ideal meets $\Sigma_{01}$ where $\alpha\neq0$ and $\Sigma_{00}$ where $\alpha=0$, and it meets the two N-regular sectors nowhere.
 
 *Proof.* The ideal is $\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and the norm is multiplicative, so the norm vanishes. The spectrum of $Y$ is $\{0,2Q_t(Y)\}$ by the
 quadratic relation $Y^{2}-2Q_t(Y)Y+N(Y)e_t=0$ together with $N(Y)=0$, so the difference of the two eigenvalues is $-2Q_t(Y)$ and $B^{2}=-Q_t^{2}$.
@@ -245,7 +245,7 @@ $$
 
 ### The stratum $\Sigma_{00}$ of the Ideal
 
-**Theorem (the doubly degenerate part of the ideal is a real plane).**
+**Theorem (the doubly N-null part of the ideal is a real plane).**
 
 $$
 S_+(\vec u_{\mathrm r})\cap\Sigma_{00}=\mathbb{C}\bigl(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}\bigr)=\mathbb{C}\,\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),
@@ -256,7 +256,7 @@ of real dimension $2$.
 *Proof.* The condition is $\alpha=0$, that is $Q_t=0$. And $\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$, whose scalar
 coordinate vanishes.
 
-**Theorem (the doubly degenerate part is the square-zero part).** For an element $Y$ of the ideal,
+**Theorem (the doubly N-null part is the square-zero part).** For an element $Y$ of the ideal,
 
 $$
 Y^{2}=0\iff Y\in\Sigma_{00}.
@@ -334,7 +334,7 @@ the criterion of the spectral predicate.
 
 ### The stratum $\Sigma_{01}$ of an Element
 
-**Theorem.** The intersection is the null cone without its apex:
+**Theorem.** The intersection is the N-null cone without its apex:
 
 $$
 \mathbb{B}\cap\Sigma_{01}=\{X:2B(X_+,X_-)=0,\ B^{2}(X)\neq0\},
@@ -416,7 +416,7 @@ that corner element runs once round the circle of elements of modulus one. So th
 direction of it.
 
 **Remark (the exchange preserves the norm and not the spectral predicate).** Since $N(X\vec v)=N(X)N(\vec v)=N(X)$ at a real unit vector, the exchange
-preserves invertibility and carries the null cone to itself. It does not preserve $B^{2}$, and it is therefore not an automorphism of the sector
+preserves invertibility and carries the N-null cone to itself. It does not preserve $B^{2}$, and it is therefore not an automorphism of the sector
 structure. At $\vec u_{\mathrm r}=\vec e_z$ and $\vec v=\vec e_x$ the element $e_t$ has $B^{2}=0$ and its image $\vec e_x$ has $B^{2}=1$, so
 $\Sigma_{10}$ is carried to $\Sigma_{11}$; and $\tilde\Pi_{\mathrm{id},++}(\vec e_z)$ has $B^{2}=-\tfrac14$ and goes to an element with $B^{2}=0$, so
 $\Sigma_{01}$ is carried to $\Sigma_{00}$. The sector of an algebra element is not an invariant of the exchange; only the first index is.
@@ -469,7 +469,7 @@ weights $\pm\tfrac12$, so $2s+1=2$; the rotation through $\theta$ is the left mu
 $\cos\tfrac{\theta}{2}e_t+\sin\tfrac{\theta}{2}\vec u_{\mathrm r}$, which returns the plane element with the opposite sign at a full turn.
 
 The sector question has one answer on the plane and on the ideal and another on the pair. The plane and the ideal are null, so an element of the plane lies in
-$\Sigma_{01}$ away from the origin and in $\Sigma_{00}$ at it, and the doubly degenerate part of the ideal is the real plane
+$\Sigma_{01}$ away from the origin and in $\Sigma_{00}$ at it, and the doubly N-null part of the ideal is the real plane
 $\mathbb{C}(\vec u_{\mathrm r2}-i\vec u_{\mathrm r3})$ of square-zero elements. An algebra element lies in any of the four strata, because its norm is the pairing of its two
 parts, $N(X)=2B(X_+,X_-)$, so the first index asks whether the parts pair and the second whether $B^{2}$ survives; the witnesses are
 $e_t+2\vec e_x$, $e_t$, $\tilde\Pi_{\mathrm{id},++}$ and $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$.
@@ -498,7 +498,7 @@ the norm and not $B^{2}$, so it moves elements between sectors.
 | $\mathbb{B}=S_+\oplus S_-$ | the algebra with its splitting, real dimension $8$ |
 | $\tilde S_k=\tfrac12 i\vec e_k$ | the spin generators, $\vec u_{\mathrm r}\cdot\vec S=\tfrac12 i\vec u_{\mathrm r}$ |
 | $\nu(\vec u_{\mathrm r})=\tilde\Pi_{\mathrm{id},--}\vec u_{\mathrm r2}\tilde\Pi_{\mathrm{id},++}$ | the companion nilpotent, the $-\tfrac12$ vector of the ideal |
-| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the doubly degenerate plane of the ideal |
+| $\vec u_{\mathrm r2}-i\vec u_{\mathrm r3}$ | the square-zero element spanning the doubly N-null plane of the ideal |
 | $X=X_++X_-$ | an algebra element and its two parts |
 | $Q_t=\tfrac12\lambda$ | the scalar coordinate of a plane element |
 
@@ -506,21 +506,21 @@ the norm and not $B^{2}$, so it moves elements between sectors.
 
 - [Introduction to the Spin-Half Biquaternion Space](the-spin-half-biquaternion-space.html), for the plane, the two ideals and the family of
 splittings.
-- [The Spin-Half Biquaternion Space and the Regular Split](the-spin-half-biquaternion-space-and-the-regular-split.html), for the nullity of the plane and of
+- [The Spin-Half Biquaternion Space and the N-Regular Split](the-spin-half-biquaternion-space-and-the-n-regular-split.html), for the nullity of the plane and of
 the ideals, and the pairing of the two halves.
 - [The Spin-Half Biquaternion Space and the Radial Split](the-spin-half-biquaternion-space-and-the-radial-split.html), for the spectrum $\{0,\lambda\}$
 of the plane and the degenerate plane inside an ideal.
-- [The Spin-Half Biquaternion Space and the Regular and Radial Strata](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html),
+- [The Spin-Half Biquaternion Space and the N-Regular and Radial Strata](the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata.html),
 for the four intersections of the algebra with the sectors, with their dimensions.
 - [From the Spin to the Carriers and the Closures](the-carriers-the-representation-the-spin-and-the-closure.html), for the definition of
 spin as a maximal weight, the two identities from which the spectra are read, and the double cover.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html),
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html),
 for the two predicates, the four strata and the strata.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the carrier of spin $0$ and the degenerate case of the
 same construction.
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier of spin $1$ and the closure in
 the anti-Hermitian space.
-- [The Spin-Zero Centre Subspace and the Regular and Radial Strata](the-spin-zero-centre-subspace-and-the-regular-and-radial-strata.html),
+- [The Spin-Zero Centre Subspace and the N-Regular and Radial Strata](the-spin-zero-centre-subspace-and-the-n-regular-and-radial-strata.html),
 for the sector count at the smallest carrier.
-- [The Spin-One Anti-Hermitian Subspace and the Regular and Radial Strata](the-spin-one-anti-hermitian-subspace-and-the-regular-and-radial-strata.html),
+- [The Spin-One Anti-Hermitian Subspace and the N-Regular and Radial Strata](the-spin-one-anti-hermitian-subspace-and-the-n-regular-and-radial-strata.html),
 for the sector count at the largest of the three carriers.

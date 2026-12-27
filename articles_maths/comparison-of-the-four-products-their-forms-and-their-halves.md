@@ -42,7 +42,7 @@ The following table compares the four general products. The columns are the four
 | image of the symmetric half, complex dimension | $4$ | $1$ | $1$ | $4$ |
 | diagonal image | $\mathbb{B}$ | $\mathbb{C}e_t$ | the Hermitian subspace | $\mathbb{B}$ |
 | trace form | $P$, rank $4$ | $N$, rank $4$ | $H$, rank $4$ | $\mathrm{Kr}$, rank $4$ |
-| isotropic elements | many | many | none | many |
+| null elements | many | many | none | many |
 | $\tau(s,a)=0$ for all arguments | no | yes | yes | no |
 | single-pair split | holds | holds | holds | fails |
 | Jacobi defect of the bracket | $0$ | $3$ | $3$ | $3$ |
@@ -387,7 +387,7 @@ $$
 \omega_{*}(\tilde Q_1,\tilde Q_2)=\operatorname{Im}\langle\tilde Q_1,\tilde Q_2\rangle_{*},\qquad
 \omega_{\natural*}(\tilde Q_1,\tilde Q_2)=\operatorname{Im}\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*} .
 $$
-In the real coordinates $q_\mu,q'_\mu$ each is a direct sum over the four coefficients of the standard symplectic form on the pair $(q_\mu,q'_\mu)$, with the sign $\varepsilon_\mu$ for $\omega_{\natural*}$, so both are non-degenerate and of rank $8$. The real-linear isometry group of each is the real symplectic group $Sp(8,\mathbb{R})$, of real dimension $36$; the complex-linear isometries are $\mathrm{U}(4)$ for $\omega_{*}$ and $\mathrm{U}(1,3)$ for $\omega_{\natural*}$, the $*$-unitary groups of the two Hermitian forms; and the maximal isotropic subspaces are the Lagrangian planes, of real dimension $4$.
+In the real coordinates $q_\mu,q'_\mu$ each is a direct sum over the four coefficients of the standard symplectic form on the pair $(q_\mu,q'_\mu)$, with the sign $\varepsilon_\mu$ for $\omega_{\natural*}$, so both are non-degenerate and of rank $8$. The real-linear isometry group of each is the real symplectic group $Sp(8,\mathbb{R})$, of real dimension $36$; the complex-linear isometries are $\mathrm{U}(4)$ for $\omega_{*}$ and $\mathrm{U}(1,3)$ for $\omega_{\natural*}$, the $*$-unitary groups of the two Hermitian forms; and the maximal null subspaces are the Lagrangian planes, of real dimension $4$.
 
 The two are **not** the scalar parts of the two antisymmetrised sesquilinear products. Those values are pure vector and their scalar part vanishes; the alternating forms are the scalar parts, divided by $2i$, of the two sesquilinear commutators,
 $$
@@ -432,7 +432,7 @@ $$
 \mathbb{B}=\mathbb{B}_{\Psi}\perp\mathbb{B}_{\Phi}\;}
 $$
 
-of inertias $(1,1)\perp(3,3)$, $(1,3)\perp(3,1)$ and $(4,0)\perp(0,4)$. Only the third splits the realified form into a positive definite and a negative definite piece; in the first two both sides carry isotropic vectors. The two restricted forms of the third split are exchanged by the central scalar, $\langle i\tilde Q_1,i\tilde Q_2\rangle=-\langle\tilde Q_1,\tilde Q_2\rangle$.
+of inertias $(1,1)\perp(3,3)$, $(1,3)\perp(3,1)$ and $(4,0)\perp(0,4)$. Only the third splits the realified form into a positive definite and a negative definite piece; in the first two both sides carry null vectors. The two restricted forms of the third split are exchanged by the central scalar, $\langle i\tilde Q_1,i\tilde Q_2\rangle=-\langle\tilde Q_1,\tilde Q_2\rangle$.
 
 **The real null cones of $g_{\mathrm{pl}}=\operatorname{Re}\langle\cdot,\cdot\rangle$.** On each of the four indefinite rows the real zeros of $g_{\mathrm{pl}}$ form a cone through the origin of real codimension one, and one null element on each row exhibits it.
 
@@ -443,7 +443,7 @@ of inertias $(1,1)\perp(3,3)$, $(1,3)\perp(3,1)$ and $(4,0)\perp(0,4)$. Only the
 | $\mathbb{B}_{H}$ | $(1,3)$ | $e_t+\vec e_x$ | $3$ |
 | $\mathbb{B}_{iH}$ | $(3,1)$ | $ie_t+i\vec e_x$ | $3$ |
 
-Each element is null because the real part of its value vanishes, $1-1$ on the centre and on the vector and quaternion subspaces, $-1+1$ on the anti-quaternion subspace. On the centre, of real dimension two, the cone is the pair of lines $\mathbb{R}(e_t\pm ie_t)$. The two definite rows, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, contribute no null element, so the isotropic rows are four and not six. These are the real zeros of $g_{\mathrm{pl}}$, and they are distinct from the complex null sets of the table above, which are the complex zeros of the plain form: on the four real-type subspaces the two agree, because there the plain form is real-valued, while on the centre and the vector subspace they do not — the complex null set of the plain form is the origin on the centre and the complex cone of real dimension $4$ on the vector subspace, against the two real lines and the cone of real dimension $5$ found here. On the vector subspace the cone $\sum_kp_k^2=\sum_kq_k^2$ contains the totally isotropic real plane $\mathrm{span}_{\mathbb{R}}\{\vec e_x+i\vec e_x,\vec e_y+i\vec e_y\}$, and the three elements $\vec e_k+i\vec e_k$ span a totally isotropic subspace of real dimension $3$, the maximum for inertia $(3,3)$.
+Each element is null because the real part of its value vanishes, $1-1$ on the centre and on the vector and quaternion subspaces, $-1+1$ on the anti-quaternion subspace. On the centre, of real dimension two, the cone is the pair of lines $\mathbb{R}(e_t\pm ie_t)$. The two definite rows, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, contribute no null element, so the null rows are four and not six. These are the real zeros of $g_{\mathrm{pl}}$, and they are distinct from the complex null sets of the table above, which are the complex zeros of the plain form: on the four real-type subspaces the two agree, because there the plain form is real-valued, while on the centre and the vector subspace they do not — the complex null set of the plain form is the origin on the centre and the complex cone of real dimension $4$ on the vector subspace, against the two real lines and the cone of real dimension $5$ found here. On the vector subspace the cone $\sum_kp_k^2=\sum_kq_k^2$ contains the totally null real plane $\mathrm{span}_{\mathbb{R}}\{\vec e_x+i\vec e_x,\vec e_y+i\vec e_y\}$, and the three elements $\vec e_k+i\vec e_k$ span a totally null subspace of real dimension $3$, the maximum for inertia $(3,3)$.
 
 
 ## The Two Splits and the Two Interpretations

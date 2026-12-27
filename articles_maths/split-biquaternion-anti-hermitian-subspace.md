@@ -122,7 +122,7 @@ of inertia $(4,0)$.
 
 Here the split-biquaternion norm is definite exactly as on $\mathbb{B}_{\Psi}$; the difference from the Hermitian subspace appears in the Hermitian norm, not the split-biquaternion norm.
 
-### The Hermitian Norm and Its Isotropic Cone
+### The Hermitian Norm and Its Null Cone
 
 The Hermitian norm $\langle\tilde Q\rangle_{*} = \sum_\mu (q_\mu^2 - q'{}^2_\mu)$, which on $\mathbb{B}_{\Phi}$ is
 
@@ -130,7 +130,7 @@ $$
 \sum_{\mu\in\{t,x,y,z\}} (q_\mu^2 - q'{}^2_\mu) = -r_0^2 + q_x^2 + q_y^2 + q_z^2,
 $$
 
-of inertia $(3,1)$. Its isotropic cone is the three-dimensional cone
+of inertia $(3,1)$. Its null cone is the three-dimensional cone
 
 $$
 r_0^2 = q_x^2 + q_y^2 + q_z^2.
@@ -144,7 +144,7 @@ The inertias of the Hermitian form on the two sectors are complementary, $(1,3)$
 
 **Proof.** The split-biquaternion norm is positive definite, vanishing only at the origin, so every nonzero element is invertible, with inverse $\tilde{Q}^{-1} = \tilde{Q}^{\natural}/\langle\tilde{Q}\rangle_{\natural}$. A nilpotent $\tilde{Q} \neq 0$ would require $\tilde{Q}^2 = 0$, that is $r_0^2 = |\vec q|^2$ and $r_0\vec q = 0$, forcing $\tilde{Q} = 0$.
 
-As on $\mathbb{B}_{\Psi}$, the isotropic cone of the Hermitian form consists of invertibles, not zero divisors: the two sectors together contain no zero divisor at all, and the zero divisors of $\mathbb{B}_{\mathrm{spl}}$ are confined to the two four-dimensional subspaces $Z_+$ and $Z_-$ of *Split-Biquaternion Zero Divisors*.
+As on $\mathbb{B}_{\Psi}$, the null cone of the Hermitian form consists of invertibles, not zero divisors: the two sectors together contain no zero divisor at all, and the zero divisors of $\mathbb{B}_{\mathrm{spl}}$ are confined to the two four-dimensional subspaces $Z_+$ and $Z_-$ of *Split-Biquaternion Zero Divisors*.
 
 ### The Roots of Minus One
 
@@ -210,11 +210,11 @@ The anti-Hermitian subspace is not a subalgebra, so, like the Hermitian subspace
 
 ## The Geometry of the Anti-Hermitian Subspace
 
-The anti-Hermitian subspace is the negative eigenspace of the involution ${}^{*}$ of the algebra, and geometrically the invariant four-plane of the corresponding linear involution of $\mathbb{R}^8$. It is a Lorentzian subspace of the Hermitian scalar form: $g$ restricts to $-r_0^2 + \sum_k q_k^2$ of inertia $(3,1)$, while the split-biquaternion norm restricts to the positive definite form $r_0^2 + \sum_k q_k^2$ of inertia $(4,0)$ recorded in the notation table above. The null cone of $g$ is again cut out by $r_0^2 = \sum_k q_k^2$; the restricted form being indefinite of inertia $(3,1)$, it has isotropic lines, and their projectivisation in $\mathbb{P}(\mathbb{B}_{\Phi})$ is a two-sphere. The motions it carries are the same Lorentz group $SO(1,3)$, realised on $\mathbb{B}_{\Phi}$ rather than on $\mathbb{B}_{\Psi}$; the two subspaces are interchanged by multiplication by $j$, since $(j\tilde Q)^{*} = -j\tilde{Q}^{*}$.
+The anti-Hermitian subspace is the negative eigenspace of the involution ${}^{*}$ of the algebra, and geometrically the invariant four-plane of the corresponding linear involution of $\mathbb{R}^8$. It is a Lorentzian subspace of the Hermitian scalar form: $g$ restricts to $-r_0^2 + \sum_k q_k^2$ of inertia $(3,1)$, while the split-biquaternion norm restricts to the positive definite form $r_0^2 + \sum_k q_k^2$ of inertia $(4,0)$ recorded in the notation table above. The null cone of $g$ is again cut out by $r_0^2 = \sum_k q_k^2$; the restricted form being indefinite of inertia $(3,1)$, it has null lines, and their projectivisation in $\mathbb{P}(\mathbb{B}_{\Phi})$ is a two-sphere. The motions it carries are the same Lorentz group $SO(1,3)$, realised on $\mathbb{B}_{\Phi}$ rather than on $\mathbb{B}_{\Psi}$; the two subspaces are interchanged by multiplication by $j$, since $(j\tilde Q)^{*} = -j\tilde{Q}^{*}$.
 
 ## Summary
 
-The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ is the fixed space of anti-Hermitian conjugation, the set of elements $\tilde{Q} = j r_0 e_t + q_x \vec e_x + q_y \vec e_y + q_z \vec e_z$ with purely split-imaginary scalar part and real vector part; it is a real vector space of dimension $4$ with basis $je_t, \vec e_x, \vec e_y, \vec e_z$. It is **not** a subalgebra — $(je_t)^2 = e_t$ leaves it — but the symmetrized product of two of its elements is Hermitian, the commutator is $2\,\vec q_1\times\vec q_2$, a pure real quaternion, and under that bracket $\mathbb{B}_{\Phi}$ is a **Lie subalgebra** with bracket image the three-dimensional $\mathrm{SO}(3)$. Multiplication by $j$ is a linear isomorphism $\mathbb{B}_{\Phi} \to \mathbb{B}_{\Psi}$, and the square of an anti-Hermitian element is Hermitian. The split-biquaternion norm restricts to the positive definite form $N = r_0^2 + q_x^2 + q_y^2 + q_z^2$ of inertia $(4,0)$, so $\mathbb{B}_{\Phi}$ contains no zero divisor and no nilpotent; the indefinite form is the Hermitian form, of inertia $(3,1)$ and isotropic cone $r_0^2 = q_x^2 + q_y^2 + q_z^2$, whose nonzero points are all units. The roots of $-1$ in the subspace are the unit pure real quaternions, a two-sphere $S^2$, the same roots as in the quaternion subspace. The image under $\digamma_{\mathrm{map}}$ is the set of anti-conjugate pairs $(h, -h^{\natural})$ in $\mathbb{H} \oplus \mathbb{H}$. Of the four involutions, anti-Hermitian conjugation fixes the subspace pointwise, quaternion and split complex conjugations negate the vector and scalar parts respectively, and Hermitian conjugation is minus the identity; the subspace is complementary to $\mathbb{B}_{\Psi}$.
+The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ is the fixed space of anti-Hermitian conjugation, the set of elements $\tilde{Q} = j r_0 e_t + q_x \vec e_x + q_y \vec e_y + q_z \vec e_z$ with purely split-imaginary scalar part and real vector part; it is a real vector space of dimension $4$ with basis $je_t, \vec e_x, \vec e_y, \vec e_z$. It is **not** a subalgebra — $(je_t)^2 = e_t$ leaves it — but the symmetrized product of two of its elements is Hermitian, the commutator is $2\,\vec q_1\times\vec q_2$, a pure real quaternion, and under that bracket $\mathbb{B}_{\Phi}$ is a **Lie subalgebra** with bracket image the three-dimensional $\mathrm{SO}(3)$. Multiplication by $j$ is a linear isomorphism $\mathbb{B}_{\Phi} \to \mathbb{B}_{\Psi}$, and the square of an anti-Hermitian element is Hermitian. The split-biquaternion norm restricts to the positive definite form $N = r_0^2 + q_x^2 + q_y^2 + q_z^2$ of inertia $(4,0)$, so $\mathbb{B}_{\Phi}$ contains no zero divisor and no nilpotent; the indefinite form is the Hermitian form, of inertia $(3,1)$ and null cone $r_0^2 = q_x^2 + q_y^2 + q_z^2$, whose nonzero points are all units. The roots of $-1$ in the subspace are the unit pure real quaternions, a two-sphere $S^2$, the same roots as in the quaternion subspace. The image under $\digamma_{\mathrm{map}}$ is the set of anti-conjugate pairs $(h, -h^{\natural})$ in $\mathbb{H} \oplus \mathbb{H}$. Of the four involutions, anti-Hermitian conjugation fixes the subspace pointwise, quaternion and split complex conjugations negate the vector and scalar parts respectively, and Hermitian conjugation is minus the identity; the subspace is complementary to $\mathbb{B}_{\Psi}$.
 
 ## Summary of Notation
 
@@ -231,7 +231,7 @@ The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ is the fixed space of anti-Hermi
 | $[\tilde{Q}_1, \tilde{Q}_2] = 2\,\vec q_1 \times \vec q_2$ | Commutator, a pure real quaternion |
 | $j : \mathbb{B}_{\Phi} \to \mathbb{B}_{\Psi}$ | Isomorphism by multiplication by $j$ |
 | $S^2$ | The roots of $-1$ in $\mathbb{B}_{\Phi}$, unit pure real quaternions |
-| $r_0^2 = q_x^2 + q_y^2 + q_z^2$ | Isotropic cone of the Hermitian norm |
+| $r_0^2 = q_x^2 + q_y^2 + q_z^2$ | Null cone of the Hermitian norm |
 | $SO(1,3)$ | Lorentz group acting on the anti-Hermitian subspace |
 | $(j\tilde{Q})^{*} = -j\tilde{Q}^{*}$ | Multiplication by $j$ swaps $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ |
 

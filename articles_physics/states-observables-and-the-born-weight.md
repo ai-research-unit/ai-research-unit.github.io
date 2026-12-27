@@ -40,7 +40,7 @@ $$
 
 so the interval of a state is half its linear entropy, and the cone of the norm is the boundary of the ball.
 
-The fifth claim is that no physical state is spacelike. The positivity condition $h_t\ge\lvert\vec h_\Psi\rvert$ is the condition that the state lie inside or on the future cone of the norm, and the pure states are exactly its null elements. The state space is therefore a causal region of the sector, and the statement that a state has a positive weight is the statement that it lies in the future cone. A state outside the cone would have a negative eigenvalue, and there are no such states.
+The fifth claim is that no physical state is spacelike. The positivity condition $h_t\ge\lvert\vec h_\Psi\rvert$ is the condition that the state lie inside or on the future cone of the norm, and the pure states are exactly its N-null elements. The state space is therefore a causal region of the sector, and the statement that a state has a positive weight is the statement that it lies in the future cone. A state outside the cone would have a negative eigenvalue, and there are no such states.
 
 The sixth claim is that the state space is a slice, and that the slice is not Lorentz-invariant. Positivity is preserved by every invertible congruence, normalisation only by the unitary group, and the state space is their intersection: it is preserved by $U(2)$ and by nothing larger. A boost maps the unit-scalar slice to a different hyperplane, and a mixed state that is carried by a boost and renormalised has a different Bloch radius. The pure states survive because they are rays; the mixed ones do not.
 
@@ -71,7 +71,7 @@ The interpretation labels continue the category's sequence. The third and last e
 | Mathematical Content | Source Mathematical Article |
 | --- | --- |
 | the sector, its basis, its blocks and its position among the six subspaces | [The Hermitian Subspace and the Anti-Hermitian Subspace](../articles_maths/the-hermitian-subspace-and-the-anti-hermitian-subspace.html), [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
-| the norm, the invertibles, the zero-divisor cone and the inverse formula | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the norm, the invertibles, the zero-divisor cone and the inverse formula | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the four forms, their Gram matrices and their inertia on the sector | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the positive cone as an ordered set with its order unit | [Self-Adjoint Elements and the Positive Cone](../articles_maths/self-adjoint-elements-and-the-positive-cone.html) |
 | the states as positive functionals and their normalisation | [States and Positive Functionals on an Involutive Algebra](../articles_maths/states-and-positive-functionals-on-an-involutive-algebra.html) |
@@ -85,7 +85,7 @@ The interpretation labels continue the category's sequence. The third and last e
 | the rotor conjugation, the double covers and the Lorentz action | [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) |
 | the bracket and the Jordan structure of the two halves | [Lie Algebras of Sesqualgebras](../articles_maths/lie-algebras-of-sesqualgebras.html) |
 | the K norm and the coincidence of the two null sets on the material sector | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
-| the topology of the null set and its two components | [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html) |
+| the topology of the N-null set and its two components | [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html) |
 
 Four physics companions are quoted and not rebuilt. The derivation of the weight from the Hermitian form, with the comparison against the Hilbert-space statement, is *The Born Rule from the Hermitian Form*. The geometry of the slice is *States, Observables and the Born Weight* and *The Fubini–Study Geometry and the Biquaternion Norm*. The norm-preservation theorem and its flow form are *Unitarity from Centrality*. What this entry adds to those four is the position of the sector in the category: which properties are inherited from the algebra, which from the involution that defines the sector, and which are the sector's alone. It also states the correspondence with the material sector, which is the previous entry of this section.
 
@@ -331,7 +331,7 @@ $$
 
 The identity is worth separating from its consequences. The form that defines the cone of the sector is the same form that measures how mixed a state is, up to the factor two. A pure state has $N=0$ and the maximally mixed state has $N=\tfrac14$, its largest value on the slice. **The two facts — that the cone cuts out the state space and that the form measures mixedness — are one fact**, because both are governed by the product of the two eigenvalues, $\eta_{+}\eta_{-}=\tfrac14(1-r^{2})$.
 
-**The state is a zero divisor exactly when it is pure.** An element of the algebra has an inverse exactly when its norm is not zero, so the states with $N\ne0$ are invertible and the states with $N=0$ are the zero divisors. The pure states are therefore the null elements of the sector, and the boundary of the ball is the intersection of the sector with the zero-divisor cone of the algebra. A mixed state has an inverse in the algebra; a pure state does not.
+**The state is a zero divisor exactly when it is pure.** An element of the algebra has an inverse exactly when its norm is not zero, so the states with $N\ne0$ are invertible and the states with $N=0$ are the zero divisors. The pure states are therefore the N-null elements of the sector, and the boundary of the ball is the intersection of the sector with the zero-divisor cone of the algebra. A mixed state has an inverse in the algebra; a pure state does not.
 
 The centre of the ball is the state with no direction. At $\vec s_{\Psi}=0$ the state is $\tfrac12e_t$, a central element, and its spectrum is degenerate. It is fixed by every rotor, no measurement distinguishes it, and it carries the maximal entropy $\ln2$ of the ball. It is also the state of maximal $N$ on the slice, so the directionless state is the one furthest from the cone's boundary as the sector's own form measures distance.
 
@@ -730,7 +730,7 @@ A superposition is therefore not a state in this sector either. The sum of two i
 
 Boundary. The entry does not construct the spinor module, does not state which spinor represents a given preparation, and does not derive the phase's disappearance from a dynamical argument. The rank-one map is quoted from the article on the spinor module, and the claim here is only that the sector's state is the image of it.
 
-### I.12.n — A Pure State Is a Null Element
+### I.12.n — A Pure State Is an N-Null Element
 
 Read: $N(\tilde\Pi_{\mathrm{id},++})=0,\quad N(\tilde\Pi_{\mathrm{id},--})=0$, $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},++})=1,\quad 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},--})=1$, and the zero-divisor cone.
 
@@ -738,7 +738,7 @@ The state of maximal information has zero weight in the sector's own form. The i
 
 **A pure state is a zero divisor and therefore has no inverse.** A mixed state is invertible in the algebra, and a pure state is not. The algebraic reading is that a maximal-information state cannot be undone by multiplication: there is no element whose product with it returns the unit. The statistical reading is that the pure state is the boundary of the cone, where the cone's interior structure degenerates.
 
-The old vocabulary of a "ray" is the geometric name for nullness. A ray in the module is a null direction in the sector, and the projective line of rays is the two-sphere of null elements modulo the phase. Two descriptions of one set, and the sector's description is the one that gives the set its cone and its metric.
+The old vocabulary of a "ray" is the geometric name for nullness. A ray in the module is a null direction in the sector, and the projective line of rays is the two-sphere of N-null elements modulo the phase. Two descriptions of one set, and the sector's description is the one that gives the set its cone and its metric.
 
 Boundary. Nullness here is nullness for the quaternionic norm of this algebra. It is not a statement that a pure state has zero energy, zero probability or zero norm for the Hermitian form, whose value on an idempotent is $\tfrac12$. Confusing the two forms produces the false statement that a pure state is "trivial".
 
@@ -918,7 +918,7 @@ An observable is an element, and its spectrum is two real numbers. Every Hermiti
 
 A state is an element of the same cone at unit weight. It is $\tfrac12(e_t+i\vec s_{\Psi})$ with $\lvert\vec s_{\Psi}\rvert\le1$, its eigenvalues are $\tfrac12(1\pm r)$, its purity is $\tfrac12(1+r^{2})$, and its mixedness is the norm: $S_{\mathrm{lin}}=2N$.
 
-The pure states are the null elements and the boundary of the ball. They are the idempotents, the zero divisors of the sector, and the extreme points of the convex set. The centre is the maximally mixed state and the fixed point of every rotor.
+The pure states are the N-null elements and the boundary of the ball. They are the idempotents, the zero divisors of the sector, and the extreme points of the convex set. The centre is the maximally mixed state and the fixed point of every rotor.
 
 The Born weight is the normalised Hermitian pairing. It is $h_t+\vec s_{\Psi}\cdot\vec h_\Psi$, and for a projector it is $\tfrac12(1+\vec u\cdot\vec s_{\Psi})$. Reality, positivity and normalisation follow from the algebra; that the numbers are frequencies does not.
 
@@ -971,7 +971,7 @@ The two entries of this section are one statement about one cone. A particle of 
 
 The geometry. [The Fubini–Study Geometry and the Biquaternion Norm](the-fubini-study-geometry-and-the-biquaternion-norm.html) treats the metric, the Kähler form and the distances; the ball, the purity, the entropy and the fidelity are stated here.
 
-The flow. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) proves the two normalisation theorems and the centrality of the unit.
+The flow. [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) proves the two normalisation theorems and the centrality of the unit.
 The cone of squares. [The Plain Bilinear Product, §The Biquaternion Algebra as a JB-Algebra](../articles_maths/the-plain-bilinear-product.html#the-biquaternion-algebra-as-a-jb-algebra) supplies the object behind the two conditions of this article: the positivity of a state is membership in the cone of squares of the symmetrised plain product, the unit-scalar condition is a hyperplane section of it, the pure states are its rank-one idempotents, and the Born weight is a positive functional normalised at the order unit.
 
 The previous entry of the section. [Four-Vectors and the Interval](four-vectors-and-the-interval.html) is the material sector read as spacetime, and its §*The Lorentz Action* is the action that the last section of this entry reads on the ball.

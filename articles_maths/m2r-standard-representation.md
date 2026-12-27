@@ -309,9 +309,9 @@ so the transpose corresponds to the linear involution that negates the coefficie
 | antisymmetric part | $q_t=q_y=q_z=0$ | $X=-X^{\mathsf T}$ | $1$ |
 | centre | $q_x=q_y=q_z=0$ | $X=\lambda I$ | $1$ |
 
-**The two isotropic planes.** The complex plane $\operatorname{span}\{e_t,\vec e_x\}$ is a copy of $\mathbb{C}$ inside the algebra, spanned by $I$ and $J$, and it is the only two-dimensional subalgebra on which the norm is definite. The planes $\operatorname{span}\{e_t,\vec e_y\}$ and $\operatorname{span}\{e_t,\vec e_z\}$ are copies of the split-complex numbers, on which the norm is indefinite and the idempotents live. The model shows the difference at a glance: $J$ is a rotation, $K$ and $D$ are reflections.
+**The two null planes.** The complex plane $\operatorname{span}\{e_t,\vec e_x\}$ is a copy of $\mathbb{C}$ inside the algebra, spanned by $I$ and $J$, and it is the only two-dimensional subalgebra on which the norm is definite. The planes $\operatorname{span}\{e_t,\vec e_y\}$ and $\operatorname{span}\{e_t,\vec e_z\}$ are copies of the split-complex numbers, on which the norm is indefinite and the idempotents live. The model shows the difference at a glance: $J$ is a rotation, $K$ and $D$ are reflections.
 
-**The isotropic lines.** The null cone of the norm meets $V$ in the cone $v_x^2=v_y^2+v_z^2$, of inertia $(1,2)$, and the rank-one matrices of the algebra are its projectivisation together with the scalar multiples of the idempotents. The isotropic lines of the algebra are therefore the two rulings of the Segre quadric, and no isotropic line is a subalgebra: the product of two isotropic elements is not isotropic in general.
+**The null lines.** The null cone of the norm meets $V$ in the cone $v_x^2=v_y^2+v_z^2$, of inertia $(1,2)$, and the rank-one matrices of the algebra are its projectivisation together with the scalar multiples of the idempotents. The null lines of the algebra are therefore the two rulings of the Segre quadric, and no null line is a subalgebra: the product of two null elements is not null in general.
 
 **The idempotent hyperboloid.** The idempotents other than $0$ and $e_t$ are the halved pure roots of one, $\tfrac12(e_t+\vec v)$ with $\langle\vec v\rangle_{\natural}=-1$, which is the one-sheeted hyperboloid $v_y^2+v_z^2=v_x^2+1$; under the model they are the rank-one projections of trace one. The two standard idempotents, from $\vec v=\pm\vec e_y$, are the projections onto the lines $\operatorname{span}(1,\pm1)$.
 
@@ -355,7 +355,7 @@ the Möbius transformation of the projective line, and the point $t=-d/c$ is sen
 6. The spectral trichotomy is decided by the sign of $q_y^2+q_z^2-q_x^2$, and the centraliser is $\mathbb{R}\times\mathbb{R}$, the dual numbers or $\mathbb{C}$ accordingly.
 7. The conjugation is the adjugate, the transpose is the reversal, and the inverse is the conjugate divided by the norm.
 8. Four forms coexist: the determinant form of inertia $(2,2)$, the trace form of inertia $(3,1)$, the positive definite Frobenius form and the Killing form of inertia $(2,1)$.
-9. The subspaces are matrix conditions, and the two isotropic planes are the copies of $\mathbb{C}$ and of the split-complex numbers.
+9. The subspaces are matrix conditions, and the two null planes are the copies of $\mathbb{C}$ and of the split-complex numbers.
 10. The minimal left ideals are the lines of $\mathbb{R}^2$, the invertibles act by Möbius transformations, and $\mathrm{PGL}_2(\mathbb{R})$ acts faithfully.
 
 ## Summary of Notation

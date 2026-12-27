@@ -89,7 +89,7 @@ $$
 
 **Proof.** $\tilde{Q}^{\natural} = \tilde{Q}$ on the subspace, so $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \tilde{Q}^2 = Q_t^2 e_t$, read as the split complex scalar $Q_t^2$.
 
-Two features are worth isolating. First, $\langle\cdot\rangle_{\natural}$ takes **split complex** values on the subspace: writing $Q_t = q_t + j q'_t$, one has $Q_t^2 = (q_t^2 + q'{}^2_0) + 2 j q_t q'_t$, real on the lines $q'_t = 0$ and $q_t = 0$ separately but not in general. Second, the real restriction in the basis $e_t, j$ has the matrix $\operatorname{diag}(1, 1)$ on the real part and $2 q_t q'_t$ on the split-imaginary part, so the associated quadratic form is **not** definite: this is the form $\langle\cdot\rangle_{\natural}$ restricted to the two-dimensional centre, and its isotropic lines are the light lines $Q_t = a \tilde\Pi_{\mathrm{id},++},\quad Q_t = a \tilde\Pi_{\mathrm{id},--}$.
+Two features are worth isolating. First, $\langle\cdot\rangle_{\natural}$ takes **split complex** values on the subspace: writing $Q_t = q_t + j q'_t$, one has $Q_t^2 = (q_t^2 + q'{}^2_0) + 2 j q_t q'_t$, real on the lines $q'_t = 0$ and $q_t = 0$ separately but not in general. Second, the real restriction in the basis $e_t, j$ has the matrix $\operatorname{diag}(1, 1)$ on the real part and $2 q_t q'_t$ on the split-imaginary part, so the associated quadratic form is **not** definite: this is the form $\langle\cdot\rangle_{\natural}$ restricted to the two-dimensional centre, and its null lines are the light lines $Q_t = a \tilde\Pi_{\mathrm{id},++},\quad Q_t = a \tilde\Pi_{\mathrm{id},--}$.
 
 ### Invertibles and Zero Divisors
 
@@ -185,7 +185,7 @@ $$
 \partial/\partial q_t\,u = \partial/\partial q'_t\,v, \qquad \partial/\partial q'_t\,u = \partial/\partial q_t\,v,
 $$
 
-and the twice differentiable functions that are harmonic in the split complex sense solve the wave equation $\partial^2/\partial q_t^2 f - \partial^2/\partial {q'_t}^2 f = 0$ rather than the Laplace equation. Embedded in $\mathbb{B}_{\mathrm{spl}}$, the centre inherits the restriction of the ambient Cauchy–Riemann operator of *Split-Biquaternion Analysis*, and on the centre that operator is the split complex Cauchy–Riemann operator above. The absence of an elliptic harmonic theory on the centre is the analytic expression of the indefiniteness of its split-biquaternion norm: the restricted form is $q_t^2 - q'{}^2_0$, of inertia $(1,1)$, and its isotropic directions are the two null lines of the zero divisors.
+and the twice differentiable functions that are harmonic in the split complex sense solve the wave equation $\partial^2/\partial q_t^2 f - \partial^2/\partial {q'_t}^2 f = 0$ rather than the Laplace equation. Embedded in $\mathbb{B}_{\mathrm{spl}}$, the centre inherits the restriction of the ambient Cauchy–Riemann operator of *Split-Biquaternion Analysis*, and on the centre that operator is the split complex Cauchy–Riemann operator above. The absence of an elliptic harmonic theory on the centre is the analytic expression of the indefiniteness of its split-biquaternion norm: the restricted form is $q_t^2 - q'{}^2_0$, of inertia $(1,1)$, and its null directions are the two null lines of the zero divisors.
 
 ## The Geometry of the Split Complex Subspace
 

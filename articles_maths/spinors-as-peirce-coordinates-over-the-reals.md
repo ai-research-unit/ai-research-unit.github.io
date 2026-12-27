@@ -177,7 +177,7 @@ For a real frame with subspaces $V_{k}$ of ranks $r_{k}$, every matrix splits in
 ## Further Reading
 
 - Richard S. Pierce, *Associative Algebras* (Springer, 1982), for Peirce coordinates and the corner decomposition of an algebra as an array of maps.
-- Elie Cartan, *The Theory of Spinors* (Hermann, 1966), for the classical construction of spinors as coordinates relative to a maximal isotropic family.
+- Elie Cartan, *The Theory of Spinors* (Hermann, 1966), for the classical construction of spinors as coordinates relative to a maximal null family.
 - Roger A. Horn and Charles R. Johnson, *Matrix Analysis* (Cambridge, 2013), for rank-one matrices, the trace form and its inertia.
 - [The Peirce Basis and the Corners over $\mathbb{R}$](the-peirce-basis-and-the-corners-over-r.html), for the corners and the frame that the coordinates use.
 - [Spinors as Peirce Coordinates in $n$ Dimensions](spinors-as-peirce-coordinates-in-n-dimensions.html), for the complex version of the same reading.

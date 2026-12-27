@@ -24,7 +24,7 @@ with real coordinates $q_t,q'_t\in\mathbb R$ and $\vec q,\vec q'\in\mathbb R^{3}
 | $\mathrm{Kr}$ | $\mathrm{Kr}(\tilde Q_1,\tilde Q_2)=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})$ | the same |
 | the central exchange | $J=L_{ie_t}$, $J^{2}=-\mathrm{id}$ | [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html) |
 | the trace functional | $2\,\mathrm{Sc}$ (the reduced trace coefficient) | [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html) |
-| the squaring map | $S(\tilde Q)=\tilde Q^{2}$ from $\mathbb B_\Phi$ to $\mathbb B_\Psi$ | [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) |
+| the squaring map | $S(\tilde Q)=\tilde Q^{2}$ from $\mathbb B_\Phi$ to $\mathbb B_\Psi$ | [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html) |
 
 ## The General Statements Evaluated in $\mathbb B$
 
@@ -55,7 +55,7 @@ The biquaternion algebra is the smallest instance in which all the general const
 
 ## Summary
 
-The biquaternion algebra realizes the general synthesis with $\mathbb B_\Psi$ and $\mathbb B_\Phi$ of dimension $4$ each, the central exchange $J=L_{ie_t}$ with $J^{2}=-\mathrm{id}$, $N$ complex with real restrictions of inertias $(1,3)$ and $(3,1)$, $H$ positive definite, $P^{+}=H^{+}$, $P^{-}=-H^{-}$, $\mathrm{Kr}=\pm N$ on the sectors, the discriminant changing sign under $J$, the two null cones exchanged by $J$, the material null cone parametrised by $2iq'_t$ times a rank-one Hermitian idempotent, and the squaring map with image the negative Lorentz cone.
+The biquaternion algebra realizes the general synthesis with $\mathbb B_\Psi$ and $\mathbb B_\Phi$ of dimension $4$ each, the central exchange $J=L_{ie_t}$ with $J^{2}=-\mathrm{id}$, $N$ complex with real restrictions of inertias $(1,3)$ and $(3,1)$, $H$ positive definite, $P^{+}=H^{+}$, $P^{-}=-H^{-}$, $\mathrm{Kr}=\pm N$ on the sectors, the discriminant changing sign under $J$, the two null cones exchanged by $J$, the material N-null cone parametrised by $2iq'_t$ times a rank-one Hermitian idempotent, and the squaring map with image the negative Lorentz cone.
 
 ## Summary of Notation
 
@@ -72,6 +72,6 @@ The biquaternion algebra realizes the general synthesis with $\mathbb B_\Psi$ an
 - [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The biquaternion lead.
 - [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html). The four forms on the two sectors.
 - [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html). The exchange and the sign rules.
-- [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html). The cones, idempotents and squaring map.
+- [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The cones, idempotents and squaring map.
 - [Similarity, Congruence and the Orbits on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html). The groups and orbits.
 - [What Transfers and What Does Not](synthesis-what-transfers-and-what-does-not.html). The instance classification.

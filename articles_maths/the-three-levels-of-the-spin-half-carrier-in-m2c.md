@@ -18,7 +18,7 @@ of real dimensions $2,4,8$, and the two predicates are $\det A$ and $\Delta=-4B^
 
 **Conventions.** $\mathsf M_2(\tilde Q)=Q_t\mathrm I_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$; the spin generators are $S_k=\tfrac12 iE_k=\tfrac12\sigma_k$, Hermitian, and the axis generator is $S\cdot n=\tfrac12n\cdot\sigma$. The projection is $P=\tfrac12(\mathrm I_2+n\cdot\sigma)$ and $P_{\perp}=\mathrm I_2-P$. $N=\det$, $B^2=\det-\tfrac14\tau^2$, $\Delta=-4B^2$.
 
-**Boundaries.** The predicates and the sectors are defined in [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
+**Boundaries.** The predicates and the sectors are defined in [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html). The carriers are [From the Spin to the Carriers and the Closures in $M_2(\mathbb{C})$](from-the-spin-to-the-carriers-and-the-closures-in-m2c.html). The sectors on the ideal are [The Spin-Half Biquaternion Space and the N-Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata-in-m2c.html). The $n=2$ spine is [The One-Sided Operators at $n=2$](the-one-sided-operators-at-n-2.html) and [The Two-Sided Operators and the Segre Cone at $n=2$](the-two-sided-operators-and-the-segre-cone-at-n-2.html), and the display is [$M_2(\mathbb{C})$ Pauli Representation : Operators](m2c-pauli-representation-operators.html).
 
 **Letters.** $P$ a rank-one projection, $\lambda$ a complex number, $\nu$ the companion nilpotent, $X_\pm$ the two parts of a Dirac spinor, $M$ the multiplier of an exchange.
 
@@ -108,7 +108,7 @@ verified on random pairs.
 
 **The witnesses.** $\det(\mathrm I_2+2E_1)=1+4=5$ and $B^2=5-1=4$, so $\Delta=-16$; verified. The matrix $P$ has $\det=0$, $\tau=1$, $B^2=-\tfrac14$, $\Delta=1$.
 
-**The doubly degenerate locus is the nilpotent cone.** $\det X=0$ and $\tau(X)=0$ together are $X^2-\tau X+\det\mathrm I_2=0$, that is $X^2=0$. So
+**The doubly N-null locus is the nilpotent cone.** $\det X=0$ and $\tau(X)=0$ together are $X^2-\tau X+\det\mathrm I_2=0$, that is $X^2=0$. So
 $$
 \Sigma_{00}=\{X:X^2=0\},
 $$
@@ -157,7 +157,7 @@ $$
 
 **The weight string.** At $n=2$ the string of the ideal is $(+\tfrac12,-\tfrac12)$. At order $n$ it is $(\tfrac{n-1}{2},\dots,-\tfrac{n-1}{2})$, and the spin is $\tfrac{n-1}{2}$.
 
-**The nilpotent cone.** At $n=2$ the doubly degenerate locus is a single nilpotent orbit. At order $n$ it is a union of orbits indexed by the partitions of $n$.
+**The nilpotent cone.** At $n=2$ the doubly N-null locus is a single nilpotent orbit. At order $n$ it is a union of orbits indexed by the partitions of $n$.
 
 ## Summary
 
@@ -184,4 +184,4 @@ Right multiplication by a transverse axis exchanges the two ideals, preserves th
 - [The Fierz–Kofink Identities and the Classification by the Bilinear Covariants in $M_2(\mathbb{C})$](the-fierz-kofink-identities-and-the-classification-by-the-bilinear-covariants-in-m2c.html), for the classification of spinors by the invariants.
 - [Introduction to the Spin-Half Biquaternion Space in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-in-m2c.html), for the family of planes and ideals.
 - [The Spin-Half Biquaternion Space and the Radial Split in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-radial-split-in-m2c.html), for the eigenvalues of an ideal element.
-- [The Spin-Half Biquaternion Space and the Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-regular-and-radial-strata-in-m2c.html), for the sector table read in full.
+- [The Spin-Half Biquaternion Space and the N-Regular and Radial Strata in $M_2(\mathbb{C})$](the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata-in-m2c.html), for the sector table read in full.

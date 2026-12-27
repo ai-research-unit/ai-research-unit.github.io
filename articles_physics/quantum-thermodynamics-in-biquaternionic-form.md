@@ -265,7 +265,7 @@ with the remainder confirmed to the stated order across seven decades of $N$. So
 
 **Unattainability itself is imported, and honestly so.** "In a finite number of operations" quantifies over operations, and no algebraic identity constrains how many are allowed or what they cost. What the algebra supplies is the geometric half. The boundary $N=0$ is a level set of $N$, every reversible motion preserves $N$, so no reversible process moves along the thermal curve at all — the result of *What the Biquaternion Algebra Cannot Do*, where the Gibbs path is shown to lie on no orbit of the reversible group. In this setting the unattainability formulation is therefore **equivalent to "the thermal path is not an orbit"**, and the resource bound that turns it into a law about engines is added from outside.
 
-**The absolute-entropy form fails, and the algebra makes the failure exact.** Both statements above presumed $|\vec h_\Psi|>0$. Take instead a Hamiltonian with no vector part, $\tilde H_{\Psi,\mathrm{ham}}=h_t e_t$, a pure central element. Its levels coincide, the spectrum is doubly degenerate, and
+**The absolute-entropy form fails, and the algebra makes the failure exact.** Both statements above presumed $|\vec h_\Psi|>0$. Take instead a Hamiltonian with no vector part, $\tilde H_{\Psi,\mathrm{ham}}=h_t e_t$, a pure central element. Its levels coincide, the spectrum is doubly N-null, and
 
 $$
 Z=2e^{-\beta h_t},\qquad

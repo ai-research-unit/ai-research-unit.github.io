@@ -50,7 +50,7 @@ $$
 $$
 with the measures normalised so that both sides have total mass $1$ when $f=1$.
 
-**Proof.** The map of the proposition is a covering of the regular set onto its image, of degree $\lvert W\rvert$, and the complement of the image is the set of singular elements, of measure zero. Fubini over $T\times G/T$, the invariance of $f$, and the Jacobian of the proposition give the formula.
+**Proof.** The map of the proposition is a covering of the N-regular set onto its image, of degree $\lvert W\rvert$, and the complement of the image is the set of singular elements, of measure zero. Fubini over $T\times G/T$, the invariance of $f$, and the Jacobian of the proposition give the formula.
 
 **Corollary ($SU(2)$).** For $G=SU(2)$, with $t$ parametrised by $\theta\in[0,2\pi]$ so that $t=\operatorname{diag}(e^{i\theta/2},e^{-i\theta/2})$,
 $$
@@ -130,7 +130,7 @@ Fifth, in the manuscript of Masullo the hypothesis $\digamma_{\mathrm{tst}}(C_F^
 
 ## Summary
 
-The orbital integral $O_\gamma(f)=\int_{G_\gamma\backslash G}f(g^{-1}\gamma g)$ is the weight of a conjugacy class in the geometric side of a trace formula, and for a torus it is the evaluation $f(\gamma)$. The Weyl integration formula computes the integral over a compact group as an integral over a maximal torus against the square of the Weyl denominator, which is the Jacobian of the conjugation map; for $SU(2)$ the denominator is $\lvert1-e^{i\theta}\rvert$, the weight is $\pi^{-1}\sin^{2}(\theta/2)$, and the orthonormality of the characters was verified to $7\cdot10^{-31}$ on $100$ pairs. The geometric expansion writes the trace as a sum over conjugacy classes of the covolume of the centraliser times the orbital integral. For a torus it is Poisson summation; for a compact hyperbolic surface it is Selberg's formula, whose weights $\ell(\gamma)/2\sinh(\ell(\gamma)/2)$ are the Weyl denominators of the tori that contain the closed geodesics. The failures are the non-regular elements, the unipotent classes, the continuous spectrum of a non-compact quotient, the trace-class condition and the divergence of the identity term.
+The orbital integral $O_\gamma(f)=\int_{G_\gamma\backslash G}f(g^{-1}\gamma g)$ is the weight of a conjugacy class in the geometric side of a trace formula, and for a torus it is the evaluation $f(\gamma)$. The Weyl integration formula computes the integral over a compact group as an integral over a maximal torus against the square of the Weyl denominator, which is the Jacobian of the conjugation map; for $SU(2)$ the denominator is $\lvert1-e^{i\theta}\rvert$, the weight is $\pi^{-1}\sin^{2}(\theta/2)$, and the orthonormality of the characters was verified to $7\cdot10^{-31}$ on $100$ pairs. The geometric expansion writes the trace as a sum over conjugacy classes of the covolume of the centraliser times the orbital integral. For a torus it is Poisson summation; for a compact hyperbolic surface it is Selberg's formula, whose weights $\ell(\gamma)/2\sinh(\ell(\gamma)/2)$ are the Weyl denominators of the tori that contain the closed geodesics. The failures are the N-null elements, the unipotent classes, the continuous spectrum of a non-compact quotient, the trace-class condition and the divergence of the identity term.
 
 ## Summary of Notation
 

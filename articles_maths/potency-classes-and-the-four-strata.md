@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The four strata of regularity and radiality are related to the shape of an element under squaring: nilpotent, idempotent or unipotent. This article defines the potency classes on an algebra with involution, proves the classification where the reduced polynomial is quadratic with constant term the norm, and records the biquaternion and quaternion instances. The biquaternion classification is [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html); the present article states the general version. The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
+The four strata of n-regularity and radiality are related to the shape of an element under squaring: nilpotent, idempotent or unipotent. This article defines the potency classes on an algebra with involution, proves the classification where the reduced polynomial is quadratic with constant term the norm, and records the biquaternion and quaternion instances. The biquaternion classification is [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html); the present article states the general version. The material sector of the finite-dimensional wing is derived from the informational sector $A^{+}$ in [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html); the wing lead is [Finite-Dimensional Material Theory: The Material Sector, Forms and Strata](material-theory-the-material-sector-forms-and-strata.html).
 
 **Conventions.** $(A,\sigma)$ is a finite-dimensional unital associative real algebra with involution, $A^{-}$ is its material sector, $N$ is the algebra norm, and $Z(A)$ is the centre. In the degree-two case the reduced polynomial of $x\in A^{-}$ is $p_x(\eta)=\eta^{2}-\tau(x)\eta+\nu(x)$ with $\nu(x)=N(x)$; its discriminant is $\Delta(x)=\tau(x)^{2}-4N(x)$.
 
@@ -21,12 +21,12 @@ The rescaling scalar $\alpha$ lies in the centre; in the biquaternion algebra th
 
 ## The Classification in the Degree-Two Case
 
-**Theorem (strata and potency).** Assume every $x\in A^{-}$ has reduced polynomial $p_x(\eta)=\eta^{2}-\tau(x)\eta+N(x)$ and that $\tau(x)$ lies in the centre and is a central scalar (as in the quaternion, split-quaternion and biquaternion algebras; the split-biquaternion algebra has a quartic reduced polynomial (its norm is still quadratic) and is not in this list). Then, with the four strata of [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html) defined by $N$ and $\Delta=\tau^{2}-4N$:
+**Theorem (strata and potency).** Assume every $x\in A^{-}$ has reduced polynomial $p_x(\eta)=\eta^{2}-\tau(x)\eta+N(x)$ and that $\tau(x)$ lies in the centre and is a central scalar (as in the quaternion, split-quaternion and biquaternion algebras; the split-biquaternion algebra has a quartic reduced polynomial (its norm is still quadratic) and is not in this list). Then, with the four strata of [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html) defined by $N$ and $\Delta=\tau^{2}-4N$:
 
-- (a) $x\in\Sigma_{11}$ (regular radial) if and only if $x$ is apotent.
-- (b) $x\in\Sigma_{10}$ (regular non-radial) if and only if $x$ is a scaled unipotent.
-- (c) $x\in\Sigma_{01}$ (non-regular radial) if and only if $x$ is a scaled idempotent.
-- (d) $x\in\Sigma_{00}$ (non-regular non-radial) if and only if $x$ is nilpotent.
+- (a) $x\in\Sigma_{11}$ (N-regular radial) if and only if $x$ is apotent.
+- (b) $x\in\Sigma_{10}$ (N-regular non-radial) if and only if $x$ is a scaled unipotent.
+- (c) $x\in\Sigma_{01}$ (N-null radial) if and only if $x$ is a scaled idempotent.
+- (d) $x\in\Sigma_{00}$ (N-null non-radial) if and only if $x$ is nilpotent.
 
 *Proof.* Write $p_x(\eta)=\eta^{2}-\tau\eta+N$.
 - If $N=0$ and $\tau=0$, then $p_x(\eta)=\eta^{2}$ and $x^{2}=0$; conversely $x^{2}=0$ gives $N=0$ and $\tau=0$ (the constant term and the linear coefficient vanish). This is (d).
@@ -42,7 +42,7 @@ The rescaling scalar $\alpha$ lies in the centre; in the biquaternion algebra th
 
 *Proof.* If $e\in A^{-}$ and $e^{2}=e$, then $\sigma(e)=\sigma(e^{2})=\sigma(e)^{2}=(-e)^{2}=e^{2}=e$, while $\sigma(e)=-e$; hence $e=0$. This is [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html), §*Idempotents and Nilpotents*.
 
-Thus the scaled idempotents of $\Sigma_{01}$ are not idempotents in $A^{-}$; they are central multiples of idempotents in $A$. For example in $\mathbb B_\Phi$ a non-regular radial element $\tilde Q$ has $Q_t\neq0$ and $e=\tilde Q/(2Q_t)$ is an idempotent of $\mathbb B$ with $e\notin\mathbb B_\Phi$ when $\mathrm{Im}(Q_t)\neq0$.
+Thus the scaled idempotents of $\Sigma_{01}$ are not idempotents in $A^{-}$; they are central multiples of idempotents in $A$. For example in $\mathbb B_\Phi$ an N-null radial element $\tilde Q$ has $Q_t\neq0$ and $e=\tilde Q/(2Q_t)$ is an idempotent of $\mathbb B$ with $e\notin\mathbb B_\Phi$ when $\mathrm{Im}(Q_t)\neq0$.
 
 **Nilpotents.** In the biquaternion material sector $\Sigma_{00}=\{0\}$, so the only nilpotent is $0$ and the nilpotent class is trivial; in an algebra where $A^{-}$ contains a non-zero square-zero element (the symplectic $M_2(\mathbb R)$ example), $\Sigma_{00}$ is non-trivial. The general statement is the theorem above; the non-emptiness of each class is a property of the instance.
 
@@ -80,7 +80,7 @@ The potency classes are nilpotent, idempotent, scaled idempotent, unipotent, sca
 
 ## Further Reading
 
-- [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). The four strata.
+- [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html). The four strata.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html). The biquaternion classification.
 - [The Product Split between the Two Sectors](the-product-split-between-the-two-sectors.html). Idempotents and nilpotents in $A^{-}$.
 - [The Squaring Map and its Singularities](the-squaring-map-and-its-singularities.html). The map $x\mapsto x^{2}$.

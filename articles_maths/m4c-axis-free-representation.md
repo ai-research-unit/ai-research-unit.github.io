@@ -474,7 +474,7 @@ The determinant of a sum is not the sum of the determinants; a sum of two invert
 
 **The doubling rule.** Every quantity of the $2\times2$ size changes in one of three ways at the $4\times4$ size.
 
-| Quantity | Entry size | Regular size | Rule |
+| Quantity | Entry size | N-Regular size | Rule |
 |---|---|---|---|
 | trace | $2Q_t$ | $4Q_t$ | double |
 | the determinant of the image | $\langle\tilde Q\rangle_{\natural}$ | $\langle\tilde Q\rangle_{\natural}^2$ | square |

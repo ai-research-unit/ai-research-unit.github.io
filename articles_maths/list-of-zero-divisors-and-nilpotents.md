@@ -30,10 +30,10 @@ Every nonzero nilpotent is a zero divisor, since $a \cdot a^{n-1} = 0$ with $a^{
 | $k[x]/(x^n)$ | $x$, with $x^n = 0$ | $n$ | *Examples of Rings and Fields* |
 | $\mathbb{F}_2[C_2]$ | $x + 1$, with $(x+1)^2 = 0$ | $2$ | *Examples of Rings and Fields* |
 | $M_2(\mathbb{R})$ | the strictly upper triangular $N = E_{12}$ | $2$ | *Matrix Algebras* |
-| $\mathbb{B}$, the biquaternions | the pure zero divisors satisfying $\tilde{Q}^2 = 0$ | $2$ | *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors* |
+| $\mathbb{B}$, the biquaternions | the pure zero divisors satisfying $\tilde{Q}^2 = 0$ | $2$ | *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors* |
 | $\mathbb{Z}/12\mathbb{Z}$ | $6$, with $6^2 = 0$ | $2$ | *Modular Arithmetic and the Ring of Residues* |
 
-The nilpotents of a commutative ring form an ideal, the nilradical, which is the intersection of the prime ideals; this is developed in *Reduced Rings and the Nilradical* and *Rings*. In $\mathbb{B}$ the nilpotents are exactly the pure zero divisors, the elements with vanishing scalar part and $\tilde{Q}^2 = 0$, and they form the nilpotent cone of real dimension $4$ described in *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*; a nilpotent element carries the glyph $\tilde Q_{\mathrm{nil}}$ where the nilpotency is the point (§*The Nilpotent Convention* of *Special Element and Peirce Conventions*).
+The nilpotents of a commutative ring form an ideal, the nilradical, which is the intersection of the prime ideals; this is developed in *Reduced Rings and the Nilradical* and *Rings*. In $\mathbb{B}$ the nilpotents are exactly the pure zero divisors, the elements with vanishing scalar part and $\tilde{Q}^2 = 0$, and they form the nilpotent cone of real dimension $4$ described in *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors*; a nilpotent element carries the glyph $\tilde Q_{\mathrm{nil}}$ where the nilpotency is the point (§*The Nilpotent Convention* of *Special Element and Peirce Conventions*).
 
 ## The Idempotent Zero Divisors
 
@@ -67,7 +67,7 @@ The torsion case is where the three kinds of zero divisor separate most cleanly:
 | Ring | Nilpotents | Idempotent zero divisors | Introduced in |
 |---|---|---|---|
 | $M_2(\mathbb{R})$ | yes: the nilpotent matrices with $N^2 = 0$ | yes: $E_{11}$, $E_{22}$ | *Matrix Algebras* |
-| $\mathbb{B}$, the biquaternions | yes: the pure zero divisors | yes: the complex multiples of the idempotents | *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors* |
+| $\mathbb{B}$, the biquaternions | yes: the pure zero divisors | yes: the complex multiples of the idempotents | *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors* |
 | $\mathbb{B}_{\mathrm{spl}}$, the split-biquaternions | no nonzero nilpotents | yes: $\pi_x$, $\pi_y$ | *Split-Biquaternion Zero Divisors* |
 | $\mathbb{H}$ | none | none | *Quaternion Algebra* |
 | the upper triangular matrices | yes: the strictly upper triangular matrices | yes: the diagonal idempotents | *Matrix Algebras* |
@@ -75,7 +75,7 @@ The torsion case is where the three kinds of zero divisor separate most cleanly:
 
 The two eight-dimensional cases are the contrast the corpus records: $\mathbb{B}$ has both kinds, since the vanishing of its norm produces nilpotents as well as idempotents, while $\mathbb{B}_{\mathrm{spl}}$ has only the idempotents, since it is isomorphic to the product $\mathbb{H} \oplus \mathbb{H}$ of two division rings and a product of division rings has no nonzero nilpotents. The matrix ring $M_2(\mathbb{R})$ is semisimple and has no nonzero nilpotent ideal, yet it has nilpotent elements: semisimplicity forbids a nilpotent ideal and not a nilpotent element.
 
-In $\mathbb{B}$ the two kinds are the two strata of the punctured null cone. Both the non-zero nilpotents and the complex multiples of the non-trivial idempotents are zero divisors and non-invertible, and both have $N=0$. They differ in the spectral condition: $B^2=0$ for the nilpotents and $B^2\neq0$ for the idempotents. *Introduction to the Four Strata of Regularity and Radiality* gives the status table.
+In $\mathbb{B}$ the two kinds are the two strata of the punctured N-null cone. Both the non-zero nilpotents and the complex multiples of the non-trivial idempotents are zero divisors and non-invertible, and both have $N=0$. They differ in the spectral condition: $B^2=0$ for the nilpotents and $B^2\neq0$ for the idempotents. *Introduction to the Four Strata of N-Regularity and Radiality* gives the status table.
 
 ## The Reduced Rings
 

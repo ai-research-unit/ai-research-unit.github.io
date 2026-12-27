@@ -64,7 +64,7 @@ $$
 
 **Proof.** The computation $C^{T}\operatorname{diag}(1,1)C = \operatorname{diag}(1,-1)$ is the displayed one; a diagonal matrix $\operatorname{diag}(d_{1},\dots,d_{n})$ with $d_{i} \neq 0$ is congruent to the identity through $\operatorname{diag}(c_{1},\dots,c_{n})$ with $c_{i}^{2} = d_{i}^{-1}$, which exists because $\mathbb{C}$ is closed under square roots. The two propositions together are the reason the layer distinguishes the Hermitian from the bilinear reading of the same diagonal matrix.
 
-**Corollary.** Over a general field with an involution the classification is by the **Witt class**: two forms are congruent when they have the same Witt index and the same anisotropic part, and the classes form the Witt group of the layer, *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint*; the cancellation that makes the decomposition invariant is *Witt's Theorems*.
+**Corollary.** Over a general field with an involution the classification is by the **Witt class**: two forms are congruent when they have the same Witt index and the same null-free part, and the classes form the Witt group of the layer, *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint*; the cancellation that makes the decomposition invariant is *Witt's Theorems*.
 
 ## The Transport of the Operators
 

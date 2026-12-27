@@ -197,4 +197,4 @@ The invariant changes with the rank. A rank-zero flow has a circulation that is 
 - A. C. Eringen, *Theory of Micropolar Fluids*, J. Math. Mech. 16 (1966), 1–18 — the modern formulation, with the couple stress and the moment balance.
 - J. Weyssenhoff and A. Raabe, *Relativistic Dynamics of Spin-Fluids and Spin-Particles*, Acta Phys. Pol. 9 (1947), 7–18 — the relativistic spinning fluid, and the Frenkel condition as its constraint.
 - H. K. Moffatt, *Magnetic Field Generation in Electrically Conducting Fluids*, Cambridge University Press, 1978 — the helicity and its conservation, which is the invariant of the rank-two case.
-- J. L. Ericksen, "Theory of anisotropic fluids," *Transactions of the Society of Rheology* 4 (1960) 29–39, for the anisotropic fluid and the orientation field that a triad carries.
+- J. L. Ericksen, "Theory of null-free fluids," *Transactions of the Society of Rheology* 4 (1960) 29–39, for the null-free fluid and the orientation field that a triad carries.

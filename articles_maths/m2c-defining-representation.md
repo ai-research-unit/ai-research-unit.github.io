@@ -21,7 +21,7 @@
 | the spinor | the alternating form $\omega$ and the action of $\mathrm{SL}_2(\mathbb{C})$ | the Weyl spinor and its null vector | complex $2$ |
 | the two-level state model | the definite $H$ and the action of $\mathrm{SU}(2)$ | the state space, the Bloch ball and its sphere | real $3$ |
 
-**Boundaries.** The space, its two scalar structures, the complex structure $J$ and the norm are *The Complex Two-Dimensional Space*; the three forms with their Gram matrices, their isometry groups and their isotropic sets are *The Three Canonical Forms on $\mathbb{C}^2$*; the lattice of subspaces, the dual and the incidence are *The Subspaces of $\mathbb{C}^2$*; the endomorphism algebra, the conjugate-linear maps, $\mathrm{GL}_2(\mathbb{C})$, $\mathrm{PGL}_2(\mathbb{C})$ and the centraliser of $J$ are *The Endomorphisms of $\mathbb{C}^2$*; the Hopf fibration is *The Unit Sphere and the Hopf Fibration*, the Grassmannians are *Grassmannians and Stiefel Manifolds*, and the general theory of holomorphic functions of two variables is *Several Complex Variables*. The operators $L_{u}R_{\digamma_{\mathrm{map}}}$, their composition, their length and their adjoints are the companion article. Nothing of the algebra's own structure theory is repeated: the Peirce frame, the determinant of an element and the four norms are the biquaternion pair.
+**Boundaries.** The space, its two scalar structures, the complex structure $J$ and the norm are *The Complex Two-Dimensional Space*; the three forms with their Gram matrices, their isometry groups and their null sets are *The Three Canonical Forms on $\mathbb{C}^2$*; the lattice of subspaces, the dual and the incidence are *The Subspaces of $\mathbb{C}^2$*; the endomorphism algebra, the conjugate-linear maps, $\mathrm{GL}_2(\mathbb{C})$, $\mathrm{PGL}_2(\mathbb{C})$ and the centraliser of $J$ are *The Endomorphisms of $\mathbb{C}^2$*; the Hopf fibration is *The Unit Sphere and the Hopf Fibration*, the Grassmannians are *Grassmannians and Stiefel Manifolds*, and the general theory of holomorphic functions of two variables is *Several Complex Variables*. The operators $L_{u}R_{\digamma_{\mathrm{map}}}$, their composition, their length and their adjoints are the companion article. Nothing of the algebra's own structure theory is repeated: the Peirce frame, the determinant of an element and the four norms are the biquaternion pair.
 
 **Conventions.** The space is $V=\mathbb{C}^2$ with the complex basis $e_1,e_2$ and the coordinates
 $$
@@ -222,9 +222,9 @@ $$
 
 ### The Three Structures
 
-**Definition.** The three canonical forms of the carrier are $H$, $B$ and $\omega$ above. Their properties are proved in *The Three Canonical Forms on $\mathbb{C}^2$*; the table collects them with the two entries this article needs, the isometry group and the isotropic set.
+**Definition.** The three canonical forms of the carrier are $H$, $B$ and $\omega$ above. Their properties are proved in *The Three Canonical Forms on $\mathbb{C}^2$*; the table collects them with the two entries this article needs, the isometry group and the null set.
 
-| Form | Kind | Isotropic set | Isometry group |
+| Form | Kind | Null set | Isometry group |
 |---|---|---|---|
 | $H$ | Hermitian, definite | $\{0\}$ | $\mathrm{U}(2)$ |
 | $B$ | symmetric bilinear | two complex lines | $\mathrm{O}(2,\mathbb{C})$ |
@@ -339,27 +339,27 @@ $$
 $$
 \langle M,N\rangle=\tfrac12\bigl(w_{11}z_{22}+z_{11}w_{22}-w_{12}z_{21}-z_{12}w_{21}\bigr),
 $$
-and it is nondegenerate; the cone $\mathcal{C}$ is its isotropic cone.
+and it is nondegenerate; the cone $\mathcal{C}$ is its null cone.
 
-*Proof.* The polar form is computed from $\det(M+N)-\det M-\det N$ and is symmetric and bilinear. Nondegeneracy: paired with $I_2$ it reads $\tfrac12\operatorname{tr}N$, with $E_{11}-E_{22}$ it reads $\tfrac12(z_{22}-z_{11})$, with $E_{12}$ it reads $-\tfrac12 z_{21}$ and with $E_{21}$ it reads $-\tfrac12 z_{12}$, four independent functionals of $N$, so no nonzero $M$ is orthogonal to every $N$. The isotropy is $\det M=\langle M,M\rangle=0$. ∎
+*Proof.* The polar form is computed from $\det(M+N)-\det M-\det N$ and is symmetric and bilinear. Nondegeneracy: paired with $I_2$ it reads $\tfrac12\operatorname{tr}N$, with $E_{11}-E_{22}$ it reads $\tfrac12(z_{22}-z_{11})$, with $E_{12}$ it reads $-\tfrac12 z_{21}$ and with $E_{21}$ it reads $-\tfrac12 z_{12}$, four independent functionals of $N$, so no nonzero $M$ is orthogonal to every $N$. The null condition is $\det M=\langle M,M\rangle=0$. ∎
 
-### The Isotropic Lines
+### The Null Lines
 
-**The alternating form has no isotropic line and the symmetric form has two, and the two are visible on the cone.**
+**The alternating form has no null line and the symmetric form has two, and the two are visible on the cone.**
 
-**Remark (the automatic vanishing of $\omega$).** Because $\omega$ is alternating, $u^{\mathsf T}J_2u=0$ for every $u$. **The identity $u^{\mathsf T}J_2u=0$ is therefore not a condition and defines no subset**: the isotropic lines that cut the cone are those of the symmetric form $B$, and they are the solutions of $u^{\mathsf T}u=u_1^{2}+u_2^{2}=0$.
+**Remark (the automatic vanishing of $\omega$).** Because $\omega$ is alternating, $u^{\mathsf T}J_2u=0$ for every $u$. **The identity $u^{\mathsf T}J_2u=0$ is therefore not a condition and defines no subset**: the null lines that cut the cone are those of the symmetric form $B$, and they are the solutions of $u^{\mathsf T}u=u_1^{2}+u_2^{2}=0$.
 
-**Definition.** The **isotropic lines** of $B$ are $\ell_{\pm}=\mathbb{C}(e_1\pm ie_2)$, and they are the only two: $u_2^{2}=-u_1^{2}$ forces $u_2=\pm iu_1$.
+**Definition.** The **null lines** of $B$ are $\ell_{\pm}=\mathbb{C}(e_1\pm ie_2)$, and they are the only two: $u_2^{2}=-u_1^{2}$ forces $u_2=\pm iu_1$.
 
-**Proposition (the isotropic columns and the transpose square).** For $T=L_{u}R_{\digamma_{\mathrm{map}}}=u\digamma_{\mathrm{map}}^{\mathsf T}$ and $\sigma=u^{\mathsf T}u$,
+**Proposition (the null columns and the transpose square).** For $T=L_{u}R_{\digamma_{\mathrm{map}}}=u\digamma_{\mathrm{map}}^{\mathsf T}$ and $\sigma=u^{\mathsf T}u$,
 $$
 T^{\mathsf T}T=\sigma\,\digamma_{\mathrm{map}}\digamma_{\mathrm{map}}^{\mathsf T},\qquad TT^{\mathsf T}=\tau\,uu^{\mathsf T},\quad \tau=\digamma_{\mathrm{map}}^{\mathsf T}\digamma_{\mathrm{map}} ,
 $$
-so $T^{\mathsf T}T=0$ exactly when the column $u$ lies on one of the two isotropic lines, and $TT^{\mathsf T}=0$ exactly when the row $\digamma_{\mathrm{map}}$ lies on one of the two isotropic lines of the dual.
+so $T^{\mathsf T}T=0$ exactly when the column $u$ lies on one of the two null lines, and $TT^{\mathsf T}=0$ exactly when the row $\digamma_{\mathrm{map}}$ lies on one of the two null lines of the dual.
 
-*Proof.* $T^{\mathsf T}=\digamma_{\mathrm{map}} u^{\mathsf T}$, so $T^{\mathsf T}T=\digamma_{\mathrm{map}}\,(u^{\mathsf T}u)\,\digamma_{\mathrm{map}}^{\mathsf T}=\sigma\,\digamma_{\mathrm{map}}\digamma_{\mathrm{map}}^{\mathsf T}$, the scalar commuting with the two columns. The matrix $\digamma_{\mathrm{map}}\digamma_{\mathrm{map}}^{\mathsf T}$ is nonzero for $\digamma_{\mathrm{map}}\neq0$, so the vanishing is exactly $\sigma=0$, which is the isotropy of the column; the second statement is the same computation with the two slots exchanged.
+*Proof.* $T^{\mathsf T}=\digamma_{\mathrm{map}} u^{\mathsf T}$, so $T^{\mathsf T}T=\digamma_{\mathrm{map}}\,(u^{\mathsf T}u)\,\digamma_{\mathrm{map}}^{\mathsf T}=\sigma\,\digamma_{\mathrm{map}}\digamma_{\mathrm{map}}^{\mathsf T}$, the scalar commuting with the two columns. The matrix $\digamma_{\mathrm{map}}\digamma_{\mathrm{map}}^{\mathsf T}$ is nonzero for $\digamma_{\mathrm{map}}\neq0$, so the vanishing is exactly $\sigma=0$, which is the null condition of the column; the second statement is the same computation with the two slots exchanged.
 
-**The isotropic columns are the null directions of the operator.** A member of the cone with an isotropic column has $T^{\mathsf T}T=0$, hence is **isotropic** for the transpose form of the operator space, $\langle T,T\rangle=\operatorname{tr}(T^{\mathsf T}T)=0$. **This is isotropy and not nilpotence**: $T^{2}=\digamma_{\mathrm{map}}(u)T$ vanishes only when $\digamma_{\mathrm{map}}(u)=0$, which is a second condition on the row and not on the column, so a member with an isotropic column and $\digamma_{\mathrm{map}}(u)\neq0$ is a rank-one matrix that is null without being nilpotent. **The two isotropic lines of $B$ are therefore the two directions on which the operator becomes null for the transpose form**, and this is the only place where the isotropy of $B$ is visible as a property of an operator rather than as a property of a vector.
+**The null columns are the null directions of the operator.** A member of the cone with a null column has $T^{\mathsf T}T=0$, hence is **null** for the transpose form of the operator space, $\langle T,T\rangle=\operatorname{tr}(T^{\mathsf T}T)=0$. **This is being null and not nilpotence**: $T^{2}=\digamma_{\mathrm{map}}(u)T$ vanishes only when $\digamma_{\mathrm{map}}(u)=0$, which is a second condition on the row and not on the column, so a member with a null column and $\digamma_{\mathrm{map}}(u)\neq0$ is a rank-one matrix that is null without being nilpotent. **The two null lines of $B$ are therefore the two directions on which the operator becomes null for the transpose form**, and this is the only place where the null elements of $B$ are visible as a property of an operator rather than as a property of a vector.
 
 ## The Hermitian Cone and the Light Cone
 
@@ -617,6 +617,6 @@ The space is the defining module of $\mathrm{SL}_2(\mathbb{C})$, the Weyl spinor
 
 ## Further Reading
 
-*The Complex Two-Dimensional Space* fixes the space, its two scalar structures, the standard complex basis and the complex structure and norm, and is the entry point of the category. *$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms* is the second article of this trio: the three pairings of two columns, their six real forms, the two pairings of two operators, the determinant as a quadratic form and the four norms. *$M_2(\mathbb{C})$ Defining Representation : Operators* is the third: the two-sided family and its semigroup. *The Three Canonical Forms on $\mathbb{C}^2$* proves the properties of $H$, $B$ and $\omega$, their Gram matrices, their isometry groups and their isotropic sets. *The Realification of $\mathbb{C}^2$* is a separate article of the corpus and is not used here: **this trio reads the carrier as a complex space of dimension two and every operator as a $2\times2$ complex matrix**, and no object of the three articles is a matrix of size four or a quadruple of real coordinates.
+*The Complex Two-Dimensional Space* fixes the space, its two scalar structures, the standard complex basis and the complex structure and norm, and is the entry point of the category. *$M_2(\mathbb{C})$ Defining Representation : Products, Forms and Norms* is the second article of this trio: the three pairings of two columns, their six real forms, the two pairings of two operators, the determinant as a quadratic form and the four norms. *$M_2(\mathbb{C})$ Defining Representation : Operators* is the third: the two-sided family and its semigroup. *The Three Canonical Forms on $\mathbb{C}^2$* proves the properties of $H$, $B$ and $\omega$, their Gram matrices, their isometry groups and their null sets. *The Realification of $\mathbb{C}^2$* is a separate article of the corpus and is not used here: **this trio reads the carrier as a complex space of dimension two and every operator as a $2\times2$ complex matrix**, and no object of the three articles is a matrix of size four or a quadruple of real coordinates.
 
 On the algebra side, *Duo-Complex Numbers* is the two-dimensional nonunital algebra on this carrier, and *Reduced Biquaternions* is the commutative algebra on it. *$M_2(\mathbb{C})$ Pauli Representation* and its operators companion read $\mathbb{B}\cong M_2(\mathbb{C})$ as a set of matrices, with the frame, the Peirce decomposition, the trace, the determinant, the projectors, the adjugate and the norms. The companion of this article is *$M_2(\mathbb{C})$ Defining Representation : Operators*, which treats $L_{u}R_{\digamma_{\mathrm{map}}}$ as an operator, its composition, its length, its adjoints and the two cones as sets of operators. For the general size, *$M_4(\mathbb{C})$ Pauli Representation* gives the rank criterion and the determinantal variety, of which §*The Bilinear Cone and the Segre Quadric* is the two-dimensional case. For the analysis of the space, *Several Complex Variables* is the general theory and *Analysis on $\mathbb{C}^2$* its two-variable case.

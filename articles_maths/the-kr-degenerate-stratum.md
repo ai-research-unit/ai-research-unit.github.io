@@ -11,7 +11,7 @@ $$
 
 It is a real cone of real codimension one, smooth off its apex, and its partner is *The Kr-regular stratum*. The two articles carry the partition of *Kr-Regularity and Degeneracy in the Biquaternion Algebra*; the spectral condition is not used as a subdivision, and §*Why There Is No Spectral Split* of that article gives the four reasons.
 
-The stratum is **not homogeneous algebraically**. It splits by the algebraic norm into the **doubly null set** $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N$, which is the Peirce lines together with the origin, and the **isotropic units** $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$. That split is the trace of the algebraic partition, zero divisors against units, and it is the only refinement of the stratum that the corpus uses.
+The stratum is **not homogeneous algebraically**. It splits by the algebraic norm into the **doubly null set** $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N$, which is the Peirce lines together with the origin, and the **null units** $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$. That split is the trace of the algebraic partition, zero divisors against units, and it is the only refinement of the stratum that the corpus uses.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, of complex dimension four and real dimension eight, with $\vec e_x\vec e_y=\vec e_z$ and $\vec e_k^2=-e_t$. An element is $\tilde Q=Q_te_t+\vec Q$ with $Q_\mu\in\mathbb{C}$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, the Hermitian conjugation is $\tilde Q^{*}=\overline{Q_t}-\overline{\vec Q}$, and $\varepsilon=(1,-1,-1,-1)$. The forms are
 
@@ -24,14 +24,14 @@ so that $\langle\tilde Q\rangle_{\natural*}=|Q_t|^2-\lVert\vec Q\rVert^2$ is the
 
 ## Definition and Characterisation
 
-**Definition.** The **KreiN-degenerate stratum** is the null set
+**Definition.** The **Krein-degenerate stratum** is the null set
 
 $$
 \mathcal K=\{\tilde Q:\langle\tilde Q\rangle_{\natural*}=0\}
 =\{\tilde Q:|Q_t|=\lVert\vec Q\rVert\}.
 $$
 
-Its elements are **isotropic**; the non-zero ones are the **Krein-null** elements.
+Its elements are **null**; the non-zero ones are the **Krein-null** elements.
 
 **Theorem (five descriptions).** For $\tilde Q\neq0$ the following are equivalent:
 
@@ -39,9 +39,9 @@ Its elements are **isotropic**; the non-zero ones are the **Krein-null** element
 
 (ii) $|Q_t|=\lVert\vec Q\rVert$;
 
-(iii) the complex line $\mathbb{C}\tilde Q$ is totally isotropic for the Krein form;
+(iii) the complex line $\mathbb{C}\tilde Q$ is totally null for the Krein form;
 
-(iv) the real plane $\operatorname{span}_{\mathbb{R}}\{\tilde Q,i\tilde Q\}$ is totally isotropic for the realified form;
+(iv) the real plane $\operatorname{span}_{\mathbb{R}}\{\tilde Q,i\tilde Q\}$ is totally null for the realified form;
 
 (v) the restriction of the Krein form to $\mathbb{C}\tilde Q$ vanishes identically.
 
@@ -83,15 +83,15 @@ with $S^5=\{W\in\mathbb{C}^3:\lVert W\rVert=1\}$, is a bijection. Hence $\mathca
 
 ## The Witt Index
 
-**Definition.** A subspace $\mathbb{W}$ is **totally isotropic** when $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=0$ for all $\tilde Q_1,\tilde Q_2\in\mathbb{W}$, equivalently when $\mathbb{W}\subseteq\mathbb{W}^{\perp_K}$, where $\mathbb{W}^{\perp_K}=\{\tilde Q:\langle\tilde Q,\tilde W\rangle_{\natural*}=0\ \text{for every}\ \tilde W\in\mathbb{W}\}$ is the Krein-orthogonal complement; it is **maximal** when it is contained in no larger one. The **Witt index** is the common dimension of the maximal totally isotropic subspaces.
+**Definition.** A subspace $\mathbb{W}$ is **totally null** when $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=0$ for all $\tilde Q_1,\tilde Q_2\in\mathbb{W}$, equivalently when $\mathbb{W}\subseteq\mathbb{W}^{\perp_K}$, where $\mathbb{W}^{\perp_K}=\{\tilde Q:\langle\tilde Q,\tilde W\rangle_{\natural*}=0\ \text{for every}\ \tilde W\in\mathbb{W}\}$ is the Krein-orthogonal complement; it is **maximal** when it is contained in no larger one. The **Witt index** is the common dimension of the maximal totally null subspaces.
 
-**Theorem (the Witt index).** The Witt index is $1$ over $\mathbb{C}$ and $2$ over $\mathbb{R}$. Every maximal totally isotropic complex subspace is a line, and $\mathbb{C}(e_t+\vec e_x)$ is one; a maximal totally isotropic real subspace is the plane
+**Theorem (the Witt index).** The Witt index is $1$ over $\mathbb{C}$ and $2$ over $\mathbb{R}$. Every maximal totally null complex subspace is a line, and $\mathbb{C}(e_t+\vec e_x)$ is one; a maximal totally null real subspace is the plane
 $$
 \mathbb{W}_{\mathrm{iso}}=\operatorname{span}_{\mathbb{R}}\{e_t+\vec e_x,\ i(e_t+\vec e_x)\}.
 $$
-Every totally isotropic subspace is contained in a maximal one, and $\mathrm{U}(1,3)$ acts transitively on the maximal ones.
+Every totally null subspace is contained in a maximal one, and $\mathrm{U}(1,3)$ acts transitively on the maximal ones.
 
-*Proof.* A totally isotropic subspace meets $\mathbb{V}_{\mathbb{B}}=\operatorname{span}_{\mathbb{C}}\{\vec e_x,\vec e_y,\vec e_z\}$ only at the origin, since a non-zero element of $\mathbb{V}_{\mathbb{B}}$ has negative value; it therefore injects into $\mathbb{B}/\mathbb{V}_{\mathbb{B}}$, of real dimension $2$ and complex dimension $1$. Hence its real dimension is at most $2$ and its complex dimension at most $1$. The displayed line and plane are totally isotropic,
+*Proof.* A totally null subspace meets $\mathbb{V}_{\mathbb{B}}=\operatorname{span}_{\mathbb{C}}\{\vec e_x,\vec e_y,\vec e_z\}$ only at the origin, since a non-zero element of $\mathbb{V}_{\mathbb{B}}$ has negative value; it therefore injects into $\mathbb{B}/\mathbb{V}_{\mathbb{B}}$, of real dimension $2$ and complex dimension $1$. Hence its real dimension is at most $2$ and its complex dimension at most $1$. The displayed line and plane are totally null,
 $$
 \langle e_t+\vec e_x,e_t+\vec e_x\rangle_{\natural*}=0,\qquad
 \langle e_t+\vec e_x,i(e_t+\vec e_x)\rangle_{\natural*}=0,\qquad
@@ -99,18 +99,18 @@ $$
 $$
 and they attain the bounds. Witt's extension theorem gives the extension property and the transitivity.
 
-**Remark (the real planes).** Every real totally isotropic plane is the realification of a complex isotropic line. A real plane that is not complex would complexify to a complex totally isotropic plane of dimension two, beyond the Witt index one. The maximal real plane $\mathbb{W}_{\mathrm{iso}}$ is not a Peirce line: it is a real plane and not a complex line, and it contains $e_t+\vec e_x$, of algebraic norm $2$.
+**Remark (the real planes).** Every real totally null plane is the realification of a complex null line. A real plane that is not complex would complexify to a complex totally null plane of dimension two, beyond the Witt index one. The maximal real plane $\mathbb{W}_{\mathrm{iso}}$ is not a Peirce line: it is a real plane and not a complex line, and it contains $e_t+\vec e_x$, of algebraic norm $2$.
 
 ## The Two Strata
 
-**Definition.** The **doubly null set** and the **isotropic units** are
+**Definition.** The **doubly null set** and the **null units** are
 
 $$
 \mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N=\{\tilde Q\in\mathcal K:\langle\tilde Q\rangle_{\natural}=0\},\qquad
 \mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}.
 $$
 
-**Theorem (the two strata).** $\mathcal K=\mathcal K_{\mathrm d}\uplus\mathcal K_{\mathrm u}$. The doubly null set is closed in $\mathcal K$, of real dimension $4$; the isotropic units form its open dense complement, of real dimension $7$. The points of $\mathcal K_{\mathrm d}$ are the origin together with the zero divisors of $\mathcal K$; every point of $\mathcal K_{\mathrm u}$ is invertible.
+**Theorem (the two strata).** $\mathcal K=\mathcal K_{\mathrm d}\uplus\mathcal K_{\mathrm u}$. The doubly null set is closed in $\mathcal K$, of real dimension $4$; the null units form its open dense complement, of real dimension $7$. The points of $\mathcal K_{\mathrm d}$ are the origin together with the zero divisors of $\mathcal K$; every point of $\mathcal K_{\mathrm u}$ is invertible.
 
 *Proof.* $\mathcal K_{\mathrm d}$ is the trace on $\mathcal K$ of the closed algebraic null cone, hence closed. On $\mathcal K$ the algebraic norm takes the values determined by the two parameters: in the parametrisation $\digamma_{\mathrm{map}}$ one has $\langle\digamma_{\mathrm{map}}(Q_t,W)\rangle_{\natural}=Q_t^2(1+B^2(W))$, which vanishes exactly when $B^2(W)=-1$. With $\lVert W\rVert=1$, writing $W=a+ib$ with $a,b\in\mathbb{R}^3$, the conditions $\lVert W\rVert=1$ and $B^2(W)=-1$ give $a\cdot b=0$, $|a|^2+|b|^2=1$ and $|a|^2-|b|^2=-1$, hence $a=0$ and $|b|=1$: the set is $\mathbb{C}^{\times}\times(e_t+iS^2)$, of real dimension $4$. An element with $\langle\tilde Q\rangle_{\natural}\neq0$ is not a zero divisor, and being non-zero it is invertible; at the origin the element is neither.
 
@@ -159,7 +159,7 @@ The line $\mathbb{C}(e_t+i\vec u)$ is the line of the idempotent, and it is a mi
 
 **Remark (not the nilpotent cone).** The doubly null set and the nilpotent cone $\{\tilde Q:\tilde Q^2=0\}$ both have real dimension $4$, and they are different cones: $e_t+i\vec e_x$ is doubly null and its square is $2e_t+2i\vec e_x\neq0$, while a non-zero nilpotent has $Q_t=0$ and therefore is not in $\mathcal K$. Their intersection is the origin. The nilpotent cone is the intersection $\mathcal N\cap\mathcal S$ of the algebraic null cone with the non-radial cone, and the doubly null set is the intersection $\mathcal N\cap\mathcal K$ of the algebraic null cone with the Krein null set; the two intersections are computed from different second conditions.
 
-## The Isotropic Invertibles
+## The Null Invertibles
 
 **Theorem (the open stratum).** In the parametrisation of §*Geometry*,
 
@@ -209,9 +209,9 @@ $$
 
 *Proof.* $\tilde Q^{-1}=(Q_t-\vec Q)/\langle\tilde Q\rangle_{\natural}$, so the scalar part of the inverse is $Q_t/\langle\tilde Q\rangle_{\natural}$ and its vector part is $-\vec Q/\langle\tilde Q\rangle_{\natural}$; the value follows.
 
-**Corollary (the strata under inversion).** The null set is stable under inversion on its units: $\mathcal K_{\mathrm u}$ is closed under inversion. It is not closed under multiplication. The doubly null set is not inversion-stable, its non-zero points being zero divisors. The isotropic units therefore form a **symmetric subset of the group of invertibles**, not a subgroup.
+**Corollary (the strata under inversion).** The null set is stable under inversion on its units: $\mathcal K_{\mathrm u}$ is closed under inversion. It is not closed under multiplication. The doubly null set is not inversion-stable, its non-zero points being zero divisors. The null units therefore form a **symmetric subset of the group of invertibles**, not a subgroup.
 
-**Remark (the products of the strata).** The doubly null set is a set of zero divisors, so its products with anything are constrained by the algebraic norm: the product of an element of $\mathcal K_{\mathrm d}$ with any element has algebraic norm zero, hence lies in $\mathcal N$. The isotropic units have non-zero algebraic norm, so their products are invertible. Neither statement uses the Krein norm, and this is the sense in which the algebraic partition is the finer one inside the stratum.
+**Remark (the products of the strata).** The doubly null set is a set of zero divisors, so its products with anything are constrained by the algebraic norm: the product of an element of $\mathcal K_{\mathrm d}$ with any element has algebraic norm zero, hence lies in $\mathcal N$. The null units have non-zero algebraic norm, so their products are invertible. Neither statement uses the Krein norm, and this is the sense in which the algebraic partition is the finer one inside the stratum.
 
 ## Relation to the Algebraic Partition
 
@@ -237,10 +237,10 @@ The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, o
 | components | one | two |
 | smoothness | smooth off the origin, apex at the origin | open submanifold |
 | homotopy type | $S^1\times S^5$ up to homotopy | $S^1\uplus S^5$ |
-| line $\mathbb{C}\tilde Q$ | totally isotropic | non-degenerate, definite |
+| line $\mathbb{C}\tilde Q$ | totally null | non-degenerate, definite |
 | algebraic classes | zero divisors and units | units and zero divisors |
 | closed under products | no | no |
-| closed under inversion | on the isotropic units | on the invertibles |
+| closed under inversion | on the null units | on the invertibles |
 | refinement inside | algebraic norm | sign and algebraic norm |
 
 **The two strata exhaust the algebra.** $\mathbb{B}=\mathcal K\uplus\mathbb{B}^{\natural*}$. The comparison of the algebraic classes is the point of the pair: the regular stratum separates units from zero divisors by the sign, and the degenerate stratum separates them by the algebraic norm alone.
@@ -249,9 +249,9 @@ The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, o
 
 **Left multiplication.** If $\tilde Q\in\mathcal K_{\mathrm u}$ it is invertible, and $L_{\tilde Q}$ is a bijection of complex rank $4$. If $\tilde Q\in\mathcal K_{\mathrm d}$ is non-zero it is a zero divisor, and $L_{\tilde Q}$ has rank $2$; at the origin it has rank $0$. The rank follows the algebraic norm and not the Krein norm: it is constant on $\mathcal K_{\mathrm u}$ and on each point of $\mathcal K_{\mathrm d}$ it is the algebraic rank, by *The Relations of the Four Products*, §*The Annihilators*.
 
-**The two-sided operator.** The operator $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ is singular exactly on the algebraic null cone, by *Introduction to the Four Strata of Regularity and Radiality*, §*The Two Operator Loci*. On the null set it is therefore singular exactly on $\mathcal K_{\mathrm d}$, and invertible on $\mathcal K_{\mathrm u}$. This is the sharpest operator reading of the two strata: the two-sided operator separates them, and it does so through the algebraic norm.
+**The two-sided operator.** The operator $\mathrm{Sd}_{\tilde Q}(X)=\tilde QX\tilde Q^{*}$ is singular exactly on the algebraic null cone, by *Introduction to the Four Strata of N-Regularity and Radiality*, §*The Two Operator Loci*. On the null set it is therefore singular exactly on $\mathcal K_{\mathrm d}$, and invertible on $\mathcal K_{\mathrm u}$. This is the sharpest operator reading of the two strata: the two-sided operator separates them, and it does so through the algebraic norm.
 
-**The polar decomposition.** The modulus–unit decomposition $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ requires $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, so it exists exactly on the group of invertibles. On the null set it therefore exists exactly on $\mathcal K_{\mathrm u}$ and fails on $\mathcal K_{\mathrm d}$; *The Complete Polar Decomposition of a Regular Biquaternion*.
+**The polar decomposition.** The modulus–unit decomposition $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U$ requires $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}=\langle\tilde Q\rangle_{\natural}$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}\neq0$, so it exists exactly on the group of invertibles. On the null set it therefore exists exactly on $\mathcal K_{\mathrm u}$ and fails on $\mathcal K_{\mathrm d}$; *The Complete Polar Decomposition of an N-Regular Biquaternion*.
 
 **The adjoint.** The Krein adjoint is defined at every point of the stratum, the form being non-degenerate; the stratum imposes no restriction on it. The operator theory is *J-Self-Adjoint and J-Unitary Operators on the General Quaternionic Sesqualgebra*.
 
@@ -262,24 +262,24 @@ The pair of witnesses is $e_t+\vec e_x$, of pair $(0,2)$, and $e_t+i\vec e_x$, o
 | question | answer |
 |---|---|
 | definition | $\mathcal K=\{\langle\tilde Q\rangle_{\natural*}=0\}=\{|Q_t|=\lVert\vec Q\rVert\}$ |
-| descriptions | totally isotropic line; totally isotropic real plane; every non-zero point has $Q_t\neq0$ |
+| descriptions | totally null line; totally null real plane; every non-zero point has $Q_t\neq0$ |
 | geometry | real cone of dimension $7$, smooth off the apex, $\mathcal K\setminus\{0\}\cong\mathbb{C}^{\times}\times S^5$, one orbit of $\mathrm{U}(1,3)$ |
-| strata | $\mathcal K_{\mathrm d}$: Peirce lines and the origin, dimension $4$, zero divisors; $\mathcal K_{\mathrm u}$: isotropic units, dimension $7$, open dense |
+| strata | $\mathcal K_{\mathrm d}$: Peirce lines and the origin, dimension $4$, zero divisors; $\mathcal K_{\mathrm u}$: null units, dimension $7$, open dense |
 | doubly null | $\digamma_{\mathrm{amp}}(e_t+i\vec u)$, the idempotents $\tfrac12(e_t+i\vec u)$ and their complements |
 | algebraic norm | $0$ on $\mathcal K_{\mathrm d}$; onto $\mathbb{C}^{\times}$ on $\mathcal K_{\mathrm u}$ |
 | multiplication | not closed: null times null can be positive, negative or null |
 | inversion | preserves the null set, and $\mathcal K_{\mathrm u}$ is inversion-stable |
 | operators | rank of left multiplication and the two-sided operator follow the algebraic norm; the polar decomposition exists exactly on $\mathcal K_{\mathrm u}$ |
 
-The stratum is the light cone of the Krein form. It is a single orbit of the isometry group, so the metric structure sees no further subdivision; the only subdivision it admits is algebraic, and it is the split into the Peirce lines and the isotropic units. The doubly null stratum carries the zero divisors and the origin, closed and of dimension four; the isotropic units carry the rest, open and dense and of dimension seven. The Krein norm vanishes on both, and only the algebraic norm tells them apart.
+The stratum is the light cone of the Krein form. It is a single orbit of the isometry group, so the metric structure sees no further subdivision; the only subdivision it admits is algebraic, and it is the split into the Peirce lines and the null units. The doubly null stratum carries the zero divisors and the origin, closed and of dimension four; the null units carry the rest, open and dense and of dimension seven. The Krein norm vanishes on both, and only the algebraic norm tells them apart.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
-| $\mathcal K$ | the null set, the KreiN-degenerate stratum |
+| $\mathcal K$ | the null set, the Krein-degenerate stratum |
 | $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N$ | the doubly null set, the Peirce lines and the origin |
-| $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$ | the isotropic units |
+| $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$ | the null units |
 | $\mathcal N=\{\langle\tilde Q\rangle_{\natural}=0\}$ | the algebraic null cone |
 | $\mathcal Z=\mathcal N\setminus\{0\}$ | the zero-divisor set |
 | $\langle\tilde Q\rangle_{\natural*}=|Q_t|^2-\lVert\vec Q\rVert^2$ | the Krein norm |
@@ -297,7 +297,7 @@ The stratum is the light cone of the Krein form. It is a single orbit of the iso
 - [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html), for the partition, the line criterion, the Krein cone, the two partitions of the algebra, and the four reasons why no spectral split is available.
 - [The Krein Level Sets and the Hyperbolic Structure](the-krein-level-sets-and-the-hyperbolic-structure.html), for the level sets, the null quadric and the complex hyperbolic ball.
 - [The Krein Isometry Group and Its Cartan Decomposition](the-krein-isometry-group-and-its-cartan-decomposition.html), for the group $\mathrm{U}(1,3)$ and its transitive action.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the algebraic norm, the group of invertibles and the zero-divisor cone.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the algebraic norm, the group of invertibles and the zero-divisor cone.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce idempotents behind the doubly null lines.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two-sided operator, the rank of left multiplication and the polar decomposition.
-- [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ and its failure at the algebraic null cone.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the two-sided operator, the rank of left multiplication and the polar decomposition.
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ and its failure at the algebraic null cone.

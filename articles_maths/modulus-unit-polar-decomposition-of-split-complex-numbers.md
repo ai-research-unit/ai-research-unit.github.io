@@ -369,4 +369,4 @@ Both axes are definite: the real axis has positive norm, the split-imaginary axi
 - John Stillwell, *Naive Lie Theory* (Springer, 2008), for the orthogonal groups, the circle and the Lorentz group of the plane.
 - F. Reese Harvey, *Spinors and Calibrations* (Academic Press, 1990), for norms of arbitrary inertia and the connected components of their isometry groups.
 - John G. Ratcliffe, *Foundations of Hyperbolic Manifolds* (Springer, Graduate Texts in Mathematics 149, 2nd ed. 2006), for hyperbolic geometry, its isometry groups and the parametrisation by rapidity.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for indefinite quadratic forms, their isotropic cones and their level sets.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for indefinite quadratic forms, their null cones and their level sets.

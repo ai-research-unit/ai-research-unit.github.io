@@ -43,7 +43,7 @@ Why: the four-index symbol is antisymmetric in four indices and needs four indep
 
 Replacing each derivative by $ik_{\Phi,\imath}$ gives the symbol $-2\pi i\tilde\Upsilon_\Phi=2\pi\nu_t'-2\pi i\vec\nu_\Phi$, whose biquaternion norm is $(-2\pi i\tilde\Upsilon_\Phi)^{\natural}(-2\pi i\tilde\Upsilon_\Phi)=4\pi^2\nu_t'^2-|2\pi\vec\nu_\Phi|^2$ — recomputed as $3$ at $k=(2,1,0,0)$ and $0$ at $k=(1,1,0,0)$, matching $\nu_t'^2-|\vec\nu_\Phi|^2$ in both cases.
 
-Left multiplication by the symbol has determinant $\det\ell_{-2\pi i\tilde\Upsilon_\Phi}=(4\pi^2\nu_t'^2-|2\pi\vec\nu_\Phi|^2)^2$, recomputed as $9$ at $k=(2,1,0,0)$; it is singular exactly on the null cone, where its rank is two — rank $2$ at $k=(1,1,0,0)$, $(1,0,1,0)$, $(1,0,0,1)$ and $(3,1,2,2)$, and rank $4$ off the cone.
+Left multiplication by the symbol has determinant $\det\ell_{-2\pi i\tilde\Upsilon_\Phi}=(4\pi^2\nu_t'^2-|2\pi\vec\nu_\Phi|^2)^2$, recomputed as $9$ at $k=(2,1,0,0)$; it is singular exactly on the N-null cone, where its rank is two — rank $2$ at $k=(1,1,0,0)$, $(1,0,1,0)$, $(1,0,0,1)$ and $(3,1,2,2)$, and rank $4$ off the cone.
 
 On the six bivectors the null symbol has rank $4$ and kernel $2$, and $f^2=0$ on the whole kernel — recomputed with $|f^2|$ between $2.2\times10^{-16}$ and $3.3\times10^{-16}$ for four of the five null wave vectors and $1.5\times10^{-14}$ and $2.8\times10^{-16}$ for $k=(1,0.6,0.8,0)$, against an empty kernel at the off-cone control $k=(2,1,0,0)$. A bivector whose square vanishes is a radiation field, for $\tilde{F}=i\sqrt{\epsilon}\vec E-\sqrt{\mu}\vec H$ squares to $-\mu(|\vec H|^2-\epsilon|\vec E|^2)+2i\sqrt{\epsilon\mu}\vec E\cdot\vec H$, which vanishes exactly when the fields are orthogonal and equal.
 

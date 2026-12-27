@@ -66,7 +66,7 @@ The sign: the map is two-to-one with kernel $\{\pm e_t\}$, and in the word the s
 2. Existence is the positive square root $P=(AA^{*})^{1/2}$ with $U=P^{-1}A$, and both factors stay in the group because their determinants are $1$.
 3. Uniqueness turns on positivity, which excludes the element $-e_t$; without it there are two words differing by the sign of both factors, so positivity is the choice of a sheet.
 4. The word is a diffeomorphism $G\cong\mathbb{R}^{3}\times SU(2)$, giving three-plus-three or eight-minus-two or four-plus-four-minus-one-and-one, but not a group isomorphism, since the boosts do not close.
-5. The exceptional cases are the identity, where directions are undefined, $\pm e_t$ with the angle closed at $2\pi$, the null generator (not a null element), and the half-turn, where the sign of the axis is the sheet.
+5. The exceptional cases are the identity, where directions are undefined, $\pm e_t$ with the angle closed at $2\pi$, the null generator (not an N-null element), and the half-turn, where the sign of the axis is the sheet.
 
 ## One-Sentence Version
 

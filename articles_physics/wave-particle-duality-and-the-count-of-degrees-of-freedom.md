@@ -244,7 +244,7 @@ $$
 \varepsilon_{\mathrm{fop},+}^{2}=\varepsilon_{\mathrm{fop},-}^{2}=0,
 $$
 
-to a residual of $2.4\times10^{-16}$ over the hundred sample points. This is the algebra's form of the statement that a circular polarisation vector is isotropic, $\varepsilon_{\mathrm{fop},\pm}\cdot\varepsilon_{\mathrm{fop},\pm}=0$ in the complex-bilinear product, which the photon article records.
+to a residual of $2.4\times10^{-16}$ over the hundred sample points. This is the algebra's form of the statement that a circular polarisation vector is null, $\varepsilon_{\mathrm{fop},\pm}\cdot\varepsilon_{\mathrm{fop},\pm}=0$ in the complex-bilinear product, which the photon article records.
 
 Why this is the right coincidence. A null element of the vector part is a zero divisor in that subspace, and the zero-divisor cone is the object the quantum articles use as the state module. The direction the symbol annihilates on the cone is therefore the same kind of object as a state: null, and annihilated by a multiplicative operator. That is the closest this article comes to the quantum side, and it is a statement about the algebra, not about a particle.
 

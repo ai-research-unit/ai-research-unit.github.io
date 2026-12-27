@@ -9,7 +9,7 @@ A relativistic particle is an irreducible unitary representation of the Poincar�
 
 This article sets out the orbit picture, states how the two Casimirs enter, and derives the labels. It states carefully what the Casimirs do and do not classify, because the standard sentence "the two Casimirs label the orbit" is only half true.
 
-The article assumes *$P$, $T$ and the Representation Labels* for the Casimirs' definition, *The Celestial Sphere of the Null Cone: Null Directions, Chirality and the Phase* for the cone, and *The Principal Series and the Complementary Series* for the Lorentz modules that appear as fibres. The stabiliser identifications are stated with the orbit table and developed in the later articles *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$*.
+The article assumes *$P$, $T$ and the Representation Labels* for the Casimirs' definition, *The Celestial Sphere of the N-Null Cone: Null Directions, Chirality and the Phase* for the cone, and *The Principal Series and the Complementary Series* for the Lorentz modules that appear as fibres. The stabiliser identifications are stated with the orbit table and developed in the later articles *The Little Group of a Massive Particle: $\mathrm{SU}(2)$* and *The Little Group of a Null Momentum: $E(2)$*.
 
 ## The Orbits
 
@@ -213,7 +213,7 @@ The timelike and null orbits each come in a future and a past sheet, related by 
 
 ## Summary
 
-Wigner's classification reduces a particle to an orbit of the Lorentz group in momentum space and an irreducible unitary representation of the orbit's stabiliser. There are three orbits, distinguished by the sign of $N$: the timelike hyperboloid with little group $SU(2)$ and labels $(m,j)$; the null cone with little group $E(2)$ and labels $(0,h)$; the spacelike hyperboloid with little group $SU(1,1)$ and no physical particle. The first Casimir labels the orbit and the second labels the fibre, so the pair labels the representation; on the null orbit the second vanishes identically and the helicity has to come from the little group. The induced representation assembles the two data, the Wigner rotation is its cocycle and is the Thomas–Wigner rotation, and the exceptions are the vertex, the non-closed boundary of the cone, and the unphysical continuous-spin family.
+Wigner's classification reduces a particle to an orbit of the Lorentz group in momentum space and an irreducible unitary representation of the orbit's stabiliser. There are three orbits, distinguished by the sign of $N$: the timelike hyperboloid with little group $SU(2)$ and labels $(m,j)$; the N-null cone with little group $E(2)$ and labels $(0,h)$; the spacelike hyperboloid with little group $SU(1,1)$ and no physical particle. The first Casimir labels the orbit and the second labels the fibre, so the pair labels the representation; on the null orbit the second vanishes identically and the helicity has to come from the little group. The induced representation assembles the two data, the Wigner rotation is its cocycle and is the Thomas–Wigner rotation, and the exceptions are the vertex, the non-closed boundary of the cone, and the unphysical continuous-spin family.
 
 ## Summary of Notation
 

@@ -43,7 +43,7 @@ No finite boost sends a state to the trace-zero plane, because the denominator n
 | the degenerate element | the non-scalar part, $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}=0$ with $\vec Q\neq0$ | $\tilde{Ϛ}_\Psi=\frac12e_t$ |
 | what degenerates | the eigenvalues and the eigenbasis | the eigenvalues only |
 | the minimal polynomial | quadratic | linear |
-| reached by | a complex isotropic momentum | nothing; it is the centre |
+| reached by | a complex null momentum | nothing; it is the centre |
 | the flow there | polynomial in the parameter | the identity |
 | the physical name | an exceptional point of a generator | the maximally mixed state |
 

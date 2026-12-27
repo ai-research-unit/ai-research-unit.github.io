@@ -10,7 +10,7 @@ $$
 \tilde{Ζ}^{2}=e_t,\qquad N(\tilde{Ζ})=-1,\qquad \tilde{Ζ}^{*}=\tilde{Ζ} ,
 $$
 
-the last being self-adjointness for the Euclidean form of §*The Moore–Penrose Inverse*. Let $W(t,\omega)=\exp(-2\pi i\tilde{Ζ}\omega t)=\exp(-2\pi\rho\omega t)$ be the kernel of *Biquaternion Continuous Harmonic Analysis*. **The shape $\tilde{Ζ}=-i\rho$ with $\rho$ real is not a convenience**: it is the pure root a regular biquaternion supplies, and the root for which the Peirce projections are self-adjoint (§*The Moore–Penrose Inverse* shows what fails otherwise). For a constant-coefficient operator $P(D)=\sum_{\lvert\alpha\rvert\le m}a_\alpha\partial^\alpha$ with coefficients in $\mathbb{B}$, the symbol at the real frequency $\omega\in\mathbb{R}^{n}$ is
+the last being self-adjointness for the Euclidean form of §*The Moore–Penrose Inverse*. Let $W(t,\omega)=\exp(-2\pi i\tilde{Ζ}\omega t)=\exp(-2\pi\rho\omega t)$ be the kernel of *Biquaternion Continuous Harmonic Analysis*. **The shape $\tilde{Ζ}=-i\rho$ with $\rho$ real is not a convenience**: it is the pure root an N-regular biquaternion supplies, and the root for which the Peirce projections are self-adjoint (§*The Moore–Penrose Inverse* shows what fails otherwise). For a constant-coefficient operator $P(D)=\sum_{\lvert\alpha\rvert\le m}a_\alpha\partial^\alpha$ with coefficients in $\mathbb{B}$, the symbol at the real frequency $\omega\in\mathbb{R}^{n}$ is
 
 $$
 \Sigma(\omega)=\sum_{\alpha}a_\alpha\prod_{k}(2\pi i\tilde{Ζ}\omega_k)^{\alpha_k},
@@ -24,9 +24,9 @@ $$
 
 the element that carries a datum to a solution. Three questions decide what that integral means: where $\Sigma^{-1}$ fails to exist, which is the question of the poles; how $\kappa_\Sigma$ behaves at large $\lvert t\rvert$, which is the question of the type; and what the singularity contributes there, which is the question of the tail.
 
-**The status of the sections, stated at once.** §*The Adjugate Over the Norm* is proved and needs no hypothesis beyond finite dimension. §*Residues at a Simple Null Point* and §*Residues at a Repeated Null Point* are proved in one frequency variable for a symbol with values in a commutative plane of $\mathbb{B}$, the plane case, which is where a residue is a number. §*Exponential Type and the Tail* quotes Paley–Wiener and Plancherel and proves what is read off them. §*Two Contours, Not One* proves the one-variable expansion for an arbitrary symbol, commuting or not. §*The Obstacle: Real Codimension Two* proves that the method does not extend to two or more variables, and states without proof what would replace it. §*Inversion Where the Symbol Is Not Regular* is proved in the plane case and quoted in general.
+**The status of the sections, stated at once.** §*The Adjugate Over the Norm* is proved and needs no hypothesis beyond finite dimension. §*Residues at a Simple Null Point* and §*Residues at a Repeated Null Point* are proved in one frequency variable for a symbol with values in a commutative plane of $\mathbb{B}$, the plane case, which is where a residue is a number. §*Exponential Type and the Tail* quotes Paley–Wiener and Plancherel and proves what is read off them. §*Two Contours, Not One* proves the one-variable expansion for an arbitrary symbol, commuting or not. §*The Obstacle: Real Codimension Two* proves that the method does not extend to two or more variables, and states without proof what would replace it. §*Inversion Where the Symbol Is Not N-Regular* is proved in the plane case and quoted in general.
 
-**What is quoted, and from where.** The Peirce frame — the idempotents $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$, the ideals, the scalars — is quoted from *Biquaternion Continuous Harmonic Analysis* and is not rebuilt here, and Paley–Wiener and Plancherel are quoted from the same article. The identity $\det L_{\tilde Q}=\lvert N(\tilde Q)\rvert^{4}$, the null cone and the rank of left multiplication are quoted from *The Fourier Transform and the Symbol of a Differential Operator*. **Nothing is quoted without the hypotheses that make it true.**
+**What is quoted, and from where.** The Peirce frame — the idempotents $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$, the ideals, the scalars — is quoted from *Biquaternion Continuous Harmonic Analysis* and is not rebuilt here, and Paley–Wiener and Plancherel are quoted from the same article. The identity $\det L_{\tilde Q}=\lvert N(\tilde Q)\rvert^{4}$, the N-null cone and the rank of left multiplication are quoted from *The Fourier Transform and the Symbol of a Differential Operator*. **Nothing is quoted without the hypotheses that make it true.**
 
 **The warning, before any formula.** In one frequency variable the singular set is a discrete set of points, a small circle links a point, and a residue is a number. In two or more variables the complexified singular set is a hypersurface of real codimension two, and a hypersurface is not a point: no isolated pole, no partial fraction expansion, no sum of residues. **What replaces the residue is a residue current, or a Leray form over a real six-dimensional cycle**, and §*The Obstacle: Real Codimension Two* says how far that goes.
 
@@ -136,13 +136,13 @@ $$
 
 and the same computation at $\omega_1$, with the two signs exchanged, gives $-\tilde\Pi_{\mathrm{id},--}/(2\pi i)$. A contour integral over a circle of radius $0.05$ about $\omega_0$, with $200000$ nodes, reproduces $\tilde\Pi_{\mathrm{id},++}$ to six figures, which is the residue multiplied by $2\pi i$.
 
-### The Residue Is a Null Element
+### The Residue Is an N-Null Element
 
-**Proposition (the residue lies on the null cone).** At a simple null point the residue is a nonzero element of norm zero, and left multiplication by it has rank $4$ in the eight real coordinates.
+**Proposition (the residue lies on the N-null cone).** At a simple null point the residue is a nonzero element of norm zero, and left multiplication by it has rank $4$ in the eight real coordinates.
 
-*Proof.* The residue is $\overline{\Sigma}(\omega_0)$ divided by the nonzero complex number $N'(\omega_0)$. Since $N(\overline{\Sigma})=N(\Sigma)$, because conjugation changes the sign of every vector coordinate and the norm is the sum of the second powers of the coordinates, the numerator has norm $N(\Sigma(\omega_0))=0$, and dividing by a nonzero complex scalar multiplies the norm by the second power of that scalar, hence preserves vanishing. Non-vanishing holds because $\overline{\Sigma}(\omega_0)\ne0$ and the divisor is finite. The rank statement is the rank of left multiplication at a nonzero null element, quoted from *The Fourier Transform and the Symbol of a Differential Operator*.
+*Proof.* The residue is $\overline{\Sigma}(\omega_0)$ divided by the nonzero complex number $N'(\omega_0)$. Since $N(\overline{\Sigma})=N(\Sigma)$, because conjugation changes the sign of every vector coordinate and the norm is the sum of the second powers of the coordinates, the numerator has norm $N(\Sigma(\omega_0))=0$, and dividing by a nonzero complex scalar multiplies the norm by the second power of that scalar, hence preserves vanishing. Non-vanishing holds because $\overline{\Sigma}(\omega_0)\ne0$ and the divisor is finite. The rank statement is the rank of left multiplication at a nonzero N-null element, quoted from *The Fourier Transform and the Symbol of a Differential Operator*.
 
-**Remark (the residue is not the inverse of the derivative of the symbol).** In the scalar case a simple zero of $\sigma$ gives the residue $1/\sigma'(\omega_0)$, and it is tempting to write $\Sigma'(\omega_0)^{-1}$ here. **That is false for the element**: in the example $\Sigma'(\omega_0)=2\pi i\tilde{Ζ}$ is invertible while the residue is the null element $\tilde\Pi_{\mathrm{id},++}/(2\pi i)$. The analogy fails because the symbol does not vanish at the pole; the norm does.
+**Remark (the residue is not the inverse of the derivative of the symbol).** In the scalar case a simple zero of $\sigma$ gives the residue $1/\sigma'(\omega_0)$, and it is tempting to write $\Sigma'(\omega_0)^{-1}$ here. **That is false for the element**: in the example $\Sigma'(\omega_0)=2\pi i\tilde{Ζ}$ is invertible while the residue is the N-null element $\tilde\Pi_{\mathrm{id},++}/(2\pi i)$. The analogy fails because the symbol does not vanish at the pole; the norm does.
 
 ### A Worked Kernel
 
@@ -262,7 +262,7 @@ the sums running over the poles of $\Sigma^{-1}$, each taken with its own order.
 
 *Proof.* The map $\zeta\mapsto\Sigma(\zeta)$ is polynomial with coefficients in $\mathbb{B}$, and $N$ is a polynomial in the eight coordinates, so $N\circ\Sigma$ is holomorphic. One holomorphic equation in $n$ variables defines a hypersurface wherever its gradient does not vanish, and a complex hypersurface of dimension $n-1$ has real dimension $2n-2$; for $n=4$ this is $6$.
 
-**Remark (the real frequencies, where the count is different).** Restricted to $\mathbb{R}^{n}$ the equation is two real equations, so the set has real codimension two when they are independent, codimension one when $N\circ\Sigma$ is real-valued, and is generically empty for $n=1$ and a genuinely complex symbol. **The codimension depends on how the symbol meets the null cone**, which itself has real dimension six in eight.
+**Remark (the real frequencies, where the count is different).** Restricted to $\mathbb{R}^{n}$ the equation is two real equations, so the set has real codimension two when they are independent, codimension one when $N\circ\Sigma$ is real-valued, and is generically empty for $n=1$ and a genuinely complex symbol. **The codimension depends on how the symbol meets the N-null cone**, which itself has real dimension six in eight.
 
 ### What Replaces the Residue
 
@@ -270,9 +270,9 @@ the sums running over the poles of $\Sigma^{-1}$, each taken with its own order.
 
 **Remark (the Leray form, and the two known routes).** The same object is the Leray form $\frac{dF}{F}\wedge\eta$ integrated over a real cycle that links the hypersurface; the two known routes to the kernel in $n\ge2$ are the residue currents of Coleff–Herrera with their analytic continuation, and the Leray form over a real cycle. **Neither is proved here and neither is applied here**; they are named so that the reader knows what the programme is about, and they are quoted, not used.
 
-**Remark (the two open points).** First, the kernel as a sum of contributions in $n\ge2$, for which the residue current is the candidate and not the answer. Second, the points where the gradient of the norm vanishes, which the null cone meets at its vertex. **Both are open, and neither is hidden.**
+**Remark (the two open points).** First, the kernel as a sum of contributions in $n\ge2$, for which the residue current is the candidate and not the answer. Second, the points where the gradient of the norm vanishes, which the N-null cone meets at its vertex. **Both are open, and neither is hidden.**
 
-## Inversion Where the Symbol Is Not Regular
+## Inversion Where the Symbol Is Not N-Regular
 
 ### The Pointwise Problem
 
@@ -296,11 +296,11 @@ $$
 
 the sum being taken over the scalars that do not vanish at the frequency in question.
 
-*Proof.* Off the null set both scalars are nonzero, the element is invertible, and the display is the reciprocal of the plane lemma, which satisfies the four identities because a two-sided inverse does. At a null point of the second kind exactly one scalar vanishes, say $\sigma_+(\omega_0)=0$; then $\Sigma=\sigma_-\tilde\Pi_{\mathrm{id},--}$ and the display is $\sigma_-^{-1}\tilde\Pi_{\mathrm{id},--}$. The four identities hold: $\Sigma\Sigma^{+}\Sigma=\sigma_-\tilde\Pi_{\mathrm{id},--}\sigma_-^{-1}\tilde\Pi_{\mathrm{id},--}\sigma_-\tilde\Pi_{\mathrm{id},--}=\sigma_-\tilde\Pi_{\mathrm{id},--}=\Sigma$, and similarly for the second; the two projections $\Sigma\Sigma^{+}$ and $\Sigma^{+}\Sigma$ are both $\tilde\Pi_{\mathrm{id},--}$ itself, and $\tilde\Pi_{\mathrm{id},--}$ is self-adjoint because $\tilde{Ζ}$ is. At a point where both scalars vanish the element is zero, and the display is the empty sum, which is the Moore–Penrose inverse of zero.
+*Proof.* Off the N-null set both scalars are nonzero, the element is invertible, and the display is the reciprocal of the plane lemma, which satisfies the four identities because a two-sided inverse does. At a null point of the second kind exactly one scalar vanishes, say $\sigma_+(\omega_0)=0$; then $\Sigma=\sigma_-\tilde\Pi_{\mathrm{id},--}$ and the display is $\sigma_-^{-1}\tilde\Pi_{\mathrm{id},--}$. The four identities hold: $\Sigma\Sigma^{+}\Sigma=\sigma_-\tilde\Pi_{\mathrm{id},--}\sigma_-^{-1}\tilde\Pi_{\mathrm{id},--}\sigma_-\tilde\Pi_{\mathrm{id},--}=\sigma_-\tilde\Pi_{\mathrm{id},--}=\Sigma$, and similarly for the second; the two projections $\Sigma\Sigma^{+}$ and $\Sigma^{+}\Sigma$ are both $\tilde\Pi_{\mathrm{id},--}$ itself, and $\tilde\Pi_{\mathrm{id},--}$ is self-adjoint because $\tilde{Ζ}$ is. At a point where both scalars vanish the element is zero, and the display is the empty sum, which is the Moore–Penrose inverse of zero.
 
 **Remark (what the hypothesis on the root buys).** Let $\tilde{Ζ}$ be a root of $1$ that is not self-adjoint, for instance $\tilde{Ζ}=\vec e_x+i\sqrt2\vec e_y$, for which $\tilde{Ζ}^{2}=e_t$ and $N(\tilde{Ζ})=-1$ as required. The Peirce projections are then idempotent and oblique. At a second-kind point the display still satisfies $\Sigma\Sigma^{+}\Sigma=\Sigma$ and $\Sigma^{+}\Sigma\Sigma^{+}=\Sigma^{+}$ and fails the two symmetry equations, so it is a reflexive generalised inverse and **not** the Moore–Penrose inverse. The solvability condition survives, because it uses only that $\Sigma\Sigma^{+}$ is idempotent with the image of $\Sigma$.
 
-**Remark (bounded where the reciprocal blows up).** At a second-kind point the reciprocal has a pole and its norm tends to infinity, while the Moore–Penrose inverse is $\sigma_-^{-1}\tilde\Pi_{\mathrm{id},--}$: finite and continuous across the point. The two agree off the null set; the difference is the singular ideal. **That is why $\int\overline{W}\Sigma^{+}\hat g$ converges where $\int\overline{W}\Sigma^{-1}\hat g$ does not.**
+**Remark (bounded where the reciprocal blows up).** At a second-kind point the reciprocal has a pole and its norm tends to infinity, while the Moore–Penrose inverse is $\sigma_-^{-1}\tilde\Pi_{\mathrm{id},--}$: finite and continuous across the point. The two agree off the N-null set; the difference is the singular ideal. **That is why $\int\overline{W}\Sigma^{+}\hat g$ converges where $\int\overline{W}\Sigma^{-1}\hat g$ does not.**
 
 ### The Solvability Condition
 
@@ -328,7 +328,7 @@ that is if and only if the datum has no component on the ideal that the symbol h
 
 ### Two Model Families
 
-**Example (family one: a symbol that is null at every frequency).** Let $p=e_t+\tilde{Ζ}=2\tilde\Pi_{\mathrm{id},++}$, a nonzero null element, and let $P(D)=p\partial_t$. Its symbol is $\Sigma(\omega)=2\pi i\omega\tilde{Ζ}p=2\pi i\omega p$, because $\tilde{Ζ}p=p$, so $N(\Sigma(\omega))=(2\pi i\omega)^{2}N(p)=0$ for every $\omega$. The symbol is never an invertible element: the rank of left multiplication is $4$ for $\omega\ne0$ and $0$ at $\omega=0$. The transform buys nothing here, and the equation is solved pointwise: $2\tilde\Pi_{\mathrm{id},++}f'=g$ is solvable exactly when $\tilde\Pi_{\mathrm{id},--}g=0$, and then
+**Example (family one: a symbol that is null at every frequency).** Let $p=e_t+\tilde{Ζ}=2\tilde\Pi_{\mathrm{id},++}$, a nonzero N-null element, and let $P(D)=p\partial_t$. Its symbol is $\Sigma(\omega)=2\pi i\omega\tilde{Ζ}p=2\pi i\omega p$, because $\tilde{Ζ}p=p$, so $N(\Sigma(\omega))=(2\pi i\omega)^{2}N(p)=0$ for every $\omega$. The symbol is never an invertible element: the rank of left multiplication is $4$ for $\omega\ne0$ and $0$ at $\omega=0$. The transform buys nothing here, and the equation is solved pointwise: $2\tilde\Pi_{\mathrm{id},++}f'=g$ is solvable exactly when $\tilde\Pi_{\mathrm{id},--}g=0$, and then
 
 $$
 f(t)=f(0)+\frac{1}{2}\int_0^{t}\tilde\Pi_{\mathrm{id},++}g(s)\,ds+\int_0^{t}\ell(s)\,ds ,
@@ -340,7 +340,7 @@ with $\ell$ taking values in the left ideal $\mathbb{B}\tilde\Pi_{\mathrm{id},--
 
 **Example (family two: a symbol that is null nowhere on the real axis).** Let $P(D)=\partial_t+\lambda e_t$ with $\lambda>0$, whose symbol $\Sigma(\omega)=\lambda e_t+2\pi i\omega\tilde{Ζ}$ has norm $\lambda^{2}+4\pi^{2}\omega^{2}$, positive at every real frequency. Here the Moore–Penrose inverse is never needed on the real axis, the reciprocal exists there, and the two imaginary poles carry the whole phenomenon: the residues of §*The Residue Formula*, the kernel $\Theta(t)e^{-\lambda t}e_t$ of §*A Worked Kernel*, and the tail $\lambda$ of §*Exponential Type and the Tail*.
 
-**Remark (the two families are the two ways a symbol can meet the null set).** In the first the symbol lies in the null set identically, so only the pointwise theory applies; in the second it misses the null set on the whole real axis, so the reciprocal exists there and the off-axis poles carry the tail. **The intermediate case**, a symbol meeting the null set along a hypersurface of real frequencies, gives a principal value plus half-residues and an inversion unbounded on $L^{2}$.
+**Remark (the two families are the two ways a symbol can meet the N-null set).** In the first the symbol lies in the N-null set identically, so only the pointwise theory applies; in the second it misses the N-null set on the whole real axis, so the reciprocal exists there and the off-axis poles carry the tail. **The intermediate case**, a symbol meeting the N-null set along a hypersurface of real frequencies, gives a principal value plus half-residues and an inversion unbounded on $L^{2}$.
 
 ## Summary
 
@@ -356,7 +356,7 @@ In one frequency variable the two signs are not an obstruction. The conjugate ke
 
 In two or more variables the obstacle is geometric. The singular set after complexification is a hypersurface of real codimension two, with real dimension six in four variables, so there is no point to encircle and no sum of residues; the residue becomes a current supported on the hypersurface, or a Leray form over a real cycle linking it.
 
-Where the symbol is not invertible the pointwise equation is solved by the Moore–Penrose inverse, which in the plane case is the reciprocal with the singular ideal's term omitted. Solutions exist exactly when the datum lies in the image, which in the plane case means that it has no component on the ideal the symbol has lost. The two model families are the two extreme ways a symbol meets the null set, and the transform is useful in the second and useless in the first.
+Where the symbol is not invertible the pointwise equation is solved by the Moore–Penrose inverse, which in the plane case is the reciprocal with the singular ideal's term omitted. Solutions exist exactly when the datum lies in the image, which in the plane case means that it has no component on the ideal the symbol has lost. The two model families are the two extreme ways a symbol meets the N-null set, and the transform is useful in the second and useless in the first.
 
 ## Summary of Notation
 

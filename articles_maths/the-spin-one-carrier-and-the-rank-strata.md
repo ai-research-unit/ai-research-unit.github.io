@@ -2,13 +2,13 @@
 
 ## Introduction
 
-**The subject.** An element of the triplet acts on the module of the operators, and the rank of that action separates the triplet into two strata: the regular elements, of rank four, and the nilpotent cone, of rank three away from the origin. This article proves the separation, computes the dimensions of the two strata, compares the result with the spectral stratification and with the ranks of the whole operator space, and reads the vanishing of the trace as the balance of the two halves of the weight string.
+**The subject.** An element of the triplet acts on the module of the operators, and the rank of that action separates the triplet into two strata: the N-regular elements, of rank four, and the nilpotent cone, of rank three away from the origin. This article proves the separation, computes the dimensions of the two strata, compares the result with the spectral stratification and with the ranks of the whole operator space, and reads the vanishing of the trace as the balance of the two halves of the weight string.
 
 **The order of the article.** *The Rank of an Element* fixes the action; *Four off the Cone, Three on It* proves the theorem; *The Two Strata* gives the dimensions; *The Coincidence with the Spectral Strata* compares the two separations; *The Higher Ranks* places the triplet in the whole space; *The Trace and the Sum of the Ranks* reads the constraint.
 
 **It assumes** *The Spin-One Carrier: the Adjoint Triplet*, *The Spin-One Carrier and the Spectral Strata* and *The Four Ranks of the Two-Sided Operators*. **The row of the elements is** where an element acts on the algebra by left multiplication with rank zero or four.
 
-**The result in one line.** On the triplet the rank of the action on the module is four at a regular element, three at a non-zero element of the cone, and zero at the origin.
+**The result in one line.** On the triplet the rank of the action on the module is four at an N-regular element, three at a non-zero element of the cone, and zero at the origin.
 
 **Boundaries.** The spectrum is *The Spin-One Carrier and the Spectral Strata*; the form is *The Spin-One Carrier and the Trace Form*; the rank strata of the operator carrier are *The Spin-$\tfrac32$ Carrier and the Rank Strata*.
 
@@ -32,7 +32,7 @@ Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\v
 
 **Theorem.** An element of the triplet is either semisimple with four distinct eigenvalues on the module, or nilpotent; in the first case its rank is four, in the second its rank is three unless it is zero.
 
-*Proof.* The triplet is the Lie algebra of the copy, and every element of that algebra is semisimple or nilpotent, the two cases being distinguished by the invariant form: the regular elements are those on which the form does not vanish. A semisimple element acts on the module with the four weights $\tfrac32,\tfrac12,-\tfrac12,-\tfrac32$ scaled by its own value, and the four are distinct, so the kernel is zero and the rank is four. A non-zero nilpotent is the raising operator in some axis frame: it annihilates the highest weight line and carries the three other weight lines to non-zero vectors, so its kernel is one-dimensional and its rank is three.
+*Proof.* The triplet is the Lie algebra of the copy, and every element of that algebra is semisimple or nilpotent, the two cases being distinguished by the invariant form: the N-regular elements are those on which the form does not vanish. A semisimple element acts on the module with the four weights $\tfrac32,\tfrac12,-\tfrac12,-\tfrac32$ scaled by its own value, and the four are distinct, so the kernel is zero and the rank is four. A non-zero nilpotent is the raising operator in some axis frame: it annihilates the highest weight line and carries the three other weight lines to non-zero vectors, so its kernel is one-dimensional and its rank is three.
 
 **Corollary.** The rank of an element of the triplet is never one or two.
 
@@ -42,7 +42,7 @@ Nothing below is a statement of physics. The units are $e_t,\vec e_x,\vec e_y,\v
 
 ## The Two Strata
 
-**Theorem.** The triplet is the disjoint union of the regular set $\{c\neq0\}$, of complex dimension three, and the cone $\{c=0\}$, of complex dimension two; the origin lies in the cone and is the only element of rank zero.
+**Theorem.** The triplet is the disjoint union of the N-regular set $\{c\neq0\}$, of complex dimension three, and the cone $\{c=0\}$, of complex dimension two; the origin lies in the cone and is the only element of rank zero.
 
 $$
 \dim\{c\neq0\}=3,\qquad \dim\{c=0\}=2,\qquad \operatorname{rank}=\begin{cases}4,& c\neq0,\\ 3,& c=0,\ X\neq0,\\ 0,& X=0.\end{cases}
@@ -50,7 +50,7 @@ $$
 
 *Proof.* The invariant form is a non-zero quadratic form on a three-dimensional space, so its non-vanishing set is open and dense, of dimension three, and its zero locus is a cone of dimension two; the rank values are the theorem above.
 
-**Corollary.** The regular stratum is connected, and the cone is connected with the origin as its vertex.
+**Corollary.** The N-regular stratum is connected, and the cone is connected with the origin as its vertex.
 
 *Proof.* The complement of a cone in three dimensions has one piece for a form of rank three, and a cone is connected through its vertex.
 
@@ -58,13 +58,13 @@ $$
 
 ## The Coincidence with the Spectral Strata
 
-**Proposition.** The spectral stratification has two strata, the regular set and the cone, and the rank stratification has three, the regular set, the interior of the cone and the vertex. The rank is therefore the finer of the two by exactly one stratum.
+**Proposition.** The spectral stratification has two strata, the N-regular set and the cone, and the rank stratification has three, the N-regular set, the interior of the cone and the vertex. The rank is therefore the finer of the two by exactly one stratum.
 
 $$
 \{c\neq0\}\ \big|\ \{c=0\}\setminus\{0\}\ \big|\ \{0\}\qquad\text{against}\qquad \{c\neq0\}\ \big|\ \{c=0\}.
 $$
 
-*Proof.* The spectrum of the adjoint action is $\lambda,0,-\lambda$ with $\lambda^2=c(X)$, so it is zero for every element of the cone and non-zero off it; it cannot separate the vertex from the rest of the cone. The rank is four on the regular set, three on the cone away from the vertex, and zero at the vertex.
+*Proof.* The spectrum of the adjoint action is $\lambda,0,-\lambda$ with $\lambda^2=c(X)$, so it is zero for every element of the cone and non-zero off it; it cannot separate the vertex from the rest of the cone. The rank is four on the N-regular set, three on the cone away from the vertex, and zero at the vertex.
 
 **Corollary.** On the interior of the cone the two stratifications agree, and at the vertex the rank separates what the spectrum cannot.
 
@@ -88,9 +88,9 @@ $$
 
 **Proposition.** Every element of the triplet is traceless on the module, and on the regular part the vanishing of the trace is the equality of the two halves of the weight string: two weights above zero and two below, each half of rank two.
 
-*Proof.* An element of the triplet is a commutator, $X=\tfrac12(L_a-R_a)$, and the trace of a commutator is zero. A regular element has the four weights $\pm\tfrac32$ and $\pm\tfrac12$ scaled by its value, so two are positive and two negative, and the sum of the positive ones equals the sum of the negative ones.
+*Proof.* An element of the triplet is a commutator, $X=\tfrac12(L_a-R_a)$, and the trace of a commutator is zero. An N-regular element has the four weights $\pm\tfrac32$ and $\pm\tfrac12$ scaled by its value, so two are positive and two negative, and the sum of the positive ones equals the sum of the negative ones.
 
-**Corollary.** The rank four of a regular element is the sum $2+2$ of the ranks of the two halves of the string, and the vanishing of the trace is the balance of those two numbers.
+**Corollary.** The rank four of an N-regular element is the sum $2+2$ of the ranks of the two halves of the string, and the vanishing of the trace is the balance of those two numbers.
 
 *Proof.* The positive weights number two and the negative weights number two, so each half has rank two and the total is four.
 

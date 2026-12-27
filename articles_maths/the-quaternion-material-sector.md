@@ -49,7 +49,7 @@ The definite form $H$ restricted to $\operatorname{Im}\mathbb H$ is the Euclidea
 | $\Sigma_{01}$ | empty | punctured light cone |
 | $\Sigma_{00}$ | $\{0\}$ | $\{0\}$ |
 
-The quaternion case is the definite instance of the general definitions; the biquaternion case is the indefinite one with all four strata. The detailed biquaternion table is [The Four Strata in the Biquaternion Algebra](material-theory-four-strata-of-regularity-and-radiality.html).
+The quaternion case is the definite instance of the general definitions; the biquaternion case is the indefinite one with all four strata. The detailed biquaternion table is [The Four Strata in the Biquaternion Algebra](material-theory-four-strata-of-n-regularity-and-radiality.html).
 
 ## Summary
 
@@ -69,6 +69,6 @@ For $\mathbb H$ with quaternion conjugation, $A^{+}=\mathbb R e_t$ and $A^{-}=\o
 - [The Material Sector of a Finite-Dimensional Informational Theory](the-material-sector-of-a-finite-dimensional-informational-theory.html). The derivation of $A^{-}$ from $A^{+}$.
 
 - [Quaternion Algebra](quaternion-algebra.html). The algebra and its product.
-- [The Four Strata of Regularity and Radiality](the-four-strata-of-regularity-and-radiality.html). The general definitions.
+- [The Four Strata of N-Regularity and Radiality](the-four-strata-of-n-regularity-and-radiality.html). The general definitions.
 - [The Strata on a Material Sector](the-strata-on-a-material-sector.html). Restrictions and non-emptiness.
 - [The Biquaternion Material Sector](the-biquaternion-material-sector.html). The indefinite companion.

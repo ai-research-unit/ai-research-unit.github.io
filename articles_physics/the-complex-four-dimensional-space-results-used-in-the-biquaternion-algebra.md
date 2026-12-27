@@ -19,8 +19,8 @@ The single idea is that one element carries two ledgers. The eight real coordina
 | the general element, the three coordinate writings, the scalar–vector split, the four conjugations, the real form, the central complex structure | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the two conjugations, the Klein four-group, the three splittings, the orbits, the sign-twisted adjoint | [The Four Conjugations](../articles_maths/the-four-conjugations.html) |
 | the six remarkable subspaces, the four coordinate blocks, the three decompositions, and why there are exactly three | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
-| the square, its two parts, the central square, the square-zero elements, the isotropic cone | [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) |
-| the two annihilators, the zero divisors, the invertibles and the criterion that separates them | [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |
+| the square, its two parts, the central square, the square-zero elements, the N-null cone | [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) |
+| the two annihilators, the zero divisors, the invertibles and the criterion that separates them | [N-Null Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/n-null-elements-in-the-biquaternion-algebra-zero-divisors.html) |
 | the reduction of the root problem, the classification of roots, the three central values | [The Squaring Map and Its Fibres in the Biquaternion Algebra](../articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html) |
 
 The algebra comes first, then the element that inhabits it, then the maps that cut it, then the pieces the maps produce, then the two operations that are read: the square and the root.
@@ -113,7 +113,7 @@ $$
 
 The vector part of the square is a complex multiple of the vector part of the element, so squaring does not turn the direction. The square is central exactly when $Q_t=0$ or $\vec Q=0$. And $\vec Q^2=-B^2e_t$, so the square of a pure element is central and negative.
 
-**The isotropic cone is the set $B^2=0$.** In real coordinates it is the pair of equations
+**The N-null cone is the set $B^2=0$.** In real coordinates it is the pair of equations
 
 $$
 (\vec q,\vec q)=(\vec q',\vec q'),\qquad (\vec q,\vec q')=0 ,
@@ -332,7 +332,7 @@ Read: the root set of a value is the level set of the norm, and on the material 
 
 The generic case is the interesting one for physics. Four roots, in two pairs $\pm\tilde Z$. The two pairs are the two branches of the square root, and the freedom between them is a choice of frame and not a choice of physics. The rows with two roots are the degenerate values, the row with no roots is a value that the algebra refuses to halve, and the four-parameter family is the freedom a complex scalar leaves open.
 
-**The rootless row is exact and it matters.** An element with $\vec Q\neq0$, $(\vec Q,\vec Q)=0$ and $Q_t=0$ has no square root at all. It is a pure element on the isotropic cone, and it is the case in which no half-angle exists. A corpus that assumes a square root always exists would be wrong on a set of real dimension four.
+**The rootless row is exact and it matters.** An element with $\vec Q\neq0$, $(\vec Q,\vec Q)=0$ and $Q_t=0$ has no square root at all. It is a pure element on the N-null cone, and it is the case in which no half-angle exists. A corpus that assumes a square root always exists would be wrong on a set of real dimension four.
 
 The boundary. The root of an element is not a mass. The mass reading is an extra identification, licensed on the four-momentum chart, and it makes the mass the modulus of the polar word rather than the root itself. The algebra is scale-free: it supplies the level set and no number.
 
@@ -409,9 +409,9 @@ The physical names are those of the corpus's conventions. The choice of the anti
 
 In the mathematics corpus. The seven articles of the source table, and [The Spectrum of a Biquaternion](../articles_maths/the-spectrum-of-a-biquaternion.html) for the eigenvalue pair $\eta_{\pm}=Q_t\pm iB$, which this entry names and does not read.
 
-In this category. The entries that take up what this one states in brief are [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html) and [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html) for the two displays, [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html) for the idempotents and the Peirce corners, [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html) for the eigenvalue pair and the two predicates, [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html) for the norm. In Relativity, [Four-Vectors and the Interval](four-vectors-and-the-interval.html) reads the real slice and its metric; in Quantum Physics, [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) reads the Hermitian slice and the weight.
+In this category. The entries that take up what this one states in brief are [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html) and [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html) for the two displays, [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html) for the idempotents and the Peirce corners, [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html) for the eigenvalue pair and the two predicates, [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) for the norm. In Relativity, [Four-Vectors and the Interval](four-vectors-and-the-interval.html) reads the real slice and its metric; in Quantum Physics, [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) reads the Hermitian slice and the weight.
 
-The sources of this entry. The two predicates and the modes, [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html); the square-zero element and the cone, [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html); the partition of the invertibility cut, [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html).
+The sources of this entry. The two predicates and the modes, [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html); the square-zero element and the cone, [The N-Null Non-Radial Stratum: Nilpotent Elements](the-n-null-non-radial-stratum-nilpotent-elements.html); the partition of the invertibility cut, [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html).
 
 The conventions. [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html) records which of the physical names are forced by the algebra and which are chosen.
 

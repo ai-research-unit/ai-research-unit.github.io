@@ -20,11 +20,11 @@ The two factors carry different data. $\tilde Q_H$ is the Hermitian square root 
 
 The pair is not unique as it stands. The canonical pair is fixed by four conditions: $\tilde Q_H$ lies in the cone, $\tilde Q=\tilde Q_H\tilde Q_0$, $\tilde Q_0\tilde Q_0^{*}$ is the projection onto the right ideal $\tilde Q\mathbb{B}$, and $\tilde Q_H$ generates that same ideal. Two further conditions of the natural list — that $\tilde Q_0$ is a partial isometry and that its initial projection is $\tilde\Pi_{\mathrm{id},\mathrm i}(\tilde Q)$ — are consequences of the four (§*Uniqueness*).
 
-The article works in the algebra throughout. It gives the coordinate formula for $\tilde Q_H$, the quadratic identity of $\tilde Q_H$ and the three cases of the Moore–Penrose inverse that follow from it, the invariants carried by the positive factor, the continuity of $\tilde Q_H$ on the whole algebra, the discontinuity of $\tilde Q_0$ at the null cone and at the origin, and six worked elements.
+The article works in the algebra throughout. It gives the coordinate formula for $\tilde Q_H$, the quadratic identity of $\tilde Q_H$ and the three cases of the Moore–Penrose inverse that follow from it, the invariants carried by the positive factor, the continuity of $\tilde Q_H$ on the whole algebra, the discontinuity of $\tilde Q_0$ at the N-null cone and at the origin, and six worked elements.
 
 The article treats the general case, on the whole algebra. It does not treat the refinement of the two factors into a scale, a central phase, a Hermitian boost and a unit real quaternion; nor the polar decomposition; nor the spectral decomposition. Those are separate articles. The two factors here are the general ones, and the finer words are separate objects, not a rewriting of this pair.
 
-Off the cone the pair is the Cartan pair of the group of invertibles: the Hermitian factor is positive definite, the isometry factor is $*$-unitary, and both projections are $e_t$. The refinement of that pair into four factors is *The Complete Polar Decomposition of a Regular Biquaternion*, and the closed forms on the two sectors of the cone are *The Complete Polar Decomposition of a Non-Regular Biquaternion*.
+Off the cone the pair is the Cartan pair of the group of invertibles: the Hermitian factor is positive definite, the isometry factor is $*$-unitary, and both projections are $e_t$. The refinement of that pair into four factors is *The Complete Polar Decomposition of an N-Regular Biquaternion*, and the closed forms on the two sectors of the cone are *The Complete Polar Decomposition of an N-Null Biquaternion*.
 
 The conventions and the symbols are those of *Algebra and Element Conventions*; the symbols are collected in §*Summary of Notation*. The product is the plain product, the conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, and the two algebraic norms are those of *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*.
 
@@ -270,7 +270,7 @@ $$
 
 The formulas are the theorem with the three values of $\tilde Q_H^{+}$ substituted. No case is excluded from the decomposition; the cases are those of the closed form alone.
 
-**Remark (the cone).** On the null cone the identities of §*Notation* give $a^{2}=\tfrac12\langle\tilde Q\rangle_{*}$ and $\lvert\vec W\rvert=2a^{2}$, so
+**Remark (the cone).** On the N-null cone the identities of §*Notation* give $a^{2}=\tfrac12\langle\tilde Q\rangle_{*}$ and $\lvert\vec W\rvert=2a^{2}$, so
 
 $$
 \tilde Q_H=2a\,\tilde\Pi_{\mathrm{id},\vec u},\qquad \tilde Q_0=\frac{\tilde Q}{2a},\qquad \vec u=\frac{\vec W}{\lvert\vec W\rvert},
@@ -312,7 +312,7 @@ the middle equality by condition 3 and the last by the partial-isometry identity
 
 Conditions 3 and 4 are therefore independent of the others, and the two omitted conditions are not independent data.
 
-**Two of the conditions cannot be dropped.** Two pairs, both built on the same null element, show that conditions 3 and 4 are each necessary.
+**Two of the conditions cannot be dropped.** Two pairs, both built on the same N-null element, show that conditions 3 and 4 are each necessary.
 
 *Counterexample 1 (condition 4).* Let $\tilde Q=\tilde\Pi_{\mathrm{id},\vec u}$ with $\vec u$ a real unit vector, and put
 
@@ -363,7 +363,7 @@ In the closed form of §*The Hermitian Factor*, for $a>0$, $\langle\tilde Q_H\ra
 
 *Proof.* The map $\tilde Q\mapsto\tilde Q\tilde Q^{*}$ is polynomial, hence continuous, and so are its scalar part $\langle\tilde Q\rangle_{*}$ and its vector part $\vec W$. The modulus $\lvert\langle\tilde Q\rangle_{\natural}\rvert$ is continuous, so $a$ is continuous. For $a>0$ the factor is $a e_t+i\vec W/(2a)$, continuous in $a$ and $\vec W$. At $a=0$ one has $\tilde Q=0$ and $\tilde Q_H=0$, and the vector part of the factor has length $\lvert\vec W\rvert/(2a)\le a$, which tends to $0$ with the element.
 
-**Theorem (the isometry factor is discontinuous).** The map $\tilde Q\mapsto\tilde Q_0$ is not continuous at the null cone and not continuous at the origin.
+**Theorem (the isometry factor is discontinuous).** The map $\tilde Q\mapsto\tilde Q_0$ is not continuous at the N-null cone and not continuous at the origin.
 
 *Proof.* Let $\vec u$ be a real unit vector and, for $\epsilon>0$, put
 
@@ -461,7 +461,7 @@ The decomposition is characterised by four conditions: $\tilde Q_H$ in the cone,
 
 ### What the Reader Should Retain
 
-The three statements to carry away are these. The formulas $\tilde Q_H=(\tilde Q\tilde Q^{*})^{1/2}$ and $\tilde Q_0=\tilde Q_H^{+}\tilde Q$ hold for every element, the positive factor being the closed element $a e_t+i\vec W/(2a)$ and the isometry factor being $\tilde Q_H^{+}\tilde Q$. The pair is unique once the two ideals of $\tilde Q$ are imposed, and not before. The positive factor is continuous, the isometry factor is not, and the two jumps are the null cone and the origin.
+The three statements to carry away are these. The formulas $\tilde Q_H=(\tilde Q\tilde Q^{*})^{1/2}$ and $\tilde Q_0=\tilde Q_H^{+}\tilde Q$ hold for every element, the positive factor being the closed element $a e_t+i\vec W/(2a)$ and the isometry factor being $\tilde Q_H^{+}\tilde Q$. The pair is unique once the two ideals of $\tilde Q$ are imposed, and not before. The positive factor is continuous, the isometry factor is not, and the two jumps are the N-null cone and the origin.
 
 ## Summary of Notation
 
@@ -483,12 +483,12 @@ The three statements to carry away are these. The formulas $\tilde Q_H=(\tilde Q
 
 ## Further Reading
 
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the zero-divisor cone and the group of invertibles.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the zero-divisor cone and the group of invertibles.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the spectral values of a Hermitian element and the characteristic polynomial.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the left and right ideals generated by an element.
 - [Idempotents](the-two-idempotents-of-a-root-of-one.html), for the Hermitian idempotents $\tfrac12(e_t+i\vec u)$.
 - *The Cartan Hermitian Pairing of the Polar Decomposition of Biquaternions*, for the pairing that this article extends and its restriction off the cone.
 - [The Unitary Group of the Biquaternion Algebra](the-unitary-group-of-the-biquaternion-algebra.html), for the $*$-unitary factor off the cone.
-- *The Complete Polar Decomposition of a Regular Biquaternion*, for the boundary limits of the four-factor word at the cone.
+- *The Complete Polar Decomposition of an N-Regular Biquaternion*, for the boundary limits of the four-factor word at the cone.
 - [The Polar Decomposition of an Operator of the Form](the-polar-decomposition-of-an-operator-of-the-form.html), for the operator polar decomposition that this article is not.
 - [Conventions in Mathematics](algebra-and-element-conventions.html), for the notation of the corpus.

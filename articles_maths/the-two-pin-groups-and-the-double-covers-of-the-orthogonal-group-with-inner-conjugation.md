@@ -84,7 +84,7 @@ The centre of a Pin group is the centre of the Clifford algebra intersected with
 
 **Lemma (the centre meets the algebra).** $\mathrm{Z}(\mathrm{Pin}(V,\mathfrak{Q}))=\mathrm{Z}(\mathrm{Cl}(V,\mathfrak{Q}))\cap\mathrm{Pin}(V,\mathfrak{Q})$.
 
-*Proof.* The Pin group contains, for every non-isotropic vector $v$, the unit vector obtained by rescaling it, since $\lambda v$ with $\lambda^{2}q(v)=\pm1$ is a unit vector; these span $V$, which generates the algebra. An element central in the Pin group therefore commutes with every vector and so with the whole algebra, and the reverse inclusion is immediate.
+*Proof.* The Pin group contains, for every non-null vector $v$, the unit vector obtained by rescaling it, since $\lambda v$ with $\lambda^{2}q(v)=\pm1$ is a unit vector; these span $V$, which generates the algebra. An element central in the Pin group therefore commutes with every vector and so with the whole algebra, and the reverse inclusion is immediate.
 
 For $N$ even the centre of the Clifford algebra is $F$, so the centre of either Pin group is $F\cap\mathrm{Pin}=\{\pm1\}=C_2$: the non-zero scalars in the Pin group are the $\lambda$ with $\lambda^{2}=\pm1$, that is $\lambda=\pm1$.
 

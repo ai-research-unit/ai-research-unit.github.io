@@ -100,9 +100,9 @@ In particular $Q_g$ depends on $g$ and on the line $\mathbb{R} g$, and it is hom
 
 *Proof.* The two identities are the substitution of $-g$ and of $\lambda g$ in the defining product and the real-linearity of the product and of the scalar part.
 
-**Proposition.** For $g\neq0$ the form $Q_g$ is a quadratic form on $\mathbb{H}$, it is not the zero form, and it is isotropic: it vanishes on a nonzero vector, and therefore on the whole line that the vector spans.
+**Proposition.** For $g\neq0$ the form $Q_g$ is a quadratic form on $\mathbb{H}$, it is not the zero form, and it is null: it vanishes on a nonzero vector, and therefore on the whole line that the vector spans.
 
-*Proof.* It is $\omega\circ L_g$ by the lemma, and the composition of a quadratic form with a linear map is a quadratic form. It is not zero because $\omega$ is not zero and $L_g$ is onto for $g\neq0$. For the isotropy, $Q_g(L_g^{-1}(e_t+\vec e_x)) = \omega(e_t+\vec e_x) = 0$, and $e_t+\vec e_x\neq0$; the vanishing propagates along the line by homogeneity, since $Q_g(\lambda\tilde q) = \lambda^2Q_g(\tilde q)$. A nonzero vector on which the form vanishes is a **null vector**, and the line it spans is a **null line**.
+*Proof.* It is $\omega\circ L_g$ by the lemma, and the composition of a quadratic form with a linear map is a quadratic form. It is not zero because $\omega$ is not zero and $L_g$ is onto for $g\neq0$. For the null vector, $Q_g(L_g^{-1}(e_t+\vec e_x)) = \omega(e_t+\vec e_x) = 0$, and $e_t+\vec e_x\neq0$; the vanishing propagates along the line by homogeneity, since $Q_g(\lambda\tilde q) = \lambda^2Q_g(\tilde q)$. A nonzero vector on which the form vanishes is a **null vector**, and the line it spans is a **null line**.
 
 **Remark (the source's reading).** The source proposes exactly this form, $Q_g(\tilde q)=\mathrm{Sc}(g\tilde qg\tilde q)$, as the way to generalise the interval $\mathrm{Sc}(\tilde q^2) = q_t^2-\vec q\cdot\vec q$ of the algebra while leaving Hamilton's rules $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y\vec e_z=-e_t$ untouched; changing the multiplication rules is the Riemannian strategy, which the source sets aside. The reading is recorded as the source's; the mathematics of the form does not depend on it.
 

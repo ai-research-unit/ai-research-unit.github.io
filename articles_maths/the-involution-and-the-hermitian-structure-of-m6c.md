@@ -20,7 +20,7 @@ $$
 \langle A\rangle_*=\operatorname{tr}(A^*A)=\sum_{i,j}\lvert a_{ij}\rvert^2 .
 $$
 
-The anti-Hermitian matrices form the real Lie algebra $\mathfrak{u}(6)$ of dimension $36$; the traceless anti-Hermitian matrices form $\mathfrak{su}(6)$ of dimension $35$. The form is definite, so its only isotropic vector is $0$. This is the sharp contrast with the biquaternion algebra, whose conjugation is $\mathbb{C}$-linear and whose trace form has a nonzero null cone.
+The anti-Hermitian matrices form the real Lie algebra $\mathfrak{u}(6)$ of dimension $36$; the traceless anti-Hermitian matrices form $\mathfrak{su}(6)$ of dimension $35$. The form is definite, so its only null vector is $0$. This is the sharp contrast with the biquaternion algebra, whose conjugation is $\mathbb{C}$-linear and whose trace form has a nonzero null cone.
 
 The article assumes the coordinates and the trace pairing of *The Element, the Coordinates and the Trace of $M_6(\mathbb{C})$*. It uses no topology beyond the finite-dimensional metric. The polar decomposition is *The Polar Decomposition of $M_6(\mathbb{C})$*; the $*$-unitary group is *The Exponential and the Lie Group of $M_6(\mathbb{C})$*; the real forms of the biquaternion algebra are *The Plain Bilinear Product*.
 
@@ -269,11 +269,11 @@ as real vector spaces, and the symmetric space $GL_6(\mathbb{C})/U(6)$ is the sp
 
 **Proof.** For anti-Hermitian $X$, $\operatorname{tr}(X^*X)=-\operatorname{tr}(X^2)$; the first is positive definite, the second is the Killing form up to $12$ and is negative definite.
 
-## The Definite Form and the Isotropic Set
+## The Definite Form and the Null Set
 
-### The Isotropic Vectors
+### The Null Vectors
 
-**Theorem.** The only isotropic vector of the Hermitian trace form is zero:
+**Theorem.** The only null vector of the Hermitian trace form is zero:
 
 $$
 \langle A,A\rangle=0
@@ -283,9 +283,9 @@ $$
 
 **Proof.** $\langle A,A\rangle=\sum_{ij}\lvert a_{ij}\rvert^2$; a sum of nonnegative terms vanishes only if every term vanishes.
 
-**Corollary (the isotropic set).** The isotropic set of the Hermitian form is the single point $\{0\}$. There is no nonzero isotropic vector and no null cone, and no zero divisor in the metric sense.
+**Corollary (the null set).** The null set of the Hermitian form is the single point $\{0\}$. There is no nonzero null vector and no null cone, and no zero divisor in the metric sense.
 
-**Proof.** The isotropic set is the zero set of the quadratic form $\langle A,A\rangle$; by the theorem it is $\{0\}$.
+**Proof.** The null set is the zero set of the quadratic form $\langle A,A\rangle$; by the theorem it is $\{0\}$.
 
 ### The Contrast with the Biquaternion Algebra
 
@@ -295,7 +295,7 @@ $$
 \langle A,B\rangle_{\mathbb{B}}=\operatorname{tr}(A^*B)
 $$
 
-is indefinite. Its isotropic cone is the zero-divisor cone
+is indefinite. Its N-null cone is the zero-divisor cone
 
 $$
 \{A\in\mathbb{B}:A\neq0,\ \det A=0\},
@@ -303,9 +303,9 @@ $$
 
 which has real dimension $6$ in the eight-dimensional algebra.
 
-**Proof.** The biquaternion conjugation fixes the complex scalars and negates the quaternionic vector part; it is $\mathbb{C}$-linear, not conjugate-linear. The norm $N(A)=\det A$ is the quadratic form of the conjugation, $A^*A=N(A)I_2$, so $\operatorname{tr}(A^*A)=2N(A)$; the isotropic vectors are the zero divisors. The zero-divisor cone is the determinantal variety $\det=0$ in $M_2(\mathbb{C})$, of complex dimension $3$ and real dimension $6$.
+**Proof.** The biquaternion conjugation fixes the complex scalars and negates the quaternionic vector part; it is $\mathbb{C}$-linear, not conjugate-linear. The norm $N(A)=\det A$ is the quadratic form of the conjugation, $A^*A=N(A)I_2$, so $\operatorname{tr}(A^*A)=2N(A)$; the null vectors are the zero divisors. The zero-divisor cone is the determinantal variety $\det=0$ in $M_2(\mathbb{C})$, of complex dimension $3$ and real dimension $6$.
 
-**Corollary (the difference).** The standard involution of $M_6(\mathbb{C})$ is conjugate-linear and its trace form is positive definite; the biquaternion conjugation is $\mathbb{C}$-linear and its trace form is indefinite. **The definite form has the single isotropic vector $0$; the biquaternion form has a genuine null cone.**
+**Corollary (the difference).** The standard involution of $M_6(\mathbb{C})$ is conjugate-linear and its trace form is positive definite; the biquaternion conjugation is $\mathbb{C}$-linear and its trace form is indefinite. **The definite form has the single null vector $0$; the biquaternion form has a genuine null cone.**
 
 **Proof.** The conjugate-linear involution gives $\operatorname{tr}(A^*A)=\sum\lvert a_{ij}\rvert^2$; the $\mathbb{C}$-linear one gives $\operatorname{tr}(A^*A)=2\det A$, which changes sign and vanishes on the zero divisors.
 
@@ -332,7 +332,7 @@ $$
 
 of dimensions $36$ and $35$; $\mathfrak{u}(6)\otimes\mathbb{C}=\mathfrak{gl}_6(\mathbb{C})$, and $\mathfrak{su}(6)\otimes\mathbb{C}=\mathfrak{sl}_6(\mathbb{C})$. The Cartan decomposition is $\mathfrak{gl}_6=\mathfrak{u}(6)\oplus\mathrm i\mathfrak{u}(6)$.
 
-The definite form has no nonzero isotropic vector. The biquaternion algebra, whose conjugation is $\mathbb{C}$-linear, has the zero-divisor null cone of real dimension $6$.
+The definite form has no nonzero null vector. The biquaternion algebra, whose conjugation is $\mathbb{C}$-linear, has the zero-divisor null cone of real dimension $6$.
 
 | Object | Data |
 |---|---|
@@ -343,7 +343,7 @@ The definite form has no nonzero isotropic vector. The biquaternion algebra, who
 | Special $*$-unitary group | $SU(6)$, dimension $35$ |
 | Trace form | $\operatorname{tr}(A^*B)$, positive definite |
 | Frobenius norm | $\langle A\rangle_*=\sum\lvert a_{ij}\rvert^2$ |
-| Isotropic vectors | only $0$ |
+| Null vectors | only $0$ |
 | Biquaternion null cone | zero divisors, real dimension $6$ |
 
 ## Summary of Notation

@@ -139,7 +139,7 @@ $$
 v_{\Phi,\imath}=\frac{1}{m}\partial_{\imath} S_{\tilde\Xi},
 $$
 
-and it vanishes identically on the Regular set, because partial derivatives commute.
+and it vanishes identically on the N-Regular set, because partial derivatives commute.
 
 The circulation of the momentum is quantised only by a node. For a closed loop that links no nodal line, $\oint\vec p\cdot\mathrm{d}\vec l=\oint\nabla S_{\tilde\Xi}\cdot\mathrm{d}\vec l=0$, because $S_{\tilde\Xi}$ is single-valued there. For a loop that links a nodal line the action is multivalued and the integral is $h n$. Divided by $m$ the second is $hn/m$, and that is the circulation of $\vec p/m$, the quantity *The Nodal Set and Quantized Circulation* calls the circulation quantum. It is the circulation of $\vec p/m$ and not of the three-velocity. The physical three-velocity is $\vec v=\vec p/(m\gamma)$, so $\oint\vec v\cdot\mathrm{d}\vec l=hn/(m\gamma)$ only when $\gamma$ is constant along the loop, and on a loop across which $\gamma$ varies the integral is not quantised at all. The agreement of the two formulas is therefore an agreement about $\vec p/m$, and it is an agreement and not a derivation.
 
@@ -161,7 +161,7 @@ The objection is that the quantum term looks like a pressure. In the non-relativ
 
 The class the fluid belongs to has a name, and naming it is the honest statement. A fluid whose stress depends on the gradients of its density rather than on the density alone is a Korteweg fluid, and a Korteweg fluid has no equation of state in the algebraic sense and a perfectly definite stress. This fluid is of that class, and the parent article's identity is what shows it: its pressure is a function of $\rho_{\mathrm{num}}$ and of the first two derivatives of $\rho_{\mathrm{num}}$, and of nothing else.
 
-What does exist is a stress, and the stress is not a pressure. The quantum force has the divergence form $\partial_{\imath}\sigma_{j\imath}$ with the tensor $\sigma$ exhibited in [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), and that tensor is not isotropic: it is not $p\,\delta_{ij}$ for any scalar $p$. A divergence of an anisotropic stress is a force, not a pressure. So the fluid is one with a quantum stress and without an equation of state, and the two statements are consistent because a stress tensor carries more than a scalar pressure.
+What does exist is a stress, and the stress is not a pressure. The quantum force has the divergence form $\partial_{\imath}\sigma_{j\imath}$ with the tensor $\sigma$ exhibited in [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), and that tensor is not null: it is not $p\,\delta_{ij}$ for any scalar $p$. A divergence of an anisotropic stress is a force, not a pressure. So the fluid is one with a quantum stress and without an equation of state, and the two statements are consistent because a stress tensor carries more than a scalar pressure.
 
 The reader's check is the order of the derivatives. A barotropic pressure makes the force density $-\vec\nabla_\Phi p(\rho_{\mathrm{num}})=-p'(\rho_{\mathrm{num}})\vec\nabla_\Phi\rho_{\mathrm{num}}$, a term along the density's gradient and first order in it. The force density here is $\rho_{\mathrm{num}}\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and $Q_{\mathrm{qnt}}$ already carries two derivatives of $\ln\rho_{\mathrm{num}}$, so the force is third order. No function of the density's value can turn two derivatives into none.
 
@@ -285,7 +285,7 @@ Twelve statements, each one line, and each with its reason. This is what the sca
 4. The velocity is a gradient, $v_{\Phi,\imath}=\partial_{\imath} S_{\tilde\Xi}/m$, and it is invertible only where $Q_{\mathrm{qnt}}$ vanishes. No other field fluid has a velocity that is a gradient.
 5. There is one force and it is a gradient. $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and the factor $1/\gamma$ is the relativistic inertia: the same gradient accelerates a fast flow less.
 6. There is no equation of state, and the class has a name. The stress is a Korteweg stress — a function of the density and its first two derivatives — and the force is third order in $\vec\nabla_\Phi\ln\rho_{\mathrm{num}}$, so no function of the density's value can produce it.
-7. A stress exists and is not a pressure. The quantum stress is anisotropic, and a divergence of an anisotropic stress is a force and not $-\rho_{\mathrm{num}}^{-1}\vec\nabla_\Phi p$.
+7. A stress exists and is not a pressure. The quantum stress is null-free, and a divergence of an anisotropic stress is a force and not $-\rho_{\mathrm{num}}^{-1}\vec\nabla_\Phi p$.
 8. The flow is irrotational identically, off the nodes. The vorticity 2-form of the four-velocity vanishes for every solution, and that is stronger than the statement that a particular flow is curl-free.
 9. The circulation is quantised by the nodes and not by the flow. $\oint\vec p\cdot\mathrm{d}\vec l=h n$ around a loop that links a nodal line, and $hn/m$ is the circulation of $\vec p/m$ and not of $\vec v$.
 10. The curl of the three-velocity need not vanish, and it is not vorticity. $\vec\nabla_\Phi\times\vec v=\vec\nabla_\Phi(1/m\gamma)\times\vec p$: a frame artefact, since $\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$ and not $\vec v$ is the spatial part of a four-vector.
@@ -324,7 +324,7 @@ $$
 \text{fluid}\;\longrightarrow\;\text{field}\quad(\text{total, but only solutions close}).
 $$
 
-The forward arrow is exact in all three cases, and exact for the same reason. Any nowhere-zero solution gives a density and an action by the polar substitution, and the substitution is a bijection on the Regular set, so the fluid's data are the field's data and nothing is lost in the passage.
+The forward arrow is exact in all three cases, and exact for the same reason. Any nowhere-zero solution gives a density and an action by the polar substitution, and the substitution is a bijection on the N-Regular set, so the fluid's data are the field's data and nothing is lost in the passage.
 
 The reverse arrow is where the cases part. Give the fluid a positive density and an action whose gradient is its velocity, and the field is $\varrho\,e^{2\pi iS_{\tilde\Xi}}\varepsilon$. The class is the irrotational barotropic flows of the fluid layer's own articles, and the extra structure is the second-gradient stress — the Korteweg term — that the fluid must carry if a density's curvature is to produce a force. A first-order barotropic fluid cannot hold this field, and that is the content of [The Equation of State and the Barotropic Condition](the-equation-of-state-and-the-barotropic-condition.html)'s negative result.
 
@@ -364,7 +364,7 @@ The gradient of the mass shell is the acceleration law, $\mathrm{d}\vec p/\mathr
 
 The four-velocity is a gradient, so the vorticity 2-form vanishes off the nodes. The curl of the three-velocity need not vanish, and it is a frame artefact. The circulation of the momentum is zero around a loop that links no node, and $h n$ around one that does.
 
-There is no equation of state in the algebraic sense. $Q_{\mathrm{qnt}}$ carries two derivatives of $\ln\rho_{\mathrm{num}}$, so no function of the density's value reproduces the force. What exists is an anisotropic quantum stress, whose divergence is the force, and a stress is not a pressure.
+There is no equation of state in the algebraic sense. $Q_{\mathrm{qnt}}$ carries two derivatives of $\ln\rho_{\mathrm{num}}$, so no function of the density's value reproduces the force. What exists is a null-free quantum stress, whose divergence is the force, and a stress is not a pressure.
 
 The mass shell is two-sheeted, and both sheets carry a positive marker density. The sign of the charge density is the sign of the energy, which is the direction of the flow in time.
 

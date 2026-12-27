@@ -91,7 +91,7 @@ the phase's thermodynamics to one line: the trace is the mass term. That is exac
 removes the kinetic terms and leaves the potential — and the identity is the result of having done so. The corpus uses
 the result everywhere and counts the move nowhere.
 
-**The static stress tensor.** For a static homogeneous configuration the stress tensor is isotropic:
+**The static stress tensor.** For a static homogeneous configuration the stress tensor is null:
 $T_{00}=\rho$ and $T_{ij}=-p\,\delta_{ij}$ with $p$ a function of the background. The isotropy is the reason the
 corner has no shear, and the next section is about what isotropy costs.
 
@@ -104,7 +104,7 @@ no article?
 background's energy density is its potential. Those are observables, and they are already in the corpus's
 thermodynamics article. The static corner adds no new one.
 
-**What the corner cannot say.** A static, homogeneous, isotropic configuration has one number, $p(\rho)$, and no
+**What the corner cannot say.** A static, homogeneous, null configuration has one number, $p(\rho)$, and no
 structure. It cannot produce a shear stress, because isotropy forbids one. It cannot produce a viscosity, because a
 viscosity is a response to a gradient and there is no gradient. It cannot produce a transport coefficient, because a
 transport coefficient is a response to a current and there is no current. Every observable that would make the corner

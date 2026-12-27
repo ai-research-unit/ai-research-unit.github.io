@@ -99,7 +99,7 @@ that is by the same formula with the hyperbolic functions in place of the trigon
 
 ## The Comparison with the Krein Level Sets
 
-**Remark (the complex case).** In the biquaternion block the corresponding form is a Krein form, of indefinite inertia on a complex space, and its level sets are the Krein hyperboloids; the isometry group is the Krein group, with its own Cartan decomposition, and the geodesics and the distance are read the same way. The difference is the presence of the isotropic directions: over $\mathbb{C}$ the level sets of a null value are not cones of invertibles but zero-divisor sets, and the positive sheet is not a model of a hyperbolic space but of an indefinite one. The comparison is the subject of [The Krein Level Sets and the Hyperbolic Structure](the-krein-level-sets-and-the-hyperbolic-structure.html), and the groups are compared in [The P Isometry Group and Its Cartan Decomposition](the-p-isometry-group-and-its-cartan-decomposition.html).
+**Remark (the complex case).** In the biquaternion block the corresponding form is a Krein form, of indefinite inertia on a complex space, and its level sets are the Krein hyperboloids; the isometry group is the Krein group, with its own Cartan decomposition, and the geodesics and the distance are read the same way. The difference is the presence of the null directions: over $\mathbb{C}$ the level sets of a null value are not cones of invertibles but zero-divisor sets, and the positive sheet is not a model of a hyperbolic space but of an indefinite one. The comparison is the subject of [The Krein Level Sets and the Hyperbolic Structure](the-krein-level-sets-and-the-hyperbolic-structure.html), and the groups are compared in [The P Isometry Group and Its Cartan Decomposition](the-p-isometry-group-and-its-cartan-decomposition.html).
 
 ## A Worked Check
 
@@ -107,7 +107,7 @@ that is by the same formula with the hyperbolic functions in place of the trigon
 
 **Example (a geodesic and its level).** The curve $\tilde h(s)=\cosh s\,e_t+\sinh s\,\vec e_y$ has $P=1$, $N=\cosh2s$, and its derivative has $P$-norm $-1$ at every $s$. The same curve translated by a rotation of the vector subspace is the geodesic in the rotated direction, and the family of all of them is the family of the geodesics through $e_t$.
 
-**Proposition (the level sets are orthogonal to the rays).** The radial line $\mathbb{R}\tilde q$ is $P$-orthogonal to the tangent space of $\Sigma_{P(\tilde q)}$ at $\tilde q$, and the radial projection of the regular sector onto $\Sigma_{\pm1}$ is a fibration by the rays.
+**Proposition (the level sets are orthogonal to the rays).** The radial line $\mathbb{R}\tilde q$ is $P$-orthogonal to the tangent space of $\Sigma_{P(\tilde q)}$ at $\tilde q$, and the radial projection of the N-regular sector onto $\Sigma_{\pm1}$ is a fibration by the rays.
 
 *Proof.* The tangent space of a level set is the orthogonal hyperplane of the gradient, and the gradient is proportional to $\tilde q$; the fibres of the radial projection are the lines through the origin, which are not the level sets, since $P$ is homogeneous of degree two. Verified on the tangent bases.
 

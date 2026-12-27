@@ -21,7 +21,7 @@ An informational element is a Hermitian biquaternion $\tilde Q_\Psi=s_0e_t+i\vec
 | the restriction of the four forms and norms to the six subspaces | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the four general products, their symmetries and their relations | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
 | the norm defined by a form | [The Norm Defined by a Form](../articles_maths/the-norm-defined-by-a-form.html) |
-| the multiplicative norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the multiplicative norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the Krein partition and the indefinite geometry | [Kr-Regularity and Degeneracy in the Biquaternion Algebra](../articles_maths/kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) |
 | the sense in which $N$ is and is not a norm | [Comparison of Norms and Invertibility](../articles_maths/comparison-of-norms-and-invertibility.html) |
 
@@ -88,7 +88,7 @@ and correspondingly $P(\tilde Q_\Psi,\tilde Q'_\Psi)=s_0t_0+\vec s\cdot\vec t$, 
 | $H$ | $s_0^{2}+\lvert\vec s\rvert^{2}$ | $(1,1,1,1)$ | $(4,0)$ | $\{0\}$ |
 | $\mathrm{Kr}=-N$ | $-s_0^{2}+\lvert\vec s\rvert^{2}$ | $(-1,1,1,1)$ | $(3,1)$ | the cone $\mathcal N_\Psi$ |
 
-The null sets are read off the inertia: a definite form vanishes only at the origin, and the two indefinite forms vanish on the same cone,
+The N-null sets are read off the inertia: a definite form vanishes only at the origin, and the two indefinite forms vanish on the same cone,
 
 $$
 \mathcal N_\Psi=\bigl\{\tilde Q_\Psi\in\mathbb{B}_\Psi\setminus\{0\}\ :\ N(\tilde Q_\Psi)=0\bigr\}
@@ -112,7 +112,7 @@ $$
 
 the Euclidean four-norm of the coordinates $(s_0,s_x,s_y,s_z)$. It is the amplitude norm and the Hilbert–Schmidt norm of the matrix image: $\tfrac12\mathrm{tr}(M^{*}M)=H$. Its unit sphere is the three-sphere $s_0^{2}+\lvert\vec s\rvert^{2}=1$.
 
-**$N$ and $\mathrm{Kr}$ are not norms.** They are indefinite: $N(e_t)=+1$ and $N(i\vec e_x)=-1$, so neither is non-negative. The presence of a non-zero null cone $\mathcal N_\Psi$ alone excludes both: a norm vanishes only at the origin.
+**$N$ and $\mathrm{Kr}$ are not norms.** They are indefinite: $N(e_t)=+1$ and $N(i\vec e_x)=-1$, so neither is non-negative. The presence of a non-zero N-null cone $\mathcal N_\Psi$ alone excludes both: a norm vanishes only at the origin.
 
 **$H$ is not multiplicative.** The multiplicative property of the quaternionic norm is special to $N$; the Euclidean form does not share it. Take $\tilde Q_\Psi=e_t+i\vec e_x$. Then $H(\tilde Q_\Psi)=1+1=2$ and $\tilde Q_\Psi^{2}=2(e_t+i\vec e_x)$? Computing $(s_0e_t+i\vec s)^{2}=(s_0^{2}+\lvert\vec s\rvert^{2})e_t+2s_0i\vec s$: for $s_0=1$, $\lvert\vec s\rvert=1$ the square is $2e_t+2i\vec e_x$, with $H=4+4=8$, while $H(\tilde Q_\Psi)^{2}=4$. So $H(\tilde Q^{2})\ne H(\tilde Q)^{2}$.
 
@@ -120,7 +120,7 @@ the Euclidean four-norm of the coordinates $(s_0,s_x,s_y,s_z)$. It is the amplit
 
 **Two different questions, two different forms.** The analyst's question — is multiplication continuous, is the algebra normed? — is answered by $H$: the informational slice with $H$ is a Euclidean space. The algebraist's question — what is the multiplicative quadratic form whose vanishing is the zero-divisor locus? — is answered by $N$: $N$ is multiplicative, and $N(\tilde Q)=0$ is exactly the condition that $\tilde Q$ is a zero divisor. The two questions are not rival readings of one form; they are different forms.
 
-**The zero-divisor reading of $N$.** $N(\tilde Q_\Psi)=0$ means $s_0^{2}=\lvert\vec s\rvert^{2}$, so the null elements are the rank-one directions $s_0=\pm\lvert\vec s\rvert$; on the state slice $2s_0=1$ this is $\lvert\vec s_{\mathrm B}\rvert=1$, the pure-state sphere. On the complex algebra the same equation $N(\tilde Q)=0$ is the zero-divisor locus; on the informational slice it is the purity boundary; on the material slice it is the light cone. This is the algebraic identity that makes "pure" and "non-invertible" the same predicate on a state.
+**The zero-divisor reading of $N$.** $N(\tilde Q_\Psi)=0$ means $s_0^{2}=\lvert\vec s\rvert^{2}$, so the N-null elements are the rank-one directions $s_0=\pm\lvert\vec s\rvert$; on the state slice $2s_0=1$ this is $\lvert\vec s_{\mathrm B}\rvert=1$, the pure-state sphere. On the complex algebra the same equation $N(\tilde Q)=0$ is the zero-divisor locus; on the informational slice it is the purity boundary; on the material slice it is the light cone. This is the algebraic identity that makes "pure" and "non-invertible" the same predicate on a state.
 
 ## The Norms on the State Slice
 
@@ -189,7 +189,7 @@ The two properties that the word "norm" can mean are carried by two different fo
 
 The equation of the state slice is $2\,\mathrm{Sc}=1$, that is $s_0=\tfrac12$. It is an affine hyperplane, not a level set of the multiplicative norm; along it $N$ varies from $\tfrac14$ at the centre to $0$ on the boundary. The material mass shell is the level $N=-m^{2}$; its two sheets are distinguished by the sign of the imaginary scalar, while the state slice has a single sign $s_0=\tfrac12$. The two constructions have the same dimension and different equations: the one is a level of the additive ledger, the other a level of the multiplicative norm.
 
-### I.17.l — The Null Cone Makes "Pure" and "Non-Regular" the Same Predicate
+### I.17.l — The N-Null Cone Makes "Pure" and "N-Null" the Same Predicate
 
 $N(\tilde\rho_\Psi)=0$ is both the zero-divisor condition of the algebra and the purity condition of the state. On the state slice the equivalence reads $\lvert\vec s_{\mathrm B}\rvert=1$, and it says the non-invertible state elements are exactly the pure ones. This is the form-level version of the statement that the characteristic set of the d'Alembertian on the informational slice is the zero-divisor cone; the operator reading is in [The Analysis, the Transform and the Singular Sets in the Informational Sector](the-analysis-the-transform-and-the-singular-sets-in-the-informational-sector.html).
 
@@ -204,13 +204,13 @@ An informational element is positive when $s_0\ge0$ and $N\ge0$; in the matrix i
 ## Summary
 
 - On the informational slice the four forms collapse to two: $P=H=s_0^{2}+\lvert\vec s\rvert^{2}$ and $N=s_0^{2}-\lvert\vec s\rvert^{2}$, with $\mathrm{Kr}=-N$.
-- The Gram matrices in $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ are diagonal with inertias $(4,0)$, $(1,3)$, $(4,0)$, $(3,1)$; the null cone is the zero-divisor cone for the two indefinite forms and $\{0\}$ for the two definite ones.
+- The Gram matrices in $(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ are diagonal with inertias $(4,0)$, $(1,3)$, $(4,0)$, $(3,1)$; the N-null cone is the zero-divisor cone for the two indefinite forms and $\{0\}$ for the two definite ones.
 - $H$ is the only positive-definite form and the only norm in the analytic sense; it is not multiplicative.
 - $N$ is the unique multiplicative quadratic form; it is indefinite and vanishes on the pure-state sphere, so it is not a norm in the analytic sense.
 - On the state slice $2\,\mathrm{Sc}=1$: $N=\tfrac14(1-\lvert\vec s_{\mathrm B}\rvert^{2})$, $2H=\mathrm{tr}\,\tilde\rho_\Psi^{2}$, and the positivity cone is the closed unit ball $\lvert\vec s_{\mathrm B}\rvert\le1$.
 - The state slice is the affine hyperplane $2\,\mathrm{Sc}=1$, not a level set of $N$; the mass shell of the material sector is the level $N=-m^{2}$.
 - The congruence group with $N(\tilde U)=\pm1$ preserves $N$; the unitary subgroup preserves $H$.
-- $H+N=2s_0^{2}$ and $H-N=2\lvert\vec s\rvert^{2}$, so $(H,N)$ are coordinates on the slice; the null cone $N=0$ cuts the state slice in the pure-state sphere.
+- $H+N=2s_0^{2}$ and $H-N=2\lvert\vec s\rvert^{2}$, so $(H,N)$ are coordinates on the slice; the N-null cone $N=0$ cuts the state slice in the pure-state sphere.
 
 ## Summary of Notation
 
@@ -228,4 +228,4 @@ An informational element is positive when $s_0\ge0$ and $N\ge0$; in the matrix i
 
 ## Further Reading
 
-[The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html) owns the forms on the full algebra. [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html) and [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) read the Hermitian and Krein norms. [The Complete Polar Decomposition of a Regular Biquaternion](the-complete-polar-decomposition-of-a-regular-biquaternion.html) supplies the cone reading. [The Forms, the Norms and the Mass Shell in the Material Sector](the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html) gives the parallel table on the other slice. [The Four Strata of Regularity and Radiality in the Informational Sector](introduction-to-the-regular-and-radial-strata-in-the-informational-sector.html) reads the four cells of the partition on this slice.
+[The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html) owns the forms on the full algebra. [The Polar Decomposition of a Biquaternion](the-polar-decomposition-of-a-biquaternion.html) and [Kr-Regularity and Degeneracy in the Biquaternion Algebra](kr-regularity-and-degeneracy-in-the-biquaternion-algebra.html) read the Hermitian and Krein norms. [The Complete Polar Decomposition of an N-Regular Biquaternion](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) supplies the cone reading. [The Forms, the Norms and the Mass Shell in the Material Sector](the-forms-the-norms-and-the-mass-shell-in-the-material-sector.html) gives the parallel table on the other slice. [The Four Strata of N-Regularity and Radiality in the Informational Sector](introduction-to-the-n-regular-and-radial-strata-in-the-informational-sector.html) reads the four cells of the partition on this slice.

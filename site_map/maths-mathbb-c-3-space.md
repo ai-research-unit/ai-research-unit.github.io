@@ -66,7 +66,7 @@
 
 <a href="../articles_maths/the-flat-kahler-structure-of-c3.html">The Flat Kähler Structure of $\mathbb{C}^{3}$</a>
 
-<a href="../articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c3.html">The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
+<a href="../articles_maths/the-null-cone-of-the-bilinear-form-on-c3.html">The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$</a>
 
 <a href="../articles_maths/the-biquaternion-discriminant-and-the-bilinear-form-on-c3.html">The Biquaternion Discriminant and the Bilinear Form on $\mathbb{C}^{3}$</a>
 

@@ -93,7 +93,7 @@ For $V$ of dimension two with $e_1^2=e_2^2=-1$, let $u=e_1$, so $\mathfrak{Q}(u)
 
 ### A Hyperbolic Reflection
 
-For $V$ of dimension two with the split form $e_1^2=1$, $e_2^2=-1$, take $u=e_1+e_2$, so $\mathfrak{Q}(u)=0$: the vector is isotropic and the reflection formula does not apply. Take instead $u=e_1$, $\mathfrak{Q}(u)=1$, $u^{-1}=u$; then $T^{\alpha}_{e_1,e_1}(v)=e_1\alpha(v)e_1$, which fixes $e_2$ and sends $e_1$ to $-e_1$, the reflection in the line $\langle e_2\rangle$. The isotropic vector $e_1+e_2$ generates no reflection, and this is the first sign that the correspondence between vectors and reflections fails for a degenerate or isotropic datum, the subject of *Reflections as Signed The Family of Two-Sided Operators on a Clifford Algebra*.
+For $V$ of dimension two with the split form $e_1^2=1$, $e_2^2=-1$, take $u=e_1+e_2$, so $\mathfrak{Q}(u)=0$: the vector is null and the reflection formula does not apply. Take instead $u=e_1$, $\mathfrak{Q}(u)=1$, $u^{-1}=u$; then $T^{\alpha}_{e_1,e_1}(v)=e_1\alpha(v)e_1$, which fixes $e_2$ and sends $e_1$ to $-e_1$, the reflection in the line $\langle e_2\rangle$. The null vector $e_1+e_2$ generates no reflection, and this is the first sign that the correspondence between vectors and reflections fails for a degenerate or null datum, the subject of *Reflections as Signed The Family of Two-Sided Operators on a Clifford Algebra*.
 
 ### A Rotation of the Lorentz Plane
 

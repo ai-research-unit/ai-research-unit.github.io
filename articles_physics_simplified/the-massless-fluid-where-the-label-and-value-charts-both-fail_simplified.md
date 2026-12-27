@@ -105,7 +105,7 @@ a null current in $\mathbb{B}_{\Phi}$. A current has a direction and a flux and 
 
 ### 5. The label chart's residue: it fails like a projection, not like a vanishing
 
-At $\nu_m=0$ on the cone the first-order symbol is null, and left multiplication by a null element fails not by vanishing but by halving:
+At $\nu_m=0$ on the cone the first-order symbol is null, and left multiplication by an N-null element fails not by vanishing but by halving:
 
 $$
 N(\tilde\Upsilon_{\Phi})=0,\quad\tilde\Upsilon_{\Phi}=ik e_t+k\vec u\neq0,\quad\operatorname{rank}L_{\tilde\Upsilon_{\Phi}}=4\ \text{of}\ 8,

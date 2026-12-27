@@ -35,20 +35,20 @@ The third objection is that the axis is a coordinate and the article builds phys
 
 The letters. The algebra is $\mathbb{B}$, real of dimension eight, units $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$; the central imaginary is $i$; an element is $\tilde Q=Q_te_t+\vec Q$ with complex coefficients. The star ${}^{*}$ is the Hermitian conjugation, the bar $\bar{\cdot}$ the coefficient conjugation, and ${}^{\natural}$ the natural conjugation. The norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ and $B$ is its polar form. A unit real axis is $\vec u_{\mathrm r}$, with $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ an oriented orthonormal pair completing it; the idempotents are $\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})=\tfrac12(e_t- i\vec u_{\mathrm r})$; the plane is $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$; the closures are $S_+(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}),\quad S_-(\vec u_{\mathrm r})=\mathbb{B}\tilde\Pi_{\mathrm{id},--}(\vec u_{\mathrm r})$; the action is left multiplication, $L_X(Y)=XY$. The sectors are $\mathbb{B}_\Psi=\{X^{*}=X\}$ and $\mathbb{B}_\Phi=\{X^{*}=-X\}$, and the four strata of the two predicates are written $\Sigma_{ij}$. A rotor is $\tilde u=\cos\tfrac\theta2e_t+\sin\tfrac\theta2\vec u_{\mathrm r}$, and the spectrum of an element is the pair $\eta_{\pm}=Q_t\pm iB$ with $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$.
 
-Boundaries. The plane, the two closures, the infinity of the family and the corners are *Introduction to the Spin-Half Biquaternion Space*; the nullity of the idempotent, of the plane and of the ideals, the isotropic dimension and the pairing are *The Spin-Half Fields and Invertibility*; the spectrum $\{0,\alpha\}$, the degenerate plane inside the ideal and the square-zero elements are *The Spin-Half Fields and the Radial Split*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the idempotents, the minimality and the splitting are *The Minimal Left Ideals of the Biquaternion Algebra*; the parametrisation of the family is *The Idempotent Basis of the Biquaternion Algebra*; the one-sided action as a representation is *The One-Sided Action and the Spin Representation*. The physics is read from *The Spinor Module in Biquaternionic Form and Its Lorentz Action*, *The Free Dirac Equation in Biquaternionic Form*, *Chiral Fermions in the Biquaternion Framework*, *States, Observables and the Born Weight*, *Chirality and the Weyl Spinors*, *The Celestial Sphere of the Null Cone* and *Two Spin-Half Particles*. No dynamics, no mass value and no quantum postulate appear below.
+Boundaries. The plane, the two closures, the infinity of the family and the corners are *Introduction to the Spin-Half Biquaternion Space*; the nullity of the idempotent, of the plane and of the ideals, the null dimension and the pairing are *The Spin-Half Fields and Invertibility*; the spectrum $\{0,\alpha\}$, the degenerate plane inside the ideal and the square-zero elements are *The Spin-Half Fields and the Radial Split*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the idempotents, the minimality and the splitting are *The Minimal Left Ideals of the Biquaternion Algebra*; the parametrisation of the family is *The Idempotent Basis of the Biquaternion Algebra*; the one-sided action as a representation is *The One-Sided Action and the Spin Representation*. The physics is read from *The Spinor Module in Biquaternionic Form and Its Lorentz Action*, *The Free Dirac Equation in Biquaternionic Form*, *Chiral Fermions in the Biquaternion Framework*, *States, Observables and the Born Weight*, *Chirality and the Weyl Spinors*, *The Celestial Sphere of the N-Null Cone* and *Two Spin-Half Particles*. No dynamics, no mass value and no quantum postulate appear below.
 
 ## The Source Table
 
 | mathematical content | source article |
 | --- | --- |
 | the idempotent, the plane, the action and the half angle, the failure of invariance, the two closures, the family and the corners | [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html) |
-| the nullity of the idempotent, of the plane and of the ideals, the isotropic dimension, the pairing $N=2B$ and its nondegeneracy | [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html) |
+| the nullity of the idempotent, of the plane and of the ideals, the null dimension, the pairing $N=2B$ and its nondegeneracy | [The Spin-Half Biquaternion Space and the N-Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split.html) |
 | the square $B^{2}=-\alpha^{2}/4$ on the plane, the spectrum $\{0,\alpha\}$, the degenerate plane of the ideal and the square-zero elements | [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html) |
 | the list of three carriers, the criterion of the weight string and the four closure rules | [The Carriers, the Representation, the Spin and the Closure](../articles_maths/the-carriers-the-representation-the-spin-and-the-closure.html) |
 | the idempotents, the minimality of the left ideals and the splitting of the algebra | [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html) |
 | the idempotent basis and the parametrisation of the family by the axis | [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html) |
 | left multiplication as a representation and the two-sided operator as its tensor square | [The One-Sided Action and the Spin Representation](../articles_maths/the-one-sided-action-and-the-spin-representation.html) |
-| the two predicates and the four strata | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the two predicates and the four strata | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 
 **The four rows that own the carrier.** The first three state the plane, the two predicates and the degenerate locus. The last four supply the context: the place of the carrier in the list of three, the minimality that makes the first closure canonical, the basis that parametrises the family, and the operator theory that turns left multiplication into a representation.
 
@@ -68,7 +68,7 @@ The half angle. $\vec u_{\mathrm r}\tilde\Pi_{\mathrm{id},++}=-i\tilde\Pi_{\math
 
 The two numbers. The weights are $\pm\tfrac12$, the spin is $\tfrac12$, $2s+1=2$ is the dimension of the carrier, and a full turn acts as $-\mathrm{id}$, which is $(-1)^{2s}$.
 
-The norm. $N(\alpha\tilde\Pi_{\mathrm{id},++})=0$ for every $\alpha$; the norm vanishes on the plane and on each ideal, so no element of a single the value is Regular.
+The norm. $N(\alpha\tilde\Pi_{\mathrm{id},++})=0$ for every $\alpha$; the norm vanishes on the plane and on each ideal, so no element of a single the value is N-Regular.
 
 The spectrum. $B^{2}(\alpha\tilde\Pi_{\mathrm{id},++})=-\alpha^{2}/4$, so the plane is Radial off the origin, with $\operatorname{spec}(\alpha\tilde\Pi_{\mathrm{id},++})=\{0,\alpha\}$ and $\operatorname{spec}(\tilde\Pi_{\mathrm{id},++})=\{0,1\}$.
 
@@ -76,7 +76,7 @@ The sector. The plane away from the origin is $\Sigma_{01}$: null and Radial. It
 
 Inside the ideal. Every element has $\operatorname{spec}(Y)=\{0,2Q_t(Y)\}$; the degenerate elements are those with $Q_t=0$, they form the real plane $\mathbb{C}(\vec u_{\mathrm r1}-i\vec u_{\mathrm r2})$, and they are exactly the elements with $Y^{2}=0$.
 
-The isotropic dimension. Each ideal is a maximal totally isotropic subspace: the norm and the polar form vanish on it, and its real dimension is half of eight.
+The null dimension. Each ideal is a maximal totally null subspace: the norm and the polar form vanish on it, and its real dimension is half of eight.
 
 The pairing. $N(X_++X_-)=2B(X_+,X_-)$, and the restriction of $B$ to $S_+\times S_-$ is nondegenerate: the invariant length of a field is the duality pairing of its two halves.
 
@@ -233,7 +233,7 @@ $$
 
 The computation on the idempotent itself is the cancellation that names the case: the coordinates are $Q_t=\tfrac12$ and $Q_{\imath}=\tfrac i2u_{\imath}$, so the four squares are $\tfrac14$ and three copies of $-\tfrac14u_{\imath}^{2}$, and the unit length of the axis makes them sum to zero.
 
-Total isotropy and maximality. The polar form vanishes on $S_+\times S_+$ because all three terms of $\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr)$ vanish when $X$ and $Y$ are both in $S_+$. So the ideal is totally isotropic. It is also maximal: an isotropic subspace of a nondegenerate form of complex dimension four has complex dimension at most two, by $W\subseteq W^{\perp}$ and $\dim W^{\perp}=4-\dim W$, and $S_+$ attains the bound. The plane, by contrast, is isotropic of complex dimension one and is not maximal.
+Being totally null and maximality. The polar form vanishes on $S_+\times S_+$ because all three terms of $\tfrac12\bigl(N(X+Y)-N(X)-N(Y)\bigr)$ vanish when $X$ and $Y$ are both in $S_+$. So the ideal is totally null. It is also maximal: a null subspace of a nondegenerate form of complex dimension four has complex dimension at most two, by $W\subseteq W^{\perp}$ and $\dim W^{\perp}=4-\dim W$, and $S_+$ attains the bound. The plane, by contrast, is null of complex dimension one and is not maximal.
 
 The interpretation. A field with values in $S_+$ is a two-component spinor in the only sense that matters: two complex numbers, acted on irreducibly by the algebra, with the group of unit elements acting by left multiplication. The algebra cannot see a difference between this ideal and any other, because it has one simple module; the axis chooses the realisation and not the module.
 
@@ -265,7 +265,7 @@ The physics of the two steps. The first closure is the Weyl spinor: a field of t
 
 ## The Polar Decomposition, and Why the Algebraic One Fails
 
-The norm is dead on the ideal. Every element of $S_+$ is null, $N(\tilde\Xi_{\mathrm{sp}})=0$, because the ideal is totally isotropic and the norm and the polar form vanish on it and on its partner. The scale $\varrho$, which is the square root of the norm, therefore does not exist on this closure, and neither does the phase that the argument of the norm supplies. The complete polar decomposition of *The Polar Words* is stated for Regular elements, and no nonzero element of $S_+$ is Regular.
+The norm is dead on the ideal. Every element of $S_+$ is null, $N(\tilde\Xi_{\mathrm{sp}})=0$, because the ideal is totally null and the norm and the polar form vanish on it and on its partner. The scale $\varrho$, which is the square root of the norm, therefore does not exist on this closure, and neither does the phase that the argument of the norm supplies. The complete polar decomposition of *The Polar Words* is stated for N-Regular elements, and no nonzero element of $S_+$ is N-Regular.
 
 What survives. The word is available in the Hermitian form instead of the algebraic one. Writing $\langle X,X\rangle_{*}=\sum_{\imath}\lvert X_{\imath}\rvert^{2}$, which is positive definite on the whole algebra, every nonzero element of the ideal has
 
@@ -277,15 +277,15 @@ $$
 
 with $X$ a unit spinor. The count is $1+1+2=4=\dim_\mathbb{R}S_+$: one for the scale, one for the phase, and two for the point of the Bloch sphere that $X$ names once its phase is removed. The sphere is not an analogy here; §*The Plane Read as a State* identifies the set of idempotents with it, and the unit spinor is the element that carries it.
 
-Why the failure is here and only here. The three closures differ in which quadratic form is non-degenerate on them. The algebraic norm is non-degenerate away from its cone on the centre and on the material sector, and each of those entries writes the word in it. On the ideals the norm is identically zero and the Hermitian form takes over, so the failure is the total isotropy of the ideal and not a shortcoming of the chart. Read backwards, the identity $N(\tilde\Xi_{\mathrm{sp}})=0$ is the algebraic statement that a spinor has no invariant length.
+Why the failure is here and only here. The three closures differ in which quadratic form is non-degenerate on them. The algebraic norm is non-degenerate away from its cone on the centre and on the material sector, and each of those entries writes the word in it. On the ideals the norm is identically zero and the Hermitian form takes over, so the failure is that the ideal is entirely null and not a shortcoming of the chart. Read backwards, the identity $N(\tilde\Xi_{\mathrm{sp}})=0$ is the algebraic statement that a spinor has no invariant length.
 
 The two forms are not interchangeable. The Hermitian modulus is real and positive and the algebraic norm is complex and multiplicative, and the entry uses each for its own job: the norm for the nullity, the pairing and the mass, the Hermitian form for the normalisation and the weights. The polar word of this rung needs the second because the first has nothing to say, and that is the one place in the three closures where the choice is not free.
 
 ## The Two Numbers: the Norm and the Spectrum
 
-Two predicates, two failures. An element carries two independent scalar invariants. The norm $N=Q_t^{2}+\lvert\vec Q\rvert^{2}$ is multiplicative and vanishes on the elements without an inverse; the square of the vector part $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ controls whether the two eigenvalues $Q_t\pm iB$ coincide. An element is Regular when $N\neq0$ and Radial when $B^{2}\neq0$. On the carrier the first fails everywhere and the second fails only at the origin.
+Two predicates, two failures. An element carries two independent scalar invariants. The norm $N=Q_t^{2}+\lvert\vec Q\rvert^{2}$ is multiplicative and vanishes on the elements without an inverse; the square of the vector part $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ controls whether the two eigenvalues $Q_t\pm iB$ coincide. An element is N-Regular when $N\neq0$ and Radial when $B^{2}\neq0$. On the carrier the first fails everywhere and the second fails only at the origin.
 
-**The norm on the plane is zero.** By multiplicativity, $N(\alpha\tilde\Pi_{\mathrm{id},++})=\alpha^{2}N(\tilde\Pi_{\mathrm{id},++})=0$ for every complex $\alpha$; the residual over one hundred random values is $7.0\times10^{-16}$ and is round-off. The statement excludes nothing: every element of the plane, including every nonzero one, is Non-Regular. The plane meets the null cone in its entirety.
+**The norm on the plane is zero.** By multiplicativity, $N(\alpha\tilde\Pi_{\mathrm{id},++})=\alpha^{2}N(\tilde\Pi_{\mathrm{id},++})=0$ for every complex $\alpha$; the residual over one hundred random values is $7.0\times10^{-16}$ and is round-off. The statement excludes nothing: every element of the plane, including every nonzero one, is N-Null. The plane meets the N-null cone in its entirety.
 
 The norm is mixedness. Let the axis be replaced by an arbitrary real vector $\vec s_{\Psi}$ and put $S_{\vec s}=\tfrac12(e_t+i\vec s_{\Psi})$. This is the general element of the real three-dimensional ball of Hermitian elements of unit trace, which is the state slice of the informational sector. Its norm and its failure to be idempotent are the same quantity:
 
@@ -410,7 +410,7 @@ because the norm is quadratic, the cross term is twice the polar form, and the t
 
 What it says. The invariant length of a field is not a length of either half. It is the pairing of the two halves; it vanishes when either half vanishes, and it is nonzero exactly when the two halves pair nontrivially. The pairing is nondegenerate: if a fixed $X_+$ pairs to zero with every element of $S_-$, then it is zero, because $B(X_+,Y)=B(X_+,Y_-)$ for every $Y$ and $B$ is nondegenerate on the algebra. One hundred random trials found no counterexample; the proof is the argument of the source article.
 
-**The interpretation: a single value has no invariant length.** Put $X_-=0$. Then $N(X)=0$ whatever $X_+$ is, and the statement is uniform: no element of one ideal is Regular. This is the algebraic fact behind every statement in the corpus about a mass term being odd in the value. A term built from one ideal alone cannot produce a nonzero invariant, because the invariant is the pairing and one factor is missing.
+**The interpretation: a single value has no invariant length.** Put $X_-=0$. Then $N(X)=0$ whatever $X_+$ is, and the statement is uniform: no element of one ideal is N-Regular. This is the algebraic fact behind every statement in the corpus about a mass term being odd in the value. A term built from one ideal alone cannot produce a nonzero invariant, because the invariant is the pairing and one factor is missing.
 
 The interpretation: the mass is the pairing. In the Dirac pair the two first-order equations relate the two value halves through a single coefficient, the mass, and that coefficient is the constant that ties the two components. The lines themselves are in *The Free Dirac Equation in Biquaternionic Form*, and what matters here is their shape. The entry's statement and the equation's statement are the same statement in two notations: the operator acts inside one ideal, since it is an element and an element is a left multiplier, and the mass is the only term that ties the two ideals together. At zero mass the pair decouples into two independent equations, one for each value, and each is consistent on its own because the operator preserves the ideal. That is why a massless fermion can be described by a two-component field and a massive one cannot.
 
@@ -430,7 +430,7 @@ Why the mass is not a fifth force and not a scalar. The mass coefficient is cent
 
 ## The Sector Question
 
-The four strata. The two predicates give four strata: $\Sigma_{11}$ for Regular and Radial, $\Sigma_{10}$ for Regular and Non-Radial, $\Sigma_{01}$ for Non-Regular and Radial, and $\Sigma_{00}$ for both degenerate. The carriers of the algebra sit one per sector and the fourth is empty, and the spin-half entry is where that bookkeeping becomes interesting because its carrier and its closures sit in different places.
+The four strata. The two predicates give four strata: $\Sigma_{11}$ for N-Regular and Radial, $\Sigma_{10}$ for N-Regular and Non-Radial, $\Sigma_{01}$ for N-Null and Radial, and $\Sigma_{00}$ for both degenerate. The carriers of the algebra sit one per sector and the fourth is empty, and the spin-half entry is where that bookkeeping becomes interesting because its carrier and its closures sit in different places.
 
 Where the plane sits. The plane away from the origin is null and Radial, so it lies in $\Sigma_{01}$, and it is the only carrier in that sector: the centre is in $\Sigma_{10}$, the vector part in $\Sigma_{11}$, and the plane in $\Sigma_{01}$. The three carriers cover three strata, one each.
 
@@ -438,7 +438,7 @@ Where the ideal sits. Every element of an ideal is null, so the ideal lies in th
 
 **The one place where the closure reaches the empty sector.** No carrier meets $\Sigma_{00}$ away from the origin: the centre is regular in the norm, the vector part is regular in both, and the plane is regular in the spectrum. The *closure* of the plane does meet it, on the degenerate plane of the ideal. That is the sharpest statement of the sector bookkeeping for spin one half: the carrier is the regular null plane, and the exceptional set is one closure away.
 
-Where the eight-real space sits. The eight-real space is the whole algebra, so it meets all four strata. The pairing gives it the stratum $\Sigma_{11}$ on a generic element, since $N=2B(X_+,X_-)\neq0$ and $B^{2}\neq0$ for a generic pair; the degenerate elements are the complex cone $B^{2}=0$, of real dimension six, and the null elements are the union of the two ideals together with the further set where the pairing vanishes.
+Where the eight-real space sits. The eight-real space is the whole algebra, so it meets all four strata. The pairing gives it the stratum $\Sigma_{11}$ on a generic element, since $N=2B(X_+,X_-)\neq0$ and $B^{2}\neq0$ for a generic pair; the degenerate elements are the complex cone $B^{2}=0$, of real dimension six, and the N-null elements are the union of the two ideals together with the further set where the pairing vanishes.
 
 The physics of the placement. Within one value the norm says nothing at all and the spectrum says everything: the invariant length of a single Weyl field vanishes identically, while the spectrum $\{0,2Q_t\}$ distinguishes the generic element from the exceptional one. Within the field the norm says everything: the mass is the pairing and the invariant length is nonzero exactly when the two halves pair. The sector bookkeeping is the formal shadow of that difference, and it is why the entry treats the two closures as two different physical objects and not as two sizes of the same object.
 
@@ -484,7 +484,7 @@ The light cone. The degenerate plane of the ideal has a physical name too. Its g
 
 1. A spinor is the square root of a state. The carrier is the projective line of a projector, so an element of the carrier is the amplitude of a pure state and the state is the projector it generates. The scale is the amplitude and the phase of the scale is the phase of the field. This is a reading of the algebra and not an added postulate: it is what $S^{2}=\alpha S$ and $\tilde X\tilde X^{*}$ say.
 
-2. The nullity of the carrier is purity, not pathology. The norm vanishes on the plane because a projector has rank one in the two-dimensional representation, and the determinant of a rank-one matrix is zero. For a general state the same norm is $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, so it measures the departure from purity. A carrier that lives entirely in the null cone is the exact image of the statement that its elements are pure.
+2. The nullity of the carrier is purity, not pathology. The norm vanishes on the plane because a projector has rank one in the two-dimensional representation, and the determinant of a rank-one matrix is zero. For a general state the same norm is $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, so it measures the departure from purity. A carrier that lives entirely in the N-null cone is the exact image of the statement that its elements are pure.
 
 3. The half angle is the fermion sign. The rotor acts as $e^{-i\theta/2}$ and a full turn as $-\mathrm{id}$. Nothing about this is a convention of sign: the factor of two is the map from the group of rotations to the phases on the carrier, and the minus sign at $2\pi$ is its kernel. Every statement about the double cover of the Lorentz group in the corpus is this one line read on a different carrier.
 
@@ -542,7 +542,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 
 The carrier of spin one half is the plane $\Sigma(\vec u_{\mathrm r})=\mathbb{C}\tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r})$, of real dimension two, generated by the idempotent of a unit real axis and acted on by left multiplication. The action is one-sided, the weights are $\pm\tfrac12$, $2s+1=2$ counts the real dimensions of the carrier, and a full turn acts as $-\mathrm{id}$.
 
-The plane is invariant under the rotations about its own axis and under no others: a transverse axis sends the idempotent to $\tfrac12(\vec u_{\mathrm r1}-i\vec u_{\mathrm r2})$, at distance $\sqrt2/2$ from the plane. The repair is the first closure, the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ of real dimension four, spanned by $\tilde\Pi_{\mathrm{id},++}$ and $\vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},++}$, closed under the whole algebra, with no smaller invariant left subspace, and totally isotropic and maximal. The completion is the second closure, $\mathbb{B}=S_+\oplus S_-$, which as a set is the algebra — a field valued in it is a general element, four complex coefficients and eight real, with no constraint beyond its equation — and as a decomposition is the algebra with a idempotent pair.
+The plane is invariant under the rotations about its own axis and under no others: a transverse axis sends the idempotent to $\tfrac12(\vec u_{\mathrm r1}-i\vec u_{\mathrm r2})$, at distance $\sqrt2/2$ from the plane. The repair is the first closure, the minimal left ideal $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ of real dimension four, spanned by $\tilde\Pi_{\mathrm{id},++}$ and $\vec u_{\mathrm r1}\tilde\Pi_{\mathrm{id},++}$, closed under the whole algebra, with no smaller invariant left subspace, and totally null and maximal. The completion is the second closure, $\mathbb{B}=S_+\oplus S_-$, which as a set is the algebra — a field valued in it is a general element, four complex coefficients and eight real, with no constraint beyond its equation — and as a decomposition is the algebra with a idempotent pair.
 
 The norm vanishes on the plane and on each ideal; on the state slice it is $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, which is the departure from purity, so the nullity of the carrier is the purity of its elements and $S^{2}=S-N e_t$ states it in one line. The spectrum separates instead: $B^{2}=-\alpha^{2}/4$ on the plane, $\operatorname{spec}(\alpha\tilde\Pi_{\mathrm{id},++})=\{0,\alpha\}$, and every element of the plane is a scaled projector. So the plane away from the origin is $\Sigma_{01}$ and it is the only carrier in that sector.
 
@@ -572,14 +572,14 @@ The two ideals are the two eigenspaces of the chirality operator: they are the e
 | $\bar{\cdot}$, ${}^{*}$ | coefficient conjugation (automorphism) and Hermitian conjugation (antiautomorphism) |
 | $S_{\vec s}=\tfrac12(e_t+i\vec s_{\Psi})$ | a state of the informational sector, $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $m$ | the mass coefficient of the Dirac pair |
-| $\mathcal N$, $\mathcal S$ | the null cone and the non-radial cone |
+| $\mathcal N$, $\mathcal S$ | the N-null cone and the non-radial cone |
 | $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi\,\tilde\Pi_{\mathrm{id},++}$ | the field, a point of the first closure |
 | $\varrho$, $\theta_{\mathrm{pha}}$, $X$ | the scale, the phase and the unit spinor of the Hermitian polar word |
 
 ## Further Reading
 
 - [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html), for the plane, the two closures, the family and the corners.
-- [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html), for the nullity of the idempotent, the plane and the ideals, the isotropic dimension and the pairing.
+- [The Spin-Half Biquaternion Space and the N-Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split.html), for the nullity of the idempotent, the plane and the ideals, the null dimension and the pairing.
 - [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html), for the spectrum $\{0,\alpha\}$ and the degenerate plane of the ideal.
 - [The Minimal Left Ideals of the Biquaternion Algebra](../articles_maths/the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the idempotents, the minimality and the splitting.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html), for the basis that parametrises the family.
@@ -589,7 +589,7 @@ The two ideals are the two eigenspaces of the chirality operator: they are the e
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the value decomposition, the mass selection rule and the correction that chirality is not the sector split.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice, the Bloch ball and the Born weight.
 - [Chirality and the Weyl Spinors](chiral-fermions-in-the-biquaternion-framework.html), for the two-component equations of the massless limit.
-- [The Celestial Sphere of the Null Cone — Null Directions, Chirality and the Phase](the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html), for a massless element as a direction together with a phase.
+- [The Celestial Sphere of the N-Null Cone — Null Directions, Chirality and the Phase](the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase.html), for a massless element as a direction together with a phase.
 - [The Eigenspinor: the Lorentz Rotor as a Function of Proper Time](the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), for the rotor that acts on the carrier and the plane.
 
 The next entry. *Introduction to the Spin-One Anti-Hermitian Subspace* takes the third carrier, the three-dimensional vector part, and completes the sequence that the centre began and the field continued.

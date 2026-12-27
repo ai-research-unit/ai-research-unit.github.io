@@ -67,7 +67,7 @@ An alternating form has even dimension over a field of characteristic not $2$, a
 | the case $Sp(2,F) = SL(2,F)$ | the two-dimensional coincidence of the symplectic and special linear groups | *The Unitary and Symplectic Groups* |
 | the compact quaternionic group $Sp(n)$ | $A^*A = I$ over $\mathbb{H}$; compact connected; dimension $n(2n+1)$; the compact real form of $Sp(2n,\mathbb{C})$ | *Matrix Groups and Classical Groups*; *The Unitary and Symplectic Groups* |
 | the two uses of the symbol $\operatorname{Sp}$ | $Sp(n)$ the compact quaternionic unitary group, $Sp(2n,F)$ the split symplectic group; separated only by context | *Matrix Groups and Classical Groups*; *The Unitary and Symplectic Groups* |
-| the symplectic group of a form $\operatorname{Sp}(V,\omega)$ | the isometries of a non-degenerate alternating form; the Lagrangians are its maximal isotropic subspaces | *Symplectic Forms and Poisson Brackets* |
+| the symplectic group of a form $\operatorname{Sp}(V,\omega)$ | the isometries of a non-degenerate alternating form; the Lagrangians are its maximal null subspaces | *Symplectic Forms and Poisson Brackets* |
 | the quasi-split forms | $\operatorname{Sp}(V,\omega)$ has no non-trivial compact form other than $Sp(n)$; the split form is $Sp(2n,\mathbb{R})$ | *The Unitary and Symplectic Groups* |
 
 ## The Four Families and the Small Coincidences

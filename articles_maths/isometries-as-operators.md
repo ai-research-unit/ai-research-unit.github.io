@@ -166,7 +166,7 @@ is an injective homomorphism of groups, and its image, the **linear isotropy gro
 
 **Proof.** The map is a homomorphism by the chain rule and injective by faithfulness: an isometry fixing $p$ and acting trivially on $T_pM$ is the identity. The image is the set of the $dF_p$ for $F$ fixing $p$; it is the intersection of the closed set $\operatorname{Isom}(M,g)$-translates and is closed in $O(T_pM,g_p)$, being the isotropy of a continuous action. Surjectivity of $\rho_p$ onto its image is the definition.
 
-**Corollary.** The linear isotropy group is a subgroup of a compact group, hence it is compact when $\operatorname{Isom}_p$ is compact and in particular when $M$ is compact; the orbits of $\operatorname{Isom}_p$ on the unit sphere of $T_pM$ are the directions in which the space looks alike, and the space is **isotropic** at $p$ when the linear isotropy group acts transitively on the unit sphere.
+**Corollary.** The linear isotropy group is a subgroup of a compact group, hence it is compact when $\operatorname{Isom}_p$ is compact and in particular when $M$ is compact; the orbits of $\operatorname{Isom}_p$ on the unit sphere of $T_pM$ are the directions in which the space looks alike, and the space is **null** at $p$ when the linear isotropy group acts transitively on the unit sphere.
 
 ### The Isotropy and the Orbits
 

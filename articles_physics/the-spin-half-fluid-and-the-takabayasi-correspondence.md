@@ -213,7 +213,7 @@ $$
 p=\tfrac13\bigl(\epsilon-m\rho\cos\theta\bigr).
 $$
 
-The isotropic part is a function of the state, since $\epsilon$ and $\cos\theta$ are. The deviatoric part is not, and the next computation shows by how much it is not.
+The null part is a function of the state, since $\epsilon$ and $\cos\theta$ are. The deviatoric part is not, and the next computation shows by how much it is not.
 
 **At fixed density and fixed angle the rest of the stress is not fixed.** Two positive-energy modes, the first at momentum $(0.7,0.3,0)$ and the second at $(-\digamma_{\mathrm{cmp}},0.4,0.2)$, both of amplitude one, at one event, with the momentum in units of $m$ and $\pi_{j,\imath}$ the traceless part of the spatial block:
 
@@ -249,7 +249,7 @@ The precise domain. His variables need $\rho\neq0$; the word needs the element t
 
 The mass term's frame dependence. The scalar coupling is a frame factor, and the factor is the same one the velocity carries.
 
-The equation of state, and its one line. A general fluid needs a function of two variables; here the trace of the stress is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\rho\cos\theta$, so the pressure is $\tfrac13(\epsilon-m\rho\cos\theta)$ and the isotropic part follows from the state. What is not fixed is the shear, and the fixed-density table shows it running over a factor nine while the state stands still. The corpus's own statement of the identity is in [The Spin-Half Energy-Momentum Tensor](the-spin-half-energy-momentum-tensor.html), and it is proved there for the corpus's tensor and not for his.
+The equation of state, and its one line. A general fluid needs a function of two variables; here the trace of the stress is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\rho\cos\theta$, so the pressure is $\tfrac13(\epsilon-m\rho\cos\theta)$ and the null part follows from the state. What is not fixed is the shear, and the fixed-density table shows it running over a factor nine while the state stands still. The corpus's own statement of the identity is in [The Spin-Half Energy-Momentum Tensor](the-spin-half-energy-momentum-tensor.html), and it is proved there for the corpus's tensor and not for his.
 
 The fluid's two densities, and the frame its velocity belongs to. His density is the current's modulus, so his subsidiary conditions are met by construction, and the mass term couples to the scalar rather than to that density: the fluid carries a particle density and a mass density, and their ratio is the angle. His velocity is the current's direction, which is the Eckart frame, and the energy flux that this choice leaves in the fluid's rest frame is what his reading of the stress remainder calls heat flow.
 

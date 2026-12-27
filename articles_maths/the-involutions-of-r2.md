@@ -45,6 +45,6 @@ of dimension $4-2=2$; it is the complement of the diagonal in $\mathbb{RP}^{1}\t
 
 **The determinant and the orientation.** $\det A=+1$ for $I$ and $-I$ (rotations by $0$ and $\pi$), and $\det A=-1$ for every $(1,1)$ orthogonal involution (a reflection reverses the orientation). So the orthogonal involutions are exactly the two central elements of $\mathrm{SO}(2)$ and the elements of $\mathrm{O}(2)\setminus\mathrm{SO}(2)$ of order $2$.
 
-**The hyperbolic case.** Fix the Lorentzian form of inertia $(1,1)$. The $G$-orthogonal involutions satisfy $A^{\mathsf T}GA=G$; the type $(1,1)$ cases have fixed non-null line $V_{+}$ and $V_{-}=V_{+}^{\perp}$ the other non-null line; a null line $L$ is isotropic with $L^{\perp}=L$, so no $G$-orthogonal involution has a null eigenspace (*The Lorentzian Plane*).
+**The hyperbolic case.** Fix the Lorentzian form of inertia $(1,1)$. The $G$-orthogonal involutions satisfy $A^{\mathsf T}GA=G$; the type $(1,1)$ cases have fixed non-null line $V_{+}$ and $V_{-}=V_{+}^{\perp}$ the other non-null line; a null line $L$ is null with $L^{\perp}=L$, so no $G$-orthogonal involution has a null eigenspace (*The Lorentzian Plane*).
 
 **Summary.** The involutions of $\mathbb{R}^{2}$ have types $(2,0)$ ($I$), $(0,2)$ ($-I$), $(1,1)$ (a splitting into two complementary lines); the type $(1,1)$ ones form a connected $2$-dimensional space $S^{1}\times\mathbb{R}$; the orthogonal $(1,1)$ involutions are the reflections in a line, parametrised by $\mathbb{RP}^{1}$.

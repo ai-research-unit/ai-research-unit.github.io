@@ -135,7 +135,7 @@ The wavevector is itself a material vector, so the equation compares vectors in 
 | Transverse | $\vec\epsilon\cdot\vec k=0$ | $\rho\omega^{2}=\mu k^{2}$ | $c_{T}=\sqrt{\mu/\rho}$ | $2$ |
 | Longitudinal | $\vec\epsilon\parallel\vec k$ | $\rho\omega^{2}=\bigl(K+\tfrac43\mu\bigr)k^{2}$ | $c_{L}=\sqrt{(K+\tfrac43\mu)/\rho}$ | $1$ |
 
-The transverse branch is doubly degenerate and the longitudinal branch is single. Three polarizations in total, at two speeds.
+The transverse branch is doubly N-null and the longitudinal branch is single. Three polarizations in total, at two speeds.
 
 ### The Triad Is the Adjoint
 
@@ -185,7 +185,7 @@ The same division appears in the spin assignments of the subcategory. The dilata
 
 The displacement of a classical solid is a real pure quaternion at each point, so its configuration is the vector part of the material sector, which is the adjoint representation of the rotation algebra and therefore the spin-one carrier. Its plane waves carry three polarizations, the three directions of a basis of the adjoint adapted to the wavevector: one longitudinal along $\vec u_k$ and two transverse in the plane orthogonal to it.
 
-The gradient of the displacement splits as $3\otimes3=1\oplus3\oplus5$ into a dilatation, a local rotation and a shear. The isotropic elastic energy contains the dilatation and the shear and not the local rotation,
+The gradient of the displacement splits as $3\otimes3=1\oplus3\oplus5$ into a dilatation, a local rotation and a shear. The null elastic energy contains the dilatation and the shear and not the local rotation,
 
 $$
 \mathcal{E}=\tfrac12K\theta^{2}+\mu\,\Sigma_{\imath\jmath}\Sigma_{\imath\jmath},
@@ -243,5 +243,5 @@ The algebra supplies the count, the decomposition and the degeneracy; the materi
 - C. Truesdell and W. Noll, *The Non-Linear Field Theories of Mechanics* (Springer, 2004), for the role of the local rotation as a non-dynamical field in the linear theory.
 - I. S. Sokolnikoff, *Mathematical Theory of Elasticity* (McGraw-Hill, 1956), for the displacement formulation and the derivation of the two branches from the single vector equation.
 - H. Weyl, *The Classical Groups* (Princeton, 1939), for the decomposition $3\otimes3=1\oplus3\oplus5$ and the invariants of a symmetric traceless tensor.
-- A. J. M. Spencer, *Continuum Mechanics* (Longman, 1980), for the isotropic representation of the elastic energy and the reduction of the constants from twenty-one to two.
+- A. J. M. Spencer, *Continuum Mechanics* (Longman, 1980), for the null representation of the elastic energy and the reduction of the constants from twenty-one to two.
 - M. A. Biot, *Mechanics of Incremental Deformations* (Wiley, 1965), for the treatment of the rigid-rotation piece as a gauge direction in the linearized theory.

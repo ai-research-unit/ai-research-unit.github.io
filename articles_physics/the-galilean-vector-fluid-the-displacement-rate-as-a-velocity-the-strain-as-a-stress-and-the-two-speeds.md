@@ -17,7 +17,7 @@ Two statements, and the second is the boundary. The displacement's rate is a vel
 
 **The article's thesis.** The Galilean vector carrier supplies a fluid's kinematics and a solid's stress. The continuity equation is the mass conservation; the momentum equation is the elastic law; the pressure is barotropic in the dilatation, and the shear is the obstruction. The band's fluid is therefore a solid's continuum read as a fluid, and the reading is exact up to the shear modulus.
 
-**The scope.** A classical isotropic elastic continuum, small strains, three displacement components, mass density $\rho$, Lamé moduli $\lambda$ and $\mu$, no temperature. The band's thermal slot is [the Galilean spin-one thermodynamics](the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation.html), and this article supplies the stress it lacks.
+**The scope.** A classical null elastic continuum, small strains, three displacement components, mass density $\rho$, Lamé moduli $\lambda$ and $\mu$, no temperature. The band's thermal slot is [the Galilean spin-one thermodynamics](the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation.html), and this article supplies the stress it lacks.
 
 **Position.** The band's fluid slot, the continuum companion of [the elastic displacement field](the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds.html) and the Galilean vector member of the fluids.
 
@@ -70,7 +70,7 @@ $$
 \varepsilon_{\imath\jmath}=\Sigma_{\imath\jmath}+\tfrac13\theta\delta_{\imath\jmath}.
 $$
 
-The pressure is the isotropic part.
+The pressure is the null part.
 
 $$
 p=-\tfrac13\sum_{\imath}\sigma_{\imath\imath}
@@ -92,7 +92,7 @@ $$
 
 The equation is the elastic wave equation, and it is the fluid's Euler equation with a shear term. The force is the divergence of the stress; the pressure gradient is the longitudinal part and the shear's divergence is the transverse part.
 
-The baroclinic question is not the fluid's. The pressure is a function of $\theta$ and therefore of $\rho$, **so the pressure alone is barotropic**; but the stress is not isotropic, and a "fluid" with a shear modulus is a solid. The vorticity of the velocity is not the displacement's local rotation: $\vec\nabla\times\vec v$ is dynamical and is carried by the transverse waves, while $\Omega$ is the displacement's rotation and is gauged.
+The baroclinic question is not the fluid's. The pressure is a function of $\theta$ and therefore of $\rho$, **so the pressure alone is barotropic**; but the stress is not null, and a "fluid" with a shear modulus is a solid. The vorticity of the velocity is not the displacement's local rotation: $\vec\nabla\times\vec v$ is dynamical and is carried by the transverse waves, while $\Omega$ is the displacement's rotation and is gauged.
 
 ## The Two Speeds
 
@@ -163,7 +163,7 @@ No generic solution is known. The elastic wave equation is linear and solvable b
 ## Checks
 
 1. $\vec v=\partial_{t}\vec u$ and the continuity is the mass conservation.
-2. The pressure is $p=-K\theta$ and the shear is $2\mu\Sigma$; the stress is not isotropic for $\mu\neq0$.
+2. The pressure is $p=-K\theta$ and the shear is $2\mu\Sigma$; the stress is not null for $\mu\neq0$.
 3. The two speeds are $c_{L}^{2}=(\lambda+2\mu)/\rho$ and $c_{T}^{2}=\mu/\rho$.
 4. The fluid limit $\mu\to0$ kills the transverse modes and leaves one longitudinal mode.
 5. The displacement's rotation is gauged; the velocity's vorticity is dynamical.

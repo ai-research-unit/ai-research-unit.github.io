@@ -74,7 +74,7 @@ of inertia $(2,2)$; the imaginary part is the symmetric form
 $$
 \operatorname{Im}B(Q,Q')=q_1v_1+q'_1u_1+q_2v_2+q'_2u_2,
 $$
-also of inertia $(2,2)$. **The form $B$ is the complexification of the split-complex norm**, and its isotropic cone is treated in *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$*. The Kähler form $\Omega$ is nondegenerate on every complex line, and its sign is the orientation of the line.
+also of inertia $(2,2)$. **The form $B$ is the complexification of the split-complex norm**, and its null cone is treated in *The Null Cone of the Bilinear Form on $\mathbb{C}^2$*. The Kähler form $\Omega$ is nondegenerate on every complex line, and its sign is the orientation of the line.
 
 **Remark (the two almost-complex structures).** The complex structure $J$ is compatible with $g$ and with $\Omega$; the form $B$ is $\mathbb{C}$-bilinear and satisfies
 $$
@@ -172,9 +172,9 @@ The holomorphic isometries are the affine maps $Q\mapsto AQ+Q_0$ with $A\in\math
 - [The Complex Two-Dimensional Space](the-complex-two-dimensional-space.html), for the space and the Hermitian form.
 - [The Realification of $\mathbb{C}^2$](the-realification-of-c2.html), for the identification with $\mathbb{R}^4$ and the complex structure $J$.
 - [The Three Canonical Forms on $\mathbb{C}^2$](the-three-canonical-forms-on-c2.html), for $H$, $B$ and the holomorphic symplectic form $\omega$, and their inertias.
-- [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the complex lines, the Lagrangian planes and the isotropic lines.
+- [The Subspaces of $\mathbb{C}^2$](the-subspaces-of-c2.html), for the complex lines, the Lagrangian planes and the null lines.
 - [The Ball and the Bicylinder in $\mathbb{C}^2$](the-ball-and-the-bicylinder-in-c2.html), for the negatively curved model and its Bergman metric.
-- [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^2$](the-isotropic-cone-of-the-bilinear-form-on-c2.html), the next article, for the null cone of $B$.
+- [The Null Cone of the Bilinear Form on $\mathbb{C}^2$](the-null-cone-of-the-bilinear-form-on-c2.html), the next article, for the null cone of $B$.
 - [The Classical Groups of $\mathbb{C}^2$](the-classical-groups-of-c2.html), for $\mathrm{U}(2)$, $\mathrm{SU}(2)$ and the other groups of the space.
 - [The Compactifications of $\mathbb{C}^2$](the-compactifications-of-c2.html), for the Fubini–Study comparison.
 - [Conventions in Mathematics](algebra-and-element-conventions.html), for the glyphs and the typographic conventions of the corpus.

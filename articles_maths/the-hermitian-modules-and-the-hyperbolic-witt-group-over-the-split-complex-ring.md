@@ -66,7 +66,7 @@ Over a field the classification is by the inertia, an integer, and over a produc
 
 **Theorem.** Regard $M$ as a real vector space of dimension $2n$ and $\operatorname{Re}\digamma_{\mathrm{hrm}}$ as a real symmetric form. Its inertia is $(n,n)$ for every non-degenerate form.
 
-**Proof.** Each component is totally isotropic, since $V_+$ pairs with $V_-$ and not with itself, and both have dimension $n$. A non-degenerate real form on a space of dimension $2n$ with two complementary totally isotropic subspaces of dimension $n$ is hyperbolic, so its inertia is $(n,n)$.
+**Proof.** Each component is totally null, since $V_+$ pairs with $V_-$ and not with itself, and both have dimension $n$. A non-degenerate real form on a space of dimension $2n$ with two complementary totally null subspaces of dimension $n$ is hyperbolic, so its inertia is $(n,n)$.
 
 **Corollary.** No non-degenerate Hermitian form over $\mathbb{C}_{\mathrm{spl}}$ is definite, and every one is hyperbolic in the sense of admitting a Lagrangian submodule of half the dimension.
 
@@ -86,11 +86,11 @@ The naive column is what a product of two fields with the identity involution gi
 
 ### The Standard Form Is Metabolic
 
-**Theorem.** The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ is totally isotropic and of real dimension one, half of the dimension two.
+**Theorem.** The standard form on the free module of rank one, $\digamma_{\mathrm{hrm}}(A,C)=A\bar C$, is metabolic: the submodule $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ is totally null and of real dimension one, half of the dimension two.
 
-**Proof.** $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $S_+$ is totally isotropic, and its real dimension is one, which is half of $2$.
+**Proof.** $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $S_+$ is totally null, and its real dimension is one, which is half of $2$.
 
-A **metabolic** form is one with a totally isotropic submodule of half the dimension; a **hyperbolic** form is one isometric to a sum of the standard forms. By the classification the two notions coincide here, and every non-degenerate form is hyperbolic.
+A **metabolic** form is one with a totally null submodule of half the dimension; a **hyperbolic** form is one isometric to a sum of the standard forms. By the classification the two notions coincide here, and every non-degenerate form is hyperbolic.
 
 ### Every Form Is a Sum of Standard Ones
 
@@ -114,13 +114,13 @@ The triviality is the extreme case of the Witt cancellation: the metabolic forms
 
 ### What the Trivial Group Says
 
-Three statements are equivalent for non-degenerate Hermitian modules over the split ring: they are all hyperbolic, their classes in the Witt group all vanish, and the inertia invariant is trivial. The three are the module-level shadow of the two isotropic lines of the form: the lines are the Lagrangian of every form, and a form with a Lagrangian carries no Witt class.
+Three statements are equivalent for non-degenerate Hermitian modules over the split ring: they are all hyperbolic, their classes in the Witt group all vanish, and the inertia invariant is trivial. The three are the module-level shadow of the two null lines of the form: the lines are the Lagrangian of every form, and a form with a Lagrangian carries no Witt class.
 
 ## The Comparison with the Complex Case
 
 ### The Single $\mathbb{Z}$ There
 
-Over $\mathbb{C}$ with its conjugation the Hermitian forms are classified by the inertia $(p,q)$ and the Witt group is $\mathbb{Z}$, by $p-q$. Every form has a diagonal form with $p$ ones and $q$ minus ones, the metabolic forms are the ones with $p=q$, and the anisotropic residue is the definite part.
+Over $\mathbb{C}$ with its conjugation the Hermitian forms are classified by the inertia $(p,q)$ and the Witt group is $\mathbb{Z}$, by $p-q$. Every form has a diagonal form with $p$ ones and $q$ minus ones, the metabolic forms are the ones with $p=q$, and the null-free residue is the definite part.
 
 ### The Two Collapses
 
@@ -148,7 +148,7 @@ Over $\mathbb{C}$ the inertia survives and the Witt group is $\mathbb{Z}$; over 
 | $\beta\mapsto P_+^{\mathsf T}\beta P_-$ | The isometry, two-sided equivalence |
 | $n=\mathrm{rank}\,\beta$ | The complete invariant |
 | $(n,n)$ | The realified inertia of every non-degenerate form |
-| $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ | A Lagrangian, the isotropic submodule |
+| $S_+=\mathbb{R}\Pi_{\mathrm{id},++}$ | A Lagrangian, the null submodule |
 | $\langle1\rangle$ | The standard form $H(A,C)=A\bar C$, metabolic |
 | $W(\mathbb{C}_{\mathrm{spl}},\bar\cdot)=0$ | The Witt group |
 

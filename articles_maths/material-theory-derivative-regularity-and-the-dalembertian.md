@@ -78,7 +78,7 @@ The symbol of $\Box_\Phi$ is $N(\tilde K)=\zeta_t^2-|\vec\zeta|^2$, the symbol o
 $$
 \operatorname{Char}(\Box_\Phi)=\{(\zeta_t,\vec\zeta):\zeta_t^2-|\vec\zeta|^2=0\},
 $$
-the null cone of the quaternionic norm in the frequency variables, of inertia $(1,3)$ as a quadratic form in $(\zeta_t,\vec\zeta)$. At a non-zero point of the cone the symbol $\tilde K$ is a zero divisor, so the plane-wave map $\Xi\mapsto\tilde K\Xi$ is not invertible there; off the cone $\tilde K$ is invertible with inverse $\tilde K^{\natural}/N(\tilde K)$ and the map is invertible. This is the same cone as the material null cone of article 2, now in the dual variables; the characteristic set of the d'Alembertian is not a separate object.
+the N-null cone of the quaternionic norm in the frequency variables, of inertia $(1,3)$ as a quadratic form in $(\zeta_t,\vec\zeta)$. At a non-zero point of the cone the symbol $\tilde K$ is a zero divisor, so the plane-wave map $\Xi\mapsto\tilde K\Xi$ is not invertible there; off the cone $\tilde K$ is invertible with inverse $\tilde K^{\natural}/N(\tilde K)$ and the map is invertible. This is the same cone as the material N-null cone of article 2, now in the dual variables; the characteristic set of the d'Alembertian is not a separate object.
 
 ## The Inertia on the Four Reality Types
 

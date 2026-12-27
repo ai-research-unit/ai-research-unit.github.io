@@ -77,7 +77,7 @@ $$
 \boxed{\;\mathrm{Cl}_{0,2}\cong\mathbb{H}\;}.
 $$
 
-This is the first non-commutative case, and the presentation is that of the quaternion algebra $(-1,-1)_F$: its centre is $F$, its dimension is $4$, and it is a division algebra exactly when the form $\operatorname{diag}(-1,-1)$ is anisotropic, which holds over $\mathbb{R}$. Over a field whose quaternion algebra splits — for instance a field containing a square root of $-1$ — the same relations give $M_2(F)$ instead, and the division-algebra statement is then false; the sharpening of the criterion over a general field belongs to the Witt-theoretic layer.
+This is the first non-commutative case, and the presentation is that of the quaternion algebra $(-1,-1)_F$: its centre is $F$, its dimension is $4$, and it is a division algebra exactly when the form $\operatorname{diag}(-1,-1)$ is null-free, which holds over $\mathbb{R}$. Over a field whose quaternion algebra splits — for instance a field containing a square root of $-1$ — the same relations give $M_2(F)$ instead, and the division-algebra statement is then false; the sharpening of the criterion over a general field belongs to the Witt-theoretic layer.
 
 **The split case.** Let $e_1^2=+1$, $e_2^2=-1$, with $e_1e_2=-e_2e_1$. The assignment
 

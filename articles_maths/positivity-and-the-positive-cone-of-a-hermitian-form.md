@@ -25,7 +25,7 @@ $$
 
 A Hermitian form that is neither positive semi-definite nor negative semi-definite is **indefinite**.
 
-**Remark.** The four definitions are the two signs read at the two equal arguments alone, and they are related by the involution of the sign: $h$ is negative semi-definite exactly when $-h$ is positive semi-definite, and negative definite exactly when $-h$ is positive definite. A definite form, positive or negative, has no nonzero isotropic vector, $h(x,x) = 0$ forcing $x = 0$; the converse fails in general, because an indefinite form can have no nonzero isotropic vector, as $x_{1}^{2} - 2x_{2}^{2}$ over $\mathbb{Q}$ shows, and the set of the isotropic vectors is the object of the next section. The indefinite forms are the complement of the two semi-definite classes, and their classification by inertia and signature is *The Indefinite Case and the Signature*.
+**Remark.** The four definitions are the two signs read at the two equal arguments alone, and they are related by the involution of the sign: $h$ is negative semi-definite exactly when $-h$ is positive semi-definite, and negative definite exactly when $-h$ is positive definite. A definite form, positive or negative, has no nonzero null vector, $h(x,x) = 0$ forcing $x = 0$; the converse fails in general, because an indefinite form can have no nonzero null vector, as $x_{1}^{2} - 2x_{2}^{2}$ over $\mathbb{Q}$ shows, and the set of the null vectors is the object of the next section. The indefinite forms are the complement of the two semi-definite classes, and their classification by inertia and signature is *The Indefinite Case and the Signature*.
 
 ### The Diagonal
 
@@ -83,7 +83,7 @@ $$
 \boxed{\;P(h) \cap (-P(h)) = N(h)\;} .
 $$
 
-Consequently $h$ is positive semi-definite exactly when $P(h) = A$, and the positive set is proper, $P(h) \cap (-P(h)) = \{0\}$, exactly when the form is anisotropic, that is when it has no nonzero isotropic vector; definiteness is the stronger condition that also fixes the sign.
+Consequently $h$ is positive semi-definite exactly when $P(h) = A$, and the positive set is proper, $P(h) \cap (-P(h)) = \{0\}$, exactly when the form is null-free, that is when it has no nonzero null vector; definiteness is the stronger condition that also fixes the sign.
 
 *Proof.* The element $0$ is positive because $h(0,0) = 0$. Stability under $\lambda \in R^{\varsigma}$ is the scaling $h(\lambda x,\lambda x) = \lambda^{2}h(x,x) \geq 0$ of the proposition above. For the intersection, $x \in P(h) \cap (-P(h))$ says $h(x,x) \geq 0$ and $h(-x,-x) = h(x,x) \leq 0$, that is $h(x,x) = 0$; this is exactly $x \in N(h)$. The identification $P(h) = A$ is the definition of the positive semi-definite case, and the properness statement is the same identification read on the null set.
 

@@ -122,11 +122,11 @@ $$
 
 *Proof.* The vector part squares to $\vec Q^{2}=-(\vec Q,\vec Q)e_t=-B^{2}e_t$, so $\tilde{Ζ}^{2}=(-i)^{2}\vec Q^{2}/B^{2}=e_t$, and $\tilde{Ζ}$ is pure because $\vec Q$ is. By the closed form of the kernel, $W(\theta,-B/2\pi)=\exp(i\tilde{Ζ}B\theta)=\exp(\vec Q\theta)$, which is the vector part of the exponent; multiplying by $e^{\theta Q_t}$ and comparing with the closed form of the exponential of a biquaternion gives the identity.
 
-**The root the element supplies is pure, and not always Hermitian.** The root $\tilde{Ζ}=-i\vec Q/B$ has no scalar part, so the central roots $\pm e_t$ are never the root of a regular element. It is Hermitian exactly when $\vec Q/B$ is real, that is, exactly when the element is normal, and this is the junction with §*The Plancherel Theorem*: the isometry holds exactly for the elements whose flow is normal. The dictionary is set out in *Relations between the Biquaternion Exponential and the Fourier Kernel*.
+**The root the element supplies is pure, and not always Hermitian.** The root $\tilde{Ζ}=-i\vec Q/B$ has no scalar part, so the central roots $\pm e_t$ are never the root of a radial element. It is Hermitian exactly when $\vec Q/B$ is real, that is, exactly when the element is normal, and this is the junction with §*The Plancherel Theorem*: the isometry holds exactly for the elements whose flow is normal. The dictionary is set out in *Relations between the Biquaternion Exponential and the Fourier Kernel*.
 
 **The cone.** At $B=0$ there is no root and no frequency. The flow is the truncated $e^{\theta Q_t}(e_t+\theta\vec N)$ with $\vec N=\vec Q$ and $\vec N^{2}=0$, and the root-free closed form extends to $B=0$. The kernel does not: the root is the direction $-i\vec Q/B$, undefined on the cone. For $\vec Q=\epsilon\vec e_x$ and $\vec Q=\epsilon\vec e_y$ with $\epsilon\to0$ the roots tend to $-i\vec e_x$ and to $-i\vec e_y$, and the two kernels differ at every $t$ where $\sin(2\pi\omega t)\neq0$. **No limit exists.**
 
-**Boundary.** The identity is pointwise in the element: it identifies the kernel of the transform with the flow of one regular element, and it changes no inversion, Plancherel or convolution statement.
+**Boundary.** The identity is pointwise in the element: it identifies the kernel of the transform with the flow of one radial element, and it changes no inversion, Plancherel or convolution statement.
 
 ## The Continuous Transform Pair
 
@@ -400,7 +400,7 @@ $$
 -4\pi^2 \left(\omega_0^2 - \omega_1^2 - \omega_2^2 - \omega_3^2\right),
 $$
 
-whose zero set is the **null cone** $\omega_0^2 = \omega_1^2 + \omega_2^2 + \omega_3^2$; the transform of a solution is supported there. The two operators differ by the sign of $\Delta_\Phi$, and that sign is the sign $\tilde{Ζ}^{2}=e_t$ supplies through the square of the imaginary scalar.
+whose zero set is the **N-null cone** $\omega_0^2 = \omega_1^2 + \omega_2^2 + \omega_3^2$; the transform of a solution is supported there. The two operators differ by the sign of $\Delta_\Phi$, and that sign is the sign $\tilde{Ζ}^{2}=e_t$ supplies through the square of the imaginary scalar.
 
 ### The Square of the Gradient
 
@@ -432,12 +432,12 @@ The continuous transform **diagonalizes the constant-coefficient differential op
 
 A function $f : \mathbb{R} \to \mathbb{B}$ may take values of vanishing norm on a set of positive measure. On such a set the values are zero divisors: for some $t$ there is a nonzero biquaternion $\tilde{Q}(t)$ with $f(t)\tilde{Q}(t) = 0$ or $\tilde{Q}(t)f(t) = 0$. Since the kernel is invertible, the product $W(t,\omega)f(t)$ is a zero divisor too.
 
-None of this damages the transform. The inversion theorem is a statement about the kernel and holds for every integrable $f$; what a zero-divisor value damages is the arithmetic after the transform, where a null element has no inverse to divide by.
+None of this damages the transform. The inversion theorem is a statement about the kernel and holds for every integrable $f$; what a zero-divisor value damages is the arithmetic after the transform, where an N-null element has no inverse to divide by.
 
 ### Consequences for the Transform
 
 - **The transform is invertible whatever values the function takes**, the inversion being a property of the kernel and not of the samples.
-- **What a zero-divisor value blocks is the division of the transform**, not its recovery: a spectrum that is a null element at some frequency cannot be divided by there.
+- **What a zero-divisor value blocks is the division of the transform**, not its recovery: a spectrum that is an N-null element at some frequency cannot be divided by there.
 
 ### Structural Interpretation
 
@@ -445,7 +445,7 @@ The vanishing-norm issue is a genuinely biquaternionic feature: the complex and 
 
 ### The Open Question
 
-Whether the spectrum of such a function can avoid the null cone is not decided by the norms of its values. It depends on the cancellations in the integral $\int W(t, \omega) f(t) \, dt$, and it is not settled here.
+Whether the spectrum of such a function can avoid the N-null cone is not decided by the norms of its values. It depends on the cancellations in the integral $\int W(t, \omega) f(t) \, dt$, and it is not settled here.
 
 ## The Two-Dimensional Kernel with One Unit per Variable
 
@@ -521,7 +521,7 @@ $$
 A_1 = i: \qquad \bar A_1 A_1 \, G(0) = i^2 \, \mu(\mathbb{R}^n) = -\mu(\mathbb{R}^n) \, e_t ,
 $$
 
-which is negative for every non-zero measure, because $\langle i\rangle_{\natural} = -1$. The scalar imaginary is invertible in the algebra — the element whose presence makes the algebra biquaternionic — and the norm is negative on it. Hence **the transform of a measure is not a positive-definite function for $\mathbb{B}$**, and the positivity a Bochner-type hypothesis would need is not available. The absence is the same indefiniteness the vanishing-norm section records, read at a different value: the norm vanishes on the null cone and it is negative on the centre.
+which is negative for every non-zero measure, because $\langle i\rangle_{\natural} = -1$. The scalar imaginary is invertible in the algebra — the element whose presence makes the algebra biquaternionic — and the norm is negative on it. Hence **the transform of a measure is not a positive-definite function for $\mathbb{B}$**, and the positivity a Bochner-type hypothesis would need is not available. The absence is the same indefiniteness the vanishing-norm section records, read at a different value: the norm vanishes on the N-null cone and it is negative on the centre.
 
 **The repair, and what it costs.** Positivity returns when the norm is replaced by a definite pairing, whose integrand is a sum of squares of moduli,
 
@@ -561,7 +561,7 @@ where the sinc is the ordinary real one. The half-width is written $\beta$ and n
 
 ## Open Questions
 
-1. **Divisibility of the spectrum.** The transform is invertible for every integrable $f$, so what is open is whether a spectrum can avoid the null cone, that is whether a convolution can be undone pointwise.
+1. **Divisibility of the spectrum.** The transform is invertible for every integrable $f$, so what is open is whether a spectrum can avoid the N-null cone, that is whether a convolution can be undone pointwise.
 
 2. **The support of the transform of solutions of $\tilde\nabla_\Phi F_{\mathrm{fn}} = 0$.** The transform of a solution is supported on a set determined by the symbol of the gradient. What is the structure of this set?
 
@@ -583,7 +583,7 @@ The roots of $1$ are the central pair $\pm e_t$ and the pure elements $\vec{Ζ}$
 
 The transform is invertible for every integrable function, whatever values it takes; the inverse uses $W^{-1}$ and not the quaternion conjugation, which inverts only for a pure root. It satisfies the Riemann–Lebesgue lemma, the inversion theorem and the Plancherel theorem for the Hermitian roots, and it factorises into four complex Fourier transforms.
 
-The convolution theorem holds under the centrality of the kernel on the values, with the non-commutativity requiring careful placement of the kernel. The transform diagonalizes the constant-coefficient differential operators: the gradient becomes a biquaternion-valued multiplier, the d'Alembertian a negative scalar multiplier vanishing only at the origin, the hyperbolic operator $\partial_t^2 - \Delta_\Phi$ a multiplier vanishing on the null cone, and the convective derivative a biquaternion-valued multiplier depending on its parameter.
+The convolution theorem holds under the centrality of the kernel on the values, with the non-commutativity requiring careful placement of the kernel. The transform diagonalizes the constant-coefficient differential operators: the gradient becomes a biquaternion-valued multiplier, the d'Alembertian a negative scalar multiplier vanishing only at the origin, the hyperbolic operator $\partial_t^2 - \Delta_\Phi$ a multiplier vanishing on the N-null cone, and the convective derivative a biquaternion-valued multiplier depending on its parameter.
 
 The vanishing-norm issue does not obstruct the inversion: what a zero-divisor value obstructs is the pointwise division of a spectrum.
 

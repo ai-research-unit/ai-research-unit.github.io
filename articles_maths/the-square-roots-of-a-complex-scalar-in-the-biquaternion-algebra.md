@@ -39,7 +39,7 @@ $$
 \tilde{Ζ}=\pm\sqrt q\,e_t.
 $$
 
-They lie on the scalar line. Both have $N=q^2\neq0$ and $B^2=0$, so they belong to the scalar part $\Sigma_{10}\cap\{\vec Q=0\}$ of the regular non-radial stratum.
+They lie on the scalar line. Both have $N=q^2\neq0$ and $B^2=0$, so they belong to the scalar part $\Sigma_{10}\cap\{\vec Q=0\}$ of the N-regular non-radial stratum.
 
 For $q=0$ the only scalar root is the origin.
 ## The Pure Roots
@@ -355,7 +355,7 @@ $$
 \tilde{Ζ}=0.
 $$
 
-### The Pure Case: the Null Cone
+### The Pure Case: the N-Null Cone
 
 If $\mathsf Z_t=0$, then $\tilde{Ζ}=\vec{\mathsf Z}$ is pure and the scalar equation is
 
@@ -388,9 +388,9 @@ $$
 (\vec\zeta,\vec\zeta')=0.
 $$
 
-These say that the two real vectors have equal lengths and are orthogonal. Two real equations in six real variables leave four real parameters, so the solution set is a four-real-parameter cone. Its non-zero elements are the pure elements whose vector part is isotropic.
+These say that the two real vectors have equal lengths and are orthogonal. Two real equations in six real variables leave four real parameters, so the solution set is a four-real-parameter cone. Its non-zero elements are the pure elements whose vector part is null.
 
-Collecting the two cases, the roots of zero are the origin together with this null cone:
+Collecting the two cases, the roots of zero are the origin together with this N-null cone:
 
 $$
 S^{-1}(0)=\{0\}\ \cup\
@@ -409,7 +409,7 @@ $$
 Q_t=0\ \text{and}\ (\vec Q,\vec Q)=0.
 $$
 
-Its non-zero solutions form the cone $\Sigma_{00}\setminus\{0\}$. Each is a zero divisor, since a square-zero element annihilates itself and cannot be invertible; the stratum itself is treated in *The Non-Regular Non-Radial Stratum: Nilpotent Elements*.
+Its non-zero solutions form the cone $\Sigma_{00}\setminus\{0\}$. Each is a zero divisor, since a square-zero element annihilates itself and cannot be invertible; the stratum itself is treated in *The N-Null Non-Radial Stratum: Nilpotent Elements*.
 
 For a non-zero $\tilde Q$ in this cone, the equation $\tilde{Ζ}^2=\tilde Q$ has no solution, by *The Non-Scalar Fibres of the Squaring Map in the Biquaternion Algebra*. The origin is therefore the unique point of $\Sigma_{00}$ whose fibre is non-empty, and its fibre is the whole cone.
 
@@ -478,7 +478,7 @@ with the scalar set read as $\{0\}$ when $q=0$.
 - The pure roots form a four-real-parameter family in $\Sigma_{11}$; the family is non-empty for every $q$.
 - For $q=+1$ the roots are the trivial roots $\pm e_t$, the purely imaginary roots $\pm i\vec u$ with $\vec u$ a real unit vector, and the non-Hermitian roots with the hyperbolic normal form $\sinh t\,\vec e_3+i\cosh t\,\vec e_2$; every root is invertible, with inverse itself, but the roots are not closed under multiplication.
 - For $q=-1$ the roots split into the two central scalars $\pm i$, the real-vector roots $\pm\vec u$ with $(\vec u,\vec u)=1$, and the non-Hermitian roots satisfying $(\vec\zeta,\vec\zeta)-(\vec\zeta',\vec\zeta')=1$, $(\vec\zeta,\vec\zeta')=0$, $\vec\zeta'\neq0$.
-- At $q=0$ the fibre is the whole square-zero cone $\Sigma_{00}$, the origin together with the pure null cone.
+- At $q=0$ the fibre is the whole square-zero cone $\Sigma_{00}$, the origin together with the pure N-null cone.
 - Multiplication by $i$ is a bijection from the roots of $+1$ onto the roots of $-1$.
 - For $q\neq0$ the scalar line is the only locus where a fibre is positive-dimensional and where roots do not stay in the stratum of their square.
 ## Summary of Notation
@@ -489,8 +489,8 @@ with the scalar set read as $\{0\}$ when $q=0$.
 | $\pm\sqrt q\,e_t$ | The two scalar roots for $q\neq0$ |
 | $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ | A pure root, with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$ |
 | $(\vec{\mathsf Z},\vec{\mathsf Z})=\mathsf Z_x^2+\mathsf Z_y^2+\mathsf Z_z^2$ | Complex vector square |
-| $\Sigma_{10}\cap\{\vec Q=0\}$ | The scalar part of the regular non-radial stratum |
-| $\Sigma_{11}$ | The regular radial stratum |
+| $\Sigma_{10}\cap\{\vec Q=0\}$ | The scalar part of the N-regular non-radial stratum |
+| $\Sigma_{11}$ | The N-regular radial stratum |
 | $S^{-1}(qe_t)$ | The fibre of the squaring map over $qe_t$ |
 | $\vec{\mathsf Z}=\vec\zeta+i\vec\zeta'$ | A pure root, with $\vec\zeta,\vec\zeta'\in\mathbb{R}^3$ |
 ## Further Reading

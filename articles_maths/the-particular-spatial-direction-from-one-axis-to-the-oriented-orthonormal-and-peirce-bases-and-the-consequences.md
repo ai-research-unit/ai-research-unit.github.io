@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A **particular spatial direction** is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is isotropic, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences.
+A **particular spatial direction** is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is null, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences.
 
 The chain has three links and they are not the same size. **The first link is the axis.** One real unit pure element $\vec u_{\mathrm r}$ fixes the two projectors $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, the four Peirce corners, the two minimal left ideals and the $2+2$ split. **The second link is the completion.** The axis does not fix an ordered pair of transverse directions, and the pair is what writes the two nilpotents $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ by name; it costs one orientation bit. **The third link is the coordinate basis.** The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r2},i\vec u_{\mathrm r3}$ are a $\mathbb{C}$-basis of $\mathbb{B}$ and an $\mathbb{R}$-basis of its Hermitian sector at the same time, and they are a way of printing the answer and not a new input.
 

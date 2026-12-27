@@ -78,7 +78,7 @@ for a central $\digamma_{\mathrm{cfm}}$, which is wider than the case of two Her
 
 *Proof.* The derived identity is $\langle aQb,t\rangle_{*}=\langle Q,a^{*}tb^{*}\rangle_{*}$, so $aQb$ and $a^{*}Qb^{*}$ agree for every $Q$ exactly under the stated condition, and the form is positive definite.
 
-**Definition (the odd unit).** Fix a non-isotropic vector $u$ of the frame, $u^{2}=q(u)e_t$. The odd part of the ambient algebra is the set of left multiples of $u$,
+**Definition (the odd unit).** Fix a non-null vector $u$ of the frame, $u^{2}=q(u)e_t$. The odd part of the ambient algebra is the set of left multiples of $u$,
 
 $$
 A_{1}=\mathbb{B}u ,
@@ -196,7 +196,7 @@ is even and Hermitian, $\{\mathcal{Q},\mathcal{Q}^{*}\}^{*}=\{\mathcal{Q},\mathc
 
 **Remark (why the adjoint and not the inverse).** The Hamiltonian of the framework must be Hermitian, and its spectrum real, and the pairing $\{\mathcal{Q},\mathcal{Q}^{*}\}$ is Hermitian automatically because the star is an involution and the two odd factors reverse in it; a pairing built with the inverse, $\{\mathcal{Q},\mathcal{Q}^{-1}\}$, has no reason to be. This is the physical content of the Hermitian reading of the odd sector: the operator that pairs the two values is the adjoint of the supercharge and not its inverse, and the corpus's own supersymmetric realisation of the mass pair is written with the dagger for that reason. The star differs from the inverse by a central scalar and the coefficient conjugation, so on the unit slice of the real quaternions the two coincide and elsewhere they differ by a scalar; the bracket structure below is insensitive to it, which is the honest scope of the distinction.
 
-**Remark (the supercharge in the module).** The odd slot is the set of left multiples $A_{1}=\mathbb{B}u$ for a non-isotropic vector $u$ ($u^2=q(u)e_t$, $q$ the quadratic form), so an odd element is $\mathcal{Q}=su$ with $s$ even. By the anti-automorphism property, and because a frame vector has $u^{*}=\pm u$ with $uu^{*}=e_t$, its adjoint is
+**Remark (the supercharge in the module).** The odd slot is the set of left multiples $A_{1}=\mathbb{B}u$ for a non-null vector $u$ ($u^2=q(u)e_t$, $q$ the quadratic form), so an odd element is $\mathcal{Q}=su$ with $s$ even. By the anti-automorphism property, and because a frame vector has $u^{*}=\pm u$ with $uu^{*}=e_t$, its adjoint is
 
 $$
 \mathcal{Q}^{*}=(su)^{*}=u^{*}s^{*},
@@ -285,7 +285,7 @@ the third step using $u\,u^{*}=\varepsilon q(u)e_t=e_t$, the sign $\varepsilon$ 
 
 A **superalgebra** is a $\mathbb{Z}/2$-graded algebra with the grading as part of its structure, and on it the graded commutator $[a,b]_{\mathrm{gr}}=ab-(-1)^{\lvert a\rvert\lvert b\rvert}ba$ is the commutator for even or mixed pairs and the anticommutator for two odd elements. The biquaternion algebra is the **even part** of the ambient graded algebra $A=\mathbb{B}\oplus A_{1}$, so it is not by itself a superalgebra, and it must not be conflated with the value label of the supersymmetry article or with the sector splitting by the star.
 
-The body is written in **actions**: an element $a$ acts on an element $Q$ by $Q\mapsto aQ$ on the left and by $Q\mapsto Qa$ on the right, the pair $(a,b)$ acts by $Q\mapsto aQb$, and the adjoint of $Q\mapsto aQb$ is $Q\mapsto a^{*}Qb^{*}$, taken with the Hermitian form of the corpus. The odd slot is $A_{1}=\mathbb{B}u$ for a non-isotropic vector $u$, an odd element is $\mathcal{Q}=su$, and it acts by $Q\mapsto s\,(uQ)$.
+The body is written in **actions**: an element $a$ acts on an element $Q$ by $Q\mapsto aQ$ on the left and by $Q\mapsto Qa$ on the right, the pair $(a,b)$ acts by $Q\mapsto aQb$, and the adjoint of $Q\mapsto aQb$ is $Q\mapsto a^{*}Qb^{*}$, taken with the Hermitian form of the corpus. The odd slot is $A_{1}=\mathbb{B}u$ for a non-null vector $u$, an odd element is $\mathcal{Q}=su$, and it acts by $Q\mapsto s\,(uQ)$.
 
 Read on the **elements** with the star, the superalgebra carries an even anti-involution, $(ab)^{*}=b^{*}a^{*}$ with $\lvert a^{*}\rvert=\lvert a\rvert$; on the ambient algebra it extends from the even part in exactly two ways, differing by the sign on the odd slot, and the article uses $\sigma$, the reversion of the positive-definite Clifford structure with frame $v_0,v_0v_{\imath}$, under which the timelike unit is Hermitian and the Hermitian odd elements are the complex line $\{av_0+b\,iv_0\}$. The star of the graded bracket is
 

@@ -143,19 +143,19 @@ $$
 \sigma(\varkappa_{\mathrm{crd}})\,\sigma_{\mathrm{refl}}(\varkappa_{\mathrm{crd}}) = \sum_\alpha\varkappa_{\mathrm{crd},\alpha}^2,
 $$
 
-the complex scalars being central in $A_\mathbb{C} = A\otimes_\mathbb{R}\mathbb{C}$ and therefore commuting with the $B_k$. If $\varkappa_{\mathrm{crd}} \neq 0$ is isotropic, $\sum_\alpha\varkappa_{\mathrm{crd},\alpha}^2 = 0$, then $\sigma(\varkappa_{\mathrm{crd}})$ and $\sigma_{\mathrm{refl}}(\varkappa_{\mathrm{crd}})$ are both nonzero — separating real and imaginary parts reduces $\sigma(\varkappa_{\mathrm{crd}}) = 0$ to $\varkappa_{\mathrm{crd}} = 0$ by the symbol computation — so $\sigma(\varkappa_{\mathrm{crd}})$ is a zero divisor of $A_\mathbb{C}$, and
+the complex scalars being central in $A_\mathbb{C} = A\otimes_\mathbb{R}\mathbb{C}$ and therefore commuting with the $B_k$. If $\varkappa_{\mathrm{crd}} \neq 0$ is null, $\sum_\alpha\varkappa_{\mathrm{crd},\alpha}^2 = 0$, then $\sigma(\varkappa_{\mathrm{crd}})$ and $\sigma_{\mathrm{refl}}(\varkappa_{\mathrm{crd}})$ are both nonzero — separating real and imaginary parts reduces $\sigma(\varkappa_{\mathrm{crd}}) = 0$ to $\varkappa_{\mathrm{crd}} = 0$ by the symbol computation — so $\sigma(\varkappa_{\mathrm{crd}})$ is a zero divisor of $A_\mathbb{C}$, and
 
 $$
 x \longmapsto \exp(\langle\varkappa_{\mathrm{crd}},x\rangle)\,\sigma_{\mathrm{refl}}(\varkappa_{\mathrm{crd}})
 $$
 
-is a $D$-regular $A_\mathbb{C}$-valued function that does not vanish at the origin. Its real and imaginary parts are real $D$-regular functions, at least one of them nonzero, since $D$ has real coefficients and $A \cap iA = 0$ in $A_\mathbb{C}$. For $m = 2$ the covectors $\varkappa_{\mathrm{crd}} = \lambda(i,1)$, $\lambda \in \mathbb{R}$, are isotropic and $\sigma(\varkappa_{\mathrm{crd}}) = \lambda(i+B_1)$ annihilates $v+iB_1v$ for every $v \in A$, so the real part
+is a $D$-regular $A_\mathbb{C}$-valued function that does not vanish at the origin. Its real and imaginary parts are real $D$-regular functions, at least one of them nonzero, since $D$ has real coefficients and $A \cap iA = 0$ in $A_\mathbb{C}$. For $m = 2$ the covectors $\varkappa_{\mathrm{crd}} = \lambda(i,1)$, $\lambda \in \mathbb{R}$, are null and $\sigma(\varkappa_{\mathrm{crd}}) = \lambda(i+B_1)$ annihilates $v+iB_1v$ for every $v \in A$, so the real part
 
 $$
 x \longmapsto \exp(\lambda x_1)\bigl(\cos(\lambda x_t)\,v - \sin(\lambda x_t)\,B_1v\bigr)
 $$
 
-is left regular for every $v \neq 0$, and distinct $\lambda$ give linearly independent functions. The isotropic family $\varkappa_{\mathrm{crd}} = (i,\cos\theta,\sin\theta,0,\dots,0)$ is the higher-dimensional analogue of this family.
+is left regular for every $v \neq 0$, and distinct $\lambda$ give linearly independent functions. The null family $\varkappa_{\mathrm{crd}} = (i,\cos\theta,\sin\theta,0,\dots,0)$ is the higher-dimensional analogue of this family.
 
 **Remark.** The last statement is the qualitative reason the theory is rich: ellipticity together with the Cauchy formula makes the solution space large, while non-commutativity prevents it from being an algebra. The particular dimensions and bases of the solution spaces are properties of the individual systems.
 

@@ -54,7 +54,7 @@ the dual null cone. If $N$ is definite, $\Sigma_N=\{0\}$; if $N$ is indefinite, 
 - a choice of extension of $\widehat g/N$ across $\Sigma_N$, or a regularization (a small imaginary shift $N(\xi)+i0$, a cutoff, or a decomposition into characteristic and non-characteristic parts);
 - in the hyperbolic case, the choice of a fundamental solution of $\Box_N$, whose Fourier transform is a distribution singular on $\Sigma_N$ (for the d'Alembertian, a principal-value distribution across the null cone); the wave kernel propagates along the null cone.
 
-The characteristic set of the differential operator is the same set in the cotangent variables, [Regular Functions and the Characteristic Set](regular-functions-and-the-characteristic-set.html); the geometry of $\Sigma_N$ is [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html) and [The Topology of the Null Cone](the-topology-of-the-null-cone.html).
+The characteristic set of the differential operator is the same set in the cotangent variables, [Regular Functions and the Characteristic Set](regular-functions-and-the-characteristic-set.html); the geometry of $\Sigma_N$ is [The N-Null Cone and the Level Sets of the Norm](the-n-null-cone-and-the-level-sets-of-the-norm.html) and [The Topology of the N-Null Cone](the-topology-of-the-n-null-cone.html).
 
 ## Algebra-Valued Symbols
 
@@ -62,7 +62,7 @@ When the symbol $S(\xi)$ is an element of the algebra $A$ (or of its tensor prod
 $$
 \Sigma_S=\{\xi:N(S(\xi))=0\},
 $$
-which contains the zero set of the scalar symbol when $S(\xi)$ is a scalar multiple of $1$. In the biquaternion algebra, where $A\cong M_2(\mathbb C)$ is not a division algebra, invertibility of $S(\xi)$ is equivalent to $\det_{\mathbb C}S(\xi)=N(S(\xi))\neq0$, and off the degenerate set the inverse is the matrix inverse, while on the degenerate set one uses the Peirce idempotents (the carrier decomposition) to describe the generalized inverse rather than a scalar reciprocal. In the split-biquaternion algebra the norm is anisotropic but the algebra has zero divisors, so the criterion is invertibility in $\mathbb H\oplus\mathbb H$, not $N(S)\neq0$.
+which contains the zero set of the scalar symbol when $S(\xi)$ is a scalar multiple of $1$. In the biquaternion algebra, where $A\cong M_2(\mathbb C)$ is not a division algebra, invertibility of $S(\xi)$ is equivalent to $\det_{\mathbb C}S(\xi)=N(S(\xi))\neq0$, and off the degenerate set the inverse is the matrix inverse, while on the degenerate set one uses the Peirce idempotents (the carrier decomposition) to describe the generalized inverse rather than a scalar reciprocal. In the split-biquaternion algebra the norm is null-free but the algebra has zero divisors, so the criterion is invertibility in $\mathbb H\oplus\mathbb H$, not $N(S)\neq0$.
 
 For a vector-valued or spinor-valued Fourier transform, Plancherel holds componentwise with the positive form on the carrier; the algebra structure enters only in the multiplication of symbols and in the degeneracy criterion.
 
@@ -85,5 +85,5 @@ On $V=A^{-}$ with the positive form $H$, the Fourier transform is the Euclidean 
 - [The Derivative and the Wave Operator on a Material Sector](the-derivative-and-the-wave-operator-on-a-material-sector.html). The operator whose symbol is $N$.
 - [Regular Functions and the Characteristic Set](regular-functions-and-the-characteristic-set.html). The characteristic set in the cotangent variables.
 - [Material Theory: Fourier Transform and Plancherel](material-theory-fourier-transform-and-plancherel.html). The biquaternion instance and the Peirce inversion.
-- [The Null Cone and the Level Sets of the Norm](the-null-cone-and-the-level-sets-of-the-norm.html). The geometry of $\{N=0\}$.
+- [The N-Null Cone and the Level Sets of the Norm](the-n-null-cone-and-the-level-sets-of-the-norm.html). The geometry of $\{N=0\}$.
 - [The Congruence Group of a Material Sector](the-congruence-group-of-a-material-sector.html). The group preserving $N$.

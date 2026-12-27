@@ -69,7 +69,7 @@ $$
 \tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r},
 $$
 
-with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, $\theta_{\mathrm{rap}}\ge0$ and $\theta_{\mathrm{rot}}\in[0,2\pi]$. The derivation is in [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) and [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html); this article takes the word as given and reads it.
+with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$, $\theta_{\mathrm{rap}}\ge0$ and $\theta_{\mathrm{rot}}\in[0,2\pi]$. The derivation is in [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html) and [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html); this article takes the word as given and reads it.
 
 ### The four variables
 
@@ -134,7 +134,7 @@ For the spinor field the cone is strictly larger than the nodal set. Two familie
 What survives on the cone is the two-factor decomposition. Every element factors as $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ with $\tilde\Xi_{H}$ Hermitian positive semidefinite and $\tilde\Xi_{0}$ a partial isometry, and that factorisation is defined on the whole algebra. The four-factor word is the finer decomposition, and it is the one a fluid needs, because only it separates the velocity from the spin.
 
 The cone has its own article. Its geometry, why the two families above lie on it while the field is at its loudest, and the three places where the reading is a limit
-rather than an identity are [The Domain of the Polar Decomposition: Regular Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-regular-elements-and-the-zero-divisor-cone.html); this section states only what the rest of the reading uses.
+rather than an identity are [The Domain of the Polar Decomposition: N-Regular Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-n-regular-elements-and-the-zero-divisor-cone.html); this section states only what the rest of the reading uses.
 
 The domain restriction is not an approximation. Nothing in the reading is expanded in a small parameter and nothing is dropped at a boundary. A field that reaches the cone has no fluid description at the event where it reaches it, and the articles say so at each statement rather than in a footnote.
 
@@ -173,7 +173,7 @@ The one place the vocabulary pays is the nodal set. The quantisation of circulat
 
 ## What Is Established and What Is Interpretation
 
-Established. That the field is one element with eight real data and no hidden structure. That the word is a bijection between the Regular elements and the eight parameters, so the fluid's variables are a re-coordinatisation. That the four factors are of four algebraic types and that each is read by a different bilinear. That the current reads the scale and the boost and the spin reads the scale and the rotor, with the phase in neither. That the word exists exactly on the invertibles, and that the cone is the nodal set in the scalar case and strictly larger in the spinor case. That the two-factor decomposition survives on the cone.
+Established. That the field is one element with eight real data and no hidden structure. That the word is a bijection between the N-Regular elements and the eight parameters, so the fluid's variables are a re-coordinatisation. That the four factors are of four algebraic types and that each is read by a different bilinear. That the current reads the scale and the boost and the spin reads the scale and the rotor, with the phase in neither. That the word exists exactly on the invertibles, and that the cone is the nodal set in the scalar case and strictly larger in the spinor case. That the two-factor decomposition survives on the cone.
 
 Interpretation. That this reading deserves the name of a fluid. The count and the types make it a canonical re-coordinatisation; they do not by themselves make the variables a fluid's. The physical identification — scale as density, boost as velocity, rotor as spin, phase gradient as momentum — is the programme's step, and it is taken here once and used throughout the reading. It is supported by the limits: in the non-relativistic limit the pair becomes the Madelung system, and in the tensor formulation of the spinor case the same variables appear under other names.
 
@@ -226,4 +226,4 @@ The family is thirty-six articles in three places. This one opens the eight that
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the fluid formulation and its relativistic extension.
 - Erwin Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* **40** (1926) 322–326, for the non-relativistic pair that the scalar case reduces to.
 - Luca Fabbri, *Dirac Theory in Hydrodynamic Form* (2023), for the non-uniqueness of the spin-half-fluid system.
-- The companion articles: [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html).
+- The companion articles: [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html).

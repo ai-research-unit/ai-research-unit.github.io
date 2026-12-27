@@ -10,7 +10,7 @@ If an atom is placed in a static magnetic field, its energy levels split; the sp
 This article treats both effects in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the read-list articles. The effects themselves are standard and are reproduced exactly. What the article establishes is the algebraic structure of the two couplings and the reason their leading behaviours differ:
 
 1. **Both couplings are Hermitian elements of $\mathbb{B}_{\Psi}$.** The Zeeman coupling is $\tilde{H}_{\Psi,\mathrm{ham},Z} = -\gamma B\,\tilde{S}_{\Psi,3} = -\frac{f_{\mathrm{frq},L}}{2}i\vec e_z$; the Stark coupling in a two-level truncation is $\tilde{H}_{\Psi,\mathrm{ham},S} = -dE\,i\vec e_x$. Both are of the form $h_t\,e_t + i\vec h_\Psi$ with a real vector part, and both are scalar-free when the permanent diagonal moment vanishes.
-2. **The Zeeman splitting is linear and isotropic.** A spin-1/2 in a field $\vec B = B\vec u$ has energies $\pm\frac{f_{\mathrm{frq},L}}{2}$ for every direction $\vec u$; the splitting $f_{\mathrm{frq},L}$ depends on $|\vec B|$ only, and the field direction selects the eigenbasis, not the eigenvalues.
+2. **The Zeeman splitting is linear and null.** A spin-1/2 in a field $\vec B = B\vec u$ has energies $\pm\frac{f_{\mathrm{frq},L}}{2}$ for every direction $\vec u$; the splitting $f_{\mathrm{frq},L}$ depends on $|\vec B|$ only, and the field direction selects the eigenbasis, not the eigenvalues.
 3. **The Stark effect is linear for degenerate levels and quadratic otherwise.** The linear Stark effect is the spectrum of $-dE\,i\vec e_x$ at an exact degeneracy, $\pm dE$; the quadratic Stark effect is the second-order shift of a non-degenerate pair, $\delta E = -\frac{d^{2}\,E^{2}}{f_{\mathrm{frq},0}}= -\tfrac12\alpha E^2$, with $\alpha =\frac{2\,d^{2}}{f_{\mathrm{frq},0}}$.
 4. **The difference is diagonal versus off-diagonal coupling.** The magnetic coupling is diagonal in the energy basis because a spin-1/2 carries a permanent magnetic dipole; the electric coupling is off-diagonal because a state of definite parity has no permanent electric dipole. The first gives a first-order (linear) shift; the second gives a second-order (quadratic) shift or, at a degeneracy, a first-order splitting between the two mixed states.
 
@@ -69,19 +69,19 @@ For an electron, $\gamma = -2\pi g_{e}\,\mu_{B}$ with $g_e\approx2.0023$; the tw
 
 ### The g-Tensor and Anisotropy
 
-For a spin in a crystal or on a molecule, the magnetic coupling need not be isotropic: the response of the moment to the field is a tensor rather than a number. The most general linear coupling of a spin-1/2 to a magnetic field is
+For a spin in a crystal or on a molecule, the magnetic coupling need not be null: the response of the moment to the field is a tensor rather than a number. The most general linear coupling of a spin-1/2 to a magnetic field is
 
 $$
 \tilde{H}_{\Psi,\mathrm{ham},Z} =2\pi \mu_{B}\,B_i\, g_{ij}\tilde{S}_{\Psi,j},
 $$
 
-where $g_{ij}$ is the **g-tensor**, a real $3\times3$ matrix whose isotropic value is the g-factor $g_e$ of the preceding paragraph. This is still a Hermitian element of $\mathbb{B}_{\Psi}$, of the form $i h_j\vec e_j$ with
+where $g_{ij}$ is the **g-tensor**, a real $3\times3$ matrix whose null value is the g-factor $g_e$ of the preceding paragraph. This is still a Hermitian element of $\mathbb{B}_{\Psi}$, of the form $i h_j\vec e_j$ with
 
 $$
 h_j = \frac{\mu_B}{2}\,g_{ij}B_i,
 $$
 
-so the spectrum is $\pm\tfrac12\mu_B|g\vec B|$ and the Zeeman splitting is $\mu_B|g\vec B|$: the splitting depends on the angle between the field and the principal axes of the g-tensor. In the algebra the anisotropy is the statement that the vector part $\vec h_\Psi$ of the observable is a linear image of the field, and the eigenvalues are still $\pm|\vec h_\Psi|$. The isotropic case $g_{ij} = g_e\delta_{ij}$ reduces to the preceding subsection, where $\tilde{H}_{\Psi,\mathrm{ham},Z} =2\pi \mu_{B}\,g_{e}\,B\,\tilde{S}_{\Psi,3}= -\gamma B\tilde{S}_{\Psi,3}$ for $\gamma = -2\pi g_{e}\,\mu_{B}$. The g-tensor is measured by electron paramagnetic resonance; the framework supplies the two-dimensional spectral structure and the vector-part formula, and takes the tensor itself as external data.
+so the spectrum is $\pm\tfrac12\mu_B|g\vec B|$ and the Zeeman splitting is $\mu_B|g\vec B|$: the splitting depends on the angle between the field and the principal axes of the g-tensor. In the algebra the anisotropy is the statement that the vector part $\vec h_\Psi$ of the observable is a linear image of the field, and the eigenvalues are still $\pm|\vec h_\Psi|$. The null case $g_{ij} = g_e\delta_{ij}$ reduces to the preceding subsection, where $\tilde{H}_{\Psi,\mathrm{ham},Z} =2\pi \mu_{B}\,g_{e}\,B\,\tilde{S}_{\Psi,3}= -\gamma B\tilde{S}_{\Psi,3}$ for $\gamma = -2\pi g_{e}\,\mu_{B}$. The g-tensor is measured by electron paramagnetic resonance; the framework supplies the two-dimensional spectral structure and the vector-part formula, and takes the tensor itself as external data.
 
 ### Level Crossings and the Field Axis
 
@@ -271,7 +271,7 @@ $$
 \qquad \omega_L = \gamma B,
 $$
 
-with the spectral decomposition $\tilde{H}_{\Psi,\mathrm{ham},Z} = -\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},++}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},--}(\vec u)$ and linear, isotropic splitting $\delta E =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B$. The field direction selects the eigenbasis $\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)$ and not the eigenvalues.
+with the spectral decomposition $\tilde{H}_{\Psi,\mathrm{ham},Z} = -\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},++}(\vec u) +\frac{f_{\mathrm{frq},L}}{2}\tilde\Pi_{\mathrm{id},--}(\vec u)$ and linear, null splitting $\delta E =\frac{1}{2\pi}|\omega_L| =\frac{1}{2\pi}|\gamma|B$. The field direction selects the eigenbasis $\tilde\Pi_{\mathrm{id},++}(\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)$ and not the eigenvalues.
 
 The **Stark coupling** is off-diagonal in the energy basis, $\tilde{H}_{\Psi,\mathrm{ham},S} = -E\,d\,i\vec e_x$ in a two-level truncation, and its effect depends on the degeneracy. For a degenerate pair it gives the linear Stark splitting $E_\pm = \pm Ed$, the exact spectrum of a scalar-free Hermitian element with the vector part along the field. For a non-degenerate pair with splitting $f_{\mathrm{frq},0}$ it gives $E_\pm = \pm\sqrt{(\frac{f_{\mathrm{frq},0}}{2})^2+(Ed)^2}$, whose expansion is the quadratic Stark shift
 

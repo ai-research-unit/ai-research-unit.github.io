@@ -2,11 +2,11 @@
 
 ## Introduction
 
-The Hermitian form $H(A,C)=A\bar C$ is indefinite, and everything in this article follows from that one fact. The set where $H$ is non-negative is a double cone, not a half-space and not the plane; the two idempotent lines are totally isotropic; the sign of the form on a pair of causal vectors is forced, and it forces a Cauchy-Schwarz inequality with the inequality reversed. The cone then defines an order, and the norm-one elements form a group with two branches.
+The Hermitian form $H(A,C)=A\bar C$ is indefinite, and everything in this article follows from that one fact. The set where $H$ is non-negative is a double cone, not a half-space and not the plane; the two idempotent lines are totally null; the sign of the form on a pair of causal vectors is forced, and it forces a Cauchy-Schwarz inequality with the inequality reversed. The cone then defines an order, and the norm-one elements form a group with two branches.
 
-The claim is that the indefiniteness is not a defect to be repaired but the structure itself. It is what makes the ring a partial order, what makes two idempotent lines isotropic, and what makes the unitary group of rank one non-compact; all three are one property, seen three times. The comparison with the complex field, where the form is definite, gives the contrast at each step.
+The claim is that the indefiniteness is not a defect to be repaired but the structure itself. It is what makes the ring a partial order, what makes two idempotent lines null, and what makes the unitary group of rank one non-compact; all three are one property, seen three times. The comparison with the complex field, where the form is definite, gives the contrast at each step.
 
-The form is *The Two Forms and the Two Algebraic Norms of the Split-Complex Space*; the isotropic lines are *The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space*; the level sets are *The Level Sets of the Split Norm and the Hyperbolic Structure*; the group of invertibles is *Norm and Invertibility in the General Split-Complex Algebra*.
+The form is *The Two Forms and the Two Algebraic Norms of the Split-Complex Space*; the null lines are *The Involutions, the Subspaces and the Idempotent Lines of the Split-Complex Space*; the level sets are *The Level Sets of the Split Norm and the Hyperbolic Structure*; the group of invertibles is *Norm and Invertibility in the General Split-Complex Algebra*.
 
 ## The Cone of $H$-Positivity
 
@@ -52,7 +52,7 @@ So the cone is a picture of the ring's classification: the two open regions insi
 
 ## The Vanishing on the Idempotent Lines
 
-### The Two Lines Are Totally Isotropic
+### The Two Lines Are Totally null
 
 **Theorem.** $H$ vanishes on each of the two idempotent lines,
 
@@ -60,11 +60,11 @@ $$
 H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=0, \qquad H(\lambda\Pi_{\mathrm{id},--},\mu\Pi_{\mathrm{id},--})=0 \qquad(\lambda,\mu\in\mathbb{R}),
 $$
 
-so both lines are **totally isotropic**.
+so both lines are **totally null**.
 
 **Proof.** $\overline{\Pi_{\mathrm{id},++}}=\Pi_{\mathrm{id},--}$ and $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$ give $H(\lambda\Pi_{\mathrm{id},++},\mu\Pi_{\mathrm{id},++})=\lambda\mu\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, and the other line is the same computation.
 
-A line is totally isotropic when the form vanishes on it, not merely when some vector of it is isotropic. The two idempotent lines are the extreme case: every vector of each is isotropic, and the form vanishes on every pair of them. The two isotropic lines are the two components of the boundary of the cone, which is why the boundary is a pair of straight lines and not a curve.
+A line is totally null when the form vanishes on it, not merely when some vector of it is null. The two idempotent lines are the extreme case: every vector of each is null, and the form vanishes on every pair of them. The two null lines are the two components of the boundary of the cone, which is why the boundary is a pair of straight lines and not a curve.
 
 ### The Algebra Is Not a Hilbert Algebra
 
@@ -74,7 +74,7 @@ A line is totally isotropic when the form vanishes on it, not merely when some v
 
 **Proof.** $H(QX,Y)=QX\bar Y$ and $H(X,\bar QY)=X\overline{\bar QY}=XQ\bar Y$, so the axiom holds with $Q^{\dagger}=\bar Q$. The form is not positive definite, since $H(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},++})=0$ with $\Pi_{\mathrm{id},++}\neq0$, and it is not even positive semi-definite, since $H$ takes both signs.
 
-The adjoint axiom is satisfied, so the algebra is a **$\ast$-algebra with a Hermitian form** and not a Hilbert algebra. The gap is positivity, and positivity is exactly what the two isotropic lines destroy. Over the complex field the same construction is a Hilbert algebra: $A\bar C$ is definite there and the adjoint axiom holds.
+The adjoint axiom is satisfied, so the algebra is a **$\ast$-algebra with a Hermitian form** and not a Hilbert algebra. The gap is positivity, and positivity is exactly what the two null lines destroy. Over the complex field the same construction is a Hilbert algebra: $A\bar C$ is definite there and the adjoint axiom holds.
 
 ## The Reversed Cauchy-Schwarz Inequality
 
@@ -206,17 +206,17 @@ Over $\mathbb{C}$ the Hermitian square $A\bar A$ takes its values in the ray $\m
 
 Over $\mathbb{C}$ the unitary group of the module of rank one is the circle $S^1$, compact, connected, with a period. Here it is $\mathbb{R}^\times$, disconnected, with two branches and no period. The difference is the inertia: a definite form of inertia $(2,0)$ gives a compact group, an indefinite one of inertia $(1,1)$ gives a non-compact group with two components. The compact part of the isometry group of $g$ is $\{\pm\mathrm{id},\pm\bar\cdot\}$, of order four, which is the shadow of the circle that the definite case has in full.
 
-### The Isotropic Lines There
+### The Null Lines There
 
-Over $\mathbb{C}$ no non-zero vector is isotropic, and no line is totally isotropic. Here two lines are, and they are the boundary of the cone. This is the sharpest form of the difference: a definite form has no isotropic vector, an indefinite form of inertia $(1,1)$ has two isotropic lines, and everything in this article, the cone, the reversed inequalities, the order and the two branches, is a consequence of those two lines.
+Over $\mathbb{C}$ no non-zero vector is null, and no line is totally null. Here two lines are, and they are the boundary of the cone. This is the sharpest form of the difference: a definite form has no null vector, an indefinite form of inertia $(1,1)$ has two null lines, and everything in this article, the cone, the reversed inequalities, the order and the two branches, is a consequence of those two lines.
 
 ## Summary
 
-The Hermitian form $H(A,C)=A\bar C$ is indefinite of inertia $(1,1)$, and the set where it is non-negative is the double cone $a^2\ge b^2$, with two components, the interior of invertibles and the boundary of zero divisors. The form vanishes on both idempotent lines, which are therefore totally isotropic; the adjoint axiom holds and positivity fails, so the algebra is a $\ast$-algebra with a Hermitian form and not a Hilbert algebra.
+The Hermitian form $H(A,C)=A\bar C$ is indefinite of inertia $(1,1)$, and the set where it is non-negative is the double cone $a^2\ge b^2$, with two components, the interior of invertibles and the boundary of zero divisors. The form vanishes on both idempotent lines, which are therefore totally null; the adjoint axiom holds and positivity fails, so the algebra is a $\ast$-algebra with a Hermitian form and not a Hilbert algebra.
 
 Indefiniteness reverses the two inequalities. On one component of the cone, $g(A,C)\ge\sqrt{N(A)N(C)}$ and $\sqrt{N(A+C)}\ge\sqrt{N(A)}+\sqrt{N(C)}$, with equality on the rays and failure across components. The forward cone defines a partial order, the product of the two orders of the idempotent coordinates, not total because the two idempotents are incomparable, and compatible with the multiplication on the positive cone.
 
-The unitary group of rank one is the group of norm-one elements, isomorphic to $\mathbb{R}^\times$, with the two branches of the hyperbola and no period. Over $\mathbb{C}$ the Hermitian square takes its values in the ray $\mathbb{R}_{\ge0}$, the unitary group is the circle and no vector is isotropic; the cone, the reversed inequalities, the order and the second branch are all consequences of the two isotropic lines of the split case.
+The unitary group of rank one is the group of norm-one elements, isomorphic to $\mathbb{R}^\times$, with the two branches of the hyperbola and no period. Over $\mathbb{C}$ the Hermitian square takes its values in the ray $\mathbb{R}_{\ge0}$, the unitary group is the circle and no vector is null; the cone, the reversed inequalities, the order and the second branch are all consequences of the two null lines of the split case.
 
 ## Summary of Notation
 
@@ -227,15 +227,15 @@ The unitary group of rank one is the group of norm-one elements, isomorphic to $
 | $\mathcal{C}_\pm$ | The forward and the backward cone, the two components |
 | $g(A,C)=ac-bd$ | The polar form, the real part of $H$ |
 | $N(Q)=Q_+Q_-=a^2-b^2$ | The split norm |
-| $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | The two totally isotropic lines, the boundary of the cone |
+| $\mathbb{R}\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ | The two totally null lines, the boundary of the cone |
 | $\succeq$ | The order $A-C\in\mathcal{C}_+$ |
 | $U_1=\{N=1\}$ | The unitary group of rank one, $\cong\mathbb{R}^\times$ |
 | $\{\pm\mathrm{id},\pm\bar\cdot\}$ | The compact part of the isometry group of $g$ |
 
 ## Further Reading
 
-- János Bognár, *Indefinite Inner Product Spaces* (Springer, Ergebnisse der Mathematik 78, 1974), for indefinite forms, isotropic subspaces and the reversed inequalities.
+- János Bognár, *Indefinite Inner Product Spaces* (Springer, Ergebnisse der Mathematik 78, 1974), for indefinite forms, null subspaces and the reversed inequalities.
 - Barrett O'Neill, *Semi-Riemannian Geometry with Applications to Relativity* (Academic Press, 1983), for causal vectors, the reverse triangle inequality and the two time orientations.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for isotropic vectors, hyperbolic planes and the classification of forms in dimension two.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for null vectors, hyperbolic planes and the classification of forms in dimension two.
 - Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, *The Book of Involutions* (American Mathematical Society, Colloquium Publications 44, 1998), for the adjoint axiom and algebras with a Hermitian form.
 - John B. Conway, *A Course in Functional Analysis* (Springer, Graduate Texts in Mathematics 96, 2nd ed. 1990), for the Cauchy-Schwarz inequality, its equality case and the positive definite setting it requires.

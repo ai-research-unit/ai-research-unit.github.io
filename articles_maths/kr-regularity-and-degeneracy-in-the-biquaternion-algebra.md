@@ -6,7 +6,7 @@ The biquaternion algebra carries four norms; the **Krein norm** is the indefinit
 
 This article defines the Krein norm, records its homogeneity, proves that it is not multiplicative, and separates the algebra into the two cases of its value: the **Krein-regular** case of non-zero value, split into the positive and the negative regions, and the **Krein-degenerate** case of zero value, the null set. The closure of the positive case is the Krein cone. It then compares the metric partition with the algebraic partition of the algebra into the invertibles, origin and zero divisors, which is the partition carried by the quaternionic norm, and explains why the Krein problem admits no second axis along the spectral condition: the Krein norm and the spectrum are invariants of different groups, and the plane that the quaternionic norm supports does not transfer. The two halves of the partition are treated in *The Kr-regular stratum* and *The Kr-degenerate stratum*.
 
-**Notation.** An element is $\tilde Q=Q_t e_t+\vec Q$, with $Q_\mu=q_\mu+iq'_\mu$ complex and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, the Hermitian conjugation is $\tilde Q^*=\bar Q_t-\overline{\vec Q}$, and the coefficient signs are $\varepsilon=(1,-1,-1,-1)$. The **definite companion** is $\langle\tilde Q_1,\tilde Q_2\rangle_*=\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}$, with $\langle\tilde Q\rangle_*=\lVert\tilde Q\rVert^2=\sum_\mu|Q_\mu|^2$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, of complex dimension four and real dimension eight. The product is the plain product $\tilde Q_2\tilde Q$, associative and with the two-sided unit $e_t$. The **quaternionic norm** is $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; it is complex-valued and multiplicative. Its regular and degenerate cases, the group of invertibles and the zero-divisor cone, are the subject of *Introduction to the Four Strata of Regularity and Radiality*. The form itself, its Gram matrix and its inertia are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; its fundamental symmetry and the bridge are *The Fundamental Symmetry of the Form*; this article studies the norm the form carries, with the isotropic elements, the doubly null lines and the cone they close.
+**Notation.** An element is $\tilde Q=Q_t e_t+\vec Q$, with $Q_\mu=q_\mu+iq'_\mu$ complex and $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternion conjugation is $\tilde Q^{\natural}=Q_t-\vec Q$, the Hermitian conjugation is $\tilde Q^*=\bar Q_t-\overline{\vec Q}$, and the coefficient signs are $\varepsilon=(1,-1,-1,-1)$. The **definite companion** is $\langle\tilde Q_1,\tilde Q_2\rangle_*=\sum_\mu Q_{1\mu}\overline{Q_{2\mu}}$, with $\langle\tilde Q\rangle_*=\lVert\tilde Q\rVert^2=\sum_\mu|Q_\mu|^2$. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, of complex dimension four and real dimension eight. The product is the plain product $\tilde Q_2\tilde Q$, associative and with the two-sided unit $e_t$. The **quaternionic norm** is $\langle\tilde Q\rangle_{\natural}=\sum_\mu Q_\mu^2$; it is complex-valued and multiplicative. Its regular and degenerate cases, the group of invertibles and the zero-divisor cone, are the subject of *Introduction to the Four Strata of N-Regularity and Radiality*. The form itself, its Gram matrix and its inertia are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; its fundamental symmetry and the bridge are *The Fundamental Symmetry of the Form*; this article studies the norm the form carries, with the null elements, the doubly null lines and the cone they close.
 
 ## The Krein Norm
 
@@ -73,7 +73,7 @@ The regular set has exactly two connected components, the positive and the negat
 
 **Theorem (positive implies invertible).** If $\langle\tilde Q\rangle_{\natural*}>0$, then $\tilde Q$ is invertible in the plain product.
 
-*Proof.* Positivity gives $|Q_t|>\lVert\vec Q\rVert$, hence $Q_t\neq0$. If $\tilde Q$ were a zero divisor, then $\langle\tilde Q\rangle_{\natural}=0$ by the criterion of *Introduction to the Four Strata of Regularity and Radiality*, so $Q_t^2=-\sum_kQ_k^2$ and
+*Proof.* Positivity gives $|Q_t|>\lVert\vec Q\rVert$, hence $Q_t\neq0$. If $\tilde Q$ were a zero divisor, then $\langle\tilde Q\rangle_{\natural}=0$ by the criterion of *Introduction to the Four Strata of N-Regularity and Radiality*, so $Q_t^2=-\sum_kQ_k^2$ and
 $$
 |Q_t|^2=\Bigl|\sum_kQ_k^2\Bigr|\leq\sum_k|Q_k|^2=\lVert\vec Q\rVert^2,
 $$
@@ -90,7 +90,7 @@ $$
 \mathbb{W}^{\perp_K}=\{\tilde Q:\langle\tilde Q,\tilde W\rangle_{\natural*}=0\ \text{for every}\ \tilde W\in\mathbb{W}\}.
 $$
 
-**Example (a self-orthogonal line).** The line $\mathbb{W}=\mathbb{C}(e_t+\vec e_x)$ is isotropic, $\langle e_t+\vec e_x\rangle_{\natural*}=0$, so $\mathbb{W}\subseteq\mathbb{W}^{\perp_K}$ and $\mathbb{W}+\mathbb{W}^{\perp_K}=\mathbb{W}^{\perp_K}$ has dimension three. The sum is not the algebra, and no direct sum decomposition is obtained from that line alone.
+**Example (a self-orthogonal line).** The line $\mathbb{W}=\mathbb{C}(e_t+\vec e_x)$ is null, $\langle e_t+\vec e_x\rangle_{\natural*}=0$, so $\mathbb{W}\subseteq\mathbb{W}^{\perp_K}$ and $\mathbb{W}+\mathbb{W}^{\perp_K}=\mathbb{W}^{\perp_K}$ has dimension three. The sum is not the algebra, and no direct sum decomposition is obtained from that line alone.
 
 **Theorem (the line criterion).** For $\tilde Q\neq0$ the line $\mathbb{C}\tilde Q$ is non-degenerate for the Krein form exactly when $\langle\tilde Q\rangle_{\natural*}\neq0$. In that case
 $$
@@ -98,7 +98,7 @@ $$
 \qquad
 \dim_{\mathbb{C}}(\mathbb{C}\tilde Q)^{\perp_K}=3,
 $$
-and the restriction of the form to the line is positive definite when the value is positive and negative definite when it is negative. When the value vanishes the line is totally isotropic and lies in its own complement.
+and the restriction of the form to the line is positive definite when the value is positive and negative definite when it is negative. When the value vanishes the line is totally null and lies in its own complement.
 
 *Proof.* The Gram matrix of the restriction to the line is the single entry $\langle\tilde Q\rangle_{\natural*}$, so the line is non-degenerate exactly when that entry is non-zero, and its sign is the sign of the entry. For a non-degenerate line the complement is non-degenerate and the sum is direct, of dimensions $1$ and $4-1=3$. For a vanishing entry every vector of the line is orthogonal to the line, so the line is its own radical.
 
@@ -125,7 +125,7 @@ $$
 \mathcal K=\{\tilde Q:\langle\tilde Q\rangle_{\natural*}=0\}
 =\{\tilde Q:|Q_t|=\lVert\vec Q\rVert\}.
 $$
-Its elements are **isotropic**; the non-zero ones are the **Krein-null** elements. The **doubly null set** is
+Its elements are **null**; the non-zero ones are the **Krein-null** elements. The **doubly null set** is
 $$
 \mathcal K_{\mathrm d}=\{\tilde Q\in\mathcal K:\langle\tilde Q\rangle_{\natural}=0\}
 =\mathcal K\cap\mathcal N,
@@ -158,7 +158,7 @@ $$
 $$
 The points of $\mathcal K_{\mathrm d}$ are the zero divisors together with the origin; the points of $\mathcal K_{\mathrm u}$ are non-zero and are invertible. The set $\mathcal K_{\mathrm u}$ is open and dense in $\mathcal K$.
 
-*Proof.* By the criterion of *Introduction to the Four Strata of Regularity and Radiality*, a non-zero element is a zero divisor exactly when its algebraic norm vanishes, that is exactly on $\mathcal K_{\mathrm d}$; the origin is the remaining point of $\mathcal K_{\mathrm d}$. The elements of $\mathcal K_{\mathrm u}$ have non-zero algebraic norm, hence are invertible. The set $\mathcal K_{\mathrm d}$ is closed in $\mathcal K$, being the trace of the closed algebraic null cone, and it has real dimension $4$ by the preceding corollary; a set of dimension $4$ has empty interior in the cone $\mathcal K$ of dimension $7$, so $\mathcal K_{\mathrm d}$ is nowhere dense in $\mathcal K$ and its complement $\mathcal K_{\mathrm u}$ is open and dense.
+*Proof.* By the criterion of *Introduction to the Four Strata of N-Regularity and Radiality*, a non-zero element is a zero divisor exactly when its algebraic norm vanishes, that is exactly on $\mathcal K_{\mathrm d}$; the origin is the remaining point of $\mathcal K_{\mathrm d}$. The elements of $\mathcal K_{\mathrm u}$ have non-zero algebraic norm, hence are invertible. The set $\mathcal K_{\mathrm d}$ is closed in $\mathcal K$, being the trace of the closed algebraic null cone, and it has real dimension $4$ by the preceding corollary; a set of dimension $4$ has empty interior in the cone $\mathcal K$ of dimension $7$, so $\mathcal K_{\mathrm d}$ is nowhere dense in $\mathcal K$ and its complement $\mathcal K_{\mathrm u}$ is open and dense.
 
 **Remark (the null set is not the zero-divisor set).** The element $e_t+\vec e_x$ is null and an invertible element; the element $\vec e_x+i\vec e_y$ is a zero divisor and not null. The null set has real codimension one and the zero-divisor set real codimension two; their intersection is $\mathcal K_{\mathrm d}$, of real dimension four.
 
@@ -201,7 +201,7 @@ The origin has the pair $(0,0)$ and is neither an invertible element nor a zero 
 
 **Theorem (transitivity on the null set).** The isometry group $\mathrm{U}(1,3)$ of the Krein form acts transitively on $\mathcal K\setminus\{0\}$.
 
-*Proof.* Two steps. First, the group is transitive on the isotropic lines: by Witt's theorem every isometry of a subspace extends, and the null lines are the points of the null quadric, on which $\mathrm{U}(1,3)$ acts transitively. So an isometry carries $\mathbb{C}\tilde Q_1$ to $\mathbb{C}\tilde Q_2$, and the image of $\tilde Q_1$ is $\mu\tilde Q_2$ for some $\mu\neq0$. Second, the stabiliser of a null line acts transitively on the line minus its origin. Let $\tilde Q$ be null and choose $\tilde V$ with $\langle\tilde V,\tilde V\rangle_{\natural*}=1$ and $\langle\tilde V,\tilde Q\rangle_{\natural*}\neq0$, possible because the radical of $\tilde Q^{\perp_K}$ is exactly $\mathbb{C}\tilde Q$. Replacing $\tilde Q$ by a multiple, take $\langle\tilde V,\tilde Q\rangle_{\natural*}=1$. In the basis $(\tilde Q,\tilde V)$ the Gram matrix is
+*Proof.* Two steps. First, the group is transitive on the null lines: by Witt's theorem every isometry of a subspace extends, and the null lines are the points of the null quadric, on which $\mathrm{U}(1,3)$ acts transitively. So an isometry carries $\mathbb{C}\tilde Q_1$ to $\mathbb{C}\tilde Q_2$, and the image of $\tilde Q_1$ is $\mu\tilde Q_2$ for some $\mu\neq0$. Second, the stabiliser of a null line acts transitively on the line minus its origin. Let $\tilde Q$ be null and choose $\tilde V$ with $\langle\tilde V,\tilde V\rangle_{\natural*}=1$ and $\langle\tilde V,\tilde Q\rangle_{\natural*}\neq0$, possible because the radical of $\tilde Q^{\perp_K}$ is exactly $\mathbb{C}\tilde Q$. Replacing $\tilde Q$ by a multiple, take $\langle\tilde V,\tilde Q\rangle_{\natural*}=1$. In the basis $(\tilde Q,\tilde V)$ the Gram matrix is
 $$
 E=\begin{pmatrix}0&1\\1&1\end{pmatrix},
 $$
@@ -251,7 +251,7 @@ The examples of the preceding subsection already show that no Krein stratum is s
 | positive region | $8$ | $e_t$, with $B^2=0$ | $e_t+\tfrac12\vec e_x$, with $B^2=\tfrac14$ |
 | negative region | $8$ | $\vec e_x+i\vec e_y$, with $B^2=0$ | $\vec e_x$, with $B^2=1$ |
 | doubly null set $\mathcal K_{\mathrm d}\setminus\{0\}$ | $4$ | none | $e_t+i\vec e_x$, with $B^2=-1$ |
-| isotropic units $\mathcal K_{\mathrm u}$ | $7$ | $e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)$, with $B^2=0$ | $e_t+\vec e_x$, with $B^2=1$ |
+| null units $\mathcal K_{\mathrm u}$ | $7$ | $e_t+\tfrac{1}{\sqrt2}(\vec e_x+i\vec e_y)$, with $B^2=0$ | $e_t+\vec e_x$, with $B^2=1$ |
 
 The third row is the sharp one: **the doubly null set off the origin is entirely Radial.** There $N=0$ and $\langle\tilde Q\rangle_{\natural*}=0$ give $Q_t^2+B^2=0$ and $Q_t\neq0$, hence $B^2=-Q_t^2\neq0$. A spectral subdivision would have nothing to subdivide there, and it would still leave both cases to be treated inside each of the other three strata.
 
@@ -296,7 +296,7 @@ The restriction of the Krein norm to each of the six remarkable subspaces has th
 
 The Krein norm $\langle\tilde Q\rangle_{\natural*}=|Q_t|^2-\lVert\vec Q\rVert^2$ is real, indefinite and not multiplicative: $e_t+\vec e_x$ and $e_t-\vec e_x$ are both null and their product $2e_t$ has value four, while the regular elements $\vec e_x$ and $\vec e_x+i\vec e_y$ have a null product. The regular set is therefore not a group, although it is open and dense; it has exactly two connected components, the positive and the negative regions, separated by the null set. The closure of the positive region is the Krein cone $P_K=\{|Q_t|\ge\lVert\vec Q\rVert\}$, closed and star-shaped but neither convex nor pointed.
 
-The comparison with invertibility is one-sided. Every positive element is invertible and every zero divisor has non-positive Krein norm, but negative units, negative zero divisors, null units and null zero divisors all occur. The equality case of the inequality is the doubly null Peirce lines, so the zero-divisor set lies in the closed set $\{\langle\cdot\rangle_{\natural*}\le0\}$ and meets the null set exactly in those lines. The null set splits into the doubly null set, the origin together with the Peirce lines, of real dimension four, and the isotropic units, its open dense complement. The algebraic norm is onto $\mathbb{C}$ on the null set, so it is not a function of the Krein norm; in the other direction $e_t$ and $\vec e_x$ have the same algebraic norm, $1$, and Krein norms of both signs.
+The comparison with invertibility is one-sided. Every positive element is invertible and every zero divisor has non-positive Krein norm, but negative units, negative zero divisors, null units and null zero divisors all occur. The equality case of the inequality is the doubly null Peirce lines, so the zero-divisor set lies in the closed set $\{\langle\cdot\rangle_{\natural*}\le0\}$ and meets the null set exactly in those lines. The null set splits into the doubly null set, the origin together with the Peirce lines, of real dimension four, and the null units, its open dense complement. The algebraic norm is onto $\mathbb{C}$ on the null set, so it is not a function of the Krein norm; in the other direction $e_t$ and $\vec e_x$ have the same algebraic norm, $1$, and Krein norms of both signs.
 
 On the six remarkable subspaces the Krein norm is definite on the centre and on the vector subspace, and Lorentzian on the four four-dimensional subspaces; the null elements of the quaternion and anti-quaternion subspaces are invertible, and those of the Hermitian and anti-Hermitian subspaces are zero divisors.
 
@@ -322,7 +322,7 @@ No spectral split is available. The quaternionic plane works because the norm an
 | $\mathcal K=\{\langle\cdot\rangle_{\natural*}=0\}$ | the null set, the Krein-degenerate case |
 | $P_K=\{\langle\cdot\rangle_{\natural*}\ge0\}$ | the Krein cone, the closure of the positive region |
 | $\mathcal K_{\mathrm d}=\mathcal K\cap\mathcal N$ | the doubly null set; the Peirce lines and the origin |
-| $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$ | the isotropic units |
+| $\mathcal K_{\mathrm u}=\mathcal K\setminus\mathcal K_{\mathrm d}$ | the null units |
 | $\mathcal N=\{\langle\cdot\rangle_{\natural}=0\}$ | the algebraic null cone |
 | $\mathcal Z=\mathcal N\setminus\{0\}$ | the zero-divisor set |
 | $\mathbb{B}^{\times}$ | the group of invertibles of the plain product |
@@ -332,13 +332,13 @@ No spectral split is available. The quaternionic plane works because the norm an
 
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the form, its Gram matrix and its inertia.
 - [The Fundamental Symmetry of the Form](the-fundamental-symmetry-of-the-form.html), for the fundamental symmetry and the bridge $\langle\tilde Q_2,\tilde Q_1\rangle_{\natural*}=\langle\tilde Q_2,J\tilde Q_1\rangle_{*}$.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the quaternionic norm, its multiplicativity, the group of invertibles and the zero-divisor cone.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the quaternionic norm, its multiplicativity, the group of invertibles and the zero-divisor cone.
 - [The Kr-regular stratum](the-kr-regular-stratum.html), for the positive and negative regions, their geometry, their products and inversion, and their relation to the group of invertibles.
-- [The Kr-degenerate stratum](the-kr-degenerate-stratum.html), for the null set, the doubly null Peirce lines, the isotropic units and their products.
+- [The Kr-degenerate stratum](the-kr-degenerate-stratum.html), for the null set, the doubly null Peirce lines, the null units and their products.
 - [The Krein Level Sets and the Hyperbolic Structure](the-krein-level-sets-and-the-hyperbolic-structure.html), for the level sets, the positive region, the negative region, the null set and the complex hyperbolic ball.
 - [The Krein Isometry Group and Its Cartan Decomposition](the-krein-isometry-group-and-its-cartan-decomposition.html), for the isometry group $\mathrm{U}(1,3)$, its actions and its Cartan decomposition.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the comparison of the four forms and of the four norms.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the Peirce idempotents and the minimal left ideals behind the doubly null lines.
-- [Indefinite Inner Product Spaces](indefinite-inner-product-spaces.html), for the classification of subspaces and the isotropic structure of an indefinite form.
+- [Indefinite Inner Product Spaces](indefinite-inner-product-spaces.html), for the classification of subspaces and the null structure of an indefinite form.
 - János Bognár, *Indefinite Inner Product Spaces* (Springer, 1974), for the fundamental decomposition and the theory of Krein spaces.
 - Thomas Ya. Azizov and Iosif S. Iokhvidov, *Linear Operators in Spaces with an Indefinite Metric* (Wiley, 1989), for the Pontryagin space and the indefinite metric.

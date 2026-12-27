@@ -14,7 +14,7 @@ The order is: the norm reading of the four letters, the qualified regular and de
 
 **One letter, two arities.** The four letters $P$, $N$, $H$ and $\mathrm{Kr}$ fixed in *Product and Form Conventions* name each form with two arguments and the corresponding algebraic norm with one: $P(\tilde Q)$ is the plain norm, $N(\tilde Q)$ the quaternionic, $H(\tilde Q)$ the Hermitian and $\mathrm{Kr}(\tilde Q)$ the Krein, and the bracket of the same subscript does the same. This article reads that second arity.
 
-**The qualified non-vanishing and vanishing pairs.** In $\mathbb{B}$, a biquaternion is **non-vanishing at a letter** of the four when the value of that letter is non-zero, and **vanishing at that letter** when the value is zero. Unqualified **Regular** means the norm condition $N\neq0$ and **Non-Regular** means $N=0$; by the regularity and invertibility theorem, the Regular elements are exactly the invertible elements and the Regular set is the group of invertibles, while $\{N=0\}$ is the origin together with the zero divisors. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *Radial* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is written when one of the other three norms is meant.
+**The qualified non-vanishing and vanishing pairs.** In $\mathbb{B}$, a biquaternion is **non-vanishing at a letter** of the four when the value of that letter is non-zero, and **vanishing at that letter** when the value is zero. Unqualified **N-Regular** means the norm condition $N\neq0$ and **N-Null** means $N=0$; by the N-regularity and invertibility theorem, the N-Regular elements are exactly the invertible elements and the N-Regular set is the group of invertibles, while $\{N=0\}$ is the origin together with the zero divisors. $P$-degenerate and $\mathrm{Kr}$-degenerate contain units, $P(e_t+\vec e_x)=\mathrm{Kr}(e_t+\vec e_x)=0$ with $N(e_t+\vec e_x)=2$, and $H$-degenerate is the origin alone. The unqualified *Radial* is the spectral one, $B^{2}\neq0$, of *The Spectrum of a Biquaternion*, so the letter is written when one of the other three norms is meant.
 
 ### The Six Layer Tables
 
@@ -26,17 +26,17 @@ The order is: the norm reading of the four letters, the qualified regular and de
 
 | bracket | form | algebraic norm | realified inertia | role |
 |---|---|---|---|---|
-| $\langle Q_1,Q_2\rangle=Q_1Q_2$ | plain, also quaternionic | $\langle Q\rangle=Q^2\in\mathbb{C}$, $\operatorname{Re}\langle Q\rangle=q^2-q'{}^2$ | $(1,1)$ | anisotropic; real part indefinite |
+| $\langle Q_1,Q_2\rangle=Q_1Q_2$ | plain, also quaternionic | $\langle Q\rangle=Q^2\in\mathbb{C}$, $\operatorname{Re}\langle Q\rangle=q^2-q'{}^2$ | $(1,1)$ | null-free; real part indefinite |
 | $\langle Q_1,Q_2\rangle_{*}=Q_1\bar Q_2$ | Hermitian, also Krein | $\langle Q\rangle_{*}=Q\bar Q=q^2+q'{}^2$ | $(2,0)$ | definite; multiplicative; topology |
 
-In $\mathbb{C}$ the star bracket is definite and multiplicative at once. The plain norm is complex and anisotropic, $\langle Q\rangle=0$ only at $Q=0$; its real part is indefinite. The quaternion sign being the identity, the quaternionic bracket is the plain one and the Krein bracket the Hermitian one.
+In $\mathbb{C}$ the star bracket is definite and multiplicative at once. The plain norm is complex and null-free, $\langle Q\rangle=0$ only at $Q=0$; its real part is indefinite. The quaternion sign being the identity, the quaternionic bracket is the plain one and the Krein bracket the Hermitian one.
 
 **The split-complex numbers $\mathbb{C}_{\mathrm{spl}}$**, $Q=q+jq'$, $j^2=+1$.
 
 | bracket | form | algebraic norm | realified inertia | role |
 |---|---|---|---|---|
 | $\langle Q_1,Q_2\rangle=Q_1Q_2$ | plain, also quaternionic | $\langle Q\rangle=Q^2\in\mathbb{C}_{\mathrm{spl}}$, $\operatorname{Re}\langle Q\rangle=q^2+q'{}^2$ | $(2,0)$ | definite; topology; not multiplicative |
-| $\langle Q_1,Q_2\rangle_{*}=Q_1\bar Q_2$ | Hermitian, also Krein | $\langle Q\rangle_{*}=Q\bar Q=q^2-q'{}^2$ | $(1,1)$ | multiplicative; invertibility; null cone |
+| $\langle Q_1,Q_2\rangle_{*}=Q_1\bar Q_2$ | Hermitian, also Krein | $\langle Q\rangle_{*}=Q\bar Q=q^2-q'{}^2$ | $(1,1)$ | multiplicative; invertibility; N-null cone |
 
 The two brackets exchange their inertias with the sign of the square of the coefficient unit: $i^2=-1$ makes the real part of the plain norm indefinite and the star norm definite, while $j^2=+1$ does the reverse. Definite and multiplicative are split across the two brackets, and no single bracket is both, since $(1+j)(1-j)=0$ with $1\pm j\neq0$. The topological norm is therefore $\sqrt{\operatorname{Re}\langle Q\rangle}$, with no modulus sign, and the scale of the polar factor is $\sqrt{\lvert\langle Q\rangle_{*}\rvert}$, which is multiplicative on the invertibles and is not a norm. Over the dual numbers $\mathbb{C}_{\mathrm{dln}}$ the square of the coefficient unit vanishes and both brackets realify to the rank-one form $q^2$; the algebraic norm is degenerate, and the topology is the Euclidean form $q^2+q'{}^2$ of the coefficient plane, which is not one of the brackets.
 
@@ -139,7 +139,7 @@ and the other three norms of the layer are not unit-element conditions. Their le
 | $H$ | $\langle\tilde Q\rangle_{*}$ | $\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}=1$ | the unit sphere of the Hermitian norm | no |
 | $\mathrm{Kr}$ | $\langle\tilde Q\rangle_{\natural*}$ | $\lvert Q_t\rvert^{2}-\lvert Q_x\rvert^{2}-\lvert Q_y\rvert^{2}-\lvert Q_z\rvert^{2}=1$ | the indefinite level set of the Krein norm | no |
 
-**Only $N$ decides regularity** (and, by the regularity and invertibility theorem, invertibility), which is the reason it is the norm of the glyph: $\{N=0\}$ is the origin together with the zero divisors, while the other three degenerate sets contain units. The phrase "the norm in view" belongs to the polar decompositions, where the author names the norm in the text and takes its level set; it is not a licence to read one glyph under four norms.
+**Only $N$ decides regularity** (and, by the N-regularity and invertibility theorem, invertibility), which is the reason it is the norm of the glyph: $\{N=0\}$ is the origin together with the zero divisors, while the other three degenerate sets contain units. The phrase "the norm in view" belongs to the polar decompositions, where the author names the norm in the text and takes its level set; it is not a licence to read one glyph under four norms.
 
 **Unitary is not norm one.** The unitary group is
 
@@ -172,14 +172,14 @@ The reservation above is **local to the layers of the biquaternion family** — 
 Outside them the letter keeps a single shape for a single meaning, and the font carries the distinctions the layers do not need. The **unitary group** and the **universal enveloping algebra** are upright roman, $\mathrm{U}(n)$, $\mathrm{U}(H)$, $\mathrm{U}(\mathbb B)$, $\mathrm{U}(\mathfrak g)$; the **group of invertibles** of a ring is the sans-serif $\mathsf{U}(R)$, which the corpus more usually writes $R^{\times}$; a **family of sets** — an open cover, a filter, a uniformity — is the script $\mathcal U$; and the **up quark** and the **atomic mass unit** are the upright roman $\mathrm u$. The italic letters $U$ and $u$ are reserved: outside the layers they never name an open set, a flow or evolution operator, a horocycle, a Jordan quadratic representation, a dual element, an internal energy or an unknown function.
 ## Summary
 
-The four letters $P$, $N$, $H$ and $\mathrm{Kr}$ name the four algebraic norms with one argument, beside the four forms with two. Only $N$ decides regularity, so only the $N$ pair is a partition into Regular and Non-Regular; by the theorem the Regular set is the group of invertibles. *Non-vanishing at a letter* and *vanishing at a letter* mean the value of that letter is non-zero or zero. The six layer tables give, for each layer, the brackets that survive on its glyph, with the algebraic norm as the diagonal of the form. Norm one is fixed layer by layer. The glyphs $u$, $\tilde u$, $U$ and $\tilde U$ mark a unit element, not a unitary one.
+The four letters $P$, $N$, $H$ and $\mathrm{Kr}$ name the four algebraic norms with one argument, beside the four forms with two. Only $N$ decides regularity, so only the $N$ pair is a partition into N-Regular and N-Null; by the theorem the N-Regular set is the group of invertibles. *Non-vanishing at a letter* and *vanishing at a letter* mean the value of that letter is non-zero or zero. The six layer tables give, for each layer, the brackets that survive on its glyph, with the algebraic norm as the diagonal of the form. Norm one is fixed layer by layer. The glyphs $u$, $\tilde u$, $U$ and $\tilde U$ mark a unit element, not a unitary one.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $P(\tilde Q)$, $N(\tilde Q)$, $H(\tilde Q)$, $\mathrm{Kr}(\tilde Q)$ | The plain, quaternionic, Hermitian and Krein algebraic norms, the forms with one argument |
-| non-vanishing at a letter, vanishing at a letter | the value under $P$, $N$, $H$ or $\mathrm{Kr}$ is non-zero, respectively zero; unqualified **Regular** and **Non-Regular** are the $N$ case |
+| non-vanishing at a letter, vanishing at a letter | the value under $P$, $N$, $H$ or $\mathrm{Kr}$ is non-zero, respectively zero; unqualified **N-Regular** and **N-Null** are the $N$ case |
 | $\operatorname{Re}\langle Q\rangle$ | The realified form, whose inertia is tabulated layer by layer |
 | $U$, $\tilde U$, $\tilde u$, $\vec u$ | A norm-one element of a layer, and its pure case; not a unitary element |
 | $\mathrm{U}(n)$ | The unitary group, upright roman, outside the layers |

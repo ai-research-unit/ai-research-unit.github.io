@@ -54,7 +54,7 @@ $$
 \langle\tilde R_\Phi\rangle_{\natural} = 0 \quad\Longleftrightarrow\quad x = \pm r'_{t}
 $$
 
-is the light cone. In the algebra the light cone of $\mathbb{B}_{\Phi}$ is the **zero-divisor cone**: a nonzero $\tilde R_\Phi\in\mathbb{B}_{\Phi}$ satisfies $\tilde R_\Phi\tilde{R}_\Phi^{\natural}=0$ exactly on $\langle\tilde R_\Phi\rangle_{\natural}=0$ (the companion article on $\mathbb{B}_{\Phi}$ establishes this and identifies its two components). The horizon of an accelerated observer is therefore not an extra geometric object imported into the algebra: it is the algebraic null cone of the material sector.
+is the light cone. In the algebra the light cone of $\mathbb{B}_{\Phi}$ is the **zero-divisor cone**: a nonzero $\tilde R_\Phi\in\mathbb{B}_{\Phi}$ satisfies $\tilde R_\Phi\tilde{R}_\Phi^{\natural}=0$ exactly on $\langle\tilde R_\Phi\rangle_{\natural}=0$ (the companion article on $\mathbb{B}_{\Phi}$ establishes this and identifies its two components). The horizon of an accelerated observer is therefore not an extra geometric object imported into the algebra: it is the algebraic N-null cone of the material sector.
 
 Inside $R$ the biquaternion norm $N=\langle\tilde R_\Phi\rangle_{\natural}$ is positive, $N>0$. Introduce **Rindler coordinates** $(\rho,\upsilon_{\mathrm{rnd}})$ by
 
@@ -350,7 +350,7 @@ the proper acceleration. This is the statement of the preceding section read on 
 **What it adds (algebra and structure).**
 
 - *The flow generator is in $\mathbb{B}_{\Psi}$.* The modular Hamiltonian of the wedge is represented by the Hermitian boost generator $G_1=i\vec e_x$, up to the normalization of the modular generator noted above. This is the exact form of the parent's statement that $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ — the same Hermitian element that rotates $\mathbb{B}_{\Phi}$ by rotor conjugation is the generator of the thermal flow — and it is not an analogy.
-- *The horizon is the zero-divisor cone.* The Rindler horizon of the accelerated observer is the null cone of the material sector, the zero-divisor set of the algebra. The wedge is a connected region on which the biquaternion norm has one sign; the horizon is where it changes.
+- *The horizon is the zero-divisor cone.* The Rindler horizon of the accelerated observer is the N-null cone of the material sector, the zero-divisor set of the algebra. The wedge is a connected region on which the biquaternion norm has one sign; the horizon is where it changes.
 - *The thermal circle lies along the material time.* The KMS analyticity is a continuation in the $i r'_t$ direction, i.e. the complexification of the Rindler time, and the flow that acts is an inner automorphism by rotors in $\mathbb{B}_{\Psi}$. The material sector supplies the time in which the state is thermal; the informational sector supplies the operator that generates the flow.
 - *The boost is two-sided.* The generator acts on $\mathbb{B}_{\Phi}$ through the rotor anticommutator $G_1\tilde R_\Phi+\tilde R_\Phi G_1$, not through the commutator. This is the curved-spacetime companion's caution, and the Unruh flow is a case where it is load-bearing: the commutator generates a rotation in the plane orthogonal to the boost (it vanishes on the boost plane itself) and does not produce the boost.
 - *The horizon is the boundary of the polar chart.* The boost rotor is invertible at every finite rapidity; the renormalised word collapses to a null idempotent as the rapidity diverges, and the surface gravity is the rate of the divergence. The algebra contains the boundary value, not the horizon geometry.
@@ -387,7 +387,7 @@ The Unruh temperature does not depend on the statistics of the field. The KMS bo
 
 2. **The flow beyond the model.** The modular flow is inner in the finite-dimensional model. Is there a biquaternionic structure — a crossed product, or a module with a trace — in which the wedge flow becomes inner in a controlled infinite-dimensional sense?
 
-3. **The horizon as an algebraic object.** The horizon is the zero-divisor cone. Do the zero divisors, which have no inverse, play the role of the horizon's degeneracy in a derivation of the temperature, rather than only in its description? The question is answered in [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), §*The Cone as a Horizon*: the cone supplies the locus and the flow and not the scale, so a derivation from the degeneracy alone fixes the shape of the answer and imports the one rate it needs.
+3. **The horizon as an algebraic object.** The horizon is the zero-divisor cone. Do the zero divisors, which have no inverse, play the role of the horizon's degeneracy in a derivation of the temperature, rather than only in its description? The question is answered in [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), §*The Cone as a Horizon*: the cone supplies the locus and the flow and not the scale, so a derivation from the degeneracy alone fixes the shape of the answer and imports the one rate it needs.
 
 4. **The detector.** The Planck factor was obtained from the field two-point function. A biquaternionic treatment of the Unruh–DeWitt detector, including the detector's internal two-level structure (which the Fock-space article realizes for one fermionic mode), is not given here.
 
@@ -452,7 +452,7 @@ The framework supplies the algebraic home: the horizon as the zero-divisor cone,
 ## Further Reading
 
 - W. G. Unruh, "Notes on black-hole evaporation," *Physical Review D* **14** (1976) 870–892, for the original Unruh effect.
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the two strata of the cone.
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html), for the infinite-rapidity limit and the two strata of the cone.
 - [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), for the scale collapse and the two regimes of the word.
 - [Black Hole Thermodynamics in Biquaternionic Form](black-hole-thermodynamics-in-biquaternionic-form.html), for the boundary datum and the area law.
 - P. C. W. Davies, "Scalar production in Schwarzschild and Rindler metrics," *Journal of Physics A* **8** (1975) 609–616, for the independent discovery of the acceleration temperature.

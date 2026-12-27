@@ -59,7 +59,7 @@ An element is invertible if and only if $N(\tilde Q)\neq0$; the group of inverti
 
 ## The Zero-Divisor Cone
 
-**Definition.** The **null set** of the quaternionic norm is the **zero-divisor cone**
+**Definition.** The **N-null set** of the quaternionic norm is the **zero-divisor cone**
 
 $$
 \mathcal N=\{\tilde Q\in\mathbb{B}:N(\tilde Q)=0\}
@@ -72,18 +72,18 @@ $$
 
 **Theorem (the link is $S^{2}\times S^{3}$).** The link $L=\mathcal N\cap S^{7}$ is diffeomorphic to $S^{2}\times S^{3}$, and the punctured cone $\mathcal N\setminus\{0\}$ is diffeomorphic to $S^{2}\times S^{3}\times\mathbb{R}_{>0}$; its homotopy type is that of $S^{2}\times S^{3}$.
 
-*Proof.* This is the theorem of *The Topology of the Zero-Divisor Cone*, obtained from the rank-one matrix factorisation in the $2\times2$ model: a null element is a rank-one matrix $uv^{\mathsf T}$ with $v^{\mathsf T}u=0$.
+*Proof.* This is the theorem of *The Topology of the Zero-Divisor Cone*, obtained from the rank-one matrix factorisation in the $2\times2$ model: an N-null element is a rank-one matrix $uv^{\mathsf T}$ with $v^{\mathsf T}u=0$.
 
 **The strata of the cone.** The cone is the union of two strata:
 
 - the **pure stratum** $\{Q_t=0,\ \vec Q^{2}=0\}=\{\vec Q\neq0,\ \tilde Q^{2}=0\}$, of complex dimension $2$ and real dimension $4$, the non-zero nilpotents of index two;
 - the **non-pure stratum** $\{Q_t\neq0\}$, of complex dimension $3$ and real dimension $6$, whose elements are non-zero complex multiples of non-trivial idempotents since $\tilde Q^{2}=2Q_t\tilde Q$.
 
-The punctured cone is the zero-divisor set $\mathcal Z=\mathbb{B}\setminus(\{0\}\cup\mathbb{B}^{\times})$, and it is stable under multiplication by non-zero complex scalars (*Introduction to the Four Strata of Regularity and Radiality*).
+The punctured cone is the zero-divisor set $\mathcal Z=\mathbb{B}\setminus(\{0\}\cup\mathbb{B}^{\times})$, and it is stable under multiplication by non-zero complex scalars (*Introduction to the Four Strata of N-Regularity and Radiality*).
 
 **Remark (the complement).** The complement of the zero-divisor cone is the group of invertibles $\mathbb{B}^{\times}$, open and dense in the algebra; the cone has real codimension $2$ and is the support of the non-invertible elements. Because the norm is complex-valued, there is no real sign partition of the complement; the cone is a complex hypersurface, not a real wall.
 
-**Proposition (the cone on the real slices).** On the real quaternion subspace $\mathbb{B}_{H}$ and on the anti-quaternion subspace $\mathbb{B}_{iH}$ the norm is definite (positive and negative respectively), so the cone meets those slices only at the origin. On the Hermitian subspace $\mathbb{B}_{\Psi}$ and on the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ the restriction is Lorentzian, of inertia $(1,3)$ and $(3,1)$, and the cone cuts the three-dimensional null cone of the slice, whose link is $S^{2}\sqcup S^{2}$.
+**Proposition (the cone on the real slices).** On the real quaternion subspace $\mathbb{B}_{H}$ and on the anti-quaternion subspace $\mathbb{B}_{iH}$ the norm is definite (positive and negative respectively), so the cone meets those slices only at the origin. On the Hermitian subspace $\mathbb{B}_{\Psi}$ and on the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ the restriction is Lorentzian, of inertia $(1,3)$ and $(3,1)$, and the cone cuts the three-dimensional N-null cone of the slice, whose link is $S^{2}\sqcup S^{2}$.
 
 *Proof.* The inertias are those of *Remarkable Subspaces and the Four General Products, Forms and Norms*; the real slice statement is that of *The Topology of the Zero-Divisor Cone*, §*The Real Slices*.
 
@@ -103,7 +103,7 @@ $$
 
 identifies $\{N=1\}$ with the determinant-one group.
 
-**Remark (what the norm decides).** The quaternionic norm answers *when is the element invertible*: $N(\tilde Q)\neq0$ exactly for invertible $\tilde Q$. It does not give a distance: $N$ is complex-valued, and its realification has inertia $(4,4)$, so it is not definite and has a non-trivial null cone. It is not a topological norm; the topological norm is the square root of $H$.
+**Remark (what the norm decides).** The quaternionic norm answers *when is the element invertible*: $N(\tilde Q)\neq0$ exactly for invertible $\tilde Q$. It does not give a distance: $N$ is complex-valued, and its realification has inertia $(4,4)$, so it is not definite and has a non-trivial N-null cone. It is not a topological norm; the topological norm is the square root of $H$.
 
 **Remark (the relation to the plain norm).** The quaternionic and plain norms differ by the sign of the vector part,
 
@@ -114,7 +114,7 @@ $$
 
 and the complex-linear substitution $(Q_t,Q_x,Q_y,Q_z)\mapsto(Q_t,iQ_x,iQ_y,iQ_z)$ exchanges the two norms and their cones. The sign alone decides multiplicativity and invertibility.
 
-**Summary of the properties.** The quaternionic norm is complex-valued, $\mathbb{C}$-quadratic, homogeneous of degree two, of Gram matrix $\mathrm I_4$ and realification of inertia $(4,4)$, preserved by $O_4(\mathbb{C})$; it is multiplicative and is the reduced norm and the criterion of invertibility; it is not definite. Its null set is the zero-divisor cone, of complex dimension $3$ and real dimension $6$, smooth off the apex, with link $S^{2}\times S^{3}$, two strata and real slice the Lorentzian double cone on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
+**Summary of the properties.** The quaternionic norm is complex-valued, $\mathbb{C}$-quadratic, homogeneous of degree two, of Gram matrix $\mathrm I_4$ and realification of inertia $(4,4)$, preserved by $O_4(\mathbb{C})$; it is multiplicative and is the reduced norm and the criterion of invertibility; it is not definite. Its N-null set is the zero-divisor cone, of complex dimension $3$ and real dimension $6$, smooth off the apex, with link $S^{2}\times S^{3}$, two strata and real slice the Lorentzian double cone on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$.
 
 ## Matrix Readings
 
@@ -128,7 +128,7 @@ where $A^{\natural}=\sigma_2A^{\mathsf T}\sigma_2=\operatorname{adj}A$ and $M^{\
 
 **Multiplicativity.** $\det(A_1A_2)=\det A_1\det A_2$ gives $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, exact at the element size.
 
-**The singular locus.** $\operatorname{rank}A=2,1,0$ according as $N\neq0$, $N=0$ with $A\neq0$, and $A=0$; $\operatorname{rank}L=\operatorname{rank}M\in\{0,2,4\}$. The null cone $N=0$ is the singular locus of all three displays.
+**The singular locus.** $\operatorname{rank}A=2,1,0$ according as $N\neq0$, $N=0$ with $A\neq0$, and $A=0$; $\operatorname{rank}L=\operatorname{rank}M\in\{0,2,4\}$. The N-null cone $N=0$ is the singular locus of all three displays.
 
 ## Summary
 
@@ -146,7 +146,7 @@ It is not definite; no algebraic norm is both definite and multiplicative, becau
 | $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}$ | the quaternionic algebraic norm, $\sum_\mu Q_\mu^2$ |
 | $\mathrm I_4$ | its Gram matrix |
 | $(4,4)$ | the inertia of its realification |
-| $\mathcal N$ | its null set, the zero-divisor cone, of complex dimension $3$ and real dimension $6$ |
+| $\mathcal N$ | its N-null set, the zero-divisor cone, of complex dimension $3$ and real dimension $6$ |
 | $S^{2}\times S^{3}$ | the link of the zero-divisor cone in the unit sphere $S^{7}$ |
 | $O_4(\mathbb{C})$ | the isometry group of the quaternionic form, of real dimension $12$ |
 | $\mathbb{B}^{\times}_1\cong SL_2(\mathbb{C})$ | the norm-one group $\{N=1\}$ |
@@ -157,6 +157,6 @@ It is not definite; no algebraic norm is both definite and multiplicative, becau
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the quaternionic form and the fourfold comparison.
 - [The Algebraic Norm of the Plain Bilinear Product](the-algebraic-norm-of-the-plain-bilinear-product.html), [The Algebraic Norm of the Plain Sesquilinear Product](the-algebraic-norm-of-the-plain-sesquilinear-product.html) and [The Algebraic Norm of the Quaternionic Sesquilinear Product](the-algebraic-norm-of-the-quaternionic-sesquilinear-product.html), for the other three algebraic norms.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html), for the link $S^{2}\times S^{3}$, the strata and the real slices of the cone.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the invertibility criterion read on the elements.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the invertibility criterion read on the elements.
 - [The Biquaternion Group of Invertibles as a Topological Group](the-biquaternion-group-of-invertibles-as-a-topological-group.html), for the group of invertibles and the determinant-one group.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the comparison of the four null sets.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the comparison of the four N-null sets.

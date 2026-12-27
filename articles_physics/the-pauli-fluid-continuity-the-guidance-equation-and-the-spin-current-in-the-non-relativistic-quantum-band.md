@@ -86,7 +86,7 @@ $$
 
 with $\vec\mu=(gq/2m)\vec s$ the magnetic moment and $\mathrm{D}/\mathrm{D}t=\partial_{t}+\vec v\cdot\nabla$. **Three forces and no pressure**: the Lorentz force, the gradient of the quantum potential, and the Stern–Gerlach force. The quantum potential is the Schrödinger fluid's; the spin force is the new term.
 
-The spin force is the gradient of the magnetic coupling. It is not a pressure and it is not isotropic: it points along the gradient of $\vec s\cdot\vec B$, and it is the term that splits a beam in an inhomogeneous field. A fluid element with spin up and one with spin down feel opposite forces, and the two components separate.
+The spin force is the gradient of the magnetic coupling. It is not a pressure and it is not null: it points along the gradient of $\vec s\cdot\vec B$, and it is the term that splits a beam in an inhomogeneous field. A fluid element with spin up and one with spin down feel opposite forces, and the two components separate.
 
 The quantum potential is a stress, not an equation of state. The stress's divergence is minus the density times the gradient of $Q$, and the stress is
 
@@ -94,7 +94,7 @@ $$
 \sigma_{Q,ij}=\frac{1}{16\pi^{2}m}\rho\,\partial_{i}\partial_{j}\ln\rho,
 $$
 
-which is the Schrödinger fluid's stress. The spin adds a momentum flux whose divergence is the Stern–Gerlach force; its explicit form is the gradient of the coupling $\vec\mu\cdot\vec B$, not an isotropic pressure. Neither stress is a function of the density alone, so the fluid has no equation of state in the thermodynamic sense.
+which is the Schrödinger fluid's stress. The spin adds a momentum flux whose divergence is the Stern–Gerlach force; its explicit form is the gradient of the coupling $\vec\mu\cdot\vec B$, not a null pressure. Neither stress is a function of the density alone, so the fluid has no equation of state in the thermodynamic sense.
 
 ## The Spin Transport
 

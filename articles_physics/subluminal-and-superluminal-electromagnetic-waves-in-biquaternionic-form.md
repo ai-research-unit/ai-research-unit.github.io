@@ -91,7 +91,7 @@ $$
 N=0\quad\Longleftrightarrow\quad 2\pi\nu_t^{\prime}=\pm|2\pi\vec\nu_\Phi| .
 $$
 
-The condition $-2\pi i\tilde\Upsilon_{\Phi}f=0$ is four independent complex conditions on the six complex components of $f$. On a null $\tilde\Upsilon_{\Phi}$ its kernel is two-dimensional, the two polarizations, and on the whole kernel $f^2=0$: the plane wave has **null invariants**. The step is not a cancellation, because a null $-2\pi i\tilde\Upsilon_{\Phi}$ has no inverse; it is the rank of left multiplication by a null element. Checked on the six components for several null $\tilde\Upsilon_{\Phi}$, the kernel is two-dimensional and $f^2=0$ on it. The invariant $\tilde F^2=f^2\exp(2i\theta_{\mathrm{pha}})$ vanishes with it.
+The condition $-2\pi i\tilde\Upsilon_{\Phi}f=0$ is four independent complex conditions on the six complex components of $f$. On a null $\tilde\Upsilon_{\Phi}$ its kernel is two-dimensional, the two polarizations, and on the whole kernel $f^2=0$: the plane wave has **null invariants**. The step is not a cancellation, because a null $-2\pi i\tilde\Upsilon_{\Phi}$ has no inverse; it is the rank of left multiplication by an N-null element. Checked on the six components for several null $\tilde\Upsilon_{\Phi}$, the kernel is two-dimensional and $f^2=0$ on it. The invariant $\tilde F^2=f^2\exp(2i\theta_{\mathrm{pha}})$ vanishes with it.
 
 Both facts are the standard ones, and the source's point in restating them is the contrast with what follows — the plane waves of the free equation sit on the special null case, and the source then exhibits solutions that do not.
 

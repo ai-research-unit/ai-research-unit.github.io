@@ -29,7 +29,7 @@ $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(ie_t-\vec u_{\
 
 ### 3. The frame legs are the rays
 
-The orthonormal frame adapted to the axis has legs $\vec u_t\pm\vec u_{\mathrm r}$; their null directions are those of the material null elements $\tilde{\mathcal L}_{\Phi,\mp}$. The correspondence is $\vec u_t+\vec u_{\mathrm r}\leftrightarrow2\tilde{\mathcal L}_{\Phi,-}=2i\tilde\Pi_{\mathrm{id},--}$ and $\vec u_t-\vec u_{\mathrm r}\leftrightarrow2\tilde{\mathcal L}_{\Phi,+}=2i\tilde\Pi_{\mathrm{id},++}$. The correspondence is an equality of null directions, not of elements: a frame leg is a basis letter, an idempotent is a projector.
+The orthonormal frame adapted to the axis has legs $\vec u_t\pm\vec u_{\mathrm r}$; their null directions are those of the material N-null elements $\tilde{\mathcal L}_{\Phi,\mp}$. The correspondence is $\vec u_t+\vec u_{\mathrm r}\leftrightarrow2\tilde{\mathcal L}_{\Phi,-}=2i\tilde\Pi_{\mathrm{id},--}$ and $\vec u_t-\vec u_{\mathrm r}\leftrightarrow2\tilde{\mathcal L}_{\Phi,+}=2i\tilde\Pi_{\mathrm{id},++}$. The correspondence is an equality of null directions, not of elements: a frame leg is a basis letter, an idempotent is a projector.
 
 ### 4. Inward and outward are the two projectors
 
@@ -52,7 +52,7 @@ The second chart $G'=1/G$ returns $(x,-y,-z)/r$, a half-turn about the $x$-axis,
 | Statement | Status | Where it comes from |
 | --- | --- | --- |
 | $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ are idempotent and null | Derived | $\vec u_{\mathrm r}^{2}=-1$ |
-| $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++},\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$ are null elements of $\mathbb{B}_\Phi$ | Derived | $Q_t=i q'_t$ |
+| $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++},\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$ are N-null elements of $\mathbb{B}_\Phi$ | Derived | $Q_t=i q'_t$ |
 | The frame legs are the two rays | Derived | comparison of null directions |
 | A congruence is a direction field | Definition | the map into $S^{2}$ |
 | The second chart is a half-turn | Checked | the formula at $G'=1/G$ |

@@ -65,7 +65,7 @@ so the operator is nilpotent of order two and not invertible.
 
 **Corollary.** In the exterior algebra $\Lambda^\bullet V$ an odd element $v$ satisfies $\alpha(v)=-v$, so $v\alpha(v)=-v\wedge v=0$: the signed two-sided operator $\Sigma^{\alpha}_{v,v^{-1}}$ is defined only if $v$ is invertible, which never happens for a nonzero odd element because $v^2=0$; this is the totally degenerate case, and it is why the reflections of the geometric theory need a Clifford algebra, where an odd element can be an invertible element. The Clifford algebra and its orthogonal group are the model of the symmetric algebras, and nothing of them is used here.
 
-**Remark.** The failure is not a defect of the correspondence but a genuine change of type: as long as the base ring has zero divisors or the graded algebra has nilpotent odd elements, the signed two-sided operators of order two exhaust a strictly smaller set of reflections than the invertible ones, and the degenerate two-sided operators form a nilpotent family. This is the algebraic statement that a geometric reflection needs a non-isotropic vector.
+**Remark.** The failure is not a defect of the correspondence but a genuine change of type: as long as the base ring has zero divisors or the graded algebra has nilpotent odd elements, the signed two-sided operators of order two exhaust a strictly smaller set of reflections than the invertible ones, and the degenerate two-sided operators form a nilpotent family. This is the algebraic statement that a geometric reflection needs a non-null vector.
 
 ## Worked Case: The Even Part and the Odd Part
 

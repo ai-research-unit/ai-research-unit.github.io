@@ -30,7 +30,7 @@ which differs from the material operator by one sign, the sign that makes the sl
 | the continuous harmonic analysis and the decomposition by carriers | [Biquaternion Continuous Harmonic Analysis](../articles_maths/biquaternion-continuous-harmonic-analysis.html) |
 | the quadratic map and its Julia sets | [The Biquaternion Quadratic Map and Its Julia Sets](../articles_maths/the-biquaternion-quadratic-map-and-its-julia-sets.html) |
 | the symplectic form and the Poisson bracket | [Symplectic Forms and Poisson Brackets](../articles_maths/symplectic-forms-and-poisson-brackets.html) |
-| the norm and its cone | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the norm and its cone | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 
 ## The Derivative and the Field Equation
 
@@ -145,7 +145,7 @@ $$
 \mathrm{Sc}(\tilde Z^{*}\tilde W)=g(\tilde Z,\tilde W)+i\,\omega(\tilde Z,\tilde W),
 $$
 
-with $g$ the Euclidean metric of phase space and $\omega=\sum_{\iota}dq_{\iota}\wedge dp_{\iota}$ the symplectic form. On the informational slice the same identity holds with the coordinates restricted; the holomorphic norm of the same complex structure is the quaternionic norm, and on the informational slice its isotropic cone is $s_0^{2}=\lvert\vec s\rvert^{2}$, the same cone that bounds the pure states on the state slice.
+with $g$ the Euclidean metric of phase space and $\omega=\sum_{\iota}dq_{\iota}\wedge dp_{\iota}$ the symplectic form. On the informational slice the same identity holds with the coordinates restricted; the holomorphic norm of the same complex structure is the quaternionic norm, and on the informational slice its N-null cone is $s_0^{2}=\lvert\vec s\rvert^{2}$, the same cone that bounds the pure states on the state slice.
 
 **The Kähler structure.** The algebra's complex structure $i$ is the Kähler $J$: $g(i\tilde Z,\tilde W)=\omega(\tilde Z,\tilde W)$ and $g(i\tilde Z,i\tilde W)=g(\tilde Z,\tilde W)$; the potential is $\varpi=\tfrac12\mathrm{Im}\,\mathrm{Sc}(\tilde Z^{*}d\tilde Z)$ with $d\varpi=\omega$, while $d\tilde Z\wedge d\tilde Z=0$; the Poisson bracket is the imaginary part of the same pairing, $\{f,g\}=\mathrm{Im}\,\mathrm{Sc}((\tilde\nabla f)^{*}\tilde\nabla g)$. On the informational slice the holomorphic norm is $N=s_0^{2}-\lvert\vec s\rvert^{2}$ and its zero set is the cone $\mathcal N_\Psi$; on the state slice the same zero set is the pure-state sphere.
 

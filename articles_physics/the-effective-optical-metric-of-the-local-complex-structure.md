@@ -11,7 +11,7 @@ $$
 $$
 of inertia $(3,1)$, so the framework reads a Lorentzian metric off the algebra rather than postulating it. The form is the unit form: in the length coordinate the temporal coefficient is $1$ and the cone is the $45^\circ$ cone. The medium enters through the conversion $t'=r'_t/c$ with $c=1/\sqrt{\epsilon\mu}$, and in the time coordinate $t'$ the same form is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ (*The Local Complex Structure and the Speed of Light*).
 
-That construction is announced as a **metric**, and the word invites a specific identification that the parent articles leave open. A medium with refractive index $n$ already has a well-known effective geometry: the **optical metric** of Gordon (1923), in which light rays are null geodesics and the medium's index and motion are absorbed into the geometry. The parent article states the caution explicitly: the local structure of the framework "is isotropic and is written in the local rest frame of the material; the constitutive relations of a moving or anisotropic medium carry more data than the local complex structure, and their geometric interpretation is a separate question" (*Electromagnetism in Media: The Local Complex Structure at Work*).
+That construction is announced as a **metric**, and the word invites a specific identification that the parent articles leave open. A medium with refractive index $n$ already has a well-known effective geometry: the **optical metric** of Gordon (1923), in which light rays are null geodesics and the medium's index and motion are absorbed into the geometry. The parent article states the caution explicitly: the local structure of the framework "is null and is written in the local rest frame of the material; the constitutive relations of a moving or anisotropic medium carry more data than the local complex structure, and their geometric interpretation is a separate question" (*Electromagnetism in Media: The Local Complex Structure at Work*).
 
 This article takes up that separate question. The result is short and sharp: **in a static medium the framework's local metric is exactly the optical metric**, to machine precision and with no extra assumption, and the two independent boundaries — motion and anisotropy — show exactly where the framework's single scalar $c$ runs out. A third boundary is more interesting than either: when $\epsilon\mu$ changes sign the interval changes its sign pattern, from one minus on the time to none, and that change is the Wick rotation of the local structure.
 
@@ -35,7 +35,7 @@ For a medium at rest, $\tilde V_\Phi=i e_t$ has coefficient list $v_{\imath}=(i,
 $$
 -\frac{1}{n^2}\,d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2 .
 $$
-In vacuum units the null cone is
+In vacuum units the N-null cone is
 $$
 -\frac{d{r'_{t}}^2}{n^2}+dr_x^2+dr_y^2+dr_z^2=0
 \;\Longleftrightarrow\;
@@ -59,9 +59,9 @@ $$
 
 The reason is structural and not a coincidence. Gordon's conformal factor in the static case is $1/n^2=1/(\epsilon\mu)$ in vacuum units, and the framework's coefficient in the $d{t'}^2$ slot is $c^2=1/(\epsilon\mu)$; the two expressions are the same, so they coincide once $n$ is identified with $1/c$. The framework's algebra supplies the sign — the minus is $(i)^2$ — and the medium supplies the magnitude through the conversion, which is exactly the division of labour that *The Local Complex Structure and the Speed of Light* states. In the length coordinate the framework's form carries no coefficient at all, $-d{r'_{t}}^2+d\vec r^2$, and the medium is invisible in it; the correspondence is one of geometry, read in the time coordinate, and not of one shared coordinate.
 
-### The null cone
+### The N-null cone
 
-The null cone of the framework's form is the zero-divisor cone of the algebra at the point (*Four-Vectors and the Interval*). In the length coordinate that cone is the fixed $45^\circ$ cone, $\lvert d\vec r/dr'_t\rvert=1$, and it carries no $c$: it is the cone of the algebra at every point of every medium. Read in the time coordinate it has aperture $c$. The null cone of the optical metric has aperture $1/n$ in vacuum units. The two apertures are one number, $c=1/n$, which is the statement that the time-coordinate reading of the algebraic cone and the optical cone are one cone. For $n=1.50$ the aperture is $0.666667$ on both sides.
+The N-null cone of the framework's form is the zero-divisor cone of the algebra at the point (*Four-Vectors and the Interval*). In the length coordinate that cone is the fixed $45^\circ$ cone, $\lvert d\vec r/dr'_t\rvert=1$, and it carries no $c$: it is the cone of the algebra at every point of every medium. Read in the time coordinate it has aperture $c$. The null cone of the optical metric has aperture $1/n$ in vacuum units. The two apertures are one number, $c=1/n$, which is the statement that the time-coordinate reading of the algebraic cone and the optical cone are one cone. For $n=1.50$ the aperture is $0.666667$ on both sides.
 
 ## Three Boundaries
 
@@ -79,7 +79,7 @@ The boundary is therefore exact, and it is the sharper form of the caution in th
 
 A birefringent medium has two refractive indices. The corpus's chiral medium is exactly of this kind: the Drude–Born–Fedorov relations give two indices $n_\pm(\omega)$, and the two circular polarisations propagate with different wave numbers (*Electromagnetism in Media: The Local Complex Structure at Work*). The framework's local complex structure carries **one** scalar $c$, hence one index, hence one optical metric.
 
-The same loss appears for an anisotropic crystal, whose dielectric tensor $\epsilon_{ij}$ has three principal values: no single conformal factor reproduces a metric whose spatial part is not isotropic. The local complex structure is a rescaling of the time axis, so it can always be written as a conformal factor of the time direction and never as an anisotropy of the spatial directions. The interpretation is therefore one-metric optics: it covers the isotropic static medium and nothing beyond it, and the two-index case is owned by the chiral article rather than by a metric.
+The same loss appears for a null-free crystal, whose dielectric tensor $\epsilon_{ij}$ has three principal values: no single conformal factor reproduces a metric whose spatial part is not null. The local complex structure is a rescaling of the time axis, so it can always be written as a conformal factor of the time direction and never as an anisotropy of the spatial directions. The interpretation is therefore one-metric optics: it covers the null static medium and nothing beyond it, and the two-index case is owned by the chiral article rather than by a metric.
 
 ### The sign pattern: $\epsilon\mu<0$ is a Wick rotation of the local structure
 
@@ -90,17 +90,17 @@ The conversion of the local complex structure is $c^2=1/(\epsilon\mu)$, and its 
 | Transparent dielectric | $>0$ | $>0$ | one minus on $t'{}^2$; spatial part positive | $(3,1)$ |
 | Plasma or metal below cutoff | $<0$ | $<0$ | no minus, all four terms positive | $(4,0)$ |
 
-In an ideal plasma with $\epsilon(\omega)=1-\omega_p^2/\omega^2$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly. There $c^2<0$, the index $n=1/c$ is imaginary, the wave is evanescent, and the interval has **inertia** $(4,0)$: there is no real null cone, which is the geometric statement that no propagating wave exists below cutoff.
+In an ideal plasma with $\epsilon(\omega)=1-\omega_p^2/\omega^2$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly. There $c^2<0$, the index $n=1/c$ is imaginary, the wave is evanescent, and the interval has **inertia** $(4,0)$: there is no real N-null cone, which is the geometric statement that no propagating wave exists below cutoff.
 
 The interpretive content is exact. With $c$ purely imaginary, $c=i\lvert c\rvert$, the temporal coordinate of the material sector becomes
 $$
 i r'_t=i c\,t'=i\,(i\lvert c\rvert)\,t'=-\lvert c\rvert\,t' ,
 $$
-**real**. The imaginary time direction has turned into a real one, which is precisely what the Wick rotation does: the framework's Euclidean continuation is the transfer from $\mathbb{B}_{\Phi}$ to the real-quaternion subspace $\mathbb{B}_{H}$ (*Interpretation of the Wick Rotation in the Biquaternion Universe*), and the same transfer occurs here when the medium's $\epsilon\mu$ changes sign. The corpus notes the boundary for a complex $c$ near an absorption line — the rescaling becomes a complex rotation and the scale can no longer be read as the aperture of a real null cone (*The Local Complex Structure and the Speed of Light*). The dielectric-to-plasma crossing is the clean lossless case of that boundary: it is the slice on which $c$ is exactly imaginary, and it is the local structure's Wick rotation.
+**real**. The imaginary time direction has turned into a real one, which is precisely what the Wick rotation does: the framework's Euclidean continuation is the transfer from $\mathbb{B}_{\Phi}$ to the real-quaternion subspace $\mathbb{B}_{H}$ (*Interpretation of the Wick Rotation in the Biquaternion Universe*), and the same transfer occurs here when the medium's $\epsilon\mu$ changes sign. The corpus notes the boundary for a complex $c$ near an absorption line — the rescaling becomes a complex rotation and the scale can no longer be read as the aperture of a real N-null cone (*The Local Complex Structure and the Speed of Light*). The dielectric-to-plasma crossing is the clean lossless case of that boundary: it is the slice on which $c$ is exactly imaginary, and it is the local structure's Wick rotation.
 
 ## What the Reading Does and Does Not Add
 
-**What it adds.** The identification of the framework's local metric with Gordon's optical metric, exact in the static case; the interpretation of the null cone of the algebra as the optical-metric cone; and the three boundaries, of which the change of the sign pattern is the substantive one, since it connects the medium's dielectric sign to the framework's own Euclidean continuation.
+**What it adds.** The identification of the framework's local metric with Gordon's optical metric, exact in the static case; the interpretation of the N-null cone of the algebra as the optical-metric cone; and the three boundaries, of which the change of the sign pattern is the substantive one, since it connects the medium's dielectric sign to the framework's own Euclidean continuation.
 
 **What it does not add.** No new prediction: the optical metric is standard, and the framework's contribution is a repackaging of it in which the conformal factor is the algebra's own scale. In particular the interpretation does not deliver gravity. For a **constant** medium the interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time is $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$, is the flat Minkowski interval in the complex time coordinate $Q_t=i q'_t$, so it carries no curvature; and for a varying one the framework's class of metrics is the class with flat spatial slices, which admits no non-flat vacuum geometry — no trace-free curvature, no gravitational waves, no black-hole exteriors (*Curved Spacetime and the Biquaternion Framework*). The optical metric is a *causal* structure, not a gravitational one, and this article claims no more.
 
@@ -128,7 +128,7 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 
 ## Summary
 
-The framework's local complex structure produces at each point the unit interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time $t'=r'_t/c$ reads $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$. This article identifies it with the optical metric of the medium: in the static case $g_{\mathrm J}$ is exactly Gordon's metric $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$ with $v$ at rest, the identification being $n=1/c$, and and the null cone of the algebra, read in the clock time, is the optical-metric cone of aperture $c=1/n$.
+The framework's local complex structure produces at each point the unit interval $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, which in the clock time $t'=r'_t/c$ reads $-c^2d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ with $c=1/\sqrt{\epsilon\mu}$. This article identifies it with the optical metric of the medium: in the static case $g_{\mathrm J}$ is exactly Gordon's metric $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$ with $v$ at rest, the identification being $n=1/c$, and and the N-null cone of the algebra, read in the clock time, is the optical-metric cone of aperture $c=1/n$.
 
 Three boundaries mark where the framework's single scalar runs out, and one of them is more than a boundary. The moving medium has off-diagonal drag terms $g_{\mathrm{J},ti}\neq0$ that the framework's metric cannot carry, because the local structure rescales the imaginary axis without rotating it; the four-velocity must be imported. A birefringent or anisotropic medium has two indices, and one scalar cannot carry them, so those cases belong to the chiral article and not to the metric interpretation. And $\epsilon\mu<0$ — a plasma or a metal below cutoff — flips the sign of $c^2$, turns the metric Riemannian of inertia $(4,0)$, and turns the imaginary time direction real: the dielectric sign selects between the Lorentzian and the Wick-rotated phases of the local complex structure.
 
@@ -142,7 +142,7 @@ The interpretation adds no prediction and no gravity. It is a repackaging of Gor
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$ | Quaternion basis, $\vec e_{\imath}^2=-e_t$ |
 | $i$ | Central scalar imaginary, $i^2=-1$ |
 | $\mathbb{B}_{\Phi}$ | Material sector, $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ |
-| $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\sum_{\imath} Q_{\imath}^2$ | Biquaternion norm; null cone $N=0$ |
+| $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\sum_{\imath} Q_{\imath}^2$ | Biquaternion norm; N-null cone $N=0$ |
 | $c=1/\sqrt{\epsilon\mu}=1/n$ | Medium speed, a dimensionless ratio, one in vacuum; $\epsilon$ and $\mu$ are pure numbers |
 | $n=1/c$ | Refractive index |
 | $\delta_{\imath\jmath}=(1,1,1,1)$, $Q_t=i q'_t$ | The one metric; the framework's interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |

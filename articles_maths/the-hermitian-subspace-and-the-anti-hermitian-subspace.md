@@ -226,7 +226,7 @@ $$
 =\bigl((X-q_t)^2-\lvert\vec q'\rvert^2\bigr)^2,
 $$
 
-so the eigenvalues are $q_t+|\vec q'|$ and $q_t-|\vec q'|$, each with multiplicity two. The rank is $4$ unless $q_t^2=|\vec q'|^2$; on the null cone $q_t^2=|\vec q'|^2$ the matrix is nonzero of rank $2$, and it is the zero matrix only at $\tilde Q=0$.
+so the eigenvalues are $q_t+|\vec q'|$ and $q_t-|\vec q'|$, each with multiplicity two. The rank is $4$ unless $q_t^2=|\vec q'|^2$; on the N-null cone $q_t^2=|\vec q'|^2$ the matrix is nonzero of rank $2$, and it is the zero matrix only at $\tilde Q=0$.
 
 For
 $\tilde Q=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z\in\mathbb{B}_{\Phi}$,
@@ -478,7 +478,7 @@ $$
 \langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}=q_{1t}q_{2t}-(\vec q'_1,\vec q'_2).
 $$
 
-They are the **Euclidean form** of inertia $(4,0)$ and the **Minkowski form** of inertia $(1,3)$. The collapse pairs each bilinear form with the sesquilinear form of the same family, the plain with the Hermitian and the quaternionic with the Krein; on the other subspaces the pairing is crossed or carries a sign. The reason is that on the Hermitian subspace the star of the second slot acts as the identity, since the coefficients are already real in the scalar slot and purely imaginary in the vector slots. All four are real-valued, so the imaginary part vanishes identically, and the Gram matrices are $\mathrm I_4$ for the plain and the Hermitian forms and $\operatorname{diag}(1,-1,-1,-1)$ for the quaternionic and the Krein forms, both of full rank. The null sets are the origin of the Euclidean pair, the plain and the Hermitian forms, and the null cone of the Minkowski pair, the quaternionic and the Krein forms, of real dimension three.
+They are the **Euclidean form** of inertia $(4,0)$ and the **Minkowski form** of inertia $(1,3)$. The collapse pairs each bilinear form with the sesquilinear form of the same family, the plain with the Hermitian and the quaternionic with the Krein; on the other subspaces the pairing is crossed or carries a sign. The reason is that on the Hermitian subspace the star of the second slot acts as the identity, since the coefficients are already real in the scalar slot and purely imaginary in the vector slots. All four are real-valued, so the imaginary part vanishes identically, and the Gram matrices are $\mathrm I_4$ for the plain and the Hermitian forms and $\operatorname{diag}(1,-1,-1,-1)$ for the quaternionic and the Krein forms, both of full rank. The N-null sets are the origin of the Euclidean pair, the plain and the Hermitian forms, and the N-null cone of the Minkowski pair, the quaternionic and the Krein forms, of real dimension three.
 
 #### The Four Algebraic Norms
 
@@ -558,7 +558,7 @@ $$
 
 with the two sign relations $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{\natural*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{*}$. The inertias are $(0,4)$ for the plain form, $(4,0)$ for the Hermitian, $(3,1)$ for the quaternionic and $(1,3)$ for the Krein, and the Gram matrices are $-\mathrm I_4$, $\mathrm I_4$, $\operatorname{diag}(-1,1,1,1)$ and $\operatorname{diag}(1,-1,-1,-1)$, all of full rank. All four are real-valued, so the imaginary part vanishes identically. The null sets are the origins of the plain and the Hermitian forms and the null cones of the quaternionic and the Krein forms, of real dimension three.
 
-**This is the material sector.** The four forms here are the two sesquilinear ones with their signs, $\langle\cdot,\cdot\rangle_{*}=q'_t{}^{2}+(\vec q,\vec q)$ the **Euclidean square** of inertia $(4,0)$ and $\langle\cdot,\cdot\rangle_{\natural*}=q'_t{}^{2}-(\vec q,\vec q)$ of inertia $(1,3)$, against the two bilinear ones $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{\natural*}$. The interval of the corpus is the general quaternionic bilinear norm $\langle\cdot\rangle_{\natural}=-q'_t{}^{2}+(\vec q,\vec q)$, of inertia $(3,1)$, and its negative is the Krein form; the pair of the material sector is the interval against the Euclidean square, and the null cone of the quaternionic norm against the definite Hermitian form. These are exactly the columns of the Hermitian and the quaternionic forms of the table above.
+**This is the material sector.** The four forms here are the two sesquilinear ones with their signs, $\langle\cdot,\cdot\rangle_{*}=q'_t{}^{2}+(\vec q,\vec q)$ the **Euclidean square** of inertia $(4,0)$ and $\langle\cdot,\cdot\rangle_{\natural*}=q'_t{}^{2}-(\vec q,\vec q)$ of inertia $(1,3)$, against the two bilinear ones $\langle\cdot,\cdot\rangle=-\langle\cdot,\cdot\rangle_{*}$ and $\langle\cdot,\cdot\rangle_{\natural}=-\langle\cdot,\cdot\rangle_{\natural*}$. The interval of the corpus is the general quaternionic bilinear norm $\langle\cdot\rangle_{\natural}=-q'_t{}^{2}+(\vec q,\vec q)$, of inertia $(3,1)$, and its negative is the Krein form; the pair of the material sector is the interval against the Euclidean square, and the N-null cone of the quaternionic norm against the definite Hermitian form. These are exactly the columns of the Hermitian and the quaternionic forms of the table above.
 
 #### The Four Algebraic Norms
 

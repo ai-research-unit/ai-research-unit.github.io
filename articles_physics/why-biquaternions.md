@@ -176,7 +176,7 @@ $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 $$
 
-a scale, a central phase, a boost and a spatial rotor ([The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html)). The derivative of the word separates into four brackets with no remainder, and in the scalar case the four collapse to two: a continuity equation for the density and a Hamilton–Jacobi equation with a quantum potential. That pair is Madelung's, and its relativistic form is the spin-zero case of Takabayasi's fluid physics (The Klein–Gordon Equation in Biquaternionic Polar Variables).
+a scale, a central phase, a boost and a spatial rotor ([The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)). The derivative of the word separates into four brackets with no remainder, and in the scalar case the four collapse to two: a continuity equation for the density and a Hamilton–Jacobi equation with a quantum potential. That pair is Madelung's, and its relativistic form is the spin-zero case of Takabayasi's fluid physics (The Klein–Gordon Equation in Biquaternionic Polar Variables).
 
 The scalar pair closes because there is nothing else to close. A scalar field has no frame to vary: its word is a scale and an angle, so its derivative has two brackets and the equation relates them. The Dirac field has four factors, and the four brackets are the subject of the next section.
 
@@ -323,7 +323,7 @@ The negative-frequency branch of the Dirac equation is the branch the second-ord
 
 Imaginary time is a coordinate here, not a trick. The material time is $ir'_t$, so the analytic continuation $r'_t\to t'+i\beta$ of the KMS condition is a translation along the algebra's own temporal direction, and the strip of the condition is a strip of the coordinate ([The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html)).
 
-The informational sector supplies the states and the entropy. The states are the positive elements of normalised, and the functional $\mathcal{S}(\tilde\varsigma_{\Psi})=-2\,\mathrm{Sc}(\tilde\varsigma_{\Psi}\log\tilde\varsigma_{\Psi})$ vanishes exactly on the null cone, is maximal at the maximally mixed state, and measures the depth of the state inside the future cone ([Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html)). Entropy is then a function of one element, defined by the algebra's own operations.
+The informational sector supplies the states and the entropy. The states are the positive elements of normalised, and the functional $\mathcal{S}(\tilde\varsigma_{\Psi})=-2\,\mathrm{Sc}(\tilde\varsigma_{\Psi}\log\tilde\varsigma_{\Psi})$ vanishes exactly on the N-null cone, is maximal at the maximally mixed state, and measures the depth of the state inside the future cone ([Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html)). Entropy is then a function of one element, defined by the algebra's own operations.
 
 ### Gravity
 
@@ -357,9 +357,9 @@ The consequence for physics is the one drawn in §*Chirality, and the declared d
 
 ### The cone, and where the reading stops
 
-The polar word exists on the Regular set, the elements with $\langle\tilde\Xi\rangle_{\natural}\neq0$. The excluded set is larger than the nodal set: a part of definite value lies on the cone at every amplitude, and a one-sided plane wave has vanishing norm everywhere while the field itself is nowhere zero.
+The polar word exists on the N-Regular set, the elements with $\langle\tilde\Xi\rangle_{\natural}\neq0$. The excluded set is larger than the nodal set: a part of definite value lies on the cone at every amplitude, and a one-sided plane wave has vanishing norm everywhere while the field itself is nowhere zero.
 
-What fails there is the reading and not the equation. The pair, the current and the spin are statements about the element and need no word, and the two-factor decomposition $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ into a positive semidefinite part and a partial isometry is defined on every element ([The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html)). The equation does not stop on the cone; the description of the element in eight named coordinates stops.
+What fails there is the reading and not the equation. The pair, the current and the spin are statements about the element and need no word, and the two-factor decomposition $\tilde\Xi=\tilde\Xi_{H}\tilde\Xi_{0}$ into a positive semidefinite part and a partial isometry is defined on every element ([The Complete Polar Decomposition of an N-Null Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-null-biquaternion.html)). The equation does not stop on the cone; the description of the element in eight named coordinates stops.
 
 One contrast must be stated, because it is easy to carry across from the scalar case. For the Schrödinger equation the flow is left multiplication by an element, the norm is multiplicative, so the cone is preserved and a field is invertible at every event or at none ([The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html)). The Dirac equation is not of that kind, and the reason is the one already given: the mass couples the two chiral pieces. A field with one piece alone does not keep one piece alone, and the two pieces are rank-one elements of independent profiles whose sum is generally of rank two.
 
@@ -460,13 +460,13 @@ The corpus articles, in the order in which this article uses them:
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused). The direction an array display writes, and the axis-free display.
 - [The compact subalgebra of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-subalgebra-of-the-biquaternions-is-u2.html). $\mathfrak{su}(2)$ from the vector units, and why the strong group is outside.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.
-- [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the null cone.
+- [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the N-null cone.
 - [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The anticommutator and the antiparticles.
 - [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). O17 on the declared direction and O22 on the value-blindness of multiplication.
 - [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html). The parity list, and what a test would have to be.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html). The rule a concept must meet, and the concepts the corpus writes only under a declaration.
-- [The Complete Polar Decomposition of a Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-regular-biquaternion.html). The word, its domain and its four factors.
-- [The Complete Polar Decomposition of a Non-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-a-non-regular-biquaternion.html). The two-factor decomposition that survives on the cone.
+- [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). The word, its domain and its four factors.
+- [The Complete Polar Decomposition of an N-Null Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-null-biquaternion.html). The two-factor decomposition that survives on the cone.
 
 The literature:
 

@@ -20,8 +20,8 @@ A material element is a four-momentum $\tilde P_\Phi=ip_0e_t+\vec p$ on the anti
 | the four forms and the four algebraic norms | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) and [The Table of the Four Algebraic Norms](../articles_maths/the-table-of-the-four-algebraic-norms.html) |
 | the restriction of the four forms and norms to the six subspaces | [Comparison of the Four Products, Their Forms and Their Halves](../articles_maths/comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the four general products, their symmetries and their relations | [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) |
-| the null sets and the cones of the four forms | [The N-Norm, the Mass Angle and the Cone](the-complete-polar-decomposition-of-a-regular-biquaternion.html) |
-| the multiplicative norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the N-null sets and the cones of the four forms | [The N-Norm, the Mass Angle and the Cone](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) |
+| the multiplicative norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the sense in which $N$ is and is not a norm | [Comparison of Norms and Invertibility](../articles_maths/comparison-of-norms-and-invertibility.html) |
 
 ## The Restriction Rule
@@ -89,7 +89,7 @@ In the real basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ the matrices are diagonal:
 | $N$ | $-p_0^{2}+\lvert\vec p\rvert^{2}$ | $(-1,1,1,1)$ | $(3,1)$ | the light cone $\mathcal N_\Phi$ |
 | $\mathrm{Kr}=-N$ | $p_0^{2}-\lvert\vec p\rvert^{2}$ | $(1,-1,-1,-1)$ | $(1,3)$ | the light cone $\mathcal N_\Phi$ |
 
-The null sets are read off the inertia: a definite form vanishes only at the origin, and the two forms with inertia $(3,1)$ and $(1,3)$ vanish on the same cone,
+The N-null sets are read off the inertia: a definite form vanishes only at the origin, and the two forms with inertia $(3,1)$ and $(1,3)$ vanish on the same cone,
 
 $$
 \mathcal N_\Phi=\bigl\{\tilde P_\Phi\in\mathbb{B}_\Phi\setminus\{0\}\ :\ N(\tilde P_\Phi)=0\bigr\}
@@ -111,7 +111,7 @@ $$
 
 the Euclidean four-norm of the coordinates $(p_0,p_1,p_2,p_3)$. It is the amplitude norm: it is the square root of a sum of four real squares, and its unit sphere is the three-sphere $p_0^{2}+\lvert\vec p\rvert^{2}=1$.
 
-**$P$ is not a norm, and neither is $N$ or $\mathrm{Kr}$.** $P=-H$ is negative definite and so its square root is not real on non-zero elements. $N$ and $\mathrm{Kr}=-N$ are indefinite: $N(ie_t)=-1$ and $N(\vec e_x)=+1$, so neither is non-negative. The presence of a non-zero null cone $\mathcal N_\Phi$ alone excludes both from being norms: a norm vanishes only at the origin.
+**$P$ is not a norm, and neither is $N$ or $\mathrm{Kr}$.** $P=-H$ is negative definite and so its square root is not real on non-zero elements. $N$ and $\mathrm{Kr}=-N$ are indefinite: $N(ie_t)=-1$ and $N(\vec e_x)=+1$, so neither is non-negative. The presence of a non-zero N-null cone $\mathcal N_\Phi$ alone excludes both from being norms: a norm vanishes only at the origin.
 
 **$H$ is not multiplicative.** The multiplicative property of the quaternionic norm is special to $N$; the Euclidean form does not share it. Take $\tilde P_\Phi=ie_t+\vec e_x$. Then
 
@@ -125,7 +125,7 @@ so $H(\tilde P_\Phi)=2$ but $H(\tilde P_\Phi^{2})=4+4=8\ne 4=H(\tilde P_\Phi)^{2
 
 **Two different questions, two different forms.** The analyst's question — is multiplication continuous, is the algebra normed? — is answered by $H$: the material slice with $H$ is a Euclidean space on which the product is not continuous in the operator-norm sense of a Banach algebra, and in fact the product does not land in the slice. The algebraist's question — what is the multiplicative quadratic form whose vanishing is the zero-divisor locus? — is answered by $N$: $N$ is multiplicative, and $N(\tilde Q)=0$ is exactly the condition that $\tilde Q$ is a zero divisor. The two questions are not rival readings of one form; they are different forms. The algebra is not a normed division algebra, and the material slice is not a normed algebra.
 
-**The zero-divisor reading of $N$.** $N(\tilde P_\Phi)=0$ means $-p_0^{2}+\lvert\vec p\rvert^{2}=0$, so $p_0=\pm\lvert\vec p\rvert$: the null elements are the lightlike four-momenta. On the complex algebra the same equation $N(\tilde Q)=0$ is the zero-divisor locus; on the material slice it is the light cone. This is the algebraic identity that makes "lightlike" and "non-invertible" the same predicate on a four-momentum.
+**The zero-divisor reading of $N$.** $N(\tilde P_\Phi)=0$ means $-p_0^{2}+\lvert\vec p\rvert^{2}=0$, so $p_0=\pm\lvert\vec p\rvert$: the N-null elements are the lightlike four-momenta. On the complex algebra the same equation $N(\tilde Q)=0$ is the zero-divisor locus; on the material slice it is the light cone. This is the algebraic identity that makes "lightlike" and "non-invertible" the same predicate on a four-momentum.
 
 ## The Mass Shell
 
@@ -154,7 +154,7 @@ $$
 
 because $N(\tilde Q^{*})=\overline{N(\tilde Q)}=N(\tilde Q)$ for real $N(\tilde Q)$. So the congruence group with $N(\tilde Q)=\pm1$ acts on the slice preserving $N$ and hence preserving every mass shell. The unitary subgroup $Q^{*}Q=e_t$ preserves $H$ instead. The two groups are different; the level sets of $N$ are permuted by the first and not by the second in general. The orbit statement — that a mass shell is an orbit of the Lorentz group — belongs to the relativity category and is read there; here the shell is a level set, and the level set is invariant under the congruence group.
 
-**The null cone as the exceptional shell.** At $m=0$ the two sheets meet at the apex. The congruence by a null element ($N(\tilde Q)=0$) does not preserve $N$; it collapses it, and the image of the cone is the apex or a ray. This is the degenerate orbit, and it is why the massless shell is treated separately in the relativity category.
+**The N-null cone as the exceptional shell.** At $m=0$ the two sheets meet at the apex. The congruence by an N-null element ($N(\tilde Q)=0$) does not preserve $N$; it collapses it, and the image of the cone is the apex or a ray. This is the degenerate orbit, and it is why the massless shell is treated separately in the relativity category.
 
 **What the mass shell is not.** It is not a subalgebra (it is a three-dimensional level set, not a linear subspace), it is not a group orbit in the pure algebra (the orbit statement needs the group and is read in the relativity category), and it is not a level of $H$. It is a hyperboloid cut out of the slice by one equation, and its two sheets are distinguished by the sign of the imaginary scalar $p_0$.
 
@@ -195,7 +195,7 @@ The two properties that the word "norm" can mean are carried by two different fo
 
 The equation of the shell is $N=-m^{2}$, that is $p_0^{2}-\lvert\vec p\rvert^{2}=m^{2}$. Its two sheets are $p_0=+\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$ and $p_0=-\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$; the sign of the imaginary scalar $p_0$ distinguishes them. The level $N=0$ is the light cone, the massless shell; the level $N=+s^{2}$ is the spacelike one-sheeted hyperboloid and is not a mass shell. The mass shell is non-compact, while the level sets of $H$ are compact three-spheres; the two are transverse and $(H,N)$ is a coordinate chart on the slice.
 
-### I.15.ah — The Null Cone Makes "Lightlike" and "Non-Regular" the Same Predicate
+### I.15.ah — The N-Null Cone Makes "Lightlike" and "N-Null" the Same Predicate
 
 $N(\tilde P_\Phi)=0$ is both the zero-divisor condition of the algebra and the light-cone condition of the four-momentum. On the material slice the equivalence reads $p_0^{2}=\lvert\vec p\rvert^{2}$, and it says the non-invertible four-momenta are exactly the null ones. This is the form-level version of the statement that the characteristic set of the d'Alembertian is the zero-divisor cone; the operator reading is in [The Analysis, the Transform and the Singular Sets in the Material Sector](the-analysis-the-transform-and-the-singular-sets-in-the-material-sector.html).
 
@@ -206,7 +206,7 @@ A congruence $\tilde P_\Phi\mapsto\tilde Q\tilde P_\Phi\tilde Q^{*}$ with $N(\ti
 ## Summary
 
 - On the material slice the four forms collapse to two: $H=p_0^{2}+\lvert\vec p\rvert^{2}$, with $P=-H$; and $N=-p_0^{2}+\lvert\vec p\rvert^{2}$, with $\mathrm{Kr}=-N$.
-- The Gram matrices in $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ are diagonal with inertias $(4,0)$, $(0,4)$, $(3,1)$, $(1,3)$; the null cone is the light cone for the two indefinite forms and $\{0\}$ for the two definite ones.
+- The Gram matrices in $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ are diagonal with inertias $(4,0)$, $(0,4)$, $(3,1)$, $(1,3)$; the N-null cone is the light cone for the two indefinite forms and $\{0\}$ for the two definite ones.
 - $H$ is the only positive-definite form and the only norm in the analytic sense; it is not multiplicative.
 - $N$ is the unique multiplicative quadratic form; it is indefinite and vanishes on the light cone, so it is not a norm in the analytic sense.
 - The mass shell is the level $N=-m^{2}$, i.e. $p_0^{2}-\lvert\vec p\rvert^{2}=m^{2}$; $m=0$ is the light cone, and positive levels are spacelike hyperboloids.
@@ -228,6 +228,6 @@ A congruence $\tilde P_\Phi\mapsto\tilde Q\tilde P_\Phi\tilde Q^{*}$ with $N(\ti
 
 ## Further Reading
 
-[The Forms, the Norms and the State Slice in the Informational Sector](the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html) gives the other restriction, where $H=P$ and $N=\mathrm{Kr}$ with a plus sign. [The N-Norm, the Mass Angle and the Cone](the-complete-polar-decomposition-of-a-regular-biquaternion.html) treats the norm and the cone on the whole algebra in detail. [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html) sets up the slice and its two ledgers. [The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector](the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html) reads the null cone as the singular locus of the two-sided action. [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html) states the passage between the two sectors by multiplication by $i$.
+[The Forms, the Norms and the State Slice in the Informational Sector](the-forms-the-norms-and-the-state-slice-in-the-informational-sector.html) gives the other restriction, where $H=P$ and $N=\mathrm{Kr}$ with a plus sign. [The N-Norm, the Mass Angle and the Cone](the-complete-polar-decomposition-of-an-n-regular-biquaternion.html) treats the norm and the cone on the whole algebra in detail. [The Element and the Conjugations in the Material Sector](the-element-and-the-conjugations-in-the-material-sector.html) sets up the slice and its two ledgers. [The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector](the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html) reads the N-null cone as the singular locus of the two-sided action. [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html) states the passage between the two sectors by multiplication by $i$.
 
 *The series this group reads.* [The Forms, the Polarizations and the Norms in the Material Sector](../articles_maths/material-theory-forms-polarizations-and-norms.html) is the mathematics article this entry reads.

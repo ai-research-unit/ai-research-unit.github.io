@@ -22,7 +22,7 @@
 
 *Proof.* The proposition.
 
-**Corollary.** The rank is a function of the invariant parameter: it is four off the isotropic cone and three on it, except at the origin.
+**Corollary.** The rank is a function of the invariant parameter: it is four off the null cone and three on it, except at the origin.
 
 *Proof.* The proposition.
 
@@ -30,7 +30,7 @@
 
 ## The Two Strata
 
-**Proposition.** The rank-four stratum is the complement of the isotropic cone, open and dense, and the rank-three stratum is the isotropic cone minus the origin, of complex dimension two.
+**Proposition.** The rank-four stratum is the complement of the null cone, open and dense, and the rank-three stratum is the null cone minus the origin, of complex dimension two.
 
 *Proof.* The spectrum and the dimension of the cone.
 
@@ -54,7 +54,7 @@
 
 *Proof.* The proposition.
 
-**Corollary.** The rank-three stratum is not the whole isotropic cone but the cone minus the origin, and the origin is the only element of rank zero in the carrier.
+**Corollary.** The rank-three stratum is not the whole null cone but the cone minus the origin, and the origin is the only element of rank zero in the carrier.
 
 *Proof.* The origin is the only element with all eigenvalues zero and all entries zero.
 
@@ -80,7 +80,7 @@
 
 **Against the spectral article.** That article computes the spectrum; this one reads the rank from it, and the rank is determined by the vanishing of the invariant quadratic form.
 
-**Against the trace form article.** The isotropic cone is the cone of the trace form, so the rank-three stratum is the cone of the metric.
+**Against the trace form article.** The null cone is the cone of the trace form, so the rank-three stratum is the cone of the metric.
 
 **Against the operator rank articles.** Those articles stratify the whole algebra; this one stratifies a single carrier.
 
@@ -108,15 +108,15 @@
 
 ## The Check of the Two Strata
 
-**The semisimple stratum.** The complement of the isotropic cone is the semisimple stratum, and on it the four eigenvalues are the two pairs $\pm3\lambda/2$ and $\pm\lambda/2$ with $\lambda\neq0$; the stratum is connected in the complex topology and has two components in the real topology, according to the sign of $\lambda$.
+**The semisimple stratum.** The complement of the null cone is the semisimple stratum, and on it the four eigenvalues are the two pairs $\pm3\lambda/2$ and $\pm\lambda/2$ with $\lambda\neq0$; the stratum is connected in the complex topology and has two components in the real topology, according to the sign of $\lambda$.
 
-**The nilpotent stratum.** The isotropic cone minus the origin is the stratum of the nilpotent elements, and each of them has rank three and a single Jordan block of size four; the cone is the common boundary of the two real components of the semisimple stratum.
+**The nilpotent stratum.** The null cone minus the origin is the stratum of the nilpotent elements, and each of them has rank three and a single Jordan block of size four; the cone is the common boundary of the two real components of the semisimple stratum.
 
 **The comparison of the counts.** The triplet has two strata and the quintet has two, while the septet has four; the number of strata grows with the number of free parameters of the spectrum, not with the dimension of the carrier.
 
 ## Summary
 
-The rank of an element of the triplet is four when the invariant quadratic form does not vanish and three when it vanishes at a nonzero element. The two strata are the open semisimple locus and the isotropic cone minus the origin, which is a single nilpotent orbit of complex dimension two.
+The rank of an element of the triplet is four when the invariant quadratic form does not vanish and three when it vanishes at a nonzero element. The two strata are the open semisimple locus and the null cone minus the origin, which is a single nilpotent orbit of complex dimension two.
 
 Among the four carriers the triplet is the second in the order of the labels, and its minimal rank three is the largest nilpotent rank of the algebra.
 

@@ -3,7 +3,7 @@
 
 ## Introduction
 
-This article studies the split-quaternion norm, its isotropy, and the invertibility theory it determines. It proves the criterion that an element is invertible exactly when its split-quaternion norm does not vanish, shows that no positive-definite form on the algebra is multiplicative, describes the group of invertibles, classifies the elements, and describes how the invertible elements are distributed among the distinguished subspaces.
+This article studies the split-quaternion norm, its null vectors, and the invertibility theory it determines. It proves the criterion that an element is invertible exactly when its split-quaternion norm does not vanish, shows that no positive-definite form on the algebra is multiplicative, describes the group of invertibles, classifies the elements, and describes how the invertible elements are distributed among the distinguished subspaces.
 
 The split-quaternion algebra, its basis, its conjugation ${}^{\natural}$, its split-quaternion norm $\langle\cdot\rangle_{\natural}$, its idempotents $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$ and its subspaces $S$, $V$, $\mathbb{C}_{\mathrm{spl},2}$, $\mathbb{C}_{\mathrm{spl},3}$ are assumed from *Split-Quaternion Algebra* and are not redefined. The zero divisor set is treated separately in *Split-Quaternion Zero Divisors*, and the roots of $-1$ in *Split-Quaternion Roots of Minus One*. Nothing physical is invoked.
 
@@ -81,11 +81,11 @@ Two consequences follow. First, the multiplicative scale exists only on the inve
 
 The split-quaternion norm decides invertibility and the Euclidean norm decides topology. No single form does both on this algebra.
 
-## Isotropy
+## Null Elements
 
-**Definition.** The form $\langle\cdot\rangle_{\natural}$ is **isotropic**: there exist nonzero $\tilde q$ with $\langle\tilde q\rangle_{\natural} = 0$. A nonzero element with $\langle\tilde q\rangle_{\natural} = 0$ is an **isotropic vector**, and a one-dimensional subspace $\mathbb{R}\tilde q$ spanned by an isotropic vector is an **isotropic line**.
+**Definition.** The form $\langle\cdot\rangle_{\natural}$ is **null**: there exist nonzero $\tilde q$ with $\langle\tilde q\rangle_{\natural} = 0$. A nonzero element with $\langle\tilde q\rangle_{\natural} = 0$ is an **null vector**, and a one-dimensional subspace $\mathbb{R}\tilde q$ spanned by a null vector is an **null line**.
 
-**Theorem (The Isotropic Vectors).** The isotropic vectors of $\mathbb{H}_{\mathrm{spl}}$ are the nonzero quadrivectors \((q_t, q_x, q_y, q_z)\) with
+**Theorem (The Null Vectors).** The null vectors of $\mathbb{H}_{\mathrm{spl}}$ are the nonzero quadrivectors \((q_t, q_x, q_y, q_z)\) with
 
 $$
 \boxed{\;
@@ -93,31 +93,31 @@ q_t^2 + q_x^2 = q_y^2 + q_z^2
 \;}.
 $$
 
-Writing $A = q_t + iq_x$ and $B = q_y + iq_z$ with $i^2 = -1$, the condition is $|A| = |B|$. The isotropic vectors are therefore parametrised by a pair $(A, B)$ of complex numbers of equal modulus.
+Writing $A = q_t + iq_x$ and $B = q_y + iq_z$ with $i^2 = -1$, the condition is $|A| = |B|$. The null vectors are therefore parametrised by a pair $(A, B)$ of complex numbers of equal modulus.
 
 **Proof.** The equation $\langle\tilde q\rangle_{\natural} = 0$ is $q_t^2 + q_x^2 = q_y^2 + q_z^2$, which in the notation of the statement is $|A|^2 = |B|^2$.
 
-**Proposition (Explicit Isotropic Lines).** Write $\tilde q = q_t e_t + q_x \vec e_x + q_y \vec e_y + q_z \vec e_z$. If $\tilde q$ is isotropic then $(q_t,q_x) \neq (0,0)$ and $(q_y,q_z) \neq (0,0)$, and $\tilde q$ is a positive multiple of
+**Proposition (Explicit Null Lines).** Write $\tilde q = q_t e_t + q_x \vec e_x + q_y \vec e_y + q_z \vec e_z$. If $\tilde q$ is null then $(q_t,q_x) \neq (0,0)$ and $(q_y,q_z) \neq (0,0)$, and $\tilde q$ is a positive multiple of
 
 $$
 (\cos\alpha, \sin\alpha, \cos\beta, \sin\beta)
 $$
 
-for a unique pair of angles $\alpha, \beta$ modulo the simultaneous replacement $(\alpha,\beta) \mapsto (\alpha+\pi, \beta+\pi)$. The isotropic lines are therefore parametrised by $S^1 \times S^1$ modulo the identification $(\alpha,\beta)\sim(\alpha+\pi,\beta+\pi)$ of pairs of angles, and the isotropic lines lying in the vector subspace $V$ are exactly
+for a unique pair of angles $\alpha, \beta$ modulo the simultaneous replacement $(\alpha,\beta) \mapsto (\alpha+\pi, \beta+\pi)$. The null lines are therefore parametrised by $S^1 \times S^1$ modulo the identification $(\alpha,\beta)\sim(\alpha+\pi,\beta+\pi)$ of pairs of angles, and the null lines lying in the vector subspace $V$ are exactly
 
 $$
 \mathbb{R}\big(\vec e_x + \cos\theta\, \vec e_y + \sin\theta\, \vec e_z\big), \qquad \theta \in [0, 2\pi),
 $$
 
-a circle's worth of lines; in particular $\mathbb{R}(\vec e_x + \vec e_y)$, $\mathbb{R}(\vec e_x - \vec e_y)$, $\mathbb{R}(\vec e_x + \vec e_z)$ and $\mathbb{R}(\vec e_x - \vec e_z)$ are isotropic.
+a circle's worth of lines; in particular $\mathbb{R}(\vec e_x + \vec e_y)$, $\mathbb{R}(\vec e_x - \vec e_y)$, $\mathbb{R}(\vec e_x + \vec e_z)$ and $\mathbb{R}(\vec e_x - \vec e_z)$ are null.
 
-**Proof.** The equation $\langle\tilde q\rangle_{\natural} = 0$ is $q_t^2 + q_x^2 = q_y^2 + q_z^2$. If $(q_t,q_x) = (0,0)$ then $q_y = q_z = 0$ and $\tilde q = 0$, contrary to the definition of an isotropic vector; the same argument applies to $(q_y,q_z)$. Hence both pairs are nonzero, and there are $r > 0$ and angles $\alpha, \beta$ with $(q_t,q_x) = r(\cos\alpha, \sin\alpha)$ and $(q_y,q_z) = r(\cos\beta, \sin\beta)$; the common radius is forced by the equation. Multiplying $\tilde q$ by a positive scalar does not change either angle, and multiplying by $-1$ adds $\pi$ to both, so the line determines $(\alpha,\beta)$ modulo the simultaneous replacement. For the vector subspace, $q_t = 0$ and the equation is $q_x^2 = q_y^2 + q_z^2$ with $q_x \neq 0$; normalising $q_x = 1$ and writing $(q_y,q_z) = (\cos\theta,\sin\theta)$ gives the displayed family.
+**Proof.** The equation $\langle\tilde q\rangle_{\natural} = 0$ is $q_t^2 + q_x^2 = q_y^2 + q_z^2$. If $(q_t,q_x) = (0,0)$ then $q_y = q_z = 0$ and $\tilde q = 0$, contrary to the definition of a null vector; the same argument applies to $(q_y,q_z)$. Hence both pairs are nonzero, and there are $r > 0$ and angles $\alpha, \beta$ with $(q_t,q_x) = r(\cos\alpha, \sin\alpha)$ and $(q_y,q_z) = r(\cos\beta, \sin\beta)$; the common radius is forced by the equation. Multiplying $\tilde q$ by a positive scalar does not change either angle, and multiplying by $-1$ adds $\pi$ to both, so the line determines $(\alpha,\beta)$ modulo the simultaneous replacement. For the vector subspace, $q_t = 0$ and the equation is $q_x^2 = q_y^2 + q_z^2$ with $q_x \neq 0$; normalising $q_x = 1$ and writing $(q_y,q_z) = (\cos\theta,\sin\theta)$ gives the displayed family.
 
-**Theorem (The Isotropic Lines Are Doubly Ruled).** The isotropic lines of $\mathbb{H}_{\mathrm{spl}}$ are the points of the projective null quadric $\{\langle\tilde q\rangle_{\natural} = 0\} \subset \mathbb{P}(\mathbb{H}_{\mathrm{spl}})$, and that quadric is doubly ruled: its lines fall into two families, such that two lines of one family are anti-Hermitian while a line of one family meets a line of the other in exactly one point unless the two are parallel. The two families are defined and computed in *Split-Quaternion Zero Divisors*, §*The Two Families*.
+**Theorem (The Null Lines Are Doubly Ruled).** The null lines of $\mathbb{H}_{\mathrm{spl}}$ are the points of the projective null quadric $\{\langle\tilde q\rangle_{\natural} = 0\} \subset \mathbb{P}(\mathbb{H}_{\mathrm{spl}})$, and that quadric is doubly ruled: its lines fall into two families, such that two lines of one family are anti-Hermitian while a line of one family meets a line of the other in exactly one point unless the two are parallel. The two families are defined and computed in *Split-Quaternion Zero Divisors*, §*The Two Families*.
 
-**Proof.** A nonzero element $\tilde q$ is isotropic exactly when $\langle\tilde q\rangle_{\natural} = 0$, so the isotropic lines are the points of the projective null quadric of the non-degenerate form $\langle\cdot\rangle_{\natural}$ of inertia $(2,2)$. A non-degenerate quadric of inertia $(2,2)$ in $\mathbb{P}^3$ is doubly ruled. The explicit ruling is proved in *Split-Quaternion Zero Divisors*, §*The Two Families*.
+**Proof.** A nonzero element $\tilde q$ is null exactly when $\langle\tilde q\rangle_{\natural} = 0$, so the null lines are the points of the projective null quadric of the non-degenerate form $\langle\cdot\rangle_{\natural}$ of inertia $(2,2)$. A non-degenerate quadric of inertia $(2,2)$ in $\mathbb{P}^3$ is doubly ruled. The explicit ruling is proved in *Split-Quaternion Zero Divisors*, §*The Two Families*.
 
-The isotropic lines are also visible in the vector subspace: the isotropic lines lying in $V$ are the lines of the three-dimensional null cone $q_x^2 = q_y^2 + q_z^2$. Isotropic lines not lying in $V$ have a nonzero scalar part; an example is $\mathbb{R}(1 + \vec e_y)$, since $\langle 1+\vec e_y\rangle_{\natural} = 1 - 1 = 0$, and another is $\mathbb{R}(1 + \vec e_z)$.
+The null lines are also visible in the vector subspace: the null lines lying in $V$ are the lines of the three-dimensional null cone $q_x^2 = q_y^2 + q_z^2$. Null lines not lying in $V$ have a nonzero scalar part; an example is $\mathbb{R}(1 + \vec e_y)$, since $\langle 1+\vec e_y\rangle_{\natural} = 1 - 1 = 0$, and another is $\mathbb{R}(1 + \vec e_z)$.
 
 ## The Invertibility Criterion
 
@@ -189,7 +189,7 @@ The menu's three-way classification of the elements is the following.
 | the invertible elements | $\tilde q \neq 0$ and $\langle\tilde q\rangle_{\natural} \neq 0$ | the complement of the null cone |
 | the zero divisors | $\tilde q \neq 0$ and $\langle\tilde q\rangle_{\natural} = 0$ | the null cone minus the origin |
 
-There is no fourth class, and in particular the third class is **not** empty: the isotropic vectors of *Isotropy* are zero divisors by the corollary of *The Invertibility Criterion*. The two classes partition $\mathbb{H}_{\mathrm{spl}} \setminus \{0\}$; the invertible class is open, and the zero divisor class is closed there.
+There is no fourth class, and in particular the third class is **not** empty: the null vectors of *Null Elements* are zero divisors by the corollary of *The Invertibility Criterion*. The two classes partition $\mathbb{H}_{\mathrm{spl}} \setminus \{0\}$; the invertible class is open, and the zero divisor class is closed there.
 
 **Proof.** Let $\tilde q$ be nonzero. The real number $\langle\tilde q\rangle_{\natural}$ is either zero or a unit of $\mathbb{R}$; there is no third possibility, because $\mathbb{R}$ is a field. If $\langle\tilde q\rangle_{\natural} = 0$ then $\tilde q$ is a zero divisor by the corollary of the criterion; if $\langle\tilde q\rangle_{\natural} \neq 0$ then $\tilde q$ is invertible. The two cases are exclusive and exhaust the nonzero elements.
 
@@ -235,7 +235,7 @@ The invertible elements are those with $q_t^2 \neq q_y^2$; the non-invertible no
 
 On the two minimal left ideals $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$, every element is a zero divisor or zero.
 
-**Proposition.** For every $\tilde q \in \mathbb{H}_{\mathrm{spl}}$, $\langle\tilde q\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}\rangle_{\natural} = \langle\tilde q\rangle_{\natural}\langle\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}\rangle_{\natural} = 0$. Hence $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++}$ and $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--}$ are **totally isotropic**: they contain no invertible element other than the origin. The same statement holds for the two minimal right ideals $\tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}}$ and $\tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}}$.
+**Proposition.** For every $\tilde q \in \mathbb{H}_{\mathrm{spl}}$, $\langle\tilde q\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}\rangle_{\natural} = \langle\tilde q\rangle_{\natural}\langle\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}\rangle_{\natural} = 0$. Hence $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++}$ and $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},--}$ are **totally null**: they contain no invertible element other than the origin. The same statement holds for the two minimal right ideals $\tilde\pi_{\mathrm{id},++} \mathbb{H}_{\mathrm{spl}}$ and $\tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}}$.
 
 **Proof.** $\langle\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}\rangle_{\natural} = \tfrac14 \langle 1 \pm \vec e_y\rangle_{\natural} = \tfrac14(1 - 1) = 0$, and multiplicativity gives $\langle\tilde q\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}\rangle_{\natural} = \langle\tilde q\rangle_{\natural} \cdot 0 = 0$.
 
@@ -265,11 +265,11 @@ The eight-dimensional algebra $\mathbb{B}_{\mathrm{spl}} = \mathbb{C}_{\mathrm{s
 
 ## Summary
 
-The split-quaternion norm is $\langle\tilde q\rangle_{\natural} = q_t^2 + q_x^2 - q_y^2 - q_z^2$, of inertia $(2,2)$ and multiplicative. The form is isotropic; its isotropic vectors satisfy $q_t^2 + q_x^2 = q_y^2 + q_z^2$, its isotropic lines are the points of a doubly ruled projective null quadric, and on the vector subspace the isotropic lines are the lines of the null cone $q_x^2 = q_y^2 + q_z^2$.
+The split-quaternion norm is $\langle\tilde q\rangle_{\natural} = q_t^2 + q_x^2 - q_y^2 - q_z^2$, of inertia $(2,2)$ and multiplicative. The form is null; its null vectors satisfy $q_t^2 + q_x^2 = q_y^2 + q_z^2$, its null lines are the points of a doubly ruled projective null quadric, and on the vector subspace the null lines are the lines of the null cone $q_x^2 = q_y^2 + q_z^2$.
 
 A nonzero element is invertible exactly when $\langle\tilde q\rangle_{\natural} \neq 0$, and then $\tilde q^{-1} = \tilde{q}^{\natural}/\langle\tilde q\rangle_{\natural}$; it is a zero divisor exactly when $\langle\tilde q\rangle_{\natural} = 0$. The group of invertibles is $\{\langle\tilde q\rangle_{\natural} \neq 0\}$, the norm-one subgroup is $\mathrm{U} = \{\langle\tilde q\rangle_{\natural} = 1\} \cong \mathrm{SL}_2(\mathbb{R})$, and $\{\langle\tilde q\rangle_{\natural} = \pm 1\} = \mathrm{U} \sqcup (-\mathrm{U})$ has two components. The invertibles form the two connected components $\{\langle\tilde q\rangle_{\natural} > 0\}$ and $\{\langle\tilde q\rangle_{\natural} < 0\}$.
 
-No positive-definite form on $\mathbb{H}_{\mathrm{spl}}$ is multiplicative, since $(1+\vec e_y)(1-\vec e_y)=0$ with both factors nonzero. The Euclidean norm carries the topology, being submultiplicative up to $\sqrt2$, and the split-quaternion norm carries invertibility; the two jobs cannot be fused. The classification of the elements is a dichotomy plus the zero element: invertible, or zero divisor, or zero; there is no further class, because the split-quaternion norm takes values in the field $\mathbb{R}$. The invertible elements are distributed as follows: all nonzero scalars are invertible; in $V$ the invertibles are the spacelike and timelike vectors and the zero divisors are the null cone; in each split-complex subalgebra the units avoid the two isotropic lines; and the four minimal ideals $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$, $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}}$ are totally isotropic. In the eight-dimensional $\mathbb{B}_{\mathrm{spl}}$ the norm takes values in a ring with zero divisors, and the corresponding classification has a genuinely third nonzero class; that system is treated later under Split-Biquaternions.
+No positive-definite form on $\mathbb{H}_{\mathrm{spl}}$ is multiplicative, since $(1+\vec e_y)(1-\vec e_y)=0$ with both factors nonzero. The Euclidean norm carries the topology, being submultiplicative up to $\sqrt2$, and the split-quaternion norm carries invertibility; the two jobs cannot be fused. The classification of the elements is a dichotomy plus the zero element: invertible, or zero divisor, or zero; there is no further class, because the split-quaternion norm takes values in the field $\mathbb{R}$. The invertible elements are distributed as follows: all nonzero scalars are invertible; in $V$ the invertibles are the spacelike and timelike vectors and the zero divisors are the null cone; in each split-complex subalgebra the units avoid the two null lines; and the four minimal ideals $\mathbb{H}_{\mathrm{spl}} \tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--}$, $\tilde\pi_{\mathrm{id},++},\tilde\pi_{\mathrm{id},--} \mathbb{H}_{\mathrm{spl}}$ are totally null. In the eight-dimensional $\mathbb{B}_{\mathrm{spl}}$ the norm takes values in a ring with zero divisors, and the corresponding classification has a genuinely third nonzero class; that system is treated later under Split-Biquaternions.
 
 ## Summary of Notation
 
@@ -279,7 +279,7 @@ No positive-definite form on $\mathbb{H}_{\mathrm{spl}}$ is multiplicative, sinc
 | $\langle\tilde q\rangle_{\natural} = \tilde q\tilde{q}^{\natural}$ | the split-quaternion norm, inertia $(2,2)$ | this article |
 | $\langle\tilde q_1,\tilde q_2\rangle$ | the polarised bilinear form | this article |
 | $\lvert\tilde q\rvert$ | the Euclidean norm, submultiplicative up to $\sqrt2$ | *Split-Quaternion Analysis* |
-| isotropic vector, isotropic line | nonzero $\tilde q$ with $\langle\tilde q\rangle_{\natural}=0$, and its span | this article |
+| null vector, null line | nonzero $\tilde q$ with $\langle\tilde q\rangle_{\natural}=0$, and its span | this article |
 | ${\mathbb{H}_{\mathrm{spl}}}^{\times}$ | the group of invertibles $\{\langle\tilde q\rangle_{\natural} \neq 0\}$ | this article |
 | $\mathrm{U} = \{\langle\tilde q\rangle_{\natural} = 1\}$ | the unit split-quaternions, $\cong \mathrm{SL}_2(\mathbb{R})$ | this article |
 | $\{\langle\tilde q\rangle_{\natural} = \pm 1\}$ | the two split-quaternion norm levels, $\mathrm{U}$ and $-\mathrm{U}$ | this article |
@@ -294,5 +294,5 @@ No positive-definite form on $\mathbb{H}_{\mathrm{spl}}$ is multiplicative, sinc
 
 - Pertti Lounesto, *Clifford Algebras and Spinors*, 2nd ed. (Cambridge University Press, 2001), for the split-quaternion norm and determinant forms of the low-dimensional Clifford algebras.
 - Ian R. Porteous, *Clifford Algebras and the Classical Groups* (Cambridge University Press, 1995), for $SL_2(\mathbb{R})$ and the indefinite orthogonal groups in their matrix models.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for isotropic forms, their null cones and their maximal totally isotropic subspaces.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for null forms, their null cones and their maximal totally null subspaces.
 - John H. Conway and Derek A. Smith, *On Quaternions and Octonions* (A K Peters, 2003), for the split forms and the comparison with the division algebra case.

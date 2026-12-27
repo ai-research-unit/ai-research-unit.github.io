@@ -364,7 +364,7 @@ The rank-one idempotents form an affine bundle of rank $1$ over $\mathbb{P}^1$, 
 
 **The basis of $\mathbb{B}$.** Where the biquaternion algebra is read in its own coordinates, the basis is the coefficient basis $\mathcal{E}=(e_t,\vec e_x,\vec e_y,\vec e_z)$ with $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$, displayed with its four left matrices in *$M_4(\mathbb{C})$ Axis-Free Representation*. Nothing in this article depends on the choice: the topology is that of $\mathbb{C}^2$ and of $U(2)$.
 
-**The comparison with the regular model.** The full algebra $M_4(\mathbb{C})$ has the singular set $\{\det=0\}$, a contractible cone; the biquaternion algebra has the null cone of its quaternionic norm, also a contractible cone. The complements have the homotopy type of $U(4)$ and $U(2)$ respectively; the determinant bundles have first Chern class $1$ in both cases. The regular model $M_4(\mathbb{C})_{\mathbb{B}_L}$ is a four-dimensional complex subspace with the null cone as its singular set; the full algebra's singular set is the determinantal hypersurface.
+**The comparison with the regular model.** The full algebra $M_4(\mathbb{C})$ has the singular set $\{\det=0\}$, a contractible cone; the biquaternion algebra has the N-null cone of its quaternionic norm, also a contractible cone. The complements have the homotopy type of $U(4)$ and $U(2)$ respectively; the determinant bundles have first Chern class $1$ in both cases. The regular model $M_4(\mathbb{C})_{\mathbb{B}_L}$ is a four-dimensional complex subspace with the null cone as its singular set; the full algebra's singular set is the determinantal hypersurface.
 
 ## Summary
 

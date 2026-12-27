@@ -35,7 +35,7 @@ The commutative entries are the fields and are listed for completeness; the prop
 | a quaternion algebra $(a,b)_k$ that is not split | $k$ | $4$ | *Division Algebras* |
 | a cyclic division algebra over $k$ | $k$ | $\deg^2$ | *Division Algebras* |
 
-Over $\mathbb{R}$ the finite-dimensional associative division algebras are exactly $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$, by the theorem of Frobenius recorded in *Division Algebras*; this is why the first three rows are the whole real case. Over $\mathbb{Q}$ there is more than one quaternion division algebra: a quaternion algebra $(a,b)_{\mathbb{Q}}$ is a division ring exactly when its norm is anisotropic, and the classes of the quaternion algebras over $\mathbb{Q}$ are the elements of order dividing two in the Brauer group of $\mathbb{Q}$, as recorded in *Division Algebras*.
+Over $\mathbb{R}$ the finite-dimensional associative division algebras are exactly $\mathbb{R}$, $\mathbb{C}$ and $\mathbb{H}$, by the theorem of Frobenius recorded in *Division Algebras*; this is why the first three rows are the whole real case. Over $\mathbb{Q}$ there is more than one quaternion division algebra: a quaternion algebra $(a,b)_{\mathbb{Q}}$ is a division ring exactly when its norm is null-free, and the classes of the quaternion algebras over $\mathbb{Q}$ are the elements of order dividing two in the Brauer group of $\mathbb{Q}$, as recorded in *Division Algebras*.
 
 ## The Infinite-Dimensional Division Rings
 
@@ -84,7 +84,7 @@ The Cayley–Dickson doubling chain loses commutativity at the quaternions and a
 | Object | Why it is not a division ring | Introduced in |
 |---|---|---|
 | $M_n(k)$, $n \geq 2$ | the matrix units $E_{11}E_{22} = 0$ are zero divisors | *Matrix Algebras* |
-| $\mathbb{B}$, the biquaternions | zero divisors; not every nonzero element is invertible | *Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors* |
+| $\mathbb{B}$, the biquaternions | zero divisors; not every nonzero element is invertible | *Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors* |
 | $\mathbb{B}_{\mathrm{spl}}$, the split-biquaternions | the idempotents $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ satisfy $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--} = 0$ | *Split-Biquaternion Zero Divisors* |
 | $\mathbb{C}_{\mathrm{spl}}$, $\mathbb{C}_{\mathrm{dln}}$, $\mathbb{Z}/6\mathbb{Z}$ | commutative, with zero divisors; not even domains | *Split-Complex Algebra*, *Dual-Numbers Algebra*, *Modular Arithmetic and the Ring of Residues* |
 | $\mathbb{O}$, $\mathbb{S}$ | normed division algebras whose multiplication is not associative, so not rings | *Division Algebras* |

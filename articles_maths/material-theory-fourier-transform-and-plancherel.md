@@ -2,7 +2,7 @@
 
 ## Introduction
 
-On the material slice the coordinates $(q'_t,\vec q)$ are four real variables, the Euclidean positive form is $H(\tilde Q)=q'_t{}^2+|\vec q|^2$, and the characteristic set of the wave operator is the null cone of $N$. The scalar Fourier transform of a biquaternion-valued function is an ordinary four-dimensional Fourier transform coefficient by coefficient, and Plancherel holds for the positive form; but a multiplier by a biquaternion symbol is not invertible on the degenerate set $\{N(S(\zeta))=0\}$, and inversion there needs the Peirce idempotents rather than a scalar reciprocal. This article states the transform, the Plancherel theorem, the symbol calculus, the degenerate set and the two halves of the algebra, and the inversion on the degenerate set.
+On the material slice the coordinates $(q'_t,\vec q)$ are four real variables, the Euclidean positive form is $H(\tilde Q)=q'_t{}^2+|\vec q|^2$, and the characteristic set of the wave operator is the N-null cone of $N$. The scalar Fourier transform of a biquaternion-valued function is an ordinary four-dimensional Fourier transform coefficient by coefficient, and Plancherel holds for the positive form; but a multiplier by a biquaternion symbol is not invertible on the degenerate set $\{N(S(\zeta))=0\}$, and inversion there needs the Peirce idempotents rather than a scalar reciprocal. This article states the transform, the Plancherel theorem, the symbol calculus, the degenerate set and the two halves of the algebra, and the inversion on the degenerate set.
 
 The lead is [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html).
 
@@ -63,7 +63,7 @@ For the wave operator $P=\Box_\Phi$ the symbol is $\zeta_t^2-|\vec\zeta|^2$ time
 $$
 Z=\{(\zeta_t,\vec\zeta):\zeta_t^2-|\vec\zeta|^2=0\},
 $$
-the characteristic cone of article 7, which on the material slice is the null cone of $N$ in the frequency variables. At $\zeta\in Z$ with $S(\zeta)\neq0$ the equation $S(\zeta)\hat f(\zeta)=\hat g(\zeta)$ has solutions only when $\hat g(\zeta)$ lies in the four-dimensional image of $L_S$, and the solution is determined only modulo the four-dimensional kernel; Plancherel in the naive form $S^{-1}$ cannot be applied at those frequencies.
+the characteristic cone of article 7, which on the material slice is the N-null cone of $N$ in the frequency variables. At $\zeta\in Z$ with $S(\zeta)\neq0$ the equation $S(\zeta)\hat f(\zeta)=\hat g(\zeta)$ has solutions only when $\hat g(\zeta)$ lies in the four-dimensional image of $L_S$, and the solution is determined only modulo the four-dimensional kernel; Plancherel in the naive form $S^{-1}$ cannot be applied at those frequencies.
 
 ## The Two Halves of the Degenerate Set
 

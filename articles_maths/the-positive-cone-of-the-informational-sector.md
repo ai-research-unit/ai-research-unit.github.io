@@ -71,7 +71,7 @@ is a partial order on $A^{+}$, compatible with addition and with multiplication 
 $$
 C_+=\{q_te_t+i\vec q':\ q_t\ge|\vec q'|\},
 $$
-the Lorentz cone in $\mathbb B_\Psi$; it is pointed because $\tilde Q\tilde Q^{*}=0$ implies $\tilde Q=0$, and it is the image of the positive semidefinite cone of $M_2(\mathbb C)$ under the matrix representation. The squaring map of $\mathbb B_\Phi$ has image in $-C_+$, and in fact its image is $-C_+$ as recorded in [The Null Cones, the Idempotents and the Squaring Map](synthesis-the-null-cones-idempotents-and-the-squaring-map.html) of the instance series. The positive cone is not a state space and carries no trace-one condition; the normalised positive elements belong to the informational instance series and to the physics corpus.
+the Lorentz cone in $\mathbb B_\Psi$; it is pointed because $\tilde Q\tilde Q^{*}=0$ implies $\tilde Q=0$, and it is the image of the positive semidefinite cone of $M_2(\mathbb C)$ under the matrix representation. The squaring map of $\mathbb B_\Phi$ has image in $-C_+$, and in fact its image is $-C_+$ as recorded in [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html) of the instance series. The positive cone is not a state space and carries no trace-one condition; the normalised positive elements belong to the informational instance series and to the physics corpus.
 
 *Proof.* Under $\mathbb B\cong M_2(\mathbb C)$ the sector $\mathbb B_\Psi$ is $\mathrm{Herm}_2(\mathbb C)$. In the coordinates $(q_t,\vec q')$ a Hermitian matrix has the form
 $$

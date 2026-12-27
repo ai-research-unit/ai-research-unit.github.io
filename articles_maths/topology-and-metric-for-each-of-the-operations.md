@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Each of the four general products of the reduced biquaternion algebra carries a scalar-part form, and each form gives a real quantity on the space, the **modulus of the form at the difference of two elements**. This article collects the four quantities and asks, for each, whether it is a metric. Only the general tessarine sesquilinear form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ gives a genuine metric, $d(\breve Q_{1},\breve Q_{2})=\sqrt{\langle \breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$; the other three give **degenerate or indefinite** quantities, which vanish on non-zero differences or violate the triangle inequality, and the failures are exactly the sets the algebra is known for: the zero divisors, the isotropic sets of the bilinear forms and the null set of the indefinite form. The four products, however, are all continuous and all induce the **same** topology, the Euclidean one: the products differ in their metric-like quantities, not in their topology. The multiplication is **commutative**, **has zero divisors** and is **not a division algebra**, and the three degenerate quantities are the metrical shadow of the zero divisors.
+Each of the four general products of the reduced biquaternion algebra carries a scalar-part form, and each form gives a real quantity on the space, the **modulus of the form at the difference of two elements**. This article collects the four quantities and asks, for each, whether it is a metric. Only the general tessarine sesquilinear form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ gives a genuine metric, $d(\breve Q_{1},\breve Q_{2})=\sqrt{\langle \breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$; the other three give **degenerate or indefinite** quantities, which vanish on non-zero differences or violate the triangle inequality, and the failures are exactly the sets the algebra is known for: the zero divisors, the null sets of the bilinear forms and the null set of the indefinite form. The four products, however, are all continuous and all induce the **same** topology, the Euclidean one: the products differ in their metric-like quantities, not in their topology. The multiplication is **commutative**, **has zero divisors** and is **not a division algebra**, and the three degenerate quantities are the metrical shadow of the zero divisors.
 
 ## The Four Candidate Metrical Quantities
 
@@ -33,16 +33,16 @@ where $F(\breve Q)$ is the algebraic norm of the form. The four quantities are $
 **Theorem (the failures).** $\delta_{B}$, $\delta_{H}$ and $\delta_{N}$ are not metrics: each vanishes at a pair of distinct elements, and each violates the triangle inequality.
 
 - $\delta_{N}$ vanishes exactly when $\breve Q_{1}-\breve Q_{2}$ is a zero divisor or zero, that is on the set $\{N=0\}$, the union of the two idempotent lines;
-- $\delta_{B}$ vanishes exactly when $\breve Q_{1}-\breve Q_{2}$ lies in the isotropic set $\{B=0\}$, a real two-dimensional cone in the space;
+- $\delta_{B}$ vanishes exactly when $\breve Q_{1}-\breve Q_{2}$ lies in the null set $\{B=0\}$, a real two-dimensional cone in the space;
 - $\delta_{H}$ vanishes exactly when $\breve Q_{1}-\breve Q_{2}$ lies in the null set $\{H=0\}$, an indefinite quadric cone.
 
-*Proof.* The vanishing of $\delta_{F}(\breve Q_{1},\breve Q_{2})$ with $\breve Q_{1}\neq \breve Q_{2}$ is the vanishing of $F(\breve Q_{1}-\breve Q_{2})$ at a non-zero element, which is precisely the isotropic set of the form $F$; the sets are those computed in *The Forms of the Algebra of the Reduced Biquaternions*, and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ vanishes exactly on the zero divisors of *Zero Divisors of the Algebra of the Reduced Biquaternions*.
+*Proof.* The vanishing of $\delta_{F}(\breve Q_{1},\breve Q_{2})$ with $\breve Q_{1}\neq \breve Q_{2}$ is the vanishing of $F(\breve Q_{1}-\breve Q_{2})$ at a non-zero element, which is precisely the null set of the form $F$; the sets are those computed in *The Forms of the Algebra of the Reduced Biquaternions*, and $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ vanishes exactly on the zero divisors of *Zero Divisors of the Algebra of the Reduced Biquaternions*.
 
 **Theorem (the failure of the triangle inequality).** Each of the three quantities violates the triangle inequality, with a witness on its own null set.
 
 *Proof.* Take $\breve Q_{3}=0$. For $\delta_{B}$: with $\breve Q_{1}=1-\vec u_{\mathrm r}$ and $\breve Q_{2}=1+\vec u_{\mathrm r}$ one has $\langle \breve Q_1\rangle = Q_t^{2} - Q_r^{2} = 0 = 0$ and $\langle \breve Q_{2}\rangle=0$, while $\breve Q_{1}-\breve Q_{2}=2(-\vec u_{\mathrm r})$ has $\langle 2(-\vec u_{\mathrm r})\rangle=0+(2i)^{2}=-4$, so $\delta_{B}(\breve Q_{1},\breve Q_{2})=2$ while $\delta_{B}(\breve Q_{1},0)+\delta_{B}(0,\breve Q_{2})=0+0=0$, and the triangle inequality fails. For $\delta_{H}$: with $\breve Q_{1}=1+i\vec u_{\mathrm r}$ and $\breve Q_{2}=1-i\vec u_{\mathrm r}$ one has $\langle \breve Q_{1}\rangle_{*}=1-1=0$ and $\langle \breve Q_{2}\rangle_{*}=0$, while $\breve Q_{1}-\breve Q_{2}=2i\vec u_{\mathrm r}$ has $\langle 2i\vec u_{\mathrm r}\rangle_{*}=0-4=-4$, so $\delta_{H}(\breve Q_{1},\breve Q_{2})=2>0+0$. For $\delta_{N}$: with $\breve Q_{1}=1+i\vec u_{\mathrm r}$ and $\breve Q_{2}=1-i\vec u_{\mathrm r}$ one has $Q_+=2,Q_-=0$ for $\breve Q_{1}$ and $Q_+=0,Q_-=2$ for $\breve Q_{2}$, so $\langle \breve Q_{1}\rangle_{\mathrm{ts}}=\langle \breve Q_{2}\rangle_{\mathrm{ts}}=0$, while $\breve Q_{1}-\breve Q_{2}=2i\vec u_{\mathrm r}$ has $\langle 2i\vec u_{\mathrm r}\rangle_{\mathrm{ts}}=0-(2)^{2}=-4$, so $\delta_{N}(\breve Q_{1},\breve Q_{2})=2>0+0$.
 
-**Corollary (the failure is exactly the zero divisors and the isotropic sets).** The three quantities fail as metrics precisely on the sets where their forms vanish, and those sets are non-trivial: the zero-divisor set for $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$, the isotropic cone for $\langle\cdot,\cdot\rangle$ and the null quadric for $\langle\cdot,\cdot\rangle_{*}$. The Euclidean quantity $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ has no such set, its form being positive definite, and it is the only one of the four that is a metric.
+**Corollary (the failure is exactly the zero divisors and the null sets).** The three quantities fail as metrics precisely on the sets where their forms vanish, and those sets are non-trivial: the zero-divisor set for $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$, the null cone for $\langle\cdot,\cdot\rangle$ and the null quadric for $\langle\cdot,\cdot\rangle_{*}$. The Euclidean quantity $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ has no such set, its form being positive definite, and it is the only one of the four that is a metric.
 
 *Proof.* A non-negative symmetric homogeneous function vanishing at distinct points or failing the triangle inequality is not a metric; the failures are exhibited on the null sets, and $\langle\cdot\rangle_{\mathrm{ts}*}$ has no null set other than the origin.
 
@@ -98,7 +98,7 @@ Each of the four general products of the reduced biquaternion algebra carries a 
 | $\breve Q \breve Q_{2}^{*}$ | $\langle \breve Q\rangle_* = \lvert Q_t\rvert^{2} - \lvert Q_r\rvert^{2}$ | $\lvert \langle \breve Q_{1}-\breve Q_{2}\rangle_{*}\rvert^{1/2}$ | no, indefinite | hyperboloid $\langle \breve Q\rangle_{*}=1$ |
 | $\breve Q_{\mathrm{ts}}\breve Q_{2}^{*}$ | $\langle \breve Q\rangle_{\mathrm{ts}*} = \lvert Q_t\rvert^{2} + \lvert Q_r\rvert^{2}$ | $\sqrt{\langle \breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$ | **yes** | sphere $S^{3}$ |
 
-Only $\langle\cdot\rangle_{\mathrm{ts}*}$ gives a metric, the Euclidean one, positive definite and complete; the other three vanish on non-zero differences or fail the triangle inequality, on the isotropic cone, the zero-divisor set and the null quadric respectively. The three conjugations preserve all four quantities in modulus, forming a Klein group of isometries, and the four products induce the same Euclidean topology: they are separated by their forms and their metric-like quantities, not by their topology. The multiplication is **commutative**, **has zero divisors** and is **not a division algebra**, and the degenerate quantities are the metrical shadow of the zero divisors.
+Only $\langle\cdot\rangle_{\mathrm{ts}*}$ gives a metric, the Euclidean one, positive definite and complete; the other three vanish on non-zero differences or fail the triangle inequality, on the null cone, the zero-divisor set and the null quadric respectively. The three conjugations preserve all four quantities in modulus, forming a Klein group of isometries, and the four products induce the same Euclidean topology: they are separated by their forms and their metric-like quantities, not by their topology. The multiplication is **commutative**, **has zero divisors** and is **not a division algebra**, and the degenerate quantities are the metrical shadow of the zero divisors.
 
 ## Summary of Notation
 
@@ -106,7 +106,7 @@ Only $\langle\cdot\rangle_{\mathrm{ts}*}$ gives a metric, the Euclidean one, pos
 |---|---|
 | $\delta_{F}(\breve Q_{1},\breve Q_{2})=\lvert F(\breve Q_{1}-\breve Q_{2})\rvert^{1/2}$ | the metrical quantity of the form $F$ |
 | $d(\breve Q_{1},\breve Q_{2})=\sqrt{\langle \breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$ | the Euclidean metric, the only genuine one |
-| $\{B=0\}$ | the isotropic set of the plain bilinear form |
+| $\{B=0\}$ | the null set of the plain bilinear form |
 | $\{H=0\}$ | the null quadric of the indefinite form |
 | $\{N=0\}$ | the zero-divisor set |
 
@@ -114,6 +114,6 @@ Only $\langle\cdot\rangle_{\mathrm{ts}*}$ gives a metric, the Euclidean one, pos
 
 - [Topology in the Space of Reduced Biquaternions](topology-in-the-space-of-reduced-biquaternions.html), for the norm and the topology.
 - [The Euclidean Topology of the Reduced Biquaternion Algebra](the-euclidean-topology-of-the-reduced-biquaternion-algebra.html), for the Euclidean metric and the group of invertibles.
-- [The Forms of the Algebra of the Reduced Biquaternions](the-forms-of-the-algebra-of-the-reduced-biquaternions.html), for the four forms and their isotropic sets.
+- [The Forms of the Algebra of the Reduced Biquaternions](the-forms-of-the-algebra-of-the-reduced-biquaternions.html), for the four forms and their null sets.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the zero-divisor set.
 - [Reduced Biquaternion Analysis](reduced-biquaternion-analysis.html), for the analysis built on the Euclidean metric.

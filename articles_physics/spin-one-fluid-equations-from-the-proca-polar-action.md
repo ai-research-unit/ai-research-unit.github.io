@@ -112,7 +112,7 @@ The argument, in three steps.
 
 *First, the stress's mass part.* The mass term is $-\tfrac12 4\pi^{2}\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural$, which on the timelike branch is $+\tfrac12 4\pi^{2}\nu_m^{2}\varrho^{2}$. Its contribution to the stress is proportional to the metric with a coefficient that is a function of $\varrho$ alone.
 
-*Second, the identification.* A stress of that form is a perfect fluid with $\epsilon$ and $p$ both equal to that coefficient, because the term is a pure potential with no derivative and its stress is isotropic. So $\epsilon=p=\tfrac12 m^{2}\varrho^{2}$, which is the stiff equation of state, and the sound speed is $c_{\mathrm{s}}$ because $\mathrm{d}p/\mathrm{d}\epsilon=1$.
+*Second, the identification.* A stress of that form is a perfect fluid with $\epsilon$ and $p$ both equal to that coefficient, because the term is a pure potential with no derivative and its stress is null. So $\epsilon=p=\tfrac12 m^{2}\varrho^{2}$, which is the stiff equation of state, and the sound speed is $c_{\mathrm{s}}$ because $\mathrm{d}p/\mathrm{d}\epsilon=1$.
 
 *Third, the consequence for the flow.* A stiff fluid's pressure is a function of the density, so the flow is barotropic, so the vorticity has no source. The three statements — the equation of state, the sound speed and the irrotationality of a flow started from rest — are one statement about one term of the action.
 

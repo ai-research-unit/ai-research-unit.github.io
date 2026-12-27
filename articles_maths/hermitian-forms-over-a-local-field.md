@@ -37,7 +37,7 @@ The conventions are those fixed for the category. $K$ is a local field, $c$ is a
 
 **Theorem (local classification).** Over a non-Archimedean local field with involution, two nondegenerate Hermitian forms are isometric if and only if they have the same rank, the same discriminant and the same Hasse invariant. The invariants are complete, and every compatible triple of rank, discriminant and Hasse invariant is realised by a form.
 
-**Proof.** The proof is the Witt cancellation theorem applied to the decomposition of the form into orthogonal hyperbolic planes and an anisotropic residual form of rank at most two; the residual form is determined by its discriminant and its Hasse invariant, and the hyperbolic planes are unique up to isometry. This is the local theory of *Quadratic Forms* and *Hermitian Forms over a Local Field*.
+**Proof.** The proof is the Witt cancellation theorem applied to the decomposition of the form into orthogonal hyperbolic planes and a null-free residual form of rank at most two; the residual form is determined by its discriminant and its Hasse invariant, and the hyperbolic planes are unique up to isometry. This is the local theory of *Quadratic Forms* and *Hermitian Forms over a Local Field*.
 
 ### The norm form
 
@@ -47,9 +47,9 @@ The conventions are those fixed for the category. $K$ is a local field, $c$ is a
 
 ## Local Duality
 
-**Theorem.** Let $(K,c)$ be non-Archimedean with residue characteristic not $2$, and let $H$ be a nondegenerate Hermitian form of rank $r$. The bilinear form on $K^r$ associated with $H$ is nondegenerate and defines a duality $K^n\times K^n\to K$; the dual of a lattice is a lattice, and the invariants of the form are the invariants of the duality. In particular the discriminant controls the self-dual lattices and the Hasse invariant controls the existence of an isotropic vector.
+**Theorem.** Let $(K,c)$ be non-Archimedean with residue characteristic not $2$, and let $H$ be a nondegenerate Hermitian form of rank $r$. The bilinear form on $K^r$ associated with $H$ is nondegenerate and defines a duality $K^n\times K^n\to K$; the dual of a lattice is a lattice, and the invariants of the form are the invariants of the duality. In particular the discriminant controls the self-dual lattices and the Hasse invariant controls the existence of a null vector.
 
-**Proof.** The matrix $H$ is invertible, so the form is a perfect pairing; the lattice statements are elementary once the pairing is perfect, and the existence of an isotropic vector over a non-Archimedean local field is decided by the Hasse invariant because the anisotropic residual form has rank at most two. This is the standard local duality of *Quadratic Forms*.
+**Proof.** The matrix $H$ is invertible, so the form is a perfect pairing; the lattice statements are elementary once the pairing is perfect, and the existence of a null vector over a non-Archimedean local field is decided by the Hasse invariant because the null-free residual form has rank at most two. This is the standard local duality of *Quadratic Forms*.
 
 ## Worked Examples
 
@@ -59,7 +59,7 @@ The conventions are those fixed for the category. $K$ is a local field, $c$ is a
 
 **Example ($K=\mathbb{Q}_p$, $c=\mathrm{id}$).** The forms $\langle1,1,\dots,1\rangle$ of rank $r$ have discriminant $1$ and Hasse invariants varying with $r$ and $p$; the form $\langle1,-1\rangle$ is hyperbolic and represents zero.
 
-**Example (the norm form of $\mathbb{Q}_p(\sqrt{p})$).** The extension is ramified, the norm form has Hasse invariant $-1$, and it is anisotropic of rank $2$; this is the boundary between the hyperbolic and the anisotropic cases.
+**Example (the norm form of $\mathbb{Q}_p(\sqrt{p})$).** The extension is ramified, the norm form has Hasse invariant $-1$, and it is null-free of rank $2$; this is the boundary between the hyperbolic and the null-free cases.
 
 ## Failure of the Degenerate Cases
 
@@ -67,7 +67,7 @@ The classification fails in four degenerate configurations. First, in residue ch
 
 ## Summary
 
-Over a local field with involution, a Hermitian form is a sesquilinear form equal to its conjugate transpose, and its isometry class is classified by the signature in the Archimedean case and by the rank, the discriminant and the Hasse invariant in the non-Archimedean case. The norm form of a quadratic extension is the diagonal Hermitian form $\sum N(x_i)$, whose Hasse invariant is the local reciprocity symbol of the extension. The local duality, which is the perfect pairing defined by a nondegenerate form, makes the invariants complete and decides the existence of isotropic vectors over a non-Archimedean field. The degenerate cases are the residue characteristic $2$, the trivial involution in characteristic $2$, the degenerate forms with a radical and the complex case with the trivial involution.
+Over a local field with involution, a Hermitian form is a sesquilinear form equal to its conjugate transpose, and its isometry class is classified by the signature in the Archimedean case and by the rank, the discriminant and the Hasse invariant in the non-Archimedean case. The norm form of a quadratic extension is the diagonal Hermitian form $\sum N(x_i)$, whose Hasse invariant is the local reciprocity symbol of the extension. The local duality, which is the perfect pairing defined by a nondegenerate form, makes the invariants complete and decides the existence of null vectors over a non-Archimedean field. The degenerate cases are the residue characteristic $2$, the trivial involution in characteristic $2$, the degenerate forms with a radical and the complex case with the trivial involution.
 
 ## Summary of Notation
 

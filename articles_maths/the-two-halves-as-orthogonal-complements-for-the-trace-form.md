@@ -26,7 +26,7 @@ $$
 
 So the form is associative: moving a factor across the comma does not change the value. This is the property that the Hilbert–Schmidt form of the last section does not have.
 
-**The trace form is not an inner product.** It has isotropic vectors: $\langle E_{12},E_{12}\rangle=\operatorname{tr}(E_{11}E_{22})=0$, and every nonzero nilpotent has square zero, hence $\langle N,N\rangle=\operatorname{tr}(N^{2})=0$. A symmetric bilinear form with a nonzero isotropic vector is indefinite.
+**The trace form is not an inner product.** It has null vectors: $\langle E_{12},E_{12}\rangle=\operatorname{tr}(E_{11}E_{22})=0$, and every nonzero nilpotent has square zero, hence $\langle N,N\rangle=\operatorname{tr}(N^{2})=0$. A symmetric bilinear form with a nonzero null vector is indefinite.
 
 ## Nondegeneracy
 

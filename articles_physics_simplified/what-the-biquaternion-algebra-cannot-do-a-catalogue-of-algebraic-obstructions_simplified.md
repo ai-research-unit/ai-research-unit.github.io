@@ -23,7 +23,7 @@ Consequences: no canonical classical bit, no preferred pointer basis, no observa
 
 ### 2. Obstructions of the two quadratic forms (O5–O10)
 
-The framework needs two forms and neither alone will do. The Hermitian form is positive definite but fixed only up to its scale; the biquaternion norm is canonical but indefinite, of inertia $(1,3)$ on the informational sector $\mathbb{B}_{\Psi}$ (one positive direction, three negative) and $(3,1)$ on the material sector $\mathbb{B}_{\Phi}$, and it vanishes on non-zero elements — the null cone. So no single form is both canonical and positive: the form the algebra fixes canonically is indefinite, and the positive form is fixed only up to a normalisation that must be stated.
+The framework needs two forms and neither alone will do. The Hermitian form is positive definite but fixed only up to its scale; the biquaternion norm is canonical but indefinite, of inertia $(1,3)$ on the informational sector $\mathbb{B}_{\Psi}$ (one positive direction, three negative) and $(3,1)$ on the material sector $\mathbb{B}_{\Phi}$, and it vanishes on non-zero elements — the N-null cone. So no single form is both canonical and positive: the form the algebra fixes canonically is indefinite, and the positive form is fixed only up to a normalisation that must be stated.
 
 Three further limits follow. The norm's flat quadratic form gives a flat interior, not the Bures metric of mixed states, so the statistically distinguished metric must be imported (the Fisher metric). There is no intrinsic norm without a representation: the norm is defined on a chosen representation, which must be fixed once. And the invariance group of the biquaternion norm, $G_N$, is not $\mathrm{U}(2)$, because the norm is multiplicative rather than additive, so the two preservation problems — preserving the norm and preserving the state space — must be kept separate. Physically, the canonical form of a relativistic element is the interval, indefinite, which is the algebraic shape of why a relativistic one-particle description needs an added positive structure rather than an available one.
 
@@ -56,7 +56,7 @@ Of the four antisymmetric parts of the products, only the plain one closes as a 
 | O3 centre acts trivially on states | $Z(\mathbb{B})\cong\mathbb{C}$ | none needed |
 | O4 parameters not determined | centrality of the parameters | import the data |
 | O5 biquaternion norm indefinite | inertia $(1,3)$ on $\mathbb{B}_{\Psi}$ | use the Hermitian form for positivity |
-| O6 norm vanishes on states | null cone | read the metric from the second variation |
+| O6 norm vanishes on states | N-null cone | read the metric from the second variation |
 | O7 no form both canonical and positive | scale-free relations | state the normalisation |
 | O8 no Bures metric | flat quadratic form | import the Fisher metric |
 | O9 no intrinsic norm | representation required | fix the representation once |

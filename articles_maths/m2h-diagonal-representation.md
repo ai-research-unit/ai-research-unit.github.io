@@ -214,7 +214,7 @@ $$
 $$
 \det\mathsf M(\tilde Q)=0\iff \tilde Q_{+}=0\ \text{or}\ \tilde Q_{-}=0,
 $$
-which is the union of the two ideals, each of real dimension four, meeting only at the origin. So the singular locus is the union of two four-dimensional subspaces of the eight-dimensional algebra, and it is **not** the zero set of the split-biquaternion norm $\langle\tilde Q\rangle_{\natural}$, which is anisotropic and vanishes only at the origin. The two objects are different and the article keeps them apart: the determinant decides invertibility, the quaternionic norm does not.
+which is the union of the two ideals, each of real dimension four, meeting only at the origin. So the singular locus is the union of two four-dimensional subspaces of the eight-dimensional algebra, and it is **not** the zero set of the split-biquaternion norm $\langle\tilde Q\rangle_{\natural}$, which is null-free and vanishes only at the origin. The two objects are different and the article keeps them apart: the determinant decides invertibility, the quaternionic norm does not.
 
 **The two determinants.** The determinant of the model $M_{2}(\mathbb{H})$ is a **Study determinant** — the determinant of the realification of the block diagonal matrix, taken blockwise — and there are two conventions in the literature: the Study determinant of a quaternion matrix, which is real, and the Dieudonné determinant, which is valued in the abelianisation of the quaternion group and for a diagonal matrix is the same real. The real $8\times8$ determinant is the square of the Study determinant, exactly as the complex $2\times2$ determinant of a quaternion is the square of its norm,
 $$
@@ -313,19 +313,19 @@ a conjugation by an element **outside** the image. So the element that the algeb
 
 ## The Norms
 
-**Two norms, the anisotropic quaternionic one and the singular determinant, both read from the same pair of nonnegative reals.**
+**Two norms, the null-free quaternionic one and the singular determinant, both read from the same pair of nonnegative reals.**
 
 **The quaternionic norm.** The split-biquaternion norm is
 $$
 \langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\mu}Q_{\mu}^{2}=N(\tilde Q_{+})\tilde\Pi_{\mathrm{id},++}+N(\tilde Q_{-})\tilde\Pi_{\mathrm{id},--},
 $$
-a split-complex number whose two idempotent coordinates are the two quaternion norms. It is **anisotropic**: it vanishes only at $\tilde Q=0$, because each coordinate is a sum of squares. It is not the determinant, and it does not detect the zero divisors.
+a split-complex number whose two idempotent coordinates are the two quaternion norms. It is **null-free**: it vanishes only at $\tilde Q=0$, because each coordinate is a sum of squares. It is not the determinant, and it does not detect the zero divisors.
 
 **The determinant is the product of the two coordinates.** From the same pair,
 $$
 \det\mathsf M(\tilde Q)=N(\tilde Q_{+})N(\tilde Q_{-}),
 $$
-so the relation between the two norms is a **product**: the quaternionic norm gives the pair $(N(\tilde Q_{+}),N(\tilde Q_{-}))$ and the determinant of the model gives their product. The pair vanishes only at zero; the product vanishes whenever one factor vanishes. That is the whole of the difference between the anisotropic norm and the singular determinant, and it is why the split biquaternion algebra is the category where the two words "norm" and "determinant" must be used with care.
+so the relation between the two norms is a **product**: the quaternionic norm gives the pair $(N(\tilde Q_{+}),N(\tilde Q_{-}))$ and the determinant of the model gives their product. The pair vanishes only at zero; the product vanishes whenever one factor vanishes. That is the whole of the difference between the null-free norm and the singular determinant, and it is why the split biquaternion algebra is the category where the two words "norm" and "determinant" must be used with care.
 
 **The four forms.** With $\mathrm{Sc}$ the scalar part taken in the quaternion and in the split-complex slot alike, the four forms of the layer are
 $$
@@ -336,19 +336,19 @@ with each $\sigma$ the identity, the quaternion conjugation ${}^{\natural}$ or t
 | norm | value on $\tilde Q$ | reading in the model | character |
 |---|---|---|---|
 | plain $\langle\tilde Q\rangle$ | $\mathrm{Sc}\bigl(\tilde Q^{2}\bigr)$ | $\tfrac12\mathrm{Trd}\bigl(\mathsf M(\tilde Q)^{2}\bigr)$ | indefinite |
-| quaternionic $\langle\tilde Q\rangle_{\natural}$ | $N(\tilde Q_{+})\tilde\Pi_{\mathrm{id},++}+N(\tilde Q_{-})\tilde\Pi_{\mathrm{id},--}$ | the two norms on the diagonal | anisotropic, split-complex valued |
+| quaternionic $\langle\tilde Q\rangle_{\natural}$ | $N(\tilde Q_{+})\tilde\Pi_{\mathrm{id},++}+N(\tilde Q_{-})\tilde\Pi_{\mathrm{id},--}$ | the two norms on the diagonal | null-free, split-complex valued |
 | Hermitian $\langle\tilde Q\rangle_{*}$ | $\mathrm{Sc}\bigl(\tilde Q^{*}\tilde Q\bigr)$ | $\tfrac12\mathrm{Trd}\bigl(\mathsf M^{\dagger}\mathsf M\bigr)$ | indefinite of inertia $(4,4)$ |
 | Krein $\langle\tilde Q\rangle_{\natural*}$ | $\mathrm{Sc}\bigl(\tilde Q^{\natural*}\tilde Q\bigr)$ | the same with the two slots exchanged | indefinite |
 
-The quaternionic norm is the only one of the four that is a *sum of squares* in each block, and it is the only one that is anisotropic; the other three carry negative directions, and their inertias are read from the real parts of the two blocks.
+The quaternionic norm is the only one of the four that is a *sum of squares* in each block, and it is the only one that is null-free; the other three carry negative directions, and their inertias are read from the real parts of the two blocks.
 
 **The four subspace norms.** On the four fixed subspaces the four forms restrict to forms of definite inertia or of Minkowski type, and the two that matter are the following. On the **quaternion subspace**, $\tilde Q=q_{t}+\vec q$, the quaternionic norm is $q_{t}^{2}+|\vec q|^{2}$ and is positive definite, while the Hermitian form is the Minkowski form
 $$
 \mathrm{Sc}\bigl(\tilde Q^{2}\bigr)=q_{t}^{2}-|\vec q|^{2},\qquad \text{inertia }(1,3),
 $$
-whose null cone is the light cone. On the **Hermitian subspace** $\tilde Q=q_{t}+j\vec q$, the same two formulas hold with the roles exchanged: the Hermitian form is the Minkowski form of inertia $(1,3)$ and the quaternionic norm is $q_{t}^{2}+|\vec q|^{2}$. So the two subspaces carry the same pair of forms with the two slots exchanged, and the light cone appears in both. On the **split-complex subspace** the forms are the split-complex forms of inertia $(1,1)$; on the **anti-Hermitian subspace** the quaternionic norm is positive definite again.
+whose N-null cone is the light cone. On the **Hermitian subspace** $\tilde Q=q_{t}+j\vec q$, the same two formulas hold with the roles exchanged: the Hermitian form is the Minkowski form of inertia $(1,3)$ and the quaternionic norm is $q_{t}^{2}+|\vec q|^{2}$. So the two subspaces carry the same pair of forms with the two slots exchanged, and the light cone appears in both. On the **split-complex subspace** the forms are the split-complex forms of inertia $(1,1)$; on the **anti-Hermitian subspace** the quaternionic norm is positive definite again.
 
-**The reading.** The category has an anisotropic norm and a singular determinant, and the two are the pair and the product of the same two nonnegative numbers. That is the cleanest statement of the difference from the reduced biquaternion category, where the determinant was the product of two *complex* coordinates and the positive definite norm was their sum of squares: here the coordinates are two *real* nonnegative numbers, so their sum and their product are two different real functions and both are multiplicative-ish in their own way — the product is multiplicative, the sum is not.
+**The reading.** The category has a null-free norm and a singular determinant, and the two are the pair and the product of the same two nonnegative numbers. That is the cleanest statement of the difference from the reduced biquaternion category, where the determinant was the product of two *complex* coordinates and the positive definite norm was their sum of squares: here the coordinates are two *real* nonnegative numbers, so their sum and their product are two different real functions and both are multiplicative-ish in their own way — the product is multiplicative, the sum is not.
 
 ## The Subspaces
 
@@ -386,7 +386,7 @@ the first into the quaternion subspace and its translate, the second into the tw
 6. The determinant of the model is $N(\tilde Q_{+})N(\tilde Q_{-})$, a nonnegative real, multiplicative, vanishing exactly on the union of the two ideals; the realified determinant is its square, and the rank ladder is $\{0,4,8\}$.
 7. The two central idempotents are the spectral projectors, the spectrum is two independent conjugate pairs, Lagrange's formula degenerates on the quaternion subspace of real dimension four, and the projectors exist there nonetheless.
 8. The inverse is blockwise and stays in the algebra; the adjugate is $\mathrm{diag}(N(\tilde Q_{-})\tilde Q_{+}^{\natural},N(\tilde Q_{+})\tilde Q_{-}^{\natural})$ and is **not** the model of a conjugation, because the determinant is a product of the two norms and the cofactors cross.
-9. The quaternionic norm is anisotropic with the two norms as coordinates, the determinant is their product, the four forms are the four reduced traces, and on the quaternion and Hermitian subspaces the Hermitian form is the Minkowski form of inertia $(1,3)$.
+9. The quaternionic norm is null-free with the two norms as coordinates, the determinant is their product, the four forms are the four reduced traces, and on the quaternion and Hermitian subspaces the Hermitian form is the Minkowski form of inertia $(1,3)$.
 10. The four fixed subspaces are the block conditions of equal, conjugate and negated blocks; the split-complex conjugation is the swap, an outer conjugation of the ambient by the missing off-diagonal unit, and the quaternion conjugation is the conjugate transpose, entrywise and inner.
 
 ## Summary of Notation
@@ -400,7 +400,7 @@ the first into the quaternion subspace and its translate, the second into the tw
 | $\mathsf L_{\tilde Q}$ | the $8\times8$ real matrix of the same operator | this article |
 | $\tilde E_{11},\tilde E_{22}$ | the two diagonal matrix units, the only nonzero ones | this article |
 | $N(u)=uu^{\natural}$ | the quaternion norm, a nonnegative real | this article |
-| $\langle\tilde Q\rangle_{\natural}$ | the split-biquaternion norm, anisotropic, split-complex valued | *Split-Biquaternion Norm and Invertibility* |
+| $\langle\tilde Q\rangle_{\natural}$ | the split-biquaternion norm, null-free, split-complex valued | *Split-Biquaternion Norm and Invertibility* |
 | ${}^{\natural},{}^{-},{}^{*},{}^{\flat}$ | the quaternion, split-complex, Hermitian and anti-Hermitian conjugations | *Split-Biquaternion Involution Lattice* |
 | $\mathbb{B}_{\Psi},\mathbb{B}_{\Phi}$ | the Hermitian and the anti-Hermitian subspaces | *Split-Biquaternion Algebra* |
 | $P$ | the passage matrix $\begin{pmatrix}1&1\\ 1&-1\end{pmatrix}$, $P^{2}=2\,\mathrm I_{2}$ | this article |

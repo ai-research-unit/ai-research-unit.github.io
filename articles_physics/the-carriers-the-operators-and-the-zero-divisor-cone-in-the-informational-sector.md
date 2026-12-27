@@ -21,12 +21,12 @@ Three things are collected in this article, and they are the three that decide h
 | --- | --- |
 | the carrier roster, the three carriers and the closures | [From the Spin to the Carriers and the Closures](../articles_maths/from-the-spin-to-the-carriers-and-the-closures.html) |
 | the spin-half carrier, its plane, its closures and the two ideals | [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html) |
-| the nullity of the idempotent, the plane and the ideals | [The Spin-Half Biquaternion Space and the Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-regular-split.html) |
+| the nullity of the idempotent, the plane and the ideals | [The Spin-Half Biquaternion Space and the N-Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split.html) |
 | the spectrum of the plane and the square-zero elements | [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html) |
 | the two-sided operators, their composition, adjoint and isometries | [Operators Acting on Two Sides](../articles_maths/operators-acting-on-two-sides.html) |
 | the one-sided operators and their adjoints | [Operators Acting on One Side](../articles_maths/operators-acting-on-one-side.html) |
-| the zero divisors, the annihilators and the invertibles | [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html) |
-| the norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the zero divisors, the annihilators and the invertibles | [N-Null Elements in the Biquaternion Algebra: the Zero Divisors](../articles_maths/n-null-elements-in-the-biquaternion-algebra-zero-divisors.html) |
+| the norm, Invertibility and the criterion for invertibility | [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the involution group and the block decomposition | [The Centre Subspace and the Vector Subspace](../articles_maths/the-centre-subspace-and-the-vector-subspace.html) |
 
 ## The Three Carriers and the Carrier of the Informational Sector
@@ -180,7 +180,7 @@ The element $\tilde Q_{\mathrm{id}}(\vec n)$ is a rank-one Hermitian idempotent,
 
 - the informational zero-divisor cone, minus the origin, is the set $\{2s_0\tilde Q_{\mathrm{id}}(\vec n): s_0\in\mathbb{R}\setminus\{0\},\ \lvert\vec n\rvert=1\}$;
 - the two sheets $s_0>0$ and $s_0<0$ are the positive and negative multiples of the pure-state projectors;
-- the cone is the cone over the pure-state sphere, and the map $\tilde Q\mapsto\tilde Q/(2s_0)$ normalises a non-zero null element to a pure state.
+- the cone is the cone over the pure-state sphere, and the map $\tilde Q\mapsto\tilde Q/(2s_0)$ normalises a non-zero N-null element to a pure state.
 
 This is the sharpest sense in which the material and informational sectors meet: the identity $i\mathbb{B}_\Psi=\mathbb{B}_\Phi$ carries the cone over the pure-state sphere to the light cone. The pure states themselves are in the informational slice; the lightlike momenta are their imaginary multiples. The bridge and the direction of the map are in [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html).
 
@@ -221,13 +221,13 @@ The congruence $\mathrm{Sd}_{\tilde Q}$ is invertible exactly when $N(\tilde Q)\
 
 The zero-divisor cone splits by the scalar part into a square-zero stratum and an idempotent-type stratum. On the informational slice the square-zero stratum meets the slice only at the origin, because a Hermitian nilpotent is zero; the idempotent-type stratum meets it in the rank-one projectors $\tilde Q_{\mathrm{id}}(\vec n)$. So the informational share of the cone is exactly the cone over the pure-state sphere, with the two sheets the positive and negative multiples of the projectors.
 
-### I.17.t — The Null Cone on the State Slice Is the Pure-State Sphere
+### I.17.t — The N-Null Cone on the State Slice Is the Pure-State Sphere
 
 On the state slice $2s_0=1$ the cone $N=0$ becomes $\lvert\vec s_{\mathrm B}\rvert=1$, the boundary of the Bloch ball. The interior $\lvert\vec s_{\mathrm B}\rvert<1$ is $N>0$ and consists of the mixed states; the exterior is $N<0$ and is not a set of states. So the zero-divisor cone of the algebra cuts the state slice in the set of states of unit purity, and the positivity cone is the ball bounded by it.
 
 ### I.17.u — Every Null Hermitian Element Is a Multiple of a Pure-State Projector
 
-A non-zero null element of the informational slice is $s_0=\pm\lvert\vec s\rvert$ with $\vec s=s_0\vec n$, so it reads $\tilde Q=2s_0\tilde Q_{\mathrm{id}}(\vec n)$ with $\tilde Q_{\mathrm{id}}$ a rank-one Hermitian idempotent. The two signs of $s_0$ distinguish the positive and negative multiples; the direction $\vec n$ distinguishes the pure state. Thus the null cone of the informational slice is exactly the cone over the pure-state sphere, and the zero element is its apex.
+A non-zero N-null element of the informational slice is $s_0=\pm\lvert\vec s\rvert$ with $\vec s=s_0\vec n$, so it reads $\tilde Q=2s_0\tilde Q_{\mathrm{id}}(\vec n)$ with $\tilde Q_{\mathrm{id}}$ a rank-one Hermitian idempotent. The two signs of $s_0$ distinguish the positive and negative multiples; the direction $\vec n$ distinguishes the pure state. Thus the N-null cone of the informational slice is exactly the cone over the pure-state sphere, and the zero element is its apex.
 
 ### I.17.v — The Congruence by a Hermitian Parameter Is Self-Adjoint and Preserves $N$ When Its Norm Is Unit
 
@@ -260,4 +260,4 @@ The congruence $\mathrm{Sd}_{\tilde Q}$ has plain adjoint $L_{\tilde Q^{*}}R_{\t
 
 ## Further Reading
 
-[The Spin-Half Spaces](the-spin-half-spaces.html) gives the carrier in detail. [The Operators of the Algebra](the-operators-of-the-algebra.html) states the operators on the full algebra. [The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector](the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html) gives the parallel tables on the other slice. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) uses the idempotent stratum as the measurement map. [The Null Cone Read Twice: The Speed Limit and the Third Law](the-null-cone-read-twice-the-speed-limit-and-the-third-law.html) reads the same cone on the material side.
+[The Spin-Half Spaces](the-spin-half-spaces.html) gives the carrier in detail. [The Operators of the Algebra](the-operators-of-the-algebra.html) states the operators on the full algebra. [The Carriers, the Operators and the Zero-Divisor Cone in the Material Sector](the-carriers-the-operators-and-the-zero-divisor-cone-in-the-material-sector.html) gives the parallel tables on the other slice. [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html) uses the idempotent stratum as the measurement map. [The N-Null Cone Read Twice: The Speed Limit and the Third Law](the-n-null-cone-read-twice-the-speed-limit-and-the-third-law.html) reads the same cone on the material side.

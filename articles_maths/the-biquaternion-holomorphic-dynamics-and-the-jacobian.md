@@ -76,7 +76,7 @@ So for a central parameter the dynamical Julia set, the boundary of the filled J
 
 ## Fixed Points and Their Multipliers
 
-**Proposition (the fixed points).** For a central parameter $C$, the fixed points of $F$ are the solutions of $\tilde Q_1^2-\tilde Q_1+Ce_t=0$. They are the scalar solutions $\lambda e_t$ with $\lambda^2-\lambda+C=0$, and the non-scalar solutions $\tilde Q_1=\tfrac12e_t+\vec Q$ with $(\vec Q,\vec Q)=C-\tfrac14$, one for each complex isotropic vector of the quadratic form $\vec Q\cdot\vec Q$ with that value. The multiplier spectrum of a fixed point is
+**Proposition (the fixed points).** For a central parameter $C$, the fixed points of $F$ are the solutions of $\tilde Q_1^2-\tilde Q_1+Ce_t=0$. They are the scalar solutions $\lambda e_t$ with $\lambda^2-\lambda+C=0$, and the non-scalar solutions $\tilde Q_1=\tfrac12e_t+\vec Q$ with $(\vec Q,\vec Q)=C-\tfrac14$, one for each complex null vector of the quadratic form $\vec Q\cdot\vec Q$ with that value. The multiplier spectrum of a fixed point is
 
 $$
 \boxed{\;\{2\lambda_1,\ 2\lambda_2,\ 2Q_{1t},\ 2Q_{1t}\}\;},

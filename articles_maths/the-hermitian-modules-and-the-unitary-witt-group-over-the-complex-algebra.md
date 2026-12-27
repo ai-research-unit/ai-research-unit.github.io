@@ -4,7 +4,7 @@
 
 A Hermitian module over the complex algebra is a complex vector space with a Hermitian form. Every module over a field is free, so the module is classified by its rank; the forms of the positive cone are then classified by the rank alone, since every definite form of rank $n$ is congruent to the identity matrix. Beyond the positive cone the invariant is the inertia, and the classes modulo the hyperbolic forms form the unitary Witt group, which is $\mathbb{Z}$.
 
-The article proves the freedom, exhibits the canonical form and the unitary group, classifies the forms by inertia, computes the Witt group by the inertia, and separates the isotropic vectors of the plain form from the Hermitian forms, which have no isotropic vector in the positive cone. The comparison with the split case closes the account.
+The article proves the freedom, exhibits the canonical form and the unitary group, classifies the forms by inertia, computes the Witt group by the inertia, and separates the null vectors of the plain form from the Hermitian forms, which have no null vector in the positive cone. The comparison with the split case closes the account.
 
 The field property that makes every module free is *The Specificities of the Complex Algebra*; the two forms are *The Two Forms and the Two Algebraic Norms of the Complex Space*; the cone is *The Positivity and the Ray of Squares of the Complex Space*; the general theory of the two-sided operators on a Hermitian module is *Bilinear Operators on a Hermitian Module with Hermitian Adjoint*, and the general Witt theory is *Hermitian Forms over an Involution Ring and the Unitary Witt Group with Hermitian Adjoint*.
 
@@ -72,29 +72,29 @@ The field property that makes every module free is *The Specificities of the Com
 
 **Remark (why $\mathbb{Z}$ and not $\mathbb{Z}/2$).** The group is the integers because the fixed field of the involution is $\mathbb{R}$, where negative directions exist and the forms $\mathrm{diag}(1_{n},-1_{m})$ are pairwise non-congruent. A theory in which the only admissible forms were the definite ones would have no negative direction, the hyperbolic plane would be excluded, and the inertia would be a positive integer with no group behind it. The whole of the Witt theory is the bookkeeping of the signs.
 
-## The Isotropic Forms of the Plain Product
+## The Null Forms of the Plain Product
 
 **Definition.** The **plain form** on $\mathbb{C}^{n}$ is $P(x,y)=\sum_{k}x_ky_k$, of Gram matrix $I_n$ and without conjugation.
 
-**Proposition.** For $n\ge2$ the plain form is isotropic: $P(x,x)=0$ for the non-zero vector $x=(1,i,0,\dots,0)$.
+**Proposition.** For $n\ge2$ the plain form is null: $P(x,x)=0$ for the non-zero vector $x=(1,i,0,\dots,0)$.
 
 *Proof.* $P(x,x)=1^{2}+i^{2}=0$.
 
-**Proposition.** On $\mathbb{C}^{2}$ the isotropic vectors of the plain form are the two complex lines spanned by $(1,i)$ and by $(1,-i)$.
+**Proposition.** On $\mathbb{C}^{2}$ the null vectors of the plain form are the two complex lines spanned by $(1,i)$ and by $(1,-i)$.
 
 *Proof.* $x_1^{2}+x_2^{2}=(x_1+ix_2)(x_1-ix_2)$, and the algebra has no zero divisor, so one of the two factors vanishes.
 
-**Remark (the plain form on the realification).** As a complex symmetric form the plain form is non-degenerate of rank $n$, and over $\mathbb{C}$ all non-degenerate symmetric forms of a fixed rank are isometric, so it is indistinguishable from the canonical form in its own class. Its realification is another matter: $\operatorname{Re}P$ has inertia $(n,n)$, so the plain form is indefinite on the real space and its isotropy is real isotropy.
+**Remark (the plain form on the realification).** As a complex symmetric form the plain form is non-degenerate of rank $n$, and over $\mathbb{C}$ all non-degenerate symmetric forms of a fixed rank are isometric, so it is indistinguishable from the canonical form in its own class. Its realification is another matter: $\operatorname{Re}P$ has inertia $(n,n)$, so the plain form is indefinite on the real space and its null vectors are real null vectors.
 
-**Remark (the absence of a Hermitian counterpart in the positive cone).** No Hermitian form of the positive cone is isotropic, because $h(x,x)=0$ forces $x=0$ there. Indefinite Hermitian forms do exist and are isotropic: $\mathrm{diag}(1,-1)$ has the isotropic vector $(1,1)$. Such a form lies outside the positive cone, in the same way the plain form lies outside the Hermitian class. The isotropy is therefore confined twice over: to the forms of mixed inertia, and, on the plain side, to every form of rank at least two.
+**Remark (the absence of a Hermitian counterpart in the positive cone).** No Hermitian form of the positive cone is null, because $h(x,x)=0$ forces $x=0$ there. Indefinite Hermitian forms do exist and are null: $\mathrm{diag}(1,-1)$ has the null vector $(1,1)$. Such a form lies outside the positive cone, in the same way the plain form lies outside the Hermitian class. Null vectors are therefore confined twice over: to the forms of mixed inertia, and, on the plain side, to every form of rank at least two.
 
 ## The Comparison with the Split Case
 
-In the split-complex algebra the form of the cone is $\sum_{k}x_k\bar y_k$ with the bar the swap of the two components, and that form is indefinite from the start: its value at $x$ is $\sum_{k}(a_k^{2}-b_k^{2})$, which vanishes on the non-zero elements with $a_k=\pm b_k$ for every $k$. The positive theory of this article has no split analogue for the same reason: the cone of the split algebra is not a cone of definite forms, so the words *positive definite* and *isotropic* do not divide the forms the way they divide them here. On the complex side the division is clean: definite and free of isotropy on one side, indefinite and isotropic on the other.
+In the split-complex algebra the form of the cone is $\sum_{k}x_k\bar y_k$ with the bar the swap of the two components, and that form is indefinite from the start: its value at $x$ is $\sum_{k}(a_k^{2}-b_k^{2})$, which vanishes on the non-zero elements with $a_k=\pm b_k$ for every $k$. The positive theory of this article has no split analogue for the same reason: the cone of the split algebra is not a cone of definite forms, so the words *positive definite* and *null* do not divide the forms the way they divide them here. On the complex side the division is clean: definite and free of null vectors on one side, indefinite and null on the other.
 
 ## Summary
 
-A Hermitian module over the complex algebra is a complex vector space with a Hermitian form. Every module is free, so the module is classified by its rank; the forms of the positive cone are classified by the rank too, by congruence to the identity matrix, and the canonical form has the unitary group $\mathrm{U}(n)$ for its automorphism group, of real dimension $n^{2}$ and transitive on the level sets and not on the forms. Beyond the cone the invariant is the inertia $(n,m,r)$, read on the realification as the even inertia $(2n,2m)$, and the non-degenerate forms modulo the hyperbolic planes form the unitary Witt group $\mathbb{Z}$, generated by the canonical form and computed by the inertia. The plain form is isotropic for every rank at least two, on the two lines spanned by $(1,i)$ and $(1,-i)$ in rank two, and no form of the positive cone is isotropic; in the split case the form of the cone is indefinite and the isotropic vectors exist.
+A Hermitian module over the complex algebra is a complex vector space with a Hermitian form. Every module is free, so the module is classified by its rank; the forms of the positive cone are classified by the rank too, by congruence to the identity matrix, and the canonical form has the unitary group $\mathrm{U}(n)$ for its automorphism group, of real dimension $n^{2}$ and transitive on the level sets and not on the forms. Beyond the cone the invariant is the inertia $(n,m,r)$, read on the realification as the even inertia $(2n,2m)$, and the non-degenerate forms modulo the hyperbolic planes form the unitary Witt group $\mathbb{Z}$, generated by the canonical form and computed by the inertia. The plain form is null for every rank at least two, on the two lines spanned by $(1,i)$ and $(1,-i)$ in rank two, and no form of the positive cone is null; in the split case the form of the cone is indefinite and the null vectors exist.
 
 ## Summary of Notation
 
@@ -106,7 +106,7 @@ A Hermitian module over the complex algebra is a complex vector space with a Her
 | $\mathrm{U}(n)$ | the unitary group, the automorphism group of the canonical form |
 | $H=\mathrm{diag}(1,-1)$ | the hyperbolic plane, of inertia zero and of Witt class zero |
 | $W(\mathbb{C},{}^{*})\cong\mathbb{Z}$ | the unitary Witt group, computed by the inertia |
-| $P(x,y)=\sum_{k}x_ky_k$ | the plain form, symmetric, isotropic in rank two and above |
+| $P(x,y)=\sum_{k}x_ky_k$ | the plain form, symmetric, null in rank two and above |
 
 ## Further Reading
 

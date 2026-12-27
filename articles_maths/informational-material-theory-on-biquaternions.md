@@ -122,7 +122,7 @@ The block has the following target tree:
 | The Two Sectors and the Exchange | — | 1 |
 | Classification of the Finite-Dimensional Cases | — | 1 |
 | Informational Theory on Biquaternions | The Informational Sector; Channels and Measurements; Composite Systems and Registers; Entropy and Information; Protocols; Thermality and Information Thermodynamics; Asymptotics and Tensor Powers | 23 |
-| Material Theory on Biquaternions | The Material Sector; Forms and Signatures; Regularity and Radiality; Congruence and Orbits; Analysis on a Material Sector | 14 |
+| Material Theory on Biquaternions | The Material Sector; Forms and Signatures; N-Regularity and Radiality; Congruence and Orbits; Analysis on a Material Sector | 14 |
 | The Two Sectors on Biquaternions | Forms and Norms Compared; Spectrum, Invariants and the One Identity; Similarity and Congruence; Cones, Idempotents and Squaring; Transfer and Limits; The Sign of the Norm; Instances and Examples | 9 |
 
 The informational series has no `Instances` group: its single instance article, [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html), sits in `The Informational Sector`, where the Part V group of that name lives. The material series has no `Instances` group either: the whole series is the biquaternion instance, and the Part V Material `Instances` group already lists [The Biquaternion Material Sector](the-biquaternion-material-sector.html). The synthesis series keeps `Instances and Examples`.

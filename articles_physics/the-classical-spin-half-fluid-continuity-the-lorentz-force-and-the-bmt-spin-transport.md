@@ -15,7 +15,7 @@ $$
 \boxed{\;\rho=\tilde\Xi^{\dagger}\tilde\Xi,\qquad \tilde J=\rho\tilde V,\qquad \partial_{\imath}(\rho V_{\imath})=0,\qquad \text{Lorentz force},\qquad \text{BMT precession}.\;}
 $$
 
-Two statements, and the second is the band's mark. The Dirac non-quantum limit produces **three transport laws**: continuity for the density, the Lorentz force for the velocity, and the Bargmann–Michel–Telegdi precession for the spin. **They are the fluid's equations**, and the spin is a transported polarisation, not a bilinear read off after the fact. The pressure is the stress's isotropic part, fixed by the trace identity $p=\tfrac13(\epsilon-m\Omega)$, so the pressure follows from the energy density and one bilinear and the shear stays free; there is no barotropic law, and the thermal slot is the band's next article.
+Two statements, and the second is the band's mark. The Dirac non-quantum limit produces **three transport laws**: continuity for the density, the Lorentz force for the velocity, and the Bargmann–Michel–Telegdi precession for the spin. **They are the fluid's equations**, and the spin is a transported polarisation, not a bilinear read off after the fact. The pressure is the stress's null part, fixed by the trace identity $p=\tfrac13(\epsilon-m\Omega)$, so the pressure follows from the energy density and one bilinear and the shear stays free; there is no barotropic law, and the thermal slot is the band's next article.
 
 **The article's thesis.** The classical spin-half fluid is the Takabayasi fluid **with the order-two terms dropped**. The density, the current and the spin are exact in the parent and the limit does not touch them; the limit's order-one laws are the fluid's; the order-two quantum potential and the spin-dependent term are what the non-quantum band removes.
 
@@ -121,7 +121,7 @@ The spin current is the density times the velocity times the spin. Its divergenc
 
 ## The Stress and the One-Line Equation of State
 
-The Dirac stress is the parent's, and its isotropic part is the pressure.
+The Dirac stress is the parent's, and its null part is the pressure.
 
 $$
 T_{\imath\jmath}=\frac{1}{2\pi}\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\jmath}\tilde\Xi\bigr)
@@ -136,7 +136,7 @@ $$
 p=\tfrac13\bigl(\epsilon-m\Omega\bigr),
 $$
 
-so the isotropic part is fixed once the energy density is known, and the relation is a trace identity and not a barotropic law. The deviatoric part is not fixed: the shear is a function of the momentum's spread and not of the fluid's variables, and that is the band's honest boundary.
+so the null part is fixed once the energy density is known, and the relation is a trace identity and not a barotropic law. The deviatoric part is not fixed: the shear is a function of the momentum's spread and not of the fluid's variables, and that is the band's honest boundary.
 
 The thermal article's reading is the same stress's. The classical spin-half thermodynamics says the band owns the magnetic moment and not its statistics; the stress is the fluid's, and the occupation is the thermal article's, and neither is a function of the other.
 
@@ -178,7 +178,7 @@ No generic solution is known. The charged flow's trajectories and the spin's pre
 
 The classical spin-half fluid has three equations: continuity, the Lorentz force and the BMT precession. The density, the current and the spin are exact in the parent; the non-quantum limit supplies the order-one laws and drops the quantum potential.
 
-The pressure is the stress's isotropic part, fixed by one trace identity and not by a barotropic law. The spin's orientation enters the stress, so the fluid is not barotropic, and the thermal closure is the band's next slot.
+The pressure is the stress's null part, fixed by one trace identity and not by a barotropic law. The spin's orientation enters the stress, so the fluid is not barotropic, and the thermal closure is the band's next slot.
 
 ## Summary of Notation
 
@@ -190,7 +190,7 @@ The pressure is the stress's isotropic part, fixed by one trace identity and not
 | $\tilde S_\Psi=\rho_{\mathrm{num}}S_{0}i\vec u_s$ | the spin element |
 | $g$ | the gyromagnetic factor |
 | $T_{\imath\jmath}$ | the stress |
-| $p$ | the isotropic part of the stress |
+| $p$ | the null part of the stress |
 
 ## Further Reading
 

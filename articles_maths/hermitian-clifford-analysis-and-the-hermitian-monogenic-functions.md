@@ -59,7 +59,7 @@ f_j = \tfrac12\bigl(e_{2j-1}+i\,e_{2j}\bigr) , \qquad
 f_j^{*} = -\tfrac12\bigl(e_{2j-1}-i\,e_{2j}\bigr) , \qquad j=1,\dots,n .
 $$
 
-**Proposition (the anticommutation relations).** The Witt basis consists of **isotropic** elements
+**Proposition (the anticommutation relations).** The Witt basis consists of **null** elements
 that pair to the identity:
 
 $$
@@ -102,7 +102,7 @@ $$
 \{\partial/\partial\underline z,\partial/\partial\bar z\} = \tfrac14\,\Delta_{2n}\;} .
 $$
 
-Moreover each operator is isotropic,
+Moreover each operator is null,
 
 $$
 \boxed{\;(\partial/\partial\underline z)^2 = 0 , \qquad (\partial/\partial\bar z)^2 = 0\;} ,
@@ -231,10 +231,10 @@ the four-operator quaternionic theory.
 ## Summary
 
 In $\mathbb{R}^{2n}$ read as $\mathbb{C}^n$, with $z_j=x_{2j-1}+ix_{2j}$, the Witt basis
-$f_j=\tfrac12(e_{2j-1}+ie_{2j})$, $f_j^{*}=-\tfrac12(e_{2j-1}-ie_{2j})$ consists of isotropic
+$f_j=\tfrac12(e_{2j-1}+ie_{2j})$, $f_j^{*}=-\tfrac12(e_{2j-1}-ie_{2j})$ consists of null
 elements with $\{f_j,f_k^{*}\}=\delta_{jk}$ and all other anticommutators zero. The **Hermitian
 Dirac operators** $\partial/\partial\underline z=\sum_jf_j\partial/\partial z_j$ and
-$\partial/\partial\bar z=\sum_jf_j^{*}\partial/\partial\bar z_j$ are isotropic,
+$\partial/\partial\bar z=\sum_jf_j^{*}\partial/\partial\bar z_j$ are null,
 $(\partial/\partial\underline z)^2=(\partial/\partial\bar z)^2=0$, and satisfy
 $\{\partial/\partial\underline z,\partial/\partial\bar z\}=\tfrac14\Delta_{2n}$; the Euclidean operator splits
 as $D=2(\partial/\partial\underline z-\partial/\partial\bar z)$. A function is **Hermitian monogenic** when both
@@ -261,7 +261,7 @@ Analysis*.
 | $f_j^{*}=-\tfrac12(e_{2j-1}-ie_{2j})$ | Witt basis, $(0,1)$ part; $\{f_j,f_k^{*}\}=\delta_{jk}$ |
 | $\partial/\partial\underline z=\sum_jf_j\partial/\partial z_j$ | Hermitian Dirac operator, $(1,0)$ |
 | $\partial/\partial\bar z=\sum_jf_j^*\partial/\partial\bar z_j$ | Hermitian Dirac operator, $(0,1)$ |
-| $(\partial/\partial\underline z)^2=(\partial/\partial\bar z)^2=0$, $\{\partial/\partial\underline z,\partial/\partial\bar z\}=\tfrac14\Delta_{2n}$ | Isotropy and the split of the Laplacian |
+| $(\partial/\partial\underline z)^2=(\partial/\partial\bar z)^2=0$, $\{\partial/\partial\underline z,\partial/\partial\bar z\}=\tfrac14\Delta_{2n}$ | Null directions and the split of the Laplacian |
 | $D=2(\partial/\partial\underline z-\partial/\partial\bar z)$ | Splitting of the Euclidean operator |
 | $\partial/\partial\underline z\,f=\partial/\partial\bar z\,f=0$ | Hermitian monogenicity |
 | $\mathrm{U}(n)$ | Invariance group of the pair |

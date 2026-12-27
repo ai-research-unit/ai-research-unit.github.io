@@ -71,7 +71,7 @@ Hamilton's word for a unit quaternion is a **versor**, from the Latin *versari*,
 
 **Definition.** A **right versor** is a versor of angle $\pi/2$, that is a unit vector of $\operatorname{Im}\mathbb{H}$; the right versors are exactly the unit square roots of $-1$, and they form the sphere $S^2\subset\operatorname{Im}\mathbb{H}$ of *Quaternion Roots of Minus One*.
 
-**Remark (two senses of the word).** This is Hamilton's sense of *versor*. In the Clifford vocabulary of Part II (*Versors, Rotors and the Two-Sided Action with Signed Inner Conjugation*) a versor is any product of non-isotropic vectors, of either parity; in the three-dimensional Euclidean case $\mathrm{Cl}_{3,0}$ Hamilton's versors are exactly the even versors of Clifford norm one, which that vocabulary calls rotors, while the odd versors are the unit vectors acting as reflections. The corpus keeps *versor* for the Clifford sense and *rotor* for the even norm-one one, so the word is used here in the historical sense only.
+**Remark (two senses of the word).** This is Hamilton's sense of *versor*. In the Clifford vocabulary of Part II (*Versors, Rotors and the Two-Sided Action with Signed Inner Conjugation*) a versor is any product of non-null vectors, of either parity; in the three-dimensional Euclidean case $\mathrm{Cl}_{3,0}$ Hamilton's versors are exactly the even versors of Clifford norm one, which that vocabulary calls rotors, while the odd versors are the unit vectors acting as reflections. The corpus keeps *versor* for the Clifford sense and *rotor* for the even norm-one one, so the word is used here in the historical sense only.
 
 ### The Group $\mathrm{SU}(2)$
 

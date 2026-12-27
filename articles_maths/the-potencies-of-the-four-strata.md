@@ -4,11 +4,11 @@
 
 This article develops the notion of **potency** in the biquaternion algebra in general. The shapes that give the potencies their names — the nilpotent, the idempotent and the unipotent — are introduced one at a time, in the order in which they arise from the square; the potencies themselves are then assigned to the elements.
 
-Only after the general vocabulary is in place does the article apply it to the four strata of regularity and radiality, introduced in *Introduction to the Four Strata of Regularity and Radiality*. The theorem of §*The Potency of Each Stratum* proves that each stratum is exactly one potency class, and hence that every element has exactly one potency.
+Only after the general vocabulary is in place does the article apply it to the four strata of n-regularity and radiality, introduced in *Introduction to the Four Strata of N-Regularity and Radiality*. The theorem of §*The Potency of Each Stratum* proves that each stratum is exactly one potency class, and hence that every element has exactly one potency.
 
-The individual conditions are *Introduction to the Four Strata of Regularity and Radiality* and *The Spectrum of a Biquaternion*; the comparison of the two conditions is *Introduction to the Four Strata of Regularity and Radiality*; the shapes themselves are treated in *The Square Roots of Zero in the Biquaternion Algebra*, *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One* and *The Regular Non-Radial Stratum: Scaled Unipotent Elements*.
+The individual conditions are *Introduction to the Four Strata of N-Regularity and Radiality* and *The Spectrum of a Biquaternion*; the comparison of the two conditions is *Introduction to the Four Strata of N-Regularity and Radiality*; the shapes themselves are treated in *The Square Roots of Zero in the Biquaternion Algebra*, *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One* and *The N-Regular Non-Radial Stratum: Scaled Unipotent Elements*.
 
-**Conventions.** Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternionic conjugation is ${}^{\natural}$, the norm is $N=\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q=Q_t^2+B^2$, the vector square is $B^2=Q_x^2+Q_y^2+Q_z^2$, the null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$. The product is the plain product unless stated otherwise, and $\mathbb{C}^\times=\mathbb{C}\setminus\{0\}$.
+**Conventions.** Throughout, $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_x\vec e_y=\vec e_z$, $\vec e_k^2=-e_t$, and $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$. The quaternionic conjugation is ${}^{\natural}$, the norm is $N=\langle\tilde Q\rangle_{\natural}=\tilde Q^{\natural}\tilde Q=Q_t^2+B^2$, the vector square is $B^2=Q_x^2+Q_y^2+Q_z^2$, the N-null cone is $\mathcal N=\{N=0\}$ and the non-radial cone is $\mathcal S=\{B^2=0\}$. The product is the plain product unless stated otherwise, and $\mathbb{C}^\times=\mathbb{C}\setminus\{0\}$.
 
 ## Potency
 
@@ -173,12 +173,12 @@ Applied to the four strata: the elements of $\Sigma_{11}$ are apotent, the eleme
 
 ## Further Reading
 
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two conditions, the two cones and the four strata.
-- [The Regular Radial Stratum: Apotent Elements](the-regular-radial-stratum-apotent-elements.html), for the apotent stratum $\Sigma_{11}$.
-- [The Regular Non-Radial Stratum: Scaled Unipotent Elements](the-regular-non-radial-stratum-scaled-unipotent-elements.html), for the scaled unipotent stratum $\Sigma_{10}$.
-- [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html), for the scaled idempotent stratum $\Sigma_{01}$.
-- [The Non-Regular Non-Radial Stratum: Nilpotent Elements](the-non-regular-non-radial-stratum-nilpotent-elements.html), for the nilpotent stratum $\Sigma_{00}$.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the norm and the null cone.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the two conditions, the two cones and the four strata.
+- [The N-Regular Radial Stratum: Apotent Elements](the-n-regular-radial-stratum-apotent-elements.html), for the apotent stratum $\Sigma_{11}$.
+- [The N-Regular Non-Radial Stratum: Scaled Unipotent Elements](the-n-regular-non-radial-stratum-scaled-unipotent-elements.html), for the scaled unipotent stratum $\Sigma_{10}$.
+- [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html), for the scaled idempotent stratum $\Sigma_{01}$.
+- [The N-Null Non-Radial Stratum: Nilpotent Elements](the-n-null-non-radial-stratum-nilpotent-elements.html), for the nilpotent stratum $\Sigma_{00}$.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the norm and the N-null cone.
 - [The Spectrum](the-spectrum-of-a-biquaternion.html), for the discriminant and the non-radial cone.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the nilpotent shape.
 - [The Two Idempotents of a Root of One](the-two-idempotents-of-a-root-of-one.html), for the idempotent shape.

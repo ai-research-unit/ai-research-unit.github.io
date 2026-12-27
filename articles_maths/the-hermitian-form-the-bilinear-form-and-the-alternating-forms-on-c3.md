@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article fixes the three coordinate form families on the complex three-dimensional space: the standard Hermitian form $H$, the standard symmetric complex-bilinear form $B$, and the space $\Lambda^{2}(\mathbb{C}^{3})^{*}$ of alternating complex-bilinear forms. It computes their matrices, their symmetries, their behaviour under the complex structure $J$, the action of the Hodge star through the volume form, and the isotropic cone of $B$.
+This article fixes the three coordinate form families on the complex three-dimensional space: the standard Hermitian form $H$, the standard symmetric complex-bilinear form $B$, and the space $\Lambda^{2}(\mathbb{C}^{3})^{*}$ of alternating complex-bilinear forms. It computes their matrices, their symmetries, their behaviour under the complex structure $J$, the action of the Hodge star through the volume form, and the null cone of $B$.
 
 The space and the basis are *The Complex Three-Dimensional Space*; the operator $J$ is *The Complex Structure $J$ on $\mathbb{C}^{3}$*. The general theory is *The Sesquilinear Forms on $\mathbb{C}^{3}$*, *The Bilinear Form* and *The Exterior Algebra*; the real and imaginary parts are *The Realification of $\mathbb{C}^{3}$*. The counterparts in the other dimensions are *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{4}$* and *The Three Canonical Forms on $\mathbb{C}^{2}$*.
 
@@ -53,7 +53,7 @@ In particular $J$ is skew-Hermitian for $H$: $H(JQ,R)=-H(Q,JR)$.
 
 ## The Standard Bilinear Form
 
-**The standard bilinear form $B(Q,R)=\sum_j Q_jR_j$ is symmetric and nondegenerate with identity matrix; its isotropic cone is a smooth quadric in $\mathbb{C}^{3}$ whose image in $\mathbb{CP}^{2}$ is a smooth conic.**
+**The standard bilinear form $B(Q,R)=\sum_j Q_jR_j$ is symmetric and nondegenerate with identity matrix; its null cone is a smooth quadric in $\mathbb{C}^{3}$ whose image in $\mathbb{CP}^{2}$ is a smooth conic.**
 
 **Definition.** The **standard bilinear form** is
 $$
@@ -69,7 +69,7 @@ Thus $J$ is $B$-skew-adjoint, and $B$ is anti-invariant under the complex struct
 
 *Proof.* $B(iQ,R)=iB(Q,R)$; $B(Q,iR)=iB(Q,R)$; $B(iQ,iR)=i^2B(Q,R)=-B(Q,R)$.
 
-**Proposition (the isotropic cone).** The isotropic cone of $B$ is
+**Proposition (the null cone).** The null cone of $B$ is
 $$
 \{Q\neq0:B(Q,Q)=Q_1^2+Q_2^2+Q_3^2=0\}.
 $$
@@ -123,7 +123,7 @@ The space $\Lambda^{2}(\mathbb{C}^{3})^{*}$ is therefore identified with $(\math
 
 - The form spaces have dimensions $9$ (sesquilinear), $9$ (bilinear), $3$ (alternating), and the Hermitian forms have real dimension $9$.
 - $H$ is positive definite with Gram matrix $I_3$, is invariant under $\mathrm{U}(3)$, and $J$ is $H$-skew-Hermitian.
-- $B$ is symmetric nondegenerate with Gram matrix $I_3$, has isotropic cone the smooth quadric $Q_1^2+Q_2^2+Q_3^2=0$, and is invariant under $\mathrm{O}(3,\mathbb{C})$.
+- $B$ is symmetric nondegenerate with Gram matrix $I_3$, has null cone the smooth quadric $Q_1^2+Q_2^2+Q_3^2=0$, and is invariant under $\mathrm{O}(3,\mathbb{C})$.
 - $\Lambda^{2}(\mathbb{C}^{3})^{*}$ has complex dimension $3$; the Hodge star identifies it with $(\mathbb{C}^{3})^{*}$ and with $\mathbb{C}^{3}$; there is no Pfaffian, and every alternating form on $\mathbb{C}^{3}$ is degenerate.
 
 ## Summary of Notation

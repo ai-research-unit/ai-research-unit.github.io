@@ -264,7 +264,7 @@ $$
 | $E_{12}=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ | $e_1,\ e_2^{\mathsf T}$ | $0$ | $0$ | the shift that sends $e_2$ to $e_1$ and kills $e_1$ |
 | $E_{21}=\begin{pmatrix}0&0\\1&0\end{pmatrix}$ | $e_2,\ e_1^{\mathsf T}$ | $0$ | $0$ | the other shift |
 | $P=\begin{pmatrix}1&1\\1&1\end{pmatrix}$ | $(1,1),\ (1,1)$ | $2$ | $2P$ | the diagonal projector, doubled |
-| $K=\begin{pmatrix}1&i\\ i&-1\end{pmatrix}$ | $(1,i),\ (1,i)$ | $0$ | $0$ | the isotropic nilpotent, symmetric and of square zero |
+| $K=\begin{pmatrix}1&i\\ i&-1\end{pmatrix}$ | $(1,i),\ (1,i)$ | $0$ | $0$ | the null nilpotent, symmetric and of square zero |
 | $\pi=\tfrac12\begin{pmatrix}1&-i\\ i&1\end{pmatrix}$ | $\tfrac{1}{\sqrt2}(1,i),\ \tfrac{1}{\sqrt2}(1,-i)$ | $1$ | $\pi$ | the Hermitian projector onto the line $\mathbb{C}(1,i)$ |
 | $\tfrac12\begin{pmatrix}1&i\\-i&1\end{pmatrix}$ | $\tfrac{1}{\sqrt2}(1,-i),\ \tfrac{1}{\sqrt2}(1,i)$ | $1$ | itself | the complementary Hermitian projector |
 | $T=\begin{pmatrix}2&1-i\\ 2i&1+i\end{pmatrix}$ | $(1,i),\ (2,1-i)$ | $3+i$ | $(3+i)T$ | the worked member of §*The Two Operator Loci* |
@@ -274,7 +274,7 @@ $$
 
 **Every entry of the table is checked by the proposition above.** For $K$ the two rows are $(1,i)$ and $(i,-1)=i(1,i)$, the two columns are $(1,i)$ and $(i,-1)$, and the trace is $1+(-1)=0$; for $\pi$ the trace is one and the matrix is Hermitian, so $\pi^{2}=\pi$ is the projection property itself. **The two entries $E_{12}$ and $K$ have square zero and the four entries $E_{11}$, $E_{22}$, $P/2$ and $\pi$ have square themselves**, and no other type occurs.
 
-**The two nilpotents of the table are not the same nilpotent.** $E_{12}$ has image $\mathbb{C}e_1$ and kernel $\mathbb{C}e_1$, equal lines and non-isotropic; $K$ has image and kernel the isotropic line $\mathbb{C}(1,i)$. **Both are of length one and both have square zero, and they are distinguished by the form $B$ and by nothing in the matrix**: $e_1^{\mathsf T}e_1=1$ and $(1,i)^{\mathsf T}(1,i)=0$.
+**The two nilpotents of the table are not the same nilpotent.** $E_{12}$ has image $\mathbb{C}e_1$ and kernel $\mathbb{C}e_1$, equal lines and non-null; $K$ has image and kernel the null line $\mathbb{C}(1,i)$. **Both are of length one and both have square zero, and they are distinguished by the form $B$ and by nothing in the matrix**: $e_1^{\mathsf T}e_1=1$ and $(1,i)^{\mathsf T}(1,i)=0$.
 
 ### The Scalar That Decides
 
@@ -396,7 +396,7 @@ evaluated at an arbitrary $v$ gives $\lambda(v)a+\mu(v)b=0$, hence $\lambda(v)=\
 
 **The smallest member of length two is the difference of two projectors, and the two projectors are Hermitian.**
 
-**Proposition (the spectral pair of $J_2$).** The eigenvalues of $J_2$ are $i$ and $-i$, on the isotropic lines $\mathbb{C}(1,i)$ and $\mathbb{C}(1,-i)$, and the spectral members are
+**Proposition (the spectral pair of $J_2$).** The eigenvalues of $J_2$ are $i$ and $-i$, on the null lines $\mathbb{C}(1,i)$ and $\mathbb{C}(1,-i)$, and the spectral members are
 $$
 \pi=\tfrac12\begin{pmatrix}1&-i\\ i&1\end{pmatrix},\qquad
 I_2-\pi=\tfrac12\begin{pmatrix}1&i\\-i&1\end{pmatrix},
@@ -418,7 +418,7 @@ $$
 |---|---|---|---|
 | $E_{11}$ | $\mathbb{C}e_2$ | $\mathbb{C}e_1$ | transverse, disjoint |
 | $E_{12}$ | $\mathbb{C}e_1$ | $\mathbb{C}e_1$ | equal |
-| $K$ | $\mathbb{C}(1,i)$ | $\mathbb{C}(1,i)$ | equal, and isotropic |
+| $K$ | $\mathbb{C}(1,i)$ | $\mathbb{C}(1,i)$ | equal, and null |
 | $\pi$ | $\mathbb{C}(1,-i)$ | $\mathbb{C}(1,i)$ | orthogonal, $\ker\pi=(\operatorname{im}\pi)^{\perp}$ |
 | $T$ | $\ker(2,1-i)$ | $\mathbb{C}(1,i)$ | transverse, $\digamma_{\mathrm{map}}(u)=3+i\neq0$ |
 | $I_2$, $J_2$, $N$ | $\{0\}$ | $V$ | no line at all |
@@ -579,7 +579,7 @@ The carrier is the module $V=\mathbb{C}^{2}$, and there is no product on it, so 
 
 The composition is $L_{u}R_{\digamma_{\mathrm{map}}}L_{u'}R_{\digamma_{\mathrm{map}}'}=\digamma_{\mathrm{map}}(u')L_{u}R_{\digamma_{\mathrm{map}}'}$, with powers $\digamma_{\mathrm{map}}(u)^{n-1}L_{u}R_{\digamma_{\mathrm{map}}}$; the member is nilpotent exactly when $\digamma_{\mathrm{map}}(u)=0$ and idempotent exactly when $\digamma_{\mathrm{map}}(u)=1$; the trace is $\digamma_{\mathrm{map}}(u)$, the determinant is zero, and the Cayley–Hamilton identity is $T^{2}=\digamma_{\mathrm{map}}(u)T$. The family is a semigroup with zero and without identity, and no member is invertible. The length is the rank, with the values $0,1,2$: zero for the zero matrix, one on the cone, two on the complement, and two for the identity. The two ranks, of the operator and of its coefficient array, coincide identically here, in contrast with the algebra pairs, where the operator basis is $L_{e_\mu}R_{e_\nu}$ and the two separate.
 
-**The gallery of §*The Gallery of Members* is the whole of the length formula at this size.** A member is a column, a row and the single scalar $\digamma_{\mathrm{map}}(u)$: the scalar zero gives the nilpotents, of which $E_{12}$ has kernel equal to image and $K=\begin{pmatrix}1&i\\ i&-1\end{pmatrix}$ has kernel and image the isotropic line; the scalar one gives the four projectors $E_{11}$, $E_{22}$, $\frac12 P$ and $\pi=\frac12\begin{pmatrix}1&-i\\ i&1\end{pmatrix}$; and the general scalar gives the member up to the projectors. **The Hermitian members of length one are the real multiples of $uu^{\dagger}$ and none is indefinite**, so $\sigma_3$ sits in the length-two stratum; and every length-two member has the two canonical splits $M=\sum_j c_je_j^{\mathsf T}=\sum_k e_k\rho_k^{\mathsf T}$, which for $J_2$ become the spectral pair $J_2=i\pi-i(I_2-\pi)$.
+**The gallery of §*The Gallery of Members* is the whole of the length formula at this size.** A member is a column, a row and the single scalar $\digamma_{\mathrm{map}}(u)$: the scalar zero gives the nilpotents, of which $E_{12}$ has kernel equal to image and $K=\begin{pmatrix}1&i\\ i&-1\end{pmatrix}$ has kernel and image the null line; the scalar one gives the four projectors $E_{11}$, $E_{22}$, $\frac12 P$ and $\pi=\frac12\begin{pmatrix}1&-i\\ i&1\end{pmatrix}$; and the general scalar gives the member up to the projectors. **The Hermitian members of length one are the real multiples of $uu^{\dagger}$ and none is indefinite**, so $\sigma_3$ sits in the length-two stratum; and every length-two member has the two canonical splits $M=\sum_j c_je_j^{\mathsf T}=\sum_k e_k\rho_k^{\mathsf T}$, which for $J_2$ become the spectral pair $J_2=i\pi-i(I_2-\pi)$.
 
 Two rank-one families live in the ambient: the bilinear cone, of complex dimension three, with two rulings and fibres $\mathbb{C}^{\times}$, and the Hermitian cone $uu^{\dagger}$, of real dimension three, with one ruling, fibres $S^{1}$, and the future light cone $t^{2}-\lvert\vec x\rvert^{2}=0$, $t\ge0$ in the Pauli coordinates; the second is the fixed locus of the dagger in the first, up to real scale. The transpose adjoint swaps the slots and its fixed locus is the symmetric cone $c\,uu^{\mathsf T}$; the dagger's fixed locus is the Hermitian cone; no nonzero member of the cone is anti-self-adjoint, and no nonzero member is an isometry. Four units are needed and two do not suffice: the four matrix units $E_{jk}=L_{e_j}R_{\epsilon^{k}}$ are a basis of the operator space, and two matrices with complex coefficients span a plane through $I_2$, of complex dimension two, which is never the rank-one locus. **The pair buys the parametrisation, the single criterion, the composition rule, the length and the comparison of the two cones, and it pays with the identity, the inverses, the isometries and the ladder $1,4,7,16$.**
 

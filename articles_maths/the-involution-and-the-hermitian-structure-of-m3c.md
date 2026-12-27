@@ -12,7 +12,7 @@ $$
 $$
 is a positive definite Hermitian inner product. This is the form that is used throughout the category; it is not the complex bilinear trace pairing $\operatorname{tr}(AB)$ of *The Element, the Coordinates and the Trace of $M_3(\mathbb{C})$*, which is indefinite.
 
-The article defines the involution and its three distinguished sets, proves the decomposition into Hermitian and anti-Hermitian parts, establishes the positive definiteness of the trace form and the Frobenius norm, identifies the real forms $\mathfrak{u}(3)$ and $\mathfrak{su}(3)$, and compares the definite form with the null cone of the biquaternion algebra. The comparison is the reason for the article: the biquaternion algebra has a quadratic form with nonzero isotropic vectors, while $M_{3}(\mathbb{C})$ with the Hermitian trace form has none. The singular set $\det A=0$ is not a null cone; it is a complex hypersurface of real codimension two, treated in *The Forms, the Norms and the Singular Set of $M_3(\mathbb{C})$*.
+The article defines the involution and its three distinguished sets, proves the decomposition into Hermitian and anti-Hermitian parts, establishes the positive definiteness of the trace form and the Frobenius norm, identifies the real forms $\mathfrak{u}(3)$ and $\mathfrak{su}(3)$, and compares the definite form with the null cone of the biquaternion algebra. The comparison is the reason for the article: the biquaternion algebra has a quadratic form with nonzero null vectors, while $M_{3}(\mathbb{C})$ with the Hermitian trace form has none. The singular set $\det A=0$ is not a null cone; it is a complex hypersurface of real codimension two, treated in *The Forms, the Norms and the Singular Set of $M_3(\mathbb{C})$*.
 
 The construction is root-first. The matrix units $E_{ij}$ are those of *The Matrix Algebra $M_{3}(\mathbb{C})$*; the involution acts on them by $E_{ij}^{*}=E_{ji}$, and the standard root $H_{0}=\operatorname{diag}(1,\omega,\omega^{2})$ is $*$-unitary, because its eigenvalues have modulus one. The Hermitian structure is compatible with the frame but does not depend on it.
 
@@ -105,11 +105,11 @@ $$
 $$
 which is a sum of nonnegative real numbers and vanishes only when every entry is zero. The norm is the square root of the form.
 
-**The only isotropic vector.** The form is definite, so the set of isotropic vectors is
+**The only null vector.** The form is definite, so the set of null vectors is
 $$
 \{A:\langle A,A\rangle=0\}=\{0\}.
 $$
-There is no nonzero null vector and no null cone. This is the decisive difference from the biquaternion algebra, whose quadratic form has nonzero isotropic vectors.
+There is no nonzero null vector and no null cone. This is the decisive difference from the biquaternion algebra, whose quadratic form has nonzero null vectors.
 
 **The real and imaginary parts.** The real part of the Hermitian form is the Euclidean inner product of the $18$ real coordinates:
 $$
@@ -181,17 +181,17 @@ is anti-Hermitian, $K^{*}=-K$; its eigenvalues are $i$ times the eigenvalues of 
 
 The first is a real algebra; the second and third are real Lie algebras; the fourth is a real vector space, not closed under multiplication. The $*$-unitary group $U(3)$ is the compact real form of $GL_{3}(\mathbb{C})$, and $SU(3)$ is the compact real form of $SL_{3}(\mathbb{C})$.
 
-**The biquaternion comparison.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries a quadratic form with nonzero isotropic vectors. For example, in the basis $e_{t},\vec e_{x},\vec e_{y},\vec e_{z}$,
+**The biquaternion comparison.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ carries a quadratic form with nonzero null vectors. For example, in the basis $e_{t},\vec e_{x},\vec e_{y},\vec e_{z}$,
 $$
 (e_{t}+i\vec e_{x})(e_{t}-i\vec e_{x})=e_{t}^{2}+\vec e_{x}^{2}=1-1=0,
 $$
-so the vector $e_{t}+i\vec e_{x}$ is nonzero and isotropic. The null cone of $\mathbb{B}$ is a genuine cone with a nonzero link, and the zero divisors of $\mathbb{B}$ are exactly the isotropic vectors for the form.
+so the vector $e_{t}+i\vec e_{x}$ is nonzero and null. The null cone of $\mathbb{B}$ is a genuine cone with a nonzero link, and the zero divisors of $\mathbb{B}$ are exactly the null vectors for the form.
 
-In $M_{3}(\mathbb{C})$ with the Hermitian trace form, no such vector exists: $\langle A,A\rangle=0$ implies $A=0$. The zero divisors of $M_{3}$ (the singular matrices) are not the isotropic vectors of the form; the determinant is not the norm. The singular set
+In $M_{3}(\mathbb{C})$ with the Hermitian trace form, no such vector exists: $\langle A,A\rangle=0$ implies $A=0$. The zero divisors of $M_{3}$ (the singular matrices) are not the null vectors of the form; the determinant is not the norm. The singular set
 $$
 \{A:\det A=0\}
 $$
-is a complex hypersurface, of real codimension two in the real $18$-dimensional algebra, not a cone over a positive definite form. The difference is structural: the biquaternion quadratic form is indefinite and has isotropic vectors; the $M_{3}$ Hermitian form is positive definite by construction, and its isotropic set is a point.
+is a complex hypersurface, of real codimension two in the real $18$-dimensional algebra, not a cone over a positive definite form. The difference is structural: the biquaternion quadratic form is indefinite and has null vectors; the $M_{3}$ Hermitian form is positive definite by construction, and its null set is a point.
 
 **Why the trace form is definite.** The definiteness is the statement $\operatorname{tr}(A^{*}A)=\sum|a_{ij}|^{2}$. It is the sum of the squared moduli of the nine complex entries, hence a positive real number for every nonzero $A$. The form is the Euclidean form on $\mathbb{C}^{9}$ read in the matrix coordinates; it is the natural positive definite form of the algebra as a complex vector space. The determinant and the trace are different invariants; neither is the norm.
 
@@ -219,7 +219,7 @@ $$
 \boxed{\;\langle A,B\rangle=\operatorname{tr}(A^{*}B),\qquad
 \langle A,A\rangle=\sum_{i,j}|a_{ij}|^{2}>0\quad(A\neq0).\;}
 $$
-It is positive definite, with Frobenius norm $\langle A\rangle_*^{1/2}=\sqrt{\operatorname{tr}(A^{*}A)}$, and its only isotropic vector is $0$. There is no null cone.
+It is positive definite, with Frobenius norm $\langle A\rangle_*^{1/2}=\sqrt{\operatorname{tr}(A^{*}A)}$, and its only null vector is $0$. There is no null cone.
 
 The Hermitian spectral theorem gives $H=U\Lambda U^{*}$ with $\Lambda$ real diagonal and $U$ $*$-unitary; the eigenvalues of a Hermitian matrix are real, and the positive definite cone is the set of Hermitian matrices with positive eigenvalues.
 
@@ -232,7 +232,7 @@ The Hermitian spectral theorem gives $H=U\Lambda U^{*}$ with $\Lambda$ real diag
 | $\mathfrak{su}(3)$ dimension | $8$ |
 | $U(3)$ dimension | $9$ |
 | $SU(3)$ dimension | $8$ |
-| Isotropic vectors of $\operatorname{tr}(A^{*}B)$ | $0$ only |
+| Null vectors of $\operatorname{tr}(A^{*}B)$ | $0$ only |
 | Null cone | none |
 | Singular set $\det=0$ | real codimension $2$ |
 

@@ -165,7 +165,7 @@ Thus integration along a fibre is not a reconstruction but an **evaluation**: fo
 
 ### The Nilpotent Direction
 
-The nilpotence of $\varepsilon$ makes the fibre direction **totally isotropic** for integration. Let $\sigma_1$ and $\sigma_2$ be two segments in the same fibre. By the evaluation theorem the inner integral is a constant multiple of $\varepsilon$, say $\int_{\sigma_1} f\,dQ = C\varepsilon$, and integrating that constant along $\sigma_2$ multiplies it by a further fibre increment $dQ = \varepsilon\,dt$, producing $\varepsilon^2 = 0$:
+The nilpotence of $\varepsilon$ makes the fibre direction **totally null** for integration. Let $\sigma_1$ and $\sigma_2$ be two segments in the same fibre. By the evaluation theorem the inner integral is a constant multiple of $\varepsilon$, say $\int_{\sigma_1} f\,dQ = C\varepsilon$, and integrating that constant along $\sigma_2$ multiplies it by a further fibre increment $dQ = \varepsilon\,dt$, producing $\varepsilon^2 = 0$:
 
 $$
 \int_{\sigma_2}\Bigl(\int_{\sigma_1} f\,dQ\Bigr) dQ = C\varepsilon\int_{\sigma_2} dQ = C\varepsilon\cdot(b_2 - b_1)\varepsilon = 0.
@@ -534,7 +534,7 @@ $$
 \int_\gamma f\,dQ = \int_\gamma u\,dq + \varepsilon\Bigl(\int_\gamma u\,dq' + \int_\gamma v\,dq\Bigr),
 $$
 
-which reduces a dual integral to a pair of real line integrals, with the real part seen only through $u\,dq$ and the infinitesimal part through both $u$ and $v$. Integration along a **fibre** — a coset of the maximal ideal — evaluates the real part, $\int_\sigma f\,dQ = (b_1-b_0)\operatorname{Re}f(q_0)\varepsilon$, and is blind to the infinitesimal part; the nilpotent direction is totally isotropic, so iterated fibre integration vanishes.
+which reduces a dual integral to a pair of real line integrals, with the real part seen only through $u\,dq$ and the infinitesimal part through both $u$ and $v$. Integration along a **fibre** — a coset of the maximal ideal — evaluates the real part, $\int_\sigma f\,dQ = (b_1-b_0)\operatorname{Re}f(q_0)\varepsilon$, and is blind to the infinitesimal part; the nilpotent direction is totally null, so iterated fibre integration vanishes.
 
 The form $f\,dQ$ is **closed** exactly when $f$ is **dual differentiable**, that is when $u_{q'} = 0$ and $v_{q'} = u_q$; equivalently $\partial/\partial\bar Q f = 0$. Consequently the **Cauchy–Goursat theorem** $\oint_\gamma f\,dQ = 0$ holds on every domain, and every differentiable function has an explicit primitive; the theorem is nevertheless **soft**, because it excludes nothing and its truth is the existence of the primitive rather than a property of the domain. A **rectangle criterion** characterises the continuous densities that are derivatives of dual differentiable functions — one step short of differentiability itself, since that class is not closed under differentiation — and the conjugate $\bar Q$ supplies the detector $\oint_\gamma \bar Q\,dQ = 2\operatorname{Area}(\gamma)\varepsilon$.
 

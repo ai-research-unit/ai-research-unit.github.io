@@ -193,7 +193,7 @@ The transcriptions are 6, 13, 14 and 21 — one in the state layer and three in 
 
 8. The condensate's thermodynamics. Whether the $T\to0$ limit of the two-fluid model is the only pure-state limit, and whether a pure state can carry a pressure without a temperature, is stated in [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html) as a limit and not as a theorem.
 
-9. The quantum potential's thermodynamic reading. [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) gives five negatives — no temperature, no free energy, either sign, anisotropic, second derivatives — and whether any of them can be lifted is open.
+9. The quantum potential's thermodynamic reading. [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) gives five negatives — no temperature, no free energy, either sign, null-free, second derivatives — and whether any of them can be lifted is open.
 
 10. The shelf. The second modular-Hamiltonian article's placement, which the ledger records and does not change.
 

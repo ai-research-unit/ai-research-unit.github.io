@@ -277,7 +277,7 @@ $$
 \chi_M(X)=(X^2+B^2)^2,
 $$
 
-with eigenvalues $iB$ and $-iB$, each of multiplicity two, where $B$ is either square root of $B^2$. The rank is $4$ when $B^2\neq0$, is $2$ on the isotropic cone $B^2=0$ away from the origin, and is $0$ at the origin.
+with eigenvalues $iB$ and $-iB$, each of multiplicity two, where $B$ is either square root of $B^2$. The rank is $4$ when $B^2\neq0$, is $2$ on the N-null cone $B^2=0$ away from the origin, and is $0$ at the origin.
 
 The right matrix $R_{\mathrm{axf}}(\tilde Q)$ is traceless and complex antisymmetric on a pure vector and is $Q_t\mathrm I_4$ on the centre; it has the same trace, determinant, characteristic polynomial, eigenvalues and rank. The scalar condition defines the centre exactly inside either image; the traceless condition defines the vector subspace only inside the images $\mathbb{B}_L$ and $\mathbb{B}_R$, since the ambient $M_4(\mathbb{C})$ has a much larger traceless subspace.
 
@@ -303,7 +303,7 @@ A=
 \end{pmatrix},
 $$
 
-with trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$. The rank is $2$ when $B^2\neq0$, $1$ on the isotropic cone $B^2=0$ away from the origin, and $0$ at the origin. The condition $\operatorname{tr}A=0$ is exact on all of $M_2(\mathbb{C})$, since the traceless $2\times2$ matrices have complex dimension three, hence real dimension six. The real basis is
+with trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$. The rank is $2$ when $B^2\neq0$, $1$ on the N-null cone $B^2=0$ away from the origin, and $0$ at the origin. The condition $\operatorname{tr}A=0$ is exact on all of $M_2(\mathbb{C})$, since the traceless $2\times2$ matrices have complex dimension three, hence real dimension six. The real basis is
 
 $$
 \vec e_x\mapsto-i\sigma_1,\quad
@@ -346,7 +346,7 @@ A&0\\0&A
 \end{pmatrix}.
 $$
 
-The block has trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$; the full matrix has trace $0$, determinant $(B^2)^2$, characteristic polynomial $(X^2+B^2)^2$ and eigenvalues $iB,-iB$ each twice. The rank is $4$ when $B^2\neq0$, $2$ on the isotropic cone away from the origin, and $0$ at the origin.
+The block has trace $0$, determinant $B^2$, characteristic polynomial $X^2+B^2$ and eigenvalues $iB,-iB$; the full matrix has trace $0$, determinant $(B^2)^2$, characteristic polynomial $(X^2+B^2)^2$ and eigenvalues $iB,-iB$ each twice. The rank is $4$ when $B^2\neq0$, $2$ on the N-null cone away from the origin, and $0$ at the origin.
 
 The right matrix is $A^{\mathsf T}\otimes\mathrm I_2$. The transpose of a traceless matrix is traceless, and the scalar matrix is unchanged, so the right matrix satisfies the same conditions and has the same invariants. As in the axis-free frame, the traceless condition is exact only inside the matrix image $\mathbb{B}_R$.
 
@@ -455,7 +455,7 @@ $$
 
 The single entry $(1)$ and the pair $(g,\sigma)$ carry the same information, the second being the first with its real and imaginary parts separated; the two real parts have inertias $(1,1)$ and $(2,0)$, which the complex matrix cannot show. The alternating form $\omega$ is non-degenerate, of rank $2$, and on the pair of real basis vectors it takes the value $\omega(e_t,ie_t)=-1$.
 
-**The null set of each of the four on the centre is the origin alone.** The two bilinear forms vanish when $A^{2}=0$, and the centre has no zero divisors, so $A=0$; the two sesquilinear forms vanish when $\lvert A\rvert^{2}=0$, which is again $A=0$. The ambient null sets, the complex cone of the plain form and the zero-divisor cone of the quaternionic form, meet the centre in the origin alone.
+**The null set of each of the four on the centre is the origin alone.** The two bilinear forms vanish when $A^{2}=0$, and the centre has no zero divisors, so $A=0$; the two sesquilinear forms vanish when $\lvert A\rvert^{2}=0$, which is again $A=0$. The ambient N-null sets, the complex cone of the plain form and the zero-divisor cone of the quaternionic form, meet the centre in the origin alone.
 
 #### The Four Algebraic Norms
 
@@ -466,7 +466,7 @@ $$
 \langle\tilde Q\rangle_{*}=\langle\tilde Q\rangle_{\natural*}=\lvert A\rvert^{2}.
 $$
 
-The two bilinear norms coincide and are the complex square; the two sesquilinear norms coincide and are the modulus square. Their inertias over $\mathbb{R}$ are $(1,1)$ and $(2,0)$ respectively, the same as the real parts of the forms. The norm $\langle\cdot\rangle_{*}$ is definite and $\langle\cdot\rangle$ is indefinite; the null set of the first is the origin, and the real null cone of the second is the pair of lines $\mathbb{R}(e_t\pm ie_t)$, which is not the complex null set, the origin.
+The two bilinear norms coincide and are the complex square; the two sesquilinear norms coincide and are the modulus square. Their inertias over $\mathbb{R}$ are $(1,1)$ and $(2,0)$ respectively, the same as the real parts of the forms. The norm $\langle\cdot\rangle_{*}$ is definite and $\langle\cdot\rangle$ is indefinite; the N-null set of the first is the origin, and the real N-null cone of the second is the pair of lines $\mathbb{R}(e_t\pm ie_t)$, which is not the complex N-null set, the origin.
 
 ### The Vector Subspace
 

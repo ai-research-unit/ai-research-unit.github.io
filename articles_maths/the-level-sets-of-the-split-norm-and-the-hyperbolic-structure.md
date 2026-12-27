@@ -60,7 +60,7 @@ $$
 \Sigma_0=\{a^2=b^2\}=\mathbb{R}\Pi_{\mathrm{id},++}\cup\mathbb{R}\Pi_{\mathrm{id},--} ,
 $$
 
-the two isotropic lines of the form. They are the asymptotes of every hyperbola of the family, and the level sets of both signs approach them as $\lvert c\rvert\to0$.
+the two null lines of the form. They are the asymptotes of every hyperbola of the family, and the level sets of both signs approach them as $\lvert c\rvert\to0$.
 
 ### The Common Boundary
 
@@ -166,6 +166,6 @@ Over $\mathbb{C}$ the level sets are circles, compact, connected, one per value,
 
 - Barrett O'Neill, *Semi-Riemannian Geometry with Applications to Relativity* (Academic Press, 1983), for hyperboloids, causal structure and the level sets of a form of inertia $(1,1)$.
 - John Stillwell, *Geometry of Surfaces* (Springer, Universitext, 1992), for the hyperbolic plane, its hyperbolas and the hyperbolic angle.
-- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for isotropic vectors, hyperbolas and the classification of forms in dimension two.
+- T. Y. Lam, *Introduction to Quadratic Forms over Fields* (American Mathematical Society, 2005), for null vectors, hyperbolas and the classification of forms in dimension two.
 - Isaak Yaglom, *Complex Numbers in Geometry* (Academic Press, 1968), for the level sets of the split norm and their asymptotes.
 - János Bognár, *Indefinite Inner Product Spaces* (Springer, Ergebnisse der Mathematik 78, 1974), for the orbit structure of an indefinite form under its isometry group.

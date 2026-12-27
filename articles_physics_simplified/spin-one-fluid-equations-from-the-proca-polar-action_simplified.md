@@ -33,7 +33,7 @@ The Euler equation is not an independent variation: there is no coordinate whose
 
 ### 4. The equation of state comes from the mass term in three steps
 
-First, the stress's mass part: on the timelike branch the mass term is $+\frac12 4\pi^2\nu_m^2\varrho^2$, and its contribution to the stress is proportional to the metric because the term is a pure potential with no derivative. Second, the identification: a stress of that form is a perfect fluid with $\epsilon$ and $p$ both equal to that coefficient, and isotropic, so $\epsilon=p=\frac12m^2\varrho^2$. Third, the consequence: a stiff fluid's pressure is a function of the density, so the flow is barotropic, so the vorticity has no source — the equation of state, the sound speed and the irrotationality of a flow started from rest are three statements of one fact.
+First, the stress's mass part: on the timelike branch the mass term is $+\frac12 4\pi^2\nu_m^2\varrho^2$, and its contribution to the stress is proportional to the metric because the term is a pure potential with no derivative. Second, the identification: a stress of that form is a perfect fluid with $\epsilon$ and $p$ both equal to that coefficient, and null, so $\epsilon=p=\frac12m^2\varrho^2$. Third, the consequence: a stiff fluid's pressure is a function of the density, so the flow is barotropic, so the vorticity has no source — the equation of state, the sound speed and the irrotationality of a flow started from rest are three statements of one fact.
 
 The article does not redisplay the stress's computation — the Lagrangian companion owns it — and what it claims is the reason: the mass term's being a pure potential of the density alone. The contrast with the scalar rung: there the mass term is $-\varrho^2\cosh\theta_{\mathrm{rap}}\,4\pi^2\nu_m^2$, algebraic but carrying the frame's rapidity, so it is not a function of the density alone and the scalar fluid's equation of state is not stiff.
 
@@ -48,7 +48,7 @@ The count of conserved densities is one, the charge, and no spin: the spin of th
 1. The polar action's field term is a full quadratic minus the divergence's square, with the field strength written as $r\Omega+dr\wedge u$ in the chart.
 2. Continuity is the divergence across all four Euler–Lagrange equations, an identity of the antisymmetric field strength, and it is the Lorenz condition because the field is the current.
 3. The Euler equation is the transverse projection, with no baroclinic torque because the force is a gradient of a function of the density alone.
-4. The mass term is a pure potential of $\varrho^2$, so its stress is isotropic and $\epsilon=p=\frac12m^2\varrho^2$ — a stiff, barotropic fluid with no vorticity source.
+4. The mass term is a pure potential of $\varrho^2$, so its stress is null and $\epsilon=p=\frac12m^2\varrho^2$ — a stiff, barotropic fluid with no vorticity source.
 5. On the Lorenz surface the four equations reduce to three, the helicity count, and the chart carries one conserved density and no spin.
 
 ## One-Sentence Version

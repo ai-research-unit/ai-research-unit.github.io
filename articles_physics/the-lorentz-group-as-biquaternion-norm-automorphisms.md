@@ -66,7 +66,7 @@ $$
 G = \mathrm{diag}(+1,+1,+1,+1) ,
 $$
 
-so $\langle\cdot\rangle_{\natural}$ is a **nondegenerate complex quadratic form of maximal Witt index** on $\mathbb{C}^4$. It is not positive definite over $\mathbb{C}$ — no complex form is — and it is isotropic: it has nonzero null vectors, which are the zero divisors of the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone*.
+so $\langle\cdot\rangle_{\natural}$ is a **nondegenerate complex quadratic form of maximal Witt index** on $\mathbb{C}^4$. It is not positive definite over $\mathbb{C}$ — no complex form is — and it is null: it has nonzero null vectors, which are the zero divisors of the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone*.
 
 Two properties make $\langle\cdot\rangle_{\natural}$ the algebra's own form rather than a form on a vector space.
 
@@ -367,7 +367,7 @@ $$
 |\vec X| \;\le\; T , \qquad\text{that is,}\qquad S^2 = T^2-|\vec X|^2 \;\ge\; 0 .
 $$
 
-The induced interval is **timelike or null, never spacelike**. The source draws the consequence: the real $(1+3)$ pseudo-Euclidean geometry *and its causal structure* — which special relativity has to postulate — are here consequences of the primary complex space. In this article's terms, the structural hypothesis that the Lorentzian metric is a consequence of the complex structure is not an interpretation laid on the algebra; on this route it is an identity, the Lagrange identity plus AM–GM. Equality $S=0$ holds exactly when the two inequalities are both saturated, that is when $|\vec p|=|\vec q|$ and $\vec p\cdot\vec q=0$: the complex null cone $\sigma=0$ maps to the real light cone, which is the source's infinitesimal statement of the same fact.
+The induced interval is **timelike or null, never spacelike**. The source draws the consequence: the real $(1+3)$ pseudo-Euclidean geometry *and its causal structure* — which special relativity has to postulate — are here consequences of the primary complex space. In this article's terms, the structural hypothesis that the Lorentzian metric is a consequence of the complex structure is not an interpretation laid on the algebra; on this route it is an identity, the Lagrange identity plus AM–GM. Equality $S=0$ holds exactly when the two inequalities are both saturated, that is when $|\vec p|=|\vec q|$ and $\vec p\cdot\vec q=0$: the complex N-null cone $\sigma=0$ maps to the real light cone, which is the source's infinitesimal statement of the same fact.
 
 **The geometric phase.** The argument of the invariant $\sigma$ is itself invariant, being the argument of something the group fixes:
 
@@ -395,7 +395,7 @@ $$
 
 so the ratio is $\cos^{2}\theta$. The derivation uses only the definitions of $T$, $\vec X$ and $\alpha$, so it covers both readings of the relation: the positions, with $v=\lvert\vec X\rvert/T$, and the increments, with $v=\lvert\delta\vec X\rvert/\delta T$ and the pair $\vec p,\vec q$ replaced by its increments. The invariance of $\alpha$ and the relation were also checked on random data (below).
 
-**Two slips of the source, recorded rather than repaired.** First, the power of $|z_0|$. The local complex null cone of the source's dynamics is $\sigma=z_0^2$ — its equation for the relative coordinate, equivalent to the vanishing of the determinant — so taking moduli gives $|\sigma|=|z_0|^2$, hence $S=|\sigma|=|z_0|^2$ and
+**Two slips of the source, recorded rather than repaired.** First, the power of $|z_0|$. The local complex N-null cone of the source's dynamics is $\sigma=z_0^2$ — its equation for the relative coordinate, equivalent to the vanishing of the determinant — so taking moduli gives $|\sigma|=|z_0|^2$, hence $S=|\sigma|=|z_0|^2$ and
 
 $$
 T^2-|\vec X|^2 = S^2 = |z_0|^4 .
@@ -403,7 +403,7 @@ $$
 
 The source prints $T^2-|\vec X|^2=S^2\equiv|z_0|^2$; the two differ by $|z_0|^2$, and the consistent interpretation is the first, since $\sigma=z_0^2$ is the nullness condition and is displayed correctly. Relatedly, $\alpha=\arg\sigma=2\arg z_0$, so the phase of the complex proper time is $\alpha/2$; the source's "the phase invariant corresponds to the phase of the complex proper time" is loose by that factor of two. Second, the letter $T$. The source defines $T=|\vec p|^2+|\vec q|^2$ as a **coordinate** and writes the interval element of a displacement as $\delta T=|\delta\vec p|^2+|\delta\vec q|^2$. The second is not the differential of the first: $dT=2(\vec p\cdot d\vec p+\vec q\cdot d\vec q)$ is linear in the increments and integrates to zero around a closed loop, whereas $|\delta\vec p|^2+|\delta\vec q|^2$ is quadratic in them and positive. The source's claims that the induced time is irreversible and "non-holonomic" are therefore statements about the quadratic form — a metric, that is a Finsler-type arc element, not a differential — and a reader must not read the interval element as $dT$. Both points are checked below.
 
-**What the route does not give, and the boundary.** The construction realizes the **closed forward light cone only**. There is no spacelike region, since $|\vec X|\le T$ identically, and no past cone, since $T\ge0$ identically; a spacelike separation or a past-directed causal relation cannot be represented at all. The map $(\vec p,\vec q)\mapsto(T,\vec X)$ is onto that cone but is not a diffeomorphism — six real dimensions onto four — with fibre the phase and the common rotation, so the primary complex space is not Minkowski space in disguise. And the programme's own vocabulary for what the extra dimensions do — the "observable" space-time, the ensemble of correlated particle-singularities it calls *duplicons*, and the complex null cone whose defining equation has several roots — is the source's; the ensemble itself belongs to *The Algebrodynamical Programme*, which owns the programme. The vocabulary is not adopted here.
+**What the route does not give, and the boundary.** The construction realizes the **closed forward light cone only**. There is no spacelike region, since $|\vec X|\le T$ identically, and no past cone, since $T\ge0$ identically; a spacelike separation or a past-directed causal relation cannot be represented at all. The map $(\vec p,\vec q)\mapsto(T,\vec X)$ is onto that cone but is not a diffeomorphism — six real dimensions onto four — with fibre the phase and the common rotation, so the primary complex space is not Minkowski space in disguise. And the programme's own vocabulary for what the extra dimensions do — the "observable" space-time, the ensemble of correlated particle-singularities it calls *duplicons*, and the complex N-null cone whose defining equation has several roots — is the source's; the ensemble itself belongs to *The Algebrodynamical Programme*, which owns the programme. The vocabulary is not adopted here.
 
 ## The Infinitesimal Automorphisms: the Lie Algebra
 

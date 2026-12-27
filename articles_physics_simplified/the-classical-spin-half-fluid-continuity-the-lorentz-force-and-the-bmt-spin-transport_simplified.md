@@ -35,7 +35,7 @@ Four consequences, one each: (i) **a force and no direct torque** — a torque w
 
 ### 6. The stress, and the pressure that is not barotropic
 
-The Dirac stress is $T_{\imath\jmath}=\frac{1}{2\pi}\mathrm{Re}\,\mathrm{Sc}(\tilde\Xi^{*}\mathbf{g}_{\imath}\partial_{\jmath}\tilde\Xi)-\eta_{\imath\jmath}L$ with $p=\frac13\sum_{\imath} T_{\imath\imath}$; the trace is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\Omega$ with $\Omega=\rho_{\mathrm{num}}\cos\theta_{\mathrm{pha}}$, so the stress is not traceless and the violation is the mass, exactly as in the classical spin-one fluid. $p=\frac13(\epsilon-m\Omega)$ fixes the isotropic part once the energy density is known, as a trace identity and not a barotropic law; the deviatoric part is not fixed, the shear being a function of the momentum's spread and not of the fluid's variables. The fluid is not barotropic: the pressure depends on $\Omega$ and hence on the phase and not on the density alone, and the baroclinic torque does not vanish in general — the sharp difference from the Proca fluid.
+The Dirac stress is $T_{\imath\jmath}=\frac{1}{2\pi}\mathrm{Re}\,\mathrm{Sc}(\tilde\Xi^{*}\mathbf{g}_{\imath}\partial_{\jmath}\tilde\Xi)-\eta_{\imath\jmath}L$ with $p=\frac13\sum_{\imath} T_{\imath\imath}$; the trace is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\Omega$ with $\Omega=\rho_{\mathrm{num}}\cos\theta_{\mathrm{pha}}$, so the stress is not traceless and the violation is the mass, exactly as in the classical spin-one fluid. $p=\frac13(\epsilon-m\Omega)$ fixes the null part once the energy density is known, as a trace identity and not a barotropic law; the deviatoric part is not fixed, the shear being a function of the momentum's spread and not of the fluid's variables. The fluid is not barotropic: the pressure depends on $\Omega$ and hence on the phase and not on the density alone, and the baroclinic torque does not vanish in general — the sharp difference from the Proca fluid.
 
 ### 7. Solutions
 
@@ -55,7 +55,7 @@ It does not claim the density, current or spin as new: they are exact in the par
 
 ## One-Sentence Version
 
-The classical spin-half fluid is the Takabayasi fluid with the order-two quantum potential dropped: exact density, current and spin, continuity, the Lorentz force and BMT precession, with a non-barotropic stress fixed only in its isotropic part.
+The classical spin-half fluid is the Takabayasi fluid with the order-two quantum potential dropped: exact density, current and spin, continuity, the Lorentz force and BMT precession, with a non-barotropic stress fixed only in its null part.
 
 ## What This Simplification Omits
 

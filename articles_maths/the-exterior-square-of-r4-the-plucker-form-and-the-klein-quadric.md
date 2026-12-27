@@ -38,7 +38,7 @@ $$
 \operatorname{Gr}(2,4)\cong\{[\omega]\in\mathbb{P}^{5}:Q(\omega)=0\}.
 $$
 
-*Proof.* The class $[\omega]=[u\wedge v]$ depends only on the plane $U=\operatorname{span}(u,v)$ since a change of basis multiplies $u\wedge v$ by $\det\in\mathbb{R}^{\times}$. The Plücker identity shows that the image lies in the quadric. Conversely a nonzero decomposable bivector determines its support $U=\operatorname{span}(u,v)$; every nonzero isotropic bivector of the Plücker form is decomposable (a standard calculation with the three terms), giving the equality.
+*Proof.* The class $[\omega]=[u\wedge v]$ depends only on the plane $U=\operatorname{span}(u,v)$ since a change of basis multiplies $u\wedge v$ by $\det\in\mathbb{R}^{\times}$. The Plücker identity shows that the image lies in the quadric. Conversely a nonzero decomposable bivector determines its support $U=\operatorname{span}(u,v)$; every nonzero null bivector of the Plücker form is decomposable (a standard calculation with the three terms), giving the equality.
 
 **The Klein correspondence.** A line $\ell$ in $\mathbb{P}^{3}=\mathbb{P}(\mathbb{R}^{4})$ is a $2$-plane $U\subset\mathbb{R}^{4}$, hence a point of $\operatorname{Gr}(2,4)$; the Klein quadric is the **space of lines of $\mathbb{P}^{3}$**, of dimension $4$ and degree $2$; two lines are incident exactly when the corresponding points are orthogonal for the Plücker form; in the correspondence the meeting of lines is given by $Q=0$.
 

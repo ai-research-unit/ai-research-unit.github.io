@@ -47,7 +47,7 @@ $$
 
 *Proof.* Invariance forces the form to pair only weights summing to zero, and invariance under the copy fixes the remaining entries up to one scalar; the scalar is computed at the pair $(0,0)$, where the value is one, and the ladder relations then propagate it with alternating signs, because each step through the string changes the weight by one and the coefficient by a square root taken with a fixed sign.
 
-**Corollary.** Every weight vector of nonzero weight is isotropic for the form, and the weight-zero vector is not.
+**Corollary.** Every weight vector of nonzero weight is null for the form, and the weight-zero vector is not.
 
 *Proof.* The pairing of $v_m$ with itself vanishes unless $2m=0$.
 
@@ -65,7 +65,7 @@ $$
 
 **Corollary.** The maximal subspaces on which the form is definite have real dimensions four and three, and the form is indefinite.
 
-*Proof.* The count of the theorem gives a positive subspace of dimension four and a negative one of dimension three; indefiniteness follows from the existence of an isotropic vector, which is any weight vector of nonzero weight.
+*Proof.* The count of the theorem gives a positive subspace of dimension four and a negative one of dimension three; indefiniteness follows from the existence of a null vector, which is any weight vector of nonzero weight.
 
 **Corollary.** No subspace of real dimension five is definite.
 
@@ -104,7 +104,7 @@ $$
 ## Further Reading
 
 - [Introduction to the Spin-Three Carrier: the Top of the Chain](introduction-to-the-spin-three-carrier-the-top-of-the-chain.html), for the carrier and its weight string.
-- [The Spin-Three Carrier and the Rank Strata](the-spin-three-carrier-and-the-rank-strata.html), for the isotropic elements.
+- [The Spin-Three Carrier and the Rank Strata](the-spin-three-carrier-and-the-rank-strata.html), for the null elements.
 - [The Spin-Two Carrier and the Trace Form](the-spin-two-carrier-and-the-trace-form.html), for the form on the quintet.
 - [The Symmetric and Antisymmetric Parts of the Operator Space](the-symmetric-and-antisymmetric-parts-of-the-biquaternion-operator-space.html), for the two squares and the exchange.
 - [The Hermitian Pair of Operators Acting on Two Sides](the-hermitian-pair-of-operators-acting-on-two-sides.html), for the adjoint of a two-sided operator.

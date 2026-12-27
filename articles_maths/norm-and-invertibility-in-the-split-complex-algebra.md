@@ -12,13 +12,13 @@ $$
 
 the first of the two algebraic norms of the space and not the second, $\langle Q\rangle_{*}=Q\bar Q=q^{2}-q'{}^{2}$. The article defines it, records its value, its Gram matrix, its anisotropy and its vanishing set, and proves that it is **multiplicative** as an element of the ring and **not a real norm**. That is the whole of the algebraic norm of the plain product.
 
-The invertibility is where the article records an **absence**. The plain product is associative and unital, so its invertible elements and its group of invertibles are defined; but the algebraic norm of the product does **not** decide them. The element $1+j$ is a zero divisor and satisfies $\langle 1+j\rangle=2(1+j)\neq0$: the non-vanishing of the algebraic norm is not sufficient for invertibility. The converse failure cannot occur, because $\langle Q\rangle=0$ forces $Q=0$ over the reals; the norm is anisotropic and sees only the origin. The article states that absence rather than a criterion. The criterion of the plain product is furnished by the other algebraic norm, $\langle Q\rangle_{*}=Q\bar Q$, which is not the algebraic norm of the plain product and is studied in *Norm and Invertibility in the General Split-Complex Algebra*; the zero divisors are *Zero Divisors of the Split-Complex Algebra*.
+The invertibility is where the article records an **absence**. The plain product is associative and unital, so its invertible elements and its group of invertibles are defined; but the algebraic norm of the product does **not** decide them. The element $1+j$ is a zero divisor and satisfies $\langle 1+j\rangle=2(1+j)\neq0$: the non-vanishing of the algebraic norm is not sufficient for invertibility. The converse failure cannot occur, because $\langle Q\rangle=0$ forces $Q=0$ over the reals; the norm is null-free and sees only the origin. The article states that absence rather than a criterion. The criterion of the plain product is furnished by the other algebraic norm, $\langle Q\rangle_{*}=Q\bar Q$, which is not the algebraic norm of the plain product and is studied in *Norm and Invertibility in the General Split-Complex Algebra*; the zero divisors are *Zero Divisors of the Split-Complex Algebra*.
 
-**The results.** The plain product carries one algebraic norm, the diagonal of its general plain bilinear form, $\langle Q\rangle=Q^{2}=(q^{2}+q'{}^{2})+2qq'j$, $\mathbb{C}_{\mathrm{spl}}$-valued, anisotropic, of realified Gram matrix $\operatorname{diag}(1,1)$ in the basis $1,j$. It is **multiplicative**, $\langle QB\rangle=\langle Q\rangle\langle B\rangle$, by associativity of the ring. It is **not a real norm**: its value is not real in general, it defines no order and no modulus, and its vanishing set is the single point $\{0\}$. It does **not** decide invertibility: $\langle Q\rangle\neq0$ does not force $Q$ to be an invertible element, the witness being the zero divisor $1+j$. Each section below states its result first and then proves it.
+**The results.** The plain product carries one algebraic norm, the diagonal of its general plain bilinear form, $\langle Q\rangle=Q^{2}=(q^{2}+q'{}^{2})+2qq'j$, $\mathbb{C}_{\mathrm{spl}}$-valued, null-free, of realified Gram matrix $\operatorname{diag}(1,1)$ in the basis $1,j$. It is **multiplicative**, $\langle QB\rangle=\langle Q\rangle\langle B\rangle$, by associativity of the ring. It is **not a real norm**: its value is not real in general, it defines no order and no modulus, and its vanishing set is the single point $\{0\}$. It does **not** decide invertibility: $\langle Q\rangle\neq0$ does not force $Q$ to be an invertible element, the witness being the zero divisor $1+j$. Each section below states its result first and then proves it.
 
 ## The Algebraic Norm of the Plain Product
 
-**The general plain bilinear product carries exactly one algebraic norm, the diagonal of its general plain bilinear form, $\langle Q\rangle=Q^{2}=(q^{2}+q'{}^{2})+2qq'j$; it is $\mathbb{C}_{\mathrm{spl}}$-valued and anisotropic, of realified Gram matrix $\operatorname{diag}(1,1)$, and its vanishing set is the origin.**
+**The general plain bilinear product carries exactly one algebraic norm, the diagonal of its general plain bilinear form, $\langle Q\rangle=Q^{2}=(q^{2}+q'{}^{2})+2qq'j$; it is $\mathbb{C}_{\mathrm{spl}}$-valued and null-free, of realified Gram matrix $\operatorname{diag}(1,1)$, and its vanishing set is the origin.**
 
 ### Definition
 
@@ -46,7 +46,7 @@ so the algebraic norm takes its value in the whole algebra $\mathbb{C}_{\mathrm{
 
 - $\langle Q\rangle$ is **$\mathbb{C}_{\mathrm{spl}}$-valued**; it is real exactly when $qq'=0$, that is on the real line $\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$ or on the split imaginary line $j\mathbb{R}_{\mathbb{C}_{\mathrm{spl}}}$.
 - $\langle\cdot\rangle$ is **homogeneous of degree two**, $\langle\lambda Q\rangle=\lambda^{2}\langle Q\rangle$ for $\lambda\in\mathbb{R}$, and its polarisation is the form of the same letter, $\langle Q+B\rangle-\langle Q\rangle-\langle B\rangle=2\langle Q,B\rangle=2QB$.
-- $\langle\cdot\rangle$ is **anisotropic**: it vanishes only at $Q=0$. It is therefore not indefinite, but it is not a real norm either, because its value is not real.
+- $\langle\cdot\rangle$ is **null-free**: it vanishes only at $Q=0$. It is therefore not indefinite, but it is not a real norm either, because its value is not real.
 - Its **realified Gram matrix** on the basis $1,j$ is the identity $\operatorname{diag}(1,1)$, since the real part of $Q_2Q_1$ is $q_2q_1+q'_2q'_1$. The full $\mathbb{C}_{\mathrm{spl}}$-valued form has the symmetric Gram matrix $\begin{pmatrix}1&j\\j&1\end{pmatrix}$.
 - Its **vanishing set** is $\{Q:\langle Q\rangle=0\}=\{0\}$.
 
@@ -106,7 +106,7 @@ $$
 
 **Proof.** $Q^{2}=0$ gives $q^{2}+q'{}^{2}=0$ and $2qq'=0$. The first equation forces $q=q'=0$ over $\mathbb{R}$, since both squares are non-negative and their sum is zero.
 
-So the algebraic norm is **anisotropic**. This is the sharp difference from the second algebraic norm $\langle Q\rangle_{*}=q^{2}-q'{}^{2}$, which vanishes on the two null lines and therefore on every zero divisor. The plain algebraic norm sees the zero-divisor set as a set of nonzero values and cannot separate it from the invertibles.
+So the algebraic norm is **null-free**. This is the sharp difference from the second algebraic norm $\langle Q\rangle_{*}=q^{2}-q'{}^{2}$, which vanishes on the two null lines and therefore on every zero divisor. The plain algebraic norm sees the zero-divisor set as a set of nonzero values and cannot separate it from the invertibles.
 
 ### The Shell of the Algebraic Norm
 
@@ -168,7 +168,7 @@ $$
 \langle Q\rangle=Q^{2}=(q^{2}+q'{}^{2})+2qq'j,
 $$
 
-$\mathbb{C}_{\mathrm{spl}}$-valued, anisotropic, of realified Gram matrix $\operatorname{diag}(1,1)$ and vanishing set the origin. It is multiplicative, $\langle QB\rangle=\langle Q\rangle\langle B\rangle$, by associativity of the ring, and invariant under the conjugation, $\langle\bar Q\rangle=\overline{\langle Q\rangle}$.
+$\mathbb{C}_{\mathrm{spl}}$-valued, null-free, of realified Gram matrix $\operatorname{diag}(1,1)$ and vanishing set the origin. It is multiplicative, $\langle QB\rangle=\langle Q\rangle\langle B\rangle$, by associativity of the ring, and invariant under the conjugation, $\langle\bar Q\rangle=\overline{\langle Q\rangle}$.
 
 It is **not a real norm**: its value is not real in general, its real part is the Euclidean form $q^{2}+q'{}^{2}$ and its imaginary part is $2qq'$, and it defines no order and no modulus. It does **not** decide invertibility: the zero divisor $1+j$ has $\langle 1+j\rangle=2+2j\neq0$, so non-vanishing is not sufficient; the implication $\langle Q\rangle=0\Rightarrow Q=0$ holds, but it only says that the origin is not invertible. The plain product is associative and unital, with unit $1$ and a genuine abelian group of invertibles; the criterion is carried by the other algebraic norm $\langle Q\rangle_{*}=Q\bar Q$, which is not the algebraic norm of the plain product.
 

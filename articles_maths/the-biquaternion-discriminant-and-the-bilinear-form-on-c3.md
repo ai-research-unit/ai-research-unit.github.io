@@ -14,7 +14,7 @@ $$
 B^2(\tilde Q)=Q_x^2+Q_y^2+Q_z^2,
 $$
 
-are the same quadratic function once the vector part of a biquaternion is identified with a point of $\mathbb{C}^{3}$. This article states that identification, the exact dictionary between the two languages, and its consequences: the discriminant cone is the isotropic cone of $\mathcal B$, and the Radial and Non-Radial sets are its complement and its cone. The space is *The Complex Three-Dimensional Space*; the form and its cone are *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$* and *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$*; the biquaternion definitions are *The Discriminant $B$ of the Biquaternion Algebra*, *Radial Elements in the Biquaternion Algebra* and *Non-Radial Elements in the Biquaternion Algebra*.
+are the same quadratic function once the vector part of a biquaternion is identified with a point of $\mathbb{C}^{3}$. This article states that identification, the exact dictionary between the two languages, and its consequences: the discriminant cone is the null cone of $\mathcal B$, and the Radial and Non-Radial sets are its complement and its cone. The space is *The Complex Three-Dimensional Space*; the form and its cone are *The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$* and *The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$*; the biquaternion definitions are *The Discriminant $B$ of the Biquaternion Algebra*, *Radial Elements in the Biquaternion Algebra* and *Non-Radial Elements in the Biquaternion Algebra*.
 
 **The two letters.** In the $\mathbb{C}^{3}$ category the letter $B$ also names the two-variable form $B(Q,R)=\sum_j Q_jR_j$; in the biquaternion category $B(\tilde Q)$ names the one-variable complex scalar whose square is $Q_x^2+Q_y^2+Q_z^2$. To keep the two apart this article writes $\mathcal B$ for the form on $\mathbb{C}^{3}$ and $B$ for the biquaternion discriminant.
 
@@ -65,15 +65,15 @@ Consequently:
 
 **Remark (quadratic, not Hermitian).** $B^2$ is not the Hermitian norm squared of $\iota(\vec Q)$: for $Q=(1,i,0)$ one has $\mathcal B(Q,Q)=1+i^2=0$, whereas $H(Q,Q)=1+\lvert i\rvert^2=2$. The Hermitian form is positive definite; $\mathcal B$ has a nontrivial zero set.
 
-## The Isotropic Cone and the Two Radial Strata
+## The Null Cone and the Two Radial Strata
 
-**Theorem (discriminant cone = isotropic cone).** The zero set of the discriminant square on the vector subspace,
+**Theorem (discriminant cone = null cone).** The zero set of the discriminant square on the vector subspace,
 
 $$
 \{\vec Q\in\mathbb{B}_V:B^2(\vec Q)=0\},
 $$
 
-is carried by $\iota$ to the isotropic cone
+is carried by $\iota$ to the null cone
 
 $$
 \mathcal C=\{Q\in\mathbb{C}^{3}:\mathcal B(Q,Q)=0\}=\{Q_1^2+Q_2^2+Q_3^2=0\}.
@@ -89,7 +89,7 @@ So $\tilde Q$ is Radial exactly when $\iota(\vec Q)\notin\mathcal C$, and Non-Ra
 
 *Proof.* The first statement is the definition of $\mathcal S$ read through the dictionary. Since $B^2$ depends only on $\vec Q$, the condition on $\tilde Q=Q_te_t+\vec Q$ is the condition on $\vec Q$, and $\mathbb{B}=\mathbb{B}_C\oplus\mathbb{B}_V$. ∎
 
-**The cone.** The set $\mathcal C$ is the irreducible affine quadric cone of complex dimension $2$ and real dimension $4$, with isolated singularity at the origin and projectivisation the smooth conic in $\mathbb{CP}^{2}$ isomorphic to $\mathbb{CP}^{1}$; this is *The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$*. The whole scalar line $\mathbb{B}_C=\mathbb{C} e_t$ lies in the discriminant cone, so every scalar biquaternion is Non-Radial.
+**The cone.** The set $\mathcal C$ is the irreducible affine quadric cone of complex dimension $2$ and real dimension $4$, with isolated singularity at the origin and projectivisation the smooth conic in $\mathbb{CP}^{2}$ isomorphic to $\mathbb{CP}^{1}$; this is *The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$*. The whole scalar line $\mathbb{B}_C=\mathbb{C} e_t$ lies in the discriminant cone, so every scalar biquaternion is Non-Radial.
 
 **Consequence (radiality is opening the cone).** In $\mathbb{C}^{3}$ the complement $\mathbb{C}^{3}\setminus\mathcal C$ is the Radial set of the vector part; in $\mathbb{B}$ the Radial set is $\mathbb{B}_C\oplus\iota^{-1}(\mathbb{C}^{3}\setminus\mathcal C)$. The Radial/Non-Radial split of *Radial Elements in the Biquaternion Algebra* and *Non-Radial Elements in the Biquaternion Algebra* is therefore the complement/cone split of the quadric defined by $\mathcal B$.
 
@@ -101,7 +101,7 @@ $$
 \mathcal B(Q,Q)=\lVert P\rVert^2-\lVert R\rVert^2+2i\,P\cdot R.
 $$
 
-Thus $Q$ lies on the isotropic cone if and only if $P$ and $R$ have equal Euclidean length and are orthogonal, that is if and only if $Q=r(u+iv)$ with $r\ge0$ and $u,v$ orthonormal in $\mathbb{R}^{3}$.
+Thus $Q$ lies on the null cone if and only if $P$ and $R$ have equal Euclidean length and are orthogonal, that is if and only if $Q=r(u+iv)$ with $r\ge0$ and $u,v$ orthonormal in $\mathbb{R}^{3}$.
 
 *Proof.* Expand $\mathcal B(P+iR,P+iR)=P\cdot P+2i\,P\cdot R-R\cdot R$ using bilinearity of $\mathcal B$. ∎
 
@@ -129,7 +129,7 @@ Thus $\mathcal B$ is anti-invariant under the complex structure and $H$ is invar
 ## Summary
 
 - The vector subspace $\mathbb{B}_V$ is identified with $\mathbb{C}^{3}$ by $\vec Q\mapsto(Q_x,Q_y,Q_z)$, and the biquaternion discriminant square is the diagonal of the standard symmetric bilinear form: $B^2(\tilde Q)=\mathcal B(\iota(\vec Q),\iota(\vec Q))$.
-- The discriminant cone is the isotropic cone of $\mathcal B$, of complex dimension $2$ in $\mathbb{C}^{3}$, with projectivisation a smooth conic $\mathbb{CP}^{1}$; the scalar part is free.
+- The discriminant cone is the null cone of $\mathcal B$, of complex dimension $2$ in $\mathbb{C}^{3}$, with projectivisation a smooth conic $\mathbb{CP}^{1}$; the scalar part is free.
 - Radial elements are the vector parts off the cone; Non-Radial elements are those on it; every scalar element is Non-Radial.
 - On the real and imaginary parts, $\mathcal B(Q,Q)=\lVert P\rVert^2-\lVert R\rVert^2+2i\,P\cdot R$; on the anti-Hermitian slice $B^2\ge0$, on the Hermitian slice $B^2\le0$.
 - $\mathcal B$ is anti-invariant under $J$, whereas the Hermitian form $H$ is invariant; the two are different forms.
@@ -142,14 +142,14 @@ Thus $\mathcal B$ is anti-invariant under the complex structure and $H$ is invar
 | $\iota:\mathbb{B}_V\to\mathbb{C}^{3}$ | the coordinate identification |
 | $\mathcal B(Q,R)=\sum_j Q_jR_j$ | the standard symmetric bilinear form on $\mathbb{C}^{3}$ |
 | $B^2(\tilde Q)=\mathcal B(\iota(\vec Q),\iota(\vec Q))$ | the discriminant square of a biquaternion |
-| $\mathcal C=\{\mathcal B(Q,Q)=0\}$ | the isotropic cone of $\mathcal B$ |
+| $\mathcal C=\{\mathcal B(Q,Q)=0\}$ | the null cone of $\mathcal B$ |
 | $\mathcal S=\mathbb{B}_C\oplus\iota^{-1}(\mathcal C)$ | the discriminant cone in the biquaternion algebra |
 
 ## Further Reading
 
 - [The Complex Three-Dimensional Space](the-complex-three-dimensional-space.html)
 - [The Hermitian Form, the Bilinear Form and the Alternating Forms on $\mathbb{C}^{3}$](the-hermitian-form-the-bilinear-form-and-the-alternating-forms-on-c3.html)
-- [The Isotropic Cone of the Bilinear Form on $\mathbb{C}^{3}$](the-isotropic-cone-of-the-bilinear-form-on-c3.html)
+- [The Null Cone of the Bilinear Form on $\mathbb{C}^{3}$](the-null-cone-of-the-bilinear-form-on-c3.html)
 - [The Discriminant $B$ of the Biquaternion Algebra](the-discriminant-b-of-the-biquaternion-algebra.html)
 - [Radial Elements in the Biquaternion Algebra](radial-elements-in-the-biquaternion-algebra.html)
 - [Non-Radial Elements in the Biquaternion Algebra](non-radial-elements-in-the-biquaternion-algebra.html)

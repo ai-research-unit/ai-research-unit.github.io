@@ -70,7 +70,7 @@ Thus $\operatorname{Gr}(1,4)=\mathbb{CP}^3$ and $\operatorname{Gr}(3,4)=\mathbb{
 $$
 \mathcal{K}=\{[w]\in\mathbb{CP}^5:\operatorname{Pf}(w)=0\},
 $$
-a smooth quadric of complex dimension $4$. The two families of maximal isotropic $2$-planes of the quadratic form on $\mathbb{C}^6$ give the two rulings of $\mathcal{K}$.
+a smooth quadric of complex dimension $4$. The two families of maximal null $2$-planes of the quadratic form on $\mathbb{C}^6$ give the two rulings of $\mathcal{K}$.
 
 *Proof.* A decomposable $w=u\wedge v$ satisfies $w\wedge w=0$, equivalently $\operatorname{Pf}(w)=0$, and conversely every nonzero decomposable $2$-vector is of this form. The Plücker relation for $\Lambda^2$ is the single Pfaffian equation. The smoothness and the rulings are computed in *The Exterior Square, the Splitting and the Klein Quadric of $\mathbb{C}^4$*.
 

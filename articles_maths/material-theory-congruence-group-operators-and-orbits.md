@@ -12,7 +12,7 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 | --- | --- |
 | operators acting on one side | [Operators Acting on One Side](operators-acting-on-one-side.html) |
 | operators acting on two sides | [Operators Acting on Two Sides](operators-acting-on-two-sides.html) |
-| the one-sided operators on the regular stratum | [One-Sided Operators on the Regular Stratum](one-sided-operators-on-the-regular-stratum.html) |
+| the one-sided operators on the N-regular stratum | [One-Sided Operators on the N-Regular Stratum](one-sided-operators-on-the-n-regular-stratum.html) |
 | the biquaternion versors and the orthogonal group | [Biquaternion Versors and the Orthogonal Group](biquaternion-versors-and-the-orthogonal-group.html) |
 | rotations and Lorentz transformations | [Biquaternion Rotations and Lorentz Transformations](biquaternion-rotations-and-lorentz-transformations.html) |
 | comparison of norms and invertibility | [Comparison of Norms and Invertibility](comparison-of-norms-and-invertibility.html) |
@@ -61,7 +61,7 @@ If $\tilde Q\neq0$ and $N(\tilde Q)=0$, then $\tilde Q$ is a zero divisor and ha
 $$
 \mathrm{Sd}_{\tilde Q}(\tilde Q_1)=u(v^*\tilde Q_1v)u^*,
 $$
-and $v^*\tilde Q_1v$ is purely imaginary. Hence the image of $\mathrm{Sd}_{\tilde Q}$ on the slice is the real null line spanned by $iuu^*$, and the kernel is the three-dimensional hyperplane $\{\tilde Q_1\in\mathbb{B}_\Phi:v^*\tilde Q_1v=0\}$. For material $\tilde Q=2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)$ the kernel is $\{\tilde Q=iq'_te_t+\vec q:q'_t+\vec n\cdot\vec q=0\}$, which contains the reflected null element $2iq'_t\tilde\Pi_{\mathrm{id},++}(\vec n)$. Thus the congruence is invertible off the zero-divisor cone and singular on it.
+and $v^*\tilde Q_1v$ is purely imaginary. Hence the image of $\mathrm{Sd}_{\tilde Q}$ on the slice is the real null line spanned by $iuu^*$, and the kernel is the three-dimensional hyperplane $\{\tilde Q_1\in\mathbb{B}_\Phi:v^*\tilde Q_1v=0\}$. For material $\tilde Q=2iq'_t\tilde\Pi_{\mathrm{id},--}(\vec n)$ the kernel is $\{\tilde Q=iq'_te_t+\vec q:q'_t+\vec n\cdot\vec q=0\}$, which contains the reflected N-null element $2iq'_t\tilde\Pi_{\mathrm{id},++}(\vec n)$. Thus the congruence is invertible off the zero-divisor cone and singular on it.
 
 ## The Orbits of the Level Sets of N
 
@@ -70,8 +70,8 @@ The group $G$ preserves $N$ exactly, so every orbit lies in a level set $N=c$. T
 | orbit | set | dimension |
 |---|---|---:|
 | $O_0$ | $\{0\}$ | $0$ |
-| $O_{0,+}$ | future null cone $\{q'_t=\lvert\vec q\rvert>0\}$ | $3$ |
-| $O_{0,-}$ | past null cone $\{q'_t=-\lvert\vec q\rvert<0\}$ | $3$ |
+| $O_{0,+}$ | future N-null cone $\{q'_t=\lvert\vec q\rvert>0\}$ | $3$ |
+| $O_{0,-}$ | past N-null cone $\{q'_t=-\lvert\vec q\rvert<0\}$ | $3$ |
 | $O_{\mathrm s}(s)$, $s>0$ | spacelike level $N=s^2$, the one-sheeted hyperboloid | $3$ |
 | $O_{<,+}(m)$, $m>0$ | future sheet of $N=-m^2$, $q'_t>0$ | $3$ |
 | $O_{<,-}(m)$, $m>0$ | past sheet of $N=-m^2$, $q'_t<0$ | $3$ |

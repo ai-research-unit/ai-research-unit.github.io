@@ -49,7 +49,7 @@ Add the divergence of a three-index object $X$, $T_{\mathrm{B},\imath\jmath}=T_{
 | reader | what it requires | why the canonical tensor fails it |
 |---|---|---|
 | gravity | the source of the Einstein equation is symmetric, because the Einstein tensor is | an asymmetric source makes the field equations inconsistent; the antisymmetric part has nowhere to go |
-| the fluid | the stress across a surface is symmetric, its isotropic part being the pressure | an antisymmetric stress is a couple stress, felt as a torque on a volume element, not a pressure |
+| the fluid | the stress across a surface is symmetric, its null part being the pressure | an antisymmetric stress is a couple stress, felt as a torque on a volume element, not a pressure |
 | the algebra | a symmetric rank-two tensor has ten components; the biquaternion carries eight | only the time row — four components, one biquaternion in $\mathbb{B}_{\Psi}$ — can be displayed, and that row is well defined only for the symmetric tensor |
 
 The third reader is the corpus's own reason for packaging as it does: $\tilde\Sigma_{\Psi}=\mathcal{H}e_{t}+\frac{i}{c}\vec S$ is the time row of the symmetric tensor, with $T_{00}=\mathcal{H}$ and $T_{0\imath}=S_{\imath}/c$ — a single biquaternion suffices because the row has four independent entries, and the row is the right object because the tensor is symmetric.

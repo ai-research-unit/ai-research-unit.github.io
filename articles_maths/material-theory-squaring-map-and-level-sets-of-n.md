@@ -1,4 +1,4 @@
-# __The Squaring Map, the Level Sets of $N$ and the Topology of the Null Cone in the Material Sector__
+# __The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector__
 
 ## Introduction
 
@@ -13,7 +13,7 @@ The lead is [Material Theory on Biquaternions: The Material Sector, Forms and St
 | the biquaternion quadratic map and its Julia sets | [The Biquaternion Quadratic Map and Its Julia Sets](the-biquaternion-quadratic-map-and-its-julia-sets.html) |
 | the zero divisors and the singular Julia sets | [The Zero Divisors and the Singular Julia Sets](the-zero-divisors-and-the-singular-julia-sets.html) |
 | the four forms and their inertias | [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) |
-| the strata of regularity and radiality | [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) |
+| the strata of n-regularity and radiality | [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 
 ## The Square of a Material Element
 
@@ -75,7 +75,7 @@ Hence the critical set is
 $$
 \operatorname{Crit}(\tilde Q^2)=\mathcal{N}_\Phi\cup\mathfrak{k},\qquad \mathfrak{k}=\{\tilde Q=iq'_te_t+\vec q:q'_t=0\}=\mathbb{R}^3,
 $$
-the union of the null cone and the vector carrier $\mathfrak{k}$. Off this set the squaring map is a local diffeomorphism onto its image; on the carrier the differential drops rank because the derivative of $2iq'_t\vec q$ in the $\vec q$-directions vanishes at $q'_t=0$; on the cone it drops rank because the two roots of the quadratic above coincide.
+the union of the N-null cone and the vector carrier $\mathfrak{k}$. Off this set the squaring map is a local diffeomorphism onto its image; on the carrier the differential drops rank because the derivative of $2iq'_t\vec q$ in the $\vec q$-directions vanishes at $q'_t=0$; on the cone it drops rank because the two roots of the quadratic above coincide.
 
 ## The Level Sets of $N$
 
@@ -91,7 +91,7 @@ The level sets of $H$ are the three-spheres $q'_t{}^2+|\vec q|^2=r^2$ in $\mathb
 $$
 q'_t{}^2=\frac{H-N}{2},\qquad |\vec q|^2=\frac{H+N}{2},
 $$
-so on the regular radial stratum with $q'_t\neq0$ the level sets of $(H,N)$ are two copies of the two-sphere of fixed $|\vec q|$, one for each sign of $q'_t$; the map $(q'_t,\vec q)\mapsto(H,N,\vec n,\operatorname{sgn}q'_t)$, with $\vec n=\vec q/|\vec q|$, is a diffeomorphism from each half $q'_t>0$ and $q'_t<0$ of the regular radial stratum onto its image, and $q'_t=0$ is a single two-sphere over $H=N>0$.
+so on the N-regular radial stratum with $q'_t\neq0$ the level sets of $(H,N)$ are two copies of the two-sphere of fixed $|\vec q|$, one for each sign of $q'_t$; the map $(q'_t,\vec q)\mapsto(H,N,\vec n,\operatorname{sgn}q'_t)$, with $\vec n=\vec q/|\vec q|$, is a diffeomorphism from each half $q'_t>0$ and $q'_t<0$ of the N-regular radial stratum onto its image, and $q'_t=0$ is a single two-sphere over $H=N>0$.
 
 ## The Cone Minus the Apex
 
@@ -128,9 +128,9 @@ The article treats the squaring map, the level sets and the topology as algebrai
 
 ## Summary
 
-For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q$ lies in $\mathbb{B}_\Psi$, and $N(\tilde Q^2)=N(\tilde Q)^2$. The image of the squaring map is the cone $\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ N(\tilde Q_\Psi)\ge0\}$. The differential has determinant $16N(\tilde Q)q'_t{}^2$, so the critical set is the null cone together with the vector carrier. The level sets of $N$ are the two-sheeted hyperboloids ($N<0$), the double cone ($N=0$) and the one-sheeted hyperboloid ($N>0$), and $H,N$ recover $q'_t{}^2$ and $|\vec q|^2$.
+For $\tilde Q=iq'_te_t+\vec q$, $\tilde Q^2=-(q'_t{}^2+|\vec q|^2)e_t+2iq'_t\vec q$ lies in $\mathbb{B}_\Psi$, and $N(\tilde Q^2)=N(\tilde Q)^2$. The image of the squaring map is the cone $\{\tilde Q_\Psi\in\mathbb{B}_\Psi:q_t\le0,\ N(\tilde Q_\Psi)\ge0\}$. The differential has determinant $16N(\tilde Q)q'_t{}^2$, so the critical set is the N-null cone together with the vector carrier. The level sets of $N$ are the two-sheeted hyperboloids ($N<0$), the double cone ($N=0$) and the one-sheeted hyperboloid ($N>0$), and $H,N$ recover $q'_t{}^2$ and $|\vec q|^2$.
 
-The material null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone in $\mathbb{R}^4$. It is $S^2\times\mathbb{R}_{>0}\times\{\pm1\}$, its link is two disjoint two-spheres, and it has the homotopy type of $S^2\sqcup S^2$, with reduced homology $\mathbb{Z}^2$ in degree $2$, $\pi_0$ two points, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the unique singular point and is the unique nilpotent element of the slice; the complement of the closed cone has three components, and the slice punctured at the apex is connected.
+The material N-null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone in $\mathbb{R}^4$. It is $S^2\times\mathbb{R}_{>0}\times\{\pm1\}$, its link is two disjoint two-spheres, and it has the homotopy type of $S^2\sqcup S^2$, with reduced homology $\mathbb{Z}^2$ in degree $2$, $\pi_0$ two points, $\pi_1=0$ and $\pi_2=\mathbb{Z}^2$. The apex is the unique singular point and is the unique nilpotent element of the slice; the complement of the closed cone has three components, and the slice punctured at the apex is connected.
 
 ## Summary of Notation
 
@@ -139,7 +139,7 @@ The material null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone
 | $\tilde Q=iq'_te_t+\vec q$ | material element |
 | $\tilde Q^2=q_te_t+i\vec q'$ | its square in $\mathbb{B}_\Psi$, with $q_t=-(q'_t{}^2+|\vec q|^2)$ and $\vec q'=2q'_t\vec q$ |
 | $\mathfrak{k}$ | the vector carrier $\{q'_t=0\}=\mathbb{R}^3$ |
-| $\mathcal{N}_\Phi$ | the punctured null cone $\{N=0\}\setminus\{0\}$ |
+| $\mathcal{N}_\Phi$ | the punctured N-null cone $\{N=0\}\setminus\{0\}$ |
 | $(H,N)$ | the two invariants $q'_t{}^2+|\vec q|^2$ and $-q'_t{}^2+|\vec q|^2$ |
 | $L$ | the link $\mathcal{N}_\Phi\cap S^3$ |
 | $S^2$ | the direction sphere of $\vec q$ |
@@ -153,4 +153,4 @@ The material null cone $\mathcal{N}_\Phi$ is the punctured part of a double cone
 - [The Carriers, the Zero-Divisor Cone and the Annihilators in the Material Sector](material-theory-carriers-and-the-zero-divisor-cone.html). The carrier $\mathfrak{k}$ and the cone.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html). The ambient cone and its link.
 - [The Topology of the P-Null Cone of the Quaternion Algebra](the-topology-of-the-p-null-cone-of-the-quaternion-algebra.html). The quaternion analogue.
-- [The Four Strata of Regularity and Radiality in the Material Sector](material-theory-four-strata-of-regularity-and-radiality.html). The four strata and the apex.
+- [The Four Strata of N-Regularity and Radiality in the Material Sector](material-theory-four-strata-of-n-regularity-and-radiality.html). The four strata and the apex.

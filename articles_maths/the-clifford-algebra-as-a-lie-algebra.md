@@ -149,7 +149,7 @@ $$
 \digamma_{\mathrm{clf}}(u \wedge v)^2 = \tfrac{1}{4}(\alpha\delta - \beta\gamma)^2 (e_1e_2)^2 = -\tfrac{1}{4}(\alpha\delta - \beta\gamma)^2 a_1a_2,
 $$
 
-while $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = a_1a_2(\alpha\delta - \beta\gamma)^2$ by the same expansion as the two-by-two determinant. When the plane is degenerate, choose a basis $r, w$ with $r$ isotropic, $B(r, w) = 0$; then $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = 0$, and $\digamma_{\mathrm{clf}}(u \wedge v) = \tfrac{1}{2}(\alpha\delta - \beta\gamma)rw$ with $(rw)^2 = -r^2w^2 = 0$, so both sides vanish again.
+while $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = a_1a_2(\alpha\delta - \beta\gamma)^2$ by the same expansion as the two-by-two determinant. When the plane is degenerate, choose a basis $r, w$ with $r$ null, $B(r, w) = 0$; then $\mathfrak{Q}(u)\mathfrak{Q}(v) - B(u,v)^2 = 0$, and $\digamma_{\mathrm{clf}}(u \wedge v) = \tfrac{1}{2}(\alpha\delta - \beta\gamma)rw$ with $(rw)^2 = -r^2w^2 = 0$, so both sides vanish again.
 
 **Theorem.** Let $X = \sum_{i<j} c_{ij}\,e_i \wedge e_j \in \Lambda^2 V$ relative to an orthogonal basis, so that $\digamma_{\mathrm{clf}}(X) = \sum_{i<j}\tfrac{1}{2}c_{ij}e_ie_j$.
 

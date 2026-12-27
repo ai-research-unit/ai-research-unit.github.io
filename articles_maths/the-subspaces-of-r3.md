@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The subspaces of $\mathbb{R}^{3}$ are $\{0\}$, the lines, the planes and $\mathbb{R}^{3}$; they form a lattice with the dimension formula, and the lines and the planes are each parametrised by $\mathbb{RP}^{2}$ (the planes by the dual). This article treats the lattice, the line–plane incidence, the Grassmannians, the orthogonal and isotropic subspaces. The space is *The Real Vector Space $\mathbb{R}^{3}$*; the general theory is *The Subspaces of $\mathbb{R}^{n}$*.
+The subspaces of $\mathbb{R}^{3}$ are $\{0\}$, the lines, the planes and $\mathbb{R}^{3}$; they form a lattice with the dimension formula, and the lines and the planes are each parametrised by $\mathbb{RP}^{2}$ (the planes by the dual). This article treats the lattice, the line–plane incidence, the Grassmannians, the orthogonal and null subspaces. The space is *The Real Vector Space $\mathbb{R}^{3}$*; the general theory is *The Subspaces of $\mathbb{R}^{n}$*.
 
 ## The Lattice of Subspaces
 
@@ -39,8 +39,8 @@ The subspaces of $\mathbb{R}^{3}$ are $\{0\}$, the lines, the planes and $\mathb
 **The orthogonal complement.** For the Euclidean form ($G=I$) the orthogonal complement $U^{\perp}$ has dimension $3-\dim U$:
 - a line $L$: $L^{\perp}$ is a plane, $\mathbb{R}^{3}=L\oplus L^{\perp}$;
 - a plane $H$: $H^{\perp}$ is a line, the **normal** of the plane; $\mathbb{R}^{3}=H\oplus H^{\perp}$;
-- no nonzero subspace is isotropic, since $q$ is positive definite.
+- no nonzero subspace is null, since $q$ is positive definite.
 
-**The Lorentzian form of inertia $(2,1)$.** The isotropic vectors form the **null cone** $\{q=0\}$, a double cone with vertex $0$; the **null lines** are the generators of the cone, each equal to its own orthogonal complement ($L=L^{\perp}$). A plane is **null** (degenerate) when it contains a null line; a plane of signature $(1,1)$ contains two null lines. Maximal totally isotropic subspaces are the null lines.
+**The Lorentzian form of inertia $(2,1)$.** The null vectors form the **null cone** $\{q=0\}$, a double cone with vertex $0$; the **null lines** are the generators of the cone, each equal to its own orthogonal complement ($L=L^{\perp}$). A plane is **null** (degenerate) when it contains a null line; a plane of signature $(1,1)$ contains two null lines. Maximal totally null subspaces are the null lines.
 
-**Summary.** The subspaces of $\mathbb{R}^{3}$ are $\{0\}$, the lines ($\mathbb{RP}^{2}$), the planes ($\mathbb{RP}^{2}$ by duality) and $\mathbb{R}^{3}$; two planes meet in a line, two lines can be skew; a plane is the kernel of a functional; for the Euclidean form the orthogonal complement of a line is a plane and of a plane a line, with no nonzero isotropic vectors; for the Lorentzian $(2,1)$ the null lines are self-orthogonal.
+**Summary.** The subspaces of $\mathbb{R}^{3}$ are $\{0\}$, the lines ($\mathbb{RP}^{2}$), the planes ($\mathbb{RP}^{2}$ by duality) and $\mathbb{R}^{3}$; two planes meet in a line, two lines can be skew; a plane is the kernel of a functional; for the Euclidean form the orthogonal complement of a line is a plane and of a plane a line, with no nonzero null vectors; for the Lorentzian $(2,1)$ the null lines are self-orthogonal.

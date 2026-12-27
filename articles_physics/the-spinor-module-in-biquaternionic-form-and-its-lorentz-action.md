@@ -249,7 +249,7 @@ $$
 
 The element $\tilde Q_\Psi$ is Hermitian for every pair, and the two-sided operator carries it to the two-sided operator of the transformed pair, so the map is equivariant under the whole group. It is the algebraic form of the map from a pair of fields to a four-vector, and the four-vector is the element $i\tilde Q_\Psi$ of $\mathbb{B}_{\Phi}$.
 
-**The single field gives a null element.** For $\tilde Y=\tilde X$ the element is $\tilde X\tilde X^{*}$, it is Hermitian, and it is null: its quaternionic norm vanishes, because a product of two zero divisors is a zero divisor. Its scalar part is half the Hermitian norm of the field,
+**The single field gives an N-null element.** For $\tilde Y=\tilde X$ the element is $\tilde X\tilde X^{*}$, it is Hermitian, and it is null: its quaternionic norm vanishes, because a product of two zero divisors is a zero divisor. Its scalar part is half the Hermitian norm of the field,
 
 $$
 \mathrm{Sc}\bigl(\tilde X\tilde X^{*}\bigr)=\tfrac12\,h(\tilde X,\tilde X),

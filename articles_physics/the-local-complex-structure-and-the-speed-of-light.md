@@ -123,13 +123,13 @@ ds^2=(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2=-c(r_x\
 $$
 so that the null directions in the time coordinate are those with $|d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dt'|=c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, while in the length coordinate they are the fixed $|d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t|=1$. The time-coordinate metric is a field of local forms; the form in the length coordinate is one form. Neither is postulated alongside the complex structure: the first is the algebra, the second the algebra plus the local conversion.
 
-Two cautions belong here. First, this is not a claim that a medium produces the Gordon-type effective metric of a moving dielectric. The local structure considered here is isotropic and is written in the local rest frame of the material; the constitutive relations of a moving or anisotropic medium carry more data than the local complex structure, and their geometric interpretation is a separate question. Second, the field of local forms is obtained pointwise. Nothing global is asserted about it: there is no claim that the pointwise forms are the components of a single smooth metric in a preferred global frame, nor that a global Lorentz invariance survives the variation of $c$. That last point is taken up again below.
+Two cautions belong here. First, this is not a claim that a medium produces the Gordon-type effective metric of a moving dielectric. The local structure considered here is null and is written in the local rest frame of the material; the constitutive relations of a moving or anisotropic medium carry more data than the local complex structure, and their geometric interpretation is a separate question. Second, the field of local forms is obtained pointwise. Nothing global is asserted about it: there is no claim that the pointwise forms are the components of a single smooth metric in a preferred global frame, nor that a global Lorentz invariance survives the variation of $c$. That last point is taken up again below.
 
 ## Two Readings of the One Conversion
 
 The local structure fixes the phase and leaves the unit open. The physics closes it, and two independent readings give the same unit. Neither is a derivation of the numerical value: each states what has to be true of the unit for the algebra and the medium to describe one light cone.
 
-**Route 1: the null cone of the biquaternion norm.** The local quadratic form vanishes on
+**Route 1: the N-null cone of the biquaternion norm.** The local quadratic form vanishes on
 $$
 (i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=0
 \;\Longleftrightarrow\;
@@ -155,7 +155,7 @@ and plane waves read as a time satisfy $4\pi^{2}\nu_{\Phi}^2=\omega^2\epsilon\mu
 $$
 \boxed{\;c=c_{em}=\frac{1}{\sqrt{\epsilon\mu}}\;}
 $$
-in the seconds writing. The wave-operator route uses the field equation and the constitutive relations, and nothing about the null cone of the biquaternion norm.
+in the seconds writing. The wave-operator route uses the field equation and the constitutive relations, and nothing about the N-null cone of the biquaternion norm.
 
 **Independence and agreement.** Route 1 is geometric: it reads the unit off a quadratic form. Route 2 is dynamical: it reads the same unit off a differential operator and the medium's constitutive relations. Neither determines the numerical value of $c$ — that is empirical, as it is in the metric formalism — but together they fix what $c$ is *for*: it is at once the conversion that sets the temporal unit and the characteristic speed of the medium's electrodynamics, and there is exactly one number doing both jobs. Neither reading leaves $c$ free once the medium is given, and neither produces the number. In the metric formalism one writes $-c^2dt'{}^2$ and, separately, $\vec D=\epsilon\vec E$ and $\vec B=\mu\vec H$; the appearance of the same $c$ in both places is a consistency to be checked. Here it is a single conversion with a single role.
 
@@ -184,7 +184,7 @@ A **global** complex structure on spacetime, in the sense the question requires 
 
 A **local** structure is available, and it is the following pointwise data: the temporal direction is identified with the imaginary scalar generator with no factor in the map, $r'_t\mapsto i r'_t e_t$, and the *unit* of the temporal coordinate is local, $r'_t=c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\,t'$ — and $c(\omega)$ in a dispersive medium. The phase is the algebra's fixed $i$; only the unit varies, and because $c$ is real and positive the variation is a rescaling of the time axis and not a rotation of it. At each point the induced quadratic form is the unit form $-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$; read as a time it is $-c^2dt'{}^2+dr_x^2+dr_y^2+dr_z^2$, the local Minkowski metric with $c$ as its one varying entry.
 
-The number $c$ is read in two places and the two agree. In the length coordinate the null cone of the biquaternion norm is the $45^\circ$ cone $|d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t|=1$; read as a time it has aperture $c$. The characteristic speed of the local wave operator $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, read as a time, must equal $c_{em}=1/\sqrt{\epsilon\mu}$ of the medium's Maxwell equations, so $c=c_{em}$. Neither reading derives the number; together they show that one number serves as the temporal unit and as the characteristic speed. The numerical value of $c$ remains empirical, as in the metric formalism; what is fixed is its role.
+The number $c$ is read in two places and the two agree. In the length coordinate the N-null cone of the biquaternion norm is the $45^\circ$ cone $|d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t|=1$; read as a time it has aperture $c$. The characteristic speed of the local wave operator $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, read as a time, must equal $c_{em}=1/\sqrt{\epsilon\mu}$ of the medium's Maxwell equations, so $c=c_{em}$. Neither reading derives the number; together they show that one number serves as the temporal unit and as the characteristic speed. The numerical value of $c$ remains empirical, as in the metric formalism; what is fixed is its role.
 
 The interpretation closes no empirical gap and claims no global structure. Its content is that the signs are algebra, the unit of the temporal axis is local, and the one conversion is the speed of light.
 
@@ -203,7 +203,7 @@ The interpretation closes no empirical gap and claims no global structure. Its c
 | $J_{\mathbb{B}}:\tilde{Q}\mapsto i\tilde{Q}$ | Complex structure of the algebra |
 | $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position of the material sector |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The one metric, on the four $Q_{\imath}$ |
-| $ds^2=\sum_{\imath,\jmath}\delta_{\imath\jmath}dR_{\imath} dQ_{\jmath}=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$ | Interval in the length coordinate; null cone $\lvert d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t\rvert=1$ |
+| $ds^2=\sum_{\imath,\jmath}\delta_{\imath\jmath}dR_{\imath} dQ_{\jmath}=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$ | Interval in the length coordinate; N-null cone $\lvert d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t\rvert=1$ |
 | $t'=r'_t/c$, $g_{tt}=-c^2$ | The temporal slot read as a time; the interval there is $-c^2dt'{}^2+d\vec r^2$ |
 | $c=1/\sqrt{\epsilon\mu}$, $c_0=1$ | Medium speed (the local temporal conversion), vacuum speed |
 | $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\vec\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its quaternion conjugate |

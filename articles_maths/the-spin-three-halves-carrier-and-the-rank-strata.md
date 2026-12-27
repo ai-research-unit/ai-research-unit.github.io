@@ -6,7 +6,7 @@
 
 **The order of the article.** *The Operator Named by a Carrier Element* defines the correspondence. *Three Values* proves the theorem and describes the three strata. *The Singular Point and the Norm* reads the stratum of rank zero through the norm and the determinant. *What the Rank Fails to See* proves that a second invariant is needed. *The Class of a Carrier Element* identifies that invariant with the algebraic type.
 
-**It assumes** *The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals*, *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors* and *The Four Ranks of the Two-Sided Operators*. **The row of the elements is** where the same argument gives three ranks for an element and its left multiplication.
+**It assumes** *The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals*, *N-Null Elements in the Biquaternion Algebra: the Zero Divisors* and *The Four Ranks of the Two-Sided Operators*. **The row of the elements is** where the same argument gives three ranks for an element and its left multiplication.
 
 **The result in one line.** A carrier element names an operator whose rank is $4$ at an invertible element, $2$ at a nonzero zero divisor and $0$ at the origin, and no other value occurs.
 
@@ -44,7 +44,7 @@ $$
 \dim\{\operatorname{rank}=4\}=4,\qquad \dim\{\operatorname{rank}=2\}=3,\qquad \dim\{\operatorname{rank}=0\}=0 .
 $$
 
-**Corollary.** A two-sided operator has the rank $\operatorname{rank}L_a\operatorname{rank}R_b/4$, so the two-sided ranks are four, two, one and zero, and the value one appears only when both parameters are degenerate.
+**Corollary.** A two-sided operator has the rank $\operatorname{rank}L_a\operatorname{rank}R_b/4$, so the two-sided ranks are four, two, one and zero, and the value one appears only when both parameters are non-radial.
 
 *Proof.* The left multiplication has rank four on the invertible elements and two on the nonzero zero divisors, the same holds on the right, and the product of the two ranks divided by four gives the four cases.
 
@@ -80,7 +80,7 @@ $$
 
 *Proof.* The class is the dimension of the ideal generated, which is four times the rank, and the rank is zero or four by the theorem on two values.
 
-**Corollary.** The finer invariant inside the class of full rank is the multiplicity pattern of the spectrum of the named element, which is the subject of *The Spin-$\tfrac32$ Carrier and the Spectral Strata*: two distinct values on a regular element and a single value on a degenerate one.
+**Corollary.** The finer invariant inside the class of full rank is the multiplicity pattern of the spectrum of the named element, which is the subject of *The Spin-$\tfrac32$ Carrier and the Spectral Strata*: two distinct values on a radial element and a single value on a non-radial one.
 
 *Proof.* The spectrum of a left multiplication is the spectrum of the named element with each value taken twice, so the pattern is $(2,2)$ unless the two eigenvalues of the element coincide, in which case it is $(4)$.
 
@@ -90,6 +90,6 @@ $$
 
 - [The Spin-$\tfrac32$ Carrier and the Spectral Strata](the-spin-three-halves-carrier-and-the-spectral-strata.html), for the finer invariant and the five classes
 - [The Spin-$\tfrac32$ Carrier and the Minimal Left Ideals](the-spin-three-halves-carrier-and-the-minimal-left-ideals.html), for the ideals whose points the rank fails to separate
-- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the norm
+- [N-Null Elements in the Biquaternion Algebra: the Zero Divisors](n-null-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the norm
 - [The Four Ranks of the Two-Sided Operators](the-four-ranks-of-the-two-sided-operators.html), for the same collapse on the operator space
 - [The Length and the Two Ranks](the-length-and-the-two-ranks.html), for a second invariant of a different kind

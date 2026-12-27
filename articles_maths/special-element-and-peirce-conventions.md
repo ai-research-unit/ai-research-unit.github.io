@@ -10,18 +10,18 @@ The article assumes *Algebra and Element Conventions*, whose §*The Conjugations
 
 **No contravariant index appears in this article, and none appears anywhere in the series.** The one metric is the unit metric $\delta_{\mu\nu}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_\mu\varepsilon_\mu$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
 
-## The Two Bits: Regular and Radial
+## The Two Bits: N-Regular and Radial
 
 **The names of the two bits.** The strata of the biquaternion algebra use two orthogonal names, the first the norm bit and the second the discriminant bit:
 
 | bit | condition | name | former synonym (article prose only) |
 |---|---|---|---|
-| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **Regular** | N-regular; norm-regular |
-| norm $N$ | $N=0$ | **Non-Regular** | N-degenerate; norm-degenerate |
+| norm $N=\langle\tilde Q\rangle_{\natural}=Q_t^2+B^2$ | $N\neq0$ | **N-Regular** | Regular; N-regular; norm-regular |
+| norm $N$ | $N=0$ | **N-Null** | Non-Regular; N-degenerate; norm-degenerate |
 | discriminant $B^2=Q_x^2+Q_y^2+Q_z^2$ | $B^2\neq0$ | **Radial** | spectrally regular |
 | discriminant $B^2$ | $B^2=0$ | **Non-Radial** | spectrally degenerate; circular |
 
-In every stratum name and slug the Regular word comes first and the Radial word second: the Regular Radial Stratum, the Non-Regular Radial Stratum, the Regular Non-Radial Stratum, the Non-Regular Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged. **Invertibility is a property of Regular biquaternions.** An element is invertible in the plain product when it has a two-sided inverse; for the plain product this holds if and only if the element is Regular, and the group of invertibles is the Regular set.
+In every stratum name and slug the N-Regular word comes first and the Radial word second: the N-Regular Radial Stratum, the N-Null Radial Stratum, the N-Regular Non-Radial Stratum, the N-Null Non-Radial Stratum. The symbols $N$, $B$, $B^2$ and $\Sigma_{ij}$ are unchanged. **Invertibility is a property of N-Regular biquaternions.** An element is invertible in the plain product when it has a two-sided inverse; for the plain product this holds if and only if the element is N-Regular, and the group of invertibles is the N-Regular set.
 
 ## The Special Elements: Potencies and Roots
 

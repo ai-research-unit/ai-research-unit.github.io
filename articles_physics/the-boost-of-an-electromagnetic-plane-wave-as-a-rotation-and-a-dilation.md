@@ -7,7 +7,7 @@
 
 A Lorentz boost acts on a plane wave in three apparently different ways: it shifts the frequency by the Doppler factor, it alters the propagation direction by aberration, and it rotates the polarisation. In the biquaternion algebra these are a single operation. The wave element and the field amplitude of a null wave are carried by a **spatial rotation composed with a dilation**, and the rotation and the dilation are the same for both.
 
-The result is due to William E. Baylis (*Relativity in Introductory Physics*, Can. J. Phys. **82** (2004) 853–873, arXiv:physics/0406158), who derived it in the algebra of physical space and flagged it as the paper's new result on the boost of a wave. The present article states it in the conventions of this series and verifies it. Two objects enter: the **wave biquaternion** $\tilde P_{\Phi}$, which is a null element of the material sector and whose coefficient of $i$ is the frequency, and the **field-strength biquaternion** $\tilde{F}$ of *The Field-Strength Biquaternion and Its Invariants*, which is a null pure vector. Written for a wave of direction $\vec u_\Phi$ and angular frequency $\omega$,
+The result is due to William E. Baylis (*Relativity in Introductory Physics*, Can. J. Phys. **82** (2004) 853–873, arXiv:physics/0406158), who derived it in the algebra of physical space and flagged it as the paper's new result on the boost of a wave. The present article states it in the conventions of this series and verifies it. Two objects enter: the **wave biquaternion** $\tilde P_{\Phi}$, which is an N-null element of the material sector and whose coefficient of $i$ is the frequency, and the **field-strength biquaternion** $\tilde{F}$ of *The Field-Strength Biquaternion and Its Invariants*, which is a null pure vector. Written for a wave of direction $\vec u_\Phi$ and angular frequency $\omega$,
 
 $$
 \tilde P_{\Phi} = \omega\left(i + \vec u_\Phi\right),
@@ -29,7 +29,7 @@ The conventions are those of the companion articles: the algebra, the invertible
 
 ## The Null Wave Element and the Pacwoman Property
 
-The one algebraic fact behind the result is a property of null elements that has come to be called the **pacwoman property**: a null element of the form $i+\vec u_\Phi$ "gobbles" factors of $\vec u_\Phi$.
+The one algebraic fact behind the result is a property of N-null elements that has come to be called the **pacwoman property**: a null element of the form $i+\vec u_\Phi$ "gobbles" factors of $\vec u_\Phi$.
 
 **Lemma (pacwoman).** Let $\vec u_\Phi$ be a unit real vector. Then
 
@@ -39,7 +39,7 @@ $$
 
 **Proof.** Expanding, $\vec u_\Phi(i + \vec u_\Phi) = i\vec u_\Phi + \vec u_\Phi\vec u_\Phi = i\vec u_\Phi - e_t$ using $\vec u_\Phi\vec u_\Phi = -e_t$ and the centrality of $i$; and $(i + \vec u_\Phi)\vec u_\Phi = i\vec u_\Phi + \vec u_\Phi\vec u_\Phi = i\vec u_\Phi - e_t$. On the other hand $i(i + \vec u_\Phi) = i^2 + i\vec u_\Phi = i\vec u_\Phi - e_t$. The three expressions agree.
 
-The lemma says that right-multiplication by $\vec u_\Phi$ acts on the null element $i+\vec u_\Phi$ exactly as multiplication by the scalar $i$ does. The name records the same statement in the form $k(1+k) = 1+k$ of the source, where $k$ is the null paravector $1+\vec u_\Phi$ of the algebra of physical space; in the series basis the null paravector is the Hermitian element $e_t + i\vec u_\Phi$ and its gobbling factor is $i\vec u_\Phi$:
+The lemma says that right-multiplication by $\vec u_\Phi$ acts on the N-null element $i+\vec u_\Phi$ exactly as multiplication by the scalar $i$ does. The name records the same statement in the form $k(1+k) = 1+k$ of the source, where $k$ is the null paravector $1+\vec u_\Phi$ of the algebra of physical space; in the series basis the null paravector is the Hermitian element $e_t + i\vec u_\Phi$ and its gobbling factor is $i\vec u_\Phi$:
 
 $$
 \left(i\vec u_\Phi\right)\left(e_t + i\vec u_\Phi\right) \;=\; \left(e_t + i\vec u_\Phi\right)\left(i\vec u_\Phi\right) \;=\; e_t + i\vec u_\Phi.
@@ -52,11 +52,11 @@ $$
 = \omega^2\left(i^2 - \vec u_\Phi\vec u_\Phi\right) = \omega^2\left(-1 + 1\right) = 0,
 $$
 
-because $\vec u_\Phi\vec u_\Phi = -e_t$. The null element is a zero divisor of $\mathbb{B}$ (*Introduction to the Four Strata of Regularity and Radiality*, §*The Non-Regular Case: the Origin Together with the Zero Divisors*, *The Light Cone as the Biquaternion Zero-Divisor Cone*), and this is the algebraic form of the statement that light has no rest frame.
+because $\vec u_\Phi\vec u_\Phi = -e_t$. The N-null element is a zero divisor of $\mathbb{B}$ (*Introduction to the Four Strata of N-Regularity and Radiality*, §*The N-Null Case: the Origin Together with the Zero Divisors*, *The Light Cone as the Biquaternion Zero-Divisor Cone*), and this is the algebraic form of the statement that light has no rest frame.
 
 ## The Null Flag and the Flagpole
 
-The null element $e_t+i\vec u_\Phi$ has a geometric interpretation, due to Penrose, that the pacwoman lemma makes precise. A **null flag** in Minkowski space is a lightlike direction together with a plane containing it: the direction is the **flagpole**, and the plane is the **flag**. For the wave element the flagpole is the lightlike paravector $e_t+i\vec u_\Phi$ itself, and the flag is the two-plane transverse to $\vec u_\Phi$; the electric field of a plane wave lies in the flag, and the magnetic field is the flag swept along the flagpole as the wave propagates. Transversality of the electromagnetic field is the statement that the amplitude has no component along the flagpole; the pacwoman identity $i\vec u_\Phi(e_t+i\vec u_\Phi) = e_t+i\vec u_\Phi$ is the statement that the flagpole absorbs its own direction without leaving the null cone.
+The N-null element $e_t+i\vec u_\Phi$ has a geometric interpretation, due to Penrose, that the pacwoman lemma makes precise. A **null flag** in Minkowski space is a lightlike direction together with a plane containing it: the direction is the **flagpole**, and the plane is the **flag**. For the wave element the flagpole is the lightlike paravector $e_t+i\vec u_\Phi$ itself, and the flag is the two-plane transverse to $\vec u_\Phi$; the electric field of a plane wave lies in the flag, and the magnetic field is the flag swept along the flagpole as the wave propagates. Transversality of the electromagnetic field is the statement that the amplitude has no component along the flagpole; the pacwoman identity $i\vec u_\Phi(e_t+i\vec u_\Phi) = e_t+i\vec u_\Phi$ is the statement that the flagpole absorbs its own direction without leaving the N-null cone.
 
 The flagpole is also a **pure state**. The element
 
@@ -68,7 +68,7 @@ is idempotent, $\tilde Q_{\mathrm{id}}^2 = \tilde Q_{\mathrm{id}}$, and Hermitia
 
 ## The Boost of the Null Wave Element
 
-Let $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ be the boost rotor, so that $\tilde U_{\Psi,\mathrm b}$ is Hermitian ($\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$), $\tilde U_{\Psi,\mathrm b}^{\natural} = \tilde U_{\Psi,\mathrm b}^{-1} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, and $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = e_t$ (*The Lorentz Transformation as a Biquaternionic Rotation*). The pacwoman lemma turns the product of the rotor with the null element into a product of a *dilation–rotation factor* with the same null element.
+Let $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rap}}}{2} + i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ be the boost rotor, so that $\tilde U_{\Psi,\mathrm b}$ is Hermitian ($\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$), $\tilde U_{\Psi,\mathrm b}^{\natural} = \tilde U_{\Psi,\mathrm b}^{-1} = \cosh\frac{\theta_{\mathrm{rap}}}{2} - i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$, and $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = e_t$ (*The Lorentz Transformation as a Biquaternionic Rotation*). The pacwoman lemma turns the product of the rotor with the null element into a product of a *dilation–rotation factor* with the same N-null element.
 
 **Proposition (the factorisation).** For every unit real $\vec u_{\mathrm b}$ and $\vec u_\Phi$,
 
@@ -104,7 +104,7 @@ $$
 \tilde{D} \;=\; \cosh\frac{\theta_{\mathrm{rap}}}{2} + \sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b}\vec u_\Phi
 $$
 
-contains the null element no longer: it is a real quaternion, that is an element of $\mathbb H_{\mathbb B}$, and it is the product of the dilation and the rotation. The product $\vec u_{\mathrm b}\vec u_\Phi$ of two unit real vectors is a unit real quaternion, and with the quaternion product rule $\vec q\vec\nu_\Phi = -\vec q\cdot\vec\nu_\Phi + \vec q\times\vec\nu_\Phi$ it separates into its scalar and vector parts,
+contains the N-null element no longer: it is a real quaternion, that is an element of $\mathbb H_{\mathbb B}$, and it is the product of the dilation and the rotation. The product $\vec u_{\mathrm b}\vec u_\Phi$ of two unit real vectors is a unit real quaternion, and with the quaternion product rule $\vec q\vec\nu_\Phi = -\vec q\cdot\vec\nu_\Phi + \vec q\times\vec\nu_\Phi$ it separates into its scalar and vector parts,
 
 $$
 \vec u_{\mathrm b}\vec u_\Phi \;=\; -\cos\theta_{\mathrm{wav}}\,e_t + \vec u_{\mathrm b}\times\vec u_\Phi,
@@ -149,7 +149,7 @@ $$
 
 where $\vec u_e$ is the unit vector in the plane of $\vec u_{\mathrm b}$ and $\vec u_\Phi$, perpendicular to $\vec u_\Phi$ and pointing from $\vec u_\Phi$ toward $\vec u_{\mathrm b}$ — the component of $\vec u_{\mathrm b}$ transverse to $\vec u_\Phi$, normalized; in particular $\vec u_{\mathrm b} = \cos\theta_{\mathrm{wav}}\,\vec u_\Phi + \sin\theta_{\mathrm{wav}}\,\vec u_e$. In the transverse case $\vec u_{\mathrm b}\cdot\vec u_\Phi = 0$ this reduces to the source's $\tilde{u}\vec u_\Phi\tilde{u}^{*} = \vec u_\Phi\cos\theta - \vec u_{\mathrm b}\sin\theta$, and it is the general form above, not the transverse special case, that the rotation of a non-transverse ray requires.
 
-The sign is the one fixed by the series' boost rotor; it records that the parameter $\vec u_{\mathrm b}$ of $\tilde U_{\Psi,\mathrm b}$ points opposite to the velocity, so that $\vec u_\Phi$ moves *away* from $\vec u_{\mathrm b}$ and hence *toward* the velocity as $\theta$ grows. Because $\tilde{u}$ commutes with $i$, it acts on the null element $\tilde P_{\Phi}$ and on the field $\tilde{F}$ through the same two-sided operator, and since $\tilde{u}^{*} = \tilde{u}^{-1}$ the factor $\exp(d)$ is the sole change of scale. The frequency and the field amplitude therefore scale by the same number $\exp(d)$, so the intensity, quadratic in the field, scales by $\exp(2d)$ — the classical content of the statement that a boost stretches the wave train while rescaling it.
+The sign is the one fixed by the series' boost rotor; it records that the parameter $\vec u_{\mathrm b}$ of $\tilde U_{\Psi,\mathrm b}$ points opposite to the velocity, so that $\vec u_\Phi$ moves *away* from $\vec u_{\mathrm b}$ and hence *toward* the velocity as $\theta$ grows. Because $\tilde{u}$ commutes with $i$, it acts on the N-null element $\tilde P_{\Phi}$ and on the field $\tilde{F}$ through the same two-sided operator, and since $\tilde{u}^{*} = \tilde{u}^{-1}$ the factor $\exp(d)$ is the sole change of scale. The frequency and the field amplitude therefore scale by the same number $\exp(d)$, so the intensity, quadratic in the field, scales by $\exp(2d)$ — the classical content of the statement that a boost stretches the wave train while rescaling it.
 
 **The transverse case.** When the wave propagates perpendicular to the boost, $\vec u_{\mathrm b}\cdot\vec u_\Phi = 0$, so $\cos\theta_{\mathrm{wav}} = 0$ and the formulas simplify to the ones the source exhibits:
 
@@ -211,7 +211,7 @@ A second caution is the medium. The identity is an identity of the vacuum algebr
 
 ## Situation in Case of a Particular Spatial Direction
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the propagation direction of the wave, which is null, and the projection read is the helicity weight. The two future rays along that axis are the null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the null wave vector is the ray $\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$ up to the frequency, so the axis names one ray and its opposite is the other projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
+**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the propagation direction of the wave, which is null, and the projection read is the helicity weight. The two future rays along that axis are the N-null elements $\tilde{\mathcal L}_{\Phi,+}=i\tilde\Pi_{\mathrm{id},++}=\tfrac12(i e_t-\vec u_{\mathrm r}),\quad \tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}=\tfrac12(i e_t+\vec u_{\mathrm r})$, with vanishing natural norm; the null wave vector is the ray $\tilde{\mathcal L}_{\Phi,-}=i\tilde\Pi_{\mathrm{id},--}$ up to the frequency, so the axis names one ray and its opposite is the other projector. The identity of the two rays with the two projectors is derived in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html).
 
 ### The Oriented Orthonormal Basis
 
@@ -227,7 +227,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 
 ## Summary
 
-A boost of an electromagnetic plane wave is a rotation of physical space composed with a dilation, and the rotation and the dilation are the same for the wave element and for the field. The whole result rests on the **pacwoman property** of the null element, $\vec u_\Phi(i+\vec u_\Phi) = i(i+\vec u_\Phi) = (i+\vec u_\Phi)\vec u_\Phi$, which factors the boost rotor against the null element,
+A boost of an electromagnetic plane wave is a rotation of physical space composed with a dilation, and the rotation and the dilation are the same for the wave element and for the field. The whole result rests on the **pacwoman property** of the N-null element, $\vec u_\Phi(i+\vec u_\Phi) = i(i+\vec u_\Phi) = (i+\vec u_\Phi)\vec u_\Phi$, which factors the boost rotor against the N-null element,
 
 $$
 \tilde U_{\Psi,\mathrm b}\left(i+\vec u_\Phi\right) = \left(\cosh\frac{\theta_{\mathrm{rap}}}{2} + \sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}\vec u_\Phi\right)\left(i+\vec u_\Phi\right),

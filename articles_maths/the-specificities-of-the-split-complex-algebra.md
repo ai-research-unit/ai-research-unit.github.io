@@ -137,7 +137,7 @@ $$
 \det\mathsf{M}_2(Q) = q^2 - q'{}^2 = \langle Q\rangle_{*}, \qquad \operatorname{tr}\mathsf{M}_2(Q) = 2q ,
 $$
 
-the determinant and the trace of the regular element, the determinant being the norm $\langle Q\rangle_{*}$ of *The Two Forms and the Two Algebraic Norms of the Split-Complex Space*.
+the determinant and the trace of the matrix of the element, the determinant being the norm $\langle Q\rangle_{*}$ of *The Two Forms and the Two Algebraic Norms of the Split-Complex Space*.
 
 **Proposition (degeneracy).** The image $\mathsf{M}_2(\mathbb{C}_{\mathrm{spl}})$ is a commutative two-dimensional subalgebra of $M_2(\mathbb{R})$ equal to its own commutant, and a single change of basis diagonalises all of its elements at once:
 

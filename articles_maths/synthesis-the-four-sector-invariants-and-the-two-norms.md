@@ -9,7 +9,7 @@ The biquaternion algebra attaches to an element two spectral functions and carri
 | mathematical content | source article |
 | --- | --- |
 | the characteristic quadratic, the roots and the one identity | [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html) |
-| the four forms, their Gram matrices, inertias and null sets | [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) |
+| the four forms, their Gram matrices, inertias and N-null sets | [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html) |
 | the four algebraic norms and their table | [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html) |
 | the forms and norms of the two sectors | [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html) |
 | the Euclidean norm and the topology | [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html) |
@@ -45,7 +45,7 @@ The algebra carries two norms, and they measure different things:
 
 | norm | definition | value | field | inertia on $\mathbb B$ | inertia on $\mathbb{B}_\Psi$ | inertia on $\mathbb{B}_\Phi$ | role |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| quaternionic norm $N=\langle\cdot\rangle_\natural$ | $\mathrm{Sc}(\tilde Q^\natural\tilde Q)$ | $Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ | $\mathbb C$ | $(4,4)$ | $(1,3)$ | $(3,1)$ | multiplicative; the invariant of the spectrum; the null set is the zero-divisor cone |
+| quaternionic norm $N=\langle\cdot\rangle_\natural$ | $\mathrm{Sc}(\tilde Q^\natural\tilde Q)$ | $Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$ | $\mathbb C$ | $(4,4)$ | $(1,3)$ | $(3,1)$ | multiplicative; the invariant of the spectrum; the N-null set is the zero-divisor cone |
 | Hermitian norm $H=\langle\cdot\rangle_*$ | $\mathrm{Sc}(\tilde Q\tilde Q^{*})$ | $\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}$ | $\mathbb R$ | $(8,0)$ | $(4,0)$ | $(4,0)$ | positive definite; distance, topology, Cauchy–Schwarz |
 
 The two are not functions of one another. The quaternionic norm is complex on $\mathbb B$ and its realification has inertia $(4,4)$; the Hermitian norm is real and positive definite, its realification being $(8,0)$. On the trace-one elements $\tilde Q=\tfrac12(e_t+i\vec s)$ of $\mathbb{B}_\Psi$, with $\vec s\in\mathbb R^{3}$, the separation is one line:
@@ -69,7 +69,7 @@ The invariant identity needs $N$ and the trace; a distance needs a positive defi
 | Hermitian form $H=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$ | $\lvert Q_t\rvert^{2}+\lvert Q_x\rvert^{2}+\lvert Q_y\rvert^{2}+\lvert Q_z\rvert^{2}$ | $\mathbb R$ | $(8,0)$ | $\{0\}$ |
 | Krein form $\mathrm{Kr}=\mathrm{Sc}(\tilde Q_1^\natural\tilde Q_2^{*})$ | $\lvert Q_t\rvert^{2}-\lvert Q_x\rvert^{2}-\lvert Q_y\rvert^{2}-\lvert Q_z\rvert^{2}$ | $\mathbb R$ | $(2,6)$ | the Krein cone |
 
-**The positive distance.** $P$ and $N$ are complex-valued and their real parts have inertia $(4,4)$; each has a non-trivial null set. Among the four forms $H$ is the only positive definite one. Hence the squared Euclidean norm of the algebra is the Hermitian norm,
+**The positive distance.** $P$ and $N$ are complex-valued and their real parts have inertia $(4,4)$; each has a non-trivial N-null set. Among the four forms $H$ is the only positive definite one. Hence the squared Euclidean norm of the algebra is the Hermitian norm,
 $$
 \lVert\tilde Q\rVert^{2}=H(\tilde Q)=\mathrm{Sc}(\tilde Q\tilde Q^{*})=P(\tilde Q,\tilde Q^{*})=\sum_{\mu}\lvert Q_\mu\rvert^{2},
 $$
@@ -144,7 +144,7 @@ The $*$-unitary group $U_\sigma=\{\tilde U:\tilde U\tilde U^{*}=e_t\}$ fixes bot
 
 ## Summary
 
-The biquaternion algebra has two spectral functions, $2\,\mathrm{Sc}$ and $N$, fixed by the $*$-unitary similarity and read on the two sectors as four functions: $2q_t$ and $q_t^{2}-\lvert\vec q'\rvert^{2}$ on $\mathbb B_\Psi$, $2iq'_t$ and $-{q'_t}^{2}+\lvert\vec q\rvert^{2}$ on $\mathbb B_\Phi$. Beside them the algebra carries two norms: the quaternionic norm $N$, complex, multiplicative, of realified inertia $(4,4)$, with the zero-divisor cone as null set, and the Hermitian norm $H$, real, positive definite, of inertia $(8,0)$. The four invariants use the quaternionic norm; the distance and the topology use the Hermitian norm. $H$ is the Hermitian metric $g+i\,g(\cdot,i\,\cdot)$ of the Euclidean metric $g$ together with the central $i$; it equals $P(\cdot,{}^{*}\cdot)$, and $\mathrm{Kr}=N(\cdot,{}^{*}\cdot)$; on the sectors $P=H$ and $\mathrm{Kr}=N$ on $\mathbb B_\Psi$, $P=-H$ and $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$.
+The biquaternion algebra has two spectral functions, $2\,\mathrm{Sc}$ and $N$, fixed by the $*$-unitary similarity and read on the two sectors as four functions: $2q_t$ and $q_t^{2}-\lvert\vec q'\rvert^{2}$ on $\mathbb B_\Psi$, $2iq'_t$ and $-{q'_t}^{2}+\lvert\vec q\rvert^{2}$ on $\mathbb B_\Phi$. Beside them the algebra carries two norms: the quaternionic norm $N$, complex, multiplicative, of realified inertia $(4,4)$, with the zero-divisor cone as N-null set, and the Hermitian norm $H$, real, positive definite, of inertia $(8,0)$. The four invariants use the quaternionic norm; the distance and the topology use the Hermitian norm. $H$ is the Hermitian metric $g+i\,g(\cdot,i\,\cdot)$ of the Euclidean metric $g$ together with the central $i$; it equals $P(\cdot,{}^{*}\cdot)$, and $\mathrm{Kr}=N(\cdot,{}^{*}\cdot)$; on the sectors $P=H$ and $\mathrm{Kr}=N$ on $\mathbb B_\Psi$, $P=-H$ and $\mathrm{Kr}=-N$ on $\mathbb B_\Phi$.
 
 ## Summary of Notation
 
@@ -165,7 +165,7 @@ The biquaternion algebra has two spectral functions, $2\,\mathrm{Sc}$ and $N$, f
 
 - [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html). The characteristic quadratic and the four sector readings.
 - [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html). The restrictions of the four forms to the two sectors.
-- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html). The four forms, their inertias and null sets.
+- [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html). The four forms, their inertias and N-null sets.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html). The four norms in one table.
 - [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html). The Euclidean norm and the metric.
 - [Similarity and Congruence on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html). The two groups and their preservation table.

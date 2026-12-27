@@ -44,7 +44,7 @@ $$
 \boxed{\;\omega(x) = \langle\pi_{\omega}(x)\zeta_{\omega},\zeta_{\omega}\rangle, \qquad \langle\pi_{\omega}(x)\zeta_{\omega},\pi_{\omega}(y)\zeta_{\omega}\rangle = \omega(y^{\dagger}x)\;}.
 $$
 
-**Proof.** The form descends because the radical is exactly the isotropic part; completion gives $H_{\omega}$; the left multiplication is well defined because $N_{\omega}$ is a left ideal, is multiplicative by associativity, and satisfies $\pi_{\omega}(x^{\dagger}) = \pi_{\omega}(x)^{*}$ by the adjoint axiom and the reality of the form; the density of the image of the quotient is the construction; the two identities are the definitions.
+**Proof.** The form descends because the radical is exactly the null part; completion gives $H_{\omega}$; the left multiplication is well defined because $N_{\omega}$ is a left ideal, is multiplicative by associativity, and satisfies $\pi_{\omega}(x^{\dagger}) = \pi_{\omega}(x)^{*}$ by the adjoint axiom and the reality of the form; the density of the image of the quotient is the construction; the two identities are the definitions.
 
 **Definition.** The triple $(H_{\omega},\pi_{\omega},\zeta_{\omega})$ is the **GNS representation** of the state $\omega$.
 

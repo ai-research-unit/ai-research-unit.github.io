@@ -3,7 +3,7 @@
 
 ## Introduction
 
-A quadratic form can fail to be non-degenerate, and when it does the Clifford algebra acquires a nilpotent factor that is invisible in the non-degenerate theory. The failure is concentrated in the **radical** of the form, the submodule of vectors orthogonal to everything; the radical is totally isotropic, its Clifford generators square to zero and anticommute, and the algebra they generate is the exterior algebra on the radical. The Clifford algebra of a degenerate form is therefore the graded tensor product of the Clifford algebra of the reduced non-degenerate form and an exterior algebra, and the radical generates a nilpotent ideal that is the ring-theoretic radical of the algebra.
+A quadratic form can fail to be non-degenerate, and when it does the Clifford algebra acquires a nilpotent factor that is invisible in the non-degenerate theory. The failure is concentrated in the **radical** of the form, the submodule of vectors orthogonal to everything; the radical is totally null, its Clifford generators square to zero and anticommute, and the algebra they generate is the exterior algebra on the radical. The Clifford algebra of a degenerate form is therefore the graded tensor product of the Clifford algebra of the reduced non-degenerate form and an exterior algebra, and the radical generates a nilpotent ideal that is the ring-theoretic radical of the algebra.
 
 This article proves the reduction, identifies the nilpotent factor, computes the rank, and gives the criterion for semisimplicity. The base is a commutative ring $R$ in which $2$ is invertible, the module is free of finite rank, and the form may be degenerate. The construction of the Clifford algebra, the fundamental relation and the graded tensor product are from *Clifford Algebras*; the radical and non-degeneracy of a form are from *Bilinear Forms*; the exterior algebra is from *The Exterior Algebra*. The non-degenerate case is developed, whose basis, filtration and centre are cited rather than repeated.
 
@@ -19,7 +19,7 @@ $$
 
 Equivalently, $\operatorname{rad}(q)$ is the kernel of the linear map $V \to V^*$, $v \mapsto \langle v,\cdot\rangle$. The form is **non-degenerate** exactly when this map is an isomorphism; over a field that is the same as $\operatorname{rad}(q) = 0$, while over a general commutative ring the map must also be surjective.
 
-**Proposition.** The radical is a totally isotropic subspace, and $q$ vanishes on it:
+**Proposition.** The radical is a totally null subspace, and $q$ vanishes on it:
 
 $$
 v \in \operatorname{rad}(q) \implies \mathfrak{Q}(v) = B(v, v) = 0.
@@ -27,7 +27,7 @@ $$
 
 **Proof.** Take $w = v$ in the defining condition.
 
-**Proposition.** The radical is orthogonal to all of $V$ and contains every vector orthogonal to all of $V$; hence it is the largest totally isotropic subspace orthogonal to the whole space. For a subspace $W$ complementary to the radical, the restriction $q|_W$ is non-degenerate.
+**Proposition.** The radical is orthogonal to all of $V$ and contains every vector orthogonal to all of $V$; hence it is the largest totally null subspace orthogonal to the whole space. For a subspace $W$ complementary to the radical, the restriction $q|_W$ is non-degenerate.
 
 **Proof.** Orthogonality to all of $V$ is the definition. If $W$ is a complement, $V = W \oplus \operatorname{rad}(q)$, then a vector $w \in W$ orthogonal to all of $W$ is orthogonal to all of $V$, hence lies in $W \cap \operatorname{rad}(q) = 0$.
 
@@ -191,7 +191,7 @@ The table records how each feature of the algebra behaves as the radical grows.
 
 | Feature | Non-degenerate $q$ | Degenerate $q$ |
 |---|---|---|
-| $\operatorname{rad}(q)$ | $0$ | nonzero, totally isotropic |
+| $\operatorname{rad}(q)$ | $0$ | nonzero, totally null |
 | Decomposition | $\mathrm{Cl}(V, \mathfrak{Q})$ | $\mathrm{Cl}(W, \bar{q}) \,\hat\otimes\, \Lambda(\operatorname{rad}(q))$ |
 | Rank | $2^n$ | $2^n$ |
 | Centre | $R$ or $R \oplus R\omega$ | $\Lambda_{\mathrm{ev}}(\operatorname{rad}(q))$, and $\Lambda_{\mathrm{ev}}(\operatorname{rad}(q)) \oplus R\omega$ when $n$ is odd |
@@ -257,7 +257,7 @@ and the ideal $\mathrm{N} = M_2(\mathbb{R}) \otimes \mathbb{R}\varepsilon$ has r
 
 ## Summary
 
-The **radical** $\operatorname{rad}(q) = \{v : B(v, w) = 0 \ \forall w\}$ of a quadratic form is a totally isotropic subspace on which $q$ vanishes, and it is the kernel of the map $V \to V^*$ induced by the polar form; the form is non-degenerate exactly when the radical is zero. The form descends to the quotient by the radical, and when the radical is a direct summand with complement $W$, the reduced form $q|_W$ is non-degenerate and $(V, \mathfrak{Q}) = (W, q|_W) \perp (\operatorname{rad}(q), 0)$.
+The **radical** $\operatorname{rad}(q) = \{v : B(v, w) = 0 \ \forall w\}$ of a quadratic form is a totally null subspace on which $q$ vanishes, and it is the kernel of the map $V \to V^*$ induced by the polar form; the form is non-degenerate exactly when the radical is zero. The form descends to the quotient by the radical, and when the radical is a direct summand with complement $W$, the reduced form $q|_W$ is non-degenerate and $(V, \mathfrak{Q}) = (W, q|_W) \perp (\operatorname{rad}(q), 0)$.
 
 The **decomposition theorem** states that for such a complement
 

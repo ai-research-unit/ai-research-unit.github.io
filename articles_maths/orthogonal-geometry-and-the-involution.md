@@ -3,9 +3,9 @@
 
 ## Introduction
 
-**Orthogonal geometry** is the geometry of a vector space over a field together with a nondegenerate symmetric bilinear form, and its central figures are the **quadric** of the isotropic vectors and the **polarity**, the correlation of the projective space that sends a point to the hyperplane of the vectors it is orthogonal to. The polarity is an involution of the projective geometry: it is inclusion-reversing, it is an order-two map on the lattice of the subspaces, and the points it sends to the hyperplanes containing them are exactly the points of the quadric. The article reads the structure in the **involution on the elements** layer of this Part: the form is the datum, the polarity is the involution on the figures, and the orthogonal group is the operator group that preserves both.
+**Orthogonal geometry** is the geometry of a vector space over a field together with a nondegenerate symmetric bilinear form, and its central figures are the **quadric** of the null vectors and the **polarity**, the correlation of the projective space that sends a point to the hyperplane of the vectors it is orthogonal to. The polarity is an involution of the projective geometry: it is inclusion-reversing, it is an order-two map on the lattice of the subspaces, and the points it sends to the hyperplanes containing them are exactly the points of the quadric. The article reads the structure in the **involution on the elements** layer of this Part: the form is the datum, the polarity is the involution on the figures, and the orthogonal group is the operator group that preserves both.
 
-The article develops the symmetric and the quadratic forms and the orthogonal group, the polarity with its order-two property, the quadric as the locus of the absolute points and as the set of the points lying in their polar hyperplanes, the action of the orthogonal group on the quadric and on the isotropic subspaces, and the standard examples of the conic, the quadric surfaces and the Klein quadric. The Witt index of the previous articles is the invariant that organises the quadric, and the classification of the forms is the classification of the quadrics.
+The article develops the symmetric and the quadratic forms and the orthogonal group, the polarity with its order-two property, the quadric as the locus of the absolute points and as the set of the points lying in their polar hyperplanes, the action of the orthogonal group on the quadric and on the null subspaces, and the standard examples of the conic, the quadric surfaces and the Klein quadric. The Witt index of the previous articles is the invariant that organises the quadric, and the classification of the forms is the classification of the quadrics.
 
 The article assumes *Bilinear Forms* and *Quadratic Forms and Polarisation* of Part II for the symmetric bilinear and the quadratic forms, their polar forms, their isometry and the Witt theory; *Projective Geometry* and *Operators on a Projective Space* of this Part for the projective space, the correlations and the operator group; and *Unitary Geometry over a Field with Involution* for the Hermitian case of which the orthogonal case is the trivial involution. The article owns the polarity and the quadric. The article works over a field of characteristic not two. No distance and no physics is invoked.
 
@@ -33,15 +33,15 @@ $$
 \boxed{\;\rho_a(x) = x - 2\,\frac{B(x,a)}{B(a,a)}\,a\;}
 $$
 
-in the non-isotropic vectors $a$, by the Cartan–Dieudonné theorem; the determinant is a homomorphism $O(V,\mathfrak{Q}) \to \{\pm 1\}$ whose kernel is the special orthogonal group $SO(V,\mathfrak{Q})$, and the reflections are the elements of determinant $-1$.
+in the non-null vectors $a$, by the Cartan–Dieudonné theorem; the determinant is a homomorphism $O(V,\mathfrak{Q}) \to \{\pm 1\}$ whose kernel is the special orthogonal group $SO(V,\mathfrak{Q})$, and the reflections are the elements of determinant $-1$.
 
 **Proof.** The isometry condition $\mathfrak{Q}(Tx) = \mathfrak{Q}(x)$ is equivalent to the preservation of the polar form $B$ by the polarisation; a reflection preserves the form by the computation $\mathfrak{Q}(\rho_a(x)) = \mathfrak{Q}(x)$, and it has determinant $-1$; the generation by the reflections is the Cartan–Dieudonné theorem of *Clifford Algebras*, and the determinant statement follows from the parity of the number of the reflections. The statement is in *Quadratic Forms and Polarisation*.
 
-**Definition.** The **Witt index** of a nondegenerate form is the largest dimension of a totally isotropic subspace, a subspace on which the restriction of the form vanishes; the form is **split** or **hyperbolic** when the index is $\lfloor n/2 \rfloor$, **anisotropic** when the index is zero, and every form has the Witt decomposition of *Hermitian Forms and Unitary Geometry* with the trivial involution.
+**Definition.** The **Witt index** of a nondegenerate form is the largest dimension of a totally null subspace, a subspace on which the restriction of the form vanishes; the form is **split** or **hyperbolic** when the index is $\lfloor n/2 \rfloor$, **null-free** when the index is zero, and every form has the Witt decomposition of *Hermitian Forms and Unitary Geometry* with the trivial involution.
 
-### The Isotropic Cone
+### The Null Cone
 
-**Definition.** The **isotropic cone** of the form is the set
+**Definition.** The **null cone** of the form is the set
 
 $$
 C = \{x \in V : \mathfrak{Q}(x) = 0\} ,
@@ -53,9 +53,9 @@ $$
 Q = \{[x] \in \mathbb{P}(V) : \mathfrak{Q}(x) = 0\} ,
 $$
 
-and the non-isotropic vectors are the complement of the cone.
+and the non-null vectors are the complement of the cone.
 
-**Proposition.** The isotropic cone is a cone, invariant under the scalar multiplications, and it is the common zero set of the quadratic form and its polar; the quadric is nonempty exactly when the form is isotropic, and the form is anisotropic exactly when $Q$ is empty; for a nondegenerate form the quadric is a **hypersurface of degree two** in $\mathbb{P}(V)$, and it is smooth exactly when the form is nondegenerate.
+**Proposition.** The null cone is a cone, invariant under the scalar multiplications, and it is the common zero set of the quadratic form and its polar; the quadric is nonempty exactly when the form is null, and the form is null-free exactly when $Q$ is empty; for a nondegenerate form the quadric is a **hypersurface of degree two** in $\mathbb{P}(V)$, and it is smooth exactly when the form is nondegenerate.
 
 **Proof.** The cone is invariant under the scalars because $m$ is homogeneous of degree two; the quadric is its projectivisation and it is nonempty exactly when the form represents zero; the smoothness of the quadric is the nondegeneracy of the form, since the gradient of $m$ vanishes only at the origin for a nondegenerate form. The statement is the classical one, in *Quadratic Forms and Polarisation* and *Projective Geometry*.
 
@@ -109,9 +109,9 @@ so that the absolute points are exactly the points of the quadric $Q$.
 
 **Proof.** An isometry of the form preserves $m$ and hence the quadric and the polarity; conversely a projectivity preserving the quadric preserves the polarity and the form up to a scalar, which is the statement of the companion article. The quotient by the scalars is the passage to the projective group, and the kernel of the projectivisation is the scalar matrices, which are $\pm 1$ in the orthogonal group. The statement is in *Operators on a Projective Space*.
 
-**Corollary (the orbits of the quadric).** The orthogonal group acts transitively on the points of the quadric when the form is isotropic, and the quadric is the homogeneous space $O(V,\mathfrak{Q})/P$ of the group modulo the stabiliser $P$ of a point; the stabiliser is the subgroup preserving the polar hyperplane of the point, and it is the maximal parabolic of the orthogonal group associated with the isotropic line. The totally isotropic subspaces of each dimension form the orbits of the parabolic stabilisers, and the Witt index is their maximal dimension.
+**Corollary (the orbits of the quadric).** The orthogonal group acts transitively on the points of the quadric when the form is null, and the quadric is the homogeneous space $O(V,\mathfrak{Q})/P$ of the group modulo the stabiliser $P$ of a point; the stabiliser is the subgroup preserving the polar hyperplane of the point, and it is the maximal parabolic of the orthogonal group associated with the null line. The totally null subspaces of each dimension form the orbits of the parabolic stabilisers, and the Witt index is their maximal dimension.
 
-**Proof.** The transitivity on the isotropic points is the Witt extension theorem: two isotropic vectors of the same norm zero are carried to each other by an isometry of the form; the stabiliser of a point is the subgroup preserving it, which preserves its polar hyperplane and acts on it, and the orbit-stabiliser theorem gives the homogeneous space. The statement is in *Hermitian Forms and Unitary Geometry* and *Linear Algebraic Groups*.
+**Proof.** The transitivity on the null points is the Witt extension theorem: two null vectors of the same norm zero are carried to each other by an isometry of the form; the stabiliser of a point is the subgroup preserving it, which preserves its polar hyperplane and acts on it, and the orbit-stabiliser theorem gives the homogeneous space. The statement is in *Hermitian Forms and Unitary Geometry* and *Linear Algebraic Groups*.
 
 ### The Quadric as a Homogeneous Variety
 
@@ -129,13 +129,13 @@ so that the absolute points are exactly the points of the quadric $Q$.
 
 ### The Klein Quadric
 
-**Example (the Klein quadric).** Let $\dim V = 6$ with the split form of signature $(3,3)$; the quadric $Q \subset \mathbb{P}^5$ is the **Klein quadric**, the image of the Grassmannian of the lines of $\mathbb{P}^3$ under the Plücker embedding, and the two families of the three-dimensional isotropic subspaces of $V$ are the two rulings of the quadric by the planes corresponding to the lines through a point and the lines in a plane. The polarity of the Klein quadric exchanges the two families, and the orthogonal group of the form is the group of the linear automorphisms of the space of the lines of $\mathbb{P}^3$ preserving the incidence, an isomorphism with the projective group of the four-dimensional space.
+**Example (the Klein quadric).** Let $\dim V = 6$ with the split form of signature $(3,3)$; the quadric $Q \subset \mathbb{P}^5$ is the **Klein quadric**, the image of the Grassmannian of the lines of $\mathbb{P}^3$ under the Plücker embedding, and the two families of the three-dimensional null subspaces of $V$ are the two rulings of the quadric by the planes corresponding to the lines through a point and the lines in a plane. The polarity of the Klein quadric exchanges the two families, and the orthogonal group of the form is the group of the linear automorphisms of the space of the lines of $\mathbb{P}^3$ preserving the incidence, an isomorphism with the projective group of the four-dimensional space.
 
 **Proof.** The Plücker coordinates of a line of $\mathbb{P}^3$ are the six two-by-two minors of a two-by-four matrix, and the Plücker relation is the quadratic equation of the Klein quadric; the two rulings are the Schubert cells of the lines through a point and the lines in a plane, and the polarity of the quadric exchanges them by duality. The statement is in *Projective Geometry* and in the theory of the Grassmannians of *Grassmannians and Stiefel Manifolds*, later in this Part.
 
 ## Summary
 
-Orthogonal geometry is the geometry of a nondegenerate symmetric bilinear form $B$ and its quadratic form $m$; the orthogonal group $O(V,\mathfrak{Q})$ is the group of the isometries, generated by the reflections $\rho_a(x) = x - 2B(x,a)a/B(a,a)$, and the isotropic cone $C = \{m = 0\}$ projectivises to the quadric $Q$. The **polarity** $\pi([x]) = [\langle x,\cdot\rangle]$ is an inclusion-reversing correlation of order two, with $W^{\perp\perp} = W$ and $\dim W^\perp = \dim V - \dim W$, and its absolute points, those lying in their polar hyperplanes, are exactly the points of the quadric; the polar hyperplane of a point of the quadric is the tangent hyperplane. The orthogonal group preserves the quadric and the polarity and acts as the projective orthogonal group $PO(V,\mathfrak{Q})$, transitively on the isotropic points and on the totally isotropic subspaces of each dimension, with the Witt index as the maximal dimension and the parabolics as the stabilisers. The conic, the hyperbolic and elliptic quadric surfaces, and the Klein quadric of the lines of $\mathbb{P}^3$ are the standard instances; the degenerate case is the one in which the polarity has a nonempty radical and the quadric becomes a cone.
+Orthogonal geometry is the geometry of a nondegenerate symmetric bilinear form $B$ and its quadratic form $m$; the orthogonal group $O(V,\mathfrak{Q})$ is the group of the isometries, generated by the reflections $\rho_a(x) = x - 2B(x,a)a/B(a,a)$, and the null cone $C = \{m = 0\}$ projectivises to the quadric $Q$. The **polarity** $\pi([x]) = [\langle x,\cdot\rangle]$ is an inclusion-reversing correlation of order two, with $W^{\perp\perp} = W$ and $\dim W^\perp = \dim V - \dim W$, and its absolute points, those lying in their polar hyperplanes, are exactly the points of the quadric; the polar hyperplane of a point of the quadric is the tangent hyperplane. The orthogonal group preserves the quadric and the polarity and acts as the projective orthogonal group $PO(V,\mathfrak{Q})$, transitively on the null points and on the totally null subspaces of each dimension, with the Witt index as the maximal dimension and the parabolics as the stabilisers. The conic, the hyperbolic and elliptic quadric surfaces, and the Klein quadric of the lines of $\mathbb{P}^3$ are the standard instances; the degenerate case is the one in which the polarity has a nonempty radical and the quadric becomes a cone.
 
 ## Summary of Notation
 
@@ -143,9 +143,9 @@ Orthogonal geometry is the geometry of a nondegenerate symmetric bilinear form $
 |---|---|
 | $B(x,y)$, $\mathfrak{Q}(x) = B(x,x)$ | Symmetric bilinear form and its quadratic form |
 | $O(V,\mathfrak{Q})$, $SO(V,\mathfrak{Q})$ | Orthogonal and special orthogonal groups |
-| $\rho_a(x) = x - 2B(x,a)a/B(a,a)$ | Reflection in the non-isotropic vector $a$ |
-| Witt index | Largest dimension of a totally isotropic subspace |
-| $C = \{m = 0\}$, $Q = \{[x] : \mathfrak{Q}(x) = 0\}$ | Isotropic cone and quadric |
+| $\rho_a(x) = x - 2B(x,a)a/B(a,a)$ | Reflection in the non-null vector $a$ |
+| Witt index | Largest dimension of a totally null subspace |
+| $C = \{m = 0\}$, $Q = \{[x] : \mathfrak{Q}(x) = 0\}$ | Null cone and quadric |
 | $\pi([x]) = [\langle x,\cdot\rangle]$ | Polarity |
 | $W^\perp$, $W^{\perp\perp} = W$ | Orthogonal complement, an involution of the lattice |
 | absolute point | $[x] \in [x]^\perp$, i.e. $\mathfrak{Q}(x) = 0$ |

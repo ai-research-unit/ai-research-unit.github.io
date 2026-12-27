@@ -40,7 +40,7 @@ and **uniformly definitizable** when moreover $[n(T)x,x]\geq c\|x\|^{2}$ for som
 
 **Proof.** Nondegeneracy of $[n(T)\cdot,\cdot]$ at $\lambda$ means the root subspace is a definite subspace of $K$; on a definite subspace the form has a sign, and the operator restricted to it is similar to a self-adjoint operator by the sign of the form.
 
-**Remark (what a critical point is).** A critical point is a point of the real spectrum where the indefinite form degenerates on the root subspace. It is not a point of non-real spectrum; it is the place where a real eigenvalue has an isotropic eigenvector or an isotropic root subspace, and it is the precise obstruction to the similarity established in the next section. In a Pontryagin space every bounded $J$-self-adjoint operator with real spectrum is definitizable, so the critical points are the only phenomenon that the definiteness of the real spectrum does not exclude.
+**Remark (what a critical point is).** A critical point is a point of the real spectrum where the indefinite form degenerates on the root subspace. It is not a point of non-real spectrum; it is the place where a real eigenvalue has a null eigenvector or a null root subspace, and it is the precise obstruction to the similarity established in the next section. In a Pontryagin space every bounded $J$-self-adjoint operator with real spectrum is definitizable, so the critical points are the only phenomenon that the definiteness of the real spectrum does not exclude.
 
 ## The Krein–Naĭmark Theorem
 
@@ -64,11 +64,11 @@ so $T$ is **similar to a self-adjoint operator**.
 
 **Proof.** The complement of the critical set is a union of definite invariant parts on each of which the uniform hypothesis holds; on the critical root subspaces the form is degenerate and the preceding proof does not apply.
 
-**Remark (the theorem is sharp).** The hypothesis of uniform positivity is used twice: once to obtain an equivalent inner product and once to make $T$ symmetric for it. When only semi-definiteness holds, the form $[n(T)\cdot,\cdot]$ has an isotropic part, and examples of definitizable operators with singular critical points that are not similar to any self-adjoint operator show that the similarity is genuinely lost there.
+**Remark (the theorem is sharp).** The hypothesis of uniform positivity is used twice: once to obtain an equivalent inner product and once to make $T$ symmetric for it. When only semi-definiteness holds, the form $[n(T)\cdot,\cdot]$ has a null part, and examples of definitizable operators with singular critical points that are not similar to any self-adjoint operator show that the similarity is genuinely lost there.
 
 ## The Definite Parts and the Deferral
 
-**Proposition (the definite parts).** Let $\Sigma$ be the critical set of a definitizable operator $T$, the finitely many points at which the form $[n(T)\cdot,\cdot]$ degenerates. On every open interval of $\mathbb{R}\setminus\Sigma$ the operator has a definite invariant part, on which it is an ordinary Hilbert-space self-adjoint operator; on the isotropic part the form degenerates and no such statement holds.
+**Proposition (the definite parts).** Let $\Sigma$ be the critical set of a definitizable operator $T$, the finitely many points at which the form $[n(T)\cdot,\cdot]$ degenerates. On every open interval of $\mathbb{R}\setminus\Sigma$ the operator has a definite invariant part, on which it is an ordinary Hilbert-space self-adjoint operator; on the null part the form degenerates and no such statement holds.
 
 **Proof.** The positivity of $[n(T)\cdot,\cdot]$ on the invariant subspace attached to an interval away from $\Sigma$ makes the form definite there, and a definite form is an inner product equivalent to the original one; on that subspace $T$ is symmetric for an equivalent positive inner product and therefore Hilbert-self-adjoint, and the definite case is the Hilbert case.
 

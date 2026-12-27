@@ -115,7 +115,7 @@ for every $\vec u$ while $\tilde Q_{\mathrm{id}}(\vec u)\neq0$; indeed the defin
 
 **Statement.** There is no quadratic form on $\mathbb{B}$ that is simultaneously positive definite and fixed by the algebra without a chosen scale. The Hermitian form is positive definite but fixed only up to its scale; the biquaternion norm is canonical but indefinite.
 
-**Proof.** The defining relations are scale-free (O20), so they single out no scalar multiple of any form built from them: if $\langle\cdot,\cdot\rangle_{*}$ is positive definite then so is $c\,\langle\cdot,\cdot\rangle_{*}$ for every $c>0$, and the two give the same lines and the same probabilities. The corpus fixes the scale by $\langle e_t\rangle_{*}=1$, which is the same statement as the normalisation $2\,\mathrm{Sc}(e_t)=2$ of the reduction that reads the form, and that normalisation is a posit of the presentation. The biquaternion norm is determined by the algebra's product alone, $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$, and is therefore canonical, but it is indefinite by O5. A form that were both would have to be intrinsic and positive simultaneously, and no such form exists on an algebra with a null cone.
+**Proof.** The defining relations are scale-free (O20), so they single out no scalar multiple of any form built from them: if $\langle\cdot,\cdot\rangle_{*}$ is positive definite then so is $c\,\langle\cdot,\cdot\rangle_{*}$ for every $c>0$, and the two give the same lines and the same probabilities. The corpus fixes the scale by $\langle e_t\rangle_{*}=1$, which is the same statement as the normalisation $2\,\mathrm{Sc}(e_t)=2$ of the reduction that reads the form, and that normalisation is a posit of the presentation. The biquaternion norm is determined by the algebra's product alone, $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$, and is therefore canonical, but it is indefinite by O5. A form that were both would have to be intrinsic and positive simultaneously, and no such form exists on an algebra with an N-null cone.
 
 **Consequence.** All probabilities, distances and normalizations in the framework are scale-relative, and the scale is the one the presentation declares. The numerical factors of the Fubini–Study metric are statements in the normalisation $\langle e_t\rangle_{*}=1$, equivalently $2\,\mathrm{Sc}(e_t)=2$.
 
@@ -371,7 +371,7 @@ The orbit of a state under the Hamiltonian flows is the sphere of constant $r$. 
 | O3 centre acts trivially on states | $Z(\mathbb{B})\cong\mathbb{C}$ | none needed |
 | O4 parameters not determined | centrality of the parameters | import the data |
 | O5 biquaternion norm indefinite | inertia $(1,3)$ on $\mathbb{B}_{\Psi}$ | use the Hermitian form for positivity |
-| O6 biquaternion norm vanishes on states | null cone of the boundary | read the metric from the second variation |
+| O6 biquaternion norm vanishes on states | N-null cone of the boundary | read the metric from the second variation |
 | O7 no form both canonical and positive | scale-free relations | state the normalization |
 | O8 no Bures metric | flat quadratic form | import the Fisher metric |
 | O9 no intrinsic norm | representation required | fix the representation once |

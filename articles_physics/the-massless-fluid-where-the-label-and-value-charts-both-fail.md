@@ -13,7 +13,7 @@ At zero mass, on the label cone, the fluid description stops. The word has no va
 
 Between the two regimes the passage is a limit, and the limit can be counted. Two families are involved and they approach two different sets: a four-momentum, whose invariant mass $m^{2}$ vanishes as its speed reaches the unit, and a field, whose density does not move while its quantum layer diverges as $1/m$. Both counts are made of values of a fluid that exists at that mass, which is what distinguishes this article's subject from a fluid on the cone.
 
-What is proved here is that at $\nu_m=0$ the label's null cone and the pole set are one level set, and that the two charts' failures are one object because the kernel of a null symbol is a right ideal every element of which has zero norm. **The containment is the theorem; the approach is its physical reading; the absence of a fluid at the cone is its consequence.**
+What is proved here is that at $\nu_m=0$ the label's N-null cone and the pole set are one level set, and that the two charts' failures are one object because the kernel of a null symbol is a right ideal every element of which has zero norm. **The containment is the theorem; the approach is its physical reading; the absence of a fluid at the cone is its consequence.**
 
 ## Conventions and Notation
 
@@ -175,7 +175,7 @@ $$
 \tilde J_{\Phi}=i j_0 e_t+\vec j=j_0\bigl(i e_t+\vec u\bigr),\qquad j_0=\tfrac12\lvert\alpha\rvert^{2},
 $$
 
-a null element of $\mathbb{B}_{\Phi}$ with $N(\tilde J_{\Phi})=0$ and $\tilde J_{\Phi}=2j_0\tilde{\mathcal L}_{\Phi,-}$, where $\tilde{\mathcal L}_{\Phi,-}=\tfrac12(i e_t+\vec u)$. The object at the corner is therefore a null current, and the word "fluid" is a shorthand that stops being true at $m=0$. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here.
+an N-null element of $\mathbb{B}_{\Phi}$ with $N(\tilde J_{\Phi})=0$ and $\tilde J_{\Phi}=2j_0\tilde{\mathcal L}_{\Phi,-}$, where $\tilde{\mathcal L}_{\Phi,-}=\tfrac12(i e_t+\vec u)$. The object at the corner is therefore a null current, and the word "fluid" is a shorthand that stops being true at $m=0$. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here.
 
 $\gamma$ and $\lvert\vec v\rvert$ do not belong among the quantities of the corner. Both are family one's, they are limits and not values, and the table carries neither. That difference is the whole difference between a fluid approaching a wall and the wall itself.
 
@@ -183,7 +183,7 @@ This is neither a failure of the reading nor a defect of the algebra. $\rho_{\ma
 
 ## The Label Chart at Zero Mass
 
-At $\nu_m=0$ and on the cone, the first-order symbol is a null element, and left multiplication by a null element is not invertible in a measured way. With $\tilde\Upsilon_\Phi=ik e_t+k\vec u$ for a null label of frequency $k$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
+At $\nu_m=0$ and on the cone, the first-order symbol is an N-null element, and left multiplication by an N-null element is not invertible in a measured way. With $\tilde\Upsilon_\Phi=ik e_t+k\vec u$ for a null label of frequency $k$,  **The sign of the left action.** A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (*The Classical Origin of $g-2$ in Biquaternionic Form*, §*The Algebraic Factor Two*).
 
 $$
 N(\tilde\Upsilon_\Phi)=0,\qquad \tilde\Upsilon_\Phi\neq0,\qquad \operatorname{rank}L_{\tilde\Upsilon_\Phi}=4\ \text{of}\ 8,
@@ -197,7 +197,7 @@ $$
 \tilde\Upsilon_\Phi\tilde Q_{\mathrm{id}}=0,\qquad \tilde\Upsilon_\Phi\tilde\Pi_{\mathrm{id},--}=\tilde\Upsilon_\Phi\neq0,
 $$
 
-so the kernel is $\tilde Q_{\mathrm{id}}\,\mathbb{B}$, the set of right multiples of $\tilde Q_{\mathrm{id}}$: four real parameters, two complex. The wrong chirality is not annihilated at all — it is passed through unchanged, which is a stronger statement than "not in the kernel": the mirror projector leaves the symbol's action untouched. The mirror label annihilates the mirror idempotent and nothing else, which is the algebraic form of the statement that helicity is locked to momentum [Spin-Velocity Locking on the Regular Non-Radial Stratum](spin-velocity-locking-on-the-regular-non-radial-stratum.html).
+so the kernel is $\tilde Q_{\mathrm{id}}\,\mathbb{B}$, the set of right multiples of $\tilde Q_{\mathrm{id}}$: four real parameters, two complex. The wrong chirality is not annihilated at all — it is passed through unchanged, which is a stronger statement than "not in the kernel": the mirror projector leaves the symbol's action untouched. The mirror label annihilates the mirror idempotent and nothing else, which is the algebraic form of the statement that helicity is locked to momentum [Spin-Velocity Locking on the N-Regular Non-Radial Stratum](spin-velocity-locking-on-the-n-regular-non-radial-stratum.html).
 
 At $k=1$ and $k=2.7$ the singular values of $L_{\tilde\Upsilon_\Phi}$ are $\{2,2,2,2,0,0,0,0\}$ and $\{5.4,5.4,5.4,5.4,0,0,0,0\}$; the span of the four generators $\tilde Q_{\mathrm{id}}\vec e_{\imath}$ has rank four and is annihilated to zero; and the mirror product $\tilde\Upsilon_\Phi\tilde\Pi_{\mathrm{id},--}$ equals $\tilde\Upsilon_\Phi$ to $0$ exactly. *Proof and residuals: §*Appendix: The Algebra*.*
 
@@ -463,10 +463,10 @@ The proofs are the four claims above; the numbers confirm that the claims were t
 
 ## Further Reading
 
-The two integrals. The Two Integrals: the Action and the Transform Confronted Rung by Rung states the two cones and the mass between them, and this article proves the containment its last paragraph asserts. [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) takes the limit at infinite rapidity; [The Domain of the Polar Decomposition: Regular Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-regular-elements-and-the-zero-divisor-cone.html) states the chart's domain and its codimension.
+The two integrals. The Two Integrals: the Action and the Transform Confronted Rung by Rung states the two cones and the mass between them, and this article proves the containment its last paragraph asserts. [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html) takes the limit at infinite rapidity; [The Domain of the Polar Decomposition: N-Regular Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-n-regular-elements-and-the-zero-divisor-cone.html) states the chart's domain and its codimension.
 
-The cone. [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) and [The Non-Regular Radial Stratum: Scaled Idempotent Elements](the-non-regular-radial-stratum-scaled-idempotent-elements.html) describe what lives on it; [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html) proves multiplicativity; [Introduction to the Four Strata of Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html) is the algebraic statement of the rank drop.
+The cone. [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) and [The N-Null Radial Stratum: Scaled Idempotent Elements](the-n-null-radial-stratum-scaled-idempotent-elements.html) describe what lives on it; [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) proves multiplicativity; [Introduction to the Four Strata of N-Regularity and Radiality](../articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html) is the algebraic statement of the rank drop.
 
 The two numbers. [The Two Scales of the Field](../articles_physics/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html) proves that the pair is continuous at the corner and that the size is the current's time component.
 
-Outside. P. A. M. Dirac, "The quantum theory of the electron", *Proc. R. Soc. A* 117 (1928), for the null projector and the helicity lock; R. Penrose and W. Rindler, *Spinors and Space-Time*, vol. 2, Cambridge University Press (1986), for the correspondence between the null cone, the rank-one projectors and the lightlike directions that §*Two Waves, Not One* uses.
+Outside. P. A. M. Dirac, "The quantum theory of the electron", *Proc. R. Soc. A* 117 (1928), for the null projector and the helicity lock; R. Penrose and W. Rindler, *Spinors and Space-Time*, vol. 2, Cambridge University Press (1986), for the correspondence between the N-null cone, the rank-one projectors and the lightlike directions that §*Two Waves, Not One* uses.

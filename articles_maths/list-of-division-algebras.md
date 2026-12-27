@@ -45,7 +45,7 @@ A **division algebra** over a field $k$ is a $k$-algebra with identity in which 
 
 ## The Normed Division Algebras: Hurwitz' Theorem
 
-A **normed division algebra** is an algebra with a multiplicative anisotropic norm; the norm determines an involution $\bar x$, and $x^{-1} = \bar x/N(x)$. **Hurwitz' theorem** states that a finite-dimensional real normed division algebra has dimension $1$, $2$, $4$ or $8$, and is one of the reals, the complexes, the quaternions and the octonions. The Cayley–Dickson doubling produces the chain and the sedenions show that the norm stops being multiplicative in dimension $16$.
+A **normed division algebra** is an algebra with a multiplicative null-free norm; the norm determines an involution $\bar x$, and $x^{-1} = \bar x/N(x)$. **Hurwitz' theorem** states that a finite-dimensional real normed division algebra has dimension $1$, $2$, $4$ or $8$, and is one of the reals, the complexes, the quaternions and the octonions. The Cayley–Dickson doubling produces the chain and the sedenions show that the norm stops being multiplicative in dimension $16$.
 
 | Algebra | The property it has | Introduced in |
 |---|---|---|
@@ -82,7 +82,7 @@ The four classification statements differ in their hypotheses and in the class t
 |---|---|---|---|
 | Frobenius | the associative real division algebras: $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$ | finite dimension over $\mathbb{R}$, associative | *Division Algebras* |
 | Wedderburn (little) | the finite division rings: the finite fields $\mathbb{F}_q$ | finite cardinality | *Division Algebras* |
-| Hurwitz | the normed division algebras: $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, $\mathbb{O}$ | a multiplicative anisotropic norm | *Normed Division Algebras and the Hurwitz Theorem* |
+| Hurwitz | the normed division algebras: $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$, $\mathbb{O}$ | a multiplicative null-free norm | *Normed Division Algebras and the Hurwitz Theorem* |
 | Wedderburn's structure theorem | every central simple algebra is $M_n(D)$ over a central division algebra | central and finite-dimensional over $F$ | *Central Simple Algebras and the Brauer Group* |
 | The Brauer group | the central division algebras up to similarity | the similarity relation and the tensor product | *Central Simple Algebras and the Brauer Group* |
 

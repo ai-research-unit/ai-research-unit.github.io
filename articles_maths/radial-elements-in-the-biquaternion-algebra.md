@@ -82,7 +82,7 @@ The pair $(B,Z)$ is determined up to the simultaneous sign change $(B,Z)\mapsto(
 
 ## The Six Remarkable Subspaces
 
-The Radial condition $B\neq0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On the four real forms the condition reduces to non-scalarity; on the centre it is empty; on the vector subspace it is the complement of the null cone.
+The Radial condition $B\neq0$ is read on each of the six remarkable subspaces, in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On the four real forms the condition reduces to non-scalarity; on the centre it is empty; on the vector subspace it is the complement of the N-null cone.
 
 ### The Hermitian Subspace
 
@@ -134,7 +134,7 @@ $$
 Q_x^2+Q_y^2+Q_z^2\neq0,
 $$
 
-that is, exactly when its image lies off the null cone $\mathcal{C}$ of $\mathbb{C}^{3}$:
+that is, exactly when its image lies off the N-null cone $\mathcal{C}$ of $\mathbb{C}^{3}$:
 
 $$
 \{\tilde Q\in\mathbb{B}_V:B\neq0\}
@@ -175,7 +175,7 @@ $$
 
 the negative-definite form on the real vector part. It is Radial exactly when $\vec q'\neq0$, i.e. exactly when $\tilde Q$ is not an imaginary scalar; for $\vec q'\neq0$ the discriminant is $B=\pm i\lVert\vec q'\rVert$. Thus the Radial set meets $\mathbb{B}_{iH}$ in $\mathbb{B}_{iH}\setminus i\mathbb{R}e_t$.
 
-Thus the four real forms meet the Radial set in their non-scalar parts, the centre meets it in nothing, and the vector subspace meets it in the complement of the null cone.
+Thus the four real forms meet the Radial set in their non-scalar parts, the centre meets it in nothing, and the vector subspace meets it in the complement of the N-null cone.
 
 ## Matrix Readings
 
@@ -204,7 +204,7 @@ $$
 \tilde Q=Q_te_t+B\vec\zeta,\qquad B\neq0,\qquad \zeta_x^2+\zeta_y^2+\zeta_z^2=1,
 $$
 
-equivalently $\tilde Q=Q_te_t-iBZ$ with $Z=-i\vec Q/B$ a pure vector satisfying $Z^2=e_t$. On $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Radial condition is non-scalarity; the centre contains no Radial element; on $\mathbb{B}_V$ the Radial set is the complement of the null cone; on $\mathbb{B}_H$ and $\mathbb{B}_{iH}$ the Radial condition is non-scalarity again. In the Pauli models the traceless part of the matrix has square $-B^2$ times the identity, which is non-zero exactly for Radial elements.
+equivalently $\tilde Q=Q_te_t-iBZ$ with $Z=-i\vec Q/B$ a pure vector satisfying $Z^2=e_t$. On $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Radial condition is non-scalarity; the centre contains no Radial element; on $\mathbb{B}_V$ the Radial set is the complement of the N-null cone; on $\mathbb{B}_H$ and $\mathbb{B}_{iH}$ the Radial condition is non-scalarity again. In the Pauli models the traceless part of the matrix has square $-B^2$ times the identity, which is non-zero exactly for Radial elements.
 
 ## Summary of Notation
 

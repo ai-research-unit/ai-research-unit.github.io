@@ -426,7 +426,7 @@ $$
 \{A:\det A=0\},
 $$
 
-a complex hypersurface of real codimension two. What is absent in the full algebra is a **null cone** of its positive definite trace form: the trace form $\langle A,B\rangle=\operatorname{tr}(A^*B)$ is positive definite, so its only isotropic vector is $0$. The singular set is the determinantal hypersurface, not the isotropic cone of a form. The biquaternion algebra, by contrast, has the complex-valued norm and its null cone.
+a complex hypersurface of real codimension two. What is absent in the full algebra is a **null cone** of its positive definite trace form: the trace form $\langle A,B\rangle=\operatorname{tr}(A^*B)$ is positive definite, so its only null vector is $0$. The singular set is the determinantal hypersurface, not the null cone of a form. The biquaternion algebra, by contrast, has the complex-valued norm and its null cone.
 
 **The ordinary matrix analysis.** Because the algebra is a full matrix algebra, the analysis of its elements is the ordinary matrix analysis: rank, determinant, characteristic polynomial, Jordan form, spectral projectors, singular values, polar decomposition and the Schatten norms. The Frobenius form is definite; the operator and nuclear norms are the Schatten norms; the exponential and the logarithm are the matrix functions. There is no division-algebra norm and no null cone to divide by.
 

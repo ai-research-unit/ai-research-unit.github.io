@@ -18,7 +18,7 @@ $$
 
 a complex hypersurface of complex dimension $35$ and real codimension two. The set is stratified by the rank; the rank-$k$ stratum has complex dimension $k(12-k)$.
 
-The Hermitian form is definite, so there is no null cone: the only isotropic vector is $0$. The singular set is a cone, but it is not the isotropic cone of the form. This is the contrast with the biquaternion algebra, whose trace form is indefinite, whose null cone is the zero-divisor cone, and whose link is a five-dimensional manifold.
+The Hermitian form is definite, so there is no null cone: the only null vector is $0$. The singular set is a cone, but it is not the null cone of the form. This is the contrast with the biquaternion algebra, whose trace form is indefinite, whose null cone is the zero-divisor cone, and whose link is a five-dimensional manifold.
 
 The article assumes the Hermitian form of *The Involution and the Hermitian Structure of $M_6(\mathbb{C})$* and the rank strata of *The Rank-Two and Rank-Three Splits of $M_6(\mathbb{C})$*. It uses no topology beyond the finite-dimensional metric. The singular values of a matrix are also used in *The Polar Decomposition of $M_6(\mathbb{C})$*; the biquaternion comparison is *The Plain Bilinear Product*.
 
@@ -44,7 +44,7 @@ with equality if and only if $A=0$.
 
 **Proof.** This is *The Involution and the Hermitian Structure of $M_6(\mathbb{C})$*.
 
-**Corollary (the real and imaginary parts).** The real part is the Euclidean inner product of the $72$ real coordinates; the imaginary part is a symplectic form. The form is definite, so its isotropic set is $\{0\}$.
+**Corollary (the real and imaginary parts).** The real part is the Euclidean inner product of the $72$ real coordinates; the imaginary part is a symplectic form. The form is definite, so its null set is $\{0\}$.
 
 **Proof.** Expand in the real and imaginary coordinates; the sum of squares is positive definite, and the imaginary part is alternating.
 
@@ -56,9 +56,9 @@ $$
 (A,B)\longmapsto\operatorname{tr}(AB).
 $$
 
-**Theorem.** The trace pairing is symmetric, nondegenerate and invariant, but it is indefinite: it has nonzero isotropic vectors.
+**Theorem.** The trace pairing is symmetric, nondegenerate and invariant, but it is indefinite: it has nonzero null vectors.
 
-**Proof.** It is *The Element, the Coordinates and the Trace of $M_6(\mathbb{C})$*. The matrix unit $E_{12}$ is isotropic: $\operatorname{tr}(E_{12}^2)=0$.
+**Proof.** It is *The Element, the Coordinates and the Trace of $M_6(\mathbb{C})$*. The matrix unit $E_{12}$ is null: $\operatorname{tr}(E_{12}^2)=0$.
 
 **Remark (two forms, two roles).** The complex bilinear pairing is the algebra form; it identifies the algebra with its dual and gives the Killing form on $\mathfrak{sl}_6$. The Hermitian form is the metric; it gives the Frobenius norm and the Hilbert-space structure. **The complex bilinear trace pairing has a null cone; the Hermitian form does not.**
 
@@ -230,7 +230,7 @@ $$
 
 **Proof.** $\det(\lambda A)=\lambda^6\det A$.
 
-**Remark (a cone, but not a null cone).** The singular set is a cone over the projective determinantal variety, but it is not the isotropic cone of the Hermitian form: the form is definite, and its only isotropic vector is $0$. **The word "cone" in "null cone" refers to the isotropic cone of an indefinite form; the determinant cone is a different object.**
+**Remark (a cone, but not a null cone).** The singular set is a cone over the projective determinantal variety, but it is not the null cone of the Hermitian form: the form is definite, and its only null vector is $0$. **The word "cone" in "null cone" refers to the null cone of an indefinite form; the determinant cone is a different object.**
 
 ### The Rank Stratification
 
@@ -296,13 +296,13 @@ has real dimension $69$.
 
 ### The Definite Form
 
-**Theorem.** The Hermitian trace form has no nonzero isotropic vector:
+**Theorem.** The Hermitian trace form has no nonzero null vector:
 
 $$
 \langle A,A\rangle=0\quad\Longleftrightarrow\quad A=0 .
 $$
 
-**Corollary.** There is no null cone, no isotropic cone of positive dimension, and no link of a null cone. The only "isotropic" element is the zero matrix.
+**Corollary.** There is no null cone, no null cone of positive dimension, and no link of a null cone. The only "null" element is the zero matrix.
 
 **Proof.** The form is a sum of squares.
 
@@ -322,18 +322,18 @@ $$
 
 has real dimension $5$; it is a circle bundle over $\mathbb{P}^1\times\mathbb{P}^1=S^2\times S^2$.
 
-**Proof.** The biquaternion norm is $N(A)=\det A$, and $\operatorname{tr}(A^*A)=2N(A)$; the isotropic vectors are the singular matrices. The rank-one matrices of unit Frobenius norm are $u\otimes v$ with $\lVert u\rVert=\lVert v\rVert=1$, modulo the common phase; the pair of lines gives $S^2\times S^2$, and the relative phase is the circle. The dimension is $2+2+1=5$.
+**Proof.** The biquaternion norm is $N(A)=\det A$, and $\operatorname{tr}(A^*A)=2N(A)$; the null vectors are the singular matrices. The rank-one matrices of unit Frobenius norm are $u\otimes v$ with $\lVert u\rVert=\lVert v\rVert=1$, modulo the common phase; the pair of lines gives $S^2\times S^2$, and the relative phase is the circle. The dimension is $2+2+1=5$.
 
 **Corollary (the contrast).**
 
-| Algebra | Form | Isotropic cone | Link |
+| Algebra | Form | Null cone | Link |
 |---|---|---|---|
 | $M_6(\mathbb{C})$ | definite | $\{0\}$ | none |
 | $\mathbb{B}$ | indefinite | zero divisors, real dimension $6$ | real dimension $5$ |
 
-**Proof.** The definite form has the single isotropic vector; the indefinite biquaternion form has the zero-divisor cone.
+**Proof.** The definite form has the single null vector; the indefinite biquaternion form has the zero-divisor cone.
 
-**Remark (the singular set is not the null cone).** The singular set $\Sigma$ of $M_6$ has real codimension two and a link of real dimension $69$; it is a determinantal cone, not an isotropic cone. The biquaternion null cone has real dimension six and a link of real dimension five. **The determinant can vanish on a large cone without the form being indefinite; the two notions of "cone" must not be conflated.**
+**Remark (the singular set is not the null cone).** The singular set $\Sigma$ of $M_6$ has real codimension two and a link of real dimension $69$; it is a determinantal cone, not a null cone. The biquaternion null cone has real dimension six and a link of real dimension five. **The determinant can vanish on a large cone without the form being indefinite; the two notions of "cone" must not be conflated.**
 
 ## Summary
 
@@ -365,7 +365,7 @@ $$
 \boxed{\ \Sigma=\{\det=0\},\quad \operatorname{codim}_{\mathbb{R}}\Sigma=2,\quad \dim_{\mathbb{C}}M_k=k(12-k),\quad \text{no null cone} .\ }
 $$
 
-The Hermitian form has the single isotropic vector $0$. The biquaternion algebra has the zero-divisor null cone of real dimension $6$ and link of real dimension $5$. The determinant cone of $M_6$ is not the isotropic cone of a form.
+The Hermitian form has the single null vector $0$. The biquaternion algebra has the zero-divisor null cone of real dimension $6$ and link of real dimension $5$. The determinant cone of $M_6$ is not the null cone of a form.
 
 ## Summary of Notation
 

@@ -21,7 +21,7 @@ The evidence base is the framework's established articles, in the order of the r
 
 Cosmology is a specific application of gravity, and it is worth stating the application precisely so that the gaps can be located. The standard constructions are three, and each is a target here rather than a framework result.
 
-The FLRW line element and its two functions. A homogeneous and isotropic universe is described by the Friedmann–Lemaître–Robertson–Walker line element
+The FLRW line element and its two functions. A homogeneous and null universe is described by the Friedmann–Lemaître–Robertson–Walker line element
 
 $$
 ds^2 = -d{r'_{t}}^2 + a(r'_t)^2\left[\frac{dr^2}{1-kr^2} + r^2\,d\Omega^2\right],
@@ -35,7 +35,7 @@ $$\boxed{\;H^2 \equiv \left(\frac{da/dt'}{a}\right)^2 = \frac{8\pi}{3}\rho - \fr
 \qquad
 \frac{d^2a/dt'{}^2}{a} = -\frac{4\pi}{3}\left(\rho + 3p\right) + \frac{\Lambda}{3}\;},$$
 
-where $\rho$ and $p$ are the energy density and pressure of the cosmic source. These are the Einstein equations on a homogeneous and isotropic ansatz; they inherit whatever status the Einstein equations have in the framework, no more and no less. Two of the three functions $a$, $\rho$, $p$ are fixed by them, and the system is **closed by an equation of state**, usually $p = w\rho$, together with the conservation law $\sum_{\imath}\nabla_{\imath} T_{\imath\jmath} = 0$. The source is the perfect-fluid stress–energy tensor
+where $\rho$ and $p$ are the energy density and pressure of the cosmic source. These are the Einstein equations on a homogeneous and null ansatz; they inherit whatever status the Einstein equations have in the framework, no more and no less. Two of the three functions $a$, $\rho$, $p$ are fixed by them, and the system is **closed by an equation of state**, usually $p = w\rho$, together with the conservation law $\sum_{\imath}\nabla_{\imath} T_{\imath\jmath} = 0$. The source is the perfect-fluid stress–energy tensor
 
 $$
 T_{\imath\jmath} = \left(\rho + p\right)\frac{v_{\imath} v_{\jmath}}{c^2} + p\,g_{\imath\jmath},
@@ -138,7 +138,7 @@ Each route is stated with what is known, whether it is closed, and the computati
 
 ### Obstacle with a known route: transcribing the Friedmann equations
 
-*Known:* the Einstein equations are the framework's central open question, treated in the companion article; the Friedmann equations are that question on a homogeneous and isotropic ansatz, and the algebraic steps from the ansatz to the equations are standard. *Open:* whether the framework reproduces them, which it cannot do more strongly than it reproduces the Einstein equations themselves. *Would settle it:* the object is the same action of the field-equations article, restricted to the FLRW ansatz; the computation is to evaluate its variation on that ansatz and check the two equations, including the conservation law $\sum_{\imath}\nabla_{\imath} T_{\imath\jmath} = 0$ that closes them. Until that action exists, the Friedmann equations in this framework can only be *transcribed* — written in the framework's notation on a carried FLRW metric — and a transcription is not a derivation. Stating them as derived would be exactly the promotion the field-equations article exists to prevent.
+*Known:* the Einstein equations are the framework's central open question, treated in the companion article; the Friedmann equations are that question on a homogeneous and null ansatz, and the algebraic steps from the ansatz to the equations are standard. *Open:* whether the framework reproduces them, which it cannot do more strongly than it reproduces the Einstein equations themselves. *Would settle it:* the object is the same action of the field-equations article, restricted to the FLRW ansatz; the computation is to evaluate its variation on that ansatz and check the two equations, including the conservation law $\sum_{\imath}\nabla_{\imath} T_{\imath\jmath} = 0$ that closes them. Until that action exists, the Friedmann equations in this framework can only be *transcribed* — written in the framework's notation on a carried FLRW metric — and a transcription is not a derivation. Stating them as derived would be exactly the promotion the field-equations article exists to prevent.
 
 This obstacle inherits a hard ceiling: because the framework has not derived the Einstein equations, it has not derived the Friedmann equations, and no cosmological result can be reported as a framework result while that remains so. The article's contribution is to say where the cosmological case sits in that structure, not to break the ceiling.
 

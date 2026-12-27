@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The squaring map $S(\tilde Q)=\tilde Q^2$ is the first non-linear operation of the biquaternion algebra. This article derives its coordinate formula, then reads from that formula the image of $S$, the three special square equations, the square-root equation, and the classification of the fibres of $S$ over the four strata of regularity and radiality.
+The squaring map $S(\tilde Q)=\tilde Q^2$ is the first non-linear operation of the biquaternion algebra. This article derives its coordinate formula, then reads from that formula the image of $S$, the three special square equations, the square-root equation, and the classification of the fibres of $S$ over the four strata of n-regularity and radiality.
 
 For a non-scalar radicand $\tilde Q=Q_te_t+\vec Q$ the equation $\tilde{Ζ}^2=\tilde Q$ reduces to a single quadratic in the square of the scalar part of a root,
 
@@ -247,7 +247,7 @@ Since $\mathsf Z_t\neq0$, the predicates $N\neq0$ and $B^2\neq0$ agree for $\til
 
 The four strata are computed in turn; the table above is the summary.
 
-### The Fibre over the Regular Radial Stratum: Four Roots
+### The Fibre over the N-Regular Radial Stratum: Four Roots
 
 Let $\tilde Q\in\Sigma_{11}$, so $N\neq0$, $B^2\neq0$ and $\vec Q\neq0$. The discriminant $16N$ is non-zero, so the two solutions $x_\pm$ are distinct. Their product is $x_+x_-=-B^2/4$, which is non-zero, so neither solution is zero. Both are admissible.
 
@@ -281,7 +281,7 @@ $$
 +\frac{\vec e_x}{2\sqrt{(1-\sqrt2)/2}}\right).
 $$
 
-### The Fibre over the Regular Non-Radial Non-Scalar Stratum: Two Roots
+### The Fibre over the N-Regular Non-Radial Non-Scalar Stratum: Two Roots
 
 Let $\tilde Q\in\Sigma_{10}\cap\{\vec Q\neq0\}$, so $N\neq0$, $B^2=0$ and $\vec Q\neq0$. The quadratic factors as
 
@@ -307,7 +307,7 @@ $$
 
 Indeed, $\vec v=(\vec e_x+i\vec e_y)/2$ satisfies $\vec v^2=0$, and $(e_t+\vec v)^2=e_t+2\vec v=\tilde Q$.
 
-### The Fibre over the Non-Regular Radial Stratum: Two Roots
+### The Fibre over the N-Null Radial Stratum: Two Roots
 
 Let $\tilde Q\in\Sigma_{01}$, so $N=0$, $B^2\neq0$ and $\vec Q\neq0$. The discriminant $16N$ vanishes, so the quadratic has the double solution
 
@@ -336,7 +336,7 @@ $$
 \tilde{Ζ}=\pm\frac{1}{\sqrt2}\bigl(e_t+i\vec e_x\bigr).
 $$
 
-### The Fibre over the Non-Regular Non-Radial Stratum: Empty Fibre
+### The Fibre over the N-Null Non-Radial Stratum: Empty Fibre
 
 The stratum $\Sigma_{00}$ contains the zero nilpotent $0$ and the non-zero nilpotents. The zero nilpotent is exceptional: its fibre is the whole cone $\Sigma_{00}$, by the proposition of §*The Four Non-Scalar Fibres*. Every non-zero nilpotent has empty fibre, as follows.
 
@@ -430,7 +430,7 @@ The correspondence fails only on the scalar line: over $qe_t$ with $q\neq0$ the 
 ## Further Reading
 
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html), for the eigenvalues, the constant term and the discriminant of $p_{\tilde Q}$.
-- [Introduction to the Four Strata of Regularity and Radiality](introduction-to-the-four-strata-of-regularity-and-radiality.html), for the two cones and the four strata.
+- [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html), for the two cones and the four strata.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html), for the potency vocabulary and the classification of the four strata.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the scalar-line fibre, including $q=-1$.
 - [The Square Roots of a Complex Scalar in the Biquaternion Algebra](the-square-roots-of-a-complex-scalar-in-the-biquaternion-algebra.html), for the scalar-line fibre, including the cases $q=+1$ and $q=0$.

@@ -32,7 +32,7 @@ $\partial/\partial\bar z=\sum_jf_j^{*}\partial/\partial\bar z_j$ of the precedin
 symbols are left multiplication by the algebra elements $\sum_jf_j\zeta_{z_j}$ and
 $\sum_jf_j^{*}\zeta_{\bar z_j}$.
 
-**Proposition (the symbols are isotropic).** For every covector $\zeta$,
+**Proposition (the symbols are null).** For every covector $\zeta$,
 
 $$
 \Bigl(\sum_jf_j\zeta_{z_j}\Bigr)^2 = 0 , \qquad
@@ -42,7 +42,7 @@ $$
 $$
 
 hence each symbol is a zero divisor of $A_{\mathbb{C}}$ and the two symbols pair to a scalar. In
-particular the operators are **not** elliptic — their symbols vanish on the isotropic covectors —
+particular the operators are **not** elliptic — their symbols vanish on the null covectors —
 while their anticommutator is the Laplacian and therefore elliptic.
 
 *Proof.* The squares vanish termwise because $f_j^2=(f_j^{*})^2=0$ and the cross terms cancel
@@ -50,7 +50,7 @@ between $j\neq k$ by the anticommutation of the Witt basis against the commutati
 coefficients; the pairing is the diagonal anticommutator $\{f_j,f_j^{*}\}=1$. The failure of
 ellipticity is the vanishing of the symbol on the covectors with $\zeta_{z_j}\neq0$ for some $j$ (for
 $\partial/\partial\bar z$) respectively $\zeta_{\bar z_j}\neq0$ (for $\partial/\partial\underline z$), which is
-the isotropy of the Witt basis.
+the null condition of the Witt basis.
 
 **Remark (ellipticity recovered by the pair).** Neither operator is elliptic, but the operator
 $\partial/\partial\underline z-\partial/\partial\bar z=\tfrac12D$ is, and the pair has the elliptic Laplacian as
@@ -81,7 +81,7 @@ $$
 Z = \sum_{j=1}^{n}z_j\,f_j , \qquad Z^{*} = \sum_{j=1}^{n}\bar z_j\,f_j^{*} .
 $$
 
-**Theorem (the relations of the Hermitian variables).** The Hermitian variables are isotropic and
+**Theorem (the relations of the Hermitian variables).** The Hermitian variables are null and
 pair to the norm:
 
 $$
@@ -181,13 +181,13 @@ the model is the repère for the general case.
 ## Summary
 
 The Hermitian Dirac operators $\partial/\partial\underline z=\sum_jf_j\partial/\partial z_j$ and
-$\partial/\partial\bar z=\sum_jf_j^{*}\partial/\partial\bar z_j$ have isotropic symbols,
+$\partial/\partial\bar z=\sum_jf_j^{*}\partial/\partial\bar z_j$ have null symbols,
 $(\sum_jf_j\zeta_{z_j})^2=(\sum_jf_j^{*}\zeta_{\bar z_j})^2=0$, pairing to the scalar
 $\sum_j\zeta_{z_j}\eta_{\bar z_j}$; neither is elliptic, but
 $D=2(\partial/\partial\underline z-\partial/\partial\bar z)$ is, and
 $\{\partial/\partial\underline z,\partial/\partial\bar z\}=\tfrac14\Delta_{2n}$. The algebra they generate is
 the exterior algebra on the Witt basis. The **Hermitian variables** $Z=\sum_jz_jf_j$ and
-$Z^{*}=\sum_j\bar z_jf_j^{*}$ are isotropic, $Z^2=(Z^{*})^2=0$, pair to the norm,
+$Z^{*}=\sum_j\bar z_jf_j^{*}$ are null, $Z^2=(Z^{*})^2=0$, pair to the norm,
 $\{Z,Z^{*}\}=|z|^2$, and are themselves Hermitian monogenic; they are the Fischer duals of the two
 operators, the Hermitian form of the duality of *The Fischer Operator*. The **Hermitian Fischer
 decomposition** writes every homogeneous polynomial as
@@ -205,7 +205,7 @@ Values*.
 
 | Symbol | Meaning |
 |---|---|
-| $\partial/\partial\underline z,\partial/\partial\bar z$ | Hermitian Dirac operators; isotropic, pair to $\tfrac14\Delta_{2n}$ |
+| $\partial/\partial\underline z,\partial/\partial\bar z$ | Hermitian Dirac operators; null, pair to $\tfrac14\Delta_{2n}$ |
 | $Z=\sum_jz_jf_j$, $Z^{*}=\sum_j\bar z_jf_j^{*}$ | Hermitian variables; Fischer duals |
 | $Z^2=(Z^{*})^2=0$, $\{Z,Z^{*}\}=|z|^2$ | Relations of the Hermitian variables |
 | $\mathcal{M}^{\mathrm H}_k$ | Hermitian monogenic homogeneous polynomials of degree $k$ |

@@ -269,7 +269,7 @@ $$
 
 A maximally entangled pair gives $N=\tfrac14$ and $\mathcal{C}=1$; a product state gives $N=0$ and $\mathcal{C}=0$. The mixedness of a half and the entanglement of the whole are one number.
 
-**The third reading is the boundary.** $N=0$ is exactly the pure states, which are the idempotents, which are the zero divisors, which are the null elements of the sector. The condition is written as a norm condition, $\{\langle\tilde Q\rangle_{\natural}=0\}$, and that set is the zero-divisor cone. The pure states form a two-sphere. **The same surface is the light cone on the material side and the set of pure states on the informational one**, and no third object is needed to explain either.
+**The third reading is the boundary.** $N=0$ is exactly the pure states, which are the idempotents, which are the zero divisors, which are the N-null elements of the sector. The condition is written as a norm condition, $\{\langle\tilde Q\rangle_{\natural}=0\}$, and that set is the zero-divisor cone. The pure states form a two-sphere. **The same surface is the light cone on the material side and the set of pure states on the informational one**, and no third object is needed to explain either.
 
 **The fourth reading is thermal.** The Gibbs state of a Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=h_t e_t+i\vec h_\Psi$ is the state whose vector part is
 
@@ -293,7 +293,7 @@ $N$ is then monotone in the temperature, decreasing from $\tfrac14$ at $T=\infty
 
 ## The Picture
 
-**The object to draw is a cone, and the ball of states is a slice of it.** The null set of the sector is $\{\langle\tilde Q\rangle_{\natural}=0\}$, which on $\mathbb{B}_{\Psi}$ is $h_t=\lvert\vec h_\Psi\rvert$. The positivity of a state is the same condition written with $\ge$, so the states are the interior of that cone and the pure states are its surface. The plane $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ cuts the cone, and the cut is the ball $\lvert\vec s_\Psi\rvert\le1$. So the sphere a reader draws is the sector's null cone read in section, and the interior of the ball is the interior of the cone.
+**The object to draw is a cone, and the ball of states is a slice of it.** The N-null set of the sector is $\{\langle\tilde Q\rangle_{\natural}=0\}$, which on $\mathbb{B}_{\Psi}$ is $h_t=\lvert\vec h_\Psi\rvert$. The positivity of a state is the same condition written with $\ge$, so the states are the interior of that cone and the pure states are its surface. The plane $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ cuts the cone, and the cut is the ball $\lvert\vec s_\Psi\rvert\le1$. So the sphere a reader draws is the sector's N-null cone read in section, and the interior of the ball is the interior of the cone.
 
 **On that reading $N$ is a distance from the surface.** On the slice
 
@@ -430,9 +430,9 @@ with $L$ Hermitian of norm one. Verified: the axis is $\pm\vec u_1\times\vec u_2
 
 ## The Ideal Boundary
 
-**In both sectors the cone is the ideal case.** *Ideal* here means the limiting class, and the word has a second, algebraic meaning that must be refused: the null set is not an ideal of the ring, and the difference is one line. This section states the limiting sense, refuses the algebraic one, and gives the one algebra that makes the boundary unreachable from the inside.
+**In both sectors the cone is the ideal case.** *Ideal* here means the limiting class, and the word has a second, algebraic meaning that must be refused: the N-null set is not an ideal of the ring, and the difference is one line. This section states the limiting sense, refuses the algebraic one, and gives the one algebra that makes the boundary unreachable from the inside.
 
-**The null set absorbs multiplication on both sides.** Because $N(AB)=N(A)N(B)$, an element with $N(A)=0$ stays null under multiplication by anything:
+**The N-null set absorbs multiplication on both sides.** Because $N(AB)=N(A)N(B)$, an element with $N(A)=0$ stays null under multiplication by anything:
 
 $$
 N(AB)=N(A)N(B)=0,\qquad N(BA)=N(B)N(A)=0 .
@@ -448,7 +448,7 @@ $$
 \tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t,\qquad N\bigl(\tilde\Pi_{\mathrm{id},--}(\vec u)\bigr)=0,\qquad N(e_t)=1 .
 $$
 
-The sum of two null elements is the unit. A set closed under multiplication by any element and not closed under addition is an absorbing multiplicative semigroup, and not an ideal. A sentence that calls the cone an ideal in the ring sense is false. A sentence that calls it an ideal in the limiting sense is the subject of this section.
+The sum of two N-null elements is the unit. A set closed under multiplication by any element and not closed under addition is an absorbing multiplicative semigroup, and not an ideal. A sentence that calls the cone an ideal in the ring sense is false. A sentence that calls it an ideal in the limiting sense is the subject of this section.
 
 ### The Sign Does Not Cross
 
@@ -734,7 +734,7 @@ Two hundred of two hundred random pairs fail. In one draw $\mathcal H(A)=9.79$ a
 
 ## Two Traps
 
-**The first trap is reading $N=0$ on $\mathbb{B}_{\Psi}$ as massless.** It is not. $N=0$ on the informational sector means pure. *Massless* names the null cone of the material sector, and the two cones are different subsets of different sectors even though they are written with the same equation. The corpus warns at the site: *Nullness here is nullness for the quaternionic norm of this algebra. It is not a statement that a pure state has zero energy, zero probability or zero norm for the Hermitian form, whose value on an idempotent is $\tfrac12$.* Confusing the two produces the false statement that a pure state is trivial.
+**The first trap is reading $N=0$ on $\mathbb{B}_{\Psi}$ as massless.** It is not. $N=0$ on the informational sector means pure. *Massless* names the N-null cone of the material sector, and the two cones are different subsets of different sectors even though they are written with the same equation. The corpus warns at the site: *Nullness here is nullness for the quaternionic norm of this algebra. It is not a statement that a pure state has zero energy, zero probability or zero norm for the Hermitian form, whose value on an idempotent is $\tfrac12$.* Confusing the two produces the false statement that a pure state is trivial.
 
 **The second trap is reading $N$ off the normalised slice.** Off the slice $N$ is a form with a scale: doubling the state multiplies $N$ by four and does not touch the purity. The impurity reading needs the slice $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$, or the scale-free ratio
 
@@ -774,9 +774,9 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 
 **The sixth.** The largest bias over the axes is the radius, $b_{\max}=\lvert\vec s_\Psi\rvert$. This is the Cauchy–Schwarz inequality for the real three-vector, and it is what makes the entropy a function of a measured number.
 
-**The seventh.** The null set is closed under multiplication by any element on both sides, so it absorbs. This is multiplicativity read at zero.
+**The seventh.** The N-null set is closed under multiplication by any element on both sides, so it absorbs. This is multiplicativity read at zero.
 
-**The eighth.** It is not closed under addition: $\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t$ is a sum of two null elements with norm one. So the cone is a multiplicative semigroup and not an ideal, and the word *ideal* applies to it only as a limit.
+**The eighth.** It is not closed under addition: $\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t$ is a sum of two N-null elements with norm one. So the cone is a multiplicative semigroup and not an ideal, and the word *ideal* applies to it only as a limit.
 
 **The ninth.** No reversible motion follows the thermal path. A congruence with $\lvert N(U)\rvert=1$ preserves $N$, and $N=1/(4\cosh^{2}x)$ varies along the Gibbs path, so the path is not an orbit and thermalisation is necessarily non-invertible.
 
@@ -834,9 +834,9 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 
 **The duality is one pair of operations with the roles exchanged.** Material: norm fixed, doubled scalar part free. Informational: doubled scalar part fixed, norm free.
 
-**The picture is a cone and one of its slices.** The states are the inside of the null cone, the pure states are its surface, and the ball is the cut at $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$. On the slice $4N=1-\lvert\vec s_\Psi\rvert^{2}=1-b_{\max}^{2}$, where $b_{\max}$ is the largest bias $2p(\vec u)-1$ any axis gives. The radius is a speed, $r=\tanh\rho$ and $N=1/(4\gamma^{2})$, and the faithful drawing of the slice is a hemisphere of radius $\tfrac12$ whose latitude is the purity.
+**The picture is a cone and one of its slices.** The states are the inside of the N-null cone, the pure states are its surface, and the ball is the cut at $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$. On the slice $4N=1-\lvert\vec s_\Psi\rvert^{2}=1-b_{\max}^{2}$, where $b_{\max}$ is the largest bias $2p(\vec u)-1$ any axis gives. The radius is a speed, $r=\tanh\rho$ and $N=1/(4\gamma^{2})$, and the faithful drawing of the slice is a hemisphere of radius $\tfrac12$ whose latitude is the purity.
 
-**The boundary is one cone with two populations.** Massless elements and pure states lie on it exactly. No invertible congruence crosses it, since the multiplier of $N$ under congruence is $\lvert N(U)\rvert^{2}$, and no finite boost reaches it, since $1-r'=(1-r)(1-t)/(1+rt)$. The null set absorbs multiplication on both sides and is not closed under addition, so it is an ideal only as a limit.
+**The boundary is one cone with two populations.** Massless elements and pure states lie on it exactly. No invertible congruence crosses it, since the multiplier of $N$ under congruence is $\lvert N(U)\rvert^{2}$, and no finite boost reaches it, since $1-r'=(1-r)(1-t)/(1+rt)$. The N-null set absorbs multiplication on both sides and is not closed under addition, so it is an ideal only as a limit.
 
 **Temperature is a rapidity.** The identification $\theta=\beta\lvert\vec h_\Psi\rvert$ makes the thermal family one renormalised congruence orbit of the centre: $r=\tanh\theta$ and $N=1/(4\cosh^{2}\theta)$, with rapidities adding and radii composing by the velocity-addition law. The orbit itself keeps $N=\tfrac14$; only the division by $2\,\mathrm{Sc}$ produces the running impurity, which is why the family is a family of frames.
 
@@ -846,7 +846,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 
 **Two traps, both named in the corpus.** $N=0$ on $\mathbb{B}_{\Psi}$ is pure and not massless; and $N$ reads as an impurity only on the normalised slice, or as the scale-free ratio.
 
-**Nine statements are forced and seven are readings.** Multiplicativity, the eigenvalue product, the entropy as a function of $N$ on the slice, the sign reversal under $i$, the linear Born law, the maximal-bias identity, the absorption of the null set, its failure of additivity and the non-orbit character of the thermal path are algebra. Impurity, temperature, entanglement, the identification of the sector with a physical state space, the radius as a speed, the hemisphere and the practical unreachability of purity are the programme's.
+**Nine statements are forced and seven are readings.** Multiplicativity, the eigenvalue product, the entropy as a function of $N$ on the slice, the sign reversal under $i$, the linear Born law, the maximal-bias identity, the absorption of the N-null set, its failure of additivity and the non-orbit character of the thermal path are algebra. Impurity, temperature, entanglement, the identification of the sector with a physical state space, the radius as a speed, the hemisphere and the practical unreachability of purity are the programme's.
 
 ## Summary of Notation
 
@@ -876,12 +876,12 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | $b_{\max}=\max_{\vec u}\bigl(2p(\vec u)-1\bigr)=\lvert\vec s_\Psi\rvert$ | the largest bias any axis gives; $S_{\mathrm{lin}}=\tfrac12\bigl(1-b_{\max}^{2}\bigr)$ |
 | $\vec s_\Psi=\sum_i\bigl(2p(\vec u_i)-1\bigr)\vec u_i$ | the reconstruction of the state from three orthogonal axes |
 | $r=\lvert\vec s_\Psi\rvert=\tanh\rho$, $\gamma=\cosh\rho$ | the radius as a speed; $N=1/(4\gamma^{2})$, $S_{\mathrm{lin}}=1/(2\gamma^{2})$ |
-| $4N=1-\lvert\vec s_\Psi\rvert^{2}$ | the slice as the interior of the null cone, seen in section |
+| $4N=1-\lvert\vec s_\Psi\rvert^{2}$ | the slice as the interior of the N-null cone, seen in section |
 | $x=\beta\lvert\vec h_\Psi\rvert$ | the thermal parameter; $\vec s_\Psi=-\tanh x\,\vec u_\Psi$, $N=1/(4\cosh^{2}x)$, $S_{\mathrm{vN}}=\log2+\log\cosh x-x\tanh x$ |
 | $N\bigl(U\tilde QU^{*}\bigr)=\lvert N(U)\rvert^{2}N(\tilde Q)$ | the sign of $N$ as a congruence invariant; unity when $N(U)=1$ |
-| $N(AB)=0$ for $N(A)=0$ | absorption: the null set is closed under multiplication on both sides |
+| $N(AB)=0$ for $N(A)=0$ | absorption: the N-null set is closed under multiplication on both sides |
 | $\lvert N(U)\rvert=1\Rightarrow N\bigl(U\tilde{Ϛ}_\Psi U^{*}\bigr)=N(\tilde{Ϛ}_\Psi)$ | reversible motion preserves $N$; the Gibbs path changes it, so no congruence follows that path |
-| $\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t$ | the null set is not closed under addition; the cone is not an ideal |
+| $\tilde\Pi_{\mathrm{id},++}(\vec u)+\tilde\Pi_{\mathrm{id},--}(\vec u)=e_t$ | the N-null set is not closed under addition; the cone is not an ideal |
 | $\mathsf M_2(\tilde Q)=Q_tI_2-i(Q_x\sigma_1+Q_y\sigma_2+Q_z\sigma_3)$ | the $2\times2$ image; $\det\mathsf M_2(\tilde Q)=\langle\tilde Q\rangle_{\natural}$, stated once in *Matrix Representations Conventions* |
 
 ## Proposed Articles

@@ -539,7 +539,7 @@ $$
 
 with the second term read in $\mathbb{F}$, and for the quaternionic case the same formula with $2n=4m$ at $m$ quaternionic size. At $n=2$ this is the formula of the element-level article, $K=4\operatorname{tr}(XY)-2\operatorname{tr}X\operatorname{tr}Y$, and at $n=4$ quaternionic and $n=8$ real it is the formula of the companion article.
 
-**Proposition (the centre is null and orthogonal to everything).** On $\mathfrak{gl}(n,\mathbb{F})$ the identity direction is isotropic and orthogonal to the whole algebra: $K(\mathrm{I},\mathrm{I})=0$ and $K(\mathrm{I},X)=0$ for every $X$. On the traceless part, $K$ is $2n$ times the trace form.
+**Proposition (the centre is null and orthogonal to everything).** On $\mathfrak{gl}(n,\mathbb{F})$ the identity direction is null and orthogonal to the whole algebra: $K(\mathrm{I},\mathrm{I})=0$ and $K(\mathrm{I},X)=0$ for every $X$. On the traceless part, $K$ is $2n$ times the trace form.
 
 *Proof.* $\operatorname{ad}_{\mathrm{I}}=0$, so $K(\mathrm{I},X)=0$ for every $X$ and in particular $K(\mathrm{I},\mathrm{I})=0$. With $\operatorname{tr}X=\operatorname{tr}Y=0$ the formula gives $K(X,Y)=2n\operatorname{Re}\operatorname{tr}(XY)$. ∎
 

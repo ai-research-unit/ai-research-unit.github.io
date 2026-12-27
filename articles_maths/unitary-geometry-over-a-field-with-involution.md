@@ -95,7 +95,7 @@ with $\lambda$ the similarity factor, a homomorphism whose kernel is the unitary
 
 ### The Geometries of the Unitary Group
 
-**Definition.** The **unitary geometry** is the projective space $\mathbb{P}(V)$ together with the nondegenerate Hermitian form $h$; the **Hermitian quadric** is the set of the isotropic points
+**Definition.** The **unitary geometry** is the projective space $\mathbb{P}(V)$ together with the nondegenerate Hermitian form $h$; the **Hermitian quadric** is the set of the null points
 
 $$
 Q = \{[x] : h(x,x) = 0\} ,
@@ -103,13 +103,13 @@ $$
 
 and the **unitary group** $\mathrm{U}(V,h)$ is the operator group of the geometry, the group of the projective operators preserving the quadric and the polarity.
 
-**Theorem.** The projective operators preserving the Hermitian quadric are exactly the projectivities induced by the general unitary group modulo the scalars, so the operator group of the unitary geometry is $GU(V,h)/K_0^\times$ acting on $\mathbb{P}(V)$; the group acts transitively on the isotropic points and preserves the polarity, and the geometry of the isotropic points is the homogeneous space of the group modulo the stabiliser of one of them.
+**Theorem.** The projective operators preserving the Hermitian quadric are exactly the projectivities induced by the general unitary group modulo the scalars, so the operator group of the unitary geometry is $GU(V,h)/K_0^\times$ acting on $\mathbb{P}(V)$; the group acts transitively on the null points and preserves the polarity, and the geometry of the null points is the homogeneous space of the group modulo the stabiliser of one of them.
 
-**Proof.** A projectivity preserving the quadric preserves the polarity induced by the form and hence the form up to a scalar, which is the similarity condition; conversely a similarity preserves the quadric and the polarity. The transitivity on the isotropic points is the Witt extension theorem for the Hermitian forms, which is stated in *Hermitian Forms and Unitary Geometry*; the stabiliser of a point is the subgroup fixing a vector, and the orbit statement follows.
+**Proof.** A projectivity preserving the quadric preserves the polarity induced by the form and hence the form up to a scalar, which is the similarity condition; conversely a similarity preserves the quadric and the polarity. The transitivity on the null points is the Witt extension theorem for the Hermitian forms, which is stated in *Hermitian Forms and Unitary Geometry*; the stabiliser of a point is the subgroup fixing a vector, and the orbit statement follows.
 
 ## The Two Kinds of Involution
 
-**Definition.** The article distinguishes the **trivial involution**, with $K_0 = K$, from the **nontrivial involutions**, with $K_0 \subsetneq K$ of index two; in the trivial case the Hermitian forms are the symmetric bilinear forms, the unitary group is the orthogonal group, and the geometry is the orthogonal geometry of *Orthogonal Geometry and the Involution*; in the nontrivial case the Hermitian geometry is genuinely different, the isotropic cone is not a cone of a bilinear form, and the group is the unitary group of the classical theory.
+**Definition.** The article distinguishes the **trivial involution**, with $K_0 = K$, from the **nontrivial involutions**, with $K_0 \subsetneq K$ of index two; in the trivial case the Hermitian forms are the symmetric bilinear forms, the unitary group is the orthogonal group, and the geometry is the orthogonal geometry of *Orthogonal Geometry and the Involution*; in the nontrivial case the Hermitian geometry is genuinely different, the null cone is not a cone of a bilinear form, and the group is the unitary group of the classical theory.
 
 **Proposition.** For a nontrivial involution the map $\mathfrak{Q}(x) = h(x,x)$ is a quadratic form over $K_0$ only after the restriction of the scalars, $h(x,x) \in K_0$, and the Hermitian forms of rank $n$ correspond to the quadratic forms over $K_0$ of a special type; for the trivial involution the two notions coincide and the Hermitian form is the polar form of the quadratic form $\mathfrak{Q}(x) = h(x,x)$.
 
@@ -119,7 +119,7 @@ and the **unitary group** $\mathrm{U}(V,h)$ is the operator group of the geometr
 
 ## Summary
 
-A field with an involution $(K,\sigma)$ has a fixed field $K_0$, equal to $K$ for the trivial involution or of index two in the nontrivial case, with the norm $N(x) = x\bar{x}$ and the trace $x + \bar{x}$ landing in $K_0$. A Hermitian form is a sesquilinear form with $h(x,y) = \overline{h(y,x)}$, represented in a basis by a matrix with $H^{*} = H$, nondegenerate when $H$ is invertible, with the radical as the kernel of the adjoint map and with the polarity $W \mapsto W^\perp$ on the lattice of the subspaces. The unitary group $\mathrm{U}(V,h)$ is the isometry group of the form, the general unitary group $GU$ is the group of the similitudes with the factor $\lambda \in K_0^\times$, and the special unitary group $SU$ is the determinant-one subgroup; over $\mathbb{C}$ and $\mathbb{R}$ the groups are the classical $\mathrm{U}(n)$, $SU(n)$, $O(n)$ and $SO(n)$ with the dimensions $n^2$, $n^2-1$ and $\frac{n(n-1)}{2}$. The unitary geometry is the projective space with the Hermitian quadric of the isotropic points, and its operator group is the general unitary group modulo the scalars; the trivial involution recovers the orthogonal geometry, and the classification of the forms and the Witt theorem are *Hermitian Forms and Unitary Geometry* and, over a local field, *Hermitian Spaces over a Local Field*.
+A field with an involution $(K,\sigma)$ has a fixed field $K_0$, equal to $K$ for the trivial involution or of index two in the nontrivial case, with the norm $N(x) = x\bar{x}$ and the trace $x + \bar{x}$ landing in $K_0$. A Hermitian form is a sesquilinear form with $h(x,y) = \overline{h(y,x)}$, represented in a basis by a matrix with $H^{*} = H$, nondegenerate when $H$ is invertible, with the radical as the kernel of the adjoint map and with the polarity $W \mapsto W^\perp$ on the lattice of the subspaces. The unitary group $\mathrm{U}(V,h)$ is the isometry group of the form, the general unitary group $GU$ is the group of the similitudes with the factor $\lambda \in K_0^\times$, and the special unitary group $SU$ is the determinant-one subgroup; over $\mathbb{C}$ and $\mathbb{R}$ the groups are the classical $\mathrm{U}(n)$, $SU(n)$, $O(n)$ and $SO(n)$ with the dimensions $n^2$, $n^2-1$ and $\frac{n(n-1)}{2}$. The unitary geometry is the projective space with the Hermitian quadric of the null points, and its operator group is the general unitary group modulo the scalars; the trivial involution recovers the orthogonal geometry, and the classification of the forms and the Witt theorem are *Hermitian Forms and Unitary Geometry* and, over a local field, *Hermitian Spaces over a Local Field*.
 
 ## Summary of Notation
 
@@ -135,7 +135,7 @@ A field with an involution $(K,\sigma)$ has a fixed field $K_0$, equal to $K$ fo
 | $W^\perp = \{y : h(W,y) = 0\}$ | Orthogonal complement, the polarity |
 | $\mathrm{U}(V,h)$ | Unitary group (isometries) |
 | $GU(V,h)$, $SU(V,h)$ | General unitary (similitudes) and special unitary groups |
-| $Q = \{[x] : h(x,x) = 0\}$ | Hermitian quadric of the isotropic points |
+| $Q = \{[x] : h(x,x) = 0\}$ | Hermitian quadric of the null points |
 | $GU/K_0^\times$ | Operator group of the unitary geometry |
 
 ## Further Reading

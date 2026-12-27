@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The field carries two numbers, not one — the proper density $\rho_{\mathrm{num}}=\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ (the invariant length, $\varrho$ the scale) and the Euclidean size $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$ (the real sum of squared coefficient moduli) — and their ratio is exactly the boost: off the null cone $\langle\tilde\Xi\rangle_{*}/\lvert N(\tilde\Xi)\rvert=\cosh\theta_{\mathrm{rap}}$ (the flow's Lorentz factor, $\theta_{\mathrm{rap}}$ its rapidity), so the proper density is the Euclidean size divided by the flow's own $\gamma$ and the two names are one four-vector's invariant length and its time component.
+**Claim.** The field carries two numbers, not one — the proper density $\rho_{\mathrm{num}}=\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ (the invariant length, $\varrho$ the scale) and the Euclidean size $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$ (the real sum of squared coefficient moduli) — and their ratio is exactly the boost: off the N-null cone $\langle\tilde\Xi\rangle_{*}/\lvert N(\tilde\Xi)\rvert=\cosh\theta_{\mathrm{rap}}$ (the flow's Lorentz factor, $\theta_{\mathrm{rap}}$ its rapidity), so the proper density is the Euclidean size divided by the flow's own $\gamma$ and the two names are one four-vector's invariant length and its time component.
 
 ## The Load-Bearing Ideas
 

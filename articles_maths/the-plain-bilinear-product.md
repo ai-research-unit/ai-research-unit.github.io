@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The space of *The Complex Four-Dimensional Space* carries four products. This article defines the first, the **plain product**, and with it the space becomes the biquaternion algebra $\mathbb{B}$. The other three products are *The Quaternionic Bilinear Product*, *The Plain Sesquilinear Product* and *The Quaternionic Sesquilinear Product*; their comparison is *Comparison of the Four Products, Their Forms and Their Halves*. The element and the conjugations are the matter of *The Complex Four-Dimensional Space* and *The Four Conjugations*. The general centre and division notions are *Centre, Invertibles, Zero Divisors and Division Algebras*; the centre and the two-sided ideals are *The Centre Subspace and the Vector Subspace* and *The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$*; the zero divisors and the absence of division are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra* and *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors*.
+The space of *The Complex Four-Dimensional Space* carries four products. This article defines the first, the **plain product**, and with it the space becomes the biquaternion algebra $\mathbb{B}$. The other three products are *The Quaternionic Bilinear Product*, *The Plain Sesquilinear Product* and *The Quaternionic Sesquilinear Product*; their comparison is *Comparison of the Four Products, Their Forms and Their Halves*. The element and the conjugations are the matter of *The Complex Four-Dimensional Space* and *The Four Conjugations*. The general centre and division notions are *Centre, Invertibles, Zero Divisors and Division Algebras*; the centre and the two-sided ideals are *The Centre Subspace and the Vector Subspace* and *The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$*; the zero divisors and the absence of division are *The Scalar $N$ and the Annihilators in the Biquaternion Algebra* and *N-Null Elements in the Biquaternion Algebra: the Zero Divisors*.
 
 **Definition (the plain product).** It is the $\mathbb{C}$-bilinear product on the space fixed on the basis by
 
@@ -180,7 +180,7 @@ $$
 $$
 because the antisymmetric half is alternating and cancels on the diagonal. The antisymmetric half is therefore invisible to every power map and is recovered from the product only through the commutator. The consequence for the block is The Specificities of the Symmetric Plain Algebra of the Biquaternions, where the identity of the two squares is the first of the specificities.
 
-**The scalar part.** The scalar part of the product is the form $P$; its Gram matrix, inertia and null cone are in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html).
+**The scalar part.** The scalar part of the product is the form $P$; its Gram matrix, inertia and N-null cone are in [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html).
 
 ### The Two Halves of This Product
 
@@ -747,7 +747,7 @@ The quaternionic norm is $\langle\tilde Q\rangle_{\natural}$ on the whole algebr
 
 **Proposition.** On the material sector, $\tilde Q\in\mathbb{B}_{\Phi}$ is null, $\langle\tilde Q\rangle_{\natural}=0$, if and only if $-i\tilde Q$ lies on the boundary of $C$ or on the boundary of $-C$.
 
-*Proof.* Write $\tilde Q=iq'_te_t+\vec q$ with $q'_t$ and $\vec q$ real, and put $\tilde X=-i\tilde Q=q'_te_t-i\vec q$, which is Hermitian. Then $\langle\tilde Q\rangle_{\natural}=-q'{}^{2}_{t}+\lvert\vec q\rvert^{2}$ and $\tilde X$ has scalar part $q'_t$ and vector part $-\vec q$, so the vanishing is $\lvert q'_t\rvert=\lvert\vec q\rvert$, which is the boundary condition. Verified on one hundred null elements and on one hundred boundary elements, with no failure in either direction.
+*Proof.* Write $\tilde Q=iq'_te_t+\vec q$ with $q'_t$ and $\vec q$ real, and put $\tilde X=-i\tilde Q=q'_te_t-i\vec q$, which is Hermitian. Then $\langle\tilde Q\rangle_{\natural}=-q'{}^{2}_{t}+\lvert\vec q\rvert^{2}$ and $\tilde X$ has scalar part $q'_t$ and vector part $-\vec q$, so the vanishing is $\lvert q'_t\rvert=\lvert\vec q\rvert$, which is the boundary condition. Verified on one hundred N-null elements and on one hundred boundary elements, with no failure in either direction.
 
 **The statement in one line.** The light cone is
 $$
@@ -841,7 +841,7 @@ and the same two words with $L_{\mathrm{axf}}$ in the axis-free frame. The symme
 - [The Quaternionic Bilinear Product](the-quaternionic-bilinear-product.html), [The Plain Sesquilinear Product](the-plain-sesquilinear-product.html) and [The Quaternionic Sesquilinear Product](the-quaternionic-sesquilinear-product.html), for the other three products.
 - [The Centre Subspace and the Vector Subspace](the-centre-subspace-and-the-vector-subspace.html), for the centre and its place among the subspaces.
 - [The Ideals, the Centre and the Simplicity of $M_2(\mathbb{C})$](the-ideals-the-centre-and-the-simplicity-of-m2c.html), for the two-sided ideals and central simplicity.
-- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the failure of division.
+- [N-Null Elements in the Biquaternion Algebra: the Zero Divisors](n-null-elements-in-the-biquaternion-algebra-zero-divisors.html), for the zero divisors and the failure of division.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the four products, their halves, the four forms and their comparison.
 - [The Lie and the Jordan Identities on the Two Halves](the-lie-and-the-jordan-identities-on-the-two-halves.html), for the Lie and Jordan axioms and the admissibility conditions on the halves.
 - [The Algebraic Norm of the Plain Bilinear Product](the-algebraic-norm-of-the-plain-bilinear-product.html), for the algebraic norm and its cone.

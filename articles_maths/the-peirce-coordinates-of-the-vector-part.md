@@ -17,7 +17,7 @@ $$
 \vec v=(-i\,q_{\mathrm r})\,\tilde\Pi_{\mathrm{id},++}+(q_{\mathrm r2}-i\,q_{\mathrm r3})\,\vec\Pi_{\mathrm{nil},+-}+(-q_{\mathrm r2}-i\,q_{\mathrm r3})\,\vec\Pi_{\mathrm{nil},-+}+(i\,q_{\mathrm r})\,\tilde\Pi_{\mathrm{id},--}.
 $$
 
-**Why it matters.** The formula is the dictionary between the carrier and the Peirce basis, and it makes three statements immediate that are otherwise assembled from three articles: the $1+2$ split, the reality conditions that characterise a real vector among complex elements, and the null cone as one quadratic equation in the mixed coordinate. It also shows why the spin-half carrier, which *is* a corner line, and the spin-one carrier, which meets no corner, behave differently under the same basis.
+**Why it matters.** The formula is the dictionary between the carrier and the Peirce basis, and it makes three statements immediate that are otherwise assembled from three articles: the $1+2$ split, the reality conditions that characterise a real vector among complex elements, and the N-null cone as one quadratic equation in the mixed coordinate. It also shows why the spin-half carrier, which *is* a corner line, and the spin-one carrier, which meets no corner, behave differently under the same basis.
 
 **Where the weights are.** The four coefficients of a *unit* are also the weight table (*The Peirce Index as a Pair of Weights*, §*The Joint Eigenbasis*). This article treats the coefficients of an *element*; the weight statements are cited and not repeated.
 
@@ -136,7 +136,7 @@ whose two diagonal entries are the diagonal coordinates and whose two off-diagon
 
 **Example 6, a complex null direction.** $\vec w=i\vec u_{\mathrm r}+\vec u_{\mathrm r2}$, that is $q_{\mathrm r}=i$, $q_{\mathrm r2}=1$, $q_{\mathrm r3}=0$: the table is $(1,\,1,\,-1,\,-1)$ and $\vec w^{2}=0$, since $q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}=0$. The table shows no vanishing coordinate; the nullity is a relation among the four and not the vanishing of one.
 
-## The Null Cone
+## The N-Null Cone
 
 **Proposition.** For $\vec w\in\mathbb{C}\mathfrak{k}$ one has $Q_{--}=-Q_{++}$ and
 
@@ -148,7 +148,7 @@ So $\vec w$ is null exactly when $Q_{++}^{2}+Q_{+-}Q_{-+}=0$.
 
 *Proof.* By the table, $Q_{++}^{2}=-(q_{\mathrm r}^{2})$ and $Q_{+-}Q_{-+}=(q_{\mathrm r2}-i\,q_{\mathrm r3})(-q_{\mathrm r2}-i\,q_{\mathrm r3})=-(q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2})$, so the bracket is $-(q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2})=-B^{2}$, and $\vec w^{2}=-B^{2}e_t$ is the defining relation of the vector part. ∎
 
-**Corollary (the cone in the table).** The null cone is one complex equation on the three free coordinates, hence of complex dimension two. It contains the two nilpotent lines $\mathbb{C}\vec\Pi_{\mathrm{nil},+-},\quad \mathbb{C}\vec\Pi_{\mathrm{nil},-+}$, whose tables are $(0,1,0,0)$ and $(0,0,1,0)$, and it meets the diagonal line only at the origin, since $q_{\mathrm r2}=q_{\mathrm r3}=0$ leaves $q_{\mathrm r}^{2}=0$. A general point of it carries all four coordinates, as Example 6 does.
+**Corollary (the cone in the table).** The N-null cone is one complex equation on the three free coordinates, hence of complex dimension two. It contains the two nilpotent lines $\mathbb{C}\vec\Pi_{\mathrm{nil},+-},\quad \mathbb{C}\vec\Pi_{\mathrm{nil},-+}$, whose tables are $(0,1,0,0)$ and $(0,0,1,0)$, and it meets the diagonal line only at the origin, since $q_{\mathrm r2}=q_{\mathrm r3}=0$ leaves $q_{\mathrm r}^{2}=0$. A general point of it carries all four coordinates, as Example 6 does.
 
 **Remark (the real carrier is off the cone).** On the real form $q_{\mathrm r},q_{\mathrm r2},q_{\mathrm r3}\in\mathbb{R}$ the equation reads $q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}=0$, whose only solution is the origin. So the real carrier is Radial away from the origin (*The Spin-One Anti-Hermitian Subspace and the Radial Split*), and the cone is an artefact of the complexification of the carrier and not of the carrier.
 
@@ -175,7 +175,7 @@ and the two diagonal coordinates are unchanged. In terms of the frame components
 
 ## Summary
 
-The Peirce coordinates of an element of the vector part are $Q_{++}=-i\,q_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{--}=i\,q_{\mathrm r}$ in the frame of the axis, with the reality conditions $Q_{--}=\overline{Q_{++}}$ and $Q_{-+}=-\overline{Q_{+-}}$ characterising the real carrier inside the complexified one. The carrier splits across the sums of the corners as $1+2$: the axis in the two diagonal corners, the transverse plane in the two mixed ones, and no single corner contains a vector. The null cone is the single equation $Q_{++}^{2}+Q_{+-}Q_{-+}=0$ on the complexified carrier, empty away from the origin on the real one, and it contains the two nilpotent lines. The frame freedom acts as a phase on the mixed coordinates and as an exchange of them, and the invariants are the ones the weight grading sees.
+The Peirce coordinates of an element of the vector part are $Q_{++}=-i\,q_{\mathrm r}$, $Q_{+-}=q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{-+}=-q_{\mathrm r2}-i\,q_{\mathrm r3}$, $Q_{--}=i\,q_{\mathrm r}$ in the frame of the axis, with the reality conditions $Q_{--}=\overline{Q_{++}}$ and $Q_{-+}=-\overline{Q_{+-}}$ characterising the real carrier inside the complexified one. The carrier splits across the sums of the corners as $1+2$: the axis in the two diagonal corners, the transverse plane in the two mixed ones, and no single corner contains a vector. The N-null cone is the single equation $Q_{++}^{2}+Q_{+-}Q_{-+}=0$ on the complexified carrier, empty away from the origin on the real one, and it contains the two nilpotent lines. The frame freedom acts as a phase on the mixed coordinates and as an exchange of them, and the invariants are the ones the weight grading sees.
 
 ## The Boxed Summary
 
@@ -185,7 +185,7 @@ The Peirce coordinates of an element of the vector part are $Q_{++}=-i\,q_{\math
 | the reality conditions | $Q_{--}=\overline{Q_{++}}$ and $Q_{-+}=-\overline{Q_{+-}}$, two equations cutting the real carrier out of the complex one. |
 | the split | $1$ along the axis in the two diagonal corners, $2$ in the transverse plane in the two mixed corners. |
 | the single corner | Contains no vector. The spin-half plane, by contrast, is a corner line. |
-| the null cone | One quadratic equation in the mixed coordinate; the two nilpotent lines lie in it; the real form meets it only at the origin. |
+| the N-null cone | One quadratic equation in the mixed coordinate; the two nilpotent lines lie in it; the real form meets it only at the origin. |
 | the frame | A phase on each mixed coordinate and an exchange of the two; the diagonal entries are untouched. |
 
 ## Summary of Notation

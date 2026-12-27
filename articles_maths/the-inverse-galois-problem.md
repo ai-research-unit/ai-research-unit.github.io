@@ -74,7 +74,7 @@ that is, if the natural upper bound given by the character theory of $G$ is atta
 
 **Example.** The method applies to the symmetric groups and to many simple groups. The Mathieu group $M_{11}$ of order $7920$ is known to occur over $\mathbb{Q}$ by a rigidity computation, and the Monster has been shown to occur over $\mathbb{Q}$ by the same circle of ideas; the group $\operatorname{PSL}(2,p)$ occurs for those primes $p$ that satisfy Shih's congruence conditions, and the Frobenius group of order $20$ arises from a rational rigid tuple of three classes. The method is the standard route to the occurrence of the large simple groups over $\mathbb{Q}$.
 
-### The Regular Problem over $\mathbb{Q}(t)$ and over $\mathbb{C}(t)$
+### The N-Regular Problem over $\mathbb{Q}(t)$ and over $\mathbb{C}(t)$
 
 **Theorem (existence over a rational function field).** Over $\mathbb{C}(t)$ every finite group occurs, and over $\overline{\mathbb{Q}}(t)$ every finite group occurs; these are the algebraic forms of the existence theorem for branched coverings of the projective line, whose proof uses the topology of the sphere and the fundamental group and therefore belongs to Part II, where the topological language is available. Over $\mathbb{Q}(t)$, the regularity of the construction can be arranged when the branch points are rational, which is the content of the rigidity theorem above.
 

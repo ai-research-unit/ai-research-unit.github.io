@@ -72,7 +72,7 @@ $$
 \boxed{\;\mathcal{N}_{0}=\{0\}\;},
 $$
 
-a single point, of real dimension $0$. There is no nonzero cone and no isotropic direction: the only square-zero element is the origin. The contrast with the dual numbers is sharp: there the equation $\varepsilon^{2}=0$ has the nonzero solution $\varepsilon$, and the nilpotent cone is the whole imaginary line. The contrast with the biquaternion algebra is equally sharp: there the nilpotent cone is a four-real-parameter cone inside the pure subspace. Here it collapses to a point because the two idempotent coordinates are real and their squares cannot cancel.
+a single point, of real dimension $0$. There is no nonzero cone and no null direction: the only square-zero element is the origin. The contrast with the dual numbers is sharp: there the equation $\varepsilon^{2}=0$ has the nonzero solution $\varepsilon$, and the nilpotent cone is the whole imaginary line. The contrast with the biquaternion algebra is equally sharp: there the nilpotent cone is a four-real-parameter cone inside the pure subspace. Here it collapses to a point because the two idempotent coordinates are real and their squares cannot cancel.
 
 ### Statement of the Theorem
 

@@ -11,7 +11,7 @@ $$
 
 It is the value of $\tilde Q\tilde Q^{\natural}$ and it is multiplicative. The annihilators are the elements killed by left or right multiplication by $\tilde Q$. This article defines both, proves the identity $\tilde Q\tilde Q^{\natural}=Ne_t$ and the product law for $N$, computes the two annihilators in every case, gives an explicit basis of each, identifies the two-sided annihilator, and reads $N$ and the annihilators on the six remarkable subspaces.
 
-The uses of $N$ are separated into two companion articles: *Regular Elements in the Biquaternion Algebra* treats the case $N\neq0$ and the invertibles, and *Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors* treats the cone $N=0$ and the zero divisors. The algebra and its coordinates are *The Four Conjugations*; the square is *The Squaring Map of the Biquaternion Algebra*; the six remarkable subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
+The uses of $N$ are separated into two companion articles: *N-Regular Elements in the Biquaternion Algebra* treats the case $N\neq0$ and the invertibles, and *N-Null Elements in the Biquaternion Algebra: the Zero Divisors* treats the cone $N=0$ and the zero divisors. The algebra and its coordinates are *The Four Conjugations*; the square is *The Squaring Map of the Biquaternion Algebra*; the six remarkable subspaces are *The Hermitian Subspace and the Anti-Hermitian Subspace*, *The Centre Subspace and the Vector Subspace* and *The Quaternion Subspace and the Anti-Quaternion Subspace*.
 
 **Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ on the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, with $e_t$ the unit, $\vec e_x^2=\vec e_y^2=\vec e_z^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is
 
@@ -75,7 +75,7 @@ $$
 
 a single homogeneous quadratic equation in the four complex coordinates. Its gradient $2(Q_t,Q_x,Q_y,Q_z)$ vanishes only at the origin, so the zero set is a complex cone of complex dimension $3$ and real dimension $6$, smooth away from the origin. It is denoted $\mathcal{N}$.
 
-**Coordinate and vector forms in the exceptional cases.** In the vector subspace $Q_t=0$, the scalar is $N=B^2$, and $N=0$ is the isotropic cone $Q_x^2+Q_y^2+Q_z^2=0$. In the centre subspace $\vec Q=0$, the scalar is $N=Q_t^2$, which vanishes only at the origin. On the Hermitian and anti-Hermitian subspaces the sign of $B^2$ reverses; the formulas are collected in *$N$ and the Annihilators on the Six Remarkable Subspaces* below.
+**Coordinate and vector forms in the exceptional cases.** In the vector subspace $Q_t=0$, the scalar is $N=B^2$, and $N=0$ is the N-null cone $Q_x^2+Q_y^2+Q_z^2=0$. In the centre subspace $\vec Q=0$, the scalar is $N=Q_t^2$, which vanishes only at the origin. On the Hermitian and anti-Hermitian subspaces the sign of $B^2$ reverses; the formulas are collected in *$N$ and the Annihilators on the Six Remarkable Subspaces* below.
 
 ## The Two Annihilators
 
@@ -169,7 +169,7 @@ $$
 (\vec Q_1,\vec Q_2)=0,\qquad Q_{2t}\vec Q_1+\vec Q_1\times\vec Q_2=0 .
 $$
 
-Crossing the second equation with $\vec Q_1$ gives $-B_1^2\vec Q_2=0$. Since $N_1=B_1^2=0$, the vector part is isotropic. Choose a frame with $\vec Q_1=c(\vec e_x+i\vec e_y)$, $c\neq0$. Writing $\vec Q_2=x\vec e_x+y\vec e_y+z\vec e_z$, the system reduces to
+Crossing the second equation with $\vec Q_1$ gives $-B_1^2\vec Q_2=0$. Since $N_1=B_1^2=0$, the vector part is null. Choose a frame with $\vec Q_1=c(\vec e_x+i\vec e_y)$, $c\neq0$. Writing $\vec Q_2=x\vec e_x+y\vec e_y+z\vec e_z$, the system reduces to
 
 $$
 x=-iy,\qquad z=iQ_{2t},
@@ -262,7 +262,7 @@ Thus there are only two possible sizes for the pair of annihilators: both vanish
 
 ## $N$ and the Annihilators on the Six Remarkable Subspaces
 
-The scalar $N$ and the annihilators are read in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On the Hermitian and anti-Hermitian subspaces $N$ is an indefinite real quadratic form with a nontrivial null cone. On the centre it is the square of the scalar coordinate; on the quaternion and anti-quaternion subspaces it is definite, positive and negative respectively; on the vector subspace it is the isotropic quadratic form of $\mathbb{C}^{3}$. In every subspace the origin has $\mathrm{Ann}_r(0)=\mathrm{Ann}_l(0)=\mathrm{Ann}(0)=\mathbb{B}$. For a nonzero element the annihilators vanish when $N\neq0$; when $N=0$ they are the two distinct planes of *The Right Annihilator* and *The Left Annihilator*, with two-sided intersection the line $\mathbb{C}\tilde Q^{\natural}$.
+The scalar $N$ and the annihilators are read in the order of the three complementary pairs: the Hermitian pair, the centre--vector pair and the quaternion pair. On the Hermitian and anti-Hermitian subspaces $N$ is an indefinite real quadratic form with a nontrivial null cone. On the centre it is the square of the scalar coordinate; on the quaternion and anti-quaternion subspaces it is definite, positive and negative respectively; on the vector subspace it is the null quadratic form of $\mathbb{C}^{3}$. In every subspace the origin has $\mathrm{Ann}_r(0)=\mathrm{Ann}_l(0)=\mathrm{Ann}(0)=\mathbb{B}$. For a nonzero element the annihilators vanish when $N\neq0$; when $N=0$ they are the two distinct planes of *The Right Annihilator* and *The Left Annihilator*, with two-sided intersection the line $\mathbb{C}\tilde Q^{\natural}$.
 
 ### The Hermitian Subspace
 
@@ -278,14 +278,14 @@ $$
 N(\tilde Q)=q_t^2-\lVert\vec q'\rVert^2,
 $$
 
-the indefinite quadratic form of signature $(1,3)$ on $\mathbb{R}^4$. The zero set in $\mathbb{B}_{\Psi}$ is the real null cone
+the indefinite quadratic form of signature $(1,3)$ on $\mathbb{R}^4$. The zero set in $\mathbb{B}_{\Psi}$ is the real N-null cone
 
 $$
 N(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Psi})
 \iff q_t^2=\lVert\vec q'\rVert^2 .
 $$
 
-It has real dimension three and is smooth away from the origin. Every nonzero point of the null cone has $q_t\neq0$, since $q_t=0$ forces $\vec q'=0$. Hence no nonzero point of the null cone has $Q_t=0$. The annihilators vanish for every nonzero element with $N\neq0$. A nonzero null Hermitian element is Non-Regular ($N=0$) and Radial ($B^2<0$); a nonzero real scalar is Regular and Non-Radial; the origin is both Non-Regular and Non-Radial; every remaining Hermitian element is Regular and Radial.
+It has real dimension three and is smooth away from the origin. Every nonzero point of the N-null cone has $q_t\neq0$, since $q_t=0$ forces $\vec q'=0$. Hence no nonzero point of the N-null cone has $Q_t=0$. The annihilators vanish for every nonzero element with $N\neq0$. A nonzero null Hermitian element is N-Null ($N=0$) and Radial ($B^2<0$); a nonzero real scalar is N-Regular and Non-Radial; the origin is both N-Null and Non-Radial; every remaining Hermitian element is N-Regular and Radial.
 
 For a nonzero null Hermitian element, put $\vec u=\vec q'/q_t$, a real unit vector. Then
 
@@ -325,14 +325,14 @@ $$
 N(\tilde Q)=\lVert\vec q\rVert^2-q_t'^2,
 $$
 
-the indefinite quadratic form of signature $(3,1)$ on $\mathbb{R}^4$. The zero set in $\mathbb{B}_{\Phi}$ is the real null cone
+the indefinite quadratic form of signature $(3,1)$ on $\mathbb{R}^4$. The zero set in $\mathbb{B}_{\Phi}$ is the real N-null cone
 
 $$
 N(\tilde Q)=0\quad(\tilde Q\in\mathbb{B}_{\Phi})
 \iff \lVert\vec q\rVert^2=q_t'^2 .
 $$
 
-It has real dimension three and is smooth away from the origin. Every nonzero point of the null cone has $q_t'\neq0$, since $q_t'=0$ forces $\vec q=0$. Hence no nonzero point of the null cone has $Q_t=0$. The annihilators vanish for every nonzero element with $N\neq0$. A nonzero null anti-Hermitian element is Non-Regular ($N=0$) and Radial ($B^2>0$); a nonzero imaginary scalar is Regular and Non-Radial; the origin is both Non-Regular and Non-Radial; every remaining anti-Hermitian element is Regular and Radial.
+It has real dimension three and is smooth away from the origin. Every nonzero point of the N-null cone has $q_t'\neq0$, since $q_t'=0$ forces $\vec q=0$. Hence no nonzero point of the N-null cone has $Q_t=0$. The annihilators vanish for every nonzero element with $N\neq0$. A nonzero null anti-Hermitian element is N-Null ($N=0$) and Radial ($B^2>0$); a nonzero imaginary scalar is N-Regular and Non-Radial; the origin is both N-Null and Non-Radial; every remaining anti-Hermitian element is N-Regular and Radial.
 
 For a nonzero null anti-Hermitian element, put $\vec u=\vec q/q_t'$, a real unit vector. Then
 
@@ -379,7 +379,7 @@ $$
 \qquad(\tilde Q\in\mathbb{B}_C,\ \tilde Q\neq0).
 $$
 
-At the origin the annihilators are all of $\mathbb{B}$. Every nonzero scalar is Regular and Non-Radial ($B^2=0$), and the origin is both Non-Regular and Non-Radial.
+At the origin the annihilators are all of $\mathbb{B}$. Every nonzero scalar is N-Regular and Non-Radial ($B^2=0$), and the origin is both N-Null and Non-Radial.
 
 ### The Vector Subspace
 
@@ -395,14 +395,14 @@ $$
 N(\tilde Q)=Q_x^2+Q_y^2+Q_z^2=B^2(\tilde Q),
 $$
 
-the isotropic quadratic form of the standard bilinear form on $\mathbb{C}^{3}$. Hence $N=0$ exactly on the isotropic cone
+the null quadratic form of the standard bilinear form on $\mathbb{C}^{3}$. Hence $N=0$ exactly on the N-null cone
 
 $$
 \mathbb{B}_V\cap\mathcal{N}
 =\{\vec Q\in\mathbb{B}_V:Q_x^2+Q_y^2+Q_z^2=0\},
 $$
 
-the union of the origin and the nonzero isotropic vectors. The cone has complex dimension two and real dimension four, and is smooth away from the origin. The annihilators vanish for every nonzero element off the cone. Since $N=B^2$ on $\mathbb{B}_V$, a nonzero element off the cone is Regular and Radial, while a nonzero element on the cone is Non-Regular and Non-Radial; the origin is both Non-Regular and Non-Radial.
+the union of the origin and the nonzero null vectors. The cone has complex dimension two and real dimension four, and is smooth away from the origin. The annihilators vanish for every nonzero element off the cone. Since $N=B^2$ on $\mathbb{B}_V$, a nonzero element off the cone is N-Regular and Radial, while a nonzero element on the cone is N-Null and Non-Radial; the origin is both N-Null and Non-Radial.
 
 Let $\tilde Q\neq0$ lie on the cone. Then $Q_t=0$, $\tilde Q^2=-B^2e_t=0$ and $\tilde Q^{\natural}=-\tilde Q$. In a complex frame with $\vec Q=c(\vec e_x+i\vec e_y)$ and $c\neq0$,
 
@@ -442,7 +442,7 @@ $$
 \qquad(\tilde Q\in\mathbb{B}_H,\ \tilde Q\neq0).
 $$
 
-The quaternion subspace has no nonzero zero divisor. Every nonzero quaternion is Regular; it is Radial off the real scalar line ($B^2>0$) and Non-Radial on it, while the origin is Non-Regular and Non-Radial.
+The quaternion subspace has no nonzero zero divisor. Every nonzero quaternion is N-Regular; it is Radial off the real scalar line ($B^2>0$) and Non-Radial on it, while the origin is N-Null and Non-Radial.
 
 ### The Anti-Quaternion Subspace
 
@@ -466,7 +466,7 @@ $$
 \qquad(\tilde Q\in\mathbb{B}_{iH},\ \tilde Q\neq0).
 $$
 
-The anti-quaternion subspace has no nonzero zero divisor. Every nonzero anti-quaternion is Regular; it is Radial off the imaginary scalar line ($B^2<0$) and Non-Radial on it, while the origin is Non-Regular and Non-Radial.
+The anti-quaternion subspace has no nonzero zero divisor. Every nonzero anti-quaternion is N-Regular; it is Radial off the imaginary scalar line ($B^2<0$) and Non-Radial on it, while the origin is N-Null and Non-Radial.
 
 ## Summary
 
@@ -475,7 +475,7 @@ The anti-quaternion subspace has no nonzero zero divisor. Every nonzero anti-qua
 - For $\tilde Q_1\neq0$ the common dimension is $0$ when $N_1\neq0$ and $2$ when $N_1=0$; it is never $1$ or $3$.
 - When $N_1=0$ the two annihilators are distinct planes and their intersection is the line $\mathbb{C}\tilde Q_1^{\natural}$; the explicit bases are those displayed above.
 - The set $\{N=0\}$ is a complex cone of complex dimension $3$, smooth away from the origin.
-- On the six remarkable subspaces, $N$ is positive definite on $\mathbb{B}_H$, negative definite on $\mathbb{B}_{iH}$, $Q_t^2$ on $\mathbb{B}_C$, indefinite of signatures $(1,3)$ and $(3,1)$ on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, and isotropic on $\mathbb{B}_V$; the annihilators vanish on the Regular set ($N\neq0$), are the two planes of the displayed bases on the nonzero Non-Regular elements ($N=0$), and are all of $\mathbb{B}$ at the origin.
+- On the six remarkable subspaces, $N$ is positive definite on $\mathbb{B}_H$, negative definite on $\mathbb{B}_{iH}$, $Q_t^2$ on $\mathbb{B}_C$, indefinite of signatures $(1,3)$ and $(3,1)$ on $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$, and null on $\mathbb{B}_V$; the annihilators vanish on the N-Regular set ($N\neq0$), are the two planes of the displayed bases on the nonzero N-Null elements ($N=0$), and are all of $\mathbb{B}$ at the origin.
 
 ## Summary of Notation
 
@@ -493,8 +493,8 @@ The anti-quaternion subspace has no nonzero zero divisor. Every nonzero anti-qua
 
 ## Further Reading
 
-- [Regular Elements in the Biquaternion Algebra](regular-elements-in-the-biquaternion-algebra.html), for the case $N\neq0$ and the invertibles.
-- [Non-Regular Elements in the Biquaternion Algebra: the Zero Divisors](non-regular-elements-in-the-biquaternion-algebra-zero-divisors.html), for the cone $N=0$ and the zero divisors.
+- [N-Regular Elements in the Biquaternion Algebra](n-regular-elements-in-the-biquaternion-algebra.html), for the case $N\neq0$ and the invertibles.
+- [N-Null Elements in the Biquaternion Algebra: the Zero Divisors](n-null-elements-in-the-biquaternion-algebra-zero-divisors.html), for the cone $N=0$ and the zero divisors.
 - [The Discriminant $B$ of the Biquaternion Algebra](the-discriminant-b-of-the-biquaternion-algebra.html), for $B$ and $B^2$.
 - [The Four Conjugations](the-four-conjugations.html), for the notation and the conjugations.
 - [The Squaring Map and Its Fibres in the Biquaternion Algebra](the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html), for the square and the special square equations.

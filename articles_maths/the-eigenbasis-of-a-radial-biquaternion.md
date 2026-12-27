@@ -205,7 +205,7 @@ $$
 V_\perp^2=V^2+\frac{(V,\vec Q)^2}{B^2},
 $$
 
-and $V_\perp^2\neq0$ means that the projection $V_\perp$ is not isotropic. For a pure $V$ the square $V^2=-(V,V)e_t$ is central, so $V_\perp^2$ is a scalar, and the same symbol denotes that scalar.
+and $V_\perp^2\neq0$ means that the projection $V_\perp$ is not null. For a pure $V$ the square $V^2=-(V,V)e_t$ is central, so $V_\perp^2$ is a scalar, and the same symbol denotes that scalar.
 
 **Proposition (the pair from a transverse vector).** Let $V$ be pure with $V_\perp^2\neq0$, and put
 

@@ -13,7 +13,7 @@ The frame is that of *The Gamma Frame and the Complexified Dirac Algebra of $M_4
 
 ## Pin and Spin
 
-**The definitions.** Let $V$ be a real four-dimensional space with a quadratic form $q$ of inertia $(1,3)$, and let $\mathrm{Cl}(V)$ be its Clifford algebra. A **versor** is a product $\zeta_1\cdots\zeta_k$ of non-isotropic vectors. The **Clifford group** is
+**The definitions.** Let $V$ be a real four-dimensional space with a quadratic form $q$ of inertia $(1,3)$, and let $\mathrm{Cl}(V)$ be its Clifford algebra. A **versor** is a product $\zeta_1\cdots\zeta_k$ of non-null vectors. The **Clifford group** is
 $$
 \Gamma=\{u\in\mathrm{Cl}(V)^{\times}:\alpha(u)Vu^{-1}\subseteq V\},
 $$
@@ -65,7 +65,7 @@ $$
 q(A_\mu)=g_{\mu\mu}\in\{+1,-1\}.
 $$
 
-**The reflection.** For a non-isotropic $\zeta\in V$, the reflection in the hyperplane orthogonal to $\zeta$ is
+**The reflection.** For a non-null $\zeta\in V$, the reflection in the hyperplane orthogonal to $\zeta$ is
 $$
 \rho_\zeta(\eta)=-\zeta\eta\zeta^{-1}
 =\eta-2\frac{q(\zeta,\eta)}{q(\zeta)}\,\zeta .

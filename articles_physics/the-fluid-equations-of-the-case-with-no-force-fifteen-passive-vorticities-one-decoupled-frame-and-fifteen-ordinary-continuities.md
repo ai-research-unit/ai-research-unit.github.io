@@ -421,7 +421,7 @@ One sector is untouched, and saying which one is the article's scope check. $V$ 
 | the potential | the six-term truncation | no |
 | the equation of state | $V(\rho_{1},\dots,\rho_{4})$ | no |
 | the pressures | four, $\partial V/\partial\rho_{k}$ | no |
-| the sound speeds | three, one doubly degenerate | no |
+| the sound speeds | three, one doubly N-null | no |
 | the mixing angle | one | no |
 
 The label chart is the one place in the case where the fluid keeps its full content, and it keeps it because the potential never contained $g_{4}$.

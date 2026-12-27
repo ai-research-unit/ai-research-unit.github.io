@@ -4,7 +4,7 @@
 
 The split-biquaternion algebra $\mathbb{B}_{\mathrm{spl}}=\mathbb{C}_{\mathrm{spl}}\otimes_{\mathbb{R}}\mathbb{H}\cong\mathbb{H}\oplus\mathbb{H}$ is a product of two copies of the quaternion division algebra. Its spectrum is therefore not a single quaternionic spectrum but the union of two of them: the spectrum of $\tilde Q=\tilde Q_{+}\tilde\Pi_{\mathrm{id},++}+\tilde Q_{-}\tilde\Pi_{\mathrm{id},--}$ is the union of the spectra of the halves $\tilde Q_{+}$ and $\tilde Q_{-}$. This article proves the formula and separates the two spectral cases: **regular**, with simple roots, and **degenerate**, with a repeated root.
 
-The main results are these. The reduced characteristic polynomial is $p_{\tilde Q}=p_+p_-$, with $p_\pm(\lambda)=(\lambda-t_\pm)^2+|\vec q_\pm|^2$. A repeated root occurs exactly when one half is scalar or the half-spectra meet. Every element is semisimple, because each half lies in the division algebra $\mathbb{H}$; there is no defect. The contrast with the biquaternion algebra is sharp: there a complex isotropic vector exists and the spectral cone is defective off the scalar line; here the vector parts are real, their squared norms are sums of squares, and the product of two division algebras removes the defect.
+The main results are these. The reduced characteristic polynomial is $p_{\tilde Q}=p_+p_-$, with $p_\pm(\lambda)=(\lambda-t_\pm)^2+|\vec q_\pm|^2$. A repeated root occurs exactly when one half is scalar or the half-spectra meet. Every element is semisimple, because each half lies in the division algebra $\mathbb{H}$; there is no defect. The contrast with the biquaternion algebra is sharp: there a complex null vector exists and the spectral cone is defective off the scalar line; here the vector parts are real, their squared norms are sums of squares, and the product of two division algebras removes the defect.
 
 **Conventions.** The split complex unit is $j$, with $j^2=1$, and it is central. The idempotents are $\tilde\Pi_{\mathrm{id},++}=\tfrac12(1+ j),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(1- j)$. An element is written
 
@@ -152,7 +152,7 @@ $$
 |\vec q_\pm|^2=q_{\pm x}^2+q_{\pm y}^2+q_{\pm z}^2
 $$
 
-is a sum of squares, vanishing only at $\vec q_\pm=0$. There is no non-zero isotropic vector, hence no non-zero square-zero vector part, hence no defect of that kind. Structurally, $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ is a product of division algebras; a nilpotent in a product would have nilpotent components, and a division algebra has none.
+is a sum of squares, vanishing only at $\vec q_\pm=0$. There is no non-zero null vector, hence no non-zero square-zero vector part, hence no defect of that kind. Structurally, $\mathbb{B}_{\mathrm{spl}}\cong\mathbb{H}\oplus\mathbb{H}$ is a product of division algebras; a nilpotent in a product would have nilpotent components, and a division algebra has none.
 
 The product structure explains why a meeting is harmless: in $\mathbb{B}$ the two eigenvalues live in the same simple algebra $M_2(\mathbb{C})$, so coalescence can force a Jordan block; in $\mathbb{H}\oplus\mathbb{H}$ they live in different summands, so it is only an equality of values.
 

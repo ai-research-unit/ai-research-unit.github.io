@@ -90,7 +90,7 @@ and $\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}$ on $D$. The leading term is th
 
 **Which column the deletion moves.** The third, and only its first column's entry: the fermion's contribution per label is the mass matrix's diagonal entry, and the parent's has an extra $y'(\operatorname{tr}\Xi)$ on every label. So the case's table differs from the parent's by a term that is the *same* on all four labels.
 
-**Why that matters.** A term common to all four label pressures shifts the total pressure and not the pressure differences. The equation of state's *differences* — the ones that decide whether the fluid is isotropic and how the labels equilibrate — are untouched; only the overall normalization moves, and only off the traceless surface.
+**Why that matters.** A term common to all four label pressures shifts the total pressure and not the pressure differences. The equation of state's *differences* — the ones that decide whether the fluid is null and how the labels equilibrate — are untouched; only the overall normalization moves, and only off the traceless surface.
 
 **The check.** Set $t=0$: the common term vanishes and the two tables coincide. Set $y'=0$ in the parent instead and keep $y\Xi$: the common term is $4\cdot\tfrac{y}{4}\operatorname{tr}\Xi=y\operatorname{tr}\Xi$ on every label, which is the naive reading's table and not the case's.
 
