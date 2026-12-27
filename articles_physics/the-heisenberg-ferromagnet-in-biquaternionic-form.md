@@ -30,7 +30,7 @@ $$
 H=E_0+\sum_k \omega_k\,b_k^\dagger b_k,\qquad
 \omega_k=2\,J\,s\,z\Bigl(1-\frac{1}{z}\sum_{\delta}e^{ik\cdot\delta}\Bigr)\ \approx\ J\,s\sum_\delta\bigl(k\cdot\delta\bigr)^2 ,
 $$
-with $z$ the number of nearest neighbours and $\delta$ the neighbour vectors. The **spin waves** are the bosonic excitations with this dispersion; the modes are the Fock modes of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, and the diagonalising transformation is a Bogoliubov-type transformation of *Bogoliubov Transformations in Biquaternionic Form*. The quadratic truncation is the imported step (standard literature, cited).
+with $z$ the number of nearest neighbours and $\delta$ the neighbour vectors. The **spin waves** are the bosonic excitations with this dispersion; the modes are the Fock modes of *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*, and the diagonalising transformation is the Fourier transform over the lattice (the spin-wave normal-mode decomposition). The quadratic truncation is the imported step (standard literature, cited).
 
 ## The $T^{3/2}$ Magnetisation Law
 

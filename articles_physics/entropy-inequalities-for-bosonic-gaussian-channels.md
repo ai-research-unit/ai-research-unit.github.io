@@ -25,7 +25,11 @@ acting on two modes. It sends the pair of input states $\rho,\sigma$ to the outp
 
 ## The Entropy Photon-Number Inequality
 
-The **entropy photon-number inequality** (EPNI) is the inequality between the von Neumann entropy of the output of the beam splitter and the input entropies and mean photon numbers. The standard statement (cited) bounds the output entropy from below by a function of the input entropies $S(\rho),S(\sigma)$ and the input mean photon numbers $\bar n_\rho,\bar n_\sigma$, with the beam-splitter transmissivity $\eta$ as parameter. The literature states it as a theorem in some regimes and as a conjecture in general; this article states it as the corpus states it, as a question, and cites the standard references (cited) for the cases in which it is proved.
+The **entropy photon-number inequality** (EPNI) is the conjectured quantum analogue of the entropy power inequality: for the beam splitter of transmissivity $\eta$ acting on two modes in independent states $\rho$, $\sigma$, the output $\rho_c$ satisfies
+$$
+N(\rho_c)\ge\eta\,N(\rho)+(1-\eta)\,N(\sigma),
+$$
+where $N(\rho)=g^{-1}(S(\rho))$ is the entropy photon-number, $g(x)=(x+1)\ln(x+1)-x\ln x$ the entropy of a thermal state of mean photon number $x$, and $S$ the von Neumann entropy (Guha–Erkmen–Shapiro; standard literature, cited). It is equivalent to the statement that the output entropy is at least that of a thermal state of mean photon number $\eta N(\rho)+(1-\eta)N(\sigma)$. The inequality is a conjecture in general; the literature records the regimes in which it is proved, and this article states it as a question and cites the standard references (cited) for the proved cases.
 
 ## The Entropy Power Inequality
 
@@ -33,11 +37,11 @@ The **entropy power inequality** is the classical inequality
 $$
 \exp(2h(X+Y))\ge\exp(2h(X))+\exp(2h(Y))
 $$
-for independent continuous random variables $X,Y$ with the differential entropy $h$. The quantum version replaces the differential entropy by the von Neumann entropy of a bosonic Gaussian state and the sum by the beam-splitter combination (Giovannetti–Holevo–Mari–Werner; standard literature, cited). The quantum statement is the one relevant to the corpus: the output entropy of the beam splitter is bounded below by the entropy-powers of the inputs, and the inequality is the standard route to the additivity of the Gaussian-channel capacities.
+for independent continuous random variables $X,Y$ with the differential entropy $h$. The quantum versions replace the differential entropy by the von Neumann entropy: the quantum entropy power inequality (qEPI) bounds the output entropy linearly, $S(\rho_c)\ge\eta S(\rho)+(1-\eta)S(\sigma)$, and the entropy photon-number inequality above strengthens it through the concave function $g$ (König–Smith; Giovannetti–Holevo–Mari–Werner; standard literature, cited). The quantum statement is the one relevant to the corpus: the output entropy of the beam splitter is bounded below in terms of the input entropies, and the inequality is the standard route to the capacities of bosonic Gaussian channels.
 
 ## Finite Energy and the Convexity Route
 
-The inequalities are stated for states of finite energy: $\operatorname{tr}(\rho N)<\infty$. The finite-energy hypothesis is needed for the entropies to be finite and for the Gaussian optimiser to exist; the standard literature states the finite-energy condition with the inequalities (cited). The **convexity** route goes through the relative entropy: the data-processing inequality of *Quantum Relative Entropy and Data Processing in the Biquaternion Framework* makes $D(\Phi(\rho)\|\Phi(\sigma))\le D(\rho\|\sigma)$, and the convexity of the entropy photon-number inequality follows from the convexity of $D$ in its first argument and the linearity of the channel. The route is standard (cited); this article does not reprove it.
+The inequalities are stated for states of finite energy: $\operatorname{tr}(\rho N)<\infty$. The finite-energy hypothesis is needed for the entropies to be finite and for the Gaussian optimiser to exist; the standard literature states the finite-energy condition with the inequalities (cited). The **convexity** reading goes through the relative entropy: the data-processing inequality of *Quantum Relative Entropy and Data Processing in the Biquaternion Framework* makes $D(\Phi(\rho)\|\Phi(\sigma))\le D(\rho\|\sigma)$. The proved cases of the entropy photon-number inequality are deduced in the literature from the minimum-output-entropy statements for gauge-covariant channels (standard literature, cited); this article does not reprove them.
 
 ## What the Corpus's Channel Family Covers
 
@@ -45,7 +49,7 @@ The corpus's qubit channels are the finite-dimensional spin-$\tfrac12$ channels;
 
 ## Summary
 
-The entropy photon-number inequality and the entropy power inequality bound the output entropy of a beam splitter below in terms of the input entropies and mean photon numbers. The entropy power inequality is a theorem; the entropy photon-number inequality is a question in general and a theorem in the regimes the literature records. Both are stated on finite-energy Gaussian states; the convexity route goes through the relative entropy.
+The entropy photon-number inequality and the entropy power inequality bound the output entropy of a beam splitter below in terms of the input entropies and mean photon numbers. The classical entropy power inequality and its quantum linear form (qEPI) are theorems; the entropy photon-number inequality is a question in general and a theorem in the regimes the literature records. Both are stated for finite-energy states; the convexity reading goes through the relative entropy.
 
 ## Summary of Notation
 

@@ -25,7 +25,7 @@ $$
 \mathrm{P}\subseteq \mathrm{BQP}\subseteq \mathrm{PP},\qquad
 \mathrm{NP}\subseteq \mathrm{QMA}\subseteq \mathrm{NEXP},
 $$
-and the oracle separations: relative to an oracle, BQP is not contained in $\mathrm{PH}$ (Raz–Tal) and QMA is not contained in $\mathrm{PP}$ (standard literature, cited). The containment $\mathrm{BPP}\subseteq\mathrm{BQP}$ is an equality only if quantum circuits can be simulated classically in polynomial time, which is the central open question.
+the unconditional containment $\mathrm{QMA}\subseteq\mathrm{PP}$ (Marriott–Watrous; standard literature, cited), and the oracle separation: relative to an oracle, BQP is not contained in $\mathrm{PH}$ (Raz–Tal; standard literature, cited). The containment $\mathrm{BPP}\subseteq\mathrm{BQP}$ is an equality only if quantum circuits can be simulated classically in polynomial time, which is the central open question.
 
 ## The Classical Contrast
 

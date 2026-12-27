@@ -18,19 +18,19 @@ The quenched pressure is
 $$
 p(\beta)=\lim_{N\to\infty}\frac{1}{N}\,\mathbb E\log Z_N(\beta),
 $$
-where the expectation is over the couplings and the limit exists by subadditivity (standard literature, cited). The quenched pressure is the mean-field analogue of the pressure of *Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles*.
+where the expectation is over the couplings and the limit exists (a priori bound plus the interpolation comparison; standard literature, cited). The quenched pressure is the mean-field analogue of the pressure of *Thermodynamic Formalism: Pressure, Gibbs States and Variational Principles*.
 
 ## The Quenched Pressure and the Replica Computation
 
-The replica computation writes the quenched average $\mathbb E\log Z_N$ as the limit of the moments $\mathbb E Z_N^n$ as $n\to0$, computes the moments by Gaussian integration, and obtains a functional of an overlap matrix $q_{ab}=\frac1N\sum_i\sigma_i^a\sigma_i^b$ for replicas $a,b$. The result is
+The replica computation writes the quenched average $\mathbb E\log Z_N$ as the limit of the moments $\mathbb E Z_N^n$ as $n\to0$, computes the moments by Gaussian integration over the couplings, and obtains an expression in the overlap matrix $q_{ab}=\frac1N\sum_i\sigma_i^a\sigma_i^b$ for replicas $a,b$: Gaussian integration gives
 $$
-p(\beta)=\inf_{q}\Bigl\{\frac{\beta^2}{2}\Bigl(1-\frac{1}{n}\sum_{a,b}q_{ab}^2\Bigr)+\frac{1}{n}\log\sum_{\sigma}\exp\Bigl(\beta^2\sum_{a<b}q_{ab}\sigma_a\sigma_b\Bigr)\Bigr\}
+\mathbb E Z_N(\beta)^n=\sum_{\sigma^1,\dots,\sigma^n}\exp\Bigl(\frac{\beta^2 N}{4}\sum_{a,b}q_{ab}^2-\frac{\beta^2 n}{4}\Bigr),
 $$
-in the replica limit $n\to0$. The computation is a heuristic: the analytic continuation in $n$ is not justified at the level of the computation, and the symmetry among replicas is an assumption. The replica computation and the replica identity are the subject of *Replica Moments and the Area Law on a Register*.
+and the replica method then continues the functional of the $q_{ab}$ to $n\to0$. The computation is a heuristic: the analytic continuation in $n$ is not justified at the level of the computation, and the symmetry among replicas is an assumption. The replica computation and the replica identity are the subject of *Replica Moments and the Area Law on a Register*.
 
 ## The Parisi Functional
 
-The Parisi functional is built from a nondecreasing function $x:[0,1]	o[0,1]$ with $x(1)=1$, the **Parisi order parameter**, by a recursion over the jumps of $x$: one starts from $\Phi_0(u)=\log\cosh u$ and applies, at each step of the (finite) order parameter, the operation that averages $\Phi$ against a centred Gaussian of the variance fixed by the jump and takes the logarithm divided by the jump. The resulting number is
+The Parisi functional is built from a nondecreasing function $x:[0,1]\to[0,1]$ with $x(1)=1$, the **Parisi order parameter**, by a recursion over the jumps of $x$: one starts from $\Phi_0(u)=\log\cosh u$ and applies, at each step of the (finite) order parameter, the operation that averages $\Phi$ against a centred Gaussian of the variance fixed by the jump and takes the logarithm divided by the jump. The resulting number is
 $$
 P_\beta(x)=\text{the value at the origin}-\frac{\beta^2}{2}\int_0^1 x(t)\,dt ,
 $$
@@ -38,7 +38,7 @@ with the explicit recursion given in the standard references (cited); the notati
 $$
 p(\beta)=\inf_{x}P_\beta(x),
 $$
-where the infimum is over the nondecreasing order parameters (Parisi; proved by Talagrand for the pure model and by Panchenko for the mixed model — standard literature, cited). The existence of the minimiser and the uniqueness of the Gibbs measure at each $\beta$ are the questions; the formula itself is a theorem of the literature.
+where the infimum is over the nondecreasing order parameters (Parisi; proved by Talagrand for the pure model and by Panchenko for the mixed model — standard literature, cited). The minimiser exists and is unique (strict convexity of the Parisi functional; Auffinger–Chen, standard literature, cited); the structure of the Gibbs measure at low temperature belongs to the Parisi theory and is not restated here.
 
 ## The Variational Principle and the Gaussian Process
 
@@ -46,7 +46,7 @@ The leading-order term of the Parisi functional can be read as a variational pri
 
 ## Summary
 
-The SK model is the mean-field spin glass; its quenched pressure is given by the infimum of the Parisi functional, a theorem of the standard literature. The replica computation is a heuristic derivation; the theorem is the interpolation formula. The questions — the uniqueness of the minimiser, the exact value of the pressure in each $\beta$ regime — are stated here as questions.
+The SK model is the mean-field spin glass; its quenched pressure is given by the infimum of the Parisi functional, a theorem of the standard literature. The replica computation is a heuristic derivation; the theorem is the interpolation formula. The minimiser is unique and the pressure is the value of the functional at it; the replica computation is a heuristic and the interpolation argument is the proof.
 
 ## Summary of Notation
 

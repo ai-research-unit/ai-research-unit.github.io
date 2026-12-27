@@ -22,24 +22,24 @@ $$
 $$
 is the quadratic form of $H_V$. When $V\ge0$ is locally integrable and $V$ is not too large at infinity, the form is bounded below and closed on $H^1(\mathbb R)$; $H_V$ is its associated self-adjoint operator, by the representation theorem of *Closed Forms and the Associated Operator*. The negative spectrum, if present, is discrete: the min–max principle of *The Spectra of Self-Adjoint Operators of the Form* shows that only finitely many eigenvalues lie below $0$ when $V\in L^1(\mathbb R)$, and each has finite multiplicity.
 
-Write $V_-=\max(-V,0)$ and $V_+=(-V+V_-)\cdot(-1)$, so that $V_-$ is the negative part of the potential. The bounds of this article are stated in terms of the positive function $V_-$.
+The bounds of this article are stated for the positive potential $V\ge0$; for a general potential the same statements hold with the negative part $V_-=\max(-V,0)$ in place of $V$, since only the negative part produces negative eigenvalues.
 
-## The $L^1$ Bound
+## The Counting Bound
 
-The first bound counts the eigenvalues and uses only the $L^1$ norm of $V_-$. It is the one-dimensional form of Bargmann's bound: if $V_-\in L^1(\mathbb R)$ and $|x|V_-\in L^1(\mathbb R)$, then
+The first bound counts the eigenvalues and uses the weighted $L^1$ norm with weight $|x|$. It is the one-dimensional form of Bargmann's bound: if $|x|V_-\in L^1(\mathbb R)$, then
 $$
 N(V)\le 1+\int_{\mathbb R}|x|\,V_-(x)\,dx ,
 $$
-where $N(V)$ is the number of negative eigenvalues counted with multiplicity (Bargmann's argument; the sharp one-dimensional form is due to Hundertmark–Lieb–Thomas — standard literature, cited). The bound is the $\gamma=\frac12$ end of the family, where the exponent $\gamma+\frac12=1$ matches the $L^1$ norm.
+where $N(V)$ is the number of negative eigenvalues counted with multiplicity (Bargmann's argument; standard literature, cited). The moment exponent $\gamma+\frac12$ equals $1$ at $\gamma=\frac12$, so the endpoint of the $L^1$ counting bound and the endpoint of the moment family meet at $\gamma=\frac12$.
 
 ## The Moment Inequality
 
-**Theorem (one-dimensional Lieb–Thirring inequality, standard literature, cited).** For every $\gamma>0$ there is a constant $C_{\gamma,1}>0$ such that, for every $V\ge0$,
+**Theorem (one-dimensional Lieb–Thirring inequality, standard literature, cited).** For every $\gamma\ge\frac12$ there is a constant $C_{\gamma,1}>0$ such that, for every $V\ge0$,
 $$
 \sum_k |\lambda_k(V)|^{\gamma}\le C_{\gamma,1}\int_{\mathbb R}V(x)^{\gamma+\frac12}\,dx .
 $$
 
-The case $d=1$ is due to Lieb and Thirring (1976) for $\gamma\ge\frac12$; the range $\gamma>0$ was obtained later (Weidl). The inequality is not proved here; it is quoted in the status of standard literature.
+The case $d=1$ is due to Lieb and Thirring (1976) for $\gamma>\frac12$; the endpoint $\gamma=\frac12$ was obtained later (Weidl, 1999). For $\gamma<\frac12$ the one-dimensional inequality fails. The inequality is not proved here; it is quoted in the status of standard literature.
 
 The mechanism is variational. The Rayleigh quotient
 $$
@@ -49,7 +49,7 @@ and the min–max characterisation give
 $$
 \sum_k |\lambda_k(V)|^{\gamma}\le \sum_k \langle \psi_k,(-H_V)\psi_k\rangle^{\gamma},
 $$
-and the right side is estimated by the Birman–Schwinger operator $|V|^{1/2}(-d^2/dx^2+V_+)^{-1}V^{1/2}$ together with the explicit Green function on the line,
+and the right side is estimated by the Birman–Schwinger operator $V^{1/2}(-d^2/dx^2+E)^{-1}V^{1/2}$ together with the explicit Green function on the line,
 $$
 G_E(x,y)=\frac{1}{2\sqrt{E}}\,e^{-\sqrt E\,|x-y|},\qquad E>0 .
 $$
@@ -65,11 +65,11 @@ is the conjectured sharp value in the cases where the conjecture has been formul
 
 ## Why the One-Dimensional Form Is Special
 
-The one-dimensional inequality with the exponent $\gamma+\frac12$ has no direct higher-dimensional analogue at $\gamma=0$: the inequality of the same shape is a theorem in $d=1$ for every $\gamma>0$, while in $d\ge2$ the admissible range of $\gamma$ and the exponent on $V$ depend on $d$. In $d\ge2$ the trace estimate on the Birman–Schwinger operator requires a weaker power of $V$; the borderline case $\gamma=0$ (the counting bound with the $L^{1}$ norm) fails in $d\ge2$, because the Green function is singular on the diagonal in $d\ge2$ and no $L^1$ estimate with a universal constant survives. The contrast is a standard fact of the Lieb–Thirring literature (cited) and is recorded here as the reason the one-dimensional statement is singled out in this corpus.
+In $d=1$ the admissible range is $\gamma\ge\frac12$; in $d\ge2$ it is $\gamma>0$ for $d=2$ and $\gamma\ge0$ for $d\ge3$, with the exponent on $V$ being $\gamma+\frac d2$. The counting bound $\gamma=0$ holds in $d\ge3$ (Cwikel–Lieb–Rozenblum, with $\int V^{d/2}$) and fails in $d=1,2$; in $d=1$ the bound needs the weight $|x|$ (the Bargmann bound above). The one-dimensional Green function $G_E$ is bounded, so the endpoint $\gamma=\frac12$ is attainable there; the higher-dimensional Green functions are singular on the diagonal and require the weaker power of $V$. The contrast is a standard fact of the Lieb–Thirring literature (cited) and is recorded here as the reason the one-dimensional statement is singled out in this corpus.
 
 ## Summary
 
-For the family $H_V=-d^2/dx^2-V$ on the line, the negative eigenvalues satisfy the $L^1$ counting bound and, for every $\gamma>0$, the moment inequality $\sum_k|\lambda_k|^{\gamma}\le C_{\gamma,1}\int V^{\gamma+1/2}$. The sharp constant is a conjecture in general and a theorem in some ranges. The one-dimensional exponent is fixed by the explicit Green function of $-d^2/dx^2+E$; the higher-dimensional statement requires a different exponent and fails at $\gamma=0$.
+For the family $H_V=-d^2/dx^2-V$ on the line, the negative eigenvalues satisfy the counting bound and, for every $\gamma\ge\frac12$, the moment inequality $\sum_k|\lambda_k|^{\gamma}\le C_{\gamma,1}\int V^{\gamma+1/2}$. The sharp constant is a conjecture in general and a theorem in some ranges. The one-dimensional endpoint is fixed by the bounded Green function of $-d^2/dx^2+E$; the higher-dimensional statement has the range $\gamma>0$ (d=2) and $\gamma\ge0$ (d≥3) with the exponent $\gamma+d/2$.
 
 ## Summary of Notation
 
@@ -78,7 +78,6 @@ For the family $H_V=-d^2/dx^2-V$ on the line, the negative eigenvalues satisfy t
 | $H_V$ | the Schrödinger operator $-d^2/dx^2-V$ on $L^2(\mathbb R)$ |
 | $\mathfrak{q}_V$ | its quadratic form |
 | $\lambda_k(V)$ | negative eigenvalues counted with multiplicity |
-| $V_-$ | the negative part of $V$ |
 | $N(V)$ | number of negative eigenvalues |
 | $C_{\gamma,1}$ | Lieb–Thirring constant in dimension one |
 | $C_{\gamma,1}^{\mathrm{cl}}$ | its semiclassical value |
@@ -87,5 +86,5 @@ For the family $H_V=-d^2/dx^2-V$ on the line, the negative eigenvalues satisfy t
 ## Further Reading
 
 - Elliott H. Lieb and Walter E. Thirring, *Inequalities for the Moments of the Eigenvalues of the Schrödinger Hamiltonian and Their Relation to Sobolev Inequalities* (1976), for the original inequality.
-- Dirk Hundertmark, Elliott H. Lieb and Lawrence E. Thomas, *A Sharp Bound on the Number of Negative Eigenvalues for One-Dimensional Schrödinger Operators*, for the $L^1$ counting bound in one dimension.
-- Timo Weidl, *On the Lieb–Thirring Constants*, for the range $\gamma>0$ in one dimension.
+- Dirk Hundertmark, Elliott H. Lieb and Lawrence E. Thomas, *A Sharp Bound for an Eigenvalue Moment of the One-Dimensional Schrödinger Operator*, for the sharp constant at the endpoint $\gamma=\frac12$ in one dimension.
+- Timo Weidl, *On the Lieb–Thirring Constants $L_{\gamma,1}$ for $\gamma\ge1/2$*, for the endpoint $\gamma=\frac12$ in one dimension.

@@ -19,7 +19,7 @@ The Fourier matrix $F_d$ with entries $F_{ij}=\omega^{ij}$, $\omega=e^{2\pi i/d}
 
 Two complex Hadamard matrices are **equivalent** when one is obtained from the other by permuting rows and columns, multiplying rows and columns by unimodular phases, and transposing or conjugating. The equivalence relation is the one of the bases: the permutations and phases are the changes of basis within each of the two bases, and the transpose is the interchange of the bases.
 
-**Dephasing** identifies matrices that give the same set of diagonal projections in a fixed basis: two matrices are dephasing-equivalent when a diagonal unitary and a permutation turn one into the other (Haagerup; standard literature, cited). The dephasing class is the relevant object for the MUB problem, because a transition matrix and its dephasing equivalent produce the same mutual unbiasedness conditions.
+Every complex Hadamard matrix is equivalent to a **dephased** one, whose first row and first column are all $1$ (the phases are removed by row and column multiplications); the dephased representative fixes the phases within the equivalence class (standard literature, cited). The equivalence class is the relevant object for the MUB problem, because equivalent transition matrices produce the same mutual-unbiasedness conditions.
 
 ## The Dictionary with MUBs
 
@@ -31,11 +31,11 @@ The transition matrix $U_{ij}=\langle a_i|b_j\rangle$ is then unitary with all e
 
 ## The State of the Dimension-Six Question
 
-The $d+1$ bound of the MUB article gives $m\le 7$ in dimension six. The existence of a complete set of seven bases in $\mathbb C^6$, and the exact maximum, are recorded there as open; the complex-Hadamard literature agrees: the classification of the order-six complex Hadamard matrices is known only in part, and the equivalence and dephasing classes are not enumerated in full (standard literature, cited). The article states the dimension-six question as the corpus states it, open, and claims no value for the maximum.
+The $d+1$ bound of the MUB article gives $m\le 7$ in dimension six. The existence of a complete set of seven bases in $\mathbb C^6$, and the exact maximum, are recorded there as open; the complex-Hadamard literature agrees: the classification of the order-six complex Hadamard matrices is known only in part, and the equivalence classes are not enumerated in full (standard literature, cited). The article states the dimension-six question as the corpus states it, open, and claims no value for the maximum.
 
 ## Summary
 
-A complex Hadamard matrix is a unimodular matrix with orthogonal rows; it is the transition matrix between two mutually unbiased bases. Equivalence is by permutations and phases; dephasing is the finer relation relevant to MUBs. In dimension six the classification is partial and the exact maximum number of MUBs is open, as the corpus's MUB article records.
+A complex Hadamard matrix is a unimodular matrix with orthogonal rows; it is the transition matrix between two mutually unbiased bases. Equivalence is by permutations and phases (with a dephased representative fixing the phases); equivalence classes are the objects relevant to MUBs. In dimension six the classification is partial and the exact maximum number of MUBs is open, as the corpus's MUB article records.
 
 ## Summary of Notation
 
@@ -48,6 +48,5 @@ A complex Hadamard matrix is a unimodular matrix with orthogonal rows; it is the
 
 ## Further Reading
 
-- Teiko Heinosaari, Jussi Schultz and Zbigniew Zimborás, *Complex Hadamard Matrices and Their Applications*, for the matrix theory and the dephasing classes.
 - Wojciech Tadej and Karol Życzkowski, *A Concise Guide to Complex Hadamard Matrices*, Open Systems and Information Dynamics (2006), for the classification and the Fourier family.
-- Uffe Haagerup, *Orthogonal Maximal Abelian *-Subalgebras of the $n\times n$ Matrices and Orthogonal Decompositions*, for the dephasing equivalence.
+- Uffe Haagerup, *Orthogonal Maximal Abelian $\ast$-Subalgebras of the $n\times n$ Matrices and Cyclic $n$-Roots*, for the equivalence classification of complex Hadamard matrices.

@@ -13,7 +13,7 @@ A particle of charge $q$ and mass $m$ in a perpendicular field $B$ has the energ
 $$
 \varphi_l(z)=\frac{1}{\sqrt{2\pi\, 2^{l}l!\,\ell_B^{2(l+1)}}}\ z^{l}\,e^{-|z|^2/4\ell_B^2},\qquad l=0,1,2,\dots,\qquad \ell_B^2=\frac{\hbar}{qB},
 $$
-with $z=x+iy$; the degeneracy on a plane of area $A$ is $A/(2\pi\ell_B^2)$ (the flux quantum $\Phi_0=2\pi\hbar/q$ gives one state per flux quantum) — the degeneracy and flux quantum of *Landau Levels in Biquaternionic Form*. On a disk of radius $R$ with $N_\phi$ flux quanta, the LLL consists of the polynomials of degree $\le N_\phi$ in $z$ times the Gaussian: the **polynomial description**.
+with $z=x+iy$; the degeneracy on a plane of area $A$ is $A/(2\pi\ell_B^2)$ (the flux quantum $\Phi_0=2\pi\hbar/q$ gives one state per flux quantum) — the degeneracy and flux quantum of *Landau Levels in Biquaternionic Form*. On a disk of radius $R$ with $N_\phi$ flux quanta, the LLL consists of the polynomials of degree $\le N_\phi-1$ in $z$ times the Gaussian: the **polynomial description**.
 
 ## The Many-Body Polynomial Description
 
@@ -45,7 +45,7 @@ the rotational invariant of maximal angular momentum — the spherical conventio
 
 ## Zero-Mode and Pseudopotential Reading
 
-The **Haldane pseudopotentials** $V_l$ are the energies assigned to a pair of particles in relative angular momentum $l$; a model Hamiltonian with pseudopotentials $V_l$ is a sum over pairs of projectors onto the relative-angular-momentum channels (standard literature, cited). For the Laughlin state $\psi_m$ the key statement is: $\psi_m$ is the unique zero-energy eigenstate of the Hamiltonian that penalises the relative angular momenta $l<m$ (for fermions $l$ even, $l\le m-2$) and vanishes otherwise (standard literature, cited). Equivalently: every pair in $\psi_m$ has relative angular momentum $\ge m$, and the state is the unique polynomial with that property — the **zero-mode** reading of the Laughlin state. The zero-mode count is the combinatorial count of the polynomial (the "squeezing" of the partition), not the spectral count.
+The **Haldane pseudopotentials** $V_l$ are the energies assigned to a pair of particles in relative angular momentum $l$; a model Hamiltonian with pseudopotentials $V_l$ is a sum over pairs of projectors onto the relative-angular-momentum channels (standard literature, cited). For the Laughlin state $\psi_m$ the key statement is: $\psi_m$ is the unique zero-energy eigenstate of the Hamiltonian that penalises the relative angular momenta $l<m$ (for fermions $l$ odd, $l\le m-2$) and vanishes otherwise (standard literature, cited). Equivalently: every pair in $\psi_m$ has relative angular momentum $\ge m$, and the state is the unique polynomial with that property — the **zero-mode** reading of the Laughlin state. The zero-mode count is the combinatorial count of the polynomial (the "squeezing" of the partition), not the spectral count.
 
 ## The Gap
 

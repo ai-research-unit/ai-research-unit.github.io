@@ -24,7 +24,7 @@ The $n$-fold repetition $G^{\otimes n}$ is the game in which the questions are $
 $$
 \omega(G^{\otimes n})\le \bigl(1-c(1-\omega(G))\bigr)^{\Omega(n)} ,
 $$
-and Holenstein's theorem removes the answer-size restriction for the same conclusion. The proof is an information-theoretic argument; the sampling without replacement and the conditioning on a transcript are the standard steps.
+and Holenstein's simplification of the proof keeps the same conclusion with a shorter argument. The proof is an information-theoretic argument; the sampling without replacement and the conditioning on a transcript are the standard steps.
 
 ## The Entangled Case
 
@@ -56,6 +56,6 @@ The value of a two-player one-round game is defined classically and with shared 
 ## Further Reading
 
 - Ran Raz, *A Parallel Repetition Theorem*, SIAM Journal on Computing (1998), for the classical theorem.
-- Thomas Holenstein, *Parallel Repetition: Simplification and Some Consequences*, for the simplification of the proof.
+- Thomas Holenstein, *Parallel Repetition: Simplifications and the No-Signaling Case*, for the simplification of the proof.
 - Julia Kempe and Thomas Vidick, *Parallel Repetition of Entangled Games*, for the entangled case.
 - Uriel Feige and Moshe Verbitsky, *Error Reduction by Parallel Repetition — A Negative Result*, for the failure of strong parallel repetition.

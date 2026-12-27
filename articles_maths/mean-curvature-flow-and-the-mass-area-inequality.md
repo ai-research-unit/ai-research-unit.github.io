@@ -6,7 +6,7 @@ The mass–area inequality for a horizon compares the mass of an asymptotically 
 
 ## The Hawking Mass
 
-For a closed two-surface $\Sigma$ in a Riemannian three-manifold with second fundamental form and mean curvature $H$, the Hawking mass is
+For a closed two-surface $\Sigma$ in a Riemannian three-manifold, with mean curvature $H$, the Hawking mass is
 $$
 m_H(\Sigma)=\sqrt{\frac{|\Sigma|}{16\pi}}\left(1-\frac{1}{16\pi}\int_\Sigma H^2\,dA\right),
 $$
@@ -16,7 +16,7 @@ The monotonicity of $m_H$ along the flow is the standard lemma: under the invers
 $$
 \frac{\partial x}{\partial t}=\frac{1}{H}\,\nu
 $$
-(the flow in the outward unit normal $\nu$), the derivative of $m_H(\Sigma_t)$ is a nonnegative integral over $\Sigma_t$ — the integrand is a sum of squares in the second fundamental form and in $\nabla H$ (Geroch's computation, in the form given by Huisken–Ilmanen; standard literature, cited). The flow moves the surface outward, and the Hawking mass increases.
+(the flow in the outward unit normal $\nu$), the derivative of $m_H(\Sigma_t)$ is an integral over $\Sigma_t$ of squares — of $\nabla H/H$ and of the trace-free second fundamental form — together with the ambient scalar-curvature term, and is nonnegative when the ambient scalar curvature is nonnegative (Geroch's computation, in the form given by Huisken–Ilmanen; standard literature, cited). The flow moves the surface outward, and the Hawking mass increases.
 
 ## The Flow and Its Weak Form
 
@@ -45,9 +45,8 @@ with equality if and only if the data set is a slice of the Schwarzschild soluti
 ## Open Ends
 
 - The charged version and the cosmological-constant version are the questions recorded in the companion article.
-- The higher-dimensional ($n\ge4$) inequality needs a positive mass theorem and a regularity theory for surfaces of codimension at least two; the cases known in the literature are cited, and the rest are questions.
+- The higher-dimensional ($n\ge4$) inequality needs a positive mass theorem and the regularity theory of the horizon hypersurface (codimension one); the cases known in the literature are cited, and the rest are questions.
 - The local or small-perturbation version — an inequality for a surface close to a round sphere — is a question.
-- Whether the weak flow of Huisken–Ilmanen is the only monotonicity route, or the conformal flow is equivalent to it, is a question of the theory of the flows.
 
 ## Summary
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-laughlin-wave-function-and-the-lowest-landau-level.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The lowest Landau level is the polynomial space of degree at most $N_\phi$ in $z$ times the Gaussian; the Laughlin state $\psi_m=\prod_{i<j}(z_i-z_j)^m$ (spherical form $\prod(u_iv_j-u_jv_i)^m$) is the antisymmetric zero mode of the pseudopotential that penalises relative angular momentum below $m$. The gap in the thermodynamic limit and the incompressibility of the Coulomb ground state are questions.
+**Claim.** The lowest Landau level is the polynomial space of degree at most $N_\phi-1$ in $z$ times the Gaussian; the Laughlin state $\psi_m=\prod_{i<j}(z_i-z_j)^m$ (spherical form $\prod(u_iv_j-u_jv_i)^m$) is the antisymmetric zero mode of the pseudopotential that penalises relative angular momentum below $m$. The gap in the thermodynamic limit and the incompressibility of the Coulomb ground state are questions.
 
 **Symbols:** $\ell_B$ magnetic length; $z_i$ coordinates; $m$ odd integer; $N_\phi$ number of flux quanta; $V_l$ pseudopotentials.
 

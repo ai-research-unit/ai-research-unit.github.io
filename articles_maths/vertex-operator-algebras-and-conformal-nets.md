@@ -20,7 +20,7 @@ The net is the standard object of the operator-algebraic approach (Kawahigashi�
 
 The passage from a vertex operator algebra $V$ to a conformal net uses the vacuum module: a vertex algebra with a conformal vector determines a representation of the Virasoro algebra, and a strongly rational vertex operator algebra determines a net by exponentiating the smeared fields $Y(a,z)$ over the intervals of the circle. The dictionary is: the vector space of fields is the net's algebra of observables; the modes $a_{(n)}$ are the unbounded generators; the Jacobi identity of *Vertex Algebras* is the locality of the net. Constructing the net from a given $V$ requires assumptions on the conformal weights and the modular invariance of the characters (standard literature, cited). The direction is not proved in this article: the construction is quoted from the literature.
 
-The reverse direction — a net from a VOA — is the standard comparison of the two axiomatisations; the correspondence is one-to-one for the known family (strongly rational VOA and completely rational net). The comparisons and the cases where the two classes are known to differ are the questions recorded here.
+The other direction — a VOA from a net — is the standard comparison of the two axiomatisations; the correspondence is one-to-one for the known family (strongly rational VOA and completely rational net). The comparisons and the cases where the two classes are known to differ are the questions recorded here.
 
 ## The Representation Category and the Rationality Hypothesis
 

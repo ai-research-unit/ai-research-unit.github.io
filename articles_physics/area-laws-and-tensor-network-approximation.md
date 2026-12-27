@@ -21,7 +21,7 @@ The **area law** is the bound
 $$
 S(\rho_A)\le c\,\lvert\partial A\rvert ,
 $$
-where $\partial A$ is the boundary of the region and $c$ a constant independent of the size of $\Lambda$. The statement is false in general and is the theorem of the literature under hypotheses; the two standard hypotheses are the **gap** (a uniform spectral gap above the ground state) and the **local dimension and interaction range** bounded independently of the lattice size.
+where $\partial A$ is the boundary of the region and $c$ a constant independent of the size of $\Lambda$. Without hypotheses the statement fails; under the hypotheses below it is a theorem of the literature. The two standard hypotheses are the **gap** (a uniform spectral gap above the ground state) and the **local dimension and interaction range** bounded independently of the lattice size.
 
 In one dimension the area law is a theorem: a gapped local chain has ground-state entanglement bounded uniformly in the length (Hastings; standard literature, cited). In dimension $d\ge2$ the area law is proved only under additional assumptions, or for specific families (standard literature, cited); whether the gap alone implies it in $d\ge2$ is a question. This article states the question.
 

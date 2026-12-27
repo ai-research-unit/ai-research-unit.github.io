@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/many-electron-atoms-and-molecules-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The $N$-electron Coulomb Hamiltonian acts on the antisymmetric sector $\bigwedge^N L^2(\mathbb R^3;\mathbb C^2)$; its ground-state energy exists and its differences are the ionisation energies; the Thomas–Fermi functional is the large-$N$ limit; the size of a neutral atom scales as $N^{1/3}$; a neutral atom binds at most one extra electron; the density as primary variable is the Hohenberg–Kohn and Kohn–Sham vocabulary. No hardness statement and no certified eigenvalue accuracy is claimed.
+**Claim.** The $N$-electron Coulomb Hamiltonian acts on the antisymmetric sector $\bigwedge^N L^2(\mathbb R^3;\mathbb C^2)$; its ground-state energy exists and its differences are the ionisation energies; the Thomas–Fermi functional is the large-$N$ limit; the size of a neutral atom scales as $N^{1/3}$; Lieb's theorem bounds the excess charge by a constant and the sharp $N\le Z+1$ is the open ionisation conjecture; the density as primary variable is the Hohenberg–Kohn and Kohn–Sham vocabulary. No hardness statement and no certified eigenvalue accuracy is claimed.
 
 **Symbols:** $N$, $Z$ electrons and nuclear charge; $H_N$ Hamiltonian; $E(N,Z)$ ground-state energy; $I(N)$ ionisation energy; $\rho$ density; $\mathcal E_{\mathrm{TF}}$ Thomas–Fermi functional.
 
@@ -23,7 +23,7 @@ $\mathcal E_{\mathrm{TF}}(\rho)=\frac{3}{10}(3\pi^2)^{2/3}\int\rho^{5/3}+\int V\
 
 ### 4. Size, excess charge, density
 
-Radius $\sim N^{1/3}$ (standard scaling); exact law is a question. At most one extra electron binds (standard theorem); the threshold is a question. Hohenberg–Kohn and Kohn–Sham are the density-functional vocabulary; representability is a question.
+Radius $\sim N^{1/3}$ (standard scaling); exact law is a question. Lieb's theorem bounds the excess charge uniformly; the sharp $N\le Z+1$ is the open ionisation conjecture; the threshold is a question. Hohenberg–Kohn and Kohn–Sham are the density-functional vocabulary; representability is a question.
 
 ## What the Article Does Not Claim
 

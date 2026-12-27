@@ -23,7 +23,7 @@ The **PPT criterion** (Peres–Horodecki; standard literature, cited) states tha
 
 ## Bound Entanglement
 
-A state is **bound entangled** when it is entangled but no maximally entangled state can be distilled from any number of its copies; the first examples are the PPT-entangled states in $3\times3$ and $2\times4$ systems (Horodecki; standard literature, cited). Bound entanglement is the obstruction to the naive reading "entanglement = resource": the state carries entanglement, and the LOCC class cannot convert it to the maximally entangled resource. The corpus's *Quantum Channels and the Reversible–Irreversible Dichotomy* fixes the operations in which the examples are written.
+A state is **bound entangled** when it is entangled but no maximally entangled state can be distilled from any number of its copies; the first examples are the PPT-entangled states in $3\times3$ and $2\times4$ systems (Horodecki; standard literature, cited). Bound entanglement is the obstruction to the naive reading "entanglement = resource": the state carries entanglement, and the LOCC class cannot convert it to the maximally entangled resource. The corpus's *Quantum Channels and the Reversible/Irreversible Dichotomy* fixes the operations in which the examples are written.
 
 ## Secret-Key Agreement
 

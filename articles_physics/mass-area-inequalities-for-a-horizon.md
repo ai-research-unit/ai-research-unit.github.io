@@ -5,7 +5,7 @@
 
 ## Introduction
 
-*Black-Hole Thermodynamics in Biquaternionic Form* states that the entropy of a horizon is its area and that the first law and the Smarr relation hold; its *Open Questions* record the mass–area comparison as a gap. The present article writes the comparison: the vocabulary (initial data set, ADM mass, apparent horizon, outermost minimal surface, enclosing surface) and the standard inequalities, with the hypotheses and the equality cases. The geometric analysis is the corpus's *Mean-Curvature Flow and the Mass–Area Inequality* and *Minimal Surfaces*; the horizon ledger is *Horizons Without a Global Structure*. No inequality is proved here.
+*Black Hole Thermodynamics in Biquaternionic Form* states that the entropy of a horizon is its area and that the first law and the Smarr relation hold; its *Open Questions* record the mass–area comparison as a gap. The present article writes the comparison: the vocabulary (initial data set, ADM mass, apparent horizon, outermost minimal surface, enclosing surface) and the standard inequalities, with the hypotheses and the equality cases. The geometric analysis is the corpus's *Mean-Curvature Flow and the Mass–Area Inequality* and *Minimal Surfaces*; the horizon ledger is *Horizons Without a Global Structure*. No inequality is proved here.
 
 ## The Vocabulary
 
@@ -39,7 +39,7 @@ for the trapped surface of a spacetime satisfying the dominant energy condition;
 
 For the charged case, the comparison includes the charge $Q$ of the surface:
 $$
-m_{\mathrm{ADM}}\ge\frac12\sqrt{\frac{|\Sigma|}{4\pi}}\Bigl(\sqrt{\frac{|\Sigma|}{4\pi}}+\frac{Q^2}{\sqrt{|\Sigma|/(4\pi)}}\Bigr)
+m_{\mathrm{ADM}}\ge\frac12\left(\sqrt{\frac{|\Sigma|}{4\pi}}+\frac{Q^2}{\sqrt{|\Sigma|/(4\pi)}}\right)
 $$
 in the Reissner–Nordström case, and the charged inequality is the statement that the same comparison holds for general charged initial data (standard literature, cited). The equality case is the Reissner–Nordström slice; the body of the theorem and its hypotheses are the standard literature's, not quoted in full here.
 

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-Dilations rescale the coordinates by a constant; conformal transformations rescale by a position-dependent factor. In dimensions $d\ge2$ every conformal transformation is a dilation times a finite sequence of special conformal transformations, so conformal invariance implies scale invariance; the converse is the question. The corpus's *The Conformal Group in Biquaternionic Form*, *The Conformal Anomaly in Biquaternionic Form* and *Conformal Invariance and the Massless Limit in Biquaternionic Form* fix the symmetry group and its anomaly; this article writes the implication and its status in four dimensions.
+Dilations rescale the coordinates by a constant; conformal transformations rescale by a position-dependent factor. In dimensions $d\ge3$ every conformal transformation is a dilation times a finite sequence of translations, rotations and special conformal transformations (Liouville); in $d=2$ the conformal group is infinite-dimensional. A dilation is conformal in every dimension, so conformal invariance implies scale invariance; the converse is the question. The corpus's *The Conformal Group in Biquaternionic Form*, *The Conformal Anomaly in Biquaternionic Form* and *Conformal Invariance and the Massless Limit in Biquaternionic Form* fix the symmetry group and its anomaly; this article writes the implication and its status in four dimensions.
 
 ## The Two Invariances
 
@@ -54,5 +54,5 @@ Conformal invariance implies scale invariance; scale invariance implies conforma
 ## Further Reading
 
 - Joseph Polchinski, *Scale and Conformal Invariance in Quantum Field Theory*, Nuclear Physics B (1988), for the conditions of the implication.
-- Alexander Zamolodchikov, *Renormalization Group and Critical Phenomena*, for the two-dimensional case.
+- Alexander Zamolodchikov, *Irreversibility of the Flux of the Renormalization Group in a 2D Field Theory* (1986), for the two-dimensional case.
 - Yu Nakayama, *Scale Invariance vs Conformal Invariance* (Springer Briefs in Physics, 2015), for the review of the hypothesis and its status in each dimension.

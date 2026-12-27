@@ -49,7 +49,7 @@ The **size** of an atom is the radius containing all but a fixed fraction of the
 
 ## Binding of Excess Charge
 
-The question is how much charge an atom binds: whether $N$ electrons bind to a nucleus of charge $Z$ for $N>Z$, and how many extra. The standard statement is that a neutral atom binds at most one extra electron (an anion with $N=Z+1$ can be stable, $N=Z+2$ cannot) — the theorem of Lieb (standard literature, cited). The quantitative threshold for a short-range or screened excess charge and the exact binding energy of the anions are questions; the article states the qualitative theorem and the question.
+The question is how much charge an atom binds: whether $N$ electrons bind to a nucleus of charge $Z$ for $N>Z$, and how many extra. Lieb's theorem (standard literature, cited) bounds the excess charge uniformly: a nucleus of charge $Z$ binds at most $N<Z+C$ electrons for a constant $C$ independent of $Z$, and the sharp statement $N\le Z+1$ is the **ionisation conjecture**, open in quantum mechanics (proved in Hartree–Fock theory and in reduced models; standard literature, cited). The quantitative threshold for a short-range or screened excess charge and the exact binding energy of the anions are further questions; the article states the bound and the conjecture.
 
 ## The Density as Primary Variable
 
@@ -61,7 +61,7 @@ The corpus supplies: the one-electron Coulomb spectrum, the antisymmetric regist
 
 ## Summary
 
-The $N$-electron Coulomb Hamiltonian acts on the antisymmetric sector $\bigwedge^N L^2(\mathbb R^3;\mathbb C^2)$; its ground-state energy exists and its differences are the ionisation energies, with no closed form for $N\ge2$. The Thomas–Fermi functional is the large-$N$ limit of the energy; the size of a neutral atom scales as $N^{1/3}$ and its precise law is a question; a neutral atom binds at most one extra electron (standard theorem) and the threshold is a question; the density as primary variable is the Hohenberg–Kohn and Kohn–Sham vocabulary, with representability a question.
+The $N$-electron Coulomb Hamiltonian acts on the antisymmetric sector $\bigwedge^N L^2(\mathbb R^3;\mathbb C^2)$; its ground-state energy exists and its differences are the ionisation energies, with no closed form for $N\ge2$. The Thomas–Fermi functional is the large-$N$ limit of the energy; the size of a neutral atom scales as $N^{1/3}$ and its precise law is a question; Lieb's theorem bounds the excess charge uniformly and the sharp $N\le Z+1$ is the ionisation conjecture (open); the threshold is a question; the density as primary variable is the Hohenberg–Kohn and Kohn–Sham vocabulary, with representability a question.
 
 ## Summary of Notation
 

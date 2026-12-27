@@ -5,7 +5,7 @@
 
 ## Introduction
 
-A supersymmetric matrix model is a quantum mechanics whose variables are the entries of matrices and whose Hamiltonian is the square of a supercharge. The model of BFSS type has nine bosonic Hermitian matrices, sixteen fermionic matrices and the gauge group $\mathrm{SU}(N)$; its Hamiltonian is the quantum mechanics whose threshold bound state is the question. The present article is definition-level: the supercharge and its Hamiltonian, gauge invariance, the index count and the threshold-state questions. The corpus's *Fredholm Operators and the Index*, *Representations of Lie Algebras* and *Invariant Theory* supply the index and the gauge-invariant ring; the supersymmetry and the matrix model are imported.
+A supersymmetric matrix model is a quantum mechanics whose variables are the entries of matrices and whose Hamiltonian is the square of a supercharge. The model of BFSS type has nine bosonic Hermitian matrices, sixteen fermionic matrices and the gauge group $\mathrm{SU}(N)$; its Hamiltonian is the quantum mechanics whose threshold bound state is the question. The present article is definition-level: the supercharge and its Hamiltonian, gauge invariance, the index count and the threshold-state questions. The corpus's *Fredholm Theory* (its *Fredholm Operators and the Index*), *Representations of Lie Algebras* and *Invariant Theory* supply the index and the gauge-invariant ring; the supersymmetry and the matrix model are imported.
 
 ## The Supercharge and Its Hamiltonian
 
@@ -35,7 +35,7 @@ The Witten index of the model is the index of the supercharge on the gauge-invar
 $$
 \mathcal I=\operatorname{tr}_{\text{gauge-inv}}(-1)^F .
 $$
-The index is computed by the path-integral or by the heat-kernel, and in the $\mathrm{SU}(N)$ model it is the coefficient of the identity in the representation ring (standard literature, cited). The index is the Fredholm index of the operator $Q$ of *Fredholm Operators and the Index*: the non-zero part of the spectrum cancels in pairs and the index counts the unpaired ground states. The article does not compute the index; it records its definition and its role.
+The index is computed by the path-integral or by the heat-kernel, and in the $\mathrm{SU}(N)$ model it is the coefficient of the identity in the representation ring (standard literature, cited). The index is the Fredholm index of the operator $Q$ of *Fredholm Operators and the Index* (a section of *Fredholm Theory*): the non-zero part of the spectrum cancels in pairs and the index counts the unpaired ground states. The article does not compute the index; it records its definition and its role.
 
 ## The Threshold State
 

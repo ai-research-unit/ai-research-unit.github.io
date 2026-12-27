@@ -13,9 +13,9 @@
 
 $H$ is square, $\lvert H_{ij}\rvert=1$ and $HH^\dagger=dI$. The Fourier matrix $F_{ij}=\omega^{ij}$ is the standard example.
 
-### 2. Equivalence and dephasing
+### 2. Equivalence and dephased form
 
-Permuting rows and columns and multiplying by unimodular phases, plus transposition and conjugation, is the equivalence of bases. Dephasing (Haagerup) is the finer relation that keeps the same diagonal projections.
+Permuting rows and columns and multiplying by unimodular phases, plus transposition and conjugation, is the equivalence of bases; every matrix is equivalent to a dephased one with first row and column all $1$, which fixes the phases.
 
 ### 3. The dictionary with MUBs
 

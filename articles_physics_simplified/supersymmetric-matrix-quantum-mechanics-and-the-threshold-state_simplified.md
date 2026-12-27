@@ -19,7 +19,7 @@ $H=\frac{1}{2g^2}\operatorname{Tr}(-[X^i,X^j]^2+\text{fermionic})$ on nine Hermi
 
 ### 3. Gauge invariance and index
 
-The physical states are the invariants of *Invariant Theory* for the adjoint action; the Witten index is the index of $Q$ on the gauge-invariant subspace, as in *Fredholm Operators and the Index*.
+The physical states are the invariants of *Invariant Theory* for the adjoint action; the Witten index is the index of $Q$ on the gauge-invariant subspace, as in *Fredholm Operators and the Index*, a section of *Fredholm Theory*.
 
 ### 4. The threshold state
 
