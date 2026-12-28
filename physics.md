@@ -858,6 +858,41 @@
 <a href="articles_physics/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html">Correspondences between the Common Elements of the Material and the Informational Sectors</a>
 <!-- the two closed lists side by side, under the central i and under the inverse switch -i: the seventeen material elements with their formulas and their informational reading, the eleven informational elements with their formulas and their material counterparts, the generators of the two sectors, and the rows that are in neither list. -->
 
+### Worked Cases
+
+<a href="articles_physics/worked-case-state-purity-and-the-null-pure-state-four-vector.html">Worked Case: The State, Purity and the Null Pure-State Four-Vector</a>
+<!-- the first worked case of the switch: the state and its material four-vector counterpart; the Hermitian form as normalisation and purity, the quaternionic norm as mixedness and interval; Born weights, the pure-state boundary as the null cone, the definite-velocity state and the Lorentz factor; the asymmetry of a boost on the slice; numerical checks. -->
+
+<a href="articles_physics/worked-case-spin-observable-and-rotation-generator.html">Worked Case: The Spin Observable and the Rotation Generator</a>
+<!-- the second worked case of the switch: the material rotation generator $s\vec e_\imath$ and its Hermitian spin observable $\tilde S_{\Psi,\imath}=is\vec e_\imath$; the rotor and the double cover; the spectrum $\pm s$, the expectation value on the Bloch ball, the Born weights of the two outcomes, spin precession in a magnetic field, and the shared scale $s=1/(4\pi)$. -->
+
+<a href="articles_physics/worked-case-four-momentum-and-the-mass-shell.html">Worked Case: The Four-Momentum and the Mass Shell</a>
+<!-- the third worked case of the switch: the material four-momentum as phase gradient and conserved sum; its Hermitian reading with eigenvalues $-E\pm|p|$, determinant $m^2$ and the spinor-helicity matrix image; the massless limit as the rank-one zero-divisor cone; numerical checks. -->
+
+<a href="articles_physics/worked-case-mechanical-momentum-and-landau-levels.html">Worked Case: The Mechanical Momentum and the Landau Levels</a>
+<!-- the fourth worked case of the switch: the central mechanical momentum and its material counterpart; the minimal coupling, the gauge shift and the field strength as a central curvature; the oscillator ladder, the Landau spectrum, the flux degeneracy and the guiding-centre commutator; the state module as spectator. -->
+
+<a href="articles_physics/worked-case-four-velocity-rapidity-and-the-wigner-gyration.html">Worked Case: The Four-Velocity, Rapidity and the Wigner Gyration</a>
+<!-- the fifth worked case of the switch: the normalised four-velocity, collinear rapidity addition and the velocity ball; the boost congruence as a non-channel and the real gyration rotor as a unitary channel; the shared matrix of the velocity ball and the Bloch ball; the $9$-$40$-$41$ worked pair and numerical checks. -->
+
+<a href="articles_physics/worked-case-four-potential-and-the-gauge-covariant-dirac-derivative.html">Worked Case: The Four-Potential and the Gauge-Covariant Dirac Derivative</a>
+<!-- the sixth worked case of the switch: the four-potential as connection, its gauge-dependent reading and its gauge-invariant curvature; the covariant derivative in the Dirac pair, the local central $U(1)$ phase, the curvature as commutator and the mass term's survival of the phase. -->
+
+<a href="articles_physics/worked-case-four-current-and-quantum-continuity.html">Worked Case: The Four-Current and Quantum Continuity</a>
+<!-- the seventh worked case of the switch: the current as density times four-velocity, the transport equation as scalar-slot conservation and Maxwell source; the Hermitian current with scalar-slot charge density, causal-type determinant, null current as zero divisor and the sign of the charge as energy sheet. -->
+
+<a href="articles_physics/worked-case-wave-number-and-the-plane-wave-momentum-eigenvalue.html">Worked Case: The Wave Number and the Plane-Wave Momentum Eigenvalue</a>
+<!-- the eighth worked case of the switch: the wave-number element as momentum in inverse-length dress; the gradient as left multiplication, plane-wave phase, mass-shell dispersion and energy-momentum triangle; the Hermitian reading, de Broglie length, propagator pole set and the 3-4-5 numerical mode. -->
+
+<a href="articles_physics/worked-case-force-and-the-hermitian-force-operator.html">Worked Case: The Force and the Hermitian Force Operator</a>
+<!-- the ninth worked case of the switch: the four-force and its Hermitian reading; orthogonality to four-momentum, spacelike static gradient, spectrum and spectral decomposition of the force operator, Born weights, the two Stern–Gerlach beams and coherence loss. -->
+
+<a href="articles_physics/worked-case-frame-field-and-the-hermitian-frame.html">Worked Case: The Frame Field and the Hermitian Frame</a>
+<!-- the tenth worked case of the switch: the frame field and its Hermitian reading; Gram metric, dual frame, local Lorentz, curvature carried by the frame, curved Dirac operator and flat limit, matrix image $-I_2$ and Pauli matrices, Clifford relations, Lichnerowicz square; informational sector flat-state only. -->
+
+<a href="articles_physics/worked-case-the-schrodinger-equation-and-the-central-switch.html">Worked Case: The Schrödinger Equation and the Central Switch</a>
+<!-- the eleventh worked case of the switch: the scalar Schrödinger equation; the Hermitian energy Hamiltonian and its anti-Hermitian material generator; the central $i$ as the switch; unitary flow, continuity and current, spectrum, Born weights and expectation; the scalar field with no Bloch ball. -->
+
 ## Biquaternion Universe Generic Model
 
 <!-- **The layer that holds at every scale, at no group and at no sector.** The category answers one question — what
