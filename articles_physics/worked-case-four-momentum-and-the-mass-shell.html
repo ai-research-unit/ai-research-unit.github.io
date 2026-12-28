@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Four-Momentum and the Mass Shell — Biquaternion Universe</title>
+  <meta name="description" content="This is the third worked case in the series that reads one pair of elements — one material and one informational — and uses both sides as working objects.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-four-momentum-and-the-mass-shell"><strong>Worked Case: The Four-Momentum and the Mass Shell</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the third worked case in the series that reads one pair of elements — one material and one informational — and uses both sides as working objects. The pair is the four-momentum and its Hermitian reading:</p>
+<p>$$
+\tilde P_\Phi=iE\,e_t+\vec p_\Phi\in\mathbb{B}_\Phi,
+\qquad
+i\tilde P_\Phi=-E\,e_t+i\vec p_\Phi\in\mathbb{B}_\Psi,
+\qquad
+-i\tilde P_\Phi=E\,e_t-i\vec p_\Phi\in\mathbb{B}_\Psi
+\quad\text{(positive representative)} .
+$$</p>
+<p>The material side is the phase gradient, the conserved four-momentum of a collision, and the object whose quaternionic norm is the mass shell. The informational side is the Hermitian four-momentum observable: its eigenvalues, its determinant, and its matrix image, which is the spinor-helicity matrix and has rank one exactly on the massless cone. The case shows that mass is the determinant of the observable and the invariant interval of the four-vector, and that the massless limit is the rank-one limit of the matrix.</p>
+<p>The conventions are those of <em>The Switch Between the Material Elements and Their Informational Reading</em> and <em>Correspondences between the Common Elements of the Material and the Informational Sectors</em>. The reading of $\tilde P_\Phi$ is $+i\tilde P_\Phi$; its opposite is the positive representative used as the Hamiltonian in <em>Helicity in Biquaternionic Form</em>. The phase gradient, the mass shell and the collision sum are those of <em>The Three Wavenumbers of a Particle</em>, <em>The Mass Shell and the Scalar Part</em> and <em>The Klein–Gordon Equation in Biquaternionic Polar Variables</em>; the spinor-helicity matrix is that of <em>Helicity in Biquaternionic Form</em>.</p>
+<h2 id="the-pair-and-its-two-forms">The Pair and Its Two Forms</h2>
+<p><strong>The material element.</strong> The four-momentum is</p>
+<p>$$
+\tilde P_\Phi=i p'_t\,e_t+\vec p_\Phi
+=iE\,e_t+\vec p_\Phi,
+\qquad
+p'_t=E,
+\qquad
+\vec p_\Phi=m\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
+$$</p>
+<p>with $\vec u_{\mathrm{rap}}$ the unit direction of motion and $E=m\cosh\theta_{\mathrm{rap}}$. It lies in $\mathbb{B}_\Phi$: the scalar coefficient is imaginary and the vector coefficient is real. Its quaternionic norm is</p>
+<p>$$
+\langle\tilde P_\Phi\rangle_\natural=\tilde P_\Phi\tilde P_\Phi^{\natural}
+=-E^{2}+\lvert\vec p_\Phi\rvert^{2}
+=-m^{2}.
+$$</p>
+<p>The norm is the mass shell and is invariant under every Lorentz rotor.</p>
+<p><strong>The two Hermitian representatives.</strong> Multiplication by $i$ gives</p>
+<p>$$
+i\tilde P_\Phi=-E\,e_t+i\vec p_\Phi\in\mathbb{B}_\Psi,
+\qquad
+-i\tilde P_\Phi=E\,e_t-i\vec p_\Phi\in\mathbb{B}_\Psi .
+$$</p>
+<p>Both are Hermitian because the coefficients of $e_t$ are real and the coefficients of $\vec e_{\imath}$ are imaginary. The representative $i\tilde P_\Phi$ has scalar coefficient $-E&lt;0$ and is the reading fixed by the switch; the representative $-i\tilde P_\Phi$ has scalar coefficient $+E$ and is the future-timelike, positive representative. The corpus's four-momentum observable in the helicity article is $\tilde H_{\Psi,\mathrm{ham}}=-i\tilde P_\Phi$. The two representatives are negatives of one another; their spectra are negatives term by term, and both have the same determinant and the same matrix image up to sign. The case names which one is in use at each display.</p>
+<p><strong>The matrix image.</strong> With $\mathsf M_2(e_t)=I_2$ and $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$,</p>
+<p>$$
+\mathsf M_2\bigl(i\tilde P_\Phi\bigr)=-E\,I_2+\vec p_\Phi\cdot\boldsymbol\sigma,
+\qquad
+\mathsf M_2\bigl(-i\tilde P_\Phi\bigr)=E\,I_2-\vec p_\Phi\cdot\boldsymbol\sigma
+=:\mathsf P_{\alpha\bar\beta}.
+$$</p>
+<p>The matrix $\mathsf P_{\alpha\bar\beta}=E\,\delta_{\alpha\bar\beta}-(\vec p_\Phi\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$ is the standard spinor-helicity matrix: Hermitian, of determinant $E^{2}-\lvert\vec p_\Phi\rvert^{2}=m^{2}$, and of rank one exactly when $m=0$.</p>
+<h2 id="the-material-side-phase-gradient-and-mass-shell">The Material Side: Phase Gradient and Mass Shell</h2>
+<p><strong>The four-momentum is the phase gradient.</strong> On the central field $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ the action is $S_{\tilde\Xi}=\theta_{\mathrm{pha}}/(2\pi)$, and</p>
+<p>$$
+\tilde\nabla_\Phi S_{\tilde\Xi}
+=-i\frac{\partial S_{\tilde\Xi}}{\partial r'_t}e_t+\vec\nabla_\Phi S_{\tilde\Xi}
+=iE\,e_t+\vec p_\Phi
+=\tilde P_\Phi,
+\qquad
+E=-\frac{\partial S_{\tilde\Xi}}{\partial r'_t},
+\qquad
+\vec p_\Phi=\vec\nabla_\Phi S_{\tilde\Xi}.
+$$</p>
+<p>The gradient acts on a plane wave as left multiplication by $2\pi i\tilde P_\Phi$, and the mass term of the Klein–Gordon equation is $4\pi^{2}\nu_m^{2}$ with the same wave number $\nu_m=m$ that the norm of $\tilde P_\Phi$ fixes. The amplitude equation of the polar variables reads</p>
+<p>$$
+E^{2}-\lvert\vec p_\Phi\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi\varrho}{\varrho},
+$$</p>
+<p>which reduces to the mass shell when the quantum potential vanishes. The mass shell is thus the quaternionic norm of the phase gradient, and the quantum term is the additive correction read from the amplitude.</p>
+<p><strong>Conservation is addition.</strong> Four-momenta add in the algebra:</p>
+<p>$$
+\tilde P_{\Phi,\mathrm{tot}}=\sum_{\imath}\tilde P_{\Phi,\imath},
+\qquad
+E_{\mathrm{tot}}=\sum_{\imath}E_{\imath},
+\qquad
+\vec p_{\Phi,\mathrm{tot}}=\sum_{\imath}\vec p_{\Phi,\imath}.
+$$</p>
+<p>One sum replaces three because the three coefficients travel in one element. The mass shell of the total is the invariant of the sum, not the sum of the masses; an elastic collision preserves the coefficients and the invariant $\langle\tilde P_{\Phi,\mathrm{tot}}\rangle_\natural$ while the individual mass shells are carried by the external legs.</p>
+<p><strong>Boost covariance.</strong> Under a norm-one Lorentz rotor $\tilde U$,</p>
+<p>$$
+\tilde P_{\Phi,2}=\tilde U\tilde P_\Phi\tilde U^{*}
+=iE_2\,e_t+\vec p_{\Phi,2},
+\qquad
+E_2=\gamma_b\bigl(E-\vec v_b\cdot\vec p_\Phi\bigr),
+\qquad
+\vec p_{\Phi,2}=\vec p_\Phi+(\gamma_b-1)\frac{\vec v_b\cdot\vec p_\Phi}{v_b^{2}}\vec v_b-\gamma_b E\,\vec v_b,
+$$</p>
+<p>and $\langle\tilde P_{\Phi,2}\rangle_\natural=\langle\tilde P_\Phi\rangle_\natural=-m^{2}$. The mass shell is preserved by the group, which is why the material sector never needs a projection step.</p>
+<h2 id="the-informational-side-hermitian-observable-and-spinor-helicity-matrix">The Informational Side: Hermitian Observable and Spinor-Helicity Matrix</h2>
+<p><strong>Two representatives, two spectra.</strong> For the matrix image, the eigenvalues of $-i\tilde P_\Phi$ are the eigenvalues of $E I-\vec p\cdot\boldsymbol\sigma$:</p>
+<p>$$
+\eta_\pm=E\pm\lvert\vec p_\Phi\rvert
+=m\,e^{\pm\theta_{\mathrm{rap}}},
+\qquad
+\eta_+\eta_-=E^{2}-\lvert\vec p_\Phi\rvert^{2}=m^{2}.
+$$</p>
+<p>The positive representative is positive definite on the future-timelike shell, and at rest both eigenvalues equal $m$. The reading $i\tilde P_\Phi$ has the opposite eigenvalues,</p>
+<p>$$
+\eta'_\pm=-E\pm\lvert\vec p_\Phi\rvert
+=-m\,e^{\mp\theta_{\mathrm{rap}}},
+\qquad
+\eta'_+\eta'_-=m^{2},
+$$</p>
+<p>so at rest both equal $-m$. This is the sign statement of the switch: on the future-pointing material four-vector the bare reading is negative definite, and its negative is the positive representative. The determinant is $m^{2}$ for both.</p>
+<p><strong>Rank and the massless cone.</strong> The determinant of $\mathsf P_{\alpha\bar\beta}$ vanishes exactly when $m=0$, and a nonzero $2\times2$ matrix of determinant zero has rank one. The rank-one condition is the zero-divisor condition of the algebra: $\tilde P_\Phi$ is a zero divisor exactly when $\langle\tilde P_\Phi\rangle_\natural=0$, and the matrix image is rank one exactly then. A rank-one matrix factors as a product of two spinors,</p>
+<p>$$
+\mathsf P_{\alpha\bar\beta}=\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta},
+\qquad
+$$</p>
+<p>with the two factors the two rulings of the Segre quadric. The little-group scaling of the two spinors is the U(1) of the massless little group, and helicity is the weight of that scaling. In the matrix image, the rank drop from two to one is the signature of the light cone; the massive four-momentum has rank two and no one-term factorisation.</p>
+<p><strong>The positive representative as Hamiltonian.</strong> In <em>Helicity in Biquaternionic Form</em> the operator is $\tilde H_{\Psi,\mathrm{ham}}=-i\tilde P_\Phi$, and its matrix is $\mathsf P_{\alpha\bar\beta}$. The observable is Hermitian, has eigenvalues $E\pm\lvert\vec p_\Phi\rvert$, and its determinant is the mass squared. The spinor-helicity matrix is therefore not an auxiliary construction: it is the matrix image of the four-momentum reading, and the mass is its determinant.</p>
+<p><strong>Four-momentum conservation in the reading.</strong> Since the map $\tilde Q\mapsto i\tilde Q$ is linear, the collision sum is carried to the sum of the Hermitian representatives:</p>
+<p>$$
+i\tilde P_{\Phi,\mathrm{tot}}=\sum_{\imath}i\tilde P_{\Phi,\imath},
+\qquad
+\mathsf M_2(\tilde H_{\mathrm{tot}})=\sum_{\imath}\mathsf M_2(\tilde H_\imath).
+$$</p>
+<p>The reading of the total is the sum of the readings, and the on-shell constraint is the determinant of each summand and of the total. The material conservation law and the Hermitian sum are one statement in two sectors.</p>
+<h2 id="the-massless-limit-and-the-rank-one">The Massless Limit and the Rank One</h2>
+<p><strong>At $m=0$.</strong> Put $E=\lvert\vec p_\Phi\rvert=p$. Then $\tilde P_\Phi=ip(e_t+\vec u_p)$ with $\vec u_p$ the unit direction, and</p>
+<p>$$
+\langle\tilde P_\Phi\rangle_\natural=-p^{2}+p^{2}=0,
+\qquad
+\det\mathsf P_{\alpha\bar\beta}=0,
+\qquad
+\operatorname{rank}\mathsf P_{\alpha\bar\beta}=1.
+$$</p>
+<p>The material element is null and a zero divisor; the Hermitian representative $\tilde H_{\Psi,\mathrm{ham}}=p\,e_t-ip\vec u_p$ is a rank-one Hermitian matrix, and its positive eigenspace defines one pure spinor projector. The second eigenvalue is zero, so the two spinor-helicity factors carry the whole momentum. For $m\neq0$ the matrix is invertible and of rank two; the passage from rank one to rank two is the singular limit that separates the massless helicity construction from the massive one.</p>
+<p><strong>At rest.</strong> For $\vec p_\Phi=0$ at $E=m$, the reading $i\tilde P_\Phi=-m e_t$ has both eigenvalues $-m$ and the positive representative $m e_t$ has both $+m$. The matrix image is $\pm m I_2$, of rank two and determinant $m^{2}$; the two helicities are degenerate and the spinor-helicity rank-one factorisation is absent.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>Norm and determinant.</strong> $\langle\tilde P_\Phi\rangle_\natural=-E^{2}+\lvert\vec p_\Phi\rvert^{2}=-m^{2}$; $\det\mathsf M_2(\pm i\tilde P_\Phi)=m^{2}$; both statements are the mass shell.</li>
+<li><strong>Spectra.</strong> On shell at rapidity $\theta_{\mathrm{rap}}$: the eigenvalues of $i\tilde P_\Phi$ are $-m e^{\mp\theta_{\mathrm{rap}}}$; those of $-i\tilde P_\Phi$ are $m e^{\pm\theta_{\mathrm{rap}}}$; the products are $m^{2}$.</li>
+<li><strong>At rest.</strong> $i\tilde P_\Phi=-m e_t$ and $-i\tilde P_\Phi=+m e_t$, with both eigenvalues $\mp m$; the matrix is $\mp m I_2$.</li>
+<li><strong>Massless cone.</strong> For $m=0$, $E=\lvert\vec p_\Phi\rvert$: $\langle\tilde P_\Phi\rangle_\natural=0$ and $\operatorname{rank}\mathsf P_{\alpha\bar\beta}=1$; for $m\neq0$ the norm is nonzero and the rank is two.</li>
+<li><strong>Conservation.</strong> $\tilde P_\Phi=\sum_i\tilde P_{\Phi,i}$ in $\mathbb{B}_\Phi$ iff $i\tilde P_\Phi=\sum_i i\tilde P_{\Phi,i}$ in $\mathbb{B}_\Psi$, and the matrix image of the sum is the sum of the matrices.</li>
+<li><strong>Numerical instance.</strong> For $m=3$, $E=5$, $\vec p_\Phi=4\vec e_x$: $\langle\tilde P_\Phi\rangle_\natural=-25+16=-9=-m^{2}$; $\mathsf P=5I-4\sigma_x=\begin{pmatrix}1&amp;-4\\-4&amp;9\end{pmatrix}$ has eigenvalues $1$ and $9$, determinant $9=3^{2}$, and $p_+=5+4=9$, $p_-=5-4=1$. For $m=0$, $E=p=4$: $\mathsf P=4I-4\sigma_x=\begin{pmatrix}0&amp;-4\\-4&amp;8\end{pmatrix}$ has eigenvalues $0$ and $8$, determinant zero and rank one.</li>
+<li><strong>Reading returns.</strong> $i(-i\tilde P_\Phi)=\tilde P_\Phi$; the switch and its inverse differ by the sign of the representative.</li>
+</ol>
+<h2 id="what-the-case-does-not-say">What the Case Does Not Say</h2>
+<p>The four-momentum is not a state. Its Hermitian reading is an observable and its matrix image is the spinor-helicity matrix; the eigenvalues are energies and momenta, not probabilities. The determinant is the mass squared, and the case does not claim that a state's purity or a density matrix is obtained from it.</p>
+<p>The case does not identify the four-momentum of a particle with the generator of a boost. The speed and direction of the momentum are the data; the boost rotor that carries one frame to another is a separate group element and acts on the four-momentum by congruence.</p>
+<p>The sign of the reading is the corpus's sign. $i\tilde P_\Phi$ is the reading of the material element; $-i\tilde P_\Phi$ is the positive representative used as the Hamiltonian; the two are negatives and their spectra are negatives. No new convention is introduced.</p>
+<h2 id="summary">Summary</h2>
+<p>The material four-momentum $\tilde P_\Phi=iE e_t+\vec p_\Phi$ has norm $-m^{2}$, is the phase gradient, adds in collisions and is carried by Lorentz congruences. Its reading $i\tilde P_\Phi=-E e_t+i\vec p_\Phi$ is Hermitian with eigenvalues $-E\pm\lvert\vec p_\Phi\rvert=-m e^{\mp\theta_{\mathrm{rap}}}$ and determinant $m^{2}$; its positive representative $-i\tilde P_\Phi=E e_t-i\vec p_\Phi$ has eigenvalues $E\pm\lvert\vec p_\Phi\rvert=m e^{\pm\theta_{\mathrm{rap}}}$ and the matrix image $E I_2-\vec p_\Phi\cdot\boldsymbol\sigma$, the spinor-helicity matrix. The matrix has determinant $m^{2}$ and rank two for $m\neq0$, and collapses to rank one exactly on the massless cone, where the four-momentum is a zero divisor and the rank-one factorisation is the spinor-helicity factorisation. Mass is the invariant norm and the determinant; the massless cone is the rank-one locus; the material sector carries the conservation law and the invariant, and the informational sector carries the observable, its spectrum and its matrix.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde P_\Phi=iE e_t+\vec p_\Phi$</td>
+<td>material four-momentum; phase gradient; norm $-m^{2}$</td>
+</tr>
+<tr>
+<td>$i\tilde P_\Phi=-E e_t+i\vec p_\Phi$</td>
+<td>reading; Hermitian; eigenvalues $-E\pm\lvert\vec p_\Phi\rvert$</td>
+</tr>
+<tr>
+<td>$-i\tilde P_\Phi=E e_t-i\vec p_\Phi$</td>
+<td>positive representative; Hamiltonian; eigenvalues $E\pm\lvert\vec p_\Phi\rvert$</td>
+</tr>
+<tr>
+<td>$\langle\tilde P_\Phi\rangle_\natural=-E^{2}+\lvert\vec p_\Phi\rvert^{2}=-m^{2}$</td>
+<td>mass shell</td>
+</tr>
+<tr>
+<td>$\mathsf P_{\alpha\bar\beta}=E\delta_{\alpha\bar\beta}-(\vec p_\Phi\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$</td>
+<td>spinor-helicity matrix $\mathsf M_2(-i\tilde P_\Phi)$</td>
+</tr>
+<tr>
+<td>$\det\mathsf P=m^{2}$</td>
+<td>mass squared as determinant</td>
+</tr>
+<tr>
+<td>$\operatorname{rank}\mathsf P=1\iff m=0$</td>
+<td>massless cone / zero-divisor cone</td>
+</tr>
+<tr>
+<td>$\varpi_{\mathrm{twz},\alpha}\bar\varpi_{\mathrm{twz},\bar\beta}$</td>
+<td>spinor-helicity factorisation of the rank-one matrix</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{rap}}$</td>
+<td>rapidity, $E=m\cosh\theta_{\mathrm{rap}}$, $\lvert\vec p_\Phi\rvert=m\sinh\theta_{\mathrm{rap}}$</td>
+</tr>
+<tr>
+<td>$\mathsf M_2$</td>
+<td>matrix image, $\mathsf M_2(e_t)=I_2$, $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p>In <em>Biquaternion Universe Informational-Material Relations</em>. <a href="the-switch-between-the-material-elements-and-their-informational-reading.html">The Switch Between the Material Elements and Their Informational Reading</a> fixes the sign of the reading and its inverse; <a href="correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html">Correspondences between the Common Elements of the Material and the Informational Sectors</a> places the four-momentum and its Hermitian reading in the two lists; <a href="worked-case-state-purity-and-the-null-pure-state-four-vector.html">Worked Case: The State, Purity and the Null Pure-State Four-Vector</a> is the first case on the state and its four-vector.</p>
+<p>In <em>Biquaternion Universe Quantum Physics</em>. <em>Helicity in Biquaternionic Form</em> derives the spinor-helicity matrix, the rank-one factorisation and the massless little group; <em>The Mass Shell and the Scalar Part</em> states the mass shell and the running of the scalar part; <em>The Klein–Gordon Equation in Biquaternionic Polar Variables</em> gives the phase gradient and the amplitude correction; <em>Exercise: Four-Momentum Conservation in a Collision</em> is the conservation exercise; <em>States, Observables and the Born Weight</em> fixes the Hermitian pairing and the matrix image.</p>
+<p>In <em>Biquaternion Universe Relativity</em>. <em>The Three Wavenumbers of a Particle</em> reads the mass shell as the right triangle of the three wave numbers; <em>Four-Vectors and the Interval</em> fixes the four-vector convention.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

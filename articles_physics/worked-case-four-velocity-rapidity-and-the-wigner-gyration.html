@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Four-Velocity, Rapidity and the Wigner Gyration — Biquaternion Universe</title>
+  <meta name="description" content="This is the fifth worked case in the series that reads one pair of elements — one material and one informational — and uses both sides as working objects.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-four-velocity-rapidity-and-the-wigner-gyration"><strong>Worked Case: The Four-Velocity, Rapidity and the Wigner Gyration</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the fifth worked case in the series that reads one pair of elements — one material and one informational — and uses both sides as working objects. The pair is the four-velocity and its Hermitian reading:</p>
+<p>$$
+\tilde V_\Phi=i\gamma\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\in\mathbb{B}_\Phi,
+\qquad
+i\tilde V_\Phi=-\gamma\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}\in\mathbb{B}_\Psi,
+\qquad
+-i\tilde V_\Phi=\gamma\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}=\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}.
+$$</p>
+<p>The material side is the normalised four-velocity: its norm is $-1$, collinear rapidities add, and a pair of boosts composes to a boost times a rotation whose material action is the gyration of the velocity ball. The informational side is the Hermitian reading and the action of the same group on a state: a boost moves a state off the normalised slice and is not a channel, while the gyration rotor is real and its congruence is a unitary channel on the Bloch ball, acting by the same matrix as on the velocity ball.</p>
+<p>The conventions are those of <em>The Switch Between the Material Elements and Their Informational Reading</em> and <em>Correspondences between the Common Elements of the Material and the Informational Sectors</em>. The reading of $\tilde V_\Phi$ is $+i\tilde V_\Phi=-\gamma e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$, which has a negative temporal slot; its negative is the positive representative $\mathcal B_\Psi=-i\tilde V_\Phi=\gamma e_t-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$, the inverse square of the boost rotor. The boost rotor, the gyration and the velocity addition are those of <em>Exercise: Boosting a Four-Velocity and Rapidity Composition</em>, <em>The Wigner Angle of Two Boosts: Closed Form, Axis and Composition</em> and <em>The Informational Reading of the Wigner Angle</em>; the state and the slice are those of <em>States, Observables and the Born Weight</em>.</p>
+<h2 id="the-pair-and-its-form">The Pair and Its Form</h2>
+<p><strong>The material four-velocity.</strong> For a particle of speed $\vec v=\tanh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$,</p>
+<p>$$
+\tilde V_\Phi=i\gamma\,e_t+\gamma\vec v
+=i\gamma\,e_t+\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}},
+\qquad
+\gamma=\cosh\theta_{\mathrm{rap}}=\frac{1}{\sqrt{1-\lvert\vec v\rvert^{2}}},
+\qquad
+\sinh\theta_{\mathrm{rap}}=\gamma\lvert\vec v\rvert .
+$$</p>
+<p>It lies in $\mathbb{B}_\Phi$; its quaternionic norm is</p>
+<p>$$
+\langle\tilde V_\Phi\rangle_\natural
+=-\gamma^{2}+\lvert\gamma\vec v\rvert^{2}
+=-\gamma^{2}\bigl(1-\lvert\vec v\rvert^{2}\bigr)
+=-1 .
+$$</p>
+<p>The four-momentum is $\tilde P_\Phi=m\tilde V_\Phi$, and the four-velocity is the boost of the rest four-velocity $\tilde V_{\Phi,0}=i e_t$ by the rotor of rapidity $\theta_{\mathrm{rap}}$.</p>
+<p><strong>The boost rotor.</strong> The pure boost of rapidity $\theta_{\mathrm{rap}}$ along the unit direction $\vec u_{\mathrm b}$ is the Hermitian unit element</p>
+<p>$$
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\,\vec u_{\mathrm b},
+\qquad
+\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b},
+\qquad
+\langle\tilde U_{\Psi,\mathrm b}\rangle_\natural=1,
+$$</p>
+<p>with $\tilde U_{\Psi,\mathrm b}^{-1}=\tilde U_{\Psi,\mathrm b}^{\natural}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t-i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$. Its square is</p>
+<p>$$
+\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rap}}\,e_t+i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}.
+$$</p>
+<p>The inverse square is the positive representative of the four-velocity reading:</p>
+<p>$$
+\tilde U_{\Psi,\mathrm b}^{-2}
+=\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}
+=\gamma e_t-i\gamma\vec v
+=-i\tilde V_\Phi=\mathcal B_\Psi .
+$$</p>
+<p>The reading $i\tilde V_\Phi=-i\tilde U_{\Psi,\mathrm b}^{-2}=-\mathcal B_\Psi$ is the negative representative; the corpus's positive representative is $\mathcal B_\Psi$.</p>
+<p><strong>The matrix image and the spectrum.</strong> With $\mathsf M_2(e_t)=I_2$ and $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$,</p>
+<p>$$
+\mathsf M_2\bigl(i\tilde V_\Phi\bigr)=-\gamma I_2+\sinh\theta_{\mathrm{rap}}\,(\vec u_{\mathrm{rap}}\cdot\boldsymbol\sigma),
+\qquad
+\mathsf M_2\bigl(\mathcal B_\Psi\bigr)=\gamma I_2-\sinh\theta_{\mathrm{rap}}\,(\vec u_{\mathrm{rap}}\cdot\boldsymbol\sigma).
+$$</p>
+<p>The eigenvalues of the reading are</p>
+<p>$$
+\eta_\pm=-\gamma\pm\sinh\theta_{\mathrm{rap}}=-e^{\mp\theta_{\mathrm{rap}}},
+\qquad
+\eta_+\eta_-=1,
+$$</p>
+<p>and those of the positive representative are $e^{\pm\theta_{\mathrm{rap}}}$, with determinant one. At rest $\theta_{\mathrm{rap}}=0$, both eigenvalues of the reading are $-1$ and both of the positive representative are $+1$. On the null limit $\lvert\vec v\rvert\to1$ the rapidity diverges and the two eigenvalues separate exponentially; the determinant remains one.</p>
+<h2 id="the-material-side-rapidity-addition-and-the-velocity-ball">The Material Side: Rapidity Addition and the Velocity Ball</h2>
+<p><strong>Collinear rapidities add.</strong> For two boosts along one axis, the boost rotors multiply and the rapidity adds:</p>
+<p>$$
+\tilde U_{\Psi,\mathrm b}(\theta_1)\tilde U_{\Psi,\mathrm b}(\theta_2)
+=\tilde U_{\Psi,\mathrm b}(\theta_1+\theta_2),
+\qquad
+v_1\oplus v_2=\frac{v_1+v_2}{1+v_1v_2}.
+$$</p>
+<p>The rapidity is the coordinate in which the addition is ordinary, and the four-velocity's norm $-1$ is preserved by every step. The velocity ball is the Klein ball; the boosts are its isometries; the collinear composition is exact addition of rapidities.</p>
+<p><strong>Two non-collinear boosts.</strong> The product of two pure boosts is not a pure boost:</p>
+<p>$$
+\tilde U_{\vec u}\tilde U_{\vec v}=\tilde U_{\vec u\oplus\vec v}\,\tilde U_{\mathrm{gyr}},
+\qquad
+\tilde U_{\mathrm{gyr}}=\cos\frac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r},
+$$</p>
+<p>with $\tilde U_{\vec u\oplus\vec v}$ the boost rotor of the composed velocity and $\tilde U_{\mathrm{gyr}}$ a real unit quaternion. The compact factor $\tilde U_{\mathrm{gyr}}$ is the Wigner gyration. Its axis is normal to the plane of the two velocities, $\pm\vec u\times\vec v$, and its angle obeys the closed form</p>
+<p>$$
+\tan\frac{\theta_{\mathrm{wgn}}}{2}
+=\frac{\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\sin\theta_{\mathrm{btw}}}
+{\cosh\frac{\theta_{\mathrm{rap},1}}{2}\cosh\frac{\theta_{\mathrm{rap},2}}{2}+\sinh\frac{\theta_{\mathrm{rap},1}}{2}\sinh\frac{\theta_{\mathrm{rap},2}}{2}\cos\theta_{\mathrm{btw}}}.
+$$</p>
+<p>On the real elements the gyration acts by the congruence</p>
+<p>$$
+\operatorname{gyr}[\vec u,\vec v]\,\vec h=\mathrm{Ve}\bigl(\tilde U_{\mathrm{gyr}}\vec h\tilde U_{\mathrm{gyr}}^{*}\bigr),
+$$</p>
+<p>and because $\tilde U_{\mathrm{gyr}}$ is real, $\tilde U_{\mathrm{gyr}}^{*}=\tilde U_{\mathrm{gyr}}^{-1}$: the congruence and the adjoint coincide on the compact part.</p>
+<p><strong>The worked pair.</strong> For $\vec u=0.6\vec e_x$ and $\vec v=0.6\vec e_y$, the rapidity has $\tanh\theta_{\mathrm{rap}}=0.6=3/5$, so $\tanh(\theta_{\mathrm{rap}}/2)=1/3$, $\tan(\theta_{\mathrm{wgn}}/2)=1/9$, and</p>
+<p>$$
+\theta_{\mathrm{wgn}}=2\arctan\frac{1}{9}=12.680383^\circ,
+\qquad
+\operatorname{gyr}[\vec u,\vec v]=\frac{1}{41}
+\begin{pmatrix}40&amp;9&amp;0\\-9&amp;40&amp;0\\0&amp;0&amp;41\end{pmatrix}.
+$$</p>
+<p>The matrix is the rational rotation of the $9$–$40$–$41$ triangle, with $\cos\theta_{\mathrm{wgn}}=40/41$ and $\sin\theta_{\mathrm{wgn}}=9/41$. The composed velocity is $\vec u\oplus\vec v=(0.6,0.48,0)$, of modulus $0.768375$, and the gyration is the instruction for reassociating a triple:</p>
+<p>$$
+\vec u\oplus(\vec v\oplus\vec w)=(\vec u\oplus\vec v)\oplus\operatorname{gyr}[\vec u,\vec v]\,\vec w,
+$$</p>
+<p>verified to machine precision. The closed path of boosts rotates the velocity ball by $\operatorname{gyr}[\vec u,\vec v]$; the curvature of velocity space is this rotation.</p>
+<h2 id="the-informational-side-boost-is-not-a-channel-gyration-is">The Informational Side: Boost Is Not a Channel, Gyration Is</h2>
+<p><strong>A boost moves the slice.</strong> On a state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ the congruence by the boost rotor gives</p>
+<p>$$
+2\,\mathrm{Sc}\bigl(\mathrm{Cg}_{\tilde U_{\Psi,\mathrm b}}\tilde{Ϛ}_\Psi\bigr)
+=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}},
+\qquad
+s_\parallel=\vec u_{\mathrm b}\cdot\vec s_\Psi .
+$$</p>
+<p>This equals one only at $\theta_{\mathrm{rap}}=0$. A generic boost takes the image off the normalised slice; its linear form is not trace-preserving and the image is not a state. The failure is not a defect of the boost: a frame change is a congruence by a Hermitian rotor, not a channel, and an experimenter does not perform it. The projective repair (renormalise the image) is a Möbius flow, not affine, and not a channel.</p>
+<p><strong>The gyration preserves the slice.</strong> The gyration rotor is a real unit quaternion: $\tilde U_{\mathrm{gyr}}^{*}=\tilde U_{\mathrm{gyr}}^{\natural}=\tilde U_{\mathrm{gyr}}^{-1}$. Hence the congruence by it is also the adjoint,</p>
+<p>$$
+\mathrm{Cg}_{\tilde U_{\mathrm{gyr}}}\tilde{Ϛ}_\Psi
+=\tilde U_{\mathrm{gyr}}\tilde{Ϛ}_\Psi\tilde U_{\mathrm{gyr}}^{*}
+=\tilde U_{\mathrm{gyr}}\tilde{Ϛ}_\Psi\tilde U_{\mathrm{gyr}}^{-1},
+$$</p>
+<p>and the doubled scalar part is preserved identically:</p>
+<p>$$
+2\,\mathrm{Sc}\bigl(\mathrm{Cg}_{\tilde U_{\mathrm{gyr}}}\tilde{Ϛ}_\Psi\bigr)
+=2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1 .
+$$</p>
+<p>The induced map on the Bloch ball is affine, invertible, and isometric for the Bures distance; it is a unitary channel with no environment and no entropy production. The same matrix acts on the Bloch ball and on the velocity ball:</p>
+<p>$$
+\vec s_\Psi\longmapsto\operatorname{gyr}[\vec u,\vec v]\,\vec s_\Psi,
+\qquad
+\vec h\longmapsto\operatorname{gyr}[\vec u,\vec v]\,\vec h .
+$$</p>
+<p>The little group of the relativistic qubit is exactly this rotation. For the worked pair, a state with Bloch vector $\vec s_\Psi=(1,0,0)$ is carried to</p>
+<p>$$
+\operatorname{gyr}[0.6\vec e_x,0.6\vec e_y]\,\vec e_x
+=\left(\frac{40}{41},-\frac{9}{41},0\right),
+$$</p>
+<p>of radius one; the doubled scalar part remains one and the Bures distance to any other state is unchanged. In contrast, a boost of rapidity $0.4$ along $\vec e_x$ sends a central state ($s_\parallel=0$) to $2\,\mathrm{Sc}=\cosh0.4=1.081072372$, off the slice, and a boost of rapidity $-0.3$ sends it to $\cosh0.3=1.045338514$; both leave the normalised state space.</p>
+<p><strong>The product of two boosts.</strong> The Cartan split reads: a frame change composed of two boosts contains exactly one factor that is a channel, the gyration, and one factor, the boost, that is not. The product of a non-channel and a channel is not a channel; the split is the Cartan decomposition, not a sequence of operations performed on the state.</p>
+<h2 id="why-the-two-sectors-share-one-matrix">Why the Two Sectors Share One Matrix</h2>
+<p>The congruence and the adjoint coincide precisely when $\tilde U^{*}=\tilde U^{-1}$. For the gyration rotor, real of unit norm, this holds; for the boost rotor, Hermitian, $\tilde U^{*}=\tilde U$ and $\tilde U^{-1}=\tilde U^{\natural}\ne\tilde U$, so it fails. The compact part of the Lorentz group is the locus where the two actions of the group are one action; on that locus the rotation of the velocity ball is also the rotation of the Bloch ball. This is the content of <em>The Two Actions of One Group: Adjoint and Congruence</em>, and it is the reason the material and informational readings of the gyration share the matrix rather than merely the angle.</p>
+<p>The angle itself is relational: it depends on the pair of velocities, not on one velocity or one state, and it is frame-dependent. A single boost is invisible to every metric of the state space; a pair of boosts is visible precisely through the gyration. The material sector measures the angle by the rotation of the velocity ball after a closed path; the informational sector measures it by the rotation of the Bloch ball, which needs two states or one state before and after.</p>
+<h2 id="a-numerical-instance">A Numerical Instance</h2>
+<p>Take $\vec u=0.6\vec e_x$, $\vec v=0.6\vec e_y$, state $\vec s_\Psi=0.6\vec e_x+0.8\vec e_z$. Then</p>
+<p>$$
+\operatorname{gyr}[\vec u,\vec v]\vec s_\Psi
+=\left(\frac{40}{41}\cdot0.6,\ -\frac{9}{41}\cdot0.6,\ 0.8\right)
+\approx(0.585366,-0.131707,0.8),
+$$</p>
+<p>with squared radius one; the radius is one before and after, the doubled scalar part is one, and the Bures distance to any other state is preserved. For the boost check, rapidity $0.4$ along $\vec e_x$ with $\vec s_\Psi$ parallel gives $2\,\mathrm{Sc}=\cosh0.4+0.6\sinh0.4=1.081072+0.6\cdot0.410752=1.327523$, off the slice; with $\vec s_\Psi$ central ($s_\parallel=0$) the value is $\cosh0.4=1.081072$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>Norm.</strong> $\langle\tilde V_\Phi\rangle_\natural=-\gamma^{2}+\gamma^{2}\lvert\vec v\rvert^{2}=-1$; $\langle\tilde V_\Phi\rangle_\natural=-1$ is preserved by every Lorentz rotor.</li>
+<li><strong>Rapidities.</strong> For collinear boosts $\theta_{\mathrm{tot}}=\theta_1+\theta_2$ and $v_{\mathrm{tot}}=(v_1+v_2)/(1+v_1v_2)$.</li>
+<li><strong>Spectra.</strong> The reading $i\tilde V_\Phi$ has eigenvalues $-e^{\mp\theta_{\mathrm{rap}}}$; the positive representative $\mathcal B_\Psi$ has $e^{\pm\theta_{\mathrm{rap}}}$; both have determinant one. At rest the spectra are $\mp1$ doubly degenerate.</li>
+<li><strong>Reading.</strong> The reading of $\tilde V_\Phi$ is $+i\tilde V_\Phi=-\mathcal B_\Psi$; the material counterpart of $\mathcal B_\Psi$ is $-i\mathcal B_\Psi=-\tilde V_\Phi$, and $i\mathcal B_\Psi=\tilde V_\Phi$. The positive representative differs from the reading by a sign; that sign is the orientation of the switch.</li>
+<li><strong>Boost and slice.</strong> $2\,\mathrm{Sc}(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi)=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}$, equal to one only at $\theta_{\mathrm{rap}}=0$.</li>
+<li><strong>Gyration is a channel.</strong> For real unit $\tilde U_{\mathrm{gyr}}$, $2\,\mathrm{Sc}(\mathrm{Cg}_{\tilde U_{\mathrm{gyr}}}\tilde{Ϛ}_\Psi)=1$ identically; the map is affine, invertible, and preserves the Bures distance.</li>
+<li><strong>Shared matrix.</strong> $\operatorname{gyr}[0.6\vec e_x,0.6\vec e_y]=\frac{1}{41}\begin{pmatrix}40&amp;9&amp;0\\-9&amp;40&amp;0\\0&amp;0&amp;41\end{pmatrix}$ acts on both the velocity ball and the Bloch ball; the angle is $2\arctan(1/9)$.</li>
+<li><strong>Numerical.</strong> $\cosh0.4=1.081072372$; the boost moves a central state off the slice to that value. The gyration maps $(0.6,0,0.8)$ to approximately $(0.585366,-0.131707,0.8)$, of radius one.</li>
+</ol>
+<h2 id="what-the-case-does-not-say">What the Case Does Not Say</h2>
+<p>The four-velocity is not a state and the boost congruence is not a quantum channel. The reading $i\tilde V_\Phi$ is a Hermitian element whose eigenvalues are the Doppler factors $-e^{\mp\theta_{\mathrm{rap}}}$; it is not a density matrix, and its determinant one is not the purity of a state.</p>
+<p>The gyration is kinematic. The case does not derive Thomas precession, which requires an orbit and an acceleration; it supplies the finite holonomy that the rate differentiates. The case does not make a frame change into a channel: the boost factor is not a channel, the product is not a channel, and the Cartan split is not a sequence of operations.</p>
+<p>The sign of the reading is the corpus's sign. $+i\tilde V_\Phi$ is the reading; its negative $-i\tilde V_\Phi=\mathcal B_\Psi$ is the positive representative used as the inverse square of the boost rotor. No new convention is introduced.</p>
+<h2 id="summary">Summary</h2>
+<p>The material four-velocity $\tilde V_\Phi=i\gamma e_t+\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ has norm $-1$; collinear rapidities add; two boosts compose to a boost times the gyration, and the velocity ball is rotated by $\operatorname{gyr}[\vec u,\vec v]$, the rational $9$–$40$–$41$ rotation for the pair $(0.6\vec e_x,0.6\vec e_y)$. The reading $i\tilde V_\Phi=-\gamma e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ has eigenvalues $-e^{\mp\theta_{\mathrm{rap}}}$ and determinant one; the positive representative $\mathcal B_\Psi=-i\tilde V_\Phi=\gamma e_t-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ is the inverse square of the boost rotor. On a state the boost congruence gives $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}$, equal to one only at zero rapidity, so a boost is not a channel. The gyration rotor is real, its congruence is its adjoint, it preserves the slice and the Bures distance, and it acts on the Bloch ball by the same matrix as on the velocity ball. The material sector carries the norm, the rapidity and the holonomy; the informational sector carries the slice, the channel and the Bures isometry; the gyration is the one shared element.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde V_\Phi=i\gamma e_t+\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$</td>
+<td>material four-velocity, norm $-1$</td>
+</tr>
+<tr>
+<td>$i\tilde V_\Phi=-\gamma e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$</td>
+<td>reading, Hermitian, eigenvalues $-e^{\mp\theta_{\mathrm{rap}}}$</td>
+</tr>
+<tr>
+<td>$\mathcal B_\Psi=-i\tilde V_\Phi=\gamma e_t-i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$</td>
+<td>positive representative, $\tilde U_{\Psi,\mathrm b}^{-2}$</td>
+</tr>
+<tr>
+<td>$\tilde U_{\Psi,\mathrm b}$</td>
+<td>Hermitian boost rotor, $\cosh\frac{\theta}{2}e_t+i\sinh\frac{\theta}{2}\vec u_{\mathrm b}$</td>
+</tr>
+<tr>
+<td>$\tilde U_{\mathrm{gyr}}$</td>
+<td>real unit gyration rotor, $\cos\frac{\theta_{\mathrm{wgn}}}{2}e_t+\sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$</td>
+<td>state, $\lvert\vec s_\Psi\rvert\le1$</td>
+</tr>
+<tr>
+<td>$2\,\mathrm{Sc}(\mathrm{Cg}_{\tilde U_{\mathrm b}}\tilde{Ϛ}_\Psi)=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}$</td>
+<td>boost test of the slice</td>
+</tr>
+<tr>
+<td>$\operatorname{gyr}[\vec u,\vec v]$</td>
+<td>gyration matrix of the pair</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{wgn}}$</td>
+<td>Wigner angle, $2\arctan(1/9)$ for the worked pair</td>
+</tr>
+<tr>
+<td>$\mathsf M_2$</td>
+<td>matrix image, $\mathsf M_2(e_t)=I_2$, $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p>In <em>Biquaternion Universe Informational-Material Relations</em>. <a href="the-switch-between-the-material-elements-and-their-informational-reading.html">The Switch Between the Material Elements and Their Informational Reading</a> fixes the reading and the positive representative; <a href="correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html">Correspondences between the Common Elements of the Material and the Informational Sectors</a> places the four-velocity and its reading in the two lists; <a href="worked-case-state-purity-and-the-null-pure-state-four-vector.html">Worked Case: The State, Purity and the Null Pure-State Four-Vector</a> gives the state and the asymmetry of a boost on the slice.</p>
+<p>In <em>Biquaternion Universe Relativity</em>. <em>The Wigner Angle of Two Boosts: Closed Form, Axis and Composition</em> computes the angle, the axis, the gyration and the gyrogroup laws; <em>Exercise: Boosting a Four-Velocity and Rapidity Composition</em> carries the rapidity addition and the boost of a general four-velocity; <em>The Two Actions of One Group: Adjoint and Congruence</em> proves the coincidence that makes the gyration a channel; <em>The Informational Reading of the Wigner Angle</em> reads the gyration as a unitary channel and the boost as a non-channel; <em>Velocity Space as Hyperbolic Geometry in Biquaternionic Form</em> treats the velocity ball and the curvature of the boost connection.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Four-Current and Quantum Continuity — Biquaternion Universe</title>
+  <meta name="description" content="This is the seventh worked case in the series that reads one pair of elements — one material and one informational — and uses both sides as working…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-four-current-and-quantum-continuity"><strong>Worked Case: The Four-Current and Quantum Continuity</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the seventh worked case in the series that reads one pair of elements — one material and one informational — and uses both sides as working objects. The pair is the four-current and its Hermitian reading:</p>
+<p>$$
+\tilde J_\Phi=i c\rho\,e_t+\vec J_\Phi\in\mathbb{B}_\Phi,
+\qquad
+i\tilde J_\Phi=-c\rho\,e_t+i\vec J_\Phi\in\mathbb{B}_\Psi,
+\qquad
+-i\tilde J_\Phi=c\rho\,e_t-i\vec J_\Phi\in\mathbb{B}_\Psi
+\quad\text{(positive representative)} .
+$$</p>
+<p>The material side is the conserved current of the Klein–Gordon polar variables: density times four-velocity, whose conservation is the transport equation and the imaginary part of the wave equation, and which is the source of the Maxwell field. The informational side is the Hermitian current: its scalar slot is the charge density, its spatial slots are the current density, its determinant distinguishes subluminal from null flow, and the sign of its scalar slot follows the energy sheet. The case shows that the continuity equation is one scalar-slot equation read in both sectors, and that the sign defect of the Klein–Gordon current is the sign of the energy sheet.</p>
+<p>The conventions are those of <em>The Switch Between the Material Elements and Their Informational Reading</em> and <em>Correspondences between the Common Elements of the Material and the Informational Sectors</em>. The reading of $\tilde J_\Phi$ is $+i\tilde J_\Phi$; its negative is the positive representative. The polar variables, the transport equation and the current are those of <em>The Klein–Gordon Equation in Biquaternionic Polar Variables</em>; the current algebra is that of <em>The Current Algebra of Electrodynamics: The Vector, the Axial and the Charge in the Polar Chart</em>; the Maxwell source is that of <em>Maxwell's Equations in the Biquaternionic Formulation</em>; the Dirac current and its Gordon split are those of <em>Dirac Matter, Graphene, Dirac Cones and Topological Insulators in Biquaternionic Form</em>.</p>
+<h2 id="the-pair-and-its-form">The Pair and Its Form</h2>
+<p><strong>The material four-current.</strong> The current is</p>
+<p>$$
+\tilde J_\Phi=i c\rho_{\mathrm{chg}}\,e_t+\vec J_\Phi
+=i c\rho_{\mathrm{chg}}\,e_t+\vec j,
+\qquad
+\rho_{\mathrm{chg}}\in\mathbb{R},
+\qquad
+\vec j\in\mathbb{R}^{3},
+$$</p>
+<p>with $c$ the speed of light (one in the Original Planck Units). It lies in $\mathbb{B}_\Phi$: the temporal coefficient is imaginary and the spatial coefficients are real. Its quaternionic norm is</p>
+<p>$$
+\langle\tilde J_\Phi\rangle_\natural
+=-c^{2}\rho_{\mathrm{chg}}^{2}+\lvert\vec j\rvert^{2}.
+$$</p>
+<p>For a subluminal flow $\lvert\vec j\rvert&lt;c\lvert\rho_{\mathrm{chg}}\rvert$ the norm is negative; for a null flow $\lvert\vec j\rvert=c\lvert\rho_{\mathrm{chg}}\rvert$ it vanishes; a spacelike current has positive norm. The norm's sign is the causal type of the current, and its zero set is the null cone of the current.</p>
+<p><strong>The reading.</strong> Multiplication by $i$ gives the Hermitian element</p>
+<p>$$
+i\tilde J_\Phi=-c\rho_{\mathrm{chg}}\,e_t+i\vec j\in\mathbb{B}_\Psi,
+\qquad
+(i\tilde J_\Phi)^{*}=i\tilde J_\Phi,
+\qquad
+N\bigl(i\tilde J_\Phi\bigr)=c^{2}\rho_{\mathrm{chg}}^{2}-\lvert\vec j\rvert^{2},
+$$</p>
+<p>and the positive representative is $-i\tilde J_\Phi=c\rho_{\mathrm{chg}}e_t-i\vec j$. The reading returns the current: $i(-i\tilde J_\Phi)=\tilde J_\Phi$. The matrix image is</p>
+<p>$$
+\mathsf M_2\bigl(i\tilde J_\Phi\bigr)=-c\rho_{\mathrm{chg}}I_2+\vec j\cdot\boldsymbol\sigma,
+\qquad
+\mathsf M_2\bigl(-i\tilde J_\Phi\bigr)=c\rho_{\mathrm{chg}}I_2-\vec j\cdot\boldsymbol\sigma .
+$$</p>
+<p>The eigenvalues of the reading are</p>
+<p>$$
+\eta_\pm=-c\rho_{\mathrm{chg}}\pm\lvert\vec j\rvert,
+\qquad
+\eta_+\eta_-=c^{2}\rho_{\mathrm{chg}}^{2}-\lvert\vec j\rvert^{2},
+$$</p>
+<p>and those of the positive representative are $c\rho_{\mathrm{chg}}\pm\lvert\vec j\rvert$, with the same determinant. For a future-timelike current on the positive-energy sheet, $c\rho_{\mathrm{chg}}&gt;\lvert\vec j\rvert$, the positive representative is positive definite; the reading is negative definite. On the negative-energy sheet the sign of $\rho_{\mathrm{chg}}$ flips and the roles of the two representatives flip. The "positive representative" is therefore the future-pointing one on the positive-energy sheet; the sign of its scalar slot is the sign of the energy sheet.</p>
+<h2 id="the-material-side-density-times-four-velocity">The Material Side: Density Times Four-Velocity</h2>
+<p><strong>The current in the polar variables.</strong> On the central field $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ with action $S_{\tilde\Xi}=\theta_{\mathrm{pha}}/(2\pi)$ and proper density $\rho_{\mathrm{num}}=\varrho^{2}$, the four-momentum is the phase gradient,</p>
+<p>$$
+\tilde P_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}=iE\,e_t+\vec p_\Phi,
+\qquad
+E=-\frac{\partial S_{\tilde\Xi}}{\partial r'_t},
+\qquad
+\vec p_\Phi=\vec\nabla_\Phi S_{\tilde\Xi},
+$$</p>
+<p>and the conserved current is</p>
+<p>$$
+\tilde J_\Phi=\frac{\rho_{\mathrm{num}}}{m}\tilde P_\Phi
+=\rho_{\mathrm{num}}\tilde V_\Phi
+=i\,c\,\frac{\rho_{\mathrm{num}}E}{m}e_t+\frac{\rho_{\mathrm{num}}\vec p_\Phi}{m},
+\qquad
+\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}E}{m},
+\qquad
+\vec j=\frac{\rho_{\mathrm{num}}\vec p_\Phi}{m}.
+$$</p>
+<p>The proper density $\rho_{\mathrm{num}}=\varrho^{2}&gt;0$ is the modulus squared, the Born density of the polar chart; the charge density is $\rho_{\mathrm{num}}E/m$, so it has the sign of the energy $E$, and the spatial current is $\rho_{\mathrm{num}}\vec p_\Phi/m$. The current is density times four-velocity, with the positive coefficient $\rho_{\mathrm{num}}/m$; the sign of the charge is the sign of the energy and the amplitude carries neither.</p>
+<p><strong>Conservation is the transport equation.</strong> The divergence of the current is</p>
+<p>$$
+\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi\bigr)
+=c\,\frac{\partial\rho_{\mathrm{chg}}}{\partial r'_t}+\vec\nabla_\Phi\cdot\vec j
+=\frac{1}{m}\left[\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}\bigr)
+-\frac{\partial}{\partial r'_t}\left(\rho_{\mathrm{num}}\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\right)\right].
+$$</p>
+<p>The bracket is exactly the transport equation of the polar chart,</p>
+<p>$$
+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}\bigr)
+-\frac{\partial}{\partial r'_t}\left(\rho_{\mathrm{num}}\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\right)=0,
+$$</p>
+<p>which is the imaginary part of the Klein–Gordon equation. Conservation is therefore not a separate postulate: it is the scalar slot of the algebra's divergence, and it is identical to the transport equation.</p>
+<p><strong>The Maxwell source.</strong> The same current is the source of the Maxwell field: the first-order equation is $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$, and in the Lorenz fixing condition the potential obeys $\Box_\Phi\tilde A_\Phi=-4\pi\mu\tilde J_\Phi$. The integrability condition for this equation is precisely $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$; a current that fails the transport equation produces a field with a scalar part. The current is the source and the continuity equation is the consistency condition of the source.</p>
+<p><strong>The two sheets.</strong> The mass shell is a two-sheeted hyperboloid. The density $\rho_{\mathrm{num}}&gt;0$ is positive on both sheets; the charge density $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/m$ changes sign with $E$, and with it the temporal slot of the current. An antiparticle is not a separate field in these variables: it is the same amplitude squared with the action running the other way. Multiplication by the central $i$ translates the action by a half turn and preserves the sheet; complex conjugation reflects the action and exchanges the sheets.</p>
+<h2 id="the-informational-side-hermitian-current-and-continuity">The Informational Side: Hermitian Current and Continuity</h2>
+<p><strong>The scalar slot is the density.</strong> For the reading $i\tilde J_\Phi=-c\rho_{\mathrm{chg}}e_t+i\vec j$, the Hermitian matrix is $\mathsf M_2(i\tilde J_\Phi)=-c\rho_{\mathrm{chg}}I_2+\vec j\cdot\boldsymbol\sigma$. Its scalar coefficient is $-c\rho_{\mathrm{chg}}$; the positive representative has scalar coefficient $+c\rho_{\mathrm{chg}}$ and charge density in the scalar slot. On the positive-energy sheet $c\rho_{\mathrm{chg}}&gt;0$, and the density is positive; on the negative-energy sheet $c\rho_{\mathrm{chg}}&lt;0$, and the same scalar slot is negative. The sign is the energy sheet, not a new field.</p>
+<p><strong>The determinant is the causal type.</strong> The determinant is</p>
+<p>$$
+\det\mathsf M_2\bigl(\pm i\tilde J_\Phi\bigr)
+=c^{2}\rho_{\mathrm{chg}}^{2}-\lvert\vec j\rvert^{2}
+=-N\bigl(\tilde J_\Phi\bigr).
+$$</p>
+<p>It is positive for a subluminal flow, zero for a null current, and negative for a spacelike current. The zero set is the zero-divisor cone: a null current is a zero divisor of the algebra, of rank one in the matrix image, and the rank-one factorisation is the chiral split of the null current. The determinant is the switch-reversed norm of the material current, so the causality of the current is the same statement in both sectors.</p>
+<p><strong>Continuity in the reading.</strong> The conservation law $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$ is</p>
+<p>$$
+c\,\frac{\partial\rho_{\mathrm{chg}}}{\partial r'_t}+\vec\nabla_\Phi\cdot\vec j=0,
+$$</p>
+<p>the continuity equation of the four-current. In the reading this is the statement that the scalar slot of the divergence vanishes: the density and the current density are the two slots of the Hermitian element, and the divergence is the scalar pairing. The scalar-slot equation is the same transport equation in both sectors; the material sector carries its derivation from the wave equation, and the informational sector carries its reading as the continuity of the charge density and the current density.</p>
+<p><strong>The Dirac current and the Gordon split.</strong> For the Dirac field the conserved current is built from the Dirac adjoint $\bar{\tilde\Xi}=\tilde\Xi^{*}i\vec e_x$ and the field; its Gordon split separates the current into a convection part (the density times the mechanical four-velocity) and a spin part (the curl of the magnetisation). The density slot of the reading is the temporal component; the spatial vector slots are the current density; the split acts on these two slots. The case does not recompute the split; it records that the two slots of the Hermitian reading are exactly the two objects the split separates.</p>
+<p><strong>The quantum continuity equation.</strong> In the polar chart the continuity equation is the transport equation; in the operator chart it is the imaginary part of the Klein–Gordon equation; in the reading it is the scalar slot of the divergence. These are one equation in three presentations. The current is the density times four-velocity, the transport equation is the conservation of that density, and the reading is the Hermitian element whose scalar slot is the charge density and whose spatial slots are the current density.</p>
+<h2 id="a-numerical-instance">A Numerical Instance</h2>
+<p>Take $m=1$, $\rho_{\mathrm{num}}=0.5$, and the positive-energy on-shell momentum $E=1.25$, $\vec p_\Phi=0.75\vec e_x$ (so $E^{2}-\lvert\vec p_\Phi\rvert^{2}=1.5625-0.5625=1=m^{2}$). Then</p>
+<p>$$
+\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}E}{m}=0.625,
+\qquad
+\vec j=\frac{\rho_{\mathrm{num}}\vec p_\Phi}{m}=0.375\vec e_x,
+\qquad
+\tilde J_\Phi=i\,0.625\,e_t+0.375\,\vec e_x
+$$</p>
+<p>(units $c=1$). The reading is $i\tilde J_\Phi=-0.625e_t+0.375i\vec e_x$; its eigenvalues are $-0.625\pm0.375=(-0.25,-1.0)$, and its determinant is $0.625^{2}-0.375^{2}=0.25$. The positive representative is $-i\tilde J_\Phi=0.625e_t-0.375i\vec e_x$, with eigenvalues $0.25$ and $1.0$, positive definite. The flow is subluminal: $\lvert\vec j\rvert/\rho_{\mathrm{chg}}=0.6&lt;1$.</p>
+<p>On the negative-energy sheet, take the same $\vec p_\Phi=0.75\vec e_x$ and $E=-1.25$ (still on shell). Then $\rho_{\mathrm{chg}}=-0.625$, $\vec j=0.375\vec e_x$, and the reading is $i\tilde J_\Phi=+0.625e_t+0.375i\vec e_x$, with eigenvalues $0.25$ and $1.0$, positive definite. The scalar slot of the reading changed sign with the energy, and the sign of the charge follows the sign of the energy. The determinant is $0.25$ in both cases.</p>
+<p>A null current: take $c\rho_{\mathrm{chg}}=0.5$ and $\vec j=0.5\vec e_x$. Then $\tilde J_\Phi=i0.5e_t+0.5\vec e_x$, the reading is $-0.5e_t+0.5i\vec e_x$, its eigenvalues are $0$ and $-1$, and its determinant is $0.25-0.25=0$: the current is null and the reading is a zero divisor of rank one.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>Material current.</strong> $\tilde J_\Phi=(\rho_{\mathrm{num}}/m)\tilde P_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$, with $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/m&gt;0$ on the positive-energy sheet and $\vec j=\rho_{\mathrm{num}}\vec p_\Phi/m$.</li>
+<li><strong>Continuity in components.</strong> $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=c\,\partial\rho_{\mathrm{chg}}/\partial r'_t+\vec\nabla_\Phi\cdot\vec j=0$; this is exactly the transport equation of the polar chart.</li>
+<li><strong>Sign of charge.</strong> $\rho_{\mathrm{chg}}$ carries the sign of $E$; the amplitude $\varrho&gt;0$ carries no sign; the negative-energy sheet reverses the charge density and leaves $\rho_{\mathrm{num}}&gt;0$.</li>
+<li><strong>Reading and spectrum.</strong> The reading $i\tilde J_\Phi$ has eigenvalues $-c\rho_{\mathrm{chg}}\pm\lvert\vec j\rvert$ and determinant $c^{2}\rho_{\mathrm{chg}}^{2}-\lvert\vec j\rvert^{2}$; the positive representative has $c\rho_{\mathrm{chg}}\pm\lvert\vec j\rvert$.</li>
+<li><strong>Causal type.</strong> The determinant is positive for subluminal flow, zero for a null current, negative for a spacelike current; the null current is a zero divisor of the algebra.</li>
+<li><strong>Maxwell source.</strong> $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$ and $\Box_\Phi\tilde A_\Phi=-4\pi\mu\tilde J_\Phi$ in the Lorenz fixing condition; the integrability condition is the same scalar-slot conservation.</li>
+<li><strong>Numerical.</strong> Positive sheet: $\rho_{\mathrm{chg}}=0.625$, $\vec j=0.375\vec e_x$, reading eigenvalues $-0.25,-1.0$, determinant $0.25$. Negative sheet: reading eigenvalues $0.25,1.0$, determinant $0.25$. Null current: eigenvalues $0,-1$, determinant $0$.</li>
+<li><strong>Reading returns.</strong> $i(-i\tilde J_\Phi)=\tilde J_\Phi$; the switch reverses the norm and preserves the continuity equation.</li>
+</ol>
+<h2 id="what-the-case-does-not-say">What the Case Does Not Say</h2>
+<p>The current is not a state. Its Hermitian reading is an observable-like current element; the scalar slot is a density, not a probability normalised to one on the state slice. The case does not identify the charge density with a density matrix and does not claim that the current's norm is a purity. The Born density of the polar chart is the proper density $\rho_{\mathrm{num}}=\varrho^{2}$; the charge density differs from it by the signed factor $E/m$.</p>
+<p>The case does not repair the indefinite Klein–Gordon charge. The sign of the charge density is the sign of the energy sheet; the current's conservation holds on both sheets; the amplitude is positive on both. An antiparticle is the same amplitude with the action running the other way, not a separate field in these variables.</p>
+<p>The case does not recompute the Dirac Gordon split or the Noether current of the Maxwell field. It records the scalar-slot continuity and the causal-type determinant; the Gordon split and the traceless stress tensor are the subjects of their own articles.</p>
+<h2 id="summary">Summary</h2>
+<p>The material four-current $\tilde J_\Phi=ic\rho_{\mathrm{chg}}e_t+\vec j$ is the density times four-velocity, $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$, with $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/m$ and $\vec j=\rho_{\mathrm{num}}\vec p_\Phi/m$; its conservation $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=c\partial\rho_{\mathrm{chg}}/\partial r'_t+\vec\nabla_\Phi\cdot\vec j=0$ is the transport equation and the imaginary part of the Klein–Gordon equation, and the same current is the Maxwell source. Its reading $i\tilde J_\Phi=-c\rho_{\mathrm{chg}}e_t+i\vec j$ is Hermitian with eigenvalues $-c\rho_{\mathrm{chg}}\pm\lvert\vec j\rvert$ and determinant $c^{2}\rho_{\mathrm{chg}}^{2}-\lvert\vec j\rvert^{2}$; the positive representative $-i\tilde J_\Phi=c\rho_{\mathrm{chg}}e_t-i\vec j$ has the charge density in its scalar slot. The determinant is positive for subluminal flow, zero on the null cone, negative for spacelike flow; the sign of the charge density follows the energy sheet. The material sector carries the density times four-velocity, the transport equation and the Maxwell source; the informational sector carries the Hermitian current, its scalar-slot density, its determinant and the continuity equation as one scalar-slot identity.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde J_\Phi=ic\rho_{\mathrm{chg}}e_t+\vec j$</td>
+<td>material four-current</td>
+</tr>
+<tr>
+<td>$\rho_{\mathrm{num}}=\varrho^{2}$</td>
+<td>proper density, positive; Born density of the polar chart</td>
+</tr>
+<tr>
+<td>$\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/m$</td>
+<td>charge density; sign of the energy sheet</td>
+</tr>
+<tr>
+<td>$\vec j=\rho_{\mathrm{num}}\vec p_\Phi/m$</td>
+<td>current density</td>
+</tr>
+<tr>
+<td>$i\tilde J_\Phi=-c\rho_{\mathrm{chg}}e_t+i\vec j$</td>
+<td>reading, Hermitian, eigenvalues $-c\rho_{\mathrm{chg}}\pm\lvert\vec j\rvert$</td>
+</tr>
+<tr>
+<td>$-i\tilde J_\Phi=c\rho_{\mathrm{chg}}e_t-i\vec j$</td>
+<td>positive representative, charge density in the scalar slot</td>
+</tr>
+<tr>
+<td>$\det\mathsf M_2(\pm i\tilde J_\Phi)=c^{2}\rho_{\mathrm{chg}}^{2}-\lvert\vec j\rvert^{2}$</td>
+<td>causal-type determinant</td>
+</tr>
+<tr>
+<td>$\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=c\partial\rho_{\mathrm{chg}}/\partial r'_t+\vec\nabla_\Phi\cdot\vec j$</td>
+<td>continuity equation / transport equation</td>
+</tr>
+<tr>
+<td>$\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$</td>
+<td>Maxwell equation with the current source</td>
+</tr>
+<tr>
+<td>$\Box_\Phi\tilde A_\Phi=-4\pi\mu\tilde J_\Phi$</td>
+<td>potential equation in the Lorenz fixing condition</td>
+</tr>
+<tr>
+<td>$\mathsf M_2$</td>
+<td>matrix image, $\mathsf M_2(e_t)=I_2$, $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p>In <em>Biquaternion Universe Informational-Material Relations</em>. <a href="the-switch-between-the-material-elements-and-their-informational-reading.html">The Switch Between the Material Elements and Their Informational Reading</a> fixes the reading and its sign; <a href="correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html">Correspondences between the Common Elements of the Material and the Informational Sectors</a> places the four-current and its reading in the two lists; <a href="worked-case-state-purity-and-the-null-pure-state-four-vector.html">Worked Case: The State, Purity and the Null Pure-State Four-Vector</a> gives the null cone and the state sector.</p>
+<p>In <em>Biquaternion Universe Quantum Physics</em>. <em>The Klein–Gordon Equation in Biquaternionic Polar Variables</em> derives the transport equation, the amplitude equation and the current $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$; <em>The Current Algebra of Electrodynamics: The Vector, the Axial and the Charge in the Polar Chart</em> treats the current algebra; <em>Maxwell's Equations in the Biquaternionic Formulation</em> supplies the source equation and the conservation condition; <em>Dirac Matter, Graphene, Dirac Cones and Topological Insulators in Biquaternionic Form</em> carries the Dirac current and its Gordon split; <em>The Noether Current and the Traceless Stress Tensor of Electrodynamics</em> is the Noether-current companion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
