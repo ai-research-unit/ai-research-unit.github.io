@@ -128,7 +128,7 @@
 
 <a href="../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
 
-### A Chosen Axis: Context, Peirce Basis and the Classical Domain
+### A Chosen Axis: Context, Peirce Basis and the Record Layer
 
 <a href="../articles_physics/the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a>
 
@@ -150,7 +150,7 @@
 
 <a href="../articles_physics/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits</a>
 
-<a href="../articles_physics/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies</a>
+<a href="../articles_physics/the-calculus-of-a-declared-context-what-the-reduced-layer-supplies.html">The Calculus of a Declared Context: What the Reduced Layer Supplies</a>
 
 <a href="../articles_physics/one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray</a>
 

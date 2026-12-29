@@ -1,6 +1,6 @@
-# __The Calculus of a Classical Domain: What the Reduced Layer Supplies__
+# __The Calculus of a Declared Context: What the Reduced Layer Supplies__
 
-----> <a href="../articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-calculus-of-a-declared-context-what-the-reduced-layer-supplies_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

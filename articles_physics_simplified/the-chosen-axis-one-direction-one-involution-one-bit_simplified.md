@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-chosen-axis-one-direction-one-involution-one-bit.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The biquaternion algebra $\mathbb{B}=M_2(\mathbb{C})$ marks no spatial line. One real unit pure element $\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}^{2}=-e_t$, chosen by the reader for one reading and by nothing in the algebra, buys an involution $i\vec u_{\mathrm r}$ of square $+e_t$, two projectors, four Peirce corners, two minimal left ideals and the $2+2$ split. It is the tool that changes the algebra's canonical $1+3$ grading into a $2+2$ split; the classical domain of the dictionary is the diagonal quarter of that split, not its whole.
+**Claim.** The biquaternion algebra $\mathbb{B}=M_2(\mathbb{C})$ marks no spatial line. One real unit pure element $\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}^{2}=-e_t$, chosen by the reader for one reading and by nothing in the algebra, buys an involution $i\vec u_{\mathrm r}$ of square $+e_t$, two projectors, four Peirce corners, two minimal left ideals and the $2+2$ split. It is the tool that changes the algebra's canonical $1+3$ grading into a $2+2$ split; the declared context of the dictionary is the diagonal quarter of that split, not its whole.
 
 **Symbols:** $\vec u_{\mathrm r}$ the chosen axis ($\vec u_{\mathrm r}^{2}=-e_t$); $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$; $\vec u_{\mathrm r1},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ the oriented triple with $\vec u_{\mathrm r1}:=\vec u_{\mathrm r}$; $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}^{*}$; $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm\pm}$; $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$.
 
@@ -34,7 +34,7 @@ The axis is one point of $\mathbb{RP}^2$ (the sign $\vec u_{\mathrm r}\mapsto-\v
 ## What This Simplification Preserves
 
 - The doctrine sentence and the chain with its three prices.
-- The statement that the axis changes the decomposition from $1+3$ to $2+2$, and that the classical domain is the diagonal part.
+- The statement that the axis changes the decomposition from $1+3$ to $2+2$, and that the declared context is the diagonal part.
 - The counts: $\mathbb{RP}^2$, the proper subfamily, the single conjugacy class, the two completions.
 
 ## What This Simplification Omits

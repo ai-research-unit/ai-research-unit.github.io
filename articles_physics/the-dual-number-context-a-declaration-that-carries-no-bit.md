@@ -41,7 +41,7 @@ A scalar $Q_te_t$ declares no axis and no split; its centraliser is $\mathbb{B}$
 
 ## 5. What This Article Does Not Claim
 
-It does not use the dual numbers as a model of a classical domain: they have no idempotent, hence no Boolean skeleton. It does not confuse the dual-number layer with the dual (Hodge) of a field or with the duo-complex carrier. It does not claim that a non-Hermitian declaration is a physical preparation. It claims no new dynamics.
+It does not use the dual numbers as a model of a declared context: they have no idempotent, hence no Boolean skeleton. It does not confuse the dual-number layer with the dual (Hodge) of a field or with the duo-complex carrier. It does not claim that a non-Hermitian declaration is a physical preparation. It claims no new dynamics.
 
 ## Summary
 
@@ -49,7 +49,7 @@ It does not use the dual numbers as a model of a classical domain: they have no 
 - The dual numbers have only the idempotents $0$ and the unit: no Boolean skeleton, no record, no bit.
 - Every non-scalar Hermitian element is radial ($B^2=-\lvert\vec h_\Psi\rvert^2\neq0$), so the defective row is reached only by a non-Hermitian element and is never an apparatus or a measurement.
 - A scalar declares no axis and has centraliser $\mathbb{B}$.
-- The dual-number algebra is not the duo-complex carrier and not a model of the classical domain.
+- The dual-number algebra is not the duo-complex carrier and not a model of the declared context.
 
 ## Summary of Notation
 

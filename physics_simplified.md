@@ -603,9 +603,9 @@
 <a href="articles_physics_simplified/the-quantum-classical-divide-in-the-biquaternion-framework_simplified.html">The Quantum–Classical Divide in the Biquaternion Framework (simplified)</a>
 <!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
 
-### A Chosen Axis: Context, Peirce Basis and the Classical Domain
+### A Chosen Axis: Context, Peirce Basis and the Record Layer
 
-<!-- the general theory of one chosen axis: the involution and the two projectors, the four Peirce corners, the two nilpotents, the reduced biquaternion context, the two duo-complex carriers and their Morita glue, the state segment and the Born weight, the normaliser, the dual-number case, the Boolean algebra of n chosen axes. The dictionary of the classical domain is the closing article. -->
+<!-- the general theory of one chosen axis: the involution and the two projectors, the four Peirce corners, the two nilpotents, the reduced biquaternion context, the two duo-complex carriers and their Morita glue, the state segment and the Born weight, the normaliser, the dual-number case, the Boolean algebra of n chosen axes. The dictionary of the declared context is the closing article. -->
 
 <a href="articles_physics_simplified/the-chosen-axis-one-direction-one-involution-one-bit_simplified.html">The Chosen Axis: One Direction, One Involution, One Bit (simplified)</a>
 <!-- the chain from one chosen axis to the involution, the two projectors, the four Peirce corners, the two nilpotents, the $2+2$ split and the three prices; the axis as the tool that turns $1+3$ into $2+2$; the counts $\mathbb{RP}^2$, the proper subfamily, one $*$-unitary class. -->
@@ -620,7 +620,7 @@
 <!-- the three failed candidates (tensor product, direct product, direct sum); the generalized matrix algebra; the two nilpotent pairings; the matrix-unit Peirce basis; the quantal structure in the off-diagonal blocks and the glue. -->
 
 <a href="articles_physics_simplified/the-peirce-coordinates-of-a-state-the-record-on-the-diagonal-and-the-coherence-off-it_simplified.html">The Peirce Coordinates of a State: The Record on the Diagonal and the Coherence Off It (simplified)</a>
-<!-- four Peirce coordinates; the diagonal coordinates are the Born weights, the off-diagonal pair the coherence; the dephasing channel as the diagonal projection; the classical domain as the diagonal Peirce part; conditional update; complementarity as non-commutativity of bases. -->
+<!-- four Peirce coordinates; the diagonal coordinates are the Born weights, the off-diagonal pair the coherence; the dephasing channel as the diagonal projection; the declared context as the diagonal Peirce part; conditional update; complementarity as non-commutativity of bases. -->
 
 <a href="articles_physics_simplified/the-nilpotent-pair-one-mode-two-rungs-and-the-cap_simplified.html">The Nilpotent Pair: One Mode, Two Rungs and the Cap (simplified)</a>
 <!-- the two-rung ladder on a carrier, annihilating the ends; the anticommutator $e_t$; the cap at one particle from nilpotence; one mode one qubit; the orientation bit exchanges the rungs. -->
@@ -637,7 +637,7 @@
 <a href="articles_physics_simplified/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits_simplified.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits (simplified)</a>
 <!-- the tensor product of contexts $\mathbb C^{2^n}$, its $2^n$ atoms; the diagonal Peirce part; the product dephasing channel; the simplex; the counts; not $C(X)$. -->
 
-<a href="articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies_simplified.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies (simplified)</a>
+<a href="articles_physics_simplified/the-calculus-of-a-declared-context-what-the-reduced-layer-supplies_simplified.html">The Calculus of a Declared Context: What the Reduced Layer Supplies (simplified)</a>
 <!-- the inventory with status marks (exact / open programme); the cone and coordinatewise order; the reduced norm, polar decomposition and harmonic analysis as open programmes. -->
 
 <a href="articles_physics_simplified/one-axis-two-sectors-the-measurement-axis-and-the-null-ray_simplified.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray (simplified)</a>

@@ -11,7 +11,7 @@ $$
 $$
 chosen once for the reading that follows. The choice is the reader's. **A chosen axis is chosen by the reader, for one reading, and by nothing in the algebra; the laws above it name none.** The dictionary writes the same element $\vec u$; this article writes $\vec u_{\mathrm r}$, the letter of the mathematics anchor, and the two are one object.
 
-**What this article is.** The general theory of one declared datum: the chain from the axis to the Peirce basis, its three links and the price of each, the decomposition it changes, and the counts. It states the chain once; the articles that follow carry the individual algebra types and the physics. It is the opening article of the subcategory *A Chosen Axis: Context, Peirce Basis and the Classical Domain*.
+**What this article is.** The general theory of one declared datum: the chain from the axis to the Peirce basis, its three links and the price of each, the decomposition it changes, and the counts. It states the chain once; the articles that follow carry the individual algebra types and the physics. It is the opening article of the subcategory *A Chosen Axis: Context, Peirce Basis and the Record Layer*.
 
 **What this article does not do.** It does not re-derive the algebraic chain, which is [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html); it prices it. It states no Lagrangian, no action and no field equation, and it does not carry the conditional section that the physics articles on particular laws carry.
 
@@ -44,7 +44,7 @@ Both are invariant under everything the algebra does. Neither is a $2+2$.
 
 **Why the $2+2$ needs a tool.** The split into the two minimal left ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ needs a non-trivial idempotent, and the only idempotents of $\mathbb{B}$ that exist without a choice are $0$ and $e_t$. **The chosen axis supplies the missing tool.** Since $(i\vec u_{\mathrm r})^{2}=+e_t$, the axis produces the projectors, the four corners (two real dimensions each), the two ideals and the split $\mathbb{B}=S_+\oplus S_-$ that the corpus calls the $2+2$. The diagonal corners span the axis plane $\mathbb{C}\{e_t,i\vec u_{\mathrm r}\}$; the two mixed corners, two complex dimensions (four real), are the complexification of the transverse two real directions.
 
-**What that $2+2$ is as an algebra.** The diagonal corners give a copy of the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$ (article A2); the two columns are duo-complex carriers (article A3); the two nilpotents, with their products, are the Morita glue (article A4). The classical domain of the dictionary is the diagonal part of this structure and one consequence of it, not its whole. **The axis therefore does more than supply a basis for printing the answer: it changes the decomposition of the algebra from $1+3$ to $2+2$.**
+**What that $2+2$ is as an algebra.** The diagonal corners give a copy of the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$ (article A2); the two columns are duo-complex carriers (article A3); the two nilpotents, with their products, are the Morita glue (article A4). The declared context of the dictionary is the diagonal part of this structure and one consequence of it, not its whole. **The axis therefore does more than supply a basis for printing the answer: it changes the decomposition of the algebra from $1+3$ to $2+2$.**
 
 ## 3. The Counts
 
@@ -64,7 +64,7 @@ It does not claim that the algebra chooses an axis, that an axis is preferred, o
 - One axis buys the involution $i\vec u_{\mathrm r}$, the two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$, the four Peirce corners, the two minimal left ideals and the $2+2$.
 - One ordered transverse pair buys the two nilpotents and costs one orientation bit.
 - One ordered right-handed triple buys the coordinate basis and adds no input.
-- The axis changes the decomposition of the algebra from the canonical $1+3$ to the $2+2$; the classical domain is the diagonal part of that $2+2$, not its whole.
+- The axis changes the decomposition of the algebra from the canonical $1+3$ to the $2+2$; the declared context is the diagonal part of that $2+2$, not its whole.
 - The axis family is $\mathbb{RP}^2$, a proper two-real-dimensional subfamily of a four-real-dimensional semisimple family; the copy is one $*$-unitary conjugacy class.
 
 ## Summary of Notation

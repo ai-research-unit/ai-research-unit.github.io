@@ -23,7 +23,7 @@ For Hermitian $\tilde H$, the Hermitian vector part has square $+\lvert\vec h_\P
 
 ### 4. Two non-models
 
-The dual numbers are not the duo-complex carrier (which is nonunital and noncommutative) and not a model of a classical domain (no idempotent). The scalar row declares no axis.
+The dual numbers are not the duo-complex carrier (which is nonunital and noncommutative) and not a model of a declared context (no idempotent). The scalar row declares no axis.
 
 ## What This Simplification Preserves
 

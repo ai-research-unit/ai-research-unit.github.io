@@ -23,7 +23,7 @@ The two nilpotent products are the glue; they are the part a product would delet
 
 ### 4. Where the quantal structure lives
 
-The quantal structure of a chosen context is not a classical factor multiplying a spinor factor. It is the off-diagonal block and its product back onto the diagonal: the coherence between a record and its alternatives. A "classical domain times a spinor space" product would set both products to zero and collapse the simple algebra.
+The quantal structure of a chosen context is not a classical factor multiplying a spinor factor. It is the off-diagonal block and its product back onto the diagonal: the coherence between a record and its alternatives. A "classical factor times a spinor space" product would set both products to zero and collapse the simple algebra.
 
 ## What This Simplification Preserves
 

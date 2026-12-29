@@ -1,6 +1,6 @@
-# __The Calculus of a Classical Domain: What the Reduced Layer Supplies (simplified)__
+# __The Calculus of a Declared Context: What the Reduced Layer Supplies (simplified)__
 
-----> <a href="../articles_physics/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies.html">Full version of this article</a>
+----> <a href="../articles_physics/the-calculus-of-a-declared-context-what-the-reduced-layer-supplies.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The declared context is a copy of the reduced biquaternion algebra. Its exact calculus is the finite classical record: the Boolean bit, the coordinates, the definite form, the cone and the order. The invertibles, reduced norm, polar decomposition and harmonic analysis are open programmes.

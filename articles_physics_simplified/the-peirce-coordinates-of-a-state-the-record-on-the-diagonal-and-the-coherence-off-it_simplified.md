@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-peirce-coordinates-of-a-state-the-record-on-the-diagonal-and-the-coherence-off-it.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In the Peirce basis of a chosen axis, a Hermitian state has four complex coordinates. The two diagonal ones are real and equal to the Born weights; the two off-diagonal ones are a conjugate pair and are the coherence. The classical domain is the **diagonal Peirce part** of a chosen basis, and the dephasing channel is the projection onto it.
+**Claim.** In the Peirce basis of a chosen axis, a Hermitian state has four complex coordinates. The two diagonal ones are real and equal to the Born weights; the two off-diagonal ones are a conjugate pair and are the coherence. The declared context is the **diagonal Peirce part** of a chosen basis, and the dephasing channel is the projection onto it.
 
 **Symbols:** $Q_{\varsigma\varsigma'}$ the Peirce coordinates; $p_+=Q_{++}$, $p_-=Q_{--}$; $\Xi_{\vec u}$ the dephasing channel; $\tilde\Pi_\pm=\tilde\Pi_{\mathrm{id},\pm\pm}(\vec u_{\mathrm r})$.
 
@@ -15,7 +15,7 @@ For a Hermitian state, conjugation preserves the two diagonal corners, exchanges
 
 ### 2. The dephasing channel is the diagonal projection
 
-$\Xi_{\vec u}(\tilde\varpi)=\tilde\Pi_+\tilde\varpi\tilde\Pi_++\tilde\Pi_-\tilde\varpi\tilde\Pi_-$ keeps the two diagonal coordinates and sets the off-diagonal pair to zero. Its image is the diagonal copy $\mathbb{A}_{\vec u}\cong\mathbb{B}_{\mathrm{red}}$: **the classical domain is the diagonal Peirce part of a chosen basis.** The coherence is the off-diagonal block; its product with the conjugate block lands back on the diagonal (the Morita glue).
+$\Xi_{\vec u}(\tilde\varpi)=\tilde\Pi_+\tilde\varpi\tilde\Pi_++\tilde\Pi_-\tilde\varpi\tilde\Pi_-$ keeps the two diagonal coordinates and sets the off-diagonal pair to zero. Its image is the diagonal copy $\mathbb{A}_{\vec u}\cong\mathbb{B}_{\mathrm{red}}$: **the declared context is the diagonal Peirce part of a chosen basis.** The coherence is the off-diagonal block; its product with the conjugate block lands back on the diagonal (the Morita glue).
 
 ### 3. The conditional update
 
@@ -28,7 +28,7 @@ Two non-parallel axes give non-commuting Peirce bases: the coordinates of one ar
 ## What This Simplification Preserves
 
 - The four coordinates and which are record and which are coherence.
-- The dephasing channel as the diagonal projection and the classical domain as the diagonal Peirce part.
+- The dephasing channel as the diagonal projection and the declared context as the diagonal Peirce part.
 - The conditional update and the absence of an outcome index.
 - Complementarity as non-commutativity of two bases.
 

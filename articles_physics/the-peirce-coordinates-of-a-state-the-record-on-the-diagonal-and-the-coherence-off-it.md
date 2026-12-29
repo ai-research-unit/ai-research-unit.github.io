@@ -5,9 +5,9 @@
 
 ## Introduction
 
-**The question.** Given a chosen axis and the Peirce basis it generates, a Hermitian state $\tilde\varpi\in\mathbb{B}_\Psi$ has four complex coordinates $Q_{\varsigma\varsigma'}$ in the Peirce corners. Which of them is the record, which is the coherence, and which part of the state is the classical domain?
+**The question.** Given a chosen axis and the Peirce basis it generates, a Hermitian state $\tilde\varpi\in\mathbb{B}_\Psi$ has four complex coordinates $Q_{\varsigma\varsigma'}$ in the Peirce corners. Which of them is the record, which is the coherence, and which part of the state is the declared context?
 
-**The answer.** On a Hermitian state the two diagonal coordinates are real and equal to the Born weights; the two off-diagonal coordinates are a complex-conjugate pair and are the coherence. **The classical domain is the diagonal Peirce part of a chosen basis** — the copy of the reduced biquaternion algebra — and the dephasing channel is the projection onto it. The off-diagonal part is the quantal coherence; the Morita glue maps it back to the diagonal.
+**The answer.** On a Hermitian state the two diagonal coordinates are real and equal to the Born weights; the two off-diagonal coordinates are a complex-conjugate pair and are the coherence. **The declared context is the diagonal Peirce part of a chosen basis** — the copy of the reduced biquaternion algebra — and the dephasing channel is the projection onto it. The off-diagonal part is the quantal coherence; the Morita glue maps it back to the diagonal.
 
 ## 1. The Four Coordinates
 
@@ -39,9 +39,9 @@ The diagonal is the projection of the Bloch vector on the axis; the modulus of t
 $$
 \Xi_{\vec u}(\tilde\varpi)=\tilde\Pi_+\tilde\varpi\tilde\Pi_++\tilde\Pi_-\tilde\varpi\tilde\Pi_-
 $$
-keeps $Q_{++},Q_{--}$ and sets $Q_{+-}=Q_{-+}=0$. It is the projection onto the diagonal Peirce part of the state — the Peirce corner $A_{++}\oplus A_{--}$ — and its image is the copy of the reduced biquaternion algebra in the state space. **The classical domain is the diagonal Peirce part of a chosen basis.** The dephasing is not a physical process with a time parameter here; it is the conditional expectation of the finite algebra ([Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html)).
+keeps $Q_{++},Q_{--}$ and sets $Q_{+-}=Q_{-+}=0$. It is the projection onto the diagonal Peirce part of the state — the Peirce corner $A_{++}\oplus A_{--}$ — and its image is the copy of the reduced biquaternion algebra in the state space. **The declared context is the diagonal Peirce part of a chosen basis.** The dephasing is not a physical process with a time parameter here; it is the conditional expectation of the finite algebra ([Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html)).
 
-**The diagonal copy.** With the diagonal coordinates only, the state is $p_+\tilde\Pi_++p_-\tilde\Pi_-$, an element of the diagonal copy $\mathbb{A}_{\vec u}\cong\mathbb{B}_{\mathrm{red}}$ (article A2). The reduced layer supplies the two Peirce coordinates $(p_+,p_-)$ and the definite form; it does not supply the off-diagonal coherence, which is what the general state has and the classical domain does not.
+**The diagonal copy.** With the diagonal coordinates only, the state is $p_+\tilde\Pi_++p_-\tilde\Pi_-$, an element of the diagonal copy $\mathbb{A}_{\vec u}\cong\mathbb{B}_{\mathrm{red}}$ (article A2). The reduced layer supplies the two Peirce coordinates $(p_+,p_-)$ and the definite form; it does not supply the off-diagonal coherence, which is what the general state has and the declared context does not.
 
 ## 3. What the Conditional Update Does to the Coordinates
 
@@ -60,7 +60,7 @@ It does not claim that a measurement selects the diagonal coordinate. It does no
 ## Summary
 
 - A Hermitian state has four Peirce coordinates: two real diagonal Born weights and one complex-conjugate off-diagonal pair, the coherence.
-- The diagonal Peirce part is the classical domain — the copy of the reduced biquaternion algebra; the dephasing channel is the projection onto it.
+- The diagonal Peirce part is the declared context — the copy of the reduced biquaternion algebra; the dephasing channel is the projection onto it.
 - The off-diagonal block is the quantal coherence; the Morita glue maps its product back to the diagonal.
 - The conditional update sends the state to a vertex and sets the other three coordinates to zero; the non-selective average zeros the coherence. The algebra carries the channel and the conditional updates; the index labels the update.
 - Complementarity is the non-commutativity of two Peirce bases: the diagonal of one is the coherence of another.

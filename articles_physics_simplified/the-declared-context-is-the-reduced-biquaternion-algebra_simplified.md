@@ -15,7 +15,7 @@ Every non-scalar Hermitian element is radial: its coefficient vector has $B^2=\v
 
 ### 2. No quotient
 
-$\mathbb{B}=M_2(\mathbb{C})$ is simple and four-complex-dimensional, $\mathbb{B}_{\mathrm{red}}$ is two-dimensional; the only homomorphism between them is zero. The classical domain is a subalgebra read through an embedding; there is no map taking "the classical part of an element".
+$\mathbb{B}=M_2(\mathbb{C})$ is simple and four-complex-dimensional, $\mathbb{B}_{\mathrm{red}}$ is two-dimensional; the only homomorphism between them is zero. The declared context is a subalgebra read through an embedding; there is no map taking "the classical part of an element".
 
 ### 3. Canonical inside, chosen outside
 

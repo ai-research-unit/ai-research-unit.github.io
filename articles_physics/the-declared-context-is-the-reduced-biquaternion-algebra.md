@@ -23,7 +23,7 @@ $$
 
 **Corollary.** The context does not depend on the length of $\vec h_\Psi$, nor on $h_t$: it depends on the axis only. A scalar Hermitian element ($\vec h_\Psi=0$) declares no axis and has $C(\tilde H)=\mathbb{B}$.
 
-**No quotient.** $\mathbb{B}=M_2(\mathbb{C})$ is simple and four-complex-dimensional; $\mathbb{B}_{\mathrm{red}}$ is two-complex-dimensional and not simple. Any complex-algebra homomorphism $\mathbb{B}\to\mathbb{B}_{\mathrm{red}}$ has kernel $0$ or $\mathbb{B}$; kernel $0$ would inject a four-dimensional algebra into a two-dimensional one. So the only homomorphism is zero: **the classical domain is a subalgebra read through an embedding, never a quotient.** There is no map that "takes the classical part of an element".
+**No quotient.** $\mathbb{B}=M_2(\mathbb{C})$ is simple and four-complex-dimensional; $\mathbb{B}_{\mathrm{red}}$ is two-complex-dimensional and not simple. Any complex-algebra homomorphism $\mathbb{B}\to\mathbb{B}_{\mathrm{red}}$ has kernel $0$ or $\mathbb{B}$; kernel $0$ would inject a four-dimensional algebra into a two-dimensional one. So the only homomorphism is zero: **the declared context is a subalgebra read through an embedding, never a quotient.** There is no map that "takes the classical part of an element".
 
 ## 2. Canonical Inside and Chosen in $\mathbb{B}$
 

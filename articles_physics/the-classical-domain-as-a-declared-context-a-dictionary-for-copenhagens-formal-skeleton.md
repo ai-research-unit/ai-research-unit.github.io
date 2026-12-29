@@ -5,6 +5,8 @@
 
 ## Introduction
 
+**Two names.** In this article *classical domain* is Copenhagen's name for the primitive apparatus domain, the object the dictionary translates; the object the translation builds inside $\mathbb{B}$ from a chosen axis is the **declared context** $\mathbb{A}_{\vec u}$, and that is the corpus's name for it.
+
 **The thesis under examination.** A compact statement of the textbook Copenhagen interpretation is that the classical domain is **primitive**: the apparatus, its pointer positions, its records and the Boolean alternatives of an experimental result are not derived from quantum mechanics, are not a classical limit, are not an emergent pointer basis, and are not a chosen commutative subalgebra inside the quantum algebra. They are posited as a separate classical structure standing beside the quantum system. In algebraic language the picture would be a commutative factor $C(X)$—a classical record space—adjoined to the quantum algebra, with no quantum coherence between its alternatives.
 
 **The dictionary.** This article writes a classical domain **inside** the algebra: for a declared unit direction $\vec u$, the maximal commutative subalgebra $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ and its state segment $\mathcal D_{\vec u}$. The construction reproduces the **formal skeleton** of Copenhagen—the cut, the preferred basis, Boolean records, the Born weight, irreversibility and complementarity—as a dictionary. The domain is declared: it is a subalgebra selected by an axis, canonical inside the reduced biquaternion layer and chosen inside $\mathbb{B}$.
