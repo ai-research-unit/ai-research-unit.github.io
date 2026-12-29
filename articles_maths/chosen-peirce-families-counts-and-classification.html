@@ -79,7 +79,7 @@
 $$
 \mathcal F(r_1,\dots,r_m)\cong U(n)\big/\big(U(r_1)\times\cdots\times U(r_m)\big),
 $$
-of real dimension $n^{2}-\sum_kr_k^{2}$. The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant. For a direct sum $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ a family is a blockwise family, the parameter space is the product over the blocks, and its real dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$. The rank-one families are the maximal abelian $*$-subalgebras. In the simple case their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$; at $n=2$ it is $\mathbb{RP}^{2}$.</p>
+of real dimension $n^{2}-\sum_kr_k^{2}$. The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant. For a direct sum $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ a family is a blockwise family, the parameter space is the product over the blocks, and its real dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$. The rank-one families correspond to the maximal abelian $*$-subalgebras. In the simple case their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$; at $n=2$ it is $\mathbb{RP}^{2}$.</p>
 <h2 id="the-simple-matrix-case">The Simple Matrix Case</h2>
 <p>Let $A=M_n(\mathbb C)$. A labelled complete orthogonal family $\{P_1,\dots,P_m\}$ has ranks $r_k=\operatorname{rank}P_k\ge1$ with $\sum_kr_k=n$. Let $V_k=\operatorname{im}P_k\subseteq\mathbb C^n$; then
 $$
@@ -136,12 +136,12 @@ A short table:</p>
 </tr>
 <tr>
 <td>$3$</td>
-<td>$6$</td>
+<td>$\mathcal M_3$</td>
 <td>$6$</td>
 </tr>
 <tr>
 <td>$4$</td>
-<td>$12$</td>
+<td>$\mathcal M_4$</td>
 <td>$12$</td>
 </tr>
 </tbody>
@@ -175,12 +175,12 @@ $$
 $$
 Two labelled families are $U(A)$-conjugate if and only if they have the same rank matrix; the unlabelled classification additionally quotients by permutations of labels that preserve the whole rank matrix.</p>
 <p><em>Proof.</em> The unitary group of $A$ is $\prod_iU(n_i)$ acting blockwise. In each block the simple-case theorem classifies the block family by its ranks $r_{k,i}$; the choices in different blocks are independent, and the family $P_k=\sum_iP_{k,i}$ is assembled from them. ∎</p>
-<p><strong>The rank-one-in-each-block case.</strong> If $r_{k,i}\in\{0,1\}$ for all $k,i$, then the family is a maximal abelian $*$-subalgebra, and
+<p><strong>The rank-one-in-each-block case.</strong> If $r_{k,i}\in\{0,1\}$ for all $k,i$, then $D_P$ is a maximal abelian $*$-subalgebra, and
 $$
 D_P\cong\mathbb C^{\sum_i n_i},\qquad
 \dim_{\mathbb R}\mathcal F=\sum_i(n_i^{2}-n_i).
 $$
-The space is the product over blocks of the spaces $\mathcal M_{n_i}$. The algebra has a maximal family of this kind as soon as a maximal family of rank-one projections is chosen in each block.</p>
+For a fixed rank matrix the labelled space is the product over blocks of the block spaces, of real dimension $\sum_i(n_i^{2}-n_i)$; the unlabelled space is a finite quotient of it. The algebra has a maximal family of this kind as soon as a maximal family of rank-one projections is chosen in each block.</p>
 <p><strong>A rank-one block family is still one family.</strong> A family may have a member $P_k$ with rank one in several blocks at once; the rank matrix records this, and the blockwise classification counts the independent choices in the blocks. For example $A=\mathbb C\oplus\mathbb C$ ($n_1=n_2=1$) has only the trivial family $P_1=1$ with rank matrix $(1,1)$; the algebra is commutative and its reduced layer is itself.</p>
 <h2 id="the-biquaternion-instance-and-the-count-of-semisimple-families">The Biquaternion Instance and the Count of Semisimple Families</h2>
 <p>At the biquaternion algebra $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the rank-one family has profile $(1,1)$; the space is $\mathcal M_2\cong\mathbb{RP}^{2}$, the declared axis modulo sign. This is the parameter space of the axis family of <a href="the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions</a>.</p>
@@ -196,7 +196,7 @@ The space is the product over blocks of the spaces $\mathcal M_{n_i}$. The algeb
 <ul>
 <li>For $A=M_n(\mathbb C)$ a labelled complete family of ranks $(r_1,\dots,r_m)$ is the homogeneous space $U(n)/(U(r_1)\times\cdots\times U(r_m))$, of real dimension $n^{2}-\sum_kr_k^{2}$.</li>
 <li>The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant.</li>
-<li>The rank-one families are the maximal abelian $*$-subalgebras; their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$.</li>
+<li>The rank-one families correspond to the maximal abelian $*$-subalgebras; their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$.</li>
 <li>At $n=2$ this space is $\mathbb{RP}^{2}$; it is the biquaternion axis family.</li>
 <li>For $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ the classification is blockwise, the parameter space is the product of the block spaces, and the dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$.</li>
 <li>The rank matrix is the invariant; a maximal abelian family in each block has dimension $\sum_i(n_i^{2}-n_i)$.</li>
