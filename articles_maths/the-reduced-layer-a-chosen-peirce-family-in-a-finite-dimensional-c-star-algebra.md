@@ -81,6 +81,7 @@ $$
 | symmetry | the normaliser $N(D_P)$ | 4 |
 | composition | the Boolean algebra of commuting families | 5 |
 | classification | the space of chosen families and its counts | 6 |
+| corners and labels | the square-zero off-diagonal corners, the centraliser of a projection, the labelling datum | 7 |
 
 ## Conventions
 
@@ -102,7 +103,7 @@ $A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra, $A\cong\big
 - The reduced layer is the diagonal subalgebra $D_P=\bigoplus_kP_kAP_k$; *reduced* means exactly this diagonal subalgebra of a chosen Peirce family.
 - $D_P$ is a unital $*$-subalgebra; it is commutative exactly when every block component $P_{k,i}$ has rank at most one, and then $D_P\cong\mathbb C^{\sum_i n_i}$.
 - For $A=M_n(\mathbb C)$ the rank-one families are the $n$ orthogonal rank-one projections; $D_P\cong\mathbb C^n$ is a maximal abelian subalgebra.
-- The layer carries a trace-preserving conditional expectation $E_P$ (article 3), a normaliser (article 4), a Boolean algebra for commuting families (article 5) and a partial-flag classification (article 6).
+- The layer carries a trace-preserving conditional expectation $E_P$ (article 3), a normaliser (article 4), a Boolean algebra for commuting families (article 5), a partial-flag classification (article 6) and the off-diagonal/centraliser/labelling facts (article 7).
 - The algebra chooses no family; the family is declared data.
 
 ## Summary of Notation
@@ -128,6 +129,7 @@ $A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra, $A\cong\big
 - [The Normaliser of a Chosen Peirce Family](the-normaliser-of-a-chosen-peirce-family.html). The unitaries that keep the family.
 - [The Boolean Algebra of $n$ Commuting Peirce Families](the-boolean-algebra-of-n-commuting-peirce-families.html). The joint record of several commuting families.
 - [Chosen Peirce Families: Counts and Classification](chosen-peirce-families-counts-and-classification.html). The partial flag manifolds and the biquaternion instance.
+- [The Off-Diagonal Corners, the Centraliser and the Labelling Datum](the-off-diagonal-corners-the-centraliser-and-the-labelling-datum.html). Square-zero off-diagonal corners, the centraliser of a projection and the one-bit labelling datum.
 - [Finite-Dimensional Informational Theory: States, Channels and Entropy](finite-dimensional-informational-theory-states-channels-and-entropy.html). The parent lead of the finite-dimensional wing.
 - [Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation](channels-completely-positive-maps-kraus-choi-and-stinespring.html). The channel and conditional-expectation setting.
 - [The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer](the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html). The $M_2(\mathbb C)$ real-form instance of this layer.

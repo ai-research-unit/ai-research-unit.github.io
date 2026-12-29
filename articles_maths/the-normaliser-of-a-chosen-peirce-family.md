@@ -64,6 +64,8 @@ where $T^m=\{(\lambda_1,\dots,\lambda_m):|\lambda_k|=1\}$ is the torus of phases
 
 *Proof.* In this case $U(r_k)=U(1)=T$ and the rank-preserving permutation group is $S_m$. Each $\lambda_kP_k$ commutes with $P_k$ and hence conjugates $D_P$ trivially. ∎
 
+**The labelling datum.** The permutation factor $\prod_rS_{m_r}$ is the residual freedom in naming the equal-rank projections; at two equal-rank projections it is one bit, the exchange. See [The Off-Diagonal Corners, the Centraliser and the Labelling Datum](the-off-diagonal-corners-the-centraliser-and-the-labelling-datum.html).
+
 **Remark (gauge and permutation).** The rank-one normaliser separates two operations: the phase torus rescales the idempotents (a gauge), and $S_m$ permutes them (a relabelling). Only the permutation changes the labelling of the atoms; the torus leaves the diagonal algebra pointwise fixed.
 
 ## The Block General Case

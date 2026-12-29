@@ -128,6 +128,8 @@
 
 <a href="../articles_maths/chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>
 
+<a href="../articles_maths/the-off-diagonal-corners-the-centraliser-and-the-labelling-datum.html">The Off-Diagonal Corners, the Centraliser and the Labelling Datum</a>
+
 #### Instances
 
 <a href="../articles_maths/the-informational-sector-of-the-quaternions.html">The Informational Sector of the Quaternions</a>

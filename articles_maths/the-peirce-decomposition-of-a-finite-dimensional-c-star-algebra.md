@@ -102,6 +102,8 @@ $$
 
 **Remark (the rank-one family).** For $A=M_n(\mathbb C)$ the rank-one family has $m=n$ projections and $D_P\cong\mathbb C^{n}$. It is a maximal abelian $*$-subalgebra: its commutant is itself. In this case the diagonal corners are the lines $\mathbb C P_k$, and the off-diagonal corners are the transition lines between the chosen lines.
 
+**Remark (the off-diagonal corners are square-zero).** For $k\ne l$ every $x\in A_{kl}$ satisfies $x^{2}=0$ and $A_{kl}A_{lk}\subseteq A_{kk}$; the details and the centraliser criterion are in [The Off-Diagonal Corners, the Centraliser and the Labelling Datum](the-off-diagonal-corners-the-centraliser-and-the-labelling-datum.html).
+
 **Remark (the off-diagonal corners are not ideals).** For $k\ne l$, $A_{kl}$ is a bimodule over the diagonal corners, not a two-sided ideal of $A$; multiplying an element of $A_{kl}$ by an element of $A_{lk}$ lands in $A_{kk}$. The decomposition is a decomposition of the vector space and of the module structure, not a direct-product decomposition of the algebra.
 
 ## The Algebra Chooses No Family

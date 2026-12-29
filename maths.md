@@ -5146,6 +5146,9 @@
 <a href="articles_maths/chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>
 <!-- families as partial flag manifolds, the rank profile as invariant, the maximal abelian rank-one case, the biquaternion RP^2 instance. -->
 
+<a href="articles_maths/the-off-diagonal-corners-the-centraliser-and-the-labelling-datum.html">The Off-Diagonal Corners, the Centraliser and the Labelling Datum</a>
+<!-- off-diagonal corners are square-zero; the centraliser of a projection is the diagonal of the two-member family; the labelling datum is the permutation of equal-rank projections, one bit at two equal-rank projections; the diagonal calculus is atomwise only. -->
+
 #### Instances
 
 <a href="articles_maths/the-informational-sector-of-the-quaternions.html">The Informational Sector of the Quaternions</a>
