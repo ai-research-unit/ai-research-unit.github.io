@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit — Biquaternion Universe</title>
+  <meta name="description" content="The question. The declared context is one commutative two-dimensional subalgebra among many. Which other two-dimensional commutative centralisers exist…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit"><strong>Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The declared context $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ is one commutative two-dimensional subalgebra among many. Which other two-dimensional commutative centralisers exist, and does any of them carry a bit?</p>
+<p><strong>The answer.</strong> Take a non-Hermitian element whose vector part is isotropic, $\vec N^{2}=0$. Its centraliser is the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$, two-dimensional and commutative, with <strong>no</strong> non-trivial idempotent: only $0$ and $e_t$. No Hermitian element reaches this row. <strong>A declaration of this kind names a plane in the algebra and buys no two-valued observable.</strong></p>
+<p><strong>The numbers.</strong> The isotropic vector and the element:</p>
+<p>$$
+\vec N=\vec e_x+i\vec e_y,\qquad \vec N^{2}=0,\qquad
+\tilde Q=e_t+\vec N,\qquad
+\tilde Q^{2}=e_t+2\vec N .
+$$</p>
+<p><strong>The conventions.</strong> The algebra and the norm are those of <em>Algebra and Element Conventions</em>; the centraliser table is that of <a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a> as read in <a href="the-dual-number-context-a-declaration-that-carries-no-bit.html">The Dual-Number Context: A Declaration That Carries No Bit</a>. The centraliser of $\tilde Q$ is $\{X\in\mathbb{B}:X\tilde Q=\tilde QX\}$.</p>
+<h2 id="1-an-isotropic-vector">1. An Isotropic Vector</h2>
+<p>A vector $\vec v=a\vec e_x+b\vec e_y+c\vec e_z$ of $\mathbb{B}$ satisfies</p>
+<p>$$
+\vec v^{2}=-(a^{2}+b^{2}+c^{2})e_t ,
+$$</p>
+<p>because the cross terms cancel ($\vec e_{\imath}\vec e_{\jmath}+\vec e_{\jmath}\vec e_{\imath}=0$ for $\imath\neq\jmath$). So $\vec v^{2}=0$ iff $a^{2}+b^{2}+c^{2}=0$ — possible only over $\mathbb{C}$, and then with a complex coefficient.</p>
+<p><strong>The example.</strong> $a=1$, $b=i$, $c=0$:</p>
+<p>$$
+\vec N^{2}=-(1+i^{2})e_t=0 .
+$$</p>
+<p>Explicitly, $\vec N^{2}=\vec e_x^{2}+i(\vec e_x\vec e_y+\vec e_y\vec e_x)+i^{2}\vec e_y^{2}=-e_t+0+e_t=0$. <strong>In the $2\times2$ representation</strong> $\vec N\mapsto-i\sigma_x+\sigma_y$, a rank-one nilpotent matrix.</p>
+<p><strong>Is $\vec N$ radial?</strong> No: radial means the vector part squares to a non-zero multiple of $e_t$. Here it squares to zero. This is the "non-radial" row of the centraliser table.</p>
+<h2 id="2-the-element-and-its-minimal-polynomial">2. The Element and Its Minimal Polynomial</h2>
+<p>$$
+\tilde Q=e_t+\vec N,\qquad \tilde Q-e_t=\vec N,\qquad
+(\tilde Q-e_t)^{2}=\vec N^{2}=0 .
+$$</p>
+<p>So $\tilde Q^{2}=2\tilde Q-e_t$: the minimal polynomial is $(X-1)^{2}$, of degree two with a <strong>repeated</strong> root. Two consequences, and they are the whole case:</p>
+<ul>
+<li>The element is not semisimple: it has one eigenvalue, $1$, with a non-diagonal Jordan block of size two.</li>
+<li>The eigenvalue is real and the scalar part is $1$; but $\tilde Q$ is neither Hermitian nor anti-Hermitian: $\tilde Q^{*}=e_t-\vec e_x+i\vec e_y$, which is neither $\tilde Q$ nor $-\tilde Q$. <strong>The row is reached only off the two real forms.</strong></li>
+</ul>
+<h2 id="3-the-centraliser">3. The Centraliser</h2>
+<p><strong>It is two-dimensional.</strong> $\tilde Q$ spans, with $e_t$, the algebra $\mathbb{C}[\tilde Q]=\{a\,e_t+b\vec N:a,b\in\mathbb{C}\}$; every element of it commutes with $\tilde Q$. The commutator map $X\mapsto[X,\tilde Q]$ has a kernel of complex dimension $2$ (checked: the matrix representation of $L_{\tilde Q}-R_{\tilde Q}$ has rank $2$ on a four-dimensional coefficient space), so the centraliser is exactly this two-dimensional space.</p>
+<p><strong>It is the dual numbers.</strong> Put $\varepsilon=\vec N$; then $\varepsilon^{2}=0$ and</p>
+<p>$$
+\mathbb{C}[\tilde Q]=\mathbb{C}e_t\oplus\mathbb{C}\varepsilon\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2}).
+$$</p>
+<p><strong>It is not the declared context.</strong> Both are two-dimensional commutative algebras, but $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ has $(i\vec u)^{2}=+e_t$, the minimal polynomial $X^{2}-1$ with two distinct roots, and is $\mathbb{C}\oplus\mathbb{C}$; here the minimal polynomial is $(X-1)^{2}$ and the algebra is not semisimple.</p>
+<h2 id="4-the-idempotents">4. The Idempotents</h2>
+<p>Let $p=a\,e_t+b\varepsilon$. Then</p>
+<p>$$
+p^{2}=a^{2}e_t+2ab\,\varepsilon ,
+$$</p>
+<p>so $p^{2}=p$ iff</p>
+<p>$$
+a^{2}=a,\qquad 2ab=b .
+$$</p>
+<ul>
+<li>$a=0$ gives $b=0$: $p=0$.</li>
+<li>$a=1$ gives $2b=b$, so $b=0$: $p=e_t$.</li>
+</ul>
+<p><strong>The only idempotents are $0$ and the unit.</strong> No minimal projection, no orthogonal pair, no atom, no bit.</p>
+<p><strong>The contrast in one line.</strong> In $\mathbb{A}_{\vec u}$ the idempotents are $0$, $e_t$, $\tilde\Pi_+$, $\tilde\Pi_-$: four, and the two non-trivial ones sum to the unit and multiply to zero. In the dual numbers there are two, and they are the two trivial ones.</p>
+<h2 id="5-why-no-hermitian-element-reaches-this-row">5. Why No Hermitian Element Reaches This Row</h2>
+<p>Let $\tilde H=h_te_t+i\vec h$ with $h_t\in\mathbb{R}$, $\vec h\in\mathbb{R}^{3}$. Its vector part is $i\vec h$, and</p>
+<p>$$
+(i\vec h)^{2}=i^{2}\vec h^{2}=-\vec h^{2}=+\lvert\vec h\rvert^{2}e_t ,
+$$</p>
+<p>non-zero unless $\vec h=0$. <strong>Every non-scalar Hermitian element is radial</strong>: its vector part squares to a positive multiple of $e_t$, its minimal polynomial is $X^{2}-\lvert\vec h\rvert^{2}$ with two distinct roots, and its centraliser is $\mathbb{C}\oplus\mathbb{C}$, with the bit. The dual-number row is reached by a non-Hermitian element and by nothing else.</p>
+<p><strong>The scalar row, for completeness.</strong> If $\vec h=0$ the element is $h_te_t$; its centraliser is the whole algebra $\mathbb{B}$, and the element declares no axis: there is no pair of projectors singled out, no split and no bit.</p>
+<h2 id="6-what-a-declaration-without-a-question-means">6. What a Declaration Without a Question Means</h2>
+<p>An element $\tilde Q=Q_te_t+\vec N$ with $\vec N^{2}=0$ defines a two-dimensional commutative centraliser. Declaring it singles out a plane of the algebra — a pair of directions in the complexified geometry — and the plane has <strong>no atoms</strong>: no two-valued observable, no record, no probability pair. The corpus's declared context is the centraliser of the <strong>Hermitian</strong> root $i\vec u$, and the Hermitian condition is exactly what makes the centraliser two-point. <strong>The bit is bought by the reality condition, not by the size of the algebra.</strong></p>
+<h2 id="checks">Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>expression</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec N$ isotropic</td>
+<td>$\vec N^{2}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\vec N$ non-radial</td>
+<td>$\vec N^{2}$ against $-\lvert\cdot\rvert^{2}e_t$</td>
+<td>not proportional to $e_t$</td>
+</tr>
+<tr>
+<td>$\tilde Q$ minimal polynomial</td>
+<td>$(\tilde Q-e_t)^{2}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\tilde Q$ not Hermitian, not anti-Hermitian</td>
+<td>$\tilde Q^{*}-\tilde Q$, $\tilde Q^{*}+\tilde Q$</td>
+<td>both non-zero</td>
+</tr>
+<tr>
+<td>centraliser dimension</td>
+<td>$\dim\ker(L_{\tilde Q}-R_{\tilde Q})$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>idempotents</td>
+<td>solutions of $a^{2}=a$, $2ab=b$</td>
+<td>$(a,b)=(0,0),(1,0)$</td>
+</tr>
+<tr>
+<td>Hermitian element radial</td>
+<td>$(i\vec h)^{2}-\lvert\vec h\rvert^{2}e_t$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>declared context semisimple</td>
+<td>$(i\vec u)^{2}-e_t$</td>
+<td>$0$, roots $\pm1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The residuals are exact; the arithmetic was checked in the $2\times2$ representation $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, where $\tilde Q\mapsto I-i\sigma_x+\sigma_y$ and the centraliser is $\{aI+b(-i\sigma_x+\sigma_y)\}$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The isotropic vector $\vec N=\vec e_x+i\vec e_y$ has $\vec N^{2}=0$; $\tilde Q=e_t+\vec N$ has minimal polynomial $(X-1)^{2}$ and is neither Hermitian nor anti-Hermitian.</li>
+<li>Its centraliser is $\mathbb{C}e_t\oplus\mathbb{C}\vec N\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2})$, the dual numbers: commutative, two-dimensional, not semisimple.</li>
+<li>The only idempotents are $0$ and $e_t$: no atoms, no bit.</li>
+<li>Every non-scalar Hermitian element is radial, $(i\vec h)^{2}=\lvert\vec h\rvert^{2}e_t$, and its centraliser is $\mathbb{C}\oplus\mathbb{C}$ with its two projectors; the dual-number row is reached only off the real forms.</li>
+<li>The declared context is the centraliser of the Hermitian root; the reality condition, not the dimension, is what supplies the bit.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec N$</td>
+<td>$\vec e_x+i\vec e_y$, isotropic, $\vec N^{2}=0$</td>
+</tr>
+<tr>
+<td>$\tilde Q$</td>
+<td>$e_t+\vec N$, the non-Hermitian element</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>$\vec N$, the dual unit, $\varepsilon^{2}=0$</td>
+</tr>
+<tr>
+<td>$\mathbb{C}[\varepsilon]/(\varepsilon^{2})$</td>
+<td>the dual numbers, the centraliser of $\tilde Q$</td>
+</tr>
+<tr>
+<td>$\mathbb{A}_{\vec u}$</td>
+<td>$\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$, the declared context, for contrast</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-dual-number-context-a-declaration-that-carries-no-bit.html">The Dual-Number Context: A Declaration That Carries No Bit</a></li>
+<li><a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a></li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+<li><a href="worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html">One Qubit, One Chosen Axis</a>, for the Hermitian axis and its two projectors.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

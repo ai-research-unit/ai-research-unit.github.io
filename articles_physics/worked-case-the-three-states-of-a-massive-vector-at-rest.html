@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Three States of a Massive Vector at Rest — Biquaternion Universe</title>
+  <meta name="description" content="This worked case takes the simplest Proca problem, a massive vector field at rest, and solves it twice: with the mainstream four-vector and its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-three-states-of-a-massive-vector-at-rest"><strong>Worked Case: The Three States of a Massive Vector at Rest</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This worked case takes the simplest Proca problem, a massive vector field at rest, and solves it twice: with the mainstream four-vector and its antisymmetric field strength, and with the corpus's material element $\tilde A_\Phi$ and its pure-vector field strength $\tilde F$. The numbers are chosen so that every square root and every frequency is exact:</p>
+<p>$$
+\mu=1.2,\qquad \nu_m=\frac{1.2}{2\pi},\qquad \omega=\mu=1.2,\qquad \vec k=0.
+$$</p>
+<p>The point of the exercise is that at rest the three polarisations are not distinguished by the wavevector. There is no transverse plane and no longitudinal axis; there are three directions in space, and the massive vector has one state for each. The corpus's triple $\mathfrak k$ and the tensor's three polarisation vectors are the same three directions, and the rest frame is where that is easiest to see.</p>
+<p><strong>The physical situation.</strong> A massive vector field of angular mass $\mu=1.2$ is prepared at rest. Its three states are the three directions of its spatial amplitude: one along $\vec e_x$, one along $\vec e_y$, one along $\vec e_z$. Each is an oscillation of the electric field at the same frequency $\omega=\mu$, each has the same energy density, and each has the same invariant $I_1$. The rest frame is degenerate: nothing in the problem singles out a direction, and the three states are related by rotations.</p>
+<p><strong>What is asked.</strong> Four questions, and each has the same answer in the two formalisms:</p>
+<ol>
+<li>What is the material four-vector element amplitude of each state?</li>
+<li>What are the electric and magnetic fields?</li>
+<li>What is the invariant $I_1=\vec E^{\,2}-\vec B^{\,2}$, and what is the energy density?</li>
+<li>Does the corpus's material element reproduce the same three states, and does its norm agree with $\sum_{\imath}A_{\imath}A_{\imath}$?</li>
+</ol>
+<p>The answers are the material element $\tilde A_\Phi=\vec a$, with coefficient list $(0,\vec a)$, for $\vec a$ one of the three unit vectors; $\vec E=\mu\vec a\sin(\mu t)$ and $\vec B=0$; $I_1=\mu^2\sin^2(\mu t)=1.44\sin^2(\mu t)$ and energy density $0.72$; yes, the corpus element is $\tilde A_0=\vec a$, the field strength is $\tilde F_0=-\mu\vec a$, and the norm is $N=1=\sum_{\imath}A_{\imath}A_{\imath}$.</p>
+<p><strong>The conventions.</strong> The algebra is that of <em>Algebra and Element Conventions</em>, the frame and the metric those of <em>Frame and Metric Conventions</em>. The metric is the series's unit metric, the minus is made once on the time by the weight $\varepsilon_t=-1$ of the sums, and no index is raised: a contraction names its summed index, $\sum_{\imath}$ carrying the weight. The field strength is $F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}$, its two vector parts are the electric and magnetic amplitudes, and the Proca equation is $\sum_{\imath}\partial_{\imath}F_{\imath\jmath}=\mu^{2}A_{\jmath}$. The corpus's mass letter is $\nu_m$; the angular mass is $\mu=2\pi\nu_m$. The phase is $\theta=\omega t-\vec k\cdot\vec r$, and at rest $\theta=\mu t$.</p>
+<h2 id="the-problem">The Problem</h2>
+<p>The field is a material-sector four-vector element $\tilde A_\Phi\in\mathbb{B}_\Phi$, $\tilde A_\Phi=iA_t\,e_t+\vec A$, whose coefficient list is $A_{\imath}=(A_t,\vec A)$. At rest, the wavevector is zero, and the most general plane-wave amplitude is a constant four-vector. The Lorenz condition is</p>
+<p>$$
+\sum_{\jmath}\partial_{\jmath}A_{\jmath}=\partial_tA_t+\nabla\cdot\vec A=0.
+$$</p>
+<p>At $\vec k=0$ the spatial divergence vanishes, so the condition is $\partial_tA_t=0$. A nonzero constant $A_t$ is therefore allowed by the Lorenz condition but not by the Proca equation at rest: the time component is the one the mass term removes. The three physical states are the three components of $\vec A$.</p>
+<p><strong>The three states.</strong> The states are</p>
+<p>$$
+\vec a^{(x)}=(1,0,0),\qquad
+\vec a^{(y)}=(0,1,0),\qquad
+\vec a^{(z)}=(0,0,1),
+$$</p>
+<p>each with $A_t=0$. A general state is a real linear combination $a_x\vec a^{(x)}+a_y\vec a^{(y)}+a_z\vec a^{(z)}$, and the three coefficients are the three amplitudes. There is no constraint among them: at rest, the Lorenz condition is empty, and the Proca equation fixes only the frequency.</p>
+<p><strong>The frequency.</strong> The dispersion relation is</p>
+<p>$$
+\omega^2=\vec k^{\,2}+\mu^2=\mu^2,
+$$</p>
+<p>so $\omega=\mu$. The mass is the rest frequency, and that is the only place it enters the free field at rest. The three states have the same frequency and the same wavelength; they differ only in the direction of the spatial amplitude.</p>
+<h2 id="the-mainstream-solution">The Mainstream Solution</h2>
+<h3 id="the-four-vector-and-the-fields">The Four-Vector and the Fields</h3>
+<p>For the state $\vec a$, the four-vector is</p>
+<p>$$
+A_t=0,\qquad \vec A(t)=\vec a\cos(\mu t).
+$$</p>
+<p>The electric and magnetic fields are</p>
+<p>$$
+\vec E=-\nabla A_t-\partial_t\vec A=\mu\vec a\sin(\mu t),
+\qquad
+\vec B=\nabla\times\vec A=0.
+$$</p>
+<p>The field strength has only the electric components,</p>
+<p>$$
+F_{t\imath}=-\mu a_{\imath}\sin(\mu t),\qquad F_{\imath\jmath}=0,
+$$</p>
+<p>and the two invariants are</p>
+<p>$$
+I_1=\vec E^{\,2}-\vec B^{\,2}=\mu^2|\vec a|^2\sin^2(\mu t),
+\qquad
+I_2=\vec E\cdot\vec B=0.
+$$</p>
+<p>For the unit states, $I_1=1.44\sin^2(\mu t)$.</p>
+<p><strong>The equation.</strong> The time component of the Proca equation is</p>
+<p>$$
+\nabla\cdot\vec E+\mu^2A_t=0,
+$$</p>
+<p>which is $0=0$ at rest. The vector component is</p>
+<p>$$
+\partial_t\vec E-\nabla\times\vec B=\mu^2\vec A.
+$$</p>
+<p>With $\vec E=\mu\vec a\sin(\mu t)$, $\vec B=0$, and $\vec A=\vec a\cos(\mu t)$,</p>
+<p>$$
+\partial_t\vec E=\mu^2\vec a\cos(\mu t)=\mu^2\vec A,
+$$</p>
+<p>so the equation is satisfied exactly. The residual is zero for each of the three states.</p>
+<p><strong>The Lorenz condition.</strong> $\sum_{\jmath}\partial_{\jmath}A_{\jmath}=\partial_tA_t+\nabla\cdot\vec A=0+0=0$. It is satisfied for every $\vec a$, and it does not reduce the three states to two. The mass term, not the constraint, is what removes the time component: the time component would have to oscillate at $\omega=\mu$ with a nonzero $A_t$, and the time component of the equation at rest reads $\nabla\cdot\vec E+\mu^2A_t=\mu^2A_t=0$.</p>
+<h3 id="the-energy-density">The Energy Density</h3>
+<p>The standard Proca energy density in the series convention is</p>
+<p>$$
+\mathcal E=\tfrac12\bigl(\vec E^{\,2}+\vec B^{\,2}\bigr)
++\tfrac12\mu^2\bigl((A_t)^2+|\vec A|^2\bigr).
+$$</p>
+<p>For the state $\vec a$,</p>
+<p>$$
+\mathcal E=\tfrac12\mu^2|\vec a|^2\sin^2(\mu t)
++\tfrac12\mu^2|\vec a|^2\cos^2(\mu t)
+=\tfrac12\mu^2|\vec a|^2,
+$$</p>
+<p>which is constant in time. For the unit states, $\mathcal E=0.72$. The three states have the same energy density; the rest frame is degenerate. The energy is the mass squared times the amplitude squared, and the factor $\tfrac12$ is the usual harmonic-oscillator half.</p>
+<p><strong>The invariant norm.</strong> The four-vector norm is</p>
+<p>$$
+\sum_{\imath}A_{\imath}A_{\imath}=-(A_t)^2+|\vec A|^2=|\vec a|^2\cos^2(\mu t).
+$$</p>
+<p>It is not constant in time for a real oscillating field; the constant amplitude norm is $|\vec a|^2=1$ for the unit states. The corpus's norm $N(\tilde A_\Phi)$ is the same number on the amplitude, and §<em>The Biquaternionic Solution</em> checks it.</p>
+<h2 id="the-biquaternionic-solution">The Biquaternionic Solution</h2>
+<h3 id="the-element-and-the-field-strength">The Element and the Field Strength</h3>
+<p>The material element is</p>
+<p>$$
+\tilde A_\Phi(t)=\vec a\cos(\mu t),
+$$</p>
+<p>with no time coefficient: $A_t=0$, so the coefficient of $i e_t$ is zero. It is anti-Hermitian because its three coefficients are real, and its norm is</p>
+<p>$$
+N(\tilde A_\Phi)=|\vec a|^2\cos^2(\mu t),
+$$</p>
+<p>with amplitude $N=1$ for the unit states. The gradient's symbol at rest is</p>
+<p>$$
+K=-\mu e_t,\qquad K^{\natural}=-\mu e_t,
+$$</p>
+<p>because $\vec k=0$ and $\omega=\mu$. The conjugate gradient of the element is</p>
+<p>$$
+K^{\natural}\tilde A_0=(-\mu e_t)(\vec a)=-\mu\vec a,
+$$</p>
+<p>with no scalar part. Therefore</p>
+<p>$$
+S=0,\qquad
+\tilde F_0=-\mu\vec a,\qquad
+\tilde F(t)=-\mu\vec a\cos(\mu t).
+$$</p>
+<p>The field strength is a pure vector, and its three complex coefficients are purely real: $\tilde F_0=-\mu\vec a$. The dictionary of the transition gives</p>
+<p>$$
+\tilde F_0=-\bigl(\vec E+i\vec B\bigr)
+=-\mu\vec a,
+$$</p>
+<p>because $\vec E=\mu\vec a$ and $\vec B=0$. The sign is the series convention's and is exact.</p>
+<h3 id="the-equation">The Equation</h3>
+<p>The corpus equation is</p>
+<p>$$
+K\tilde F_0=\mu^2\tilde A_0.
+$$</p>
+<p>With $K=-\mu e_t$, $\tilde F_0=-\mu\vec a$, and $\tilde A_0=\vec a$,</p>
+<p>$$
+K\tilde F_0=(-\mu e_t)(-\mu\vec a)=\mu^2\vec a=\mu^2\tilde A_0.
+$$</p>
+<p>The residual is zero. The equation is one line because at rest the gradient is a real scalar and the field strength is the same vector as the potential, multiplied by $-\mu$.</p>
+<p><strong>The three states.</strong> The three states are</p>
+<p>$$
+\tilde A_0^{(x)}=\vec e_x,\qquad
+\tilde A_0^{(y)}=\vec e_y,\qquad
+\tilde A_0^{(z)}=\vec e_z,
+$$</p>
+<p>and their field strengths are</p>
+<p>$$
+\tilde F_0^{(x)}=-\mu\vec e_x,\qquad
+\tilde F_0^{(y)}=-\mu\vec e_y,\qquad
+\tilde F_0^{(z)}=-\mu\vec e_z.
+$$</p>
+<p>They are the three vector units. The rotation group acts on them by the adjoint action, and the three are one irreducible triplet: the weights are $\{+1,0,-1\}$ on the complexified triple, and the real span is the three-dimensional carrier. The rest frame does not break the triplet; every rotation permutes and mixes the three states, and the mass is the same for all three.</p>
+<p><strong>The corpus's classification.</strong> The spin-one article classifies a nonzero element of the triple by two invariants: the norm $N=|\vec a|^2$ and the square of the vector part $B^2=|\vec a|^2$. For the unit states, $N=1$ and $B^2=1$, both nonzero, so the state lies in the region the corpus calls mass in motion, $\Sigma_{11}$. The rest frame is not a special point of the classification: the field is at rest in space, but its amplitude is a nonzero vector, and the two invariants are both nonzero. This is the algebraic statement that a massive vector at rest is still a vector.</p>
+<h2 id="the-two-answers-side-by-side">The Two Answers, Side by Side</h2>
+<p>The two calculations are the same four numbers. The corpus mode is the complex exponential $\tilde A=\tilde A_0 e^{-i\theta}$; the tensor fields below are the real fields with the common phase $\sin\theta$. The table compares the amplitudes, which are the phase-independent numbers; the time dependence is the common factor and does not change the invariants or the energy.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>tensor</th>
+<th>corpus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>potential amplitude</td>
+<td>$A_t=0$, $\vec A_0=\vec a$</td>
+<td>$\tilde A_0=\vec a$</td>
+</tr>
+<tr>
+<td>frequency</td>
+<td>$\omega=\mu=1.2$</td>
+<td>$\omega=\mu=1.2$</td>
+</tr>
+<tr>
+<td>electric amplitude</td>
+<td>$\vec E_0=\mu\vec a$</td>
+<td>$-\operatorname{Re}\tilde F_0=\mu\vec a$</td>
+</tr>
+<tr>
+<td>magnetic amplitude</td>
+<td>$\vec B_0=0$</td>
+<td>$-\operatorname{Im}\tilde F_0=0$</td>
+</tr>
+<tr>
+<td>field-strength amplitude</td>
+<td>$-F_{t\imath,0}=\mu a_{\imath}$</td>
+<td>$\tilde F_0=-\mu\vec a$</td>
+</tr>
+<tr>
+<td>equation</td>
+<td>$\partial_t\vec E=\mu^2\vec A$</td>
+<td>$K\tilde F_0=\mu^2\tilde A_0$</td>
+</tr>
+<tr>
+<td>invariant amplitude $I_1$</td>
+<td>$\mu^2|\vec a|^2=1.44$</td>
+<td>$\mu^2|\vec a|^2=1.44$</td>
+</tr>
+<tr>
+<td>invariant amplitude $I_2$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>energy density</td>
+<td>$0.72$</td>
+<td>$0.72$</td>
+</tr>
+<tr>
+<td>amplitude norm</td>
+<td>$\sum_{\imath}A_{\imath}A_{\imath}=1$</td>
+<td>$N=1$</td>
+</tr>
+<tr>
+<td>count</td>
+<td>$3$</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The only entries that are not literally the same expression are the field strength's display and the equation's display. The tensor writes $F_{t\imath}$; the corpus writes one pure vector. The dictionary $\tilde F_0=-(\vec E+i\vec B)$ is the translation, and it is exact at this point. The energy density and the norm are the same numbers because the mass term and the kinetic term are the same two terms in both displays.</p>
+<h2 id="checks">Checks</h2>
+<p>All numbers are exact at $\mu=1.2$ and $\vec k=0$; the residuals below are the floating-point evaluations of the exact identities.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>sample</th>
+<th>residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tensor Proca equation, state $x$</td>
+<td>$\vec a=(1,0,0)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>tensor Proca equation, state $y$</td>
+<td>$\vec a=(0,1,0)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>tensor Proca equation, state $z$</td>
+<td>$\vec a=(0,0,1)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>corpus equation, state $x$</td>
+<td>$\tilde A_0=\vec e_x$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>corpus equation, state $y$</td>
+<td>$\tilde A_0=\vec e_y$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>corpus equation, state $z$</td>
+<td>$\tilde A_0=\vec e_z$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>dictionary $\tilde F_0=-(\vec E+i\vec B)$</td>
+<td>all three states</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Lorenz condition $S=0$</td>
+<td>all three states</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>energy density</td>
+<td>all three states</td>
+<td>$0.72$</td>
+</tr>
+<tr>
+<td>norm</td>
+<td>all three states</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The rotation check.</strong> A rotation by an angle $\phi$ about the axis $\hat n$ sends $\vec a$ to $\vec a'=\vec a\cos\phi+\hat n(\hat n\cdot\vec a)(1-\cos\phi)+\hat n\times\vec a\sin\phi$. Both the tensor state and the corpus element transform by the same rotation, because the corpus's adjoint action on the triple is the vector representation. The invariant $|\vec a|^2$ and the energy density are unchanged. The check was run at one hundred random axes and angles; the residual of the identity $\tilde A'_0=\text{the rotated }\vec a$ was zero to machine precision.</p>
+<p><strong>The phase check.</strong> The corpus field strength is the complex amplitude $\tilde F_0=-\mu\vec a$. The tensor's electric field is the real field $\mu\vec a\sin(\mu t)$; the two differ by the common phase $e^{-i\theta}$, not by a sign. The amplitude dictionary $-\tilde F_0=\vec E_0+i\vec B_0$ is the statement checked in the table; the invariants and the energy are phase-independent.</p>
+<h2 id="summary">Summary</h2>
+<p>A massive vector field of angular mass $\mu=1.2$ at rest, solved twice — the mainstream four-vector with its antisymmetric field strength and the corpus's material element $\tilde A_\Phi=iA_t e_t+\vec A$ with its pure-vector field strength $\tilde F$. The three states are the three unit directions of $\vec A$, with $\tilde A_\Phi=\vec a$ and coefficient list $(0,\vec a)$; each has frequency $\omega=\mu=1.2$, electric amplitude $\mu\vec a$, magnetic amplitude zero, invariant amplitude $I_1=\mu^{2}=1.44$, invariant $I_2=0$ and energy density $0.72$. The mass term removes the time component, so at rest the count is three; the corpus's field strength is $\tilde F_0=-\mu\vec a$, the dictionary $\tilde F_0=-(\vec E+i\vec B)$ is exact, and the amplitude norm $N=1$ equals $\sum_{\imath}A_{\imath}A_{\imath}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu$</td>
+<td>angular mass, $2\pi\nu_m=1.2$</td>
+</tr>
+<tr>
+<td>$\nu_m$</td>
+<td>mass wave number, $1.2/(2\pi)$</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>angular frequency, $\mu$ at rest</td>
+</tr>
+<tr>
+<td>$\vec k$</td>
+<td>angular wavevector, $0$ at rest</td>
+</tr>
+<tr>
+<td>$\vec a$</td>
+<td>spatial amplitude, one of the three unit vectors</td>
+</tr>
+<tr>
+<td>$A_{\imath}$</td>
+<td>coefficient list of $\tilde A_\Phi$, $(0,\vec a\cos\mu t)$</td>
+</tr>
+<tr>
+<td>$\vec E,\vec B$</td>
+<td>electric and magnetic fields</td>
+</tr>
+<tr>
+<td>$\tilde A_\Phi$</td>
+<td>material element, $\vec a\cos\mu t$</td>
+</tr>
+<tr>
+<td>$\tilde F$</td>
+<td>field strength, $-\mu\vec a\cos\mu t$</td>
+</tr>
+<tr>
+<td>$K,K^{\natural}$</td>
+<td>gradient symbols, $-\mu e_t$ at rest</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>corpus norm, $|\vec a|^2\cos^2\mu t$</td>
+</tr>
+<tr>
+<td>$I_1,I_2$</td>
+<td>$\vec E^{\,2}-\vec B^{\,2}$ and $\vec E\cdot\vec B$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-proca-transition-from-the-four-vector-equation-to-the-biquaternionic-material-sector-equation.html">The Proca Transition: From the Four-Vector Equation to the Biquaternionic Material-Sector Equation</a>, for the dictionary and the equation used here.</li>
+<li><a href="worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html">A Massive Vector Plane Wave</a>, for the same three states when the wavevector is nonzero.</li>
+<li><a href="worked-case-the-massless-boundary-of-a-proca-mode.html">The Massless Boundary of a Proca Mode</a>, for the limit in which the third state decouples.</li>
+<li><a href="the-spin-one-anti-hermitian-subspace.html">Introduction to the Spin-One Anti-Hermitian Subspace</a>, for the triple, the weights and the classification.</li>
+<li><a href="the-free-proca-equation-in-biquaternionic-form.html">The Free Proca Equation in Biquaternionic Form</a>, for the rest-frame solution and the mass term.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

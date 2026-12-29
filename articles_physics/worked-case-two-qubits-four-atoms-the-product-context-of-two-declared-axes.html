@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: Two Qubits, Four Atoms — the Product Context of Two Declared Axes — Biquaternion Universe</title>
+  <meta name="description" content="The question. Two qubits, an entangled state, one axis declared per factor. What is the record? How many atoms does the context have? What does the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes"><strong>Worked Case: Two Qubits, Four Atoms — the Product Context of Two Declared Axes</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Two qubits, an entangled state, one axis declared per factor. What is the record? How many atoms does the context have? What does the dephasing delete, and what is invisible to the marginal?</p>
+<p><strong>The numbers.</strong> The state is the Bell idempotent of the sign pattern $\epsilon=(+,-,-)$,</p>
+<p>$$
+\tilde\Pi_\epsilon=\tfrac14\left(e_t\otimes e_t+\vec e_x\otimes\vec e_x-\vec e_y\otimes\vec e_y-\vec e_z\otimes\vec e_z\right),
+$$</p>
+<p>a pick of the four Bell projectors of <a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition</a>. The axes are declared factor by factor: first case $\vec u_1=\vec u_2=\vec e_z$; then $\vec u_1=\vec u_2=\vec e_x$; then crossed axes $\vec e_z,\vec e_x$; finally the tilted axis $\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z$ on both factors.</p>
+<p><strong>The answers.</strong> With $\vec e_z$ on both factors: $p_{++}=p_{--}=0.5$, $p_{+-}=p_{-+}=0$; the dephased state is $\tfrac14(e_t\otimes e_t-\vec e_z\otimes\vec e_z)$, of purity $0.5$; both marginals are $\tfrac12e_t$ before and after; along $\vec e_x$ on both factors the record is the opposite correlation; along the crossed axes it is uniform; along $\vec u$ on both factors it is $(0.32,0.18,0.18,0.32)$.</p>
+<p><strong>The conventions.</strong> The algebra is $\mathbb{B}\otimes_{\mathbb{C}}\mathbb{B}\cong M_4(\mathbb{C})$, $e_t\otimes e_t=\mathrm I_4$, $\vec e_{\imath}\otimes\vec e_{\jmath}$ with $(\vec e_{\imath}\otimes\vec e_{\jmath})^{2}=e_t\otimes e_t$; the involutions act factor by factor. The four atoms of the product context are</p>
+<p>$$
+\tilde\Pi_{\varsigma_1\varsigma_2}=\tilde\Pi_{\varsigma_1}(\vec u_1)\otimes\tilde\Pi_{\varsigma_2}(\vec u_2),\qquad
+\tilde\Pi_{\varsigma}(\vec v)=\tfrac12(e_t+\varsigma\,i\vec v),\qquad \varsigma=\pm .
+$$</p>
+<p>The weights are $p_{\varsigma_1\varsigma_2}=\operatorname{tr}\bigl[\tilde\Pi_{\varsigma_1\varsigma_2}\,\tilde\varpi\bigr]$ with the trace normalised by $\operatorname{tr}\tilde\varpi=1$. <strong>A normalisation remark.</strong> In the $n$-factor algebra the trace is $2^{n}$ times the coefficient of $e_t\otimes\cdots\otimes e_t$: for one factor $\operatorname{tr}=2\,\mathrm{Sc}$, for two $\operatorname{tr}=4\,\mathrm{Sc}$. The Boolean article writes $2\,\mathrm{Sc}(\cdots)$ in its weight formula for every $n$; that is the one-factor normalisation. The weights below are the trace ones, which reduce to $2\,\mathrm{Sc}$ at one factor and agree with the dictionary there.</p>
+<h2 id="1-the-joint-state">1. The Joint State</h2>
+<p>$$
+\tilde\Pi_\epsilon=\tfrac14\Bigl(\mathrm I_4+\vec e_x\otimes\vec e_x-\vec e_y\otimes\vec e_y-\vec e_z\otimes\vec e_z\Bigr).
+$$</p>
+<p><strong>It is a state.</strong> $\tilde\Pi_\epsilon^{2}=\tilde\Pi_\epsilon$, $\tilde\Pi_\epsilon^{*}=\tilde\Pi_\epsilon$, $\operatorname{tr}\tilde\Pi_\epsilon=\tfrac14\cdot4=1$, and its eigenvalues are $(0,0,0,1)$: a pure state, rank one. The three products $\vec e_{\imath}\otimes\vec e_{\imath}$ commute pairwise (they square to $\mathrm I_4$ and commute), so the four sign patterns are four simultaneous eigenspaces; $\epsilon=(+,-,-)$ is one of the four characters, $\epsilon_x\epsilon_y\epsilon_z=+1$.</p>
+<p><strong>The marginal.</strong> Reducing over the second factor, $\operatorname{tr}_2\tilde\Pi_\epsilon=\tfrac12e_t$: the maximally mixed state.</p>
+<h2 id="2-the-product-context">2. The Product Context</h2>
+<p>For $\vec u_1=\vec u_2=\vec e_z$ the four atoms are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>atom</th>
+<th>element</th>
+<th>weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(++)$</td>
+<td>$\tilde\Pi_+(\vec e_z)\otimes\tilde\Pi_+(\vec e_z)$</td>
+<td>$0.5$</td>
+</tr>
+<tr>
+<td>$(+-)$</td>
+<td>$\tilde\Pi_+(\vec e_z)\otimes\tilde\Pi_-(\vec e_z)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$(-+)$</td>
+<td>$\tilde\Pi_-(\vec e_z)\otimes\tilde\Pi_+(\vec e_z)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$(--)$</td>
+<td>$\tilde\Pi_-(\vec e_z)\otimes\tilde\Pi_-(\vec e_z)$</td>
+<td>$0.5$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The four atoms are a Boolean algebra.</strong> Each is an idempotent, $\tilde\Pi_{\varsigma}^{2}=\tilde\Pi_{\varsigma}$ (a tensor product of two idempotents is idempotent), any two distinct atoms multiply to zero, and the four sum to $\mathrm I_4$:</p>
+<p>$$
+\sum_{\varsigma_1,\varsigma_2}\tilde\Pi_{\varsigma_1}\otimes\tilde\Pi_{\varsigma_2}
+=\Bigl(\sum_{\varsigma}\tilde\Pi_\varsigma\Bigr)\otimes\Bigl(\sum_{\varsigma}\tilde\Pi_\varsigma\Bigr)=e_t\otimes e_t .
+$$</p>
+<p>The context is $\mathbb{A}_{\vec e_z}\otimes\mathbb{A}_{\vec e_z}$, of complex dimension $4$; the $2^{2}=4$ atoms are its minimal projections.</p>
+<h2 id="3-the-four-weights">3. The Four Weights</h2>
+<p><strong>The product rule.</strong> The trace of a tensor product is the product of the traces, and each factor is multiplied by its own projector:</p>
+<p>$$
+p_{\varsigma_1\varsigma_2}=\operatorname{tr}\Bigl[\bigl(\tilde\Pi_{\varsigma_1}(\vec e_z)\otimes\tilde\Pi_{\varsigma_2}(\vec e_z)\bigr)\tilde\Pi_\epsilon\Bigr].
+$$</p>
+<p><strong>By hand.</strong> Write the atom as $\tfrac14(e_t\otimes e_t+\varsigma_2\,e_t\otimes i\vec e_z+\varsigma_1\,i\vec e_z\otimes e_t-\varsigma_1\varsigma_2\,\vec e_z\otimes\vec e_z)$ and use $\operatorname{tr}(A\otimes B)=\operatorname{tr}A\,\operatorname{tr}B$ and $\operatorname{tr}\vec e_{\imath}=0$. Only two products survive: $e_t\otimes e_t$ against $e_t\otimes e_t$, giving $4$; and the two $\vec e_z\otimes\vec e_z$ terms against each other, giving $-\varsigma_1\varsigma_2\cdot\epsilon_z\cdot 4=+4\varsigma_1\varsigma_2$ (since $\vec e_z^{2}=-e_t$ twice, and $\epsilon_z=-1$). Hence</p>
+<p>$$
+p_{\varsigma_1\varsigma_2}=\tfrac1{16}\bigl(4+4\varsigma_1\varsigma_2\bigr)=\tfrac14\bigl(1+\varsigma_1\varsigma_2\bigr)
+\quad\Longrightarrow\quad
+p_{++}=p_{--}=\tfrac12,\qquad p_{+-}=p_{-+}=0 .
+$$</p>
+<p><strong>The record is a correlation:</strong> the two weights that survive are the two that agree, and they are equal.</p>
+<p><strong>The sum.</strong> $0.5+0+0+0.5=1$.</p>
+<p><strong>The reading.</strong> The state is maximally entangled; the record of the declared axes is a fair coin with the two outcomes equal. <strong>The record is not the state</strong>: the state has rank one on a four-dimensional space, the record is a pair of frequencies on two atoms.</p>
+<h2 id="4-the-dephasing-and-what-it-deletes">4. The Dephasing and What It Deletes</h2>
+<p>The product channel is $\Xi_{\vec u_1}\otimes\Xi_{\vec u_2}$; its image is the diagonal copy $\mathbb{A}_{\vec u_1}\otimes\mathbb{A}_{\vec u_2}$, the simplex of the four probabilities. Applied to $\tilde\Pi_\epsilon$:</p>
+<p>$$
+(\Xi_{\vec e_z}\otimes\Xi_{\vec e_z})(\tilde\Pi_\epsilon)
+=\tfrac12\Bigl(\tilde\Pi_+\otimes\tilde\Pi_++\tilde\Pi_-\otimes\tilde\Pi_-\Bigr)
+=\tfrac14\Bigl(e_t\otimes e_t-\vec e_z\otimes\vec e_z\Bigr).
+$$</p>
+<p><strong>The eigenvalues</strong> are $(0,0,\tfrac12,\tfrac12)$: the dephased state is mixed. Its purity is</p>
+<p>$$
+\operatorname{tr}\bigl[\tilde\Pi_{\mathrm{dep}}^{2}\bigr]=\tfrac12
+\quad\text{against}\quad \operatorname{tr}\bigl[\tilde\Pi_\epsilon^{2}\bigr]=1,
+$$</p>
+<p>and the linear entropy is $0.5$.</p>
+<p><strong>What is deleted.</strong> Comparing the two displays, the dephasing keeps the $e_t\otimes e_t$ term and the $\vec e_z\otimes\vec e_z$ term and deletes</p>
+<p>$$
+-\tfrac14\Bigl(\vec e_x\otimes\vec e_x-\vec e_y\otimes\vec e_y\Bigr),
+$$</p>
+<p>the two transverse correlations. They are the off-diagonal Peirce corners $\tilde\Pi_{\sigma_1\cdots}\tilde\varpi\tilde\Pi_{\cdots\sigma'_2}$ with one sign index differing. <strong>The record is the diagonal; the deleted part is the coherence of the pair.</strong></p>
+<p><strong>What is not deleted.</strong> The weight of each atom, and the correlation that the axis can see: the $\vec e_z\otimes\vec e_z$ term is the correlation of the two declared axes, and it stays.</p>
+<h2 id="5-the-marginal-is-blind">5. The Marginal Is Blind</h2>
+<p>$$
+\operatorname{tr}_2(\Xi_{\vec e_z}\otimes\Xi_{\vec e_z})(\tilde\Pi_\epsilon)=\tfrac12e_t=\operatorname{tr}_2\tilde\Pi_\epsilon .
+$$</p>
+<p>The marginal of the pure Bell state and the marginal of the mixed dephased state are the same state. <strong>The entanglement is in the pair, not in either factor</strong>: no function of the marginal sees the difference, and the record of the two declared axes sees the correlation that the marginal cannot hold.</p>
+<h2 id="6-other-axes-other-records">6. Other Axes, Other Records</h2>
+<p><strong>Both axes along $\vec e_x$.</strong> Now the $x$-term of $\tilde\Pi_\epsilon$ carries $\epsilon_x=+1$, and the same computation gives</p>
+<p>$$
+p_{\varsigma_1\varsigma_2}=\tfrac14(1-\varsigma_1\varsigma_2):\qquad
+p_{+-}=p_{-+}=\tfrac12,\quad p_{++}=p_{--}=0,
+$$</p>
+<p>the anti-correlated record. The state is the same; the declared axes are different, and the correlation has the other sign.</p>
+<p><strong>Crossed axes, $\vec e_z$ and $\vec e_x$.</strong> Each factor of $\tilde\Pi_\epsilon$ is diagonal in its own axis and none of the three product terms pairs with a cross term, so</p>
+<p>$$
+p_{\varsigma_1\varsigma_2}=\tfrac14\quad\text{for all four pairs:}
+$$</p>
+<p>the record is uniform; the correlation is not visible when the two factors are read along axes that do not match.</p>
+<p><strong>Both axes along $\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z$.</strong> The $z$-correlation of the state is $-\vec e_z\otimes\vec e_z$; projecting both factors on $\vec u$ picks</p>
+<p>$$
+\sum_{\imath}\epsilon_{\imath}u_{\imath}^{2}=(+1)(0.36)+(-1)(0)+(-1)(0.64)=-0.28,
+$$</p>
+<p>so</p>
+<p>$$
+p_{\varsigma_1\varsigma_2}=\tfrac14\bigl(1-\varsigma_1\varsigma_2(-0.28)\bigr):
+\quad p_{++}=p_{--}=0.32,\quad p_{+-}=p_{-+}=0.18 .
+$$</p>
+<p>The two weights sum to $2(0.32+0.18)=1$. <strong>The record of a tilted axis is neither the correlation nor the anti-correlation but a bias of $0.14$.</strong></p>
+<h2 id="checks">Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>expression</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bell idempotent</td>
+<td>$\tilde\Pi_\epsilon^{2}-\tilde\Pi_\epsilon$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Bell Hermitian, trace</td>
+<td>$\tilde\Pi_\epsilon^{*}-\tilde\Pi_\epsilon$, $\operatorname{tr}\tilde\Pi_\epsilon$</td>
+<td>$0,\ 1$</td>
+</tr>
+<tr>
+<td>weights along $\vec e_z$</td>
+<td>$(p_{++},p_{+-},p_{-+},p_{--})$</td>
+<td>$(0.5,0,0,0.5)$</td>
+</tr>
+<tr>
+<td>weights sum</td>
+<td>$\sum p$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>atoms orthogonal and complete</td>
+<td>$\tilde\Pi_\varsigma\tilde\Pi_{\varsigma'}$, $\sum\tilde\Pi_\varsigma$</td>
+<td>$0$, $e_t\otimes e_t$</td>
+</tr>
+<tr>
+<td>dephased state</td>
+<td>$(\Xi_{\vec e_z}\otimes\Xi_{\vec e_z})(\tilde\Pi_\epsilon)-\tfrac14(e_t\otimes e_t-\vec e_z\otimes\vec e_z)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>purity before, after</td>
+<td>$\operatorname{tr}\tilde\Pi_\epsilon^{2}$, $\operatorname{tr}\tilde\Pi_{\mathrm{dep}}^{2}$</td>
+<td>$1,\ 0.5$</td>
+</tr>
+<tr>
+<td>marginals equal</td>
+<td>$\operatorname{tr}_2\tilde\Pi_{\mathrm{dep}}-\operatorname{tr}_2\tilde\Pi_\epsilon$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>weights along $\vec e_x$</td>
+<td>$(p_{++},p_{+-},p_{-+},p_{--})$</td>
+<td>$(0,0.5,0.5,0)$</td>
+</tr>
+<tr>
+<td>weights along crossed axes</td>
+<td>all four</td>
+<td>$0.25$</td>
+</tr>
+<tr>
+<td>weights along $\vec u$ both factors</td>
+<td>$(p_{++},p_{+-},p_{-+},p_{--})$</td>
+<td>$(0.32,0.18,0.18,0.32)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The residuals are exact; the arithmetic was checked in the $4\times4$ representation $\vec e_{\imath}\otimes\vec e_{\jmath}\mapsto(-i\sigma_{\imath})\otimes(-i\sigma_{\jmath})$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The product context of two declared axes has four atoms $\tilde\Pi_{\varsigma_1}(\vec u_1)\otimes\tilde\Pi_{\varsigma_2}(\vec u_2)$: a Boolean algebra with $2^{2}=4$ minimal projections and a three-dimensional simplex of records.</li>
+<li>For the Bell idempotent $\epsilon=(+,-,-)$ and axes $\vec e_z,\vec e_z$ the record is $p_{++}=p_{--}=0.5$, $p_{+-}=p_{-+}=0$: an equal pair, one correlation.</li>
+<li>The product dephasing gives $\tfrac14(e_t\otimes e_t-\vec e_z\otimes\vec e_z)$, purity $1\to0.5$; it deletes the two transverse correlations $\vec e_x\otimes\vec e_x$ and $\vec e_y\otimes\vec e_y$ and keeps the $\vec e_z\otimes\vec e_z$ one.</li>
+<li>Both marginals are $\tfrac12e_t$ before and after: the pair's record is not in either factor.</li>
+<li>The same state along $\vec e_x,\vec e_x$ gives the anti-correlated record; along crossed axes the uniform one; along a tilted axis a biased one. The axes decide which correlation is a record.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_\epsilon$</td>
+<td>the Bell idempotent of sign pattern $(+,-,-)$</td>
+</tr>
+<tr>
+<td>$\vec u_1,\vec u_2$</td>
+<td>the two declared axes, one per factor</td>
+</tr>
+<tr>
+<td>$p_{\varsigma_1\varsigma_2}$</td>
+<td>$\operatorname{tr}\bigl[(\tilde\Pi_{\varsigma_1}\otimes\tilde\Pi_{\varsigma_2})\tilde\Pi_\epsilon\bigr]$</td>
+</tr>
+<tr>
+<td>$\Xi_{\vec u}$</td>
+<td>the one-factor dephasing; the product channel is $\Xi_{\vec u_1}\otimes\Xi_{\vec u_2}$</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}_2$</td>
+<td>the partial trace over the second factor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html">The Boolean Algebra of $n$ Declared Axes: The Record of $n$ Qubits</a></li>
+<li><a href="the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html">The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy</a></li>
+<li><a href="the-peirce-coordinates-of-a-state-the-record-on-the-diagonal-and-the-coherence-off-it.html">The Peirce Coordinates of a State: The Record on the Diagonal and the Coherence off It</a></li>
+<li><a href="worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html">One Qubit, One Chosen Axis</a>, for the one-factor weights, channel and commutator.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

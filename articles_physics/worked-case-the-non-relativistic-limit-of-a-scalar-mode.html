@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Non-Relativistic Limit of a Scalar Mode — Biquaternion Universe</title>
+  <meta name="description" content="This worked case takes one mode — a positive-frequency plane wave of fixed momentum — and takes the non-relativistic limit of it twice: by factoring the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-non-relativistic-limit-of-a-scalar-mode"><strong>Worked Case: The Non-Relativistic Limit of a Scalar Mode</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This worked case takes one mode — a positive-frequency plane wave of fixed momentum — and takes the non-relativistic limit of it twice: by factoring the rest phase in the mainstream equation $(\Box+M^{2})\xi=0$, and by factoring the corpus's rest-mass phase $f=e^{-2\pi i\nu_m r'_t}$ in $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$.</p>
+<p><strong>The answers, in one line each.</strong> The two routes give the identical equation, $i\partial_t\chi=-\frac{1}{2M}\nabla^{2}\chi$ in the mainstream's letters and $i\partial_{r'_t}\chi=-\frac{1}{4\pi\nu_m}\Delta_\Phi\chi$ in the corpus's, and the two are one equation because $2M=4\pi\nu_m$. The factoring is exact in both and approximate in neither. The approximation is made once, at the same place, and it is the same term: $\Omega^{2}$ dropped against $2\nu_m\Omega$, where $\Omega$ is the excess of the energy over the rest energy. The discarded term's size is $\Omega^{2}/(2\nu_m)$ in both, and it is exactly the gap between the exact energy and the Schrödinger energy, for every momentum.</p>
+<p><strong>What the article is not.</strong> It is not the non-quantum limit of the polar pair, which orders the quantum potential and separates two parameters (<a href="the-klein-gordon-equation-in-the-non-quantum-limit.html">The Klein–Gordon Equation in the Non-Quantum Limit</a>); that article's discarded term is the amplitude's curvature, which vanishes identically for a plane wave, and the truncation made here is the one that survives when the amplitude is constant. It is not a derivation of the Schrödinger equation from the algebra, since the algebra plays no role beyond carrying the phase. And it is not the spin-half limit, which produces the Pauli terms because the column has components for the boost to mix; the scalar has none, and its limit is the plain Schrödinger equation with no correction at all.</p>
+<h2 id="the-problem">The Problem</h2>
+<p><strong>The mode.</strong> A positive-frequency plane wave of momentum $p$ along $\vec e_z$, in the corpus's letters,</p>
+<p>$$
+\tilde\Xi=N\,e^{i2\pi\left(\nu_\Phi z-\nu_t'r'_t\right)}e_t,
+\qquad
+\nu_t'=\sqrt{\nu_\Phi^{2}+\nu_m^{2}},
+$$</p>
+<p>with the mass shell exact and no approximation in it. The non-relativistic regime is $\nu_\Phi\ll\nu_m$, which is to say that the mode's phase turns much faster in time at rest than it does in space, and that the excess of the temporal wave number over the mass is small against the mass.</p>
+<p><strong>The excess, defined once.</strong> Write</p>
+<p>$$
+E=\nu_t'=\nu_m+\Omega,
+\qquad
+\Omega=\sqrt{\nu_\Phi^{2}+\nu_m^{2}}-\nu_m&gt;0,
+$$</p>
+<p>so that $\Omega$ is the part of the energy that is not the rest energy. The limit's small parameter is $\Omega/\nu_m$, and §<em>The Parameter</em> identifies it with $\beta^{2}/2$ for a slow particle. The rest of this article is the statement that the mode's phase factors into a rest phase turning at $\nu_m$ and a residual phase turning at $\Omega$, and that the residual phase obeys a first-order equation in time.</p>
+<p><strong>Why a first-order equation can appear at all.</strong> The Klein–Gordon equation is second order in the time, and its two orders are the positive and the negative branch. Factoring the positive branch's rest phase removes one of them: the residual phase turns slowly, in one direction, and its second time derivative is small by the same parameter that makes the limit a limit. <strong>The limit is a statement about one branch and not about the equation</strong>, and a general solution still has both.</p>
+<p><strong>The numbers.</strong> The mass is $\nu_m=m=1$ throughout, so the two mass letters are interchangeable in what follows and the article writes $m$ where the number is meant. The momentum runs from $0.2$ to $1$, and the mode at $p=0.6$ has $E=\sqrt{1.36}=1.166190$; it is the row quoted in the text.</p>
+<h2 id="the-mainstream-solution">The Mainstream Solution</h2>
+<h3 id="the-factoring">The factoring</h3>
+<p>Substitute $\xi=e^{-iMt}\chi$ into the equation. The derivatives are</p>
+<p>$$
+\partial_t\xi=e^{-iMt}\left(\partial_t\chi-iM\chi\right),
+\qquad
+\partial_t^{2}\xi=e^{-iMt}\left(\partial_t^{2}\chi-2iM\partial_t\chi-M^{2}\chi\right),
+\qquad
+\nabla^{2}\xi=e^{-iMt}\nabla^{2}\chi,
+$$</p>
+<p>so</p>
+<p>$$
+\left(\Box+M^{2}\right)\xi=e^{-iMt}\left(\partial_t^{2}\chi-2iM\partial_t\chi-\nabla^{2}\chi\right),
+$$</p>
+<p>and the mass term has cancelled against the $M^{2}$ produced by the two time derivatives. <strong>The factoring is exact</strong>: the display is an identity for every $\chi$, and the exponential is invertible, so the equation for $\xi$ is equivalent to the bracket being zero.</p>
+<p>The bracket is not yet the Schrödinger equation. It is the exact equation for the residual phase,</p>
+<p>$$
+\boxed{\;\partial_t^{2}\chi-2iM\partial_t\chi-\nabla^{2}\chi=0\;},
+$$</p>
+<p>and it is the same second-order equation as before, written on a different field. Nothing has been approximated and nothing has been gained.</p>
+<h3 id="the-equation-for-the-residual-phase">The equation for the residual phase</h3>
+<p>For the mode, $\chi=\lvert N\rvert e^{i\left(kz-\Omega_{\mathrm{ang}}t\right)}$ with $k=2\pi\nu_\Phi$ and $\Omega_{\mathrm{ang}}=2\pi\Omega$, so $\partial_t\chi=-i\Omega_{\mathrm{ang}}\chi$, $\partial_t^{2}\chi=-\Omega_{\mathrm{ang}}^{2}\chi$, $\nabla^{2}\chi=-k^{2}\chi$, and the bracket is</p>
+<p>$$
+-\Omega_{\mathrm{ang}}^{2}-2M\Omega_{\mathrm{ang}}+k^{2}=0
+\qquad\Longleftrightarrow\qquad
+k^{2}=2M\Omega_{\mathrm{ang}}+\Omega_{\mathrm{ang}}^{2},
+$$</p>
+<p>which is the exact dispersion with the rest energy subtracted. <strong>The exact equation for $\chi$ is still second order, and the $\Omega_{\mathrm{ang}}^{2}$ is the whole difference between it and the first-order equation.</strong></p>
+<h3 id="the-one-approximation">The one approximation</h3>
+<p>Delete the second time derivative:</p>
+<p>$$
+-2iM\partial_t\chi-\nabla^{2}\chi=0
+\qquad\Longleftrightarrow\qquad
+\boxed{\;i\partial_t\chi=-\frac{1}{2M}\nabla^{2}\chi\;},
+$$</p>
+<p>the free Schrödinger equation. On the mode it reads $\Omega_{\mathrm{ang}}=k^{2}/(2M)$, which is the non-relativistic dispersion $\Omega=p^{2}/(2m)$ in the corpus's letters. <strong>One term has been dropped, it is the second derivative of the residual phase, and it is order $\Omega_{\mathrm{ang}}^{2}$ against the term that was kept, $2M\Omega_{\mathrm{ang}}$.</strong></p>
+<h3 id="the-size-of-the-discarded-term">The size of the discarded term</h3>
+<p>The ratio is</p>
+<p>$$
+\frac{\Omega_{\mathrm{ang}}^{2}}{2M\Omega_{\mathrm{ang}}}=\frac{\Omega_{\mathrm{ang}}}{2M}=\frac{\Omega}{2m}=\frac{p^{2}}{4m^{2}}+O\left(p^{4}\right),
+$$</p>
+<p>so the ratio is $u/4$ with $u=p^{2}/m^{2}=\gamma^{2}\beta^{2}$, and $u=\beta^{2}+O(\beta^{4})$. <strong>At $p=0.6$ and $m=1$ the exact ratio is $\Omega/(2m)=0.08310$</strong>, and the leading term $p^{2}/(4m^{2})=0.09$ is what the expansion gives; the gap the discarded term produces in the energy is computed exactly in §<em>The Numbers</em>.</p>
+<p>The gap has a closed form, and it is worth writing because it is the same in both routes. Since $p^{2}=\left(E-m\right)\left(E+m\right)=\Omega\left(\Omega+2m\right)$, the Schrödinger energy is</p>
+<p>$$
+m+\frac{p^{2}}{2m}=m+\Omega+\frac{\Omega^{2}}{2m}=E+\frac{\Omega^{2}}{2m},
+$$</p>
+<p>so the first-order dispersion overestimates the exact energy by exactly $\Omega^{2}/(2m)$, with no remainder. <strong>The discarded term is not a small correction to be estimated; it is the error, exactly.</strong> The next order, $E_{2}=m+\Omega_{S}-\Omega_{S}^{2}/(2m)$ with $\Omega_{S}=p^{2}/(2m)$, lands on the other side of the exact value, by $m\,u^{3}/16$ at leading order in $u=p^{2}/m^{2}$; §<em>The Numbers</em> prints both.</p>
+<h2 id="the-biquaternionic-solution">The Biquaternionic Solution</h2>
+<h3 id="the-rest-mass-phase">The rest-mass phase</h3>
+<p>The corpus's rest phase is</p>
+<p>$$
+f=e^{-i\theta_{\mathrm{rst}}},
+\qquad
+\theta_{\mathrm{rst}}=2\pi\nu_m r'_t,
+\qquad
+\frac{\partial f}{\partial r'_t}=-2\pi i\nu_m f,
+\qquad
+\frac{\partial^{2}f}{\partial r'^{\,2}_t}=-4\pi^{2}\nu_m^{2}f,
+$$</p>
+<p>and its angular frequency is $\omega_C=2\pi\nu_m=M$, the Compton clock. It is the same object as the mainstream's $e^{-iMt}$, and the identification is the dictionary's row $M=2\pi\nu_m$: <strong>the corpus writes the rest phase as an angle in turns and the mainstream as an angle in radians, and the two angles are equal.</strong></p>
+<h3 id="the-identity-for-the-factored-field">The identity for the factored field</h3>
+<p>Compose the corpus's box with $f\chi$. The two time derivatives produce three terms and the mass term cancels one:</p>
+<p>$$
+\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\left(f\chi\right)
+=f\left(-\frac{\partial^{2}}{\partial r'^{\,2}_t}+4\pi i\nu_m\frac{\partial}{\partial r'_t}+\Delta_\Phi\right)\chi ,
+$$</p>
+<p>with $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r'^{\,2}_t$. The display is one line of the product rule: the two time derivatives act on $f$ and produce $-4\pi^{2}\nu_m^{2}f\chi$ plus the two cross terms, and the mass term cancels the first of the three. It is the identity behind the boxed relation of <a href="the-free-klein-gordon-equation-in-biquaternionic-form.html">The Free Klein–Gordon Equation in Biquaternionic Form</a> §<em>The Non-Relativistic Limit</em>. <strong>It is exact for every $\chi$, and the factor $f$ is central and invertible</strong>, so dividing it out is a division and not an approximation: the corpus's rest phase is an element of the centre, the box is central, and the equivalence of the two equations is the equivalence of the two brackets.</p>
+<h3 id="the-same-equation-and-the-same-math73">The same equation, and the same $1/(2M)$</h3>
+<p>Delete the second derivative of the residual phase:</p>
+<p>$$
+4\pi i\nu_m\frac{\partial\chi}{\partial r'_t}+\Delta_\Phi\chi=0
+\qquad\Longleftrightarrow\qquad
+\boxed{\;i\frac{\partial\chi}{\partial r'_t}=-\frac{1}{4\pi\nu_m}\Delta_\Phi\chi\;},
+$$</p>
+<p>which is the mainstream's equation because $4\pi\nu_m=2M$ and $\Delta_\Phi=\nabla^{2}$; and the corpus's own article writes the same box. <strong>The two constants are one constant</strong>, and the coincidence is not a coincidence: the corpus's normalising constant $1/(4\pi\nu_m)$ is the mainstream's $1/(2M)$, exactly as the two currents' normalisations were one constant in §<em>The Equality</em> of the Klein–Gordon transition.</p>
+<p>On the mode, $\chi=\lvert N\rvert e^{i2\pi\left(\nu_\Phi z-\Omega r'_t\right)}$ gives $\partial_{r'_t}\chi=-2\pi i\Omega\chi$ and $\Delta_\Phi\chi=-4\pi^{2}\nu_\Phi^{2}\chi$, so the box reads</p>
+<p>$$
+8\pi^{2}\nu_m\Omega=4\pi^{2}\nu_\Phi^{2}
+\qquad\Longleftrightarrow\qquad
+\Omega=\frac{\nu_\Phi^{2}}{2\nu_m},
+$$</p>
+<p>the non-relativistic dispersion in the corpus's letters, and the same two numbers as the mainstream's $\Omega_{\mathrm{ang}}=k^{2}/(2M)$.</p>
+<h3 id="the-other-term-and-why-it-is-absent">The other term, and why it is absent</h3>
+<p>The corpus's polar article's amplitude equation carries a quantum potential $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}$, which is $O(\epsilon^{2})$ against the kinetic energy and $O(\delta^{2})$ against the rest energy. <strong>For a plane wave the amplitude is constant, so that term vanishes identically and the only truncation left is the kinetic one made above.</strong> That is why the present article and the non-quantum-limit article do not disagree about the same equation: they discard different terms, and for the mode treated here the other term is not merely small but zero.</p>
+<h2 id="the-two-answers-side-by-side">The Two Answers, Side by Side</h2>
+<h3 id="the-dictionary-at-each-step">The dictionary at each step</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>mainstream</th>
+<th>corpus</th>
+<th>relation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the rest phase</td>
+<td>$e^{-iMt}$</td>
+<td>$f=e^{-2\pi i\nu_m r'_t}$</td>
+<td>$M=2\pi\nu_m$</td>
+</tr>
+<tr>
+<td>the residual phase</td>
+<td>$\chi$, $\Omega_{\mathrm{ang}}=\omega-M$</td>
+<td>$\chi$, $\Omega=\nu_t'-\nu_m$</td>
+<td>$\Omega_{\mathrm{ang}}=2\pi\Omega$</td>
+</tr>
+<tr>
+<td>the exact bracket</td>
+<td>$\partial_t^{2}-2iM\partial_t-\nabla^{2}$</td>
+<td>$-\partial^{2}_{r'_t}+4\pi i\nu_m\partial_{r'_t}+\Delta_\Phi$</td>
+<td>the same after multiplying by $-1$</td>
+</tr>
+<tr>
+<td>the exact dispersion</td>
+<td>$k^{2}=2M\Omega_{\mathrm{ang}}+\Omega_{\mathrm{ang}}^{2}$</td>
+<td>$\nu_\Phi^{2}=2\nu_m\Omega+\Omega^{2}$</td>
+<td>the same, $2\pi$ on each letter</td>
+</tr>
+<tr>
+<td>the truncation</td>
+<td>$\partial_t^{2}\chi$ deleted</td>
+<td>$\partial^{2}_{r'_t}\chi$ deleted</td>
+<td>the same term</td>
+</tr>
+<tr>
+<td>the equation</td>
+<td>$i\partial_t\chi=-\frac{1}{2M}\nabla^{2}\chi$</td>
+<td>$i\partial_{r'_t}\chi=-\frac{1}{4\pi\nu_m}\Delta_\Phi\chi$</td>
+<td>the same, $2M=4\pi\nu_m$</td>
+</tr>
+<tr>
+<td>the error</td>
+<td>$\Omega_{\mathrm{ang}}^{2}/(2M)$</td>
+<td>$\Omega^{2}/(2m)$</td>
+<td>the same number</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The table is one step per row and the relation column is never an approximation.</strong> The two routes differ in the letters and in nothing else; the factoring is exact in both, the deleted term is the same derivative of the same function, and the error is the same number.</p>
+<h3 id="the-density">The density</h3>
+<p>The corpus's density for the factored field is not the density of $\chi$ alone. From the definition $\rho=\frac{i}{4\pi\nu_m}(\tilde\Xi^{*}\partial_{r'_t}\tilde\Xi-\tilde\Xi\partial_{r'_t}\tilde\Xi^{*})$ of §<em>The Current and the Density</em> of the Klein–Gordon transition, and with $\partial_{r'_t}f=-2\pi i\nu_m f$,</p>
+<p>$$
+\rho\left[f\chi\right]=\frac{i}{4\pi\nu_m}\left(\lvert f\rvert^{2}\left(\chi^{*}\partial_{r'_t}\chi-\chi\partial_{r'_t}\chi^{*}\right)-4\pi i\nu_m\lvert\chi\rvert^{2}\right)=\rho\left[\chi\right]+\lvert\chi\rvert^{2},
+$$</p>
+<p>and with $\rho[\chi]=\left(\Omega/\nu_m\right)\lvert\chi\rvert^{2}$ on the mode,</p>
+<p>$$
+\rho\left[f\chi\right]=\left(1+\frac{\Omega}{\nu_m}\right)\lvert\chi\rvert^{2}.
+$$</p>
+<p>The mainstream's is the same number,</p>
+<p>$$
+j_{0}=\frac{\omega}{M}\lvert\chi\rvert^{2}=\left(1+\frac{\Omega_{\mathrm{ang}}}{M}\right)\lvert\chi\rvert^{2}=\left(1+\frac{\Omega}{\nu_m}\right)\lvert\chi\rvert^{2},
+$$</p>
+<p>so the corpus's decomposition into the rest-mode density $\lvert\chi\rvert^{2}$ and the residual density $\rho[\chi]$ is the mainstream's single bracket read in two pieces. <strong>The rest phase contributes one unit of density per unit amplitude and nothing else</strong>; that is what a unit-modulus central factor does to the current, and it is the sense in which the rest phase is "the mass term in the density".</p>
+<p>At $p=0.6$ the factor is $1.166190$ in both formulations, and the mode's density is $1.166190\lvert N\rvert^{2}$ against the rest value $\lvert N\rvert^{2}$.</p>
+<h2 id="the-numbers">The Numbers</h2>
+<p>$m=1$, $\Omega=E-1$, and $E_{S}=1+p^{2}/2$ is the Schrödinger energy. The column $\Omega^{2}/(2m)$ is the discarded term's energy, and the last column is the residual of $E_{S}=E+\Omega^{2}/(2m)$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$p$</th>
+<th>$E$</th>
+<th>$E_{S}$</th>
+<th>$E_{2}$</th>
+<th>$\left(E_{S}-E\right)/E$</th>
+<th>$\left(E_{2}-E\right)/E$</th>
+<th>$\Omega$</th>
+<th>$\Omega^{2}/(2m)$</th>
+<th>residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.2$</td>
+<td>$1.019803903$</td>
+<td>$1.02$</td>
+<td>$1.0198$</td>
+<td>$1.923\times10^{-4}$</td>
+<td>$-3.827\times10^{-6}$</td>
+<td>$0.0198039$</td>
+<td>$0.0001961$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$0.4$</td>
+<td>$1.077032961$</td>
+<td>$1.08$</td>
+<td>$1.0768$</td>
+<td>$2.755\times10^{-3}$</td>
+<td>$-2.163\times10^{-4}$</td>
+<td>$0.0770330$</td>
+<td>$0.0029670$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$0.6$</td>
+<td>$1.166190379$</td>
+<td>$1.18$</td>
+<td>$1.1638$</td>
+<td>$1.184\times10^{-2}$</td>
+<td>$-2.050\times10^{-3}$</td>
+<td>$0.1661904$</td>
+<td>$0.0138096$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$0.8$</td>
+<td>$1.280624847$</td>
+<td>$1.32$</td>
+<td>$1.2688$</td>
+<td>$3.075\times10^{-2}$</td>
+<td>$-9.234\times10^{-3}$</td>
+<td>$0.2806248$</td>
+<td>$0.0393752$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$1.0$</td>
+<td>$1.414213562$</td>
+<td>$1.5$</td>
+<td>$1.375$</td>
+<td>$6.066\times10^{-2}$</td>
+<td>$-2.773\times10^{-2}$</td>
+<td>$0.4142136$</td>
+<td>$0.0857864$</td>
+<td>$-2.2\times10^{-16}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The lessons of the table, one line each. The Schrödinger energy is always above the exact one, because the discarded term is positive. The excess is exactly $\Omega^{2}/(2m)$, not approximately, and the residual column is zero to machine precision — the identity $E_{S}=E+\Omega^{2}/(2m)$ follows from $p^{2}=\Omega\left(\Omega+2m\right)$ and holds for every $p$ and $m$. The next order, $E_{2}=m+\Omega_{S}-\Omega_{S}^{2}/(2m)$, lands on the other side: at $p=0.6$ the overshoot $0.01381$ becomes an undershoot $0.00239$. The two errors differ by the factor $0.173$, against the $u/2=0.18$ that the leading terms $m\,u^{2}/8$ and $m\,u^{3}/16$ predict — the agreement one can expect of a leading order at $u=0.36$.</p>
+<h2 id="what-the-rest-phase-is-and-is-not">What the Rest Phase Is and Is Not</h2>
+<p><strong>It is a phase.</strong> $f$ has unit modulus, so it changes no density by itself and no flux; its whole effect on the current is the one unit of density printed above, and that unit is the $M^{2}$ the mass term contributes to the energy. In the algebra it is a central element of unit norm and it commutes with everything, which is the algebraic statement that the rest phase is unobservable in any central quantity.</p>
+<p><strong>It is not a motion.</strong> The rest phase turns at the Compton frequency and it does not move anything: a scalar has no velocity operator whose expectation could oscillate, and $f$ multiplies the whole field by one number. The spin-half case is where a rest phase and a negative branch beat against each other and produce a trembling of a bilinear (<a href="worked-case-the-velocity-of-a-dirac-electron.html">The Velocity of a Dirac Electron</a>); for the scalar the same beating shows as an oscillation of the <em>density</em> and, for a state that moves, of the flux — the two-branch interference, its flux share proportional to $\vec\nu_\Phi$ — and what it does not show is a spin: there is no polarisation to precess, no chiral pair to trade amplitude, and no matrix element for a rest phase to multiply. <strong>The difference from <em>A Boosted Spin-Half State</em> is the missing spin and not a missing interference.</strong> <strong>The rest phase of the scalar is a clock and not a motion</strong>, and that is why the non-relativistic limit of the scalar is the Schrödinger equation with nothing added.</p>
+<p><strong>It is where the mass enters twice.</strong> The mass sets the phase's rate, $2\pi\nu_m$, and it sets the coefficient of the kinetic term, $1/(2M)=1/(4\pi\nu_m)$. The two are one number and they appear in the two places a mass appears in the non-relativistic limit: as the rest energy that is removed, and as the inertia that remains.</p>
+<h2 id="the-parameter">The Parameter</h2>
+<p><strong>The limit's parameter is $u=p^{2}/m^{2}=\gamma^{2}\beta^{2}$, which is $\beta^{2}$ to leading order.</strong> The discarded term is $\Omega^{2}$ against $2m\Omega$, so the ratio is $\Omega/(2m)=u/4+O(u^{2})$, and the error in the energy is $\Omega^{2}/(2m)$ against $m$, which is $u^{2}/8$ at leading order. The two powers are worth separating: the equation is correct to first order in $u$ and the energy to second, because the error in the equation is quadratic in the momentum and the energy is the momentum squared over the mass.</p>
+<p><strong>This is not the one-particle parameter.</strong> The non-quantum-limit article separates $\epsilon$, the amplitude's gradient over the phase's, from $\delta$, the Compton length over the length on which the amplitude varies, and proves that neither implies the other. For a plane wave $\epsilon=0$ and $\delta=0$, so both of that article's criteria are satisfied trivially and the only parameter left is $u$. <strong>The three parameters are independent and this article uses the third</strong>, which is why its result is the Schrödinger equation and not the ordered polar pair.</p>
+<h2 id="checks">Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>sample</th>
+<th>residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\left(f\chi\right)=f\left(-\partial^{2}_{r'_t}+4\pi i\nu_m\partial_{r'_t}+\Delta_\Phi\right)\chi$</td>
+<td>$100$ modes, $\nu_m\in(0.3,2.3)$, $\nu_\Phi\in(0,1.5)$, $\Omega$ off shell</td>
+<td>$1.1\times10^{-13}$</td>
+</tr>
+<tr>
+<td>$\partial^{2}_{r'_t}\chi$ against $-\left(2\pi\Omega\right)^{2}\chi$</td>
+<td>the same $100$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the truncated equation at $\Omega=\nu_\Phi^{2}/(2\nu_m)$</td>
+<td>the same $100$</td>
+<td>$2.1\times10^{-14}$</td>
+</tr>
+<tr>
+<td>$i\partial_t\chi$ against $-\frac{1}{2M}\nabla^{2}\chi$, mainstream</td>
+<td>$p=0.2,0.6,1.0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$2M$ against $4\pi\nu_m$</td>
+<td>$M=2\pi\nu_m$ at $10$ masses</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\nu_\Phi^{2}-2\nu_m\Omega-\Omega^{2}$</td>
+<td>$100$ modes</td>
+<td>$\le1.7\times10^{-15}$</td>
+</tr>
+<tr>
+<td>$E_{S}-E-\Omega^{2}/(2m)$</td>
+<td>the five rows of §<em>The Numbers</em></td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\rho\left[f\chi\right]-j_{0}$</td>
+<td>$p=0.6$, $\lvert N\rvert=1$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\Omega_{\mathrm{ang}}/M-\Omega/\nu_m$</td>
+<td>the same five rows</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row is the one identity that could fail and does not: it was checked symbolically for every mode by comparing the two sides' action on $e^{i2\pi\left(\nu_\Phi z-\Omega r'_t\right)}$ and then on $100$ random modes, with the residual at the round-off of double precision. The exact zeros are rows where both sides are the same expression after $2M=4\pi\nu_m$ and $\nu_t'=\nu_m+\Omega$.</p>
+<h2 id="summary">Summary</h2>
+<p>One positive-frequency plane wave of fixed momentum is taken to the non-relativistic limit twice — by factoring the rest phase $e^{-iMt}$ in the mainstream equation $(\Box+M^{2})\xi=0$ and the corpus's rest-mass phase $f=e^{-2\pi i\nu_m r'_t}$ in $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$. The two routes give the identical equation, $i\partial_t\chi=-\frac{1}{2M}\nabla^{2}\chi$ and $i\partial_{r'_t}\chi=-\frac{1}{4\pi\nu_m}\Delta_\Phi\chi$, because $2M=4\pi\nu_m$. The factoring is exact in both; the approximation is made once, at the same place and on the same term, $\Omega^{2}$ dropped against $2\nu_m\Omega$, where $\Omega$ is the excess of the energy over the rest energy. The discarded term's size $\Omega^{2}/(2\nu_m)$ is the gap between the exact and the Schrödinger energy at every momentum. The scalar limit is the plain Schrödinger equation, with no spin correction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi=e^{-iMt}\chi$</td>
+<td>the mainstream field, written with a lowercase phi there, factored into rest phase and residual phase</td>
+</tr>
+<tr>
+<td>$M$</td>
+<td>the mainstream mass, $2\pi\nu_m$</td>
+</tr>
+<tr>
+<td>$\Omega_{\mathrm{ang}}$</td>
+<td>$\omega-M$, the mainstream's excess energy</td>
+</tr>
+<tr>
+<td>$f=e^{-2\pi i\nu_m r'_t}$</td>
+<td>the corpus's rest-mass phase, central, unit modulus, invertible</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{rst}}$</td>
+<td>$2\pi\nu_m r'_t$, the rest angle; its rate is $\omega_C=2\pi\nu_m=M$</td>
+</tr>
+<tr>
+<td>$\Omega$</td>
+<td>$\nu_t'-\nu_m=E-m$, the excess energy in the corpus's letters</td>
+</tr>
+<tr>
+<td>$\chi$</td>
+<td>the residual field; $\lvert N\rvert e^{i\left(kz-\Omega_{\mathrm{ang}}t\right)}$ in the mainstream and $\lvert N\rvert e^{i2\pi\left(\nu_\Phi z-\Omega r'_t\right)}$ in the corpus</td>
+</tr>
+<tr>
+<td>$\nu_m=m$</td>
+<td>the mass wave number; $\nu_m=1$ in the numbers</td>
+</tr>
+<tr>
+<td>$\beta$, $u$</td>
+<td>$p/E$ and the limit's parameter $u=p^{2}/m^{2}=\gamma^{2}\beta^{2}$, with $u=\beta^{2}+O(\beta^{4})$</td>
+</tr>
+<tr>
+<td>$\epsilon$, $\delta$</td>
+<td>the semiclassical and one-particle parameters of the non-quantum limit; both vanish for a plane wave</td>
+</tr>
+<tr>
+<td>$\rho[f\chi]$</td>
+<td>$\rho[\chi]+\lvert\chi\rvert^{2}$, the density of the factored field</td>
+</tr>
+<tr>
+<td>$E_{S}$, $E_{2}$</td>
+<td>$m+p^{2}/(2m)$ and $m+\Omega_{S}-\Omega_{S}^{2}/(2m)$, the first and second orders of the dispersion</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>
+<p><a href="the-klein-gordon-transition-from-the-complex-scalar-equation-to-the-central-biquaternionic-field.html">The Klein–Gordon Transition: From the Complex Scalar Equation to the Central Biquaternionic Field</a>, for the dictionary and the operator identity that this article factors.</p>
+</li>
+<li>
+<p><a href="the-free-klein-gordon-equation-in-biquaternionic-form.html">The Free Klein–Gordon Equation in Biquaternionic Form</a>, §<em>The Non-Relativistic Limit</em>, for the identity on the factored field and the box on $\chi$.</p>
+</li>
+<li>
+<p><a href="the-klein-gordon-equation-in-the-non-quantum-limit.html">The Klein–Gordon Equation in the Non-Quantum Limit</a>, for the ordering of the polar pair and the two parameters that this article does not use.</p>
+</li>
+<li>
+<p><a href="the-klein-gordon-equation-in-biquaternionic-polar-variables.html">The Klein–Gordon Equation in Biquaternionic Polar Variables</a>, for the amplitude–phase split and the quantum potential that vanishes for a plane wave.</p>
+</li>
+<li>
+<p><a href="the-three-wavenumbers-of-a-particle.html">The Three Wavenumbers of a Particle</a>, for the Compton clock $\omega_C=2\pi\nu_m$ that the rest phase turns at.</p>
+</li>
+<li>
+<p><a href="worked-case-the-velocity-of-a-dirac-electron.html">The Velocity of a Dirac Electron</a>, for the rest phase that does beat against a negative branch, and for the trembling that a scalar does not have.</p>
+</li>
+<li>
+<p><a href="physics-units-and-the-original-planck-units.html">Physics Units and the Original Planck Units</a>, for the turn that separates $M$ from $\nu_m$ and $\omega$ from $\nu_t'$.</p>
+</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac Transition: From the Gamma Matrices to the Free Biquaternionic Equation — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dirac-transition-from-the-gamma-matrices-to-the-free-biquaternionic-equation"><strong>The Dirac Transition: From the Gamma Matrices to the Free Biquaternionic Equation</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<p>This article does one thing: it takes the Dirac equation in the form every textbook prints, with the four gamma matrices acting on a four-component column, and it walks, step by step, to the equation the physics series carries as its definition, the chiral pair</p>
+<p>$$
+\tilde\nabla_\Phi\tilde\Xi_{R} = 2\pi\nu_m\,\tilde\Xi_{L},
+\qquad
+(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L} = 2\pi\nu_m\,\tilde\Xi_{R},
+$$</p>
+<p>stated once for all in <em>The Free Dirac Equation in Biquaternionic Form</em>. The gamma symbol is used freely below, because the subject of the article is the passage from the gamma display and not the display itself; the physics articles of the series write the equation without it, for the reasons collected in <em>The AXF Matrices: Axis-Free, Integer Entries</em>, §<em>Why the Pauli and the Gamma Displays Are Refused</em>.</p>
+<p><strong>What the article claims.</strong> Three things, and the third is the one worth reading.</p>
+<p>First, the five objects of the matrix formulation — the four gammas and $\gamma_5$ — are, under the dictionary of <em>Matrix Representations Conventions</em>, five basis operators of the biquaternion algebra: each is a product of a left multiplication and a right multiplication by a unit, and the anticommutation relations are computed from the multiplication of the algebra and are not imposed. This part is exact and is verified numerically below to machine precision. <strong>The sign of the left action.</strong> A left multiplier is an element of the algebra, and the algebra covers the rotation group twice: the rotor that returns a frame after a full turn is $-e_t$ on a field multiplied on the left, $\tilde u(\theta+2\pi)=-\tilde u(\theta)$, so the frame returns after $2\pi$ and the field after $4\pi$. The sign is the double cover, a property of the carrier and not of this equation (<em>The Classical Origin of $g-2$ in Biquaternionic Form</em>, §<em>The Algebraic Factor Two</em>).</p>
+<p>Second, the momentum contraction of the gamma equation, $\not p=\gamma_0E-\sum_{\imath}p_{\imath}\gamma_{\imath}$, is a single two-sided operator $\mathcal D$ on the algebra. Splitting the field by <em>value</em> turns $\not p\,\psi=m\psi$ into a pair of equations on the two values, with the mass, which is central, as the coefficient that relates them. This is the Dirac equation written on elements, and its solution space for one on-shell momentum is two complex dimensional, exactly as the four-component column has.</p>
+<p>Third, the free equation is <em>not</em> a term-by-term substitution on that same field. It is the <strong>factorised</strong> form: the second-order Klein–Gordon equation $\Box_\Phi\tilde\Xi=4\pi^2\nu_m^2\tilde\Xi$ written as two first-order lines, in which the second component is defined as the gradient of the first. The operator that appears is the gradient $\tilde\nabla_\Phi$, which acts by left multiplication, and the two Weyl operators of the chiral gamma basis are exactly the two halves of that gradient, read off on a minimal left ideal. The passage from the value pair to the free pair is therefore a passage from "one element, two values, coupled by the mass" to "one element, its gradient, and the Klein–Gordon factorisation", and the price of the passage is stated in §<em>The Solution Count</em>: on the whole algebra the free pair has twice the solutions of the gamma equation, and it reproduces the gamma equation's solution space only when the field is confined to a minimal left ideal, which is the closure the physics series uses.</p>
+<p><strong>What the article does not claim.</strong> It does not value the mass, does not add a prediction, and does not identify the biquaternion equation with Kravchenko's or Daviau's two-sided equations; those are placed against it in <em>The Daviau Map and the Space Clifford Formulation of the Dirac Equation</em>. It fixes no representation of the gammas beyond the one the alphabet of physics uses, and it never mixes the display of the arrays with the algebra of the operators.</p>
+<p>The order is the order of the derivation. §<em>The Mainstream Equation</em> states the gamma equation and its chiral reduction. §<em>Two Splits of the Four Components</em> fixes the algebra and the two ways of cutting four complex numbers into two and two. §<em>The Gammas as Basis Operators</em> is the dictionary and its anticommutators. §<em>The Momentum Contraction</em> is $\not p\mapsto\mathcal D$ and the value pair. §<em>The Weyl Factorisation</em> is the gradient, its symbol, and the free pair. §<em>The Transition, Step by Step</em> is the recipe, numbered. §<em>The Solution Count</em> is the counting that separates the three readings. §<em>What the Transition Does and Does Not Prove</em> closes the argument, and §<em>Checks</em> prints the residuals.</p>
+<h2 id="the-mainstream-equation">The Mainstream Equation</h2>
+<h3 id="the-setting">The Setting</h3>
+<p><strong>Quoted mainstream chart.</strong> The gamma equation is quoted first on Minkowski space of signature $(+,-,-,-)$, with coordinate chart $x_{\mu}=(t,x,y,z)$ and metric $\eta_{\mu\nu}=\operatorname{diag}(1,-1,-1,-1)$; this is the textbook comparison, not a corpus carrier. Units have $c=1$ and the action quantum equal to one; the corpus keeps instead a time that is a length and a mass that is a wave number, and §<em>The Momentum Contraction</em> carries the bookkeeping between the two and replaces the chart by the material algebra element.</p>
+<p><strong>The Clifford relation.</strong> Four matrices $\gamma_{0},\gamma_{1},\gamma_{2},\gamma_{3}$ satisfy</p>
+<p>$$
+\{\gamma_{\mu},\gamma_{\nu}\}=\gamma_{\mu}\gamma_{\nu}+\gamma_{\nu}\gamma_{\mu}=2(\eta^{-1})_{\mu\nu}I_4 .
+$$</p>
+<p>They generate the Clifford algebra $\mathrm{Cl}_{1,3}(\mathbb C)\cong M_4(\mathbb C)$, of complex dimension $16$. The relation fixes the squares, $(\gamma_{0})^2=+I_4$ and $(\gamma_{\imath})^2=-I_4$, and makes distinct gammas anticommute; it does not fix the matrices, only their algebra, and the freedom left is the change of spinor basis.</p>
+<p><strong>The equation.</strong> For a field $\psi$ of mass $m$,</p>
+<p>$$
+\boxed{\;(i\gamma_{\mu}\partial_\mu-m)\psi=0\;}
+$$</p>
+<p>with $\psi$ a column of four complex numbers. The operator $i\gamma_{\mu}\partial_\mu$ is first order and, squared, gives $-(\eta^{-1})_{\mu\nu}\partial_\mu\partial_\nu=-\Box$ on shell, so the equation implies the Klein–Gordon equation $(\Box+m^2)\psi=0$ component by component. Dirac's requirement — first order in the derivatives and squaring to the wave operator — is the requirement that the coefficients be a Clifford set, and that is the whole reason the four gammas exist.</p>
+<h3 id="the-chiral-basis">The Chiral Basis</h3>
+<p>A basis of the spinor space is a choice, and one choice makes the structure visible. In the <strong>chiral</strong> (or Weyl) basis the four gammas and the fifth matrix are</p>
+<p>$$
+\gamma_{0}=\begin{pmatrix}0&amp;I_2\\I_2&amp;0\end{pmatrix},\qquad
+\gamma_{\imath}=\begin{pmatrix}0&amp;\sigma_{\imath}\\-\sigma_{\imath}&amp;0\end{pmatrix},\qquad
+\gamma_5=i\gamma_{0}\gamma_{1}\gamma_{2}\gamma_{3}=\begin{pmatrix}-I_2&amp;0\\0&amp;I_2\end{pmatrix},
+$$</p>
+<p>with $\sigma_{\imath}$ the three Pauli matrices. The basis is the one in which $\gamma_5$ is diagonal: its upper two entries, where $\gamma_5=-1$, are the left-handed components, and its lower two, where $\gamma_5=+1$, the right-handed ones. Write the column in the two blocks,</p>
+<p>$$
+\psi=\begin{pmatrix}\xi\\ \chi\end{pmatrix},
+\qquad
+\xi=\psi_L\ \text{(upper)},\quad \chi=\psi_R\ \text{(lower)} .
+$$</p>
+<p>The right-handed block is written $\chi$ and not $\eta$, because $\eta$ is the metric of §<em>The Setting</em> and the two in one display are a needless collision.</p>
+<p><strong>Written out.</strong> The five arrays in full, entry by entry:</p>
+<p>$$
+\gamma_0=\begin{pmatrix}0&amp;0&amp;1&amp;0\\0&amp;0&amp;0&amp;1\\1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\end{pmatrix},
+\qquad
+\gamma_1=\begin{pmatrix}0&amp;0&amp;0&amp;1\\0&amp;0&amp;1&amp;0\\0&amp;-1&amp;0&amp;0\\-1&amp;0&amp;0&amp;0\end{pmatrix},
+\qquad
+\gamma_2=\begin{pmatrix}0&amp;0&amp;0&amp;-i\\0&amp;0&amp;i&amp;0\\0&amp;i&amp;0&amp;0\\-i&amp;0&amp;0&amp;0\end{pmatrix},
+$$</p>
+<p>$$
+\gamma_3=\begin{pmatrix}0&amp;0&amp;1&amp;0\\0&amp;0&amp;0&amp;-1\\-1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\end{pmatrix},
+\qquad
+\gamma_5=\begin{pmatrix}-1&amp;0&amp;0&amp;0\\0&amp;-1&amp;0&amp;0\\0&amp;0&amp;1&amp;0\\0&amp;0&amp;0&amp;1\end{pmatrix}.
+$$</p>
+<p>Every entry is $0$ or $\pm1$ except the four $\pm i$ of $\gamma_2$, and the two off-diagonal blocks of each array are the only nonzero ones: $\gamma_0$ and $\gamma_{\imath}$ are of the form $\begin{pmatrix}0&amp;A\\B&amp;0\end{pmatrix}$, which is at once the reason the equation splits into two lines and the reason each line is a $2\times2$ equation. The Dirac (standard) basis, in which $\gamma_0$ is diagonal, is a change of spinor basis and leaves every statement below untouched; it is displayed against this one in <em>Worked Examples of the Mainstream Dirac Equation</em>.</p>
+<p><strong>The two Weyl equations.</strong> Substituting the arrays and collecting the two blocks gives</p>
+<p>$$
+i(\partial_t+\vec\sigma\cdot\nabla)\,\chi=m\,\xi,
+\qquad
+i(\partial_t-\vec\sigma\cdot\nabla)\,\xi=m\,\chi .
+$$</p>
+<p>the two lines that replace the single gamma equation. Their operators are the <strong>Weyl operators</strong></p>
+<p>$$
+D_+:=i(\partial_t+\vec\sigma\cdot\nabla),
+\qquad
+D_-:=i(\partial_t-\vec\sigma\cdot\nabla).
+$$</p>
+<p>Each is first order and each squares to the wave operator, $D_+D_-=\partial_t^2-\nabla^2=\Box$, so the two lines together imply the Klein–Gordon equation for either block.</p>
+<p><strong>The multiplication that produces them, in full.</strong> With $\vec\sigma\cdot\nabla=\sum_{\imath}\sigma_{\imath}\partial_{\imath}$,</p>
+<p>$$
+\gamma_{\mu}\partial_\mu
+=\begin{pmatrix}0&amp;I_2\\I_2&amp;0\end{pmatrix}\partial_t
++\begin{pmatrix}0&amp;\vec\sigma\cdot\nabla\\-\vec\sigma\cdot\nabla&amp;0\end{pmatrix}
+=\begin{pmatrix}0&amp;\partial_t+\vec\sigma\cdot\nabla\\ \partial_t-\vec\sigma\cdot\nabla&amp;0\end{pmatrix},
+$$</p>
+<p>so that $(i\gamma_{\mu}\partial_\mu-m)\psi=0$ acting on $\psi=(\xi,\chi)$ is the two lines</p>
+<p>$$
+i\bigl(\partial_t+\vec\sigma\cdot\nabla\bigr)\chi-m\,\xi=0,
+\qquad
+i\bigl(\partial_t-\vec\sigma\cdot\nabla\bigr)\xi-m\,\chi=0,
+$$</p>
+<p>the first multiplying the <em>lower</em> block and the second the upper. Nothing beyond the block structure of the arrays is used: the upper-left and lower-right blocks of every gamma vanish, which is why the two lines close on $\chi$ and $\xi$ respectively, and the mass is the only term outside the operator. This is the content the gamma equation carries in the chiral basis: two one-sided equations, each on a two-component spinor, tied by the mass.</p>
+<p><strong>What the mass does.</strong> At $m=0$ the two lines decouple, and $\xi$ and $\chi$ propagate independently — the two Weyl fermions. At $m\neq0$ each line feeds the other: $D_+\chi$ is a multiple of $\xi$ and $D_-\xi$ a multiple of $\chi$, so the mass is the sole term that pairs the two blocks. Every fact below is a translation of this one.</p>
+<p><strong>The mass shell.</strong> On a plane wave with momentum element $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$ the derivatives give $\partial_t\to-iE$ and $\nabla\to i\vec p$, so the Weyl symbols are $D_+\to E-\vec p\cdot\vec\sigma$ and $D_-\to E+\vec p\cdot\vec\sigma$. The two lines are consistent only when the product of the symbols is $m^2$, that is $E^2-\vec p^{\,2}=m^2$: the mass shell is the compatibility condition of the two Weyl equations, and it is the same condition the gamma equation gives.</p>
+<h2 id="two-splits-of-the-four-components">Two Splits of the Four Components</h2>
+<p>The column $\psi$ has four complex entries. The algebra supplies two different ways to cut four into two and two, and the whole difficulty of the transition is that the gamma equation uses one and the free equation is built on the other.</p>
+<h3 id="the-algebra-and-the-column">The Algebra and the Column</h3>
+<p><strong>The algebra.</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ has the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ over $\mathbb C$, with $e_t$ the identity, $\vec e_{\imath}^{\,2}=-e_t$, $\vec e_x\vec e_y=\vec e_z$ cyclic, and $i$ central with $i^2=-1$. An element is $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with four complex coefficients. The conjugation $\natural$ fixes $e_t$, negates the three $\vec e_{\imath}$, and is a $\mathbb C$-linear anti-automorphism of square one; the coefficient bar conjugates the four complex numbers and leaves the units. The two are different maps and neither is the other (<em>Algebra and Element Conventions</em>, §<em>The Conjugations</em>).</p>
+<p><strong>The count.</strong> An element of $\mathbb B$ carries four complex numbers, and the column of the matrix formulation carries four complex numbers. The counts agree; the objects do not. There the four numbers are entries of a column that a matrix multiplies from outside; here they are the coefficients of one element that the algebra multiplies from within. The identification of the column with the element is a <em>display</em>: it names a basis of $\mathbb B$ and reads the four entries as the four coefficients.</p>
+<p><strong>The two regular matrices.</strong> Multiplication by an element is a linear map of $\mathbb B$ to itself. Write</p>
+<p>$$
+L_{\tilde Q}\tilde X=\tilde Q\tilde X,
+\qquad
+R_{\tilde Q}\tilde X=\tilde X\tilde Q,
+$$</p>
+<p>for left and right multiplication. In the four-dimensional coefficient basis each is a $4\times4$ complex matrix, and the pair $(L,R)$ is a faithful representation of the algebra on its own carrier. Every operator of the transition lives in the algebra they generate, which is $M_4(\mathbb C)$ (<em>Matrix Representations Conventions</em>, §<em>The Two Regular Representations</em>).</p>
+<h3 id="the-value-split">The Value Split</h3>
+<p><strong>The test.</strong> One multiplication fixes a <em>value</em> for every element:</p>
+<p>$$
+\tilde X\vec e_z=-i\tilde X\ \Longrightarrow\ \tilde X\text{ has value }L,
+\qquad
+\tilde X\vec e_z=+i\tilde X\ \Longrightarrow\ \tilde X\text{ has value }R .
+$$</p>
+<p>The test is made with the frame's third direction $\vec e_z$ and returns one of two letters. An element that is neither satisfies the equation with a general right multiplier and is the sum of one part of each; the two values are of two complex dimensions each, and the field is their sum. Nothing is chosen to make the test: the frame supplies $\vec e_z$ and the element supplies the letter.</p>
+<p><strong>The two ideals.</strong> The value $L$ is the minimal left ideal $S_+=\mathbb B\tilde\Pi_{\mathrm{id},++}$ and the value $R$ is $S_-=\mathbb B\tilde\Pi_{\mathrm{id},--}$, with $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$ the two idempotents of the frame. Each is closed under left multiplication by an arbitrary element, which is what a carrier of a left-multiplying operator must be (<em>The Spin-Half Spaces</em>). So the value split <em>is</em> the ideal split: the two values are the two minimal left ideals, and the whole algebra is their direct sum.</p>
+<p><strong>The arithmetic of the value.</strong> Three rules follow from the test and are the whole calculus the equation needs. A product takes the value of its right factor, $(\tilde X\tilde Y)\vec e_z=\tilde X(\tilde Y\vec e_z)$. Left multiplication keeps the value, because it acts before the test. Right multiplication keeps the value for $e_t$ and $\vec e_z$, reverses it for $\vec e_x$ and $\vec e_y$, and returns no value for a general element. Each is one line of multiplication of units (<em>The Free Dirac Equation in Biquaternionic Form</em>, §<em>The Value Is a Rule</em>).</p>
+<p><strong>What this says about left multipliers.</strong> The gradient multiplies on the left, so it keeps the value: no left multiplication carries $L$ into $R$. This is the single most consequential fact of the transition. The gamma operator of the mainstream equation does carry $L$ into $R$ — that is what a Dirac mass does — and the free equation's gradient does not. The passage between the two is exactly the passage between the split the gamma equation uses and the split the gradient respects, and it is why the free pair cannot be a substitution on the same field.</p>
+<h2 id="the-gammas-as-basis-operators">The Gammas as Basis Operators</h2>
+<h3 id="the-dictionary">The Dictionary</h3>
+<p>The corpus's dictionary sends each gamma to a basis operator, a product $L_aR_b$ of one left and one right multiplication by a unit. In the axis-free spelling (<em>Matrix Representations Conventions</em>, §<em>The Rule on Pauli and Gamma Matrices</em>) it is</p>
+<p>$$
+\gamma_0=iL_{e_t}R_{\vec e_x}=iR_{\vec e_x},
+\qquad
+\gamma_{\imath}=iL_{\vec e_{\imath}}R_{\vec e_y},
+\qquad
+\gamma_5=-iR_{\vec e_z}.
+$$</p>
+<p>Three points fix it, and each is forced. The time gamma must square to $+I$, and $iR_{\vec e_x}$ does, because $R_{\vec e_x}^{\,2}=R_{\vec e_x^{\,2}}=R_{-e_t}=-I$ and $i^2=-1$ give $+I$. The spatial gammas must square to $-I$, and each $iL_{\vec e_{\imath}}R_{\vec e_y}$ does, because the two unit-squares contribute $(-e_t)(-e_t)=+e_t$ and the $i^2$ contributes $-1$. The fifth must be the chirality, and $-iR_{\vec e_z}$ acts as $-1$ on value $L$ and $+1$ on value $R$, which is the grading.</p>
+<p><strong>The dictionary, printed.</strong> Computed from the products of units, the Peirce array of $\gamma_0$ is the $\gamma_0$ display of §<em>The Chiral Basis</em>, that of $\gamma_1$ is its $\gamma_1$, and so on through $\gamma_5$: the five arrays are equal entry by entry, with residual zero on all five (§<em>Checks</em>). So the sentence that follows is an equality of computed objects and not an analogy; and one product is worth recording because it recurs in every Lorentz transformation of the column,</p>
+<p>$$
+\gamma_0\gamma_3=\bigl(iR_{\vec e_x}\bigr)\bigl(iL_{\vec e_z}R_{\vec e_y}\bigr)
+=-L_{\vec e_z}R_{\vec e_y\vec e_x}=+L_{\vec e_z}R_{\vec e_z},
+$$</p>
+<p>using $R_aR_b=R_{ba}$ and $\vec e_y\vec e_x=-\vec e_z$. It is the two-sided multiplication $\tilde X\mapsto\vec e_z\tilde X\vec e_z$, a pure tensor with one left and one right factor, and its array is $\mathrm{diag}(-\sigma_3,\sigma_3)$.</p>
+<p>Under the dictionary the four-component column is the coefficient column of the element in the Peirce display, and the arrays the textbooks print — $\gamma_0=\sigma_1\otimes I_2$, $\gamma_{\imath}=i\sigma_2\otimes\sigma_{\imath}$, $\gamma_5=-\sigma_3\otimes I_2$ — are the Peirce arrays of these five operators. The axis-free arrays are the conjugates of the Peirce arrays by the change of frame $C_{\Pi}$; the five operators are one set and the two families of arrays are one display each, and a statement about an array is a statement about a display (<em>Matrix Representations Conventions</em>, §<em>The Bridge to the $4\times4$ Displays</em>).</p>
+<h3 id="the-anticommutators-computed">The Anticommutators, Computed</h3>
+<p>The anticommutation is not imposed; it is a product of units. Take the two facts $\vec e_{\imath}^{\,2}=-e_t$, $\vec e_x\vec e_y=\vec e_z$ and the commutation of a left multiplier with a right multiplier.</p>
+<p><em>The square of the time gamma.</em> $\gamma_0^2=i^2R_{\vec e_x}^{\,2}=(-1)(-e_t)=+e_t=I$.</p>
+<p><em>The square of a spatial gamma.</em> $\gamma_{\imath}^2=i^2L_{\vec e_{\imath}^{\,2}}R_{\vec e_y^{\,2}}=(-1)(-e_t)(-e_t)=-e_t=-I$.</p>
+<p><em>A mixed anticommutator.</em> $\gamma_0\gamma_1=i^2L_{\vec e_x}R_{\vec e_x}R_{\vec e_y}=-L_{\vec e_x}R_{\vec e_y\vec e_x}=+L_{\vec e_x}R_{\vec e_z}$ and $\gamma_1\gamma_0=i^2L_{\vec e_x}R_{\vec e_y}R_{\vec e_x}=-L_{\vec e_x}R_{\vec e_x\vec e_y}=-L_{\vec e_x}R_{\vec e_z}$, opposite and equal in magnitude, so the sum vanishes; the same computation with the cyclic order gives the three spatial pairs. The fifth anticommutes with all four, because $R_{\vec e_z}$ anticommutes with $R_{\vec e_x}$ and with $R_{\vec e_y}$ once the left factor $L_{\vec e_{\imath}}$ is carried along, and $\gamma_5^2=(-i)^2R_{\vec e_z}^{\,2}=(-1)(-e_t)=+I$.</p>
+<p><strong>The exact statement.</strong> On the sixteen basis operators of $M_4(\mathbb C)$ the five satisfy</p>
+<p>$$
+\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\,\delta_{\mu\nu}I_4,
+\qquad
+\varepsilon=(1,-1,-1,-1),
+\qquad
+\{\gamma_\mu,\gamma_5\}=0,
+\qquad
+\gamma_5^2=I_4,
+$$</p>
+<p>which is the Clifford relation in the corpus's orientation, and it holds to zero residual on the basis operators (§<em>Checks</em>). The Clifford algebra of the mainstream equation is thus the algebra of the two-sided operators: the five gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb C)\cong M_4(\mathbb C)$, and the sixteen products $L_{e_{\imath}}R_{e_{\jmath}}$ span the whole operator algebra.</p>
+<p><strong>One operator, two sides.</strong> A single gamma is a product of one left and one right multiplication — a pure tensor. The momentum contraction below is a <em>sum</em> of such products, and a sum of pure tensors is a general element of the operator algebra, not a pure one. This is the technical reason the gamma operator and the gradient are different objects: the gradient is a single left multiplication (a pure tensor on the left), and the gamma operator is not.</p>
+<h2 id="the-momentum-contraction">The Momentum Contraction</h2>
+<h3 id="from-math160-to-math161">From $\not p$ to $\mathcal D$</h3>
+<p>A plane wave with momentum element $\tilde P_{\Phi}=iE e_t+\vec p_\Phi$ has $\partial_\mu\to-ip_\mu$, so the gamma operator becomes the matrix $\not p=\gamma_0E-\sum_{\imath}p_{\imath}\gamma_{\imath}$. Substituting the dictionary gives the operator</p>
+<p>$$
+\mathcal D(p):=E\gamma_0-\sum_{\imath}p_{\imath}\gamma_{\imath}
+=iE\,R_{\vec e_x}-i\sum_{\imath}p_{\imath}\,L_{\vec e_{\imath}}R_{\vec e_y},
+$$</p>
+<p>a two-sided operator on $\mathbb B$, written with two right multiplications and three left ones and with no object other than the element, the units, and the numbers $E$ and $p_{\imath}$. It is the exact image of $\not p$ under the dictionary; nothing is chosen beyond the dictionary itself.</p>
+<p><strong>The operator, printed.</strong> Read in the Peirce display, its array is the block matrix</p>
+<p>$$
+\mathcal D\;\widehat{=}\;
+\begin{pmatrix}0&amp;E-\vec p\cdot\vec\sigma\\ E+\vec p\cdot\vec\sigma&amp;0\end{pmatrix}
+$$</p>
+<p>which at $E=2$, $\vec p=(1.2,\,0.5,\,0.8)$ is</p>
+<p>$$
+\begin{pmatrix}
+0&amp;0&amp;1.2&amp;-1.2+0.5i\\
+0&amp;0&amp;-1.2-0.5i&amp;2.8\\
+2.8&amp;1.2-0.5i&amp;0&amp;0\\
+1.2+0.5i&amp;1.2&amp;0&amp;0
+\end{pmatrix},
+$$</p>
+<p>and this is $E\gamma_0-\sum_{\imath} p_{\imath}\gamma_{\imath}$ entry by entry, with residual zero (§<em>Checks</em>). The array makes two things visible at once. The two nonzero blocks are $E\mp\vec p\cdot\vec\sigma$, which are, up to the $-2\pi$ of the gradient's own normalisation, the two Weyl symbols of §<em>The Weyl Factorisation</em>: the equality that section proves is already readable here. And the array is block-<em>off</em>-diagonal, which is the value-exchanging property computed in the next subsection: a left multiplication, in this same display, is block-<em>diagonal</em>, because a left multiplier keeps each value: the array of $L_a$ for a general $a$ has two $2\times2$ diagonal blocks and zeros in the other two, whereas the array of $R_a$ has all four blocks nonzero, which is the display's form of the statement that a general right multiplication has no definite value. The off-diagonal shape is the display of the exchange, and it is not what makes the value pair exist: what makes it exist is that $iR_{\vec e_z}$ is an involution, a statement about one multiplication by one unit and about no array.</p>
+<h3 id="the-square-and-the-value">The Square and the Value</h3>
+<p><strong>It squares to the mass shell.</strong> Every term of $\mathcal D$ is a product of an even number of units with the two explicit $i$'s, and left multipliers commute with right ones, so</p>
+<p>$$
+\mathcal D^2=\Bigl(iE R_{\vec e_x}\Bigr)^2+\Bigl(i\sum_{\imath}p_{\imath}L_{\vec e_{\imath}}R_{\vec e_y}\Bigr)^2
+=-E^2R_{-e_t}-\sum_{\imath}p_{\imath}^{\,2}L_{\vec e_{\imath}^{\,2}}R_{-e_t}
+=E^2-\vec p^{\,2},
+$$</p>
+<p>the cross terms cancelling because $R_{\vec e_x}R_{\vec e_y}=-R_{\vec e_y}R_{\vec e_x}$. So $\mathcal D^2=p^2=E^2-\vec p^{\,2}$, and $(\mathcal D-m)(\mathcal D+m)=p^2-m^2$: the value pair below is consistent exactly on the mass shell.</p>
+<p><strong>It exchanges the values.</strong> The time term carries $R_{\vec e_x}$, which reverses the value; the spatial terms carry $L_{\vec e_{\imath}}R_{\vec e_y}$, and the left factor keeps the value while $R_{\vec e_y}$ reverses it; the exchange survives. Hence $\mathcal D$ maps the value-$R$ part to the value-$L$ part and the value-$L$ part to the value-$R$ part. The mass, multiplied from the left, is central and keeps the value. So</p>
+<p>$$
+\mathcal D\tilde\Xi_R=\nu_m\tilde\Xi_L,
+\qquad
+\mathcal D\tilde\Xi_L=\nu_m\tilde\Xi_R,
+$$</p>
+<p>which is the gamma equation $(\not p-m)\psi=0$ read on the two values. Here $\nu_m=m$ is the mass wave number of the corpus, the reciprocal of the Compton wavelength; the mainstream $m$ and the corpus's $\nu_m$ are one number in two units.</p>
+<p><strong>The solution count.</strong> For one on-shell momentum the kernel of $\mathcal D-\nu_mI_4$ is two complex dimensional, the two spin states of a particle of that momentum; the two signs of the energy double it to four over the whole field, which is the four components of the column. This is the Dirac solution space, and the value pair carries exactly it.</p>
+<h2 id="the-weyl-factorisation">The Weyl Factorisation</h2>
+<p>The free equation is not the value pair. It is the value pair's second-order shadow written in first order, and the operator that does the writing is the gradient.</p>
+<h3 id="the-gradient-and-its-symbol">The Gradient and Its Symbol</h3>
+<p><strong>The gradient.</strong> The Dirac operator of the algebra is</p>
+<p>$$
+\tilde\nabla_\Phi=e_t\frac{\partial}{\partial R_t}+\vec e_x\frac{\partial}{\partial R_x}+\vec e_y\frac{\partial}{\partial R_y}+\vec e_z\frac{\partial}{\partial R_z},
+$$</p>
+<p>a single left multiplication by a <em>symbol</em> once a plane wave is inserted. It is first order, and its product with its conjugate is the scalar wave operator, $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Box_\Phi$.</p>
+<p><strong>The symbol on a plane wave.</strong> Write a plane wave of four-momentum as $\tilde\Xi=\tilde w\exp\!\bigl(i\,\mathrm{Sc}(2\pi\tilde{\mathcal P}\tilde Q^{\natural})\bigr)$, with $\mathrm{Sc}$ the scalar part, $\tilde{\mathcal P}=iEe_t+\sum_{\imath}p_{\imath}\vec e_{\imath}$ the four-momentum element, $\tilde Q$ the position element and $Q_t=i q'_t$ the corpus's time coordinate (<em>Operator and Calculus Conventions</em>, §<em>The Two First-Order Equations and Their Symbol</em>; <em>Algebra and Element Conventions</em>, §<em>The Elements and their Coefficients</em>). The gradient multiplies such a wave by the fixed element</p>
+<p>$$
+\tilde\upsilon_\Phi:=-2\pi E\,e_t+2\pi i\sum_{\imath}p_{\imath}\vec e_{\imath}=-2\pi\bigl(E\,e_t-i\vec p\bigr),
+\qquad
+\tilde\upsilon_\Phi^{\natural}=-2\pi\bigl(E\,e_t+i\vec p\bigr),
+$$</p>
+<p>so that $\tilde\nabla_\Phi\tilde\Xi=\tilde\upsilon_\Phi\tilde\Xi$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi=\tilde\upsilon_\Phi^{\natural}\tilde\Xi$ on the wave. The conjugate is the same element with the three spatial units negated, $\natural(\tilde\upsilon_\Phi)=\tilde\upsilon_\Phi^{\natural}$, which is the statement that the two gradients differ only in the sign of the momentum.</p>
+<p><strong>It squares to the wave operator.</strong> $\tilde\upsilon_\Phi\tilde\upsilon_\Phi^{\natural}=4\pi^2\bigl(E^2-\vec p^{\,2}\bigr)=4\pi^2p^2$, since $i\vec p$ and $-i\vec p$ multiply to $\vec p^{\,2}$ and the cross terms cancel. This is the Fourier image of $\Box_\Phi=4\pi^2p^2$.</p>
+<h3 id="the-two-weyl-operators-are-the-two-halves-of-the-gradient">The Two Weyl Operators Are the Two Halves of the Gradient</h3>
+<p>Here the chiral basis and the algebra meet. Restrict the algebra to one minimal left ideal; on an ideal, left multiplication by $\tilde\upsilon_\Phi$ is a $2\times2$ complex matrix, the image $\mathsf M_2(\tilde\upsilon_\Phi)$ under the isomorphism $\mathsf M_2:\mathbb B\to M_2(\mathbb C)$ with $\mathsf M_2(e_t)=I_2$ and $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$. A one-line computation gives</p>
+<p>$$
+\mathsf M_2(\tilde\upsilon_\Phi)=-2\pi\bigl(E\,I_2-\vec p\cdot\vec\sigma\bigr),
+\qquad
+\mathsf M_2(\tilde\upsilon_\Phi^{\natural})=-2\pi\bigl(E\,I_2+\vec p\cdot\vec\sigma\bigr),
+$$</p>
+<p>and these are, up to the overall $-2\pi$, the two Weyl symbols of §<em>The Mainstream Equation</em>: $\mathsf M_2(\tilde\upsilon_\Phi)$ is $-2\pi D_+$ and $\mathsf M_2(\tilde\upsilon_\Phi^{\natural})$ is $-2\pi D_-$. Each is checked to $1.8\times10^{-15}$ (§<em>Checks</em>).</p>
+<p><strong>The statement, stated exactly.</strong> Restricted to a minimal left ideal, left multiplication by $\tilde\upsilon_\Phi$ is $-2\pi D_+$ and left multiplication by its conjugate is $-2\pi D_-$. The gradient does not merely resemble the Weyl operator; on an ideal it <em>is</em> it, and that is the exact point of contact between the gamma equation and the free equation. It needs the module to be an ideal, because only there does left multiplication collapse to a $2\times2$ matrix.</p>
+<p><strong>What is identified is the coefficient space, not the value.</strong> Here the precision matters, and a careless sentence is easy to write. Three statements are true and a fourth is false.</p>
+<ul>
+<li><em>True.</em> Let $S=\mathbb B\tilde Q_{\mathrm{id}}$ be any minimal left ideal. Fixing a basis of $S$ over $\mathbb C$ identifies $S$ with $\mathbb C^2$, and under that identification $\tilde\upsilon_\Phi\tilde\Xi$ reads as $\mathsf M_2(\tilde\upsilon_\Phi)\,\xi$ for $\Xi\in S$ with coefficient column $\xi$.</li>
+<li><em>True.</em> The matrix is the same on <strong>every</strong> ideal. Left multiplication acts on $S_+$ and on $S_-$ by the same $2\times2$ matrices, because both ideals are isomorphic to the one simple module and the action is the algebra product. So one identity, $\mathsf M_2(\tilde\upsilon_\Phi)=-2\pi D_+$, covers both Weyl blocks.</li>
+<li><em>True.</em> The two Weyl symbols $D_+$ and $D_-$ are therefore the two components of <em>one</em> left multiplication, one for the gradient and one for its conjugate, separated by the sign of the momentum and not by the value.</li>
+<li><em>False.</em> That $\xi$ and $\chi$ are respectively $\tilde\Xi_L$ and $\tilde\Xi_R$ in the sense of the value. In the gamma column $\xi$ and $\chi$ are the two blocks $\psi_L,\psi_R$, and they sit in <strong>opposite</strong> ideals: the upper block is of value $L$ and the lower of value $R$ (§<em>The Chiral Basis</em>). The free pair cannot reproduce that, because $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ are left multiplications and keep the value; on a nonzero solution $\tilde\Xi_R$ and $\tilde\Xi_L$ lie in the <strong>same</strong> ideal (row two of the table in §<em>The Solution Count</em>).</li>
+</ul>
+<p><strong>The correct statement of the transition.</strong> What passes from the gamma equation to the free pair is a <strong>solution-space isomorphism on one ideal</strong>: the two-component coefficient space $\mathbb C^2$ of a single minimal left ideal, with the two Weyl operators acting on it as $D_+$ and $D_-$. It is not a term-by-term identification of the two chiral blocks with the two algebraic values. The gamma equation reads the column's two blocks as two values; the free pair reads one value as two components. Both are two-dimensional, and the isomorphism is between those two-dimensional spaces, not between the labels.</p>
+<p><strong>The two lines.</strong> With the coefficient space of one ideal named twice — $\tilde\Xi_R$ and $\tilde\Xi_L$ are two elements of the same $S$, distinguished by the two lines of the pair and not by a value — the two Weyl equations become</p>
+<p>$$
+\tilde\upsilon_\Phi\tilde\Xi_R=-2\pi\nu_m\tilde\Xi_L,
+\qquad
+\tilde\upsilon_\Phi^{\natural}\tilde\Xi_L=-2\pi\nu_m\tilde\Xi_R ,
+$$</p>
+<p>and the corpus writes the same pair with both coefficients positive,</p>
+<p>$$
+\boxed{\;
+\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L,
+\qquad
+(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R \;}
+$$</p>
+<h3 id="sign-and-normalisation-convention">Sign and Normalisation Convention</h3>
+<p>The passage from the unboxed pair to the boxed one looks like a division by $-2\pi$ and is not. It is two steps, and neither is a division.</p>
+<p><strong>The $2\pi$ is not divided out, it is kept.</strong> The gradient already carries its own normalisation: $\tilde\upsilon_\Phi=-2\pi(Ee_t-i\vec p)$, with the $2\pi$ coming from the $2\pi$ in the plane wave's exponent. The Weyl operator is the gradient divided by $-2\pi$, $D_+=\mathsf M_2(\tilde\upsilon_\Phi)/(-2\pi)$, and the mass relation $D_+\chi=m\xi$ then reads on the algebra as $\tilde\upsilon_\Phi\tilde\Xi_R=-2\pi m\tilde\Xi_L$. The free pair is written with the <em>unnormalised</em> gradient, so the coefficient is $2\pi\nu_m$ and not $\nu_m$. The $2\pi$ is the choice to keep the gradient as it stands; the value pair of §<em>The Momentum Contraction</em> uses $\nu_m$ because its operator $\mathcal D$ is a momentum contraction with no $2\pi$ in it. One number, $\nu_m=m$, and two normalisations of the operator that carries it.</p>
+<p><strong>The sign is a convention and it is the phase of the plane wave.</strong> With the phase $e^{-i(Et-\vec p\cdot\vec x)}$ the symbols are $\tilde\upsilon_\Phi=-2\pi(Ee_t-i\vec p)$ and the derived coefficient is $-2\pi\nu_m$. The corpus's pair carries $+2\pi\nu_m$. The difference is the sign of the symbol, that is the choice of which branch of the exponential carries the <em>positive</em> frequency:</p>
+<p>$$
+\tilde\upsilon_\Phi\tilde\Xi_R=-2\pi\nu_m\tilde\Xi_L
+\quad\Longleftrightarrow\quad
+(-\tilde\upsilon_\Phi)\tilde\Xi_R=+2\pi\nu_m\tilde\Xi_L ,
+$$</p>
+<p>and $-\tilde\upsilon_\Phi=-2\pi(-Ee_t+i\vec p)$ is the symbol of the conjugate wave, of momentum $(-E,-\vec p)$, which is the same mass shell. Equivalently the corpus's gradient is the negative of the one this phase convention produces, or the corpus writes $\nu_m\to-\nu_m$; the three descriptions are one convention.</p>
+<p><strong>What the convention does not touch.</strong> Both lines carry the <em>same</em> sign, in either convention, and that is the invariant statement. A convention that gave the two lines opposite signs would flip the relative sign and would change the mass shell from $E^2-\vec p^{\,2}=\nu_m^2$ to $E^2-\vec p^{\,2}=-\nu_m^2$, which is not a convention. Everything in §<em>The Solution Count</em> and §<em>Checks</em> is independent of the overall sign, because it is a statement about kernels and $\mathcal D^2$.</p>
+<p><strong>Why the article does not fix one.</strong> The two formulations are used in different places: the value pair with $\mathcal D$ and $\nu_m$ in §<em>The Momentum Contraction</em>, the free pair with $\tilde\nabla_\Phi$ and $2\pi\nu_m$ in the corpus. The passage between them is what the article is about, so it is stated once, at the sign, and every later display is read with it.</p>
+<h3 id="the-factorisation">The Factorisation</h3>
+<p><strong>Each part obeys the Klein–Gordon equation.</strong> Apply $(\tilde\nabla_\Phi)^{\natural}$ to the first line and substitute the second:</p>
+<p>$$
+(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde\Xi_R=\Box_\Phi\tilde\Xi_R=2\pi\nu_m\,(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=4\pi^2\nu_m^2\tilde\Xi_R,
+$$</p>
+<p>so $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi_R=0$, and the same for $\tilde\Xi_L$. The pair is the first-order factorisation of this second-order equation: the first line <em>defines</em> $\tilde\Xi_L$ as the gradient of $\tilde\Xi_R$, and the second line is the Klein–Gordon equation rewritten for $\tilde\Xi_L$. There is no independent dynamics in the second line; it is the consistency condition of the first.</p>
+<p><strong>What the factorisation is.</strong> The free equation is the biquaternion form of the identity $(\Box_\Phi-4\pi^2\nu_m^2)=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi-4\pi^2\nu_m^2$, split into two first-order pieces. The gamma equation is not a factorisation: it is the first-order equation $(\not p-m)\psi=0$ whose square is the Klein–Gordon equation. The two are related as the first-order Dirac operator and the graded sum of two Weyl operators; the free pair keeps the first-order structure of the Weyl system but writes it with the single algebra operator $\tilde\nabla_\Phi$, and the price is the one counted next.</p>
+<h2 id="the-transition-step-by-step">The Transition, Step by Step</h2>
+<p>The recipe, from the gamma equation to the free pair, one operation per step. Each step is a display with nothing hidden.</p>
+<p><strong>Step 1 — Fix the metric and the Clifford relation.</strong> $\eta=(+,-,-,-)$ and $\{\gamma_{\mu},\gamma_{\nu}\}=2(\eta^{-1})_{\mu\nu}I_4$. Nothing is chosen yet; this is the definition.</p>
+<p><strong>Step 2 — Write the gamma equation.</strong> $(i\gamma_{\mu}\partial_\mu-m)\psi=0$, a column of four complex numbers.</p>
+<p><strong>Step 3 — Go to the chiral basis.</strong> $\gamma_0=\sigma_1\otimes I_2$, $\gamma_{\imath}=i\sigma_2\otimes\sigma_{\imath}$, $\gamma_5=-\sigma_3\otimes I_2$, and split $\psi=(\xi,\chi)$.</p>
+<p><strong>Step 4 — Read the two Weyl equations.</strong> $D_+\chi=m\xi$, $D_-\xi=m\chi$ with $D_\pm=i(\partial_t\pm\vec\sigma\cdot\nabla)$. This is the Dirac equation's content in the basis the algebra will match.</p>
+<p><strong>Step 5 — Identify the column with the coefficient column of an element.</strong> The four entries of $\psi$ are the four coefficients of $\tilde\Xi\in\mathbb B$ in a display. The display is a choice of basis and nothing more; the Peirce display is the one whose arrays are the chiral arrays.</p>
+<p><strong>Step 6 — Write the dictionary.</strong> $\gamma_0=iR_{\vec e_x}$, $\gamma_{\imath}=iL_{\vec e_{\imath}}R_{\vec e_y}$, $\gamma_5=-iR_{\vec e_z}$.</p>
+<p><strong>Step 7 — Check the Clifford relation on the basis operators.</strong> $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$, $\{\gamma_\mu,\gamma_5\}=0$, $\gamma_{52}=I_4$. This confirms the dictionary is a representation and not a guess.</p>
+<p><strong>Step 8 — Contract with momentum.</strong> $\not p\mapsto\mathcal D=E\gamma_0-\sum p_{\imath}\gamma_{\imath}=iER_{\vec e_x}-i\sum p_{\imath}L_{\vec e_{\imath}}R_{\vec e_y}$.</p>
+<p><strong>Step 9 — Check the square and the value.</strong> $\mathcal D^2=E^2-\vec p^{\,2}$, and $\mathcal D$ reverses the value while the mass keeps it. This yields the value pair $\mathcal D\tilde\Xi_R=\nu_m\tilde\Xi_L$, $\mathcal D\tilde\Xi_L=\nu_m\tilde\Xi_R$.</p>
+<p><strong>Step 10 — Replace momentum by the derivative.</strong> $p_\mu\mapsto -i\partial_\mu$ restores the differential operator $i\gamma_{\mu}\partial_\mu$, whose chiral blocks are the two Weyl operators.</p>
+<p><strong>Step 11 — Recognise the Weyl blocks as left multiplications.</strong> On a minimal left ideal, $\mathsf M_2(\tilde\upsilon_\Phi)=-2\pi D_+$ and $\mathsf M_2(\tilde\upsilon_\Phi^{\natural})=-2\pi D_-$: the two Weyl operators are the gradient and its conjugate, on the <em>same</em> ideal and not one on each value. What passes is the two-component coefficient space.</p>
+<p><strong>Step 12 — Keep the gradient's normalisation and fix the sign.</strong> The gradient multiplies a plane wave by $\tilde\upsilon_\Phi=-2\pi(Ee_t-i\vec p)$. The free pair keeps that $-2\pi$ rather than dividing it out, so the mass coefficient is $2\pi\nu_m$; the phase convention $e^{+i(Et-\vec p\cdot\vec x)}$, equivalently $-\tilde\upsilon_\Phi$, makes both coefficients positive. Neither step divides anything, and the relative sign of the two lines is fixed by the mass shell.</p>
+<p><strong>Step 13 — Write the free pair.</strong> $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$.</p>
+<p><strong>Step 14 — Verify the factorisation.</strong> $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Box_\Phi=4\pi^2p^2$ and each part obeys $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$.</p>
+<p><strong>Step 15 — Count the solutions on the carrier's closure.</strong> On one minimal left ideal the free pair has the gamma equation's two solutions per on-shell momentum; on the whole algebra it has four. §<em>The Solution Count</em> states the three readings and the count each returns.</p>
+<p>The chain is exact at every step. Steps 1–9 are the gamma equation and its value form; steps 10–14 are the factorisation; step 15 is the carrier condition that makes the factorised form <em>the same equation</em> and not a larger one.</p>
+<h2 id="the-solution-count">The Solution Count</h2>
+<p>The free pair carries a field of four complex numbers, as the column does, but the two do not always describe the same solution space. The difference is the carrier, and the count separates three readings. For one on-shell four-momentum the numbers are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading of the free pair</th>
+<th>carrier of $\tilde\Xi_R,\tilde\Xi_L$</th>
+<th>kernel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>both parts taken as the two <em>values</em></td>
+<td>$\tilde\Xi_R$ of value $R$, $\tilde\Xi_L$ of value $L$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\tilde\Xi_R$ in one minimal left ideal, $\tilde\Xi_L$ its gradient</td>
+<td>one value, two complex</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>both parts general elements of $\mathbb B$</td>
+<td>whole algebra, four complex</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>the gamma equation (value pair of §<em>The Momentum Contraction</em>)</td>
+<td>one element, two values</td>
+<td>$2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row is the free article's own warning: a pair whose two lines equated a value-$L$ part with a value-$R$ part has only the zero solution, because the gradient keeps the value and the mass is central. The second row is the Dirac reading: the field is a Weyl spinor and its gradient, of two complex numbers each, and the kernel is the two spin states. The third row is the Klein–Gordon reading: a general element has four complex coefficients, and the pair, being the factorisation of $\Box-4\pi^2\nu_m^2$, does not constrain them beyond the mass shell, so the kernel is four. The fourth row is the gamma equation, with kernel two.</p>
+<p><strong>The consequence.</strong> The free pair reproduces the gamma equation's solution space on the closure of the <em>spinor carrier</em> — one minimal left ideal, the second row — where both kernels are two. On the whole algebra it is the Klein–Gordon equation and has twice the solutions. So the transition from the gamma equation to the free pair is exact as a statement about operators and symbols (§§<em>The Gammas as Basis Operators</em>–<em>The Weyl Factorisation</em>), and it matches the gamma equation's solution count only when the carrier is restricted to the ideal. The free article states the carrier once, in its Introduction, and the restriction is that statement; a reader who forgets it will read the free pair as a larger equation than Dirac's, and the count of the third row is what he will get.</p>
+<p><strong>Why the counting is the point.</strong> The gamma equation's operator $\mathcal D$ is a sum of a time term and a spatial term, and both reverse the value; the free equation's operator $\tilde\nabla_\Phi$ is a single left multiplication and keeps it. On the ideal the value is not available as a degree of freedom — the ideal is one value — so the gradient's inability to cross it costs nothing, and the two descriptions agree. On the whole algebra the value is a degree of freedom, the gradient cannot reach it, and the free pair loses the constraint that the gamma equation supplies. The carrier is not a technicality; it is the object that makes the two equations the same.</p>
+<h2 id="what-the-transition-does-and-does-not-prove">What the Transition Does and Does Not Prove</h2>
+<p><strong>It proves an exact operator identity.</strong> The five gammas are the five basis operators of the dictionary, and the Clifford relation is a product of units, computed and not imposed. This part carries no choice beyond the metric and the frame, and it holds to machine precision.</p>
+<p><strong>It proves an exact symbol identity.</strong> On a minimal left ideal the gradient and its conjugate are the two Weyl operators, and the symbols match to $1.8\times10^{-15}$. The free pair is the Weyl system written with the algebra's Dirac operator.</p>
+<p><strong>It proves a conditional equivalence of solution spaces.</strong> The free pair equals the gamma equation on the spinor carrier and doubles it on the whole algebra. The condition is the carrier of <em>The Spin-Half Spaces</em>, and the count of §<em>The Solution Count</em> is the exact statement.</p>
+<p><strong>It does not prove that the two equations are the same on an unrestricted element.</strong> They are not: on the whole algebra the free pair is the Klein–Gordon equation. Anyone who writes the pair on a general element and calls it the Dirac equation is using the third row of the table, not the second, and the difference is a factor of two in the solution space.</p>
+<p><strong>It does not value the mass, add a prediction, or change the physics.</strong> The mass is one number, $\nu_m=m$, carried as $\nu_m$ by the value pair and as $2\pi\nu_m$ by the free pair, the $2\pi$ coming from the gradient's own normalisation (§<em>Sign and Normalisation Convention</em>); the free pair is an equivalent rewriting on its carrier, in keeping with the status of every equivalent rewriting in the series.</p>
+<p><strong>It does not identify the equation with Kravchenko's or Daviau's.</strong> Those two-sided equations carry a fixed right multiplier and a conjugate-linear mass; they are placed against the chiral pair in <em>The Daviau Map and the Space Clifford Formulation of the Dirac Equation</em>, and the free pair is the chiral pair in its factorised form, not a third two-sided equation.</p>
+<p><strong>It does not depend on a basis.</strong> Every operator above is a product of left and right multiplications by units, and every claim about the two values is a claim about $R_{\vec e_z}$ and its two eigenvalues. The arrays are displays of those operators in the Peirce display; a reader who changes the display changes the arrays and no statement, which is why the value pair, the square and the exchange are stated as products of multiplications and only then printed.</p>
+<p><strong>It does not promote the gamma display.</strong> The gammas appear here because the subject is the passage from them. In the physics articles the operators are written and the arrays are not, and the reason is the reason of <em>The AXF Matrices: Axis-Free, Integer Entries</em>, §<em>Why the Pauli and the Gamma Displays Are Refused</em>: an array is a display of a frame, and the equation distinguishes no frame beyond the one that supplies $\vec e_z$.</p>
+<h2 id="checks">Checks</h2>
+<p>Every algebraic statement above was recomputed on the coefficient basis over $\mathbb C$, with the units represented in $M_2(\mathbb C)$ and left and right multiplication built as $4\times4$ matrices. Two tables: the first lists residuals, the Euclidean maxima over the sample; the second lists kernel dimensions, which are integers and not residuals.</p>
+<p><strong>Residuals.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>sample</th>
+<th>residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$</td>
+<td>all $10$ pairs</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\{\gamma_\mu,\gamma_5\}=0$, $\gamma_{52}=I_4$</td>
+<td>$4$ pairs and the square</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\mathsf M_2(e_t)=I_2$</td>
+<td>the units</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\mathcal D^2=p^2$</td>
+<td>$100$ random momenta</td>
+<td>$1.8\times10^{-15}$</td>
+</tr>
+<tr>
+<td>$\{$time term, space term$\}=0$ in $\mathcal D$</td>
+<td>$100$ random momenta</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\mathcal D$ reverses the value</td>
+<td>$100$ random elements</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>$\tilde\upsilon_\Phi\tilde\upsilon_\Phi^{\natural}=4\pi^2p^2$</td>
+<td>$100$ random momenta</td>
+<td>$5.7\times10^{-14}$</td>
+</tr>
+<tr>
+<td>$\mathsf M_2(\tilde\upsilon_\Phi)=-2\pi(E-\vec p\cdot\vec\sigma)$</td>
+<td>$E=1.7$, $\vec p=(.3,.4,.5)$</td>
+<td>$1.8\times10^{-15}$</td>
+</tr>
+<tr>
+<td>$\mathsf M_2(\tilde\upsilon_\Phi^{\natural})=-2\pi(E+\vec p\cdot\vec\sigma)$</td>
+<td>the same</td>
+<td>$1.8\times10^{-15}$</td>
+</tr>
+<tr>
+<td>$L_{\tilde\upsilon_\Phi}$ has one matrix on $S_+$ and on $S_-$</td>
+<td>$E=1.7$, $\vec p=(.3,.4,.5)$</td>
+<td>$3.6\times10^{-15}$</td>
+</tr>
+<tr>
+<td>the Peirce array of $\gamma_\mu$ equals the chiral array</td>
+<td>five operators</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the Peirce array of $\mathcal D$ equals $\not p$</td>
+<td>$E=2$, $\vec p=(1.2,.5,.8)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\gamma_0\gamma_3=L_{\vec e_z}R_{\vec e_z}$</td>
+<td>the product of units</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$L_a$ has zero blocks in the value-exchange positions of the Peirce display</td>
+<td>$a=e_t+0.3\vec e_x-0.7\vec e_y+0.2\vec e_z$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Kernel dimensions.</strong> The nullity of the momentum-space system, computed by singular value decomposition, in the four readings of §<em>The Solution Count</em>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>system</th>
+<th>sample</th>
+<th>nullity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal D-\nu_mI_4$, the value pair</td>
+<td>$3$ on-shell momenta</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>the free pair, both parts taken as values</td>
+<td>$2$ on-shell momenta</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the free pair, both parts in one ideal</td>
+<td>$3$ on-shell momenta</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>the free pair, whole algebra</td>
+<td>$1$ on-shell momentum</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The samples are $E=2$, $\vec p=(1.2,.5,.8)$; $E=1.5$, $\vec p=0$; and $E=3$, $\vec p=(0,0,2.97)$. The Clifford residuals are exactly zero because the products are exact in the coefficient basis, and the floating residuals of the momentum statements are the round-off of double precision.</p>
+<h2 id="summary">Summary</h2>
+<p>The gamma equation is $(i\gamma_{\mu}\partial_\mu-m)\psi=0$, a first-order equation on a four-component column whose coefficients are a Clifford set. In the chiral basis it splits into the two Weyl equations $D_+\chi=m\xi$, $D_-\xi=m\chi$, with the mass as the only coupling between the two blocks.</p>
+<p>The five gammas are five basis operators of the biquaternion algebra: $\gamma_0=iR_{\vec e_x}$, $\gamma_{\imath}=iL_{\vec e_{\imath}}R_{\vec e_y}$, $\gamma_5=-iR_{\vec e_z}$. The Clifford relation is a product of units and holds exactly. The momentum contraction is the two-sided operator $\mathcal D=iER_{\vec e_x}-i\sum p_{\imath}L_{\vec e_{\imath}}R_{\vec e_y}$, which squares to $p^2$, reverses the value, and turns the gamma equation into the value pair $\mathcal D\tilde\Xi_R=\nu_m\tilde\Xi_L$, $\mathcal D\tilde\Xi_L=\nu_m\tilde\Xi_R$.</p>
+<p>The free equation is the <em>factorised</em> form. On a minimal left ideal, left multiplication by the gradient symbol $\tilde\upsilon_\Phi=-2\pi(Ee_t-i\vec p)$ is the Weyl operator $D_+$ and left multiplication by its conjugate is $D_-$; the two Weyl equations become the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, whose product gives $\Box_\Phi=4\pi^2p^2$ and the Klein–Gordon equation for each part. What is identified is the two-component coefficient space of <strong>one</strong> ideal, not the two chiral blocks with the two values: the gradient keeps the value, so the two members of the free pair share one, while the gamma column's two blocks sit in opposite ones.</p>
+<p>The transition is exact as an identity of operators and symbols. It is exact as an identity of solution spaces only on the spinor carrier's closure: on one minimal left ideal the free pair has the gamma equation's two solutions per on-shell momentum; read as two values it has none; read on the whole algebra it has four and is the Klein–Gordon equation. The carrier is the object that makes the two equations the same, and §<em>The Solution Count</em> states the count that separates them.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\eta=(+,-,-,-)$</td>
+<td>the metric; $\gamma_0^2=+I$, $\gamma_{\imath,2}=-I$</td>
+</tr>
+<tr>
+<td>$\gamma_0,\gamma_{\imath},\gamma_5$</td>
+<td>the four gammas and the chirality; $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$</td>
+</tr>
+<tr>
+<td>$\psi=(\xi,\chi)$</td>
+<td>the four-component column in the chiral basis, upper $\xi=\psi_L$ left-handed, lower $\chi=\psi_R$ right-handed; $\chi$ is written for the mainstream $\eta$, since $\eta$ is the metric</td>
+</tr>
+<tr>
+<td>$D_\pm=i(\partial_t\pm\vec\sigma\cdot\nabla)$</td>
+<td>the two Weyl operators; symbols $E\mp\vec p\cdot\vec\sigma$</td>
+</tr>
+<tr>
+<td>$\mathbb B$</td>
+<td>the biquaternion algebra with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $i$ central</td>
+</tr>
+<tr>
+<td>$L_a,R_b$</td>
+<td>left and right multiplication, $L_a\tilde X=a\tilde X$, $R_b\tilde X=\tilde Xb$</td>
+</tr>
+<tr>
+<td>$\natural$</td>
+<td>quaternion conjugation, $e_t\mapsto e_t$, $\vec e_{\imath}\mapsto-\vec e_{\imath}$</td>
+</tr>
+<tr>
+<td>$\mathsf M_2$</td>
+<td>the isomorphism $\mathbb B\to M_2(\mathbb C)$, $\mathsf M_2(e_t)=I_2$, $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$</td>
+</tr>
+<tr>
+<td>value</td>
+<td>$\tilde X\vec e_z=-i\tilde X$ for $L$, $\tilde X\vec e_z=+i\tilde X$ for $R$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$</td>
+<td>$\tfrac12(e_t\pm i\vec e_z)$; $S_+=\mathbb B\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb B\tilde\Pi_{\mathrm{id},--}$ the two minimal left ideals</td>
+</tr>
+<tr>
+<td>$\tilde\nabla_\Phi$</td>
+<td>the gradient $\sum_{\imath}e_{\imath}\partial_{R_{\imath}}$; $(\tilde\nabla_\Phi)^{\natural}$ its conjugate; $\Box_\Phi=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$</td>
+</tr>
+<tr>
+<td>$\mathcal D$</td>
+<td>the momentum contraction $E\gamma_0-\sum p_{\imath}\gamma_{\imath}=iER_{\vec e_x}-i\sum p_{\imath}L_{\vec e_{\imath}}R_{\vec e_y}$</td>
+</tr>
+<tr>
+<td>$\tilde\upsilon_\Phi$</td>
+<td>the gradient symbol $-2\pi(Ee_t-i\vec p)$; $\tilde\upsilon_\Phi^{\natural}=-2\pi(Ee_t+i\vec p)$</td>
+</tr>
+<tr>
+<td>$\nu_m$</td>
+<td>the mass wave number, $\nu_m=m$; the value pair carries $\nu_m$ because $\mathcal D$ has no $2\pi$, the free pair carries $2\pi\nu_m$ because the gradient does</td>
+</tr>
+<tr>
+<td>$\vec p\cdot\vec\sigma$</td>
+<td>$\sum_{\imath}p_{\imath}\sigma_{\imath}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-free-dirac-equation-in-biquaternionic-form.html">The Free Dirac Equation in Biquaternionic Form</a>, for the chiral pair, the carrier, and the value as a rule.</li>
+<li><a href="the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html">The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit</a>, for the action operator $\mathcal D$, the plane-wave solutions, and the gamma comparison.</li>
+<li><a href="matrix-representations-conventions.html">Matrix Representations Conventions</a>, §<em>The Rule on Pauli and Gamma Matrices</em> and §<em>The Bridge to the $4\times4$ Displays</em>, for the dictionary and the two families of arrays.</li>
+<li><a href="algebra-and-element-conventions.html">Algebra and Element Conventions</a>, for the units, the conjugations, and the coefficient basis.</li>
+<li><a href="operator-and-calculus-conventions.html">Operator and Calculus Conventions</a>, for the gradient, its conjugate, the d'Alembertian, and the two sides of an operator.</li>
+<li><a href="the-spin-half-spaces.html">The Spin-Half Spaces</a>, for the carrier, the minimal left ideals, and why a spin-half field cannot be confined to the material sector.</li>
+<li><a href="the-dirac-pair-and-the-mass-term.html">The Dirac Pair and the Mass Term</a>, for the $4\times4$ representatives in the chiral basis and the mass as the one term with no side.</li>
+<li><a href="the-axf-matrices-axis-free-integer-entries.html">The AXF Matrices: Axis-Free, Integer Entries</a>, §<em>Why the Pauli and the Gamma Displays Are Refused</em>, for why the physics series writes the operators and not the arrays.</li>
+<li><a href="../articles_maths/operator-chirality-on-the-biquaternion-algebra.html">Operator Chirality on the Biquaternion Algebra</a>, for the chirality basis operator and the distinction between the value of an element and the side of an operator.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

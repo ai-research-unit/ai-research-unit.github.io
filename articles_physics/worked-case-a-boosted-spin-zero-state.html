@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: A Boosted Spin-Zero State — Biquaternion Universe</title>
+  <meta name="description" content="This worked case takes one concrete problem — a spin-zero particle at rest, boosted along its direction of motion — and solves it twice: with the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-a-boosted-spin-zero-state"><strong>Worked Case: A Boosted Spin-Zero State</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This worked case takes one concrete problem — a spin-zero particle at rest, boosted along its direction of motion — and solves it twice: with the mainstream complex scalar and the operator $\Box+M^{2}$, and with the corpus's central element $\tilde\Xi=\xi e_t$ and its operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$. The numbers are chosen so that every square root is exact:</p>
+<p>$$
+m=1,\qquad p=\frac34,\qquad E=\frac54,\qquad
+\gamma=\frac{E}{m}=\frac54,\qquad \beta=\frac{p}{E}=\frac35,\qquad \theta_{\mathrm{rap}}=\operatorname{arctanh}\beta=\ln 2 .
+$$</p>
+<p>The last line is where the arithmetic is concentrated: $\cosh\theta_{\mathrm{rap}}=5/4$ and $\sinh\theta_{\mathrm{rap}}=3/4$, so the rapidity is $\ln2$ and every hyperbolic function of it is rational. The rapidity is written $\theta_{\mathrm{rap}}$, the corpus's letter, so that $\omega$ keeps its one meaning, the angular frequency.</p>
+<p><strong>The question the worked case answers.</strong> What does a boost do to a scalar state? For a spin-half particle the answer has four parts — the components of a column, the spin expectation, the norm, and the chiral fractions — and the boost mixes them, because its generator in the spinor representation is a matrix that acts inside the column (<a href="worked-case-a-boosted-spin-half-state.html">A Boosted Spin-Half State</a> is that computation). For a scalar there is no column and no matrix: the boost has no internal space to act on, and the only thing it can move is the phase. The worked case shows that the whole of the boost is there, in the phase, and that nothing else moves.</p>
+<p><strong>The answers, in one line each.</strong> The amplitude is invariant. The density grows by $\gamma=5/4$. The flux grows from zero to $\beta\gamma=3/4$. The current is a timelike four-vector of fixed length, and its length is the proper density. The dispersion relation holds in both frames, exactly, because $\gamma^{2}(1-\beta^{2})=1$. The sign of the frequency is preserved, so the particle and the antiparticle readings are frame-independent. And the two computations agree numerically at every one of those points, because the corpus's letters differ from the mainstream's only by the turn of the phase, §<em>The Dictionary</em> of <a href="the-klein-gordon-transition-from-the-complex-scalar-equation-to-the-central-biquaternionic-field.html">The Klein–Gordon Transition</a>.</p>
+<h2 id="the-problem">The Problem</h2>
+<p><strong>The state at rest.</strong> In the rest frame a positive-frequency plane wave of amplitude $N$ is a phase turning at the mass frequency and nothing else:</p>
+<p>$$
+\xi_0=N\,e^{-iMt},
+\qquad M=2\pi\nu_m,
+\qquad \omega_0=M,\qquad \vec k_0=0,
+$$</p>
+<p>in the mainstream's letters, and</p>
+<p>$$
+\tilde\Xi_0=N\,e^{-i\theta_{\mathrm{rst}}}e_t,
+\qquad
+\theta_{\mathrm{rst}}=2\pi\nu_m r'_t=M t,
+\qquad
+\tilde P_{\Phi,0}=i\nu_m e_t,
+$$</p>
+<p>in the corpus's. The two are one object under the identification of the two fields, $r'_t=t$ and $M=2\pi\nu_m$; the corpus writes the rest phase as an angle in turns, the mainstream as an angle in radians, and the two angles are equal because $2\pi\nu_m=M$.</p>
+<p><strong>The boost.</strong> Rapidity $\theta_{\mathrm{rap}}=\ln2$ along $+\vec e_z$, which carries the rest frame to the lab frame with $\gamma=\cosh\theta_{\mathrm{rap}}=5/4$ and $\beta\gamma=\sinh\theta_{\mathrm{rap}}=3/4$. The material momentum element of the state is then</p>
+<p>$$
+\tilde P_{\Phi}=iEe_t+p\vec e_z,\qquad
+E=m\cosh\theta_{\mathrm{rap}}=\frac54,\qquad
+p=m\sinh\theta_{\mathrm{rap}}=\frac34,
+\qquad
+\langle\tilde P_{\Phi}\rangle_{\natural}=-E^{2}+p^{2}=-1=-m^{2}.
+$$</p>
+<p><strong>The six questions.</strong> (i) the amplitude in the lab frame; (ii) the density; (iii) the flux; (iv) the invariant length of the current; (v) the dispersion relation; (vi) the sign of the frequency. Each is answered below in both formulations, and §<em>The Two Answers, Side by Side</em> collects the answers.</p>
+<p><strong>Why there is nothing to rotate.</strong> A Lorentz transformation acts on a field through the representation carried by the field's index. The scalar has no index: the representation is the trivial one, the generator is the number zero, and the transformation reduces to the change of the argument, $\xi'(x')=\xi(x)$. In the algebra the same fact appears as an invariance: the centre $\mathbb{B}_C=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the commutant of the algebra's action and is preserved by every element of the Lorentz group, so no one-sided multiplication by a boost can move a central value. <strong>The value has no parts, and a transformation that acts on parts has nothing to act on.</strong> That single sentence is the difference between this article and its spin-half sibling, and everything below is its arithmetic.</p>
+<h2 id="the-mainstream-solution">The Mainstream Solution</h2>
+<p><strong>The transformation law.</strong> The scalar is a Lorentz scalar, so the boost leaves the amplitude and moves the phase four-momentum:</p>
+<p>$$
+\omega'=\gamma\left(\omega+\beta k_z\right),
+\qquad
+k_z'=\gamma\left(k_z+\beta\omega\right),
+\qquad
+k_x'=k_x,\quad k_y'=k_y .
+$$</p>
+<p>The displayed law is the quoted mainstream component chart written with momentum coordinates $p_{\mu}=(\omega,0,0,k_z)$; in the corpus the same statement is the action of the boost on the wave-number element $\tilde P_{\Phi}=i\omega e_t+\vec k_{\Phi}$ below. It is not an approximation and it holds for every $\omega$, $\vec k$ in the representation, including the negative branch, where $\omega&lt;0$ and the same linear map applies.</p>
+<p><strong>The numbers.</strong> From the rest frame at $\omega=M=2\pi$ and $k_z=0$,</p>
+<p>$$
+\omega'=\gamma M=\frac54\cdot2\pi=\frac{5\pi}{2},
+\qquad
+k_z'=\gamma\beta M=\frac34\cdot2\pi=\frac{3\pi}{2},
+$$</p>
+<p>so the lab-frame wave is</p>
+<p>$$
+\xi=N\,e^{i\left(\frac{3\pi}{2}z-\frac{5\pi}{2}t\right)},
+\qquad
+\lambda=\frac{2\pi}{k_z'}=\frac43,
+\qquad
+v_{\mathrm{ph}}=\frac{\omega'}{k_z'}=\frac53,
+\qquad
+v_{\mathrm{gr}}=\frac{k_z'}{\omega'}=\frac35 .
+$$</p>
+<p>Three numbers worth separating. The wavelength is $4/3$, and it is the Compton wavelength over $\gamma\beta$,</p>
+<p>$$
+\lambda_{\Phi}=\frac{1}{\nu_\Phi}=\frac{1}{\gamma\beta\,\nu_m}=\frac{\lambda_m}{\gamma\beta}=\frac{1}{3/4}=\frac43,
+$$</p>
+<p>which is the de Broglie relation with the corpus's letters: the boost has shortened the wavelength from the Compton length by the factor $\gamma\beta=3/4$. The phase velocity is $5/3$, above one, and the group velocity is $3/5$, below one; their product is one, and only the second is the speed at which the state's energy travels.</p>
+<p><strong>The dispersion.</strong> One line, and it is the whole reason the boost is a symmetry rather than a deformation:</p>
+<p>$$
+\omega'^{2}-k_z'^{2}=\gamma^{2}\left(\omega+\beta k_z\right)^{2}-\gamma^{2}\left(k_z+\beta\omega\right)^{2}
+=\gamma^{2}\left(1-\beta^{2}\right)\left(\omega^{2}-k_z^{2}\right)=M^{2},
+$$</p>
+<p>because $\gamma^{2}(1-\beta^{2})=1$ identically. With the numbers: $(5\pi/2)^{2}-(3\pi/2)^{2}=\pi^{2}(25-9)/4=4\pi^{2}=M^{2}$. So an on-shell wave is on shell in every frame, and the mass is the invariant that the boost cannot move.</p>
+<p><strong>The amplitude.</strong> Unchanged, and the statement is structural: $\xi$ has one component and the transformation is the identity on it. This is the point at which the spin-half computation differs, and the difference is worth stating in its own numbers. There $u^{\dagger}u=2m\cosh\theta_{\mathrm{rap}}$ at the boosted momentum and $2m$ at rest, so the norm grows by the same $\gamma=5/4$ — but the growth is carried by the entries, which grow as $\sqrt{(E+p)/m}=\sqrt2$ in one chiral block and $\sqrt{(E-p)/m}=1/\sqrt2$ in the other. Here nothing grows, and the density still does, which tells the reader where the growth lives: in the phase, not in the field's value.</p>
+<p><strong>The current.</strong> With the normalisation of §<em>The Conserved Current</em> of the Klein–Gordon transition,</p>
+<p>$$
+j_{0}=\frac{\omega'}{M}\lvert N\rvert^{2}=\frac54\lvert N\rvert^{2},
+\qquad
+j_{3}=\frac{k_z'}{M}\lvert N\rvert^{2}=\frac34\lvert N\rvert^{2},
+\qquad
+j_{\mu}j_{\mu}=\frac{\omega'^{2}-k_z'^{2}}{M^{2}}\lvert N\rvert^{4}=\lvert N\rvert^{4}.
+$$</p>
+<p>At rest the same formulas give $j_{0}=\lvert N\rvert^{2}$ and $j_{3}=0$, so the density has grown by exactly $\gamma$ and the flux has grown from zero to $\gamma\beta$. <strong>The current is the momentum element over the mass times the density, and a boost acts on it by the material-sector vector representation.</strong> Nothing else has happened: the density's growth is not a compression of the state, it is the time coefficient of a material element whose norm is fixed.</p>
+<h2 id="the-biquaternionic-solution">The Biquaternionic Solution</h2>
+<p><strong>The transformation law.</strong> The corpus writes the same boost on the phase four-wave element,</p>
+<p>$$
+\tilde P_\Phi=iE e_t+\vec\nu_\Phi\;\longmapsto\;iE'e_t+\vec\nu_\Phi^{\,\prime},
+\qquad
+E'=\gamma\left(E+\beta p_z\right),
+\qquad
+p_z'=\gamma\left(p_z+\beta E\right),
+$$</p>
+<p>and the element is otherwise untouched, because $\tilde\Xi=\xi e_t$ is central and every Lorentz transformation in the corpus's writing is a two-sided operation that reduces to the identity on the centre. The reduction is not an extra assumption: the centre commutes with the algebra, so a conjugation that fixes the algebra's units fixes the centre, and the only freedom left is the change of the argument. §<em>The centre</em> and §<em>The Solution Count and the Carrier</em> of the Klein–Gordon transition are where the invariance is stated and counted.</p>
+<p><strong>The numbers.</strong> From rest, $\tilde P_{\Phi,0}=i\nu_m e_t=i\,e_t$ with $\nu_m=1$,</p>
+<p>$$
+\tilde P_\Phi=i\frac54e_t+\frac34\vec e_z,
+\qquad
+\tilde P_\Phi\tilde P_\Phi^{\natural}
+=-E^{2}-\vec\nu_\Phi\cdot\vec\nu_\Phi=-\frac{25}{16}+\frac{9}{16}=-1=-\nu_m^{2},
+$$</p>
+<p>where $\vec\nu_\Phi\cdot\vec\nu_\Phi=-\lvert\vec\nu_\Phi\rvert^{2}=-\nu_\Phi^{2}$ because $\vec e_{\imath}^{\,2}=-e_t$. The product is written through the dot because the corpus's dispersion relations use $\vec\nu_\Phi^{\,2}$ for the <em>Euclidean</em> square $\nu_{\Phi x}^{2}+\nu_{\Phi y}^{2}+\nu_{\Phi z}^{2}$, and one glyph must not carry both readings. The shell condition is the corpus's own $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$, satisfied at the boosted momentum with the same number that satisfied it at rest.</p>
+<p><strong>The current.</strong> With $\rho_{\mathrm{num}}=\lvert N\rvert^{2}$, $\tilde J_\Phi=(\rho_{\mathrm{num}}/m)\tilde P_\Phi$ gives</p>
+<p>$$
+\tilde J_\Phi=\lvert N\rvert^{2}\left(i\frac54e_t+\frac34\vec e_z\right),
+\qquad
+\rho=\frac54\lvert N\rvert^{2},
+\qquad
+j_z=\frac34\lvert N\rvert^{2},
+\qquad
+\tilde V_\Phi=\frac{\tilde P_\Phi}{m},
+\qquad
+\tilde V_\Phi\tilde V_\Phi^{\natural}=-1,
+$$</p>
+<p>which are the mainstream's three numbers again: the same density, the same flux, and the same unit length of the velocity. The velocity's components — the coefficients of $ie_t$ and $\vec e_z$, which is where the material sector keeps them — are the hyperbolic functions of the rapidity,</p>
+<p>$$
+V_{0}=\cosh\theta_{\mathrm{rap}}=\frac54,
+\qquad
+V_{3}=\sinh\theta_{\mathrm{rap}}=\frac34,
+\qquad
+V_{0}^{2}-V_{3}^{2}=1,
+$$</p>
+<p>so the boost's parameter and the velocity's components are one datum read twice, which is the corpus's statement $\tilde V_\Phi=\tilde P_\Phi/m$ and the mainstream's $\vec v=\vec k/\omega$ together, the two fractions being one number, $p/E=3/5$, because $\vec k=2\pi\vec\nu_\Phi$ and $\omega=2\pi E$.</p>
+<p><strong>The phase, in the corpus's letters.</strong> The lab-frame wave is</p>
+<p>$$
+\tilde\Xi=N\,e^{i2\pi\left(\nu_\Phi z-\nu_t'r'_t\right)}e_t,
+\qquad
+\nu_\Phi=\frac34,\quad\nu_t'=\frac54,\quad\nu_m=1,
+$$</p>
+<p>with $\lambda_\Phi=1/\nu_\Phi=4/3$ and $\lambda_t=1/\nu_t'=4/5$. The two wavelengths are the inverses of two wave numbers of one phase, and the rest phase is the check that the corpus's angle and the mainstream's are one object:</p>
+<p>$$
+\theta_{\mathrm{rst}}=2\pi\nu_m r'_t=2\pi r'_t=Mt
+\qquad\text{with}\qquad
+2\pi\nu_m=2\pi=M,
+$$</p>
+<p>which is the exchange rate of §<em>The Dictionary</em> of the Klein–Gordon transition, applied to the numbers of this worked case.</p>
+<h2 id="the-two-answers-side-by-side">The Two Answers, Side by Side</h2>
+<p>The rest frame and the lab frame, in both sets of letters. Every entry is exact.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>rest</th>
+<th>lab</th>
+<th>mainstream expression</th>
+<th>corpus expression</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>amplitude</td>
+<td>$N$</td>
+<td>$N$</td>
+<td>unchanged, $\xi$ scalar</td>
+<td>unchanged, $\xi$ central</td>
+</tr>
+<tr>
+<td>energy / frequency</td>
+<td>$1$</td>
+<td>$5/4$</td>
+<td>$\omega=2\pi$; $\omega'=5\pi/2$</td>
+<td>$\nu_t'=1$; $\nu_t'=5/4$</td>
+</tr>
+<tr>
+<td>momentum / wave number</td>
+<td>$0$</td>
+<td>$3/4$</td>
+<td>$k=0$; $k'=3\pi/2$</td>
+<td>$\nu_\Phi=0$; $\nu_\Phi=3/4$</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>$1$</td>
+<td>$5/4$</td>
+<td>$\omega'/M$</td>
+<td>$\nu_t'/\nu_m$</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>$0$</td>
+<td>$3/5$</td>
+<td>$k'/\omega'$</td>
+<td>$\nu_\Phi/\nu_t'$</td>
+</tr>
+<tr>
+<td>density</td>
+<td>$1$</td>
+<td>$5/4$</td>
+<td>$j_{0}=\omega'\lvert N\rvert^{2}/M$</td>
+<td>$\rho=\nu_t'\lvert N\rvert^{2}/\nu_m$</td>
+</tr>
+<tr>
+<td>flux</td>
+<td>$0$</td>
+<td>$3/4$</td>
+<td>$j_{3}=k'\lvert N\rvert^{2}/M$</td>
+<td>$j_z=\nu_\Phi\lvert N\rvert^{2}/\nu_m$</td>
+</tr>
+<tr>
+<td>invariant length</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$j_{\mu}j_{\mu}=\lvert N\rvert^{4}$</td>
+<td>$\tilde J_\Phi\tilde J_\Phi^{\natural}=-\rho_{\mathrm{num}}^{2}$</td>
+</tr>
+<tr>
+<td>dispersion</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$\omega'^{2}-k'^{2}=M^{2}$</td>
+<td>$\nu_t'^{\,2}-\nu_\Phi^{2}=\nu_m^{2}$</td>
+</tr>
+<tr>
+<td>wavelength</td>
+<td>$\infty$</td>
+<td>$4/3$</td>
+<td>$2\pi/k'$</td>
+<td>$1/\nu_\Phi$</td>
+</tr>
+<tr>
+<td>phase velocity</td>
+<td>$\infty$</td>
+<td>$5/3$</td>
+<td>$\omega'/k'$</td>
+<td>$\nu_t'/\nu_\Phi$</td>
+</tr>
+<tr>
+<td>group velocity</td>
+<td>$0$</td>
+<td>$3/5$</td>
+<td>$k'/\omega'$</td>
+<td>$\nu_\Phi/\nu_t'$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two columns of expressions are the same numbers because $M=2\pi\nu_m$, $\omega=2\pi\nu_t'$ and $k=2\pi\nu_\Phi$; the table is the dictionary of §<em>The Dictionary</em> of the Klein–Gordon transition, read as arithmetic on one state.</p>
+<p><strong>The three ratios that carry the physics</strong>, and each is boost-invariant in a different sense.</p>
+<ul>
+<li>$\rho/\rho_{\mathrm{num}}=\gamma$: the density is the time component of a four-vector, so it grows. The proper density does not.</li>
+<li>$j_z/\rho=\beta$: the flux over the density is the speed, and the speed composes by the relativistic law, not by addition.</li>
+<li>$\rho^{2}-j_z^{2}=\rho_{\mathrm{num}}^{2}$: the invariant length, and the statement $\tilde V_\Phi\tilde V_\Phi^{\natural}=-1$ in the corpus's letters.</li>
+</ul>
+<h2 id="what-the-boost-cannot-do">What the Boost Cannot Do</h2>
+<p><strong>It cannot change the amplitude.</strong> The scalar has no internal space; the paragraph <em>Why there is nothing to rotate</em> of §<em>The Problem</em> is the reason, and the centre's invariance is the algebra's form of it. In <em>A Boosted Spin-Half State</em> the corresponding statement is false, and the two worked cases' numbers differ exactly there.</p>
+<p><strong>It cannot change the sign of the frequency.</strong> A proper orthochronous boost acts on a timelike four-momentum by a linear map that preserves the sign of the time component, because</p>
+<p>$$
+E'=\gamma\left(E+\beta p_z\right)\ge\gamma\left(E-\lvert p_z\rvert\right)&gt;0
+\qquad\text{whenever } E&gt;0 \text{ and } E&gt;\lvert p_z\rvert,
+$$</p>
+<p>and a massive on-shell momentum satisfies $E&gt;\lvert p_z\rvert$ strictly. The negative branch is the same statement with both sides negated. <strong>So a state that is negative-frequency in one frame is negative-frequency in every frame</strong>, and the particle–antiparticle reading is not a frame-dependent convention. This is worth stating because the opposite is sometimes asserted: the sign of the energy can be flipped by a boost only for a spacelike momentum, and no on-shell massive state has one.</p>
+<p><strong>It cannot change the proper density.</strong> $\rho_{\mathrm{num}}=\lvert N\rvert^{2}$ is a scalar: the algebra's coefficient count is invariant, and no one-sided multiplication by a Lorentz element touches a central coefficient. The mainstream's $\lvert N\rvert^{2}$ is invariant for the same reason, since the transformation is the identity on the field's single component.</p>
+<p><strong>It cannot change the velocity's length, and it composes the velocity relativistically.</strong> Two boosts along one axis with parameters $\beta$ and $\beta'$ give</p>
+<p>$$
+\beta''=\frac{\beta+\beta'}{1+\beta\beta'},
+$$</p>
+<p>and with $\beta'=-\beta=-3/5$ the result is $\beta''=0$: the inverse boost returns the state to rest. With the numbers, $(3/5-3/5)/(1-9/25)=0$, and the composition of the two gives back $\gamma''=1$, $E''=1$, $p''=0$ exactly. <strong>The rapidity is the parameter that adds linearly</strong>, $\theta_{\mathrm{rap}}''=\theta_{\mathrm{rap}}+(-\theta_{\mathrm{rap}})=0$, which is the statement that the boost group is abelian along one axis and that the hyperbolic parametrisation is the one in which it is.</p>
+<h2 id="the-two-branches">The Two Branches</h2>
+<p><strong>The negative-frequency state.</strong> Take the same momentum and the opposite sign of the energy: $E=-5/4$, $p=3/4$. The current is</p>
+<p>$$
+\rho=-\frac54\lvert N\rvert^{2},
+\qquad
+j_z=+\frac34\lvert N\rvert^{2},
+\qquad
+\rho^{2}-j_z^{2}=\lvert N\rvert^{4},
+$$</p>
+<p>so the density is negative, the flux is positive, and the four-vector is past-directed. Both formulations give the same three numbers, since the current is linear in $\tilde P_\Phi$ and $\tilde P_\Phi$ is linear in $E$.</p>
+<p><strong>The boost of the negative branch.</strong> With the same $\gamma$ and $\beta$,</p>
+<p>$$
+E'=\frac54\left(-\frac54+\frac35\cdot\frac34\right)=\frac54\left(-\frac54+\frac{9}{20}\right)=-1,
+\qquad
+p_z'=\frac54\left(\frac34+\frac35\cdot\left(-\frac54\right)\right)=0 .
+$$</p>
+<p>So the negative-frequency state with $p=3/4$ is carried to the negative-frequency state at rest, $E'=-1=-\nu_m$, $p'=0$. That is the antiparticle's rest frame, and the worked case has produced it by a boost and not by a reinterpretation. <strong>The two branches are two orbits of the same group</strong>, and the boost of one never lands on the other.</p>
+<p><strong>The density on the two branches.</strong> At rest the positive branch has $\rho=+1$ and the negative branch $\rho=-1$, and the same $\lvert N\rvert^{2}$. The pair is the corpus's $\rho=(\nu_t'/\nu_m)\rho_{\mathrm{num}}$ at $\nu_t'=\pm\nu_m$, and the mainstream's $j_{0}=\pm1$. The sign is the sheet's, in both, and no boost moves it.</p>
+<h2 id="checks">Checks</h2>
+<p>The computations below were done in exact rational and integer arithmetic where the numbers are rational, and in double precision for the transcendental comparisons. Residuals are Euclidean maxima.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\omega'^{2}-k'^{2}=M^{2}$ at $\omega'=5\pi/2$, $k'=3\pi/2$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\nu_t'^{\,2}-\nu_\Phi^{2}=\nu_m^{2}$ at $\nu_t'=5/4$, $\nu_\Phi=3/4$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\tilde P_\Phi\tilde P_\Phi^{\natural}+\nu_m^{2}$ at the lab momentum</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\rho-\nu_t'\lvert N\rvert^{2}/\nu_m$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$j_z-\nu_\Phi\lvert N\rvert^{2}/\nu_m$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$j_{\mu}-\tilde J_{\Phi,\mu}$ component by component</td>
+<td>$2.2\times10^{-16}$</td>
+</tr>
+<tr>
+<td>$\tilde V_\Phi\tilde V_\Phi^{\natural}+1$</td>
+<td>$1.1\times10^{-16}$</td>
+</tr>
+<tr>
+<td>$\beta''=(\beta-\beta)/(1-\beta^{2})$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{rap}}-\operatorname{arctanh}(3/5)$ at $\theta_{\mathrm{rap}}=\ln2$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$e^{\theta_{\mathrm{bst}}/2}$ against $\sqrt2$, $e^{-\theta_{\mathrm{bst}}/2}$ against $1/\sqrt2$</td>
+<td>$2.2\times10^{-16}$</td>
+</tr>
+<tr>
+<td>$\cosh^{2}\theta_{\mathrm{rap}}-\sinh^{2}\theta_{\mathrm{rap}}-1$ at $\cosh\theta_{\mathrm{rap}}=5/4$, $\sinh\theta_{\mathrm{rap}}=3/4$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last two rows are the only ones that need a transcendental, and they are the check that the rapidity of the problem is $\ln2$: $\operatorname{arctanh}(3/5)=\tfrac12\ln\frac{1+3/5}{1-3/5}=\tfrac12\ln4=\ln2$, and $e^{\ln2}=2$ exactly.</p>
+<h2 id="summary">Summary</h2>
+<p>A spin-zero particle of mass $m=1$ at rest, with $p=\frac34$, $E=\frac54$, $\gamma=\frac54$, $\beta=\frac35$ and rapidity $\theta_{\mathrm{rap}}=\ln2$, is solved twice — the mainstream scalar with $\Box+M^{2}$ and the corpus's central element $\tilde\Xi=\xi e_t$ with $\Box_\Phi-4\pi^{2}\nu_m^{2}$. The amplitude is invariant, the density grows by $\gamma=\frac54$, the flux grows from zero to $\beta\gamma=\frac34$, the current is a timelike four-vector of fixed length equal to the proper density, and the dispersion holds in both frames because $\gamma^{2}(1-\beta^{2})=1$. The sign of the frequency is preserved, so particle and antiparticle readings are frame-independent, and the boost moves only the phase: a scalar has no internal space to rotate.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi=N e^{i(kz-\omega t)}$</td>
+<td>the mainstream complex scalar plane wave</td>
+</tr>
+<tr>
+<td>$M$</td>
+<td>the mainstream mass, $2\pi\nu_m$</td>
+</tr>
+<tr>
+<td>$\omega$, $k$</td>
+<td>the mainstream angular frequency and wave number; $\omega=2\pi\nu_t'$, $k=2\pi\nu_\Phi$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>the constant complex amplitude; $\lvert N\rvert^{2}=\rho_{\mathrm{num}}$</td>
+</tr>
+<tr>
+<td>$j_{\mu}$</td>
+<td>$\frac{i}{2M}\left(\xi^{*}\partial_{\mu}\xi-\xi\partial_{\mu}\xi^{*}\right)$, the mainstream current</td>
+</tr>
+<tr>
+<td>$\beta$, $\gamma$, $\theta_{\mathrm{rap}}$</td>
+<td>$p/E$, $E/m$ and the rapidity $\operatorname{arctanh}\beta$; $\theta_{\mathrm{rap}}=\ln2$ here</td>
+</tr>
+<tr>
+<td>$\tilde\Xi=\xi e_t$</td>
+<td>the corpus's central field; $\xi=Ne^{i2\pi(\nu_\Phi z-\nu_t'r'_t)}$</td>
+</tr>
+<tr>
+<td>$\nu_m=m$</td>
+<td>the mass wave number; $\nu_m=1$ here</td>
+</tr>
+<tr>
+<td>$\nu_t'=E$, $\nu_\Phi=p$</td>
+<td>the temporal and spatial wave numbers; $5/4$ and $3/4$ in the lab</td>
+</tr>
+<tr>
+<td>$\tilde P_\Phi=iEe_t+\vec\nu_\Phi$</td>
+<td>the four-wave element; $i\frac54e_t+\frac34\vec e_z$ in the lab</td>
+</tr>
+<tr>
+<td>$\rho_{\mathrm{num}}$</td>
+<td>$\lvert N\rvert^{2}$, the proper density, boost-invariant</td>
+</tr>
+<tr>
+<td>$\tilde J_\Phi=(\rho_{\mathrm{num}}/m)\tilde P_\Phi$</td>
+<td>the corpus current; $i\frac54\lvert N\rvert^{2}e_t+\frac34\lvert N\rvert^{2}\vec e_z$</td>
+</tr>
+<tr>
+<td>$\tilde V_\Phi=\tilde P_\Phi/m$</td>
+<td>the four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-1$</td>
+</tr>
+<tr>
+<td>$\lambda_\Phi=1/\nu_\Phi$, $\lambda_m=1/\nu_m$</td>
+<td>the wavelengths; $4/3$ in the lab, $1$ for the mass</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>
+<p><a href="the-klein-gordon-transition-from-the-complex-scalar-equation-to-the-central-biquaternionic-field.html">The Klein–Gordon Transition: From the Complex Scalar Equation to the Central Biquaternionic Field</a>, for the dictionary, the currents and the norm that this article uses as arithmetic.</p>
+</li>
+<li>
+<p><a href="the-free-klein-gordon-equation-in-biquaternionic-form.html">The Free Klein–Gordon Equation in Biquaternionic Form</a>, for the plane waves, the current and the boxed dispersion.</p>
+</li>
+<li>
+<p><a href="the-three-wavenumbers-of-a-particle.html">The Three Wavenumbers of a Particle</a>, for $\nu_t'$, $\nu_\Phi$ and $\nu_m$, their triangle, and the rest-frame clock $\omega_C=2\pi\nu_m$ that the rest phase turns at.</p>
+</li>
+<li>
+<p><a href="the-charged-spin-zero-fluid.html">The Charged Spin-Zero Fluid: Vorticity Is the Field Strength</a>, for the same current read as density times four-velocity, and for the mechanical momentum.</p>
+</li>
+<li>
+<p><a href="worked-case-a-boosted-spin-half-state.html">A Boosted Spin-Half State</a>, for the same boost on a state that has components, and for the numbers that this article does not have.</p>
+</li>
+<li>
+<p><a href="frame-and-metric-conventions.html">Frame and Metric Conventions</a>, for the boost parameter, the signature and the material coordinates.</p>
+</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

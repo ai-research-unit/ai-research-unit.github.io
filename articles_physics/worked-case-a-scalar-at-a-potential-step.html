@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: A Scalar at a Potential Step — Biquaternion Universe</title>
+  <meta name="description" content="Charge convention. Charges are dimensionless Original Planck charges with and; the signed charge is with electron, the Coulomb potential is, and the force…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-a-scalar-at-a-potential-step"><strong>Worked Case: A Scalar at a Potential Step</strong></h1>
+<p><strong>Charge convention.</strong> Charges are dimensionless Original Planck charges with $\epsilon_0=1$ and $e^{2}=\alpha_u=1/861.023$; the signed charge is $q=Qe$ with electron $Q=-1$, the Coulomb potential is $e/r$, and the force is $e_1e_2/r^{2}$. The symbol $q$ in covariant derivatives, currents and charge labels is this signed charge or the corresponding eigenvalue; chiral labels $q_L,q_R$ name the two values rather than separate elementary charges.</p>
+<h2 id="introduction">Introduction</h2>
+<p>This worked case takes the oldest scattering problem there is — a plane wave incident on a sharp electrostatic step in one spatial dimension — and solves it twice: with the mainstream complex scalar and the operator $\Box+M^{2}$ with a minimal coupling, and with the corpus's central element $\tilde\Xi=\xi e_t$ and its covariant gradient $\tilde\nabla_{\mathrm{gco},\Phi}$.</p>
+<p><strong>The physical situation.</strong> A charged spin-zero particle of mass $m=1$ and energy $E=2$ — twice its rest energy, so $\gamma=E/m=2$ and speed $\beta=p/E=\sqrt3/2=0.8660$ — travels along $+\vec e_z$ and meets a region where the electrostatic potential jumps from $0$ to $v_0$ over a distance short compared with the particle's wavelength, so the jump is modelled as a step. The particle is spinless, so there is no polarisation to follow and no spin to be a spectator; the whole problem is the one complex amplitude. The question a scattering experiment answers is: of the incident flux, what fraction comes back and what fraction goes through? The numbers are chosen so that every square root is exact:</p>
+<p>$$
+m=1,\qquad E=2,\qquad p=\sqrt{E^{2}-m^{2}}=\sqrt3=1.732051 .
+$$</p>
+<p><strong>What the worked case is for.</strong> The scalar step is the cleanest place to see three things at once. First, that a step is a shift of one number — the energy — in both formulations, and that the two formulations therefore have the same scattering amplitudes for every step height. Second, that a <em>second-order</em> equation matches two data at the junction, not one, so the scalar problem is more constrained than the spin-half problem and not less. Third, that the branch of the transmitted wave is not a convention: the sign of its wave number is fixed by requiring it to carry energy away from the step, which fixes the sign of the group velocity and hence the sign of $q$; in the Klein regime that forces $q&lt;0$ and a negative transmitted current, and that is where the reflectance in excess of one comes from.</p>
+<p><strong>What the article does not claim.</strong> It does not add a prediction: the amplitudes are the textbook ones, and §<em>The Table</em> prints them. It does not treat the field theory of the pair-producing step, which is the subject of §<em>The Sign, the Threshold and the Klein Paradox</em> of <a href="the-charged-spin-zero-fluid.html">The Charged Spin-Zero Fluid: Vorticity Is the Field Strength</a> and is not restated here. It does not use the spin or the value structure of the algebra, because a spin-zero field has neither; the corpus's contribution is the identification of the shift and of the branch, and that is all it is.</p>
+<h2 id="the-problem">The Problem</h2>
+<h3 id="the-coupling-in-both-formulations">The coupling, in both formulations</h3>
+<p><strong>The mainstream equation.</strong> Minimal coupling replaces the derivative by the covariant one, $\partial_\mu\mapsto\partial_\mu+ieA_\mu$, with $A_0=v_0$ and the other three components zero:</p>
+<p>$$
+\left(\partial_t+ie v_0\right)^{2}\xi-\partial_z^{2}\xi+m^{2}\xi=0 .
+$$</p>
+<p>The potential is static and depends on $z$ only through its step, so on each side of the step the coefficient is a constant and the equation is free. On a plane wave $e^{i(kz-\omega t)}$ the bracket multiplies by $-i(\omega-ev_0)$, so the dispersion on a constant plateau is</p>
+<p>$$
+\left(\omega-e v_0\right)^{2}=k^{2}+m^{2},
+$$</p>
+<p>and the whole effect of the potential is the substitution $\omega\mapsto\omega-ev_0$. <strong>There is no other effect</strong>: no spin term, no magnetic term, no change to the mass. A scalar couples to the electrostatic potential through one number.</p>
+<p><strong>The corpus equation.</strong> The covariant gradient is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$ with $\tilde A_\Phi=i a'_t e_t$ and $a'_t$ real, and the equation is</p>
+<p>$$
+\left(\tilde\nabla_{\mathrm{gco},\Phi}\right)^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi,
+$$</p>
+<p>the free equation with the covariant gradient, <a href="the-charged-spin-zero-fluid.html">The Charged Spin-Zero Fluid: Vorticity Is the Field Strength</a> §<em>The Bracket the Connection Reaches</em>. The connection is central in every slot, which is the fact the whole computation turns on: it commutes with the field's value and can only add to the two central brackets — the energy and the momentum — so it cannot reach the branch or the carrier, and a pure temporal potential moves the energy and nothing else.</p>
+<p><strong>The symbol of the covariant gradient.</strong> On a plane wave the free gradient multiplies by $2\pi i\tilde\Upsilon_\Phi=2\pi i\left(iEe_t+\vec\nu_\Phi\right)=-2\pi\left(Ee_t-i\vec\nu_\Phi\right)$, so</p>
+<p>$$
+\tilde\nabla_{\mathrm{gco},\Phi}\longmapsto-2\pi\left(Ee_t-i\vec\nu_\Phi\right)+2\pi iq\left(i a'_t e_t\right)
+=-2\pi\left(\left(E+qa'_t\right)e_t-i\vec\nu_\Phi\right),
+$$</p>
+<p>and composing with the conjugate gives the mass shell of the mechanical momentum,</p>
+<p>$$
+\left(E+qa'_t\right)^{2}-\nu_\Phi^{2}=\nu_m^{2}.
+$$</p>
+<p>So the shift is $E\mapsto E+qa'_t$ and it is the same substitution as the mainstream's: one number moved in one slot. <strong>The two charge letters differ by a sign, $e=-q$</strong>, and the reason is one factor of $i$: the corpus's potential is the imaginary temporal slot, $\tilde A_\Phi=ia'_t e_t$, so $2\pi iq\tilde A_\Phi=-2\pi qa'_t e_t$ is real, while the mainstream's $A_0=v_0$ is real and enters as $+ieA_0$. With $q=-1$ and $e=+1$ — one charge, one sign, chosen once — the corpus's mechanical energy is $E-v_0$ and the mainstream's is $\omega-v_0$, and the two dispersions are one display. The corpus fixes no physical sign for $q$, so nothing below turns on which one is called the electron: the other sign is the same problem with $v_0\to-v_0$. <strong>Nothing about the step depends on the sign convention for $q$</strong>: reversing $q$ reverses the sign of the potential that produces the same physics, and the table's $v_0$ is the corpus's letter with $q=-1$ fixed once.</p>
+<h3 id="the-units-of-the-potential">The units of the potential</h3>
+<p>The potential is one number under two names, and the example is written in the corpus's letters. In the corpus, $a'_t=v_0$ is a wave number of the temporal slot, and the mainstream's $V_0$ is the same potential read in radians, $V_0=2\pi v_0$. The step heights below are the corpus's letters; the mainstream's are $2\pi$ times them, and the amplitudes $r$ and $t$ are dimensionless and identical in the two, which is the point of §<em>The Table</em>.</p>
+<p>The mass is one number under three names. In the dispersion it is the corpus's mass wave number $\nu_m$, in the mainstream's letters the angular mass $M=2\pi\nu_m$, and where the arithmetic quotes it, the mass ratio $m$; here $\nu_m=m=1$, so the three are the same number and the article writes $m$ wherever the number is meant.</p>
+<h3 id="the-regimes-named">The regimes, named</h3>
+<p>The transmitted wave number $q$ solves $\left(E-v_0\right)^{2}-q^{2}=m^{2}$, so</p>
+<p>$$
+q^{2}=\left(E-v_0\right)^{2}-m^{2},
+$$</p>
+<p>and the sign of the right side separates the regimes:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>condition</th>
+<th>transmitted wave</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>propagating, positive frequency</td>
+<td>$v_0&lt;E-m$</td>
+<td>real $q$, $\Omega=E-v_0&gt;m$</td>
+</tr>
+<tr>
+<td>lower threshold</td>
+<td>$v_0=E-m$</td>
+<td>$q=0$, constant in $z$</td>
+</tr>
+<tr>
+<td>gap</td>
+<td>$E-m&lt;v_0&lt;E+m$</td>
+<td>$q$ imaginary, evanescent</td>
+</tr>
+<tr>
+<td>upper threshold</td>
+<td>$v_0=E+m$</td>
+<td>$q=0$, constant in $z$</td>
+</tr>
+<tr>
+<td>propagating, negative frequency</td>
+<td>$v_0&gt;E+m$</td>
+<td>real $q$, $\Omega&lt;-m$</td>
+</tr>
+</tbody>
+</table></div>
+<p>With $m=1$ and $E=2$ the boundaries are $v_0=1$ and $v_0=3$. §<em>The Table</em> prints the three propagating regimes at $v_0=1/2$, $5/2$ and $5$, the two thresholds at $1$ and $3$, and two controls: no step at $v_0=0$, and the interior point $v_0=E=2$ where the transmitted charge density vanishes.</p>
+<h2 id="the-mainstream-solution">The Mainstream Solution</h2>
+<h3 id="the-ansatz-and-the-two-matching-conditions">The ansatz and the two matching conditions</h3>
+<p>The equation is second order in $z$ on each plateau, so the solution on the left is a sum of the two waves of wave number $\pm p$, and on the right a single wave of wave number $q$ travelling away from the step:</p>
+<p>$$
+\xi(z)=\begin{cases}e^{ipz}+r\,e^{-ipz}, &amp; z&lt;0,\\[2pt] t\,e^{iqz}, &amp; z&gt;0,\end{cases}
+$$</p>
+<p>No wave travels in from the right, which is the scattering condition and not an approximation. Continuity of $\xi$ and of $\partial_z\xi$ at $z=0$ gives two equations for the two unknowns,</p>
+<p>$$
+1+r=t,
+\qquad
+ip\left(1-r\right)=iqt,
+\qquad\text{that is}\qquad
+p\left(1-r\right)=qt .
+$$</p>
+<p><strong>Two conditions, one amplitude.</strong> This is the structural difference from the spin-half step, where the first-order equation matches the column alone and the derivative is allowed to jump. Here the equation is second order in $z$, so a step in the potential — which introduces no delta function in the coefficient of $\partial_z^{2}$ — leaves both $\xi$ and $\partial_z\xi$ continuous, and the two numbers $r$ and $t$ are exactly determined. <strong>A second-order equation matches two data and a first-order one matches one</strong>; the scalar problem sits on the constrained side of that line.</p>
+<h3 id="the-reflection-and-transmission-amplitudes">The reflection and transmission amplitudes</h3>
+<p>Eliminating $t=1+r$,</p>
+<p>$$
+p-pr=q+qr
+\;\Longrightarrow\;
+r=\frac{p-q}{p+q},
+\qquad
+t=1+r=\frac{2p}{p+q},
+$$</p>
+<p>and the two are the whole answer. They are functions of $p$ and $q$ only, and $q$ is a function of the step through $\left(E-v_0\right)^{2}-m^{2}$; so the step's only role is to move $E$ to $E-v_0$ and thereby to move $q$ away from $p$.</p>
+<p><strong>The limits are the checks.</strong> At $v_0=0$ the transmitted wave number is $q=p$, so $r=0$ and $t=1$: no step, no reflection. At $q=0$ the amplitudes are $r=1$ and $t=2$, which is total reflection with a doubled amplitude at the interface — the standard behaviour at a threshold, where the transmitted wave is constant in $z$ and carries no flux. The two limits are printed in the table and both are exact.</p>
+<h3 id="the-flux-balance">The flux balance</h3>
+<p>The flux of a wave $Ae^{ikz}$ is $j_{3}=\dfrac{k}{M}\lvert A\rvert^{2}$, so the three fluxes are</p>
+<p>$$
+j_{3,\mathrm{inc}}=\frac{p}{M},
+\qquad
+j_{3,\mathrm{ref}}=-\frac{p}{M}\lvert r\rvert^{2},
+\qquad
+j_{3,\mathrm{tr}}=\frac{q}{M}\lvert t\rvert^{2},
+$$</p>
+<p>and conservation at the junction is $j_{3,\mathrm{inc}}+j_{3,\mathrm{ref}}=j_{3,\mathrm{tr}}$, that is $1-\lvert r\rvert^{2}=\dfrac{q}{p}\lvert t\rvert^{2}$. The two coefficients are therefore</p>
+<p>$$
+R=\lvert r\rvert^{2},
+\qquad
+T=\frac{q}{p}\lvert t\rvert^{2},
+\qquad
+R+T=\frac{\left(p-q\right)^{2}+4pq}{\left(p+q\right)^{2}}=1,
+$$</p>
+<p>where the last equality is the identity $\left(p-q\right)^{2}+4pq=\left(p+q\right)^{2}$. <strong>The flux balance is exact for every real $p$ and $q$</strong>, and it is an identity in the amplitudes rather than a consequence of the dispersion: any two real wave numbers matched by continuity give it.</p>
+<p><strong>Three sign cases, and they are not the same statement.</strong> For real $q&gt;0$ both coefficients are positive and $R&lt;1$. For real $q&lt;0$ the coefficient $T$ is negative and $R=1-T&gt;1$. For imaginary $q$ the transmitted flux vanishes, $T=0$ and $R=1$. The formula $T=\frac{q}{p}\lvert t\rvert^{2}$ covers the first two; the third needs the separate computation of the subsection <em>The gap</em>, because there $q$ is not a wave number in the flux but a decay rate.</p>
+<h3 id="the-branch-rule">The branch rule</h3>
+<p>The two roots of $q^{2}=\left(E-v_0\right)^{2}-m^{2}$ are $\pm\lvert q\rvert$, and only one is the transmitted wave. The rule is the sign of the group velocity. With $\Omega=E-v_0$ and $\Omega^{2}=q^{2}+m^{2}$,</p>
+<p>$$
+\frac{\partial\Omega}{\partial q}=\frac{q}{\Omega},
+$$</p>
+<p>so a wave carrying energy in $+\vec e_z$ has $\partial\Omega/\partial q&gt;0$ and therefore $\operatorname{sgn}q=\operatorname{sgn}\Omega$:</p>
+<p>$$
+\boxed{\;q=\operatorname{sgn}\left(E-v_0\right)\sqrt{\left(E-v_0\right)^{2}-m^{2}}\;}\qquad\text{when the root is real.}
+$$</p>
+<p>Below the step, $\Omega&gt;0$ and $q&gt;0$. Above $E+m$, $\Omega&lt;0$ and $q&lt;0$. <strong>The negative wave number in the Klein regime is not a choice of sign; it is the only root whose group velocity points away from the step.</strong> The other root has $\partial\Omega/\partial q&lt;0$ and describes a wave carrying energy into the step from the right, which the scattering condition excludes.</p>
+<h2 id="the-biquaternionic-solution">The Biquaternionic Solution</h2>
+<h3 id="the-covariant-gradient-on-a-plane-wave-step-by-step">The covariant gradient on a plane wave, step by step</h3>
+<p>On the left, $a'_t=0$ and the equation is the free one, so the left solution is the free superposition $\tilde\Xi_{\mathrm{inc}}+\tilde\Xi_{\mathrm{ref}}$ with $\tilde P_\Phi=iEe_t+p\vec e_z$ on the incident wave. On the right, $a'_t=v_0$ and the constant connection is absorbed by one substitution:</p>
+<p>$$
+\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_{\mathrm{tr}}=-2\pi\left(\left(E-v_0\right)e_t-iq\vec e_z\right)\tilde\Xi_{\mathrm{tr}},
+\qquad
+\left(E-v_0\right)^{2}-q^{2}=\nu_m^{2},
+$$</p>
+<p>which is the mainstream's dispersion with the same shift. The composition with the conjugate gives the box; the box on a constant plateau is the free box at the mechanical momentum; and the transmitted amplitude solves $\left(E-v_0\right)^{2}=q^{2}+\nu_m^{2}$.</p>
+<h3 id="the-same-two-conditions">The same two conditions</h3>
+<p>Continuity of the element and of its normal derivative:</p>
+<p>$$
+\tilde\Xi(0^{-})=\tilde\Xi(0^{+}),
+\qquad
+\frac{\partial\tilde\Xi}{\partial r_z}\bigg|_{0^{-}}=\frac{\partial\tilde\Xi}{\partial r_z}\bigg|_{0^{+}} .
+$$</p>
+<p>Because $\tilde\Xi=\xi e_t$ is central and the derivatives act coefficient by coefficient, these are the two conditions of §<em>The Ansatz and the Two Matching Conditions</em> written on $\xi$, and the amplitudes are the same two functions of $p$ and $q$. <strong>The connection does not enter the junction condition</strong>, and the reason is worth one sentence: the potential is a step and not a delta, so it appears in the equation's coefficient and not in the coefficient of the highest derivative, and no jump is induced. A delta-function potential would change the matching; a step does not.</p>
+<h3 id="the-current-across-the-step">The current across the step</h3>
+<p>The corpus's current is $\tilde J_\Phi=(\rho_{\mathrm{num}}/m)\tilde P_\Phi$ on a plane wave, so on each side</p>
+<p>$$
+\tilde J_{\Phi,\mathrm{inc}}=\frac{1}{m}\left(iEe_t+p\vec e_z\right),
+\qquad
+\tilde J_{\Phi,\mathrm{ref}}=-\frac{\lvert r\rvert^{2}}{m}\left(iEe_t-p\vec e_z\right),
+\qquad
+\tilde J_{\Phi,\mathrm{tr}}=\frac{\lvert t\rvert^{2}}{m}\left(i\left(E-v_0\right)e_t+q\vec e_z\right),
+$$</p>
+<p>per unit incident amplitude, and the continuity of the third component is the mainstream's $1-\lvert r\rvert^{2}=\frac{q}{p}\lvert t\rvert^{2}$. The temporal component of the transmitted current is the transmitted charge density,</p>
+<p>$$
+\rho_{\mathrm{tr}}=\frac{E-v_0}{m}\lvert t\rvert^{2},
+$$</p>
+<p>and it is the quantity that changes sign at $v_0=E$: not the number density, which is $\lvert t\rvert^{2}$ and never negative, but the charge density, which is the number density times the mechanical phase rate. <strong>The corpus's reading of the threshold is that sentence and nothing more</strong>: the sign of the charge density is the sign of the mechanical energy, and the surface $E-v_0=0$ is where it vanishes.</p>
+<h2 id="the-four-regimes">The Four Regimes</h2>
+<h3 id="below-the-step-math176">Below the step: $v_0&lt;E-m$</h3>
+<p>With $v_0=1/2$ the transmitted wave number is $q=\sqrt{\left(3/2\right)^{2}-1}=\sqrt5/2=1.118034$, and</p>
+<p>$$
+r=\frac{2\sqrt3-\sqrt5}{2\sqrt3+\sqrt5}=0.215438,
+\qquad
+t=\frac{4\sqrt3}{2\sqrt3+\sqrt5}=1.215438,
+\qquad
+R=\frac{17-4\sqrt{15}}{17+4\sqrt{15}}=0.046414,
+\qquad
+T=0.953586 .
+$$</p>
+<p>The step is weak — half the rest energy against twice it — and $4.6\%$ of the flux comes back. The transmitted density is $\rho_{\mathrm{tr}}=1.5\times1.4773=2.2159$, larger than the incident density of $2$, because the slower wave ($q&lt;p$) packs the same flux into a larger density: $\rho=j_{3}/\beta_{\mathrm{tr}}$, and $\beta_{\mathrm{tr}}=q/\left(E-v_0\right)=\sqrt5/3=0.7454&lt;0.8660$.</p>
+<h3 id="the-two-thresholds">The two thresholds</h3>
+<p>At $v_0=E-m=1$ the transmitted wave number vanishes: $q=0$. Then $r=1$, $t=2$, $R=1$, $T=0$, and the transmitted field is constant in $z$ with density $\rho_{\mathrm{tr}}=4$. A constant field carries no flux — its bracket $\xi^{*}\partial_z\xi-\xi\partial_z\xi^{*}$ vanishes identically — so $T=0$ exactly, and the doubled amplitude is the value that matches a wave of unit amplitude and zero derivative.</p>
+<p>At $v_0=E+m=3$ the same thing happens from the other side: $q=0$, $r=1$, $t=2$, $R=1$, $T=0$, and the transmitted density is $\rho_{\mathrm{tr}}=-4$. <strong>The two thresholds are one surface each, and between them the transmitted wave does not propagate.</strong></p>
+<h3 id="the-gap-math203">The gap: $E-m&lt;v_0&lt;E+m$</h3>
+<p>With $v_0=5/2$ the transmitted wave number is imaginary, $q=i\sqrt3/2$, and the transmitted field is $t\,e^{-\kappa z}$ with $\kappa=\sqrt3/2$ and penetration depth $1/\kappa=2/\sqrt3=1.1547$. The amplitudes are</p>
+<p>$$
+r=\frac{\sqrt3-i\sqrt3/2}{\sqrt3+i\sqrt3/2}=\frac35-\frac45 i,
+\qquad
+t=\frac{2\sqrt3}{\sqrt3+i\sqrt3/2}=\frac85-\frac45 i,
+\qquad
+\lvert r\rvert=1,\quad \lvert t\rvert^{2}=\frac{16}{5}=3.2 .
+$$</p>
+<p>Total reflection, and the transmitted flux is zero for a reason that is worth printing: for a purely decaying profile,</p>
+<p>$$
+\xi^{*}\partial_z\xi-\xi\partial_z\xi^{*}=\lvert t\rvert^{2}\left(-\kappa e^{-2\kappa z}+\kappa e^{-2\kappa z}\right)=0,
+$$</p>
+<p>so $T=0$ identically and not merely as a limit. The transmitted charge density is not zero, though: $\rho_{\mathrm{tr}}=\left(-1/2\right)\times3.2=-1.6$, a negative density in a region that carries no current. <strong>A region can hold charge and transport none</strong>, and the gap is the cleanest example of it.</p>
+<p>At $v_0=E=2$, inside the gap, the transmitted density vanishes with the mechanical energy: $q=i$, $r=\frac{\sqrt3-i}{\sqrt3+i}=\frac12-i\frac{\sqrt3}{2}$, $t=\frac{3}{2}-i\frac{\sqrt3}{2}$, $\lvert t\rvert^{2}=3$, and $\rho_{\mathrm{tr}}=0$. That is the surface where the charge density changes sign, and it sits strictly inside the gap, where nothing propagates. <strong>The density's sign change and the flux's sign change are two different surfaces</strong>: the first at $v_0=E$, the second at $v_0=E+m$.</p>
+<h3 id="the-klein-regime-math221">The Klein regime: $v_0&gt;E+m$</h3>
+<p>With $v_0=5$ the mechanical energy is $\Omega=-3$ and the wave number is</p>
+<p>$$
+q=-\sqrt{9-1}=-2\sqrt2=-2.828427,
+\qquad
+r=\frac{\sqrt3+2\sqrt2}{\sqrt3-2\sqrt2}=-4.159592,
+\qquad
+t=1+r=-3.159592,
+$$</p>
+<p>so</p>
+<p>$$
+R=\frac{11+4\sqrt6}{11-4\sqrt6}=17.302204,
+\qquad
+T=\frac{-2\sqrt2}{\sqrt3}\left(9.98302\right)=-16.302204,
+\qquad
+R+T=1 .
+$$</p>
+<p><strong>The reflectance exceeds one because the transmitted flux is negative.</strong> The transmitted wave has $\Omega&lt;0$ and $q&lt;0$, so its current's third component is negative: charge flows in $-\vec e_z$ while the wave's phase propagates in $+\vec e_z$. The balance is exact — $1=R+T$ with $T=-16.30$ — and the excess reflected charge is exactly the charge the transmitted region supplies. In a steady state that is impossible without a source, which is the statement that the step is unstable against pair creation; the field theory of that instability is not this article's subject, and §<em>The Sign, the Threshold and the Klein Paradox</em> of <a href="the-charged-spin-zero-fluid.html">The Charged Spin-Zero Fluid: Vorticity Is the Field Strength</a> is where it is stated.</p>
+<p><strong>Why $R&gt;1$ is not a paradox for a scalar.</strong> $j_{\mu}$ is the charge current, and $j_{0}$ takes both signs, so $R$ is the reflected fraction of the incident <em>charge</em> and not a probability. A scalar's charge is not bounded below by zero, so nothing forbids more charge coming back than went in, provided the step supplies it. For a spin-half particle the same regime exists with the same sign structure; what changes there is that the current's interpretation as a particle number is restored only after the field is second-quantised, and that is a statement about the field theory and not about either formulation of the one-particle equation.</p>
+<h2 id="the-table">The Table</h2>
+<p>The amplitudes in the corpus's letters, with $m=1$, $E=2$, $p=\sqrt3$ and $q=-1$, $a'_t=v_0$. The mainstream's angular step is $2\pi v_0$, and the amplitudes are the same.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$v_0$</th>
+<th>$\Omega=E-v_0$</th>
+<th>$q$</th>
+<th>$r$</th>
+<th>$t$</th>
+<th>$R$</th>
+<th>$T$</th>
+<th>$R+T$</th>
+<th>$\rho_{\mathrm{tr}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$2$</td>
+<td>$\sqrt3$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$1/2$</td>
+<td>$3/2$</td>
+<td>$\sqrt5/2$</td>
+<td>$0.215438$</td>
+<td>$1.215438$</td>
+<td>$0.046414$</td>
+<td>$0.953586$</td>
+<td>$1$</td>
+<td>$2.2159$</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$0$</td>
+<td>$i$</td>
+<td>$\tfrac{\sqrt3-i}{\sqrt3+i}=\tfrac12-i\tfrac{\sqrt3}{2}$</td>
+<td>$\tfrac32-i\tfrac{\sqrt3}{2}$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$5/2$</td>
+<td>$-1/2$</td>
+<td>$i\sqrt3/2$</td>
+<td>$\tfrac35-\tfrac45 i$</td>
+<td>$\tfrac85-\tfrac45 i$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$-1.6$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$-1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$2$</td>
+<td>$1$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$-4$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$-3$</td>
+<td>$-2\sqrt2$</td>
+<td>$-4.159592$</td>
+<td>$-3.159592$</td>
+<td>$17.302204$</td>
+<td>$-16.302204$</td>
+<td>$1$</td>
+<td>$-29.9491$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every row is one evaluation of the two formulas of §<em>The Reflection and Transmission Amplitudes</em>, with $q$ chosen by the branch rule of §<em>The Branch Rule</em>; the gap rows use the same formulas with imaginary $q$ and $T$ computed from the vanishing bracket. The last column is the transmitted charge density $\left(E-v_0\right)\lvert t\rvert^{2}/m$, and it is the column that changes sign where the mechanical energy does.</p>
+<h2 id="the-two-readings-agree-number-by-number">The Two Readings Agree, Number by Number</h2>
+<p><strong>One boundary-value problem, two spellings.</strong> The two formulations agree at every entry of the table because they are the same problem: the derivative in one variable, matched at one point, with the step entering as the shift $E\mapsto E-v_0$. The corpus's covariant gradient performs the shift in the temporal slot of $\tilde P_\Phi$; the mainstream's covariant derivative performs it in the frequency. Both are the same substitution, and the amplitudes are functions of $p$ and $q$ alone.</p>
+<p><strong>What the corpus adds is a reading, not a number.</strong> Three statements in the corpus's letters have no equal in the mainstream's writing, and none of them changes an amplitude. The step is the temporal slot of the connection, and that is the slot the real bracket sits in, so it shifts the energy and hence the mass shell. A spatial connection would move the phase bracket and hence the momentum; a temporal one moves the energy, which is why a scalar step is a shift of one number and not a change of the field's structure. The branch is the sign of the scalar coefficient of $\tilde P_\Phi$, which is the sheet of the mass shell, so the choice between $q$ and $-q$ is the choice of a sheet and not of a sign of a square root. The transmitted charge density is the mechanical phase rate times the number density, so its sign change at $v_0=E$ is a statement about a density and not about a field, and the number density itself never changes sign.</p>
+<p><strong>What the corpus does not add is an economy.</strong> The two matching conditions are two in both formulations, the dispersion is one in both, and the arithmetic is the same arithmetic. <strong>A reader should not expect the biquaternion form to reduce the number of conditions</strong>; the equation is second order in $z$, and no rewriting changes the order.</p>
+<h2 id="checks">Checks</h2>
+<p>The amplitudes were computed in closed form and evaluated in double precision; the exact rows are those where the amplitudes are rational functions of $\sqrt3$ and $\sqrt5$ or $\sqrt6$, and their residuals are the round-off of the evaluation and not of the algebra.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>residual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1+r-t=0$</td>
+<td>$\le1.1\times10^{-16}$ (all rows)</td>
+</tr>
+<tr>
+<td>$p\left(1-r\right)-qt=0$</td>
+<td>$\le1.8\times10^{-16}$ (real-$q$ rows)</td>
+</tr>
+<tr>
+<td>$R+T-1$</td>
+<td>$\le2.2\times10^{-16}$ (all rows)</td>
+</tr>
+<tr>
+<td>$1-\lvert r\rvert^{2}-\frac{q}{p}\lvert t\rvert^{2}$</td>
+<td>$\le2.2\times10^{-16}$ (real-$q$ rows)</td>
+</tr>
+<tr>
+<td>the transmitted bracket for imaginary $q$</td>
+<td>$0$ (identically)</td>
+</tr>
+<tr>
+<td>$\left(E-v_0\right)^{2}-q^{2}-\nu_m^{2}$</td>
+<td>$\le2.2\times10^{-16}$ (all rows)</td>
+</tr>
+<tr>
+<td>$R$ at $v_0=1/2$ against $\frac{17-4\sqrt{15}}{17+4\sqrt{15}}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$R$ at $v_0=5$ against $\frac{11+4\sqrt6}{11-4\sqrt6}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$r$ at $v_0=2$ against $\frac12-i\frac{\sqrt3}{2}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$\left\lvert t\right\rvert^{2}$ at $v_0=5/2$ against $16/5$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the corpus's matching against the mainstream's</td>
+<td>$0$ (same two equations)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two exact identities are $\left(p-q\right)^{2}+4pq=\left(p+q\right)^{2}$ and the vanishing of the bracket of a real exponential; the third exact statement is that a step in the potential leaves the coefficient of $\partial_z^{2}$ free of a delta, so the two matching conditions are the free ones.</p>
+<h2 id="summary">Summary</h2>
+<p>A charged spin-zero particle of mass $m=1$ and energy $E=2$ ($p=\sqrt3$) meets a sharp electrostatic step of height $v_0$ in one dimension, solved twice — the mainstream operator $\Box+M^{2}$ with a minimal coupling and the corpus's central element $\tilde\Xi=\xi e_t$ with its covariant gradient. The step shifts one number, the energy, in both formulations, so the amplitudes agree at every height; the second-order equation matches two data at the junction, the field and its derivative; and the branch rule — the transmitted wave carries energy away from the step — fixes the sign of $q$, giving $q&lt;0$ and a negative transmitted current in the Klein regime. At $v_0=5$ the reflectance is $17.302$, the transmittance $-16.302$ and their sum is one; the transmitted charge density changes sign with the mechanical energy.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi$</td>
+<td>the mainstream complex scalar field, written with a lowercase phi there</td>
+</tr>
+<tr>
+<td>$m=\nu_m$, $M$</td>
+<td>the mass ratio, the mass wave number, and the mainstream's angular mass; $M=2\pi\nu_m=2\pi m$, and $\nu_m=m=1$ here</td>
+</tr>
+<tr>
+<td>$E$, $p$</td>
+<td>the corpus's energy and momentum, $E=\nu_t'$, $p=\nu_\Phi$; $2$ and $\sqrt3$ here</td>
+</tr>
+<tr>
+<td>$\omega$, $k$</td>
+<td>the mainstream's angular frequency and wave number; $\omega=2\pi E$, $k=2\pi p$</td>
+</tr>
+<tr>
+<td>$v_0$, $V_0$</td>
+<td>the step height in the corpus's and the mainstream's letters; $V_0=2\pi v_0$, $v_0=a'_t$</td>
+</tr>
+<tr>
+<td>$q$</td>
+<td>the charge; $q=-1$ here, so the mechanical energy is $E-v_0$</td>
+</tr>
+<tr>
+<td>$q$</td>
+<td>the transmitted wave number, by the branch rule $q=\operatorname{sgn}\left(E-v_0\right)\sqrt{\left(E-v_0\right)^{2}-m^{2}}$</td>
+</tr>
+<tr>
+<td>$\Omega$</td>
+<td>$E-v_0$, the mechanical energy on the right</td>
+</tr>
+<tr>
+<td>$r$, $t$</td>
+<td>the reflected and transmitted amplitudes, $\frac{p-q}{p+q}$ and $\frac{2p}{p+q}$</td>
+</tr>
+<tr>
+<td>$R$, $T$</td>
+<td>$\lvert r\rvert^{2}$ and $\frac{q}{p}\lvert t\rvert^{2}$, the reflected and transmitted flux ratios</td>
+</tr>
+<tr>
+<td>$\tilde\Xi=\xi e_t$</td>
+<td>the corpus's central field</td>
+</tr>
+<tr>
+<td>$\tilde\nabla_{\mathrm{gco},\Phi}$</td>
+<td>$\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$, the covariant gradient</td>
+</tr>
+<tr>
+<td>$\tilde A_\Phi=i a'_t e_t$</td>
+<td>the connection of a pure scalar potential; $a'_t=v_0$ on the right</td>
+</tr>
+<tr>
+<td>$\tilde P_\Phi=iE e_t+\vec\nu_\Phi$</td>
+<td>the four-wave element; $i\left(E-v_0\right)e_t+q\vec e_z$ on the right</td>
+</tr>
+<tr>
+<td>$\rho_{\mathrm{tr}}$</td>
+<td>$\left(E-v_0\right)\lvert t\rvert^{2}/m$, the transmitted charge density</td>
+</tr>
+<tr>
+<td>$\kappa$</td>
+<td>$\lvert q\rvert$ in the gap; the penetration depth is $1/\kappa=2/\sqrt3$ at $v_0=5/2$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>
+<p><a href="the-klein-gordon-transition-from-the-complex-scalar-equation-to-the-central-biquaternionic-field.html">The Klein–Gordon Transition: From the Complex Scalar Equation to the Central Biquaternionic Field</a>, for the dictionary, the current and the norm that this article uses as arithmetic.</p>
+</li>
+<li>
+<p><a href="the-charged-spin-zero-fluid.html">The Charged Spin-Zero Fluid: Vorticity Is the Field Strength</a>, §<em>The Bracket the Connection Reaches</em> for the shift, §<em>The Sign, the Threshold and the Klein Paradox</em> for the field theory of the step, and §<em>The Three Charged Fluids</em> for the comparison with the spin-half and spin-one cases.</p>
+</li>
+<li>
+<p><a href="the-free-klein-gordon-equation-in-biquaternionic-form.html">The Free Klein–Gordon Equation in Biquaternionic Form</a>, for the free plane waves and the current that the two sides of the step match.</p>
+</li>
+<li>
+<p><a href="worked-case-a-fermion-at-a-potential-step.html">A Fermion at a Potential Step</a>, for the same problem with a first-order equation, one matching condition, and a transmitted branch that does not exist below the threshold.</p>
+</li>
+<li>
+<p><a href="operator-and-calculus-conventions.html">Operator and Calculus Conventions</a>, §The Covariant Derivative, for the connection, the curvature and the rule that the substitution acts on the derivative and never on the potential.</p>
+</li>
+<li>
+<p><a href="physics-units-and-the-original-planck-units.html">Physics Units and the Original Planck Units</a>, for the row of the potential and the turn that separates $v_0$ from $V_0$.</p>
+</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

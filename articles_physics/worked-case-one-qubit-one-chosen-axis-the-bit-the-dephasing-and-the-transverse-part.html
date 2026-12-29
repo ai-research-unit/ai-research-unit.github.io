@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: One Qubit, One Chosen Axis — the Bit, the Dephasing and the Transverse Part — Biquaternion Universe</title>
+  <meta name="description" content="The question. One qubit, one chosen axis. What does the declared context compute exactly, and what does it throw away?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part"><strong>Worked Case: One Qubit, One Chosen Axis — the Bit, the Dephasing and the Transverse Part</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> One qubit, one chosen axis. What does the declared context compute exactly, and what does it throw away?</p>
+<p><strong>The numbers.</strong> The state is $\tilde\varpi=\tfrac12(e_t+i\vec s)$ with $\vec s=\vec e_x$, so the Bloch radius is $\lvert\vec s\rvert=1$ and the state is pure. The axis is</p>
+<p>$$
+\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z,\qquad \vec u^{2}=-e_t,\qquad \vec u\cdot\vec s=\tfrac35 .
+$$</p>
+<p>The 3–4–5 triple makes every number rational: $\vec u\cdot\vec s=0.6$, the transverse radius of the state is $0.8$, the two weights are $0.8$ and $0.2$.</p>
+<p><strong>What is asked.</strong> Five questions.</p>
+<ol>
+<li>The two projectors, and whether they are idempotent, orthogonal and complete.</li>
+<li>The two Born weights.</li>
+<li>The dephased state and its place on the state segment.</li>
+<li>What the channel forgot: the transverse vector, the coherence, the purity.</li>
+<li>The same state along three axes, and the commutator of two of them.</li>
+</ol>
+<p><strong>The answers.</strong> $\tilde\Pi_{\pm}=\tfrac12(e_t\pm i\vec u)=\tfrac12e_t\pm\tfrac3{10}i\vec e_x\pm\tfrac25i\vec e_z$ are idempotent, orthogonal and sum to $e_t$; $p_+=0.8$, $p_-=0.2$; $\Xi_{\vec u}(\tilde\varpi)=\tfrac12(e_t+0.6\,i\vec u)=\tfrac12(e_t+i\vec s')$ with $\vec s'=0.6\vec u$, of radius $0.6$; the channel forgot $\vec s_{\perp}=(0.64,0,-0.48)$ of length $0.8$, and the linear entropy rose from $0$ to $0.32$; the record along $\vec u$ is $(0.8,0.2)$, along $\vec e_z$ it is $(0.5,0.5)$, along $\vec e_x$ it is $(1,0)$; and $[\tilde\Pi_+(\vec u),\tilde\Pi_+(\vec e_x)]=-\tfrac12\vec u\times\vec e_x=-\tfrac25\vec e_y$.</p>
+<p><strong>The conventions.</strong> The algebra is that of <em>Algebra and Element Conventions</em>: $\vec e_x\vec e_y=\vec e_z$, $\vec e_{\imath}^{\,2}=-e_t$, $i$ central. The state is the Hermitian element $\tilde\varpi=\tfrac12(e_t+i\vec s)$, $2\,\mathrm{Sc}\,\tilde\varpi=1$, $\lvert\vec s\rvert\le1$. The projectors, the Peirce corners and the channel are those of the subcategory <em>A Chosen Axis</em>; the Born weight is $p=2\,\mathrm{Sc}(\tilde\Pi\tilde\varpi)$. The axis is chosen by the reader, for this one reading, and by nothing in the algebra.</p>
+<h2 id="1-the-state-and-the-axis">1. The State and the Axis</h2>
+<p>In coefficient form,</p>
+<p>$$
+\tilde\varpi=\tfrac12e_t+\tfrac12 i\vec e_x,\qquad
+\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z .
+$$</p>
+<p>Both are read off one line: the state's four coefficients are $\bigl(\tfrac12,\tfrac12i,0,0\bigr)$ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$; the axis is a unit pure quaternion, $\vec u^{2}=-e_t$, and has no $y$-component. <strong>No datum of the algebra prefers this line</strong>: the statement that the reader declares it is the whole content of the word <em>chosen</em>.</p>
+<p><strong>The two projections of the state's vector.</strong> Write $\vec s$ in the frame the axis names:</p>
+<p>$$
+\vec s_{\parallel}=(\vec u\cdot\vec s)\vec u=0.6\vec u=(0.36,0,0.48),\qquad
+\vec s_{\perp}=\vec s-\vec s_{\parallel}=(0.64,0,-0.48),
+$$
+with $\lvert\vec s_{\parallel}\rvert=0.6$, $\lvert\vec s_{\perp}\rvert=0.8$, and $0.36+0.64=1$. The first number is what the context reads; the second is what it does not.</p>
+<h2 id="2-the-two-projectors">2. The Two Projectors</h2>
+<p>$$
+\tilde\Pi_{\pm}=\tfrac12(e_t\pm i\vec u)=\tfrac12e_t\pm\tfrac3{10}i\vec e_x\pm\tfrac25i\vec e_z .
+$$</p>
+<p><strong>Idempotence.</strong> $(i\vec u)^{2}=i^{2}\vec u^{2}=(-1)(-e_t)=+e_t$, so</p>
+<p>$$
+\tilde\Pi_+^{2}=\tfrac14\bigl(e_t+2i\vec u+(i\vec u)^{2}\bigr)=\tfrac14\bigl(e_t+2i\vec u+e_t\bigr)=\tilde\Pi_+ ,
+$$</p>
+<p>and the same for $\tilde\Pi_-$.</p>
+<p><strong>Orthogonality and completeness.</strong> $\tilde\Pi_+\tilde\Pi_-=\tfrac14\bigl(e_t-(i\vec u)^{2}\bigr)=0$ and $\tilde\Pi_++\tilde\Pi_-=e_t$.</p>
+<p><strong>Hermiticity.</strong> ${}^{*}$ conjugates the coefficient and negates the vectors: $(i\vec u)^{*}=\bar i\,(-\vec u)=i\vec u$. So both projectors are Hermitian.</p>
+<p><strong>Why the $i$.</strong> The pure quaternion $\vec u$ has square $-e_t$ and no real eigenvalue; the Hermitian element is $i\vec u$, of square $+e_t$, and its spectral projectors are the two above. The root, not the direction, is the operator; the direction is the label. This is the first link of the chain, and it is the only place the reader's choice enters.</p>
+<h2 id="3-the-two-born-weights">3. The Two Born Weights</h2>
+<p>$$
+p_{\pm}=2\,\mathrm{Sc}(\tilde\Pi_{\pm}\tilde\varpi)=\tfrac12\bigl(1\pm\vec u\cdot\vec s\bigr).
+$$</p>
+<p><strong>By hand, for $+$.</strong> Expand</p>
+<p>$$
+\tilde\Pi_+\tilde\varpi=\tfrac14(e_t+i\vec u)(e_t+i\vec s)
+=\tfrac14\bigl(e_t+i(\vec u+\vec s)-\vec u\vec s\bigr),
+$$</p>
+<p>and use the quaternion product $\vec u\vec s=-\vec u\cdot\vec s+\vec u\times\vec s$. Here</p>
+<p>$$
+\vec u\cdot\vec s=0.6,\qquad
+\vec u\times\vec s=(\tfrac35,0,\tfrac45)\times(1,0,0)=(0,\tfrac45,0),
+$$</p>
+<p>so $\tilde\Pi_+\tilde\varpi=\tfrac14\bigl(1.6+i(\vec u+\vec s)-0.8\vec e_y\bigr)$: scalar part $0.4$, hence $p_+=0.8$.</p>
+<p><strong>For $-$.</strong>
+$\tilde\Pi_-\tilde\varpi=\tfrac14(e_t-i\vec u)(e_t+i\vec s)=\tfrac14\bigl(e_t+i(\vec s-\vec u)+\vec u\vec s\bigr)=\tfrac14\bigl(0.4+i(\vec s-\vec u)+0.8\vec e_y\bigr)$: scalar part $0.1$, hence $p_-=0.2$.</p>
+<p><strong>The sum.</strong> $p_++p_-=\tfrac12(1+\vec u\cdot\vec s)+\tfrac12(1-\vec u\cdot\vec s)=1$.</p>
+<p><strong>The reading.</strong> The pair is the projection of the Bloch vector on the axis, halved and shifted: $(p_+,p_-)=(0.8,0.2)$. The state has three numbers; the record has two of the only kind the context can hold — the projection on $\vec u$ and its complement.</p>
+<h2 id="4-the-dephasing-channel">4. The Dephasing Channel</h2>
+<p>$$
+\Xi_{\vec u}(\tilde\varpi)=\tilde\Pi_+\tilde\varpi\tilde\Pi_++\tilde\Pi_-\tilde\varpi\tilde\Pi_- .
+$$</p>
+<p><strong>Closed form.</strong> Expanding with $\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u)$ and using $(i\vec u)^{2}=e_t$,</p>
+<p>$$
+\Xi_{\vec u}(\tilde\varpi)=\tfrac12\bigl(e_t+(\vec u\cdot\vec s)\,i\vec u\bigr)=\tfrac12(e_t+0.6\,i\vec u).
+$$</p>
+<p><strong>In coefficients.</strong></p>
+<p>$$
+\Xi_{\vec u}(\tilde\varpi)=\tfrac12e_t+0.18\,i\vec e_x+0.24\,i\vec e_z .
+$$</p>
+<p><strong>As a state.</strong> It is $\tfrac12(e_t+i\vec s')$ with</p>
+<p>$$
+\vec s'=(\vec u\cdot\vec s)\vec u=0.6\vec u=(0.36,0,0.48),\qquad \lvert\vec s'\rvert=0.6 .
+$$</p>
+<p><strong>As a point of the context.</strong> $\Xi_{\vec u}(\tilde\varpi)=0.8\,\tilde\Pi_++0.2\,\tilde\Pi_-$: the diagonal expansion in the two projectors, with the weights as coefficients. It is the point $(0.8,0.2)$ of the segment $\{p\,\tilde\Pi_++(1-p)\tilde\Pi_-:p\in[0,1]\}$ — the state space of the declared context.</p>
+<p><strong>The channel is idempotent.</strong> $\vec u\cdot\vec s'=0.6$ again, so $\Xi_{\vec u}(\tilde\varpi')=\tilde\varpi'$. The channel is a projection and not a flow: it has no time parameter.</p>
+<h2 id="5-what-the-channel-forgot">5. What the Channel Forgot</h2>
+<ul>
+<li><strong>The transverse vector.</strong> $\vec s_{\perp}=(0.64,0,-0.48)$, of length $0.8=\sqrt{1-0.36}$. It is the azimuth and the radius of the state in the plane orthogonal to $\vec u$.</li>
+<li><strong>The Peirce coherence.</strong> $\lvert Q_{+-}\rvert=\tfrac12\lvert\vec s_{\perp}\rvert=0.4$. The phase of $Q_{+-}$ is the azimuth in the oriented transverse plane, so it needs the ordered transverse pair $\vec u_2,\vec u_3$ and the orientation bit; its modulus is fixed by $\vec u$ alone.</li>
+<li><strong>The purity.</strong> $2\,\mathrm{Sc}(\tilde\varpi^{2})=\tfrac12(1+\lvert\vec s\rvert^{2})$: from $1$ (pure) to $\tfrac12(1+0.36)=0.68$. The linear entropy $1-2\,\mathrm{Sc}\,\tilde\varpi^{2}$ goes from $0$ to $0.32$.</li>
+</ul>
+<p><strong>What is not forgotten.</strong> The two weights. They are unchanged by the channel, and they are what a record of the chosen axis is.</p>
+<h2 id="6-the-same-state-along-three-axes">6. The Same State Along Three Axes</h2>
+<p>The state is one thing; the record is a function of the axis. With $\vec s=\vec e_x$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>axis</th>
+<th>$\vec u\cdot\vec s$</th>
+<th>record $(p_+,p_-)$</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec e_x$</td>
+<td>$1$</td>
+<td>$(1,0)$</td>
+<td>definite $+$</td>
+</tr>
+<tr>
+<td>$\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z$</td>
+<td>$0.6$</td>
+<td>$(0.8,0.2)$</td>
+<td>biased</td>
+</tr>
+<tr>
+<td>$\vec e_z$</td>
+<td>$0$</td>
+<td>$(0.5,0.5)$</td>
+<td>uniform</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three axes, three records, one state. The record is not a property of the state: it is the diagonal of a chosen basis, and the diagonal is a different pair for each basis. <strong>Which pair is a record is what the declaration decides.</strong></p>
+<h2 id="7-complementarity-of-two-axes-the-commutator">7. Complementarity of Two Axes: the Commutator</h2>
+<p><strong>The identity.</strong> For two unit axes $\vec u,\vec v$,</p>
+<p>$$
+\tilde\Pi_+(\vec u)\tilde\Pi_+(\vec v)-\tilde\Pi_+(\vec v)\tilde\Pi_+(\vec u)=-\tfrac12\,\vec u\times\vec v .
+$$</p>
+<p><em>Proof.</em> The products are $\tfrac14(e_t+i\vec u+i\vec v-\vec u\vec v)$ and its reverse $\tfrac14(e_t+i\vec v+i\vec u-\vec v\vec u)$; subtracting and writing $\vec u\vec v=-\vec u\cdot\vec v+\vec u\times\vec v$ gives $\tfrac14(-\vec u\vec v+\vec v\vec u)=-\tfrac12\vec u\times\vec v$. $\square$</p>
+<p><strong>Numbers.</strong> $\vec u\times\vec e_x=(0,\tfrac45,0)$, so</p>
+<p>$$
+[\tilde\Pi_+(\vec u),\tilde\Pi_+(\vec e_x)]=-\tfrac12\bigl(0,\tfrac45,0\bigr)=-\tfrac25\vec e_y ,
+$$</p>
+<p>a pure vector with a real coefficient, hence anti-Hermitian as a commutator must be. It is nonzero: the two projectors do not commute.</p>
+<p><strong>When the two contexts agree.</strong> The commutator vanishes iff $\vec u\times\vec v=0$, that is iff $\vec u=\pm\vec v$ — and $\vec v=-\vec u$ gives the same pair of projectors with the labels exchanged, so the same context. <strong>Two declared contexts have a common Boolean refinement exactly when the axes are parallel.</strong></p>
+<p><strong>The intersection.</strong> $\mathbb{A}_{\vec u}\cap\mathbb{A}_{\vec v}=\mathbb{C}e_t$ for non-parallel axes. <em>Proof:</em> $a\,e_t+b\,i\vec u=c\,e_t+d\,i\vec v$ forces $b\vec u=d\vec v$; two non-parallel vectors are linearly independent, so $b=d=0$. The only common element is the scalar.</p>
+<p><strong>The Hermitian-root form.</strong> With $i\vec u=2\tilde\Pi_+(\vec u)-e_t$, the same identity reads $[i\vec u,i\vec v]=-2\,\vec u\times\vec v$; at $\vec v=\vec e_x$ this is $-\tfrac{8}{5}\vec e_y$.</p>
+<h2 id="checks">Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>expression</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_{\pm}$ idempotent</td>
+<td>$\tilde\Pi_\pm^{2}-\tilde\Pi_\pm$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>orthogonal</td>
+<td>$\tilde\Pi_+\tilde\Pi_-$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>complete</td>
+<td>$\tilde\Pi_++\tilde\Pi_-$</td>
+<td>$e_t$</td>
+</tr>
+<tr>
+<td>Hermitian</td>
+<td>$(\tilde\Pi_\pm)^{*}-\tilde\Pi_\pm$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>weights</td>
+<td>$p_+,p_-$</td>
+<td>$0.8,\ 0.2$</td>
+</tr>
+<tr>
+<td>weights sum</td>
+<td>$p_++p_-$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>dephased state</td>
+<td>$\Xi_{\vec u}(\tilde\varpi)-\tfrac12(e_t+0.6\,i\vec u)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>segment coordinates</td>
+<td>$\Xi_{\vec u}(\tilde\varpi)-(0.8\tilde\Pi_++0.2\tilde\Pi_-)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>channel idempotent</td>
+<td>$\Xi_{\vec u}(\tilde\varpi')-\tilde\varpi'$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>purity before, after</td>
+<td>$2\,\mathrm{Sc}(\tilde\varpi^{2})$, $2\,\mathrm{Sc}(\tilde\varpi'^{2})$</td>
+<td>$1,\ 0.68$</td>
+</tr>
+<tr>
+<td>transverse vector</td>
+<td>$\vec s-\vec s_{\parallel}$</td>
+<td>$(0.64,0,-0.48)$</td>
+</tr>
+<tr>
+<td>commutation</td>
+<td>$[\tilde\Pi_+(\vec u),\tilde\Pi_+(\vec e_x)]$</td>
+<td>$-\tfrac25\vec e_y$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The residuals are algebraic: every entry is an identity of exact rational numbers, and the arithmetic was checked in the $2\times2$ representation $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, $i\vec s\mapsto\vec s\cdot\vec\sigma$, where $\tilde\varpi\mapsto\tfrac12(I+\sigma_1)$ and the weights are $\operatorname{tr}(\tilde\Pi_\pm\tilde\varpi)$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>One axis $\vec u$ gives the two projectors $\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u)$; the record is the pair $(p_+,p_-)=\tfrac12(1\pm\vec u\cdot\vec s)$, here $(0.8,0.2)$.</li>
+<li>The channel $\Xi_{\vec u}(\tilde\varpi)=\tfrac12(e_t+(\vec u\cdot\vec s)i\vec u)$ projects onto the diagonal copy: $\vec s'=0.6\vec u$, a point of the segment.</li>
+<li>The channel forgets the transverse vector $(0.64,0,-0.48)$, the coherence of modulus $0.4$, and the purity above $0.68$; the linear entropy goes $0\to0.32$.</li>
+<li>The same state read along $\vec e_x,\vec u,\vec e_z$ gives $(1,0)$, $(0.8,0.2)$, $(0.5,0.5)$: the axis is what declares which pair is the record.</li>
+<li>Two contexts share a refinement iff the axes are parallel; the commutator is $-\tfrac12\vec u\times\vec v$, here $-\tfrac25\vec e_y$; for non-parallel axes the intersection is $\mathbb{C}e_t$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u$</td>
+<td>the chosen axis, $\tfrac35\vec e_x+\tfrac45\vec e_z$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_\pm$</td>
+<td>$\tfrac12(e_t\pm i\vec u)$, the two projectors</td>
+</tr>
+<tr>
+<td>$\tilde\varpi$</td>
+<td>the state $\tfrac12(e_t+i\vec s)$, $\vec s=\vec e_x$</td>
+</tr>
+<tr>
+<td>$p_\pm$</td>
+<td>the Born weights $2\,\mathrm{Sc}(\tilde\Pi_\pm\tilde\varpi)$</td>
+</tr>
+<tr>
+<td>$\Xi_{\vec u}$</td>
+<td>the dephasing channel, projection onto the diagonal copy</td>
+</tr>
+<tr>
+<td>$\vec s_{\parallel},\vec s_{\perp}$</td>
+<td>$0.6\vec u$ and $(0.64,0,-0.48)$</td>
+</tr>
+<tr>
+<td>$Q_{+-}$</td>
+<td>the off-diagonal Peirce coordinate, modulus $0.4$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a></li>
+<li><a href="the-peirce-coordinates-of-a-state-the-record-on-the-diagonal-and-the-coherence-off-it.html">The Peirce Coordinates of a State: The Record on the Diagonal and the Coherence off It</a></li>
+<li><a href="the-calculus-of-a-declared-context-what-the-reduced-layer-supplies.html">The Calculus of a Declared Context: What the Reduced Layer Supplies</a></li>
+<li><a href="decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a></li>
+<li><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a></li>
+<li><a href="worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html">Evolutions That Keep the Axis</a>, for the unitaries that keep this axis and the ones that move it.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

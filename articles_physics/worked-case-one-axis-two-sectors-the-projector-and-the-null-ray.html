@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: One Axis, Two Sectors — the Projector and the Null Ray — Biquaternion Universe</title>
+  <meta name="description" content="The question. The chosen axis is one datum. What is it in each of the two sectors of the algebra, and what does the switch between the sectors carry?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-one-axis-two-sectors-the-projector-and-the-null-ray"><strong>Worked Case: One Axis, Two Sectors — the Projector and the Null Ray</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The chosen axis is one datum. What is it in each of the two sectors of the algebra, and what does the switch between the sectors carry?</p>
+<p><strong>The answer.</strong> In the informational sector $\mathbb{B}_{\Psi}$ the axis is the Hermitian root $i\vec u$ with its two projectors $\tilde\Pi_{\pm}=\tfrac12(e_t\pm i\vec u)$: idempotent, Hermitian, trace one. In the material sector $\mathbb{B}_{\Phi}$ the same axis is the pair of elements $\nu_{\pm}=i\tilde\Pi_{\pm}=\tfrac12(i e_t\mp\vec u)$: anti-Hermitian, $N$-null, of square $-\tilde\Pi_{\pm}$. The switch is multiplication by $i$; it preserves neither the product nor idempotence, so it carries a Boolean bit to a pair of null elements and no algebra to an algebra of the same kind.</p>
+<p><strong>The numbers.</strong> The axis is once more</p>
+<p>$$
+\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z,\qquad \vec u^{2}=-e_t,\qquad \lvert\vec u\rvert=1 .
+$$</p>
+<p><strong>The conventions.</strong> $\mathbb{B}_{\Psi}$ is the eigenspace of ${}^{*}$ with eigenvalue $+1$ (Hermitian), $\mathbb{B}_{\Phi}$ the eigenspace with eigenvalue $-1$ (anti-Hermitian); $i$ is central and swaps them. The norm is $N(\tilde Q)=\tilde Q\tilde Q^{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, with ${}^{\natural}$ keeping the scalar and negating the vectors. The reading follows <a href="one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray</a>.</p>
+<h2 id="1-the-axis-in-the-informational-sector">1. The Axis in the Informational Sector</h2>
+<p>$$
+\tilde\Pi_{\pm}=\tfrac12(e_t\pm i\vec u)=\tfrac12e_t\pm\tfrac3{10}i\vec e_x\pm\tfrac25i\vec e_z .
+$$</p>
+<ul>
+<li><strong>Hermitian:</strong> $(i\vec u)^{*}=i\vec u$, since ${}^{*}$ conjugates the coefficient and negates the vector.</li>
+<li><strong>Idempotent:</strong> $(i\vec u)^{2}=e_t$, so $\tilde\Pi_{\pm}^{2}=\tilde\Pi_{\pm}$.</li>
+<li><strong>Complete and orthogonal:</strong> $\tilde\Pi_++\tilde\Pi_-=e_t$, $\tilde\Pi_+\tilde\Pi_-=0$.</li>
+<li><strong>Spectrum:</strong> in the $2\times2$ representation $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, $i\vec u\mapsto\vec u\cdot\vec\sigma$, the element $\tilde\Pi_+$ maps to $\tfrac12(I+\vec u\cdot\vec\sigma)$: eigenvalues $1$ and $0$, trace $1$, rank one.</li>
+</ul>
+<p>This is the measurement axis of the declared context: the two eigenvalues are the two alternatives of the bit, and the two weights of a state on them are $p_\pm=2\,\mathrm{Sc}(\tilde\Pi_\pm\tilde\varpi)$.</p>
+<h2 id="2-the-same-axis-in-the-material-sector">2. The Same Axis in the Material Sector</h2>
+<p>Multiply by $i$: since $i(\pm i\vec u)=\mp\vec u$,</p>
+<p>$$
+\nu_{\pm}=i\tilde\Pi_{\pm}=\tfrac12(i e_t\mp\vec u),\qquad
+\nu_+=\bigl(\tfrac i2,-\tfrac3{10},0,-\tfrac25\bigr),\quad
+\nu_-=\bigl(\tfrac i2,+\tfrac3{10},0,+\tfrac25\bigr).
+$$</p>
+<ul>
+<li><strong>Anti-Hermitian:</strong> $\nu_{\pm}^{*}=-\nu_{\pm}$. Check for $\nu_+$: $\overline{\tfrac i2}e_t-\bigl(-(-\tfrac3{10})\bigr)\vec e_x-\bigl(-(-\tfrac25)\bigr)\vec e_z=(-\tfrac i2,\tfrac3{10},0,\tfrac25)=-\nu_+$.</li>
+<li><strong>$N$-null:</strong></li>
+</ul>
+<p>$$
+N(\nu_+)=\Bigl(\tfrac i2\Bigr)^{2}+\Bigl(\tfrac3{10}\Bigr)^{2}+\Bigl(\tfrac25\Bigr)^{2}
+=-\tfrac14+\tfrac9{100}+\tfrac{16}{100}=0 .
+$$</p>
+<ul>
+<li><strong>Square:</strong> $\nu_{\pm}^{2}=i^{2}\tilde\Pi_{\pm}^{2}=-\tilde\Pi_{\pm}$; the element is not idempotent and <strong>not</strong> a projector. In the $2\times2$ representation $\nu_+\mapsto\tfrac i2(I+\vec u\cdot\vec\sigma)$: eigenvalues $i$ and $0$, determinant $0$ — a rank-one nilpotent matrix.</li>
+<li><strong>Products and sum:</strong> $\nu_+\nu_-=i^{2}\tilde\Pi_+\tilde\Pi_-=0$, and $\nu_++\nu_-=i e_t$; their difference is $\nu_--\nu_+=-\vec u$.</li>
+</ul>
+<p><strong>A caution about the word null.</strong> $\tilde\Pi_+$ itself is also $N$-null, $\tfrac14-\tfrac{9}{100}-\tfrac{16}{100}=0$, because it is rank one. Nullness is not what the switch changes. What the switch changes is the square and the reality: the Hermitian idempotent $\tilde\Pi_+$ goes to the anti-Hermitian element $\nu_+$ of square $-\tilde\Pi_+$. The two sectors are read by different tests — idempotence and Hermiticity on one side, the square and the $N$-norm and the anti-Hermitian eigenspace on the other.</p>
+<h2 id="3-the-switch-is-not-a-homomorphism">3. The Switch Is Not a Homomorphism</h2>
+<p>The map $i\cdot$ is $\mathbb{C}$-linear and a bijection $\mathbb{B}_{\Psi}\leftrightarrow\mathbb{B}_{\Phi}$, and $i\cdot i\cdot=-\mathrm{id}$: it squares to minus one, not to one. On products it gives</p>
+<p>$$
+(iX)(iY)=-XY ,
+$$</p>
+<p>so it reverses the product's sign and takes a non-zero product with it. Consequences:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>in $\mathbb{B}_{\Psi}$</th>
+<th>in $\mathbb{B}_{\Phi}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_{\pm}^{2}=\tilde\Pi_{\pm}$</td>
+<td>$\nu_{\pm}^{2}=-\tilde\Pi_{\pm}$, not idempotent</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_++\tilde\Pi_-=e_t$</td>
+<td>$\nu_++\nu_-=i e_t$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_+\tilde\Pi_-=0$</td>
+<td>$\nu_+\nu_-=0$</td>
+</tr>
+<tr>
+<td>Hermitian, trace $1$</td>
+<td>anti-Hermitian, trace $i$</td>
+</tr>
+<tr>
+<td>weight $p=2\,\mathrm{Sc}(\tilde\Pi\tilde\varpi)$</td>
+<td>no state, no weight</td>
+</tr>
+</tbody>
+</table></div>
+<p>A map sending an idempotent to a non-idempotent is not an algebra map. <strong>The switch carries the objects and not their multiplication</strong>: the Boolean skeleton of the measurement side has no image that is a Boolean skeleton of the material side.</p>
+<h2 id="4-what-the-two-readings-share-and-what-they-do-not">4. What the Two Readings Share and What They Do Not</h2>
+<p><strong>Shared.</strong> One datum: the axis $\vec u$. One pair of elements: $\tilde\Pi_{\pm}$ and their images $\nu_{\pm}$; the images are the two null directions of the material sector along the axis, and no second declaration is spent to obtain them. The sum $\nu_++\nu_-=ie_t$ returns the central unit, and $\nu_--\nu_+=-\vec u$ returns the axis itself.</p>
+<p><strong>Not shared.</strong> Everything that needs the product: idempotence, orthogonality as a lattice of projections, the Boolean bit, the Born weight on a state. The material-side pair obeys $\nu_\pm^{2}=-\tilde\Pi_\pm$, whose right-hand side is Hermitian, so the square of a material element need not stay in the material sector. That is the sign of the failure: $\mathbb{B}_{\Phi}$ is not closed under the Jordan product with the sign that would make it an algebra of observables.</p>
+<p><strong>What the example does not claim.</strong> No isomorphism of algebras between the two sectors exists; no light ray is a measurement and no measurement is a field. The two readings are two readings of one axis, and the link between them is a link of objects, not of structures.</p>
+<h2 id="checks">Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>expression</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>projectors Hermitian</td>
+<td>$(\tilde\Pi_\pm)^{*}-\tilde\Pi_\pm$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>projectors idempotent</td>
+<td>$\tilde\Pi_\pm^{2}-\tilde\Pi_\pm$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>projectors orthogonal, complete</td>
+<td>$\tilde\Pi_+\tilde\Pi_-$, $\tilde\Pi_++\tilde\Pi_-$</td>
+<td>$0$, $e_t$</td>
+</tr>
+<tr>
+<td>images anti-Hermitian</td>
+<td>$\nu_\pm^{*}+\nu_\pm$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>images $N$-null</td>
+<td>$N(\nu_+)$, $N(\nu_-)$</td>
+<td>$0,\ 0$</td>
+</tr>
+<tr>
+<td>images not idempotent</td>
+<td>$\nu_\pm^{2}+\tilde\Pi_\pm$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>images' products and sum</td>
+<td>$\nu_+\nu_-$, $\nu_++\nu_-$</td>
+<td>$0$, $i e_t$</td>
+</tr>
+<tr>
+<td>switch on products</td>
+<td>$(iX)(iY)+XY$ for $X=Y=\tilde\Pi_+$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$\operatorname{tr}\tilde\Pi_+$, $\operatorname{tr}\nu_+$</td>
+<td>$1,\ i$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The residuals are exact; the arithmetic was checked in the $2\times2$ representation $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, where $\tilde\Pi_+\mapsto\tfrac12(I+\vec u\cdot\vec\sigma)$ and $\nu_+\mapsto\tfrac i2(I+\vec u\cdot\vec\sigma)$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>One axis $\vec u$: in $\mathbb{B}_{\Psi}$ it is the Hermitian root $i\vec u$ and the two projectors $\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u)$; in $\mathbb{B}_{\Phi}$ it is the two $N$-null elements $\nu_\pm=i\tilde\Pi_\pm=\tfrac12(i e_t\mp\vec u)$.</li>
+<li>The projector is idempotent, Hermitian, trace $1$; its image is anti-Hermitian, $N$-null, of square $-\tilde\Pi$ and trace $i$.</li>
+<li>The switch $i\cdot$ is a real-linear bijection with $(iX)(iY)=-XY$: it preserves neither product nor idempotence, so a Boolean bit goes to a pair of null elements and no algebra goes to an algebra.</li>
+<li>The two readings share the datum and nothing else; neither authenticates the other.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$</td>
+<td>the Hermitian and the anti-Hermitian sectors</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_\pm$</td>
+<td>$\tfrac12(e_t\pm i\vec u)$, the two projectors</td>
+</tr>
+<tr>
+<td>$\nu_\pm$</td>
+<td>$i\tilde\Pi_\pm=\tfrac12(i e_t\mp\vec u)$, the two $N$-null elements</td>
+</tr>
+<tr>
+<td>$i\cdot$</td>
+<td>the switch: a real-linear bijection, not an algebra map</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>the quaternionic norm $\tilde Q\tilde Q^{\natural}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray</a></li>
+<li><a href="the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a></li>
+<li><a href="the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis</a></li>
+<li><a href="worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html">One Qubit, One Chosen Axis</a>, for the weights and the channel of the projector side.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

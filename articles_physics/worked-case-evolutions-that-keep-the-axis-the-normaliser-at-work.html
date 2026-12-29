@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: Evolutions That Keep the Axis — the Normaliser at Work — Biquaternion Universe</title>
+  <meta name="description" content="The question. A -unitary carries the declared context to another context by conjugation,. Which leave the axis in place?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work"><strong>Worked Case: Evolutions That Keep the Axis — the Normaliser at Work</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A $*$-unitary $\tilde U$ carries the declared context $\mathbb{A}_{\vec u}$ to another context by conjugation, $\tilde U\mathbb{A}_{\vec u}\tilde U^{*}=\mathbb{A}_{R\vec u}$. Which $\tilde U$ leave the axis in place?</p>
+<p><strong>The answer.</strong> The ones whose induced rotation maps $\vec u$ to $\pm\vec u$: the rotors about $\vec u$ itself (the diagonal phases on the two projectors) and the rotors about an axis perpendicular to $\vec u$ by the angle $\pi$ (the exchange of the two projectors). Four examples show the two that belong and the two that leave.</p>
+<p><strong>The numbers.</strong> Every case uses the axis</p>
+<p>$$
+\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z,\qquad \vec u^{2}=-e_t ,
+$$</p>
+<p>so all coordinates are the 3–4–5 triple and the rotations below are diagonal angles $\pi/2$ and $\pi$ or a Pythagorean rotor $\tfrac35e_t+\tfrac45\vec w$.</p>
+<p><strong>The conventions.</strong> A rotor is $\tilde U=c\,e_t+s\,\vec w$ with $\vec w$ a unit pure quaternion and $c^{2}+s^{2}=1$; ${}^{*}$ negates the vectors, so $\tilde U^{*}=c\,e_t-s\,\vec w$ and $\tilde U\tilde U^{*}=(c^{2}+s^{2})e_t=e_t$. The conjugation sends $i\vec u\mapsto i\,R_{\vec w}(\theta)\vec u$ with $\theta$ the angle of the rotor, $c=\cos(\theta/2)$, $s=\sin(\theta/2)$, and</p>
+<p>$$
+R_{\vec w}(\theta)\vec u=\vec u\cos\theta+(\vec w\times\vec u)\sin\theta+\vec w(\vec w\cdot\vec u)(1-\cos\theta).
+$$</p>
+<p>The conventions are those of <em>Algebra and Element Conventions</em> and of the subcategory <em>A Chosen Axis</em>; the normaliser statement is that of <a href="the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html">The Normaliser of a Declared Context</a>.</p>
+<h2 id="1-the-rotor-and-its-conjugation">1. The Rotor and Its Conjugation</h2>
+<p>For a rotor $\tilde U=c\,e_t+s\vec w$,</p>
+<p>$$
+\tilde U(i\vec u)\tilde U^{*}=i\,(c\,e_t+s\vec w)\,\vec u\,(c\,e_t-s\vec w)=i\,R_{\vec w}(\theta)\vec u .
+$$</p>
+<p>The scalar $i$ is central and passes through. The two $e_t$ terms give $c^{2}\vec u$; the two cross terms give $cs(\vec w\vec u-\vec u\vec w)=2cs\,\vec w\times\vec u=\vec w\times\vec u\sin\theta$; the last term gives $-s^{2}\vec w\vec u\vec w=\vec w(\vec w\cdot\vec u)-s^{2}\vec u$ — collecting with $c^{2}-s^{2}=\cos\theta$ and $s^{2}=\tfrac12(1-\cos\theta)$ gives the formula above.</p>
+<p><strong>The context is carried along.</strong> Since $\tilde\Pi_\pm(\vec u)=\tfrac12(e_t\pm i\vec u)$, the same line gives</p>
+<p>$$
+\tilde U\,\tilde\Pi_\pm(\vec u)\,\tilde U^{*}=\tilde\Pi_\pm\bigl(R\vec u\bigr),
+$$</p>
+<p>so the two eigenvalues travel with the axis and only the direction moves. <strong>The context itself is not invariant; the family of contexts is.</strong></p>
+<h2 id="2-four-unitaries-and-what-each-does-to-the-axis">2. Four Unitaries and What Each Does to the Axis</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\tilde U$</th>
+<th>rotor angle and axis</th>
+<th>$R\vec u$</th>
+<th>context after</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tfrac35e_t+\tfrac45\vec u$</td>
+<td>$\theta=2\arcsin\tfrac45$ about $\vec u$</td>
+<td>$\vec u$</td>
+<td>$\mathbb{A}_{\vec u}$</td>
+<td>kept (diagonal phase)</td>
+</tr>
+<tr>
+<td>$\tfrac{\sqrt2}{2}(e_t+\vec e_x)$</td>
+<td>$\pi/2$ about $\vec e_x$</td>
+<td>$0.6\vec e_x-0.8\vec e_y$</td>
+<td>$\mathbb{A}_{0.6\vec e_x-0.8\vec e_y}$</td>
+<td>not kept</td>
+</tr>
+<tr>
+<td>$\vec e_y$</td>
+<td>$\pi$ about $\vec e_y$</td>
+<td>$-\vec u$</td>
+<td>$\mathbb{A}_{-\vec u}=\mathbb{A}_{\vec u}$</td>
+<td>kept (exchange)</td>
+</tr>
+<tr>
+<td>$\tfrac{\sqrt2}{2}(e_t+\vec e_y)$</td>
+<td>$\pi/2$ about $\vec e_y$</td>
+<td>$0.8\vec e_x-0.6\vec e_z$</td>
+<td>$\mathbb{A}_{0.8\vec e_x-0.6\vec e_z}$</td>
+<td>not kept</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>First, the rotor about the axis itself.</strong> $\vec w=\vec u$ is parallel to $\vec u$, so $\vec w\times\vec u=0$ and $\vec w\cdot\vec u=1$: $R\vec u=\vec u$ at every angle. In the coefficients the rotor is a combination of $e_t$ and $\vec u$, that is an element of $\mathbb{A}_{\vec u}$ itself, so it commutes with $i\vec u$ and the conjugation is the identity on the whole context.</p>
+<p><strong>Second, a quarter turn about $\vec e_x$.</strong> $\theta=\pi/2$, $\vec w=\vec e_x$: $\vec w\cdot\vec u=0.6$, $\vec w\times\vec u=\vec e_x\times(0.6\vec e_x+0.8\vec e_z)=-0.8\vec e_y$. So</p>
+<p>$$
+R\vec u=0+(-0.8\vec e_y)+0.6\vec e_x=(0.6,-0.8,0).
+$$</p>
+<p>Check on the components: $\vec e_x$ stays and $\vec e_z\mapsto-\vec e_y$, so $0.6\vec e_x+0.8\vec e_z\mapsto0.6\vec e_x-0.8\vec e_y$. The context after is a different subalgebra; its intersection with the original one is $\mathbb{C}e_t$.</p>
+<p><strong>Third, $\tilde U=\vec e_y$: the exchange.</strong> $\theta=\pi$, $\vec w=\vec e_y$: $\cos\pi=-1$, $\sin\pi=0$, $\vec w\cdot\vec u=0$, so $R\vec u=-\vec u$. And</p>
+<p>$$
+\tilde U\,\tilde\Pi_+(\vec u)\,\tilde U^{*}=\tilde\Pi_+(-\vec u)=\tfrac12(e_t-i\vec u)=\tilde\Pi_-(\vec u),
+$$</p>
+<p>so the exchange swaps the two projectors and the two weights and leaves the algebra $\mathbb{A}_{-\vec u}=\mathbb{A}_{\vec u}$ alone. <strong>The context is kept; its labels are swapped.</strong> This is the discrete $\mathbb{Z}_2$ of the normaliser.</p>
+<p><strong>Fourth, a quarter turn about $\vec e_y$.</strong> $\vec e_x\mapsto-\vec e_z$, $\vec e_z\mapsto\vec e_x$, so $\vec u\mapsto0.8\vec e_x-0.6\vec e_z$: another context, not the original one.</p>
+<h2 id="3-the-diagonal-torus-phases-on-the-projectors">3. The Diagonal Torus: Phases on the Projectors</h2>
+<p>The general element of the normaliser that fixes each projector is</p>
+<p>$$
+\tilde U=d_+\tilde\Pi_+(\vec u)+d_-\tilde\Pi_-(\vec u),\qquad \lvert d_+\rvert=\lvert d_-\rvert=1 .
+$$</p>
+<p><strong>A concrete element.</strong> Take $d_+=i$, $d_-=1$:</p>
+<p>$$
+\tilde U=i\tilde\Pi_++\tilde\Pi_-=\tfrac{1+i}{2}e_t-\tfrac{1+i}{2}\vec u
+=\Bigl(\tfrac12+\tfrac i2,\ -\tfrac3{10}-\tfrac{3i}{10},\ 0,\ -\tfrac25-\tfrac{2i}{5}\Bigr).
+$$</p>
+<p>Its unitarity is exact: with $\alpha=\tfrac{1+i}{2}$, $\lvert\alpha\rvert^{2}=\tfrac12$ and</p>
+<p>$$
+\tilde U\tilde U^{*}=\lvert\alpha\rvert^{2}(e_t-\vec u)(e_t+\vec u)=\tfrac12\bigl(e_t-\vec u^{2}\bigr)=\tfrac12(2e_t)=e_t .
+$$</p>
+<p><strong>What it fixes.</strong> Since both terms are multiples of projectors, $\tilde U\,\tilde\Pi_\pm\tilde U^{*}=\tilde\Pi_\pm$: both projectors fixed, the context pointwise fixed.</p>
+<p><strong>What it moves.</strong> The nilpotents. Take the ordered transverse pair</p>
+<p>$$
+\vec u_2=-\tfrac45\vec e_x+\tfrac35\vec e_z,\qquad \vec u_3=-\vec e_y,\qquad \vec u_2\times\vec u_3=\vec u_2\vec u_3=\vec u ,
+$$</p>
+<p>and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\vec u_2+i\vec u_3)$ and $\vec\Pi_{\mathrm{nil},-+}=\tfrac12(-\vec u_2+i\vec u_3)$: the first is in the corner $(+-)$, $\tilde\Pi_+\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_-=\vec\Pi_{\mathrm{nil},+-}$, and both are $N$-null. Under the conjugation,</p>
+<p>$$
+\tilde U\,\vec\Pi_{\mathrm{nil},+-}\,\tilde U^{*}=d_+\bar d_-\,\vec\Pi_{\mathrm{nil},+-}=i\,\vec\Pi_{\mathrm{nil},+-} :
+$$</p>
+<p>the nilpotent picks up the relative phase. <strong>The torus fixes the record and rotates the coherence's phase</strong>: the two projectors are the diagonal coordinates, the two nilpotents are the off-diagonal ones.</p>
+<h2 id="4-the-exchange-as-a-normaliser-element">4. The Exchange as a Normaliser Element</h2>
+<p>$\tilde U=\vec e_y$ is $\tilde U\tilde U^{*}=\vec e_y(-\vec e_y)=-\vec e_y^{2}=e_t$: unitary. It belongs to the normaliser and not to the torus:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>image</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Pi_+(\vec u)$</td>
+<td>$\tilde\Pi_-(\vec u)$</td>
+<td>the two labels swapped</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_-(\vec u)$</td>
+<td>$\tilde\Pi_+(\vec u)$</td>
+<td>idem</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-}$</td>
+<td>$\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>the corner orientation reversed</td>
+</tr>
+<tr>
+<td>the pair $(p_+,p_-)$</td>
+<td>$(p_-,p_+)$</td>
+<td>the record read backwards</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the exchange is not.</strong> It is not the orientation reversal of the nilpotents: that one fixes the two projectors and swaps the two nilpotents, and costs the orientation bit. The exchange swaps the projectors and leaves the algebra. The two actions are different, and both are in the normaliser.</p>
+<h2 id="5-the-hamiltonian-condition">5. The Hamiltonian Condition</h2>
+<p>A Hermitian generator $\tilde H$ commutes with $i\vec u$ iff it lies in the centraliser $\mathbb{A}_{\vec u}$: iff $\tilde H=h_0e_t+h_1\,i\vec u$ with $h_0,h_1\in\mathbb{R}$ — block-diagonal in the Peirce basis, $\tilde H=h_{++}\tilde\Pi_++h_{--}\tilde\Pi_-$ with $h_{\pm\pm}=h_0\pm h_1$.</p>
+<p><strong>The commutator of two roots.</strong> For two unit axes,</p>
+<p>$$
+[i\vec u,i\vec v]=-[\vec u,\vec v]=-2\,\vec u\times\vec v .
+$$</p>
+<p>At $\vec v=\vec e_x$: $\vec u\times\vec e_x=\tfrac45\vec e_y$, so</p>
+<p>$$
+[i\vec u,i\vec e_x]=-\tfrac85\vec e_y\neq0 :
+$$</p>
+<p>the transverse root does not commute with the declared one, and the flow it generates moves the axis. The commutator is nonzero exactly for non-parallel axes — the same condition that makes the two projectors non-commuting (<a href="worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html">One Qubit, One Chosen Axis</a>, §7).</p>
+<p><strong>What the condition concerns.</strong> It concerns the generator, not the state: it states when an evolution preserves the declared context. It is not a claim that an apparatus produces such a generator.</p>
+<h2 id="checks">Checks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>check</th>
+<th>expression</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rotor unitary, first</td>
+<td>$\tilde U\tilde U^{*}$ for $\tfrac35e_t+\tfrac45\vec u$</td>
+<td>$e_t$</td>
+</tr>
+<tr>
+<td>axis fixed by the rotor about $\vec u$</td>
+<td>$R\vec u-\vec u$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>axis after a quarter turn about $\vec e_x$</td>
+<td>$R\vec u$</td>
+<td>$0.6\vec e_x-0.8\vec e_y$</td>
+</tr>
+<tr>
+<td>axis after $\tilde U=\vec e_y$</td>
+<td>$R\vec u+\vec u$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>projectors swapped by $\vec e_y$</td>
+<td>$\vec e_y\tilde\Pi_+(\vec u)(-\vec e_y)-\tilde\Pi_-(\vec u)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>diagonal-phase unitary</td>
+<td>$\tilde U\tilde U^{*}$ for $d_+=i$, $d_-=1$</td>
+<td>$e_t$</td>
+</tr>
+<tr>
+<td>projectors fixed by the torus</td>
+<td>$\tilde U\tilde\Pi_\pm\tilde U^{*}-\tilde\Pi_\pm$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>nilpotent relative phase</td>
+<td>$\tilde U\vec\Pi_{\mathrm{nil},+-}\tilde U^{*}-i\vec\Pi_{\mathrm{nil},+-}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>nilpotents are null</td>
+<td>$N(\vec\Pi_{\mathrm{nil},+-})$, $N(\vec\Pi_{\mathrm{nil},-+})$</td>
+<td>$0,\ 0$</td>
+</tr>
+<tr>
+<td>nilpotent map under the exchange</td>
+<td>$\vec e_y\vec\Pi_{\mathrm{nil},+-}(-\vec e_y)-\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>corner</td>
+<td>$\tilde\Pi_+\vec\Pi_{\mathrm{nil},+-}\tilde\Pi_--\vec\Pi_{\mathrm{nil},+-}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>commutator of the roots</td>
+<td>$[i\vec u,i\vec e_x]$</td>
+<td>$-\tfrac85\vec e_y$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The residuals are exact; the arithmetic was checked in the $2\times2$ representation $\vec e_{\imath}\mapsto-i\sigma_{\imath}$, $i\vec u\mapsto\vec u\cdot\vec\sigma$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Conjugation by a rotor $\tilde U=c\,e_t+s\vec w$ maps $\mathbb{A}_{\vec u}$ to $\mathbb{A}_{R\vec u}$, with $R$ the rotation by $\theta=2\arcsin s$ about $\vec w$.</li>
+<li>The axis is kept iff $R\vec u=\pm\vec u$: the rotations about $\vec u$ (the diagonal torus $\mathbb{T}^{2}$) and the half turns about an axis orthogonal to $\vec u$ (the exchange $\mathbb{Z}_2$).</li>
+<li>The torus fixes both projectors and multiplies the nilpotents by the relative phase $d_+\bar d_-$; at $d_+=i$, $d_-=1$ that phase is $i$.</li>
+<li>The exchange $\tilde U=\vec e_y$ swaps the two projectors and reads the pair $(p_+,p_-)$ backwards.</li>
+<li>A Hermitian generator preserves the context iff it commutes with $i\vec u$, that is iff it lies in $\mathbb{A}_{\vec u}$: $[i\vec u,i\vec v]=-2\vec u\times\vec v$, here $-\tfrac85\vec e_y$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde U$</td>
+<td>the $*$-unitary, a rotor $c\,e_t+s\vec w$</td>
+</tr>
+<tr>
+<td>$R_{\vec w}(\theta)$</td>
+<td>the rotation induced on the Hermitian directions</td>
+</tr>
+<tr>
+<td>$\mathbb{T}^{2}$</td>
+<td>the diagonal phases $d_+\tilde\Pi_++d_-\tilde\Pi_-$</td>
+</tr>
+<tr>
+<td>$\mathbb{Z}_{2}$</td>
+<td>the exchange of the two projectors, here $\vec e_y$</td>
+</tr>
+<tr>
+<td>$\vec u_2,\vec u_3$</td>
+<td>the ordered transverse pair, $-\tfrac45\vec e_x+\tfrac35\vec e_z$, $-\vec e_y$</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-}$</td>
+<td>$\tfrac12(\vec u_2+i\vec u_3)$, the nilpotent in the corner $(+-)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html">The Normaliser of a Declared Context: Which Evolutions Keep the Axis</a></li>
+<li><a href="the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a></li>
+<li><a href="the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis.html">The Glue of the Two Carriers: The Morita Context of a Chosen Axis</a></li>
+<li><a href="worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html">One Qubit, One Chosen Axis</a>, for the projectors, the weights and the commutator used here.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
