@@ -155,3 +155,17 @@
 <a href="../articles_physics/one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray</a>
 
 <a href="../articles_physics/the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton</a>
+
+### Worked Cases of the Declared Context
+
+<a href="../articles_physics/the-declared-context-in-action-a-guide-to-the-five-worked-cases.html">The Declared Context in Action: A Guide to the Five Worked Cases</a>
+
+<a href="../articles_physics/worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html">Worked Case: One Qubit, One Chosen Axis — the Bit, the Dephasing and the Transverse Part</a>
+
+<a href="../articles_physics/worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html">Worked Case: Evolutions That Keep the Axis — the Normaliser at Work</a>
+
+<a href="../articles_physics/worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes.html">Worked Case: Two Qubits, Four Atoms — the Product Context of Two Declared Axes</a>
+
+<a href="../articles_physics/worked-case-one-axis-two-sectors-the-projector-and-the-null-ray.html">Worked Case: One Axis, Two Sectors — the Projector and the Null Ray</a>
+
+<a href="../articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit</a>

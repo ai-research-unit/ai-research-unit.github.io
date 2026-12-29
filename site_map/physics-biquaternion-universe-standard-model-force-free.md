@@ -48,6 +48,20 @@
 
 <a href="../articles_physics/the-dirac-field-in-a-particular-spatial-direction.html">The Dirac Field in a Particular Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis</a>
 
+#### The Field, the Operator and the Basis
+
+<a href="../articles_physics/the-dirac-equation-in-an-oriented-orthonormal-basis.html">The Dirac Equation in an Oriented Orthonormal Basis</a>
+
+<a href="../articles_physics/the-dirac-field-is-in-b-not-in-end-b-the-dirac-operator-is-in-end-b.html">The Dirac Field Is in $\mathbb{B}$, Not in $\operatorname{End}(\mathbb{B})$; the Dirac Operator Is in $\operatorname{End}(\mathbb{B})$</a>
+
+#### The Transition from the Mainstream Equation
+
+<a href="../articles_physics/the-klein-gordon-transition-from-the-complex-scalar-equation-to-the-central-biquaternionic-field.html">The Klein–Gordon Transition: From the Complex Scalar Equation to the Central Biquaternionic Field</a>
+
+<a href="../articles_physics/the-dirac-transition-from-the-gamma-matrices-to-the-free-biquaternionic-equation.html">The Dirac Transition: From the Gamma Matrices to the Free Biquaternionic Equation</a>
+
+<a href="../articles_physics/the-proca-transition-from-the-four-vector-equation-to-the-biquaternionic-material-sector-equation.html">The Proca Transition: From the Four-Vector Equation to the Biquaternionic Material-Sector Equation</a>
+
 ### The Solutions
 
 <a href="../articles_physics/degenerate-solutions-of-the-biquaternionic-proca-equation.html">Degenerate Solutions of the Biquaternionic Proca Equation</a>
@@ -57,6 +71,28 @@
 <a href="../articles_physics/explicit-solutions-of-the-biquaternionic-dirac-equation.html">Explicit Solutions of the Biquaternionic Dirac Equation</a>
 
 <a href="../articles_physics/degenerate-solutions-of-the-biquaternionic-dirac-equation.html">Degenerate Solutions of the Biquaternionic Dirac Equation</a>
+
+#### The Worked Cases of the Free Layer
+
+<a href="../articles_physics/worked-case-the-two-components-the-two-ideals-and-the-norm.html">Worked Case: The Two Components, the Two Ideals and the Norm</a>
+
+<a href="../articles_physics/worked-case-a-boosted-spin-half-state.html">Worked Case: A Boosted Spin-Half State</a>
+
+<a href="../articles_physics/worked-case-a-fermion-at-a-potential-step.html">Worked Case: A Fermion at a Potential Step</a>
+
+<a href="../articles_physics/worked-case-the-velocity-of-a-dirac-electron.html">Worked Case: The Velocity of a Dirac Electron</a>
+
+<a href="../articles_physics/worked-case-a-boosted-spin-zero-state.html">Worked Case: A Boosted Spin-Zero State</a>
+
+<a href="../articles_physics/worked-case-a-scalar-at-a-potential-step.html">Worked Case: A Scalar at a Potential Step</a>
+
+<a href="../articles_physics/worked-case-the-non-relativistic-limit-of-a-scalar-mode.html">Worked Case: The Non-Relativistic Limit of a Scalar Mode</a>
+
+<a href="../articles_physics/worked-case-the-three-states-of-a-massive-vector-at-rest.html">Worked Case: The Three States of a Massive Vector at Rest</a>
+
+<a href="../articles_physics/worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html">Worked Case: A Massive Vector Plane Wave — Three Polarizations from Two Equations</a>
+
+<a href="../articles_physics/worked-case-the-massless-boundary-of-a-proca-mode.html">Worked Case: The Massless Boundary of a Proca Mode</a>
 
 ### The Applications
 

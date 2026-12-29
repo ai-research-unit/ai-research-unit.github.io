@@ -644,6 +644,29 @@
 <a href="articles_physics/the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton</a>
 <!-- the declared context $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$, its idempotents and state segment; the Born weight, dephasing channel and conditional update; complementarity and the normaliser as the stability condition; the six classical notions; the distinction between textbook Copenhagen and Bohr's functional doctrine. -->
 
+
+### Worked Cases of the Declared Context
+
+<!-- the chain of five cases, with links: the weights, dephasing and commutator of one qubit; the normaliser of the axis; the product context of two qubits; the axis in the two sectors; the dual-number centraliser -->
+
+<a href="articles_physics/the-declared-context-in-action-a-guide-to-the-five-worked-cases.html">The Declared Context in Action: A Guide to the Five Worked Cases</a>
+<!-- the guide to the five worked cases of the declared context: the declared context of a unit vector, the involution and the two projectors, the four Peirce corners, the nilpotents and the diagonal copy; the chain from the axis to the record; what each case computes and what it does not claim; the negative control of case 05 -->
+
+<a href="articles_physics/worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html">Worked Case: One Qubit, One Chosen Axis — the Bit, the Dephasing and the Transverse Part</a>
+<!-- one qubit on the axis $\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z$: the two projectors, the two Born weights, the dephasing channel and its kernel, the same state along three axes, the commutator as complementarity; the diagonal record and the off-diagonal coherence -->
+
+<a href="articles_physics/worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html">Worked Case: Evolutions That Keep the Axis — the Normaliser at Work</a>
+<!-- the normaliser at work: the rotor and its conjugation, four unitaries and what each does to the axis, the diagonal torus of phases on the projectors, the exchange element, the Hamiltonian condition $[H,i\vec u]=0$ -->
+
+<a href="articles_physics/worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes.html">Worked Case: Two Qubits, Four Atoms — the Product Context of Two Declared Axes</a>
+<!-- two qubits: the joint state, the product context, the four weights, the product dephasing and what it deletes, the marginal blind to the correlation; other axes, other records -->
+
+<a href="articles_physics/worked-case-one-axis-two-sectors-the-projector-and-the-null-ray.html">Worked Case: One Axis, Two Sectors — the Projector and the Null Ray</a>
+<!-- one axis read in the two sectors: the projectors in $\mathbb B_\Psi$ and their images in $\mathbb B_\Phi$, the pair of future null rays, the switch not a homomorphism, what the two readings share and what they do not -->
+
+<a href="articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit</a>
+<!-- the dual-number centraliser: an isotropic vector, the element and its minimal polynomial, the centraliser, its idempotents, why no Hermitian element reaches this row, what a declaration without a question means -->
+
 ## Biquaternion Universe Relativity
 
 <!-- **The Lorentz group read in general and on the two sectors.** The category carries the general Lorentz transformation — the group, its generators, decompositions, representations and larger groups — and the Lorentz transformation on the material sector — the arena and its shell, the objects on the arena, the observer's frame and measurements, what the group classifies, the motion and the exercises — and on the informational sector — the Wigner rotation and the comparison of the two readings. The action on the Bloch ball is in *Biquaternion Universe Quantum Physics*; the states, the traced pairs and the entropy used by the informational reading are in *Biquaternion Universe Quantum Physics*. -->
@@ -5557,6 +5580,25 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics/the-dirac-field-in-a-particular-spatial-direction.html">The Dirac Field in a Particular Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis</a>
 <!-- the equation above the banner and the direction below it: the chiral pair in the algebra with the field an element of $\mathbb{B}$, the operator a left multiplier and the mass the coupling of the two values; the one axis the value test costs; then the conditional section, with the four Hermitian units and the dispersion relation in the oriented orthonormal basis, and the two projectors, two nilpotents, ideals, $2+2$, spinor and bispinor spaces and the creation/annihilation pair in the Peirce basis, all at residual $0$; the mass not supplied by the direction, the isotropy statement kept, and no gamma matrices. -->
+#### The Field, the Operator and the Basis
+
+<a href="articles_physics/the-dirac-equation-in-an-oriented-orthonormal-basis.html">The Dirac Equation in an Oriented Orthonormal Basis</a>
+<!-- the Dirac equation in the oriented orthonormal basis $e_t,i\vec e_x,i\vec e_y,i\vec e_z$: the four Hermitian units, the field and the equation, why the coordinates are complex, the invariant content, the operator and the count -->
+
+<a href="articles_physics/the-dirac-field-is-in-b-not-in-end-b-the-dirac-operator-is-in-end-b.html">The Dirac Field Is in $\mathbb{B}$, Not in $\operatorname{End}(\mathbb{B})$; the Dirac Operator Is in $\operatorname{End}(\mathbb{B})$</a>
+<!-- the field is in $\mathbb B$ and the operator in $\operatorname{End}(\mathbb B)$: the three kinds of object, the bispinor closure, the left regular map, the $4\times4$ matrix as its matrix, the column, the one-sided action, the symbol; the count that settles it -->
+
+#### The Transition from the Mainstream Equation
+
+<a href="articles_physics/the-klein-gordon-transition-from-the-complex-scalar-equation-to-the-central-biquaternionic-field.html">The Klein–Gordon Transition: From the Complex Scalar Equation to the Central Biquaternionic Field</a>
+<!-- the complex scalar equation and the central element $\xi e_t$: the algebra and the carrier, the dictionary, the current and the density, the mass shell as a norm, the first-order root and where it stops; the solution count and the carrier -->
+
+<a href="articles_physics/the-dirac-transition-from-the-gamma-matrices-to-the-free-biquaternionic-equation.html">The Dirac Transition: From the Gamma Matrices to the Free Biquaternionic Equation</a>
+<!-- the gamma matrices and the free biquaternionic equation: two splits of the four components, the gammas as basis operators, the momentum contraction, the Weyl factorisation, the transition step by step; the solution count -->
+
+<a href="articles_physics/the-proca-transition-from-the-four-vector-equation-to-the-biquaternionic-material-sector-equation.html">The Proca Transition: From the Four-Vector Equation to the Biquaternionic Material-Sector Equation</a>
+<!-- the four-vector equation and the material-sector equation: the dictionary, the equation component by component, reduction to Klein–Gordon and the three states, the transition step by step; the solution count -->
+
 ### The Solutions
 
 <a href="articles_physics/degenerate-solutions-of-the-biquaternionic-proca-equation.html">Degenerate Solutions of the Biquaternionic Proca Equation</a>
@@ -5572,6 +5614,40 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <!-- the sector solutions: three objects called L and R, massive plane waves in the degenerate frame, the $\Sigma_{01}$ and $\Sigma_{00}$ sectors, the massless case, and what degeneracy is not. -->
 
 <!-- a non-trivial background's solutions would stand here; the free layer has no background. -->
+
+#### The Worked Cases of the Free Layer
+
+<a href="articles_physics/worked-case-the-two-components-the-two-ideals-and-the-norm.html">Worked Case: The Two Components, the Two Ideals and the Norm</a>
+<!-- the two components $\tilde\Xi_L$ and $\tilde\Xi_R$: the frame and the two tests, the general form of each letter, examples read back, the ladder and the two projections, the three conjugations, the letters without a value -->
+
+<a href="articles_physics/worked-case-a-boosted-spin-half-state.html">Worked Case: A Boosted Spin-Half State</a>
+<!-- a boosted spin-half state at $m=\frac85$, $p=\frac65$, $E=2$: the column, the element, the oriented basis and the coefficient basis; the chiral fractions, the transverse dilution and the scalar; one answer in four notations -->
+
+<a href="articles_physics/worked-case-a-fermion-at-a-potential-step.html">Worked Case: A Fermion at a Potential Step</a>
+<!-- a fermion at a potential step: the four heights $V_0=0.5,3,2.9,5$, the four regimes, reflectance and transmittance as ratios of currents, the Klein regime with $R>1$ and $T<0$; the four readings agree -->
+
+<a href="articles_physics/worked-case-the-velocity-of-a-dirac-electron.html">Worked Case: The Velocity of a Dirac Electron</a>
+<!-- the velocity of a Dirac electron: the superposition $\cos\alpha\,u+\sin\alpha\,v$, the mean $\frac pE\cos2\alpha$, the oscillation $\frac mE|\sin2\alpha|$ at period $\pi/E$, the position amplitude; the four readings agree at every instant -->
+
+<a href="articles_physics/worked-case-a-boosted-spin-zero-state.html">Worked Case: A Boosted Spin-Zero State</a>
+<!-- a boosted spin-zero state at $m=1$, $p=\frac34$, $E=\frac54$: the mainstream scalar and the central element; the invariant amplitude, the density $\gamma$, the flux $\beta\gamma$, the timelike current; what the boost cannot do -->
+
+<a href="articles_physics/worked-case-a-scalar-at-a-potential-step.html">Worked Case: A Scalar at a Potential Step</a>
+<!-- a scalar at a potential step: the step as one shift of the energy, the two junction data of the second-order equation, the branch rule and the sign of $q$, the table of amplitudes for $v_0=0,\frac12,1,2,\frac52,3,5$ -->
+
+<a href="articles_physics/worked-case-the-non-relativistic-limit-of-a-scalar-mode.html">Worked Case: The Non-Relativistic Limit of a Scalar Mode</a>
+<!-- the non-relativistic limit of a scalar mode: factoring the rest phase in both formulations, the identical equation, the one truncation $\Omega^2$ against $2\nu_m\Omega$, the gap between the exact and the Schrödinger energy -->
+
+<a href="articles_physics/worked-case-the-three-states-of-a-massive-vector-at-rest.html">Worked Case: The Three States of a Massive Vector at Rest</a>
+<!-- a massive vector at rest at $\mu=1.2$: the three directions of $\vec A$, electric amplitude $\mu\vec a$, $I_1=1.44$, $I_2=0$, energy density $0.72$; the time component removed by the mass term; the norm equals the sum -->
+
+<a href="articles_physics/worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html">Worked Case: A Massive Vector Plane Wave — Three Polarizations from Two Equations</a>
+<!-- a massive vector plane wave at the $3$-$4$-$5$ point $\vec k=(0,0,1.6)$, $\mu=1.2$, $\omega=2$: the constraint $A_t=0.8A_{0z}$, the two transverse and the longitudinal state, invariants and energies, the dispersion as $K K^\natural=\mu^2$ -->
+
+<a href="articles_physics/worked-case-the-massless-boundary-of-a-proca-mode.html">Worked Case: The Massless Boundary of a Proca Mode</a>
+<!-- the massless boundary of a Proca mode: $\mu=0$ at fixed $\vec k$, the two transverse states with $|\vec E|=|\vec B|=1.6$, the longitudinal state as pure gauge, the gauge shift a symmetry only at $\mu=0$, the count two -->
+
+
 ### The Applications
 
 <!-- what the solutions are for. To write: none; the free layer has no bound state, no width and no
