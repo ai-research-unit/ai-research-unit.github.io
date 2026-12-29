@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Strata on the Material Layer at a Declared Axis: The Four Cells in the Plane — Biquaternion Universe</title>
+  <meta name="description" content="The material sector is cut into four cells by two predicates, N-regularity and radiality. At a declared axis the sector contains a plane, the material…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-strata-on-the-material-layer-at-a-declared-axis-the-four-cells-in-the-plane"><strong>The Strata on the Material Layer at a Declared Axis: The Four Cells in the Plane</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material sector is cut into four cells by two predicates, N-regularity $N\neq0$ and radiality $B^{2}\neq0$. At a declared axis the sector contains a plane, the material layer $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$, on which both predicates become sums of squares and both cells become elementary regions of the plane. This article restricts the four cells to the layer.</p>
+<p><strong>Question.</strong> What are the four cells in the coordinates of the layer, of which dimension, and with how many components? Which layer element lies in which cell?</p>
+<p><strong>Answer.</strong> With $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$,
+$$
+B^{2}=b^{2},\qquad N=-a^{2}+b^{2},
+$$
+so radiality is $b\neq0$ and N-regularity is $\lvert a\rvert\neq\lvert b\rvert$. The four cells meet the layer in dimensions $2,1,1,0$: the open cell in the complement of a line and two bisectors, the N-null cone in four rays, the N-regular non-radial cell in the punctured imaginary scalar line — the centre, which lies in every layer — and the N-null non-radial cell in the origin alone.</p>
+<h2 id="the-two-predicates-in-the-coordinates-of-the-layer">The Two Predicates in the Coordinates of the Layer</h2>
+<p><strong>Proposition (the predicates).</strong> For $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$ with $a,b\in\mathbb R$,
+$$
+B^{2}=b^{2},\qquad N=-a^{2}+b^{2},\qquad \text{radial}\iff b\neq0,\qquad N\text{-null}\iff\lvert a\rvert=\lvert b\rvert .
+$$
+<em>Proof.</em> $\vec Q=b\vec u_{\mathrm r}$ real, so $B^{2}=b^{2}\lvert\vec u_{\mathrm r}\rvert^{2}=b^{2}$; $Q_t=ia$ gives $N=Q_t^{2}+B^{2}=-a^{2}+b^{2}$. The two equivalences follow because $b$ and $a,b$ are real.</p>
+<p><strong>Remark (a sum of squares and a difference).</strong> On the layer radiality is a square and never a complex condition: there are no non-zero non-radial directions inside the layer except the scalar line. The four strata on the layer are therefore the four sign patterns of the pair $(b^{2},-a^{2}+b^{2})$.</p>
+<h2 id="the-four-cells-in-the-plane">The Four Cells in the Plane</h2>
+<p><strong>Theorem (the layer meets the four cells).</strong> With $\Sigma_{ij}$ the cell of N-regularity $i$ and radiality $j$,
+$$
+\begin{aligned}
+\Sigma_{11}\cap\mathcal M_{\vec u_{\mathrm r}}&amp;=\{(a,b):b\neq0,\ \lvert a\rvert\neq\lvert b\rvert\}, &amp;&amp;\dim_{\mathbb R}=2,\ 6\ \text{components},\\
+\Sigma_{01}\cap\mathcal M_{\vec u_{\mathrm r}}&amp;=\{a(ie_t\pm\vec u_{\mathrm r}):a\neq0\}, &amp;&amp;\dim_{\mathbb R}=1,\ 4\ \text{components},\\
+\Sigma_{10}\cap\mathcal M_{\vec u_{\mathrm r}}&amp;=\{a\,ie_t:a\neq0\}, &amp;&amp;\dim_{\mathbb R}=1,\ 2\ \text{components},\\
+\Sigma_{00}\cap\mathcal M_{\vec u_{\mathrm r}}&amp;=\{0\}, &amp;&amp;\dim_{\mathbb R}=0,\ 1\ \text{component}.
+\end{aligned}
+$$
+<em>Proof.</em> The first: $b\neq0$ removes the line $b=0$, and $\lvert a\rvert=\lvert b\rvert$ removes the two bisectors; the complement splits into the two waists $\lvert b\rvert&gt;\lvert a\rvert$ with $b&gt;0$ and $b&lt;0$ (both with $N&gt;0$) and the four open quarters $\lvert a\rvert&gt;\lvert b\rvert$ (two for each sign of $b$, both with $N&lt;0$), hence six components. The second: $N=0$ gives $b=\pm a$, and $b=\pm a\neq0$ is four open rays. The third: $b=0$ and $N=-a^{2}\neq0$ gives the punctured line. The fourth: $N=0$ and $b=0$ forces $a=0$.</p>
+<p>| cell | the condition on $(a,b)$ | the set | dim | components |
+|---|---|---:|---:|
+| $\Sigma_{11}$ | $b\neq0,\ \lvert a\rvert\neq\lvert b\rvert$ | the complement of the line $b=0$ and the two bisectors | $2$ | $6$ ($2$ with $N&gt;0$, $4$ with $N&lt;0$) |
+| $\Sigma_{01}$ | $\lvert a\rvert=\lvert b\rvert\neq0$ | four rays, the null cone of the plane | $1$ | $4$ |
+| $\Sigma_{10}$ | $b=0,\ a\neq0$ | the punctured imaginary scalar line | $1$ | $2$ |
+| $\Sigma_{00}$ | $a=b=0$ | the origin | $0$ | $1$ |</p>
+<p><strong>Remark (the four rays).</strong> $\Sigma_{01}\cap\mathcal M_{\vec u_{\mathrm r}}$ consists of the two future rays $i\tilde\Pi_{\mathrm{id},\pm\pm}=\pm\tfrac12(ie_t\mp\vec u_{\mathrm r})$ and their negatives; each ray is $i$ times a positive multiple of a rank-one projector.</p>
+<p><strong>Remark (the centre in every layer).</strong> The punctured line $\Sigma_{10}\cap\mathcal M_{\vec u_{\mathrm r}}=i\mathbb R e_t\setminus\{0\}$ does not depend on the axis: by the intersection theorem of the previous article, $\mathcal M_{\vec u}\cap\mathcal M_{\vec v}=i\mathbb R e_t$ for $\vec v\neq\pm\vec u$, so the third cell of the layer is the same in every layer. This is the material counterpart of the scalar line $\mathbb C e_t$, which lies in every context.</p>
+<h2 id="the-family-is-one-unitary-orbit-the-congruence-moves-the-layer">The Family Is One Unitary Orbit; the Congruence Moves the Layer</h2>
+<p><strong>Proposition (the unitary part acts on the family).</strong> For a unitary $\tilde U$ with $\tilde U(i\vec u_{\mathrm r})\tilde U^{*}=i(R\vec u_{\mathrm r})$, $R\in SO(3)$, one has $\tilde U\mathcal M_{\vec u_{\mathrm r}}\tilde U^{*}=\mathcal M_{R\vec u_{\mathrm r}}$. The family $\{\mathcal M_{\vec u_{\mathrm r}}\}$ is a single orbit of the unitary group, with stabiliser $\mathbb T^{2}\rtimes\mathbb Z_{2}$.
+<em>Proof.</em> A unitary conjugation preserves the star and hence both sectors; it carries $\mathbb A_{\vec u_{\mathrm r}}$ to $\mathbb A_{R\vec u_{\mathrm r}}$, so it carries the intersection with $\mathbb B_\Phi$ to the intersection; the transitivity is the transitivity of the rotations on the sphere of the axes.</p>
+<p><strong>Proposition (the congruence does not preserve the family).</strong> A congruence with $\lvert N(\tilde Q)\rvert=1$ preserves $N$ and moves radiality, and it need not carry a layer to a layer. The boost $\tilde Q=\cosh\theta\,e_t+i\sinh\theta\,\vec e_z$ at the axis $\vec u_{\mathrm r}=\vec e_x$ gives
+$$
+\mathrm{Sd}_{\tilde Q}(ie_t)=i\cosh 2\theta\,e_t-\sinh 2\theta\,\vec e_z,\qquad
+\mathrm{Sd}_{\tilde Q}(\vec e_x)=\vec e_x,
+$$
+and the image plane $\operatorname{span}_{\mathbb R}\{i\cosh2\theta\,e_t-\sinh2\theta\,\vec e_z,\ \vec e_x\}$ is not a layer: it does not contain $i\mathbb R e_t$ and it is not abelian, $[\,i\cosh2\theta\,e_t-\sinh2\theta\,\vec e_z,\vec e_x\,]=-2\sinh2\theta\,\vec e_y\neq0$.
+<em>Proof.</em> $\tilde Q$ is Hermitian with $\tilde Q^{2}=(\cosh^{2}\theta+\sinh^{2}\theta)e_t+2i\cosh\theta\sinh\theta\,\vec e_z$, so $\mathrm{Sd}_{\tilde Q}(ie_t)=i\tilde Q^{2}$; $\vec e_x$ anticommutes with $\vec e_z$ and the two signs cancel, giving $\mathrm{Sd}_{\tilde Q}(\vec e_x)=\vec e_x$. The last display is the bracket $[\vec e_z,\vec e_x]=2\vec e_y$.</p>
+<p><strong>Remark.</strong> The restriction of a cell to the layer is therefore a coordinate statement, not an invariant one; the invariant statement is the level set of $N$, which the layer meets in the conic $-a^{2}+b^{2}=c$, a hyperbola for $c\neq0$ and a pair of lines for $c=0$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>On the layer $B^{2}=b^{2}$ and $N=-a^{2}+b^{2}$; radiality is $b\neq0$, N-nullness is $\lvert a\rvert=\lvert b\rvert$.</li>
+<li>The four cells meet the layer in dimensions $2,1,1,0$ with $6,4,2,1$ components.</li>
+<li>The N-regular non-radial cell of the layer is the punctured imaginary scalar line $i\mathbb R e_t\setminus\{0\}$ and is the same in every layer; the N-null radial cell is the four rays $\pm i\tilde\Pi_{\mathrm{id},\pm\pm}$.</li>
+<li>The unitary group carries the family of layers transitively, with stabiliser $\mathbb T^{2}\rtimes\mathbb Z_{2}$; a general congruence preserves $N$, moves radiality and does not carry a layer to a layer. The cells are coordinate statements on the layer; the level sets of $N$ are the invariant ones.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal M_{\vec u_{\mathrm r}}$</td>
+<td>the material layer $\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{ij}$</td>
+<td>the cell of N-regularity $i$ and radiality $j$</td>
+</tr>
+<tr>
+<td>$\mathcal N_\Phi$</td>
+<td>the $N$-null cone of $\mathbb B_\Phi$</td>
+</tr>
+<tr>
+<td>$\mathrm{Sd}_{\tilde Q}$</td>
+<td>the congruence $\tilde Q_1\mapsto\tilde Q\tilde Q_1\tilde Q^{*}$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>, the sector and the two predicates.</li>
+<li><a href="material-theory-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>, the four cells of the sector.</li>
+<li><a href="material-theory-congruence-group-operators-and-orbits.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>, where the congruence is shown to preserve $N$ and to move radiality.</li>
+<li><a href="the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html">The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra</a>, the layer and its two rays.</li>
+<li><a href="the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>, the section lead.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

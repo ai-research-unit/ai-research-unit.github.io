@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Material Layer Read as a Causal Structure: The Null Cone as the Union of the Layers — Biquaternion Universe</title>
+  <meta name="description" content="The material sector is Minkowski space of signature with the norm; its null cone is the set. Every declared axis selects a layer whose null set is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-material-layer-read-as-a-causal-structure-the-null-cone-as-the-union-of-the-layers"><strong>The Material Layer Read as a Causal Structure: The Null Cone as the Union of the Layers</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material sector $\mathbb B_\Phi$ is Minkowski space of signature $(3,1)$ with the norm $N=-q_t^{2}+|\vec w|^{2}$; its null cone is the set $q_t^{2}=|\vec w|^{2}$. Every declared axis selects a layer $\mathcal M_{\vec u_{\mathrm r}}$ whose null set is the pair of light lines through the axis. This article states the relation between the two: the null cone of the sector is the union of the null sets of the layers, one light line-pair per axis, and the causal order of the sector is not a layer object but a cone object.</p>
+<p><strong>Question.</strong> How does the null cone of the material sector decompose over the axes, what does causality look like on a single layer, and what of the causal order is lost in the decomposition?</p>
+<p><strong>Answer.</strong> The future null cone minus the origin is the disjoint union over the axis family $\mathbb{RP}^{2}$ of the two future rays of the layer at that axis, $i\tilde\Pi_{\mathrm{id},\pm\pm}$; each layer carries a 1+1 causal structure of its own — the light lines, the two time-like quarters, the two space-like waists — and the causal order of the sector, the cone order $(q_t&gt;0,\ N\ge0)$, is recovered from the layer only by taking the union over the axes. The layer is a slice; the cone is the family.</p>
+<h2 id="the-null-cone-and-the-family-of-layers">The Null Cone and the Family of Layers</h2>
+<p><strong>Conventions.</strong> An element of $\mathbb B_\Phi$ is $iq_te_t+\vec w$ with $q_t\in\mathbb R$, $\vec w\in\mathbb R^{3}$ and $N=-q_t^{2}+|\vec w|^{2}$, of inertia $(3,1)$. The plane $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$ is the layer at the declared axis $\vec u_{\mathrm r}$; its future rays are $i\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(ie_t\mp\vec u_{\mathrm r})$.</p>
+<p><strong>Theorem (the cone is the union of the layers' null sets).</strong> Let $\mathcal N_\Phi^{+}=\{X\in\mathbb B_\Phi:\ N(X)=0,\ q_t(X)&gt;0\}$ be the future null cone minus the origin. Then
+$$
+\mathcal N_\Phi^{+}
+=\bigcup_{\vec u_{\mathrm r}\in\mathbb{RP}^{2}}
+\bigl(\mathcal M_{\vec u_{\mathrm r}}\cap\mathcal N_\Phi^{+}\bigr),
+$$
+and the union is disjoint over the axes: the two future rays of the layer at $\vec u_{\mathrm r}$ are the pair of rays $a(ie_t\mp\vec u_{\mathrm r})$, $a&gt;0$, and a future null element lies in exactly one layer.
+<em>Proof.</em> A future null element is $X=|\vec w|\,ie_t+\vec w$ with $\vec w\neq0$, $q_t=|\vec w|$. Set $a=|\vec w|&gt;0$ and $\vec u_{\mathrm r}=-\vec w/|\vec w|$; then $X=a(ie_t-\vec u_{\mathrm r})=2a\,i\tilde\Pi_{\mathrm{id},++}\in\mathcal M_{\vec u_{\mathrm r}}$. Conversely an element of a layer with $N=0$ and $q_t&gt;0$ is $a(ie_t\mp\vec u_{\mathrm r})$, $a&gt;0$, hence $|\vec w|=a$ is null and future. If $X$ lies in two layers, then $\vec u$ and $\vec v$ are both $\pm\vec w/|\vec w|$, so the axes agree; and the two rays of one layer meet only at $0$.</p>
+<p><strong>Corollary (one ray per axis, two signs).</strong> Each projective axis carries exactly two future null rays, $a(ie_t-\vec u_{\mathrm r})$ and $a(ie_t+\vec u_{\mathrm r})$, $a&gt;0$, which are the two future rays of the layer; the cone minus the origin is a two-to-one cover of the projective plane by rays.
+<em>Proof.</em> The two rays are the two future null elements of the plane in the layer, by the theorem on the null set of the layer; the axis $\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$ define the same layer and the same two rays.</p>
+<h2 id="the-causal-structure-on-one-layer">The Causal Structure on One Layer</h2>
+<p><strong>Definition.</strong> On $\mathcal M_{\vec u_{\mathrm r}}$ the <strong>causal order</strong> is
+$$
+X\preceq Y \iff Y-X\in\mathcal M_{\vec u_{\mathrm r}},\quad q_t(Y-X)&gt;0,\quad N(Y-X)\ge0,
+$$
+the time-like future order of the 1+1 plane $t=a$, $x=b$ with $N=-t^{2}+x^{2}$.</p>
+<p><strong>Proposition (the three regions of the layer).</strong> With $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$: $N&gt;0$ on $|b|&gt;|a|$ (space-like), $N&lt;0$ on $|b|&lt;|a|$ (time-like), $N=0$ on $|b|=|a|$ (light-like), each of the first two in two components, the time-like ones distinguished by the sign of $a$.
+<em>Proof.</em> $N=-a^{2}+b^{2}$, by the theorem on the two predicates; the sign of $a$ selects time orientation.</p>
+<p><strong>Remark (the order is a cone order and not a linear one).</strong> The time-like future set of the layer is the cone $\{a&gt;0,\ |b|&lt;a\}$; it is convex and pointed, and the induced order is a partial order, as on any Minkowski plane.</p>
+<h2 id="what-the-decomposition-loses">What the Decomposition Loses</h2>
+<ul>
+<li><strong>The causal order of the sector is not the union of the orders of the layers.</strong> The cone order on $\mathbb B_\Phi$ compares any two elements; a layer's order compares only elements of that layer. The union of the layers' orders misses every pair of elements that lie in different layers, and the sector's order is strictly finer than the union.</li>
+<li><strong>The time-like region of a layer is a two-dimensional slice of the sector's time-like region.</strong> The sector's time-like cone is the set $|q_t|&gt;|\vec w|$, of dimension four; the layer meets it in the two quarters $|a|&gt;|b|$, and the union over the axes of those quarters is the whole sector cone, the imaginary scalar line being the part that lies in every layer.</li>
+<li><strong>No axis is selected.</strong> The decomposition runs over $\mathbb{RP}^{2}$; the cone does not prefer a direction, and the stabiliser of a direction is the subgroup that fixes the axis, not the cone.</li>
+<li><strong>No rotation mixes the layers.</strong> The unitary group acts on the axes through the rotations of the sphere and carries the family to itself; the Lorentz action on $\mathbb B_\Phi$ is not a rotation of the axis alone but acts on the four-vector, and its effect on a layer is the pair of maps computed in <a href="the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html">The Material Layer Read as a Minkowski Plane</a>.</li>
+</ul>
+<h2 id="what-the-layer-adds-to-the-cone">What the Layer Adds to the Cone</h2>
+<ul>
+<li><strong>A canonical pair of light rays from one datum.</strong> The projective axis and the pair of null rays are the same datum in two stores; the cone alone carries no distinguished axis, and a layer is a choice of one.</li>
+<li><strong>A rank-two abelian subalgebra through the chosen ray.</strong> Each layer is the Cartan subalgebra of $\mathbb B_\Phi\cong\mathfrak u(2)$ at the axis; the cone meets the family of Cartan subalgebras in its own null rays (<a href="../articles_maths/the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html">The Material Layer at a Declared Axis</a>).</li>
+<li><strong>A 1+1 group at the axis.</strong> The induced group of the layer is the orthochronous part of $O(1,1)$ — the boosts and the space reflection — two components, not the four of the full group; the missing time reversal is the content of that reading.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb B_\Phi$ is Minkowski space of signature $(3,1)$ with $N=-q_t^{2}+|\vec w|^{2}$; its future null cone minus the origin is the disjoint union over the axis family $\mathbb{RP}^{2}$ of the two future rays of the layer at each axis.</li>
+<li>Each layer carries the 1+1 causal structure of its plane: the two light lines, the time-like quarters, the space-like waists; a future null element lies in exactly one layer.</li>
+<li>The causal order of the sector is a cone order and is strictly finer than the union of the layer orders; the layers are slices, the cone is the family.</li>
+<li>The layer adds to the cone: a canonical pair of rays from one axis, a Cartan subalgebra through the ray, and the orthochronous $O(1,1)$ at the axis.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B_\Phi$</td>
+<td>the material sector; $iq_te_t+\vec w$, $N=-q_t^{2}+|\vec w|^{2}$</td>
+</tr>
+<tr>
+<td>$\mathcal N_\Phi^{+}$</td>
+<td>the future null cone minus the origin, $q_t&gt;0$, $N=0$</td>
+</tr>
+<tr>
+<td>$\mathcal M_{\vec u_{\mathrm r}}$</td>
+<td>the layer $\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$; $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$; $i\tilde\Pi_{\mathrm{id},\pm\pm}$ the future rays</td>
+</tr>
+<tr>
+<td>$\preceq$</td>
+<td>the causal order on a layer</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html">The Material Layer Read as a Minkowski Plane: The Interval, the Rays and the Group</a>, the 1+1 structure and the induced group of one layer.</li>
+<li><a href="../articles_maths/the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html">The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra</a>, the layer and its rays.</li>
+<li><a href="../articles_maths/one-axis-in-the-two-sectors-projectors-and-null-rays.html">One Axis in the Two Sectors: The Projectors and the Null Rays</a>, the two readings of the axis.</li>
+<li><a href="../articles_maths/the-strata-on-the-material-layer-at-a-declared-axis-the-four-cells-in-the-plane.html">The Strata on the Material Layer at a Declared Axis: The Four Cells in the Plane</a>, the sign pattern of $N$ in the plane.</li>
+<li><a href="../articles_maths/the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>, the maths section lead.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

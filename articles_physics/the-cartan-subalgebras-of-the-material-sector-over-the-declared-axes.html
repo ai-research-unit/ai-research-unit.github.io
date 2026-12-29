@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cartan Subalgebras of the Material Sector over the Declared Axes: The Family and Its Reading — Biquaternion Universe</title>
+  <meta name="description" content="The material sector of the biquaternion algebra is, and the physics corpus writes its Cartan subalgebra once:, at the direction (The Cartan Subalgebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-cartan-subalgebras-of-the-material-sector-over-the-declared-axes-the-family-and-its-reading"><strong>The Cartan Subalgebras of the Material Sector over the Declared Axes: The Family and Its Reading</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material sector of the biquaternion algebra is $\mathbb B_\Phi\cong\mathfrak u(2)$, and the physics corpus writes its Cartan subalgebra once: $\mathfrak h=\operatorname{span}_{\mathbb R}\{ie_t,\vec e_z\}$, at the direction $\vec e_z$ (<a href="the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector</a>). That member is one point of a family. A declared axis $\vec u_{\mathrm r}$ fixes the material layer $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$, which is a Cartan subalgebra of $\mathbb B_\Phi$, and the family of the members is indexed by the axis family $\mathbb{RP}^{2}$.</p>
+<p><strong>Question.</strong> How many Cartan subalgebras has the material sector, what carries the family, what does the group do to it, and what does the family say at the level of the physics?</p>
+<p><strong>Answer.</strong> The map $\vec u_{\mathrm r}\mapsto\mathcal M_{\vec u_{\mathrm r}}$ is a bijection from $\mathbb{RP}^{2}$ onto the Cartan subalgebras of $\mathbb B_\Phi$, and the member at $\vec u_{\mathrm r}=\vec e_z$ is the $\mathfrak h$ of the corpus; any two members meet exactly in the centre $i\mathbb R e_t$; the unitary group carries the family transitively, with stabiliser the normaliser of the declared context $\mathbb T^{2}\rtimes\mathbb Z_{2}$, and no congruence outside that stabiliser keeps a member; the Weyl group of a member is $\mathbb Z_{2}$, generated by the exchange of the two null rays; and the future null cone minus the origin is the disjoint union over the axes of the two future null rays of the member at the axis.</p>
+<h2 id="the-member-and-the-family">The Member and the Family</h2>
+<p><strong>Theorem (the family of the Cartans).</strong> With $\vec u_{\mathrm r}$ a real unit pure element, $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$ is a Cartan subalgebra of $\mathbb B_\Phi\cong\mathfrak u(2)$, and $\vec u_{\mathrm r}\mapsto\mathcal M_{\vec u_{\mathrm r}}$ is a bijection from $\mathbb{RP}^{2}$ onto the set of Cartan subalgebras of $\mathbb B_\Phi$.
+<em>Proof sketch.</em> $\mathbb B_\Phi=\mathbb R\,ie_t\oplus\mathbb R^{3}$ with centre $\mathbb R\,ie_t$ and commutator $2\,\vec v\times\vec w$ on $\mathbb R^{3}$. A Cartan subalgebra contains the centre and projects to a line $\mathbb R\vec v$ of $\mathbb R^{3}$, since two independent vectors of $\mathbb R^{3}$ do not commute; normalising $\vec v$ gives $\mathcal M_{\vec u_{\mathrm r}}$ with $\vec u_{\mathrm r}=\vec v/\lvert\vec v\rvert$, and $\vec v$ and $-\vec v$ give the same line. The proof is <a href="../articles_maths/the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html">The Material Layer at a Declared Axis</a>.</p>
+<p><strong>Remark (the axis of the corpus's Cartan is a frame choice).</strong> The algebra does not select $\vec e_z$: no unitary conjugation distinguishes the directions, since the unitary group carries any axis to any other and $\mathfrak h_{\vec e_z}$ to $\mathfrak h_{R\vec e_z}$, $R\in SO(3)$. The corpus's member is the member at the axis its conventions chose. <a href="the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector</a> already states that the algebra supplies no preferred basis of the Cartan; the family is the companion statement that it supplies no preferred Cartan either. In the electroweak reading the choice of the material Cartan direction is a choice of maximal torus of the internal $\mathfrak{su}(2)$, and the mixing angle rotates that choice.</p>
+<h2 id="the-shape-of-the-family">The Shape of the Family</h2>
+<p><strong>Theorem (two members share the centre).</strong> For two axes $\vec v\ne\pm\vec u$,
+$$
+\mathcal M_{\vec u}\cap\mathcal M_{\vec v}=i\,\mathbb R e_t .
+$$
+<em>Proof.</em> Both members contain the centre; an element $\alpha\,ie_t+\beta\vec u=\alpha'\,ie_t+\beta'\vec v$ forces $\beta\vec u=\beta'\vec v$, hence $\beta=\beta'=0$ when the axes are not parallel.</p>
+<p><strong>Remark (what the family varies).</strong> The centre is the part of the Cartan the axis does not touch: the one-parameter group generated by $ie_t$ and the $U(1)$ direction of the electroweak neutral plane are in every member. The axis moves only the material direction, i.e. the line in the derived algebra $\mathfrak{su}(2)$.</p>
+<p><strong>Theorem (the unitary group carries the family).</strong> For a unitary $\tilde U$ with $\tilde U(i\vec u_{\mathrm r})\tilde U^{*}=i(R\vec u_{\mathrm r})$, $R\in SO(3)$,
+$$
+\tilde U\,\mathcal M_{\vec u_{\mathrm r}}\,\tilde U^{*}=\mathcal M_{R\vec u_{\mathrm r}} :
+$$
+the family is a single orbit of the unitary group, and the stabiliser of a member is the normaliser of the declared context, $\mathbb T^{2}\rtimes\mathbb Z_{2}$.
+<em>Proof.</em> The unitary conjugation preserves the star and hence the material sector, and carries the context $\mathbb A_{\vec u_{\mathrm r}}$ to $\mathbb A_{R\vec u_{\mathrm r}}$; the stabiliser is the normaliser of the context of <a href="the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html">The Normaliser of a Declared Context</a>.</p>
+<p><strong>Theorem (the congruence does not carry the family).</strong> A congruence $\mathrm{Sd}_{\tilde Q}$ with $\lvert N(\tilde Q)\rvert=1$ need not carry a member to a member. At the axis $\vec u_{\mathrm r}=\vec e_x$ the boost $\tilde Q=\cosh\theta\,e_t+i\sinh\theta\,\vec e_z$ gives
+$$
+\mathrm{Sd}_{\tilde Q}(ie_t)=i\cosh 2\theta\,e_t-\sinh 2\theta\,\vec e_z,
+\qquad
+\mathrm{Sd}_{\tilde Q}(\vec e_x)=\vec e_x,
+$$
+and the image plane $\operatorname{span}_{\mathbb R}\{i\cosh 2\theta\,e_t-\sinh 2\theta\,\vec e_z,\ \vec e_x\}$ contains no line through the centre and is not abelian: $[\,i\cosh 2\theta\,e_t-\sinh 2\theta\,\vec e_z,\vec e_x\,]=-2\sinh 2\theta\,\vec e_y\ne0$.
+<em>Proof.</em> For $\theta\ne0$ the plane has no pure multiple of $ie_t$, and the bracket displayed is the bracket $[\vec e_z,\vec e_x]=2\vec e_y$.</p>
+<p><strong>Remark (which group, and hence which statement).</strong> The family is an orbit of the compact unitary group — the internal rotations — and not an orbit of the congruence group, which is the Lorentz action of the corpus. A boost takes a Cartan out of the family; only the monomial part of the congruence, the boosts <em>along</em> the axis and the exchange, acts inside a member. The family is therefore a statement about the internal direction and not a Lorentz-invariant bundle.</p>
+<h2 id="the-weyl-group-and-the-exchange">The Weyl Group and the Exchange</h2>
+<p><strong>Theorem (the Weyl group of a member).</strong> The normaliser of $\mathcal M_{\vec u_{\mathrm r}}$ in the unitary group is $\mathbb T^{2}\rtimes\mathbb Z_{2}$; modulo the torus it is the Weyl group
+$$
+N(\mathcal M_{\vec u_{\mathrm r}})/\mathbb T^{2}=\{1,s\}\cong\mathbb Z_{2},
+$$
+generated by the exchange $\tilde U=i\vec\nu$ with $\vec\nu\perp\vec u_{\mathrm r}$ a real unit vector, whose conjugation acts on the member by the reflection $(a,b)\mapsto(a,-b)$: it fixes the scalar line, swaps the two null rays, and preserves $N$.
+<em>Proof.</em> The torus acts trivially on the layer; the exchange fixes $ie_t$ and sends $\vec u_{\mathrm r}$ to $-\vec u_{\mathrm r}$ (<a href="../articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html">The Normaliser of the Material Layer</a>).</p>
+<p><strong>Remark (the bit is the same in the two planes).</strong> The exchange is the element of the normaliser that swaps the two projectors of the declared context: it swaps the two ends of the state segment on the Hermitian plane and the two null rays on the material plane. It is one bit read in two planes. The algebra therefore distinguishes the two rays of an axis no more than it distinguishes the two ends of the segment: naming which ray is "plus" is a second declaration, not a consequence.</p>
+<h2 id="the-cone-and-the-family">The Cone and the Family</h2>
+<p><strong>Theorem (the cone is the union of the members' null sets).</strong> The future null cone of the material sector minus the origin is the disjoint union over $\vec u_{\mathrm r}\in\mathbb{RP}^{2}$ of the two future null rays of $\mathcal M_{\vec u_{\mathrm r}}$,
+$$
+\mathcal N_\Phi^{+}=\bigsqcup_{\vec u_{\mathrm r}\in\mathbb{RP}^{2}}\bigl(\mathcal M_{\vec u_{\mathrm r}}\cap\mathcal N_\Phi^{+}\bigr),
+$$
+and the map from the future null rays to the axes is two-to-one.
+<em>Proof.</em> A future null element is $X=|\vec w|\,ie_t+\vec w$ with $\vec w\ne0$; then $X=|\vec w|(ie_t-\vec u_{\mathrm r})$ with $\vec u_{\mathrm r}=-\vec w/\lvert\vec w\rvert$, and the axis is determined (<a href="the-material-layer-read-as-a-causal-structure-the-null-cone-as-the-union-of-the-layers.html">The Material Layer Read as a Causal Structure</a>).</p>
+<p><strong>Remark (the cone gives no axis).</strong> Each future null direction lies on exactly one member, and that member carries two future rays: the double cover $S^{2}\to\mathbb{RP}^{2}$ of the field of directions by the axes. The light cone is thus the geometrical object on which the family is read, and it is the cone that supplies the axis only up to sign.</p>
+<h2 id="what-the-family-does-not-supply">What the Family Does Not Supply</h2>
+<ul>
+<li><strong>No axis.</strong> The algebra selects no direction; a member is a frame choice and the family is the invariant object. Nothing in the family prefers $\vec e_z$.</li>
+<li><strong>No scale.</strong> A member is a real two-plane with the indefinite form $N$; no unit of time or of length is an element of it.</li>
+<li><strong>No arrow.</strong> The family is not ordered. The exchange reverses the sign of the vector coordinate of a member, which is not a time reversal of the plane: neither the time-like coordinate nor the sign of $q_t$ is reversed.</li>
+<li><strong>No flow and no dynamics.</strong> The family is a set of subalgebras, not a family of states or of frames in time; no operation selects a member or moves inside the family, and the unitary group is a relabelling.</li>
+<li><strong>Not a Lorentz orbit.</strong> The congruence does not preserve the family (the boost above); the orbit statement belongs to the compact unitary group.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A declared axis $\vec u_{\mathrm r}$ has the Cartan subalgebra $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$ of $\mathbb B_\Phi\cong\mathfrak u(2)$; the map is a bijection from $\mathbb{RP}^{2}$ onto the Cartans, and the member at $\vec e_z$ is the $\mathfrak h$ of the corpus.</li>
+<li>Any two members meet exactly in the centre $i\mathbb R e_t$; the axis moves only the direction in $\mathfrak{su}(2)$.</li>
+<li>The unitary group carries the family transitively with stabiliser $\mathbb T^{2}\rtimes\mathbb Z_{2}$; the congruence group does not preserve the family, so the family is an internal-rotation orbit and not a Lorentz orbit.</li>
+<li>The Weyl group of a member is $\mathbb Z_{2}$, generated by the exchange that swaps the two null rays of the axis and, on the Hermitian plane, the two ends of the state segment.</li>
+<li>The future null cone minus the origin is the disjoint union over $\mathbb{RP}^{2}$ of the two future rays of the member at each axis; the cone gives the axis only up to sign.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal M_{\vec u_{\mathrm r}}$</td>
+<td>the Cartan subalgebra $\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$ of $\mathbb B_\Phi$</td>
+</tr>
+<tr>
+<td>$\mathbb{RP}^{2}$</td>
+<td>the axis family: unit pure elements modulo sign</td>
+</tr>
+<tr>
+<td>$\mathfrak h$</td>
+<td>the member at $\vec u_{\mathrm r}=\vec e_z$ written in the corpus</td>
+</tr>
+<tr>
+<td>$\mathbb T^{2}\rtimes\mathbb Z_{2}$</td>
+<td>the unitary normaliser of the declared context, the stabiliser of a member</td>
+</tr>
+<tr>
+<td>$\tilde U=i\vec\nu$, $\vec\nu\perp\vec u_{\mathrm r}$</td>
+<td>the exchange, the generator of the Weyl group $\mathbb Z_{2}$</td>
+</tr>
+<tr>
+<td>$\mathcal N_\Phi^{+}$</td>
+<td>the future null cone minus the origin</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html">The Cartan Subalgebra, the Roots and the Real Forms of the Material Sector</a>, the member at $\vec e_z$, its roots and the real forms.</li>
+<li><a href="../articles_maths/the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html">The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra</a>, the family theorem and its proof.</li>
+<li><a href="../articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html">The Normaliser of the Material Layer at a Declared Axis: The Torus and the Exchange</a>, the stabiliser and the reflection.</li>
+<li><a href="the-material-layer-read-as-a-causal-structure-the-null-cone-as-the-union-of-the-layers.html">The Material Layer Read as a Causal Structure: The Null Cone as the Union of the Layers</a>, the cone as the family of null sets.</li>
+<li><a href="the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html">The Material Layer Read as a Minkowski Plane: The Interval, the Rays and the Group</a>, the 1+1 plane of one member and the group it induces.</li>
+<li><a href="the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html">The Normaliser of a Declared Context</a>, the stabiliser of the axis in the informational reading.</li>
+<li><a href="../articles_maths/the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>, the maths section lead.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

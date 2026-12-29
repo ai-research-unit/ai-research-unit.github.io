@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra — Biquaternion Universe</title>
+  <meta name="description" content="A declared axis is a real unit pure element,. It fixes the Hermitian involution and the declared context. The context is complex-linear and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra"><strong>The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A declared axis $\vec u_{\mathrm r}$ is a real unit pure element, $\vec u_{\mathrm r}^{2}=-e_t$. It fixes the Hermitian involution $S=i\vec u_{\mathrm r}$ and the declared context $\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb C e_t\oplus\mathbb C(i\vec u_{\mathrm r})$. The context is complex-linear and two-dimensional over $\mathbb C$; over $\mathbb R$ it splits into two planes, one in each sector, and the plane in the material sector is the object of this article.</p>
+<p><strong>Question.</strong> What is $\mathbb{A}_{\vec u_{\mathrm r}}\cap\mathbb B_\Phi$, what does the norm do on it, which of its elements are $N$-null, and what is its place in the material Lie algebra?</p>
+<p><strong>Answer.</strong> $\mathcal M_{\vec u_{\mathrm r}}:=\mathbb{A}_{\vec u_{\mathrm r}}\cap\mathbb B_\Phi=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$: a real two-plane, abelian, on which $B^{2}=b^{2}$ and $N=-a^{2}+b^{2}$ of inertia $(1,1)$; its $N$-null set is the four rays $\pm\tfrac12(ie_t\mp\vec u_{\mathrm r})=\pm i\tilde\Pi_{\mathrm{id},\pm\pm}$, the two null rays of the declared axis and their negatives; and it is a Cartan subalgebra of $\mathbb B_\Phi\cong\mathfrak u(2)$. The family $\{\mathcal M_{\vec u_{\mathrm r}}\}$ is indexed by the axis family $\mathbb{RP}^{2}$.</p>
+<h2 id="the-split-of-a-context-into-two-planes">The Split of a Context into Two Planes</h2>
+<p><strong>Definition.</strong> For a declared axis $\vec u_{\mathrm r}$,
+$$
+\mathcal H_{\vec u_{\mathrm r}}:=\mathbb A_{\vec u_{\mathrm r}}\cap\mathbb B_\Psi,
+\qquad
+\mathcal M_{\vec u_{\mathrm r}}:=\mathbb A_{\vec u_{\mathrm r}}\cap\mathbb B_\Phi .
+$$
+The first is the <strong>Hermitian plane</strong> of the context — the plane that contains the state segment — and the second is the <strong>material layer</strong>.</p>
+<p><strong>Theorem (the two planes).</strong> With $\vec u_{\mathrm r}$ a real unit pure element,
+$$
+\mathcal H_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{e_t,i\vec u_{\mathrm r}\},
+\qquad
+\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\},
+\qquad
+\mathbb A_{\vec u_{\mathrm r}}=\mathcal H_{\vec u_{\mathrm r}}\oplus\mathcal M_{\vec u_{\mathrm r}} .
+$$
+<em>Proof.</em> An element of the context is $c_1e_t+c_2(i\vec u_{\mathrm r})$ with $c_1,c_2\in\mathbb C$. Since $(i\vec u_{\mathrm r})^{*}=i\vec u_{\mathrm r}$ and $e_t^{*}=e_t$, the star acts on the two coefficients by conjugation and leaves both generators fixed; so the Hermitian part is $c_1,c_2\in\mathbb R$ and the anti-Hermitian part is $c_1,c_2\in i\mathbb R$: $ia\,e_t+ic\,(i\vec u_{\mathrm r})=ia\,e_t-c\,\vec u_{\mathrm r}$ with $a,c\in\mathbb R$. The sum is direct because $\mathbb B=\mathbb B_\Psi\oplus\mathbb B_\Phi$.</p>
+<p><strong>Corollary (the switch of the two planes).</strong> $i\mathcal H_{\vec u_{\mathrm r}}=\mathcal M_{\vec u_{\mathrm r}}$ and $i\mathcal M_{\vec u_{\mathrm r}}=\mathcal H_{\vec u_{\mathrm r}}$, and $\mathbb A_{\vec u_{\mathrm r}}=\mathbb C\cdot\mathcal M_{\vec u_{\mathrm r}}=\mathcal M_{\vec u_{\mathrm r}}\oplus i\mathcal M_{\vec u_{\mathrm r}}$.
+<em>Proof.</em> $i\cdot\operatorname{span}_{\mathbb R}\{e_t,i\vec u_{\mathrm r}\}=\operatorname{span}_{\mathbb R}\{ie_t,-\vec u_{\mathrm r}\}=\mathcal M_{\vec u_{\mathrm r}}$ and back; $\mathbb C\cdot\mathcal M=\mathcal M+i\mathcal M=\mathcal M\oplus\mathcal H=\mathbb A$.</p>
+<p><strong>Remark (the layer determines the context).</strong> By the corollary a material layer and its context determine one another; the map $\vec u_{\mathrm r}\mapsto\mathcal M_{\vec u_{\mathrm r}}$ loses only the sign of $\vec u_{\mathrm r}$, since $\mathcal M_{-\vec u_{\mathrm r}}=\mathcal M_{\vec u_{\mathrm r}}$. The index set of the layers is therefore the projective plane $\mathbb{RP}^{2}$, the index set of the axes.</p>
+<p><strong>Remark (what the layer is not).</strong> $\mathcal M_{\vec u_{\mathrm r}}$ is a real two-plane of the complex line $\mathbb A_{\vec u_{\mathrm r}}$, with $\mathbb C\cdot\mathcal M_{\vec u_{\mathrm r}}=\mathbb A_{\vec u_{\mathrm r}}$. It is not a complex subspace: multiplication by the central $i$ carries it to $\mathcal H_{\vec u_{\mathrm r}}$ and not to itself. It carries no complex structure of its own, and it is not an ideal of $\mathbb B$.</p>
+<h2 id="the-norm-on-the-layer">The Norm on the Layer</h2>
+<p><strong>Proposition (the two predicates).</strong> For $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$ with $a,b\in\mathbb R$,
+$$
+Q_t=ia,\qquad \vec Q=b\,\vec u_{\mathrm r},\qquad B^{2}=b^{2},\qquad N(\tilde Q)=-a^{2}+b^{2}.
+$$
+The restriction $N|_{\mathcal M}=-a^{2}+b^{2}$ has real inertia $(1,1)$; the restriction $N|_{\mathcal H}=t^{2}-s^{2}$ to $y=te_t+s(i\vec u_{\mathrm r})$ has the same inertia, and $N(iX)=-N(X)$ exchanges them.
+<em>Proof.</em> $\vec Q=b\,\vec u_{\mathrm r}$ is a real vector of length $\lvert b\rvert$, so $B^{2}=\vec Q\cdot\vec Q=b^{2}$; $Q_t=ia$, so $Q_t^{2}=-a^{2}$; hence $N=Q_t^{2}+B^{2}=-a^{2}+b^{2}$. On $\mathcal H$, $\vec Q=s\,i\vec u_{\mathrm r}$ gives $B^{2}=-s^{2}$ and $N=t^{2}-s^{2}$.</p>
+<p><strong>Remark (sign).</strong> $N$ is indefinite on both planes and vanishes on non-zero elements of each; neither plane is a positive cone, and $\mathcal M_{\vec u_{\mathrm r}}\cap\mathbb B_\Psi=\{0\}$, so the positive cone of the algebra meets the layer only at $0$.</p>
+<h2 id="the-two-null-rays-and-their-negatives">The Two Null Rays and Their Negatives</h2>
+<p><strong>Theorem (the null set of the layer).</strong> The $N$-null elements of $\mathcal M_{\vec u_{\mathrm r}}$ are
+$$
+\mathcal M_{\vec u_{\mathrm r}}\cap\mathcal N_\Phi=\{\pm\tfrac12(ie_t-\vec u_{\mathrm r}),\ \pm\tfrac12(ie_t+\vec u_{\mathrm r})\}
+=\{\pm i\tilde\Pi_{\mathrm{id},++},\ \pm i\tilde\Pi_{\mathrm{id},--}\},
+$$
+that is, the four rays $a(ie_t\pm\vec u_{\mathrm r})$, $a\in\mathbb R^\times$, solved by $|a|=|b|$: two future rays ($q'_t=\tfrac12&gt;0$) and their two negatives.
+<em>Proof.</em> $N=-a^{2}+b^{2}=0$ gives $b=\pm a$; $\tfrac12(ie_t-\vec u_{\mathrm r})=\tfrac12(ie_t-i^{2}\vec u_{\mathrm r})=i\cdot\tfrac12(e_t+i\vec u_{\mathrm r})=i\tilde\Pi_{\mathrm{id},++}$, and $\tfrac12(ie_t+\vec u_{\mathrm r})=i\tilde\Pi_{\mathrm{id},--}$. The two future rays are those of <a href="one-axis-in-the-two-sectors-projectors-and-null-rays.html">One Axis in the Two Sectors</a>: anti-Hermitian, $N$-null, of trace $i$, with $q'_t=\tfrac12$ and $\vec q=\mp\tfrac12\vec u_{\mathrm r}$.</p>
+<p><strong>Remark (no idempotent, no ray that is a state).</strong> $\mathbb B_\Phi$ has no non-zero idempotent: from $e^{2}=e$ and $e^{*}=-e$ one gets $e^{2}=e^{*}=(-e)^{2}=e$, so $e=-e$ and $e=0$. The rays of the layer are $i$ times projectors, not projectors; they are the same datum read in the two sectors.</p>
+<h2 id="the-layer-is-abelian-and-the-product-leaves-it">The Layer Is Abelian and the Product Leaves It</h2>
+<p><strong>Proposition (commutativity).</strong> For $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$ and $\tilde Q'=a'\,ie_t+b'\,\vec u_{\mathrm r}$,
+$$
+[\tilde Q,\tilde Q']=0,\qquad
+\tilde Q\tilde Q'=-(aa'+bb')e_t+i(ab'+ba')\,\vec u_{\mathrm r}\in\mathcal H_{\vec u_{\mathrm r}} .
+$$
+<em>Proof.</em> $(ie_t)^{2}=-e_t$, $(ie_t)\vec u_{\mathrm r}=\vec u_{\mathrm r}(ie_t)=i\vec u_{\mathrm r}$, $\vec u_{\mathrm r}^{2}=-e_t$, so
+$$
+\tilde Q\tilde Q'=-(aa'+bb')\,e_t+i(ab'+ba')\,\vec u_{\mathrm r},
+\qquad
+\tilde Q'\tilde Q=-(aa'+bb')\,e_t+i(a'b+b'a)\,\vec u_{\mathrm r},
+$$
+and the two right-hand sides coincide because $ab'+ba'=a'b+b'a$.</p>
+<p><strong>Corollary (the symmetric product is a form on the layer).</strong> The symmetrized product $\tilde Q\bullet\tilde Q'=\tfrac12(\tilde Q\tilde Q'+\tilde Q'\tilde Q)$ sends $\mathcal M_{\vec u_{\mathrm r}}\times\mathcal M_{\vec u_{\mathrm r}}$ into $\mathcal H_{\vec u_{\mathrm r}}$ and vanishes nowhere except at the origin: $\tilde Q^{2}=-(a^{2}+b^{2})e_t+2ab\,(i\vec u_{\mathrm r})$.</p>
+<p><strong>Remark.</strong> This is one instance of the sector rule $[\mathbb B_\Phi,\mathbb B_\Phi]\subset\mathbb B_\Phi$, $\mathbb B_\Phi\bullet\mathbb B_\Phi\subset\mathbb B_\Psi$; on the layer the alternating part vanishes identically and the layer is therefore abelian of real dimension two.</p>
+<h2 id="the-cartan-subalgebra">The Cartan Subalgebra</h2>
+<p><strong>Theorem (the centraliser of a layer element).</strong> Let $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$ with $a,b\in\mathbb R$, $b\neq0$. Then $C_{\mathbb B_\Phi}(\tilde Q)=\mathcal M_{\vec u_{\mathrm r}}$.
+<em>Proof.</em> $\tilde Q$ is not scalar (its vector part is $b\vec u_{\mathrm r}\neq0$) and has two distinct eigenvalues $i(a\mp b)$; its centraliser in $\mathbb B$ is therefore the commutative two-dimensional algebra $\mathbb C[\tilde Q]=\operatorname{span}_{\mathbb C}\{e_t,\tilde Q\}=\mathbb A_{\vec u_{\mathrm r}}$ (the centraliser of a non-scalar element), and intersecting with $\mathbb B_\Phi$ gives $\mathcal M_{\vec u_{\mathrm r}}$ by the theorem on the two planes.</p>
+<p><strong>Theorem (the layer is a Cartan subalgebra).</strong> $\mathcal M_{\vec u_{\mathrm r}}$ is a Cartan subalgebra of $\mathbb B_\Phi\cong\mathfrak u(2)$: abelian, equal to its own normaliser, of real dimension two, so of rank two.
+<em>Proof.</em> The layer is abelian by the proposition and of real dimension two. If $X=\alpha\,ie_t+\vec w\in\mathbb B_\Phi$ commutes with the layer, it commutes with $\vec u_{\mathrm r}$; the centraliser of the non-scalar Hermitian element $i\vec u_{\mathrm r}$ in $\mathbb B$ is $\mathbb A_{\vec u_{\mathrm r}}$, so $X\in\mathbb A_{\vec u_{\mathrm r}}\cap\mathbb B_\Phi=\mathcal M_{\vec u_{\mathrm r}}$; the layer is its own centraliser in $\mathbb B_\Phi$. If $X$ normalises the layer, then $[X,\vec u_{\mathrm r}]=2\,\vec w\times\vec u_{\mathrm r}\in\operatorname{span}\{\vec u_{\mathrm r}\}$; a vector perpendicular to $\vec u_{\mathrm r}$, it must vanish, so $\vec w\parallel\vec u_{\mathrm r}$ and $X\in\mathcal M_{\vec u_{\mathrm r}}$. In the compact algebra $\mathfrak u(2)$ a Cartan subalgebra is a maximal abelian subalgebra, and the layer is one, of rank two.</p>
+<p><strong>Theorem (the family of the Cartan subalgebras).</strong> The map $\vec u_{\mathrm r}\mapsto\mathcal M_{\vec u_{\mathrm r}}$ is a bijection from the sphere of unit pure elements modulo sign, that is from $\mathbb{RP}^{2}$, onto the set of Cartan subalgebras of $\mathbb B_\Phi$. For two axes, $\mathcal M_{\vec u}\cap\mathcal M_{\vec v}=i\mathbb R e_t$ whenever $\vec v\neq\pm\vec u$.
+<em>Proof.</em> $\mathbb B_\Phi=\mathbb R(ie_t)\oplus\mathbb R^{3}$, with centre $\mathbb R\,ie_t$ and commutator $[\vec v,\vec w]=2\,\vec v\times\vec w$ on $\mathbb R^{3}$. Let $\mathfrak h$ be a Cartan subalgebra, i.e. a maximal abelian subalgebra. Its projection to $\mathbb R^{3}$ is abelian; two linearly independent vectors of $\mathbb R^{3}$ do not commute, so that projection has dimension at most one, and it is not zero (otherwise $\mathfrak h\subset\mathbb R\,ie_t$). So the projection is a line $\mathbb R\vec v$ with $\vec v\neq0$, the kernel of the projection is the centre, and $\mathfrak h=\mathbb R\,ie_t\oplus\mathbb R\vec v$. Conversely every such space is maximal abelian: if $X=\alpha\,ie_t+\vec w$ commutes with $\vec v$, then $\vec w\times\vec v=0$ and $\vec w\in\mathbb R\vec v$. Normalising $\vec v$ to the unit $\vec u_{\mathrm r}$, $\mathfrak h=\mathcal M_{\vec u_{\mathrm r}}$, and $\vec v$ and $-\vec v$ give the same line: the family is indexed by the lines of $\mathbb R^{3}$, that is by $\mathbb{RP}^{2}$. The intersection $\mathcal M_{\vec u}\cap\mathcal M_{\vec v}=\mathbb R\,ie_t\oplus(\mathbb R\vec u\cap\mathbb R\vec v)$ is the centre when the directions are not parallel.</p>
+<p><strong>Remark (the Cartan subalgebra of the Cartan article).</strong> At $\vec u_{\mathrm r}=\vec e_z$ the layer is $\operatorname{span}_{\mathbb R}\{ie_t,\vec e_z\}$, the diagonal torus $\mathfrak h$ of <a href="the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html">The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra</a>, with $\mathsf M_2(ie_t)=iI$ and $\mathsf M_2(\vec e_z)=\operatorname{diag}(-i,i)$. That article writes the member at the direction $\vec e_z$; the family over the axes is the present object.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathcal M_{\vec u_{\mathrm r}}=\mathbb A_{\vec u_{\mathrm r}}\cap\mathbb B_\Phi=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$; $\mathbb A_{\vec u_{\mathrm r}}=\mathcal H_{\vec u_{\mathrm r}}\oplus\mathcal M_{\vec u_{\mathrm r}}$ and $i$ exchanges the two planes.</li>
+<li>On the layer $B^{2}=b^{2}$ and $N=-a^{2}+b^{2}$, of inertia $(1,1)$; the layer is abelian and the product of two of its elements lands in $\mathcal H_{\vec u_{\mathrm r}}$.</li>
+<li>The $N$-null set of the layer is the four rays $\pm i\tilde\Pi_{\mathrm{id},\pm\pm}$: the two null rays of the declared axis and their negatives.</li>
+<li>The layer is a Cartan subalgebra of $\mathbb B_\Phi\cong\mathfrak u(2)$; the family of the layers is the axis family $\mathbb{RP}^{2}$, and two different layers share exactly the centre $i\mathbb R e_t$.</li>
+<li>The Cartan subalgebra of the material Lie algebra in the corpus is the member of this family at $\vec u_{\mathrm r}=\vec e_z$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>a declared axis: real, unit, pure</td>
+</tr>
+<tr>
+<td>$\mathbb A_{\vec u_{\mathrm r}}$</td>
+<td>the declared context $\mathbb C e_t\oplus\mathbb C(i\vec u_{\mathrm r})$</td>
+</tr>
+<tr>
+<td>$\mathcal H_{\vec u_{\mathrm r}}$</td>
+<td>$\mathbb A_{\vec u_{\mathrm r}}\cap\mathbb B_\Psi=\operatorname{span}_{\mathbb R}\{e_t,i\vec u_{\mathrm r}\}$</td>
+</tr>
+<tr>
+<td>$\mathcal M_{\vec u_{\mathrm r}}$</td>
+<td>$\mathbb A_{\vec u_{\mathrm r}}\cap\mathbb B_\Phi=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$; $\tilde Q=a\,ie_t+b\,\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\mathcal N_\Phi$</td>
+<td>the $N$-null cone of $\mathbb B_\Phi$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$</td>
+</tr>
+<tr>
+<td>$C_{\mathbb B_\Phi}(\tilde Q)$</td>
+<td>the centraliser in the material sector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="one-axis-in-the-two-sectors-projectors-and-null-rays.html">One Axis in the Two Sectors: The Projectors and the Null Rays</a>, the null rays and the switch between the sectors.</li>
+<li><a href="the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>, the section lead.</li>
+<li><a href="material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>, the sector and its forms.</li>
+<li><a href="the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html">The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra</a>, the Cartan subalgebra $\mathfrak h=\operatorname{span}_{\mathbb R}\{ie_t,\vec e_z\}$.</li>
+<li><a href="the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>, the centraliser of a general element.</li>
+<li><a href="synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>, the comparison series.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
