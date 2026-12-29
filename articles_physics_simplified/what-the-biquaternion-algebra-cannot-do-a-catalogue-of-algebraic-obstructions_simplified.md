@@ -19,7 +19,7 @@ The algebra is not commutative, and its centre is the two-real-dimensional $\mat
 
 There is no maximal commutative subalgebra invariant under the full symmetry group. The maximal commutative subalgebras are two-complex-dimensional centralisers, of two types: the semisimple ones $\mathbb{C}[\tilde Q]\cong\mathbb{C}\times\mathbb{C}$ for a radial $\tilde Q$ (a family of complex dimension two, a proper subfamily of which is $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ over the real projective plane of directions) and the nilpotent ones, the centralisers of a non-zero element of vanishing square, isomorphic to the dual numbers. A subalgebra invariant under the $*$-unitary group would contain, with each non-central element, all its conjugates; the conjugates of the traceless part span the three traceless complex dimensions and with $e_t$ give all four, which does not fit in two. The only invariant commutative subalgebra is the centre, which is not maximal.
 
-Consequences: no canonical classical bit, no preferred pointer basis, no observable global phase (the centre acts trivially on the states), and no internal determination of the algebra's own parameters. Remedies: choose a context (a Hermitian observable) and work in its centralizer; adjoin a label algebra; import the parameters.
+Consequences: no canonical classical bit, no preferred pointer basis, no observable global phase (the centre acts trivially on the states), and no internal determination of the algebra's own parameters. Remedies: choose a context (a Hermitian observable) and work in its centralizer; adjoin a label algebra; import the parameters. The chosen context is exact: for a non-scalar Hermitian $\tilde H=h_te_t+i\vec h_\Psi$, $C(\tilde H)=\mathbb{C}[\tilde H]=\mathbb{A}_{\vec u}\cong\mathbb{C}\oplus\mathbb{C}$ with $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ — an embedding, never a quotient; canonical inside the reduced biquaternion layer, chosen in $\mathbb{B}$ (axes $\mathbb{RP}^2$, one $*$-unitary conjugacy class); the two idempotents are non-central. The trichotomy: every non-scalar Hermitian element is radial and gives $\mathbb{C}\times\mathbb{C}$ (two atoms, the bit); the non-radial non-central centraliser is the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^2)$, with only the idempotents $0$ and $e_t$ and no bit; the scalar centraliser is $\mathbb{B}$ and declares no axis. The bit is therefore Hermitian-locked, and no non-Hermitian declaration can supply one ([The Dual-Number Context](../articles_physics/the-dual-number-context-a-declaration-that-carries-no-bit.html)). The context is preserved exactly by its normaliser $N(\mathbb{A}_{\vec u})=\mathbb{T}^2\rtimes\mathbb{Z}_2$ (diagonal phases and the exchange; for $n$ qubits $\mathbb{T}^{2^n}\rtimes S_{2^n}$) and by a Hamiltonian iff $[H,i\vec u]=0$: stability is commutation, and a generic evolution rotates the axis ([The Normaliser of a Declared Context](../articles_physics/the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html)). The $n$-axis record is the finite Boolean algebra $\mathbb{C}^{2^n}$ ($2^n$ atoms, simplex state space, $(\mathbb{RP}^2)^n$ copies), not $C(X)$ ([The Boolean Algebra of n Declared Axes](../articles_physics/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html)).
 
 ### 2. Obstructions of the two quadratic forms (O5–O10)
 
@@ -51,7 +51,7 @@ Of the four antisymmetric parts of the products, only the plain one closes as a 
 
 | Obstruction | Algebraic locus | Remedy |
 |---|---|---|
-| O1 no canonical maximal commutative subalgebra | transitive action on the directions | choose a context |
+| O1 no canonical maximal commutative subalgebra | transitive action on the directions | choose a context: $C(\tilde H)\cong\mathbb{C}\oplus\mathbb{C}$, axes $\mathbb{RP}^2$ |
 | O2 no central split | the only central idempotents are $0$ and $e_t$ | adjoin a label algebra |
 | O3 centre acts trivially on states | $Z(\mathbb{B})\cong\mathbb{C}$ | none needed |
 | O4 parameters not determined | centrality of the parameters | import the data |
@@ -71,7 +71,7 @@ Of the four antisymmetric parts of the products, only the plain one closes as a 
 | O18 no time and no selected Hamiltonian | inner derivations only; any Hermitian element is a Hamiltonian once declared | import the dynamics, and a channel semigroup for thermodynamics |
 | O19 measurement problem untouched | O1, O2, O18 together | add interpretive structure |
 | O20 no algebraic scale | scale-free relations | import the scales |
-| O21 no stable classical sector | generic rotations move axes | decoherence or coarse-graining |
+| O21 no stable classical sector | generic rotations move axes | decoherence, coarse-graining, or a declared context kept by its normaliser $\mathbb{T}^2\rtimes\mathbb{Z}_2$ |
 | O22 multiplication blind to the value | a left multiplication acts by the same element on both parts | carry the exchange by a right multiplication and a direction |
 | O23 no conjugation-carrying bracket closes | the associator defect of each conjugated product | read the defect as the first operation of a higher structure |
 
