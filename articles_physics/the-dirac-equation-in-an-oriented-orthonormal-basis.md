@@ -351,9 +351,9 @@ so the spectrum is $\pm\sqrt{E^{2}-\vec p^{\,2}}$, each eigenvalue twice, and th
 
 ## Further Reading
 
-- [A Boosted Spin-Half State](worked-case-a-boosted-spin-half-state.html), for the boost solved in the four notations of this article, the last of them in the unit basis.
-- [A Fermion at a Potential Step](worked-case-a-fermion-at-a-potential-step.html), for the step solved in the four notations, and for the four regimes.
-- [The Velocity of a Dirac Electron](worked-case-the-velocity-of-a-dirac-electron.html), for the trembling of the current read off the two block norms, and for the same answer in the unit basis, where the blocks are the coordinate pairs.
+- [Worked Case: A Boosted Spin-Half State](worked-case-a-boosted-spin-half-state.html), for the boost solved in the four notations of this article, the last of them in the unit basis.
+- [Worked Case: A Fermion at a Potential Step](worked-case-a-fermion-at-a-potential-step.html), for the step solved in the four notations, and for the four regimes.
+- [Worked Case: The Velocity of a Dirac Electron](worked-case-the-velocity-of-a-dirac-electron.html), for the trembling of the current read off the two block norms, and for the same answer in the unit basis, where the blocks are the coordinate pairs.
 - [The Dirac Field Is in $\mathbb{B}$, Not in $\operatorname{End}(\mathbb{B})$](the-dirac-field-is-in-b-not-in-end-b-the-dirac-operator-is-in-end-b.html), for the level at which the field and the operator live.
 - [Introduction to the Spin-Half Biquaternion Space](../articles_maths/the-spin-half-biquaternion-space.html), for the carrier built from the frame, the carrier built from an idempotent, and the constant matrix between them.
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-biquaternion-algebra.html), for the four elements at an axis and the frame group.

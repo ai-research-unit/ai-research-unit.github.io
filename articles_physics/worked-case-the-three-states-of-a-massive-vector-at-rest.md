@@ -280,7 +280,7 @@ A massive vector field of angular mass $\mu=1.2$ at rest, solved twice — the m
 ## Further Reading
 
 - [The Proca Transition: From the Four-Vector Equation to the Biquaternionic Material-Sector Equation](the-proca-transition-from-the-four-vector-equation-to-the-biquaternionic-material-sector-equation.html), for the dictionary and the equation used here.
-- [A Massive Vector Plane Wave](worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html), for the same three states when the wavevector is nonzero.
-- [The Massless Boundary of a Proca Mode](worked-case-the-massless-boundary-of-a-proca-mode.html), for the limit in which the third state decouples.
+- [Worked Case: A Massive Vector Plane Wave](worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html), for the same three states when the wavevector is nonzero.
+- [Worked Case: The Massless Boundary of a Proca Mode](worked-case-the-massless-boundary-of-a-proca-mode.html), for the limit in which the third state decouples.
 - [Introduction to the Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the triple, the weights and the classification.
 - [The Free Proca Equation in Biquaternionic Form](the-free-proca-equation-in-biquaternionic-form.html), for the rest-frame solution and the mass term.

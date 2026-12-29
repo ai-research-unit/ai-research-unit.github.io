@@ -35,11 +35,11 @@ Every case uses one of two exact choices: the axis $\vec u=\tfrac35\vec e_x+\tfr
 
 | case | system | what is computed | the point |
 | --- | --- | --- | --- |
-| [One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html) | one qubit, one axis | projectors, the two weights, the dephasing, the purity, three axes, a commutator | the record is the diagonal of a chosen basis; the transverse part is what the context does not hold |
-| [Evolutions That Keep the Axis](worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html) | one qubit, four unitaries | the rotation of the axis under conjugation | the axis is kept by the normaliser only: the diagonal torus and the exchange |
-| [Two Qubits, Four Atoms](worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes.html) | two qubits | the product context, four atoms, the weights of a Bell idempotent | the context is chosen per factor, and the dephasing deletes the transverse correlations |
-| [One Axis, Two Sectors](worked-case-one-axis-two-sectors-the-projector-and-the-null-ray.html) | one axis, two sectors | $i\tilde\Pi_{\pm}$ in $\mathbb{B}_{\Psi}$ and in $\mathbb{B}_{\Phi}$ | the sector decides the reading; the switch $i\cdot$ is not a homomorphism |
-| [The Dual-Number Centraliser](worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html) | one element, non-Hermitian | the centraliser of $e_t+\vec N$ with $\vec N^{2}=0$ | a declaration that buys no bit |
+| [Worked Case: One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html) | one qubit, one axis | projectors, the two weights, the dephasing, the purity, three axes, a commutator | the record is the diagonal of a chosen basis; the transverse part is what the context does not hold |
+| [Worked Case: Evolutions That Keep the Axis](worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html) | one qubit, four unitaries | the rotation of the axis under conjugation | the axis is kept by the normaliser only: the diagonal torus and the exchange |
+| [Worked Case: Two Qubits, Four Atoms](worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes.html) | two qubits | the product context, four atoms, the weights of a Bell idempotent | the context is chosen per factor, and the dephasing deletes the transverse correlations |
+| [Worked Case: One Axis, Two Sectors](worked-case-one-axis-two-sectors-the-projector-and-the-null-ray.html) | one axis, two sectors | $i\tilde\Pi_{\pm}$ in $\mathbb{B}_{\Psi}$ and in $\mathbb{B}_{\Phi}$ | the sector decides the reading; the switch $i\cdot$ is not a homomorphism |
+| [Worked Case: The Dual-Number Centraliser](worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html) | one element, non-Hermitian | the centraliser of $e_t+\vec N$ with $\vec N^{2}=0$ | a declaration that buys no bit |
 
 **The negative control.** Case 05 is the one to read with the others: a commutative two-dimensional context with no non-trivial idempotent. The corpus's declared context is not the centraliser of any non-Hermitian element; it is the centraliser of the Hermitian root $i\vec u$, and the Hermitian condition is what makes the centraliser two-point.
 

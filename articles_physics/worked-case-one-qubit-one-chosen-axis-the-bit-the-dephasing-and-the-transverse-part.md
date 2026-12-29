@@ -210,4 +210,4 @@ The residuals are algebraic: every entry is an identity of exact rational number
 - [The Calculus of a Declared Context: What the Reduced Layer Supplies](the-calculus-of-a-declared-context-what-the-reduced-layer-supplies.html)
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html)
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html)
-- [Evolutions That Keep the Axis](worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html), for the unitaries that keep this axis and the ones that move it.
+- [Worked Case: Evolutions That Keep the Axis](worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html), for the unitaries that keep this axis and the ones that move it.

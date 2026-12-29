@@ -337,7 +337,7 @@ The plane wave of *A Massive Vector Plane Wave* is sent to $\mu=0$ at fixed wave
 ## Further Reading
 
 - [The Proca Transition: From the Four-Vector Equation to the Biquaternionic Material-Sector Equation](the-proca-transition-from-the-four-vector-equation-to-the-biquaternionic-material-sector-equation.html), for the massless boundary in the solution count.
-- [The Three States of a Massive Vector at Rest](worked-case-the-three-states-of-a-massive-vector-at-rest.html), for the massive rest frame.
-- [A Massive Vector Plane Wave](worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html), for the same wavevector at $\mu=1.2$.
+- [Worked Case: The Three States of a Massive Vector at Rest](worked-case-the-three-states-of-a-massive-vector-at-rest.html), for the massive rest frame.
+- [Worked Case: A Massive Vector Plane Wave](worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html), for the same wavevector at $\mu=1.2$.
 - [Degenerate Solutions of the Biquaternionic Proca Equation](degenerate-solutions-of-the-biquaternionic-proca-equation.html), for the degenerate locus and the massless limit.
 - [The Third Polarization and the Self-Dual Split of the Massive Field Strength](the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the longitudinal state and its disappearance.

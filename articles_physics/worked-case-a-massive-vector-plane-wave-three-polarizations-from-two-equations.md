@@ -346,7 +346,7 @@ A massive vector plane wave at the exact $3$-$4$-$5$ point $\vec k=(0,0,1.6)$, $
 ## Further Reading
 
 - [The Proca Transition: From the Four-Vector Equation to the Biquaternionic Material-Sector Equation](the-proca-transition-from-the-four-vector-equation-to-the-biquaternionic-material-sector-equation.html), for the dictionary, the residual identity and the count.
-- [The Three States of a Massive Vector at Rest](worked-case-the-three-states-of-a-massive-vector-at-rest.html), for the same three states at $\vec k=0$.
-- [The Massless Boundary of a Proca Mode](worked-case-the-massless-boundary-of-a-proca-mode.html), for the same wavevector at $\mu=0$.
+- [Worked Case: The Three States of a Massive Vector at Rest](worked-case-the-three-states-of-a-massive-vector-at-rest.html), for the same three states at $\vec k=0$.
+- [Worked Case: The Massless Boundary of a Proca Mode](worked-case-the-massless-boundary-of-a-proca-mode.html), for the same wavevector at $\mu=0$.
 - [The Third Polarization and the Self-Dual Split of the Massive Field Strength](the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the longitudinal field and the self-dual split.
 - [The Fourier Transform and the Proca Equation in Biquaternionic Form](the-fourier-transform-and-the-proca-equation-in-biquaternionic-form.html), for the symbol and its eigenvalues.

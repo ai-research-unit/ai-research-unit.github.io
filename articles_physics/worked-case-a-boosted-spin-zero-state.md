@@ -11,7 +11,7 @@ $$
 
 The last line is where the arithmetic is concentrated: $\cosh\theta_{\mathrm{rap}}=5/4$ and $\sinh\theta_{\mathrm{rap}}=3/4$, so the rapidity is $\ln2$ and every hyperbolic function of it is rational. The rapidity is written $\theta_{\mathrm{rap}}$, the corpus's letter, so that $\omega$ keeps its one meaning, the angular frequency.
 
-**The question the worked case answers.** What does a boost do to a scalar state? For a spin-half particle the answer has four parts — the components of a column, the spin expectation, the norm, and the chiral fractions — and the boost mixes them, because its generator in the spinor representation is a matrix that acts inside the column ([A Boosted Spin-Half State](worked-case-a-boosted-spin-half-state.html) is that computation). For a scalar there is no column and no matrix: the boost has no internal space to act on, and the only thing it can move is the phase. The worked case shows that the whole of the boost is there, in the phase, and that nothing else moves.
+**The question the worked case answers.** What does a boost do to a scalar state? For a spin-half particle the answer has four parts — the components of a column, the spin expectation, the norm, and the chiral fractions — and the boost mixes them, because its generator in the spinor representation is a matrix that acts inside the column ([Worked Case: A Boosted Spin-Half State](worked-case-a-boosted-spin-half-state.html) is that computation). For a scalar there is no column and no matrix: the boost has no internal space to act on, and the only thing it can move is the phase. The worked case shows that the whole of the boost is there, in the phase, and that nothing else moves.
 
 **The answers, in one line each.** The amplitude is invariant. The density grows by $\gamma=5/4$. The flux grows from zero to $\beta\gamma=3/4$. The current is a timelike four-vector of fixed length, and its length is the proper density. The dispersion relation holds in both frames, exactly, because $\gamma^{2}(1-\beta^{2})=1$. The sign of the frequency is preserved, so the particle and the antiparticle readings are frame-independent. And the two computations agree numerically at every one of those points, because the corpus's letters differ from the mainstream's only by the turn of the phase, §*The Dictionary* of [The Klein–Gordon Transition](the-klein-gordon-transition-from-the-complex-scalar-equation-to-the-central-biquaternionic-field.html).
 
@@ -314,6 +314,6 @@ A spin-zero particle of mass $m=1$ at rest, with $p=\frac34$, $E=\frac54$, $\gam
 
 - [The Charged Spin-Zero Fluid: Vorticity Is the Field Strength](the-charged-spin-zero-fluid.html), for the same current read as density times four-velocity, and for the mechanical momentum.
 
-- [A Boosted Spin-Half State](worked-case-a-boosted-spin-half-state.html), for the same boost on a state that has components, and for the numbers that this article does not have.
+- [Worked Case: A Boosted Spin-Half State](worked-case-a-boosted-spin-half-state.html), for the same boost on a state that has components, and for the numbers that this article does not have.
 
 - [Frame and Metric Conventions](frame-and-metric-conventions.html), for the boost parameter, the signature and the material coordinates.

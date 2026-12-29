@@ -135,4 +135,4 @@ The residuals are exact; the arithmetic was checked in the $2\times2$ representa
 - [The Dual-Number Context: A Declaration That Carries No Bit](the-dual-number-context-a-declaration-that-carries-no-bit.html)
 - [The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html)
 - [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra.html)
-- [One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), for the Hermitian axis and its two projectors.
+- [Worked Case: One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), for the Hermitian axis and its two projectors.

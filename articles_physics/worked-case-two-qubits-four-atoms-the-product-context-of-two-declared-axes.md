@@ -187,4 +187,4 @@ The residuals are exact; the arithmetic was checked in the $4\times4$ representa
 - [The Boolean Algebra of $n$ Declared Axes: The Record of $n$ Qubits](the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html)
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html)
 - [The Peirce Coordinates of a State: The Record on the Diagonal and the Coherence off It](the-peirce-coordinates-of-a-state-the-record-on-the-diagonal-and-the-coherence-off-it.html)
-- [One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), for the one-factor weights, channel and commutator.
+- [Worked Case: One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), for the one-factor weights, channel and commutator.

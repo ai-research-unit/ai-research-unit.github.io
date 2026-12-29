@@ -964,8 +964,8 @@ The Proca transition is one dictionary and one projection. The dictionary sends 
 - [Spin 1: The Vector Carrier, Its Action and Its Three States](spin-1-the-vector-carrier-its-action-and-its-three-states.html), for the carrier and the action.
 - [The Third Polarization and the Self-Dual Split of the Massive Field Strength](the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the longitudinal state and the $\pm i$ split.
 - [The Fourier Transform and the Proca Equation in Biquaternionic Form](the-fourier-transform-and-the-proca-equation-in-biquaternionic-form.html), for the Fourier symbol and its eigenvalues.
-- [The Three States of a Massive Vector at Rest](worked-case-the-three-states-of-a-massive-vector-at-rest.html), for the rest-frame triplet.
-- [A Massive Vector Plane Wave](worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html), for the three polarisations with exact numbers.
-- [The Massless Boundary of a Proca Mode](worked-case-the-massless-boundary-of-a-proca-mode.html), for the disappearance of the longitudinal state.
+- [Worked Case: The Three States of a Massive Vector at Rest](worked-case-the-three-states-of-a-massive-vector-at-rest.html), for the rest-frame triplet.
+- [Worked Case: A Massive Vector Plane Wave](worked-case-a-massive-vector-plane-wave-three-polarizations-from-two-equations.html), for the three polarisations with exact numbers.
+- [Worked Case: The Massless Boundary of a Proca Mode](worked-case-the-massless-boundary-of-a-proca-mode.html), for the disappearance of the longitudinal state.
 - [The Dirac Transition: From the Gamma Matrices to the Free Biquaternionic Equation](the-dirac-transition-from-the-gamma-matrices-to-the-free-biquaternionic-equation.html), for the fermionic counterpart of this passage.
 

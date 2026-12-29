@@ -135,7 +135,7 @@ $$
 [i\vec u,i\vec e_x]=-\tfrac85\vec e_y\neq0 :
 $$
 
-the transverse root does not commute with the declared one, and the flow it generates moves the axis. The commutator is nonzero exactly for non-parallel axes — the same condition that makes the two projectors non-commuting ([One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), §7).
+the transverse root does not commute with the declared one, and the flow it generates moves the axis. The commutator is nonzero exactly for non-parallel axes — the same condition that makes the two projectors non-commuting ([Worked Case: One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), §7).
 
 **What the condition concerns.** It concerns the generator, not the state: it states when an evolution preserves the declared context. It is not a claim that an apparatus produces such a generator.
 
@@ -182,4 +182,4 @@ The residuals are exact; the arithmetic was checked in the $2\times2$ representa
 - [The Normaliser of a Declared Context: Which Evolutions Keep the Axis](the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html)
 - [The Chosen Axis: One Direction, One Involution, One Bit](the-chosen-axis-one-direction-one-involution-one-bit.html)
 - [The Glue of the Two Carriers: The Morita Context of a Chosen Axis](the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis.html)
-- [One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), for the projectors, the weights and the commutator used here.
+- [Worked Case: One Qubit, One Chosen Axis](worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part.html), for the projectors, the weights and the commutator used here.

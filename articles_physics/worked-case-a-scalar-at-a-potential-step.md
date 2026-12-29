@@ -359,7 +359,7 @@ A charged spin-zero particle of mass $m=1$ and energy $E=2$ ($p=\sqrt3$) meets a
 
 - [The Free Klein–Gordon Equation in Biquaternionic Form](the-free-klein-gordon-equation-in-biquaternionic-form.html), for the free plane waves and the current that the two sides of the step match.
 
-- [A Fermion at a Potential Step](worked-case-a-fermion-at-a-potential-step.html), for the same problem with a first-order equation, one matching condition, and a transmitted branch that does not exist below the threshold.
+- [Worked Case: A Fermion at a Potential Step](worked-case-a-fermion-at-a-potential-step.html), for the same problem with a first-order equation, one matching condition, and a transmitted branch that does not exist below the threshold.
 
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), §The Covariant Derivative, for the connection, the curvature and the rule that the substitution acts on the derivative and never on the potential.
 
