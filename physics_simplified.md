@@ -7559,6 +7559,20 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/flrw-in-the-frame-route_simplified.html">FLRW in the Frame Route (simplified)</a>
 <!-- The FLRW metric is the Gram matrix of a frame written in one line — $\tilde E_{\Phi,0}=iN(r'_t)e_t$, $\tilde E_{\Phi,i}=a(r'_t)\vec e_i$, giving $\mathrm{diag}(-N^{2},a^{2},a^{2},a^{2})$ — and the curved slices cost only a Cholesky factor, so the carrier obstructs nothing about the scale factor while deriving no equation for it, whereas the local-scale reading of the same diagonal form produces a coordinate reparametrisation and no expansion. -->
+### Biquaternion Universe Dynamic Theory: Creation Pressure and Growth
+
+<a href="articles_physics_simplified/biquaternion-universe-dynamic-theory-creation-pressure-and-growth_simplified.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth (simplified)</a>
+<!-- An additional theory, independent from the core of the Biquaternion Universe theory: particle creation injects a negative-pressure tension, the coarse-grained stress is the Prigogine–Lima–Calvão–Waga creation pressure, and $\Lambda$ is identified with it. -->
+
+<a href="articles_physics_simplified/creation-pressure-and-the-two-branches_simplified.html">Creation Pressure and the Two Branches (simplified)</a>
+<!-- The balance with $\Gamma=\dot N/N=\dot n/n+3H$ and $p_c=-(\rho+p)\Gamma/(3H)$; the fixed point $n\propto a^{\Gamma/H-3}$ with $w_{\mathrm{eff}}=-\Gamma/(3H)$; the dark branch $\Gamma=3H$ and the rejected baryon branch $\Gamma\simeq6.6H$. -->
+
+<a href="articles_physics_simplified/the-creation-tension-and-its-conservation_simplified.html">The Creation Tension and Its Conservation (simplified)</a>
+<!-- The tension as a stress with $\rho_T\ge0$, $p_T<0$, whose boosted density can be negative alone, while the combined sector is vacuum-like exactly; the sector exchange $Q^\nu=\Gamma(\rho+p)u^\nu$ and $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$. -->
+
+<a href="articles_physics_simplified/micro-grain-open-problems-and-observational-status_simplified.html">Micro-Grain, Open Problems and Observational Status (simplified)</a>
+<!-- P1: a Planck-scale micro-grain, dynamical and non-countable, not a lattice; the four open items; observationally $\Lambda$CDM, with $w_{\mathrm{eff}}=-\Gamma/(3H)$ the only handle and no new prediction. -->
+
 ### External Constructions
 
 <a href="articles_physics_simplified/an-external-construction-of-space-from-quaternionic-spinors_simplified.html">An External Construction of Space from Quaternionic Spinors (simplified)</a>

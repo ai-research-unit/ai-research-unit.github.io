@@ -7647,6 +7647,20 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics/flrw-in-the-frame-route.html">FLRW in the Frame Route</a>
 <!-- The cosmology article says that the frame route carries the FLRW metric, and it says it in a paragraph. This article says it in a computation. The difference matters, because "carried" is the word that does the most work in the corpus's gravitational writing and the easiest word to leave unearned. A metric is carried when a frame field exists whose Gram matrix is that metric, and that is a statement that can be exhibited rather than asserted. -->
+### Biquaternion Universe Dynamic Theory: Creation Pressure and Growth
+
+<a href="articles_physics/biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth</a>
+<!-- An additional theory, independent from the core of the Biquaternion Universe theory: particle creation injects a negative-pressure tension, the coarse-grained stress is the Prigogine–Lima–Calvão–Waga creation pressure, and $\Lambda$ is identified with it. -->
+
+<a href="articles_physics/creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>
+<!-- The balance with $\Gamma=\dot N/N=\dot n/n+3H$ and $p_c=-(\rho+p)\Gamma/(3H)$; the fixed point $n\propto a^{\Gamma/H-3}$ with $w_{\mathrm{eff}}=-\Gamma/(3H)$; the dark branch $\Gamma=3H$ and the rejected baryon branch $\Gamma\simeq6.6H$. -->
+
+<a href="articles_physics/the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>
+<!-- The tension as a stress with $\rho_T\ge0$, $p_T<0$, whose boosted density can be negative alone, while the combined sector is vacuum-like exactly; the sector exchange $Q^\nu=\Gamma(\rho+p)u^\nu$ and $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$. -->
+
+<a href="articles_physics/micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>
+<!-- P1: a Planck-scale micro-grain, dynamical and non-countable, not a lattice; the four open items; observationally $\Lambda$CDM, with $w_{\mathrm{eff}}=-\Gamma/(3H)$ the only handle and no new prediction. -->
+
 ### External Constructions
 
 <a href="articles_physics/an-external-construction-of-space-from-quaternionic-spinors.html">An External Construction of Space from Quaternionic Spinors</a>

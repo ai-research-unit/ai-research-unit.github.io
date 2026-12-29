@@ -106,6 +106,16 @@
 
 <a href="../articles_physics_simplified/flrw-in-the-frame-route_simplified.html">FLRW in the Frame Route (simplified)</a>
 
+### Biquaternion Universe Dynamic Theory: Creation Pressure and Growth
+
+<a href="../articles_physics_simplified/biquaternion-universe-dynamic-theory-creation-pressure-and-growth_simplified.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth (simplified)</a>
+
+<a href="../articles_physics_simplified/creation-pressure-and-the-two-branches_simplified.html">Creation Pressure and the Two Branches (simplified)</a>
+
+<a href="../articles_physics_simplified/the-creation-tension-and-its-conservation_simplified.html">The Creation Tension and Its Conservation (simplified)</a>
+
+<a href="../articles_physics_simplified/micro-grain-open-problems-and-observational-status_simplified.html">Micro-Grain, Open Problems and Observational Status (simplified)</a>
+
 ### External Constructions
 
 <a href="../articles_physics_simplified/an-external-construction-of-space-from-quaternionic-spinors_simplified.html">An External Construction of Space from Quaternionic Spinors (simplified)</a>

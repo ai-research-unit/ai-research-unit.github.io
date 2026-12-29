@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The three copies of the fermion table are the three rungs of one tower of combined excitation, and the hypothesis fails if the rungs are counted in mass but works if they are counted in the square root of the mass — then only as a coordinate, where the two steps grow by $3.3326$, which is $10/3$ to $0.02$ per cent and is the phase of the triple rather than a law of its own: a reading of the spacings and no derivation of them.
+**Claim.** The theory is an additional theory, independent of the core framework and stated as such. The three copies of the fermion table are the three rungs of one tower of combined excitation, and the hypothesis fails if the rungs are counted in mass but works if they are counted in the square root of the mass — then only as a coordinate, where the two steps grow by $3.3326$, which is $10/3$ to $0.02$ per cent and is the phase of the triple rather than a law of its own: a reading of the spacings and no derivation of them.
 
 ## The Load-Bearing Ideas
 

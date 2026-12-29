@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ai-research-unit.codeberg.page/index.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/disclaimer.html</loc>
@@ -14,11 +14,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/introduction-to-the-biquaternion-universe.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/ai-physics-review.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/why-biquaternions.html</loc>
@@ -1646,7 +1646,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-symmetry-group-su4-of-the-primordial-model.html</loc>
@@ -1718,7 +1718,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-excitation-ladder-theory-of-flavour.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-number-of-generations-and-the-biquaternion-algebra.html</loc>
@@ -5477,6 +5477,22 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/creation-pressure-and-the-two-branches.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-creation-tension-and-its-conservation.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/micro-grain-open-problems-and-observational-status.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/an-external-construction-of-space-from-quaternionic-spinors.html</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -7262,7 +7278,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-excitation-ladder-theory-of-flavour_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-number-of-generations-and-the-biquaternion-algebra_simplified.html</loc>
@@ -10991,6 +11007,22 @@
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/flrw-in-the-frame-route_simplified.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/biquaternion-universe-dynamic-theory-creation-pressure-and-growth_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/creation-pressure-and-the-two-branches_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-creation-tension-and-its-conservation_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/micro-grain-open-problems-and-observational-status_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/an-external-construction-of-space-from-quaternionic-spinors_simplified.html</loc>
@@ -23526,11 +23558,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/physics.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/physics_simplified.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/site_map.html</loc>
