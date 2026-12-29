@@ -601,6 +601,46 @@
 <a href="articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
 <!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
 
+
+### A Chosen Axis: Context, Peirce Basis and the Classical Domain
+
+<!-- the general theory of one chosen axis: the involution and the two projectors, the four Peirce corners, the two nilpotents, the reduced biquaternion context, the two duo-complex carriers and their Morita glue, the state segment and the Born weight, the normaliser, the dual-number case, the Boolean algebra of n chosen axes. The dictionary of the classical domain is the closing article. -->
+
+<a href="articles_physics/the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a>
+<!-- the chain from one chosen axis to the involution, the two projectors, the four Peirce corners, the two nilpotents, the $2+2$ split and the three prices; the axis as the tool that turns $1+3$ into $2+2$; the counts $\mathbb{RP}^2$, the proper subfamily, one $*$-unitary class. -->
+
+<a href="articles_physics/the-declared-context-is-the-reduced-biquaternion-algebra.html">The Declared Context Is the Reduced Biquaternion Algebra</a>
+<!-- the type proposition $C(\tilde H)=\mathbb A_{\vec u}\cong\mathbb B_{\mathrm{red}}$; no quotient; canonical inside and chosen in $\mathbb B$; the two readings of primitivity (O2, O1); the radial/defective/scalar trichotomy; the definite reduced form as the Born weight, the indefinite as the Krein norm restricted; the simplex. -->
+
+<a href="articles_physics/the-duo-complex-carrier-a-spinor-space-and-its-algebra.html">The Duo-Complex Carrier: A Spinor Space and Its Algebra</a>
+<!-- one carrier $S_\pm=\mathbb B\tilde\Pi_{\mathrm{id},\pm\pm}$; the four relations printed before the name; right identity, no left identity, no two-sided unit; zero centre; the radical line; right module not two-sided; a spinor space is a carrier, not a unit. -->
+
+<a href="articles_physics/the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis.html">The Glue of the Two Carriers: The Morita Context of a Chosen Axis</a>
+<!-- the three failed candidates (tensor product, direct product, direct sum); the generalized matrix algebra; the two nilpotent pairings; the matrix-unit Peirce basis; the quantal structure in the off-diagonal blocks and the glue. -->
+
+<a href="articles_physics/the-peirce-coordinates-of-a-state-the-record-on-the-diagonal-and-the-coherence-off-it.html">The Peirce Coordinates of a State: The Record on the Diagonal and the Coherence Off It</a>
+<!-- four Peirce coordinates; the diagonal coordinates are the Born weights, the off-diagonal pair the coherence; the dephasing channel as the diagonal projection; the classical domain as the diagonal Peirce part; conditional update; complementarity as non-commutativity of bases. -->
+
+<a href="articles_physics/the-nilpotent-pair-one-mode-two-rungs-and-the-cap.html">The Nilpotent Pair: One Mode, Two Rungs and the Cap</a>
+<!-- the two-rung ladder on a carrier, annihilating the ends; the anticommutator $e_t$; the cap at one particle from nilpotence; one mode one qubit; the orientation bit exchanges the rungs. -->
+
+<a href="articles_physics/the-orientation-bit-the-one-discrete-datum-of-a-frame.html">The Orientation Bit: The One Discrete Datum of a Frame</a>
+<!-- what the axis fixes and does not; the reversal of the ordered pair; exchange of projectors and negation of nilpotents; the volume-element sign; one circle of phases, one bit. -->
+
+<a href="articles_physics/the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html">The Normaliser of a Declared Context: Which Evolutions Keep the Axis</a>
+<!-- $\tilde U\mathbb A_{\vec u}\tilde U^*=\mathbb A_{R\vec u}$; the normaliser as diagonal phases plus exchange; $n$ qubits tensor products and atom permutations; the Hamiltonian condition $[H,i\vec u]=0$; commutation, not selection (O18, O21). -->
+
+<a href="articles_physics/the-dual-number-context-a-declaration-that-carries-no-bit.html">The Dual-Number Context: A Declaration That Carries No Bit</a>
+<!-- the second row of the centraliser table; $\mathbb C[\varepsilon]/(\varepsilon^2)$ has only $0$ and the unit; no non-scalar Hermitian element is non-radial; never an apparatus; the scalar row. -->
+
+<a href="articles_physics/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits</a>
+<!-- the tensor product of contexts $\mathbb C^{2^n}$, its $2^n$ atoms; the diagonal Peirce part; the product dephasing channel; the simplex; the counts; not $C(X)$. -->
+
+<a href="articles_physics/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot</a>
+<!-- the inventory with status marks (exact / not claimed); the cone and coordinatewise order; the reduced norm, polar decomposition and harmonic analysis as not claimed; the missing list: scale, time, outcome, continuum. -->
+
+<a href="articles_physics/one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray</a>
+<!-- the same declared datum read in both sectors: the two projectors in $\mathbb B_\Psi$ and their images $i\tilde\Pi_{\mathrm{id},\pm}$ in $\mathbb B_\Phi$, the pair of future null rays; the switch is multiplication by $i$, not an algebra homomorphism. -->
 <a href="articles_physics/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton</a>
 <!-- the textbook Copenhagen thesis that the classical apparatus/record domain is primitive, and why the corpus refuses it (O1, O2, O21); the declared context $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$, its idempotents and state segment; the Born weight, dephasing channel and conditional update; complementarity and the normalizer as the stability condition; the five classical notions; the distinction between textbook Copenhagen and Bohr's functional doctrine; the corrected T2 judgement. -->
 

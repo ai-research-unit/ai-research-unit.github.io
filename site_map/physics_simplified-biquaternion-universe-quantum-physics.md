@@ -128,4 +128,30 @@
 
 <a href="../articles_physics_simplified/the-quantum-classical-divide-in-the-biquaternion-framework_simplified.html">The Quantum–Classical Divide in the Biquaternion Framework (simplified)</a>
 
+### A Chosen Axis: Context, Peirce Basis and the Classical Domain
+
+<a href="../articles_physics_simplified/the-chosen-axis-one-direction-one-involution-one-bit_simplified.html">The Chosen Axis: One Direction, One Involution, One Bit (simplified)</a>
+
+<a href="../articles_physics_simplified/the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html">The Declared Context Is the Reduced Biquaternion Algebra (simplified)</a>
+
+<a href="../articles_physics_simplified/the-duo-complex-carrier-a-spinor-space-and-its-algebra_simplified.html">The Duo-Complex Carrier: A Spinor Space and Its Algebra (simplified)</a>
+
+<a href="../articles_physics_simplified/the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis_simplified.html">The Glue of the Two Carriers: The Morita Context of a Chosen Axis (simplified)</a>
+
+<a href="../articles_physics_simplified/the-peirce-coordinates-of-a-state-the-record-on-the-diagonal-and-the-coherence-off-it_simplified.html">The Peirce Coordinates of a State: The Record on the Diagonal and the Coherence Off It (simplified)</a>
+
+<a href="../articles_physics_simplified/the-nilpotent-pair-one-mode-two-rungs-and-the-cap_simplified.html">The Nilpotent Pair: One Mode, Two Rungs and the Cap (simplified)</a>
+
+<a href="../articles_physics_simplified/the-orientation-bit-the-one-discrete-datum-of-a-frame_simplified.html">The Orientation Bit: The One Discrete Datum of a Frame (simplified)</a>
+
+<a href="../articles_physics_simplified/the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis_simplified.html">The Normaliser of a Declared Context: Which Evolutions Keep the Axis (simplified)</a>
+
+<a href="../articles_physics_simplified/the-dual-number-context-a-declaration-that-carries-no-bit_simplified.html">The Dual-Number Context: A Declaration That Carries No Bit (simplified)</a>
+
+<a href="../articles_physics_simplified/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits_simplified.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits (simplified)</a>
+
+<a href="../articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot_simplified.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot (simplified)</a>
+
+<a href="../articles_physics_simplified/one-axis-two-sectors-the-measurement-axis-and-the-null-ray_simplified.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray (simplified)</a>
+
 <a href="../articles_physics_simplified/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton (simplified)</a>

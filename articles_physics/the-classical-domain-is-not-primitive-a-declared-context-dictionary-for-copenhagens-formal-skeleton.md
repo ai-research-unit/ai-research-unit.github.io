@@ -75,6 +75,10 @@ $$
 $$
 a two-real-dimensional diameter of the Bloch ball.
 
+**The reduced biquaternion identification.** The context is a copy of the algebra of the reduced biquaternions: $i\vec u$ is Hermitian with $(i\vec u)^2=+e_t$, so $e_t\mapsto1$, $i\vec u\mapsto i\vec u_{\mathrm r}$ is an algebra isomorphism $\mathbb{A}_{\vec u}\cong\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$, and $\tilde\Pi_\pm(\vec u)$ are the reduced Peirce pair $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ ([The Peirce Basis of the Reduced Biquaternion Algebra](../articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html), [The Peirce Decomposition of the Reduced Biquaternion Algebra](../articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html)). Equivalently $\mathbb{A}_{\vec u}=C(i\vec u)$, the centraliser of the chosen observable ([The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html)): the context is the centraliser, and its type is the reduced layer. The reduced layer is canonical inside itself — its Peirce basis has no frame freedom and its idempotents are central there — and non-canonical in $\mathbb{B}$: the embedding is chosen, an $\mathbb{RP}^2$ of copies.
+
+**Two readings of primitivity.** A primitive classical domain would have to be either a central factor of $\mathbb{B}$ — a non-trivial central idempotent, the superselection form — or a canonical maximal commutative subalgebra. The first is O2 (the central idempotents of $\mathbb{B}$ are $0$ and $e_t$); the second is O1 (the family is a two-parameter orbit). The reduced layer satisfies neither as a subalgebra of $\mathbb{B}$: inside itself the bit is central, but its image in $\mathbb{B}$ is a non-central idempotent and its copy is chosen. The non-radial centraliser is the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^2)$, which has no non-trivial idempotent and hence no Boolean skeleton; it is not reached by a Hermitian declaration, since every non-scalar Hermitian element is radial.
+
 **The classical propositions.** The Hermitian idempotents of $\mathbb{A}_{\vec u}$ are
 $$
 0,\qquad e_t,\qquad
@@ -89,6 +93,12 @@ $$
 =\bigl\{\tfrac12(e_t+s\,i\vec u):\ -1\le s\le1\bigr\}.
 $$
 This is the diameter of the Bloch ball along $\vec u$: the convex hull of the two idempotents, a one-dimensional probability simplex. It is not the centre (which has $s=0$ only) and not the whole Bloch ball (which has transverse directions).
+
+In the reduced Peirce coordinates the slice is
+$$
+\mathcal D_{\vec u}=\bigl\{p_+\tilde\Pi_++p_-\tilde\Pi_-:\ p_\pm\ge0,\ p_++p_-=1\bigr\},
+$$
+and the Born weight is twice the reduced definite form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$, not the reduced star pairing, which is indefinite; the indefinite $\langle\cdot,\cdot\rangle_*$ is the restriction of the biquaternion Krein norm $\mathrm{Kr}$ (not of the bilinear quaternionic norm $N$) ([The Forms of the Algebra of the Reduced Biquaternions](../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html), [The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions](../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html)).
 
 **Many qubits.** For $n$ qubits, the declared context is the tensor product
 $$
@@ -127,15 +137,16 @@ $$
 $$
 where $R$ is the rotation induced on the Hermitian directions. The domain is preserved exactly when $\tilde U$ lies in the normalizer of $\mathbb{A}_{\vec u}$: unitaries diagonal in the $\tilde\Pi_\pm$ basis (phases), together with the swap of the two idempotents; for $n$ qubits, tensor products of these and permutations of the atoms. A generic Hamiltonian moves the axis. Stability requires a dynamics that commutes with $i\vec u$, i.e. a Hamiltonian of the form $h_0e_t+h_1i\vec u$ plus terms that preserve the context; the algebra does not select such a Hamiltonian (O18), and generic evolution does not preserve it (O21).
 
-**The five "classical" notions.** The dictionary makes the corpus's vocabulary exact:
+**The six "classical" notions.** The dictionary makes the corpus's vocabulary exact:
 
 | object | definition | what it carries | what it lacks |
 |---|---|---|---|
 | the centre | $Z(\mathbb{B})=\mathbb{C}e_t$ | $c$-numbers, external parameters; canonical, symmetry-fixed | no non-trivial idempotent, no bit, no states beyond $e_t$ |
-| the declared context | $\mathbb{A}_{\vec u}$, $\mathcal D_{\vec u}$ | a Boolean bit, states, Born weights, dephasing channel | canonicality (O1), stability (O21), primitivity, outcome selection (O19) |
+| the declared context | $\mathbb{A}_{\vec u}$, $\mathcal D_{\vec u}$ | a copy of the reduced biquaternion algebra; a Boolean bit, states, Born weights, dephasing channel | canonicity (O1), centrality (O2), stability (O21), primitivity, outcome selection (O19) |
 | the limiting corner | $\varepsilon_{\mathrm{cls}}\to0$ | one history; the classical limit of the field | the algebra and its alternatives; no bit |
 | the operational divide | the count of idempotents | a classification of quantum vs classical non-separability | no state space, no dynamics |
 | decoherence | the dephasing channel and its contraction | the descriptive loss of coherence | no primitive domain, no outcome |
+| the reduced layer | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$ | the canonical bit, the Peirce coordinates, the definite form | the embedding (O1), stability (O21), outcome (O19) |
 
 ## 4. What the Dictionary Reproduces of Copenhagen
 
@@ -190,7 +201,7 @@ The corpus's declared-context dictionary is closer in form to the functional rea
 
 **What is not new.** The centre as classical sector is the archived *The Centre of the Biquaternion Algebra as the Classical Sector*. The operational divide is [The Quantum–Classical Divide](../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html). The corner is [The Non-Quantum Limit](../articles_physics/the-non-quantum-limit-of-the-biquaternion-model.html) and [The Collapse of the Fock Space](../articles_physics/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition.html). The descriptive decoherence is [Decoherence as Idempotent Projection](../articles_physics/decoherence-as-idempotent-projection.html). The state and Born weight are [States, Observables and the Born Weight](../articles_physics/states-observables-and-the-born-weight.html). The obstructions O1, O2, O18, O19, O20 and O21 are the catalogue's ([What the Biquaternion Algebra Cannot Do](../articles_physics/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)). The tensor-product and multi-qubit structure is [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html).
 
-**What this article adds.** The explicit dictionary $\mathbb{A}_{\vec u}$, $\tilde\Pi_\pm(\vec u)$, $\mathcal D_{\vec u}$; the distinction between the dephasing average and the conditional vertex; the $n$-qubit simplex; the stability condition as the normalizer of $\mathbb{A}_{\vec u}$; the table of the five classical notions (centre, declared context, limiting corner, operational divide, decoherence); the distinction between the textbook primitive-domain reconstruction and Bohr's functional doctrine; and the corrected statement of the T2 judgement for Copenhagen.
+**What this article adds.** The explicit dictionary $\mathbb{A}_{\vec u}$, $\tilde\Pi_\pm(\vec u)$, $\mathcal D_{\vec u}$; the identification $\mathbb{A}_{\vec u}\cong\mathbb{B}_{\mathrm{red}}$ and the centraliser statement $C(i\vec u)=\mathbb{A}_{\vec u}$; the radial/defective/scalar trichotomy and the two readings of primitivity; the distinction between the dephasing average and the conditional vertex; the $n$-qubit simplex; the stability condition as the normalizer of $\mathbb{A}_{\vec u}$; the table of the six classical notions (centre, declared context, limiting corner, operational divide, decoherence, reduced layer); the distinction between the textbook primitive-domain reconstruction and Bohr's functional doctrine; and the corrected statement of the T2 judgement for Copenhagen.
 
 ## What This Article Does Not Claim
 

@@ -25,7 +25,7 @@ $$
 \tilde\Pi_\pm(\vec u)=\tfrac12(e_t\pm i\vec u),\qquad
 \mathcal D_{\vec u}=\{\tfrac12(e_t+s\,i\vec u):-1\le s\le1\}.
 $$
-The Hermitian part of $\mathbb{A}_{\vec u}$ is $\operatorname{span}_{\mathbb{R}}\{e_t,i\vec u\}$, a diameter of the Bloch ball. The idempotents $0,e_t,\tilde\Pi_+,\tilde\Pi_-$ form a Boolean lattice with two atoms: the classical bit along $\vec u$. The states $\mathcal D_{\vec u}$ are the convex hull of the two idempotents; the Born weight is $p_\pm=2\,\mathrm{Sc}(\tilde\Pi_\pm\tilde\varpi)=\tfrac12(1\pm s)$. For $n$ qubits the context is $\mathbb{A}_{\vec u_1}\otimes\cdots\otimes\mathbb{A}_{\vec u_n}\cong\mathbb{C}^{2^n}$, with a $2^n$-vertex probability simplex.
+The Hermitian part of $\mathbb{A}_{\vec u}$ is $\operatorname{span}_{\mathbb{R}}\{e_t,i\vec u\}$, a diameter of the Bloch ball. Under $e_t\mapsto1$, $i\vec u\mapsto i\vec u_{\mathrm r}$ the context is a copy of the reduced biquaternion algebra $\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$, and $\mathbb A_{\vec u}=C(i\vec u)$: the reduced layer is canonical inside itself, but its embedding in $\mathbb B$ is chosen (an $\mathbb R\mathbb P^2$ of copies). The idempotents $0,e_t,\tilde\Pi_+,\tilde\Pi_-$ form a Boolean lattice with two atoms: the classical bit along $\vec u$. The states $\mathcal D_{\vec u}$ are the convex hull of the two idempotents; the Born weight is $p_\pm=2\,\mathrm{Sc}(\tilde\Pi_\pm\tilde\varpi)=\tfrac12(1\pm s)$. For $n$ qubits the context is $\mathbb{A}_{\vec u_1}\otimes\cdots\otimes\mathbb{A}_{\vec u_n}\cong\mathbb{C}^{2^n}$, with a $2^n$-vertex probability simplex.
 
 ### 4. The formal skeleton
 
