@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chosen Axis and Its Involution — Biquaternion Universe</title>
+  <meta name="description" content="The datum of the section is one real direction, declared once in. This article fixes its space, forms the involution that the direction names in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chosen-axis-and-its-involution"><strong>The Chosen Axis and Its Involution</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The datum of the section is one real direction, declared once in $\mathbb{B}$. This article fixes its space, forms the involution that the direction names in the algebra, and
+proves the two projectors and the four corners that the involution carries. Everything else in the section is built on these four objects.</p>
+<p><strong>Question.</strong> What is a chosen axis, what involution does it name, and what does the involution carry?</p>
+<p><strong>Answer.</strong> A chosen axis is a real unit pure element $\vec u_{\mathrm r}\in\mathbb{B}$ modulo sign, so the set of axes is $S^2/\{\pm\}=\mathbb{RP}^2$; the involution is $S=i\vec u_{\mathrm r}$,
+Hermitian and involutive, $S^{*}=S$, $S^{2}=e_t$; it gives the two projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm S)$, Hermitian, idempotent, orthogonal, complete and of rank one, and the
+four Peirce corners, each a complex line. The algebra selects no axis.</p>
+<h2 id="the-datum-and-the-space-of-the-axes">The Datum and the Space of the Axes</h2>
+<p><strong>Definition.</strong> A <strong>chosen axis</strong> is a real unit pure element
+$$
+\vec u_{\mathrm r}\in\mathbb{B},\qquad \vec u_{\mathrm r}^{\natural}=-\vec u_{\mathrm r},\qquad \vec u_{\mathrm r}\cdot\vec u_{\mathrm r}=1,\qquad \vec u_{\mathrm r}^{2}=-e_t .
+$$</p>
+<p><strong>The space of the axes.</strong> Write $\vec u_{\mathrm r}=u_x\vec e_x+u_y\vec e_y+u_z\vec e_z$ with real coordinates. The unit condition is $u_x^2+u_y^2+u_z^2=1$, so the axes are the sphere
+$S^2$ modulo the sign, and the set of axes is the real projective plane
+$$
+\{\text{axes}\}=S^2/\{\vec u_{\mathrm r}\sim-\vec u_{\mathrm r}\}=\mathbb{RP}^2,
+$$
+of real dimension two. The sign changes neither the involution nor the projectors below, which is why the datum is a line and not an oriented vector.</p>
+<p><strong>No axis is canonical.</strong> The $*$-unitaries act on the axes by the rotations: every $\vec u\in S^2$ is reached from every other (proved in <a href="the-normaliser-of-a-chosen-plane.html">The Normaliser of a Chosen
+Plane</a>), and no element of $\mathbb{B}$ singles out a direction. The axis is a datum of the definition and not a property of the algebra.</p>
+<h2 id="the-involution-of-the-axis">The Involution of the Axis</h2>
+<p><strong>Definition.</strong> The <strong>involution of the chosen axis</strong> is
+$$
+S:=i\vec u_{\mathrm r}.
+$$</p>
+<p><strong>Theorem (the involution).</strong> $S$ is Hermitian and involutive:
+$$
+S^{*}=S,\qquad S^{2}=e_t,\qquad \tau(S)=0 .
+$$
+<em>Proof.</em> $S^{*}=\overline{(i\vec u_{\mathrm r})^{\natural}}=\overline{-i\vec u_{\mathrm r}}=i\vec u_{\mathrm r}=S$, because the bar conjugates the central $i$ and the axis is real. The square is
+$S^{2}=i^{2}\vec u_{\mathrm r}^{2}=(-1)(-e_t)=e_t$. The trace is $2\,\mathrm{Sc}(i\vec u_{\mathrm r})=0$ because $i\vec u_{\mathrm r}$ has no scalar part.</p>
+<p><strong>The involution is the axis seen by the star.</strong> A real direction is turned into a Hermitian element of square $+e_t$ by the central $i$; conversely every Hermitian element of
+square $+e_t$ with vector part a real direction up to sign is such an $S$. This is the reason the axis is what an involution of the algebra is made of.</p>
+<h2 id="the-two-projectors">The Two Projectors</h2>
+<p><strong>Definition.</strong> Put
+$$
+\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+S)=\tfrac12(e_t+i\vec u_{\mathrm r}),\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-S)=\tfrac12(e_t-i\vec u_{\mathrm r}).
+$$</p>
+<p><strong>Theorem (the projector pair).</strong> The two elements are Hermitian, idempotent, orthogonal and complete:
+$$
+\tilde\Pi_{\mathrm{id},\pm}^{*}=\tilde\Pi_{\mathrm{id},\pm},\qquad
+\tilde\Pi_{\mathrm{id},\pm}^{2}=\tilde\Pi_{\mathrm{id},\pm},\qquad
+\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},--}\tilde\Pi_{\mathrm{id},++}=0,\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t,
+$$
+and each has trace one.
+<em>Proof.</em> Hermitian and idempotent: $(\tfrac12(e_t\pm S))^{*}=\tfrac12(e_t\pm S)$ and $\tfrac12(e_t\pm S)^{2}=\tfrac12(e_t\pm2S+S^{2})=\tfrac12(e_t\pm S)$ since $S^{2}=e_t$. Orthogonal: the product is
+$\tfrac14(e_t+S)(e_t-S)=\tfrac14(e_t-S^{2})=0$. Completeness is the sum. The trace is $\tfrac12(2\pm0)=1$.</p>
+<p><strong>Rank one.</strong> In the model $\mathbb{B}\cong M_2(\mathbb{C})$ the two projectors are the two diagonal matrix units; each has rank one. The pair is the <strong>spectral pair</strong> of the involution:
+$S=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$.</p>
+<h2 id="the-four-corners">The Four Corners</h2>
+<p><strong>Definition.</strong> The <strong>Peirce corners</strong> of the pair are
+$$
+\mathbb{B}_{++}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad
+\mathbb{B}_{+-}=\tilde\Pi_{\mathrm{id},++}\mathbb{B}\tilde\Pi_{\mathrm{id},--},\quad
+\mathbb{B}_{-+}=\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad
+\mathbb{B}_{--}=\tilde\Pi_{\mathrm{id},--}\mathbb{B}\tilde\Pi_{\mathrm{id},--}.
+$$</p>
+<p><strong>Theorem (the corners are lines).</strong> Each corner is a complex line:
+$$
+\mathbb{B}_{\varsigma\varsigma'}=\mathbb{C}\cdot(\text{one element}),\qquad \varsigma,\varsigma'\in\{+,-\},
+$$
+the two diagonal corners are $\mathbb{C}\tilde\Pi_{\mathrm{id},\pm}$ and the two mixed corners are spanned by the nilpotents $\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},-+}$, which satisfy
+$\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$.
+<em>Proof.</em> With $S$ conjugated to the diagonal matrix $\operatorname{diag}(1,-1)$ the pair is $\operatorname{diag}(1,0),\operatorname{diag}(0,1)$; the four spaces $\Pi_{\varsigma}\mathbb{B}\Pi_{\varsigma'}$ are
+the four matrix units, each a complex line. The products of the two mixed units are computed in <a href="the-nilpotent-pair-and-the-orientation-bit.html">The Nilpotent Pair and the Orientation
+Bit</a>.</p>
+<h2 id="the-axis-is-not-an-orientation">The Axis Is Not an Orientation</h2>
+<p><strong>The sign.</strong> The sign $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ sends $S\mapsto-S$ and exchanges the two projectors; it does not change the pair $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$
+and it does not change the four corners. What names the two members of the pair is a <strong>labelling</strong> of the pair, one discrete datum not supplied by the axis: the axis names the unordered
+pair, and the ordered pair costs one bit, the orientation bit of <a href="the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial
+Direction</a>.</p>
+<p><strong>What the axis does not give.</strong> The axis gives the projectors and the four corners as sets. It does not give a named non-zero element of either mixed corner, does not give an ordered
+orthonormal completion of the direction, and does not select the axis among the axes.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A chosen axis is a real unit pure element $\vec u_{\mathrm r}$ modulo sign; the axes form $\mathbb{RP}^2$, two real dimensions.</li>
+<li>The involution is $S=i\vec u_{\mathrm r}$: $S^{*}=S$, $S^{2}=e_t$, $\tau(S)=0$.</li>
+<li>The projectors $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm S)$ are Hermitian, idempotent, orthogonal, complete, of rank one.</li>
+<li>The four Peirce corners are complex lines; the mixed corners are spanned by the nilpotent pair.</li>
+<li>The axis names the unordered pair; the ordered pair costs the labelling bit. No axis is canonical.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>a chosen axis: real unit pure element, $\vec u_{\mathrm r}^{2}=-e_t$</td>
+</tr>
+<tr>
+<td>$S=i\vec u_{\mathrm r}$</td>
+<td>the involution of the axis, Hermitian, $S^{2}=e_t$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$</td>
+<td>the projectors $\tfrac12(e_t\pm S)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\varsigma\varsigma'}$</td>
+<td>the four Peirce corners, each a complex line</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>the nilpotent generators of the two mixed corners</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html">One Declared Axis: The Involution, the Projectors and the Peirce Corners</a>, the same pair in the informational section.</li>
+<li><a href="the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases</a>, the chain axis, completion, coordinates.</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of the Biquaternion Algebra</a>, the basis built on the corners.</li>
+<li><a href="the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html">The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra</a>, the involution's plane read informationally.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

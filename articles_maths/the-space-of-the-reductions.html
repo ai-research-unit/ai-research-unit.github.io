@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Space of the Reductions: Axes, Semisimple Planes and the Defective Conic — Biquaternion Universe</title>
+  <meta name="description" content="The planes of the chosen axes are not an isolated family: they are the real points of the space of all maximal commutative subalgebras of. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-space-of-the-reductions-axes-semisimple-planes-and-the-defective-conic"><strong>The Space of the Reductions: Axes, Semisimple Planes and the Defective Conic</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The planes of the chosen axes are not an isolated family: they are the real points of the space of all maximal commutative subalgebras of $\mathbb{B}$. This article names that space, proves the
+identification $\{\text{contexts}\}=\mathbb{CP}^2$, separates the *-closed contexts $\mathbb{RP}^2$, proves that the defective contexts are the isotropic lines and form a conic
+$\mathcal{C}\cong\mathbb{CP}^{1}\cong S^{2}$, and proves that the conic and the axis family are disjoint. The disjointness is the algebraic form of the statement that no Hermitian element is
+defective.</p>
+<p><strong>Question.</strong> How are all the commutative planes of $\mathbb{B}$ arranged, which of them are the planes of chosen axes, and which are defective?</p>
+<p><strong>Answer.</strong> Every maximal commutative subalgebra of $\mathbb{B}$ is $\mathbb{A}_L=\{e_t\}\oplus L$ for one complex line $L\subset\mathbb{C}^{3}$ in the direction space, so the space of the
+contexts is $\mathbb{CP}^{2}$ (four real dimensions). The *-closed contexts are the real lines, an $\mathbb{RP}^{2}$ (two real dimensions), and they are exactly the planes of the chosen axes.
+The defective contexts — the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ — are the isotropic lines, a conic $\mathcal{C}\cong\mathbb{CP}^{1}\cong S^{2}$ (two real dimensions). And
+$\mathbb{RP}^{2}\cap\mathcal{C}=\varnothing$.</p>
+<h2 id="the-space-of-the-contexts">The Space of the Contexts</h2>
+<p><strong>Definition.</strong> A <strong>context</strong> is a maximal commutative subalgebra of $\mathbb{B}$.</p>
+<p><strong>Theorem (the contexts are the lines).</strong> A context is $\mathbb{A}_L=\{a e_t+b\,\vec v:\ a,b\in\mathbb{C}\}$ for one complex line $L=\mathbb{C}\vec v\subset\mathbb{C}^{3}$, and
+$$
+\{\text{contexts}\}=\{\text{complex lines in }\mathbb C^{3}\}=\mathbb{CP}^{2},\qquad \dim_{\mathbb{R}}\mathbb{CP}^{2}=4 .
+$$
+<em>Proof.</em> If $\mathbb{A}$ is a maximal commutative subalgebra, it contains a non-scalar element $Q$, hence lies in $C(Q)$; the centraliser of a non-central element is $\mathbb{C}e_t\oplus\mathbb{C}\vec Q$ by <a href="the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in
+the Biquaternion Algebra</a>, which is commutative, so $\mathbb{A}=C(Q)=\{e_t\}\oplus\mathbb{C}\vec Q$. Conversely $\{e_t\}\oplus\mathbb{C}\vec v$ is
+commutative and maximal: any element commuting with the non-scalar $\vec v$ lies in $C(\vec v)$ by the same theorem. The class of $L$ is the class of $\vec v$ in $\mathbb{C}^{3}/\{\text{scalars}\}$.</p>
+<p><strong>The scalar line is not a context.</strong> For a scalar element the centraliser is $\mathbb{B}$ itself, which is not commutative; the line $L=0$ is excluded. This is why the scalar part $Q_t$ never
+enters the parameter: $\mathbb{A}_L$ depends on the vector part alone.</p>
+<p><strong>The two kinds.</strong> The characteristic polynomial of a generator $\vec v$ of $L$ is $(\lambda)^{2}+B^{2}$ with $B^{2}=\vec v\cdot\vec v$; the context is the product of two lines
+$\mathbb{A}_L\cong\mathbb{C}\oplus\mathbb{C}$ exactly when $B^{2}\neq0$, and is the dual numbers $\mathbb{A}_L\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ exactly when $B^{2}=0$. The
+predicate "$B^{2}\neq0$" is independent of the generator, since $B^{2}$ is quadratic in the generator and vanishes on a line or nowhere on it.</p>
+<h2 id="the-axis-planes-are-the-real-lines">The Axis Planes Are the Real Lines</h2>
+<p>*<em>Theorem (the <em>-closed contexts).</em></em> The following are equivalent for a context $\mathbb{A}_L$:
+$$
+\mathbb{A}_L^{*}=\mathbb{A}_L;\qquad L=\mathbb{C}\vec v\ \text{with a real }\vec v;\qquad \mathbb{A}_L=\mathbb{A}_{\vec u_{\mathrm r}}\ \text{for a chosen axis}.
+$$
+Hence the *-closed contexts form the real locus
+$$
+\mathbb{RP}^{2}\subset\mathbb{CP}^{2},\qquad \dim_{\mathbb{R}}\mathbb{RP}^{2}=2 .
+$$
+<em>Proof.</em> For $X=a e_t+b\vec v$ one has $X^{*}=\bar a e_t-\bar b\,\overline{\vec v}$, so $\mathbb{A}_L$ is $*$-closed exactly when the line is invariant under conjugation, $\bar L=L$; a
+conjugation-invariant complex line contains a real vector (if $\bar v=\lambda v$ with $|\lambda|=1$ write $\lambda=e^{2i\theta}$, then $e^{-i\theta}v$ is real), and conversely a real line is
+invariant. For a real unit $\vec u_{\mathrm r}$ one has $\mathbb{C}\vec u_{\mathrm r}=\mathbb{C}i\vec u_{\mathrm r}$, so $\mathbb{A}_{\mathbb{C}\vec u_{\mathrm r}}=\mathbb{C}e_t\oplus\mathbb{C}S$ is the
+plane of the axis.</p>
+<p><strong>Each axis plane has two axes.</strong> On the line $\mathbb C\vec u_{\mathrm r}$ of a *-closed context the real unit vectors are $\pm\vec u_{\mathrm r}$, so the *-closed context is the plane of
+exactly one axis and the axes are the points of the same $\mathbb{RP}^{2}$.</p>
+<p><strong>Theorem (no Hermitian element is defective).</strong> For a Hermitian element $\tilde X=Q_te_t+i\vec v$ with $Q_t$ real and $\vec v$ real, $B^{2}=-|\vec v|^{2}\le0$, with equality only for the scalar line;
+hence every non-scalar Hermitian element is radial, and its centraliser is a *-closed, hence semisimple, context.
+<em>Proof.</em> The vector part of a Hermitian element is purely imaginary, $\vec Q=i\vec v$; then $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}=-(v_x^{2}+v_y^{2}+v_z^{2})$, a sum of squares of real numbers with a
+minus sign, which vanishes only at $\vec v=0$. Such an element is non-central exactly when $\vec v\neq0$, and then its centraliser is semisimple by the theorem above.</p>
+<h2 id="the-defective-conic">The Defective Conic</h2>
+<p><strong>Definition.</strong> $\mathcal{C}:=\{[x:y:z]\in\mathbb{CP}^{2}:\ x^{2}+y^{2}+z^{2}=0\}$, the isotropic cone of the complex bilinear form, seen in projective space.</p>
+<p><strong>Theorem (the defective contexts are the conic).</strong> The contexts with $B^{2}=0$ are exactly the lines of $\mathcal{C}$, and each is $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ with
+$\varepsilon$ the generator of the isotropic direction. Moreover $\mathcal{C}$ is a smooth conic,
+$$
+\mathcal{C}\cong\mathbb{CP}^{1}\cong S^{2},\qquad \dim_{\mathbb{R}}\mathcal{C}=2 .
+$$
+<em>Proof.</em> The dual numbers occur exactly when the generator is nilpotent, $\vec v^{2}=-B^{2}e_t=0$, i.e. $B^{2}=0$: the line is isotropic. For the parametrisation, the map
+$t\mapsto[1-t^{2}:i(1+t^{2}):2t]$ covers the conic (its three coordinates satisfy $x^{2}+y^{2}+z^{2}=(1-t^{2})^{2}-(1+t^{2})^{2}+4t^{2}=0$) and is bijective onto it away from
+$[1:-i:0]$, which is the point at $t=\infty$; so the conic is a copy of $\mathbb{CP}^{1}$, of real dimension two.</p>
+<p><strong>The semisimple family.</strong> Its complement is
+$$
+\mathcal{R}:=\mathbb{CP}^{2}\setminus\mathcal{C},\qquad \dim_{\mathbb{R}}\mathcal{R}=4,
+$$
+the locus $B^{2}\neq0$, open and of full dimension: the semisimple contexts, $\mathbb{C}\oplus\mathbb{C}$.</p>
+<h2 id="the-disjointness">The Disjointness</h2>
+<p><strong>Theorem.</strong> $\mathbb{RP}^{2}\cap\mathcal{C}=\varnothing$: no real line is isotropic.
+<em>Proof.</em> For real $x,y,z$ the sum of squares $x^{2}+y^{2}+z^{2}$ vanishes only at $(0,0,0)$, which is not a point of $\mathbb{CP}^{2}$.</p>
+<p><strong>Consequence (the four sets).</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>set</th>
+<th>description</th>
+<th>real dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{CP}^{2}$</td>
+<td>all contexts</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathcal R=\mathbb{CP}^{2}\setminus\mathcal C$</td>
+<td>semisimple contexts, $B^{2}\neq0$</td>
+<td>$4$ (open)</td>
+</tr>
+<tr>
+<td>$\mathbb{RP}^{2}\subset\mathcal R$</td>
+<td>*-closed contexts = axis planes, real lines</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\mathcal C\cong\mathbb{CP}^{1}\cong S^{2}$</td>
+<td>defective contexts, isotropic lines</td>
+<td>$2$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The statement.</strong> *Every axis plane is a semisimple context; the defective contexts are never <em>-closed; the reductions of this section are parametrised by the two-dimensional real family
+$\mathbb{RP}^{2}$ inside the four-dimensional complex family $\mathbb{CP}^{2}$ of all contexts, and the defective conic sits outside it.</em></p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Contexts are maximal commutative subalgebras; they are the $\mathbb{A}_L=\{e_t\}\oplus L$, $L\in\mathbb{CP}^{2}$, real dimension four.</li>
+<li>$\mathbb{A}_L$ is semisimple ($\mathbb{C}\oplus\mathbb{C}$) iff $B^{2}\neq0$; defective ($\mathbb{C}[\varepsilon]/\varepsilon^{2}$) iff $B^{2}=0$.</li>
+<li>The *-closed contexts are the real lines, an $\mathbb{RP}^{2}$ of real dimension two: exactly the planes of the chosen axes.</li>
+<li>The defective contexts form the conic $\mathcal{C}\cong\mathbb{CP}^{1}\cong S^{2}$; $\mathbb{RP}^{2}\cap\mathcal{C}=\varnothing$.</li>
+<li>Hence no Hermitian element is defective and every axis plane is semisimple.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{A}_L$</td>
+<td>the context $\{e_t\}\oplus L$</td>
+</tr>
+<tr>
+<td>$\mathbb{CP}^{2}$</td>
+<td>the space of all contexts</td>
+</tr>
+<tr>
+<td>$\mathbb{RP}^{2}$</td>
+<td>the *-closed contexts, the axes</td>
+</tr>
+<tr>
+<td>$\mathcal C$</td>
+<td>the conic of defective (isotropic) contexts</td>
+</tr>
+<tr>
+<td>$\mathcal R$</td>
+<td>the semisimple contexts, $\mathbb{CP}^{2}\setminus\mathcal C$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>, the centraliser that gives the contexts.</li>
+<li><a href="chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>, the same space as a family of rank-one projections.</li>
+<li><a href="../articles_physics/the-dual-number-context-a-declaration-that-carries-no-bit.html">The Dual-Number Context</a>, the defective context read informationally.</li>
+<li><a href="the-normaliser-of-a-chosen-plane.html">The Normaliser of a Chosen Plane</a>, the stabiliser of one point of the family.</li>
+<li><a href="the-tensor-product-of-n-chosen-planes.html">The Tensor Product of $n$ Chosen Planes</a>, the next article.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

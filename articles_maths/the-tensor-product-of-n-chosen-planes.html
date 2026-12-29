@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Tensor Product of $n$ Chosen Planes — Biquaternion Universe</title>
+  <meta name="description" content="Several axes, one in each of copies of the biquaternion algebra, give the tensor product of their planes: a commutative algebra inside, with atoms, a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-tensor-product-of-math0-chosen-planes"><strong>The Tensor Product of $n$ Chosen Planes</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Several axes, one in each of $n$ copies of the biquaternion algebra, give the tensor product of their planes: a commutative algebra $\mathbb{C}^{2^{n}}$ inside $\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$,
+with $2^{n}$ atoms, a torus normaliser $\mathbb{T}^{2^{n}}\rtimes S_{2^{n}}$ and the parameter set $(\mathbb{RP}^{2})^{n}$. This article states that construction, proves the injectivity of
+the parameter, and records the caution that the tensor planes are a small family among the maximal abelian $*$-subalgebras of $M_{2^{n}}(\mathbb{C})$.</p>
+<p><strong>Question.</strong> What is the tensor product of $n$ planes of chosen axes, what are its atoms, its normaliser and its parameters, and how many maximal abelian $*$-subalgebras of
+$M_{2^{n}}(\mathbb{C})$ are there compared with it?</p>
+<p><strong>Answer.</strong> For axes $\vec u_{1},\dots,\vec u_{n}$, $\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}}\cong\mathbb{C}^{2^{n}}$ with the $2^{n}$ atoms
+$\tilde\Pi_{\mathrm{id},\varsigma_{1}}^{(1)}\otimes\cdots\otimes\tilde\Pi_{\mathrm{id},\varsigma_{n}}^{(n)}$, $\varsigma_{i}\in\{+,-\}$; its normaliser in $U(2^{n})$ is $\mathbb{T}^{2^{n}}\rtimes S_{2^{n}}$; the
+parameters are the $(\mathbb{RP}^{2})^{n}$ and the tuple of axes is determined by the subspace; the maximal abelian $*$-subalgebras of $M_{2^{n}}(\mathbb{C})$ form
+$U(2^{n})/(T^{2^{n}}\rtimes S_{2^{n}})$, of real dimension $4^{n}-2^{n}$, against the real dimension $2n$ of the tensor family.</p>
+<h2 id="the-tensor-product">The Tensor Product</h2>
+<p><strong>Conventions.</strong> $\mathbb{B}^{\otimes n}\cong M_{2^{n}}(\mathbb{C})$ by $\mathbb{B}\cong M_{2}(\mathbb{C})$; in the copy $i$ the axis is $\vec u_{i}$ and the involution, projectors and plane are
+$S_{i}=i\vec u_{i}$, $\tilde\Pi_{\mathrm{id},\pm}^{(i)}=\tfrac12(e_t\pm S_i)$, $\mathbb{A}_{\vec u_{i}}=\mathbb{C}e_t\oplus\mathbb{C}S_{i}$. The superscript $^{(i)}$ names the copy.</p>
+<p><strong>Definition.</strong> The <strong>tensor plane</strong> of the axes $(\vec u_{1},\dots,\vec u_{n})$ is
+$$
+\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}}
+:=\operatorname{span}\{\tilde X_{1}\otimes\cdots\otimes\tilde X_{n}:\ \tilde X_{i}\in\mathbb{A}_{\vec u_{i}}\}\subset\mathbb{B}^{\otimes n}.
+$$</p>
+<p><strong>Theorem (the algebra).</strong> The tensor plane is a commutative $*$-subalgebra of $\mathbb{B}^{\otimes n}$ and
+$$
+\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}}\cong\mathbb{C}^{2^{n}},
+$$
+with the atoms
+$$
+\tilde\Pi_{\vec u,\varsigma}=\tilde\Pi_{\mathrm{id},\varsigma_{1}}^{(1)}\otimes\cdots\otimes\tilde\Pi_{\mathrm{id},\varsigma_{n}}^{(n)},\qquad \varsigma=(\varsigma_{1},\dots,\varsigma_{n})\in\{+,-\}^{n},
+$$
+which are Hermitian, idempotent, orthogonal, complete and of trace one; every element is $\sum_{\varsigma}Q_{\varsigma}\tilde\Pi_{\vec u,\varsigma}$, and multiplication is componentwise in the
+$2^{n}$ coordinates.
+<em>Proof.</em> A tensor product of commutative algebras is commutative; of $*$-algebras with the tensor star is a $*$-algebra; and the $2^{n}$ products of the factor atoms are the idempotents of the
+product, being orthogonal and complete since the factor pairs are. The products $\tilde\Pi_{\mathrm{id},\varsigma}^{(i)}\otimes\cdots$ are idempotents (products of idempotents), Hermitian, with
+mutually orthogonal pairs because some factor has opposite signs; their sum is the tensor product of the two completeness relations. Every element of the tensor plane is a combination of
+the products, which are linearly independent because the factorization is the tensor product of the factor bases.</p>
+<p><strong>The tensor plane is a context of the tensor algebra.</strong> The commutant of a tensor product of subalgebras is the tensor product of the commutants; a maximal commutative subalgebra of a
+factor equals its own commutant, so
+$$
+\{\text{commutant of }\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}}\}=\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}},
+$$
+that is, the tensor plane is a maximal commutative subalgebra of $\mathbb{B}^{\otimes n}$.</p>
+<h2 id="the-parameters">The Parameters</h2>
+<p><strong>Theorem (the tuple is determined by the subspace).</strong> If
+$\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}}=\mathbb{A}_{\vec v_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec v_{n}}$, then $\vec v_{i}=\pm\vec u_{i}$ for every $i$: the map
+$$
+(\mathbb{RP}^{2})^{n}\longrightarrow\{\text{tensor planes}\}
+$$
+is injective, so the tensor family has real dimension $2n$.
+<em>Proof.</em> Let $T=\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}}$; it is enough to recover the first factor. Claim:
+$$
+T\cap\bigl(\mathbb{B}\otimes\mathbb{C}e_t\otimes\cdots\otimes\mathbb{C}e_t\bigr)=\mathbb{A}_{\vec u_{1}}\otimes\mathbb{C}e_t\otimes\cdots\otimes\mathbb{C}e_t .
+$$
+An element of $T$ is $X=\sum_{\varepsilon}c_{\varepsilon}\,\tilde\Pi_{\vec u,\varepsilon}$ in the atom basis of the theorem above, and one computes
+$X=\sum_{\varepsilon_{1}}\tilde\Pi_{\mathrm{id},\varepsilon_{1}}^{(1)}\otimes Y_{\varepsilon_{1}}$ with $Y_{\varepsilon_{1}}=\sum_{\varepsilon_{2},\dots,\varepsilon_{n}}c_{\varepsilon}\,\tilde\Pi_{\mathrm{id},\varepsilon_{2}}^{(2)}\otimes\cdots\otimes\tilde\Pi_{\mathrm{id},\varepsilon_{n}}^{(n)}$.
+Since the first factors $\tilde\Pi_{\mathrm{id},+}^{(1)},\tilde\Pi_{\mathrm{id},-}^{(1)}$ are linearly independent, $X$ is of the form $x\otimes e_t\otimes\cdots\otimes e_t$ exactly when every $Y_{\varepsilon_{1}}$ is a
+multiple of $e_t\otimes\cdots\otimes e_t=\sum_{\varepsilon_{2},\dots,\varepsilon_{n}}\tilde\Pi_{\mathrm{id},\varepsilon_{2}}^{(2)}\otimes\cdots\otimes\tilde\Pi_{\mathrm{id},\varepsilon_{n}}^{(n)}$, that is
+exactly when $c_{\varepsilon}$ depends on $\varepsilon_{1}$ alone; and then $x=\sum_{\varepsilon_{1}}c_{\varepsilon_{1}}\tilde\Pi_{\mathrm{id},\varepsilon_{1}}^{(1)}\in\mathbb{A}_{\vec u_{1}}$. The claim follows. From the claim,
+$\mathbb{A}_{\vec u_{1}}=\{x\in\mathbb{B}:\ x\otimes e_t\otimes\cdots\otimes e_t\in T\}$ is determined by $T$, so $\mathbb{A}_{\vec v_{1}}=\mathbb{A}_{\vec u_{1}}$, that is $\vec v_{1}=\pm\vec u_{1}$ by <a href="the-space-of-the-reductions.html">The Space of
+the Reductions</a>; the same argument in each copy.</p>
+<h2 id="the-normaliser">The Normaliser</h2>
+<p><strong>Theorem (the normaliser).</strong> For a tensor plane $\mathbb{A}$ of $n$ axes, the unitaries that keep it are
+$$
+N(\mathbb{A})=\mathbb{T}^{2^{n}}\rtimes S_{2^{n}},
+$$
+the torus of phases on the $2^{n}$ atoms and the permutation group of the atoms.
+<em>Proof.</em> A maximal commutative *-subalgebra of $M_{2^{n}}(\mathbb{C})$ is a maximal torus of $U(2^{n})$: its elements are diagonalizable in the basis of the $2^{n}$ atoms and the algebra is
+spanned by the atom projections. A unitary $U$ with $U\mathbb{A}U^{*}=\mathbb{A}$ permutes the atoms (they are the minimal projections of the algebra), hence lies in the torus times the
+coset of the permutation; conversely both the torus and each permutation (which may be realised by a unitary permuting the atom basis) keep the algebra.</p>
+<p><strong>For one copy the same statement reads $\mathbb{T}^{2}\rtimes S_{2}$</strong>, which is <a href="the-normaliser-of-a-chosen-plane.html">The Normaliser of a Chosen Plane</a>.</p>
+<p><strong>The labelling datum.</strong> The atoms are a set of $2^{n}$ projections with no names; naming them is the same as choosing an identification of the tensor plane with $\mathbb{C}^{2^{n}}$, and any two
+namings differ by an element of $S_{2^{n}}$. The algebra supplies the $2^{n}$ atoms but not their labelling; the same datum is the orientation bit at $n=1$.</p>
+<p><strong>Two planes in one algebra generate the algebra.</strong> If $\vec u\neq\pm\vec v$, the subalgebra of $\mathbb{B}$ generated by $\mathbb{A}_{\vec u}$ and $\mathbb{A}_{\vec v}$ is $\mathbb{B}$. It
+contains $S_{\vec u}=i\vec u$ and $S_{\vec v}=i\vec v$, hence their product
+$$
+S_{\vec u}S_{\vec v}=(i\vec u)(i\vec v)=-\vec u\vec v=\vec u\cdot\vec v-\vec u\times\vec v :
+$$
+the span of $e_t$, $S_{\vec u}$, $S_{\vec v}$ and $S_{\vec u}S_{\vec v}$ is the span of $e_t$, $\vec u$, $\vec v$ and $\vec u\times\vec v$, four-dimensional because the axes are not parallel, that is all of $\mathbb{B}$. So the
+tensor plane of $2^{n}$ axes is a tensor product over $n$ copies and is not the algebra generated by two planes in one copy.</p>
+<h2 id="the-caution">The Caution</h2>
+<p><strong>Theorem (the count).</strong> The maximal abelian $*$-subalgebras of $M_{N}(\mathbb{C})$ form
+$$
+U(N)/(T^{N}\rtimes S_{N}),\qquad \dim_{\mathbb R}=N^{2}-N .
+$$
+For $N=2^{n}$ the dimension is $4^{n}-2^{n}$; the tensor planes form the $(\mathbb{RP}^{2})^{n}$, of real dimension $2n$.
+<em>Proof.</em> A maximal abelian $*$-subalgebra of $M_N(\mathbb{C})$ is the diagonal subalgebra in some orthonormal basis; $U(N)$ acts transitively on the orthonormal bases, and the stabiliser of the diagonal
+subalgebra is the diagonal torus extended by the permutations of the basis, $T^{N}\rtimes S_{N}$. This is the rank-one family of <a href="chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>,
+whose space $U(p)/(U(r_1)\times\cdots\times U(r_m))$ at the rank profile $(1,\dots,1)$ ($p=N$, $m=N$) has real dimension $p^{2}-\sum_k r_k^{2}=N^{2}-N$. The tensor planes are the image of $(\mathbb{RP}^{2})^{n}$
+from the injection above.</p>
+<p><strong>The scope of the $\mathbb{CP}^{2}$ of <a href="the-space-of-the-reductions.html">The Space of the Reductions</a>.</strong> There the contexts of $\mathbb B$ are $\mathbb{CP}^{2}$, the complex lines in the three-dimensional
+traceless space, because in $M_2(\mathbb C)$ the centraliser of every non-scalar element is $\mathbb C e_t\oplus\mathbb C X$, two-dimensional and commutative. For $N\ge3$ that fails: the
+diagonal algebra has dimension $N$ and is a maximal commutative subalgebra, not the span of the identity and one element, and the maximal commutative subalgebras of $M_N(\mathbb C)$ are a larger
+and more varied family than a single projective space. The count of the corpus is the $*$-closed one above.</p>
+<p><strong>At $n=1$ the two counts agree.</strong> $U(2)/(T^{2}\rtimes S_{2})\cong\mathbb{RP}^{2}$: every maximal abelian $*$-subalgebra of $\mathbb B$ is the plane of a chosen axis.</p>
+<p><strong>The numbers.</strong> At $n=1$: $2^{2}-2=2$ against the tensor family $\mathbb{RP}^{2}$ of dimension $2$, the agreement above. At $n=2$: $4^{2}-2^{2}=12$ against the tensor family $(\mathbb{RP}^{2})^{2}$ of
+real dimension $4$.</p>
+<p><strong>The statement of the caution.</strong> The tensor product of chosen planes is a small and injectively parametrised family inside the maximal abelian $*$-subalgebras of $M_{2^{n}}(\mathbb{C})$; "every
+maximal abelian $*$-subalgebra is a tensor product of axis planes" is false for $n\ge2$, and the tensor planes must not be confounded with the maximal abelian $*$-subalgebras of the tensor algebra.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{A}_{\vec u_{1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{n}}\cong\mathbb{C}^{2^{n}}$ with $2^{n}$ atoms $\prod_{i}\tilde\Pi_{\mathrm{id},\varsigma_{i}}^{(i)}$; multiplication is componentwise.</li>
+<li>The parameter map $(\mathbb{RP}^{2})^{n}\to\{\text{tensor planes}\}$ is injective, real dimension $2n$.</li>
+<li>$N(\mathbb{A})=\mathbb{T}^{2^{n}}\rtimes S_{2^{n}}$; the labelling of the $2^{n}$ atoms is a datum of $S_{2^{n}}$.</li>
+<li>Two distinct axes in one copy generate $\mathbb{B}$: the tensor plane is a tensor product, not a generated algebra.</li>
+<li>The maximal abelian $*$-subalgebras of $M_{2^{n}}(\mathbb{C})$ form $U(2^{n})/(T^{2^{n}}\rtimes S_{2^{n}})$ (real dimension $4^{n}-2^{n}$) against the tensor family of real dimension $2n$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}^{\otimes n}$</td>
+<td>the $n$-fold tensor product, $\cong M_{2^{n}}(\mathbb{C})$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\vec u,\varsigma}$</td>
+<td>the $2^{n}$ atoms, $\varsigma\in\{+,-\}^{n}$</td>
+</tr>
+<tr>
+<td>$(\mathbb{RP}^{2})^{n}$</td>
+<td>the parameters, one axis per copy</td>
+</tr>
+<tr>
+<td>$\mathbb{T}^{2^{n}}\rtimes S_{2^{n}}$</td>
+<td>the normaliser of a tensor plane</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-boolean-algebra-of-n-commuting-peirce-families.html">The Boolean Algebra of $n$ Commuting Peirce Families</a>, the same $2^{n}$ atoms in the general Peirce theory.</li>
+<li><a href="the-normaliser-of-a-chosen-peirce-family.html">The Normaliser of a Chosen Peirce Family</a>, the general normaliser.</li>
+<li><a href="chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>, the counts of the maximal abelian families.</li>
+<li><a href="the-space-of-the-reductions.html">The Space of the Reductions</a>, the $n=1$ case of the count.</li>
+<li><a href="the-normaliser-of-a-chosen-plane.html">The Normaliser of a Chosen Plane</a>, the $n=1$ case of the normaliser.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

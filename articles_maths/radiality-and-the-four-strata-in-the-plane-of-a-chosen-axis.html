@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiality and the Four Strata in the Plane of a Chosen Axis — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion algebra carries two invariants of an element, the square of the vector part and the quaternion norm, and the two conditions cut the four…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radiality-and-the-four-strata-in-the-plane-of-a-chosen-axis"><strong>Radiality and the Four Strata in the Plane of a Chosen Axis</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion algebra carries two invariants of an element, the square of the vector part $B^2$ and the quaternion norm $N$, and the two conditions cut the four strata. This article
+computes both invariants on the plane of a chosen axis, proves that the radiality of $\mathbb{B}$ restricts to the radiality of the reduced layer, and reads the four strata on the plane. The
+result is that radiality survives the reduction: an element of the plane is radial in $\mathbb{B}$ exactly when its reduced image is radial in $\mathbb{B}_{\mathrm{red}}$.</p>
+<p><strong>Question.</strong> What do $B^2$ and $N$ become on the plane $\mathbb{A}_{\vec u_{\mathrm r}}$, and which strata of $\mathbb{B}$ meet the plane?</p>
+<p><strong>Answer.</strong> For $X=a e_t+b S$ with $S=i\vec u_{\mathrm r}$: $B^{2}=-b^{2}$, $N=a^{2}-b^{2}$, and the characteristic polynomial is $X^{2}-2aX+(a^{2}-b^{2})=(X-a)^{2}-b^{2}$ with the roots $a\pm b$. The
+element is radial exactly when $b\neq0$; the plane contains the strata $\Sigma_{11}$ (generic), $\Sigma_{01}$ (the two idempotent lines minus zero), $\Sigma_{10}$ (the scalar line minus zero) and
+$\Sigma_{00}$ (the origin alone); the dual-number row never occurs on the plane, because the plane has no non-zero nilpotent; and the four sets agree with the four strata of
+$\mathbb{B}_{\mathrm{red}}$ under the isomorphism.</p>
+<h2 id="the-two-invariants-on-the-plane">The Two Invariants on the Plane</h2>
+<p><strong>Conventions.</strong> $\tilde Q=Q_te_t+\vec Q$ with $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ and
+$$
+B^{2}=\vec Q\cdot\vec Q=Q_x^{2}+Q_y^{2}+Q_z^{2},\qquad \vec Q^{2}=-B^{2}e_t,\qquad N=\tilde Q^{\natural}\tilde Q=Q_t^{2}+B^{2},
+$$
+the corpus's conventions of <a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a> and <a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion
+Algebra</a>. The element is <strong>radial</strong> when $B^2\neq0$ and <strong>non-radial</strong> when $B^2=0$.</p>
+<p><strong>Theorem (the invariants).</strong> For $X=a e_t+b S$ with $S=i\vec u_{\mathrm r}$ and $\vec u_{\mathrm r}$ a real unit pure element,
+$$
+\vec X=b i\vec u_{\mathrm r},\qquad B^{2}=-b^{2},\qquad N=a^{2}-b^{2}.
+$$
+<em>Proof.</em> $\vec X$ is the vector part of $bS$, that is $b i\vec u_{\mathrm r}$; with the axis real and unit, $\vec u_{\mathrm r}\cdot\vec u_{\mathrm r}=1$, so
+$B^{2}=(b i)^{2}(\vec u_{\mathrm r}\cdot\vec u_{\mathrm r})=-b^{2}$. Then $N=Q_t^{2}+B^{2}=a^{2}-b^{2}$, with $Q_t=a$. Equivalently $X^{\natural}=a e_t-b S$ and
+$X^{\natural}X=a^{2}-b^{2}S^{2}=(a^{2}-b^{2})e_t$.</p>
+<p><strong>Theorem (the characteristic polynomial).</strong> The characteristic polynomial of $X$ is
+$$
+p_X(\lambda)=\lambda^{2}-2a\lambda+(a^{2}-b^{2})=(\lambda-a)^{2}-b^{2},
+$$
+with the two roots $\lambda_\pm=a\pm b$; equivalently $\lambda_\pm=a\pm iB$ with $B$ a square root of $-b^{2}$.
+<em>Proof.</em> Substitute $Q_t=a$ and $B^{2}=-b^{2}$ in $\lambda^{2}-2Q_t\lambda+N$ of <a href="the-spectrum-of-a-biquaternion.html">The Spectrum of a Biquaternion</a>; expanding
+$(\lambda-a)^{2}-b^{2}$ gives the same polynomial.</p>
+<p><strong>The radial criterion on the plane.</strong>
+$$
+X\ \text{radial}\iff B^{2}\neq0\iff b\neq0\iff a+b\neq a-b\iff\lambda_+\neq\lambda_- .
+$$
+<em>Proof.</em> $B^{2}=-b^{2}$ vanishes exactly when $b=0$; the roots $a\pm b$ are distinct exactly when $b\neq0$.</p>
+<p><strong>The non-radial elements of the plane</strong> are the scalar line $\mathbb{C}e_t=\{a e_t:\ a\in\mathbb{C}\}$, on which $B^{2}=0$ and $N=a^{2}$.</p>
+<p><strong>The sign.</strong> On the real plane $\{a e_t+b S:\ a,b\in\mathbb{R}\}$ — the Hermitian slice of the plane — the invariant is $B^{2}=-b^{2}\le0$, strictly negative for $b\neq0$, and the roots $a\pm b$
+are real: the Hermitian elements of the plane are radial off the scalar line. For $b$ purely imaginary the sign of $B^{2}$ is positive. The predicate is $B^{2}\neq0$ in both cases, which is
+the corpus's radiality and not a new one.</p>
+<h2 id="the-four-strata-on-the-plane">The Four Strata on the Plane</h2>
+<p><strong>The strata.</strong> For the biquaternion algebra the four strata are
+$$
+\Sigma_{11}=\{N\neq0,\ B^{2}\neq0\},\quad
+\Sigma_{01}=\{N=0,\ B^{2}\neq0\},\quad
+\Sigma_{10}=\{N\neq0,\ B^{2}=0\},\quad
+\Sigma_{00}=\{N=0,\ B^{2}=0\},
+$$
+of <a href="the-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality</a>.</p>
+<p><strong>Theorem (the strata on the plane).</strong> With $X=a e_t+b S$,</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>condition on $(a,b)$</th>
+<th>the set in the plane</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$</td>
+<td>$b\neq0$, $a\neq\pm b$</td>
+<td>the generic points, $a\pm b\neq0$ and $b\neq0$</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$</td>
+<td>$a=\pm b$, $b\neq0$</td>
+<td>the two idempotent lines minus zero: $2b\tilde\Pi_{\mathrm{id},++}$ and $-2b\tilde\Pi_{\mathrm{id},--}$</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$</td>
+<td>$b=0$, $a\neq0$</td>
+<td>the scalar line minus zero</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$</td>
+<td>$b=0$, $a=0$</td>
+<td>the origin alone</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> $N=a^{2}-b^{2}=(a+b)(a-b)$ and $B^{2}=-b^{2}$. $N=0$ with $b\neq0$ gives $a=\pm b$; $a=b$ gives $X=b(e_t+S)=2b\tilde\Pi_{\mathrm{id},++}$ and $a=-b$ gives
+$X=b(-e_t+S)=-2b\tilde\Pi_{\mathrm{id},--}$. The two remaining rows are the vanishing conditions on $b$ and $a$.</p>
+<p><strong>Theorem (no dual-number row on the plane).</strong> The centraliser of $X=a e_t+b S$ is
+$$
+C(X)=
+\begin{cases}
+\mathbb{B}, &amp; b=0,\\
+\mathbb{A}_{\vec u_{\mathrm r}}, &amp; b\neq0,
+\end{cases}
+$$
+and the plane contains no non-zero nilpotent; in particular the dual-number row $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ never occurs for an element of the plane.
+<em>Proof.</em> For $b=0$ the element is scalar and its centraliser is the whole algebra. For $b\neq0$ the element is non-central with vector part $b i\vec u_{\mathrm r}$, so its centraliser is
+$\mathbb{C}e_t\oplus\mathbb{C}(b i\vec u_{\mathrm r})=\mathbb{C}e_t\oplus\mathbb{C}S=\mathbb{A}_{\vec u_{\mathrm r}}$ by the three-row theorem of <a href="the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion
+Algebra</a>. A nilpotent satisfies $X^{2}=0$, hence $a^{2}+b^{2}=0$ and $2ab=0$, hence $a=b=0$.</p>
+<p><strong>Theorem (the plane is the centraliser of every radial element in it).</strong> For $b\neq0$ the plane is $C(X)$; conversely an element whose centraliser is the plane is a scalar multiple of $e_t$
+plus a scalar multiple of $S$, that is lies in the plane. The plane is therefore exactly the centraliser of each of its own radial elements.</p>
+<h2 id="radiality-survives-the-reduction">Radiality Survives the Reduction</h2>
+<p><strong>The dictionary.</strong> Under the isomorphism $\phi$ of <a href="the-plane-of-a-chosen-axis-the-copy-of-the-reduced-algebra.html">The Plane of a Chosen Axis: The Copy of the Reduced Algebra</a> the element $X=a e_t+b S$
+corresponds to the reduced element with
+$$
+Q_t=a,\qquad Q_r=i b,\qquad Q_+ =Q_t-iQ_r=a+b,\qquad Q_-=Q_t+iQ_r=a-b .
+$$</p>
+<p><strong>Theorem (the agreement).</strong> On the plane the two theories of radiality coincide:
+$$
+B^{2}\neq0\ \text{in }\mathbb{B}\quad\Longleftrightarrow\quad b\neq0\quad\Longleftrightarrow\quad Q_r\neq0\quad\Longleftrightarrow\quad Q_+\neq Q_-\ \text{in }\mathbb{B}_{\mathrm{red}} .
+$$
+Moreover the reduced norm and the reduced discriminant restrict to the biquaternion invariants:
+$$
+\nu(X)=Q_+Q_-=a^{2}-b^{2}=N,\qquad (Q_+-Q_-)^{2}=4b^{2}=-4B^{2}.
+$$
+<em>Proof.</em> $B^{2}=-b^{2}$, $Q_r=i b$, and $Q_+-Q_-=2b$; the reduced criterion is <em>regular iff $Q_r\neq0$, that is $Q_+\neq Q_-$</em> of <a href="radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced
+Biquaternion Algebra</a>. The norm is $Q_+Q_-=(a+b)(a-b)$.</p>
+<p><strong>The four strata agree.</strong> Under the same isomorphism the four strata of $\mathbb{B}_{\mathrm{red}}$ of <a href="the-four-strata-of-the-reduced-biquaternion-algebra.html">The Four Strata of the Reduced Biquaternion
+Algebra</a> become the four rows of the table above:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reduced stratum</th>
+<th>condition</th>
+<th>the set in the plane</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Sigma_{11}$: $Q_\pm\neq0$, $Q_+\neq Q_-$</td>
+<td>$a\pm b\neq0$, $b\neq0$</td>
+<td>the generic points</td>
+</tr>
+<tr>
+<td>$\Sigma_{01}$: $Q_+Q_-=0$, $Q_+\neq Q_-$</td>
+<td>$a=\pm b$, $b\neq0$</td>
+<td>the two idempotent lines minus zero</td>
+</tr>
+<tr>
+<td>$\Sigma_{10}$: $Q_+=Q_-\neq0$</td>
+<td>$b=0$, $a\neq0$</td>
+<td>the scalar line minus zero</td>
+</tr>
+<tr>
+<td>$\Sigma_{00}$: $Q_+=Q_-=0$</td>
+<td>$a=b=0$</td>
+<td>the origin</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The statement of the section.</strong> <em>The plane of a chosen axis carries the corpus's radiality, and the radiality it carries is the radiality of the reduced layer: $B^{2}\neq0$ on the plane is the
+reduced condition $Q_r\neq0$, the reduced norm is $N$, and the four strata correspond row by row.</em> This is the algebraic form of the remark that the reduction retains radiality, as at the
+Peirce basis.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>For $X=a e_t+b S$: $\vec X=b i\vec u_{\mathrm r}$, $B^{2}=-b^{2}$, $N=a^{2}-b^{2}$, $p_X(\lambda)=(\lambda-a)^{2}-b^{2}$, roots $a\pm b$.</li>
+<li>Radial $\iff b\neq0$; the non-radial part of the plane is the scalar line.</li>
+<li>Strata on the plane: $\Sigma_{11}$ generic; $\Sigma_{01}$ the two idempotent lines minus zero; $\Sigma_{10}$ the scalar line minus zero; $\Sigma_{00}$ the origin.</li>
+<li>No non-zero nilpotent in the plane; the dual-number row never occurs; $C(X)=\mathbb{A}_{\vec u_{\mathrm r}}$ for $b\neq0$ and $\mathbb{B}$ for $b=0$.</li>
+<li>Under $\phi$: $Q_t=a$, $Q_r=i b$, $Q_\pm=a\pm b$; $\nu=N$; $(Q_+-Q_-)^2=-4B^2$; the four strata agree.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$</td>
+<td>the square of the vector part, corpus convention</td>
+</tr>
+<tr>
+<td>$N=Q_t^{2}+B^{2}$</td>
+<td>the quaternion norm</td>
+</tr>
+<tr>
+<td>$X=a e_t+b S$</td>
+<td>a general element of the plane</td>
+</tr>
+<tr>
+<td>$Q_t=a$, $Q_r=i b$</td>
+<td>its reduced coordinates</td>
+</tr>
+<tr>
+<td>$Q_\pm=Q_t\mp iQ_r=a\pm b$</td>
+<td>the reduced idempotent coordinates</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</a>, the reduced radial criterion.</li>
+<li><a href="relations-between-the-reduced-norm-and-the-n-regular-and-radial-strata.html">Relations between the Reduced Norm and the N-Regular and Radial Strata</a>, the two reduced invariants compared.</li>
+<li><a href="the-four-strata-of-the-reduced-biquaternion-algebra.html">The Four Strata of the Reduced Biquaternion Algebra</a>, the reduced strata.</li>
+<li><a href="the-four-strata-of-n-regularity-and-radiality.html">The Four Strata of N-Regularity and Radiality</a>, the biquaternion strata.</li>
+<li><a href="the-characteristic-quadratic-of-the-biquaternion-algebra.html">The Characteristic Quadratic of the Biquaternion Algebra</a>, the invariants in general.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

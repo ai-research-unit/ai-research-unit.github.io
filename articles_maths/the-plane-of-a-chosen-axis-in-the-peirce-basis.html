@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Plane of a Chosen Axis in the Peirce Basis — Biquaternion Universe</title>
+  <meta name="description" content="The plane of a chosen axis is the diagonal corner sum of the Peirce decomposition at the pair of the axis. This article writes the plane in the four…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-plane-of-a-chosen-axis-in-the-peirce-basis"><strong>The Plane of a Chosen Axis in the Peirce Basis</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The plane of a chosen axis is the diagonal corner sum of the Peirce decomposition at the pair of the axis. This article writes the plane in the four Peirce coordinates, proves that the plane is
+the diagonal and the two mixed corners are the vanishing part, and reads the multiplication as a componentwise product in the two diagonal coordinates.</p>
+<p><strong>Question.</strong> Where does the plane sit in the Peirce decomposition at the pair of the axis, and what is its element in the Peirce coordinates?</p>
+<p><strong>Answer.</strong> In the four Peirce coordinates $(a+b,0,0,a-b)$: the two mixed coordinates vanish identically and the plane is
+$\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$; multiplication is componentwise in the two diagonal coordinates, the two atoms are $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$,
+and the coordinates of an element are the two numbers $a\pm b$.</p>
+<h2 id="the-peirce-coordinates-of-the-plane">The Peirce Coordinates of the Plane</h2>
+<p><strong>Conventions.</strong> The pair is $\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ of the axis $\vec u_{\mathrm r}$ and the four corners are the spaces $\mathbb{B}_{\varsigma\varsigma'}$ of <a href="the-chosen-axis-and-its-involution.html">The Chosen
+Axis and Its Involution</a>. An element is written
+$$
+\tilde X=Q_{++}\tilde\Pi_{\mathrm{id},++}+Q_{+-}\vec\Pi_{\mathrm{nil},+-}+Q_{-+}\vec\Pi_{\mathrm{nil},-+}+Q_{--}\tilde\Pi_{\mathrm{id},--},
+$$
+with the four complex coefficients the <strong>Peirce coordinates</strong>.</p>
+<p><strong>Theorem (the coordinates of the plane).</strong> The plane consists of the elements whose two mixed coordinates vanish:
+$$
+\mathbb{A}_{\vec u_{\mathrm r}}=\{\tilde X:\ Q_{+-}=Q_{-+}=0\}=\mathbb{B}_{++}\oplus\mathbb{B}_{--},
+$$
+and for $X=a e_t+b S$ the coordinates are
+$$
+(Q_{++},Q_{+-},Q_{-+},Q_{--})=(a+b,\ 0,\ 0,\ a-b).
+$$
+<em>Proof.</em> The plane is spanned by $e_t=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}$ and $S=\tilde\Pi_{\mathrm{id},++}-\tilde\Pi_{\mathrm{id},--}$, so its elements are the combinations
+$(a+b)\tilde\Pi_{\mathrm{id},++}+(a-b)\tilde\Pi_{\mathrm{id},--}$ of the two diagonal corners. The mixed corners are complementary to the diagonal sum, so the identification is exact.</p>
+<p><strong>In the vector-part conventions.</strong> The vector part of $X$ is $\vec X=b i\vec u_{\mathrm r}=(i b)\vec u_{\mathrm r}$, so the coordinate of the axis is $q_{\mathrm r}=i b$ and the formula for the Peirce
+coordinates of a vector gives $(-i q_{\mathrm r},0,0,i q_{\mathrm r})=(b,0,0,-b)$ for $\vec X$; adding $a e_t=a(\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--})$ gives the displayed quadruple.</p>
+<h2 id="the-multiplication-in-the-peirce-coordinates">The Multiplication in the Peirce Coordinates</h2>
+<p><strong>Theorem (componentwise).</strong> For $X=a e_t+b S$ and $Y=c e_t+d S$, the Peirce coordinates multiply componentwise:
+$$
+Q_{\varsigma\varsigma}(XY)=Q_{\varsigma\varsigma}(X)\,Q_{\varsigma\varsigma}(Y),\qquad \varsigma\in\{+,-\},
+$$
+that is $(a+b)(c+d)$ in the $++$ corner and $(a-b)(c-d)$ in the $--$ corner.
+<em>Proof.</em> The idempotents are orthogonal and the mixed corners vanish on the plane, so $XY=(a+b)(c+d)\tilde\Pi_{\mathrm{id},++}+(a-b)(c-d)\tilde\Pi_{\mathrm{id},--}$; expand and compare with
+$(ac+bd)e_t+(ad+bc)S$.</p>
+<p><strong>The two atoms.</strong> The plane has the two atoms $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$; the coordinates $a+b$ and $a-b$ are the values of $X$ at the two atoms, and the
+inverse reading is $a=\tfrac12\bigl((a+b)+(a-b)\bigr)$, $b=\tfrac12\bigl((a+b)-(a-b)\bigr)$.</p>
+<p><strong>The idempotents in these coordinates.</strong> $X$ is an idempotent exactly when each coordinate is $0$ or $1$: $(Q_{++},Q_{--})\in\{(0,0),(1,0),(0,1),(1,1)\}$, which are $0$, $\tilde\Pi_{\mathrm{id},--}$,
+$\tilde\Pi_{\mathrm{id},++}$ and $e_t$ — the four idempotents of the plane.</p>
+<h2 id="comparison-with-the-special-decomposition">Comparison with the Special Decomposition</h2>
+<p><strong>The plane is the diagonal of the special decomposition.</strong> For a general biquaternion the special decomposition of <a href="the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html">The Special Decomposition of a Biquaternion under a Peirce
+Basis</a> writes the element in the same four coordinates; the plane is the locus where the two mixed coordinates vanish,
+and on it the special decomposition reduces to the componentwise form above. The coordinates of the vector part of <a href="the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector
+Part</a> agree with the display above: a pure vector has $a=0$ and lies in the plane exactly when it is parallel to the axis.</p>
+<p><strong>What the basis adds.</strong> The Peirce basis at the axis is the pair's basis; no further datum (an oriented completion of the axis) is used in this article. The basis of the four corners is
+the axis's own; the nilpotent units are named only to state that the plane has zero off-diagonal content.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>In the Peirce coordinates of the pair, the plane is $(a+b,0,0,a-b)$.</li>
+<li>$\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, the diagonal corner sum.</li>
+<li>Multiplication is componentwise in the two diagonal coordinates; the two atoms are the projectors.</li>
+<li>The four idempotents are the four pairs of $0$ and $1$ coordinates.</li>
+<li>A pure vector lies in the plane exactly when it is parallel to the axis.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Q_{\varsigma\varsigma'}$</td>
+<td>the four Peirce coordinates at the pair of the axis</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$</td>
+<td>the two diagonal atoms</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>the two mixed units, carrying the vanishing coordinates</td>
+</tr>
+<tr>
+<td>$(a+b,a-b)$</td>
+<td>the two diagonal coordinates of $a e_t+b S$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-special-decomposition-of-a-biquaternion-under-a-peirce-basis.html">The Special Decomposition of a Biquaternion under a Peirce Basis</a>, the general four-coordinate form.</li>
+<li><a href="the-peirce-coordinates-of-the-vector-part.html">The Peirce Coordinates of the Vector Part</a>, the coordinates of a vector.</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of the Biquaternion Algebra</a>, the basis at a root of one.</li>
+<li><a href="the-plane-of-a-chosen-axis-the-copy-of-the-reduced-algebra.html">The Plane of a Chosen Axis: The Copy of the Reduced Algebra</a>, the preceding article.</li>
+<li><a href="radiality-and-the-four-strata-in-the-plane-of-a-chosen-axis.html">Radiality and the Four Strata in the Plane of a Chosen Axis</a>, the next article.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
