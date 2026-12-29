@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Biquaternion Algebra and Its Involution: Conventions for the Reduced Theory — Biquaternion Universe</title>
+  <meta name="description" content="This article fixes the objects the section uses: the biquaternion algebra, its bitable star, the two sectors the star cuts, the trace, the state slice and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-biquaternion-algebra-and-its-involution-conventions-for-the-reduced-theory"><strong>The Biquaternion Algebra and Its Involution: Conventions for the Reduced Theory</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article fixes the objects the section uses: the biquaternion algebra, its bitable star, the two sectors the star cuts, the trace, the state slice and the positive cone. Each is defined here and its first properties are proved here, so that no later article of the section has to borrow a definition. The choices are those of the corpus; the article adds the short proofs that the section needs and nothing else.</p>
+<p>The order is the order of increasing structure: the algebra with its product, then the star, then the trace, then positivity. The star is the only map that is not algebraic in the product alone, and the cone is read from the spectrum, which is read from the minimal polynomial.</p>
+<h2 id="the-algebra">The Algebra</h2>
+<p><strong>Definition.</strong> The <strong>biquaternion algebra</strong> is
+$$
+\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H},
+$$
+the complexification of the quaternion algebra. Its $\mathbb{C}$-basis is $e_t,\vec e_x,\vec e_y,\vec e_z$, and the product is fixed by
+$$
+e_t^{2}=e_t,\qquad \vec e_k^{2}=-e_t,\qquad \vec e_x\vec e_y=\vec e_z
+$$
+and cyclic permutation of $x,y,z$. The central imaginary $i$ satisfies $i^{2}=-1$ and $i\tilde Q=\tilde Q i$ for every $\tilde Q$.</p>
+<p><strong>The two coordinate readings.</strong> An element is
+$$
+\tilde Q=Q_te_t+\vec Q,\qquad Q_t\in\mathbb{C},\quad \vec Q\in\mathbb{C}^{3},
+$$
+and, with $Q_t=q_t+iq_t'$ and $\vec Q=\vec q+i\vec q'$,
+$$
+\tilde Q=q_te_t+q_t'i e_t+\vec q+i\vec q',\qquad q_t,q_t'\in\mathbb{R},\quad \vec q,\vec q'\in\mathbb{R}^{3}.
+$$
+The complex reading is the one the products are computed in; the real reading is the one the dimensions are counted in. The real dimension is eight and the complex dimension is four.</p>
+<p><strong>The vector square.</strong> For a vector part $\vec Q=Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ the anticommutation $\vec e_j\vec e_k+\vec e_k\vec e_j=-2\delta_{jk}e_t$ gives
+$$
+\vec Q^{2}=-(Q_x^{2}+Q_y^{2}+Q_z^{2})e_t,\qquad \vec Q_1\vec Q_2+\vec Q_2\vec Q_1=-2\,\vec Q_1\!\cdot\!\vec Q_2\,e_t .
+$$
+The dot is the complex bilinear pairing, not a sesquilinear one, and it is used throughout the section. Consequently $\vec Q^{2}$ is central: every element satisfies a quadratic relation with central coefficients.</p>
+<p><strong>Proposition (the quadratic relation).</strong> For every $\tilde Q$,
+$$
+\tilde Q^{2}-2Q_t\tilde Q+(Q_t^{2}+B^{2})e_t=0,\qquad B^{2}:=\vec Q\cdot\vec Q=Q_x^{2}+Q_y^{2}+Q_z^{2}.
+$$
+<em>Proof.</em> Expand $(\tilde Q-Q_te_t)^{2}=\vec Q^{2}=-B^{2}e_t$. The two sides give the display.</p>
+<p><strong>The two strata.</strong> The quantity $B^{2}$ is the discriminant of the quadratic relation. An element is <strong>radial</strong> when $B^{2}\neq0$ and <strong>non-radial</strong> when $B^{2}=0$; the non-radial set is the zero divisor cone of the algebra, that is, the set of the elements whose product with some non-zero element vanishes.</p>
+<h2 id="the-star">The Star</h2>
+<p><strong>Definition.</strong> The <strong>quaternion conjugation</strong> is the real-linear map ${}^{\natural}$ fixed by
+$$
+e_t^{\natural}=e_t,\qquad \vec e_k^{\natural}=-\vec e_k,\qquad (XY)^{\natural}=Y^{\natural}X^{\natural}.
+$$
+The <strong>bar</strong> is the coefficient conjugation, $\overline{a+ib}=a-ib$, extended to the basis coefficients. The <strong>star</strong> is their composite,
+$$
+\tilde Q^{*}:=\overline{(\tilde Q^{\natural})}.
+$$</p>
+<p><strong>Theorem (the star is a conjugate-linear anti-involution).</strong> For all $\tilde Q,\tilde Q_1,\tilde Q_2\in\mathbb{B}$ and $\lambda\in\mathbb{C}$,
+$$
+(\tilde Q^{*})^{*}=\tilde Q,\qquad (\tilde Q_1\tilde Q_2)^{*}=\tilde Q_2^{*}\tilde Q_1^{*},\qquad (\lambda\tilde Q)^{*}=\bar\lambda\,\tilde Q^{*},\qquad e_t^{*}=e_t .
+$$
+<em>Proof.</em> The natural conjugation is a real-linear anti-involution and the bar is a field automorphism of the coefficient field, so the composite reverses products twice: $((\tilde Q_1\tilde Q_2)^{\natural})^{-}=(\tilde Q_2^{\natural}\tilde Q_1^{\natural})^{-}=\tilde Q_2^{*}\tilde Q_1^{*}$. The remaining items are the two factors read on the basis.</p>
+<p><strong>Proposition (the star in coordinates).</strong> For $\tilde Q=Q_te_t+\vec Q$,
+$$
+\tilde Q^{*}=\bar Q_te_t-\overline{\vec Q},
+$$
+the second term meaning coefficientwise conjugation of the three complex coordinates with the sign of the vector part reversed.
+<em>Proof.</em> $\tilde Q^{\natural}=Q_te_t-\vec Q$ because the natural conjugation negates the basis $\vec e_k$; the bar then conjugates $Q_t$ and the components of $\vec Q$, and commutes with the basis.</p>
+<p><strong>The two sectors.</strong></p>
+<p><strong>Definition.</strong> The <strong>informational sector</strong> and the <strong>material sector</strong> are the fixed and the anti-fixed spaces of the star:
+$$
+\mathbb{B}_\Psi=\{\tilde Q:\tilde Q^{*}=\tilde Q\},\qquad \mathbb{B}_\Phi=\{\tilde Q:\tilde Q^{*}=-\tilde Q\}.
+$$</p>
+<p><strong>Theorem (the two sectors).</strong> $\mathbb{B}_\Psi$ is the set $\{q_te_t+i\vec s:q_t\in\mathbb{R},\ \vec s\in\mathbb{R}^{3}\}$ and $\mathbb{B}_\Phi$ is the set $\{iq_t'e_t+\vec q:q_t'\in\mathbb{R},\ \vec q\in\mathbb{R}^{3}\}$. Both have real dimension four, and
+$$
+\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi,\qquad \tilde Q=\tfrac12(\tilde Q+\tilde Q^{*})+\tfrac12(\tilde Q-\tilde Q^{*}).
+$$
+<em>Proof.</em> In coordinates $\tilde Q^{*}=\bar Q_te_t-\overline{\vec Q}$, so the condition $\tilde Q^{*}=\tilde Q$ forces $\bar Q_t=Q_t$ (hence $Q_t$ real) and $\overline{\vec Q}=-\vec Q$ (hence the vector part is purely imaginary), and the condition $\tilde Q^{*}=-\tilde Q$ forces the opposite pair. The two conditions are complementary and the averaging formula is the standard one for the two eigenspaces of an involution.</p>
+<p>The two sectors are exchanged by multiplication by $i$: $\mathbb{B}_\Phi=i\mathbb{B}_\Psi$, since $i^{*}=\bar i=-i$ and $i$ is central. This is the only use the section makes of the material sector, in <a href="one-axis-in-the-two-sectors-projectors-and-null-rays.html">One Axis in the Two Sectors</a>.</p>
+<h2 id="the-trace-and-the-determinant">The Trace and the Determinant</h2>
+<p><strong>Definition.</strong> The <strong>scalar functional</strong> is $\mathrm{Sc}(\tilde Q)=Q_t$, and the <strong>trace</strong> is
+$$
+\tau(\tilde Q)=2\,\mathrm{Sc}(\tilde Q).
+$$</p>
+<p><strong>Theorem (the trace).</strong> $\tau$ is $\mathbb{C}$-linear and cyclic, and
+$$
+\tau(e_t)=2,\qquad \tau(\tilde X\tilde Y)=\tau(\tilde Y\tilde X),\qquad \tau(\tilde Q^{*})=\overline{\tau(\tilde Q)} .
+$$
+<em>Proof.</em> The scalar part of a product is $\mathrm{Sc}(\tilde X\tilde Y)=X_tY_t-\vec X\cdot\vec Y$, symmetric in the two slots, which is the cyclicity. The value at the identity is the definition. For the third item, $\tau(\tilde Q^{*})=\tau(\bar Q_te_t-\overline{\vec Q})=2\bar Q_t=\overline{2Q_t}$. Consequently $\tau$ is real on $\mathbb{B}_\Psi$ and purely imaginary on $\mathbb{B}_\Phi$.</p>
+<p><strong>Definition.</strong> The <strong>determinant</strong> of $\tilde Q$ is
+$$
+\det\tilde Q:=Q_t^{2}+B^{2}=Q_t^{2}+\vec Q\cdot\vec Q=\tfrac12\bigl(\tau(\tilde Q)^{2}-\tau(\tilde Q^{2})\bigr).
+$$</p>
+<p><strong>Theorem (the determinant decides invertibility).</strong> For $\tilde Q=Q_te_t+\vec Q$,
+$$
+\tilde Q\cdot\bigl(Q_te_t-\vec Q\bigr)=(\det\tilde Q)\,e_t .
+$$
+Hence $\tilde Q$ is invertible exactly when $\det\tilde Q\neq0$, with $\tilde Q^{-1}=(Q_te_t-\vec Q)/\det\tilde Q$. In particular every radial element is invertible, and every pure non-radial element ($Q_t=0$, $\vec Q\neq0$) is a non-zero zero divisor.
+<em>Proof.</em> The product is $Q_t^{2}e_t-\vec Q^{2}=(Q_t^{2}+B^{2})e_t$, by the vector square. If $\det\tilde Q\neq0$ this is the inverse. If $\tilde Q$ is pure and non-radial, then $Q_t=0$, $\vec Q\neq0$ and $\vec Q^{2}=-B^{2}e_t=0$; then $(0-\vec Q)(\vec Q)=-\vec Q^{2}=0$, both factors being non-zero.</p>
+<p><strong>Remark (what vanishes on the non-radial cone).</strong> On the non-radial cone $B^{2}=0$ the <strong>vector part</strong> $\vec Q$ is a zero divisor, since $\vec Q^{2}=0$; the element $\tilde Q$ itself is a zero divisor exactly when $\det\tilde Q=Q_t^{2}+B^{2}=0$. The two loci are therefore different, and the section uses them for different purposes: the non-radial cone for the centraliser and the idempotents, the vanishing of the determinant for the state cone. On the Hermitian slice $Q_t=q_t$ is real and $B^{2}=-\lvert\vec v\rvert^{2}$, so $\det\tilde H=q_t^{2}-\lvert\vec v\rvert^{2}$, the product of the two eigenvalues; the locus of singular Hermitian elements is the light cone $q_t^{2}=\lvert\vec v\rvert^{2}$ of <a href="the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html">The Centraliser of a Hermitian Root</a>.</p>
+<h2 id="the-state-slice-and-the-cone">The State Slice and the Cone</h2>
+<p><strong>Definition.</strong> An element is <strong>Hermitian</strong> when $\tilde H^{*}=\tilde H$, that is, when $\tilde H\in\mathbb{B}_\Psi$. It is <strong>positive</strong> when its image in $M_2(\mathbb{C})$ has a non-negative spectrum.</p>
+<p><strong>Theorem (the spectrum of a Hermitian element).</strong> For $\tilde H=q_te_t+i\vec v$ with $q_t\in\mathbb{R}$ and $\vec v\in\mathbb{R}^{3}$,
+$$
+\tilde H^{2}-2q_t\tilde H+(q_t^{2}-|\vec v|^{2})e_t=0,
+$$
+the spectrum is the pair $\{q_t+|\vec v|,\ q_t-|\vec v|\}$, and $\tilde H\ge0$ exactly when $q_t\ge|\vec v|$.
+<em>Proof.</em> Put $\vec Q=i\vec v$ in the quadratic relation: $\vec Q\cdot\vec Q=-|\vec v|^{2}$, so the relation reads as displayed and its roots are the two numbers given. Positivity is the non-negativity of both.</p>
+<p><strong>Definition.</strong> The <strong>positive cone</strong> is
+$$
+C=\{\tilde H\in\mathbb{B}_\Psi:\tilde H\ge0\}=\{q_te_t+i\vec v:q_t\in\mathbb{R},\ \vec v\in\mathbb{R}^{3},\ q_t\ge|\vec v|\},
+$$
+a closed convex cone with the light cone of the theorem written as its boundary. A <strong>state</strong> is a positive element of trace one:
+$$
+\tilde\rho=\tfrac12(e_t+i\vec s),\qquad \vec s\in\mathbb{R}^{3},
+$$
+called the <strong>Bloch vector</strong> of $\tilde\rho$. The set $|\vec s|\le1$ is the <strong>Bloch ball</strong>; $\tilde\rho$ is <strong>pure</strong> when $|\vec s|=1$ and <strong>mixed</strong> when $|\vec s|&lt;1$.</p>
+<p><strong>Theorem (the states are the Bloch ball).</strong> $\tilde\rho=\tfrac12(e_t+i\vec s)$ is a state exactly when $|\vec s|\le1$.
+<em>Proof.</em> The trace is $\tau(\tilde\rho)=2\cdot\tfrac12=1$ for every $\vec s$. The vector part of $\tilde\rho$ is $\tfrac12\vec s$, so positivity is $q_t\ge|\vec v|$ read as $\tfrac12\ge\tfrac12|\vec s|$, which is $|\vec s|\le1$.</p>
+<p><strong>Corollary (the pure states).</strong> The pure states are $\tfrac12(e_t+i\vec n)$ with $\vec n$ a real unit vector, and $\vec n\mapsto\tfrac12(e_t+i\vec n)$ is a bijection from the unit sphere onto the pure states.
+<em>Proof.</em> Purity is a zero eigenvalue, that is $|\vec s|=1$ in the theorem, and the boundary of the ball is the unit sphere.</p>
+<h2 id="what-the-article-does-not-define">What the Article Does Not Define</h2>
+<p>The article does not define a channel, an entropy, a tensor product or a normaliser; those are the objects of <a href="the-diagonal-projection-of-a-state-dephasing-as-conditional-expectation.html">The Diagonal Projection</a>, <a href="the-boolean-algebra-of-n-declared-axes.html">The Boolean Algebra of $n$ Declared Axes</a> and <a href="the-normaliser-the-unitaries-that-keep-one-axis.html">The Normaliser</a>. It does not assume an interpretation of the trace or of the cone; both are identities of the algebra.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is the complex four-dimensional algebra with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and a central $i$.</li>
+<li>Every element satisfies $\tilde Q^{2}-2Q_t\tilde Q+(Q_t^{2}+B^{2})e_t=0$ with $B^{2}=\vec Q\cdot\vec Q$; the sign of $B^{2}$ in the sense of vanishing is the radial–non-radial split.</li>
+<li>The star ${}^{*}=\overline{{}^{\natural}}$ is a conjugate-linear anti-involution; its fixed space $\mathbb{B}_\Psi$ is the Hermitian slice and its anti-fixed space is $\mathbb{B}_\Phi=i\mathbb{B}_\Psi$.</li>
+<li>The trace is $\tau=2\,\mathrm{Sc}$, cyclic and real on $\mathbb{B}_\Psi$; the determinant is $\tfrac12\tau(\tilde Q^{2})$.</li>
+<li>The states are $\tfrac12(e_t+i\vec s)$ with $|\vec s|\le1$; the pure ones have $|\vec s|=1$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>the biquaternion algebra</td>
+</tr>
+<tr>
+<td>$e_t,\vec e_x,\vec e_y,\vec e_z$</td>
+<td>the $\mathbb{C}$-basis; $\vec e_k^{2}=-e_t$</td>
+</tr>
+<tr>
+<td>$i$</td>
+<td>the central imaginary, $i^{2}=-1$</td>
+</tr>
+<tr>
+<td>$\tilde Q=Q_te_t+\vec Q$</td>
+<td>an element, complex coordinates</td>
+</tr>
+<tr>
+<td>$B^{2}=\vec Q\cdot\vec Q$</td>
+<td>the discriminant of the quadratic relation</td>
+</tr>
+<tr>
+<td>${}^{*}=\overline{{}^{\natural}}$</td>
+<td>the star</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_\Psi,\mathbb{B}_\Phi$</td>
+<td>the informational and the material sector</td>
+</tr>
+<tr>
+<td>$\mathrm{Sc},\tau=2\,\mathrm{Sc}$</td>
+<td>the scalar functional and the trace</td>
+</tr>
+<tr>
+<td>$\det\tilde Q=\tfrac12\tau(\tilde Q^{2})$</td>
+<td>the determinant</td>
+</tr>
+<tr>
+<td>$\tilde\rho=\tfrac12(e_t+i\vec s)$</td>
+<td>a state; $\vec s$ the Bloch vector</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-plain-bilinear-product.html">The Plain Bilinear Product</a>, the algebra and its multiplication table in the corpus's convention.</li>
+<li><a href="jordan-algebras-and-the-positive-cone.html">Jordan Algebras and the Positive Cone</a>, for the cone-of-squares identity $\tilde H=\tilde X\bullet\tilde X$ on the Hermitian slice.</li>
+<li><a href="the-informational-sector-of-the-biquaternions.html">The Informational Sector of the Biquaternions</a>, the sector $\mathbb{B}_\Psi$ with its strata and its squaring map.</li>
+<li><a href="the-informational-sector-of-an-algebra-with-involution.html">The Informational Sector of an Algebra with Involution</a>, the general definition of the sector.</li>
+<li><a href="algebra-and-element-conventions.html">Algebra and Element Conventions</a>, for the glyphs and the two coordinate readings.</li>
+<li><a href="the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>, where the radial–non-radial split is used to classify the centralisers.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

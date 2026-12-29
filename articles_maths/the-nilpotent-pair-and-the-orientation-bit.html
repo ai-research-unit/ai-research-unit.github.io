@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nilpotent Pair and the Orientation Bit — Biquaternion Universe</title>
+  <meta name="description" content="The mixed corners of a declared axis are canonical lines, and no element of either is canonical. This article names the units, proves the four products…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-nilpotent-pair-and-the-orientation-bit"><strong>The Nilpotent Pair and the Orientation Bit</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The mixed corners of a declared axis are canonical lines, and no element of either is canonical. This article names the units, proves the four products they satisfy, and counts the freedom exactly: a rotation of the transverse pair rescales them by a phase, and the reversal of the pair exchanges them. That exchange is the one discrete datum the axis does not fix.</p>
+<p><strong>Question.</strong> Which objects of the Peirce basis cost the axis alone, which cost one more continuous choice, and which cost a bit?</p>
+<p><strong>Answer.</strong> The two projectors and the two mixed lines cost the axis. A transverse unit vector $\vec u_2$, which is one point of the transverse circle, names the ordered pair $(\vec u_2,\vec u_3=\vec u_{\mathrm r}\times\vec u_2)$ and hence the two nilpotents; rotating $\vec u_2$ rescales the two by a phase, and the products $N_{+-}N_{-+}=\tilde\Pi_{\mathrm{id},++}$, $N_{-+}N_{+-}=\tilde\Pi_{\mathrm{id},--}$ are invariant. Reversing the ordered pair exchanges the two corners, and that is the one bit.</p>
+<h2 id="the-completion-and-the-pair">The Completion and the Pair</h2>
+<p><strong>Definition.</strong> A <strong>completion</strong> of the axis is an ordered pair $(\vec u_2,\vec u_3)$ of real unit pure elements with
+$$
+\vec u_{\mathrm r}\cdot\vec u_2=\vec u_{\mathrm r}\cdot\vec u_3=\vec u_2\cdot\vec u_3=0,\qquad \vec u_2\vec u_3=\vec u_{\mathrm r}.
+$$
+Given a completion, the two <strong>nilpotent units</strong> are
+$$
+\vec\Pi_{\mathrm{nil},+-}:=\tfrac12\bigl(\vec u_2+i\vec u_3\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}:=\tfrac12\bigl(-\vec u_2+i\vec u_3\bigr).
+$$</p>
+<p><strong>The completion and one transverse vector.</strong> A completion is determined by the single unit vector $\vec u_2$ in the plane orthogonal to $\vec u_{\mathrm r}$, through $\vec u_3=\vec u_{\mathrm r}\vec u_2$; the two relations $\vec u_2\vec u_3=\vec u_{\mathrm r}$ and $\vec u_3\vec u_2=-\vec u_{\mathrm r}$ are the two orientations of the same unordered pair, and the second is the reversal. The completions of one axis are therefore a circle.</p>
+<h2 id="the-four-products">The Four Products</h2>
+<p><strong>Theorem (corner membership and nilpotency).</strong> With $S=i\vec u_{\mathrm r}$ and the projectors of <a href="one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html">One Declared Axis</a>,
+$$
+\vec\Pi_{\mathrm{nil},+-}\in A_{+-},\qquad \vec\Pi_{\mathrm{nil},-+}\in A_{-+},\qquad
+\vec\Pi_{\mathrm{nil},+-}^{2}=\vec\Pi_{\mathrm{nil},-+}^{2}=0 .
+$$
+<em>Proof.</em> The product law for two pure unit vectors gives $\vec u_{\mathrm r}\vec u_2=\vec u_3$ and $\vec u_{\mathrm r}\vec u_3=-\vec u_2$, using $\vec u_3=\vec u_{\mathrm r}\vec u_2$ and $\vec u_{\mathrm r}^{2}=-e_t$. Hence
+$$
+i\vec u_{\mathrm r}\vec\Pi_{\mathrm{nil},+-}
+=\tfrac{i}{2}\bigl(\vec u_3-i\vec u_2\bigr)
+=\tfrac12\bigl(\vec u_2+i\vec u_3\bigr)=\vec\Pi_{\mathrm{nil},+-},
+$$
+and $\vec\Pi_{\mathrm{nil},+-}i\vec u_{\mathrm r}=-\vec\Pi_{\mathrm{nil},+-}$, so $S\vec\Pi_{\mathrm{nil},+-}=+\vec\Pi_{\mathrm{nil},+-}$ and $\vec\Pi_{\mathrm{nil},+-}S=-\vec\Pi_{\mathrm{nil},+-}$. The same computation with the opposite sign gives $S\vec\Pi_{\mathrm{nil},-+}=-\vec\Pi_{\mathrm{nil},-+}$ and $\vec\Pi_{\mathrm{nil},-+}S=\vec\Pi_{\mathrm{nil},-+}$. Corner membership is the eigenvalue statement of <a href="one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html">One Declared Axis</a>. The square is $(\vec u_2+i\vec u_3)^{2}=\vec u_2^{2}+i(\vec u_2\vec u_3+\vec u_3\vec u_2)-\vec u_3^{2}=0$, the two cross terms cancelling because $\vec u_3\vec u_2=-\vec u_2\vec u_3$.</p>
+<p><strong>Theorem (the two products).</strong> 
+$$
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--},\qquad
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=e_t .
+$$
+<em>Proof.</em> Expand
+$$
+4\,\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}
+=\bigl(\vec u_2+i\vec u_3\bigr)\bigl(-\vec u_2+i\vec u_3\bigr)
+=1+i\vec u_2\vec u_3-i\vec u_3\vec u_2+1
+=2+2i\vec u_{\mathrm r},
+$$
+using $\vec u_2^{2}=\vec u_3^{2}=-e_t$ and $\vec u_3\vec u_2=-\vec u_2\vec u_3$. The result is $2(e_t+i\vec u_{\mathrm r})=4\tilde\Pi_{\mathrm{id},++}$. The second product is the same expansion with the opposite sign of the cross term; the third is their sum.</p>
+<p><strong>Corollary (the star).</strong> $\vec\Pi_{\mathrm{nil},+-}^{*}=\vec\Pi_{\mathrm{nil},-+}$ and $\vec\Pi_{\mathrm{nil},-+}^{*}=\vec\Pi_{\mathrm{nil},+-}$.
+<em>Proof.</em> $\vec u_2^{*}=-\vec u_2$ and $(i\vec u_3)^{*}=(-i)(-\vec u_3)=i\vec u_3$, so $\vec\Pi_{\mathrm{nil},+-}^{*}=\tfrac12(-\vec u_2+i\vec u_3)=\vec\Pi_{\mathrm{nil},-+}$.</p>
+<p><strong>The Peirce basis.</strong> The four elements
+$$
+\tilde\Pi_{\mathrm{id},++},\quad\vec\Pi_{\mathrm{nil},+-},\quad\vec\Pi_{\mathrm{nil},-+},\quad\tilde\Pi_{\mathrm{id},--}
+$$
+are a $\mathbb{C}$-basis of $\mathbb{B}$: they lie in the four corners, each corner being a line, and the corners sum to $\mathbb{B}$. The multiplication table of the basis is the table of <a href="one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html">One Declared Axis</a>.</p>
+<h2 id="the-ladder-on-the-carrier">The Ladder on the Carrier</h2>
+<p><strong>The action.</strong> Left multiplication by $\vec\Pi_{\mathrm{nil},-+}$ on $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ satisfies
+$$
+\vec\Pi_{\mathrm{nil},-+}\,\tilde\Pi_{\mathrm{id},++}=\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},-+}\,\vec\Pi_{\mathrm{nil},-+}=0,
+$$
+and left multiplication by $\vec\Pi_{\mathrm{nil},+-}$ on $S_-=\mathbb{C}\{\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}\}$ satisfies the same pair with the roles exchanged. Each is a two-rung ladder with square zero on a two-dimensional carrier: the operator raises one rung and annihilates the top.</p>
+<p><strong>The cap is the nilpotence.</strong> The ladder has length two because the operator squares to zero; the obstruction to a third rung is the relation $\vec\Pi_{\mathrm{nil},-+}^{2}=0$, which is the nilpotency proved above and not an independent assumption.</p>
+<p><strong>The anticommutator.</strong> By the third product of the theorem, $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$: the pair fills and empties one mode and their sum is the identity of the algebra. The section uses the pair only through the four products; the reading of the ladder as a one-mode occupation number belongs to the physics.</p>
+<h2 id="what-a-rotation-does">What a Rotation Does</h2>
+<p><strong>Theorem (the rotation of the completion).</strong> Let $\vec u_2,\vec u_2'$ be two unit vectors of the plane orthogonal to $\vec u_{\mathrm r}$, with $\vec u_2'=\cos\theta\,\vec u_2+\sin\theta\,\vec u_{\mathrm r}\vec u_2$. Then, with the pairs at the two completions,
+$$
+\vec\Pi_{\mathrm{nil},+-}'=e^{-i\theta}\vec\Pi_{\mathrm{nil},+-},\qquad
+\vec\Pi_{\mathrm{nil},-+}'=e^{i\theta}\vec\Pi_{\mathrm{nil},-+},\qquad -\pi&lt;\theta\le\pi .
+$$
+<em>Proof.</em> By the product law, $\vec u_{\mathrm r}\vec u_2'=\cos\theta\,\vec u_{\mathrm r}\vec u_2-\sin\theta\,\vec u_2=\cos\theta\,\vec u_3-\sin\theta\,\vec u_2$, so the first nilpotent at the new completion is
+$$
+\tfrac12\bigl(\vec u_2'+i\vec u_{\mathrm r}\vec u_2'\bigr)
+=\tfrac12\bigl(\cos\theta\,\vec u_2+\sin\theta\,\vec u_3+i\cos\theta\,\vec u_3-i\sin\theta\,\vec u_2\bigr)
+=(\cos\theta-i\sin\theta)\,\tfrac12\bigl(\vec u_2+i\vec u_3\bigr).
+$$
+The second is the star of the first.</p>
+<p><strong>Corollary (what the rotation changes and what it leaves).</strong> The rotation rescales the two units by reciprocal phases and leaves the corners, the projectors, the two products and the anticommutator unchanged.
+<em>Proof.</em> The rescaling is the display of the theorem. Each product of the theorem is bilinear in one element of each mixed corner, so it picks up the factor $e^{-i\theta}e^{i\theta}=1$; the anticommutator is their sum.</p>
+<h2 id="the-reversal-and-the-bit">The Reversal and the Bit</h2>
+<p><strong>Theorem (the reversal).</strong> Let $(\vec u_2,\vec u_3)$ be a completion and $(\vec u_3,\vec u_2)$ the reversed pair. Then $\vec u_3\vec u_2=-\vec u_{\mathrm r}$, and the units at the reversed pair are
+$$
+\vec\Pi_{\mathrm{nil},+-}''=-i\,\vec\Pi_{\mathrm{nil},-+},\qquad
+\vec\Pi_{\mathrm{nil},-+}''=i\,\vec\Pi_{\mathrm{nil},+-}.
+$$
+<em>Proof.</em> $\vec u_3\vec u_2=(\vec u_{\mathrm r}\vec u_2)\vec u_2=\vec u_{\mathrm r}\vec u_2^{2}=-\vec u_{\mathrm r}$. The first unit at the reversed pair is $\tfrac12(\vec u_3+i\vec u_2)$, and
+$$
+-i\,\vec\Pi_{\mathrm{nil},-+}=\tfrac12\bigl(i\vec u_2+(-i)(i\vec u_3)\bigr)=\tfrac12\bigl(\vec u_3+i\vec u_2\bigr),
+$$
+so the first unit is $-i$ times the second old unit. The second unit is its star.</p>
+<p><strong>Corollary (the reversal is the exchange).</strong> The reversal exchanges the two mixed corners, up to the unit phases $\mp i$, and fixes the projectors and the declared context. It is an involution of the set of the completions of one axis: applying it twice returns the pair.
+<em>Proof.</em> The display is the exchange statement; the two applications give $-i\cdot i=1$ read twice, so the reversal squared is the identity; the projectors depend on the axis only.</p>
+<p><strong>What the bit is.</strong> The axis fixes the two mixed lines as sets. A point of the transverse circle names a unit in each. Two completions of the same axis therefore differ in one of two ways: by a rotation of the circle, which is a continuous phase, or by the reversal, which is one bit. Nothing else is left: the completions are the circle, the reversal sends the completion at the angle $\theta$ to the completion at $\theta+\pi/2$, and it exchanges the two labels.</p>
+<p><strong>The count.</strong> The set of the declared axes is $\mathbb{RP}^{2}$, of real dimension two. Over each axis the completions form a circle; over each completion the two named units are determined; the only discrete datum is the exchange. The price ledger of the section is therefore:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the involution $S$, the two projectors, the four corners</td>
+<td>the axis: a point of $\mathbb{RP}^{2}$</td>
+</tr>
+<tr>
+<td>the named nilpotents $\vec\Pi_{\mathrm{nil},\pm\mp}$, the Peirce basis</td>
+<td>the axis and one point of the transverse circle</td>
+</tr>
+<tr>
+<td>the assignment of the labels $\pm$ to the two mixed lines</td>
+<td>one further bit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A completion of the axis is an ordered transverse pair $(\vec u_2,\vec u_3)$ with $\vec u_2\vec u_3=\vec u_{\mathrm r}$; it is determined by the unit vector $\vec u_2$ in the transverse plane.</li>
+<li>$\vec\Pi_{\mathrm{nil},\pm\mp}=\tfrac12(\pm\vec u_2+i\vec u_3)$ lie in the mixed corners, are nilpotents, and satisfy $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, sum $e_t$, and $\vec\Pi_{\mathrm{nil},+-}^{*}=\vec\Pi_{\mathrm{nil},-+}$.</li>
+<li>On the two-dimensional carrier $S_+$ left multiplication by $\vec\Pi_{\mathrm{nil},-+}$ is a two-rung ladder with square zero.</li>
+<li>A rotation of the completion rescales the two units by reciprocal phases and changes nothing else.</li>
+<li>The reversal exchanges the two mixed corners up to the phases $\mp i$; that exchange is the one bit.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>the declared axis</td>
+</tr>
+<tr>
+<td>$\vec u_2,\vec u_3$</td>
+<td>an ordered transverse orthonormal pair with $\vec u_2\vec u_3=\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>the nilpotent units $\tfrac12(\pm\vec u_2+i\vec u_3)$</td>
+</tr>
+<tr>
+<td>$S=i\vec u_{\mathrm r}$</td>
+<td>the involution of the axis</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$</td>
+<td>the projectors $\tfrac12(e_t\pm S)$</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>the angle of the rotation of the completion in the transverse plane</td>
+</tr>
+<tr>
+<td>$S_\pm$</td>
+<td>the minimal left ideals</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>, for the price ledger in its original form.</li>
+<li><a href="the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra</a>, for the nilpotents at an arbitrary axis.</li>
+<li><a href="special-element-and-peirce-conventions.html">Special Element and Peirce Conventions</a>, for the frame group $t_at_b^{-1}$ of the Peirce units.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

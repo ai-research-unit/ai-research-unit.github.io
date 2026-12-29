@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Declared Axis: The Involution, the Projectors and the Peirce Corners — Biquaternion Universe</title>
+  <meta name="description" content="One direction, declared once in, is enough to cut the algebra into four lines. This article states the datum, forms the involution it fixes, proves the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-declared-axis-the-involution-the-projectors-and-the-peirce-corners"><strong>One Declared Axis: The Involution, the Projectors and the Peirce Corners</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>One direction, declared once in $\mathbb{B}$, is enough to cut the algebra into four lines. This article states the datum, forms the involution it fixes, proves the two projectors, and proves the two-sided Peirce decomposition at that pair with its multiplication table, its two minimal left ideals and its $2+2$ split. Everything here is bought by the axis alone; the two named nilpotents are not, and the article says exactly where that border runs.</p>
+<p><strong>Question.</strong> What does one declared axis give, and what does it not give?</p>
+<p><strong>Answer.</strong> It gives the involution $S=i\vec u_{\mathrm r}$, the two projectors $\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(e_t\pm S)$, the four Peirce corners (each a complex line), the multiplication table of the corners, and the two minimal left ideals with their $2+2$ split. It does not give a named element of either mixed corner: the corners are canonical sets, their non-zero elements cost a choice.</p>
+<p><strong>Conventions.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $\vec e_k^{2}=-e_t$, $\vec e_x\vec e_y=\vec e_z$ cyclically, $i$ central, ${}^{*}=\overline{{}^{\natural}}$ and $\tau=2\,\mathrm{Sc}$, as fixed in <a href="the-biquaternion-algebra-and-its-involution-conventions-for-the-reduced-theory.html">The Biquaternion Algebra and Its Involution</a>. For two vectors $\vec a,\vec b\in\mathbb{C}^{3}$ the products are
+$$
+\vec a\vec b=-\vec a\cdot\vec b+\vec a\times\vec b,\qquad \vec b\vec a=-\vec a\cdot\vec b-\vec a\times\vec b,
+$$
+with the complex bilinear dot and cross products; hence $\vec a\vec b-\vec b\vec a=2\,\vec a\times\vec b$.</p>
+<h2 id="the-datum-and-the-involution">The Datum and the Involution</h2>
+<p><strong>Definition.</strong> A <strong>declared axis</strong> is a real unit pure element
+$$
+\vec u_{\mathrm r}\in\mathbb{B},\qquad \vec u_{\mathrm r}^{\natural}=-\vec u_{\mathrm r},\qquad \vec u_{\mathrm r}\cdot\vec u_{\mathrm r}=1,\qquad \vec u_{\mathrm r}^{2}=-e_t .
+$$
+The algebra selects none: the set of declared axes is the unit sphere modulo $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$, that is, the projective plane. The minus sign changes neither the involution below nor the pair of projectors, which is why the axis is a line and not an oriented vector.</p>
+<p><strong>Definition.</strong> The <strong>involution of the axis</strong> is
+$$
+S:=i\vec u_{\mathrm r}.
+$$</p>
+<p><strong>Theorem (the involution).</strong> $S$ is Hermitian and involutive:
+$$
+S^{*}=S,\qquad S^{2}=e_t .
+$$
+<em>Proof.</em> $S^{*}=\overline{(i\vec u_{\mathrm r})^{\natural}}=\overline{-i\vec u_{\mathrm r}}=i\vec u_{\mathrm r}=S$, since the bar conjugates $i$ and $\vec u_{\mathrm r}$ is real. The square is $S^{2}=i^{2}\vec u_{\mathrm r}^{2}=(-1)(-1)e_t=e_t$.</p>
+<p>The involution is the axis seen by the star: a real axis, sent to the central $i$, becomes a Hermitian element of square $+e_t$, and a Hermitian element of square $+e_t$ is exactly a spectral involution.</p>
+<h2 id="the-two-projectors">The Two Projectors</h2>
+<p><strong>Definition.</strong> Put
+$$
+\tilde\Pi_{\mathrm{id},++}=\tfrac12\bigl(e_t+S\bigr)=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),\qquad
+\tilde\Pi_{\mathrm{id},--}=\tfrac12\bigl(e_t-S\bigr)=\tfrac12\bigl(e_t-i\vec u_{\mathrm r}\bigr).
+$$</p>
+<p><strong>Theorem (the projector pair).</strong> $\tilde\Pi_{\mathrm{id},++}$ and $\tilde\Pi_{\mathrm{id},--}$ are Hermitian, idempotent, orthogonal and complete, each has rank one, and
+$$
+S\tilde\Pi_{\mathrm{id},++}=+\tilde\Pi_{\mathrm{id},++},\qquad
+S\tilde\Pi_{\mathrm{id},--}=-\tilde\Pi_{\mathrm{id},--},\qquad
+\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t .
+$$
+<em>Proof.</em> Hermitian: $S^{*}=S$. Idempotent: $\tfrac14(e_t\pm 2S+S^{2})=\tfrac12(e_t\pm S)$. Orthogonal: $\tfrac14(e_t-S^{2})=0$. Complete: the sum is $e_t$. The eigenvalue statements are the same computation multiplied by $S$. Rank one: the spectrum of $\tilde\Pi_{\mathrm{id},++}$ is $\{1,0\}$ because $\tilde\Pi_{\mathrm{id},++}^{2}=\tilde\Pi_{\mathrm{id},++}$ and $\tau(\tilde\Pi_{\mathrm{id},++})=1$, and a Hermitian element of trace one with square itself has that spectrum.</p>
+<p><strong>What the pair carries.</strong> The pair generates the commutative subalgebra
+$$
+\mathbb{A}_{\vec u_{\mathrm r}}:=\mathbb{C}e_t\oplus\mathbb{C}S=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--},
+$$
+of complex dimension two. This is the declared context of the section; it is characterised in <a href="the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html">The Centraliser of a Hermitian Root</a> as the centraliser of $S$, and it is isomorphic to the reduced biquaternion algebra of <a href="the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html">The Reduced Biquaternion Algebra</a>.</p>
+<h2 id="the-four-corners">The Four Corners</h2>
+<p><strong>Definition.</strong> The <strong>Peirce corners</strong> at the pair are
+$$
+A_{\varsigma\varsigma'}:=\tilde\Pi_{\mathrm{id},\varsigma\varsigma}\,\mathbb{B}\,\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'},\qquad \varsigma,\varsigma'\in\{+,-\}.
+$$</p>
+<p><strong>Theorem (the two-sided Peirce decomposition).</strong> Every $X\in\mathbb{B}$ has a unique expansion
+$$
+X=\sum_{\varsigma,\varsigma'}X_{\varsigma\varsigma'},\qquad X_{\varsigma\varsigma'}:=\tilde\Pi_{\mathrm{id},\varsigma\varsigma}X\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'}\in A_{\varsigma\varsigma'},
+$$
+and $X\in A_{\varsigma\varsigma'}$ exactly when $SX=\varsigma X$ and $XS=\varsigma'X$.
+<em>Proof.</em> Insert $e_t=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}$ on both sides of $X$ and expand; the four terms are the corners by definition, so the expansion exists, and uniqueness is the uniqueness of the same expansion. If $X=\tilde\Pi_\varsigma X\tilde\Pi_{\varsigma'}$ then $SX=\varsigma X$ and $XS=\varsigma'X$ because $S\tilde\Pi_{\mathrm{id},\varsigma\varsigma}=\varsigma\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$. Conversely the conditions $SX=\varsigma X$ and $XS=\varsigma'X$ multiply by $\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$ to give the projection identity.</p>
+<p><strong>Theorem (the diagonal corners are the lines of the idempotents).</strong> $A_{++}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ and $A_{--}=\mathbb{C}\tilde\Pi_{\mathrm{id},--}$.
+<em>Proof.</em> Let $X=X_te_t+\vec X$. By the vector products,
+$$
+SX-XS=i(\vec u_{\mathrm r}\vec X-\vec X\vec u_{\mathrm r})=2i\,\vec u_{\mathrm r}\times\vec X,
+$$
+which vanishes exactly when $\vec X$ is a complex multiple of $\vec u_{\mathrm r}$. Hence the centraliser $C(S)=\{X:SX=XS\}$ is $\mathbb{C}e_t\oplus\mathbb{C}\vec u_{\mathrm r}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$. On the other hand $SX=XS$ is the pair of conditions $\varsigma=\varsigma'$ read in the eigenvalue statement, so $C(S)=A_{++}\oplus A_{--}$. The two idempotents are non-zero elements of the two summands, so each summand is a line and the two are as displayed.</p>
+<p><strong>Theorem (the mixed corners are lines of nilpotents).</strong> Each of $A_{+-}$, $A_{-+}$ is a complex line, and every element of either is nilpotent.
+<em>Proof.</em> If $N\in A_{\varsigma\varsigma'}$ with $\varsigma\neq\varsigma'$, then
+$$
+N^{2}=\tilde\Pi_{\mathrm{id},\varsigma\varsigma}N\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'}N\tilde\Pi_{\mathrm{id},\varsigma\varsigma}
+=\tilde\Pi_{\mathrm{id},\varsigma\varsigma}N\cdot 0\cdot N\tilde\Pi_{\mathrm{id},\varsigma\varsigma}=0,
+$$
+the middle factor being $\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'}\tilde\Pi_{\mathrm{id},\varsigma\varsigma}=0$. The four corners sum to the four-dimensional $\mathbb{B}$, the two diagonal ones contribute two, so the two mixed ones contribute two together; the star exchanges them ($\tilde\Pi_{\mathrm{id},\varsigma\varsigma}N\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'}$ has star $\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'}N^{*}\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$), so they have equal dimension, each equal to one.</p>
+<p><strong>Existence at one transverse direction.</strong> Choose a real unit vector $\vec u_2$ orthogonal to $\vec u_{\mathrm r}$ and put $\vec u_3:=\vec u_{\mathrm r}\vec u_2=\vec u_{\mathrm r}\times\vec u_2$. Then $\vec u_3$ is a real unit pure element orthogonal to both, and
+$$
+\vec\Pi_{\mathrm{nil},+-}:=\tfrac12\bigl(\vec u_2+i\vec u_3\bigr),\qquad
+\vec\Pi_{\mathrm{nil},-+}:=\tfrac12\bigl(-\vec u_2+i\vec u_3\bigr)
+$$
+lie in $A_{+-}$ and $A_{-+}$ respectively, are non-zero, and satisfy $\vec\Pi_{\mathrm{nil},+-}^{*}=\vec\Pi_{\mathrm{nil},-+}$. That is the computation of <a href="the-nilpotent-pair-and-the-orientation-bit.html">The Nilpotent Pair and the Orientation Bit</a>; it shows the mixed corners are non-zero and it exhibits elements by name at the cost of the one transverse direction $\vec u_2$.</p>
+<p><strong>The multiplication table.</strong> With the units named in that display,
+$$
+\begin{array}{c|cccc}
+\cdot &amp; \tilde\Pi_{\mathrm{id},++} &amp; \vec\Pi_{\mathrm{nil},+-} &amp; \vec\Pi_{\mathrm{nil},-+} &amp; \tilde\Pi_{\mathrm{id},--}\\ \hline
+\tilde\Pi_{\mathrm{id},++} &amp; \tilde\Pi_{\mathrm{id},++} &amp; \vec\Pi_{\mathrm{nil},+-} &amp; 0 &amp; 0\\
+\vec\Pi_{\mathrm{nil},+-} &amp; 0 &amp; 0 &amp; \tilde\Pi_{\mathrm{id},++} &amp; \vec\Pi_{\mathrm{nil},+-}\\
+\vec\Pi_{\mathrm{nil},-+} &amp; \vec\Pi_{\mathrm{nil},-+} &amp; \tilde\Pi_{\mathrm{id},--} &amp; 0 &amp; 0\\
+\tilde\Pi_{\mathrm{id},--} &amp; 0 &amp; 0 &amp; \vec\Pi_{\mathrm{nil},-+} &amp; \tilde\Pi_{\mathrm{id},--}
+\end{array}
+$$
+The general rule behind the table is
+$$
+A_{\varsigma\varsigma'}A_{\tau\tau'}\subseteq\delta_{\varsigma'\tau}\,A_{\varsigma\tau'},
+$$
+which is the middle projector $S$-eigenvalue condition read in the definition.</p>
+<h2 id="the-two-minimal-left-ideals">The Two Minimal Left Ideals</h2>
+<p><strong>Definition.</strong> $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are the two left ideals of the pair.</p>
+<p><strong>Theorem (the split).</strong> $S_+=A_{++}\oplus A_{-+}$ and $S_-=A_{+-}\oplus A_{--}$; each has complex dimension two; each is minimal as a non-zero left ideal; and
+$$
+\mathbb{B}=S_+\oplus S_-
+$$
+as a direct sum of vector spaces. In the units of the table, $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ and $S_-=\mathbb{C}\{\vec\Pi_{\mathrm{nil},+-},\tilde\Pi_{\mathrm{id},--}\}$.
+<em>Proof.</em> $\mathbb{B}=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ by inserting $\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ on the right, and each term has dimension two because $\mathbb{B}\tilde\Pi_{\mathrm{id},++}=A_{++}\oplus A_{-+}$ by inserting the same sum on the left. Minimality: let $0\neq x\in S_+$; then $x=\alpha\tilde\Pi_{\mathrm{id},++}+\beta\vec\Pi_{\mathrm{nil},-+}$. Multiplying on the left by $\tilde\Pi_{\mathrm{id},++}$ gives $\tilde\Pi_{\mathrm{id},++}x=\alpha\tilde\Pi_{\mathrm{id},++}$, so if $\alpha\neq0$ then $\tilde\Pi_{\mathrm{id},++}\in\mathbb{B}x$ and $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},-+}\tilde\Pi_{\mathrm{id},++}\in\mathbb{B}x$; if $\alpha=0$ then $x=\beta\vec\Pi_{\mathrm{nil},-+}$ and $\vec\Pi_{\mathrm{nil},+-}x=\beta\tilde\Pi_{\mathrm{id},++}$ gives the same conclusion. Hence $\mathbb{B}x=S_+$ for every non-zero $x$, which is minimality. The same argument gives $S_-$.</p>
+<h2 id="what-the-axis-does-not-give">What the Axis Does Not Give</h2>
+<p><strong>The corners are canonical, their elements are not.</strong> The four spaces $A_{\varsigma\varsigma'}$ are functions of $\vec u_{\mathrm r}$ alone, and the two diagonal lines carry the canonical units $\tilde\Pi_{\mathrm{id},\pm\pm}$. The mixed lines carry no canonical unit: any non-zero element of $A_{+-}$ is $c\,\vec\Pi_{\mathrm{nil},+-}$ with $c\in\mathbb{C}^{\times}$, and the choice $c=1$ uses the transverse vector $\vec u_2$. The pair of nilpotents, and the two-rung ladder they build, therefore cost the axis together with one transverse direction and one orientation.</p>
+<p><strong>The sign is not a cost.</strong> $\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$ give the same involution, the same pair and the same four corners; the axis is a line.</p>
+<p><strong>What is not here.</strong> This article does not treat the normaliser, the states, the projection or the product over several axes. It does not require the two-dimensional carrier or the glue of the two minimal ideals; those belong to the reduced biquaternion category and are cited in <em>Further Reading</em>.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A declared axis is a real unit pure $\vec u_{\mathrm r}$; it fixes the Hermitian involution $S=i\vec u_{\mathrm r}$ with $S^{2}=e_t$.</li>
+<li>The projectors $\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(e_t\pm S)$ are Hermitian, idempotent, orthogonal, complete and of rank one; $S\tilde\Pi_{\mathrm{id},\varsigma\varsigma}=\varsigma\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$.</li>
+<li>The four corners $A_{\varsigma\varsigma'}=\tilde\Pi_{\mathrm{id},\varsigma\varsigma}\mathbb{B}\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'}$ are complex lines; the diagonal ones are the lines of the idempotents, the mixed ones are lines of nilpotents.</li>
+<li>$A_{\varsigma\varsigma'}A_{\tau\tau'}\subseteq\delta_{\varsigma'\tau}A_{\varsigma\tau'}$; $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$.</li>
+<li>The two minimal left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},\pm\pm}$ have complex dimension two and split $\mathbb{B}$ as $2+2$.</li>
+<li>The mixed lines are canonical; their non-zero elements cost one transverse direction.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec u_{\mathrm r}$</td>
+<td>the declared axis, real, unit, pure</td>
+</tr>
+<tr>
+<td>$S=i\vec u_{\mathrm r}$</td>
+<td>the involution of the axis, $S^{*}=S$, $S^{2}=e_t$</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\varsigma\varsigma}$</td>
+<td>the projectors $\tfrac12(e_t\pm S)$</td>
+</tr>
+<tr>
+<td>$A_{\varsigma\varsigma'}$</td>
+<td>the four corners $\tilde\Pi_{\mathrm{id},\varsigma\varsigma}\mathbb{B}\tilde\Pi_{\mathrm{id},\varsigma'\varsigma'}$</td>
+</tr>
+<tr>
+<td>$\vec u_2$</td>
+<td>a real unit vector orthogonal to the axis</td>
+</tr>
+<tr>
+<td>$\vec u_3=\vec u_{\mathrm r}\vec u_2$</td>
+<td>the third axis of the frame</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},\pm\mp}$</td>
+<td>the mixed units $\tfrac12(\pm\vec u_2+i\vec u_3)$</td>
+</tr>
+<tr>
+<td>$\mathbb{A}_{\vec u_{\mathrm r}}$</td>
+<td>the declared context $\mathbb{C}e_t\oplus\mathbb{C}S$</td>
+</tr>
+<tr>
+<td>$S_\pm$</td>
+<td>the minimal left ideals $\mathbb{B}\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>, the origin of the axis chain and of its three links.</li>
+<li><a href="the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html">The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation</a>, the same facts at the standard axis in the matrix display.</li>
+<li><a href="the-peirce-basis-of-the-biquaternion-algebra.html">The Peirce Basis of the Biquaternion Algebra</a>, the general Peirce basis at an arbitrary pair.</li>
+<li><a href="the-peirce-decomposition-of-the-biquaternion-algebra.html">Peirce Decompositions of the Biquaternion Algebra</a>, for the decomposition in the general setting and the ideals.</li>
+<li><a href="the-minimal-left-ideals-of-the-biquaternion-algebra.html">The Minimal Left Ideals of the Biquaternion Algebra</a>, for the two-dimensional carrier as a spinor module.</li>
+<li><a href="the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html">The Peirce Basis as a Morita Context of the Biquaternion Algebra</a>, for the glue of the two minimal ideals.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
