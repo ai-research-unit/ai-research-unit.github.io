@@ -108,7 +108,7 @@ $$
 
 ## The Algebra Chooses No Family
 
-The decomposition depends on the family and not only on $A$. For $A=M_n(\mathbb C)$ the rank-one families are the orthonormal decompositions into $n$ lines; they form the homogeneous space of real dimension $n^{2}-n$ described in [Chosen Peirce Families: Counts and Classification](chosen-peirce-families-counts-and-classification.html). At $A=M_2(\mathbb C)$ the space is $\mathbb{RP}^{2}$, and the biquaternion axis $\vec u_{\mathrm r}\mapsto\vec u_{\mathrm r}$ is exactly the choice of one such family; see [The Reduced Informational Theory on Biquaternions](the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html).
+The decomposition depends on the family and not only on $A$. For $A=M_n(\mathbb C)$ the rank-one families are the orthonormal decompositions into $n$ lines; they form the homogeneous space of real dimension $n^{2}-n$ described in [Chosen Peirce Families: Counts and Classification](chosen-peirce-families-counts-and-classification.html). At $A=M_2(\mathbb C)$ the space is $\mathbb{RP}^{2}$, and the biquaternion declared axis $\vec u_{\mathrm r}$ is exactly the choice of one such family (modulo sign); see [The Reduced Informational Theory on Biquaternions](the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html).
 
 ## Summary
 

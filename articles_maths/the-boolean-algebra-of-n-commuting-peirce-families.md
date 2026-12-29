@@ -27,7 +27,7 @@ in any order.
 $$
 P_kQ_l=Q_lP_k\qquad\text{for all }k,l.
 $$
-For $n$ families $\{P^{(j)}_{\varepsilon}\}$, $\varepsilon\in\{0,1\}$, the family is **jointly commuting** when all projections from different families commute.
+For $n$ binary families $\{P^{(j)}_{0},P^{(j)}_{1}\}$, the family is **jointly commuting** when all projections from different families commute. The binary indexing is the instance of two-atom families (the declared axes); a general family $\{P^{(j)}_1,\dots,P^{(j)}_{m_j}\}$ gives the same proofs with $\varepsilon_j\in\{1,\dots,m_j\}$ and at most $\prod_jm_j$ atoms.
 
 **Definition.** For $n$ jointly commuting binary families put
 $$
@@ -67,7 +67,7 @@ and the map $S\mapsto Q_S$ satisfies
 $$
 Q_SQ_T=Q_{S\cap T},\qquad Q_S+Q_{E\setminus S}=1,\qquad Q_S^{2}=Q_S.
 $$
-There are $2^m$ such sums. Thus $\mathcal B$ is the Boolean algebra of subsets of the $m$ atoms, and the record of the commuting families is a classical probability space on $E$.
+There are $2^m$ such sums, with $Q_{\varnothing}=0$ and $Q_E=1$. Thus the projections of $\mathcal B$ form the Boolean algebra of subsets of the $m$ atoms, and the record of the commuting families is a classical probability space on $E$.
 
 **The diagonal subalgebra versus the Boolean algebra.** The Boolean algebra $\mathcal B=\operatorname{span}\{R_\varepsilon\}$ is the algebra of the *record*. The reduced layer of the joint family is larger when the corners are not one-dimensional:
 $$

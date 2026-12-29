@@ -10,7 +10,7 @@ The algebra carries no canonical Peirce family, but it does carry a transitive g
 $$
 \mathcal F(r_1,\dots,r_m)\cong U(n)\big/\big(U(r_1)\times\cdots\times U(r_m)\big),
 $$
-of real dimension $n^{2}-\sum_kr_k^{2}$. The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant. For a direct sum $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ a family is a blockwise family, the parameter space is the product over the blocks, and its real dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$. The rank-one families are the maximal abelian $*$-subalgebras. In the simple case their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$; at $n=2$ it is $\mathbb{RP}^{2}$.
+of real dimension $n^{2}-\sum_kr_k^{2}$. The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant. For a direct sum $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ a family is a blockwise family, the parameter space is the product over the blocks, and its real dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$. The rank-one families correspond to the maximal abelian $*$-subalgebras. In the simple case their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$; at $n=2$ it is $\mathbb{RP}^{2}$.
 
 ## The Simple Matrix Case
 
@@ -67,8 +67,8 @@ A short table:
 | $n$ | rank-one family $U(n)/(T^n\rtimes S_n)$ | real dimension $n^2-n$ |
 |---|---|---|
 | $2$ | $\mathbb{RP}^{2}$ | $2$ |
-| $3$ | $6$ | $6$ |
-| $4$ | $12$ | $12$ |
+| $3$ | $\mathcal M_3$ | $6$ |
+| $4$ | $\mathcal M_4$ | $12$ |
 
 **The case $n=2$.** $U(2)/(T^2\rtimes S_2)$ is the space of unordered pairs of orthogonal lines in $\mathbb C^2$. A line $L$ determines its orthogonal complement $L^\perp$; the pair is $\{L,L^\perp\}$, so the line and its complement give the same pair. In the Bloch-sphere picture the rank-one projections are $\tfrac12(1+\vec n\cdot\vec\sigma)$ with $\vec n\in S^2$; the complement is $-\vec n$, and the unordered pair is the class of $\vec n$ modulo sign. Thus
 $$
@@ -105,12 +105,12 @@ Two labelled families are $U(A)$-conjugate if and only if they have the same ran
 
 *Proof.* The unitary group of $A$ is $\prod_iU(n_i)$ acting blockwise. In each block the simple-case theorem classifies the block family by its ranks $r_{k,i}$; the choices in different blocks are independent, and the family $P_k=\sum_iP_{k,i}$ is assembled from them. ∎
 
-**The rank-one-in-each-block case.** If $r_{k,i}\in\{0,1\}$ for all $k,i$, then the family is a maximal abelian $*$-subalgebra, and
+**The rank-one-in-each-block case.** If $r_{k,i}\in\{0,1\}$ for all $k,i$, then $D_P$ is a maximal abelian $*$-subalgebra, and
 $$
 D_P\cong\mathbb C^{\sum_i n_i},\qquad
 \dim_{\mathbb R}\mathcal F=\sum_i(n_i^{2}-n_i).
 $$
-The space is the product over blocks of the spaces $\mathcal M_{n_i}$. The algebra has a maximal family of this kind as soon as a maximal family of rank-one projections is chosen in each block.
+For a fixed rank matrix the labelled space is the product over blocks of the block spaces, of real dimension $\sum_i(n_i^{2}-n_i)$; the unlabelled space is a finite quotient of it. The algebra has a maximal family of this kind as soon as a maximal family of rank-one projections is chosen in each block.
 
 **A rank-one block family is still one family.** A family may have a member $P_k$ with rank one in several blocks at once; the rank matrix records this, and the blockwise classification counts the independent choices in the blocks. For example $A=\mathbb C\oplus\mathbb C$ ($n_1=n_2=1$) has only the trivial family $P_1=1$ with rank matrix $(1,1)$; the algebra is commutative and its reduced layer is itself.
 
@@ -131,7 +131,7 @@ At the biquaternion algebra $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\c
 
 - For $A=M_n(\mathbb C)$ a labelled complete family of ranks $(r_1,\dots,r_m)$ is the homogeneous space $U(n)/(U(r_1)\times\cdots\times U(r_m))$, of real dimension $n^{2}-\sum_kr_k^{2}$.
 - The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant.
-- The rank-one families are the maximal abelian $*$-subalgebras; their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$.
+- The rank-one families correspond to the maximal abelian $*$-subalgebras; their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$.
 - At $n=2$ this space is $\mathbb{RP}^{2}$; it is the biquaternion axis family.
 - For $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ the classification is blockwise, the parameter space is the product of the block spaces, and the dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$.
 - The rank matrix is the invariant; a maximal abelian family in each block has dimension $\sum_i(n_i^{2}-n_i)$.

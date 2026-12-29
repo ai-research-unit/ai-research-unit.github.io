@@ -8,7 +8,7 @@ This article states these three general facts, with the rank-one criterion for t
 
 **Question.** What is the product structure of the off-diagonal corners, what is the centraliser of a projection, and what exactly is the labelling datum of a chosen Peirce family?
 
-**Answer.** For $k\ne l$ every $x\in P_kAP_l$ satisfies $x^{2}=0$, and $P_kAP_l\cdot P_lAP_k\subseteq P_kAP_k$. A diagonal corner $P_kAP_k\cong M_{r_k}(\mathbb C)$ contains a nonzero square-zero element if and only if $r_k\ge2$; a nonzero Hermitian element is never square-zero. The centraliser of a projection $P$ is $PAP\oplus(1-P)A(1-P)$, the diagonal of the two-member family $\{P,1-P\}$. The labels of a family are ordered only up to the permutations $\prod_rS_{m_r}$ of equal-rank projections; when the family has two projections of equal rank, the residual datum is exactly one bit, the exchange of the two labels, and the algebra selects neither label.
+**Answer.** For $k\ne l$ every $x\in P_kAP_l$ satisfies $x^{2}=0$, and $P_kAP_l\cdot P_lAP_k\subseteq P_kAP_k$. In $A=M_n(\mathbb C)$ a diagonal corner $P_kAP_k\cong M_{r_k}(\mathbb C)$ contains a nonzero square-zero element if and only if $r_k\ge2$; a nonzero Hermitian element is never square-zero. The centraliser of a projection $P$ is $PAP\oplus(1-P)A(1-P)$, the diagonal of the two-member family $\{P,1-P\}$. The labels of a family are ordered only up to the permutations $\prod_rS_{m_r}$ of equal-rank projections; when the family has two projections of equal rank, the residual datum is exactly one bit, the exchange of the two labels, and the algebra selects neither label.
 
 ## The Off-Diagonal Corners Are Square-Zero
 
@@ -18,7 +18,7 @@ Let $P_1,\dots,P_m$ be a chosen complete orthogonal family in a finite-dimension
 1. every $x\in A_{kl}$ satisfies $x^{2}=0$;
 2. $x^{*}\in A_{lk}$ and $x^{*}x\in A_{ll}$, $xx^{*}\in A_{kk}$;
 3. $A_{kl}A_{lk}\subseteq A_{kk}$ and $A_{lk}A_{kl}\subseteq A_{ll}$;
-4. $A_{kl}A_{lm}\subseteq A_{km}$; the product is zero when $l\ne m$ by the Peirce rule.
+4. $A_{kl}A_{mn}\subseteq\delta_{lm}A_{kn}$; in particular $A_{kl}A_{lm}\subseteq A_{km}$ and $A_{kl}A_{mn}=0$ for $m\ne l$.
 
 *Proof.* Write $x=P_kaP_l$ and $y=P_kbP_l$. Then
 $$
@@ -34,11 +34,11 @@ and symmetrically $zx\in A_{ll}$. The rule (4) is the Peirce multiplication rule
 
 *Proof.* $x^{2}=xx^{*}$, and $\tau(xx^{*})>0$ for $x\ne0$ because the canonical positive trace is faithful; but $\tau(x^{2})=0$. Hence $x=0$. ∎
 
-**Corollary (where nonzero square-zero elements live).** If every projection is rank one, then $A_{kk}=\mathbb C P_k$ contains no nonzero square-zero element, and $K_P=\bigoplus_{k\ne l}A_{kl}$ is exactly the set of elements whose image under $D_P$ is zero; a nonzero square-zero element of $A$ therefore lies entirely off the diagonal, that is, $x=\sum_{k\ne l}x_{kl}$, and conversely each $x\in A_{kl}$, $k\ne l$, is such an element.
+**Corollary (where nonzero square-zero elements live).** Let $A=M_n(\mathbb C)$ and suppose every projection is rank one. Then $A_{kk}=\mathbb C P_k$ contains no nonzero square-zero element, and $K_P=\bigoplus_{k\ne l}A_{kl}$ is exactly the set of elements whose image under $E_P$ is zero; a nonzero square-zero element of $A$ therefore lies entirely off the diagonal, that is, $x=\sum_{k\ne l}x_{kl}$, and conversely each $x\in A_{kl}$, $k\ne l$, is such an element.
 
 *Proof.* In the rank-one case $P_kAP_k\cong\mathbb C$ is a field, so $y^{2}=0$ forces $y=0$ there. The inclusion $K_P\subseteq\ker E_P$ is the kernel statement of [The Diagonal Projection as a Conditional Expectation](the-diagonal-projection-as-a-conditional-expectation.html), and both sides have the same dimension, so they coincide. Each corner element with $k\ne l$ is square-zero by the theorem. ∎
 
-**Remark (a diagonal corner can contain square-zero elements).** If $r_k=\operatorname{rank}P_k\ge2$, then $P_kAP_k\cong M_{r_k}(\mathbb C)$ contains nonzero square-zero matrices (for $r_k=2$, the matrix unit $E_{12}$ has square zero). Thus the statement "the diagonal is semisimple" fails whenever a projection has rank at least two: the diagonal corner is a full matrix algebra with its own nilpotents. The rank-one condition is what makes the diagonal a commutative algebra and the off-diagonal the only source of square-zero elements.
+**Remark (a diagonal corner can contain square-zero elements).** If $r_k=\operatorname{rank}P_k\ge2$, then $P_kAP_k\cong M_{r_k}(\mathbb C)$ contains nonzero square-zero matrices (for $r_k=2$, the matrix unit $E_{12}$ has square zero). Thus when a projection has rank at least two the diagonal corner is a full matrix algebra with its own nilpotents, and the diagonal is not commutative. The rank-one condition is what makes the diagonal commutative and the off-diagonal the only source of square-zero elements.
 
 **Remark (the off-diagonal sum is a bimodule, not an ideal).** By the theorem and article 2, $K_P=\bigoplus_{k\ne l}A_{kl}$ is a $D_P$-bimodule: $D_PK_P\subseteq K_P$ and $K_PD_P\subseteq K_P$. It is not a two-sided ideal in general, because $A_{kl}A_{lk}\subseteq A_{kk}\subseteq D_P$; multiplying an off-diagonal element by another returns to the diagonal.
 
@@ -66,7 +66,7 @@ using $a_{PQ}P=P(a)Q P=0$ and similarly for the other corners. Hence $aP=Pa$ if 
 
 *Proof.* The centraliser is the diagonal of $\{P,Q\}$ by the theorem; by the commutativity criterion of article 2 it is abelian exactly when $\operatorname{rank}P\le1$ and $\operatorname{rank}Q\le1$. With $n=2$ both ranks are one, so the centraliser is $\mathbb C^{2}$; for $n\ge3$ one of the two ranks is at least two, and $C(P)$ is not abelian. ∎
 
-**The spectral family and the converse of maximal abelian.** A self-adjoint element $H\in A$ with distinct eigenvalues has the spectral projections $\{P_k\}$ as its Peirce family; then $C(H)=D_P$ when the eigenvalues are distinct and $H$ is self-adjoint. In the simple case $A=M_n(\mathbb C)$ and simple spectrum, each $P_k$ has rank one, so $C(H)=D_P\cong\mathbb C^{n}$ is a maximal abelian $*$-subalgebra; this is the converse direction of the rank-one criterion of [Chosen Peirce Families: Counts and Classification](chosen-peirce-families-counts-and-classification.html), where maximal abelian $*$-subalgebras were proved to be exactly the rank-one diagonals.
+**The spectral family and the converse of maximal abelian.** A self-adjoint element $H\in A$ with distinct eigenvalues has the spectral projections $\{P_k\}$ as its Peirce family; then $C(H)=D_P$. In the simple case $A=M_n(\mathbb C)$ and simple spectrum, each $P_k$ has rank one, so $C(H)=D_P\cong\mathbb C^{n}$ is a maximal abelian $*$-subalgebra; this is the converse direction of the rank-one criterion of [Chosen Peirce Families: Counts and Classification](chosen-peirce-families-counts-and-classification.html), where maximal abelian $*$-subalgebras were proved to be exactly the rank-one diagonals.
 
 ## The Labelling Datum
 
@@ -84,7 +84,7 @@ and the exchange is implemented by a unitary of the normaliser (the permutation 
 
 ## The Calculus of the Diagonal: A Scope Remark
 
-The diagonal $D_P=\bigoplus_kP_kAP_k$ carries its own functional calculus: an element $d\in D_P$ is a tuple of blocks $d_k\in M_{r_k}(\mathbb C)$, a function acts blockwise, and for the rank-one case $D_P\cong\mathbb C^{m}$ a function is a function on the $m$ atoms, evaluated by $f(d)=\sum_kf(d_k)P_k$. The diagonal has no commutator of distinct atoms and, in the rank-one case, no nilpotent and no dual-number calculus: the two-idempotent and dual-number calculus of the biquaternion section belongs to the duo-complex carrier of that instance and not to this general layer. The general diagonal supplies the algebra of functions on the chosen atoms and nothing else; see [The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra](the-reduced-layer-a-chosen-peirce-family-in-a-finite-dimensional-c-star-algebra.html).
+The diagonal $D_P=\bigoplus_kP_kAP_k$ carries its own functional calculus: an element $d\in D_P$ is a tuple of corner blocks $d_k\in P_kAP_k$ (in the simple case $d_k\in M_{r_k}(\mathbb C)$), a function acts by the functional calculus in each corner, and for the rank-one case $D_P\cong\mathbb C^{m}$ a function is a function on the $m$ atoms, evaluated by $f(d)=\sum_kf(d_k)P_k$. The diagonal has no commutator of distinct atoms and, in the rank-one case, no nilpotent and no dual-number calculus: the two-idempotent and dual-number calculus of the biquaternion section belongs to the duo-complex carrier of that instance and not to this general layer. The general diagonal supplies the algebra of functions on the chosen atoms and nothing else; see [The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra](the-reduced-layer-a-chosen-peirce-family-in-a-finite-dimensional-c-star-algebra.html).
 
 ## What This Article Does Not Claim
 
@@ -97,8 +97,8 @@ The diagonal $D_P=\bigoplus_kP_kAP_k$ carries its own functional calculus: an el
 
 - For $k\ne l$ every element of the off-diagonal corner $A_{kl}$ is square-zero ($x^{2}=0$), with $x^{*}\in A_{lk}$ and $A_{kl}A_{lk}\subseteq A_{kk}$.
 - A diagonal corner $P_kAP_k$ contains a nonzero square-zero element exactly when $\operatorname{rank}P_k\ge2$; no nonzero Hermitian element is square-zero.
-- In the rank-one case the off-diagonal sum $K_P$ is exactly the kernel of the diagonal projection, and the only square-zero elements are the corner elements $k\ne l$.
-- The centraliser of a projection is $C(P)=PAP\oplus(1-P)A(1-P)$, the diagonal of the two-member family; it is abelian exactly when both ranks are one ($n=2$).
+- In the rank-one case of $A=M_n(\mathbb C)$ the off-diagonal sum $K_P$ is exactly the kernel of the diagonal projection; every square-zero element lies entirely off the diagonal and every corner element $k\ne l$ is square-zero.
+- The centraliser of a projection is $C(P)=PAP\oplus(1-P)A(1-P)$, the diagonal of the two-member family; it is abelian exactly when both diagonal corners are commutative, which in $A=M_n(\mathbb C)$ is $n=2$.
 - A self-adjoint element with distinct eigenvalues has the spectral family as its Peirce family and the diagonal as its centraliser, the converse of the maximal-abelian criterion.
 - The labelling datum is the permutation $\prod_rS_{m_r}$ of equal-rank projections; at two equal-rank projections it is one bit (the exchange), which the algebra does not select.
 - The diagonal carries the blockwise (atomwise) functional calculus only; the dual-number calculus is instance-specific.
