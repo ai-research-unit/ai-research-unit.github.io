@@ -127,3 +127,5 @@
 <a href="../articles_physics/the-bell-inequality-for-continuous-variables-in-biquaternionic-form.html">The Bell Inequality for Continuous Variables in Biquaternionic Form</a>
 
 <a href="../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
+
+<a href="../articles_physics/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton</a>

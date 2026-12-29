@@ -602,6 +602,9 @@
 
 <a href="articles_physics_simplified/the-quantum-classical-divide-in-the-biquaternion-framework_simplified.html">The Quantum–Classical Divide in the Biquaternion Framework (simplified)</a>
 <!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
+
+<a href="articles_physics_simplified/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton (simplified)</a>
+<!-- the primitive-domain thesis and why the algebra refuses it; the declared context and its Boolean bit; the formal skeleton of Copenhagen; what the dictionary cannot do; the two readings of Copenhagen. -->
 ## Biquaternion Universe Relativity
 
 <!-- **The Lorentz group read in general and on the two sectors.** The category carries the general Lorentz transformation — the group, its generators, decompositions, representations and larger groups — and the Lorentz transformation on the material sector — the arena and its shell, the objects on the arena, the observer's frame and measurements, what the group classifies, the motion and the exercises — and on the informational sector — the action on the ball, the Wigner rotation and the comparison of the two readings. The states, the traced pairs and the entropy used by the informational reading are in *Biquaternion Universe Quantum Physics*. -->

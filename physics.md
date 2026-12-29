@@ -601,6 +601,9 @@
 <a href="articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
 <!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
 
+<a href="articles_physics/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton</a>
+<!-- the textbook Copenhagen thesis that the classical apparatus/record domain is primitive, and why the corpus refuses it (O1, O2, O21); the declared context $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$, its idempotents and state segment; the Born weight, dephasing channel and conditional update; complementarity and the normalizer as the stability condition; the five classical notions; the distinction between textbook Copenhagen and Bohr's functional doctrine; the corrected T2 judgement. -->
+
 ## Biquaternion Universe Relativity
 
 <!-- **The Lorentz group read in general and on the two sectors.** The category carries the general Lorentz transformation — the group, its generators, decompositions, representations and larger groups — and the Lorentz transformation on the material sector — the arena and its shell, the objects on the arena, the observer's frame and measurements, what the group classifies, the motion and the exercises — and on the informational sector — the Wigner rotation and the comparison of the two readings. The action on the Bloch ball is in *Biquaternion Universe Quantum Physics*; the states, the traced pairs and the entropy used by the informational reading are in *Biquaternion Universe Quantum Physics*. -->
