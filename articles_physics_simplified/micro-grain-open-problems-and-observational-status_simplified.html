@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Micro-Grain, Open Problems and Observational Status (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The theory hypothesises a Planck-scale micro-grain that is dynamical and non-countable, not a lattice; the model is observationally CDM in the dark…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="micro-grain-open-problems-and-observational-status-simplified"><strong>Micro-Grain, Open Problems and Observational Status (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/micro-grain-open-problems-and-observational-status.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The theory hypothesises a Planck-scale micro-grain that is dynamical and non-countable, not a lattice; the model is observationally $\Lambda$CDM in the dark branch and not yet tested, its only observable handle being $w_{\mathrm{eff}}=-g/3$ with $g=\Gamma/H$; its open items are the coupling setting $\Gamma$, the covariant exchange, Lorentz/continuum viability of the micro-grain, and the entropy law.</p>
+<p><strong>Symbols:</strong> $l_P$ Planck length, $c$ light speed, $a$ lattice spacing (contrast with lattice gauge theory), $SU(2)$ compact gauge group (contrast), $\Gamma=\dot N/N$, $g=\Gamma/H$, $w_{\mathrm{eff}}$ effective equation of state, $\rho_d$ dark rest-energy density, $Q^\nu$ exchange, $\Lambda$ cosmological term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-micro-grain-hypothesis-says-and-does-not-say">1. What the micro-grain hypothesis says and does not say</h3>
+<p>It says: a cell complex with minimum edge $l_P$, local size dynamical, continuum metric emergent. It does not say: a regular lattice, one cell per creation event, or a countable balance of cells against particles. One event pushes a neighbourhood, not a cell.</p>
+<h3 id="2-the-nenuphar-picture">2. The nenuphar picture</h3>
+<p>Growth at the rim, no fixed container, no final size; the effect of one event is a tension on a neighbourhood, propagating at most at $c$.</p>
+<h3 id="3-relation-to-existing-approaches">3. Relation to existing approaches</h3>
+<p>Closest to a causal-set element or a Regge simplex, not a Wilson lattice; loop gravity uses compact $SU(2)$ spectra; the corpus's own discrete lattice is not used as a counting device.</p>
+<h3 id="4-the-four-open-items">4. The four open items</h3>
+<p>(1) The coupling that sets $\Gamma$ — what makes $\varnothing\leftrightarrow P+T$ happen and fixes $\Gamma=3H$ in the dark epoch. (2) The covariant local form of $Q^\nu$ off the homogeneous background. (3) Lorentz and continuum viability of the micro-grain. (4) Entropy: volume-law micro-cells against the area-law Bekenstein–Hawking law.</p>
+<h3 id="5-observational-status">5. Observational status</h3>
+<p>Compatible: the dark branch is observationally $\Lambda$CDM, not excluded and not distinguished by SNe, BAO or CMB; the baryon branch would be phantom and is rejected. No new prediction yet: "compatible" means "not ruled out". The only handle: $w_{\mathrm{eff}}=-g/3$, so a bound $|w+1|\lesssim0.05$ is $|g-3|\lesssim0.15$ — the model is falsified by $w$ far from $-1$, i.e. it prefers the null result. It does not use energy conditions as a criterion; no new operator; no global zero.</p>
+<h3 id="6-future-contraction">6. Future contraction</h3>
+<p>If the creation rate declines to $g&lt;1$, the effective stress stops accelerating and, with $\rho_m$ diluting as $a^{-3}$, expansion can turn around; secondary, an extra assumption.</p>
+<h3 id="7-what-the-model-is-in-one-table">7. What the model is, in one table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>issue</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tension source</td>
+<td>classical stress with $p_T&lt;0$, $\rho_T\ge0$; no new operator</td>
+</tr>
+<tr>
+<td>creation pressure</td>
+<td>$p_c=-(\rho+p)\Gamma/(3H)$, $\Gamma=\dot N/N=\dot n/n+3H$; zero at $\Gamma=0$</td>
+</tr>
+<tr>
+<td>fixed point</td>
+<td>$n\propto a^{\Gamma/H-3}$; constant $\rho_d$ only at $\Gamma=3H$ throughout</td>
+</tr>
+<tr>
+<td>$\Lambda$ identification</td>
+<td>$\rho_\Lambda\leftrightarrow-p_c$; dark branch $\Gamma=3H$; baryon $\Gamma\simeq6.6H$, phantom, rejected</td>
+</tr>
+<tr>
+<td>combined sector</td>
+<td>$T^{\mathrm{eff}}_{\mu\nu}=-\rho_d g_{\mu\nu}$ exactly; tension alone fails all-frame positivity</td>
+</tr>
+<tr>
+<td>conservation</td>
+<td>$\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$, exchange $\pm Q^\nu$, $Q^\nu=\Gamma(\rho+p)u^\nu$</td>
+</tr>
+<tr>
+<td>Friedmann</td>
+<td>imported, not derived</td>
+</tr>
+<tr>
+<td>Lorentz / continuum</td>
+<td>not shown</td>
+</tr>
+<tr>
+<td>entropy</td>
+<td>volume law vs area law unresolved</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="8-what-is-not-claimed">8. What is not claimed</h3>
+<p>Not a corpus result; not derived from $\mathbb B$; no new prediction; no micro-grain construction; $\Lambda$ identified rather than derived; the baryon branch rejected; the fixed point not attractive; energy conditions not used as a criterion.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The theory hypothesises a Planck-scale micro-grain that is dynamical and non-countable, not a lattice, and the model is observationally $\Lambda$CDM with four named open items.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The corpus, experiment and existing-physics compatibility list, the derivation references, and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

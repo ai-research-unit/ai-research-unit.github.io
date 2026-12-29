@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Dynamic Theory: Creation Pressure and Growth (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. This subcategory is an additional, speculative theory independent of the core Biquaternion Universe theory: particle creation injects a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-dynamic-theory-creation-pressure-and-growth-simplified"><strong>Biquaternion Universe Dynamic Theory: Creation Pressure and Growth (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> This subcategory is an additional, speculative theory independent of the core Biquaternion Universe theory: particle creation injects a negative-pressure tension, the coarse-grained creation stress is the standard Prigogine / Lima–Calvão–Waga creation pressure, and $\Lambda$ is identified with it, with the dark branch observationally $\Lambda$CDM.</p>
+<p><strong>Symbols:</strong> $n$ physical number density, $N\propto na^3$, $\Gamma=\dot N/N=\dot n/n+3H$, $p_c$ creation pressure, $\rho_d$ dark rest-energy density, $p_T,\rho_T$ tension pressure and density, $W_T=-E_P$ signed tension-sector contribution, $W_{\mathrm{exp}}=-p_TdV=+E_P$, $Q^\nu$ exchange, $g=\Gamma/H$, $\Lambda=8\pi\rho_d$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-subcategory-is-not-the-core">1. The subcategory is not the core</h3>
+<p>The core theory is the algebra, the frame route and the gravity and field structure the corpus derives or imports from it. This subcategory is not a chapter of that core and is not required by it; the name carries <em>Biquaternion Universe</em> because it sits in that corpus and imports the FLRW carrier, the Noether conservation identity and the one fermionic Fock mode. The two hypotheses are not consequences of $\mathbb B$, and the four articles can be read without the algebra. The independence statement is the opening of the first article.</p>
+<h3 id="2-two-hypotheses">2. Two hypotheses</h3>
+<p>Under the theory we hypothesise that spacetime is a cell complex with minimum edge $l_P$, its local size dynamical, its continuum metric emergent, and <strong>no particle–cell count</strong> — no pairing of cells against particles; and that a creation event is $\varnothing\leftrightarrow P+T$, $E_P+W_T=0$ as a stress-work ledger, with $T$ a local tension ($\rho_T\ge0$, $p_T&lt;0$; pure tension $\rho_T=0$, $p_T=-\rho_d$ in the dark branch) that pushes surrounding space.</p>
+<h3 id="3-creation-pressure-and-math22">3. Creation pressure and $\Lambda$</h3>
+<p>$\dot\rho+3H(\rho+p)=\Gamma(\rho+p)$, $p_c=-(\rho+p)\Gamma/(3H)$, negative for $\Gamma&gt;0$. With $\Gamma=gH$ the fixed point is $n\propto a^{g-3}$ and $w_{\mathrm{eff}}=-g/3$, so a constant dark density is exactly $g=3$ and exactly $w=-1$; the baryon branch would need $g\simeq6.6$, that is a phantom stress, and is rejected.</p>
+<h3 id="4-the-tension-is-a-stress-not-a-density">4. The tension is a stress, not a density</h3>
+<p>$T^{\mathrm{create}}_{\mu\nu}=(\rho_T+p_T)u_\mu u_\nu+p_Tg_{\mu\nu}$; boosted $T'_{00}=\gamma^2(\rho_T+v^2p_T)$, so pure tension has $T'_{00}=-\gamma^2v^2\rho_d&lt;0$. The combined particle-plus-tension sector has $\rho+p=0$ and is vacuum-like exactly, $T^{\mathrm{eff}}_{\mu\nu}=-\rho_d g_{\mu\nu}$, positive in every frame.</p>
+<h3 id="5-what-is-kept-and-dropped">5. What is kept and dropped</h3>
+<p>Kept: local conservation $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$ with sector exchange $\pm Q^\nu$, $Q^\nu=\Gamma(\rho+p)u^\nu$ on a homogeneous background; tension as negative pressure; no global zero; no new operator. Dropped: a countable lattice, a ghost, a global zero-energy balance.</p>
+<h3 id="6-what-the-corpus-supplies-and-what-is-added">6. What the corpus supplies, and what is added</h3>
+<p>Supplies: the FLRW frame for $k=0,\pm1$; the Noether identity and the curved-frame caveat on $\partial\cdot T$; the statement that the algebra's form does not split positive from negative energy; the one fermionic Fock mode. Added: the creation stress $T^{\mathrm{create}}_{\mu\nu}$, the exchange $Q^\nu$, the dark density $\rho_d$, and $\Lambda=8\pi\rho_d$. None of these is a corpus result, and the Friedmann equation is imported rather than derived.</p>
+<h3 id="7-the-map-of-the-subcategory">7. The map of the subcategory</h3>
+<ul>
+<li><em>Creation Pressure and the Two Branches</em>: the balance, the degenerate case, the fixed point, the dark and baryon branches.</li>
+<li><em>The Creation Tension and Its Conservation</em>: the stress and its signs, the boost, the combined sector, the exchange.</li>
+<li><em>Micro-Grain, Open Problems and Observational Status</em>: the discrete picture, the discrete-gravity comparisons, the four open items, the observational ledger.</li>
+</ul>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Particle creation as a negative-pressure tension gives the standard creation pressure, identifies $\Lambda$ with it, and is observationally $\Lambda$CDM in its dark branch but not yet tested.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivations of the fixed point, the boost positivity conditions and the exchange on a homogeneous background; those are in the two technical articles.</li>
+<li>The status table, the relation to existing physics and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

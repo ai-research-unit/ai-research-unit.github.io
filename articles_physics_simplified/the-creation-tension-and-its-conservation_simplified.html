@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Creation Tension and Its Conservation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The creation tension is a stress with and; its boosted density is negative for pure tension (, ), while the combined particle-plus-tension sector…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-creation-tension-and-its-conservation-simplified"><strong>The Creation Tension and Its Conservation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-creation-tension-and-its-conservation.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The creation tension is a stress with $p_T&lt;0$ and $\rho_T\ge0$; its boosted density $\gamma^2(\rho_T+v^2p_T)$ is negative for pure tension ($\rho_T=0$, $p_T=-\rho_d$), while the combined particle-plus-tension sector has $\rho+p=0$ and is vacuum-like exactly, positive in every frame; the work ledger is $E_P+W_T=0$ with $W_{\mathrm{exp}}=+E_P$; the sector equations $\nabla_\mu T^{\mu\nu}_m=Q^\nu$, $\nabla_\mu T^{\mu\nu}_{\mathrm{create}}=-Q^\nu$ give $Q^\nu=\Gamma(\rho+p)u^\nu$ on a homogeneous background.</p>
+<p><strong>Symbols:</strong> $T^{\mathrm{create}}_{\mu\nu}$ creation stress, $\rho_T,p_T$ tension density and pressure, $u_\mu$ four-velocity, $a^\nu$ acceleration, $g_{\mu\nu}$ metric, $\rho_d$ dark rest-energy density, $W_T=-E_P$, $W_{\mathrm{exp}}=-p_TdV=+E_P$, $\Gamma$ creation rate, $Q^\nu$ exchange.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-stress-not-a-density">1. A stress, not a density</h3>
+<p>$T^{\mathrm{create}}_{\mu\nu}=(\rho_T+p_T)u_\mu u_\nu+p_Tg_{\mu\nu}$, $p_T&lt;0$, $\rho_T\ge0$; the defining property is the negative pressure. Pure tension accelerates: $\rho_T+3p_T=-3\rho_d&lt;0$ gives $\ddot a/a=+4\pi\rho_d&gt;0$, a classical fluid statement that needs no negative $\rho_T$.</p>
+<h3 id="2-the-work-signs">2. The work signs</h3>
+<p>With $p_T&lt;0$, stretching does positive work $W_{\mathrm{exp}}=-p_TdV=+E_P$ <strong>on</strong> the tension; the tension sector hands it to the particle via $Q^\nu$, so its net contribution is $W_T=-E_P$ and $E_P+W_T=0$. For pure tension $\rho_T=0$, so the work comes from the stress, not a reservoir; one event sweeps $dV=E_P/\rho_d=1/\rho_d$, the same statement as $N\propto a^3$ with $n$ constant.</p>
+<h3 id="3-all-frame-positivity">3. All-frame positivity</h3>
+<p>$T'_{00}=\gamma^2(\rho_T+v^2p_T)\ge0$ for all $v$ requires $\rho_T\ge0$ ($v=0$) <strong>and</strong> $\rho_T+p_T\ge0$ ($v\to1$). Pure tension satisfies the first and fails the second: $T'_{00}=-\gamma^2v^2\rho_d&lt;0$. "No negative $T_{00}$" holds only in the rest frame or for the combined sector.</p>
+<h3 id="4-the-combined-sector">4. The combined sector</h3>
+<p>Dust $(\rho_d,0)$ plus pure tension $(0,-\rho_d)$ has $\rho=\rho_d$, $p=-\rho_d$, $\rho+p=0$, so $T^{\mathrm{eff}}_{\mu\nu}=-\rho_d g_{\mu\nu}$ and $T'_{00}=\gamma^2\rho_d(1-v^2)=\rho_d$ for every $v$: vacuum-like exactly, positive in every frame. No negative rest-energy density is posited; $\rho+p=0$ is also the degenerate case of the balance where the source vanishes for any rate.</p>
+<h3 id="5-no-new-operator">5. No new operator</h3>
+<p>The tension is a classical stress; the only quantum object is the particle ladder $a_y,a_y^\dagger$. $T$ is not an antiparticle mode. What the model avoids: a ghost, a negative-energy substance, a Dirac sea.</p>
+<h3 id="6-the-exchange-on-a-homogeneous-background">6. The exchange on a homogeneous background</h3>
+<p>$\nabla_\mu T^{\mu\nu}_m=(\dot\rho+3H(\rho+p))u^\nu+(\rho+p)a^\nu$. Setting this equal to $Q^\nu$ and matching the balance $\dot\rho+3H(\rho+p)=\Gamma(\rho+p)$ fixes $Q^\nu=\Gamma(\rho+p)u^\nu$; conversely that $Q^\nu$ reproduces the balance identically, so the creation pressure <em>is</em> the exchange term. In the dark branch $\rho+p=0$ and the exchange vanishes: the combined sector exchanges nothing with geometry, like a cosmological constant. Summing the sectors gives $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$; $Q$ is a transfer, not a source. Conservation comes from the corpus Noether identity; on a curved frame $\partial\cdot T=0$ is not the law, and the covariant form needs a connection the corpus does not derive, though the pointwise statement is valid in Riemann normal coordinates. The algebra's indefinite-form split of positive from negative energy is external to the algebra.</p>
+<h3 id="7-why-the-tension-alone-is-not-a-fluid">7. Why the tension alone is not a fluid</h3>
+<p>The tension is not a substance: it has no rest-frame density ($\rho_T=0$), is not a ladder state, and its $T'_{00}$ goes negative because a stress with $p_T&lt;0$ is a pull, which a boost converts into a negative energy density. It is the sum — the particle's rest energy plus the tension's negative pressure — that is vacuum-like and frame-independent, and that sum is what enters the Friedmann equations. The model therefore has no negative-energy particle, no ghost mode, and no filled Dirac sea; it has a classical stress whose pressure is negative and whose energy density is zero.</p>
+<h3 id="8-what-the-corpus-supplies-and-what-it-does-not">8. What the corpus supplies, and what it does not</h3>
+<p>Supplies: the Noether identity that gives conservation for a closed reversible system, the curved-frame caveat (the ordinary divergence is not the law on a curved frame; covariant conservation needs a connection the corpus does not derive), and the statement that the algebra's indefinite form does not by itself split positive from negative energy. Does not supply: the connection, the covariant form of $Q^\nu$, the coupling that generates it, and any derivation of the tension stress from $\mathbb B$. The negative-pressure sector is added, not derived.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The tension is a negative-pressure stress whose boosted density can be negative alone, while the combined sector is vacuum-like and positive in every frame; the exchange is $Q^\nu=\Gamma(\rho+p)u^\nu$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The corpus references for conservation, the curved-frame caveat and the algebra, the open covariant form of $Q^\nu$, and the further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

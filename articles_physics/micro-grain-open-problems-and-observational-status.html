@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Micro-Grain, Open Problems and Observational Status — Biquaternion Universe</title>
+  <meta name="description" content="The first hypothesis of the subcategory — that spacetime is discrete at a micro-scale — is a motivating picture, not a construction and not a corpus…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="micro-grain-open-problems-and-observational-status"><strong>Micro-Grain, Open Problems and Observational Status</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/micro-grain-open-problems-and-observational-status_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="the-micro-grain-hypothesis">The Micro-Grain Hypothesis</h2>
+<p>All equations are in the Original Planck Units, $h=c_0=G=k_B=1$.</p>
+<p>The first hypothesis of the subcategory — that spacetime is discrete at a micro-scale — is a motivating picture, not a construction and not a corpus result; the ledger at the end of this article is a ledger, not a derivation.</p>
+<p>Under the Biquaternion Universe Dynamic Theory we make the hypothesis that <strong>spacetime is discrete at a micro-scale, but not countable against particles</strong>. The carrier is a cell complex with minimum edge $l_P$; its local size is dynamical and its continuum metric is emergent. The grain is not counted against particles: there is no particle–cell number and no cell lattice.</p>
+<h2 id="what-the-discrete-picture-does-and-does-not-say">What the Discrete Picture Does and Does Not Say</h2>
+<p>It says: at the Planck scale the continuum is replaced by a grainy medium, with a smallest edge $l_P$, and the local size of the grain is a dynamical field rather than a fixed background. It does not say: that the grain is a regular lattice, that a creation event adds exactly one cell, or that the number of cells can be balanced against the number of particles. The effect of one creation event is not one cell: it is a tension which pushes a neighbourhood, as a growing leaf pushes its neighbours.</p>
+<h2 id="the-growth-picture">The Growth Picture</h2>
+<p>The image is the nenuphar: the plant grows at its rim, fed from outside, with no fixed container and no fixed final size. The micro-grain of space is discrete in the same way. The medium is grainy at short scale and its extension is distributed; there is no countable lattice and no one-to-one accounting. The rate is finite because creation is local and causal, so the push propagates at most at $c$.</p>
+<h2 id="relation-to-existing-approaches">Relation to Existing Approaches</h2>
+<ul>
+<li><strong>Lattice gauge theory</strong> takes $a\to0$; the continuum is recovered as the limit. Its lattice is fixed and countable, which is exactly what this hypothesis does not do.</li>
+<li><strong>Causal sets</strong> use local finiteness and a partial order; the grain is an element, not a cell of a fixed lattice, and the continuum is a limit of many elements. Closest in spirit to the hypothesis.</li>
+<li><strong>Loop quantum gravity</strong> uses compact $SU(2)$ spectra; area and volume are discrete spectra, but the spectrum is that of operators on a continuum, not a cell complex.</li>
+<li><strong>Regge calculus</strong> uses simplices and deficit angles; the geometry is encoded in the edge lengths, which is the sense in which the hypothesis is a cell complex with a minimum edge.</li>
+</ul>
+<p>The proposal's micro-grain is closest to a causal-set element or a Regge simplex, not a Wilson lattice. The corpus's <a href="the-discrete-lattice-and-the-thermal-circle.html">The Discrete Lattice and the Thermal Circle</a> records the lattice construction the corpus does carry; this article does not import it as a counting device.</p>
+<h2 id="the-open-items">The Open Items</h2>
+<ol>
+<li><strong>The coupling that sets $\Gamma$.</strong> The creation rate is an input in every article of the subcategory. What makes $\varnothing\leftrightarrow P+T$ happen, and what fixes $\Gamma=3H$ in the dark epoch, is not supplied. This is the first open item.</li>
+<li><strong>The covariant local form of the exchange.</strong> The sector equations are written with $Q^\nu$ and $Q^\nu=\Gamma(\rho+p)u^\nu$ on a homogeneous background; the connection and the form of $Q^\nu$ off that background are not derived. See <a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>.</li>
+<li><strong>Lorentz and continuum viability of the micro-grain.</strong> A fixed lattice breaks Lorentz invariance; the micro-grain must be emergent or causal, and whether it survives Lorentz bounds is not shown.</li>
+<li><strong>The entropy law.</strong> Independent micro-cells give volume-law entropy while the Bekenstein–Hawking law is area-law; constraints or holography would be required.</li>
+</ol>
+<h2 id="what-the-model-says">What the Model Says</h2>
+<p><strong>Micro-grain.</strong> Discrete micro-grain at edge $l_P$, no particle–cell counting.
+<strong>Creation tension.</strong> $\varnothing\leftrightarrow P+T$, $E_P+W_T=0$ as a stress-work ledger, with $T$ a pure tension ($\rho_T=0$, $p_T&lt;0$ in the dark branch); the combined dark sector is vacuum-like, $T^{\mathrm{eff}}_{\mu\nu}=-\rho_d g_{\mu\nu}$, positive in every frame.
+<strong>Creation pressure.</strong> $p_c=-(\rho+p)\Gamma/(3H)$, negative for $\Gamma=\dot N/N&gt;0$; $p_c=0$ for $\rho+p=0$ at any rate.
+<strong>Fixed point.</strong> $n\propto a^{\Gamma/H-3}$; constant $\rho_d$ only at $\Gamma=3H$ throughout the epoch.
+<strong>Dark branch.</strong> $\Gamma=3H$, $w=-1$, background $\Lambda$CDM.
+<strong>Baryon-dust branch.</strong> $\Gamma\simeq6.6H$, phantom effective stress, rejected.
+<strong>Conservation.</strong> $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$ with sector exchange $\pm Q^\nu$; no global zero.
+<strong>Operators.</strong> No new operator: the tension is a classical stress.</p>
+<h2 id="compatibility">Compatibility</h2>
+<ul>
+<li><strong>Experiment.</strong> Compatible. In the dark branch, with $\rho_d$ constant and $p_c=-\rho_d$, the background is observationally $\Lambda$CDM: not excluded, and also not distinguished by SNe, BAO or CMB. The baryon branch would be phantom-like and is rejected. Caveat: the model makes no new prediction yet, so "compatible" means "not ruled out", not "tested".</li>
+<li><strong>Existing physics.</strong> Compatible as a known phenomenological framework (Prigogine; Lima–Calvão–Waga creation pressure; creation-pressure dark-energy models), with the tension as a microphysical reading. It is not a derivation: the creation rate is an input, not predicted. The Friedmann equation is imported, and the covariant local form of the exchange is not written.</li>
+<li><strong>Corpus.</strong> Consistent, not derived. Used: the FLRW frame for $k=0,\pm1$, the curved-frame caveat on $\partial\cdot T$, the Noether conservation identity, the statement that the algebra gives no negative-energy split, and the one fermionic Fock mode. Added: the creation stress, $Q^\nu$, the dark-sector density $\rho_d$, and $\Lambda=8\pi\rho_d$. None of these is a corpus result.</li>
+</ul>
+<h2 id="where-a-falsifiable-statement-could-come-from">Where a Falsifiable Statement Could Come From</h2>
+<p>The background coincides with $\Lambda$CDM, so no background test distinguishes the model. The fixed-point analysis of <a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a> supplies the only handle it has: $w_{\mathrm{eff}}=-g/3$, so a bound $|w_{\mathrm{eff}}+1|\lesssim0.05$ converts into $|\Gamma/H-3|\lesssim0.15$ over the epoch of the bound. The model is therefore falsified not by a value of $w$ near $-1$ but by a value far from $-1$ — the precise opposite of the usual dark-energy test, where a deviation from $-1$ would be a discovery. That is a weakness: the model prefers the null result. A genuine prediction would need the coupling that sets $\Gamma$, which is open item 1; a perturbation-level statement would need the covariant exchange of open item 2, which is not written. Until both exist, the model is a reading of $\Lambda$CDM rather than a competitor to it.</p>
+<h2 id="future-contraction">Future Contraction</h2>
+<p>At the present epoch creation exceeds annihilation, so the average is expansion, with the creation pressure contributing the acceleration. If the creation rate declines below $\Gamma=3H$, the dark density decays and $w_{\mathrm{eff}}$ rises above $-1$; if it falls below $\Gamma=H$ ($g&lt;1$), the effective stress stops accelerating and, with $\rho_m$ still diluting as $a^{-3}$, the expansion can turn around, as the fixed-point analysis of <a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a> shows. This future contraction is a secondary aspect of the model, not its present claim, and it is an extra assumption: constant $\Lambda$ never turns around.</p>
+<h2 id="what-this-article-does-not-claim">What This Article Does Not Claim</h2>
+<p>It does not claim the model is a corpus result or derived from $\mathbb B$. It does not claim a new prediction. It does not claim the micro-grain construction. It does not claim $\Lambda$ is derived rather than identified. It does not claim the baryon branch is viable. It does not claim the fixed point is attracting. It does not use energy conditions as a criterion: what is kept is local conservation with exchange and a negative-pressure tension, not a negative-energy density.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth</a>, for the overview.</li>
+<li><a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>, for the thermodynamics.</li>
+<li><a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>, for the stress and the exchange.</li>
+<li><a href="introduction-to-the-biquaternion-universe.html">Introduction to the Biquaternion Universe</a>, for the core theory this subcategory is independent of.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
