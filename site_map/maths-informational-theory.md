@@ -114,6 +114,20 @@
 
 <a href="../articles_maths/finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html">The Finite-Dimensional Lifts of the Classical Asymptotic Theorems</a>
 
+#### Reduced Informational Theory
+
+<a href="../articles_maths/the-reduced-layer-a-chosen-peirce-family-in-a-finite-dimensional-c-star-algebra.html">The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra</a>
+
+<a href="../articles_maths/the-peirce-decomposition-of-a-finite-dimensional-c-star-algebra.html">The Peirce Decomposition of a Finite-Dimensional C*-Algebra</a>
+
+<a href="../articles_maths/the-diagonal-projection-as-a-conditional-expectation.html">The Diagonal Projection as a Conditional Expectation</a>
+
+<a href="../articles_maths/the-normaliser-of-a-chosen-peirce-family.html">The Normaliser of a Chosen Peirce Family</a>
+
+<a href="../articles_maths/the-boolean-algebra-of-n-commuting-peirce-families.html">The Boolean Algebra of $n$ Commuting Peirce Families</a>
+
+<a href="../articles_maths/chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>
+
 #### Instances
 
 <a href="../articles_maths/the-informational-sector-of-the-quaternions.html">The Informational Sector of the Quaternions</a>

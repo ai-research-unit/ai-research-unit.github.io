@@ -110,6 +110,7 @@ The twelve entries are grouped in three parts. The order is the order of the cha
 
 ## Further Reading
 
+- [The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra](the-reduced-layer-a-chosen-peirce-family-in-a-finite-dimensional-c-star-algebra.html), the finite-dimensional general form of this section: an arbitrary complete Peirce family, its diagonal subalgebra and its conditional expectation, with this $M_2(\mathbb C)$ axis family as the rank-one case.
 - [Informational-Material Theory on Biquaternions: The Common Setting](informational-material-theory-on-biquaternions.html), the parent lead of the three biquaternion series this section sits beside.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html), the general biquaternion informational theory whose definitions are restated here in reduced form.
 - [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), the origin of the axis chain and of the price ledger.

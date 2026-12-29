@@ -5126,6 +5126,26 @@
 <a href="articles_maths/finite-dimensional-lifts-of-the-classical-asymptotic-theorems.html">The Finite-Dimensional Lifts of the Classical Asymptotic Theorems</a>
 <!-- the overview of the finite-dimensional lifts of the classical asymptotic theorems and the pointer to the biquaternion instances. -->
 
+#### Reduced Informational Theory
+
+<a href="articles_maths/the-reduced-layer-a-chosen-peirce-family-in-a-finite-dimensional-c-star-algebra.html">The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra</a>
+<!-- lead: reduced = the diagonal subalgebra of a chosen Peirce family; the finite-dimensional general form of the reduced biquaternion series; the chain, the conventions and the instances. -->
+
+<a href="articles_maths/the-peirce-decomposition-of-a-finite-dimensional-c-star-algebra.html">The Peirce Decomposition of a Finite-Dimensional C*-Algebra</a>
+<!-- the Peirce corners $P_kAP_l$, their dimensions from the block ranks, the multiplication rule and the rank-one commutativity criterion. -->
+
+<a href="articles_maths/the-diagonal-projection-as-a-conditional-expectation.html">The Diagonal Projection as a Conditional Expectation</a>
+<!-- the diagonal projection $\sum_kP_kaP_k$: unital, idempotent, CP, trace preserving, a conditional expectation onto the diagonal; weights, deleted coherences, entropy and purity. -->
+
+<a href="articles_maths/the-normaliser-of-a-chosen-peirce-family.html">The Normaliser of a Chosen Peirce Family</a>
+<!-- the unitaries that keep the diagonal: permutation of the projections in a simple block, blockwise permutations in a direct sum, the rank-one monomial group. -->
+
+<a href="articles_maths/the-boolean-algebra-of-n-commuting-peirce-families.html">The Boolean Algebra of $n$ Commuting Peirce Families</a>
+<!-- jointly commuting families: joint atoms, the Boolean record, the joint diagonal and the composition of conditional expectations. -->
+
+<a href="articles_maths/chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>
+<!-- families as partial flag manifolds, the rank profile as invariant, the maximal abelian rank-one case, the biquaternion RP^2 instance. -->
+
 #### Instances
 
 <a href="articles_maths/the-informational-sector-of-the-quaternions.html">The Informational Sector of the Quaternions</a>
