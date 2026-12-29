@@ -8972,6 +8972,47 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/biquaternion-bit-accounting-and-the-two-error-bound.html">Biquaternion Bit Accounting and the Two-Error Bound</a>
 <!-- the shared index $D_I(4)$ and its $2$-bit reduced-slice entropy; the coordinate bits $8q$/$4q$ and the parameter $\beta=b/(b+q)$ at the biquaternion algebra; the fractions $\alpha,\beta,\gamma$ and the ternary counting entropy; the modular two-error lower bound on $\mathbb{B}$; the distinctions among coordinate bits, reduced-slice entropy and counting entropy. -->
 
+##### The Reduced Informational Theory: A Declared Axis and Its Diagonal Layer
+
+<a href="articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</a>
+<!-- lead: one declared axis, the involution it fixes, the pair of projectors, the four Peirce corners, the copy of the reduced algebra, the state and the Born weight, the diagonal projection and the normaliser; twelve entries in three parts; the layer is a subalgebra and not a quotient. -->
+
+<a href="articles_maths/the-biquaternion-algebra-and-its-involution-conventions-for-the-reduced-theory.html">The Biquaternion Algebra and Its Involution: Conventions for the Reduced Theory</a>
+<!-- the algebra, the star, the sectors, the trace, the scalar form, the determinant, the state slice and the positive cone, with the conventions of the twelve entries. -->
+
+<a href="articles_maths/the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html">The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer</a>
+<!-- $\mathbb{B}_{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^{2}+1)\cong\mathbb{C}\oplus\mathbb{C}$; its idempotents, coordinates, norm, zero divisors and forced Peirce basis. -->
+
+<a href="articles_maths/one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html">One Declared Axis: The Involution, the Projectors and the Peirce Corners</a>
+<!-- $\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$; the four corners, each a complex line; the two-sided Peirce decomposition proved. -->
+
+<a href="articles_maths/the-nilpotent-pair-and-the-orientation-bit.html">The Nilpotent Pair and the Orientation Bit</a>
+<!-- the nilpotents cost an ordered completion; the reversal exchanges the corners up to a phase; exactly one bit. -->
+
+<a href="articles_maths/the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html">The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra</a>
+<!-- $C(i\vec u_{\mathrm r})=\mathbb{A}_{\vec u_{\mathrm r}}\cong\mathbb{B}_{\mathrm{red}}$; the centraliser table; no homomorphism $\mathbb{B}\to\mathbb{B}_{\mathrm{red}}$. -->
+
+<a href="articles_maths/states-and-the-born-weight-on-a-declared-context.html">States and the Born Weight on a Declared Context</a>
+<!-- $p_\pm=\tfrac12(1\pm\vec u_{\mathrm r}\cdot\vec s)$; the state set of the copy is the segment; the weight map forgets the transverse component. -->
+
+<a href="articles_maths/the-diagonal-projection-of-a-state-dephasing-as-conditional-expectation.html">The Diagonal Projection of a State: Dephasing as Conditional Expectation</a>
+<!-- $\Xi_{\vec u_{\mathrm r}}$ is a channel, idempotent, unital, of Kraus rank two; its Bloch action; the four Peirce coordinates; complementarity as non-commutation. -->
+
+<a href="articles_maths/the-normaliser-the-unitaries-that-keep-one-axis.html">The Normaliser: The Unitaries That Keep One Axis</a>
+<!-- $U\mathbb{A}_{\vec u_{\mathrm r}}U^{*}=\mathbb{A}_{R\vec u_{\mathrm r}}$; the normaliser is a torus times one exchange; stability is commutation. -->
+
+<a href="articles_maths/the-boolean-algebra-of-n-declared-axes.html">The Boolean Algebra of $n$ Declared Axes</a>
+<!-- $\mathbb{A}_{\vec u_1}\otimes\cdots\otimes\mathbb{A}_{\vec u_n}\cong\mathbb{C}^{2^n}$; the $2^n$ atoms, the product weights and the product projection; for several axes of one algebra, generation, intersection, the rank of the weight map; the declared frame and the Dirac pairs. -->
+
+<a href="articles_maths/one-axis-in-the-two-sectors-projectors-and-null-rays.html">One Axis in the Two Sectors: The Projectors and the Null Rays</a>
+<!-- $i\tilde\Pi_{\mathrm{id},\pm\pm}$ in $\mathbb{B}_\Phi$: anti-Hermitian, $N$-null, the two future null rays; the two inertias of $N$; the switch of the sectors; what does not transfer. -->
+
+<a href="articles_maths/the-calculus-of-a-declared-context-what-the-layer-supplies-and-what-it-does-not.html">The Calculus of a Declared Context: What the Layer Supplies and What It Does Not</a>
+<!-- the inventory of the layer with its status marks, and the list of what it does not supply. -->
+
+<a href="articles_maths/examples-and-computed-tables-for-declared-contexts.html">Examples and Computed Tables for Declared Contexts</a>
+<!-- the tables at the standard axes and at the axis $\tfrac35\vec e_x+\tfrac45\vec e_z$; three worked cases; every entry recomputed by two routes. -->
+
 #### Material Theory on Biquaternions
 
 <a href="articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>

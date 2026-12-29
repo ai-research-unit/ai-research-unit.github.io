@@ -696,6 +696,34 @@
 
 <a href="../articles_maths/biquaternion-bit-accounting-and-the-two-error-bound.html">Biquaternion Bit Accounting and the Two-Error Bound</a>
 
+##### The Reduced Informational Theory: A Declared Axis and Its Diagonal Layer
+
+<a href="../articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</a>
+
+<a href="../articles_maths/the-biquaternion-algebra-and-its-involution-conventions-for-the-reduced-theory.html">The Biquaternion Algebra and Its Involution: Conventions for the Reduced Theory</a>
+
+<a href="../articles_maths/the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html">The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer</a>
+
+<a href="../articles_maths/one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html">One Declared Axis: The Involution, the Projectors and the Peirce Corners</a>
+
+<a href="../articles_maths/the-nilpotent-pair-and-the-orientation-bit.html">The Nilpotent Pair and the Orientation Bit</a>
+
+<a href="../articles_maths/the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html">The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra</a>
+
+<a href="../articles_maths/states-and-the-born-weight-on-a-declared-context.html">States and the Born Weight on a Declared Context</a>
+
+<a href="../articles_maths/the-diagonal-projection-of-a-state-dephasing-as-conditional-expectation.html">The Diagonal Projection of a State: Dephasing as Conditional Expectation</a>
+
+<a href="../articles_maths/the-normaliser-the-unitaries-that-keep-one-axis.html">The Normaliser: The Unitaries That Keep One Axis</a>
+
+<a href="../articles_maths/the-boolean-algebra-of-n-declared-axes.html">The Boolean Algebra of $n$ Declared Axes</a>
+
+<a href="../articles_maths/one-axis-in-the-two-sectors-projectors-and-null-rays.html">One Axis in the Two Sectors: The Projectors and the Null Rays</a>
+
+<a href="../articles_maths/the-calculus-of-a-declared-context-what-the-layer-supplies-and-what-it-does-not.html">The Calculus of a Declared Context: What the Layer Supplies and What It Does Not</a>
+
+<a href="../articles_maths/examples-and-computed-tables-for-declared-contexts.html">Examples and Computed Tables for Declared Contexts</a>
+
 #### Material Theory on Biquaternions
 
 <a href="../articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>
