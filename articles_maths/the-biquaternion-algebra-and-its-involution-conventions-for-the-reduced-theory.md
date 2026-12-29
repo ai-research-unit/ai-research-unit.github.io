@@ -40,7 +40,7 @@ $$
 $$
 *Proof.* Expand $(\tilde Q-Q_te_t)^{2}=\vec Q^{2}=-B^{2}e_t$. The two sides give the display.
 
-**The two strata.** The quantity $B^{2}$ is the discriminant of the quadratic relation. An element is **radial** when $B^{2}\neq0$ and **non-radial** when $B^{2}=0$; the non-radial set is the zero divisor cone of the algebra, that is, the set of the elements whose product with some non-zero element vanishes.
+**The two strata.** The quantity $B^{2}$ is the discriminant of the quadratic relation. An element is **radial** when $B^{2}\neq0$ and **non-radial** when $B^{2}=0$; the non-radial set is the cone $B^{2}=0$ of the algebra. It is not the zero divisor locus: the zero divisors are the elements with $\det\tilde Q=0$, a different set, as the Remark below records.
 
 ## The Star
 
@@ -103,7 +103,7 @@ $$
 $$
 \tilde Q\cdot\bigl(Q_te_t-\vec Q\bigr)=(\det\tilde Q)\,e_t .
 $$
-Hence $\tilde Q$ is invertible exactly when $\det\tilde Q\neq0$, with $\tilde Q^{-1}=(Q_te_t-\vec Q)/\det\tilde Q$. In particular every radial element is invertible, and every pure non-radial element ($Q_t=0$, $\vec Q\neq0$) is a non-zero zero divisor.
+Hence $\tilde Q$ is invertible exactly when $\det\tilde Q\neq0$, with $\tilde Q^{-1}=(Q_te_t-\vec Q)/\det\tilde Q$. In particular every pure non-radial element ($Q_t=0$, $\vec Q\neq0$) is a non-zero zero divisor.
 *Proof.* The product is $Q_t^{2}e_t-\vec Q^{2}=(Q_t^{2}+B^{2})e_t$, by the vector square. If $\det\tilde Q\neq0$ this is the inverse. If $\tilde Q$ is pure and non-radial, then $Q_t=0$, $\vec Q\neq0$ and $\vec Q^{2}=-B^{2}e_t=0$; then $(0-\vec Q)(\vec Q)=-\vec Q^{2}=0$, both factors being non-zero.
 
 **Remark (what vanishes on the non-radial cone).** On the non-radial cone $B^{2}=0$ the **vector part** $\vec Q$ is a zero divisor, since $\vec Q^{2}=0$; the element $\tilde Q$ itself is a zero divisor exactly when $\det\tilde Q=Q_t^{2}+B^{2}=0$. The two loci are therefore different, and the section uses them for different purposes: the non-radial cone for the centraliser and the idempotents, the vanishing of the determinant for the state cone. On the Hermitian slice $Q_t=q_t$ is real and $B^{2}=-\lvert\vec v\rvert^{2}$, so $\det\tilde H=q_t^{2}-\lvert\vec v\rvert^{2}$, the product of the two eigenvalues; the locus of singular Hermitian elements is the light cone $q_t^{2}=\lvert\vec v\rvert^{2}$ of [The Centraliser of a Hermitian Root](the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html).
@@ -144,7 +144,7 @@ The article does not define a channel, an entropy, a tensor product or a normali
 - $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is the complex four-dimensional algebra with basis $e_t,\vec e_x,\vec e_y,\vec e_z$ and a central $i$.
 - Every element satisfies $\tilde Q^{2}-2Q_t\tilde Q+(Q_t^{2}+B^{2})e_t=0$ with $B^{2}=\vec Q\cdot\vec Q$; the sign of $B^{2}$ in the sense of vanishing is the radial–non-radial split.
 - The star ${}^{*}=\overline{{}^{\natural}}$ is a conjugate-linear anti-involution; its fixed space $\mathbb{B}_\Psi$ is the Hermitian slice and its anti-fixed space is $\mathbb{B}_\Phi=i\mathbb{B}_\Psi$.
-- The trace is $\tau=2\,\mathrm{Sc}$, cyclic and real on $\mathbb{B}_\Psi$; the determinant is $\tfrac12\tau(\tilde Q^{2})$.
+- The trace is $\tau=2\,\mathrm{Sc}$, cyclic and real on $\mathbb{B}_\Psi$; the determinant is $\tfrac12\bigl(\tau(\tilde Q)^{2}-\tau(\tilde Q^{2})\bigr)$.
 - The states are $\tfrac12(e_t+i\vec s)$ with $|\vec s|\le1$; the pure ones have $|\vec s|=1$.
 
 ## Summary of Notation
@@ -159,7 +159,7 @@ The article does not define a channel, an entropy, a tensor product or a normali
 | ${}^{*}=\overline{{}^{\natural}}$ | the star |
 | $\mathbb{B}_\Psi,\mathbb{B}_\Phi$ | the informational and the material sector |
 | $\mathrm{Sc},\tau=2\,\mathrm{Sc}$ | the scalar functional and the trace |
-| $\det\tilde Q=\tfrac12\tau(\tilde Q^{2})$ | the determinant |
+| $\det\tilde Q=\tfrac12\bigl(\tau(\tilde Q)^{2}-\tau(\tilde Q^{2})\bigr)$ | the determinant |
 | $\tilde\rho=\tfrac12(e_t+i\vec s)$ | a state; $\vec s$ the Bloch vector |
 
 ## Further Reading

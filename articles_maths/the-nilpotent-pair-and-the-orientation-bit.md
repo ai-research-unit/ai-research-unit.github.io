@@ -20,7 +20,7 @@ $$
 \vec\Pi_{\mathrm{nil},-+}:=\tfrac12\bigl(-\vec u_2+i\vec u_3\bigr).
 $$
 
-**The completion and one transverse vector.** A completion is determined by the single unit vector $\vec u_2$ in the plane orthogonal to $\vec u_{\mathrm r}$, through $\vec u_3=\vec u_{\mathrm r}\vec u_2$; the two relations $\vec u_2\vec u_3=\vec u_{\mathrm r}$ and $\vec u_3\vec u_2=-\vec u_{\mathrm r}$ are the two orientations of the same unordered pair, and the second is the reversal. The completions of one axis are therefore a circle.
+**The completion and one transverse vector.** A completion is determined by the single unit vector $\vec u_2$ in the plane orthogonal to $\vec u_{\mathrm r}$, through $\vec u_3=\vec u_{\mathrm r}\vec u_2$; the two relations $\vec u_2\vec u_3=\vec u_{\mathrm r}$ and $\vec u_3\vec u_2=-\vec u_{\mathrm r}$ are the two orientations of the same unordered pair, and the second is the reversal. The completions of the oriented axis are therefore a circle; the axis is a line and does not fix the sign, so over the axis line there are two such circles, one for each sign of $\vec u_{\mathrm r}$, and the reversal passes from one to the other.
 
 ## The Four Products
 
@@ -105,12 +105,12 @@ $$
 $$
 so the first unit is $-i$ times the second old unit. The second unit is its star.
 
-**Corollary (the reversal is the exchange).** The reversal exchanges the two mixed corners, up to the unit phases $\mp i$, and fixes the projectors and the declared context. It is an involution of the set of the completions of one axis: applying it twice returns the pair.
+**Corollary (the reversal is the exchange).** The reversal exchanges the two mixed corners, up to the unit phases $\mp i$, and fixes the projectors and the declared context. It is an involution of the set of the completions of the axis with both signs admitted: the reversal sends a completion of $\vec u_{\mathrm r}$ to a completion of $-\vec u_{\mathrm r}$, and applying it twice returns the pair.
 *Proof.* The display is the exchange statement; the two applications give $-i\cdot i=1$ read twice, so the reversal squared is the identity; the projectors depend on the axis only.
 
-**What the bit is.** The axis fixes the two mixed lines as sets. A point of the transverse circle names a unit in each. Two completions of the same axis therefore differ in one of two ways: by a rotation of the circle, which is a continuous phase, or by the reversal, which is one bit. Nothing else is left: the completions are the circle, the reversal sends the completion at the angle $\theta$ to the completion at $\theta+\pi/2$, and it exchanges the two labels.
+**What the bit is.** The axis fixes the two mixed lines as sets. A point of the transverse circle names a unit in each. Two completions of the same axis therefore differ in one of two ways: by a rotation of the circle, which is a continuous phase, or by the reversal, which is one bit. Nothing else is left: over the oriented axis the completions are one circle; the reversal sends the completion $(\vec u_2,\vec u_3)$ of $\vec u_{\mathrm r}$ to the completion $(\vec u_3,\vec u_2)$ of $-\vec u_{\mathrm r}$, whose first vector is $\vec u_3$, and it exchanges the two labels. The reflection $\vec u_3\mapsto-\vec u_3$ presents the same exchange with the phases $\mp1$; it differs from the reversal by the reciprocal phases $\mp i$, which is a rotation of the circle, so the exchange is one bit in either presentation.
 
-**The count.** The set of the declared axes is $\mathbb{RP}^{2}$, of real dimension two. Over each axis the completions form a circle; over each completion the two named units are determined; the only discrete datum is the exchange. The price ledger of the section is therefore:
+**The count.** The set of the declared axes is $\mathbb{RP}^{2}$, of real dimension two. Over each oriented axis the completions form a circle; over each completion the two named units are determined; the only discrete datum is the exchange between the two circles of the axis line. The price ledger of the section is therefore:
 
 | object | price |
 |---|---|

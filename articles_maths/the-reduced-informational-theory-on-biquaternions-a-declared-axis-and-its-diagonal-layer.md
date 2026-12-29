@@ -14,7 +14,7 @@ One direction, declared once inside the biquaternion algebra, cuts a commutative
 |---|---|---|
 | structural | the Peirce decomposition of $\mathbb{B}$ at an axis, its four corners and its two minimal left ideals | [One Declared Axis: The Involution, the Projectors and the Peirce Corners](one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html) |
 | algebraic | the commutative subalgebra $\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u_{\mathrm r})\cong\mathbb{B}_{\mathrm{red}}$ | [The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra](the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html) |
-| informational | the state segment, the Born weight, the projection, the normaliser | articles 6 to 9 below |
+| informational | the state segment, the Born weight, the projection, the normaliser | articles 6 to 8 below |
 
 **Scope and self-containment.** The section is closed under its own definitions. Every object a proof uses — the algebra, the star, the trace, the state condition, the four corners, the nilpotents, the centralisers, the channel form, the normaliser, the tensor product — is defined and proved here, and no entry depends on an article outside the section for its hypotheses. The outside corpus is reachable in each article's *Further Reading* for origin, for the longer treatment and for the comparison with the general theory; it is not a dependency.
 
@@ -67,7 +67,7 @@ The twelve entries are grouped in three parts. The order is the order of the cha
 | 7 | [The Diagonal Projection of a State: Dephasing as Conditional Expectation](the-diagonal-projection-of-a-state-dephasing-as-conditional-expectation.html) | $\Xi_{\vec u_{\mathrm r}}$ is a channel, idempotent, unital, of Kraus rank two; its Bloch action; the four Peirce coordinates; complementarity as non-commutation |
 | 8 | [The Normaliser: The Unitaries That Keep One Axis](the-normaliser-the-unitaries-that-keep-one-axis.html) | $U\mathbb{A}_{\vec u_{\mathrm r}}U^{*}=\mathbb{A}_{R\vec u_{\mathrm r}}$; the normaliser is a torus times one exchange; stability is commutation |
 | 9 | [The Boolean Algebra of $n$ Declared Axes](the-boolean-algebra-of-n-declared-axes.html) | $\mathbb{A}_{\vec u_{\mathrm r1}}\otimes\cdots\otimes\mathbb{A}_{\vec u_{\mathrm rn}}\cong\mathbb{C}^{2^n}$; the $2^n$ atoms, the product weights and the product projection |
-| 10 | [One Axis in the Two Sectors: Projectors and Null Rays](one-axis-in-the-two-sectors-projectors-and-null-rays.html) | $i\tilde\Pi_{\mathrm{id},\pm\pm}$ in $\mathbb{B}_\Phi$: anti-Hermitian, $N$-null, and what does not transfer |
+| 10 | [One Axis in the Two Sectors: The Projectors and the Null Rays](one-axis-in-the-two-sectors-projectors-and-null-rays.html) | $i\tilde\Pi_{\mathrm{id},\pm\pm}$ in $\mathbb{B}_\Phi$: anti-Hermitian, $N$-null, and what does not transfer |
 | 11 | [The Calculus of a Declared Context: What the Layer Supplies and What It Does Not](the-calculus-of-a-declared-context-what-the-layer-supplies-and-what-it-does-not.html) | the inventory of the layer with its status marks, and the list of what it does not supply |
 | 12 | [Examples and Computed Tables for Declared Contexts](examples-and-computed-tables-for-declared-contexts.html) | the exact tables at the axis $\tfrac35\vec e_x+\tfrac45\vec e_z$ and at the standard axes, every entry recomputed |
 

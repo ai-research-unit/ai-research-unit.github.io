@@ -28,7 +28,7 @@ with $\tilde\Pi_{\mathrm{id},\pm\pm}$ the projectors of the $j$-th axis.
 $$
 e_\epsilon^{2}=e_\epsilon,\qquad e_\epsilon e_{\epsilon'}=\delta_{\epsilon\epsilon'}e_\epsilon,\qquad \sum_{\epsilon}e_\epsilon=e_t^{\otimes n} .
 $$
-The set of the finite sums $\sum_{\epsilon\in E}e_\epsilon$ over the subsets $E\subseteq\{+,-\}^{n}$, with the product, the sum and the complement $a\mapsto e_t^{\otimes n}-a$, is a Boolean algebra with $2^n$ atoms, isomorphic to $\mathbb{C}^{2^n}$ and to the power set of the $n$-element sign list.
+The set of the finite sums $\sum_{\epsilon\in E}e_\epsilon$ over the subsets $E\subseteq\{+,-\}^{n}$, with the product, the sum and the complement $a\mapsto e_t^{\otimes n}-a$, is a Boolean algebra with $2^n$ atoms, isomorphic to the power set of $\{+,-\}^{n}$ (a set of $2^n$ elements) and to $\mathbb{C}^{2^n}$.
 *Proof.* Idempotence and orthogonality are the one-factor facts tensored: an atom is a tensor product of idempotents, so its square is itself, and two distinct atoms differ in one index, where $P_+P_-=0$. Completeness is the expansion of $\prod_j(\tilde\Pi_{\mathrm{id},++,j}+\tilde\Pi_{\mathrm{id},--,j})=e_t^{\otimes n}$. The algebra of subsets of the $2^n$ atoms is closed and is the finite Boolean algebra; the map $e_\epsilon\mapsto$ the characteristic function of the tuple is an isomorphism onto $\mathbb{C}^{2^n}$.
 
 **The diagonal Peirce part.** The $n$-fold Peirce decomposition at the $n$ pairs has $4^n$ corners, the tensor products of the four corners of each axis; the **diagonal part** is the tensor product of the diagonal corners,
@@ -90,7 +90,7 @@ $$
 
 ## The Declared Frame
 
-**Definition.** A **declared frame** is an ordered triple of axes $\vec e_1,\vec e_2,\vec e_3$ of one $\mathbb B$ with $\vec e_1\vec e_2=\vec e_3$; the third relation forces the cyclic and the anticyclic list.
+**Definition.** A **declared frame** is an ordered triple of real unit pure elements $\vec e_1,\vec e_2,\vec e_3$ of one $\mathbb B$ with $\vec e_1\vec e_2=\vec e_3$; the three axes are the lines they span. The third relation forces the cyclic and the anticyclic list and fixes the orientation, which the axis lines alone do not.
 
 **Theorem (the frame).** The frame is a complex basis of the pure space, it generates $\mathbb B$, and its involutions $S_k=i\vec e_k$ satisfy
 $$

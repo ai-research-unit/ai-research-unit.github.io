@@ -12,7 +12,7 @@ The reduced biquaternion algebra is the commutative two-generator algebra the se
 
 ## The Algebra
 
-**Definition.** The **reduced biquaternion algebra** $\mathbb{B}_{\mathrm{red}}$ is the commutative unital $\mathbb{C}$-algebra with $\mathbb{C}$-basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and multiplication fixed by
+**Definition.** The **reduced biquaternion algebra** $\mathbb{B}_{\mathrm{red}}$ is the commutative unital $\mathbb{C}$-algebra with $\mathbb{R}$-basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ and multiplication fixed by
 $$
 i^{2}=-1,\qquad \vec u_{\mathrm r}^{2}=-1,\qquad i\vec u_{\mathrm r}=\vec u_{\mathrm r}i .
 $$
@@ -74,7 +74,7 @@ The zero divisors are the two complex lines $\mathbb{C}\Pi_{\mathrm{id},++}$ and
 $$
 \langle\breve Q\rangle=Q_t^{2}-Q_r^{2},
 $$
-complex-valued and indefinite, of real signature $(2,2)$ on the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and it is **not** multiplicative. The reduced norm $\mathcal N$ is a different form, with diagonal $Q_t^{2}+Q_r^{2}$ and real signature $(4,0)$ on the real basis; it is the invertibility criterion and it is multiplicative. The difference between the two is the difference between the scalar-part diagonal and the determinant of the multiplication, and the section uses the second whenever it speaks of invertibility or of a weight.
+complex-valued and indefinite, of real signature $(2,2)$ on the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, and it is **not** multiplicative. The reduced norm $\mathcal N$ is a different form, with diagonal $Q_t^{2}+Q_r^{2}$, complex-valued like the first and of real signature $(2,2)$ on the same real basis; its definite companion $\lvert Q_t\rvert^{2}+\lvert Q_r\rvert^{2}$, the tessarine-Hermitian norm, has real signature $(4,0)$. The reduced norm is the invertibility criterion and it is multiplicative. The difference between the two is the difference between the scalar-part diagonal and the determinant of the multiplication, and the section uses the second whenever it speaks of invertibility.
 
 ## The Cone, the Order and the Plane
 
