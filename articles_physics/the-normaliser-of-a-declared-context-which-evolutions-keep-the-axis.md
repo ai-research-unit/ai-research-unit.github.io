@@ -59,3 +59,4 @@ It does not claim einselection or a pointer basis. It does not claim that any ph
 - [The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html)
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html)
 - [The Chosen Axis: One Direction, One Involution, One Bit](the-chosen-axis-one-direction-one-involution-one-bit.html)
+- [The Normaliser: The Unitaries That Keep One Axis](../articles_maths/the-normaliser-the-unitaries-that-keep-one-axis.html), the algebraic counterpart.

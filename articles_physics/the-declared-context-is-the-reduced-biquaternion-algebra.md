@@ -94,7 +94,7 @@ It does not claim that $\mathbb{B}$ is a quotient of, or maps onto, the reduced 
 | $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ | the context, the centraliser $C(\tilde H)$ |
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ | the reduced biquaternion algebra |
 | $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ | the reduced Peirce pair |
-| $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | the definite reduced sesquilinear form; the Born weight (times two) |
+| $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | the definite reduced sesquilinear form; the Born weight is twice this form |
 | $\langle\cdot,\cdot\rangle_*$ | the indefinite reduced sesquilinear form; the Krein norm restricted |
 | $\mathrm{Kr}$, $N$ | the biquaternion Krein norm $\langle\tilde Q\rangle_{\natural*}$ and quaternionic norm $\langle\tilde Q\rangle_{\natural}$ |
 | $\mathcal D_{\vec u}$ | the state segment, unit slice of the non-negative cone |
@@ -107,3 +107,4 @@ It does not claim that $\mathbb{B}$ is a quotient of, or maps onto, the reduced 
 - [The Forms of the Algebra of the Reduced Biquaternions](../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html), the four forms, the two involutions and the bridge identity.
 - [The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions](../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html).
 - [The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html), the dictionary this algebra serves.
+- [The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer](../articles_maths/the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html) and [The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra](../articles_maths/the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html), the algebraic counterparts.

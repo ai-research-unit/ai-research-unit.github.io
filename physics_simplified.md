@@ -603,7 +603,7 @@
 <a href="articles_physics_simplified/the-quantum-classical-divide-in-the-biquaternion-framework_simplified.html">The Quantum–Classical Divide in the Biquaternion Framework (simplified)</a>
 <!-- the operational criterion and its five consequences (wave phenomena and metrology among them); the criterion in the biquaternion language; the four subsets mapped to the framework; fundamental versus derived; what the framework adds and what remains open. -->
 
-### A Chosen Axis: Context, Peirce Basis and the Record Layer
+### Biquaternion Universe Reduced Quantum Physics
 
 <!-- the general theory of one chosen axis: the involution and the two projectors, the four Peirce corners, the two nilpotents, the reduced biquaternion context, the two duo-complex carriers and their Morita glue, the state segment and the Born weight, the normaliser, the dual-number case, the Boolean algebra of n chosen axes. The dictionary of the declared context is the closing article. -->
 

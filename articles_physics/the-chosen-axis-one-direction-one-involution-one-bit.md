@@ -11,7 +11,7 @@ $$
 $$
 chosen once for the reading that follows. The choice is the reader's. **A chosen axis is chosen by the reader, for one reading, and by nothing in the algebra; the laws above it name none.** The dictionary writes the same element $\vec u$; this article writes $\vec u_{\mathrm r}$, the letter of the mathematics anchor, and the two are one object.
 
-**What this article is.** The general theory of one declared datum: the chain from the axis to the Peirce basis, its three links and the price of each, the decomposition it changes, and the counts. It states the chain once; the articles that follow carry the individual algebra types and the physics. It is the opening article of the subcategory *A Chosen Axis: Context, Peirce Basis and the Record Layer*.
+**What this article is.** The general theory of one declared datum: the chain from the axis to the Peirce basis, its three links and the price of each, the decomposition it changes, and the counts. It states the chain once; the articles that follow carry the individual algebra types and the physics. It is the opening article of the subcategory *Biquaternion Universe Reduced Quantum Physics*; its algebraic counterpart is [The Reduced Informational Theory on Biquaternions](../articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html).
 
 **What this article does not do.** It does not re-derive the algebraic chain, which is [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html); it prices it. It states no Lagrangian, no action and no field equation, and it does not carry the conditional section that the physics articles on particular laws carry.
 
@@ -90,3 +90,4 @@ It does not claim that the algebra chooses an axis, that an axis is preferred, o
 - [One Axis, Two Sectors: The Measurement Axis and the Null Ray](one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html), the same datum read in the two sectors.
 - [The Duo-Complex Carrier: A Spinor Space and Its Algebra](the-duo-complex-carrier-a-spinor-space-and-its-algebra.html), the type of the two columns.
 - [The Glue of the Two Carriers: The Morita Context of a Chosen Axis](the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis.html), the algebra of the whole $2+2$.
+- [The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer](../articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html), the self-contained algebraic counterpart of this subcategory.

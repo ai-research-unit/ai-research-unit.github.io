@@ -79,7 +79,7 @@ The twelve entries are grouped in three parts. The order is the order of the cha
 
 **No claim about a preferred axis.** The algebra is null; the axis is a datum of the reading. Every statement of the section is invariant under the rotations of the unit sphere, and each carries its axis.
 
-**No second algebra.** The section does not develop the duo-complex carrier of the corners, the Morita context of the pair or the analysis of $\mathbb{B}_{\mathrm{red}}$. Those belong to the reduced biquaternion category and are cited, not restated.
+**No second algebra.** The section does not develop the duo-complex carrier of the corners, the Morita context of the pair or the analysis of $\mathbb{B}_{\mathrm{red}}$. The first two are [The Duo-Complex Carrier: A Spinor Space and Its Algebra](../articles_physics/the-duo-complex-carrier-a-spinor-space-and-its-algebra.html) and [The Glue of the Two Carriers: The Morita Context of a Chosen Axis](../articles_physics/the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis.html) in the physics subcategory [Biquaternion Universe Reduced Quantum Physics](../physics.html#biquaternion-universe-reduced-quantum-physics); the third belongs to the category [Reduced Biquaternions](../maths.html#reduced-biquaternions). All are cited, not restated.
 
 ## Summary
 
@@ -116,3 +116,4 @@ The twelve entries are grouped in three parts. The order is the order of the cha
 - [The Centraliser in the Biquaternion Algebra](the-centraliser-in-the-biquaternion-algebra.html), the general centraliser table proved for an arbitrary element.
 - [The Peirce Basis of the Reduced Biquaternion Algebra](the-peirce-basis-of-the-reduced-biquaternion-algebra.html), the reduced Peirce basis in its own category.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html), the channel theory in which the diagonal projection is one example among others.
+- [The Chosen Axis: One Direction, One Involution, One Bit](../articles_physics/the-chosen-axis-one-direction-one-involution-one-bit.html), the opening article of the physics subcategory *Biquaternion Universe Reduced Quantum Physics*.

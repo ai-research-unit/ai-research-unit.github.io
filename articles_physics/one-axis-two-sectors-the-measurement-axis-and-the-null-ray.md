@@ -59,3 +59,4 @@ It does not claim an algebra isomorphism between a measurement algebra and a nul
 - [The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis](the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html)
 - [The Chosen Axis: One Direction, One Involution, One Bit](the-chosen-axis-one-direction-one-involution-one-bit.html)
 - [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra.html)
+- [One Axis in the Two Sectors: The Projectors and the Null Rays](../articles_maths/one-axis-in-the-two-sectors-projectors-and-null-rays.html), the algebraic counterpart.

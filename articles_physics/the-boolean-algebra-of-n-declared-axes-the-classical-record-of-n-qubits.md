@@ -35,7 +35,7 @@ The state's diagonal coordinates in the $n$-fold Peirce basis are the $2^n$ Born
 
 ## 3. The Simplex and the Counts
 
-**The state space.** The states of the context are the convex hull of the $2^n$ atoms: a simplex with $2^n$ vertices, the probability law $(p_{\epsilon_1\cdots\epsilon_n})$ with $\sum p=1$. The Born weight on an atom is $2\,\mathrm{Sc}(\tilde\Pi_{\epsilon_1}\cdots\tilde\Pi_{\epsilon_n}\tilde\varpi)$; no new probability rule is introduced.
+**The state space.** The states of the context are the convex hull of the $2^n$ atoms: a simplex with $2^n$ vertices, the probability law $(p_{\epsilon_1\cdots\epsilon_n})$ with $\sum p=1$. The Born weight on an atom is $2^n\,\mathrm{Sc}\bigl((\tilde\Pi_{\epsilon_1}\otimes\cdots\otimes\tilde\Pi_{\epsilon_n})\tilde\varpi\bigr)$ with the $n$-factor normalization $2^n\,\mathrm{Sc}\,\tilde\varpi=1$; no new probability rule is introduced.
 
 **The counts.** The copy count is $(\mathbb{RP}^2)^n$; the atom count is $2^n$; the corner count of the $n$-fold Peirce decomposition is $4^n$; the complex dimension of the diagonal context is $2^n$. **All finite.**
 
@@ -72,3 +72,4 @@ It does not claim that $\mathbb{C}^{2^n}$ is $C(X)$ for a connected record space
 - [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra.html)
 - [The Normaliser of a Declared Context: Which Evolutions Keep the Axis](the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html)
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html)
+- [The Boolean Algebra of $n$ Declared Axes](../articles_maths/the-boolean-algebra-of-n-declared-axes.html), the algebraic counterpart.

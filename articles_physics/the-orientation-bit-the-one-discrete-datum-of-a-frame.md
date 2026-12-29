@@ -66,3 +66,4 @@ It does not claim that the orientation bit is an outcome index, a superselection
 - [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
 - [The Chosen Axis: One Direction, One Involution, One Bit](the-chosen-axis-one-direction-one-involution-one-bit.html)
 - [The Nilpotent Pair: One Mode, Two Rungs and the Cap](the-nilpotent-pair-one-mode-two-rungs-and-the-cap.html)
+- [The Nilpotent Pair and the Orientation Bit](../articles_maths/the-nilpotent-pair-and-the-orientation-bit.html), the algebraic counterpart.

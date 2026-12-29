@@ -64,3 +64,4 @@ It does not use the dual numbers as a model of a declared context: they have no 
 - [The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html)
 - [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra.html)
 - [The Duo-Complex Carrier: A Spinor Space and Its Algebra](the-duo-complex-carrier-a-spinor-space-and-its-algebra.html)
+- [The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra](../articles_maths/the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html), for the centraliser table and its non-radial row.

@@ -15,7 +15,7 @@
 |---|---|---|
 | Peirce basis $\Pi_{\mathrm{id},\pm}$ | the Boolean bit along the chosen axis | exact (isomorphism) |
 | the root $i\vec u_{\mathrm r}$, $\Pi_+-\Pi_-$ | the declared observable's direction, $\vec u\to-\vec u$ | exact |
-| definite form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | the Born weight (times two, normalised) | exact |
+| definite form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | the normalised form whose double is the Born weight | exact |
 | indefinite form $\langle\cdot,\cdot\rangle_*$ | the biquaternion Krein norm $\mathrm{Kr}$ restricted to the context | exact |
 | non-negative cone $p_\pm\ge0$ | the cone of unnormalised records; the slice of weight one is $\mathcal D_{\vec u}$ | exact |
 | the four solutions of $p^2=p$ ($0,1,\Pi_\pm$) | the two atoms and the two trivial records | exact |
@@ -58,7 +58,7 @@ It does not claim that the invertibles, the reduced norm, the polar decompositio
 | symbol | meaning |
 |---|---|
 | $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$ | the algebra of the declared context |
-| $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | the definite form, the Born weight times two |
+| $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ | the definite form; the Born weight is twice it |
 | $\langle\cdot,\cdot\rangle_*$ | the indefinite form, the Krein norm restricted |
 | $p_\pm\ge0$ | the non-negative cone; $\mathcal D_{\vec u}$ its weight-one slice |
 
@@ -69,3 +69,4 @@ It does not claim that the invertibles, the reduced norm, the polar decompositio
 - [The Group of Invertibles of the Algebra of the Reduced Biquaternions](../articles_maths/the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html)
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](../articles_maths/norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html)
 - [The Forms of the Algebra of the Reduced Biquaternions](../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html)
+- [The Calculus of a Declared Context: What the Layer Supplies and What It Does Not](../articles_maths/the-calculus-of-a-declared-context-what-the-layer-supplies-and-what-it-does-not.html), the algebraic counterpart.

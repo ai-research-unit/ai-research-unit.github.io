@@ -128,7 +128,7 @@
 
 <a href="../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html">The Quantum–Classical Divide in the Biquaternion Framework</a>
 
-### A Chosen Axis: Context, Peirce Basis and the Record Layer
+### Biquaternion Universe Reduced Quantum Physics
 
 <a href="../articles_physics/the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a>
 

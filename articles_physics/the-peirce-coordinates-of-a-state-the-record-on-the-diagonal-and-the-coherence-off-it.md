@@ -19,11 +19,11 @@ with the four Peirce corners of article A1. For a Hermitian state ($\tilde\varpi
 $$
 Q_{++},Q_{--}\in\mathbb{R},\qquad Q_{-+}=\overline{Q_{+-}}.
 $$
-So the state has four real parameters: two diagonal probabilities and one complex off-diagonal number. **Two are the record; two are the coherence.**
+So the state's four Peirce coordinates involve three independent real parameters: the two diagonal probabilities (summing to one) and one complex off-diagonal number. **The two diagonal coordinates are the record; the two real components of the off-diagonal are the coherence.**
 
 **The diagonal is the Born weight.** $Q_{++}=p_+=2\,\mathrm{Sc}(\tilde\Pi_+\tilde\varpi)$, $Q_{--}=p_-=2\,\mathrm{Sc}(\tilde\Pi_-\tilde\varpi)$, with $p_++p_-=1$. The diagonal pair $(p_+,p_-)$ is the Born weight, already stated in the dictionary and in [States, Observables and the Born Weight](states-observables-and-the-born-weight.html); this article does not re-derive it, it reads it as the diagonal Peirce part.
 
-**The off-diagonal is the coherence.** $Q_{+-}$ is a complex combination of the two transverse components of the Bloch vector: its modulus is the transverse radius and its phase is the azimuth in the plane orthogonal to $\vec u$. It is the part that a dephasing channel deletes. Under the Morita description (article A4) it is an element of the off-diagonal block, and its product with the conjugate block lands back on the diagonal: $Q_{+-}Q_{-+}$ is a diagonal contribution to the product. **The coherence is not a separate classical object; it is the block that the product ties to the record.**
+**The off-diagonal is the coherence.** $Q_{+-}$ is a complex combination of the two transverse components of the Bloch vector: its modulus is half the transverse radius and its phase is the azimuth in the plane orthogonal to $\vec u$. It is the part that a dephasing channel deletes. Under the Morita description (article A4) it is an element of the off-diagonal block, and its product with the conjugate block lands back on the diagonal: $Q_{+-}Q_{-+}$ is a diagonal contribution to the product. **The coherence is not a separate classical object; it is the block that the product ties to the record.**
 
 **In coordinates.** For the general state $\tilde\varpi=\tfrac12(e_t+i\vec s_\Psi)$ with Bloch vector $\vec s_\Psi$,
 $$
@@ -31,7 +31,7 @@ Q_{++}=\tfrac12\bigl(1+\vec s_\Psi\cdot\vec u\bigr),\qquad
 Q_{--}=\tfrac12\bigl(1-\vec s_\Psi\cdot\vec u\bigr),\qquad
 \lvert Q_{+-}\rvert=\tfrac12\sqrt{\lvert\vec s_\Psi\rvert^2-(\vec s_\Psi\cdot\vec u)^2}.
 $$
-The diagonal is the projection of the Bloch vector on the axis; the modulus of the coherence is the transverse radius; the phase of $Q_{+-}$ is the azimuth in the oriented transverse plane of article A1, so it changes sign with the orientation bit (article A7). The map $\vec s_\Psi\mapsto(p_+,p_-)$ forgets the transverse radius and the azimuth.
+The diagonal is the projection of the Bloch vector on the axis; the modulus of the coherence is half the transverse radius; the phase of $Q_{+-}$ is the azimuth in the oriented transverse plane of article A1, so it changes sign with the orientation bit (article A7). The map $\vec s_\Psi\mapsto(p_+,p_-)$ forgets the transverse radius and the azimuth.
 
 ## 2. The Dephasing Channel Is the Diagonal Projection
 
@@ -82,3 +82,4 @@ It does not claim that a measurement selects the diagonal coordinate. It does no
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html)
 - [The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis](the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html)
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html)
+- [States and the Born Weight on a Declared Context](../articles_maths/states-and-the-born-weight-on-a-declared-context.html) and [The Diagonal Projection of a State: Dephasing as Conditional Expectation](../articles_maths/the-diagonal-projection-of-a-state-dephasing-as-conditional-expectation.html), the algebraic counterparts.
