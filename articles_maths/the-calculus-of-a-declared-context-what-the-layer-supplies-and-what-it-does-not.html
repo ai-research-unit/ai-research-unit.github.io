@@ -73,9 +73,9 @@
       <div class="article-body">
         <h1 id="the-calculus-of-a-declared-context-what-the-layer-supplies-and-what-it-does-not"><strong>The Calculus of a Declared Context: What the Layer Supplies and What It Does Not</strong></h1>
 <h2 id="introduction">Introduction</h2>
-<p>The declared context is a commutative algebra of dimension two. This article states its calculus: the product law, the functional calculus, the two-idempotent decomposition and the derivative calculus of the dual numbers; then it states exactly what the layer cannot supply: no commutator, no coherence, no interference, and no motion of its own states under any unitary that keeps the axis.</p>
+<p>The declared context is a commutative algebra of dimension two. This article states its calculus: the product law, the functional calculus, the two-idempotent decomposition and the derivative calculus of the dual numbers; then it states exactly what the layer cannot supply: no commutator, no coherence, no interference, and no continuous motion of its own states under the unitaries that keep the axis (the exchange relabels the segment).</p>
 <p><strong>Question.</strong> What does the calculus of a declared context look like, and what are its limits?</p>
-<p><strong>Answer.</strong> In $\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb{C}\oplus\mathbb{C}$ every product is pointwise in the idempotent coordinates, every function is evaluated at the two idempotent values, and a polynomial of a nilpotent is a Taylor polynomial of order one. The layer has no commutator and no interference term; a unitary evolution that keeps the axis commutes with the context and therefore fixes every state of the segment; and the projection onto the context is not multiplicative on elements of different corners.</p>
+<p><strong>Answer.</strong> In $\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb{C}\oplus\mathbb{C}$ every product is pointwise in the idempotent coordinates, every function is evaluated at the two idempotent values, and a polynomial of a nilpotent is a Taylor polynomial of order one. The layer has no commutator and no interference term; a unitary evolution that keeps the axis and lies in the identity component commutes with the context and therefore fixes every state of the segment, while the exchange coset sends the Bloch parameter $s$ to $-s$; and the projection onto the context is not multiplicative on elements of different corners.</p>
 <h2 id="the-pointwise-calculus">The Pointwise Calculus</h2>
 <p><strong>Theorem (pointwise product).</strong> For $X,Y\in\mathbb{A}_{\vec u_{\mathrm r}}$ with idempotent coordinates $(\alpha_+,\alpha_-)$ and $(\beta_+,\beta_-)$,
 $$
@@ -96,13 +96,13 @@ $$
 <p><strong>Corollary (every element has a square root and a logarithm).</strong> If $\alpha_\pm$ lie in the domain of the function, $X$ has the corresponding value; in particular an invertible element of the plane has a logarithm and a square root in the plane.
 <em>Proof.</em> Apply the functional calculus to the branch of the function on the two coordinates.</p>
 <h2 id="the-dual-numbers-and-the-derivative">The Dual Numbers and the Derivative</h2>
-<p><strong>Theorem (the derivative calculus).</strong> Let $N$ be a non-radial non-zero element, so $N^{2}=0$ and $N$ is a non-zero nilpotent (the mixed corner of the Peirce basis). Then for a polynomial $p$,
+<p><strong>Theorem (the derivative calculus).</strong> Let $\varepsilon$ be a non-zero element of one of the mixed corners of the Peirce basis, so $\varepsilon^{2}=0$ and $\varepsilon$ is nilpotent. Then for a polynomial $p$,
 $$
-p(a\,e_t+N)=p(a)e_t+p'(a)N .
+p(a\,e_t+\varepsilon)=p(a)e_t+p'(a)\varepsilon .
 $$
-<em>Proof.</em> By the binomial theorem and $N^{2}=0$, $p(a+N)=\sum_k \tfrac{p^{(k)}(a)}{k!}N^{k}=p(a)+p'(a)N$.</p>
+<em>Proof.</em> By the binomial theorem and $\varepsilon^{2}=0$, $p(a+\varepsilon)=\sum_k \tfrac{p^{(k)}(a)}{k!}\varepsilon^{k}=p(a)+p'(a)\varepsilon$.</p>
 <p><strong>The two calculi.</strong> The radial element $\vec Q$ of a centraliser of <a href="the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html">The Centraliser of a Hermitian Root</a> has a quadratic relation with two distinct roots and its calculus is the pointwise calculus of two numbers; the non-radial element has a double root and its calculus is the Taylor calculus of order one. The layer of a <strong>declared context</strong> is the first kind: its two coordinates are distinct and every function is a pair of values, not a value and a derivative.</p>
-<p><strong>The secondary calculus.</strong> Functions of a nilpotent are also functions of its square, which is a scalar: $f(N)=f(0)e_t+f'(0)N$; so an element of the mixed corner carries exactly one derivative's worth of information, the value and the first derivative, and nothing of higher order.</p>
+<p><strong>The secondary calculus.</strong> Functions of a nilpotent are also functions of its square, which is a scalar: $f(\varepsilon)=f(0)e_t+f'(0)\varepsilon$; so an element of the mixed corner carries exactly one derivative's worth of information, the value and the first derivative, and nothing of higher order.</p>
 <h2 id="what-the-layer-does-not-supply">What the Layer Does Not Supply</h2>
 <p><strong>No commutator.</strong> The layer is commutative; the commutator of any two of its elements is zero; the non-commutativity of $\mathbb B$ is carried entirely by the mixed corners, which the context excludes.</p>
 <p><strong>No coherence.</strong> A state of the segment has off-diagonal Peirce coordinate zero, $|\alpha|=\tfrac12|\vec s_\perp|=0$. The layer contains no state with coherence at its own axis.</p>
@@ -112,20 +112,21 @@ $$
 \Xi_{\vec u_{\mathrm r}}(\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+})=\Xi_{\vec u_{\mathrm r}}(\tilde\Pi_{\mathrm{id},++})=\tilde\Pi_{\mathrm{id},++}.
 $$
 <em>Proof.</em> The mixed corners lie in the kernel, and the product of the two mixed units is the projector by <a href="the-nilpotent-pair-and-the-orientation-bit.html">The Nilpotent Pair</a>. The two sides differ, so the projection destroys the products that build the diagonal from the off-diagonal.</p>
-<p><strong>No motion of the states of the segment.</strong> Let $\tilde U$ be a unitary that keeps the axis and let $\tilde\rho$ be a state of the segment. Then
+<p><strong>No motion of the states of the segment.</strong> Let $\tilde U$ be a unitary that keeps the axis and let $\tilde\rho$ be a state of the segment, with Bloch vector $s\vec u_{\mathrm r}$. Then
 $$
-\tilde U\tilde\rho\tilde U^{*}=\tilde\rho .
+\tilde U\tilde\rho\tilde U^{*}=\tilde\rho\qquad(\tilde U\ \text{in the identity component of the normaliser}),
 $$
-<em>Proof.</em> $\tilde U$ lies in the normaliser and, up to the exchange, in the context: $\tilde U=d_+\tilde\Pi_{\mathrm{id},++}+d_-\tilde\Pi_{\mathrm{id},--}$ with $|d_\pm|=1$ by <a href="the-normaliser-the-unitaries-that-keep-one-axis.html">The Normaliser</a>. Such an element commutes with every element of $\mathbb A$, so $\tilde U\tilde\rho\tilde U^{*}=\tilde\rho\tilde U\tilde U^{*}=\tilde\rho$. For the exchange the state with Bloch vector $s\vec u_{\mathrm r}$ is sent to the state with $-s\vec u_{\mathrm r}$, that is, the two weights are exchanged.</p>
+and a $\tilde U$ in the exchange coset sends the state with Bloch vector $s\vec u_{\mathrm r}$ to the one with $-s\vec u_{\mathrm r}$.
+<em>Proof.</em> $\tilde U$ lies in the normaliser: in the identity component it is $\tilde U=d_+\tilde\Pi_{\mathrm{id},++}+d_-\tilde\Pi_{\mathrm{id},--}$ with $|d_\pm|=1$ by <a href="the-normaliser-the-unitaries-that-keep-one-axis.html">The Normaliser</a>. Such an element commutes with every element of $\mathbb A$, so $\tilde U\tilde\rho\tilde U^{*}=\tilde\rho\tilde U\tilde U^{*}=\tilde\rho$. For the exchange the state with Bloch vector $s\vec u_{\mathrm r}$ is sent to the state with $-s\vec u_{\mathrm r}$, that is, the two weights are exchanged.</p>
 <p><strong>No selection of the axis.</strong> The layer contains no rule that makes an axis the declared one; the axis enters as a datum of the definition of $\mathbb{A}_{\vec u_{\mathrm r}}$ and the normaliser acts within it. What the algebra supplies is the list of the axes, the criterion of commutation and the transitivity of the unitary action; it supplies no dynamics that would prefer one.</p>
 <p><strong>No time and no measurement.</strong> The algebra contains no derivation, hence no canonical time; it contains no rule of measurement, hence no probability beyond the weight computed from the trace. Those are statements of the physics and the section does not supply them.</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>In $\mathbb{A}_{\vec u_{\mathrm r}}$ the product is pointwise in the idempotent coordinates; the algebra is commutative and has no commutator.</li>
 <li>The functional calculus evaluates a function at the two coordinates; for a nilpotent it is the Taylor calculus of order one.</li>
-<li>The projection onto the context is not a homomorphism: $\Xi(N_{+-})\Xi(N_{-+})=0$ while $\Xi(N_{+-}N_{-+})=\tilde\Pi_{\mathrm{id},++}$.</li>
-<li>A unitary that keeps the axis commutes with the context and fixes every state of the segment (the exchange reverses the segment's parameter).</li>
-<li>The layer supplies no commutator, no coherence, no interference, no motion, no selection, no time and no measurement.</li>
+<li>The projection onto the context is not a homomorphism: $\Xi(\vec\Pi_{\mathrm{nil},+-})\Xi(\vec\Pi_{\mathrm{nil},-+})=0$ while $\Xi(\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+})=\tilde\Pi_{\mathrm{id},++}$.</li>
+<li>A unitary that keeps the axis fixes every state of the segment in the identity component of the normaliser; the exchange coset sends $s$ to $-s$.</li>
+<li>The layer supplies no commutator, no coherence, no interference, no continuous motion, no selection, no time and no measurement.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -145,16 +146,16 @@ $$
 <td>functional calculus, $p(\alpha_\pm)$ on the two coordinates</td>
 </tr>
 <tr>
-<td>$a\,e_t+N$</td>
-<td>a dual number, the calculus with $N^{2}=0$, $f(a)+f'(a)N$</td>
+<td>$a\,e_t+\varepsilon$</td>
+<td>a dual number, the calculus with $\varepsilon^{2}=0$, $f(a)+f'(a)\varepsilon$</td>
 </tr>
 <tr>
 <td>$\Xi_{\vec u_{\mathrm r}}$</td>
 <td>the diagonal projection onto the plane</td>
 </tr>
 <tr>
-<td>$\vec U\tilde\rho\tilde U^{*}=\tilde\rho$</td>
-<td>the invariance of the segment under the axis's unitaries</td>
+<td>$\tilde U\tilde\rho\tilde U^{*}=\tilde\rho$ (torus), $s\mapsto-s$ (exchange)</td>
+<td>the action of the axis's unitaries on the segment</td>
 </tr>
 </tbody>
 </table></div>
