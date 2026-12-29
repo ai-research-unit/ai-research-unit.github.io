@@ -77,30 +77,28 @@
 
 <h2 id="introduction">Introduction</h2>
 <p><strong>The question.</strong> A $*$-unitary evolution $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$ carries the chosen context $\mathbb{A}_{\vec u}$ to another context. Which $\tilde U$ leave the axis in place?</p>
-<p><strong>The answer.</strong> $\tilde U$ commutes with $i\vec u$ (up to the exchange of the two idempotents). The normaliser is the diagonal phases together with the swap of the two projectors; for $n$ qubits, the tensor products and the permutations of the atoms. <strong>Stability is commutation, not selection</strong>: the algebra supplies the condition on the dynamics, and no mechanism that makes a dynamics satisfy it (O21).</p>
+<p><strong>The answer.</strong> $\tilde U$ commutes with $i\vec u$ (up to the exchange of the two idempotents). The normaliser is the diagonal phases together with the swap of the two projectors; for $n$ qubits, the diagonal phases of the $2^n$ atoms and the permutations of the atoms. <strong>Stability is commutation</strong>: the normaliser states when an evolution preserves the declared axis.</p>
 <h2 id="1-the-action-of-an-evolution-on-contexts">1. The Action of an Evolution on Contexts</h2>
 <p><strong>The transport.</strong> For every $*$-unitary $\tilde U$ and every axis $\vec u$, $\tilde U\mathbb{A}_{\vec u}\tilde U^{*}=\mathbb{A}_{R\vec u}$, where $R\in SO(3)$ is the rotation induced by $\tilde U$ on the Hermitian directions. The axis family is one $*$-unitary conjugacy class (article A1); the evolution moves within it.</p>
 <p><strong>The condition.</strong> $\mathbb{A}_{\vec u}$ is preserved exactly when $\tilde U\in N(\mathbb{A}_{\vec u})$: the normaliser. Conjugation by a scalar phase, and the diagonal phases that fix the two projectors, belong to it; so does the exchange of the two projectors. <strong>The normaliser is the diagonal torus $\mathbb{T}^2$ together with the exchange $\mathbb{Z}_2$.</strong></p>
 <h2 id="2-what-the-normaliser-contains">2. What the Normaliser Contains</h2>
 <p><strong>Diagonal phases.</strong> $\tilde U=d_+\tilde\Pi_++d_-\tilde\Pi_-$ with $|d_\pm|=1$ fixes each projector and conjugates the nilpotents by the relative phase. The Peirce basis is preserved up to the phase gauge of article A7.</p>
-<p><strong>The exchange.</strong> The unitary that exchanges the two projectors (with the corresponding signs on the nilpotents) leaves the set $\{\tilde\Pi_+,\tilde\Pi_-\}$ fixed and so preserves $\mathbb{A}_{\vec u}$. It is the discrete part, matching the orientation bit.</p>
-<p><strong>For $n$ qubits.</strong> The normaliser of $\mathbb{A}_{\vec u_1}\otimes\cdots\otimes\mathbb{A}_{\vec u_n}\cong\mathbb{C}^{2^n}$ is the product of the one-qubit normalisers together with the permutations of the $2^n$ atoms: local phases and the symmetric group.</p>
+<p><strong>The exchange.</strong> The unitary that exchanges the two projectors (with the corresponding signs on the nilpotents) leaves the set $\{\tilde\Pi_+,\tilde\Pi_-\}$ fixed and so preserves $\mathbb{A}_{\vec u}$. It is the discrete part of the normaliser. It is a different action from the orientation reversal of article A7: the normaliser exchange swaps the two projectors, while the orientation reversal fixes them and exchanges the two nilpotents.</p>
+<p><strong>For $n$ qubits.</strong> The normaliser of $\mathbb{A}_{\vec u_1}\otimes\cdots\otimes\mathbb{A}_{\vec u_n}\cong\mathbb{C}^{2^n}$ is the diagonal torus $\mathbb{T}^{2^n}$ of phases on the $2^n$ atoms together with the permutation group $S_{2^n}$ of the atoms. The factorwise normalisers (one-qubit phases and exchanges applied factor by factor) form a subgroup; the full normaliser also permutes atoms across factors.</p>
 <h2 id="3-the-hamiltonian-condition">3. The Hamiltonian Condition</h2>
-<p><strong>Block-diagonal.</strong> A Hamiltonian $H$ (Hermitian) generates a flow that preserves the context exactly when $H$ commutes with $i\vec u$: in the Peirce basis $H$ is block-diagonal, $H=h_{++}\tilde\Pi_++h_{--}\tilde\Pi_-+h_{\mathrm{off}}$ with no off-diagonal part coupling the two values. Equivalently $H$ is a linear combination of $e_t$ and $i\vec u$ plus terms in the diagonal corners. The condition is a linear condition on the dynamics.</p>
-<p><strong>What it is not.</strong> It is not a condition on the state; it is not a mechanism. <strong>Selection without an environment.</strong> The algebra supplies a condition on the Hamiltonian — commutation with the declared observable — and it supplies no environment, no pointer-basis selection and no reason for the Hamiltonian to satisfy the condition. That is O18 (the Hamiltonian is imported) and O21 (a generic evolution moves the axis).</p>
-<h2 id="4-o18-and-o21-restated">4. O18 and O21, Restated</h2>
-<p><strong>O18.</strong> The algebra selects no time and no Hamiltonian; the stability condition is a condition <em>on</em> an imported $H$, not a derivation of one.</p>
-<p><strong>O21.</strong> A generic $*$-unitary evolution moves the axis: the normaliser is lower-dimensional in the unitary group, so the set of evolutions preserving the context is a proper submanifold. There is no classical sector invariant under a generic evolution.</p>
-<p><strong>The physics reading.</strong> "A pointer basis that survives the dynamics" would require either an environment (decoherence, not in $\mathbb{B}$) or a superselection rule (a central split, O2, absent). The normaliser is the honest statement of what stability means in the algebra: commutation, not selection.</p>
+<p><strong>Block-diagonal.</strong> A Hamiltonian $H$ (Hermitian) generates a flow that preserves the context exactly when $H$ commutes with $i\vec u$: in the Peirce basis $H$ is block-diagonal, $H=h_{++}\tilde\Pi_++h_{--}\tilde\Pi_-$ with $h_{\pm\pm}\in\mathbb{R}$ and no off-diagonal part coupling the two values. Equivalently $H$ lies in the centraliser $\mathbb{A}_{\vec u}$, the span of $e_t$ and $i\vec u$.</p>
+<p><strong>What the condition concerns.</strong> The condition is on the Hamiltonian, not on the state: it states when an evolution preserves the declared context. The condition is commutation with the declared observable.</p>
+<h2 id="4-the-normaliser-as-stability-condition">4. The Normaliser as Stability Condition</h2>
+<p>A generic $*$-unitary evolution rotates the axis: the normaliser is a lower-dimensional subgroup of the unitary group, so the set of evolutions preserving the context is a proper submanifold. The normaliser is the algebraic form of stability: commutation with the declared observable. The physics reading is that a pointer basis surviving the dynamics corresponds to a Hamiltonian commuting with the axis.</p>
 <h2 id="5-what-this-article-does-not-claim">5. What This Article Does Not Claim</h2>
-<p>It does not claim einselection or a pointer basis. It does not claim that any physical Hamiltonian satisfies the condition, or that the dynamics selects the axis. It does not claim a scale or a time; no new obstruction number is introduced.</p>
+<p>It does not claim einselection or a pointer basis. It does not claim that any physical Hamiltonian satisfies the condition, or that the dynamics selects the axis. It does not claim a scale or a time.</p>
 <h2 id="summary">Summary</h2>
 <ul>
 <li>$\tilde U\mathbb{A}_{\vec u}\tilde U^{*}=\mathbb{A}_{R\vec u}$; the context is preserved exactly when $\tilde U$ is in its normaliser.</li>
 <li>The normaliser is the diagonal phases ($\mathbb{T}^2$) together with the exchange of the two projectors ($\mathbb{Z}_2$).</li>
-<li>For $n$ qubits: tensor products of the one-qubit normalisers together with permutations of the $2^n$ atoms.</li>
-<li>A Hamiltonian preserves the axis iff it commutes with $i\vec u$: block-diagonal in the Peirce basis (O18).</li>
-<li>Stability is commutation, not selection; a generic evolution moves the axis (O21).</li>
+<li>For $n$ qubits: the diagonal torus $\mathbb{T}^{2^n}$ and the permutations $S_{2^n}$ of the atoms; the factorwise normalisers form a subgroup.</li>
+<li>A Hamiltonian preserves the axis iff it commutes with $i\vec u$: block-diagonal in the Peirce basis.</li>
+<li>Stability is commutation; a generic evolution rotates the axis.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -131,8 +129,7 @@
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
-<li><a href="the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton</a></li>
-<li><a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a>, O18 and O21</li>
+<li><a href="the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton</a></li>
 <li><a href="decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a></li>
 <li><a href="the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a></li>
 </ul>
