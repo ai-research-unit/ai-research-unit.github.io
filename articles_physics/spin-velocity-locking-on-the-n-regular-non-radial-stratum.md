@@ -210,7 +210,7 @@ The lock is a constraint on the state and not a dynamics: it ties the velocity's
 | Symbol | Meaning |
 |---|---|
 | $\Sigma_{10}$ | The stratum $N\neq0$, $B^{2}=0$ |
-| $B^{2}=-\vec Q\cdot\vec Q$ | Square of the element's vector part |
+| $B^{2}=\vec Q\cdot\vec Q$ | Square of the element's vector part |
 | $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ | Cosine between the boost and rotor axes |
 | $c_b,s_b$ | $\cosh$, $\sinh$ of half the rapidity |
 | $c_a,s_a$ | $\cos$, $\sin$ of half the rotor angle |

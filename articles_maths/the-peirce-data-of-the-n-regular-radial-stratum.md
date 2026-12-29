@@ -89,3 +89,4 @@ In these coordinates the stratum is the complement of the two hypersurfaces: the
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the pair and the eigenbasis in full generality.
 - [The Spectral Bases as Peirce Bases](the-spectral-bases-as-peirce-bases.html), for the comparison of the spectral and Jordan bases.
 - [The Peirce Data of the N-Regular Non-Radial Stratum](the-peirce-data-of-the-n-regular-non-radial-stratum.html), for the neighbouring stratum.
+- [The Reduction at a Chosen Axis: An Introduction](the-reduction-at-a-chosen-axis-an-introduction.html), the diagonal plane of the pair as an algebra, with its radiality and its four strata.

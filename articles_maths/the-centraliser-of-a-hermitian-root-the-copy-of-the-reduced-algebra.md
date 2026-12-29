@@ -124,6 +124,7 @@ because $\vec u_{\mathrm r}$ is pure and real. So the copy's star is the reduced
 ## Further Reading
 
 - [The Centraliser in the Biquaternion Algebra](the-centraliser-in-the-biquaternion-algebra.html), the same three-row table proved for the general element.
+- [The Plane of a Chosen Axis: The Copy of the Reduced Algebra](the-plane-of-a-chosen-axis-the-copy-of-the-reduced-algebra.html), the algebraic root of this copy: the plane $\mathbb{C}e_t\oplus\mathbb{C}S$ and the isomorphism from $\mathbb{B}_{\mathrm{red}}$.
 - [The Centraliser and the Diagonal Peirce Part](the-centraliser-and-the-diagonal-peirce-part.html), the general theorem that the centraliser of a diagonalisable element is the diagonal Peirce part.
 - [Introduction to the Algebra of the Reduced Biquaternions](introduction-to-the-algebra-of-the-reduced-biquaternions.html), the reduced algebra in its own category.
 - [The Peirce Decomposition of the Reduced Biquaternion Algebra](the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html), for the reduced layer's own decomposition.

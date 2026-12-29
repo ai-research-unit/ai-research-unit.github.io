@@ -8240,6 +8240,36 @@ eq0$ and $0$, the Peirce form $\operatorname{diag}(lpha,0)$ with the zero coeff
 <a href="articles_maths/the-peirce-data-of-the-n-null-non-radial-stratum.html">The Peirce Data of the N-Null Non-Radial Stratum</a>
 <!-- The Peirce data of $\Sigma_{00}$: the non-zero nilpotents with no idempotent commuting with $	ilde Q$, the purely off-diagonal Peirce form, the mixed corner $\mathbb{B}_{+-}$, the matrix $J_2(0)$, no eigenbasis; the origin with the zero Peirce matrix in every Peirce basis. -->
 
+#### The Reduction at a Chosen Axis
+
+<a href="articles_maths/the-reduction-at-a-chosen-axis-an-introduction.html">The Reduction at a Chosen Axis: An Introduction</a>
+<!-- The chain: the chosen axis, the involution $S=i\vec u_{\mathrm r}$, the projectors, the plane $\mathbb{A}_{\vec u_{\mathrm r}}\cong\mathbb{B}_{\mathrm{red}}$, the projection $\Xi$, the normaliser $\mathbb{T}^2\rtimes\mathbb{Z}_2$; the space of the planes; the scope: algebra only, no state, no dynamics, no interpretation; the informational reading is the section The Reduced Informational Theory on Biquaternions. -->
+
+<a href="articles_maths/the-chosen-axis-and-its-involution.html">The Chosen Axis and Its Involution</a>
+<!-- The axis as a real unit pure element modulo sign ($\mathbb{RP}^2$), the involution $S=i\vec u_{\mathrm r}$ with $S^{*}=S$, $S^{2}=e_t$, the projectors $\tilde\Pi_{\mathrm{id},\pm}$, the four Peirce corners as complex lines; no axis is canonical; the axis names the unordered pair, the ordered pair costs the labelling bit. -->
+
+<a href="articles_maths/the-plane-of-a-chosen-axis-the-copy-of-the-reduced-algebra.html">The Plane of a Chosen Axis: The Copy of the Reduced Algebra</a>
+<!-- The plane $\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb{C}e_t\oplus\mathbb{C}S$, its commutative product, its four idempotents, no non-zero nilpotent; the centraliser $C(S)$; the isomorphism $\phi$ of $\mathbb{B}_{\mathrm{red}}$ onto the plane with $\phi(i\vec u_{\mathrm r})=S$ and the two axis squares printed; no non-zero homomorphism $\mathbb{B}\to\mathbb{B}_{\mathrm{red}}$. -->
+
+<a href="articles_maths/the-plane-of-a-chosen-axis-in-the-peirce-basis.html">The Plane of a Chosen Axis in the Peirce Basis</a>
+<!-- The plane in the four Peirce coordinates: $(a+b,0,0,a-b)$, the diagonal corner sum $\mathbb{B}_{++}\oplus\mathbb{B}_{--}$, componentwise multiplication, the two atoms; a pure vector lies in the plane exactly when parallel to the axis. -->
+
+<a href="articles_maths/radiality-and-the-four-strata-in-the-plane-of-a-chosen-axis.html">Radiality and the Four Strata in the Plane of a Chosen Axis</a>
+<!-- The invariants on the plane: $B^{2}=-b^{2}$, $N=a^{2}-b^{2}$, the characteristic polynomial $(X-a)^{2}-b^{2}$ with the roots $a\pm b$; radial iff $b\neq0$; the four strata on the plane; no dual-number row; the reduced norm and the reduced radiality agree under $\phi$. -->
+
+<a href="articles_maths/the-diagonal-projection-at-a-chosen-axis.html">The Diagonal Projection at a Chosen Axis</a>
+<!-- The diagonal projection $\Xi=\tfrac12(\mathrm{id}+\mathrm{Ad}_S)$, its Peirce action, the conditional expectation, the trace, the kernel the two mixed corners (complex dimension two, real dimension four), not multiplicative, does not preserve radiality. -->
+
+<a href="articles_maths/the-normaliser-of-a-chosen-plane.html">The Normaliser of a Chosen Plane</a>
+<!-- The normaliser $\mathbb{T}^{2}\rtimes\mathbb{Z}_{2}$: the torus of phases, the exchange $i\nu$ (the rotation by $\pi$ about a perpendicular direction, the tessarine sign on the plane), transitivity on the axes, the infinitesimal stabiliser. -->
+
+<a href="articles_maths/the-space-of-the-reductions.html">The Space of the Reductions: Axes, Semisimple Planes and the Defective Conic</a>
+<!-- All contexts are $\{e_t\}\oplus L$, $L\in\mathbb{CP}^{2}$; the $*$-closed contexts are the real lines $\mathbb{RP}^{2}$ = the axis planes; the defective contexts are the conic $\mathcal C\cong\mathbb{CP}^{1}\cong S^{2}$; $\mathbb{RP}^{2}\cap\mathcal C=\varnothing$: no Hermitian element is defective. -->
+
+<a href="articles_maths/the-tensor-product-of-n-chosen-planes.html">The Tensor Product of $n$ Chosen Planes</a>
+<!-- The tensor product of $n$ planes: $\mathbb{C}^{2^{n}}$, the $2^{n}$ atoms, the parameters $(\mathbb{RP}^{2})^{n}$ (injective), the normaliser $\mathbb{T}^{2^{n}}\rtimes S_{2^{n}}$; the caution: the maximal abelian $*$-subalgebras of $M_{2^{n}}(\mathbb{C})$ form $U(2^{n})/(T^{2^{n}}\rtimes S_{2^{n}})$ (real dimension $4^{n}-2^{n}$). -->
+
+
 #### Polar Decomposition of Biquaternions
 
 <a href="articles_maths/the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>

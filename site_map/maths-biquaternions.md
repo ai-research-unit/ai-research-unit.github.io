@@ -169,6 +169,26 @@
 
 <a href="../articles_maths/the-peirce-data-of-the-n-null-non-radial-stratum.html">The Peirce Data of the N-Null Non-Radial Stratum</a>
 
+#### The Reduction at a Chosen Axis
+
+<a href="../articles_maths/the-reduction-at-a-chosen-axis-an-introduction.html">The Reduction at a Chosen Axis: An Introduction</a>
+
+<a href="../articles_maths/the-chosen-axis-and-its-involution.html">The Chosen Axis and Its Involution</a>
+
+<a href="../articles_maths/the-plane-of-a-chosen-axis-the-copy-of-the-reduced-algebra.html">The Plane of a Chosen Axis: The Copy of the Reduced Algebra</a>
+
+<a href="../articles_maths/the-plane-of-a-chosen-axis-in-the-peirce-basis.html">The Plane of a Chosen Axis in the Peirce Basis</a>
+
+<a href="../articles_maths/radiality-and-the-four-strata-in-the-plane-of-a-chosen-axis.html">Radiality and the Four Strata in the Plane of a Chosen Axis</a>
+
+<a href="../articles_maths/the-diagonal-projection-at-a-chosen-axis.html">The Diagonal Projection at a Chosen Axis</a>
+
+<a href="../articles_maths/the-normaliser-of-a-chosen-plane.html">The Normaliser of a Chosen Plane</a>
+
+<a href="../articles_maths/the-space-of-the-reductions.html">The Space of the Reductions: Axes, Semisimple Planes and the Defective Conic</a>
+
+<a href="../articles_maths/the-tensor-product-of-n-chosen-planes.html">The Tensor Product of $n$ Chosen Planes</a>
+
 #### Polar Decomposition of Biquaternions
 
 <a href="../articles_maths/the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>
