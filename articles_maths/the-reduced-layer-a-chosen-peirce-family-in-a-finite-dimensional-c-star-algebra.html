@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The object. Let be a finite-dimensional unital complex -algebra. By the Wedderburn–Artin theorem A Peirce family is a finite family of nonzero pairwise…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-reduced-layer-a-chosen-peirce-family-in-a-finite-dimensional-c-algebra"><strong>The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The object.</strong> Let $A$ be a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra. By the Wedderburn–Artin theorem
+$$
+A\cong\bigoplus_{i} M_{n_i}(\mathbb C).
+$$
+A <strong>Peirce family</strong> is a finite family $P_1,\dots,P_m$ of nonzero pairwise orthogonal projections with
+$$
+P_k^{*}=P_k,\qquad P_k^{2}=P_k,\qquad P_kP_l=\delta_{kl}P_k,\qquad \sum_{k=1}^{m}P_k=1.
+$$
+The family is <em>chosen</em>: the algebra supplies none. It cuts every element of $A$ into the corners $P_kAP_l$, and the diagonal corners assemble into a commutative-or-matrix layer.</p>
+<p><strong>The scope sentence.</strong> <em>Reduced = the diagonal subalgebra of a chosen Peirce family.</em> In this subcategory the word <em>reduced</em> names
+$$
+D_P:=\bigoplus_{k=1}^{m}P_kAP_k
+$$
+and nothing else. It does not mean a reduced $\mathrm{C}^{*}$-algebra, a reduced density matrix, or reducedness of the positive cone. In the rank-one case $D_P$ is commutative; for a general family it is a direct sum of matrix corners.</p>
+<p><strong>Why this layer.</strong> The diagonal corners hold the record that a sharp measurement by the family reads: the projection onto $D_P$ deletes the off-diagonal corners, its image carries the weights of the family, its normaliser records the unitaries that keep the family, and several commuting families generate a Boolean record. The layer is therefore the finite-dimensional general form of the reduced biquaternion section <a href="the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</a>.</p>
+<p><strong>Question.</strong> Given $(A,\{P_k\})$, what is the diagonal subalgebra $D_P$, what is the projection onto it, which unitaries keep it, what happens for several commuting families, and how many families are there?</p>
+<p><strong>Answer.</strong> The corner decomposition is $A=\bigoplus_{k,l}P_kAP_l$ (article 2). The diagonal $D_P=\bigoplus_kP_kAP_k$ is a unital $*$-subalgebra; it is commutative exactly when every block component of every $P_k$ has rank at most one. The map
+$$
+E_P(a)=\sum_k P_k a P_k
+$$
+is the trace-preserving conditional expectation onto $D_P$ (article 3). Its normaliser consists of the unitaries that permute the block components of the family (article 4). For $n$ commuting families the joint atoms are $2^{n}$ projections at most and their subsets form a Boolean algebra (article 5). The families themselves form partial flag manifolds; for $A=M_n(\mathbb C)$ the rank-one families have real dimension $n^{2}-n$, and at $n=2$ the space is $\mathbb{RP}^{2}$ (article 6).</p>
+<h2 id="the-data-and-the-layer">The Data and the Layer</h2>
+<p><strong>Definition.</strong> A <strong>complete orthogonal family</strong> in $A$ is a family $P_1,\dots,P_m$ of nonzero elements with
+$$
+P_k^{*}=P_k,\qquad P_k^{2}=P_k,\qquad P_kP_l=0\ (k\ne l),\qquad \sum_kP_k=1.
+$$
+A <strong>Peirce family</strong> is a complete orthogonal family together with its labelling; the word records that the family is the datum from which the Peirce corners are built. The order of the labels is not part of the geometry.</p>
+<p><strong>Theorem (the diagonal subalgebra).</strong> Let $D_P=\bigoplus_{k=1}^{m}P_kAP_k$. Then $D_P$ is a unital $*$-subalgebra of $A$ with unit $1$.</p>
+<p><em>Proof.</em> Each $P_kAP_k$ is a $*$-subalgebra with unit $P_k$: it is closed under the product because $P_kaP_k\cdot P_kbP_k=P_k(ab)P_k$, under the star because $(P_kaP_k)^{*}=P_ka^{*}P_k$, and $P_k$ is its identity. The sum is direct because $P_kP_l=0$ for $k\ne l$, and the unit is $\sum_kP_k=1$. ∎</p>
+<p><strong>The diagonal is the fixed part of the projection.</strong> In article 3 the map $E_P(a)=\sum_kP_kaP_k$ is proved to be an idempotent channel with image exactly $D_P$ and to fix $D_P$ pointwise. Thus $D_P$ is not merely a subalgebra: it is the range of a canonical conditional expectation attached to the chosen family.</p>
+<p><strong>Commutativity.</strong> Write $z_i$ for the minimal central projections of $A$, so $z_iA\cong M_{n_i}(\mathbb C)$, and put $P_{k,i}=z_iP_k$. Let $r_{k,i}=\operatorname{rank}(P_{k,i})\in\{0,\dots,n_i\}$; then $\sum_k r_{k,i}=n_i$.</p>
+<p><strong>Proposition (when the layer is commutative).</strong> $D_P$ is commutative if and only if $r_{k,i}\le1$ for every $k$ and $i$. In that case
+$$
+D_P\cong\mathbb C^{\sum_i n_i}.
+$$
+For $A=M_n(\mathbb C)$ the condition is $\operatorname{rank}P_k=1$ for every $k$, and then $m=n$ and $D_P\cong\mathbb C^{n}$.</p>
+<p><em>Proof.</em> $P_kAP_k\cong\bigoplus_i P_{k,i}M_{n_i}(\mathbb C)P_{k,i}\cong\bigoplus_iM_{r_{k,i}}(\mathbb C)$; a full matrix algebra $M_r(\mathbb C)$ is commutative exactly when $r\le1$. The number of one-dimensional summands is $\sum_{k,i:\,r_{k,i}=1}1=\sum_i n_i$. In the simple case $n_i=n$ and completeness forces $m=n$. ∎</p>
+<p><strong>The rank-one case is the matrix-unit case.</strong> When $A=M_n(\mathbb C)$ and every $P_k$ has rank one, each corner $P_kAP_l$ is a complex line and $D_P$ is the diagonal algebra $\mathbb C^{n}$ of a chosen orthonormal decomposition. This is the non-canonical diagonal of <a href="the-peirce-decomposition-in-n-dimensions.html">The Peirce Decomposition in $n$ Dimensions</a> and <a href="the-peirce-decomposition-and-the-corner-recursion-of-mnc.html">The Peirce Decomposition and the Corner Recursion of $M_n(\mathbb{C})$</a>.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The subcategory follows one chain, printed once:
+$$
+\{P_k\}
+\;\longmapsto\;
+P_kAP_l
+\;\longmapsto\;
+D_P=\bigoplus_kP_kAP_k
+\;\longmapsto\;
+E_P
+\;\longmapsto\;
+\{p_k=\tau(P_k\rho)\}
+\;\longmapsto\;
+N(D_P)
+\;\longmapsto\;
+\text{j commuting families}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>object</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>structural</td>
+<td>the Peirce corners $P_kAP_l$, their dimensions and multiplication</td>
+<td>2</td>
+</tr>
+<tr>
+<td>algebraic</td>
+<td>the diagonal subalgebra $D_P$ and its commutativity criterion</td>
+<td>2</td>
+</tr>
+<tr>
+<td>informational</td>
+<td>the conditional expectation $E_P$, its weights and its deletion</td>
+<td>3</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>the normaliser $N(D_P)$</td>
+<td>4</td>
+</tr>
+<tr>
+<td>composition</td>
+<td>the Boolean algebra of commuting families</td>
+<td>5</td>
+</tr>
+<tr>
+<td>classification</td>
+<td>the space of chosen families and its counts</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="conventions">Conventions</h2>
+<p>$A$ is a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra, $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ with the conjugate-transpose involution. The trace is the canonical positive trace $\tau$ of Part V, with $\tau(ab)=\tau(ba)$ and $\tau(a^{*}a)&gt;0$ for $a\ne0$; in a matrix block $\tau$ is the matrix trace, in the biquaternion instance $\tau=2\,\mathrm{Sc}$. A state is $\rho\in A^{+}$ with $\tau(\rho)=1$. A projection is a self-adjoint idempotent. A unitary is $U\in A$ with $U^{*}U=UU^{*}=1$.</p>
+<p><strong>Two different words.</strong> The <em>Peirce family</em> is the chosen set of projections. The <em>reduced layer</em> is the diagonal subalgebra $D_P$, not the family itself. The <em>Peirce decomposition</em> is the decomposition of the whole algebra into all corners, diagonal and off-diagonal.</p>
+<h2 id="what-this-article-does-not-claim">What This Article Does Not Claim</h2>
+<ul>
+<li>It does not claim that $A$ carries a canonical Peirce family. The family is data; different families give different cuts of the same algebra.</li>
+<li>It does not claim that $D_P$ is commutative. Commutativity is the rank-one condition of the proposition above.</li>
+<li>It does not claim that the corners are two-sided ideals. They are subspaces closed under the diagonal actions, and the off-diagonal corners are not ideals in general.</li>
+<li>It does not claim a dynamics, a measurement postulate, an interpretation or a field equation. The reduced layer is an algebra with an involution, a trace and a cone.</li>
+<li>It does not rebuild the matrix Peirce articles for $M_n(\mathbb C)$, $M_2(\mathbb C)$ and $M_4(\mathbb C)$; it states their common finite-dimensional form and cites them.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>For a finite-dimensional unital complex $\mathrm{C}^{*}$-algebra $A$ and a chosen complete orthogonal family $\{P_k\}$, the Peirce decomposition is $A=\bigoplus_{k,l}P_kAP_l$.</li>
+<li>The reduced layer is the diagonal subalgebra $D_P=\bigoplus_kP_kAP_k$; <em>reduced</em> means exactly this diagonal subalgebra of a chosen Peirce family.</li>
+<li>$D_P$ is a unital $*$-subalgebra; it is commutative exactly when every block component $P_{k,i}$ has rank at most one, and then $D_P\cong\mathbb C^{\sum_i n_i}$.</li>
+<li>For $A=M_n(\mathbb C)$ the rank-one families are the $n$ orthogonal rank-one projections; $D_P\cong\mathbb C^n$ is a maximal abelian subalgebra.</li>
+<li>The layer carries a trace-preserving conditional expectation $E_P$ (article 3), a normaliser (article 4), a Boolean algebra for commuting families (article 5) and a partial-flag classification (article 6).</li>
+<li>The algebra chooses no family; the family is declared data.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A$</td>
+<td>finite-dimensional unital complex $\mathrm{C}^{*}$-algebra</td>
+</tr>
+<tr>
+<td>$z_i$</td>
+<td>minimal central projections, $z_iA\cong M_{n_i}(\mathbb C)$</td>
+</tr>
+<tr>
+<td>$P_k$</td>
+<td>a member of the chosen complete orthogonal family</td>
+</tr>
+<tr>
+<td>$P_{k,i}=z_iP_k$</td>
+<td>its component in the $i$-th block</td>
+</tr>
+<tr>
+<td>$r_{k,i}=\operatorname{rank}P_{k,i}$</td>
+<td>rank of the block component</td>
+</tr>
+<tr>
+<td>$P_kAP_l$</td>
+<td>the Peirce corner from $l$ to $k$</td>
+</tr>
+<tr>
+<td>$D_P=\bigoplus_kP_kAP_k$</td>
+<td>the reduced layer, the diagonal subalgebra</td>
+</tr>
+<tr>
+<td>$E_P(a)=\sum_kP_kaP_k$</td>
+<td>the diagonal projection, a conditional expectation</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>the canonical positive trace</td>
+</tr>
+<tr>
+<td>$\mathcal S(A)$</td>
+<td>the state set</td>
+</tr>
+<tr>
+<td>$N(D_P)$</td>
+<td>the normaliser of $D_P$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-peirce-decomposition-of-a-finite-dimensional-c-star-algebra.html">The Peirce Decomposition of a Finite-Dimensional C*-Algebra</a>. The corners, their dimensions and the multiplication rule.</li>
+<li><a href="the-diagonal-projection-as-a-conditional-expectation.html">The Diagonal Projection as a Conditional Expectation</a>. The map $E_P$, its weights and what it deletes.</li>
+<li><a href="the-normaliser-of-a-chosen-peirce-family.html">The Normaliser of a Chosen Peirce Family</a>. The unitaries that keep the family.</li>
+<li><a href="the-boolean-algebra-of-n-commuting-peirce-families.html">The Boolean Algebra of $n$ Commuting Peirce Families</a>. The joint record of several commuting families.</li>
+<li><a href="chosen-peirce-families-counts-and-classification.html">Chosen Peirce Families: Counts and Classification</a>. The partial flag manifolds and the biquaternion instance.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>. The parent lead of the finite-dimensional wing.</li>
+<li><a href="channels-completely-positive-maps-kraus-choi-and-stinespring.html">Channels: Completely Positive Maps, Kraus Operators, Choi Rank and Stinespring Dilation</a>. The channel and conditional-expectation setting.</li>
+<li><a href="the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</a>. The $M_2(\mathbb C)$ real-form instance of this layer.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

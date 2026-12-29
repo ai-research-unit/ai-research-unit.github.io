@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chosen Peirce Families: Counts and Classification — Biquaternion Universe</title>
+  <meta name="description" content="The algebra carries no canonical Peirce family, but it does carry a transitive group of unitaries acting on the families. The families with a fixed rank…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="chosen-peirce-families-counts-and-classification"><strong>Chosen Peirce Families: Counts and Classification</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The algebra carries no canonical Peirce family, but it does carry a transitive group of unitaries acting on the families. The families with a fixed rank profile are a homogeneous space, and the rank profile is the complete invariant. This article states the classification for $A=M_n(\mathbb C)$ and for a direct sum $A\cong\bigoplus_iM_{n_i}(\mathbb C)$, computes the real dimensions of the spaces of families, and identifies the maximal rank-one case with the maximal abelian $*$-subalgebras.</p>
+<p><strong>Question.</strong> How many Peirce families are there, up to unitary conjugacy and up to relabelling, and what are the dimensions of their parameter spaces?</p>
+<p><strong>Answer.</strong> For $A=M_n(\mathbb C)$ a labelled complete family of orthogonal projections with ranks $r_1,\dots,r_m$ ($r_k\ge1$, $\sum_kr_k=n$) is the homogeneous space
+$$
+\mathcal F(r_1,\dots,r_m)\cong U(n)\big/\big(U(r_1)\times\cdots\times U(r_m)\big),
+$$
+of real dimension $n^{2}-\sum_kr_k^{2}$. The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant. For a direct sum $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ a family is a blockwise family, the parameter space is the product over the blocks, and its real dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$. The rank-one families are the maximal abelian $*$-subalgebras. In the simple case their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$; at $n=2$ it is $\mathbb{RP}^{2}$.</p>
+<h2 id="the-simple-matrix-case">The Simple Matrix Case</h2>
+<p>Let $A=M_n(\mathbb C)$. A labelled complete orthogonal family $\{P_1,\dots,P_m\}$ has ranks $r_k=\operatorname{rank}P_k\ge1$ with $\sum_kr_k=n$. Let $V_k=\operatorname{im}P_k\subseteq\mathbb C^n$; then
+$$
+\mathbb C^n=V_1\oplus\cdots\oplus V_m,\qquad \dim V_k=r_k,
+$$
+and the family is exactly the unordered or labelled orthogonal decomposition into the subspaces $V_k$.</p>
+<p><strong>Theorem (the homogeneous space).</strong> For a fixed ordered rank profile $(r_1,\dots,r_m)$, the map
+$$
+U(n)\to\mathcal F(r_1,\dots,r_m),\qquad U\mapsto (UP_1^{(0)}U^{*},\dots,UP_m^{(0)}U^{*})
+$$
+from the standard decomposition is surjective, and its fibre at the standard family is the block-diagonal subgroup $U(r_1)\times\cdots\times U(r_m)$. Hence
+$$
+\mathcal F(r_1,\dots,r_m)\cong U(n)\big/\big(U(r_1)\times\cdots\times U(r_m)\big),
+\qquad
+\dim_{\mathbb R}\mathcal F=n^{2}-\sum_{k=1}^{m}r_k^{2}.
+$$</p>
+<p><em>Proof.</em> $U(n)$ acts transitively on orthonormal decompositions of $\mathbb C^n$ with the given dimensions: map an orthonormal basis adapted to the standard decomposition to one adapted to the target. A unitary fixes the standard family exactly when it preserves every summand $V_k$, i.e. when it is block diagonal with blocks in $U(r_k)$; the stabiliser is therefore the product. The dimension of $U(n)$ is $n^{2}$ and that of $U(r)$ is $r^{2}$, giving the dimension formula. ∎</p>
+<p><strong>Theorem (the rank profile is the invariant).</strong> Two complete orthogonal families in $M_n(\mathbb C)$ are conjugate by a unitary if and only if they have the same multiset of ranks. Every permuted rank profile with the same multiset gives the same conjugacy class after relabelling the projections.</p>
+<p><em>Proof.</em> Conjugation preserves ranks, so the multiset of ranks is invariant. Conversely, two decompositions with the same multiset of ranks are carried to one another by a unitary: match summands of equal dimension and choose an orthonormal basis in each. Relabelling permutes the projections and leaves the multiset unchanged; the stabiliser of the standard family contains the permutations of equal-rank summands, so the quotient by relabelling is the symmetric group on each rank class. ∎</p>
+<p><strong>Corollary (the unlabelled space).</strong> For a rank profile with $m_r$ summands of rank $r$,
+$$
+\mathcal F_{\mathrm{unlabelled}}(r_1,\dots,r_m)
+\cong
+U(n)\Big/\Big(\prod_r U(r)^{m_r}\rtimes\prod_rS_{m_r}\Big),
+$$
+with the same real dimension $n^{2}-\sum_kr_k^{2}$. The permutation quotient is finite.</p>
+<p><em>Proof.</em> The labelling of equal-rank projections is not part of the geometric data; quotienting by the permutations of equal-rank summands gives the displayed space. ∎</p>
+<h2 id="the-rank-one-case-and-the-maximal-abelian-subalgebras">The Rank-One Case and the Maximal Abelian Subalgebras</h2>
+<p><strong>Theorem (rank-one families are the maximal abelian $*$-subalgebras).</strong> For $A=M_n(\mathbb C)$, a complete orthogonal family is rank one if and only if its diagonal subalgebra $D_P$ is a maximal abelian $*$-subalgebra. The space of such families (unlabelled) is
+$$
+\mathcal M_n:=U(n)\big/\big(T^n\rtimes S_n\big),\qquad T^n=U(1)^n,
+$$
+of real dimension $n^{2}-n$. Every maximal abelian $*$-subalgebra of $M_n(\mathbb C)$ is of this form and all are $U(n)$-conjugate.</p>
+<p><em>Proof.</em> If all $P_k$ have rank one, then $m=n$ and $D_P\cong\mathbb C^n=\operatorname{span}\{P_1,\dots,P_n\}$. The commutant of $D_P$ in $M_n(\mathbb C)$ is $D_P$: an operator commuting with every $P_k$ preserves every line $\operatorname{im}P_k$ and is diagonal in the decomposition, hence lies in $D_P$. If some $P_k$ has rank $r\ge2$, the corner $P_kM_nP_k\cong M_r(\mathbb C)$ is noncommutative, so $D_P$ is not abelian. Conversely, a maximal abelian $*$-subalgebra $D$ of $M_n(\mathbb C)$ is a commutative finite-dimensional $\mathrm{C}^{*}$-algebra, hence $\mathbb C^m$; its minimal projections are $m$ nonzero orthogonal projections summing to $1$, with $\sum\operatorname{rank}=n$ and each rank at least one, so $m=n$ and every rank is one. The unitary orbit is transitive by the theorem above, and the stabiliser of the standard diagonal is $T^n\rtimes S_n$. ∎</p>
+<p><strong>The dimensions.</strong> For rank-one families,
+$$
+\dim_{\mathbb R}\mathcal M_n=U(n)\ \text{dimension }n^{2}\ \text{minus}\ T^n\rtimes S_n\ \text{dimension }n
+=n^{2}-n.
+$$
+A short table:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$n$</th>
+<th>rank-one family $U(n)/(T^n\rtimes S_n)$</th>
+<th>real dimension $n^2-n$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2$</td>
+<td>$\mathbb{RP}^{2}$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$6$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$12$</td>
+<td>$12$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The case $n=2$.</strong> $U(2)/(T^2\rtimes S_2)$ is the space of unordered pairs of orthogonal lines in $\mathbb C^2$. A line $L$ determines its orthogonal complement $L^\perp$; the pair is $\{L,L^\perp\}$, so the line and its complement give the same pair. In the Bloch-sphere picture the rank-one projections are $\tfrac12(1+\vec n\cdot\vec\sigma)$ with $\vec n\in S^2$; the complement is $-\vec n$, and the unordered pair is the class of $\vec n$ modulo sign. Thus
+$$
+\mathcal M_2\cong S^2/\{\pm1\}\cong\mathbb{RP}^{2}.
+$$
+This is the space of real axes of the biquaternion reduced section, where the axis is a real unit pure biquaternion modulo sign.</p>
+<p><strong>The other rank profiles.</strong> The profile with two parts $(r,n-r)$ has dimension
+$$
+n^{2}-r^{2}-(n-r)^{2}=2r(n-r).
+$$
+For $n=3$ the nontrivial profiles are $(1,1,1)$ of dimension $6$ and $(2,1)$ of dimension $4$. For $n=4$: $(1,1,1,1)$ dimension $12$; $(2,1,1)$ dimension $10$; $(2,2)$ dimension $8$; $(3,1)$ dimension $6$.</p>
+<h2 id="the-direct-sum-of-matrix-blocks">The Direct Sum of Matrix Blocks</h2>
+<p>Now let $A\cong\bigoplus_{i=1}^{s}M_{n_i}(\mathbb C)$ with minimal central projections $z_i$. A complete orthogonal family $P_1,\dots,P_m$ decomposes into block components $P_{k,i}=z_iP_k$. In each block $i$, the nonzero $P_{k,i}$ form a complete orthogonal family; put
+$$
+r_{k,i}=\operatorname{rank}P_{k,i},\qquad \sum_{k=1}^{m}r_{k,i}=n_i.
+$$
+The <strong>rank matrix</strong> is the array $(r_{k,i})$.</p>
+<p><strong>Theorem (blockwise classification).</strong> For a fixed rank matrix and a labelling of the family,
+$$
+\mathcal F(r_{\bullet\bullet})
+\cong
+\prod_{i=1}^{s}\Big(U(n_i)\big/\prod_{k=1}^{m}U(r_{k,i})\Big),
+$$
+with the convention that $U(0)$ is trivial. Its real dimension is
+$$
+\dim_{\mathbb R}\mathcal F(r_{\bullet\bullet})
+=\sum_{i=1}^{s}\Big(n_i^{2}-\sum_{k=1}^{m}r_{k,i}^{2}\Big).
+$$
+Two labelled families are $U(A)$-conjugate if and only if they have the same rank matrix; the unlabelled classification additionally quotients by permutations of labels that preserve the whole rank matrix.</p>
+<p><em>Proof.</em> The unitary group of $A$ is $\prod_iU(n_i)$ acting blockwise. In each block the simple-case theorem classifies the block family by its ranks $r_{k,i}$; the choices in different blocks are independent, and the family $P_k=\sum_iP_{k,i}$ is assembled from them. ∎</p>
+<p><strong>The rank-one-in-each-block case.</strong> If $r_{k,i}\in\{0,1\}$ for all $k,i$, then the family is a maximal abelian $*$-subalgebra, and
+$$
+D_P\cong\mathbb C^{\sum_i n_i},\qquad
+\dim_{\mathbb R}\mathcal F=\sum_i(n_i^{2}-n_i).
+$$
+The space is the product over blocks of the spaces $\mathcal M_{n_i}$. The algebra has a maximal family of this kind as soon as a maximal family of rank-one projections is chosen in each block.</p>
+<p><strong>A rank-one block family is still one family.</strong> A family may have a member $P_k$ with rank one in several blocks at once; the rank matrix records this, and the blockwise classification counts the independent choices in the blocks. For example $A=\mathbb C\oplus\mathbb C$ ($n_1=n_2=1$) has only the trivial family $P_1=1$ with rank matrix $(1,1)$; the algebra is commutative and its reduced layer is itself.</p>
+<h2 id="the-biquaternion-instance-and-the-count-of-semisimple-families">The Biquaternion Instance and the Count of Semisimple Families</h2>
+<p>At the biquaternion algebra $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ the rank-one family has profile $(1,1)$; the space is $\mathcal M_2\cong\mathbb{RP}^{2}$, the declared axis modulo sign. This is the parameter space of the axis family of <a href="the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions</a>.</p>
+<p><strong>Remark (why the biquaternion count also mentions a four-real-dimensional family).</strong> In $M_2(\mathbb C)$ a maximal commutative subalgebra need not be a $*$-subalgebra. The algebras $\mathbb C[v]=\mathbb C\cdot1\oplus\mathbb C\cdot v$ generated by a complex line $[v]$ in the three-dimensional complex space of pure biquaternions with $v^{2}\ne0$ form a family of semisimple maximal commutative subalgebras of real dimension $4$ (an open subset of $\mathbb{CP}^{2}$). The $*$-closed ones among them are exactly the lines generated by real pure elements, which form the subfamily $\mathbb{RP}^{2}$ of real dimension $2$. The Peirce diagonals of this article are the $*$-closed ones; the scope sentence <em>reduced = the diagonal subalgebra of a chosen Peirce family</em> selects the $\mathbb{RP}^{2}$ subfamily.</p>
+<h2 id="what-this-article-does-not-claim">What This Article Does Not Claim</h2>
+<ul>
+<li>It does not claim that the algebra has a canonical family; the classification describes the space of choices, not a distinguished point.</li>
+<li>It does not claim that all families are conjugate; the rank matrix is the invariant, and different rank profiles give different orbits.</li>
+<li>It does not treat the action of the normaliser beyond the quotient by relabelling; the normaliser is article 4.</li>
+<li>It does not count non-$*$-closed commutative subalgebras except in the remark above; the Peirce diagonals are the $*$-closed ones.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>For $A=M_n(\mathbb C)$ a labelled complete family of ranks $(r_1,\dots,r_m)$ is the homogeneous space $U(n)/(U(r_1)\times\cdots\times U(r_m))$, of real dimension $n^{2}-\sum_kr_k^{2}$.</li>
+<li>The rank profile, up to permutation, is the complete $U(n)$-conjugacy invariant.</li>
+<li>The rank-one families are the maximal abelian $*$-subalgebras; their space is $U(n)/(T^n\rtimes S_n)$, of real dimension $n^{2}-n$.</li>
+<li>At $n=2$ this space is $\mathbb{RP}^{2}$; it is the biquaternion axis family.</li>
+<li>For $A\cong\bigoplus_iM_{n_i}(\mathbb C)$ the classification is blockwise, the parameter space is the product of the block spaces, and the dimension is $\sum_i(n_i^{2}-\sum_kr_{k,i}^{2})$.</li>
+<li>The rank matrix is the invariant; a maximal abelian family in each block has dimension $\sum_i(n_i^{2}-n_i)$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$r_k=\operatorname{rank}P_k$</td>
+<td>rank of a projection in the simple case</td>
+</tr>
+<tr>
+<td>$(r_1,\dots,r_m)$</td>
+<td>rank profile</td>
+</tr>
+<tr>
+<td>$\mathcal F(r_1,\dots,r_m)$</td>
+<td>space of labelled families</td>
+</tr>
+<tr>
+<td>$U(n)/(U(r_1)\times\cdots\times U(r_m))$</td>
+<td>the homogeneous space</td>
+</tr>
+<tr>
+<td>$T^n=U(1)^n$</td>
+<td>diagonal torus</td>
+</tr>
+<tr>
+<td>$\mathcal M_n=U(n)/(T^n\rtimes S_n)$</td>
+<td>rank-one families, maximal abelian $*$-subalgebras</td>
+</tr>
+<tr>
+<td>$r_{k,i}=\operatorname{rank}(z_iP_k)$</td>
+<td>rank matrix entry</td>
+</tr>
+<tr>
+<td>$n^{2}-\sum_kr_k^{2}$</td>
+<td>real dimension in the simple case</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-reduced-layer-a-chosen-peirce-family-in-a-finite-dimensional-c-star-algebra.html">The Reduced Layer: A Chosen Peirce Family in a Finite-Dimensional C*-Algebra</a>. The lead of the subcategory.</li>
+<li><a href="the-peirce-decomposition-of-a-finite-dimensional-c-star-algebra.html">The Peirce Decomposition of a Finite-Dimensional C*-Algebra</a>. The corners and their dimensions.</li>
+<li><a href="the-normaliser-of-a-chosen-peirce-family.html">The Normaliser of a Chosen Peirce Family</a>. The stabiliser of the family.</li>
+<li><a href="the-diagonal-projection-as-a-conditional-expectation.html">The Diagonal Projection as a Conditional Expectation</a>. The projection onto the diagonal.</li>
+<li><a href="the-boolean-algebra-of-n-commuting-peirce-families.html">The Boolean Algebra of $n$ Commuting Peirce Families</a>. Several families at once.</li>
+<li><a href="the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions</a>. The $M_2(\mathbb C)$ instance and the four-dimensional semisimple family.</li>
+<li><a href="the-peirce-decomposition-in-n-dimensions.html">The Peirce Decomposition in $n$ Dimensions</a>. The matrix rank-one decomposition.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
