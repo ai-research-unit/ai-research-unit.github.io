@@ -249,7 +249,7 @@ So one axis, one pair of idempotents and one Peirce basis serve both spins, beca
 
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the four corners, their parity and the product rule
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the four units, the product table and the frame group
-- [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the chain from the declared axis to the Peirce basis
+- [The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the chain from the declared axis to the Peirce basis
 - [The Carriers, the Representation, the Spin and the Closure](the-carriers-the-representation-the-spin-and-the-closure.html), for the three carriers, the criterion of irreducibility and the weights at a general axis
 - [The Clebsch–Gordan Decomposition of the Biquaternion Algebra](the-clebsch-gordan-decomposition-of-the-biquaternion-algebra.html), for the series $\mathbb{B}=V_{1/2}\otimes V_{1/2}=V_1\oplus V_0$
 - [The Spin-One Anti-Hermitian Subspace](the-spin-one-anti-hermitian-subspace.html), for the carrier $\mathfrak{k}$, the cross product and the three weights

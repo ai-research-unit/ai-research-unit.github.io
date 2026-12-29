@@ -23,7 +23,7 @@ The plan is as follows. The first sections fix the Peirce elements and their mul
 
 What is cited: the four Peirce elements and their products from *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, *The Companion Nilpotents of the Biquaternion Algebra* and *The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra*; the carrier algebra $\mathcal{D}$ from *Duo-Complex Numbers* and *The Peirce Carrier as an Algebra*; the reduced biquaternion algebra from *Introduction to the Algebra of the Reduced Biquaternions* and *The Peirce Basis of the Reduced Biquaternion Algebra*; the general theory from *Morita Equivalence*.
 
-**The chosen-axis reading.** The chain that begins at one declared direction and ends at the objects of this article is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article reads the Peirce basis of an arbitrary nondegenerate family and needs no declared direction.
+**The chosen-axis reading.** The chain that begins at one declared direction and ends at the objects of this article is stated once in *The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article reads the Peirce basis of an arbitrary nondegenerate family and needs no declared direction.
 
 ## The Peirce Elements and Their Multiplication Table
 

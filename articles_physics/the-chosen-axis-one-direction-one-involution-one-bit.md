@@ -13,7 +13,7 @@ chosen once for the reading that follows. The choice is the reader's. **A chosen
 
 **What this article is.** The general theory of one declared datum: the chain from the axis to the Peirce basis, its three links and the price of each, the decomposition it changes, and the counts. It states the chain once; the articles that follow carry the individual algebra types and the physics. It is the opening article of the subcategory *Biquaternion Universe Reduced Quantum Physics*; its algebraic counterpart is [The Reduced Informational Theory on Biquaternions](../articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html).
 
-**What this article does not do.** It does not re-derive the algebraic chain, which is [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html); it prices it. It states no Lagrangian, no action and no field equation, and it does not carry the conditional section that the physics articles on particular laws carry.
+**What this article does not do.** It does not re-derive the algebraic chain, which is [The Chosen Axis: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html); it prices it. It states no Lagrangian, no action and no field equation, and it does not carry the conditional section that the physics articles on particular laws carry.
 
 ## 1. The Chain in Three Links and Three Prices
 
@@ -82,7 +82,7 @@ It does not claim that the algebra chooses an axis, that an axis is preferred, o
 
 ## Further Reading
 
-- [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), the mathematics anchor whose chain this article prices.
+- [The Chosen Axis: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), the mathematics anchor whose chain this article prices.
 - [The Dirac Field in a Particular Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis](the-dirac-field-in-a-particular-spatial-direction.html), the chain as a physics article.
 - [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html), the same datum read in the material sector.
 - [The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis](the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html), for the sector split read on the corners.

@@ -180,6 +180,10 @@ The second possibility, $\tilde W$ spacelike, gives the "continuous spin" repres
 
 Parity reverses the spatial momentum and leaves the energy; time reversal reverses both the momentum and the spin. Neither is in the connected Lorentz group, so neither is an element whose action the block's group theory supplies; both are discrete operations that act on the label set.
 
+### Remark: the Axis-Restricted Statement
+
+At a declared axis $\vec u_{\mathrm r}$ the statement is smaller and carries no labels: the group the algebra induces on the material layer of the axis is exactly the orthochronous subgroup $\{\Lambda\in O(1,1):\Lambda^{t}{}_{t}>0\}$ — the boosts and the space reflection — and the time reversal $(t,x)\mapsto(-t,x)$ and the antipodal map are not induced by any unitary of the normaliser of the context nor by any congruence that keeps the layer. The reason is that the coefficient of $ie_t$ in the image of $ie_t$ is $\cosh 2\theta>0$ for a boost and $1$ for the exchange, so no element of the stabiliser reverses it. That 1+1 statement is [The Material Layer Read as a Minkowski Plane: The Interval, the Rays and the Group](the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html); its content here is that at a declared axis the missing time reversal is missing from the algebra's own operations and not only from the connected group of the label set.
+
 ### What PT Does to the Labels
 
 $PT$ leaves the momentum invariant, so it preserves $C_1$. It reverses the spin vector, so it preserves $C_2$ as well, since a Casimir is quadratic in the spin. On the labels,
@@ -251,3 +255,4 @@ The Poincaré algebra has two Casimirs, $C_1=N$ and $C_2=-\sum_{\imath}\varepsil
 - *The Determination of the Possible Spins in Biquaternionic Form* — the corpus's Pauli–Lubanski conventions and the sign of the invariant.
 - *Wigner's Classification: Two Casimirs, Three Orbits* — the orbit picture in this block.
 - *The Little Group of a Null Momentum: $E(2)$* — the stabiliser that produces the helicity label.
+- [The Material Layer Read as a Minkowski Plane: The Interval, the Rays and the Group](the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html) — the axis-restricted 1+1 statement: the induced group is the orthochronous $O(1,1)$ and the time reversal is not induced.

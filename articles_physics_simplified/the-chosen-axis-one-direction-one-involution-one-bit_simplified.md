@@ -44,6 +44,6 @@ The axis is one point of $\mathbb{RP}^2$ (the sign $\vec u_{\mathrm r}\mapsto-\v
 
 ## Further Reading
 
-- [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), the mathematics anchor.
+- [The Chosen Axis: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), the mathematics anchor.
 - [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html), the type of the diagonal corners.
 - [The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer](../articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html), the algebraic counterpart of this subcategory.

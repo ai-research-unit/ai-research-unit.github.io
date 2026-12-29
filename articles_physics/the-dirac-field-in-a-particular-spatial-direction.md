@@ -11,7 +11,7 @@
 
 **The boundary.** The equation above the banner names no frame, no projector and no nilpotent. The banner introduces them, and nothing above it depends on them. No gamma matrix is printed anywhere in this article; the gamma display is retired, and its record is *Audit Peirce: Retiring the Peirce Basis, the Ideals, the Spinors, the Gamma Matrices and the 2+2 from the Physics and Internal Articles*. What replaces it are two elements of the algebra, printed in the banner, and not an array of operators.
 
-**The algebra aspect.** The axis, the completion, the four Hermitian units, the four elements they fix and their table are stated for their own sake in *The Particular Spatial Direction: From One Axis to the Oriented Orthonormal Basis and the Peirce Basis*. This article cites it and does not repeat its proofs.
+**The algebra aspect.** The axis, the completion, the four Hermitian units, the four elements they fix and their table are stated for their own sake in *The Chosen Axis: From One Axis to the Oriented Orthonormal Basis and the Peirce Basis*. This article cites it and does not repeat its proofs.
 
 ## The Equation in the Algebra
 
@@ -115,7 +115,7 @@ $$
 \vec\Pi_{\mathrm{nil},+-}\,v_0=\vec\Pi_{\mathrm{nil},-+}\,v_1=0,
 $$
 
-with $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}$ the projector onto the empty one. The cap at one particle is the nilpotence: no state is doubly filled, and no relabelling extends the ladder inside $\mathbb{B}$. The algebra of the module, with its verification, is §*The Consequences* of *The Particular Spatial Direction*; the physics of the occupied mode is *The Vacuum and the Nilpotent Ladder* and *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*.
+with $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ the projector onto the filled state and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}$ the projector onto the empty one. The cap at one particle is the nilpotence: no state is doubly filled, and no relabelling extends the ladder inside $\mathbb{B}$. The algebra of the module, with its verification, is §*The Consequences* of *The Chosen Axis*; the physics of the occupied mode is *The Vacuum and the Nilpotent Ladder* and *Fock Space and Creation/Annihilation Operators in Biquaternionic Form*.
 
 **What this subsection does not print.** No gamma matrix, no Clifford algebra element and no array of operators. The nilpotents are elements of $\mathbb{B}$, the ladder is their product, and the reading needs no second display.
 
@@ -148,7 +148,7 @@ The Dirac equation in $\mathbb{B}$ is the chiral pair $\tilde\nabla_\Phi\tilde\X
 
 ## Further Reading
 
-- [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the algebra of the chain, the two-state module and the cap at two.
+- [The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the algebra of the chain, the two-state module and the cap at two.
 - [The Free Dirac Equation in Biquaternionic Form](the-free-dirac-equation-in-biquaternionic-form.html), the pilot article, for the equation derived in detail.
 - *The Dirac Equation in an Oriented Orthonormal Basis* (internal), for the basis and its invariance.
 - [The N-Null Non-Radial Stratum: Nilpotent Elements](the-n-null-non-radial-stratum-nilpotent-elements.html), for the occupied mode.

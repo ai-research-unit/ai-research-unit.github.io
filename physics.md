@@ -804,6 +804,16 @@
 <a href="articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form</a>
 <!-- events, displacements and the causal order; the light cone as the zero-divisor cone; the barrier that $SU(2)$ preserves; transitivity and antisymmetry of the causal order; the relative-velocity barrier; the rapidity barrier and its domain; the cone as the characteristic cone of the wave operator. -->
 
+#### A Declared Axis: The Layer as a Plane and the Cone as the Family of Layers
+
+<a href="articles_physics/the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html">The Material Layer Read as a Minkowski Plane: The Interval, the Rays and the Group</a>
+<!-- one declared axis and its material layer read with $t=a$, $x=b$: $-N=t^{2}-x^{2}$ is the 1+1 interval; the light lines are the two null rays; the algebra induces exactly the orthochronous subgroup $\{\Lambda\in O(1,1):\Lambda^{t}{}_{t}>0\}$ — the boosts and the space reflection — induces neither the time reversal nor the antipodal map, and induces no translation; no scale, no third dimension, no arrow. -->
+
+<a href="articles_physics/the-material-layer-read-as-a-causal-structure-the-null-cone-as-the-union-of-the-layers.html">The Material Layer Read as a Causal Structure: The Null Cone as the Union of the Layers</a>
+<!-- the future null cone of $\mathbb B_\Phi$ minus the origin is the disjoint union over the axis family $\mathbb{RP}^{2}$ of the two future rays of the layer at each axis; each layer carries the 1+1 causal order; the cone order is strictly finer than the union of the layer orders; the layers are slices and the cone is the family. -->
+
+<a href="articles_physics/the-cartan-subalgebras-of-the-material-sector-over-the-declared-axes.html">The Cartan Subalgebras of the Material Sector over the Declared Axes: The Family and Its Reading</a>
+<!-- the member at $\vec e_z$ written in the corpus is one point of a family indexed by $\mathbb{RP}^{2}$; any two members meet exactly in the centre $i\mathbb R e_t$; the unitary group carries the family with stabiliser $\mathbb T^2\rtimes\mathbb Z_2$, the congruence does not preserve it; the Weyl group is $\mathbb Z_2$, the exchange; the future null cone is the disjoint union over the axes of the two rays of the member; no axis, no scale, no arrow, no flow. -->
 
 #### The objects on the arena
 

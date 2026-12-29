@@ -29,7 +29,7 @@ $$
 $$
 The central scalar imaginary is $i$, and $\tilde Q=Q_te_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_\mu\in\mathbb{C}$.
 
-**Boundaries.** The algebra and its conjugations are *The Plain Bilinear Product* and *The Four Conjugations*. The general Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the general basis at an axis is *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. The arbitrary-direction reading of the same chain is *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences*. The matrix display without the Peirce reading is *$M_4(\mathbb{C})$ Pauli Representation*, and its companion operators are *$M_4(\mathbb{C})$ Pauli Representation : Operators*. The block at element size is *$M_2(\mathbb{C})$ Pauli Representation*.
+**Boundaries.** The algebra and its conjugations are *The Plain Bilinear Product* and *The Four Conjugations*. The general Peirce decomposition is *Peirce Decompositions of the Biquaternion Algebra*, and the general basis at an axis is *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*. The arbitrary-direction reading of the same chain is *The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences*. The matrix display without the Peirce reading is *$M_4(\mathbb{C})$ Pauli Representation*, and its companion operators are *$M_4(\mathbb{C})$ Pauli Representation : Operators*. The block at element size is *$M_2(\mathbb{C})$ Pauli Representation*.
 
 ## The Axis and the Two Idempotents
 
@@ -82,7 +82,7 @@ $$
 ,\qquad 
 \vec\Pi_{\mathrm{nil},+-}=\frac12\bigl(i\vec e_x-\vec e_y\bigr).
 $$
-The sign is the standard Pauli labelling of *Matrix Representations Conventions*, §*The Peirce Frame*; the other completion of the same axis exchanges the names of the two nilpotents, and the exchange is recorded in *The Particular Spatial Direction*, §*The Consequences*.
+The sign is the standard Pauli labelling of *Matrix Representations Conventions*, §*The Peirce Frame*; the other completion of the same axis exchanges the names of the two nilpotents, and the exchange is recorded in *The Chosen Axis*, §*The Consequences*.
 
 **Nilpotence.** The unit products are $\vec e_x^2=\vec e_y^2=-e_t$ and $\vec e_y\vec e_x=-\vec e_z$, so
 $$
@@ -489,7 +489,7 @@ The matrix-unit basis of *$M_4(\mathbb{C})$ Pauli Representation* is the preimag
 
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the general basis at an arbitrary axis and its multiplication table.
 - [The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra](the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html), for the arbitrary root and the arbitrary completion.
-- [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the orientation bit and the phase freedom at an arbitrary direction.
+- [The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the orientation bit and the phase freedom at an arbitrary direction.
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the two-sided Peirce decomposition and the ideals.
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the Peirce conventions and the canonical standard pair.
 - [$M_4(\mathbb{C})$ Pauli Representation](m4c-pauli-representation.html), for the same matrices presented in the matrix-unit basis without the Peirce reading.

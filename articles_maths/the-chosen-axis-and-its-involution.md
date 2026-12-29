@@ -92,7 +92,7 @@ Bit](the-nilpotent-pair-and-the-orientation-bit.html).
 **The sign.** The sign $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ sends $S\mapsto-S$ and exchanges the two projectors; it does not change the pair $\{\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}\}$
 and it does not change the four corners. What names the two members of the pair is a **labelling** of the pair, one discrete datum not supplied by the axis: the axis names the unordered
 pair, and the ordered pair costs one bit, the orientation bit of [The Particular Spatial
-Direction](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html).
+Direction](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html).
 
 **What the axis does not give.** The axis gives the projectors and the four corners as sets. It does not give a named non-zero element of either mixed corner, does not give an ordered
 orthonormal completion of the direction, and does not select the axis among the axes.
@@ -118,6 +118,6 @@ orthonormal completion of the direction, and does not select the axis among the 
 ## Further Reading
 
 - [One Declared Axis: The Involution, the Projectors and the Peirce Corners](one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html), the same pair in the informational section.
-- [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), the chain axis, completion, coordinates.
+- [The Chosen Axis: From One Axis to the Oriented Orthonormal and Peirce Bases](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), the chain axis, completion, coordinates.
 - [The Peirce Basis of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), the basis built on the corners.
 - [The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra](the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html), the involution's plane read informationally.

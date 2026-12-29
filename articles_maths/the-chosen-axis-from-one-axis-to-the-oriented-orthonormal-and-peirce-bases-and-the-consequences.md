@@ -1,4 +1,4 @@
-# __The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences__
+# __The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences__
 
 ## Introduction
 

@@ -58,7 +58,7 @@ It does not claim that the two nilpotents generate a bosonic algebra, a second m
 
 ## Further Reading
 
-- [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
+- [The Chosen Axis: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
 - [The Duo-Complex Carrier: A Spinor Space and Its Algebra](the-duo-complex-carrier-a-spinor-space-and-its-algebra.html)
 - [The Orientation Bit: The One Discrete Datum of the Frame](the-orientation-bit-the-one-discrete-datum-of-a-frame.html)
 - [The Fock Space of Electrodynamics: Two Statistics and Two Transverse Polarizations](the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations.html)

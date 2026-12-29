@@ -63,7 +63,7 @@ It does not claim that the orientation bit is an outcome index, a superselection
 ## Further Reading
 
 - [The Peirce Basis at a Root of One in the Biquaternion Algebra](../articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html)
-- [The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
+- [The Chosen Axis: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
 - [The Chosen Axis: One Direction, One Involution, One Bit](the-chosen-axis-one-direction-one-involution-one-bit.html)
 - [The Nilpotent Pair: One Mode, Two Rungs and the Cap](the-nilpotent-pair-one-mode-two-rungs-and-the-cap.html)
 - [The Nilpotent Pair and the Orientation Bit](../articles_maths/the-nilpotent-pair-and-the-orientation-bit.html), the algebraic counterpart.

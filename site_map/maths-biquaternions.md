@@ -348,7 +348,7 @@
 
 <a href="../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the N-Regular and Radial Strata</a>
 
-<a href="../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
+<a href="../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
 
 ###### The Spin-One Anti-Hermitian Subspace
 
@@ -783,6 +783,18 @@
 <a href="../articles_maths/material-theory-fourier-transform-and-plancherel.html">The Fourier Transform and Plancherel in the Material Sector</a>
 
 <a href="../articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
+
+##### The Reduced Material Theory on Biquaternions
+
+<a href="../articles_maths/the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>
+
+<a href="../articles_maths/the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html">The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra</a>
+
+<a href="../articles_maths/the-strata-on-the-material-layer-at-a-declared-axis-the-four-cells-in-the-plane.html">The Strata on the Material Layer at a Declared Axis: The Four Cells in the Plane</a>
+
+<a href="../articles_maths/the-squaring-map-on-the-material-layer-at-a-declared-axis.html">The Squaring Map on the Material Layer at a Declared Axis</a>
+
+<a href="../articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html">The Normaliser of the Material Layer at a Declared Axis: The Torus and the Exchange</a>
 
 #### The Two Sectors on Biquaternions
 

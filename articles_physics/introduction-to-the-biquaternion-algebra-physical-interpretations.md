@@ -351,7 +351,7 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Spin-Half Biquaternion Space and the N-Regular Split](../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-split.html)
 - [The Spin-Half Biquaternion Space and the Radial Split](../articles_maths/the-spin-half-biquaternion-space-and-the-radial-split.html)
 - [The Spin-Half Biquaternion Space and the N-Regular and Radial Strata](../articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata.html)
-- [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
+- [The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](../articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)
 
 ###### The Spin-One Anti-Hermitian Subspace
 

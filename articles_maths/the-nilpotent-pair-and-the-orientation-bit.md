@@ -140,6 +140,6 @@ so the first unit is $-i$ times the second old unit. The second unit is its star
 
 ## Further Reading
 
-- [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the price ledger in its original form.
+- [The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the price ledger in its original form.
 - [The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra](the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html), for the nilpotents at an arbitrary axis.
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the frame group $t_at_b^{-1}$ of the Peirce units.

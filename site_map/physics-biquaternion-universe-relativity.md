@@ -96,6 +96,14 @@
 
 <a href="../articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html">Causality and the Light Cone as an Information Barrier in Biquaternionic Form</a>
 
+#### A Declared Axis: The Layer as a Plane and the Cone as the Family of Layers
+
+<a href="../articles_physics/the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html">The Material Layer Read as a Minkowski Plane: The Interval, the Rays and the Group</a>
+
+<a href="../articles_physics/the-material-layer-read-as-a-causal-structure-the-null-cone-as-the-union-of-the-layers.html">The Material Layer Read as a Causal Structure: The Null Cone as the Union of the Layers</a>
+
+<a href="../articles_physics/the-cartan-subalgebras-of-the-material-sector-over-the-declared-axes.html">The Cartan Subalgebras of the Material Sector over the Declared Axes: The Family and Its Reading</a>
+
 #### The objects on the arena
 
 <a href="../articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html">The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$</a>

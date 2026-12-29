@@ -6,7 +6,7 @@ Four orthogonal rank-one idempotents cut $M_4(\mathbb{C})$ into $16$ lines, one 
 
 The article is the family-level part of the trilogy. *The Peirce Basis of $M_4(\mathbb{C})$* chooses one element in each line and computes the frame group; *Spinors as Coordinates in $M_4(\mathbb{C})$* reads the columns of the array. The root and its projectors are *Roots of Unity and the Lagrange Idempotents of $M_4(\mathbb{C})$*; the flag and the adjoint orbits are *The Adjoint Action, the Orbits and the Flag Variety of $M_4(\mathbb{C})$*.
 
-**The chosen-axis reading.** The chain that begins at one declared direction and ends at the objects of this article is stated in the algebra in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). In the matrix display the axis is a point of the projective line, and the table printed here is the same table. This article needs no declared direction of its own.
+**The chosen-axis reading.** The chain that begins at one declared direction and ends at the objects of this article is stated in the algebra in *The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). In the matrix display the axis is a point of the projective line, and the table printed here is the same table. This article needs no declared direction of its own.
 
 ## The Family
 

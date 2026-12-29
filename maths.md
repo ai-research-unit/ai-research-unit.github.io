@@ -8513,7 +8513,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-spin-half-biquaternion-space-and-the-n-regular-and-radial-strata.html">The Spin-Half Biquaternion Space and the N-Regular and Radial Strata</a>
 <!-- The first index of the sector is the vanishing or the non-vanishing of the pairing of the two components, and the second is the vanishing or the non-vanishing of $B^{2}$. Neither index refers to the other, and the four combinations are the four strata. -->
 
-<a href="articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
+<a href="articles_maths/the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>
 <!-- A particular spatial direction is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is null, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences. -->
 
 ###### The Spin-One Anti-Hermitian Subspace
@@ -9119,6 +9119,23 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <a href="articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
 <!-- alternating forms on the real slice; the exterior square and the $3+3$ split; the commutator as the vector-valued $2$-form; nondegenerate forms and the Pfaffian; the complex exterior square and the Klein quadric. -->
+
+##### The Reduced Material Theory on Biquaternions
+
+<a href="articles_maths/the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>
+<!-- lead: one declared axis $\vec u_{\mathrm r}$, the context $\mathbb A_{\vec u_{\mathrm r}}$ and its material layer $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$; the plane, the four cells, the squaring map and the normaliser; the physical readings are physics-owned and cited; the family of the layers is the axis family $\mathbb{RP}^2$; the layer is abelian and not an algebra; the material companion of the reduced informational section. -->
+
+<a href="articles_maths/the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html">The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra</a>
+<!-- $\mathcal M_{\vec u_{\mathrm r}}=\mathbb A_{\vec u_{\mathrm r}}\cap\mathbb B_\Phi=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$; $N=-a^2+b^2$ of inertia $(1,1)$; the null set the four rays $\pm i\tilde\Pi_{\mathrm{id},\pm\pm}$; a Cartan subalgebra of $\mathfrak u(2)$; the family indexed by $\mathbb{RP}^2$; two layers meet in the centre $i\mathbb Re_t$. -->
+
+<a href="articles_maths/the-strata-on-the-material-layer-at-a-declared-axis-the-four-cells-in-the-plane.html">The Strata on the Material Layer at a Declared Axis: The Four Cells in the Plane</a>
+<!-- $B^2=b^2$, $N=-a^2+b^2$; the cells meet the plane in dimensions $2,1,1,0$ with $6,4,2,1$ components; the cell $\Sigma_{10}$ is the punctured imaginary scalar line and lies in every layer; the unitary orbit of the family; a congruence need not carry a layer to a layer. -->
+
+<a href="articles_maths/the-squaring-map-on-the-material-layer-at-a-declared-axis.html">The Squaring Map on the Material Layer at a Declared Axis</a>
+<!-- $\tilde Q^2=-(a^2+b^2)e_t+2ab\,(i\vec u_{\mathrm r})\in\mathcal H_{\vec u_{\mathrm r}}$; $N(\tilde Q^2)=N(\tilde Q)^2$; the image is one nappe of the cone, the fibres $\{\tilde Q,-\tilde Q\}$; the determinant $4N$; the image lies on the nappe opposite the state segment. -->
+
+<a href="articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html">The Normaliser of the Material Layer at a Declared Axis: The Torus and the Exchange</a>
+<!-- the unitaries that keep the layer are those that keep the context, $N(\mathbb A_{\vec u_{\mathrm r}})=\mathbb T^2\rtimes\mathbb Z_2$; the torus acts trivially and the exchange reflects $(a,b)\mapsto(a,-b)$; the induced group is the Weyl group $\mathbb Z_2$; the congruence stabiliser adds the boosts of angle $2\theta$. -->
 
 #### The Two Sectors on Biquaternions
 

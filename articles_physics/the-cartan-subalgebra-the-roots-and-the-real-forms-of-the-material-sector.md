@@ -49,6 +49,8 @@ $$
 
 **The two neutral directions.** In the electroweak reading the Cartan is the neutral plane of two commuting generators. Before mixing the plane is spanned by the abelian $B$ direction, the centre $ie_t$, and the $W_3$ direction, the material Cartan generator $\tfrac12\vec e_z$; the photon and the $Z$ are two orthogonal combinations of the same plane, the rotation angle being the Weinberg angle ([The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html), §*The Cartan Decomposition of $\mathrm{U}(2)$*). The algebra supplies a two-dimensional Cartan and no preferred basis of it: the choice of the material Cartan direction is a choice of maximal torus of the internal $\mathfrak{su}(2)$, and the mixing rotates that choice.
 
+**Remark (the member written here is one of a family).** The Cartan $\mathfrak h=\operatorname{span}_{\mathbb R}\{ie_t,\vec e_z\}$ is the member at the axis $\vec u_{\mathrm r}=\vec e_z$ of a family indexed by $\mathbb{RP}^{2}$: a declared axis fixes the member $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$, any two distinct members meet exactly in the centre $i\mathbb R e_t$, and the family is a single orbit of the unitary group with stabiliser $\mathbb T^{2}\rtimes\mathbb Z_{2}$; the congruence does not preserve it. The family, its Weyl group and the cone it meets is [The Cartan Subalgebras of the Material Sector over the Declared Axes](the-cartan-subalgebras-of-the-material-sector-over-the-declared-axes.html). The roots, the root spaces and the real forms below are read at the member written here; the axis $\vec e_z$ is a frame choice and not a datum the algebra supplies.
+
 ## The Roots and the Root Spaces
 
 **Proposition (the roots).** On the complexified Cartan $\mathfrak h_{\mathbb C}$ the nonzero roots are
@@ -150,6 +152,7 @@ The article states the root data of the material sector and not those of the Lor
 - [The Material Lie Algebras of the Classical Associative Algebras](../articles_maths/the-material-lie-algebras-of-the-classical-associative-algebras.html), for the orthogonal, unitary and symplectic families as material sectors.
 - [Invariant Forms and the Casimir of a Material Lie Algebra](../articles_maths/invariant-forms-and-the-casimir-of-a-material-lie-algebra.html), for the invariant forms and the Casimir on the reductive sector.
 - [The Finite-Dimensional Representations of a Material Lie Algebra](../articles_maths/the-finite-dimensional-representations-of-a-material-lie-algebra.html), for the spin and charge labels and the group quotient.
+- [The Cartan Subalgebras of the Material Sector over the Declared Axes](the-cartan-subalgebras-of-the-material-sector-over-the-declared-axes.html), the family the member written here belongs to.
 - [The Cartan Subalgebra, the Roots and the Three Real Forms](the-cartan-subalgebra-the-roots-and-the-three-real-forms.html), for the Lorentz algebra and its $A_1\times A_1$ root system.
 - [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html), for the two neutral directions and the mixing angle.
 - Sigurdur Helgason, *Differential Geometry, Lie Groups, and Symmetric Spaces* (Academic Press, 1978), for Cartan subalgebras, roots, real forms and real rank.

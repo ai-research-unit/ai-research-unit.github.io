@@ -169,7 +169,7 @@ $$
 
 and the two diagonal coordinates are unchanged. In terms of the frame components, $q_{\mathrm r2}-i\,q_{\mathrm r3}\mapsto e^{i\theta}(q_{\mathrm r2}-i\,q_{\mathrm r3})$ is the statement that the transverse pair is rotated: the phase is the frame's, not the vector's.
 
-**The discrete part.** Reversing the completion, $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$, exchanges the two nilpotents and hence exchanges the two mixed coordinates, $Q_{+-}\leftrightarrow Q_{-+}$, leaving the diagonal ones fixed. This is the orientation bit of *The Particular Spatial Direction*, §*The Completion and the Orientation Bit*, read on the table.
+**The discrete part.** Reversing the completion, $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$, exchanges the two nilpotents and hence exchanges the two mixed coordinates, $Q_{+-}\leftrightarrow Q_{-+}$, leaving the diagonal ones fixed. This is the orientation bit of *The Chosen Axis*, §*The Completion and the Orientation Bit*, read on the table.
 
 **What is invariant.** The four numbers are frame-dependent, and the invariants of the table are the ones that the weight grading sees: $Q_{++}^{2}+Q_{+-}Q_{-+}$ (the null equation), the modulus $\lvert\vec v\rvert^{2}=q_{\mathrm r}^{2}+q_{\mathrm r2}^{2}+q_{\mathrm r3}^{2}$ for the real form, and the two diagonal entries, which no frame freedom touches. **Everything else is the frame's, and a statement about a vector that quotes a single mixed coordinate is a statement about the frame.**
 
@@ -206,7 +206,7 @@ The Peirce coordinates of an element of the vector part are $Q_{++}=-i\,q_{\math
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the corners and the product rule
 - [The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra](the-peirce-basis-of-the-biquaternion-algebra.html), for the four units and the frame group
 - [The Peirce Index as a Pair of Weights](the-peirce-index-as-a-pair-of-weights.html), for the weights of the four units and the two readings of the basis
-- [The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the orientation bit and the completion
+- [The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the orientation bit and the completion
 - [The Spin-One Anti-Hermitian Subspace and the Radial Split](the-spin-one-anti-hermitian-subspace-and-the-radial-split.html), for the spectrum of a vector and the regularity of the real carrier
 - [The Eigenbasis of a Radial Biquaternion](the-eigenbasis-of-a-radial-biquaternion.html), for the root and the eigenbasis that the table becomes at the own axis
 - [The Own Axis of an Element of the Vector Part](the-own-axis-of-an-element-of-the-vector-part.html), for the table at $\vec n$ and the polar word
