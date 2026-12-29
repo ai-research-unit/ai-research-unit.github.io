@@ -696,7 +696,7 @@
 
 <a href="../articles_maths/biquaternion-bit-accounting-and-the-two-error-bound.html">Biquaternion Bit Accounting and the Two-Error Bound</a>
 
-##### The Reduced Informational Theory: A Declared Axis and Its Diagonal Layer
+##### The Reduced Informational Theory on Biquaternions
 
 <a href="../articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</a>
 

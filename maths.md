@@ -8972,7 +8972,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/biquaternion-bit-accounting-and-the-two-error-bound.html">Biquaternion Bit Accounting and the Two-Error Bound</a>
 <!-- the shared index $D_I(4)$ and its $2$-bit reduced-slice entropy; the coordinate bits $8q$/$4q$ and the parameter $\beta=b/(b+q)$ at the biquaternion algebra; the fractions $\alpha,\beta,\gamma$ and the ternary counting entropy; the modular two-error lower bound on $\mathbb{B}$; the distinctions among coordinate bits, reduced-slice entropy and counting entropy. -->
 
-##### The Reduced Informational Theory: A Declared Axis and Its Diagonal Layer
+##### The Reduced Informational Theory on Biquaternions
 
 <a href="articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</a>
 <!-- lead: one declared axis, the involution it fixes, the pair of projectors, the four Peirce corners, the copy of the reduced algebra, the state and the Born weight, the diagonal projection and the normaliser; twelve entries in three parts; the layer is a subalgebra and not a quotient. -->
