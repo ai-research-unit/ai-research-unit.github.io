@@ -50,7 +50,7 @@ Both are invariant under everything the algebra does. Neither is a $2+2$.
 
 **The axis.** The axis is a point of $\mathbb{RP}^2$: the direction is fixed under $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$, and that sign is a phase of the pair and not the orientation bit. The fan of axis-generated contexts is two-real-dimensional and is a proper subfamily of the semisimple maximal commutative subalgebras, which is four-real-dimensional; the extra two parameters are the non-Hermitian parts of the idempotent.
 
-**The copy.** Every axis-generated context is one $*$-unitary conjugacy class: $\tilde U\mathbb{A}_{\vec u}\tilde U^{*}=\mathbb{A}_{R\vec u}$. The copy is not canonical (O1).
+**The copy.** Every axis-generated context is one $*$-unitary conjugacy class: $\tilde U\mathbb{A}_{\vec u}\tilde U^{*}=\mathbb{A}_{R\vec u}$. The copy is chosen by the axis.
 
 **The completion.** Two completions of one axis, and they differ in the sign of the volume element, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}\vec u_{\mathrm r3}=-e_t$ for the right-handed order and $+e_t$ for the reversed one. The completion's datum is one bit, and the axis does not fix it.
 
@@ -65,7 +65,7 @@ It does not claim that the algebra chooses an axis, that an axis is preferred, o
 - One ordered transverse pair buys the two nilpotents and costs one orientation bit.
 - One ordered right-handed triple buys the coordinate basis and adds no input.
 - The axis changes the decomposition of the algebra from the canonical $1+3$ to the $2+2$; the classical domain is the diagonal part of that $2+2$, not its whole.
-- The axis family is $\mathbb{RP}^2$, a proper two-real-dimensional subfamily of a four-real-dimensional semisimple family; the copy is one $*$-unitary conjugacy class (O1).
+- The axis family is $\mathbb{RP}^2$, a proper two-real-dimensional subfamily of a four-real-dimensional semisimple family; the copy is one $*$-unitary conjugacy class.
 
 ## Summary of Notation
 
@@ -87,5 +87,6 @@ It does not claim that the algebra chooses an axis, that an axis is preferred, o
 - [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html), the same datum read in the material sector.
 - [The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis](the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html), for the sector split read on the corners.
 - [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra.html), the type of the diagonal corners.
+- [One Axis, Two Sectors: The Measurement Axis and the Null Ray](one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html), the same datum read in the two sectors.
 - [The Duo-Complex Carrier: A Spinor Space and Its Algebra](the-duo-complex-carrier-a-spinor-space-and-its-algebra.html), the type of the two columns.
 - [The Glue of the Two Carriers: The Morita Context of a Chosen Axis](the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis.html), the algebra of the whole $2+2$.

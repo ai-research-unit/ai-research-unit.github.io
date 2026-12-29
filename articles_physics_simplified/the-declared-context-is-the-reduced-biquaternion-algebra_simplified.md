@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-declared-context-is-the-reduced-biquaternion-algebra.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** For a chosen axis $\vec u_{\mathrm r}$, the context $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ is the centraliser of every non-scalar Hermitian observable, and as an algebra it is the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$. It is canonical inside itself and chosen in $\mathbb{B}$; it is not primitive in either algebraic reading — not a central bit (O2), not a canonical copy (O1). The relation is an embedding, never a quotient.
+**Claim.** For a chosen axis $\vec u_{\mathrm r}$, the context $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$ is the centraliser of every non-scalar Hermitian observable, and as an algebra it is the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$. It is canonical inside itself and chosen in $\mathbb{B}$. The relation is an embedding, never a quotient.
 
 **Symbols:** $\tilde H=h_te_t+i\vec h_\Psi$ Hermitian; $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$; $\mathbb{A}_{\vec u}$ the context; $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ the reduced projectors; $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ the definite reduced form; $\langle\cdot,\cdot\rangle_*$ the indefinite form (Krein restricted).
 
@@ -11,7 +11,7 @@
 
 ### 1. The context is the centraliser
 
-Every non-scalar Hermitian element is radial: its vector part squares to $-\lvert\vec h_\Psi\rvert^{2}\neq0$, its minimal polynomial has two distinct roots, and its centraliser is its polynomial algebra. So $C(\tilde H)=\mathbb{C}[\tilde H]=\mathbb{A}_{\vec u}\cong\mathbb{C}\oplus\mathbb{C}$. A scalar Hermitian element declares no axis and has centraliser $\mathbb{B}$.
+Every non-scalar Hermitian element is radial: its coefficient vector has $B^2=\vec h_\Psi^2=-\lvert\vec h_\Psi\rvert^{2}\neq0$, its minimal polynomial has two distinct roots, and its centraliser is its polynomial algebra. So $C(\tilde H)=\mathbb{C}[\tilde H]=\mathbb{A}_{\vec u}\cong\mathbb{C}\oplus\mathbb{C}$. A scalar Hermitian element declares no axis and has centraliser $\mathbb{B}$.
 
 ### 2. No quotient
 
@@ -21,12 +21,9 @@ $\mathbb{B}=M_2(\mathbb{C})$ is simple and four-complex-dimensional, $\mathbb{B}
 
 Inside $\mathbb{B}_{\mathrm{red}}$ the two idempotents are central and the Peirce basis is canonical. In $\mathbb{B}$ the image idempotents are non-central, the copy is chosen by the axis, and the axis family is an $\mathbb{RP}^2$ (two real parameters, one $*$-unitary conjugacy class) inside a four-real-dimensional semisimple family.
 
-### 4. Two readings of primitivity
+### 4. The context inside $\mathbb{B}$
 
-- strong: a central factor, a non-trivial central idempotent — O2, and the central idempotents are only $0$ and $e_t$;
-- weak: a canonical maximal commutative subalgebra — O1, and the family is an orbit.
-
-The context has neither. Inside the reduced layer the bit is central; its image in $\mathbb{B}$ is not.
+Inside the reduced layer the bit is central; its image in $\mathbb{B}$ is a non-central idempotent. The central idempotents of $\mathbb{B}$ are $0$ and $e_t$; the axis family is an orbit.
 
 ### 5. The trichotomy
 
@@ -52,4 +49,4 @@ The Born weight is twice the **definite** reduced form, $2\,\mathrm{Sc}(\tilde\v
 
 - [The Centraliser in the Biquaternion Algebra](../articles_maths/the-centraliser-in-the-biquaternion-algebra.html)
 - [The Forms of the Algebra of the Reduced Biquaternions](../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html)
-- [The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html)
+- [The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton_simplified.html)

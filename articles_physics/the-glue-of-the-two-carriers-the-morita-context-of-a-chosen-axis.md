@@ -9,7 +9,7 @@
 
 **The corrected sentence, used verbatim.** Once a direction is declared, the biquaternion algebra is not a product of a reduced biquaternion algebra and duo-complex numbers. It is the generalized matrix algebra of a Morita context whose diagonal is the reduced biquaternion algebra and whose two columns are duo-complex carriers, the two spinor spaces; the glue is the pair of nilpotent products.
 
-**What this article does not do.** It does not reprint the matrix or the table of the mathematics anchor ([The Peirce Basis as a Morita Context of the Biquaternion Algebra](../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html)); it states the obstruction to the product in verbal form and the consequence.
+**What this article does not do.** It does not reprint the matrix or the table of the mathematics anchor ([The Peirce Basis as a Morita Context of the Biquaternion Algebra](../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html)); it states why the product fails and what holds instead.
 
 ## 1. The Three Failed Candidates
 
@@ -28,11 +28,13 @@ $$
 $$
 The Peirce basis is its matrix-unit basis. **The pairings are exactly the part a tensor product would set to zero**, and they are why $\mathbb{B}$ is simple and unital rather than a product of a classical and a spinor factor. The glue of the title is those two products.
 
+**What the Morita reading adds.** The two carriers are the two simple left ideals of $\mathbb{B}$; the Morita context records that they are also right modules over the diagonal $A_{\pm\pm}$, and that the two pairings couple them. The diagonal is not a factor acting on the carriers from the side: it is the corner where the carriers' right action lands. In a product algebra the two modules would be separate; here the off-diagonal blocks tie them, and that tie is what makes the algebra simple.
+
 ## 3. The Four Identities, Read Vertically
 
 The four Peirce identities state the multiplication of the generalized matrix algebra without an array: the two idempotents multiply to the identity and cross to zero; each nilpotent is right-multiplied by its idempotent to itself and left-multiplied to zero; the two nilpotents multiply to the two idempotents in the two orders. **The zero products say the columns are modules; the nonzero products say the glue.** No table is reprinted; the identities are the anchor's.
 
-**The automorphism group.** The frame group is the automorphism group of the context fixing the corners; it is the diagonal-phase group together with the exchange of the corners (article A7). It is the residual symmetry of the chosen basis; the axis fixes the corners only up to its own copy (O1).
+**The automorphism group.** The frame group — the automorphisms fixing the two diagonal corners pointwise — is the diagonal-phase group $\mathbb{C}^\times$ (the torus $\mathbb{T}$ in the Hermitian normalization). The discrete orientation bit is the exchange of the two mixed corners (article A7), not part of the frame group of a fixed family. The phases are the residual gauge of the chosen basis; the axis fixes the corners only up to its own copy.
 
 ## 4. The Consequence: Where the Quantal Structure Lives
 
@@ -40,14 +42,14 @@ The quantal structure of a chosen context is not a factor multiplying a classica
 
 ## 5. What This Article Does Not Claim
 
-It does not claim that "tensor product" is a usable construction for a context: the word is used only in its failure. It does not claim that a Morita context is a new obstruction or a new dynamics. It does not reprint a matrix or a table; the anchor holds them. It does not claim that the pairings select an outcome or a time.
+It does not claim that "tensor product" is a usable construction for a context: the word is used only in its failure. It does not claim a new dynamics. It does not reprint a matrix or a table; the anchor holds them. It does not claim that the pairings select an outcome or a time.
 
 ## Summary
 
 - $\mathbb{B}$ is not a tensor product, a direct product or a direct sum of a reduced classical factor and duo-complex carriers.
 - It is the generalized matrix algebra of a Morita context: diagonal $A_{\pm\pm}=\mathbb{C}\tilde\Pi_{\mathrm{id},\pm\pm}$, columns $M_{\pm\mp}=\mathbb{C}\vec\Pi_{\mathrm{nil},\pm\mp}$.
 - The glue is the pair of nilpotent products $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$.
-- The Peirce basis is the matrix-unit basis; the frame group is the automorphism group of the context fixing the corners.
+- The Peirce basis is the matrix-unit basis; the frame group (automorphisms fixing the two diagonal corners) is $\mathbb{C}^\times$; the orientation bit exchanges the two mixed corners.
 - The quantal structure is in the off-diagonal blocks and in the two products that tie them — the parts a tensor product would delete.
 
 ## Summary of Notation

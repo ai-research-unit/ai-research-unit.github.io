@@ -19,11 +19,11 @@ Each nilpotent squares to zero: no second application. The anticommutator of the
 
 ### 3. The orientation bit
 
-The reversal of the ordered transverse pair exchanges the projectors and negates the nilpotents: the one discrete datum is the exchange of the rungs.
+The reversal of a transverse sign fixes the projectors and exchanges the nilpotents: the one discrete datum is the exchange of the raising and lowering operators.
 
 ### 4. What is not built
 
-No second mode in one carrier, no continuum, no occupation number beyond the rung projector, no time, no dynamics (O18), no outcome (O19).
+One carrier holds one mode; the multimode Fock space is the tensor product of contexts.
 
 ## What This Simplification Preserves
 

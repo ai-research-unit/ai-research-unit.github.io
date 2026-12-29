@@ -611,7 +611,7 @@
 <!-- the chain from one chosen axis to the involution, the two projectors, the four Peirce corners, the two nilpotents, the $2+2$ split and the three prices; the axis as the tool that turns $1+3$ into $2+2$; the counts $\mathbb{RP}^2$, the proper subfamily, one $*$-unitary class. -->
 
 <a href="articles_physics_simplified/the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html">The Declared Context Is the Reduced Biquaternion Algebra (simplified)</a>
-<!-- the type proposition $C(\tilde H)=\mathbb A_{\vec u}\cong\mathbb B_{\mathrm{red}}$; no quotient; canonical inside and chosen in $\mathbb B$; the two readings of primitivity (O2, O1); the radial/defective/scalar trichotomy; the definite reduced form as the Born weight, the indefinite as the Krein norm restricted; the simplex. -->
+<!-- the type proposition $C(\tilde H)=\mathbb A_{\vec u}\cong\mathbb B_{\mathrm{red}}$; no quotient; canonical inside and chosen in $\mathbb B$; the context inside $\mathbb B$; the radial/defective/scalar trichotomy; the definite reduced form as the Born weight, the indefinite as the Krein norm restricted; the simplex. -->
 
 <a href="articles_physics_simplified/the-duo-complex-carrier-a-spinor-space-and-its-algebra_simplified.html">The Duo-Complex Carrier: A Spinor Space and Its Algebra (simplified)</a>
 <!-- one carrier $S_\pm=\mathbb B\tilde\Pi_{\mathrm{id},\pm\pm}$; the four relations printed before the name; right identity, no left identity, no two-sided unit; zero centre; the radical line; right module not two-sided; a spinor space is a carrier, not a unit. -->
@@ -626,10 +626,10 @@
 <!-- the two-rung ladder on a carrier, annihilating the ends; the anticommutator $e_t$; the cap at one particle from nilpotence; one mode one qubit; the orientation bit exchanges the rungs. -->
 
 <a href="articles_physics_simplified/the-orientation-bit-the-one-discrete-datum-of-a-frame_simplified.html">The Orientation Bit: The One Discrete Datum of a Frame (simplified)</a>
-<!-- what the axis fixes and does not; the reversal of the ordered pair; exchange of projectors and negation of nilpotents; the volume-element sign; one circle of phases, one bit. -->
+<!-- what the axis fixes and does not; the reversal of the ordered pair; the projectors fixed and the nilpotents exchanged by the reversal; the volume-element sign; one circle of phases, one bit. -->
 
 <a href="articles_physics_simplified/the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis_simplified.html">The Normaliser of a Declared Context: Which Evolutions Keep the Axis (simplified)</a>
-<!-- $\tilde U\mathbb A_{\vec u}\tilde U^*=\mathbb A_{R\vec u}$; the normaliser as diagonal phases plus exchange; $n$ qubits tensor products and atom permutations; the Hamiltonian condition $[H,i\vec u]=0$; commutation, not selection (O18, O21). -->
+<!-- $\tilde U\mathbb A_{\vec u}\tilde U^*=\mathbb A_{R\vec u}$; the normaliser as diagonal phases plus exchange; $n$ qubits tensor products and atom permutations; the Hamiltonian condition $[H,i\vec u]=0$; commutation, not selection. -->
 
 <a href="articles_physics_simplified/the-dual-number-context-a-declaration-that-carries-no-bit_simplified.html">The Dual-Number Context: A Declaration That Carries No Bit (simplified)</a>
 <!-- the second row of the centraliser table; $\mathbb C[\varepsilon]/(\varepsilon^2)$ has only $0$ and the unit; no non-scalar Hermitian element is non-radial; never an apparatus; the scalar row. -->
@@ -637,13 +637,13 @@
 <a href="articles_physics_simplified/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits_simplified.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits (simplified)</a>
 <!-- the tensor product of contexts $\mathbb C^{2^n}$, its $2^n$ atoms; the diagonal Peirce part; the product dephasing channel; the simplex; the counts; not $C(X)$. -->
 
-<a href="articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot_simplified.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot (simplified)</a>
-<!-- the inventory with status marks (exact / not claimed); the cone and coordinatewise order; the reduced norm, polar decomposition and harmonic analysis as not claimed; the missing list: scale, time, outcome, continuum. -->
+<a href="articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies_simplified.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies (simplified)</a>
+<!-- the inventory with status marks (exact / open programme); the cone and coordinatewise order; the reduced norm, polar decomposition and harmonic analysis as open programmes. -->
 
 <a href="articles_physics_simplified/one-axis-two-sectors-the-measurement-axis-and-the-null-ray_simplified.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray (simplified)</a>
 <!-- the same declared datum read in both sectors: the two projectors in $\mathbb B_\Psi$ and their images $i\tilde\Pi_{\mathrm{id},\pm}$ in $\mathbb B_\Phi$, the pair of future null rays; the switch is multiplication by $i$, not an algebra homomorphism. -->
-<a href="articles_physics_simplified/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton (simplified)</a>
-<!-- the primitive-domain thesis and why the algebra refuses it; the declared context and its Boolean bit; the formal skeleton of Copenhagen; what the dictionary cannot do; the two readings of Copenhagen. -->
+<a href="articles_physics_simplified/the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton_simplified.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton (simplified)</a>
+<!-- the declared context and its Boolean bit; the formal skeleton of Copenhagen; the normaliser and stability condition; the two readings of Copenhagen. -->
 
 ## Biquaternion Universe Relativity
 

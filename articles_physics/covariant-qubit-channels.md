@@ -139,7 +139,7 @@ The two are related by one sentence. The centre is where a contractive channel s
 
 ## What the Algebra Does Not Give
 
-The value of $\digamma_{\mathrm{mix}}$ is not derived, and neither is the identity of the bath. Covariance, complete positivity and the mixture reading force the shape of the family; they say nothing about which member a given physical situation realises. That is the temperature, or equivalently the fixed point, and it is data supplied from outside the algebra — exactly as the Hamiltonian is data under O18 and the outcome basis is data under O19.
+The value of $\digamma_{\mathrm{mix}}$ is not derived, and neither is the identity of the bath. Covariance, complete positivity and the mixture reading force the shape of the family; they say nothing about which member a given physical situation realises. That is the temperature, or equivalently the fixed point, and it is data supplied from outside the algebra, as are the Hamiltonian and the outcome basis.
 
 **Irreversibility is never internal, and this is a theorem rather than a remark.** A completely positive multiplicative map on $\mathbb{B}$ is a $*$-homomorphism, hence inner, hence unitary conjugation, hence Choi rank $1$. So no channel with an environment can be written inside $\mathbb{B}$, and demanding one would be demanding a non-injective endomorphism of a simple algebra. The refusal is structural, and it is the reason the framework needs an environment at all.
 

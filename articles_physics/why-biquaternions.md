@@ -194,7 +194,7 @@ $$
 (\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R},
 $$
 
-as the corpus writes it (The Free Dirac Equation in Biquaternionic Form). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The catalogue records the reason as obstruction O22: multiplication is value-blind ([What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)).
+as the corpus writes it (The Free Dirac Equation in Biquaternionic Form). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The reason is that multiplication is value-blind.
 
 The pair is a factorisation of one equation, and the Dirac article draws the consequence. In momentum space the second part is the first multiplied on the left, $\tilde\Xi_{L}=(i/\nu_m)\tilde\Upsilon_{\Phi}\tilde\Xi_{R}$, and the product of the operator with its conjugate returns the wave operator. The two letters name the two factors of one equation.
 
@@ -339,7 +339,7 @@ So the objection is correct at the level of numbers, and the answer has to be at
 
 ### The Value, and the Declared Direction
 
-The algebra is blind to value. A left multiplication acts alike on both parts of the field, and obstruction O22 says so; no element of the algebra marks one part as left and the other as right. Obstruction O17 says the same about the two parts of any element: their split is not canonical, and the $*$-unitary elements act transitively on the directions a split could use.
+The algebra is blind to value. A left multiplication acts alike on both parts of the field; no element of the algebra marks one part as left and the other as right. The split of the two parts of any element is not canonical, and the $*$-unitary elements act transitively on the directions a split could use.
 
 A direction must therefore be declared. A frame is declared once, by a unit vector $\vec u$ of the algebra, real and of square $\vec u^{2}=-e_t$, and the declaration is the only datum the exercise adds ([Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html)). The chirality basis operator $-iR_{\vec u}$ returns the two parts, and a different $\vec u$ gives a different split.
 
@@ -365,7 +365,7 @@ One contrast must be stated, because it is easy to carry across from the scalar 
 
 A check fixes the statement. In the $2\times2$ image the modulus of the quaternionic norm is the modulus of the determinant, and with the two chiral pieces in the two columns the determinant is the product $\chi\omicron_{\mathrm{chr}}$. Take $\chi$ a Gaussian packet of width $2$ and $\omicron_{\mathrm{chr}}=0$ at $t=0$, on a periodic grid of $512$ points spanning $40$, with $2\pi\nu_m=1$ and step $5\times10^{-4}$, evolved by the $1+1$ chiral pair, $\partial_t\chi=i\,\partial_x\chi-im\omicron_{\mathrm{chr}}$ and $\partial_t\omicron_{\mathrm{chr}}=-i\,\partial_x\omicron_{\mathrm{chr}}-im\chi$. The modulus of the determinant is $0$ at $t=0$, $0.196$ at $t=0.2$ and $0.369$ at $t=0.4$. Halving the step moves the last two by less than $10^{-8}$, doubling the grid moves them by less than $2\times10^{-5}$, and $\nu_m=0$ leaves the value at $0$ for all time.
 
-The rise is the mass, and that is obstruction O22 read dynamically. A term carried on the right is what moves a field between the pieces; the derivative is carried on the left and moves the field within one piece only. So the cone is not carried by the flow.
+The rise is the mass, and that is value-blindness read dynamically. A term carried on the right is what moves a field between the pieces; the derivative is carried on the left and moves the field within one piece only. So the cone is not carried by the flow.
 
 So the domain of the word is an algebraic condition, checked at each point. At each point either the norm is nonzero and the eight variables exist, or it is zero and the element is a zero divisor.
 
@@ -462,7 +462,6 @@ The corpus articles, in the order in which this article uses them:
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.
 - [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the N-null cone.
 - [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The anticommutator and the antiparticles.
-- [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). O17 on the declared direction and O22 on the value-blindness of multiplication.
 - [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html). The parity list, and what a test would have to be.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html). The rule a concept must meet, and the concepts the corpus writes only under a declaration.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html). The word, its domain and its four factors.

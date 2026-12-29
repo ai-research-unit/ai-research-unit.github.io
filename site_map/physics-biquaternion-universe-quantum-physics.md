@@ -150,8 +150,8 @@
 
 <a href="../articles_physics/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits</a>
 
-<a href="../articles_physics/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot</a>
+<a href="../articles_physics/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies</a>
 
 <a href="../articles_physics/one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray</a>
 
-<a href="../articles_physics/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton</a>
+<a href="../articles_physics/the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton</a>

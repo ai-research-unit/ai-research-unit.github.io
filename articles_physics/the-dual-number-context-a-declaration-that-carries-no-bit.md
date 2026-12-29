@@ -27,21 +27,21 @@ The table is [The Centraliser in the Biquaternion Algebra](../articles_maths/the
 
 ## 3. No Hermitian Element Is Non-Radial
 
-**The proof.** For a Hermitian $\tilde H=h_te_t+i\vec h_\Psi$ with $\vec h_\Psi\in\mathbb{R}^3$, the vector part has square
+**The proof.** For a Hermitian $\tilde H=h_te_t+i\vec h_\Psi$ with $\vec h_\Psi\in\mathbb{R}^3$, the Hermitian vector part $i\vec h_\Psi$ has square $+\lvert\vec h_\Psi\rvert^2 e_t$, and the coefficient vector has
 $$
-(i\vec h_\Psi)^2=-\lvert\vec h_\Psi\rvert^2 e_t,
+B^2:=\vec h_\Psi^2=-\lvert\vec h_\Psi\rvert^2\neq0
 $$
-so $B^2:=\vec h_\Psi^2=-\lvert\vec h_\Psi\rvert^2\neq0$ unless $\vec h_\Psi=0$. If $\vec h_\Psi=0$ the element is a scalar and its centraliser is $\mathbb{B}$. **Every non-scalar Hermitian element is radial**, hence its centraliser is $\mathbb{C}\times\mathbb{C}$, the reduced algebra, and it carries a bit.
+unless $\vec h_\Psi=0$. If $\vec h_\Psi=0$ the element is a scalar and its centraliser is $\mathbb{B}$. **Every non-scalar Hermitian element is radial**, hence its centraliser is $\mathbb{C}\times\mathbb{C}$, the reduced algebra, and it carries a bit.
 
 **The consequence.** The defective row is reached only by a non-Hermitian element. An observable of the corpus is Hermitian, so the dual-number context exists as a row of the centraliser table and never as an apparatus, a record or a measurement.
 
 ## 4. The Scalar Row
 
-A scalar $Q_te_t$ declares no axis and no split; its centraliser is $\mathbb{B}$. It is the identity of the whole algebra — the centre's Hermitian part — and it carries no bit (the centre's idempotents are $0$ and $e_t$; O2).
+A scalar $Q_te_t$ declares no axis and no split; its centraliser is $\mathbb{B}$. It is the identity of the whole algebra — the centre's Hermitian part — and it carries no bit: the centre's idempotents are $0$ and $e_t$.
 
 ## 5. What This Article Does Not Claim
 
-It does not use the dual numbers as a model of a classical domain: they have no idempotent, hence no Boolean skeleton. It does not confuse the dual-number layer with the dual (Hodge) of a field or with the duo-complex carrier. It does not claim that a non-Hermitian declaration is a physical preparation. It claims no new dynamics, no new obstruction number.
+It does not use the dual numbers as a model of a classical domain: they have no idempotent, hence no Boolean skeleton. It does not confuse the dual-number layer with the dual (Hodge) of a field or with the duo-complex carrier. It does not claim that a non-Hermitian declaration is a physical preparation. It claims no new dynamics.
 
 ## Summary
 

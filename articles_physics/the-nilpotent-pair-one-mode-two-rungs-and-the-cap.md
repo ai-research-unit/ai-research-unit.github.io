@@ -31,21 +31,21 @@ $$
 
 ## 3. The Orientation Bit and the Ladder
 
-**The exchange.** The reversal of the ordered transverse pair $\vec u_{\mathrm r2}\leftrightarrow\vec u_{\mathrm r3}$ exchanges the two projectors and negates the two nilpotents (article A7). On the ladder this is the exchange of filled and empty with a sign on the rung operators: the same algebra read in the reflected orientation. **The one discrete datum of the completion is the exchange of the rungs.**
+**The exchange.** The reversal $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$ keeps the two projectors and exchanges the two nilpotents (article A7). On the ladder this is the exchange of the raising and lowering operators while the two rungs (the projectors) stay fixed: the same algebra read in the reflected orientation. **The one discrete datum of the completion is the exchange of the rungs.**
 
-**What the algebra does not supply.** It supplies the ladder and its cap; it supplies no time, no occupation number beyond the two rungs (no second quantization is derived), and no dynamics that would populate the ladder (O18). The Fock-space articles of the corpus state the multimode construction; this article states the one-mode cap.
+**The scope of the ladder.** It supplies the one-mode ladder and its cap. The multimode Fock space is the tensor product of contexts, developed in the Fock-space articles; this article states the one-mode cap.
 
 ## 4. What This Article Does Not Claim
 
-It does not claim that the two nilpotents generate a bosonic algebra, a second mode, or a Fock space on their own. It does not claim an occupation-number operator beyond the rung projector. It does not claim that the ladder selects an outcome (O19) or supplies a time (O18).
+It does not claim that the two nilpotents generate a bosonic algebra, a second mode, or a Fock space on their own. It does not claim an occupation-number operator beyond the rung projector. It does not claim that the ladder selects an outcome or supplies a time.
 
 ## Summary
 
 - On one carrier the two nilpotents act as raising and lowering on two rungs: $\vec\Pi_{\mathrm{nil},-+}v_0=v_1$, $\vec\Pi_{\mathrm{nil},+-}v_1=v_0$, annihilating both ends.
 - The anticommutator is the identity, $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$, and each nilpotent squares to zero: the ladder is fermionic and has a cap at one particle.
 - One mode is one qubit: a carrier has complex dimension two, so the ladder has two rungs.
-- The orientation bit of the completion exchanges the rungs and negates the nilpotents.
-- No second mode in one carrier, no continuum, no time, no dynamics.
+- The orientation bit of the completion keeps the rungs (the projectors) and exchanges the two nilpotents (raising and lowering).
+- One carrier holds one mode; the multimode Fock space is the tensor product of contexts.
 
 ## Summary of Notation
 

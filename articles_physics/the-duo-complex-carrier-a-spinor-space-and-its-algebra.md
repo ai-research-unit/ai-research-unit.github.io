@@ -33,6 +33,8 @@ The complex algebra with basis $\{Q_{\mathrm{id}},Q_{\mathrm{nil}}\}$ and these 
 
 **The unitisation.** Adjoining a unit gives $T_2(\mathbb{C})$, the upper triangular matrices ([The Unitisation and the Matrix Model of the Duo-Complex Algebra](../articles_maths/the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html)). The same article realises the carrier itself as the subalgebra of $M_2(\mathbb{C})$ whose second column is zero: matrices $\begin{pmatrix}a&0\\b&0\end{pmatrix}$ with $aQ_{\mathrm{id}}+bQ_{\mathrm{nil}}$ the entry pair. The carrier is the matrices with one column: a spinor space, not an algebra with an identity.
 
+**Same dimension, different algebra.** A carrier and the context of article A2 are both two-complex-dimensional and both carry an idempotent. They are not the same algebra: the context is unital, commutative and semisimple with two central idempotents; the carrier is nonunital, noncommutative, with a right identity only, centre zero and a square-zero radical. The dimension cannot tell them apart; the unit, the commutativity and the centre can. **The two-complex-dimensional types of the block are two different algebras and must not be identified.**
+
 ## 2. The Carrier Is a Right Module, Not a Two-Sided Module
 
 $S_+$ is a right module over the diagonal $\mathbb{A}_{\vec u}$ (multiply on the right by elements of $\mathbb{A}_{\vec u}$), and a left module over the whole of $\mathbb{B}$ (multiply on the left). It is not a two-sided module over $\mathbb{A}_{\vec u}$: right multiplication by $Q_{\mathrm{id}}$ is the identity on the carrier, left multiplication by $Q_{\mathrm{id}}$ annihilates the nilpotent line. **The asymmetry of the two products is the carrier's type.**
@@ -41,7 +43,7 @@ $S_+$ is a right module over the diagonal $\mathbb{A}_{\vec u}$ (multiply on the
 
 **A spinor space is a carrier, not a unit.** The carrier carries one value of a binary measurement: its complex dimension is two (the pair of complex coordinates $Q_{\varsigma\varsigma'}$ with one index fixed). "The spinor space is the space of one value" means: $S_+$ is the space of states that the projector $\tilde\Pi_{\mathrm{id},++}$ selects on the right; it does not mean an object with its own unit, metric, norm or probability.
 
-**The norm lives in the sector.** An element of $S_+$ has no norm of its own inside the carrier. The biquaternion star and the Born pairing act on $\mathbb{B}$; a carrier has the Hermitian structure induced from the sector, and no scale of its own (O20).
+**The norm lives in the sector.** An element of $S_+$ has no norm of its own inside the carrier. The biquaternion star and the Born pairing act on $\mathbb{B}$; a carrier has the Hermitian structure induced from the sector.
 
 **The radical is the non-invertible line.** $Q_{\mathrm{nil}}$ is the radical; an element $aQ_{\mathrm{id}}+bQ_{\mathrm{nil}}$ is invertible in the right-module sense exactly with $a\neq0$. The radical line is the direction along which the carrier loses invertibility: the shift from one value to the other.
 
@@ -49,7 +51,7 @@ $S_+$ is a right module over the diagonal $\mathbb{A}_{\vec u}$ (multiply on the
 
 ## 4. What This Article Does Not Claim
 
-It does not claim that the carrier is an algebra with unit or a Hilbert space. It does not claim a tensor product of the carrier with a classical factor (article A4 says why). It does not claim that the duo-complex algebra is the dual numbers. It does not claim that the carrier has an outcome index; the index is the carrier label, written once (O19).
+It does not claim that the carrier is an algebra with unit or a Hilbert space. It does not claim a tensor product of the carrier with a classical factor (article A4 says why). It does not claim that the duo-complex algebra is the dual numbers. It does not claim that the carrier has an outcome index; the index is the carrier label, written once.
 
 ## Summary
 

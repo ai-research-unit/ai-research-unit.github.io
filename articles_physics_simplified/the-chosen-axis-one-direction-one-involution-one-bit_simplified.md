@@ -29,7 +29,7 @@ Without an axis the algebra carries two canonical cuts and no third: the sector 
 
 ### 4. The counts
 
-The axis is one point of $\mathbb{RP}^2$ (the sign $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ is a phase, not the orientation bit). The axis-generated contexts are a two-real-dimensional proper subfamily of the four-real-dimensional family of semisimple maximal commutative subalgebras; the copy is one $*$-unitary conjugacy class (O1). Two completions per axis, differing in the sign of the volume element.
+The axis is one point of $\mathbb{RP}^2$ (the sign $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ is a phase, not the orientation bit). The axis-generated contexts are a two-real-dimensional proper subfamily of the four-real-dimensional family of semisimple maximal commutative subalgebras; the copy is one $*$-unitary conjugacy class. Two completions per axis, differing in the sign of the volume element.
 
 ## What This Simplification Preserves
 

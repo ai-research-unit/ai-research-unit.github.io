@@ -150,8 +150,8 @@
 
 <a href="../articles_physics_simplified/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits_simplified.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits (simplified)</a>
 
-<a href="../articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot_simplified.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot (simplified)</a>
+<a href="../articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies_simplified.html">The Calculus of a Classical Domain: What the Reduced Layer Supplies (simplified)</a>
 
 <a href="../articles_physics_simplified/one-axis-two-sectors-the-measurement-axis-and-the-null-ray_simplified.html">One Axis, Two Sectors: The Measurement Axis and the Null Ray (simplified)</a>
 
-<a href="../articles_physics_simplified/the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton (simplified)</a>
+<a href="../articles_physics_simplified/the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton_simplified.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton (simplified)</a>

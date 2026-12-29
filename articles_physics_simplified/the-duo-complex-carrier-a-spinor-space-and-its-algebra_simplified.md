@@ -27,7 +27,7 @@ $S_+$ is a right module over the diagonal and a left module over $\mathbb{B}$; r
 
 ### 5. The physics
 
-A spinor space is a carrier, not a unit: the space of states the projector selects on the right, with no norm, metric, probability or scale of its own (the norm lives in the sector; O20). The radical line is the shift from one value to the other. No dynamics, no outcome index (O19).
+A spinor space is a carrier, not a unit: the space of states the projector selects on the right, with no norm, metric, probability or scale of its own: the norm lives in the sector. The radical line is the shift from one value to the other.
 
 ## What This Simplification Preserves
 

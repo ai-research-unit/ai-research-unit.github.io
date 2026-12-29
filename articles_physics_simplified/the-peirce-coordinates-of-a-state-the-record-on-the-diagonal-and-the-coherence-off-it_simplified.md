@@ -11,7 +11,7 @@
 
 ### 1. Four coordinates: two record, two coherence
 
-For a Hermitian state, conjugation fixes the corners and gives $Q_{++},Q_{--}\in\mathbb{R}$ and $Q_{-+}=\overline{Q_{+-}}$. The diagonal pair is the Born weight: $Q_{++}=p_+=2\,\mathrm{Sc}(\tilde\Pi_+\tilde\varpi)$, $Q_{--}=p_-$, $p_++p_-=1$. The off-diagonal pair is the coherence: its modulus is the transverse radius of the Bloch vector and its phase the azimuth in the plane orthogonal to the axis.
+For a Hermitian state, conjugation preserves the two diagonal corners, exchanges the two mixed ones, and gives $Q_{++},Q_{--}\in\mathbb{R}$ and $Q_{-+}=\overline{Q_{+-}}$. The diagonal pair is the Born weight: $Q_{++}=p_+=2\,\mathrm{Sc}(\tilde\Pi_+\tilde\varpi)$, $Q_{--}=p_-$, $p_++p_-=1$. For the state $\tfrac12(e_t+i\vec s_\Psi)$, $Q_{++}=\tfrac12(1+\vec s_\Psi\cdot\vec u)$, $Q_{--}=\tfrac12(1-\vec s_\Psi\cdot\vec u)$ and $\lvert Q_{+-}\rvert$ is half the transverse radius. The off-diagonal pair is the coherence: its modulus is the transverse radius of the Bloch vector and its phase the azimuth in the plane orthogonal to the axis.
 
 ### 2. The dephasing channel is the diagonal projection
 
@@ -19,7 +19,7 @@ $\Xi_{\vec u}(\tilde\varpi)=\tilde\Pi_+\tilde\varpi\tilde\Pi_++\tilde\Pi_-\tilde
 
 ### 3. The conditional update
 
-The conditional update onto $+$ sends the state to the vertex $\tilde\Pi_+$: $Q_{++}=1$ and the other three coordinates zero. The non-selective average keeps $(p_+,p_-)$ and zeros the coherence. The algebra carries the channel, the two updates and their average, and no outcome index (O19).
+The conditional update onto $+$ sends the state to the vertex $\tilde\Pi_+$: $Q_{++}=1$ and the other three coordinates zero. The non-selective average keeps $(p_+,p_-)$ and zeros the coherence. The algebra carries the channel, the two updates and their average; the outcome index labels the conditional update.
 
 ### 4. Complementarity
 
@@ -38,6 +38,6 @@ Two non-parallel axes give non-commuting Peirce bases: the coordinates of one ar
 
 ## Further Reading
 
-- [The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html)
+- [The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton_simplified.html)
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection_simplified.html)
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight_simplified.html)

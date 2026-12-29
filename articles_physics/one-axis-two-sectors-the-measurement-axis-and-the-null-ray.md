@@ -15,7 +15,7 @@
 
 **In the informational sector.** The axis is read as the Hermitian element $i\vec u_{\mathrm r}$ (since $\vec u_{\mathrm r}$ is pure quaternionic, $i\vec u_{\mathrm r}$ is Hermitian when $i$ is the complex unit of $\mathbb{C}$). Its spectral projectors are $\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$, Hermitian, idempotent, orthogonal, summing to $e_t$: **the measurement axis** (articles A1, A2, A5). This is the only reading used by the dictionary of the classical domain.
 
-**In the material sector.** Multiplying the projectors by $i$ moves them into $\mathbb{B}_\Phi$: the elements $i\tilde\Pi_{\mathrm{id},\pm\pm}$ are $N$-null, $\langle i\tilde\Pi_{\mathrm{id},\pm\pm}\rangle_\natural=0$, and are the **two future null rays along the axis**. They are the null directions of the light rays the declared axis names (article A1's price ledger; [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html)).
+**In the material sector.** Multiplying the projectors by $i$ moves them into $\mathbb{B}_\Phi$: the elements $i\tilde\Pi_{\mathrm{id},\pm\pm}$ are $N$-null, $\langle i\tilde\Pi_{\mathrm{id},\pm\pm}\rangle_\natural=0$, and are the **two future null rays along the axis**; explicitly $i\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(i e_t\mp\vec u_{\mathrm r})$, the two null vectors of [The Particular Null Direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html). They are the null directions of the light rays the declared axis names (article A1's price ledger; [The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html)).
 
 **One datum, two readings.** The projectors in $\mathbb{B}_\Psi$ and the null rays in $\mathbb{B}_\Phi$ are the same two elements read through the switch $i\cdot$: no new parameter, no second declaration. **The measurement axis and the light ray it names are one datum in two sectors.**
 
@@ -35,7 +35,7 @@ $$
 
 ## 4. What This Article Does Not Claim
 
-It does not claim an algebra isomorphism between a measurement algebra and a null-ray algebra; none exists under $i\cdot$. It does not claim that a light ray is a measurement or that a measurement is a null field. It does not claim a second declaration: the axis is one. It claims no new obstruction number and no dynamics.
+It does not claim an algebra isomorphism between a measurement algebra and a null-ray algebra; none exists under $i\cdot$. It does not claim that a light ray is a measurement or that a measurement is a null field. It does not claim a second declaration: the axis is one. It claims no new dynamics.
 
 ## Summary
 

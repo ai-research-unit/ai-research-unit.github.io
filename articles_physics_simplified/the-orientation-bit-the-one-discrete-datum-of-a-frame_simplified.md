@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-orientation-bit-the-one-discrete-datum-of-a-frame.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The chosen axis fixes the involution, the projectors, the corners and the $2+2$, but not an order of a transverse pair. That order is one discrete datum, the sign of the volume element $\vec u_{\mathrm r1}\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\pm e_t$. Its action: exchange the two projectors and negate the two nilpotents.
+**Claim.** The chosen axis fixes the involution, the projectors, the corners and the $2+2$, but not an order of a transverse pair. That order is one discrete datum, the sign of the volume element $\vec u_{\mathrm r1}\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\pm e_t$. Its action: keep the two projectors and exchange the two nilpotents.
 
 **Symbols:** $\vec u_{\mathrm r1},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ the ordered triple, $\vec u_{\mathrm r1}$ the axis; $\tilde\Pi_{\mathrm{id},\pm\pm}$; $\vec\Pi_{\mathrm{nil},\pm\mp}$.
 
@@ -11,11 +11,11 @@
 
 ### 1. What the axis leaves open
 
-The axis is an $\mathbb{RP}^2$ and fixes everything of link one. The ordered pair of transverse directions is a discrete addition: $(\vec u_{\mathrm r2},\vec u_{\mathrm r3})$ versus $(\vec u_{\mathrm r3},\vec u_{\mathrm r2})$.
+The axis is an $\mathbb{RP}^2$ and fixes everything of link one. The sign of one transverse member is a discrete addition: $(\vec u_{\mathrm r2},\vec u_{\mathrm r3})$ versus $(-\vec u_{\mathrm r2},\vec u_{\mathrm r3})$.
 
 ### 2. The action of the reversal
 
-It exchanges the two projectors and negates the two nilpotents. It is not $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ (a phase of the axis) and not a $*$-unitary conjugation: it changes between two frames sharing the axis.
+It fixes the two projectors and exchanges the two nilpotents. It is not $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ (a phase of the axis) and not a $*$-unitary conjugation: it changes between two frames sharing the axis.
 
 ### 3. One circle, one bit
 

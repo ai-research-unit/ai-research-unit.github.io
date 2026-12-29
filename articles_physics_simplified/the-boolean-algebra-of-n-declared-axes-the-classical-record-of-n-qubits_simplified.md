@@ -19,7 +19,7 @@ The $n$-fold Peirce decomposition has $4^n$ corners; the diagonal part is $\math
 
 ### 3. Not $C(X)$
 
-Finitely many points (the Gelfand spectrum has $2^n$ points). A continuum record space needs a limit, a field algebra or an adjoined classical factor — the primitive-domain adjunction the corpus refuses. No scale (O20), no time (O18), no outcome (O19).
+Finitely many points (the Gelfand spectrum has $2^n$ points). A continuum record space needs a limit, a field algebra or an adjoined classical factor. The finite Boolean algebra supplies the skeleton: a finite classical record with $2^n$ atoms.
 
 ## What This Simplification Preserves
 
@@ -33,5 +33,5 @@ Finitely many points (the Gelfand spectrum has $2^n$ points). A continuum record
 
 ## Further Reading
 
-- [The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html)
+- [The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton_simplified.html)
 - [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html)

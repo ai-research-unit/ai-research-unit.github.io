@@ -19,7 +19,7 @@ In $\mathbb{C}[\varepsilon]/(\varepsilon^2)$, $a+b\varepsilon$ is idempotent iff
 
 ### 3. No Hermitian element is defective
 
-For Hermitian $\tilde H$, $(i\vec h_\Psi)^2=-\lvert\vec h_\Psi\rvert^2 e_t\neq0$ unless $\vec h_\Psi=0$, in which case the element is scalar. So every non-scalar Hermitian element is radial; the defective row is only reachable by a non-Hermitian element.
+For Hermitian $\tilde H$, the Hermitian vector part has square $+\lvert\vec h_\Psi\rvert^2 e_t$, and $B^2:=\vec h_\Psi^2=-\lvert\vec h_\Psi\rvert^2\neq0$ unless $\vec h_\Psi=0$, in which case the element is scalar. So every non-scalar Hermitian element is radial; the defective row is only reachable by a non-Hermitian element.
 
 ### 4. Two non-models
 

@@ -51,7 +51,7 @@ $$
 \tilde\nabla_{\Phi}\tilde\Xi_{R}=2\pi\nu_m\tilde\Xi_{L}, \qquad (\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R}.
 $$
 
-The derivative multiplies on the left, and a product takes the value of its right factor, so a left multiplier cannot carry one part of the field into the other; read as two equations for two independent fields, the pair forces both to vanish. That is obstruction O22: multiplication is value-blind. The exchange of the two parts is carried on the right, by an invertible element $i\vec v$ (with $\vec v$ perpendicular to the axis) or by the coefficient conjugation, and the mass is its only home.
+The derivative multiplies on the left, and a product takes the value of its right factor, so a left multiplier cannot carry one part of the field into the other; read as two equations for two independent fields, the pair forces both to vanish. Multiplication is value-blind. The exchange of the two parts is carried on the right, by an invertible element $i\vec v$ (with $\vec v$ perpendicular to the axis) or by the coefficient conjugation, and the mass is its only home.
 
 With the field in polar form, the derivative is $\tilde\Xi$ times a sum of four brackets, of four types:
 
