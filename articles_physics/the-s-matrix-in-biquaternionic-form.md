@@ -117,7 +117,7 @@ $$
 
 The operator on the module is the action $\tilde{Ξ}\mapsto\tilde{\mathcal S}_{\Psi}\tilde{Ξ}$, read from the left. The conditionality is the Fock article's: whether the one-mode identification is a structural feature of the framework or a coincidence of the dimension count is not decided there, and this article does not decide it either. The S-matrix is not a derivation from the algebra; it is the algebra's one-mode truncation of a standard operator.
 
-**The physical one-mode S-matrix is diagonal in the parity states.** The one-mode S-matrix is taken to conserve fermion parity: a scattering process does not turn an even state into an odd one. The parity element of the mode is $(-1)^F = i\vec u_{\mathrm r}$, at the particular spatial direction $\vec u_{\mathrm r}$, which is supplied by the physics and declared here: it is the axis the mode is prepared on, its Bloch vector, and the algebra does not single it out — a rotation of it is an automorphism carrying the whole construction with it, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example. It squares to $e_t$. Fermion-parity conservation is the statement that $\tilde{\mathcal S}_{\Psi}$ commutes with $i\vec u_{\mathrm r}$. The elements of $\mathbb{B}$ that commute with $i\vec u_{\mathrm r}$ are exactly the complex span of $e_t$ and $i\vec u_{\mathrm r}$, and that span is also the span of the two pure states
+**The physical one-mode S-matrix is diagonal in the parity states.** The one-mode S-matrix is taken to conserve fermion parity: a scattering process does not turn an even state into an odd one. The parity element of the mode is $(-1)^F = i\vec u_{\mathrm r}$, at the chosen axis $\vec u_{\mathrm r}$, which is supplied by the physics and declared here: it is the axis the mode is prepared on, its Bloch vector, and the algebra does not single it out — a rotation of it is an automorphism carrying the whole construction with it, and $\vec u_{\mathrm r}=\vec e_z$ is the worked example. It squares to $e_t$. Fermion-parity conservation is the statement that $\tilde{\mathcal S}_{\Psi}$ commutes with $i\vec u_{\mathrm r}$. The elements of $\mathbb{B}$ that commute with $i\vec u_{\mathrm r}$ are exactly the complex span of $e_t$ and $i\vec u_{\mathrm r}$, and that span is also the span of the two pure states
 
 $$
 \tilde\Pi_{\mathrm{id},++}(\vec u_{\mathrm r}) = \tfrac12\left(e_t + i\vec u_{\mathrm r}\right),
@@ -318,9 +318,9 @@ The interpretation is labeled and its boundary is stated. The S-matrix of this a
 
 7. **Empirical content.** As with the rest of the framework, whether any of this yields a prediction distinguishing it from standard quantum field theory is the unanswered question. Nothing in the S-matrix construction changes that.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the beam axis of the scattering, and the projection read is the spin weight along it.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit, and reversing the pair is the only discrete freedom. Here the declared axis is the beam axis of the scattering, and the projection read is the spin weight along it.
 
 ### The Oriented Orthonormal Basis
 
@@ -332,7 +332,7 @@ The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r1},i\vec u_{
 
 The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$ and the two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ satisfy $\vec\Pi_{\mathrm{nil},+-}^{2}=0,\quad \vec\Pi_{\mathrm{nil},-+}^{2}=0$ and $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\quad \vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$, and $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$ is the sum of the two products; they cut the ideals $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++},\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ and the $2+2$, the plane $\mathbb{C}\tilde\Pi_{\mathrm{id},++}$ is the spinor space, and the nilpotent pair is the creation/annihilation pair, capped at one particle. The four identities are the whole content of the basis, and no array is written here.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## Summary
 
@@ -385,7 +385,7 @@ Two gaps remain, and one identification remains conditional. The field S-matrix 
 | $\tilde u\in\mathbb{B}_{H}$, $\langle\tilde u\rangle_{\natural}=1$ | Unit real quaternion, $\mathrm{SU}(2)$; spin rotation |
 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ | Boost element, of unit quaternionic norm; $\theta_{\mathrm{rap}}$ is the rapidity |
 | $\tilde{Ξ}$ | Element of the module on which the S-matrix acts |
-| $\vec u_{\mathrm r}$ | Particular spatial direction: the one mode's parity axis, declared where it enters; the worked example is $\vec e_z$ |
+| $\vec u_{\mathrm r}$ | Chosen axis: the one mode's parity axis, declared where it enters; the worked example is $\vec e_z$ |
 | $(-1)^F=i\vec u_{\mathrm r}$ | Fermion-parity element of the one mode |
 | $\tilde\Pi_{\mathrm{id},++}(\vec u)=\tfrac12(e_t+ i\vec u),\quad \tilde\Pi_{\mathrm{id},--}(\vec u)=\tfrac12(e_t- i\vec u)$ | The two pure states of the mode, vacuum and occupied |
 | $\tilde{Ϛ}_{\Psi,i}$, $\tilde\Pi_{\mathrm{id},f}$ | Initial state and final pure state in $\mathbb{B}_{\Psi}$ |

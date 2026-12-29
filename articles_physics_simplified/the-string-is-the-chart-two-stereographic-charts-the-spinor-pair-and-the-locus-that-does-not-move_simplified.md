@@ -50,9 +50,9 @@ The ring is the zero set of the radicand, an equation with no chart in it; it is
 
 Ask of any singularity whether an equation free of charts defines it, and whether a change of chart moves it. The string fails both tests; the ring passes both.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the chart's pole, written $\vec u_z$ because $\vec u_{\mathrm r}$ already names the radial unit of the field, and the projection read is the direction field.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Here the declared axis is the chart's pole, written $\vec u_z$ because $\vec u_{\mathrm r}$ already names the radial unit of the field, and the projection read is the direction field.
 
 ### The Oriented Orthonormal Basis
 

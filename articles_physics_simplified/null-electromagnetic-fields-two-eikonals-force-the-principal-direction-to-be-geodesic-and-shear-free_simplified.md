@@ -47,9 +47,9 @@ A static null field exists, and it settles a question of wording: a null field h
 - It does not supply the four Newman–Penrose Maxwell equations; *The Mariot–Robinson Theorem in Spin-Coefficient Form* now derives them and the two products.
 - It does not treat a medium.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the axis of the congruence, which is null, and the projection read is the ray the field propagates along.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Here the declared axis is the axis of the congruence, which is null, and the projection read is the ray the field propagates along.
 
 The declared axis $\vec u_{\mathrm r}$ fixes the two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec u_{\mathrm r})$; their imaginary multiples
 $$

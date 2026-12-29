@@ -31,7 +31,7 @@ The letters. The argument is $\tilde X$. The parameters are $\tilde Q$ and $\til
 
 Boundaries. The algebra and its centre are *The Plain Bilinear Product*; the ambient operator space is *The Endomorphisms of the Biquaternion Algebra*; the four forms and the four norms are *Comparison of the Four Products, Their Forms and Their Halves* and *The Table of the Four Algebraic Norms*; the idempotents and the corner decomposition are *The Square Roots of One in the Biquaternion Algebra and The Two Idempotents of a Root of One*, *The Peirce Decomposition* and *Special Element and Peirce Conventions*; the strata $\Sigma_{\varepsilon\varsigma_{\mathrm{sct}}}$ are *The Spectral Strata*; the matrix models are the three representation articles. No topology, no derivative and no dynamics appear.
 
-**The display is cited, not built.** The one display here that names the idempotents and the nilpotents is read through the passage stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); the list of operators is not a derivation of that family.
+**The display is cited, not built.** The one display here that names the idempotents and the nilpotents is read through the passage stated once in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html); the list of operators is not a derivation of that family.
 
 ## The Source Table
 

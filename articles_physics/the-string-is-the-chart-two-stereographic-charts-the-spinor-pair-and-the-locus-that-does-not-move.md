@@ -116,9 +116,9 @@ The stereographic construction has two affine charts, and each is singular on on
 - [The Mariot–Robinson Theorem in Spin-Coefficient Form: The Four Maxwell Equations and the Two That Force Geodesy and Shear-Freeness](the-mariot-robinson-theorem-in-spin-coefficient-form-the-four-maxwell-equations-and-the-two-that-force-geodesy-and-shear-freeness.html), for the proof that this direction field is geodesic and shear-free.
 - [Nullness Is Not Radiation](nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs.html), for what the divergence of the representative does and does not imply for the field.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the two charts and the direction field are stated above in coordinates that name no preferred axis. Here the declared axis is the chart's pole, the axis its coordinate measures from, and the projection read is the direction field. The symbol $\vec u_{\mathrm r}$ already names the radial unit of the field in this article, so the declared axis is written $\vec u_z$. It is a spatial direction, and the two rays along it are not the string: the string is the antipodal point, the one the coordinate sends to infinity.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra; the two charts and the direction field are stated above in coordinates that name no preferred axis. Here the declared axis is the chart's pole, the axis its coordinate measures from, and the projection read is the direction field. The symbol $\vec u_{\mathrm r}$ already names the radial unit of the field in this article, so the declared axis is written $\vec u_z$. It is a spatial direction, and the two rays along it are not the string: the string is the antipodal point, the one the coordinate sends to infinity.
 
 ### The Oriented Orthonormal Basis
 

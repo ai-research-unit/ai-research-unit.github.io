@@ -102,8 +102,8 @@ The Bateman field with given characteristics is $f(\alpha,\beta)\,d\alpha\wedge 
 - [The Particular Null Direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html), for the direction field that no profile changes.
 - [The Null Four-Momentum](the-null-four-momentum.html), for the profile that removes the growth in $r'_t$.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the direction of the profile's characteristic, which is null, and the projection read is the wave front.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Here the declared axis is the direction of the profile's characteristic, which is null, and the projection read is the wave front.
 
 The declared axis $\vec u_{\mathrm r}$ fixes the two projectors; the profile of the field is a function of the advanced characteristic and not of the axis, so the conditional reading touches the amplitude only through the normalisation of the two rays, which [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html) states.

@@ -55,8 +55,8 @@ The congruence is geometry and belongs to the pair of characteristics; the ampli
 
 Kept: the claim; the symbol list; the freedom and the one-line closure; the three surviving conditions with their reasons; the invariance of the direction; the profile's power and its limit at the angular factor; the three-row classification.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the direction of the profile's characteristic, which is null, and the projection read is the wave front.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Here the declared axis is the direction of the profile's characteristic, which is null, and the projection read is the wave front.
 
 The profile is a function of the advanced characteristic and not of the axis; the conditional reading touches it only through the normalisation of the two rays, stated in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html).

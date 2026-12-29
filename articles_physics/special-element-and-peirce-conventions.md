@@ -11,7 +11,7 @@ The article assumes the base and the subspaces of *Algebra and Element Conventio
 
 No contravariant index appears in this article, and none appears anywhere in the series. The one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$; a metric that is the identity raises nothing, so a raised index would name the same index twice. Every coefficient is written low, every contraction is written as a sum with the weight $\sum_{\imath}\varepsilon_{\imath}$, and no letter carries a raised spacetime index, in a display, in a table or in a definition.
 
-**Scope, and the reading that is not fixed here.** This file fixes glyphs, case and indices. The passage from one declared direction to the oriented orthonormal basis and the Peirce basis — the reading in which those glyphs are used together — is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html), and this file legislates nothing about it.
+**Scope, and the reading that is not fixed here.** This file fixes glyphs, case and indices. The passage from one declared direction to the oriented orthonormal basis and the Peirce basis — the reading in which those glyphs are used together — is stated once in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html), and this file legislates nothing about it.
 
 ## The Central Map and Its Restrictions
 

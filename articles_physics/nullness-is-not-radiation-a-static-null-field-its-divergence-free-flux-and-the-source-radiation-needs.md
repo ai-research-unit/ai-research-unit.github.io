@@ -105,9 +105,9 @@ Nullness is a pointwise algebraic condition: equal electric and magnetic magnitu
 - [The String Is the Chart](the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move.html), for the status of the string that supplies the flow.
 - [The Profile Freedom of a Null Field: One Function of One Characteristic, and the Three Conditions It Leaves Intact](the-profile-freedom-of-a-null-field-one-function-of-one-characteristic-and-the-three-conditions-it-leaves-intact.html), for the profile that removes the growth in $r$, which is the freedom N2 exercises.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the invariants and the criterion above are pointwise and frame-independent. Here the declared axis is the axis of the flux, which is null, and the projection read is the sign of the flow.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra; the invariants and the criterion above are pointwise and frame-independent. Here the declared axis is the axis of the flux, which is null, and the projection read is the sign of the flow.
 
 ### The Oriented Orthonormal Basis
 

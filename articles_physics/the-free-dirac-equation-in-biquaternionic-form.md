@@ -394,9 +394,9 @@ satisfies $\sum_{\imath}\varepsilon_{\imath} U_{\mathrm{vec},\imath} U_{\mathrm{
 
 This interpretation is the origin of the *triality construction* recorded in the companion articles. The two parts of the field, the vector they combine into, and the unit vector $K$ are the three objects that the order-three map permutes; the mass term is the coupling that the order-three (cubic) form expresses. The reader who wants the construction itself is referred to *The s-Vector Representation of the Dirac Spinor in Biquaternionic Form*, *Triality and the Ding Construction for the Dirac Spinor in Biquaternionic Form*, and *Dual Equivalence of the Dirac and Topologically Massive Connections*. The present article records only the origin: the mass is a unit vector, a non-integrable phase, and it is the object the triality construction is built on.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is the frame's third direction $\vec e_z$ of §*The Value, and the Side It Is Read From*, written $\vec u_{\mathrm r}$ when the direction itself is the subject, and it carries one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The axis and the completion are the whole datum, and every number printed below is a reading of the equation already stated above. **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is the frame's third direction $\vec e_z$ of §*The Value, and the Side It Is Read From*, written $\vec u_{\mathrm r}$ when the direction itself is the subject, and it carries one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The axis and the completion are the whole datum, and every number printed below is a reading of the equation already stated above. **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
 ### The Oriented Orthonormal Basis
 
@@ -435,7 +435,7 @@ with $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$, which is the
 
 **No five-operator display is printed here.** The chirality basis operator of §*The Value, and the Side It Is Read From* is the only place this article names one, and the display itself stays refused, in *$M_4(\mathbb{C})$ Axis-Free Representation*, §*Why the Pauli and the Gamma Displays Are Refused*. The nilpotents, not that display, are the pair that creates and annihilates.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## The Letters Are Not Defined by Idempotents
 

@@ -2,11 +2,11 @@
 
 ## Introduction
 
-A **particular spatial direction** is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is null, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences.
+A **chosen axis** is not a property of the algebra. It is a datum: one direction, declared once, for one reading. The algebra is null, a rotation carries any spatial unit to any other, and no line in it is marked. What the algebra does do is repay the declaration generously, and this article states the repayment in one chain and follows the chain to its consequences.
 
 The chain has three links and they are not the same size. **The first link is the axis.** One real unit pure element $\vec u_{\mathrm r}$ fixes the two projectors $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$, the four Peirce corners, the two minimal left ideals and the $2+2$ split. **The second link is the completion.** The axis does not fix an ordered pair of transverse directions, and the pair is what writes the two nilpotents $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ by name; it costs one orientation bit. **The third link is the coordinate basis.** The four Hermitian units $e_t,i\vec u_{\mathrm r},i\vec u_{\mathrm r2},i\vec u_{\mathrm r3}$ are a $\mathbb{C}$-basis of $\mathbb{B}$ and an $\mathbb{R}$-basis of its Hermitian sector at the same time, and they are a way of printing the answer and not a new input.
 
-The distinction between link one and link two is the article's own subject. The projectors cost the axis alone; the nilpotents cost the axis and the orientation bit. A text that says "the particular spatial direction gives the Peirce basis" has merged the two links, and a text that says "the oriented basis gives the decomposition" has merged link three into link one. **The chain is ordered: axis, then completion, then coordinates; and every later object is a consequence of the first.**
+The distinction between link one and link two is the article's own subject. The projectors cost the axis alone; the nilpotents cost the axis and the orientation bit. A text that says "the chosen axis gives the Peirce basis" has merged the two links, and a text that says "the oriented basis gives the decomposition" has merged link three into link one. **The chain is ordered: axis, then completion, then coordinates; and every later object is a consequence of the first.**
 
 The consequences are what the last links buy: at the four Peirce elements the algebra carries a two-dimensional column, a shift of nilpotence index two on it, and a phase freedom with one discrete exchange. §*The Peirce Basis* states them, and §*The Chain, and the Size of Each Link* keeps the bookkeeping of what each link costs.
 
@@ -16,7 +16,7 @@ Nothing here is a field equation, a Lagrangian or a physics statement. The artic
 
 ## The Axis and Its Consequences
 
-**The datum.** Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ be the biquaternion algebra, with $e_t$ the identity, $\vec e_{\imath}$ the three real pure units, $\vec e_{\imath}^{2}=-e_t$, and $i$ the central imaginary. A **particular spatial direction** is a real unit pure element
+**The datum.** Let $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ be the biquaternion algebra, with $e_t$ the identity, $\vec e_{\imath}$ the three real pure units, $\vec e_{\imath}^{2}=-e_t$, and $i$ the central imaginary. A **chosen axis** is a real unit pure element
 
 $$
 \vec u_{\mathrm r}\in\mathbb{B},\qquad \vec u_{\mathrm r}^{\natural}=-\vec u_{\mathrm r},\qquad \langle\vec u_{\mathrm r}\rangle_{\natural}=1,\qquad \vec u_{\mathrm r}^{2}=-e_t,
@@ -111,7 +111,7 @@ $$
 
 **These are the identities of the corpus, and nothing is added.** The pair written here is the pair of *The Peirce Basis of a Peirce Decomposition of the Biquaternion Algebra*, §*The Basis at an Axis*, where the star, the nilpotence and the two products are proved from $\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\vec u_{\mathrm r1}$; the only things this article supplies are the signs of the pair and its place in the chain. Reversing the orientation, $\vec u_{\mathrm r2}\mapsto-\vec u_{\mathrm r2}$, sends the projectors to themselves and exchanges the two nilpotents; that is the content of the bit.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
 **This section is conditional.** The direction is the article's own: it is named above, supplied by nothing in the algebra, and this section reads that same direction and introduces no second axis. The completion fixes the orientation bit and the two transverse members; the oriented orthonormal basis is then a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector, and the Peirce basis is the same frame written in its four idempotent-induced units. Both are readings of the algebra at one declared direction, and nothing in this section is a law. **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
@@ -270,13 +270,13 @@ which is the Peirce frame group $\vec\Pi_{\mathrm{nil},+-}\mapsto t_1t_2^{-1}\ve
 
 ## Summary
 
-A particular spatial direction is one declared real unit pure element $\vec u_{\mathrm r}$. From it alone come the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, the four Peirce corners, the two minimal left ideals and the $2+2$ split. From it and one ordered transverse pair come one nilpotent $\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ and its star $\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, the Peirce basis with its multiplication table cited and not reprinted, the four Peirce coordinates, and the column $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ on which the two nilpotents are the two off-diagonal units. The chain is ordered — axis, completion, coordinates — and each link costs a strictly larger datum than the one before. On the column the shift stops after two steps because the nilpotence index in $M_2(\mathbb{C})$ is two, the transverse rotation is a torus of phases that leaves every projector and every product invariant, and the orientation bit exchanges the two summands of the column. The invariant decomposition attached to the axis is the four-corner one, and the $2+2$ is its grouping by value.
+A chosen axis is one declared real unit pure element $\vec u_{\mathrm r}$. From it alone come the two projectors $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, the four Peirce corners, the two minimal left ideals and the $2+2$ split. From it and one ordered transverse pair come one nilpotent $\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$ and its star $\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, the Peirce basis with its multiplication table cited and not reprinted, the four Peirce coordinates, and the column $S_+=\mathbb{C}\{\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},-+}\}$ on which the two nilpotents are the two off-diagonal units. The chain is ordered — axis, completion, coordinates — and each link costs a strictly larger datum than the one before. On the column the shift stops after two steps because the nilpotence index in $M_2(\mathbb{C})$ is two, the transverse rotation is a torus of phases that leaves every projector and every product invariant, and the orientation bit exchanges the two summands of the column. The invariant decomposition attached to the axis is the four-corner one, and the $2+2$ is its grouping by value.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\vec u_{\mathrm r}=\vec u_{\mathrm r1}$ | The declared real unit pure element: the particular spatial direction, the first member of the frame triple |
+| $\vec u_{\mathrm r}=\vec u_{\mathrm r1}$ | The declared real unit pure element: the chosen axis, the first member of the frame triple |
 | $\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ | The ordered orthonormal completion of the triple, $\vec u_{\mathrm r2}\vec u_{\mathrm r3}=\vec u_{\mathrm r1}$, with $\vec u_{\mathrm r1}\times\vec u_{\mathrm r2}=\vec u_{\mathrm r3}$ |
 | $\tilde\Pi_{\mathrm{id},++}=\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--},\quad \tilde\Pi_{\mathrm{id},--}=\tilde\Pi_{\mathrm{id},++},\tilde\Pi_{\mathrm{id},--}$ | The two projectors of the axis, $\tfrac12(e_t\pm i\vec u_{\mathrm r1})$, numbered 1 for $+$ and 2 for $-$ |
 | $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | One nilpotent of the transverse pair, $\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, and its star $\tfrac12(-\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$; numerals count, signs belong to the idempotents |

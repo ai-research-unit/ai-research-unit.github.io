@@ -115,9 +115,9 @@ The inward radial congruence of the worked example has expansion $\Theta=-2/r$, 
 - [Nullness Is Not Radiation](nullness-is-not-radiation-a-static-null-field-its-divergence-free-flux-and-the-source-radiation-needs.html), for what the steady flux of this congruence does and does not imply about radiation.
 - [The String Is the Chart: Two Stereographic Charts, the Spinor Pair and the Locus That Does Not Move](the-string-is-the-chart-two-stereographic-charts-the-spinor-pair-and-the-locus-that-does-not-move.html), for the chart reading of the singular half-axis and the locus that survives a change of chart.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the scalars above are invariants of the congruence and name no basis. Here the declared axis is the radial axis of the congruence, which is null, and the projection read is the sign of the flow.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra; the scalars above are invariants of the congruence and name no basis. Here the declared axis is the radial axis of the congruence, which is null, and the projection read is the sign of the flow.
 
 ### The Oriented Orthonormal Basis
 

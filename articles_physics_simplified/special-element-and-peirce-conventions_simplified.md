@@ -7,7 +7,7 @@
 
 No contravariant index appears in this article or anywhere in the series; the one metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, which raises nothing.
 
-**Scope, and the reading that is not fixed here.** This file fixes glyphs, case and indices. The passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction_simplified.html), and this file legislates nothing about it.
+**Scope, and the reading that is not fixed here.** This file fixes glyphs, case and indices. The passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction_simplified.html), and this file legislates nothing about it.
 
 ## The Load-Bearing Ideas
 

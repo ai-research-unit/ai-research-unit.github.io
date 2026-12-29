@@ -396,7 +396,7 @@ The fourth row is the pure case of the third type. On the other strata a scale m
 
 The physical reading of the nilpotent needs a pair.
 
-The pair is written at the direction the state is prepared on, the particular spatial direction $\vec u_{\mathrm r}$, together with one ordered completion of it: two unit pure quaternions $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ that square to $-e_t$, are orthogonal, and multiply to the axis, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The algebra singles out no direction here — a rotation of the axis is an automorphism and carries every identity of this section with it — and the three letters are declared once because the ladder is a pair of directions before it is a pair of elements. The coordinate choice $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ is the worked example at the end of §*The Ladder*.
+The pair is written at the direction the state is prepared on, the chosen axis $\vec u_{\mathrm r}$, together with one ordered completion of it: two unit pure quaternions $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ that square to $-e_t$, are orthogonal, and multiply to the axis, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The algebra singles out no direction here — a rotation of the axis is an automorphism and carries every identity of this section with it — and the three letters are declared once because the ladder is a pair of directions before it is a pair of elements. The coordinate choice $\vec u_{\mathrm r1}=\vec e_x$, $\vec u_{\mathrm r2}=\vec e_y$ is the worked example at the end of §*The Ladder*.
 
 $$
 \vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad
@@ -427,7 +427,7 @@ $$
 The product is zero exactly when the two null vectors are proportional, and otherwise it is a light-ray element. The scalar part is the negative of the bilinear pairing, and the vector square of the product is the negative square of that same pairing. So the product of two nilpotents is null in every case and Non-Radial in none but the proportional case.
 
 
-A single nilpotent is a direction and not yet a state, and the pair is what makes the state. The direction is the particular spatial direction $\vec u_{\mathrm r}$, the axis on which the mode is prepared — supplied by the state and not by the algebra, since a rotation of it is an automorphism — declared once here with its ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
+A single nilpotent is a direction and not yet a state, and the pair is what makes the state. The direction is the chosen axis $\vec u_{\mathrm r}$, the axis on which the mode is prepared — supplied by the state and not by the algebra, since a rotation of it is an automorphism — declared once here with its ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$.
 
 $$
 \vec\Pi_{\mathrm{nil},+-}=\tfrac12\bigl(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}\bigr),\qquad
@@ -836,7 +836,7 @@ The four strata are strata of one algebra and not four algebras. The partition i
 | $\Sigma_{00}$, $\Sigma_{01}$, $\Sigma_{10}$, $\Sigma_{11}$ | the four strata — nilpotent, scaled idempotent, scaled unipotent, apotent — by the truth values of $N=0$ and $B^{2}=0$ |
 | $\mathcal N$, $\mathcal S$ | the N-null cone and the Non-Radiality cone |
 | $\vec Q_{\mathrm{nil}}$ | a non-zero nilpotent of the stratum |
-| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | the particular spatial direction and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
+| $\vec u_{\mathrm r}$, $\vec u_{\mathrm r1}$, $\vec u_{\mathrm r2}$ | the chosen axis and its ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
 | $\vec\Pi_{\mathrm{nil},+-}$, $\vec\Pi_{\mathrm{nil},-+}$ | the ladder pair at the declared axis, with the anticommutator $e_t$ |
 | $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | the two Hermitian rungs $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication by $\tilde Q$ |

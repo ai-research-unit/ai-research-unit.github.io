@@ -13,7 +13,7 @@
 
 **Boundaries.** The basis, the two families, the stitch, the ten properties, the uniqueness among sparse frames, the product, the trace, the determinant and the four norms are *$M_4(\mathbb{C})$ Axis-Free Representation*; the general theory of the two families and of the change of frame is *Families of Matrix Representations*; the six subspaces and the three decompositions are *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*. The Peirce display — the root, the idempotents, the tensor product and the compression at size two — is *$M_4(\mathbb{C})$ Pauli Representation*, and why the corpus displays in this basis rather than in one of those is §*Why the Pauli and the Gamma Displays Are Refused* below, which absorbs the entry formerly titled *$M_4(\mathbb{C})$ Axis-Free Representation*, §*Why the Pauli and the Gamma Displays Are Refused*. The spectrum is named here because the matrix invariants carry it, and it is read in *The Spectrum of a Biquaternion*. No dynamics, no Clifford algebra and no gamma matrix appears below.
 
-**Why no banner.** The title is the claim: these matrices are built without an axis, and an axis-derived family is not what they are. The chain from one declared direction to the Peirce basis is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html), and this article is its complement, not an instance of it.
+**Why no banner.** The title is the claim: these matrices are built without an axis, and an axis-derived family is not what they are. The chain from one declared direction to the Peirce basis is stated once in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html), and this article is its complement, not an instance of it.
 
 ## The Source Table
 
@@ -384,7 +384,7 @@ A reader who can see which basis operators are diagonal can read the hidden unit
 
 The direction does not stay in the triplet. It is inherited by every construction built from the root, and the inheritance is mechanical: whatever is built from $\vec e_z$ carries $\vec e_z$. Each item below is a place where a reader meets the choice without being told.
 
-The root. The Peirce frame is the frame of the root $\vec{Ζ}=i\vec e_z$, of square $e_t$. The root is the choice, named or not; at a state's own axis it is $i\vec u_{\mathrm r}$, the particular spatial direction, and this article prints the worked example $\vec u_{\mathrm r}=\vec e_z$.
+The root. The Peirce frame is the frame of the root $\vec{Ζ}=i\vec e_z$, of square $e_t$. The root is the choice, named or not; at a state's own axis it is $i\vec u_{\mathrm r}$, the chosen axis, and this article prints the worked example $\vec u_{\mathrm r}=\vec e_z$.
 
 The idempotents. $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec e_z),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t- i\vec e_z)$. The unit appears inside both, with opposite signs.
 

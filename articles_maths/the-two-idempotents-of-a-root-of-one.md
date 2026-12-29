@@ -31,7 +31,7 @@ Every idempotent is a zero divisor and is primitive; a non-trivial idempotent an
 
 The equations name a product, so the idempotents are relative to it. The general definition, with the orthogonal, complete and primitive families, the Hermitian idempotent and the Peirce decomposition, is in *Definitions for the Study of the Algebraic Structures over the Biquaternion $\mathbb{C}$ Space*. The other three general products carry idempotents of their own, treated in *Square Roots of One and the Idempotents of the General Plain Sesqualgebra*, *Square Roots of One and the Idempotents of the General Quaternionic Algebra* and *Square Roots of One and the Idempotents of the General Quaternionic Sesqualgebra*.
 
-**The particular-direction reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction.
+**The chosen-axis reading.** The chain that begins at one declared direction and ends at the objects of this article — the axis, the ordered completion, the oriented orthonormal basis and the Peirce basis — is stated once in *The Particular Spatial Direction — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences* ([link](the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html)). This article defines its object for its own sake and needs no declared direction.
 
 ## Overview of the Idempotents
 
@@ -160,7 +160,7 @@ and these are exactly the signed-space decompositions of the two multiplications
 
 ### The Standard Idempotents
 
-**The algebra carries the standard orthogonal idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-i\vec e_z)$, the two idempotents of the root $i\vec e_z$, with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ and $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}=e_t$; each is primitive.** The pair is the standard one because a root is a choice and this is the frame's: at a state's own axis, the particular spatial direction $\vec u_{\mathrm r}$, the pair is $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, and $\vec e_z$ is the worked example. Every statement below is about the pair at the root, so none of it depends on which unit is printed.
+**The algebra carries the standard orthogonal idempotents $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+i\vec e_z)$ and $\tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-i\vec e_z)$, the two idempotents of the root $i\vec e_z$, with $\tilde\Pi_{\mathrm{id},++}\tilde\Pi_{\mathrm{id},--}=0$ and $\tilde\Pi_{\mathrm{id},++} + \tilde\Pi_{\mathrm{id},--}=e_t$; each is primitive.** The pair is the standard one because a root is a choice and this is the frame's: at a state's own axis, the chosen axis $\vec u_{\mathrm r}$, the pair is $\tfrac12(e_t\pm i\vec u_{\mathrm r})$, and $\vec e_z$ is the worked example. Every statement below is about the pair at the root, so none of it depends on which unit is printed.
 
 Put
 

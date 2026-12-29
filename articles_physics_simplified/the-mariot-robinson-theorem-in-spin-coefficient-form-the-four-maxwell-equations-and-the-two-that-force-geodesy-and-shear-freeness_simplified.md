@@ -47,9 +47,9 @@ Under $\vec l\mapsto-\vec l$ the coefficient $\kappa$ changes sign and the ampli
 
 Four complex equations, three scalars, one adapted frame: the theorem is the observation that two of the equations have nothing left on their left-hand sides, and what remains is a product that can vanish only through the coefficient.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the principal null direction, and the projection read is the frame in which the tetrad is adapted.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Here the declared axis is the principal null direction, and the projection read is the frame in which the tetrad is adapted.
 
 ### The Oriented Orthonormal Basis
 

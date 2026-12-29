@@ -100,9 +100,9 @@ The four complex Newman–Penrose Maxwell equations are the resolution of $dC=0$
 - E. T. Newman and R. Penrose, "An Approach to Gravitational Radiation by a Method of Spin Coefficients," *Journal of Mathematical Physics* **3** (1962) 566–578, for the tetrad, the twelve coefficients and the four Maxwell equations in this form.
 - S. Chandrasekhar, *The Mathematical Theory of Black Holes* (Oxford University Press, 1983), ch. 1, for the equations as displayed above and for the spin-coefficient form of the Mariot–Robinson theorem.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the theorem above holds in every frame. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the declared axis is the principal null direction of the field, and the projection read is the frame in which the tetrad is adapted.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra; the theorem above holds in every frame. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. Here the declared axis is the principal null direction of the field, and the projection read is the frame in which the tetrad is adapted.
 
 ### The Oriented Orthonormal Basis
 
@@ -122,4 +122,4 @@ $$
 \qquad
 \langle\tilde{\mathcal L}_{\Phi,-}\rangle_{\natural}=0.
 $$
-The two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ are the two transverse directions. The principal null direction, the flagpole of the tetrad and one of the two idempotents are therefore one datum, and the choice between the two idempotents is the choice of which of the two rays along the axis carries the field. The identities, and the passage from the declared axis to the tetrad, are stated once and in order in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html) and [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is their instance here.
+The two nilpotents $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(i\vec u_{\mathrm r1}-\vec u_{\mathrm r2}),\quad \vec\Pi_{\mathrm{nil},-+}=\tfrac12(i\vec u_{\mathrm r1}+\vec u_{\mathrm r2})$ are the two transverse directions. The principal null direction, the flagpole of the tetrad and one of the two idempotents are therefore one datum, and the choice between the two idempotents is the choice of which of the two rays along the axis carries the field. The identities, and the passage from the declared axis to the tetrad, are stated once and in order in [the particular null direction](the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html) and [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html); this section is their instance here.

@@ -51,9 +51,9 @@ The total flux of the example is infinite, and the divergence is a property of t
 
 The null relation says what the field is doing at a point; it cannot say where the energy goes. Radiation is a statement about a source, and the example has none but its own singularity.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the axis of the flux, which is null, and the projection read is the sign of the flow.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Here the declared axis is the axis of the flux, which is null, and the projection read is the sign of the flow.
 
 ### The Oriented Orthonormal Basis
 

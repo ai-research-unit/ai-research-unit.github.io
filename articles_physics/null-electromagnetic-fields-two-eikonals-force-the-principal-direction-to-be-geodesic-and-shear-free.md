@@ -174,9 +174,9 @@ the energy density is $W=|\digamma_{\mathrm{amp}}|^2$, and $|\vec S|=W$ pointwis
 13. **The components.** $C=-\digamma_{\mathrm{amp}}(\vec u_t+\vec u_r)\wedge(\vec u_\theta+i\vec u_{\mathrm{azm}})$ has $C_{\vec u_t\vec u_r}=C_{\vec u_\theta\vec u_{\mathrm{azm}}}=0$, two entries equal to $-\digamma_{\mathrm{amp}}$ and two to $-i\digamma_{\mathrm{amp}}$.
 14. **The string.** $\cos^2\frac{\theta}{2}\approx\rho_{\mathrm{axs}}^2/(4r^2)$ at $\theta=\pi-\rho_{\mathrm{axs}}/r$ makes the density $\approx4r^2/\rho_{\mathrm{axs}}^4$, whose integral against $\rho_{\mathrm{axs}}\,d\rho_{\mathrm{axs}}$ diverges at $\rho_{\mathrm{axs}}=0$.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the congruence, which is null — it is the principal null direction — and the projection read is the ray the field propagates along.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Where the article above names a projector or a nilpotent, that name is read here, in the coordinates of the declared direction; the law itself is the one stated above, and it names no basis. The direction is one declared real unit pure element $\vec u_{\mathrm r}$, carried with one ordered completion $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$; the axis is the direction and the ordered pair is the orientation bit. Here the declared axis is the axis of the congruence, which is null — it is the principal null direction — and the projection read is the ray the field propagates along.
 
 ### The Oriented Orthonormal Basis
 

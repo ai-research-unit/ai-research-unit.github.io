@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**Claim.** The Dirac equation in the biquaternion algebra is one element acting on one element by left multiplication, and it is written before any frame is chosen. What a particular spatial direction adds is not the equation: it is a way of reading the equation, first in the four Hermitian coordinates of the direction, and then in the four elements that the direction and one orientation bit fix. This article states the equation basis-free, then states what the declared direction adds, and keeps the two apart.
+**Claim.** The Dirac equation in the biquaternion algebra is one element acting on one element by left multiplication, and it is written before any frame is chosen. What a chosen axis adds is not the equation: it is a way of reading the equation, first in the four Hermitian coordinates of the direction, and then in the four elements that the direction and one orientation bit fix. This article states the equation basis-free, then states what the declared direction adds, and keeps the two apart.
 
 **Why one article for the two readings.** The two readings are not independent displays, and the second is built **from** the first. A reader who meets them in separate sections is invited to think they cost two choices. They cost one direction and one orientation bit, and they are the same datum read twice.
 
@@ -41,19 +41,19 @@ $$
 -iR_{\vec u}\,\tilde X=-\tilde X\ \text{(the other)},
 $$
 
-which is the test of *The Value Is a Rule*. **This is the only direction the equation itself needs**, and it is declared for the reading and selected by nothing in the algebra. It is not yet the particular spatial direction of the banner: it is the minimum a value costs, and the banner spends one more bit on the completion.
+which is the test of *The Value Is a Rule*. **This is the only direction the equation itself needs**, and it is declared for the reading and selected by nothing in the algebra. It is not yet the chosen axis of the banner: it is the minimum a value costs, and the banner spends one more bit on the completion.
 
 **The mass term.** The mass is the entry that couples the two values: in the pair above, the coefficient $2\pi\nu_m$ carries one value into the other and back. Written as one equation it is $\tilde\nabla_\Phi\tilde\Xi=\nu_m\,(\text{the other value of }\tilde\Xi)$ up to the $2\pi$, and the coupling is what makes the two lines one equation rather than two.
 
 **Nothing above is a display.** No element of the display vocabulary occurs in this section, and no five-operator array. Every result of the article is settled here, and the residual of any display below is the residual of these three identities.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra; the law above names none. The section prints the equation of §*The Equation in the Algebra* twice: once in four coordinates, once in the two projectors and two nilpotents that the direction fixes. It states no new physics. **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra; the law above names none. The section prints the equation of §*The Equation in the Algebra* twice: once in four coordinates, once in the two projectors and two nilpotents that the direction fixes. It states no new physics. **This subsection is a reading of the results above in one declared basis; it is an example of a basis, and it is not part of the law.**
 
 ### The Oriented Orthonormal Basis
 
-**The datum.** A particular spatial direction is one declared real unit pure element $\vec u_{\mathrm r}$, completed by an ordered orthonormal pair $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The axis is the direction; the ordered pair is one orientation bit, and reversing it is the only discrete freedom.
+**The datum.** A chosen axis is one declared real unit pure element $\vec u_{\mathrm r}$, completed by an ordered orthonormal pair $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ with $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$. The axis is the direction; the ordered pair is one orientation bit, and reversing it is the only discrete freedom.
 
 **The four units.** In these coordinates the frame is $e_t,\,i\vec u_{\mathrm r},\,i\vec u_{\mathrm r1},\,i\vec u_{\mathrm r2}$. The four are Hermitian, mutually orthogonal, and simultaneously a complex basis of $\mathbb{B}$ and a real basis of its Hermitian sector; the construction, and the proof that any oriented orthonormal basis does the same work, is *The Dirac Equation in an Oriented Orthonormal Basis*.
 
@@ -119,7 +119,7 @@ with $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ the projector onto the
 
 **What this subsection does not print.** No gamma matrix, no Clifford algebra element and no array of operators. The nilpotents are elements of $\mathbb{B}$, the ladder is their product, and the reading needs no second display.
 
-**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
+**Where the chain is stated.** The passage from the one declared direction to the oriented orthonormal basis and then to the Peirce basis, with its four identities, is stated once and in order in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html); this section is its instance in the present article and cites it rather than re-deriving it.
 
 ## What the Direction Does Not Change
 
@@ -131,7 +131,7 @@ with $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}$ the projector onto the
 
 ## Summary
 
-The Dirac equation in $\mathbb{B}$ is the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, with the field an element of the algebra, the operator a left multiplier, and the mass the coefficient that couples the two values. A particular spatial direction is one declared axis plus one orientation bit. At the axis the four Hermitian units give the coordinates and the dispersion relation $E^{2}=p^{2}+\nu_m^{2}$; at the axis and the completion the two projectors and two nilpotents give the ideals, the $2+2$, the spinor and bispinor spaces, and the creation/annihilation pair, with the five identities at residual $0$. No gamma matrix is printed, and nothing above the conditional section depends on the direction.
+The Dirac equation in $\mathbb{B}$ is the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$, with the field an element of the algebra, the operator a left multiplier, and the mass the coefficient that couples the two values. A chosen axis is one declared axis plus one orientation bit. At the axis the four Hermitian units give the coordinates and the dispersion relation $E^{2}=p^{2}+\nu_m^{2}$; at the axis and the completion the two projectors and two nilpotents give the ideals, the $2+2$, the spinor and bispinor spaces, and the creation/annihilation pair, with the five identities at residual $0$. No gamma matrix is printed, and nothing above the conditional section depends on the direction.
 
 ## Summary of Notation
 
@@ -141,7 +141,7 @@ The Dirac equation in $\mathbb{B}$ is the chiral pair $\tilde\nabla_\Phi\tilde\X
 | $\tilde\nabla_\Phi$ | The gradient, the Dirac operator, left-multiplying |
 | $\nu_m=m$ | The mass wave number, the reciprocal of the Compton wavelength |
 | $\vec u$ | The axis that fixes the two values, declared once |
-| $\vec u_{\mathrm r}$ | The particular spatial direction of the conditional section |
+| $\vec u_{\mathrm r}$ | The chosen axis of the conditional section |
 | $\vec u_{\mathrm r1},\vec u_{\mathrm r2}$ | The ordered completion, $\vec u_{\mathrm r1}\vec u_{\mathrm r2}=\vec u_{\mathrm r}$ |
 | $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$ | The two projectors of the axis |
 | $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ | The two nilpotents: annihilation and creation |

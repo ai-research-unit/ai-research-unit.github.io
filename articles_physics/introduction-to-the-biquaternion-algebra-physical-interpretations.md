@@ -24,7 +24,7 @@ The compression is a little over five to one. Two hundred and eighty-four mathem
 
 The fifth section is the *Informational-Material Theory on Biquaternions* block of 40 entries; it is not read in this category — its physics reading is in *Biquaternion Universe Quantum Physics* (the informational series), in the material-sector and informational-sector groups of this category, and in *Biquaternion Universe Relativity* — and its leads are linked from [Informational-Material Theory on the Biquaternion Universe: The Physical Reading](informational-material-theory-on-the-biquaternion-universe.html).
 
-**Where the chain is.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field in a particular spatial direction](the-dirac-field-in-a-particular-spatial-direction.html); this introduction names the objects and does not derive them.
+**Where the chain is.** The passage from one declared direction to the oriented orthonormal basis and the Peirce basis is stated once in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction.html); this introduction names the objects and does not derive them.
 
 ## The Rule of Derivation
 

@@ -52,9 +52,9 @@ The flux through the outer sphere equals the flux through a tube around the stri
 
 Three scalars, one of them non-zero, one conservation law, one divergence: the example is as clean as a null congruence can be, and its infinity is at the string alone.
 
-## Situation in Case of a Particular Spatial Direction
+## Situation in Case of a Chosen Axis
 
-**This section is conditional.** A particular spatial direction is supplied once for the reading below, and by nothing in the algebra. Here the declared axis is the radial axis of the congruence, which is null, and the projection read is the sign of the flow.
+**This section is conditional.** One axis is chosen for the reading below, and by nothing in the algebra. Here the declared axis is the radial axis of the congruence, which is null, and the projection read is the sign of the flow.
 
 ### The Oriented Orthonormal Basis
 
