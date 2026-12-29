@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The declared context is a copy of the reduced biquaternion algebra. Its exact calculus is the finite classical record: the Boolean bit, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot-simplified"><strong>The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The declared context is a copy of the reduced biquaternion algebra. Its exact calculus is the finite classical record: the Boolean bit, the coordinates, the definite form, the cone and the order. The invertibles, reduced norm, polar decomposition and harmonic analysis are mathematics, not claimed as physics. Missing: canonical embedding (O1), axis, dynamics (O18), scale (O20), outcome (O19), stability (O21), macroscopic record, continuum, environment.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$ the context; $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ the definite form; $p_\pm\ge0$ the cone; $\mathcal D_{\vec u}$ its weight-one slice.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-exact-part">1. The exact part</h3>
+<p>Under $e_t\mapsto1$, $i\vec u\mapsto i\vec u_{\mathrm r}$ the context is $\mathbb{B}_{\mathrm{red}}$; the two central idempotents are the two atoms; the coordinates are $(p_+,p_-)$; the definite form is the Born weight times two; the cone $p_\pm\ge0$ is the cone of unnormalised records and its weight-one slice is $\mathcal D_{\vec u}$; the coordinatewise order is the classical order. The dephasing channel is the diagonal projection; the normaliser the phases and exchange.</p>
+<h3 id="2-the-not-claimed-part">2. The not-claimed part</h3>
+<p>Invertible record transformations, the reduced norm as a multiplicative weight, a polar form of a classical record, spectral analysis of a record function: all defined in the reduced-layer articles, none claimed as physics — a programme, not a lemma.</p>
+<h3 id="3-the-missing-list">3. The missing list</h3>
+<p>Canonical embedding (O1), axis, dynamics (O18), scale (O20 — the reduced norm is dimensionless), outcome selection (O19), stability (O21), macroscopic record space (A10, finite), continuum, environment.</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The exact list and the not-claimed list.</li>
+<li>The missing list.</li>
+<li>The statement that this is a finite classical calculus, not a programme for a classical world.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full inventory table, the section-by-section discussion and the Further Reading.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

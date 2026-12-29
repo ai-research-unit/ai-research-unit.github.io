@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Glue of the Two Carriers: The Morita Context of a Chosen Axis — Biquaternion Universe</title>
+  <meta name="description" content="The question. Once the axis is chosen, the algebra has been cut into a diagonal and two carriers: the diagonal is the reduced biquaternion algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis"><strong>The Glue of the Two Carriers: The Morita Context of a Chosen Axis</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Once the axis is chosen, the algebra has been cut into a diagonal and two carriers: the diagonal is the reduced biquaternion algebra (article A2) and each carrier is duo-complex (article A3). Is the whole algebra a product of the two kinds? It is not. This article says why not, and what the relation is.</p>
+<p><strong>The corrected sentence, used verbatim.</strong> Once a direction is declared, the biquaternion algebra is not a product of a reduced biquaternion algebra and duo-complex numbers. It is the generalized matrix algebra of a Morita context whose diagonal is the reduced biquaternion algebra and whose two columns are duo-complex carriers, the two spinor spaces; the glue is the pair of nilpotent products.</p>
+<p><strong>What this article does not do.</strong> It does not reprint the matrix or the table of the mathematics anchor (<a href="../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html">The Peirce Basis as a Morita Context of the Biquaternion Algebra</a>); it states the obstruction to the product in verbal form and the consequence.</p>
+<h2 id="1-the-three-failed-candidates">1. The Three Failed Candidates</h2>
+<p><strong>The tensor product $\mathbb{B}_{\mathrm{red}}\otimes_{\mathbb{C}}\mathcal D$.</strong> It has the right dimension — four complex — and the componentwise multiplication $\mathcal D\times\mathcal D$. It fails in three ways. It has no left identity, because $\mathcal D$ has none. The two summands multiply to zero crosswise, whereas in $\mathbb{B}$ the two nilpotents multiply to an idempotent: $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}\neq0$. And the four tensor basis elements, although they look like a Peirce basis, fail the matrix-unit product: $(p\otimes Q_{\mathrm{id}})(p\otimes Q_{\mathrm{nil}})=0$ where the corner requires $\tilde\Pi_{\mathrm{id},++}\vec\Pi_{\mathrm{nil},+-}=\vec\Pi_{\mathrm{nil},+-}$ — the left-annihilation is on the wrong side. <strong>The tensor product deletes exactly the two products that make the algebra</strong>.</p>
+<p><strong>The direct product of two nonzero algebras.</strong> Two factors, and with $\mathcal D$ one of them it is not unital; it is also not simple, since a direct factor is a proper two-sided ideal. $\mathbb{B}$ is unital and simple. No.</p>
+<p><strong>The direct sum $\mathbb{B}=C_+\oplus C_-$.</strong> This is a valid vector-space decomposition into the two carriers and nothing more: it is not an algebra product, and the two pairings tie the summands. As a statement about the vector space it is the $2+2$ of article A1; as a statement about algebras it is false.</p>
+<h2 id="2-what-holds-the-generalized-matrix-algebra">2. What Holds: The Generalized Matrix Algebra</h2>
+<p>The algebra is the <strong>generalized matrix algebra of a Morita context</strong>: it is the diagonal plus the two off-diagonal blocks, with multiplication given by the two pairings, and no array is written. The diagonal is $A_{\pm\pm}=\mathbb{C}\tilde\Pi_{\mathrm{id},\pm\pm}$ (a copy of the reduced biquaternion algebra), $M_{+-}=\mathbb{C}\vec\Pi_{\mathrm{nil},+-}$ and $M_{-+}=\mathbb{C}\vec\Pi_{\mathrm{nil},-+}$ the two columns, and the two pairings
+$$
+\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++},\qquad
+\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}.
+$$
+The Peirce basis is its matrix-unit basis. <strong>The pairings are exactly the part a tensor product would set to zero</strong>, and they are why $\mathbb{B}$ is simple and unital rather than a product of a classical and a spinor factor. The glue of the title is those two products.</p>
+<h2 id="3-the-four-identities-read-vertically">3. The Four Identities, Read Vertically</h2>
+<p>The four Peirce identities state the multiplication of the generalized matrix algebra without an array: the two idempotents multiply to the identity and cross to zero; each nilpotent is right-multiplied by its idempotent to itself and left-multiplied to zero; the two nilpotents multiply to the two idempotents in the two orders. <strong>The zero products say the columns are modules; the nonzero products say the glue.</strong> No table is reprinted; the identities are the anchor's.</p>
+<p><strong>The automorphism group.</strong> The frame group is the automorphism group of the context fixing the corners; it is the diagonal-phase group together with the exchange of the corners (article A7). It is the residual symmetry of the chosen basis; the axis fixes the corners only up to its own copy (O1).</p>
+<h2 id="4-the-consequence-where-the-quantal-structure-lives">4. The Consequence: Where the Quantal Structure Lives</h2>
+<p>The quantal structure of a chosen context is not a factor multiplying a classical one. If it were, one would be able to write the algebra as $\mathbb{B}_{\mathrm{red}}\otimes\mathcal D$, with the classical factor on one side; the tensor product is the algebraic form of "a classical domain times a spinor space". <strong>It fails precisely because the two nilpotent products — the things that tie the columns to the diagonal and to each other — are not in the product.</strong> The non-product structure is where the quantal coherence between a record and its alternatives sits: the coherence is the off-diagonal block and its product with the other off-diagonal block lands back on the diagonal (article A5). A classical domain that would multiply independently would set both products to zero and collapse to the non-simple product.</p>
+<h2 id="5-what-this-article-does-not-claim">5. What This Article Does Not Claim</h2>
+<p>It does not claim that "tensor product" is a usable construction for a context: the word is used only in its failure. It does not claim that a Morita context is a new obstruction or a new dynamics. It does not reprint a matrix or a table; the anchor holds them. It does not claim that the pairings select an outcome or a time.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>$\mathbb{B}$ is not a tensor product, a direct product or a direct sum of a reduced classical factor and duo-complex carriers.</li>
+<li>It is the generalized matrix algebra of a Morita context: diagonal $A_{\pm\pm}=\mathbb{C}\tilde\Pi_{\mathrm{id},\pm\pm}$, columns $M_{\pm\mp}=\mathbb{C}\vec\Pi_{\mathrm{nil},\pm\mp}$.</li>
+<li>The glue is the pair of nilpotent products $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$.</li>
+<li>The Peirce basis is the matrix-unit basis; the frame group is the automorphism group of the context fixing the corners.</li>
+<li>The quantal structure is in the off-diagonal blocks and in the two products that tie them — the parts a tensor product would delete.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A_{\pm\pm}=\mathbb{C}\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the diagonal corners, the reduced layer</td>
+</tr>
+<tr>
+<td>$M_{\pm\mp}=\mathbb{C}\vec\Pi_{\mathrm{nil},\pm\mp}$</td>
+<td>the off-diagonal corners, the columns, the carriers</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$</td>
+<td>the first pairing</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$</td>
+<td>the second pairing</td>
+</tr>
+<tr>
+<td>$\mathcal D$</td>
+<td>the duo-complex algebra, the type of a column</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html">The Peirce Basis as a Morita Context of the Biquaternion Algebra</a></li>
+<li><a href="../articles_maths/the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html">The Peirce Basis at a Root of One in the Biquaternion Algebra</a></li>
+<li><a href="../articles_maths/the-peirce-carrier-as-an-algebra.html">The Peirce Carrier as an Algebra</a></li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+<li><a href="the-duo-complex-carrier-a-spinor-space-and-its-algebra.html">The Duo-Complex Carrier: A Spinor Space and Its Algebra</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

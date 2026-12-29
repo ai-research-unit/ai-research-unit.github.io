@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Glue of the Two Carriers: The Morita Context of a Chosen Axis (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Once an axis is chosen, is not a product of the reduced biquaternion algebra and duo-complex numbers. It is the generalized matrix algebra of a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis-simplified"><strong>The Glue of the Two Carriers: The Morita Context of a Chosen Axis (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-glue-of-the-two-carriers-the-morita-context-of-a-chosen-axis.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Once an axis is chosen, $\mathbb{B}$ is not a product of the reduced biquaternion algebra and duo-complex numbers. It is the generalized matrix algebra of a Morita context whose diagonal is the reduced layer and whose columns are the two carriers; the glue is the pair of nilpotent products. The quantal structure sits in the off-diagonal blocks and in those two products — exactly what a tensor product would set to zero.</p>
+<p><strong>Symbols:</strong> $A_{\pm\pm}=\mathbb{C}\tilde\Pi_{\mathrm{id},\pm\pm}$ the diagonal; $M_{\pm\mp}=\mathbb{C}\vec\Pi_{\mathrm{nil},\pm\mp}$ the columns; the pairings $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$, $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-failed-products">1. Three failed products</h3>
+<p>The tensor product fails: no left identity (the carrier has none), crosswise products zero where $\mathbb{B}$ has the two nonzero pairings, and the tensor basis fails the matrix-unit product. The direct product fails: not unital with the carrier, not simple. The direct sum is only the vector-space $2+2$, not an algebra product.</p>
+<h3 id="2-what-holds">2. What holds</h3>
+<p>The generalized matrix algebra of a Morita context: diagonal the reduced layer, columns the carriers, multiplication given by the two pairings. The Peirce basis is the matrix-unit basis.</p>
+<h3 id="3-the-glue">3. The glue</h3>
+<p>The two nilpotent products are the glue; they are the part a product would delete, and they are why $\mathbb{B}$ is simple and unital. The zero products say the columns are modules; the nonzero products say the glue.</p>
+<h3 id="4-where-the-quantal-structure-lives">4. Where the quantal structure lives</h3>
+<p>The quantal structure of a chosen context is not a classical factor multiplying a spinor factor. It is the off-diagonal block and its product back onto the diagonal: the coherence between a record and its alternatives. A "classical domain times a spinor space" product would set both products to zero and collapse the simple algebra.</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The three failed candidates and why each fails.</li>
+<li>The generalized-matrix-algebra description and the two pairings.</li>
+<li>The consequence: coherence is the off-diagonal block and the glue.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full paragraphs on the frame group, the four identities read vertically, and the Further Reading.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html">The Peirce Basis as a Morita Context of the Biquaternion Algebra</a></li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

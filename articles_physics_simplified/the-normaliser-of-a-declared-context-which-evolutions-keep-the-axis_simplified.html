@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Normaliser of a Declared Context: Which Evolutions Keep the Axis (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A -unitary evolution carries to. It preserves the chosen context exactly when it lies in the normaliser: the diagonal phases together with the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis-simplified"><strong>The Normaliser of a Declared Context: Which Evolutions Keep the Axis (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A $*$-unitary evolution carries $\mathbb{A}_{\vec u}$ to $\mathbb{A}_{R\vec u}$. It preserves the chosen context exactly when it lies in the normaliser: the diagonal phases together with the exchange of the two projectors. For $n$ qubits, tensor products and permutations of the atoms. Stability is commutation, not selection; a generic evolution moves the axis (O21).</p>
+<p><strong>Symbols:</strong> $N(\mathbb{A}_{\vec u})$ the normaliser; $\mathbb{T}^2$ the diagonal phases; $\mathbb{Z}_2$ the exchange; $[H,i\vec u]=0$ the Hamiltonian condition.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-transport-and-condition">1. Transport and condition</h3>
+<p>$\tilde U\mathbb{A}_{\vec u}\tilde U^{*}=\mathbb{A}_{R\vec u}$ with $R\in SO(3)$; the axis family is one $*$-unitary conjugacy class. Preservation holds iff $\tilde U\in N(\mathbb{A}_{\vec u})$.</p>
+<h3 id="2-the-normaliser">2. The normaliser</h3>
+<p>Diagonal phases $d_+\tilde\Pi_++d_-\tilde\Pi_-$ fix the projectors (the phase gauge of the basis) and the exchange of the two projectors is the discrete part. For $n$ qubits: tensor products of one-qubit normalisers and permutations of the $2^n$ atoms.</p>
+<h3 id="3-the-hamiltonian-condition">3. The Hamiltonian condition</h3>
+<p>$H$ preserves the axis iff $[H,i\vec u]=0$: block-diagonal in the Peirce basis, with no off-diagonal coupling.</p>
+<h3 id="4-selection-without-an-environment">4. Selection without an environment</h3>
+<p>The algebra supplies a condition on an imported Hamiltonian and no mechanism that makes it hold: no environment, no pointer basis, no superselection (O2). That is O18 and O21.</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The transport equation and the normaliser description.</li>
+<li>The Hamiltonian condition.</li>
+<li>The statement that stability is commutation, not selection.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full paragraphs on the $n$-qubit normaliser, the readings of O18/O21 and the Further Reading.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions_simplified.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a></li>
+<li><a href="the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton_simplified.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

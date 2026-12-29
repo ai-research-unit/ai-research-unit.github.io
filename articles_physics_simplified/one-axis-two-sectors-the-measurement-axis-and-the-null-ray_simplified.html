@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Axis, Two Sectors: The Measurement Axis and the Null Ray (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One chosen axis, two readings: in the measurement axis is the Hermitian root with projectors; in the same axis is the null ray, whose two elements…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-axis-two-sectors-the-measurement-axis-and-the-null-ray-simplified"><strong>One Axis, Two Sectors: The Measurement Axis and the Null Ray (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> One chosen axis, two readings: in $\mathbb{B}_\Psi$ the measurement axis is the Hermitian root $i\vec u_{\mathrm r}$ with projectors $\tilde\Pi_{\mathrm{id},\pm\pm}$; in $\mathbb{B}_\Phi$ the same axis is the null ray, whose two elements $i\tilde\Pi_{\mathrm{id},\pm\pm}$ are $N$-null, the two future rays along the axis. The switch is multiplication by $i$, not an algebra homomorphism: the projectors become null and the Boolean bit becomes a pair of rays.</p>
+<p><strong>Symbols:</strong> $\vec u_{\mathrm r}$ the unit direction; $\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$; $i\tilde\Pi_{\mathrm{id},\pm\pm}$ the null rays; $i\cdot$ the switch.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-readings">1. The two readings</h3>
+<p>The measurement axis: Hermitian idempotents, orthogonal, summing to $e_t$, the object of the dictionary. The null ray: images under $i\cdot$, $N$-null, the two future rays along the axis. One datum, one declaration.</p>
+<h3 id="2-the-switch">2. The switch</h3>
+<p>$(iX)(iY)=-XY$: multiplication by $i$ exchanges the sectors and is not an algebra homomorphism. Idempotents become null; the Boolean bit becomes null rays.</p>
+<h3 id="3-what-does-not-cross">3. What does not cross</h3>
+<p>No Born weight, no state, no outcome crosses to the null rays; the two readings do not authenticate each other. There is no algebra isomorphism between a measurement algebra and a null-ray algebra.</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The two readings and the switch between them.</li>
+<li>The non-homomorphism and the list of what does not cross.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full discussion of the price ledger, the sector split and the Further Reading.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names_simplified.html">The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names</a></li>
+<li><a href="the-chosen-axis-one-direction-one-involution-one-bit_simplified.html">The Chosen Axis: One Direction, One Involution, One Bit</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

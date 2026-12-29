@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Number Context: A Declaration That Carries No Bit — Biquaternion Universe</title>
+  <meta name="description" content="The question. For a non-scalar Hermitian element the centraliser is the reduced biquaternion algebra and the context carries a Boolean bit (article A2).…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-number-context-a-declaration-that-carries-no-bit"><strong>The Dual-Number Context: A Declaration That Carries No Bit</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-dual-number-context-a-declaration-that-carries-no-bit_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> For a non-scalar Hermitian element the centraliser is the reduced biquaternion algebra and the context carries a Boolean bit (article A2). What are the other centralisers of the algebra, and can any of them carry a bit?</p>
+<p><strong>The answer.</strong> The centraliser table has three rows. A general non-radial non-central element has centraliser the <strong>dual numbers</strong> $\mathbb{C}[\varepsilon]/(\varepsilon^2)$, which have no non-trivial idempotent. <strong>No non-scalar Hermitian element is non-radial</strong>: for Hermitian $\tilde H$, the vector part squares to $-\lvert\vec h_\Psi\rvert^2$, nonzero unless the element is scalar. So <strong>the dual-number context is never an apparatus and never a measurement</strong>: a choice without a question, with no bit at all.</p>
+<h2 id="1-the-three-rows">1. The Three Rows</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>centraliser</th>
+<th>type</th>
+<th>idempotents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>radial $\tilde H$ (Hermitian, non-scalar)</td>
+<td>$\mathbb{C}\times\mathbb{C}$</td>
+<td>reduced biquaternion</td>
+<td>two, a bit</td>
+</tr>
+<tr>
+<td>non-radial non-central $Q_te_t+\vec N$</td>
+<td>$\mathbb{C}[\varepsilon]/(\varepsilon^2)$</td>
+<td>dual numbers</td>
+<td>only $0$ and the unit</td>
+</tr>
+<tr>
+<td>scalar $Q_te_t$</td>
+<td>$\mathbb{B}$</td>
+<td>the whole algebra</td>
+<td>the continuum</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is <a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>. This article reads the second row.</p>
+<h2 id="2-the-dual-numbers-carry-no-bit">2. The Dual Numbers Carry No Bit</h2>
+<p><strong>The algebra.</strong> $\mathbb{C}[\varepsilon]/(\varepsilon^2)$ is commutative, unital, two-dimensional, with $\varepsilon^2=0$. An element $a+b\varepsilon$ is idempotent iff $a^2=a$ and $2ab=b$, giving $a=0$, $b=0$ or $a=1$, $b=0$. <strong>The only idempotents are $0$ and the unit</strong>: no Boolean skeleton, no record, no bit. The algebra is the commutative unital one that the duo-complex carrier (article A3) is not: there the missing unit and the asymmetry of the two products are the whole point.</p>
+<p><strong>What a declaration without a question means.</strong> An element $Q_te_t+\vec N$ with $\vec N^2=0$ (non-radial) defines a centraliser that is a two-dimensional commutative algebra with no non-trivial idempotent: a "context" in the algebraic sense, with no two-valued observable. Declaring it singles out a plane, but the plane has no atoms.</p>
+<h2 id="3-no-hermitian-element-is-non-radial">3. No Hermitian Element Is Non-Radial</h2>
+<p><strong>The proof.</strong> For a Hermitian $\tilde H=h_te_t+i\vec h_\Psi$ with $\vec h_\Psi\in\mathbb{R}^3$, the vector part has square
+$$
+(i\vec h_\Psi)^2=-\lvert\vec h_\Psi\rvert^2 e_t,
+$$
+so $B^2:=\vec h_\Psi^2=-\lvert\vec h_\Psi\rvert^2\neq0$ unless $\vec h_\Psi=0$. If $\vec h_\Psi=0$ the element is a scalar and its centraliser is $\mathbb{B}$. <strong>Every non-scalar Hermitian element is radial</strong>, hence its centraliser is $\mathbb{C}\times\mathbb{C}$, the reduced algebra, and it carries a bit.</p>
+<p><strong>The consequence.</strong> The defective row is reached only by a non-Hermitian element. An observable of the corpus is Hermitian, so the dual-number context exists as a row of the centraliser table and never as an apparatus, a record or a measurement.</p>
+<h2 id="4-the-scalar-row">4. The Scalar Row</h2>
+<p>A scalar $Q_te_t$ declares no axis and no split; its centraliser is $\mathbb{B}$. It is the identity of the whole algebra — the centre's Hermitian part — and it carries no bit (the centre's idempotents are $0$ and $e_t$; O2).</p>
+<h2 id="5-what-this-article-does-not-claim">5. What This Article Does Not Claim</h2>
+<p>It does not use the dual numbers as a model of a classical domain: they have no idempotent, hence no Boolean skeleton. It does not confuse the dual-number layer with the dual (Hodge) of a field or with the duo-complex carrier. It does not claim that a non-Hermitian declaration is a physical preparation. It claims no new dynamics, no new obstruction number.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The centraliser of a non-radial non-central element is the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^2)$.</li>
+<li>The dual numbers have only the idempotents $0$ and the unit: no Boolean skeleton, no record, no bit.</li>
+<li>Every non-scalar Hermitian element is radial ($B^2=-\lvert\vec h_\Psi\rvert^2\neq0$), so the defective row is reached only by a non-Hermitian element and is never an apparatus or a measurement.</li>
+<li>A scalar declares no axis and has centraliser $\mathbb{B}$.</li>
+<li>The dual-number algebra is not the duo-complex carrier and not a model of the classical domain.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}[\varepsilon]/(\varepsilon^2)$</td>
+<td>the dual numbers, the defective centraliser</td>
+</tr>
+<tr>
+<td>$Q_te_t+\vec N$</td>
+<td>a non-radial non-central element; $\vec N^2=0$</td>
+</tr>
+<tr>
+<td>$\tilde H=h_te_t+i\vec h_\Psi$</td>
+<td>a Hermitian element; $\vec h_\Psi$ real</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a></li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+<li><a href="the-duo-complex-carrier-a-spinor-space-and-its-algebra.html">The Duo-Complex Carrier: A Spinor Space and Its Algebra</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

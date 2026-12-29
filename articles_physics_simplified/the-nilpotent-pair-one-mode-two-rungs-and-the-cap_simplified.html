@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nilpotent Pair: One Mode, Two Rungs and the Cap (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On one carrier the two nilpotents and are raising and lowering on a two-rung ladder:,, and both annihilate the ends. They anticommute to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-nilpotent-pair-one-mode-two-rungs-and-the-cap-simplified"><strong>The Nilpotent Pair: One Mode, Two Rungs and the Cap (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-nilpotent-pair-one-mode-two-rungs-and-the-cap.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> On one carrier the two nilpotents $\vec\Pi_{\mathrm{nil},-+}$ and $\vec\Pi_{\mathrm{nil},+-}$ are raising and lowering on a two-rung ladder: $\vec\Pi_{\mathrm{nil},-+}v_0=v_1$, $\vec\Pi_{\mathrm{nil},+-}v_1=v_0$, and both annihilate the ends. They anticommute to the identity and square to zero, so the ladder is fermionic and caps at one particle. One mode is one qubit.</p>
+<p><strong>Symbols:</strong> $v_0=\tilde\Pi_{\mathrm{id},++}$ the vacuum rung; $v_1=\vec\Pi_{\mathrm{nil},-+}$ the one-particle rung; $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-ladder">1. The ladder</h3>
+<p>$\vec\Pi_{\mathrm{nil},-+}v_0=v_1$, $\vec\Pi_{\mathrm{nil},+-}v_1=v_0$, $\vec\Pi_{\mathrm{nil},+-}v_0=0$, $\vec\Pi_{\mathrm{nil},-+}v_1=0$. The identities are the four carrier relations read on a single carrier.</p>
+<h3 id="2-the-cap">2. The cap</h3>
+<p>Each nilpotent squares to zero: no second application. The anticommutator of the pair is the identity. So the pair is a fermionic single mode, not a bosonic oscillator; the cap at one particle is the nilpotence, and the carrier has dimension two.</p>
+<h3 id="3-the-orientation-bit">3. The orientation bit</h3>
+<p>The reversal of the ordered transverse pair exchanges the projectors and negates the nilpotents: the one discrete datum is the exchange of the rungs.</p>
+<h3 id="4-what-is-not-built">4. What is not built</h3>
+<p>No second mode in one carrier, no continuum, no occupation number beyond the rung projector, no time, no dynamics (O18), no outcome (O19).</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The ladder, the anticommutator, the cap.</li>
+<li>The exchange reading of the orientation bit.</li>
+<li>The list of what is not built.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full discussion of the multimode Fock-space links and the Further Reading.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-duo-complex-carrier-a-spinor-space-and-its-algebra_simplified.html">The Duo-Complex Carrier: A Spinor Space and Its Algebra</a></li>
+<li><a href="the-orientation-bit-the-one-discrete-datum-of-a-frame_simplified.html">The Orientation Bit: The One Discrete Datum of a Frame</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

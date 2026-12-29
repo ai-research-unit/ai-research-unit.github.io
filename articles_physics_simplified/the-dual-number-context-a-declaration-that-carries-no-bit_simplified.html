@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Number Context: A Declaration That Carries No Bit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The centraliser of a non-radial non-central element is the dual numbers, which have no non-trivial idempotent: a &quot;context&quot; with no bit. No…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-number-context-a-declaration-that-carries-no-bit-simplified"><strong>The Dual-Number Context: A Declaration That Carries No Bit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-dual-number-context-a-declaration-that-carries-no-bit.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The centraliser of a non-radial non-central element is the dual numbers $\mathbb{C}[\varepsilon]/(\varepsilon^2)$, which have no non-trivial idempotent: a "context" with no bit. No non-scalar Hermitian element is non-radial, so the dual-number context is never an apparatus or a measurement.</p>
+<p><strong>Symbols:</strong> $\mathbb{C}[\varepsilon]/(\varepsilon^2)$ the dual numbers; $Q_te_t+\vec N$ a non-radial non-central element ($\vec N^2=0$); $\tilde H=h_te_t+i\vec h_\Psi$ Hermitian.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-second-row-of-the-centraliser-table">1. The second row of the centraliser table</h3>
+<p>Radial Hermitian $\to\mathbb{C}\times\mathbb{C}$ (a bit); non-radial non-central $\to$ dual numbers (no bit); scalar $\to\mathbb{B}$ (no axis). This article reads the second row.</p>
+<h3 id="2-no-bit">2. No bit</h3>
+<p>In $\mathbb{C}[\varepsilon]/(\varepsilon^2)$, $a+b\varepsilon$ is idempotent iff $a=0$ or $a=1$ with $b=0$: only $0$ and the unit. No Boolean skeleton, no record. A choice without a question.</p>
+<h3 id="3-no-hermitian-element-is-defective">3. No Hermitian element is defective</h3>
+<p>For Hermitian $\tilde H$, $(i\vec h_\Psi)^2=-\lvert\vec h_\Psi\rvert^2 e_t\neq0$ unless $\vec h_\Psi=0$, in which case the element is scalar. So every non-scalar Hermitian element is radial; the defective row is only reachable by a non-Hermitian element.</p>
+<h3 id="4-two-non-models">4. Two non-models</h3>
+<p>The dual numbers are not the duo-complex carrier (which is nonunital and noncommutative) and not a model of a classical domain (no idempotent). The scalar row declares no axis.</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The three-row table and the reading of the second row.</li>
+<li>The proof line that no Hermitian element is defective.</li>
+<li>The two non-models and the scalar row.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full discussion of what a declaration without a question means and the Further Reading.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a></li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

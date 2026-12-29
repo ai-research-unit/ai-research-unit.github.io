@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Nilpotent Pair: One Mode, Two Rungs and the Cap — Biquaternion Universe</title>
+  <meta name="description" content="The question. Once the axis is completed by an ordered transverse pair, the two nilpotents are named (article A1). What do they do on a carrier, and what…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-nilpotent-pair-one-mode-two-rungs-and-the-cap"><strong>The Nilpotent Pair: One Mode, Two Rungs and the Cap</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-nilpotent-pair-one-mode-two-rungs-and-the-cap_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Once the axis is completed by an ordered transverse pair, the two nilpotents $\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}$ are named (article A1). What do they do on a carrier, and what do they refuse to do?</p>
+<p><strong>The answer.</strong> On one carrier they are a <strong>two-rung ladder with a cap</strong>. Acting on the vacuum $v_0$ of the carrier they raise it to $v_1$ and lower it back; acting on the wrong end they annihilate. <strong>The ladder has two rungs because the nilpotents are nilpotent</strong>: the algebra gives one mode and stops.</p>
+<h2 id="1-the-ladder">1. The Ladder</h2>
+<p><strong>On a carrier.</strong> Take the carrier $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and the two elements $v_0:=\tilde\Pi_{\mathrm{id},++}$ (the vacuum, the projector itself) and $v_1:=\vec\Pi_{\mathrm{nil},-+}$ (the one-particle vector). Then
+$$
+\vec\Pi_{\mathrm{nil},-+}v_0=v_1,\qquad \vec\Pi_{\mathrm{nil},+-}v_1=v_0,
+$$
+and the two ends are annihilated:
+$$
+\vec\Pi_{\mathrm{nil},+-}v_0=0,\qquad \vec\Pi_{\mathrm{nil},-+}v_1=0.
+$$
+<strong>The two nilpotents are raising and lowering on a carrier of length two.</strong> The identities follow from the four relations of the carrier (article A3): right multiplication by the idempotent is the identity, and the square of each nilpotent is zero.</p>
+<p><strong>The anticommutator.</strong> $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=\tilde\Pi_{\mathrm{id},++}+\tilde\Pi_{\mathrm{id},--}=e_t$: the sum of the two pairings is the identity. The two orders of composition are the two pairings: $\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ takes $v_1$ back to $v_0$, and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$ is the composition in the other order, an element of the other corner. <strong>The ladder is a single mode.</strong></p>
+<h2 id="2-the-cap-is-the-nilpotence">2. The Cap Is the Nilpotence</h2>
+<p><strong>Why the ladder stops.</strong> $\vec\Pi_{\mathrm{nil},-+}^2=0$ and $\vec\Pi_{\mathrm{nil},+-}^2=0$: there is no second application. A bosonic ladder would need $[a,a^{\dagger}]=e_t$ with $a$ not nilpotent; the two nilpotents here satisfy the anticommutator $\{a,a^{\dagger}\}=e_t$ and $a^2=0$ — the fermionic pair — so the ladder stops after one rung. <strong>The cap at one particle is the nilpotence</strong>: the carrier has complex dimension two, so it is a qubit, one mode, two rungs.</p>
+<p><strong>What one mode is.</strong> One mode is one qubit: $n$ modes are $n$ carriers, and the multimode Fock space needs the tensor product of $n$ contexts (article A10). The algebra does not build a second mode inside one carrier, and it does not build a continuum of modes.</p>
+<h2 id="3-the-orientation-bit-and-the-ladder">3. The Orientation Bit and the Ladder</h2>
+<p><strong>The exchange.</strong> The reversal of the ordered transverse pair $\vec u_{\mathrm r2}\leftrightarrow\vec u_{\mathrm r3}$ exchanges the two projectors and negates the two nilpotents (article A7). On the ladder this is the exchange of filled and empty with a sign on the rung operators: the same algebra read in the reflected orientation. <strong>The one discrete datum of the completion is the exchange of the rungs.</strong></p>
+<p><strong>What the algebra does not supply.</strong> It supplies the ladder and its cap; it supplies no time, no occupation number beyond the two rungs (no second quantization is derived), and no dynamics that would populate the ladder (O18). The Fock-space articles of the corpus state the multimode construction; this article states the one-mode cap.</p>
+<h2 id="4-what-this-article-does-not-claim">4. What This Article Does Not Claim</h2>
+<p>It does not claim that the two nilpotents generate a bosonic algebra, a second mode, or a Fock space on their own. It does not claim an occupation-number operator beyond the rung projector. It does not claim that the ladder selects an outcome (O19) or supplies a time (O18).</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>On one carrier the two nilpotents act as raising and lowering on two rungs: $\vec\Pi_{\mathrm{nil},-+}v_0=v_1$, $\vec\Pi_{\mathrm{nil},+-}v_1=v_0$, annihilating both ends.</li>
+<li>The anticommutator is the identity, $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$, and each nilpotent squares to zero: the ladder is fermionic and has a cap at one particle.</li>
+<li>One mode is one qubit: a carrier has complex dimension two, so the ladder has two rungs.</li>
+<li>The orientation bit of the completion exchanges the rungs and negates the nilpotents.</li>
+<li>No second mode in one carrier, no continuum, no time, no dynamics.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$v_0=\tilde\Pi_{\mathrm{id},++}$</td>
+<td>the vacuum rung on $S_+$</td>
+</tr>
+<tr>
+<td>$v_1=\vec\Pi_{\mathrm{nil},-+}$</td>
+<td>the one-particle rung</td>
+</tr>
+<tr>
+<td>$\vec\Pi_{\mathrm{nil},-+}$, $\vec\Pi_{\mathrm{nil},+-}$</td>
+<td>raising and lowering</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the projectors onto empty and filled</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a></li>
+<li><a href="the-duo-complex-carrier-a-spinor-space-and-its-algebra.html">The Duo-Complex Carrier: A Spinor Space and Its Algebra</a></li>
+<li><a href="the-orientation-bit-the-one-discrete-datum-of-a-frame.html">The Orientation Bit: The One Discrete Datum of the Frame</a></li>
+<li><a href="the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations.html">The Fock Space of Electrodynamics: Two Statistics and Two Transverse Polarizations</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

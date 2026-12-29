@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Duo-Complex Carrier: A Spinor Space and Its Algebra (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Once an axis is chosen, each minimal left ideal is a complex two-dimensional carrier — the space of one value. With and it is the corpus&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-duo-complex-carrier-a-spinor-space-and-its-algebra-simplified"><strong>The Duo-Complex Carrier: A Spinor Space and Its Algebra (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-duo-complex-carrier-a-spinor-space-and-its-algebra.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Once an axis is chosen, each minimal left ideal $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm\pm}$ is a complex two-dimensional carrier — the space of one value. With $Q_{\mathrm{id}}=\tilde\Pi_{\mathrm{id},\pm\pm}$ and $Q_{\mathrm{nil}}=\vec\Pi_{\mathrm{nil},\mp\pm}$ it is the corpus's <strong>duo-complex algebra</strong>: $Q_{\mathrm{id}}^2=Q_{\mathrm{id}}$, $Q_{\mathrm{id}}Q_{\mathrm{nil}}=0$, $Q_{\mathrm{nil}}Q_{\mathrm{id}}=Q_{\mathrm{nil}}$, $Q_{\mathrm{nil}}^2=0$. It has a right identity and no left identity; not the dual numbers.</p>
+<p><strong>Symbols:</strong> $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm\pm}$; $Q_{\mathrm{id}},Q_{\mathrm{nil}}$; $\mathcal D$ the duo-complex algebra; $T_2(\mathbb{C})$ its unitisation.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-relations-no-unit">1. Four relations, no unit</h3>
+<p>$Q_{\mathrm{id}}$ is a right identity ($Q_{\mathrm{id}}^2=Q_{\mathrm{id}}$, $Q_{\mathrm{nil}}Q_{\mathrm{id}}=Q_{\mathrm{nil}}$) and not a left identity ($Q_{\mathrm{id}}Q_{\mathrm{nil}}=0$). No element is a two-sided unit: a candidate $u=aQ_{\mathrm{id}}+bQ_{\mathrm{nil}}$ needs $a=1$ from $Q_{\mathrm{nil}}u=Q_{\mathrm{nil}}$ and gives $uQ_{\mathrm{nil}}=0\neq Q_{\mathrm{nil}}$.</p>
+<h3 id="2-the-name-is-the-corpuss-not-the-standard-one">2. The name is the corpus's, not the standard one</h3>
+<p>The four relations are the definition of the corpus's <strong>duo-complex</strong> algebra $\mathcal D$ and the identification $S_+\cong\mathcal D$ is the corpus's theorem (<a href="../articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a>, §<em>The Peirce Carrier</em>; <a href="../articles_maths/the-peirce-carrier-as-an-algebra.html">The Peirce Carrier as an Algebra</a>). It is <strong>not</strong> the dual-number algebra $\mathbb{C}[\varepsilon]/(\varepsilon^2)$, which is commutative and unital and is the type of the defective centraliser. The four relations are printed before the name so that the nonstandard word cannot be misread.</p>
+<h3 id="3-radical-and-centre">3. Radical and centre</h3>
+<p>$\mathbb{C}Q_{\mathrm{nil}}$ is the only nonzero proper two-sided ideal and is square-zero: the radical, the line of non-invertible directions. The centre is zero: an element commuting with $Q_{\mathrm{nil}}$ has $b=0$ and then $aQ_{\mathrm{nil}}$ is not central. The unitisation is $T_2(\mathbb{C})$; the matrix model is the matrices with second column zero.</p>
+<h3 id="4-a-right-module-not-a-two-sided-one">4. A right module, not a two-sided one</h3>
+<p>$S_+$ is a right module over the diagonal and a left module over $\mathbb{B}$; right multiplication by $Q_{\mathrm{id}}$ is the identity on the carrier, left multiplication annihilates the nilpotent line.</p>
+<h3 id="5-the-physics">5. The physics</h3>
+<p>A spinor space is a carrier, not a unit: the space of states the projector selects on the right, with no norm, metric, probability or scale of its own (the norm lives in the sector; O20). The radical line is the shift from one value to the other. No dynamics, no outcome index (O19).</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The four relations, the missing two-sided unit, the radical, the zero centre.</li>
+<li>The non-standard-name warning and the distinction from the dual numbers.</li>
+<li>The module asymmetry and the statement that the spinor space is a carrier, not an algebra with unit.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full multiplication table discussion, the matrix model paragraph, and the Further Reading.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/duo-complex-numbers.html">Duo-Complex Numbers</a></li>
+<li><a href="../articles_maths/the-unitisation-and-the-matrix-model-of-the-duo-complex-algebra.html">The Unitisation and the Matrix Model of the Duo-Complex Algebra</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

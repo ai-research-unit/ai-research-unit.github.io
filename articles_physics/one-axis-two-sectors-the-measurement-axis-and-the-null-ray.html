@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Axis, Two Sectors: The Measurement Axis and the Null Ray — Biquaternion Universe</title>
+  <meta name="description" content="The question. The chosen axis is one datum. What is it in each of the two sectors?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-axis-two-sectors-the-measurement-axis-and-the-null-ray"><strong>One Axis, Two Sectors: The Measurement Axis and the Null Ray</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/one-axis-two-sectors-the-measurement-axis-and-the-null-ray_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The chosen axis is one datum. What is it in each of the two sectors?</p>
+<p><strong>The answer.</strong> In the informational sector $\mathbb{B}_\Psi$ it is the <strong>measurement axis</strong>: the Hermitian root $i\vec u_{\mathrm r}$ and its two projectors $\tilde\Pi_{\mathrm{id},\pm\pm}$. In the material sector $\mathbb{B}_\Phi$ it is the <strong>null ray</strong>: the images $i\tilde\Pi_{\mathrm{id},\pm\pm}$ are two $N$-null elements, the two future rays along the axis. <strong>The switch between them is multiplication by $i$</strong> — the map that is not an algebra homomorphism and that every article of this block uses only as a transfer, never as a symmetry.</p>
+<p><strong>Symbols:</strong> $\vec u_{\mathrm r}$ the unit direction ($\vec u_{\mathrm r}^2=-e_t$); $\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$ the projectors; $i\tilde\Pi_{\mathrm{id},\pm\pm}$ the two $N$-null elements; $\varphi$ the material sector, $\psi$ the informational sector.</p>
+<h2 id="1-the-two-readings-of-one-datum">1. The Two Readings of One Datum</h2>
+<p><strong>In the informational sector.</strong> The axis is read as the Hermitian element $i\vec u_{\mathrm r}$ (since $\vec u_{\mathrm r}$ is pure quaternionic, $i\vec u_{\mathrm r}$ is Hermitian when $i$ is the complex unit of $\mathbb{C}$). Its spectral projectors are $\tilde\Pi_{\mathrm{id},\pm\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$, Hermitian, idempotent, orthogonal, summing to $e_t$: <strong>the measurement axis</strong> (articles A1, A2, A5). This is the only reading used by the dictionary of the classical domain.</p>
+<p><strong>In the material sector.</strong> Multiplying the projectors by $i$ moves them into $\mathbb{B}_\Phi$: the elements $i\tilde\Pi_{\mathrm{id},\pm\pm}$ are $N$-null, $\langle i\tilde\Pi_{\mathrm{id},\pm\pm}\rangle_\natural=0$, and are the <strong>two future null rays along the axis</strong>. They are the null directions of the light rays the declared axis names (article A1's price ledger; <a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html">The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names</a>).</p>
+<p><strong>One datum, two readings.</strong> The projectors in $\mathbb{B}_\Psi$ and the null rays in $\mathbb{B}_\Phi$ are the same two elements read through the switch $i\cdot$: no new parameter, no second declaration. <strong>The measurement axis and the light ray it names are one datum in two sectors.</strong></p>
+<h2 id="2-the-switch-is-not-an-algebra-homomorphism">2. The Switch Is Not an Algebra Homomorphism</h2>
+<p><strong>The map.</strong> $i\cdot$ maps $\mathbb{B}_\Psi$ to $\mathbb{B}_\Phi$ and $\mathbb{B}_\Phi$ to $\mathbb{B}_\Psi$ (the two eigenspaces of $^{*}$); it preserves the algebra only as a real-linear bijection, not as a multiplication:
+$$
+(iX)(iY)=-XY.
+$$
+<strong>The consequence.</strong> The projectors $\tilde\Pi_{\mathrm{id},\pm\pm}$ are idempotent; their images $i\tilde\Pi_{\mathrm{id},\pm\pm}$ are not idempotent, they are null. The switch carries the <strong>Boolean bit</strong> of the context to the <strong>pair of null rays</strong>, and it does not carry the algebra of the context to an algebra of the same kind. <strong>The measurement algebra and the null-ray geometry are two readings of one axis, not two copies of one algebra.</strong></p>
+<h2 id="3-what-the-two-readings-do-not-give-each-other">3. What the Two Readings Do Not Give Each Other</h2>
+<p><strong>What is not transported.</strong> The Born weight on the informational side is $2\,\mathrm{Sc}$ of a state; its image under $i\cdot$ is not a probability and the null rays carry no state, no weight and no outcome. The null-ray article uses the rays as directions of a field; the dictionary uses the projectors as a Boolean bit. <strong>Neither reading authenticates the other</strong>: the switch is a transfer of objects, not an identification of structures.</p>
+<p><strong>No homomorphism, no functor.</strong> The sector split has no algebra homomorphism between its halves (the material sector is the anti-Hermitian eigenspace, closed under neither product nor Jordan product with the same sign); the link to the null-ray physics is a link of <strong>directions</strong>, and the link to the measurement is a link of <strong>projectors</strong>.</p>
+<h2 id="4-what-this-article-does-not-claim">4. What This Article Does Not Claim</h2>
+<p>It does not claim an algebra isomorphism between a measurement algebra and a null-ray algebra; none exists under $i\cdot$. It does not claim that a light ray is a measurement or that a measurement is a null field. It does not claim a second declaration: the axis is one. It claims no new obstruction number and no dynamics.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The chosen axis, read in $\mathbb{B}_\Psi$, is the measurement axis: the Hermitian root $i\vec u_{\mathrm r}$ and its two projectors.</li>
+<li>The same axis, read in $\mathbb{B}_\Phi$, is the null ray: the images $i\tilde\Pi_{\mathrm{id},\pm\pm}$ are two $N$-null elements, the two future rays along the axis.</li>
+<li>The switch is multiplication by $i$; it preserves neither product nor idempotence ($(iX)(iY)=-XY$), so it carries a Boolean bit to a pair of null rays and no algebra to an algebra.</li>
+<li>One datum in two sectors; the two readings do not authenticate each other.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$i\vec u_{\mathrm r}$</td>
+<td>the Hermitian root, the measured direction</td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the two projectors in $\mathbb{B}_\Psi$</td>
+</tr>
+<tr>
+<td>$i\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the two $N$-null elements in $\mathbb{B}_\Phi$, the two future rays</td>
+</tr>
+<tr>
+<td>$i\cdot$</td>
+<td>the switch, a real-linear bijection, not an algebra homomorphism</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-null-direction-one-declared-axis-its-idempotent-and-the-light-ray-it-names.html">The Particular Null Direction: One Declared Axis, Its Idempotent and the Light Ray It Names</a></li>
+<li><a href="the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html">The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis</a></li>
+<li><a href="the-chosen-axis-one-direction-one-involution-one-bit.html">The Chosen Axis: One Direction, One Involution, One Bit</a></li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

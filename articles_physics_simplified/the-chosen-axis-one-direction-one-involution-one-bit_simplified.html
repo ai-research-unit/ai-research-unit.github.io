@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chosen Axis: One Direction, One Involution, One Bit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The biquaternion algebra marks no spatial line. One real unit pure element with, chosen by the reader for one reading and by nothing in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chosen-axis-one-direction-one-involution-one-bit-simplified"><strong>The Chosen Axis: One Direction, One Involution, One Bit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chosen-axis-one-direction-one-involution-one-bit.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The biquaternion algebra $\mathbb{B}=M_2(\mathbb{C})$ marks no spatial line. One real unit pure element $\vec u_{\mathrm r}$ with $\vec u_{\mathrm r}^{2}=-e_t$, chosen by the reader for one reading and by nothing in the algebra, buys an involution $i\vec u_{\mathrm r}$ of square $+e_t$, two projectors, four Peirce corners, two minimal left ideals and the $2+2$ split. It is the tool that changes the algebra's canonical $1+3$ grading into a $2+2$ split; the classical domain of the dictionary is the diagonal quarter of that split, not its whole.</p>
+<p><strong>Symbols:</strong> $\vec u_{\mathrm r}$ the chosen axis ($\vec u_{\mathrm r}^{2}=-e_t$); $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_{\mathrm r})$; $\vec u_{\mathrm r1},\vec u_{\mathrm r2},\vec u_{\mathrm r3}$ the oriented triple with $\vec u_{\mathrm r1}:=\vec u_{\mathrm r}$; $\vec\Pi_{\mathrm{nil},+-}=\tfrac12(\vec u_{\mathrm r2}+i\vec u_{\mathrm r3})$, $\vec\Pi_{\mathrm{nil},-+}=\vec\Pi_{\mathrm{nil},+-}^{*}$; $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm\pm}$; $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-doctrine-sentence">1. The doctrine sentence</h3>
+<p>A chosen axis is chosen by the reader, for one reading, and by nothing in the algebra; the laws above it name none. The word says the reader makes the choice; it never says the algebra chooses. The dictionary writes the axis $\vec u$, the mathematics anchor writes $\vec u_{\mathrm r}$; they are one object.</p>
+<h3 id="2-the-chain-three-links-three-prices">2. The chain: three links, three prices</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>link</th>
+<th>buys</th>
+<th>price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the axis</td>
+<td>$i\vec u_{\mathrm r}$, the two projectors, the four corners, the two ideals, the $2+2$</td>
+<td>one point of $\mathbb{RP}^2$</td>
+</tr>
+<tr>
+<td>the completion</td>
+<td>the two nilpotents by name</td>
+<td>one orientation bit</td>
+</tr>
+<tr>
+<td>the coordinates</td>
+<td>a $\mathbb{C}$-basis of $\mathbb{B}$ and an $\mathbb{R}$-basis of $\mathbb{B}_{\Psi}$</td>
+<td>printing only</td>
+</tr>
+</tbody>
+</table></div>
+<p>The axis alone gives everything of link one: $(i\vec u_{\mathrm r})^{2}=+e_t$, so $\tfrac12(e_t\pm i\vec u_{\mathrm r})$ are the spectral projectors of an involution, complete, orthogonal, non-central. The completion is an ordered transverse pair; it adds one object and one sign. The coordinates add no input.</p>
+<h3 id="3-the-depth-math28-becomes-math29">3. The depth: $1+3$ becomes $2+2$</h3>
+<p>Without an axis the algebra carries two canonical cuts and no third: the sector cut $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ (four real dimensions each) and the scalar–vector grading $1+3$ (time plus three directions). Both are invariant; neither is a $2+2$. The split into two minimal left ideals needs a non-trivial idempotent, and the only idempotents existing without a choice are $0$ and $e_t$. The axis supplies the missing tool: $(i\vec u_{\mathrm r})^{2}=+e_t$ produces the projectors and the split $\mathbb{B}=S_+\oplus S_-$. The diagonal corners are a copy of $\mathbb{B}_{\mathrm{red}}$ (article A2), the columns duo-complex carriers (A3), the two nilpotent products the Morita glue (A4).</p>
+<h3 id="4-the-counts">4. The counts</h3>
+<p>The axis is one point of $\mathbb{RP}^2$ (the sign $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ is a phase, not the orientation bit). The axis-generated contexts are a two-real-dimensional proper subfamily of the four-real-dimensional family of semisimple maximal commutative subalgebras; the copy is one $*$-unitary conjugacy class (O1). Two completions per axis, differing in the sign of the volume element.</p>
+<h2 id="what-this-simplification-preserves">What This Simplification Preserves</h2>
+<ul>
+<li>The doctrine sentence and the chain with its three prices.</li>
+<li>The statement that the axis changes the decomposition from $1+3$ to $2+2$, and that the classical domain is the diagonal part.</li>
+<li>The counts: $\mathbb{RP}^2$, the proper subfamily, the single conjugacy class, the two completions.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The article's section <em>What This Article Does Not Claim</em> in full and its Further Reading.</li>
+<li>The proof-level discussion of why the links are strictly ordered, which the full article gives in one paragraph.</li>
+</ul>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-particular-spatial-direction-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html">The Particular Spatial Direction: From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences</a>, the mathematics anchor.</li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html">The Declared Context Is the Reduced Biquaternion Algebra</a>, the type of the diagonal corners.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

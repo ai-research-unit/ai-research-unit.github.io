@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot — Biquaternion Universe</title>
+  <meta name="description" content="The question. The declared context is a copy of the reduced biquaternion algebra (article A2). What calculus of a classical record does that copy supply…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot"><strong>The Calculus of a Classical Domain: What the Reduced Layer Supplies and What It Cannot</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-calculus-of-a-classical-domain-what-the-reduced-layer-supplies-and-what-it-cannot_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The declared context is a copy of the reduced biquaternion algebra (article A2). What calculus of a classical record does that copy supply, exactly, and what does it not supply?</p>
+<p><strong>The answer.</strong> The reduced layer supplies <strong>the Boolean bit, the coordinates, the definite form, the cone and the order</strong>: everything a finite classical record needs. It supplies <strong>no canonical embedding, no axis, no dynamics, no scale, no outcome and no continuum</strong>. The table below marks every item exact or not claimed; it is an inventory, not a programme.</p>
+<h2 id="1-the-inventory">1. The Inventory</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reduced-layer object</th>
+<th>reading on the declared context</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Peirce basis $\Pi_{\mathrm{id},\pm}$</td>
+<td>the Boolean bit along the chosen axis</td>
+<td>exact (isomorphism)</td>
+</tr>
+<tr>
+<td>the root $i\vec u_{\mathrm r}$, $\Pi_+-\Pi_-$</td>
+<td>the declared observable's direction, $\vec u\to-\vec u$</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>definite form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$</td>
+<td>the Born weight (times two, normalised)</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>indefinite form $\langle\cdot,\cdot\rangle_*$</td>
+<td>the biquaternion Krein norm $\mathrm{Kr}$ restricted to the context</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>non-negative cone $p_\pm\ge0$</td>
+<td>the cone of unnormalised records; the slice of weight one is $\mathcal D_{\vec u}$</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>the four solutions of $p^2=p$ ($0,1,\Pi_\pm$)</td>
+<td>the two atoms and the two trivial records</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>group of invertibles (pairs, reduced norm $\neq0$)</td>
+<td>invertible record transformations of the bit</td>
+<td>not claimed</td>
+</tr>
+<tr>
+<td>reduced norm $\lvert Q_t\rvert^2+\lvert Q_r\rvert^2$</td>
+<td>a multiplicative weight of the record</td>
+<td>not claimed</td>
+</tr>
+<tr>
+<td>reduced polar decomposition</td>
+<td>a polar form of a classical record (weights and signs)</td>
+<td>not claimed</td>
+</tr>
+<tr>
+<td>harmonic analysis on $\mathbb{B}_{\mathrm{red}}$</td>
+<td>spectral analysis of a classical record function</td>
+<td>not claimed (a programme, not a lemma)</td>
+</tr>
+<tr>
+<td>reduced tensors, hyperbolic geometry</td>
+<td>—</td>
+<td>not claimed</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="2-the-exact-part-a-finite-classical-record">2. The Exact Part: A Finite Classical Record</h2>
+<p><strong>The coordinates.</strong> Under $e_t\mapsto1$, $i\vec u\mapsto i\vec u_{\mathrm r}$ the context is $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$; the two central idempotents are the two atoms; a Hermitian element is a pair $(p_+,p_-)$; the definite form is $p_++p_-$; normalising gives the simplex $\mathcal D_{\vec u}$ (articles A2, A5).</p>
+<p><strong>The cone and the order.</strong> The non-negative cone $p_\pm\ge0$ is the cone of unnormalised records; the coordinatewise order is the classical order of two-component records (<a href="../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a>). The dephasing channel is the projection onto the diagonal (article A5); the normaliser is the phases and the exchange (article A8).</p>
+<p><strong>What is exact.</strong> These statements are isomorphisms and identities: the bit, the coordinates, the definite form, the cone, the order, the four idempotents. Nothing here is a proposal.</p>
+<h2 id="3-the-not-claimed-part-an-inventory-not-a-programme">3. The Not-Claimed Part: An Inventory, Not a Programme</h2>
+<p><strong>Invertibles and norm.</strong> The group of invertibles of $\mathbb{B}_{\mathrm{red}}$ and the reduced norm $\lvert Q_t\rvert^2+\lvert Q_r\rvert^2$ are defined in the reduced-layer articles (<a href="../articles_maths/the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html">The Group of Invertibles of the Algebra of the Reduced Biquaternions</a>, <a href="../articles_maths/norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html">Norm and Invertibility in the Algebra of the Reduced Biquaternions</a>). Reading them as "invertible record transformations" or as a multiplicative record weight is <strong>not claimed</strong>: no corpus argument makes the reduced invertibles a physical operation, and no experiment defines the reduced norm as a weight.</p>
+<p><strong>Polar decomposition and harmonic analysis.</strong> The reduced polar decomposition and harmonic analysis on $\mathbb{B}_{\mathrm{red}}$ exist as mathematics. Reading them as a polar form of a classical record or as spectral analysis of a record function is a <strong>programme, not a lemma</strong>. It is not claimed here.</p>
+<h2 id="4-the-missing-list">4. The Missing List</h2>
+<p><strong>What the reduced block does not supply, and cannot.</strong> A canonical embedding (O1), an axis, a dynamics (O18), a scale (O20 — the reduced algebra's norm is dimensionless), an outcome selection (O19), stability under generic evolution (O21), a macroscopic record space (the copy is finite; article A10), a continuum, and any environment. <strong>The reduced layer is a finite classical calculus without a scale, a time or an outcome.</strong></p>
+<h2 id="5-what-this-article-does-not-claim">5. What This Article Does Not Claim</h2>
+<p>It does not claim a scale, a time, an outcome, an environment or a continuum. It does not claim that the invertibles, the reduced norm, the polar decomposition or harmonic analysis are physical structures. It claims no new obstruction number.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Exact: the Boolean bit, the coordinates, the definite form, the cone and the order; the four idempotents; the dephasing channel and the normaliser.</li>
+<li>Not claimed: invertible record transformations, the reduced norm as a weighted measure, a polar form, spectral analysis.</li>
+<li>Missing: canonical embedding (O1), axis, dynamics (O18), scale (O20), outcome (O19), stability (O21), macroscopic record (A10), continuum, environment.</li>
+<li>The inventory is a calculus of a finite classical record — not a programme for a classical world.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$</td>
+<td>the algebra of the declared context</td>
+</tr>
+<tr>
+<td>$\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$</td>
+<td>the definite form, the Born weight times two</td>
+</tr>
+<tr>
+<td>$\langle\cdot,\cdot\rangle_*$</td>
+<td>the indefinite form, the Krein norm restricted</td>
+</tr>
+<tr>
+<td>$p_\pm\ge0$</td>
+<td>the non-negative cone; $\mathcal D_{\vec u}$ its weight-one slice</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra.html">The Declared Context Is the Reduced Biquaternion Algebra</a></li>
+<li><a href="../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a></li>
+<li><a href="../articles_maths/the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html">The Group of Invertibles of the Algebra of the Reduced Biquaternions</a></li>
+<li><a href="../articles_maths/norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html">Norm and Invertibility in the Algebra of the Reduced Biquaternions</a></li>
+<li><a href="../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a></li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

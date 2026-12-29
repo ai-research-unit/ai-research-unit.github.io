@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Declared Context Is the Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The question. For a chosen axis, the context is the maximal commutative subalgebra. What is its type, what in it is canonical and what is chosen, and what…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-declared-context-is-the-reduced-biquaternion-algebra"><strong>The Declared Context Is the Reduced Biquaternion Algebra</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-declared-context-is-the-reduced-biquaternion-algebra_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> For a chosen axis $\vec u_{\mathrm r}$, the context is the maximal commutative subalgebra $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$. What is its type, what in it is canonical and what is chosen, and what does the word <em>primitive</em>, applied to a classical domain, mean in the biquaternion algebra?</p>
+<p><strong>The answer.</strong> Every non-scalar Hermitian element $\tilde H=h_te_t+i\vec h_\Psi$ has $B^2=\lvert\vec h_\Psi\rvert^2\neq0$, so it is radial, its minimal polynomial has two distinct roots, and its centraliser is the algebra of polynomials in it,
+$$
+C(\tilde H)=\mathbb{C}[\tilde H]=\operatorname{span}\{e_t,i\vec u\}=\mathbb{A}_{\vec u}\;\cong\;\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\;\cong\;\mathbb{C}\oplus\mathbb{C}.
+$$
+<strong>The context is the centraliser, and its type is the reduced biquaternion algebra.</strong> The reduced layer is canonical inside itself and chosen in $\mathbb{B}$. <em>Primitive</em> has two algebraic readings — a central bit (O2) or a canonical copy (O1) — and the context satisfies neither.</p>
+<p><strong>What this article is not.</strong> It announces no new obstruction, no new dynamics and no new number. It claims no quotient: the relation between $\mathbb{B}$ and $\mathbb{B}_{\mathrm{red}}$ is an isomorphism onto a chosen subalgebra, never a homomorphism out of $\mathbb{B}$. The dictionary for Copenhagen is <a href="the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain Is Not Primitive</a>; this article is the algebra of its context.</p>
+<h2 id="1-the-type-of-the-context">1. The Type of the Context</h2>
+<p><strong>Proposition.</strong> Let $\tilde H=h_te_t+i\vec h_\Psi$ be Hermitian and non-scalar, with $\vec h_\Psi$ a nonzero real vector. Write $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$. Then $C(\tilde H)=\mathbb{C}[\tilde H]=\mathbb{A}_{\vec u}$ is isomorphic to $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$.</p>
+<p><em>Proof.</em> The square of the vector part is $B^2=\vec h_\Psi^{2}=-\lvert\vec h_\Psi\rvert^{2}\neq0$ in the non-radial sense, so the minimal polynomial of $\tilde H$ is $(X-h_t)^2+B^2$, of degree two with distinct roots; $\tilde H$ is nonderogatory in $M_2(\mathbb{C})$, and the centraliser of a nonderogatory matrix is its polynomial algebra (<a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>). The map $e_t\mapsto1$, $i\vec u\mapsto i\vec u_{\mathrm r}$ carries $\mathbb{A}_{\vec u}$ to the reduced algebra, whose idempotents $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ are the images of $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u)$ (<a href="../articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html">Introduction to the Algebra of the Reduced Biquaternions</a>). ∎</p>
+<p><strong>Corollary.</strong> The context does not depend on the length of $\vec h_\Psi$, nor on $h_t$: it depends on the axis only. A scalar Hermitian element ($\vec h_\Psi=0$) declares no axis and has $C(\tilde H)=\mathbb{B}$.</p>
+<p><strong>No quotient.</strong> $\mathbb{B}=M_2(\mathbb{C})$ is simple and four-complex-dimensional; $\mathbb{B}_{\mathrm{red}}$ is two-complex-dimensional and not simple. Any complex-algebra homomorphism $\mathbb{B}\to\mathbb{B}_{\mathrm{red}}$ has kernel $0$ or $\mathbb{B}$; kernel $0$ would inject a four-dimensional algebra into a two-dimensional one. So the only homomorphism is zero: <strong>the classical domain is a subalgebra read through an embedding, never a quotient.</strong> There is no map that "takes the classical part of an element".</p>
+<h2 id="2-canonical-inside-and-chosen-in-math34">2. Canonical Inside and Chosen in $\mathbb{B}$</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>$\mathbb{B}_{\mathrm{red}}$</th>
+<th>$\mathbb{A}_{\vec u}\subset\mathbb{B}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>idempotents</td>
+<td>two, central</td>
+<td>two, non-central in $\mathbb{B}$</td>
+</tr>
+<tr>
+<td>Peirce basis</td>
+<td>canonical, frame group trivial</td>
+<td>copy chosen by the axis</td>
+</tr>
+<tr>
+<td>solutions of $p^2=p$</td>
+<td>four in the whole algebra ($0,1,\Pi_\pm$)</td>
+<td>a continuum of rank-one idempotents in $\mathbb{B}$; the Hermitian ones form the Bloch sphere</td>
+</tr>
+<tr>
+<td>freedom</td>
+<td>none</td>
+<td>$\vec u\in S^2$ modulo $\vec u\sim-\vec u$, i.e. an $\mathbb{RP}^2$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reduced layer's Peirce basis is unique and its effective frame group is trivial; in $\mathbb{B}$ the image idempotents are non-central and the copy is not canonical. The axis-generated family is two-real-dimensional and one $*$-unitary conjugacy class; the full family of semisimple maximal commutative subalgebras is four-real-dimensional.</p>
+<h2 id="3-the-two-readings-of-primitivity">3. The Two Readings of Primitivity</h2>
+<p>A <em>primitive</em> classical domain would have to be either:</p>
+<ul>
+<li>a <strong>central factor</strong> of $\mathbb{B}$ — a non-trivial central idempotent, the superselection form; the central idempotents of $\mathbb{B}$ are $0$ and $e_t$ (O2);</li>
+<li>a <strong>canonical maximal commutative subalgebra</strong> — an invariant context; the family is a two-parameter orbit (O1).</li>
+</ul>
+<p>The context is neither: its idempotents are non-central in $\mathbb{B}$, and its copy is chosen. <strong>Strong primitivity is centrality in $\mathbb{B}$ (O2); weak primitivity is canonicity of the copy (O1); the context has neither.</strong> Inside $\mathbb{B}_{\mathrm{red}}$ the bit is central; the image in $\mathbb{B}$ is a non-central idempotent and the embedding is the choice.</p>
+<h2 id="4-the-trichotomy-radial-defective-scalar">4. The Trichotomy: Radial, Defective, Scalar</h2>
+<p>The centraliser table of the biquaternion algebra has three rows (<a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>):</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>centraliser</th>
+<th>type</th>
+<th>bit?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>radial $\tilde H$ (Hermitian, non-scalar)</td>
+<td>$\mathbb{C}\times\mathbb{C}$</td>
+<td>reduced biquaternion</td>
+<td>two atoms</td>
+</tr>
+<tr>
+<td>non-radial non-central $Q_te_t+\vec N$</td>
+<td>$\mathbb{C}[\varepsilon]/(\varepsilon^2)$</td>
+<td>dual numbers</td>
+<td>no non-trivial idempotent</td>
+</tr>
+<tr>
+<td>scalar $Q_te_t$</td>
+<td>$\mathbb{B}$</td>
+<td>the whole algebra</td>
+<td>declares no axis</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>No Hermitian declaration is defective.</strong> For a Hermitian element, $\vec h_\Psi$ is real, so $B^2=\lvert\vec h_\Psi\rvert^2\neq0$ unless the element is scalar: every non-scalar Hermitian element is radial. The defective row is reached only by a non-Hermitian element, and it carries no Boolean skeleton. The defective case is discussed in article A9; it is never an apparatus and never a measurement.</p>
+<h2 id="5-the-form-and-the-weight">5. The Form and the Weight</h2>
+<p>The reduced layer carries four pairings and two involutions (<a href="../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>). On $\mathbb{A}_{\vec u}$:</p>
+<ul>
+<li>The biquaternion star restricts, under $e_t\mapsto1$, $i\vec u\mapsto i\vec u_{\mathrm r}$, to the <strong>reduced star</strong> (which fixes $i\vec u_{\mathrm r}$ and conjugates the coefficients), not to the reduced bar.</li>
+<li>The Born pairing is
+$$
+2\,\mathrm{Sc}\bigl(\tilde\varpi\tilde h^{*}\bigr)=2\bigl(a\bar c+b\bar d\bigr)=2\,\langle\breve\varpi,\breve h\rangle_{\mathrm{ts}*},
+$$
+the <strong>definite</strong> reduced sesquilinear form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ ($|Q_t|^2+|Q_r|^2$), not the indefinite $\langle\cdot,\cdot\rangle_*$ ($|Q_t|^2-|Q_r|^2$). The weight is positive and must be.</li>
+<li>The indefinite form is not lost: $\langle\breve Q\rangle_*=|Q_t|^2-|Q_r|^2$ is the restriction of the biquaternion <strong>Krein</strong> norm $\mathrm{Kr}=\langle\tilde Q\rangle_{\natural*}=|Q_t|^2-|\vec Q|^2$ to $\mathbb{A}_{\vec u}$. It is not the restriction of the bilinear quaternionic norm $N=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, which on the plane gives $a^2-b^2$, a complex number.</li>
+</ul>
+<p><strong>The simplex.</strong> In the reduced Peirce coordinates $\tilde\varpi=p_+\tilde\Pi_++p_-\tilde\Pi_-$, $p_++p_-=1$, the state segment is
+$$
+\mathcal D_{\vec u}=\bigl\{p_+\tilde\Pi_++p_-\tilde\Pi_-:\ p_\pm\ge0,\ p_++p_-=1\bigr\},
+$$
+the unit slice of the reduced layer's non-negative cone (<a href="../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a>). The Born weight is $p_+=2\,\mathrm{Sc}(\tilde\Pi_+\tilde\varpi)$, $p_-=2\,\mathrm{Sc}(\tilde\Pi_-\tilde\varpi)$.</p>
+<p><strong>Notation warning.</strong> The reduced layer is a separate layer with its own case rule: capital untilded symbols, $\breve Q$, $\Pi_{\mathrm{id},\pm}$, its own star and its own bar. A reader who moves from $\mathbb{A}_{\vec u}$ to $\mathbb{B}_{\mathrm{red}}$ must know that the tilde and the argument are dropped and that the layer's star is the restriction of the biquaternion star to the axis plane.</p>
+<h2 id="6-what-this-article-does-not-claim">6. What This Article Does Not Claim</h2>
+<p>It does not claim that the context is primitive, central, canonical or stable (O1, O2, O21). It does not claim that $\mathbb{B}$ is a quotient of, or maps onto, the reduced algebra. It does not claim that the reduced star is the biquaternion star's opposite; the restriction of the biquaternion star is the reduced star. It does not claim that the reduced layer supplies a scale, a time, an outcome or a continuum (O18, O19, O20). It states no dynamics and no field equation.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>For non-scalar Hermitian $\tilde H=h_te_t+i\vec h_\Psi$, $C(\tilde H)=\mathbb{C}[\tilde H]=\mathbb{A}_{\vec u}\cong\mathbb{B}_{\mathrm{red}}=\mathbb{C}\oplus\mathbb{C}$, with $\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$.</li>
+<li>The relation is an embedding, never a quotient: the only homomorphism $\mathbb{B}\to\mathbb{B}_{\mathrm{red}}$ is zero.</li>
+<li>Canonical inside $\mathbb{B}_{\mathrm{red}}$, chosen in $\mathbb{B}$; the axis family is an $\mathbb{RP}^2$, a proper subfamily of the four-real-dimensional semisimple family.</li>
+<li>Primitive has two readings — central bit (O2) or canonical copy (O1) — and the context satisfies neither.</li>
+<li>The trichotomy: radial $\to\mathbb{C}\times\mathbb{C}$ (the context); non-radial non-central $\to$ dual numbers (no bit); scalar $\to\mathbb{B}$ (no axis). Every non-scalar Hermitian element is radial.</li>
+<li>The Born weight is twice the definite reduced form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$; the indefinite $\langle\cdot,\cdot\rangle_*$ is the restriction of the Krein norm $\mathrm{Kr}$, not of the bilinear quaternionic norm $N$.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde H=h_te_t+i\vec h_\Psi$</td>
+<td>a Hermitian element; $\vec h_\Psi\in\mathbb{R}^3$</td>
+</tr>
+<tr>
+<td>$\vec u=\vec h_\Psi/\lvert\vec h_\Psi\rvert$</td>
+<td>the axis it declares</td>
+</tr>
+<tr>
+<td>$\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$</td>
+<td>the context, the centraliser $C(\tilde H)$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$</td>
+<td>the reduced biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$</td>
+<td>the reduced Peirce pair</td>
+</tr>
+<tr>
+<td>$\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$</td>
+<td>the definite reduced sesquilinear form; the Born weight (times two)</td>
+</tr>
+<tr>
+<td>$\langle\cdot,\cdot\rangle_*$</td>
+<td>the indefinite reduced sesquilinear form; the Krein norm restricted</td>
+</tr>
+<tr>
+<td>$\mathrm{Kr}$, $N$</td>
+<td>the biquaternion Krein norm $\langle\tilde Q\rangle_{\natural*}$ and quaternionic norm $\langle\tilde Q\rangle_{\natural}$</td>
+</tr>
+<tr>
+<td>$\mathcal D_{\vec u}$</td>
+<td>the state segment, unit slice of the non-negative cone</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_maths/the-centraliser-in-the-biquaternion-algebra.html">The Centraliser in the Biquaternion Algebra</a>, the three-row table and the type of each row.</li>
+<li><a href="../articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html">Introduction to the Algebra of the Reduced Biquaternions</a>, the definition, the two idempotents and the direct-product form.</li>
+<li><a href="../articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html">The Peirce Basis of the Reduced Biquaternion Algebra</a> and <a href="../articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a>.</li>
+<li><a href="../articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, the four forms, the two involutions and the bridge identity.</li>
+<li><a href="../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a>.</li>
+<li><a href="the-classical-domain-is-not-primitive-a-declared-context-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain Is Not Primitive: A Declared-Context Dictionary for Copenhagen's Formal Skeleton</a>, the dictionary this algebra serves.</li>
+<li><a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a>, for O1, O2, O18, O19, O20, O21.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
