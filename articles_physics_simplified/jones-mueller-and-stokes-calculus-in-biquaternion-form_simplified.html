@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jones, Mueller and Stokes Calculus in Biquaternion Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Under a Jones matrix is a biquaternion element and a retarder is the exponential, rotating the Poincaré sphere by; the Mueller matrix is; the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="jones-mueller-and-stokes-calculus-in-biquaternion-form-simplified"><strong>Jones, Mueller and Stokes Calculus in Biquaternion Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/jones-mueller-and-stokes-calculus-in-biquaternion-form.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Under $\mathbb{B}\cong M_2(\mathbb{C})$ a Jones matrix is a biquaternion element and a retarder is the exponential $\cos\frac{\delta}{2}I-i\sin\frac{\delta}{2}\vec u_{\mathrm{opt}}\cdot\sigma$, rotating the Poincaré sphere by $\delta$; the Mueller matrix is $M_{ij}=\tfrac12\operatorname{tr}(\sigma_iJ\sigma_jJ^\dagger)$; the six-setting Stokes polarimeter inverts with $\mathcal{M}^{\mathsf T}\mathcal{M}=\operatorname{diag}(6,2,2,2)$ and condition number $3$; the zero-divisor guard is $\det J\neq0$, with the polariser the explicit zero divisor.</p>
+<p><strong>Symbols:</strong> $S=(S_0,S_1,S_2,S_3)$ the Stokes vector; $J$ the Jones matrix, $J\in SL(2,\mathbb{C})$ for a lossless element; $M$ the Mueller matrix; $\rho=\tfrac12(S_0I+S_1\sigma_z+S_2\sigma_x+S_3\sigma_y)$ the coherency matrix (Hermitian biquaternion element); $\mathcal{M}$ the polarimeter's measurement matrix; $\delta,\vec u_{\mathrm{opt}}$ the phase and axis of a retarder.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-dictionary">1. The dictionary</h3>
+<p>The quaternion units map to the Pauli basis $I,\sigma_x,\sigma_y,\sigma_z$; the beam's coherency matrix is $\rho=\tfrac12(S_0I+\vec S\cdot\sigma)$; the Jones matrix is the $2\times2$ complex matrix, which is the biquaternion element. A retarder: $J=\cos\frac{\delta}{2}I-i\sin\frac{\delta}{2}\vec u_{\mathrm{opt}}\cdot\sigma$, and $S'=R_{\vec u_{\mathrm{opt}}}(\delta)S$; a rotator rotates by twice its angle.</p>
+<h3 id="2-the-mueller-matrices-of-the-elements">2. The Mueller matrices of the elements</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>Jones</th>
+<th>effect on $(S_1,S_2,S_3)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>quarter-wave, fast $x$</td>
+<td>$\mathrm{diag}(1,i)$</td>
+<td>$(S_1,\,S_3,\,-S_2)$</td>
+</tr>
+<tr>
+<td>quarter-wave, fast $y$</td>
+<td>$\mathrm{diag}(i,1)$</td>
+<td>$(S_1,\,-S_3,\,S_2)$</td>
+</tr>
+<tr>
+<td>$x$-polariser</td>
+<td>$\mathrm{diag}(1,0)$</td>
+<td>$\tfrac12(S_0+S_1,\;S_0+S_1,\;0,\;0)$, $S_0'=\tfrac12(S_0+S_1)$</td>
+</tr>
+<tr>
+<td>$45^\circ$-polariser</td>
+<td>$\tfrac12\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}$</td>
+<td>$\tfrac12(S_0+S_2,\;0,\;S_0+S_2,\;0)$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-the-worked-state-and-the-plates">3. The worked state and the plates</h3>
+<p>Input $S=(1,0.6,0,0.8)$ has the Jones vector $E_x=\sqrt{0.8}$, $E_y=-0.4\,i/\sqrt{0.8}$; the fast-$x$ plate gives $(1,0.6,0.8,0)$ and the fast-$y$ plate $(1,0.6,-0.8,0)$: the plates turn the linear/circular plane in opposite senses and leave $S_1$.</p>
+<h3 id="4-the-polarimeter">4. The polarimeter</h3>
+<p>Rows $(1,1,0,0)$, $(1,0,1,0)$, $(1,-1,0,0)$, $(1,0,-1,0)$, $(1,0,0,1)$, $(1,0,0,-1)$ at $0,45,90,135,R,L$; $\mathcal{M}^{\mathsf T}\mathcal{M}=\operatorname{diag}(6,2,2,2)$; the estimate is $S_{\mathrm{est}}=(\mathcal{M}^{\mathsf T}I/6,\;(I_0-I_{90})/2,\;(I_{45}-I_{135})/2,\;(I_R-I_L)/2)$; the consistency check is $I_0+I_{90}=I_{45}+I_{135}=I_R+I_L$; the condition number is $6/2=3$. For $(1.5,1.1,0.5,0.9,0.6,1.4)$ the estimate is $(2,1,0.2,-0.8)$, degree $\sqrt{1.76}/2=0.648$, residual zero.</p>
+<h3 id="5-the-arithmetic-and-the-guard">5. The arithmetic and the guard</h3>
+<p>A Jones application: $4$ complex products $=12$ real multiplications (Gauss); a Mueller application: $16$ real multiplications; a product of two Jones matrices: $24$ real multiplications (the ledger's biquaternion row) against $64$ for a product of two real $4\times4$ Mueller matrices. The guard: $\det J\neq0$; a polariser has $\det J=0$ and is a zero divisor, which is why it cannot be undone.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a new arithmetic: the biquaternion Jones calculus is the complex $2\times2$ calculus by isomorphism. It does not claim the Mueller calculus comes out of the biquaternion element: the Mueller matrix is the real adjoint action ($16$ entries) and the biquaternion element has $8$ real entries. It does not claim a polariser is invertible: $\det J=0$. It does not re-derive the polar decomposition of a Jones matrix (a non-public reserve note and the standard literature).</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Under $\mathbb{B}\cong M_2(\mathbb{C})$ a Jones matrix is a biquaternion element, the coherency matrix is Hermitian, and a retarder is $\cos\frac{\delta}{2}I-i\sin\frac{\delta}{2}\vec u_{\mathrm{opt}}\cdot\sigma$ rotating the Poincaré sphere by $\delta$.</li>
+<li>The Mueller matrix $M_{ij}=\tfrac12\operatorname{tr}(\sigma_iJ\sigma_jJ^\dagger)$ sends a fast-$x$ quarter-wave plate to $(S_1,S_3,-S_2)$ and a fast-$y$ plate to $(S_1,-S_3,S_2)$, and the polarisers to the fully polarized transmitted state at half intensity.</li>
+<li>$S=(1,0.6,0,0.8)$ goes to $(1,0.6,0.8,0)$ and $(1,0.6,-0.8,0)$ under the two plates.</li>
+<li>The six-setting polarimeter has $\mathcal{M}^{\mathsf T}\mathcal{M}=\operatorname{diag}(6,2,2,2)$, estimate $(2,1,0.2,-0.8)$, degree $0.648$, condition number $3$, residual zero.</li>
+<li>The Jones form is cheaper per application ($12$ against $16$ real multiplications) and per product ($24$ against $64$), and the guard is $\det J\neq0$ with the polariser the explicit zero divisor.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Jones matrix is a biquaternion element by $\mathbb{B}\cong M_2(\mathbb{C})$, a retarder is a Poincaré-sphere rotation, the Mueller matrix is the real adjoint action, the six-setting polarimeter inverts with normal matrix $\operatorname{diag}(6,2,2,2)$ and condition number $3$, and the polariser is the zero divisor $\det J=0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the dictionary, of the Mueller table and of the normal-matrix inversion; the notation table, the further reading and the differential Mueller decomposition; the discussion of depolarisation and the polar decomposition.</li>
+</ul>
+<p>Kept: the claim; the symbols; the four element effects; the worked state and the plate outputs; the polarimeter numbers; the arithmetic and the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

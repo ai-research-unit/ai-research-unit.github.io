@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual Quaternions in Robot Kinematics and Control (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A rigid motion is one unit dual quaternion in, it acts on a point by with and, a serial chain&#x27;s pose is a product of exponentials of its screw…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternions-in-robot-kinematics-and-control-simplified"><strong>Dual Quaternions in Robot Kinematics and Control (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/dual-quaternions-in-robot-kinematics-and-control.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A rigid motion is one unit dual quaternion $q=r+\tfrac12\varepsilon tr$ in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}[\varepsilon]/(\varepsilon^2)$, it acts on a point by $P\mapsto qPq^\dagger$ with $P=1+\varepsilon p$ and $q^\dagger=r^*-\varepsilon q_1^*$, a serial chain's pose is a product of exponentials of its screw axes, and the error dual quaternion gives the proportional control law.</p>
+<p><strong>Symbols:</strong> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ the dual quaternion algebra, $\mathbb{H}$ the quaternions, $\mathbb{C}_{\mathrm{dln}}=\mathbb{R}[\varepsilon]/(\varepsilon^2)$ the dual numbers with $\varepsilon^2=0$ and $\varepsilon$ central; $q=q_0+\varepsilon q_1$ a dual quaternion with $q_0$ the rotation part and $q_1$ the dual part; $\langle q_0\rangle$ the quaternion norm, $B(q_0,q_1)$ the quaternion inner product; $q^\dagger=q_0^*-\varepsilon q_1^*$ the dual conjugate; $q^{-1}=q_0^{-1}-\varepsilon q_0^{-1}q_1q_0^{-1}$ the inverse; $P=1+\varepsilon p$ a point; $u$ the unit direction of a joint axis, $p$ a point on it, $m=p\times u$ its moment; $q_{\mathrm{scr}}=u+\varepsilon m$ a screw axis; $q_{\mathrm{rev}}(\theta)$, $q_{\mathrm{prism}}(d)$ the joint transforms; $q_e=q^{-1}q_d$ the body-frame error against the desired pose $q_d$; $k_p&gt;0$ the proportional gain; $V_{\mathrm{Ly}}=\tfrac12\langle\log q_e,\log q_e\rangle$ the Lyapunov function.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-algebra-and-the-unit-condition">1. The algebra and the unit condition</h3>
+<p>An element is $q=q_0+\varepsilon q_1$ with $q_0,q_1\in\mathbb{H}$ and $\varepsilon^2=0$; the inverse is $q^{-1}=q_0^{-1}-\varepsilon q_0^{-1}q_1q_0^{-1}$ when $q_0\neq0$. The algebra is not a division algebra: every element with $q_0=0$ is a zero divisor, because $(\varepsilon q_1)(\varepsilon q_2)=0$. A <strong>unit dual quaternion</strong> satisfies $\langle q_0\rangle=1$ and $B(q_0,q_1)=0$; these unit elements form a six-dimensional group double-covering the rigid motions, with kernel $\{\pm1\}$. The dual quaternion algebra is not the quaternion algebra (which is four-dimensional), not the biquaternion algebra (which has complex scalars), and not the reduced biquaternion algebra (which is commutative with zero divisors): it has the nilpotent $\varepsilon$ and no complex scalar.</p>
+<h3 id="2-the-point-action-needs-the-dual-conjugate-not-the-inverse">2. The point action needs the dual conjugate, not the inverse</h3>
+<p>For $q=r+\tfrac12\varepsilon tr$ and a point $P=1+\varepsilon p$, the image is $qPq^\dagger=1+\varepsilon(rpr^*+t)$ with $q^\dagger=q_0^*-\varepsilon q_1^*$. Replacing $q^\dagger$ by $q^{-1}$ gives $1+\varepsilon\,rpr^*$ and no translation: the dual term cancels because $\varepsilon$ is central. This is the correction of the corollary of <em>Projective Geometric Algebra and Dual Quaternions</em> that writes $qPq^{-1}$.</p>
+<h3 id="3-the-screw-axis-and-the-joint-transforms">3. The screw axis and the joint transforms</h3>
+<p>For a line through $p$ with unit direction $u$ and moment $m=p\times u$, the screw axis $q_{\mathrm{scr}}=u+\varepsilon m$ satisfies $u\cdot m=0$ and $q_{\mathrm{scr}}^2=-1$. A revolute joint is $q_{\mathrm{rev}}(\theta)=\cos\frac{\theta}{2}+\sin\frac{\theta}{2}q_{\mathrm{scr}}$; a prismatic joint is $q_{\mathrm{prism}}(d)=1+\frac{d}{2}\varepsilon u$, acting as translation by $du$.</p>
+<h3 id="4-forward-kinematics-is-a-product-of-exponentials">4. Forward kinematics is a product of exponentials</h3>
+<p>For a serial chain with screw axes $q_{\mathrm{scr},i}$ in the reference configuration and a tool point $p_0$, the pose is $q(\theta)=q_1(\theta_1)\cdots q_n(\theta_n)$ and $P(\theta)=q(\theta)(1+\varepsilon p_0)q(\theta)^\dagger$; the spatial twist is $V=\sum\dot\theta_iq_{\mathrm{scr},i}^{(0)}$ with $q_{\mathrm{scr},i}^{(0)}=(q_1\cdots q_{i-1})q_{\mathrm{scr},i}(q_1\cdots q_{i-1})^\dagger$. For the planar two-link arm with $l_1=1$, $l_2=0.8$, $\theta_1=30^\circ$, $\theta_2=60^\circ$, the pose is $(0.8660254037844388,\;1.3,\;0)$ against the closed form $(0.8660254037844387,\;1.3,\;0)$, a difference of $2.2\times10^{-16}$; the dual part of the pose is $0.12940952255126034\,\vec e_x-0.4829629131445341\,\vec e_y$ and $q q^\dagger=1+\varepsilon(0.8660254037844385,-0.5,0)$.</p>
+<h3 id="5-inverse-kinematics-in-closed-form-planar-two-link">5. Inverse kinematics in closed form (planar two-link)</h3>
+<p>With $\cos\theta_2=(x^2+y^2-l_1^2-l_2^2)/(2l_1l_2)$ and $\theta_1=\operatorname{atan2}(y,x)-\operatorname{atan2}(l_2\sin\theta_2,\,l_1+l_2\cos\theta_2)$ and $\theta_1+\theta_2=\theta_{\mathrm{ori}}$, the two signs of $\sin\theta_2$ give elbow up and elbow down; the branches meet at $\sin\theta_2=0$, where the Jacobian loses rank. For $(x,y)=(0.8660254037844386,1.3)$ and $\theta_{\mathrm{ori}}=90^\circ$ the formula returns $\cos\theta_2=0.4999999999999999$, $\theta_2=60.00000000000001^\circ$ and $\theta_1=30.000000000000004^\circ$, and the rebuilt pose matches the target to $2.2\times10^{-16}$; $q q^{-1}$ equals $1$ to $0.0$.</p>
+<h3 id="6-control-and-its-cost">6. Control and its cost</h3>
+<p>With $q_e=q^{-1}q_d$, $e=\log q_e$ and $V_{\mathrm{Ly}}=\tfrac12\langle e,e\rangle$, the body twist $V=-k_p e$ gives $\dot V_{\mathrm{Ly}}=-k_p\langle e,e\rangle\le0$ where the logarithm is single-valued ($|\theta_e|&lt;\pi$; at $\theta_e=\pi$ the sign is ambiguous and the shortest arc is the resolution), and the loop propagates $q_{k+1}=q_k\exp(\tfrac{\Delta t}{2}V_k)$ and renormalizes. Counted in real multiplications and additions:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>operation</th>
+<th>dual quaternion</th>
+<th>rotation matrix + vector</th>
+<th>homogeneous $4\times4$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>storage</td>
+<td>$8$</td>
+<td>$12$</td>
+<td>$16$ ($12$ meaningful)</td>
+</tr>
+<tr>
+<td>composition</td>
+<td>$32$ mults, $28$ adds</td>
+<td>$36$ mults, $27$ adds</td>
+<td>$64$ mults, $48$ adds</td>
+</tr>
+<tr>
+<td>action on a point</td>
+<td>$32$ mults, $22$ adds</td>
+<td>$9$ mults, $9$ adds</td>
+<td>$16$ mults, $12$ adds</td>
+</tr>
+</tbody>
+</table></div>
+<p>The dual quaternion is cheapest in composition and storage and not in the action on a point: the advantage is the closed composition and the eight-number carrier.</p>
+<h3 id="7-interpolation-is-the-screw-motion">7. Interpolation is the screw motion</h3>
+<p>For two poses the relative motion is $q_r=q_bq_a^{-1}$; its logarithm is a screw $\tfrac12\theta(u+\varepsilon m)$, and $q(s)=\exp(s\log q_r)q_a$ is the shortest screw motion between them with $0\le\theta\le\pi$ after the sign rule of the double cover ($q$ and $-q$ are the same pose). The normalized linear blend of the coefficients is cheaper but is not the exponential trajectory.</p>
+<p>It does not claim the dual quaternion is faster for transforming a single point. It does not claim the logarithm is global: it is single-valued only for $|\theta_e|&lt;\pi$. It does not claim the planar closed form extends to a general six-axis arm: it is the planar two-link case. It does not claim the dual quaternion and the homogeneous matrix give different poses: the two agree to the floating-point numbers above.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A rigid motion is a unit dual quaternion $q=r+\tfrac12\varepsilon tr$ in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$, with the unit condition $\langle r\rangle=1$, $B(r,\tfrac12 tr)=0$.</li>
+<li>A point $P=1+\varepsilon p$ transforms as $P\mapsto qPq^\dagger$ with the dual conjugate $q^\dagger=r^*-\varepsilon q_1^*$; the inverse alone cancels the translation.</li>
+<li>Each joint is a screw exponential, and a serial chain's pose is the product of exponentials of its axes.</li>
+<li>The planar two-link arm at $l_1=1$, $l_2=0.8$, $\theta_1=30^\circ$, $\theta_2=60^\circ$ has the pose $(0.8660254,1.3)$ and orientation $90^\circ$, and the closed-form inverse returns the angles with residual $2.2\times10^{-16}$.</li>
+<li>The error dual quaternion $q_e=q^{-1}q_d$ gives the law $V=-k_p\log q_e$ with Lyapunov derivative $-k_p\langle e,e\rangle\le0$; the dual quaternion wins in composition and storage, not in the point transform.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A pose is a unit dual quaternion, the chain is a product of exponentials of screw axes, the error gives the proportional law, and the algebraic bookkeeping costs $32$ multiplications per composition and eight numbers of storage.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the unit condition, the action proposition, the screw square, the Jacobian, the inverse-kinematics proposition and the Lyapunov proposition; the notation table and the further reading; the correction paragraph in full.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the zero-divisor guard; the unit condition and the inverse; the action with $q^\dagger$ against the inverse; the screw axis and joint transforms; the product of exponentials and the planar example numbers; the inverse-kinematics closed forms and the residual $2.2\times10^{-16}$, $\cos\theta_2=0.4999999999999999$, $\theta_1=30.000000000000004^\circ$, $\theta_2=60.00000000000001^\circ$; the control law and its singular locus; the full cost table; the verification number $0.0$ for $q q^{-1}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

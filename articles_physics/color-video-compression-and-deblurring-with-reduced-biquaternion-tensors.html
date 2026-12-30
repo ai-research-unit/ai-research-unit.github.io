@@ -91,15 +91,15 @@ A_0=0,\qquad A_1=A_{\mathrm R},\qquad A_2=A_{\mathfrak g},\qquad A_3=A_{\mathrm 
 $$</p>
 <p>The two idempotent coordinates are therefore</p>
 <p>$$
-A_{(1)}=A_{\mathfrak g}+i(A_{\mathrm R}+A_{\mathrm B}),\qquad
-A_{(2)}=-A_{\mathfrak g}+i(A_{\mathrm R}-A_{\mathrm B}),
+A_+=A_{\mathfrak g}+i(A_{\mathrm R}+A_{\mathrm B}),\qquad
+A_-=-A_{\mathfrak g}+i(A_{\mathrm R}-A_{\mathrm B}),
 $$</p>
 <p>and the color channels are recovered by</p>
 <p>$$
 \boxed{\;
-A_{\mathrm R}=\frac{A_{(1)}+A_{(2)}}{2i},\qquad
-A_{\mathfrak g}=\operatorname{Re}\frac{A_{(1)}-A_{(2)}}{2},\qquad
-A_{\mathrm B}=\operatorname{Im}\frac{A_{(1)}-A_{(2)}}{2}
+A_{\mathrm R}=\frac{A_++A_-}{2i},\qquad
+A_{\mathfrak g}=\operatorname{Re}\frac{A_+-A_-}{2},\qquad
+A_{\mathrm B}=\operatorname{Im}\frac{A_+-A_-}{2}
 \;}.
 $$</p>
 <p><strong>Remark (the real part).</strong> The encoding uses three of the four real coordinates; the fourth, $A_0$, is zero. The t-product and the t-SVD are taken over the full algebra, and a product or an approximation of pure tensors need not be pure: the real part is a residual, not a color channel. <strong>The color reconstruction reads the coefficients of $i,i\vec u_{\mathrm r},-\vec u_{\mathrm r}$ and discards the real part.</strong> The source's model uses the same pure encoding.</p>
@@ -171,9 +171,9 @@ X=H^\dagger\ast B
 $$</p>
 <p>or the Tikhonov solution</p>
 <p>$$
-X=(H^{\mathsf H}\ast H+\lambda\mathrm I)^{-1}\ast H^{\mathsf H}\ast B
+X=(H^{\mathsf H}\ast H+\digamma_{\mathrm{reg}}\mathrm I)^{-1}\ast H^{\mathsf H}\ast B
 $$</p>
-<p>for a regularization parameter $\lambda&gt;0$. The pseudoinverse is computed by the t-SVD of $H$; the Tikhonov solution is computed slicewise in the transform. The zero-divisor criterion says when the exact inverse exists: $H$ is invertible exactly when no transform slice is singular in either coordinate.</p>
+<p>for a regularization parameter $\digamma_{\mathrm{reg}}&gt;0$. The pseudoinverse is computed by the t-SVD of $H$; the Tikhonov solution is computed slicewise in the transform. The zero-divisor criterion says when the exact inverse exists: $H$ is invertible exactly when no transform slice is singular in either coordinate.</p>
 <p><strong>The algorithm.</strong></p>
 <ol>
 <li>Encode the observed video as $B$.</li>
@@ -232,7 +232,7 @@ $$</p>
 <td>The Moore-Penrose inverse of the blur tensor</td>
 </tr>
 <tr>
-<td>$\lambda$</td>
+<td>$\digamma_{\mathrm{reg}}$</td>
 <td>The Tikhonov regularization parameter</td>
 </tr>
 </tbody>

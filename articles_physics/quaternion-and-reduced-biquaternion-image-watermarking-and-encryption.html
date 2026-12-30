@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Reduced-Biquaternion Image Watermarking and Encryption — Biquaternion Universe</title>
+  <meta name="description" content="A watermark is a low-amplitude modification of the carrier, and the design question is the trade-off between the watermark&#x27;s amplitude (its survival) and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-reduced-biquaternion-image-watermarking-and-encryption"><strong>Quaternion and Reduced-Biquaternion Image Watermarking and Encryption</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quaternion-and-reduced-biquaternion-image-watermarking-and-encryption_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A watermark is a low-amplitude modification of the carrier, and the design question is the trade-off between the watermark's amplitude (its survival) and the carrier's distortion (its invisibility). In a quaternion image (a colour pixel as $r\vec e_x+g\vec e_y+b\vec e_z$ or, in the reduced algebra, $r i+g\,i\vec u_{\mathrm r}-b\vec u_{\mathrm r}$) the modification is a quaternion addition; a spread-spectrum watermark multiplies a keyed quaternion sequence by an amplitude and adds it; the embedding's distortion is measured by the PSNR of the four components. Encryption is a separate layer: the multiplicative cipher $\tilde x\mapsto\tilde q\tilde x$ for a secret unit quaternion is not a secure cipher (the group of units is $SU(2)$ up to scale, and the cryptanalysis is the conjugacy search of <em>Quaternion and Reduced-Biquaternion Cryptography</em>).</p>
+<p>This article states the embedding, the distortion ledger (the PSNR as a function of the amplitude), the spread-spectrum detectability (the correlation), and the zero-divisor trap of the reduced carrier. The signal-processing background is <em>Quaternion and Reduced-Biquaternion Signal Processing</em>; the arithmetic is <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>.</p>
+<h2 id="the-embedding-and-its-distortion">The Embedding and Its Distortion</h2>
+<p><strong>Definition.</strong> The <strong>additive watermark</strong> is $\tilde p'_n=\tilde p_n+\alpha\,\tilde w_n$ with $\tilde w_n$ a keyed sequence of unit quaternions and $\alpha&gt;0$; the <strong>PSNR</strong> is $10\log_{10}\bigl(255^2/\mathrm{MSE}\bigr)$ with the MSE over the four components.</p>
+<p><strong>Proposition (the distortion).</strong> For an additive change of amplitude $\alpha$ on a fraction $f$ of the pixels, uniform on the components, $\mathrm{MSE}=f\alpha^2/3$ per component and</p>
+<p>$$
+\mathrm{PSNR}=10\log_{10}\frac{255^2}{f\alpha^2/3}.
+$$</p>
+<p><em>Proof.</em> The modification's second moment on the affected pixels is $\alpha^2$ spread over three (or four) components; the average over the fraction $f$ is $f\alpha^2/3$ for three components, and the PSNR is the definition.</p>
+<p><strong>The numbers.</strong> All pixels changed ($f=1$): $\alpha=1\to 52.90\,\mathrm{dB}$, $2\to 46.88$, $4\to 40.86$, $8\to 34.84$. One coefficient per $8\times8$ block ($f=1/64$): $\alpha=4\to 58.92\,\mathrm{dB}$. <strong>Each doubling of the amplitude costs $6\,\mathrm{dB}$; the block embedding trades the capacity for the distortion.</strong></p>
+<p><strong>The detectability.</strong> The detectability of the additive watermark is the correlation $\rho=\sum_n \tilde p_n\tilde w_n^*$: its mean under the watermark is $\alpha N$ and its standard deviation is $\sigma_c\sqrt N$; the detectability index is $\alpha\sqrt N/\sigma_c$. <strong>The block law is the same as the amplitude law: at $\alpha=4$ and $\sigma_c=15$, $N=4096$: $\alpha\sqrt N/\sigma_c=17.1$, detected at any reasonable threshold.</strong></p>
+<h2 id="the-encryption-layer">The Encryption Layer</h2>
+<p><strong>Proposition (the cipher's group).</strong> The map $\tilde x\mapsto\tilde q\tilde x$ with a secret unit $\tilde q$ is a left multiplication by an element of $SU(2)$ (up to the norm): the cipher's keyspace is 3-dimensional, and the cipher is broken by two known plaintext–ciphertext pairs ($\tilde q=\tilde x'\tilde x^{*}/\lVert\cdot\rVert$ in a division algebra). <strong>The quaternion cipher is a multiplicative one-time-pad with a 3-parameter key; it is not secure without a per-sample fresh key.</strong> The non-commutative schemes of <em>Quaternion and Reduced-Biquaternion Cryptography</em> (the conjugacy search in $GL_2(\mathbb F_q)$) are a different, finite-field construction.</p>
+<p><em>Proof.</em> $\tilde x'=\tilde q\tilde x$ gives $\tilde q=\tilde x'\tilde x^{-1}$ from one known pair since $\mathbb H$ is a division algebra; the key has three real degrees of freedom (a point of $S^3$ up to the sign, a point of $\mathbb{RP}^3$).</p>
+<h2 id="the-zero-divisor-trap-of-the-reduced-carrier">The Zero-Divisor Trap of the Reduced Carrier</h2>
+<p>In $\mathbb B_{\mathrm{red}}$ the multiplicative cipher $\tilde x\mapsto\breve h\tilde x$ loses information when $\breve h$ is a zero divisor: $\breve h_+=0$ erases the $\tilde x_+$ channel ($\breve h\tilde x$ has only the $\tilde x_-$ coordinate). <strong>A reduced-biquaternion cipher is a two-channel cipher, and a key with $\breve h_+=0$ or $\breve h_-=0$ is a projection, not a permutation.</strong> The guard: the key must satisfy $\breve h_+\neq0$ and $\breve h_-\neq0$ (the same guard as the deconvolution of <em>Color Image Filtering with Reduced Biquaternions</em>).</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the watermark is invisible at any amplitude (it is $6\,\mathrm{dB}$ per doubling); it does not claim the cipher's security (a 3-parameter key falls to two known pairs); it does not claim the correlation's detectability independent of the carrier's statistics; the numbers are the additive Gaussian model's.</p>
+<h2 id="summary">Summary</h2>
+<p>An additive quaternion watermark $\tilde p'_n=\tilde p_n+\alpha\tilde w_n$ has $\mathrm{MSE}=f\alpha^2/3$ and $\mathrm{PSNR}=10\log_{10}(255^2/(f\alpha^2/3))$: with $f=1$, $\alpha=1,2,4,8$ give $52.90,46.88,40.86,34.84\,\mathrm{dB}$; with $f=1/64$ and $\alpha=4$, $58.92\,\mathrm{dB}$. Detectability $\alpha\sqrt N/\sigma_c=17.1$ at $\alpha=4$, $\sigma_c=15$, $N=4096$. The multiplicative cipher $\tilde x\mapsto\tilde q\tilde x$ has a 3-parameter key and falls to two known pairs; the reduced-algebra key must satisfy $\breve h_+\neq0$, $\breve h_-\neq0$ or it erases a channel.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde p_n$, $\tilde w_n$</td>
+<td>Carrier pixel and keyed watermark sequence</td>
+</tr>
+<tr>
+<td>$\alpha$, $f$</td>
+<td>Amplitude and affected fraction</td>
+</tr>
+<tr>
+<td>$\rho=\sum_n\tilde p_n\tilde w_n^*$</td>
+<td>The correlation</td>
+</tr>
+<tr>
+<td>$\tilde q$, $\breve h$</td>
+<td>Cipher keys in $\mathbb H$ and in $\mathbb B_{\mathrm{red}}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>The quaternion watermarking literature (e.g. the quaternion DWT and the reduced-biquaternion colour watermarking papers).</li>
+<li><em>Quaternion and Reduced-Biquaternion Cryptography</em>, <em>Color Image Filtering with Reduced Biquaternions</em>, <em>Quaternion and Reduced-Biquaternion Signal Processing</em> (this corpus).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Orthogonal Space-Time Block Codes (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The complex Alamouti is orthogonal because; with quaternion symbols the same matrix has the commutator in the off-diagonal entry,, so a rate-one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-orthogonal-space-time-block-codes-simplified"><strong>Quaternion Orthogonal Space-Time Block Codes (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-orthogonal-space-time-block-codes.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The complex Alamouti $A=\begin{pmatrix}z_1&amp;z_2\\-z_2^*&amp;z_1^*\end{pmatrix}$ is orthogonal because $[z_1,z_2]=0$; with quaternion symbols the same matrix has the commutator in the off-diagonal entry, $AA^*=\begin{pmatrix}|q_1|^2+|q_2|^2&amp;[q_1,q_2]\\-[q_1,q_2]&amp;|q_1|^2+|q_2|^2\end{pmatrix}$, so a rate-one quaternion design with non-commuting symbols is impossible; orthogonality survives component-wise (the size-4 real design).</p>
+<p><strong>Symbols:</strong> $z_i$, $q_i$ the complex and quaternion symbols; $A$ the $2\times2$ code matrix; $^*$ the conjugate; $[q_1,q_2]=q_1q_2-q_2q_1$; $|q|^2=qq^*$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-complex-identity">1. The complex identity</h3>
+<p>$AA^\dagger=\begin{pmatrix}|z_1|^2+|z_2|^2&amp;z_1z_2^*-z_2z_1^*\\z_2z_1^*-z_1z_2^*&amp;|z_1|^2+|z_2|^2\end{pmatrix}=(|z_1|^2+|z_2|^2)I$: the off-diagonal is zero by commutativity.</p>
+<h3 id="2-the-quaternion-defect">2. The quaternion defect</h3>
+<p>$AA^*=\begin{pmatrix}|q_1|^2+|q_2|^2&amp;[q_1,q_2]\\-[q_1,q_2]&amp;|q_1|^2+|q_2|^2\end{pmatrix}$: orthogonal iff $q_1q_2=q_2q_1$.</p>
+<p>Worked: $q_1=1+2i$, $q_2=3+j$: $q_1q_2=3+6i+j+2k$, $q_2q_1=3+6i+j-2k$, commutator $4k$; $|q_1|^2=5$, $|q_2|^2=10$; $AA^*=\begin{pmatrix}15&amp;4k\\-4k&amp;15\end{pmatrix}$, eigenvalues $11$ and $19$, condition number $1.727$; the leakage is $27\%$ of the diagonal.</p>
+<h3 id="3-when-orthogonality-survives">3. When orthogonality survives</h3>
+<p>The size-4 real design $\begin{pmatrix}a&amp;b&amp;c&amp;d\\-b&amp;a&amp;-d&amp;c\\-c&amp;d&amp;a&amp;-b\\-d&amp;-c&amp;b&amp;a\end{pmatrix}$ is orthogonal for real entries and applies component-wise to the four quaternion components: a realified design of rate one per four reals. A quaternion symbol is four reals (a dual-polarised pair): the gain is packing, not rate.</p>
+<h3 id="4-the-arithmetic-and-the-guard">4. The arithmetic and the guard</h3>
+<p>Orthogonal decode $A^*r$: $16$ real multiplications per quaternion symbol, no matrix inverse; zero-forcing adds the norm and the division by the determinant $15^2-4^2=209$. $\mathbb H$ is a division algebra: the only guard is $|q_1|^2+|q_2|^2\neq0$. A reduced-biquaternion carrier is commutative (so orthogonal) but has zero divisors: the reduced-norm guard is required.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a quaternion rate gain over the complex case (four reals are two complex symbols). It does not claim the $2\times2$ quaternion design is orthogonal. It does not claim the design is new: the real OOD is classical.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The complex Alamouti is orthogonal because complex numbers commute.</li>
+<li>With quaternion symbols the off-diagonal entry is the commutator $[q_1,q_2]$, so orthogonality holds iff the symbols commute.</li>
+<li>For $q_1=1+2i$, $q_2=3+j$: commutator $4k$, diagonal $15$, eigenvalues $11$ and $19$, condition number $1.727$.</li>
+<li>Orthogonality survives in the realified size-4 design; the quaternion symbol is a dual-polarised pair and buys packing, not rate.</li>
+<li>The orthogonal decode is $16$ real multiplications, the zero-forcing adds the division by $209$, and the reduced-algebra guard is the reduced norm.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The quaternion 2×2 Alamouti fails orthogonality by the commutator $[q_1,q_2]$ (worked: $4k$ against a diagonal $15$, condition number $1.727$), so rate-one quaternion orthogonal designs with non-commuting symbols do not exist; the realified size-4 design survives, and the quaternion symbol buys packing (a dual-polarised pair), not rate.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the defect and of the component-wise design; the notation table; the further reading; the discussion of the hardware meaning of the symbol.</li>
+</ul>
+<p>Kept: the claim; the symbols; the identity and the defect with the numbers; the survival condition; the arithmetic; the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

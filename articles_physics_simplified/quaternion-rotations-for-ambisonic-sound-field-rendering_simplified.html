@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Rotations for Ambisonic Sound-Field Rendering (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A first-order ambisonic record rotates by the conjugation, which keeps the pressure and rotates by; at order the rotation is the Wigner- block, not…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-rotations-for-ambisonic-sound-field-rendering-simplified"><strong>Quaternion Rotations for Ambisonic Sound-Field Rendering (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-rotations-for-ambisonic-sound-field-rendering.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A first-order ambisonic record $b=(1,\vec u_{\mathrm{src}})\in\mathbb H$ rotates by the conjugation $b\mapsto \tilde q b \tilde q^*$, which keeps the pressure and rotates $\vec u_{\mathrm{src}}$ by $R(\tilde q)$; at order $L$ the rotation is the $(2L+1)^2$ Wigner-$D$ block, not a quaternion product; the reduced algebra cannot carry the rotation because $SO(3)$ is not abelian.</p>
+<p><strong>Symbols:</strong> $b=(w,x,y,z)$ the coefficient record; $\vec u_{\mathrm{src}}=(\sin\theta_{\mathrm{ele}}\cos\theta_{\mathrm{azi}},\sin\theta_{\mathrm{ele}}\sin\theta_{\mathrm{azi}},\cos\theta_{\mathrm{ele}})$ the source direction; $\tilde q$ the scene rotation; $R(\tilde q)$ its matrix; $L$ the order; $D^L$ the $(2L+1)$ block.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-conjugation-is-the-rotation">1. The conjugation is the rotation</h3>
+<p>$\tilde q(w+\vec v) \tilde q^*=(w,R(\tilde q)\vec v)$: the scalar part is preserved; the vector part is rotated. For a rotation about $z$ the matrix is $\begin{pmatrix}\cos\theta&amp;-\sin\theta\\\sin\theta&amp;\cos\theta\end{pmatrix}$ on $(x,y)$, the scalar row and column $(1,0,0,0)$.</p>
+<h3 id="2-the-numbers">2. The numbers</h3>
+<p>$90^\circ$: $(1,1,0,0)\mapsto(1,0,1,0)$; $30^\circ$: block rows $(0.866025,-0.5)$ and $(0.5,0.866025)$; $180^\circ$: block $-I$, $(1,1,0,0)\mapsto(1,-1,0,0)$. General axis: $R(\tilde q)=\cos\theta I+(1-\cos\theta)\vec e_{\mathrm{axis}}\vec e_{\mathrm{axis}}^{\mathsf T}+\sin\theta[\vec e_{\mathrm{axis}}]_\times$.</p>
+<h3 id="3-higher-orders">3. Higher orders</h3>
+<p>Coefficient count $(L+1)^2=4,9,16,25$; block multiplication count $(2L+1)^2=9,25,49,81$; cumulative through $L$: $\sum_{l=0}^L(2l+1)^2=\frac{(L+1)(2L+1)(2L+3)}{3}=10,35,84,165$ for $L=1,2,3,4$ ($9,34,83,164$ for the $l\ge1$ blocks).</p>
+<h3 id="4-the-arithmetic">4. The arithmetic</h3>
+<p>Conjugation: $24$ real multiplications (two bilinear quaternion products of $12$); single-axis matrix block: $8$; a general vector rotation $16$; composition: $12$ for two quaternions against $27$ for two $3\times3$ blocks, without re-orthogonalisation.</p>
+<h3 id="5-the-guard">5. The guard</h3>
+<p>$\tilde q$ is unit, $\mathbb H$ has no zero divisors: no guard. A reduced-biquaternion carrier is commutative and cannot be a group action of $SO(3)$: it holds the record only, and its reduced-norm guard is $A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a cheaper higher-order rotation: the block is $(2L+1)^2$. It does not change the encoding or the channel order. It does not remove the basis change between complex and real harmonics.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The first-order record $(1,\vec u_{\mathrm{src}})\in\mathbb H$ rotates by $\tilde q b \tilde q^*$, pressure invariant.</li>
+<li>About $z$ the $(x,y)$ block is a plane rotation: $90^\circ$ sends $(1,1,0,0)$ to $(1,0,1,0)$; $30^\circ$ gives $0.866025$ and $0.5$.</li>
+<li>Order $L$ has $(L+1)^2$ coefficients and a $(2L+1)^2$ block ($9,25,49,81$), cumulative $10,35,84,165$.</li>
+<li>The conjugation is $24$ real multiplications, the single-axis matrix $8$, and the quaternion's gain is composition ($12$ against $27$).</li>
+<li>The reduced algebra is too commutative for $SO(3)$: it holds the record, not the rotation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>First-order ambisonics rotate by the quaternion conjugation $qbq^*$ (about $z$ a plane rotation: $90^\circ$ sends $(1,1,0,0)$ to $(1,0,1,0)$), order $L$ costs the $(2L+1)^2$ Wigner block, and the reduced algebra is too commutative for $SO(3)$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the conjugation and of the spin-$L$ statement; the notation table; the further reading; the normalisation and channel-order conventions.</li>
+</ul>
+<p>Kept: the claim; the symbols; the conjugation; the numbers; the higher orders; the arithmetic; the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

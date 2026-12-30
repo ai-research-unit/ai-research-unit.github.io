@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion-Valued Neural Network Compression (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A quaternion dense layer has real parameters against for the real dense layer (: against ) at the same ( bilinear) real multiplications; the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-valued-neural-network-compression-simplified"><strong>Quaternion-Valued Neural Network Compression (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-valued-neural-network-compression.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A quaternion dense layer $y_i=\sum_jW_{ij} x_j$ has $4mn$ real parameters against $16mn$ for the real dense layer ($1024\times1024$: $4{,}194{,}304$ against $16{,}777{,}216$) at the same $16mn$ ($12mn$ bilinear) real multiplications; the weights act on one side; the reduced layer is two independent complex layers.</p>
+<p><strong>Symbols:</strong> $x\in\mathbb H^n$, $y\in\mathbb H^m$ the records; $W\in\mathbb H^{m\times n}$ the weights; $W_\pm$ the idempotent coordinates.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-ledger">1. The ledger</h3>
+<p>Parameters: $mn$ quaternion weights $=4mn$ reals against $16mn$ real; multiplications per pass: $16mn$ ($12mn$ bilinear). Numbers: $n=m=1024$: $4{,}194{,}304$ against $16{,}777{,}216$ parameters, $16.8$M multiplications ($12.6$M bilinear); $n=m=256$: $262{,}144$ against $1{,}048{,}576$.</p>
+<h3 id="2-the-side">2. The side</h3>
+<p>$L_W$ is left-linear and commutes with right multiplication (associativity), but with another left multiplication $L_a$ only if $aW=Wa$; a composition of layers is one left multiplication $W_2W_1$; the two-sided layer $W_1xW_2$ has $8mn$ parameters and $32mn$ multiplications.</p>
+<h3 id="3-the-reduced-alternative">3. The reduced alternative</h3>
+<p>Over $\mathbb B_{\mathrm{red}}$ the layer is two complex dense layers $y_\pm=W_\pm x_\pm$ ($4mn$ real parameters, no cross-channel coupling); the zero divisors $x_\pm=0$ mean a weight with $W_+=0$ is blind to the $x_+$ channel; the division guard is the reduced norm.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim cheaper multiplications; it does not claim more expressivity per real parameter beyond the count; it does not claim channel coupling in the reduced layer; the numbers are counts, not accuracies.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A quaternion dense layer has $mn$ quaternion weights, $4mn$ real parameters against $16mn$ for the real layer.</li>
+<li>The multiplications per pass are $16mn$ ($12mn$ bilinear), the same.</li>
+<li>At $1024\times1024$ the parameter counts are $4{,}194{,}304$ against $16{,}777{,}216$.</li>
+<li>The weights act on one side; the two-sided layer costs $8mn$ parameters and $32mn$ multiplications.</li>
+<li>The reduced layer is two independent complex layers with zero divisors on $x_\pm=0$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A quaternion dense layer is four times smaller in parameters ($4mn$ against $16mn$) at the same multiplication count, acts on one side, and its reduced version is two independent complex layers.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the parameter count and of the left-linearity statement; the notation table; the further reading; the discussion of equivariance.</li>
+</ul>
+<p>Kept: the claim; the symbols; the ledger with numbers; the side constraint; the reduced alternative.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

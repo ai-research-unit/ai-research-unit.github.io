@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyperspectral Image Compression with Reduced Biquaternion Tensors — Biquaternion Universe</title>
+  <meta name="description" content="A hyperspectral cube of pixels and bands carries channels per pixel: three channels per reduced-biquaternion object packs the bands in triples, into…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="hyperspectral-image-compression-with-reduced-biquaternion-tensors"><strong>Hyperspectral Image Compression with Reduced Biquaternion Tensors</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/hyperspectral-image-compression-with-reduced-biquaternion-tensors_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A hyperspectral cube of $n_1\times n_2$ pixels and $B$ bands carries $B$ channels per pixel: three channels per reduced-biquaternion object packs the bands in triples, into $\lceil B/3\rceil$ reduced-biquaternion slots per "vector pixel", and the three-band packing of <em>Color Video Compression and Deblurring with Reduced Biquaternion Tensors</em> extends to the cube. The tensor t-product diagonalises in the Fourier domain along the third mode; the rank-$k$ truncation gives the compression ratio $n_1n_2/[k(n_1+n_2+1)]$, and the per-band reconstruction error is the truncation's.</p>
+<p>This article states the packing, the t-SVD compression count, the spectral-band correlation argument for the gain, and the limits (the algebra does not make a band's correlation appear). The colour-video article is the three-channel case; the arithmetic is <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>.</p>
+<h2 id="the-packing-and-the-t-product">The Packing and the t-Product</h2>
+<p><strong>Definition.</strong> With the bands grouped in triples, the cube is a tensor $\mathcal X\in\mathbb B_{\mathrm{red}}^{n_1\times n_2\times \lceil B/3\rceil}$; the t-product is $\mathcal X\ast\mathcal Y=\operatorname{fold}(\operatorname{bcirc}(\mathcal X)\cdot\operatorname{unfold}(\mathcal Y))$, diagonalised by the DFT along the third mode.</p>
+<p><strong>Proposition (the transform's channels).</strong> In the idempotent coordinates $\mathcal X=\mathcal X_{+}\Pi_{\mathrm{id},+}+\mathcal X_{-}\Pi_{\mathrm{id},-}$ with $\mathcal X_{+},\mathcal X_{-}$ complex tensors (written $\mathcal X_\pm$); the t-product is componentwise: $(\mathcal X\ast\mathcal Y)_\pm=\mathcal X_\pm\ast\mathcal Y_\pm$. <strong>The reduced-biquaternion t-SVD is two complex t-SVDs: the tubal rank is the pair (rank of $\mathcal X_+$, rank of $\mathcal X_-$) and the truncation must be applied to both.</strong></p>
+<p><em>Proof.</em> The idempotent coordinates multiply componentwise (<em>Color Image Filtering with Reduced Biquaternions</em>), and the t-product is defined by the algebra's multiplication and additions.</p>
+<p><strong>The zero divisors in the transform domain.</strong> In the Fourier domain a slice's reducibility is the pair of its complex coordinates; a slice with $\mathcal X_+(f)=0$ is a zero divisor at the frequency $f$, and the tubal rank is not the rank of a single matrix. <strong>The guard: the rank is a pair, and a truncation that keeps the union of both is safe; a truncation that keeps the largest singular values of the sum can drop a channel.</strong></p>
+<h2 id="the-compression-count">The Compression Count</h2>
+<p><strong>The numbers.</strong> For $n_1=n_2=64$ the ratio $n_1n_2/[k(n_1+n_2+1)]=4096/[129k]$: $k=4\to 7.94$, $k=8\to 3.97$, $k=16\to 1.99$. For the colour-video case the same count holds with the third mode collapsed.</p>
+<p><strong>The reading.</strong> The ratio is the t-SVD's storage count against the dense tensor's: the dense array has $n_1n_2n_3$ entries and the rank-$k$ factorisation $k(n_1+n_2+1)$ per frequency, hence the ratio. <strong>The gain is the low tubal rank of the spectral bands: the band-to-band correlation is what makes the rank small, and the algebra only carries the three-band packing.</strong></p>
+<h2 id="the-arithmetic">The Arithmetic</h2>
+<p>Per frequency slice: the t-SVD's SVD costs $O(n^3)$ in the complex channel (two channels); the reduced-biquaternion product per pixel costs $6$ real multiplications against $3$ per complex channel — the packing's arithmetic neutrality. The transform along the third mode: one reduced Fourier transform per pixel, two complex FFTs.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the reduced algebra increases the compression: the rank is the pair of the two channels' ranks; it does not claim the band correlation is created by the packing; it does not claim the truncation is optimal for the spectral fidelity (it is optimal for the Frobenius norm per channel); the ratio numbers are the count's.</p>
+<h2 id="summary">Summary</h2>
+<p>Grouping bands in triples makes the hyperspectral cube a reduced-biquaternion tensor whose t-product splits into two complex t-products ($\mathcal X_\pm$), the tubal rank is a pair, and the truncation must keep both; the compression ratio $n_1n_2/[k(n_1+n_2+1)]$ is $7.94$, $3.97$, $1.99$ for $n_1=n_2=64$ and $k=4,8,16$; the guard is the zero divisor at a frequency with $\mathcal X_+(f)=0$; one reduced product is $6$ real multiplications.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal X\in\mathbb B_{\mathrm{red}}^{n_1\times n_2\times n_3}$</td>
+<td>The packed cube</td>
+</tr>
+<tr>
+<td>$\ast$</td>
+<td>The t-product</td>
+</tr>
+<tr>
+<td>$\mathcal X_\pm$</td>
+<td>The idempotent (complex) channels</td>
+</tr>
+<tr>
+<td>$k$</td>
+<td>The tubal-rank truncation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>K. Zhang, M. K. Ng and the t-SVD literature (<em>IEEE Transactions on Signal Processing</em>, the t-product and the tensor SVD).</li>
+<li>The reduced-biquaternion colour-video article, <em>Color Video Compression and Deblurring with Reduced Biquaternion Tensors</em> (this corpus).</li>
+<li><em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em> (this corpus).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

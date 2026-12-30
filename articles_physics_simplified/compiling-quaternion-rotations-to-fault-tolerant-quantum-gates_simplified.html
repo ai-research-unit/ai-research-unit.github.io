@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compiling Quaternion Rotations to Fault-Tolerant Quantum Gates (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A quaternion rotation compiles to with the Euler angles,,; the -count is per axis ( for ) and per quaternion rotation, for; the reduced gate&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="compiling-quaternion-rotations-to-fault-tolerant-quantum-gates-simplified"><strong>Compiling Quaternion Rotations to Fault-Tolerant Quantum Gates (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/compiling-quaternion-rotations-to-fault-tolerant-quantum-gates.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A quaternion rotation compiles to $U(q)=q_0I-i\vec q\cdot\vec\sigma$ with the Euler angles $\cos\frac\beta2=\sqrt{q_0^2+q_3^2}$, $\alpha+\gamma=2\operatorname{atan2}(q_3,q_0)$, $\alpha-\gamma=2\operatorname{atan2}(q_2,q_1)$; the $T$-count is $3\log_2(1/\varepsilon)$ per axis ($30,60,90$ for $\varepsilon=10^{-3},10^{-6},10^{-9}$) and $90$ per quaternion rotation, $90{,}000$ for $K=1000$; the reduced gate's guard is $q_\pm\neq0$.</p>
+<p><strong>Symbols:</strong> $q$ the unit quaternion; $U(q)\in SU(2)$ the gate; $\alpha,\beta,\gamma$ the Euler angles; $\varepsilon$ the synthesis error.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-euler-angles">1. The Euler angles</h3>
+<p>$\cos\frac\beta2=\sqrt{q_0^2+q_3^2}$, $\alpha\pm\gamma=2\operatorname{atan2}(q_3,q_0)$, $2\operatorname{atan2}(q_2,q_1)$: e.g. $q=\cos45^\circ+\sin45^\circ k$ gives $\beta=0$, $\alpha=\gamma=45^\circ$; $q=\cos30^\circ+0.5\sin30^\circ(i+j)$ gives $\beta=41.41^\circ$, $\alpha=61.10^\circ$, $\gamma=-28.90^\circ$.</p>
+<h3 id="2-the-t-count">2. The T-count</h3>
+<p>$3\log_2(1/\varepsilon)$ per axis rotation: $\varepsilon=10^{-3}\to29.9\approx30$, $10^{-6}\to59.8$, $10^{-9}\to89.7$; per quaternion rotation (3 axes): $90$, $179$, $269$; $K=1000$ at $\varepsilon=10^{-3}$: $90{,}000$.</p>
+<h3 id="3-the-arithmetic">3. The arithmetic</h3>
+<p>Angles: $2$ arctangents, $2$ square roots, $4$ multiplications; merging adjacent rotations by a quaternion product ($16$, or $12$ bilinear) reduces $90{,}000\to30{,}000$ $T$ gates.</p>
+<h3 id="4-the-guard">4. The guard</h3>
+<p>$\mathbb H$: unit $q$, no guard. Reduced: unitary iff $|q_+|=|q_-|=1$; the zero divisors $q_\pm=0$ are singular, not gates.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim fewer $T$ gates than the Euler decomposition, nor the $3\log_2(1/\varepsilon)$ counts without synthesis, nor a unitary gate on the zero divisors.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$U(q)=q_0I-i\vec q\cdot\vec\sigma$ decomposes as $R_z(\alpha)R_y(\beta)R_z(\gamma)$ with $\cos\frac\beta2=\sqrt{q_0^2+q_3^2}$.</li>
+<li>For $q=\cos30^\circ+0.5\sin30^\circ(i+j)$: $\beta=41.41^\circ$, $\alpha=61.10^\circ$, $\gamma=-28.90^\circ$.</li>
+<li>The $T$-count is $3\log_2(1/\varepsilon)$ per axis: $30$, $60$, $90$ at $\varepsilon=10^{-3},10^{-6},10^{-9}$; $90$ per quaternion rotation.</li>
+<li>$K=1000$ rotations at $\varepsilon=10^{-3}$ cost $90{,}000$ $T$ gates, $30{,}000$ after merging.</li>
+<li>The reduced gate is unitary iff $|q_+|=|q_-|=1$ (guard $q_\pm\neq0$).</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A quaternion rotation is the $SU(2)$ gate $U(q)$ with Euler angles $\cos\frac\beta2=\sqrt{q_0^2+q_3^2}$, $\alpha\pm\gamma=2\operatorname{atan2}(\dots)$, $T$-count $3\log_2(1/\varepsilon)$ per axis ($30$ at $\varepsilon=10^{-3}$), and its reduced version is guarded by $q_\pm\neq0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the Euler formulas and of the synthesis count; the notation table; the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbols; the Euler angles with examples; the $T$-count; the merge; the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar Polarimetry and Polarimetric SAR with Biquaternion and Reduced-Biquaternion Tensors (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A fully polarimetric image is a field of Pauli vectors; its coherency matrix is the physical second-order object from which the Cloude–Pottier…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radar-polarimetry-and-polarimetric-sar-with-biquaternion-and-reduced-biquaternion-tensors-simplified"><strong>Radar Polarimetry and Polarimetric SAR with Biquaternion and Reduced-Biquaternion Tensors (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/radar-polarimetry-and-polarimetric-sar-with-biquaternion-and-reduced-biquaternion-tensors.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A fully polarimetric image is a field of Pauli vectors $k\in\mathbb{C}^3$; its coherency matrix $T_3=\frac1L\sum_r k^{(r)}k^{(r)\dagger}$ is the physical second-order object from which the Cloude–Pottier entropy $\mathcal H$ and mean angle $\bar\alpha$ are read; the three Pauli channels carried as one reduced biquaternion per pixel give a tensor whose t-product is a spatial filter, not the coherency average; the zero-divisor set of the encoding is the two lines $k_2=0$, $k_1=\pm k_3$.</p>
+<p><strong>Symbols:</strong> $S$ the $2\times2$ complex scattering matrix, $S_{HH},S_{HV},S_{VH},S_{VV}$ its linear-basis elements; $k=\frac1{\sqrt2}(S_{HH}+S_{VV},\,S_{HH}-S_{VV},\,S_{HV}+S_{VH})$ the Pauli vector; $T_3$ the coherency matrix; $\eta_i$, $p_i=\eta_i/\sum\eta$; $\mathcal H=-\sum p_i\log_3 p_i$; $\alpha_i=\arccos\lvert u_{i1}\rvert$; $A\in\mathbb{B}_{\mathrm{red}}$ the pixel with idempotent coordinates $A_{(1)},A_{(2)}$ and reduced norm $\langle A\rangle_{\mathrm{ts}}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-pauli-channels">1. The Pauli channels</h3>
+<p>Three channels per pixel: odd-bounce (surface), even-bounce (double bounce), volume (cross-polar). Worked target $S=\begin{pmatrix}1&amp;0.2i\\0.2i&amp;0.5\end{pmatrix}$: $k=(1.0607,\,0.3536,\,0.2828i)$, $\lVert k\rVert^2=1.33$, i.e. $84.6\%$ surface, $12.5\%$ double bounce, $8.0\%$ volume.</p>
+<h3 id="2-the-coherency-matrix-and-its-numbers">2. The coherency matrix and its numbers</h3>
+<p>$T_3=\frac1L\sum_r k^{(r)}k^{(r)\dagger}$ (Hermitian, positive semidefinite); eigenvalues $\eta_1\ge\eta_2\ge\eta_3$, probabilities $p_i$, entropy $\mathcal H\in[0,1]$ ($0$: single mechanism, $1$: complete depolarisation), mean angle $\bar\alpha$ ($0^\circ$ surface, $90^\circ$ double bounce). For the $L=12$ ensemble with $S_{HH}=1$, $S_{VV}=0.5$, $S_{HV}=0.2i$ and Gaussian noise $0.15$: eigenvalues $1.3435,0.1167,0.0251$, $p=(0.9046,0.0786,0.0169)$, $\mathcal H=0.3272$, $\alpha=(20.57^\circ,77.71^\circ,73.77^\circ)$, $\bar\alpha=26.0^\circ$.</p>
+<h3 id="3-the-reduced-biquaternion-encoding">3. The reduced-biquaternion encoding</h3>
+<p>$A=k_1i+k_2(i\vec u_{\mathrm r})+k_3(-\vec u_{\mathrm r})\in\mathbb{B}_{\mathrm{red}}$; idempotent coordinates $A_{(1)}=k_2+i(k_1+k_3)$, $A_{(2)}=-k_2+i(k_1-k_3)$; recovery $k_1=\frac{A_{(1)}+A_{(2)}}{2i}$, $k_2=\operatorname{Re}\frac{A_{(1)}-A_{(2)}}{2}$, $k_3=\operatorname{Im}\frac{A_{(1)}-A_{(2)}}{2}$; reduced norm $\langle A\rangle_{\mathrm{ts}}=(ik_1)^2+(ik_2-k_3)^2=-(k_1^2+k_2^2-k_3^2)-2ik_2k_3$; zero divisors: $k_2=0$ with $k_1=\pm k_3$ (two real lines).</p>
+<h3 id="4-the-two-averages-are-not-the-same">4. The two averages are not the same</h3>
+<ul>
+<li>$T_3=\frac1L\sum_r k^{(r)}k^{(r)\dagger}$: incoherent average of Hermitian outer products in $\mathbb{C}^3$; the physical second-order statistic; the $(\mathcal H,\bar\alpha)$ object.</li>
+<li>$A_1*A_2$ (the t-product): a bilinear convolution in $\mathbb{B}_{\mathrm{red}}$, componentwise in the idempotent coordinates; a spatial filter, compression or detector.</li>
+</ul>
+<p><strong>A tensor t-SVD of $A$ is not a substitute for $T_3$.</strong></p>
+<h3 id="5-the-arithmetic">5. The arithmetic</h3>
+<p>One $\mathbb{B}_{\mathrm{red}}$ product: $6$ real multiplications (idempotent, Gauss), $10$ additions; in four real coordinates $16$ multiplications. One Hermitian form $kk^\dagger$: $9$ complex products $=27$ real multiplications (Gauss), $6$ complex additions. The tensor algebra is cheaper and answers a different question.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the tensor product is the coherency average, nor that $\mathcal H$ and $\bar\alpha$ are defined on $A$: they are defined on $T_3$ alone. It does not claim the reduced norm is the scattered power: the power is $k_1^2+k_2^2+k_3^2$, while the reduced norm is $-(k_1^2+k_2^2-k_3^2)-2ik_2k_3$. It does not claim a zero divisor of the carrier is a zero divisor of the scattering: the physical data are three real channels. It does not use $\mathbb{B}$ here: the Pauli space is $\mathbb{C}^3$, not eight-real-dimensional.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Pauli vector $k=\frac1{\sqrt2}(S_{HH}+S_{VV},S_{HH}-S_{VV},S_{HV}+S_{VH})$ carries the three scattering mechanisms; for the worked target it is $(1.0607,0.3536,0.2828i)$ with $\lVert k\rVert^2=1.33$.</li>
+<li>The coherency matrix averages Hermitian outer products; for the $12$-look ensemble its eigenvalues give $\mathcal H=0.3272$ and $\bar\alpha=26.0^\circ$.</li>
+<li>Carried as a reduced biquaternion, the three channels give the idempotent coordinates $A_{(1)}=k_2+i(k_1+k_3)$, $A_{(2)}=-k_2+i(k_1-k_3)$ and the reduced norm $-(k_1^2+k_2^2-k_3^2)-2ik_2k_3$.</li>
+<li>The encoding's zero divisors are the two lines $k_2=0$, $k_1=\pm k_3$.</li>
+<li>The t-product is a bilinear spatial filter, the coherency matrix is the physical second-order statistic, and the two must not be conflated.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Pauli vector and the coherency matrix give the polarimetric physics ($\mathcal H=0.3272$, $\bar\alpha=26.0^\circ$ in the worked ensemble), the reduced biquaternion carries the three channels as a tensor whose t-product is a filter and whose zero divisors are $k_2=0$, $k_1=\pm k_3$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the worked Pauli vector, of the zero-divisor lines and of the normalisation; the notation table; the further reading; the discussion of the non-reciprocal fourth channel.</li>
+</ul>
+<p>Kept: the claim; the symbols; the numbers; the distinction of the two averages; the arithmetic; the non-claims.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

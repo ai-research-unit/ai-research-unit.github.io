@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Reduced-Biquaternion Cryptography (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Over a finite field the quaternion algebra is split, for odd, with unit group, norm test for invertibility and the isotropic cone as zero divisors…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-reduced-biquaternion-cryptography-simplified"><strong>Quaternion and Reduced-Biquaternion Cryptography (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-and-reduced-biquaternion-cryptography.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Over a finite field the quaternion algebra is split, $\mathbb{H}_q\cong M_2(\mathbb{F}_q)$ for odd $q$, with unit group $GL_2(\mathbb{F}_q)$, norm test $N(x)\neq0$ for invertibility and the isotropic cone as zero divisors; the reduced biquaternion algebra is commutative and semisimple, $\mathbb{F}_q^4$ for $q\equiv1\pmod4$ and $\mathbb{F}_{q^2}\times\mathbb{F}_{q^2}$ for $q\equiv3\pmod4$, with an abelian unit group. Key exchange in the quaternion algebra therefore takes place in $GL_2(\mathbb{F}_q)$, where the conjugacy search is a linear system, and key exchange in the reduced biquaternion algebra is the discrete logarithm in $\mathbb{F}_q$ or $\mathbb{F}_{q^2}$; neither algebra supplies a new hard problem.</p>
+<p><strong>Symbols:</strong> $\mathbb{H}_q$ the quaternion algebra over $\mathbb{F}_q$, basis $1,i,j,k$; $N(x)=x_0^2+x_1^2+x_2^2+x_3^2$ the norm; $x^*=x_0-x_1i-x_2j-x_3k$ the conjugate; $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$ the reduced biquaternion algebra with basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$; $Q_\pm=Q_t\mp iQ_r$ the idempotent coordinates; $GL_2(\mathbb{F}_q)$ the unit group of $\mathbb{H}_q$; $\mathbb{F}_{q^2}$ the quadratic field of $t^2+1$ when it is irreducible.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-finite-field-quaternion-is-a-matrix-algebra">1. The finite-field quaternion is a matrix algebra</h3>
+<p>$\mathbb{H}_q$ is central simple of dimension four; by Wedderburn–Artin and Wedderburn's little theorem it is $M_2(\mathbb{F}_q)$: if $q\equiv1\pmod4$ then $t^2=-1$ has a root $r$ and $(i-r)(i+r)=0$; if $q\equiv3\pmod4$ the norm form is isotropic. The unit group is $GL_2(\mathbb{F}_q)$ of order $(q^2-1)(q^2-q)=q(q-1)^2(q+1)$, the invertibility test is $N(x)\neq0$ with $x^{-1}=x^*/N(x)$, and the nonzero zero divisors are the cone $N(x)=0$ of $(q+1)(q^2-1)$ elements.</p>
+<h3 id="2-the-finite-field-reduced-biquaternion-is-a-product-of-fields">2. The finite-field reduced biquaternion is a product of fields</h3>
+<p>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)=\mathbb{F}_q[t]/(t^2+1)\otimes\mathbb{F}_q[s]/(s^2+1)$ is $\mathbb{F}_q^4$ when $q\equiv1\pmod4$ and $\mathbb{F}_{q^2}\times\mathbb{F}_{q^2}$ when $q\equiv3\pmod4$; the unit group is $(\mathbb{F}_q^{\ast})^4$ of order $(q-1)^4$ or $(\mathbb{F}_{q^2}^{\ast})^2$ of order $(q^2-1)^2$, abelian in both cases. The four (or two) idempotent coordinates are the invertibility test; the zero divisors are the elements with a zero coordinate.</p>
+<h3 id="3-the-protocols-and-their-collapse">3. The protocols and their collapse</h3>
+<p>Key exchange in $\mathbb{H}_q$ is key exchange in $GL_2(\mathbb{F}_q)$: the conjugacy search reduces to the linear system $Xa=a'X$, the conjugacy class of a nonscalar $2\times2$ matrix is fixed by its trace and determinant, and the abelian discrete logarithm is broken by Shor. Key exchange in $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$ runs in an abelian group and reduces to the discrete logarithm in the cyclic factors. No hardness proof is carried by either algebra.</p>
+<h3 id="4-the-arithmetic-ledger">4. The arithmetic ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra</th>
+<th>representation</th>
+<th>product</th>
+<th>inverse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{H}_q$</td>
+<td>four coordinates, naive</td>
+<td>$16$ mults, $12$ adds</td>
+<td>norm $4$ mults, $3$ adds; one division</td>
+</tr>
+<tr>
+<td>$\mathbb{H}_q$</td>
+<td>$M_2(\mathbb{F}_q)$</td>
+<td>$8$ mults, $4$ adds</td>
+<td>determinant $2$ mults; one division</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$, $q\equiv1\pmod4$</td>
+<td>$\mathbb{F}_q^4$</td>
+<td>$4$ mults</td>
+<td>$4$ inversions</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$, $q\equiv3\pmod4$</td>
+<td>$\mathbb{F}_{q^2}^2$</td>
+<td>$6$ mults with Gauss's rule ($8$ naive)</td>
+<td>$2$ inversions</td>
+</tr>
+</tbody>
+</table></div>
+<p>The finite-field quaternion is not cheaper than a $2\times2$ matrix, because it is one; the reduced biquaternion product is the cheapest.</p>
+<h3 id="5-the-worked-toy-example-over-math72">5. The worked toy example over $\mathbb{F}_5$</h3>
+<p>In $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_5)\cong\mathbb{F}_5^4$ the roots of $t^2=-1$ are $2$ and $3$; $\breve Q=1+2i+3\vec u_{\mathrm r}+4i\vec u_{\mathrm r}$ has the idempotent coordinates $(3,2)$ at $i=2$ and $(2,2)$ at $i=3$, all nonzero, and the inverse $\breve Q^{-1}=4+3i+2\vec u_{\mathrm r}+i\vec u_{\mathrm r}$ with $\breve Q\breve Q^{-1}=1$; $\breve Z=1+2i$ has the coordinates $(0,0)$ at $i=2$ and is a zero divisor. In $\mathbb{H}_5$ the element $Q=1+2i+3j+4k$ has norm $30\equiv0$ and the $24$ nonzero $X$ with $QX=0$ include $X=j+3k$; the isotropic vectors including the zero number $145=q^3+q^2-q=125+25-5$, the units $480=(5^2-1)(5^2-5)=\lvert GL_2(\mathbb{F}_5)\rvert$; under $i\mapsto\mathrm{diag}(2,3)$, $j\mapsto\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}$, $k\mapsto\begin{pmatrix}0&amp;2\\2&amp;0\end{pmatrix}$, $Q$ is $\begin{pmatrix}0&amp;1\\0&amp;2\end{pmatrix}$ of determinant zero and $1+i$ is $\begin{pmatrix}3&amp;0\\0&amp;4\end{pmatrix}$ of determinant $2$. For $q=7$: $q\equiv3\pmod4$ and $\lvert\mathbb{B}_{\mathrm{red}}(\mathbb{F}_7)^{\ast}\rvert=48^2=2304$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a hardness result: none is proved; the conjugacy search in $GL_2(\mathbb{F}_q)$ is linear algebra and the abelian discrete logarithm is quantum-broken. It does not claim the finite-field quaternion is a division algebra: it is $M_2(\mathbb{F}_q)$ with an isotropic cone of zero divisors. It does not claim the reduced biquaternion algebra can carry a non-commutative scheme: its unit group is abelian. It does not claim the classical real quaternion cryptography is the same case: over $\mathbb{R}$ the quaternion algebra is a division algebra. It does not claim either algebra is the biquaternion or the dual quaternion algebra.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Over a finite field $\mathbb{H}_q\cong M_2(\mathbb{F}_q)$: the norm $N(x)=\sum_ix_i^2$ decides invertibility, $x^{-1}=x^*/N(x)$, the unit group is $GL_2(\mathbb{F}_q)$ of order $(q^2-1)(q^2-q)$, and the zero divisors are the cone $N(x)=0$ of $(q+1)(q^2-1)$ elements.</li>
+<li>The reduced biquaternion algebra is $\mathbb{F}_q^4$ for $q\equiv1\pmod4$ and $\mathbb{F}_{q^2}\times\mathbb{F}_{q^2}$ for $q\equiv3\pmod4$, with an abelian unit group of order $(q-1)^4$ or $(q^2-1)^2$ and the zero divisors on the vanishing idempotent coordinates.</li>
+<li>Key exchange in $\mathbb{H}_q$ is key exchange in $GL_2(\mathbb{F}_q)$: the conjugacy search is the linear system $Xa=a'X$ and the conjugacy class is fixed by trace and determinant.</li>
+<li>Key exchange in $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$ is an abelian discrete logarithm in $\mathbb{F}_q$ or $\mathbb{F}_{q^2}$, and no hardness is proved for either algebra.</li>
+<li>Over $\mathbb{F}_5$: $\lvert\mathbb{H}_5^{\ast}\rvert=480$, the isotropic count is $145$, $\breve Q=1+2i+3\vec u_{\mathrm r}+4i\vec u_{\mathrm r}$ has coordinates $(3,2,2,2)$ and inverse $4+3i+2\vec u_{\mathrm r}+i\vec u_{\mathrm r}$, the unit group of the reduced algebra has order $256$, and over $\mathbb{F}_7$ its unit group has order $2304$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Over a finite field the quaternion algebra is $M_2(\mathbb{F}_q)$ and the reduced biquaternion algebra is a product of fields, so the first offers only the matrix-group conjugacy search and the second only an abelian discrete logarithm: no new hard problem and an explicit invertibility test in both.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the split theorem, the unit-group counts, the two-case structure theorem, the collapse, the conjugacy statement and the linear-system statement; the notation table and the further reading; the discussion of the braid-group protocol and the classical real quaternion case.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the two structure theorems and counts; the invertibility tests and the zero-divisor descriptions; the arithmetic ledger; every worked number: the roots $2,3$ mod $5$, the coordinates $(3,2)$ and $(2,2)$, the inverse $(4,3,2,1)$ coefficients, the zero divisor $1+2i$, the norm $30$, $24$ zero-divisor partners, $j+3k$, $145$, $480$, the matrices and their determinants $0$ and $2$, $256$, $2304$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

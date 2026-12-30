@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Reduced-Biquaternion Models in Rigid-Body Control (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. With the error quaternion, the PD law is Lyapunov for with; the worked maneuver settles to in – with peak torque; the reduced biquaternion algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-reduced-biquaternion-models-in-rigid-body-control-simplified"><strong>Quaternion and Reduced-Biquaternion Models in Rigid-Body Control (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-and-reduced-biquaternion-models-in-rigid-body-control.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> With the error quaternion $\tilde q_e=\tilde q^* \tilde q_d=(e_0,e_v)$, the PD law $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ is Lyapunov for $V=\frac12\omega^{\mathsf T}J\omega+2k_p(1-e_0)$ with $\dot V=-k_d\lVert\omega\rVert^2$; the worked maneuver settles to $&lt;0.1^\circ$ in $2.36$–$4.73\,\mathrm{s}$ with peak torque $k_p/2$; the reduced biquaternion algebra is commutative and cannot carry the attitude.</p>
+<p><strong>Symbols:</strong> $\tilde q,\tilde q_d$ attitude and desired attitude (body to inertial); $\tilde q_e=(e_0,e_v)=\tilde q^* \tilde q_d$ the error quaternion and its scalar and vector parts; $J=\operatorname{diag}(J_1,J_2,J_3)$ the body inertia; $\omega,\vec\digamma_{\mathrm{trq}}$ body rate and torque; $k_p,k_d$ the gains; $V$ the Lyapunov function.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-model">1. The model</h3>
+<p>$J\dot\omega=\vec\digamma_{\mathrm{trq}}-\omega\times J\omega$ and $\dot \tilde q=\frac12\tilde q\vec\omega$. With $\tilde q_e=\tilde q^* \tilde q_d$: $\dot \tilde q_e=-\frac12\vec\omega \tilde q_e$, so $\dot e_0=+\frac12\omega\cdot e_v$.</p>
+<h3 id="2-the-law-and-the-lyapunov-proof">2. The law and the Lyapunov proof</h3>
+<p>$V=\frac12\omega^{\mathsf T}J\omega+2k_p(1-e_0)$; $\dot V=\omega^{\mathsf T}\vec\digamma_{\mathrm{trq}}-k_p\omega\cdot e_v$; with $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ this is $\dot V=-k_d\lVert\omega\rVert^2\le0$, and the limit set is $\omega=0$, $e_v=0$ ($\tilde q=\pm \tilde q_d$, the same rotation). The reader must keep the convention $\tilde q_e=\tilde q^* \tilde q_d$: the sign of the law is tied to it.</p>
+<h3 id="3-the-worked-maneuver">3. The worked maneuver</h3>
+<p>$J=\operatorname{diag}(1,2,3)$, $\tilde q_d=(\cos30^\circ,0,0,\sin30^\circ)=(0.866025,0,0,0.5)$, $\tilde q_0=(1,0,0,0)$, $\omega_0=0$, Euler on $\omega$ at $0.001\,\mathrm{s}$, exact exponential boost on $\tilde q$, $20\,\mathrm{s}$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$k_p$</th>
+<th>$k_d$</th>
+<th>peak torque</th>
+<th>settling $&lt;0.1^\circ$</th>
+<th>error at $20\,\mathrm{s}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2.0$</td>
+<td>$2.0$</td>
+<td>$1.000$</td>
+<td>$4.726\,\mathrm{s}$</td>
+<td>$0.0741^\circ$</td>
+</tr>
+<tr>
+<td>$4.0$</td>
+<td>$2.5$</td>
+<td>$2.000$</td>
+<td>$3.056\,\mathrm{s}$</td>
+<td>$0.0105^\circ$</td>
+</tr>
+<tr>
+<td>$6.0$</td>
+<td>$3.0$</td>
+<td>$3.000$</td>
+<td>$2.463\,\mathrm{s}$</td>
+<td>$0.0016^\circ$</td>
+</tr>
+<tr>
+<td>$8.0$</td>
+<td>$4.0$</td>
+<td>$4.000$</td>
+<td>$2.362\,\mathrm{s}$</td>
+<td>$9.4\times10^{-5}{}^\circ$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Peak torque $=k_p\sin30^\circ=k_p/2$; closed-loop frequency $\sqrt{k_p/J_3}$, damping ratio $k_d/(2\sqrt{k_pJ_3})$.</p>
+<h3 id="4-the-reduced-algebra-and-the-guards">4. The reduced algebra and the guards</h3>
+<p>$\mathbb{B}_{\mathrm{red}}$ is commutative, its invertibles are abelian, it contains no $SU(2)$ or $SO(3)$: it cannot carry the attitude or the law. It carries the three-axis vector only, in the encoding $i$, $i\vec u_{\mathrm r}$, $-\vec u_{\mathrm r}$, with zero divisors $A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$. A unit quaternion is never a zero divisor in $\mathbb{H}$: no guard in the attitude update.</p>
+<h3 id="5-the-arithmetic">5. The arithmetic</h3>
+<p>Per step: one quaternion product for the error ($16$ real multiplications in four coordinates), the law (three products and three subtractions), the Euler cross product ($9$ multiplications) and the boost plus normalisation. A reduced three-channel product costs $6$ real multiplications (idempotent, Gauss).</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the quaternion makes the inertia isotropic: the Euler cross term remains. It does not claim the torque limit is removed: the peak is $k_p e_v(0)=k_p/2$. It does not claim the reduced algebra is a rotation group. It does not claim a new law: the quaternion PD law on $SO(3)$ is Wen and Kreutz-Delgado's.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The dynamics is $J\dot\omega=\vec\digamma_{\mathrm{trq}}-\omega\times J\omega$ with $\dot \tilde q=\frac12\tilde q\vec\omega$ and the error $\tilde q_e=\tilde q^* \tilde q_d$.</li>
+<li>With $V=\frac12\omega^{\mathsf T}J\omega+2k_p(1-e_0)$, the law $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ gives $\dot V=-k_d\lVert\omega\rVert^2\le0$ and convergence to $\tilde q=\pm \tilde q_d$.</li>
+<li>For $J=\operatorname{diag}(1,2,3)$ and $60^\circ$ about $z$, peak torques are $1,2,3,4$ and settling times $4.726,3.056,2.463,2.362\,\mathrm{s}$, with errors at $20\,\mathrm{s}$ from $0.0741^\circ$ down to $9.4\times10^{-5}{}^\circ$.</li>
+<li>The reduced algebra is commutative and cannot carry the attitude; its three-channel encoding has zero divisors $A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$.</li>
+<li>One step is one quaternion product for the error plus the body dynamics.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The quaternion PD law $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ with $V=\frac12\omega^{\mathsf T}J\omega+2k_p(1-e_0)$ is Lyapunov, settles $60^\circ$ in $2.36$–$4.73\,\mathrm{s}$ with peak torque $k_p/2$, and the reduced algebra is too commutative to carry the attitude.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the error kinematics and of the Lyapunov derivative; the notation table; the further reading; the comparison with the imaging, graphics and machining articles.</li>
+</ul>
+<p>Kept: the claim; the symbols; the model; the table of gains with every number; the guard; the arithmetic.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

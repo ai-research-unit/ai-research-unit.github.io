@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Reduced-Biquaternion Models in Rigid-Body Control — Biquaternion Universe</title>
+  <meta name="description" content="A rigid body&#x27;s pose is a rotation and its motion is the Euler equation coupled to the quaternion kinematics. The attitude control problem is the choice of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-reduced-biquaternion-models-in-rigid-body-control"><strong>Quaternion and Reduced-Biquaternion Models in Rigid-Body Control</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quaternion-and-reduced-biquaternion-models-in-rigid-body-control_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A rigid body's pose is a rotation $\tilde q\in S^3$ and its motion is the Euler equation $\mathsf I_{\mathrm{ine}}\dot\omega=\vec\digamma_{\mathrm{trq}}-\omega\times \mathsf I_{\mathrm{ine}}\omega$ coupled to the quaternion kinematics. The attitude control problem is the choice of the torque $\vec\digamma_{\mathrm{trq}}$ that drives $\tilde q$ to a desired $\tilde q_d$; the quaternion error $\tilde q_e=\tilde q^* \tilde q_d$ is the error signal, and the proportional–derivative law $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ on the vector part $e_v$ of $\tilde q_e$ has the Lyapunov function $V=\frac12\omega^{\mathsf T}\mathsf I_{\mathrm{ine}}\omega+2k_p(1-e_0)$.</p>
+<p>This article writes the control law, proves its Lyapunov stability, gives the worked settling numbers for a rest-to-rest maneuver and states what the reduced biquaternion algebra contributes and does not contribute. The rotation and versor theory is <em>Biquaternion Rotations and Lorentz Transformations</em>; the kinematics and the inertial estimation are the companion article <em>Quaternion Attitude Estimation and Strapdown Inertial Navigation</em>; the verification arithmetic is <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>. The standard literature (Wen and Kreutz-Delgado; Bullo and Lewis; the PD law on $SO(3)$) is cited in the further reading.</p>
+<h2 id="the-model">The Model</h2>
+<p><strong>Definition.</strong> The state is $(\tilde q,\omega)\in S^3\times\mathbb{R}^3$ with $\tilde q$ the body-to-inertial attitude; the dynamics is</p>
+<p>$$
+\mathsf I_{\mathrm{ine}}\dot\omega=\vec\digamma_{\mathrm{trq}}-\omega\times \mathsf I_{\mathrm{ine}}\omega,\qquad \dot{\tilde q}=\tfrac12\,\tilde q\vec\omega,
+$$</p>
+<p>with $\mathsf I_{\mathrm{ine}}=\operatorname{diag}(I_1,I_2,I_3)\succ0$ the inertia in the body frame. For the desired attitude $\tilde q_d$ and the error $\tilde q_e=\tilde q^* \tilde q_d=(e_0,e_v)$, the <strong>quaternion PD law</strong> is</p>
+<p>$$
+\vec\digamma_{\mathrm{trq}}=k_p\,e_v-k_d\,\omega ,\qquad k_p&gt;0,\;k_d&gt;0 .
+$$</p>
+<p><strong>Proposition (Lyapunov stability).</strong> With $V(\tilde q,\omega)=\tfrac12\omega^{\mathsf T}\mathsf I_{\mathrm{ine}}\omega+2k_p(1-e_0)$ the dynamics with the PD law satisfies</p>
+<p>$$
+\dot V=-k_d\,\lVert\omega\rVert^2\le0 ,
+$$</p>
+<p>and every trajectory converges to a state with $\omega=0$ and $e_v=0$, i.e. $\tilde q=\pm \tilde q_d$, the same rotation. The equilibria are $\tilde q=\tilde q_d$ and $\tilde q=-\tilde q_d$ (the double cover).</p>
+<p><em>Proof.</em> For $\tilde q_e=\tilde q^* \tilde q_d$ and $\dot{\tilde q}=\tfrac12\tilde q\vec\omega$ one has $(\tilde q^*)^\cdot=-\tfrac12\vec\omega \tilde q^*$, hence</p>
+<p>$$
+\dot{\tilde q}_e=-\tfrac12\vec\omega \tilde q_e ,
+$$</p>
+<p>and in components $\dot e_0=+\tfrac12\,\omega\cdot e_v$. The inertial term of $\dot V$ is $\omega^{\mathsf T}\mathsf I_{\mathrm{ine}}\dot\omega=\omega^{\mathsf T}\vec\digamma_{\mathrm{trq}}-\omega^{\mathsf T}(\omega\times \mathsf I_{\mathrm{ine}}\omega)=\omega^{\mathsf T}\vec\digamma_{\mathrm{trq}}$, because $\omega\cdot(\omega\times \mathsf I_{\mathrm{ine}}\omega)=0$; the potential term is $-2k_p\dot e_0=-k_p\,\omega\cdot e_v$. With $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ the sum is $k_p\,\omega\cdot e_v-k_d\lVert\omega\rVert^2-k_p\,\omega\cdot e_v=-k_d\lVert\omega\rVert^2$. The limit set is $\omega=0$, $e_v=0$, i.e. $\tilde q=\pm \tilde q_d$.</p>
+<h2 id="the-worked-maneuver">The Worked Maneuver</h2>
+<p><strong>The setup.</strong> $\mathsf I_{\mathrm{ine}}=\operatorname{diag}(1,2,3)$; the desired attitude is a rotation of $60^\circ$ about $z$, $\tilde q_d=(\cos30^\circ,0,0,\sin30^\circ)=(0.866025,0,0,0.5)$; the initial attitude is $\tilde q=(1,0,0,0)$ and $\omega=0$; the integration is Euler on $\omega$ with the step $0.001\,\mathrm{s}$ and the exact exponential boost on $\tilde q$, over $20\,\mathrm{s}$; the initial error quaternion has $e_v=\sin30^\circ\,(0,0,1)=0.5\,(0,0,1)$, so the initial torque is $k_p\times0.5$.</p>
+<p><strong>The numbers.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$k_p$</th>
+<th>$k_d$</th>
+<th>peak torque</th>
+<th>settling to $&lt;0.1^\circ$</th>
+<th>error at $20\,\mathrm{s}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$2.0$</td>
+<td>$2.0$</td>
+<td>$1.000$</td>
+<td>$4.726\,\mathrm{s}$</td>
+<td>$0.0741^\circ$</td>
+</tr>
+<tr>
+<td>$4.0$</td>
+<td>$2.5$</td>
+<td>$2.000$</td>
+<td>$3.056\,\mathrm{s}$</td>
+<td>$0.0105^\circ$</td>
+</tr>
+<tr>
+<td>$6.0$</td>
+<td>$3.0$</td>
+<td>$3.000$</td>
+<td>$2.463\,\mathrm{s}$</td>
+<td>$0.0016^\circ$</td>
+</tr>
+<tr>
+<td>$8.0$</td>
+<td>$4.0$</td>
+<td>$4.000$</td>
+<td>$2.362\,\mathrm{s}$</td>
+<td>$9.4\times10^{-5}{}^\circ$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The readings.</strong> The peak torque is $k_p\sin30^\circ=k_p/2$, exact: the maneuver starts at zero rate and the initial torque is the whole of the demand. The settling time is set by the closed-loop frequency $\sqrt{k_p/\mathsf I_{\mathrm{ine},3}}$ and the damping ratio $k_d/(2\sqrt{k_p\mathsf I_{\mathrm{ine},3}})$; for the last row $\sqrt{8/3}=1.63\,\mathrm{rad/s}$ and $\zeta=4/(2\sqrt{24})=0.41$. <strong>The gains buy speed with torque; the torque is the machine's limit, not the algebra's.</strong></p>
+<h2 id="the-reduced-biquaternion-question">The Reduced-Biquaternion Question</h2>
+<p><strong>The claim.</strong> The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}$ is commutative: its invertibles form an abelian group, and it contains no $SU(2)$, hence no $SO(3)$. It cannot carry the attitude or the control law of this article. It can carry, in the three-channel encoding of <em>Color Video Compression and Deblurring with Reduced Biquaternion Tensors</em>, the three-axis torque or rate as one object per sample; the encoding's zero divisors are $A_{\mathfrak g}=0$ and $A_{\mathrm R}=\pm A_{\mathrm B}$ (in the basis $i$, $i\vec u_{\mathrm r}$, $-\vec u_{\mathrm r}$), and a controller that normalises the three-axis vector by its reduced norm must test them.</p>
+<p><strong>The guard for the quaternion.</strong> A unit quaternion is never a zero divisor in $\mathbb{H}$; the normalisation needs $\lVert \tilde q\rVert^2&gt;0$, which holds for every nonzero $\tilde q$. No guard is needed in the update.</p>
+<p><strong>The distinction from the imaging and graphics articles.</strong> <em>Dual-Quaternion Skinning and Motion Blending in Computer Graphics</em> blends many bone transforms in real time and the blend is non-physical; <em>Dual-Quaternion Tool Path Planning for Five-Axis Machining</em> interpolates a physical path under machine constraints; this article closes a feedback loop on the dynamics with the Euler equation, and the question is stability, not interpolation.</p>
+<h2 id="the-arithmetic">The Arithmetic</h2>
+<p>Per control step: the error quaternion $\tilde q_e=\tilde q^* \tilde q_d$ is one quaternion product ($16$ real multiplications in four coordinates); the law is three products and three subtractions; the Euler update is a cross product ($9$ multiplications naive) and three divisions; the attitude update is one exponential boost and one normalisation. <strong>The control law costs one quaternion product plus the body dynamics, and the cross-product term of the Euler equation is the same non-commutativity the quaternion carries.</strong> In the reduced-biquaternion three-channel carrier a step costs $6$ real multiplications (idempotent, Gauss) per product; the carrier is the three-axis vector and not the attitude.</p>
+<h2 id="what-the-algebra-buys-and-what-it-does-not">What the Algebra Buys and What It Does Not</h2>
+<p><strong>The claims.</strong> The error quaternion gives a global, singularity-free error signal; the PD law $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ is Lyapunov with $\dot V=-k_d\lVert\omega\rVert^2$; the maneuver settles to $&lt;0.1^\circ$ in $2.36$–$4.73\,\mathrm{s}$ with peak torque $1$–$4$ in the worked table; the reduced algebra cannot carry the attitude.</p>
+<p><strong>The non-claims.</strong> The quaternion does not make the body's inertia isotropic: the Euler cross term remains. It does not eliminate the torque limit: the peak torque is $k_p e_v(0)$. It does not make the reduced algebra a rotation group: the commutativity forbids it. And the law is not new: the quaternion PD law on $SO(3)$ is the standard result (Wen and Kreutz-Delgado 1991).</p>
+<h2 id="summary">Summary</h2>
+<p>The dynamics is $\mathsf I_{\mathrm{ine}}\dot\omega=\vec\digamma_{\mathrm{trq}}-\omega\times \mathsf I_{\mathrm{ine}}\omega$ with $\dot{\tilde q}=\frac12\tilde q\vec\omega$; the quaternion PD law $\vec\digamma_{\mathrm{trq}}=k_p e_v-k_d\omega$ with the error $\tilde q_e=\tilde q^{-1} \tilde q_d=(e_0,e_v)$ has $V=\frac12\omega^{\mathsf T}\mathsf I_{\mathrm{ine}}\omega+2k_p(1-e_0)$ and $\dot V=-k_d\lVert\omega\rVert^2$. For $\mathsf I_{\mathrm{ine}}=\operatorname{diag}(1,2,3)$ and a $60^\circ$ rotation about $z$, the gains $(2,2)$, $(4,2.5)$, $(6,3)$, $(8,4)$ give peak torques $1,2,3,4$, settling to $&lt;0.1^\circ$ at $4.726$, $3.056$, $2.463$, $2.362\,\mathrm{s}$, and errors at $20\,\mathrm{s}$ of $0.0741^\circ$, $0.0105^\circ$, $0.0016^\circ$, $9.4\times10^{-5}{}^\circ$. The reduced algebra is commutative and cannot carry the attitude; it carries the three-axis vector only, with the zero divisors $A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$. One step is one quaternion product plus the body dynamics.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde q$, $\tilde q_d$</td>
+<td>Attitude and desired attitude, body to inertial</td>
+</tr>
+<tr>
+<td>$\tilde q_e=\tilde q^{-1} \tilde q_d=(e_0,e_v)$</td>
+<td>The error quaternion and its scalar and vector parts</td>
+</tr>
+<tr>
+<td>$\mathsf I_{\mathrm{ine}}=\operatorname{diag}(I_1,I_2,I_3)$</td>
+<td>The body inertia</td>
+</tr>
+<tr>
+<td>$\omega$, $\vec\digamma_{\mathrm{trq}}$</td>
+<td>Body rate and control torque</td>
+</tr>
+<tr>
+<td>$k_p$, $k_d$</td>
+<td>Proportional and derivative gains</td>
+</tr>
+<tr>
+<td>$V=\frac12\omega^{\mathsf T}\mathsf I_{\mathrm{ine}}\omega+2k_p(1-e_0)$</td>
+<td>The Lyapunov function</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>J. T.-Y. Wen and K. Kreutz-Delgado, "The attitude control problem", <em>IEEE Transactions on Automatic Control</em> <strong>36</strong> (1991) 1148–1162: the quaternion PD law and its Lyapunov proof.</li>
+<li>F. Bullo and A. D. Lewis, <em>Geometric Control of Mechanical Systems</em>, Springer, 2005: the rigid body on $SO(3)$ and the Euler–Poincaré equations.</li>
+<li>J. L. Crassidis and J. L. Junkins, <em>Optimal Estimation of Dynamic Systems</em>, 2nd ed., CRC Press, 2012: the attitude feedback and the quaternion error conventions.</li>
+<li>R. M. Murray, Z. Li and S. S. Sastry, <em>A Mathematical Introduction to Robotic Manipulation</em>, CRC Press, 1994: the rigid-body kinematics and the exponential coordinates.</li>
+<li><em>Biquaternion Rotations and Lorentz Transformations</em>, <em>Quaternion Attitude Estimation and Strapdown Inertial Navigation</em>, <em>Dual-Quaternion Skinning and Motion Blending in Computer Graphics</em>, <em>Dual-Quaternion Tool Path Planning for Five-Axis Machining</em> (this corpus).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

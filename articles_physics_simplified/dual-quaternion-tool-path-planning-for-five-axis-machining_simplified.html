@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Tool Path Planning for Five-Axis Machining (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A five-axis machine pose is one unit dual quaternion with; ScLERP is the exact constant-speed screw interpolation while DLB is not; the machine&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-tool-path-planning-for-five-axis-machining-simplified"><strong>Dual-Quaternion Tool Path Planning for Five-Axis Machining (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/dual-quaternion-tool-path-planning-for-five-axis-machining.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A five-axis machine pose is one unit dual quaternion $q=q_0+\varepsilon q_1$ with $q_1=\frac12(0,t)q_0$; ScLERP $=A(A^*B)^w$ is the exact constant-speed screw interpolation while DLB $=\operatorname{norm}((1-w)A+wB)$ is not; the machine's joint limits, collisions and singularity are inequalities of the joint space that no algebra removes; the guard is $q_0\neq0$.</p>
+<p><strong>Symbols:</strong> $q=q_0+\varepsilon q_1$ the unit dual quaternion ($q_0$ rotation, $q_1=\frac12(0,t)q_0$); $A,B$ the end poses of a segment; $w\in[0,1]$ the parameter; $\theta,\digamma_{\mathrm{ax}},\vec u_{\mathrm{ax}}$ the screw angle, axial translation and axis; $\Phi$, $q_j$ the kinematic map and joint coordinates; $\xi_i$ the joint screw axes.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-pose-and-the-two-interpolations">1. The pose and the two interpolations</h3>
+<p>DLB $=\operatorname{norm}((1-w)A+wB)$; ScLERP $=A(A^*B)^w$, the screw with angle $w\theta$ and translation $w\digamma_{\mathrm{ax}}$.</p>
+<h3 id="2-the-dlb-error">2. The DLB error</h3>
+<p>$\theta_{\text{DLB}}(w)=2\arctan\frac{w\sin(\theta/2)}{1-w+w\cos(\theta/2)}$: angular speed $\propto 1/(1-w+w\cos(\theta/2))$, smallest at $w=0$, largest at $w=1$; translation not proportional to $w$.</p>
+<p>Worked screw: $B$ a $90^\circ$ rotation about $z$ with translation $\digamma_{\mathrm{ax}}=0.5$ along $z$, $A$ the identity:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$w$</th>
+<th>DLB angle</th>
+<th>ScLERP angle</th>
+<th>DLB translation</th>
+<th>ScLERP translation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.25$</td>
+<td>$21.598^\circ$</td>
+<td>$22.5^\circ$</td>
+<td>$0.10958$</td>
+<td>$0.125$</td>
+</tr>
+<tr>
+<td>$0.50$</td>
+<td>$45.000^\circ$</td>
+<td>$45^\circ$</td>
+<td>$0.25000$</td>
+<td>$0.25$</td>
+</tr>
+<tr>
+<td>$0.75$</td>
+<td>$68.402^\circ$</td>
+<td>$67.5^\circ$</td>
+<td>$0.39042$</td>
+<td>$0.375$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Quarter-point errors: $0.902^\circ$ and $0.01542$ ($3.1\%$ of the translation); zero at the midpoint; with $\digamma_{\mathrm{ax}}=1$ the translation error doubles to $0.03085$ and the angle error is unchanged.</p>
+<h3 id="3-the-kinematic-map">3. The kinematic map</h3>
+<p>$\Phi(q_j)=\prod_{i=1}^{5}\exp(\xi_i q_{j,i})$; the inverse has two branches (the swivel) and a singularity where the two rotary axes align, where $d\Phi^{-1}$ is unbounded. Joint limits $q_j^{\min}\le q_j\le q_j^{\max}$, collision clearance, rate limits and singularity avoidance are <strong>inequalities in joint space; no algebra removes them</strong>.</p>
+<h3 id="4-the-guard">4. The guard</h3>
+<p>$q$ is invertible iff $q_0\neq0$ (the pure dual elements $\varepsilon d$ are the zero divisors); the DLB normalisation divides by the dual square root of $\langle q\rangle=a+\varepsilon b$ with $a=\langle q_0\rangle&gt;0$; for a pure translation ($\theta=0$) the power is $1+\varepsilon w q_1$ and the screw formula degenerates.</p>
+<h3 id="5-the-arithmetic">5. The arithmetic</h3>
+<p>Dual-quaternion product: three quaternion products $=48$ real multiplications, $36$ additions; affine $3\times4$ matrix product: $27+9=36$ real multiplications, $27$ additions. <strong>Composition: the matrix is cheaper ($36$ against $48$); interpolation: the dual quaternion is cheaper and exact.</strong> Inverse: $16$ multiplications plus the norm against $27$ plus a transpose.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the dual quaternion enforces the joint limits (it has no joint coordinates) nor removes the singularity ($d\Phi$ loses rank). It is not cheaper than the affine matrix for composition. It does not make DLB an exact motion. It does not claim ScLERP is the machine's own motion: the machine interpolates in joint space.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A pose is $q=q_0+\varepsilon q_1$ with $q_1=\frac12(0,t)q_0$, and the interpolations are DLB and ScLERP $=A(A^*B)^w$.</li>
+<li>DLB's angle is $2\arctan\frac{w\sin(\theta/2)}{1-w+w\cos(\theta/2)}$: non-uniform speed, translation not proportional to $w$.</li>
+<li>For the $90^\circ$ screw with $\digamma_{\mathrm{ax}}=0.5$, the quarter-point errors are $0.902^\circ$ and $0.01542$ and vanish at the midpoint.</li>
+<li>The kinematic map's singularity and the joint limits are machine constraints in joint space, not algebra.</li>
+<li>Composition costs $48$ real multiplications against $36$ for the affine matrix, and the guard is $q_0\neq0$ with $a=\langle q_0\rangle&gt;0$ for the dual normalisation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>ScLERP is the constant-speed dual-quaternion interpolation, DLB errs by $0.902^\circ$ and $0.0154$ at the quarter points of the worked screw, the machine's constraints are joint-space inequalities no algebra removes, and the guard is $q_0\neq0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the DLB angle formula and of the kinematic inverse's derivative; the notation table; the further reading; the distinction from the robotics and graphics articles.</li>
+</ul>
+<p>Kept: the claim; the symbols; both interpolations; the table with every number; the singularity; the guard; the arithmetic comparison.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

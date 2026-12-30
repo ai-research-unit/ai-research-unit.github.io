@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Magnetometry and Spin-Precession Sensing — Biquaternion Universe</title>
+  <meta name="description" content="A spin precesses about the magnetic field: the Bloch vector rotates by the Larmor angle with, and the rotation is the quaternion,. A quaternion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-magnetometry-and-spin-precession-sensing"><strong>Quaternion Magnetometry and Spin-Precession Sensing</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quaternion-magnetometry-and-spin-precession-sensing_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A spin precesses about the magnetic field $\vec B$: the Bloch vector $\vec s$ rotates by the Larmor angle $\omega t$ with $\omega=\gamma B$, and the rotation is the quaternion $\tilde q(t)=\cos\frac{\omega t}{2}+\vec u_{\mathrm{fld}}\sin\frac{\omega t}{2}$, $\vec u_{\mathrm{fld}}=\vec B/B$. A quaternion magnetometer records the spin orientation as a quaternion and reads the field from the accumulated angle; the sensitivity is the angle resolution divided by $\gamma t$. This article states the Larmor quaternion, the sensitivity ledger, and the elementary estimator (the angle from the quaternion's scalar part, $2\arccos q_0$).</p>
+<p>This article states the precession quaternion, the sensitivity formula and the worked numbers (a $1\,\mathrm{fT}$ field, a shot-noise-limited angle); the rotation theory is <em>Biquaternion Rotations and Lorentz Transformations</em>; the arithmetic is <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>.</p>
+<h2 id="the-precession-quaternion">The Precession Quaternion</h2>
+<p><strong>Definition.</strong> For a field $\vec B=B\vec u_{\mathrm{fld}}$ the <strong>precession quaternion</strong> is $\tilde q(t)=\cos\frac{\omega t}{2}+\vec u_{\mathrm{fld}}\sin\frac{\omega t}{2}$ with $\omega=\gamma B$; the Bloch vector obeys $\vec s(t)=R(\tilde q(t))\vec s(0)$.</p>
+<p><strong>Proposition (the field from the angle).</strong> The rotation angle $\theta=\omega t$ gives $B=\theta/(\gamma t)$; from the quaternion, $\theta=2\arccos q_0$ (for $q_0\ge0$), and the sign of $\theta$ is the sign of $\vec u_{\mathrm{fld}}\cdot\vec\omega$.</p>
+<p><em>Proof.</em> $q_0=\cos\frac{\theta}{2}$; the double cover gives $\theta=2\arccos q_0$ for $\theta\in[0,\pi]$; the rotation $R(\tilde q)$ is the classical one (<em>Biquaternion Rotations and Lorentz Transformations</em>).</p>
+<p><strong>The numbers.</strong> $\gamma/2\pi=28\,\mathrm{GHz/T}$ (the proton): $\gamma=2\pi\times28\times10^9=1.759\times10^{11}\,\mathrm{rad\,s^{-1}T^{-1}}$. $B=1\,\mathrm{fT}$: $f=\gamma B/2\pi=2.8\times10^{-5}\,\mathrm{Hz}$, $\omega=1.759\times10^{-4}\,\mathrm{rad/s}$; in $1\,\mathrm{s}$ the angle is $1.759\times10^{-4}\,\mathrm{rad}$.</p>
+<h2 id="the-sensitivity">The Sensitivity</h2>
+<p><strong>Proposition (the shot-noise limit).</strong> With $N$ independent spins and a readout resolving the angle to $\delta\theta$ (shot noise $\delta\theta=1/(2\sqrt N)$ for a single-shot Ramsey sequence), the field resolution over an interrogation time $t$ is</p>
+<p>$$
+\delta B=\frac{\delta\theta}{\gamma t}.
+$$</p>
+<p><em>Proof.</em> $B=\theta/(\gamma t)$; the angle error propagates linearly; the shot-noise angle resolution of $N$ two-level systems is $1/(2\sqrt N)$ (the standard quantum limit of a Ramsey fringe).</p>
+<p><strong>The numbers.</strong> $N=10^8$, $t=1\,\mathrm{s}$: $\delta\theta=5\times10^{-5}\,\mathrm{rad}$, $\delta B=5\times10^{-5}/(1.759\times10^{11})=2.84\times10^{-16}\,\mathrm{T}=0.284\,\mathrm{fT}$. For the reduced carrier the same numbers with the idempotent channels: the two channels are two independent complex measurements, the same sensitivity.</p>
+<h2 id="the-arithmetic">The Arithmetic</h2>
+<p>The precession update per step: $\tilde q_{n+1}=\cos\frac{\omega\Delta t}{2}+\vec u_{\mathrm{fld}}\sin\frac{\omega\Delta t}{2}\,\tilde q_n$ — one quaternion product ($16$ real multiplications, $12$ bilinear) plus two evaluations of $\cos,\sin$; the alternative real rotation matrix $3\times3$ is $9$ multiplications per step and the renormalisation; the angle readout: $2\arccos q_0$ ($1$ arccos, $1$ division).</p>
+<h2 id="the-zero-divisor-guard">The Zero-Divisor Guard</h2>
+<p>In $\mathbb H$ the precession quaternion is a unit ($\lvert\tilde q\rvert^2=1$), no guard. A reduced-biquaternion record of the orientation has the idempotent coordinates $\breve Q_\pm$; the record is a unit iff $|\breve Q_+|=|\breve Q_-|=1$; the degenerate lines ($\breve Q_+=0$ or $\breve Q_-=0$) are the zero divisors, where the angle readout $2\arccos Q_t$ is undefined. <strong>The guard: the reduced record must have $\breve Q_+\neq0$ and $\breve Q_-\neq0$; the quaternion record is never degenerate.</strong></p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a quantum advantage from the quaternion encoding; it does not claim the $0.284\,\mathrm{fT}$ is a measured sensitivity (it is the $N=10^8$, $t=1\,\mathrm{s}$ shot-noise number); it does not claim the reduced carrier improves the sensitivity; and the $\gamma$ value is the proton's.</p>
+<h2 id="summary">Summary</h2>
+<p>The precession quaternion $\tilde q(t)=\cos\frac{\omega t}{2}+\vec u_{\mathrm{fld}}\sin\frac{\omega t}{2}$ rotates the Bloch vector and gives $B=\theta/(\gamma t)$ with $\theta=2\arccos q_0$; with $\gamma/2\pi=28\,\mathrm{GHz/T}$, $B=1\,\mathrm{fT}$ gives $\omega=1.759\times10^{-4}\,\mathrm{rad/s}$; the shot-noise limit $\delta B=\delta\theta/(\gamma t)$ gives $\delta\theta=5\times10^{-5}$, $\delta B=2.84\times10^{-16}\,\mathrm{T}$ for $N=10^8$, $t=1\,\mathrm{s}$; the update is one quaternion product per step; the reduced record's guard is $\breve Q_\pm\neq0$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec B=B\vec u_{\mathrm{fld}}$</td>
+<td>The magnetic field</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>The gyromagnetic ratio</td>
+</tr>
+<tr>
+<td>$\omega=\gamma B$</td>
+<td>The Larmor frequency</td>
+</tr>
+<tr>
+<td>$\tilde q(t)$</td>
+<td>The precession quaternion</td>
+</tr>
+<tr>
+<td>$\delta\theta$, $\delta B$</td>
+<td>The angle and field resolutions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>The NV-centre and atomic-magnetometer literature (the Ramsey sequence and the shot-noise sensitivity formula).</li>
+<li><em>Biquaternion Rotations and Lorentz Transformations</em>, <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em> (this corpus).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

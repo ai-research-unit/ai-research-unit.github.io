@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Clifford Models of Anisotropic Elasticity and Seismic Imaging (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The elasticity tensor has components ( under ); a VTI medium (,,,, GPa, ) has speeds,, km/s at and,, at (, ); at the Christoffel eigenvalues are…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-clifford-models-of-anisotropic-elasticity-and-seismic-imaging-simplified"><strong>Quaternion and Clifford Models of Anisotropic Elasticity and Seismic Imaging (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-and-clifford-models-of-anisotropic-elasticity-and-seismic-imaging.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The elasticity tensor has $21$ components ($1\oplus1\oplus5\oplus5\oplus9$ under $SO(3)$); a VTI medium ($C_{11}=30$, $C_{33}=20$, $C_{13}=8$, $C_{44}=6$, $C_{66}=9$ GPa, $\rho=2.5$) has speeds $2.8284$, $1.5492$, $1.5492$ km/s at $\theta=0^\circ$ and $3.4641$, $1.8974$, $1.5492$ at $\theta=90^\circ$ ($\varepsilon=\gamma=0.5$, $\delta=0$); at $45^\circ$ the Christoffel eigenvalues are $7.500$, $8.067$, $22.933$ GPa ($3.0287$, $1.7963$, $1.7321$ km/s), the qP polarisation is $54.83^\circ$ from the axis and the qP ray $58.95^\circ$ ($13.95^\circ$ off the normal).</p>
+<p><strong>Symbols:</strong> $C_{\imath\jmath k l}$ elastic tensor; $\Gamma_{\imath k}$ Christoffel matrix; $\eta_i$ eigenvalues ($\rho c^2$); $\rho$ density; $\theta$ wave-normal angle; $v_g$ ray velocity.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-count">1. The count</h3>
+<p>$21$ independent components (Voigt $6\times6$ symmetric); $21=1\oplus1\oplus5\oplus5\oplus9$ under $SO(3)$; $9$ orthorhombic, $5$ VTI, $3$ cubic, $2$ isotropic; the worked Voigt trace is $101$ GPa.</p>
+<h3 id="2-the-christoffel-matrix-and-the-numbers">2. The Christoffel matrix and the numbers</h3>
+<p>$\Gamma_{\imath k}=C_{\imath\jmath k l}\vec u_{\mathrm{dir}}_\jmath\vec u_{\mathrm{dir}}_l$; speeds $\sqrt{\eta/\rho}$; table at $\theta=0,30,45,60,90^\circ$; the shear splitting at $90^\circ$ is $1.8974$ against $1.5492$ km/s; at $45^\circ$ the qP polarisation is $54.83^\circ$ (off normal by $9.83^\circ$).</p>
+<h3 id="3-the-ray-and-the-image">3. The ray and the image</h3>
+<p>$v_{g,\imath}=\partial\omega/\partial k_\imath$; at $45^\circ$ the qP ray is at $58.95^\circ$, $|v_g|=3.1207$ against $c=3.0287$; the seismic migration integrates the travel time along the ray, so the speed is read at the wave-normal angle $\theta$.</p>
+<h3 id="4-the-algebra-and-the-guard">4. The algebra and the guard</h3>
+<p>The polarisation is a pure quaternion; the $5$'s are the corpus quadrupoles; the counts are unchanged; the elasticity tensor is not inverted in hypercomplex form; the reduced-biquaternion display requires $x_\pm\neq0$ (zero divisors: the two punctured idempotent lines), the reduced norm being indefinite.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a speedup, nor the ray along the normal, nor a new decomposition, nor that the reduced carrier carries the polarisation triad, nor that the numbers are measured.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The elasticity tensor has $21$ components, splitting $1\oplus1\oplus5\oplus5\oplus9$ under $SO(3)$.</li>
+<li>A VTI medium gives three body-wave speeds from the Christoffel matrix's eigenvalues: $2.8284$, $1.5492$, $1.5492$ km/s at $\theta=0^\circ$ and $3.4641$, $1.8974$, $1.5492$ at $\theta=90^\circ$.</li>
+<li>At $45^\circ$ the eigenvalues are $7.500$, $8.067$, $22.933$ GPa; the qP polarisation is $54.83^\circ$ from the axis.</li>
+<li>The qP ray leaves the wave normal by $13.95^\circ$ at $45^\circ$ ($58.95^\circ$ against $45^\circ$).</li>
+<li>The quaternion/Clifford reading organises the polarisation and the split, not the arithmetic; the reduced carrier is guarded by $x_\pm\neq0$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The $21$-component elasticity tensor splits $1\oplus1\oplus5\oplus5\oplus9$; the Christoffel eigenvalues give three speeds ($2.8284$, $1.5492$, $1.5492$ km/s at $0^\circ$; $3.4641$, $1.8974$, $1.5492$ at $90^\circ$), the qP polarisation at $45^\circ$ is $54.83^\circ$ and its ray $58.95^\circ$; the algebra reads the polarisation and the split, the reduced carrier is guarded by $x_\pm\neq0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Voigt matrix's construction; the isotropic comparison ($\digamma_{\mathrm{lam}}=12$, $\digamma_{\mathrm{she}}=6$, $K=16$ GPa); the derivation of the ray angle by finite differences; the arithmetic section's per-entry count; the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbols; the count; the numbers; the ray; the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

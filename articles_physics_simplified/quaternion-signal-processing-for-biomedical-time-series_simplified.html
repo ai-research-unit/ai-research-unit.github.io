@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Signal Processing for Biomedical Time Series (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A four-channel record is one quaternion series; the left-kernel quaternion Fourier transform is unitary (Parseval ); the quaternion coherence is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-signal-processing-for-biomedical-time-series-simplified"><strong>Quaternion Signal Processing for Biomedical Time Series (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-signal-processing-for-biomedical-time-series.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A four-channel record is one quaternion series $x_n$; the left-kernel quaternion Fourier transform $\sum_nx_ne^{-i2\pi kn/N}$ is unitary (Parseval $\sum|X_k|^2=N\sum|x_n|^2$); the quaternion coherence is a single number in $[0,1]$; the cost equals four real transforms; the reduced carrier needs the zero-divisor guard.</p>
+<p><strong>Symbols:</strong> $x_n=(a_n,b_n,c_n,d_n)$ the four-channel record; $X_k$ the transform; $\gamma_{uv}$ the coherence; $|q|^2=qq^*$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-transform">1. The transform</h3>
+<p>$X_k=\sum_{n=0}^{N-1}x_n\,e^{-i2\pi kn/N}\in\mathbb H$; Parseval $\sum_k|X_k|^2=N\sum_n|x_n|^2$.</p>
+<p>Worked record $N=4$: $x_n=a_n+j b_n$ with $a=(1,1,2,-1)$, $b=(0.5,-1,0,1)$:
+$X=(3+0.5j,\;-1-2i+0.5j-2k,\;3+0.5j,\;-1+2i+0.5j+2k)$; $\sum|X|^2=37.0=4\times9.25$. The $k$ component ($-2$ at $k=1$) is the kernel's $i$ coupling the $j$ channel.</p>
+<h3 id="2-the-coherence">2. The coherence</h3>
+<p>$\gamma_{uv}=|\sum u_nv_n^*|/\bigl(\sum|u|^2\bigr)^{1/2}\bigl(\sum|v|^2\bigr)^{1/2}\in[0,1]$, equal to $1$ iff right-proportional. Worked: $v=(0.8+0.3j,1.1-0.9j,1.7+0.2j,-0.7+1.2j)$: numerator $8.25$, $|u|=3.0414$, $|v|=2.7586$, $\gamma=0.9833$, phase $0$.</p>
+<h3 id="3-the-arithmetic">3. The arithmetic</h3>
+<p>Dense transform: $N^2$ quaternion–complex products of $16$ real multiplications; written in the four components, the transform is two complex transforms pairing $(a,b)$ and $(c,d)$: no gain, no loss against four real transforms. Coherence: one product per sample plus two norms.</p>
+<h3 id="4-the-guard">4. The guard</h3>
+<p>$\mathbb H$: no zero divisors, $|q|^2=0\Rightarrow q=0$, so the coherence is defined whenever a record is nonzero. The reduced carrier: $|q|^2=0$ on the idempotent lines ($A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$) so a nonzero record can have zero reduced energy: <strong>test the reduced norm before the division</strong>.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a cheaper transform (four real channels packed). It does not claim diagnostic information: the clinical layer is untouched. It does not claim the coherence replaces per-channel spectra. The numbers are one synthetic record.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A four-channel record is one quaternion series and the left-kernel transform is unitary.</li>
+<li>On the worked record the spectrum is $(3+0.5j,\;-1-2i+0.5j-2k,\;3+0.5j,\;-1+2i+0.5j+2k)$ with $\sum|X|^2=37.0=4\times9.25$.</li>
+<li>The coherence of the worked pair is $0.9833$ with numerator $8.25$ and $|u||v|=8.3904$, phase $0$.</li>
+<li>The transform costs the same as four real transforms and the coherence one product per sample.</li>
+<li>In the reduced carrier the reduced norm must be tested before dividing (zero divisors $A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$).</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A four-channel record as a quaternion series has a unitary Fourier transform ($\sum|X|^2=37.0=4\times9.25$ on the worked record) and a single coherence number ($0.9833$), at the cost of four real transforms, with the reduced-norm guard in the reduced carrier.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of Parseval and of the Cauchy–Schwarz bound; the notation table; the further reading; the discussion of the right-sided and two-sided variants.</li>
+</ul>
+<p>Kept: the claim; the symbols; the transform with the worked spectrum; the coherence with its numbers; the arithmetic; the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

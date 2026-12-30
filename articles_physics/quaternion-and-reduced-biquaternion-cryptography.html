@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Reduced-Biquaternion Cryptography — Biquaternion Universe</title>
+  <meta name="description" content="Cryptographic schemes built on an algebra need three things of it: a group of invertible elements, an arithmetic for the group law, and an assumption that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-reduced-biquaternion-cryptography"><strong>Quaternion and Reduced-Biquaternion Cryptography</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quaternion-and-reduced-biquaternion-cryptography_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Cryptographic schemes built on an algebra need three things of it: a group of invertible elements, an arithmetic for the group law, and an assumption that some problem in the group is hard. The <strong>quaternion algebra over a finite field</strong>, $\mathbb{H}_q = \mathbb{F}_q[i,j]/(i^2=j^2=(ij)^2=-1)$, and the <strong>reduced biquaternion algebra over a finite field</strong>, $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)=\mathbb{F}_q[i,\vec u_{\mathrm r}]/(i^2=\vec u_{\mathrm r}^2=-1,\; i\vec u_{\mathrm r}=\vec u_{\mathrm r}i)$, are the two candidates that the carrier of the physics corpus suggests. Both are four-dimensional over $\mathbb{F}_q$. This article states what they are as finite algebras and what that means for cryptography.</p>
+<p>The answer is stated at the outset. Over a finite field the quaternion algebra is <strong>split</strong>: $\mathbb{H}_q\cong M_2(\mathbb{F}_q)$ for every odd $q$, so its invertible elements form $GL_2(\mathbb{F}_q)$, a non-commutative group whose structure is that of two-by-two matrices. The reduced biquaternion algebra is <strong>commutative</strong> and semisimple: it is $\mathbb{F}_q^4$ when $q\equiv1\pmod 4$ and $\mathbb{F}_{q^2}\times\mathbb{F}_{q^2}$ when $q\equiv3\pmod 4$, so its invertible group is abelian and every scheme in it reduces to the discrete logarithm in $\mathbb{F}_q$ or in $\mathbb{F}_{q^2}$. Neither algebra is a division algebra over a finite field; over $\mathbb{R}$ the quaternion algebra is one, which is why the classical quaternion cryptography is a different case from the finite-field one. The arc of the article is the two structure theorems, the protocols that have been proposed in these algebras with their caveats, the arithmetic ledger of the two products, and a worked toy example over $\mathbb{F}_5$ in which every number is kept.</p>
+<p>The quaternion algebra and its zero divisors are from <em>Introduction to the Quaternion Algebra</em> and <em>Zero Divisors of the Quaternion Algebra</em>; the reduced biquaternion algebra, its idempotents and its norm are from <em>Introduction to the Algebra of the Reduced Biquaternions</em> and <em>Norm and Invertibility in the Algebra of the Reduced Biquaternions</em>. The cryptographic vocabulary — key exchange, discrete logarithm, conjugacy search — is the standard literature and is cited.</p>
+<h2 id="the-quaternion-algebra-over-a-finite-field">The Quaternion Algebra over a Finite Field</h2>
+<h3 id="the-norm-and-invertibility">The Norm and Invertibility</h3>
+<p><strong>Definition.</strong> For an odd prime power $q$, the <strong>quaternion algebra over $\mathbb{F}_q$</strong> is</p>
+<p>$$
+\mathbb{H}_q = \mathbb{F}_q[i,j]\big/\bigl(i^2=j^2=(ij)^2=-1\bigr),
+$$</p>
+<p>with the basis $1,i,j,k=ij$ over $\mathbb{F}_q$, the central field $\mathbb{F}_q$, and the <strong>norm</strong> $N(x)=x_0^2+x_1^2+x_2^2+x_3^2$ of $x=x_0+x_1i+x_2j+x_3k$.</p>
+<p><strong>Proposition.</strong> $N(xy)=N(x)N(y)$ and $x\,x^* = N(x)$ with $x^*=x_0-x_1i-x_2j-x_3k$; an element $x\neq0$ is invertible exactly when $N(x)\neq0$, and then $x^{-1}=x^*/N(x)$.</p>
+<p><em>Proof.</em> The norm is the product of $x$ and its conjugate, $xx^*$; the multiplicativity is $x^*(y)^*=(yx)^*$ and $(xx^*)(yy^*)=xy\,y^*x^*=N(x)N(y)$; the inverse formula is immediate.</p>
+<p><strong>Theorem (the split theorem).</strong> For every odd prime power $q$,</p>
+<p>$$
+\mathbb{H}_q \cong M_2(\mathbb{F}_q) .
+$$</p>
+<p><em>Proof.</em> $\mathbb{H}_q$ is a central simple algebra of dimension four over $\mathbb{F}_q$: it has no nontrivial two-sided ideals, and its centre is $\mathbb{F}_q$. By the Wedderburn–Artin theorem it is a matrix algebra over a finite division ring; by Wedderburn's little theorem every finite division ring is a field, so $\mathbb{H}_q\cong M_d(\mathbb{F}_q)$ with $d^2=4$, that is $d=2$. The alternative direct proof exhibits a nonzero zero divisor: if $q\equiv1\pmod4$ the equation $t^2=-1$ has a root $r$ and $(i-r)(i+r)=0$; if $q\equiv3\pmod4$ the norm form in four variables over $\mathbb{F}_q$ is isotropic and $N(x)=0$ has a nonzero solution, which is a zero divisor. A finite-dimensional algebra with a nonzero zero divisor is not a division algebra, and the only non-field possibility of dimension four is $M_2(\mathbb{F}_q)$.</p>
+<p><strong>Corollary (the unit group).</strong> The invertible quaternions are the elements of nonzero norm, and</p>
+<p>$$
+\mathbb{H}_q^{\ast} \cong GL_2(\mathbb{F}_q),\qquad \lvert\mathbb{H}_q^{\ast}\rvert = (q^2-1)(q^2-q) = q(q-1)^2(q+1),\qquad \lvert\{x\ne0:N(x)=0\}\rvert = q^3+q^2-q-1 .
+$$</p>
+<p><em>Proof.</em> The unit group of $M_2(\mathbb{F}_q)$ is $GL_2(\mathbb{F}_q)$, of order $(q^2-1)(q^2-q)$; the count of the isotropic vectors follows by subtracting the units and the zero from $q^4$: $q^4-(q^2-1)(q^2-q)-1 = q^3+q^2-q-1 = (q+1)(q^2-1)$.</p>
+<h3 id="the-zero-divisors-and-the-invertibility-test">The Zero Divisors and the Invertibility Test</h3>
+<p><strong>Proposition.</strong> For $x\neq0$ in $\mathbb{H}_q$ the following are equivalent: $x$ is a zero divisor; $x$ is not invertible; $N(x)=0$; $x$ is conjugate (in $\mathbb{H}_q$) to an element of $M_2(\mathbb{F}_q)$ of rank one. The set of the non-units is the isotropic cone $N(x)=0$, of size $(q+1)(q^2-1)$.</p>
+<p><em>Proof.</em> The equivalence of the first three is the proposition on the norm; in $M_2(\mathbb{F}_q)$ a nonzero element is a zero divisor exactly when its determinant vanishes, and the determinant is the reduced norm of the matrix algebra, which is the quaternion norm under the isomorphism.</p>
+<p><strong>Remark (the guard).</strong> Every protocol in $\mathbb{H}_q$ must test $N(x)\neq0$ before inverting and must not admit a non-invertible element into a public key; the test is four multiplications and three additions. A zero divisor cancels in the product without being zero, so a scheme that assumes cancellation from $xy=0\Rightarrow x=0$ fails on $\mathbb{H}_q$.</p>
+<h2 id="the-reduced-biquaternion-algebra-over-a-finite-field">The Reduced Biquaternion Algebra over a Finite Field</h2>
+<h3 id="the-structure">The Structure</h3>
+<p><strong>Definition.</strong> For an odd prime power $q$, the <strong>reduced biquaternion algebra over $\mathbb{F}_q$</strong> is</p>
+<p>$$
+\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q) = \mathbb{F}_q[i,\vec u_{\mathrm r}]\big/\bigl(i^2=-1,\;\vec u_{\mathrm r}^2=-1,\;i\,\vec u_{\mathrm r}=\vec u_{\mathrm r}\,i\bigr) = \mathbb{F}_q[t]/(t^2+1)\otimes_{\mathbb{F}_q}\mathbb{F}_q[s]/(s^2+1) .
+$$</p>
+<p><strong>Theorem (the two cases).</strong> Let $\mathbb{F}_q[t]/(t^2+1)$ be the quadratic algebra of the equation $t^2=-1$. Then</p>
+<p>$$
+\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q) \cong \begin{cases} \mathbb{F}_q^4 &amp; q\equiv1\pmod4,\\[2pt] \mathbb{F}_{q^2}\times\mathbb{F}_{q^2} &amp; q\equiv3\pmod4 .\end{cases}
+$$</p>
+<p><em>Proof.</em> The polynomial $t^2+1$ is reducible over $\mathbb{F}_q$ exactly when $-1$ is a square in $\mathbb{F}_q$, which is $q\equiv1\pmod4$ (the group $\mathbb{F}_q^*$ is cyclic of even order $q-1$, and $-1$ is the unique element of order two, a square exactly when $4\mid q-1$). In the reducible case $\mathbb{F}_q[t]/(t^2+1)\cong\mathbb{F}_q\times\mathbb{F}_q$, in the irreducible case it is $\mathbb{F}_{q^2}$; the two factors of the tensor product are the same algebra, and the tensor product is the componentwise product.</p>
+<p><strong>Corollary (the unit group).</strong> $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$ is commutative and semisimple, with the unit group</p>
+<p>$$
+\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)^{\ast}\cong \begin{cases} (\mathbb{F}_q^{\ast})^4, &amp; q\equiv1\pmod4,\\[2pt] (\mathbb{F}_{q^2}^{\ast})^2, &amp; q\equiv3\pmod4,\end{cases}
+\qquad
+\lvert\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)^{\ast}\rvert = \begin{cases} (q-1)^4, &amp; q\equiv1\pmod4,\\[2pt] (q^2-1)^2, &amp; q\equiv3\pmod4.\end{cases}
+$$</p>
+<p><em>Proof.</em> The unit group of a product of rings is the product of the unit groups; a field's unit group is cyclic, so the unit group is a product of cyclic groups and is abelian in both cases.</p>
+<p><strong>Remark (the idempotent coordinates).</strong> The idempotent coordinates of $\breve Q = Q_t+Q_r\vec u_{\mathrm r}$ are $Q_\pm=Q_t\mp iQ_r$; in the case $q\equiv1\pmod4$, with $r^2=-1$ in $\mathbb{F}_q$, they are the four field elements $Q_t(r)\mp r Q_r(r)$ and $Q_t(-r)\mp (-r)Q_r(-r)$; the element is invertible exactly when all four are nonzero. In the case $q\equiv3\pmod4$ the coordinates lie in $\mathbb{F}_{q^2}$, and the element is invertible exactly when both are nonzero.</p>
+<p><strong>Theorem (the impossibility of a non-abelian scheme).</strong> Every cryptographic construction in $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$ that uses only the algebra multiplication and the inversion takes place in an abelian group; it therefore reduces to a scheme in the cyclic group $\mathbb{F}_q^{\ast}$ (or in the two cyclic groups $\mathbb{F}_{q^2}^{\ast}$), and its security is the security of the discrete logarithm in those fields, not of a non-commutative problem.</p>
+<p><em>Proof.</em> The unit group is abelian by the corollary; a key-exchange or signature protocol using only multiplication and inversion in an abelian group is a protocol in an abelian group, and the discrete logarithm in a product of cyclic groups reduces by the Chinese remainder theorem to the discrete logarithm in each cyclic factor.</p>
+<h2 id="the-protocols-and-their-caveats">The Protocols and Their Caveats</h2>
+<h3 id="key-exchange-in-a-non-commutative-group">Key Exchange in a Non-Commutative Group</h3>
+<p><strong>Definition.</strong> A <strong>non-commutative key exchange</strong> is a protocol on a non-abelian group $G$ in which the public keys are words in non-commuting generators whose common evaluation the parties can compute from their private exponents, and whose recovery from the public data is the <strong>conjugacy search</strong> or the <strong>word problem</strong> of the group. The braid-group protocol of Ko, Lee, Cheon, Han, Kang and Park is the standard example.</p>
+<p><strong>Proposition (the quaternion case).</strong> In $\mathbb{H}_q$ the group is $G=GL_2(\mathbb{F}_q)$ by the split theorem. The conjugate of a public element $g$ by a secret $a$ is the public $aga^{-1}$; the element $a$ is recovered from the pair by solving the linear system $Xa = a'X$ in the four entries of $X$, that is by linear algebra over $\mathbb{F}_q$, and the conjugacy class of a nonscalar element is determined by its characteristic polynomial, i.e. by two numbers $\operatorname{tr}$ and $\det$.</p>
+<p><em>Proof.</em> The equation $Xa=a'X$ is a homogeneous linear system in the four entries of $X$; its solution space is the coset of the centralizer of $a$, and a solution of nonzero determinant is found by checking the linear space. For a nonscalar two-by-two matrix over a field the rational canonical form is determined by the characteristic polynomial, so the conjugacy class is determined by the trace and the determinant.</p>
+<p><strong>Remark (the caveat).</strong> No hardness proof is carried by the algebra: the known quaternion key-exchange proposals assume that the conjugacy search or the word problem in the quaternion group is hard, while the group is $GL_2(\mathbb{F}_q)$, the conjugacy search is linear algebra, and the discrete logarithm in the abelian subgroups is broken in polynomial time by a quantum computer (Shor). <strong>The quaternion algebra supplies a non-commutative group, and the group is a matrix group of order two; it supplies no new hard problem.</strong></p>
+<h3 id="the-schemes-in-the-reduced-biquaternion-algebra">The Schemes in the Reduced Biquaternion Algebra</h3>
+<p><strong>Proposition (the collapse).</strong> A key-exchange or encryption scheme whose group is $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)^{\ast}$ is a scheme in an abelian group: the commutator is trivial, the conjugacy search is the identity, and the shared secret is an element of a product of at most four cyclic groups. If the scheme uses the idempotent coordinates as a parallel decomposition, it is the four (or two) copies of a discrete-logarithm scheme run in parallel, with no security gain and four (or two) times the inversion checks.</p>
+<p><em>Proof.</em> The unit group is abelian and the idempotent coordinates are a direct product decomposition; a protocol in a direct product of abelian groups is a tuple of protocols in the factors.</p>
+<p><strong>Remark (the zero-divisor lines).</strong> The zero divisors of $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$ are the elements with one of the idempotent coordinates zero; in the real case they are the two punctured idempotent lines of the corpus, and in the finite case the same lines. An element with a zero coordinate is a zero divisor and has no inverse; the test is the non-vanishing of the coordinates listed above. A protocol that divides by such an element fails in the same way as one that divides by a zero in $\mathbb{H}_q$.</p>
+<h2 id="the-arithmetic-ledger">The Arithmetic Ledger</h2>
+<p>Counts are of multiplications in $\mathbb{F}_q$ (or $\mathbb{F}_{q^2}$ where stated), additions counted separately, for a product of two general elements; the storage is four field elements in both algebras.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra</th>
+<th>representation</th>
+<th>product</th>
+<th>inverse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{H}_q$</td>
+<td>four quaternion coordinates, naive</td>
+<td>$16$ mults, $12$ adds</td>
+<td>$N$: $4$ mults, $3$ adds; one division</td>
+</tr>
+<tr>
+<td>$\mathbb{H}_q$</td>
+<td>$M_2(\mathbb{F}_q)$</td>
+<td>$8$ mults, $4$ adds</td>
+<td>determinant $2$ mults, $1$ subtract; adjugate; one division</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$, $q\equiv1\pmod4$</td>
+<td>$\mathbb{F}_q^4$, componentwise</td>
+<td>$4$ mults</td>
+<td>$4$ inversions</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$, $q\equiv3\pmod4$</td>
+<td>$\mathbb{F}_{q^2}^2$, componentwise</td>
+<td>$2$ products in $\mathbb{F}_{q^2}$: $6$ mults with Gauss's rule ($8$ naive)</td>
+<td>$2$ inversions in $\mathbb{F}_{q^2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The matrix representation of the quaternion algebra halves the quaternion product and simplifies the inverse; the reduced biquaternion product is the cheapest, at four multiplications in $\mathbb{F}_q$ when the split form is available. <strong>The finite-field quaternion is not cheaper than a two-by-two matrix, because it is one.</strong></p>
+<h2 id="the-worked-toy-example-over-math148">The Worked Toy Example over $\mathbb{F}_5$</h2>
+<h3 id="the-reduced-biquaternion-arithmetic">The Reduced Biquaternion Arithmetic</h3>
+<p>Over $\mathbb{F}_5$ the equation $t^2=-1$ has the roots $r=2$ and $r=-2=3$, so $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_5)\cong\mathbb{F}_5^4$, and the unit group has $(5-1)^4=256$ elements. Take</p>
+<p>$$
+\breve Q = 1+2i+3\vec u_{\mathrm r}+4i\vec u_{\mathrm r},\qquad Q_t = 1+2i,\qquad Q_r=3+4i .
+$$</p>
+<p>The idempotent coordinates at the two roots of $i^2=-1$ are: at $i=2$, $Q_t=1+4=0$ and $Q_r=3+8=11=1$, so $(Q_+,Q_-)=(0-2\cdot1,\;0+2\cdot1)=(3,2)$; at $i=3$, $Q_t=1+6=2$ and $Q_r=3+12=0$, so $(Q_+,Q_-)=(2,2)$. All four coordinates $3,2,2,2$ are nonzero, so $\breve Q$ is invertible; its inverse is</p>
+<p>$$
+\breve Q^{-1} = 4+3i+2\vec u_{\mathrm r}+i\vec u_{\mathrm r},\qquad \breve Q\,\breve Q^{-1} = 1 ,
+$$</p>
+<p>the second identity checked in the algebra over $\mathbb{F}_5$. The element $\breve Z = 1+2i$ has the coordinates $(0,0)$ at $i=2$ and $(2,2)$ at $i=3$: it is a zero divisor, and the coordinates flag it before any division.</p>
+<h3 id="the-quaternion-arithmetic">The Quaternion Arithmetic</h3>
+<p>In $\mathbb{H}_5$ the norm of $Q=1+2i+3j+4k$ is $1+4+9+16=30\equiv0\pmod5$: it is a zero divisor. There are $24$ nonzero $X\in\mathbb{H}_5$ with $QX=0$, the first being $X=j+3k$; the count of the isotropic vectors including the zero is $145=q^3+q^2-q=125+25-5$, and the units are $625-145=480=(5^2-1)(5^2-5)=\lvert GL_2(\mathbb{F}_5)\rvert$. The isomorphism with $M_2(\mathbb{F}_5)$ is exhibited by</p>
+<p>$$
+i\longmapsto \begin{pmatrix}2&amp;0\\0&amp;3\end{pmatrix},\qquad j\longmapsto \begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix},\qquad k=ij\longmapsto\begin{pmatrix}0&amp;2\\2&amp;0\end{pmatrix},
+$$</p>
+<p>under which $Q$ is the singular matrix $\begin{pmatrix}0&amp;1\\0&amp;2\end{pmatrix}$ of determinant zero, and $1+i$ is the invertible matrix $\begin{pmatrix}3&amp;0\\0&amp;4\end{pmatrix}$ of determinant $2$, equal to its norm $1^2+1^2=2$.</p>
+<h3 id="the-counts">The Counts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$q$</th>
+<th>algebra</th>
+<th>unit group</th>
+<th>order</th>
+<th>zero divisors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$5$</td>
+<td>$\mathbb{H}_5$</td>
+<td>$GL_2(\mathbb{F}_5)$</td>
+<td>$480$</td>
+<td>$144$ nonzero isotropic</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_5)$</td>
+<td>$(\mathbb{F}_5^{\ast})^4$</td>
+<td>$256$</td>
+<td>the elements with a zero idempotent coordinate</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_7)$</td>
+<td>$(\mathbb{F}_{49}^{\ast})^2$</td>
+<td>$2304$</td>
+<td>the elements with a zero idempotent coordinate</td>
+</tr>
+</tbody>
+</table></div>
+<p>For $q=7$ one has $q\equiv3\pmod4$, $t^2+1$ is irreducible, and the unit group is $(\mathbb{F}_{49}^{\ast})^2$ of order $48^2=2304$; it is abelian, as the corollary requires.</p>
+<h2 id="what-the-algebra-buys-and-what-it-does-not">What the Algebra Buys and What It Does Not</h2>
+<p><strong>The claims.</strong> The finite-field quaternion algebra supplies a non-commutative group of order $(q^2-1)(q^2-q)$ with the norm test for invertibility and the conjugate formula for the inverse; the reduced biquaternion algebra supplies a commutative semisimple algebra with the idempotent coordinates for the invertibility test and a componentwise product in $\mathbb{F}_q^4$ or $\mathbb{F}_{q^2}^2$. Both are four-dimensional and both arithmetic ledgers are explicit.</p>
+<p><strong>The non-claims.</strong> The quaternion algebra over a finite field is not a division algebra: it is $M_2(\mathbb{F}_q)$, and its zero divisors are the isotropic cone of $(q+1)(q^2-1)$ elements. The reduced biquaternion algebra is never a division algebra over a finite field: it is a product of fields. No hardness is proved for any scheme in either algebra; the discrete logarithm in the abelian factors is broken by Shor's algorithm, the conjugacy search in $GL_2(\mathbb{F}_q)$ is linear algebra, and the quaternion algebra does not create a new hard problem. The classical quaternion cryptography over the reals or over a number field is a different case, where the algebra is a division algebra; the finite-field case of this article is not that case. And the carrier of the protocols is $\mathbb{H}_q$ or $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$, not the biquaternion algebra $\mathbb{B}$ and not the dual quaternion algebra.</p>
+<h2 id="summary">Summary</h2>
+<p>The quaternion algebra over a finite field is $\mathbb{H}_q\cong M_2(\mathbb{F}_q)$ for odd $q$, with the norm $N(x)=\sum x_i^2$ deciding invertibility, the inverse $x^*\!/N(x)$, the unit group $GL_2(\mathbb{F}_q)$ of order $(q^2-1)(q^2-q)$, and the isotropic cone of $(q+1)(q^2-1)$ zero divisors. The reduced biquaternion algebra is $\mathbb{F}_q^4$ for $q\equiv1\pmod4$ and $\mathbb{F}_{q^2}\times\mathbb{F}_{q^2}$ for $q\equiv3\pmod4$, with an abelian unit group of order $(q-1)^4$ or $(q^2-1)^2$ and zero divisors exactly on the vanishing idempotent coordinates. Key exchange in $\mathbb{H}_q$ takes place in $GL_2(\mathbb{F}_q)$, where the conjugacy search is a linear system and the conjugacy class is fixed by trace and determinant; key exchange in $\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$ takes place in an abelian group and reduces to the discrete logarithm in $\mathbb{F}_q$ or $\mathbb{F}_{q^2}$. Over $\mathbb{F}_5$: $\lvert\mathbb{H}_5^{\ast}\rvert=480$, the isotropic vectors number $145$, the element $1+2i+3j+4k$ has norm zero and the zero divisor $j+3k$, the reduced biquaternion $1+2i+3\vec u_{\mathrm r}+4i\vec u_{\mathrm r}$ has the coordinates $(3,2,2,2)$ and the inverse $4+3i+2\vec u_{\mathrm r}+i\vec u_{\mathrm r}$, and the unit group has order $256$; over $\mathbb{F}_7$ the reduced biquaternion unit group has order $2304$ and is abelian.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{H}_q$</td>
+<td>The quaternion algebra over $\mathbb{F}_q$, isomorphic to $M_2(\mathbb{F}_q)$</td>
+</tr>
+<tr>
+<td>$N(x)=\sum_i x_i^2$</td>
+<td>The quaternion norm, $xx^*$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}(\mathbb{F}_q)$</td>
+<td>The reduced biquaternion algebra over $\mathbb{F}_q$, commutative</td>
+</tr>
+<tr>
+<td>$Q_\pm=Q_t\mp iQ_r$</td>
+<td>The idempotent coordinates, the invertibility test</td>
+</tr>
+<tr>
+<td>$GL_2(\mathbb{F}_q)$</td>
+<td>The unit group of $\mathbb{H}_q$, of order $(q^2-1)(q^2-q)$</td>
+</tr>
+<tr>
+<td>$(q-1)^4$ or $(q^2-1)^2$</td>
+<td>The order of the reduced-biquaternion unit group</td>
+</tr>
+<tr>
+<td>$Xa=a'X$</td>
+<td>The linear system of the conjugacy search</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>J. H. M. Wedderburn, "On hypercomplex numbers", <em>Proceedings of the London Mathematical Society</em> <strong>s2-6</strong> (1908) 77–118. The finite division ring theorem.</li>
+<li>K. H. Ko, S. J. Lee, J. H. Cheon, J. W. Han, J. S. Kang and C. Park, "New public-key cryptosystem using braid groups", <em>CRYPTO 2000</em>, LNCS 1880, 166–183. The non-commutative key exchange of the braid group.</li>
+<li>E. Malekian and A. Zakerolhosseini, "A non-commutative cryptosystem based on quaternion algebra", <em>Designs, Codes and Cryptography</em> <strong>62</strong> (2012) 171–191. The quaternion key exchange and its parameters.</li>
+<li>P. W. Shor, "Polynomial-time algorithms for prime factorization and discrete logarithms on a quantum computer", <em>SIAM Journal on Computing</em> <strong>26</strong> (1997) 1484–1509. The quantum break of the abelian discrete logarithm.</li>
+<li>D. Kahrobaei, C. Koupparis and V. Shpilrain, "Public key exchange using matrices over group rings", <em>Groups, Complexity, Cryptology</em> <strong>5</strong> (2013) 97–115. The matrix-group key exchange and its caveats.</li>
+<li>D. J. Bernstein and T. Lange, "Post-quantum cryptography", <em>Nature</em> <strong>549</strong> (2017) 188–194. The status of the non-commutative and lattice alternatives to the abelian discrete logarithm.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

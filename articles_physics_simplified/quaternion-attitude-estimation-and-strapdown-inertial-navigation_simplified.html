@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Attitude Estimation and Strapdown Inertial Navigation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The attitude obeys and integrates exactly over a step by the exponential boost; the complementary filter adds the accelerometer tilt correction and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-attitude-estimation-and-strapdown-inertial-navigation-simplified"><strong>Quaternion Attitude Estimation and Strapdown Inertial Navigation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-attitude-estimation-and-strapdown-inertial-navigation.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The attitude $\tilde q\in S^3$ obeys $\dot \tilde q=\frac12\tilde q\vec\omega$ and integrates exactly over a step by the exponential boost $(\cos\frac\theta2,\vec u_{\omega}\sin\frac\theta2)$; the complementary filter adds the accelerometer tilt correction $k_p(\vec u_m\times\vec u_{\tilde q})$ and its integral term; the bias is traded against the accelerometer noise at $\Delta t\,b/\alpha$; the reduced biquaternion algebra cannot carry a rotation because it is commutative.</p>
+<p><strong>Symbols:</strong> $\tilde q=(q_0,q_1,q_2,q_3)$ the attitude quaternion (body to navigation); $\omega$, $\omega_c$ the body rate and the corrected rate; $\vec u_m$, $\vec u_{\tilde q}$ the measured and integrated gravity directions in body coordinates; $k_p,k_i,\vec b_{\mathrm{bias}}$ the gains and basis estimate; $\alpha$ the scalar gain per sample; $\theta$ the tilt; $b$ the gyroscope bias; $\sigma$ the accelerometer noise; $N$ the angle random walk; $\Delta t$ the step.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-kinematics-and-the-exact-step">1. The kinematics and the exact step</h3>
+<p>$\dot \tilde q=\frac12\tilde q\vec\omega$, and over a step with constant $\omega$, $\tilde q_{k+1}=\tilde q_k(\cos\frac\theta2,\vec u_{\omega}\sin\frac\theta2)$ with $\theta=\lVert\omega\rVert\Delta t$; the norm is preserved. At $\omega=(0,0,0.1)$, $\Delta t=0.01$, $1000$ steps: angle $57.29578^\circ$ (true $1$ rad), $\tilde q=(0.877583,0,0,0.479426)$; the first-order update plus normalisation agrees to the displayed digit and differs at $O(\theta^3)$. The coning correction $\frac{\Delta t}{12}(\alpha_k\times\beta_k)$ is the non-commutativity term and is absent in a complex carrier.</p>
+<h3 id="2-the-complementary-filter">2. The complementary filter</h3>
+<p>$\omega_c=\omega_{\mathrm{gyro}}+k_p(\vec u_m\times\vec u_{\tilde q})+\vec b_{\mathrm{bias}}$, $\dot{\vec b_{\mathrm{bias}}}=-k_i(\vec u_m\times\vec u_{\tilde q})$; the feedback corrects the two tilts, yaw is unobservable from an accelerometer. Scalar recursion $\theta_{\mathrm{est},k+1}=(1-\alpha)\theta_{\mathrm{est},k}+\alpha(\theta+\digamma_{\mathrm{noi},k})+\Delta t\,g_k$: fixed-point offset $\Delta t\,b/\alpha$, steady-state standard deviation $\sqrt{\alpha/2}\,\sigma$.</p>
+<h3 id="3-the-worked-numbers">3. The worked numbers</h3>
+<p>Tilt $30^\circ$, $b=0.005\,\mathrm{rad/s}$, gyroscope noise $0.001\,\mathrm{rad/s}$, $\sigma=0.5^\circ$, $\alpha=0.02$ per sample, $\Delta t=0.01$, $500$ samples ($5\,\mathrm{s}$): estimate $30.148^\circ$; mean error $18.65^\circ$ over the first $50$ samples and $0.174^\circ$ over the last $50$; predicted offset $0.143^\circ$ and noise $0.071^\circ$ reproduce the residual.</p>
+<h3 id="4-the-error-budget">4. The error budget</h3>
+<p>Over $T$: bias $bT$, noise $N\sqrt{T}$. With $b=0.005$, $N=0.01$: at $60\,\mathrm{s}$, $17.2^\circ$ and $4.4^\circ$; at $1\,\mathrm{s}$, $0.29^\circ$ and $0.57^\circ$; crossing at $T=(N/b)^2=4\,\mathrm{s}$.</p>
+<h3 id="5-the-arithmetic-and-the-guard">5. The arithmetic and the guard</h3>
+<p>One step: one quaternion product ($16$ real multiplications in four coordinates), one exponential, one normalisation (one square root); the tilt correction $9$ multiplications per cross product. In $\mathbb{H}$ the quaternion norm of a nonzero element is nonzero, so no guard is needed. In the reduced algebra the group of invertibles is abelian: <strong>it cannot carry $SU(2)$ or $SO(3)$</strong>; it can carry the three-axis vector only, where the zero divisors are $A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the quaternion removes the sensor bias, nor that the yaw is observable from an accelerometer, nor that the first-order update is accurate at low rates (the exponential boost is). It does not claim the reduced algebra is an attitude carrier. It does not claim a new filter: Mahony's and Madgwick's forms are the literature's, and the numbers are one seeded simulation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The kinematics $\dot \tilde q=\frac12\tilde q\vec\omega$ integrates exactly by the exponential boost; at $\omega=0.1$, $\Delta t=0.01$, $1000$ steps the angle is $57.29578^\circ$ and $\tilde q=(0.877583,0,0,0.479426)$.</li>
+<li>The complementary filter adds the tilt feedback $k_p(\vec u_m\times\vec u_{\tilde q})$ and the integral term $\dot{\vec b_{\mathrm{bias}}}=-k_i(\vec u_m\times\vec u_{\tilde q})$.</li>
+<li>Its scalar fixed-point offset is $\Delta t\,b/\alpha=0.143^\circ$ and its noise standard deviation $\sqrt{\alpha/2}\,\sigma=0.071^\circ$, against a measured $30.148^\circ$ from a true $30^\circ$ after $5\,\mathrm{s}$.</li>
+<li>The error budget is bias $bT$ against noise $N\sqrt{T}$: $17.2^\circ$ against $4.4^\circ$ at $60\,\mathrm{s}$, crossing at $4\,\mathrm{s}$.</li>
+<li>One step is $16$ real multiplications and one normalisation, and the reduced algebra cannot carry the rotation because it is commutative.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The quaternion attitude integrates exactly by an exponential boost, the complementary filter has fixed-point offset $\Delta t\,b/\alpha$ and noise $\sqrt{\alpha/2}\,\sigma$ (measured $30.148^\circ$ from $30^\circ$ in $5\,\mathrm{s}$), and the reduced algebra is too commutative to carry a rotation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the kinematics, of the exponential, of the filter's fixed point and of the error budget; the notation table; the further reading; the coning correction's derivation and the matrix-comparison arithmetic.</li>
+</ul>
+<p>Kept: the claim; the symbols; the kinematics and its numbers; the filter and its numbers; the error budget; the arithmetic and the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

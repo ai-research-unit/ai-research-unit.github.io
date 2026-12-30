@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Finite Element Methods for Electromagnetic Problems (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. With, on the first Dirichlet eigenvalue is,,, for against (errors, ); the quaternion assembly is four identical copies; the reduced carrier splits…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-finite-element-methods-for-electromagnetic-problems-simplified"><strong>Quaternion Finite Element Methods for Electromagnetic Problems (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-finite-element-methods-for-electromagnetic-problems.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> With $K_e=\frac{1}{\ell_{\mathrm{e}}}\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}$, $M_e=\frac{\ell_{\mathrm{e}}}{6}\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}$ on $[0,1]$ the first Dirichlet eigenvalue is $12$, $10.384$, $10.000$, $9.901$ for $n=2,4,8,16$ against $\pi^2=9.8696$ (errors $2.130,0.514,0.130,0.031$, $O(\ell_{\mathrm{e}}^2)$); the quaternion assembly is four identical copies; the reduced carrier splits into two complex systems.</p>
+<p><strong>Symbols:</strong> $K_e$, $M_e$ element matrices; $\ell_{\mathrm{e}}$ element length; $\eta_1$ first eigenvalue; $K_{\mathbb H}$ the quaternion-valued matrix.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-element-matrices">1. The element matrices</h3>
+<p>$K_e=\frac{1}{\ell_{\mathrm{e}}}\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}$, $M_e=\frac{\ell_{\mathrm{e}}}{6}\begin{pmatrix}2&amp;1\\1&amp;2\end{pmatrix}$.</p>
+<h3 id="2-the-convergence-numbers">2. The convergence numbers</h3>
+<p>$\eta_1=12$ ($n=1$: $\ell_{\mathrm{e}}=1$; $n=2$: one interior node), $10.384$ ($n=4$), $10.000$ ($n=8$), $9.901$ ($n=16$); exact $\pi^2=9.8696$; errors $2.130$, $0.514$, $0.130$, $0.031$: ratio $4$ per halving, $O(\ell_{\mathrm{e}}^2)$.</p>
+<h3 id="3-the-quaternion-reading">3. The quaternion reading</h3>
+<p>The energy is the sum of the four components: $K_{\mathbb H}$ is four identical real systems; the reduced carrier splits into two complex systems with the idempotent-line zero divisors (guard: the mesh, not the algebra).</p>
+<h3 id="4-the-arithmetic">4. The arithmetic</h3>
+<p>Per element $2\times2$ matrices, assembly $O(n)$; quaternion-valued entries cost $16$ real multiplications per entry; the tridiagonal solve is $O(n)$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim faster convergence (four copies), nor a new discretisation in the reduced carrier, nor that the zero divisors are absent (they are in the representation).</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The 1D linear elements give $K_e=\frac{1}{\ell_{\mathrm{e}}}[[1,-1],[-1,1]]$ and $M_e=\frac{\ell_{\mathrm{e}}}{6}[[2,1],[1,2]]$.</li>
+<li>On $[0,1]$ the first Dirichlet eigenvalue is $12,10.384,10.000,9.901$ for $n=2,4,8,16$.</li>
+<li>Against $\pi^2=9.8696$ the errors are $2.130,0.514,0.130,0.031$, ratio $4$ per halving ($O(\ell_{\mathrm{e}}^2)$).</li>
+<li>The quaternion-valued assembly is four identical copies of the real system.</li>
+<li>The reduced carrier splits into two complex systems with the idempotent-line zero divisors.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The 1D linear-element eigenvalue is $12,10.384,10.000,9.901$ ($n=2,4,8,16$) against $\pi^2=9.8696$ ($O(\ell_{\mathrm{e}}^2)$), the quaternion assembly is four copies, the reduced carrier two complex systems.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proof of the discrete eigenvalue formula; the notation table; the further reading; the arithmetic discussion.</li>
+</ul>
+<p>Kept: the claim; the symbols; the element matrices; the numbers; the quaternion reading; the arithmetic.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

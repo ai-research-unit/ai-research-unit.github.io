@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms — Biquaternion Universe</title>
+  <meta name="description" content="Every technological article in this corpus that uses the biquaternion algebra or the reduced biquaternion algebra compares its algorithm against a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-arithmetic-ledger-of-biquaternion-and-reduced-biquaternion-algorithms"><strong>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-arithmetic-ledger-of-biquaternion-and-reduced-biquaternion-algorithms_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Every technological article in this corpus that uses the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ or the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ compares its algorithm against a standard baseline. This article fixes the ledger of the comparison: what is counted (real multiplications, real additions, real storage), what the baselines are, and what the counts are for one product, one inverse and one transform step in each algebra and in each baseline.</p>
+<p>The two isomorphisms are the baselines and they cannot be avoided. $\mathbb{B}\cong M_2(\mathbb{C})$ (the complex $2\times2$ matrices), and $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ (the pairs of complex numbers in the idempotent coordinates, <em>Introduction to the Algebra of the Reduced Biquaternions</em>; <em>The Peirce Basis of the Reduced Biquaternion Algebra</em>). A biquaternion product is a $2\times2$ complex matrix product; a reduced-biquaternion product is a pair of complex products. <strong>The algebra can therefore buy a smaller working array, a shared parametrisation or a packing. It cannot buy an asymptotic speedup of a general algorithm</strong>, because a general algorithm in the algebra is the general algorithm of the complex image.</p>
+<p>The biquaternion row of the ledger is quoted from <em>The Computational Cost of Biquaternion Arithmetic</em> (the naive $64$ real multiplications, the bilinear reduction to $24$, the matrix-valued case, the block structure of the complex image); the reduced-biquaternion row, the storage row and the zero-divisor row are computed here.</p>
+<h2 id="what-is-counted-and-the-two-baselines">What Is Counted, and the Two Baselines</h2>
+<p><strong>Definition.</strong> The <strong>count</strong> of an algorithm is the triple $(M,A,S)$ of the numbers of real multiplications, real additions and real scalars stored, for one execution on one data record, with the constant terms dropped and the complex multiplications counted in both of their standard forms:</p>
+<ul>
+<li><strong>naive</strong>: $(a+bi)(c+di) = (ac-bd) + (ad+bc)i$, $4$ real multiplications, $2$ real additions;</li>
+<li><strong>Gauss</strong>: $ac$, $bd$, $(a+b)(c+d)$ give $3$ real multiplications and $5$ real additions.</li>
+</ul>
+<p>Every count below is one of the two; an article that claims an advantage quotes which.</p>
+<p><strong>The two baselines.</strong> By the two isomorphisms, the cheapest standard carrier of the same data is</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra</th>
+<th>carrier</th>
+<th>real storage</th>
+<th>product</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}$</td>
+<td>$M_2(\mathbb{C})$: four complex entries</td>
+<td>$8$</td>
+<td>$2\times2$ complex matrix product</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}$</td>
+<td>$\mathbb{C}\times\mathbb{C}$: two complex entries</td>
+<td>$4$</td>
+<td>two complex products, componentwise</td>
+</tr>
+<tr>
+<td>$\mathbb{H}$</td>
+<td>four real coordinates</td>
+<td>$4$</td>
+<td>eight products, quaternion rule</td>
+</tr>
+</tbody>
+</table></div>
+<p>The idempotent coordinates are the map $\breve Q = Q_t+Q_r\vec u_{\mathrm r}\mapsto(Q_+,Q_-)=(Q_t-iQ_r,\;Q_t+iQ_r)$, of cost $2$ complex additions (in the real form, $4$ additions and no multiplication) and its inverse $Q_t=\tfrac12(Q_++Q_-)$, $Q_r=\tfrac1{2i}(Q_+-Q_-)$, of cost $4$ real additions and two shifts by one bit; neither introduces a multiplication into the ledger.</p>
+<h2 id="the-ledger-of-one-product">The Ledger of One Product</h2>
+<p><strong>Proposition (the product counts).</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra and representation</th>
+<th>multiplications</th>
+<th>additions</th>
+<th>note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{H}$, four real coordinates</td>
+<td>$16$</td>
+<td>$12$</td>
+<td>the naive quaternion rule</td>
+</tr>
+<tr>
+<td>$\mathbb{B}$, eight real coordinates</td>
+<td>$64$</td>
+<td>$56$</td>
+<td>$8$ outputs, $8$ products each</td>
+</tr>
+<tr>
+<td>$\mathbb{B}$, as $M_2(\mathbb{C})$, complex naive</td>
+<td>$32$</td>
+<td>$24$</td>
+<td>$8$ complex products, $4$ complex additions</td>
+</tr>
+<tr>
+<td>$\mathbb{B}$, as $M_2(\mathbb{C})$, Gauss</td>
+<td>$24$</td>
+<td>$48$</td>
+<td>the bilinear reduction of the cost article</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}$, four real coordinates, naive</td>
+<td>$16$</td>
+<td>$12$</td>
+<td>$(Q_t+Q_r\vec u_{\mathrm r})(S_t+S_r\vec u_{\mathrm r})$: four complex products, two complex sums</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}$, Karatsuba in $(Q_t,Q_r)$</td>
+<td>$12$</td>
+<td>$16$</td>
+<td>three complex products, $4+2+4$ complex adds ($8+4+8$ real)</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}$, idempotent coordinates, naive</td>
+<td>$8$</td>
+<td>$4$</td>
+<td>two complex products</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}$, idempotent coordinates, Gauss</td>
+<td>$6$</td>
+<td>$10$</td>
+<td>two complex products with Gauss's rule</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The counts are the definitions: a complex product is $4$ real products and $2$ sums $(ac-bd,\;ad+bc)$ or $3$ real products and $5$ sums $(ac,\;bd,\;(a+b)(c+d))$; a complex sum is two real sums. For the $2\times2$ matrix product, each of the four entries is the sum of two complex products: $8$ complex products and $4$ complex additions. For $\mathbb{B}_{\mathrm{red}}$ in $(Q_t,Q_r)$, the product is $(Q_tS_t-Q_rS_r)+(Q_tS_r+Q_rS_t)\vec u_{\mathrm r}$: four complex products and two complex sums; the Karatsuba form computes $A=Q_tS_t$, $B=Q_rS_r$, $C=(Q_t+Q_r)(S_t+S_r)$ and assembles $A-B$ and $C-A-B$: three complex products, two complex sums for the inputs, three for the outputs. In the idempotent coordinates the product is componentwise, $(Q_+,Q_-)(S_+,S_-)=(Q_+S_+,Q_-S_-)$: two complex products and no output sum.</p>
+<p><strong>Corollary (the multiplication order).</strong> One product costs, in real multiplications: $6$ (reduced, idempotent, Gauss) $&lt; 12$ (reduced, Karatsuba) $&lt; 16$ (quaternion, naive) $&lt; 24$ (biquaternion, Gauss) $&lt; 32$ (biquaternion, naive) $&lt; 64$ (biquaternion, real coordinates). The biquaternion product is at best $4$ times the reduced-biquaternion product ($24$ against $6$), and the reduced product in the idempotent coordinates is at best $6/16$ of the quaternion product.</p>
+<p><strong>Remark (the packing, and the absence of more).</strong> In the idempotent coordinates the reduced biquaternion is a pair of complex numbers and the product is the product of the pair; in the matrix coordinates the biquaternion is a complex $2\times2$ matrix and the product is the matrix product. <strong>The algebra leaves no further factor on the table.</strong> An article that claims a speedup beyond the ledger must exhibit the complex image of its algorithm and the count of the image; if the counts agree, the claim is a storage or a packing claim and must be stated as one.</p>
+<h2 id="the-ledger-of-one-inverse">The Ledger of One Inverse</h2>
+<p><strong>Proposition.</strong> If $\breve Q$ is invertible, its inverse in the idempotent coordinates is the pair $(Q_+^{-1},Q_-^{-1})$: two complex inversions, each a modulus squared ($2$ multiplications, $1$ addition), two multiplications by the conjugate and one real division: $6$ real multiplications, $3$ additions and two divisions per inverse, plus the coordinate changes of $8$ additions. For the biquaternion, the inverse is $64$ real multiplications if written in the eight real coordinates (the $8\times8$ solve) or the inverse of a $2\times2$ complex matrix: determinant $2$ complex products and $1$ complex subtraction, adjugate $4$ sign changes, one complex division per entry.</p>
+<p><em>Proof.</em> In $\mathbb{C}$, $z^{-1}=\bar z/|z|^2$: $|z|^2$ is $2$ products and $1$ sum, $\bar z$ is a sign change, the division is one real division. In $M_2(\mathbb{C})$, the inverse is $\operatorname{adj}(A)/\det(A)$ by Cramer. The $8\times8$ real solve is the same map in the real coordinates; the cost article quotes it.</p>
+<p><strong>Proposition (the zero-divisor price).</strong> The non-invertible elements of $\mathbb{B}_{\mathrm{red}}$ are the two punctured complex lines $\{(0,Q_-)\}\cup\{(Q_+,0)\}$ of real dimension $2$ each; the non-invertible elements of $\mathbb{B}$ are the singular $2\times2$ complex matrices, $\det=0$, of real dimension $4$ inside the real dimension $8$. <strong>A division, an inversion, or a step that divides by a computed element must test the criterion first</strong>: the reduced criterion is $Q_+\neq0$ and $Q_-\neq0$ ($4$ real comparisons), the biquaternion criterion is $\det M\neq0$ ($2$ complex products, $1$ subtraction, $1$ comparison).</p>
+<p><em>Proof.</em> Invertibility in $\mathbb{C}\times\mathbb{C}$ is the non-vanishing of both components; in $M_2(\mathbb{C})$ it is the non-vanishing of the determinant. The dimensions are the dimensions of the zero sets of the defining functions in the real vector spaces of the given dimensions.</p>
+<h2 id="the-ledger-of-one-transform-step">The Ledger of One Transform Step</h2>
+<p><strong>Proposition (the transform).</strong> A hypercomplex transform step is a linear combination $\sum_k \omega_k x_k$ with the kernel $\omega_k$ in the algebra. One term costs one algebra product: $6$ multiplications in the reduced case (idempotent, Gauss), $24$ in the biquaternion matrix form (Gauss). Representing the transform as a complex matrix and applying it in the complex image costs one complex matrix-vector product and gives the same real count; the algebra form carries the same product as its algebra product. In the reduced case the transform splits into two complex transforms on the two idempotent channels: <strong>a reduced-biquaternion FFT is two complex FFTs and no more</strong>, and the idempotent coordinate change is $4$ additions per element.</p>
+<p><em>Proof.</em> The transform is linear over the base field, and the isomorphism $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ is an algebra isomorphism, so it intertwines the convolution defined by the transform with the componentwise convolution of the two complex channels; the counts are the product counts above multiplied by the number of terms.</p>
+<h2 id="the-worked-ledger">The Worked Ledger</h2>
+<p>For one product, one inverse and one transform step of length $8$, with the multiplications counted and the Gauss and naive forms labelled:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>operation</th>
+<th>$\mathbb{H}$</th>
+<th>$\mathbb{B}_{\mathrm{red}}$ (idempotent, Gauss)</th>
+<th>$\mathbb{B}$ ($M_2(\mathbb{C})$, Gauss)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one product (mults)</td>
+<td>$16$</td>
+<td>$6$</td>
+<td>$24$</td>
+</tr>
+<tr>
+<td>one product (adds)</td>
+<td>$12$</td>
+<td>$10$</td>
+<td>$48$</td>
+</tr>
+<tr>
+<td>one inverse (mults)</td>
+<td>$4+1$ div</td>
+<td>$6+2$ div</td>
+<td>$8+1$ div</td>
+</tr>
+<tr>
+<td>one transform step, length $8$ (mults)</td>
+<td>$128$</td>
+<td>$48$</td>
+<td>$192$</td>
+</tr>
+<tr>
+<td>storage</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$8$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The transform row is the product row times eight. The inverse row counts the multiplication part only and states the divisions; in the biquaternion case the inverse is the $2\times2$ matrix inverse ($8$ complex multiplications in the determinant and adjugate step with the Gauss rule: $2\times3+2\times1 = 8$). Every number in the table is reproduced by the arithmetic above; none is a measurement.</p>
+<h2 id="the-rule-for-a-technological-article">The Rule for a Technological Article</h2>
+<p><strong>The claims a technological article may make from this ledger.</strong></p>
+<ol>
+<li>A <strong>storage claim</strong>: an object of $8$ real numbers in $\mathbb{B}$ is a $2\times2$ complex matrix; an object of $4$ real numbers in $\mathbb{B}_{\mathrm{red}}$ is a pair of complex numbers. Quoting the storage is always legitimate.</li>
+<li>A <strong>packing claim</strong>: one slot of a tensor or one channel of a signal carries the four or eight components coherently; the data enters and leaves the algebra through one object and not through four or eight arrays.</li>
+<li>A <strong>cost claim</strong>, only with the count quoted in the $(M,A,S)$ triple and the baseline named.</li>
+<li><strong>Not a complexity claim.</strong> The algebra is isomorphic to a complex matrix algebra; no algorithm over it can beat the complex algorithm by more than the ledger shows.</li>
+<li><strong>Not a hardness claim.</strong> An isomorphism carries no hardness assumption; the cryptography of <em>Quaternion and Reduced-Biquaternion Cryptography</em> is the case in point.</li>
+<li><strong>Not a division whose denominator may be a zero divisor.</strong> The guard is stated with the criterion of the proposition above.</li>
+</ol>
+<p><strong>The non-claims.</strong> The ledger does not say that the algebra is useless: it says exactly what it is worth, and a packing claim is a real claim. It does not say that all costs are equal: the multiplication column varies by a factor $64/6$, and the additions by a factor $48/10$. It does not compare against a computer's instruction set: the real counts are the portability-free comparison, and the block structure of the complex image is the form in which the cost article makes the same statement.</p>
+<h2 id="summary">Summary</h2>
+<p>The ledger counts real multiplications, additions and storage. The baselines are $\mathbb{B}\cong M_2(\mathbb{C})$ and $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$. One product: $16$ multiplications ($12$ additions) in the quaternion algebra; $64$ ($56$) in the biquaternion in real coordinates, $32$ ($24$) in the complex naive form and $24$ ($48$) in the Gauss form; $16$ ($12$) in the reduced algebra in real coordinates, $12$ ($16$) by Karatsuba and $6$ ($10$) in the idempotent coordinates with Gauss's rule. One inverse: $6$ multiplications and two divisions for $\mathbb{B}_{\mathrm{red}}$, a $2\times2$ complex inverse for $\mathbb{B}$; the zero-divisor sets are the two punctured complex lines for $\mathbb{B}_{\mathrm{red}}$ and the singular complex matrices for $\mathbb{B}$. One transform step of length $8$: $128$, $48$, $192$ multiplications. <strong>The algebra buys storage and packing, not an asymptotic speedup.</strong></p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>The biquaternion algebra, eight real dimensions, $\cong M_2(\mathbb{C})$</td>
+</tr>
+<tr>
+<td>$\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$</td>
+<td>The reduced biquaternion algebra, four real dimensions, $\cong\mathbb{C}\times\mathbb{C}$</td>
+</tr>
+<tr>
+<td>$\breve Q=Q_t+Q_r\vec u_{\mathrm r}$</td>
+<td>The reduced biquaternion in $(Q_t,Q_r)$ coordinates</td>
+</tr>
+<tr>
+<td>$Q_+=Q_t-iQ_r$, $Q_-=Q_t+iQ_r$</td>
+<td>The idempotent coordinates</td>
+</tr>
+<tr>
+<td>$(M,A,S)$</td>
+<td>The count: real multiplications, additions, storage</td>
+</tr>
+<tr>
+<td>$\mathbb{H}$</td>
+<td>The quaternion algebra, four real dimensions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>The Computational Cost of Biquaternion Arithmetic</em> (this corpus): the naive $64$-multiplication biquaternion product, the bilinear reduction to $24$, the block structure of the complex image and the benchmarks.</li>
+<li><em>Introduction to the Algebra of the Reduced Biquaternions</em> and <em>The Peirce Basis of the Reduced Biquaternion Algebra</em> (this corpus): the reduced algebra and its idempotent coordinates.</li>
+<li>D. E. Knuth, <em>The Art of Computer Programming</em>, vol. 2: <em>Seminumerical Algorithms</em>, 3rd ed., Addison-Wesley, 1997, §4.3.3 and §4.6.4: the multiplication counts of arithmetic and the bilinear and Karatsuba forms.</li>
+<li>R. E. Blahut, <em>Fast Algorithms for Signal Processing</em>, Cambridge University Press, 2010: the transform counts and the complex-FFT baseline.</li>
+<li>S. G. Johnson and M. Frigo, "A modified split-radix FFT with fewer arithmetic operations", <em>IEEE Transactions on Signal Processing</em> <strong>55</strong> (2007) 111–119: the reference count for the complex transform.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

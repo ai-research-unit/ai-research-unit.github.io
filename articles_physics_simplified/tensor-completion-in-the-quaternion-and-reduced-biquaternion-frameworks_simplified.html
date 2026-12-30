@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tensor Completion in the Quaternion and Reduced-Biquaternion Frameworks (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The tubal-rank- completion of a slice of size has degrees of freedom; the reduced-biquaternion completion splits into two complex completions with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="tensor-completion-in-the-quaternion-and-reduced-biquaternion-frameworks-simplified"><strong>Tensor Completion in the Quaternion and Reduced-Biquaternion Frameworks (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/tensor-completion-in-the-quaternion-and-reduced-biquaternion-frameworks.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The tubal-rank-$r$ completion of a slice of size $n_1\times n_2$ has $r(n_1+n_2-r)$ degrees of freedom; the reduced-biquaternion completion splits into two complex completions with a shared mask; the quaternion tensor's rank is a single integer against the reduced pair; the guard is the frequency zero divisor.</p>
+<p><strong>Symbols:</strong> $\Omega$, $P_\Omega$ the mask and its projection; $r$ the tubal rank; $\mathcal X_\pm$ the idempotent channels.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-sample-law">1. The sample law</h3>
+<p>$r(n_1+n_2-r)$: $7,12,15,16$ for $4\times4$ at $r=1,2,3,4$; $496,960,1792$ for $64\times64$ at $r=4,8,16$ against $4096$ entries.</p>
+<h3 id="2-the-split">2. The split</h3>
+<p>The observed reduced-biquaternion entries give $\mathcal X_+$, $\mathcal X_-$; the rank constraint is a pair; the completion is two complex completions on the shared mask.</p>
+<h3 id="3-the-trap">3. The trap</h3>
+<p>A multiplicative parametrisation $\mathcal X=\mathcal A\ast\mathcal B$ admits zero-divisor factors; the guard is the additive (idempotent) parametrisation or the test of both coordinates at each frequency.</p>
+<h3 id="4-the-quaternion-contrast">4. The quaternion contrast</h3>
+<p>$\mathbb H$ is a division algebra: the rank is one integer, the completion is one quaternion completion per frequency, at $16$ real multiplications per product.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a new algorithm for the reduced case (two complex ones), nor sufficiency of the count without incoherence, nor safety of the multiplicative form.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A rank-$r$ slice of size $n_1\times n_2$ has $r(n_1+n_2-r)$ degrees of freedom.</li>
+<li>The numbers are $7,12,15,16$ for $4\times4$ and $496,960,1792$ for $64\times64$ at $r=4,8,16$.</li>
+<li>The reduced-biquaternion completion is two complex completions on the shared mask.</li>
+<li>The quaternion tensor's rank is one integer against the reduced pair.</li>
+<li>The guard is the frequency zero divisor of a multiplicative parametrisation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Tensor completion needs $r(n_1+n_2-r)$ samples per slice, the reduced case splits into two complex completions with a paired rank, the quaternion case has one rank, and the guard is the frequency zero divisor.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proof of the degree count and of the split; the notation table; the further reading; the incoherence discussion.</li>
+</ul>
+<p>Kept: the claim; the symbols; the count with numbers; the split; the trap; the quaternion contrast.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

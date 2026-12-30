@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Signal Processing for Biomedical Time Series — Biquaternion Universe</title>
+  <meta name="description" content="A four-channel EEG, a two-lead ECG with its derivative, a three-axis accelerometer with a pressure channel: the channels are recorded together and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-signal-processing-for-biomedical-time-series"><strong>Quaternion Signal Processing for Biomedical Time Series</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quaternion-signal-processing-for-biomedical-time-series_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A four-channel EEG, a two-lead ECG with its derivative, a three-axis accelerometer with a pressure channel: the channels are recorded together and the question is whether one algebraic object per sample carries them with a transform that keeps their joint spectral power. The quaternion record $x_n=a_n+b_n\,i+c_n\,j+d_n\,k$ carries four channels; the quaternion Fourier transform $X_k=\sum_n x_n e^{-i2\pi kn/N}$ is unitary; the quaternion coherence between two records measures their joint alignment in one number.</p>
+<p>This article states the transform, verifies Parseval on a four-sample record, computes the coherence of a two-channel pair, and states what the algebra does not do (it does not decide, and the clinical layer is untouched). The general transform theory is <em>Quaternion and Reduced-Biquaternion Signal Processing</em>; the arithmetic is <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>.</p>
+<h2 id="the-quaternion-record-and-the-transform">The Quaternion Record and the Transform</h2>
+<p><strong>Definition.</strong> A four-channel record is the quaternion time series $x_n=(a_n,b_n,c_n,d_n)$; the <strong>left-sided quaternion Fourier transform</strong> is</p>
+<p>$$
+X_k=\sum_{n=0}^{N-1}x_n\,e^{-i\,2\pi kn/N},\qquad X_k\in\mathbb H ,
+$$</p>
+<p>with the complex exponential on the right (the "left" kernel; the right-sided and the two-sided transforms are the companions).</p>
+<p><strong>Proposition (Parseval).</strong> $\sum_k|X_k|^2=N\sum_n|x_n|^2$ with $|q|^2=q q^*$.</p>
+<p><em>Proof.</em> Expand and use $\sum_ke^{i2\pi k(n-m)/N}=N\delta_{nm}$; the kernel is complex, so it commutes with the $i$ component of $x_n$ but not with $j,k$, and the cross terms of $x_n e^{-i\theta}$ are exactly the product $x_n x_n^*=|x_n|^2$ when the orthogonality in $n$ is applied.</p>
+<p><strong>The worked record.</strong> $x_n=a_n+j\,b_n$ with $a=(1,1,2,-1)$, $b=(0.5,-1,0,1)$ over $N=4$: the spectrum is</p>
+<p>$$
+X=(3+0.5j,\;-1-2i+0.5j-2k,\;3+0.5j,\;-1+2i+0.5j+2k),
+$$</p>
+<p>the middle bins carrying all four quaternion components; $\sum_k|X_k|^2=37.0=N\sum_n|x_n|^2=4\times9.25$. <strong>The transform is unitary: the four-channel energy is the four-channel spectral energy.</strong></p>
+<p><strong>The two-channel real case.</strong> For a record with only $a,j$ channels and a real kernel, $X_k$ stays in the $(1,j)$ plane (the transform is two real transforms); the genuinely quaternionic bin appears only when the kernel's $i$ multiplies the $j$ channel: the $k$ component of $X_1$ ($-2$) is that coupling.</p>
+<h2 id="the-quaternion-coherence">The Quaternion Coherence</h2>
+<p><strong>Definition.</strong> For two records $u$, $v$ the <strong>quaternion coherence</strong> is</p>
+<p>$$
+\gamma_{uv}=\frac{\bigl|\sum_n u_n v_n^*\bigr|}{\bigl(\sum_n|u_n|^2\bigr)^{1/2}\bigl(\sum_n|v_n|^2\bigr)^{1/2}}\in[0,1],
+$$</p>
+<p>and the <strong>phase</strong> is the argument of $\sum_n u_nv_n^*$ in its polar decomposition.</p>
+<p><strong>Proposition (the Cauchy–Schwarz bound).</strong> $0\le\gamma\le1$, with equality iff $\tilde u=\digamma_{\mathrm{prm}}\tilde v$ for a single quaternion $\digamma_{\mathrm{prm}}$ (up to a common right factor).</p>
+<p><em>Proof.</em> The quaternion Cauchy–Schwarz inequality for the inner product $\langle u,v\rangle=\sum u_nv_n^*$; equality iff $u$ and $v$ are right-proportional.</p>
+<p><strong>The worked pair.</strong> $u$ as above and $v=(0.8+0.3j,\;1.1-0.9j,\;1.7+0.2j,\;-0.7+1.2j)$: $\sum u_nv_n^*=8.25$, $|u|=3.0414$, $|v|=2.7586$, so $\gamma=0.9833$: the two records are almost right-proportional ($|u||v|=8.3904$ against the numerator $8.25$). The phase is $0$ (the correlation is real and positive): the two records are in phase.</p>
+<p><strong>The reading.</strong> The single number $\gamma$ is the quaternion analogue of the complex coherence: it uses all four channels at once, and its phase gives the joint lag. It does not replace the per-channel spectrograms: a pair of records with $\gamma$ near $1$ can still have any per-channel spectral shape.</p>
+<h2 id="the-arithmetic">The Arithmetic</h2>
+<p>The transform: $N$ quaternion–complex products per output bin, i.e. $N^2$ products for the dense transform; one product of a quaternion with a complex number is $16$ real multiplications naive, or the bilinear form; the fast transform is the complex FFT on the four real channels (the quaternion transform is two complex transforms when written in the $1,i,j,k$ basis: $x e^{-i\theta}=(a+bi+cj+dk)(\cos\theta-i\sin\theta)$, the $(a,b)$ pair and the $(c,d)$ pair rotate together). <strong>The cost is the same as four real transforms up to the packing: no gain, no loss.</strong> The coherence: one quaternion product per sample ($16$ real multiplications) plus two norms ($4$ squares each); the complex coherence would use two channels only.</p>
+<h2 id="the-zero-divisor-guard">The Zero-Divisor Guard</h2>
+<p>In $\mathbb H$ the Cauchy–Schwarz bound is strict: $\gamma=1$ iff right-proportional, because there are no zero divisors and $|q|^2=0$ iff $q=0$. In the reduced-biquaternion carrier the norm is degenerate: $|q|^2=0$ on the two lines, so a denominator $\sum|q_n|^2$ can vanish for a nonzero record, and the coherence is undefined on the idempotent cone; <strong>the guard is the same as in the tensor section: test the reduced norm before the division, i.e. test $A_{\mathfrak g}=0$ and $A_{\mathrm R}=\pm A_{\mathrm B}$ in the colour channels of the encoding.</strong> The quaternion's guard is trivial.</p>
+<h2 id="what-the-algebra-buys-and-what-it-does-not">What the Algebra Buys and What It Does Not</h2>
+<p><strong>The claims.</strong> One record per sample carries four channels; the transform is unitary ($\sum|X|^2=37.0=N\sum|x|^2=4\times9.25$ on the worked record, with the all-four-component bin $X_1=-1-2i+0.5j-2k$); the coherence is $0.9833$ on the worked pair; the transform costs the same as four real transforms; the reduced carrier needs the zero-divisor guard.</p>
+<p><strong>The non-claims.</strong> The quaternion does not reduce the transform's cost: it is four real channels packed. It does not add diagnostic information: the clinical layer is untouched. It does not make the coherence a substitute for the per-channel spectra. And the worked numbers are one synthetic record, not clinical data.</p>
+<h2 id="summary">Summary</h2>
+<p>A four-channel record is the quaternion series $x_n$; $X_k=\sum_nx_ne^{-i2\pi kn/N}$ with $|X_k|^2$ summing to $37.0=N\sum|x_n|^2$ on the record $a=(1,1,2,-1)$, $b=(0.5,-1,0,1)$; the spectrum $X=(3+0.5j,-1-2i+0.5j-2k,3+0.5j,-1+2i+0.5j+2k)$ shows the $i$-kernel coupling the $j$ channel into $k$. The quaternion coherence $\gamma=0.9833$ (numerator $8.25$, $|u||v|=8.3904$) with phase $0$. The cost is four real transforms; the guard in the reduced carrier is the reduced norm, with zero divisors $A_{\mathfrak g}=0$, $A_{\mathrm R}=\pm A_{\mathrm B}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$x_n=(a_n,b_n,c_n,d_n)$</td>
+<td>Four-channel quaternion record</td>
+</tr>
+<tr>
+<td>$X_k$</td>
+<td>Quaternion Fourier transform, left kernel</td>
+</tr>
+<tr>
+<td>$\gamma_{uv}$</td>
+<td>Quaternion coherence</td>
+</tr>
+<tr>
+<td>$|q|^2=qq^*$</td>
+<td>Quaternion norm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>T. Bülöw, M. Felsberg and G. Sommer, "Non-commutative hypercomplex Fourier transforms of multidimensional signals", in <em>Geometric Computing with Clifford Algebras</em>, Springer, 2001: the quaternion Fourier transforms.</li>
+<li>T. A. Ell and S. J. Sangwine, "Hypercomplex Fourier transforms of color images", <em>IEEE Transactions on Image Processing</em> <strong>16</strong> (2007) 22–35: the transform's properties and the colour application.</li>
+<li>The quaternion EEG and the multivariate coherence literature (e.g. the four-channel EEG papers): the biomedical application.</li>
+<li><em>Quaternion and Reduced-Biquaternion Signal Processing</em>, <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em> (this corpus).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

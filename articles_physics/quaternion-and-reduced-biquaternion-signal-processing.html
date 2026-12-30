@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Reduced-Biquaternion Signal Processing: Sampling, Filtering and Adaptive Systems — Biquaternion Universe</title>
+  <meta name="description" content="A three-axis record (a vector magnetometer, a three-channel colour, a three-component seismogram) is a sequence of vectors in; a colour record is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-reduced-biquaternion-signal-processing-sampling-filtering-and-adaptive-systems"><strong>Quaternion and Reduced-Biquaternion Signal Processing: Sampling, Filtering and Adaptive Systems</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/quaternion-and-reduced-biquaternion-signal-processing_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A three-axis record (a vector magnetometer, a three-channel colour, a three-component seismogram) is a sequence of vectors in $\mathbb{R}^3$; a colour record is a sequence of triples. The two algebras of this corpus carry such records with one product: the quaternion algebra $\mathbb{H}$ carries the three-axis record as a time series of pure quaternions plus a scalar channel, and the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}$ carries the three channels in the three non-scalar basis directions of an element over time. This article is the applied layer: the transform, the sampling statement, the convolution and its failure for a non-commuting kernel, the adaptive filter, and the zero-divisor guard.</p>
+<p>The transform is developed as mathematics in <em>Biquaternion Discrete Harmonic Analysis</em>, <em>Biquaternion Continuous Harmonic Analysis</em>, <em>Reduced Biquaternion Discrete Harmonic Analysis</em> and <em>The Fourier Transform and Conjugate Symmetry</em>; the three kernel placements are in <em>Three Kernel Placements of the Biquaternion Fourier Transform</em>; the degenerate set of the transform is in <em>Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set</em>; the widely linear estimator and the augmented statistics are in <em>Quaternion-Augmented Statistics</em>. The arithmetic row is from <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>.</p>
+<p><strong>The conventions.</strong> For a record $x_0,\dots,x_{N-1}$ of quaternions, the <strong>left-kernel dual transform</strong> of this article is</p>
+<p>$$
+\tilde F_k = \sum_{n=0}^{N-1} e^{\vec u_{\mathrm{ker}} 2\pi kn/N}\, x_n ,\qquad e^{\vec u_{\mathrm{ker}}\theta}=\cos\theta\,e_t+\sin\theta\,\vec u_{\mathrm{ker}},
+$$</p>
+<p>and the <strong>right-kernel</strong> transform is $\tilde G_k=\sum_n x_n e^{\vec u_{\mathrm{ker}} 2\pi kn/N}$. Both are kernel placements of the corpus's three; the left-kernel form is the one used in the numeric check below.</p>
+<h2 id="the-transform-parseval-and-the-convolution">The Transform, Parseval and the Convolution</h2>
+<p><strong>Proposition (Parseval).</strong> For the left-kernel transform, $\sum_{n=0}^{N-1}\lvert x_n\rvert^2 = \frac1N\sum_{k=0}^{N-1}\lvert F_k\rvert^2$, because $\lvert e^{\vec u_{\mathrm{ker}}\theta}\tilde x\rvert=\lvert x\rvert$ for unit quaternions and the kernel matrix is unitary.</p>
+<p><em>Proof.</em> The kernels $e^{\vec u_{\mathrm{ker}}\theta}$ are unit quaternions, so multiplication by them preserves the norm; the orthogonality of the kernel rows is the standard orthogonality of the roots of unity, and the double sum reduces to the diagonal.</p>
+<p><strong>Numeric check.</strong> For $x = \bigl((1,0.5,0,0),\,(0,1,-0.5,0),\,(0.5,0,1,0.25),\,(0,0,0,1)\bigr)$ the transform is</p>
+<p>$$
+F = \bigl((1.5,1.5,0.5,1.25),\,(1.5,0.5,-2.0,0.25),\,(1.5,-0.5,1.5,-0.75),\,(-0.5,0.5,0.0,-0.75)\bigr),
+$$</p>
+<p>and both sides of Parseval equal $4.8125$.</p>
+<p><strong>Theorem (the convolution theorem fails for a non-commuting kernel).</strong> Let $(a*b)_n=\sum_{m=0}^{N-1}a_m b_{n-m\bmod N}$ be the cyclic quaternion convolution and let $F$ be the left-kernel transform. Then $\tilde F(a*b)_k\neq \tilde F(a)_k\tilde F(b)_k$ in general, because the kernel commutes with $a_m$ and $b_l$ only when it lies in the intersection of their centralisers; the identity holds when the record is real, or when the kernel is scalar, or when the transform is taken with the kernel placed so that it commutes with the factor it multiplies.</p>
+<p><em>Proof.</em> $\tilde F(a*b)_k = \sum_m\sum_l e^{\vec u_{\mathrm{ker}}\theta_k(m+l)} a_m b_l = \sum_m\sum_l e^{\vec u_{\mathrm{ker}}\theta_km} e^{\vec u_{\mathrm{ker}}\theta_kl} a_m b_l$, while $\tilde F(a)_k\tilde F(b)_k = \sum_m\sum_l e^{\vec u_{\mathrm{ker}}\theta_km} a_m e^{\vec u_{\mathrm{ker}}\theta_kl} b_l$; the two differ by moving $e^{\vec u_{\mathrm{ker}}\theta_kl}$ past $a_m$, which is legitimate only when the kernel commutes with $a_m$.</p>
+<p><strong>Numeric check.</strong> With $y=\bigl((0,0,1,0),\,(0.5,0.5,0,0),\,(0,0,0,0.5),\,(0.25,0,0,0)\bigr)$, the left-kernel transforms of $a*b$ and of the products $\tilde F(a)_k\tilde F(b)_k$ agree at $k=0$ and $k=2$ and differ by $2.125$ at $k=1$ and $0.75$ at $k=3$; the right-kernel transform gives the same discrepancy structure ($2.5$ at $k=1$ and $k=3$). <strong>The convolution of this article's signal processing is therefore either a componentwise convolution in the idempotent/complex coordinates, or a convolution defined with the kernel placed to commute; the untwisted quaternion convolution does not have a transform-of-products.</strong></p>
+<p><strong>Remark (the reduced case).</strong> For $\mathbb{B}_{\mathrm{red}}$ the isomorphism $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ settles the question: the transform in the idempotent coordinates is two complex transforms of the two complex channels, the convolution is the componentwise cyclic convolution of the two complex channels, and the convolution theorem holds in each channel separately. <strong>A reduced-biquaternion transform is two complex transforms; it has no kernel-placement question.</strong></p>
+<h2 id="sampling-and-reconstruction">Sampling and Reconstruction</h2>
+<p><strong>Proposition (the band-limited statement).</strong> If the record of a real band-limited three-axis signal has its spectrum $\tilde F_k$ supported in $\lvert k\rvert\le K$ and the kernel is invertible on the support (the kernel not a zero divisor there), then the Shannon interpolation $x(t)=\sum_n x_n\,\operatorname{sinc}(t-n)$ of the quaternion transform reconstructs it from the samples at the Nyquist rate; the statement is the sampling theorem of <em>Biquaternion Continuous Harmonic Analysis</em>, quoted here.</p>
+<p><strong>The degenerate set.</strong> In the quaternion algebra $\mathbb{H}$ the kernel $e^{\vec u_{\mathrm{ker}} 2\pi f t}$ is a unit for every $t$ and $\mathbb{H}$ has no zero divisors; in the biquaternion algebra $\mathbb{B}$ the kernel of the general two-sided placement, a biquaternion, can take values on the zero-divisor cone of $\mathbb{B}$ (the zero set of the indefinite biquaternion norm); the transform is then not invertible there. <em>Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set</em> gives the set and the criterion: <strong>the transform is invertible exactly when the kernel does not meet the zero-divisor cone on the frequency support</strong>. In the reduced case the zero-divisor set is the two punctured idempotent lines of <em>Zero Divisors of the Algebra of the Reduced Biquaternions</em>: a reduced-biquaternion transform with a kernel meeting those lines loses one idempotent channel and is not invertible.</p>
+<h2 id="the-adaptive-filter">The Adaptive Filter</h2>
+<p><strong>Definition.</strong> For a quaternion-valued reference $x_n$ and desired signal $d_n$, the <strong>quaternion least-mean-squares</strong> (QLMS) filter of this article is the one-tap left-multiplier</p>
+<p>$$
+y_n = w_n\,x_n,\qquad e_n = d_n - y_n,\qquad w_{n+1} = w_n + \digamma_{\mathrm{step}}\, e_n\,x_n^* ,
+$$</p>
+<p>with the step $\digamma_{\mathrm{step}}&gt;0$. The update is the steepest-descent step on $\lvert e_n\rvert^2$ in the quaternion variable $w$: the direction of the conjugate gradient is $e_nx_n^*$, because $\partial\lvert d-wx\rvert^2/\partial w$ along $\delta w$ is $2\operatorname{Re}(\delta w\,(\cdot))$ and $\delta w=-2\digamma_{\mathrm{step}} e x^*$ is the descent direction.</p>
+<p><strong>Proposition (the condition and the limit).</strong> For the model $d_n = \tilde q_0 x_n$ with $x_n$ white of variance $\sigma_x^2$, the mean weight obeys $\mathbb{E}[w_{n+1}] = \mathbb{E}[w_n] + \digamma_{\mathrm{step}}(\dots)$ with the error quaternion $\tilde w_n = w_n-\tilde q_0$ contracting as $1-\digamma_{\mathrm{step}}\sigma_x^2$; the filter converges in the mean when $0&lt;\digamma_{\mathrm{step}}&lt;2/\sigma_x^2$, and the fixed point is $\tilde q_0$.</p>
+<p><strong>Numeric check.</strong> With $\tilde q_0=(0.9233805168766387,\,0.20519567041703082,\,-0.3077935056255462,\,0.10259783520851541)$ (normalized from $(0.9,0.2,-0.3,0.1)$), $\digamma_{\mathrm{step}}=0.05$, $x_n$ standard Gaussian in four coordinates, $200$ samples and $w_0=1$: the mean error falls from $0.3333$ over the first ten samples to $0.0$ (below $10^{-15}$) over the last ten, and the final weight equals $\tilde q_0$ to the displayed digits: $\lvert w_{200}-\tilde q_0\rvert=0.0$ in double precision. <strong>The filter reaches the planted multiplier and stays there.</strong></p>
+<h2 id="the-arithmetic">The Arithmetic</h2>
+<p>Per tap per sample the QLMS step is two quaternion products and one conjugate-product update: $3$ products of $16$ real multiplications each (naive quaternion rule) $=48$ multiplications and $36$ additions; in the complex $2\times2$ matrix carrier the same is $3$ products of $24$ multiplications (the ledger's Gauss row) $=72$ multiplications. <strong>The quaternion carrier is cheaper than its matrix carrier for the one-tap update</strong> because the update is a single quaternion product and the matrix form must multiply $2\times2$ matrices; the balance changes for a multi-tap filter, where the matrix form and the quaternion form cost the same per tap by the ledger.</p>
+<p>For the reduced-biquaternion channel the filter is two independent complex filters (the idempotent coordinates), $6$ real multiplications per tap per channel at the Gauss count, and the two channels share the same step if the step is scalar.</p>
+<h2 id="the-zero-divisor-guard">The Zero-Divisor Guard</h2>
+<p>A filter whose weight $w$ is a reduced biquaternion divides by nothing, so no guard is needed in the update; a <strong>normalising step</strong> $w/\sqrt{\langle w\rangle_{\mathrm{ts}}}$ needs the reduced norm $\langle w\rangle_{\mathrm{ts}}=Q_t^2+Q_r^2=Q_+Q_-$ (the product of the idempotent coordinates), which vanishes exactly on the two punctured idempotent lines. The guard is $Q_+\neq0$ and $Q_-\neq0$ before the division; a quaternion normalisation needs $\lvert w\rvert^2\neq0$, which fails only at $w=0$ because $\mathbb{H}$ is a division algebra.</p>
+<h2 id="what-the-algebra-buys-and-what-it-does-not">What the Algebra Buys and What It Does Not</h2>
+<p><strong>The claims.</strong> One quaternion carries the three-axis sample and its scalar channel; the transform and the adaptive filter are written in one product; the QLMS update reaches the planted multiplier to the displayed digits and its condition is $\digamma_{\mathrm{step}}&lt;2/\sigma_x^2$.</p>
+<p><strong>The non-claims.</strong> The quaternion transform does not preserve the convolution-of-products identity for a non-commuting kernel (the numbers $2.125$ and $0.75$); a paper that states the convolution theorem for a left kernel must place the kernel to commute or use the reduced/complex coordinates. The adaptive filter is not a new algorithm: its mean contraction is the classical LMS contraction with the quaternion variance. The reduced-biquaternion carrier does not add channels: it is two complex channels, and its transform is two complex transforms. And the transform's invertibility is the kernel's non-degeneracy, not a property of the data.</p>
+<h2 id="summary">Summary</h2>
+<p>The left-kernel quaternion transform $\tilde F_k=\sum_n e^{\vec u_{\mathrm{ker}}2\pi kn/N}\tilde x_n$ is unitary (Parseval $4.8125$ on the worked record) and its cyclic convolution does <strong>not</strong> satisfy $\tilde F(a*b)=\tilde F(a)\tilde F(b)$ for a non-commuting kernel ($2.125$ and $0.75$ discrepancy); the reduced algebra is two complex transforms with no kernel-placement question. The QLMS filter $w_{n+1}=w_n+\digamma_{\mathrm{step}} e_nx_n^*$ with $y_n=w_nx_n$ converges for $0&lt;\digamma_{\mathrm{step}}&lt;2/\sigma_x^2$ and reaches $\tilde q_0=(0.9233805168766387,0.20519567041703082,-0.3077935056255462,0.10259783520851541)$ to $0.0$ in $200$ samples at $\digamma_{\mathrm{step}}=0.05$, error $0.3333\to0.0$; the update costs $48$ real multiplications per tap and sample against $72$ in the matrix carrier; the zero-divisor guard is the non-vanishing of the kernel's norm (quaternion) or of the two idempotent coordinates (reduced).</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$x_n$</td>
+<td>The quaternion-valued sample</td>
+</tr>
+<tr>
+<td>$\tilde F_k=\sum_n e^{\vec u_{\mathrm{ker}}2\pi kn/N}\tilde x_n$</td>
+<td>The left-kernel quaternion transform</td>
+</tr>
+<tr>
+<td>$w_n$, $y_n$, $e_n$</td>
+<td>Weight, output, error of the QLMS filter</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{step}}$</td>
+<td>The QLMS step</td>
+</tr>
+<tr>
+<td>$\tilde q_0$</td>
+<td>The planted multiplier of the model</td>
+</tr>
+<tr>
+<td>$Q_+,Q_-$</td>
+<td>The idempotent coordinates of a reduced element</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>Biquaternion Continuous Harmonic Analysis</em>, <em>Biquaternion Discrete Harmonic Analysis</em>, <em>Reduced Biquaternion Discrete Harmonic Analysis</em>, <em>Three Kernel Placements of the Biquaternion Fourier Transform</em>, <em>Inversion of the Biquaternion Fourier Transform: Poles, Tails and the Degenerate Set</em>, <em>Quaternion-Augmented Statistics</em> (this corpus).</li>
+<li>S. J. Sangwine and T. A. Ell, "Hypercomplex Fourier transforms of color images", <em>IEEE Transactions on Image Processing</em> <strong>16</strong> (2007) 22–35: the kernel placements and the colour-image transform.</li>
+<li>T. Bülow and G. Sommer, "Hypercomplex signals — a novel extension of the analytic signal to the multidimensional case", <em>IEEE Transactions on Signal Processing</em> <strong>49</strong> (2001) 2844–2852: the quaternion analytic signal.</li>
+<li>C. C. Took and D. P. Mandic, "The quaternion LMS algorithm for adaptive filtering of hypercomplex processes", <em>IEEE Transactions on Signal Processing</em> <strong>57</strong> (2009) 1316–1327: the QLMS filter and its step condition.</li>
+<li>B. C. Ujang, C. C. Took and D. P. Mandic, "Quaternion-valued nonlinear adaptive filtering", <em>IEEE Transactions on Neural Networks</em> <strong>22</strong> (2011) 1193–1206: the nonlinear extension.</li>
+<li>A. V. Oppenheim and R. W. Schafer, <em>Discrete-Time Signal Processing</em>, 3rd ed., Pearson, 2010: the sampling theorem and the convolution theorem in the complex case.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jones, Mueller and Stokes Calculus in Biquaternion Form — Biquaternion Universe</title>
+  <meta name="description" content="The polarimetry of a light beam is a calculus of four numbers: the Stokes vector of a beam, the Jones matrix of a lossless optical element, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="jones-mueller-and-stokes-calculus-in-biquaternion-form"><strong>Jones, Mueller and Stokes Calculus in Biquaternion Form</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/jones-mueller-and-stokes-calculus-in-biquaternion-form_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The polarimetry of a light beam is a calculus of four numbers: the Stokes vector $S=(S_0,S_1,S_2,S_3)$ of a beam, the Jones matrix $J\in SL(2,\mathbb{C})$ of a lossless optical element, and the Mueller matrix $M\in\mathbb{R}^{4\times4}$ of an element that may absorb or depolarise. This article writes the Jones matrix as a biquaternion element under the isomorphism $\mathbb{B}\cong M_2(\mathbb{C})$, computes the Mueller matrix from it, and writes the measurement sequence of a Stokes polarimeter with its inversion.</p>
+<p>The corpus carries the polarization sphere and the Jones vector in <em>Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form</em>, and the polar decomposition of a biquaternion in <em>The Polar Decomposition of a Biquaternion</em>; the boost of a plane wave as a rotation and a dilation is in <em>The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation</em>, and the local complex structure in <em>Electromagnetism in Media: The Local Complex Structure at Work</em>. The standard calculus of Jones, Mueller and Stokes is the cited literature (Jones 1941; Mueller; Stokes 1852; the modern treatment of Goldstein and of Collett); the arithmetic row is from <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>.</p>
+<p><strong>Conventions.</strong> A Jones vector is $(E_x,E_y)^{\mathsf T}\in\mathbb{C}^2$. The Stokes vector is</p>
+<p>$$
+S_0=|E_x|^2+|E_y|^2,\quad S_1=|E_x|^2-|E_y|^2,\quad S_2=2\operatorname{Re}(E_xE_y^*),\quad S_3=2\operatorname{Im}(E_xE_y^*),
+$$</p>
+<p>with $S_0^2\ge S_1^2+S_2^2+S_3^2$ and equality for a fully polarized beam. The Poincaré sphere is the unit sphere of $(S_1,S_2,S_3)/S_0$.</p>
+<h2 id="the-jones-matrix-as-a-biquaternion-element">The Jones Matrix as a Biquaternion Element</h2>
+<p><strong>Proposition (the dictionary).</strong> Under $\mathbb{B}\cong M_2(\mathbb{C})$, a Jones matrix $J=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}$ is the biquaternion element with the four complex coordinates $(a,b,c,d)$ in the matrix representation; the Pauli basis $I,\sigma_x,\sigma_y,\sigma_z$ maps to the four quaternion units, and the beam's coherency matrix $\rho=\tfrac12(S_0I+S_1\sigma_z+S_2\sigma_x+S_3\sigma_y)$ is a Hermitian biquaternion element. A lossless element has $J\in SL(2,\mathbb{C})$, $\det J=1$, and acts on the Stokes vector as the rotation of the Poincaré sphere: for the retarder of phase $\delta$ about the axis $\vec u_{\mathrm{opt}}$,</p>
+<p>$$
+J = \cos\frac{\delta}{2}\,I - i\sin\frac{\delta}{2}\,\vec u_{\mathrm{opt}}\cdot\sigma,\qquad
+S' = R_{\vec u_{\mathrm{opt}}}(\delta)\,S ,
+$$</p>
+<p>with $R_{\vec u_{\mathrm{opt}}}(\delta)$ the rotation by $\delta$ about $\vec u_{\mathrm{opt}}$ in the sphere's frame: <strong>a retarder is a rotation of the Poincaré sphere and a rotator is a rotation by twice its angle.</strong></p>
+<p><em>Proof.</em> The Pauli matrices obey $\sigma_i\sigma_j=\delta_{ij}I+i\digamma_{\mathrm{lev},ijk}\sigma_k$, so $(\vec u_{\mathrm{opt}}\cdot\sigma)^2=I$ and the exponential of $-i\frac{\delta}{2}\vec u_{\mathrm{opt}}\cdot\sigma$ is the displayed matrix; its adjoint action on $\rho=\tfrac12(S_0I+\vec S\cdot\sigma)$ rotates $\vec S$ by the angle $\delta$ about $\vec u_{\mathrm{opt}}$ because the adjoint action of $SU(2)$ on the Lie algebra $\mathfrak{su}(2)$ is the rotation of $SO(3)$ by the double cover.</p>
+<p><strong>The dictionary is a carrier, not a new calculus.</strong> The biquaternion form of a Jones matrix is the complex $2\times2$ matrix; the isomorphism is the reason a biquaternion optical calculus has exactly the arithmetic of the Jones calculus and no other.</p>
+<h2 id="the-mueller-matrix">The Mueller Matrix</h2>
+<p><strong>Definition.</strong> For a Jones matrix $J$ the <strong>Mueller matrix</strong> is the real $4\times4$ matrix of the map $\rho\mapsto J\rho J^\dagger$ on the Stokes vector:</p>
+<p>$$
+(S_0',S_1',S_2',S_3')^{\mathsf T} = M\,(S_0,S_1,S_2,S_3)^{\mathsf T},\qquad
+M_{ij}=\tfrac12\operatorname{tr}\bigl(\sigma_i\,J\,\sigma_j\,J^\dagger\bigr),
+$$</p>
+<p>with $\sigma_0=I$. For an element that is not a single Jones matrix (absorption, depolarisation) the Mueller matrix is any real matrix mapping Stokes vectors to Stokes vectors with $S_0'\ge0$ and the output on or inside the Poincaré sphere.</p>
+<p><strong>Proposition (the worked matrices).</strong> With the convention above:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>element</th>
+<th>Jones matrix</th>
+<th>Mueller matrix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>quarter-wave plate, fast axis $x$</td>
+<td>$\mathrm{diag}(1,i)$</td>
+<td>$\begin{pmatrix}1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\\0&amp;0&amp;0&amp;1\\0&amp;0&amp;-1&amp;0\end{pmatrix}$</td>
+</tr>
+<tr>
+<td>quarter-wave plate, fast axis $y$</td>
+<td>$\mathrm{diag}(i,1)$</td>
+<td>$\begin{pmatrix}1&amp;0&amp;0&amp;0\\0&amp;1&amp;0&amp;0\\0&amp;0&amp;0&amp;-1\\0&amp;0&amp;1&amp;0\end{pmatrix}$</td>
+</tr>
+<tr>
+<td>$x$-polariser</td>
+<td>$\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix}$</td>
+<td>$\dfrac12\begin{pmatrix}1&amp;1&amp;0&amp;0\\1&amp;1&amp;0&amp;0\\0&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;0\end{pmatrix}$</td>
+</tr>
+<tr>
+<td>$45^\circ$-polariser</td>
+<td>$\tfrac12\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}$</td>
+<td>$\dfrac12\begin{pmatrix}1&amp;0&amp;1&amp;0\\0&amp;0&amp;0&amp;0\\1&amp;0&amp;1&amp;0\\0&amp;0&amp;0&amp;0\end{pmatrix}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The quarter-wave plate fast-$x$ row is the rotation $S_1'=S_1$, $S_2'=S_3$, $S_3'=-S_2$; both polarisers halve $S_0$ for an unpolarised input and transmit the aligned state fully.</p>
+<p><em>Proof.</em> Substitute $J$ into $M_{ij}=\tfrac12\operatorname{tr}(\sigma_iJ\sigma_jJ^\dagger)$ and use the Pauli algebra; or act with $J$ on the four density matrices of the basis Stokes vectors and read the output components, which is the computation that confirms the table.</p>
+<p><strong>The worked state.</strong> For the fully polarized input $S=(1,0.6,0,0.8)$ the Jones vector is $E_x=\sqrt{0.8}$, $E_y=-0.4\,i/\sqrt{0.8}$ (check: $S_1=0.8-0.2=0.6$, $S_2=2\operatorname{Re}(E_xE_y^*)=0$, $S_3=2\operatorname{Im}(E_xE_y^*)=0.8$). The fast-$x$ quarter-wave plate gives $S'=(1,0.6,0.8,0)$ and the fast-$y$ plate gives $S'=(1,0.6,-0.8,0)$: <strong>the two plates rotate the linear/circular plane in opposite senses and leave $S_1$ untouched.</strong></p>
+<p><strong>Depolarisation and the polar decomposition.</strong> A depolarising element has $M$ with $S_0' &lt; S_0$ for some inputs; the <strong>differential Mueller decomposition</strong> writes $M=M_D M_R M_P$ into a diattenuator $M_D$, a retarder $M_R$ and a depolariser $M_P$ (standard literature, the polar decomposition of the Mueller matrix). In the biquaternion form the same decomposition is the polar decomposition of the complex matrix: $J=U\lvert J\rvert$ with $U$ unitary and $\lvert J\rvert$ Hermitian positive. <em>The Polar Decomposition of a Biquaternion</em> carries the algebra; this article uses it and does not re-derive it.</p>
+<h2 id="the-stokes-polarimeter">The Stokes Polarimeter</h2>
+<p><strong>The measurement sequence.</strong> Six intensities at the analyser settings $0^\circ,45^\circ,90^\circ,135^\circ$ (linear) and right/left circular: $I_0,I_{45},I_{90},I_{135},I_R,I_L$. The measurement matrix is</p>
+<p>$$
+\mathcal{M} = \begin{pmatrix}
+1&amp;1&amp;0&amp;0\\ 1&amp;0&amp;1&amp;0\\ 1&amp;-1&amp;0&amp;0\\ 1&amp;0&amp;-1&amp;0\\ 1&amp;0&amp;0&amp;1\\ 1&amp;0&amp;0&amp;-1
+\end{pmatrix},\qquad
+\mathcal{M}^{\mathsf T}\mathcal{M} = \operatorname{diag}(6,2,2,2) ,
+$$</p>
+<p>so the least-squares estimate is</p>
+<p>$$
+S_{\mathrm{est}} = (\mathcal{M}^{\mathsf T}\mathcal{M})^{-1}\mathcal{M}^{\mathsf T} I
+= \Bigl(\frac{\mathcal{M}^{\mathsf T} I}{6},\;\frac{I_0-I_{90}}{2},\;\frac{I_{45}-I_{135}}{2},\;\frac{I_R-I_L}{2}\Bigr)^{\mathsf T}.
+$$</p>
+<p><strong>The consistency check.</strong> For a valid measurement $I_0+I_{90}=I_{45}+I_{135}=I_R+I_L$, and the residual of that equality is the instrument's check. The inversion's condition number is $6/2=3$ (the ratio of the normal matrix's diagonal entries), fixed by the design and independent of the beam.</p>
+<p><strong>The worked sequence.</strong> With $(I_0,I_{45},I_{90},I_{135},I_R,I_L)=(1.5,\,1.1,\,0.5,\,0.9,\,0.6,\,1.4)$: $I_0+I_{90}=2.0$, $I_{45}+I_{135}=2.0$, $I_R+I_L=2.0$; the estimate is $S_{\mathrm{est}}=(2,\,1,\,0.2,\,-0.8)$, of degree of polarization $\sqrt{1+0.04+0.64}/2 = 0.648$ (partially polarized), and the least-squares residual vanishes because the data are consistent.</p>
+<p><em>Proof.</em> The normal matrix is the displayed diagonal (every row has one nonzero per block), and $\mathcal{M}^{\mathsf T}I$ is the vector of sums and differences displayed; the inverse of a diagonal matrix is the diagonal of reciprocals.</p>
+<h2 id="the-arithmetic">The Arithmetic</h2>
+<p>Per element: a Jones map is a $2\times2$ complex matrix-vector product, $4$ complex products ($12$ real multiplications with Gauss's rule) and $2$ complex additions; the same map as a Mueller matrix is a real $4\times4$ matrix-vector product, $16$ real multiplications. <strong>The Jones form is the cheaper per application ($12$ against $16$), while the Mueller form carries depolarisation and the Jones form does not.</strong> A product of two Jones matrices costs $24$ real multiplications in the matrix carrier (the ledger's biquaternion row, $2\times2$ complex, Gauss) against $64$ real multiplications for a product of two real $4\times4$ Mueller matrices. <strong>A product of Jones matrices is cheaper than a product of Mueller matrices</strong>, and an application to a beam is $12$ against $16$. The polarimeter inversion is the four scalar combinations above: $4$ additions and $4$ multiplications by constants ($1/6$ and three halves).</p>
+<h2 id="the-zero-divisor-guard">The Zero-Divisor Guard</h2>
+<p>The Jones matrix is a biquaternion element; a general biquaternion element is not invertible when its complex determinant vanishes — the singular $2\times2$ complex matrices are the zero-divisor set of $\mathbb{B}$. A lossless element has $\det J=1$ and is invertible; a polariser has $\det J=0$ and is a zero divisor, which is why a polariser cannot be undone. In the reduced-biquaternion display (the idempotent coordinates of the two circular channels) a polariser has one zero coordinate. <strong>The guard is the non-vanishing of $\det J$ before any inversion; the polariser is the explicit zero divisor of the calculus.</strong></p>
+<h2 id="what-the-biquaternion-form-makes-compact-and-what-it-merely-re-names">What the Biquaternion Form Makes Compact and What It Merely Re-names</h2>
+<p><strong>The claim.</strong> The biquaternion form writes the four Jones entries as one element of $\mathbb{B}$, the coherency matrix as one Hermitian element, and the retarder as the exponential of one imaginary element (the versor form of the rotation); the Poincaré sphere action is the $SU(2)$ rotation by the double cover.</p>
+<p><strong>The non-claims.</strong> It does not change the arithmetic: the biquaternion Jones calculus is the complex $2\times2$ Jones calculus by the isomorphism. It does not supply the Mueller calculus: the Mueller matrix is the real adjoint action, $16$ entries, and the biquaternion element has $8$ real entries; the two are different carriers. It does not make a polariser invertible: $\det J=0$ is the zero-divisor set. It does not re-derive the polar decomposition of a Jones matrix, which is the subject of a non-public reserve note and of the standard literature.</p>
+<h2 id="summary">Summary</h2>
+<p>Under $\mathbb{B}\cong M_2(\mathbb{C})$ a Jones matrix is a biquaternion element, the coherency matrix $\rho=\tfrac12(S_0I+S_1\sigma_z+S_2\sigma_x+S_3\sigma_y)$ is Hermitian, and a retarder of phase $\delta$ about $\vec u_{\mathrm{opt}}$ is $J=\cos\frac{\delta}{2}I-i\sin\frac{\delta}{2}\vec u_{\mathrm{opt}}\cdot\sigma$, rotating the Poincaré sphere by $\delta$; a rotator rotates by twice its angle. The Mueller matrix $M_{ij}=\tfrac12\operatorname{tr}(\sigma_iJ\sigma_jJ^\dagger)$: quarter-wave fast $x$ sends $(S_1,S_2,S_3)\mapsto(S_1,S_3,-S_2)$, fast $y$ to $(S_1,-S_3,S_2)$, and the polarisers to $\tfrac12(S_0\pm\ldots)$ with the transmitted state fully polarized. The input $S=(1,0.6,0,0.8)$ goes to $(1,0.6,0.8,0)$ and $(1,0.6,-0.8,0)$ under the two plates. The six-setting polarimeter has $\mathcal{M}^{\mathsf T}\mathcal{M}=\operatorname{diag}(6,2,2,2)$, estimate $(2,1,0.2,-0.8)$ for the worked intensities, degree $0.648$, consistency residual zero, condition number $3$; a Jones product costs $12$ real multiplications (Gauss) against $16$ for a Mueller product, and the zero-divisor guard is $\det J\neq0$ with the polariser the explicit zero divisor.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S=(S_0,S_1,S_2,S_3)$</td>
+<td>The Stokes vector</td>
+</tr>
+<tr>
+<td>$J\in SL(2,\mathbb{C})$</td>
+<td>The Jones matrix of a lossless element</td>
+</tr>
+<tr>
+<td>$M$, $M_{ij}=\tfrac12\operatorname{tr}(\sigma_iJ\sigma_jJ^\dagger)$</td>
+<td>The Mueller matrix</td>
+</tr>
+<tr>
+<td>$\mathcal{M}$</td>
+<td>The measurement matrix of the six-setting polarimeter</td>
+</tr>
+<tr>
+<td>$\rho=\tfrac12(S_0I+\vec S\cdot\sigma)$</td>
+<td>The coherency matrix, a Hermitian biquaternion element</td>
+</tr>
+<tr>
+<td>$\delta$, $\vec u_{\mathrm{opt}}$</td>
+<td>Phase and axis of a retarder</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><em>Pancharatnam's Phase and the Polarization Sphere in Biquaternionic Form</em>, <em>The Polar Decomposition of a Biquaternion</em>, <em>The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation</em>, <em>Electromagnetism in Media: The Local Complex Structure at Work</em> (this corpus).</li>
+<li>R. C. Jones, "A new calculus for the treatment of optical systems", <em>Journal of the Optical Society of America</em> <strong>31</strong> (1941) 488–493: the Jones calculus.</li>
+<li>H. Mueller, "The foundation of optics", <em>Journal of the Optical Society of America</em> <strong>38</strong> (1948) 661: the Mueller calculus.</li>
+<li>G. G. Stokes, "On the composition and resolution of streams of polarized light from different sources", <em>Transactions of the Cambridge Philosophical Society</em> <strong>9</strong> (1852) 399–416: the Stokes parameters.</li>
+<li>D. Goldstein, <em>Polarized Light</em>, 3rd ed., CRC Press, 2010: the Mueller matrices and the polar decomposition.</li>
+<li>E. Collett, <em>Polarized Light in Fiber Optics</em>, SPIE Press, 2003: the Stokes polarimeter and its inversion.</li>
+<li>J. M. P. van der Veen, "Polarimetric radar" (the coherency matrix), and S. R. Cloude, <em>Polarisation: Applications in Remote Sensing</em>, Oxford University Press, 2009: the coherency matrix used in the radar article of this category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

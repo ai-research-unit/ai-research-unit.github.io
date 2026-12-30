@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compiling Quaternion Rotations to Fault-Tolerant Quantum Gates — Biquaternion Universe</title>
+  <meta name="description" content="A quaternion rotation compiled to a fault-tolerant quantum computer is a single-qubit gate in; the compiler&#x27;s cost is the number of Clifford+ gates. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="compiling-quaternion-rotations-to-fault-tolerant-quantum-gates"><strong>Compiling Quaternion Rotations to Fault-Tolerant Quantum Gates</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/compiling-quaternion-rotations-to-fault-tolerant-quantum-gates_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A quaternion rotation $R(\tilde q)$ compiled to a fault-tolerant quantum computer is a single-qubit gate $U(\tilde q)=\cos\frac\theta2\,I-i\sin\frac\theta2\,\vec u_{\mathrm{rot}}\cdot\vec\sigma$ in $SU(2)$; the compiler's cost is the number of Clifford+$T$ gates. The Euler decomposition writes $U(\tilde q)$ as three axis rotations ($ZYZ$), and each rotation with error $\digamma_{\mathrm{err}}$ costs $T$-count $3\log_2(1/\digamma_{\mathrm{err}})$ (the Solovay–Kitaev-type synthesis); the quaternion $\tilde q$ supplies the rotation and the compiler supplies the gates.</p>
+<p>This article states the gate, the Euler decomposition, the $T$-count ledger and the worked numbers; the rotation theory is <em>Biquaternion Rotations and Lorentz Transformations</em>; the arithmetic is <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em>.</p>
+<h2 id="the-gate-and-the-decomposition">The Gate and the Decomposition</h2>
+<p><strong>Definition.</strong> A quaternion $\tilde q=q_0e_t+q_1\vec e_x+q_2\vec e_y+q_3\vec e_z$ (unit) compiles to $U(\tilde q)=q_0I-i(q_1\sigma_x+q_2\sigma_y+q_3\sigma_z)$; the <strong>Euler decomposition</strong> is $U(\tilde q)=R_z(\theta_{\mathrm{eul},1})R_y(\theta_{\mathrm{eul},2})R_z(\theta_{\mathrm{eul},3})$ with $\tan\frac{\theta_{\mathrm{eul},1}}2=\frac{q_3}{q_0}$-type formulas, $\cos\frac{\theta_{\mathrm{eul},2}}2=|q_0+iq_3|=\sqrt{q_0^2+q_3^2}$.</p>
+<p><strong>Proposition (the Euler angles).</strong> Every $U(\tilde q)\in SU(2)$ is $R_z(\theta_{\mathrm{eul},1})R_y(\theta_{\mathrm{eul},2})R_z(\theta_{\mathrm{eul},3})$ with $\cos\frac{\theta_{\mathrm{eul},2}}2=\sqrt{q_0^2+q_3^2}$, $\theta_{\mathrm{eul},1}=2\arg(q_0+iq_3)$, $\theta_{\mathrm{eul},3}=2\arg(q_0-iq_3)$... more precisely $\theta_{\mathrm{eul},1}+\theta_{\mathrm{eul},3}=2\operatorname{atan2}(q_3,q_0)$ and $\theta_{\mathrm{eul},1}-\theta_{\mathrm{eul},3}=2\operatorname{atan2}(q_2,q_1)$.</p>
+<p><em>Proof.</em> Multiplying $R_zR_yR_z$ gives $q_0=\cos\frac{\theta_{\mathrm{eul},2}}2\cos\frac{\theta_{\mathrm{eul},1}+\theta_{\mathrm{eul},3}}2$, $q_3=\cos\frac{\theta_{\mathrm{eul},2}}2\sin\frac{\theta_{\mathrm{eul},1}+\theta_{\mathrm{eul},3}}2$, $q_2=\sin\frac{\theta_{\mathrm{eul},2}}2\sin\frac{\theta_{\mathrm{eul},1}-\theta_{\mathrm{eul},3}}2$, $q_1=\sin\frac{\theta_{\mathrm{eul},2}}2\cos\frac{\theta_{\mathrm{eul},1}-\theta_{\mathrm{eul},3}}2$: the displayed inversions.</p>
+<p><strong>The numbers.</strong> For $\tilde q=\cos45^\circ e_t+\sin45^\circ\vec e_z$ (a $90^\circ$ rotation about $z$): $\cos\frac{\theta_{\mathrm{eul},2}}2=1$, $\theta_{\mathrm{eul},2}=0$, $\theta_{\mathrm{eul},1}+\theta_{\mathrm{eul},3}=90^\circ$, $\theta_{\mathrm{eul},1}-\theta_{\mathrm{eul},3}=0$: $\theta_{\mathrm{eul},1}=\theta_{\mathrm{eul},3}=45^\circ$: one $R_z$ gate and two trivial ones. For $\tilde q=\cos30^\circ e_t+0.5\sin30^\circ(\vec e_x+\vec e_y)$ (a $60^\circ$ rotation about $(1,1,0)/\sqrt2$): $\cos\frac{\theta_{\mathrm{eul},2}}2=\sqrt{\cos^230^\circ+\sin^230^\circ/2}=\sqrt{0.75+0.125}=0.9354$, $\theta_{\mathrm{eul},2}=2\arccos0.9354=41.41^\circ$, $\theta_{\mathrm{eul},1}+\theta_{\mathrm{eul},3}=2\operatorname{atan2}(0.25,0.866)=32.20^\circ$, $\theta_{\mathrm{eul},1}-\theta_{\mathrm{eul},3}=2\operatorname{atan2}(0.25,0.25)=90^\circ$: $\theta_{\mathrm{eul},1}=61.10^\circ$, $\theta_{\mathrm{eul},3}=-28.90^\circ$.</p>
+<h2 id="the-t-count">The T-Count</h2>
+<p><strong>Proposition (the synthesis count).</strong> A rotation $R_{\vec u_{\mathrm{rot}}}(\theta)$ to error $\digamma_{\mathrm{err}}$ costs $T$-count $3\log_2(1/\digamma_{\mathrm{err}})$ (the standard Clifford+$T$ synthesis, up to constants); a quaternion rotation needs three axis rotations, hence $9\log_2(1/\digamma_{\mathrm{err}})$; a sequence of $K$ quaternion rotations shares the synthesis if the circuit is compiled jointly.</p>
+<p><strong>The numbers.</strong> $\digamma_{\mathrm{err}}=10^{-3}$: $3\log_2(10^3)=29.9\approx30$ per axis rotation, $90$ per quaternion rotation; $\digamma_{\mathrm{err}}=10^{-6}$: $59.8$ and $179$; $\digamma_{\mathrm{err}}=10^{-9}$: $89.7$ and $269$. For $K=1000$ rotations at $\digamma_{\mathrm{err}}=10^{-3}$: $90{,}000$ $T$ gates.</p>
+<h2 id="the-arithmetic">The Arithmetic</h2>
+<p>The compilation is done classically: the Euler angles cost $2$ arctangents, $2$ square roots, $4$ multiplications; the quaternion product of a merged pair of rotations ($16$, or $12$ bilinear multiplications) is cheaper than recompiling both: $K=1000$ adjacent rotations merge into one quaternion before the count, saving a factor near $3$ in the $T$-count ($90{,}000\to 30{,}000$).</p>
+<h2 id="the-zero-divisor-guard">The Zero-Divisor Guard</h2>
+<p>$\mathbb H$ is a division algebra: the unit quaternion is never zero, no guard. A reduced-biquaternion "rotation" $\breve Q$ has the idempotent coordinates $\breve Q_\pm$; the gate $U(\breve Q)$ is unitary iff $|\breve Q_+|=|\breve Q_-|=1$; the zero divisors $\breve Q_\pm=0$ are not gates ($U$ would be singular) and the guard is the same: $\breve Q_+\neq0$, $\breve Q_-\neq0$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the quaternion formal languages a quantum gate with fewer $T$ gates than the Euler decomposition; it does not claim the $3\log_2(1/\digamma_{\mathrm{err}})$ counts are achieved without the Clifford+$T$ synthesis; it does not claim the reduced carrier gives a unitary gate on the zero divisors.</p>
+<h2 id="summary">Summary</h2>
+<p>$U(\tilde q)=q_0I-i\vec q\cdot\vec\sigma$ decomposes as $R_z(\theta_{\mathrm{eul},1})R_y(\theta_{\mathrm{eul},2})R_z(\theta_{\mathrm{eul},3})$ with $\cos\frac{\theta_{\mathrm{eul},2}}2=\sqrt{q_0^2+q_3^2}$, $\theta_{\mathrm{eul},1}\pm\theta_{\mathrm{eul},3}=2\operatorname{atan2}(q_3,q_0)$, $2\operatorname{atan2}(q_2,q_1)$; the $T$-count is $3\log_2(1/\digamma_{\mathrm{err}})$ per axis rotation ($30$ at $\digamma_{\mathrm{err}}=10^{-3}$, $60$ at $10^{-6}$, $90$ at $10^{-9}$) and $90$ per quaternion rotation, $90{,}000$ for $K=1000$; merging adjacent rotations saves near $3\times$; the reduced gate's guard is $\breve Q_\pm\neq0$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde q$</td>
+<td>The unit quaternion</td>
+</tr>
+<tr>
+<td>$U(\tilde q)\in SU(2)$</td>
+<td>The single-qubit gate</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{eul},1},\theta_{\mathrm{eul},2},\theta_{\mathrm{eul},3}$</td>
+<td>The Euler angles</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{err}}$</td>
+<td>The synthesis error</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>The Clifford+$T$ synthesis literature (the Solovay–Kitaev theorem and the $T$-count); the quantum compiling reviews.</li>
+<li><em>Biquaternion Rotations and Lorentz Transformations</em>, <em>The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</em> (this corpus).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

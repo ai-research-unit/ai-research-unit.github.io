@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyperspectral Image Compression with Reduced Biquaternion Tensors (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Grouping bands in triples makes a hyperspectral cube a reduced-biquaternion tensor whose t-product splits into two complex t-products; the tubal…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="hyperspectral-image-compression-with-reduced-biquaternion-tensors-simplified"><strong>Hyperspectral Image Compression with Reduced Biquaternion Tensors (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/hyperspectral-image-compression-with-reduced-biquaternion-tensors.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Grouping bands in triples makes a hyperspectral cube a reduced-biquaternion tensor whose t-product splits into two complex t-products; the tubal rank is a pair; the compression ratio is $n_1n_2/[k(n_1+n_2+1)]$; the guard is the transform-domain zero divisor.</p>
+<p><strong>Symbols:</strong> $\mathcal X\in\mathbb B_{\mathrm{red}}^{n_1\times n_2\times n_3}$ the packed cube; $\ast$ the t-product; $\mathcal X_\pm$ the idempotent channels; $k$ the truncation rank.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-split">1. The split</h3>
+<p>$\mathcal X=\mathcal X_+e_+ +\mathcal X_-e_-$ and $(\mathcal X\ast\mathcal Y)_\pm=\mathcal X_\pm\ast\mathcal Y_\pm$: two complex t-SVDs; the tubal rank is the pair of ranks; truncate both.</p>
+<h3 id="2-the-ratio">2. The ratio</h3>
+<p>$n_1n_2/[k(n_1+n_2+1)]$: for $n_1=n_2=64$, $4096/(129k)=7.94$, $3.97$, $1.99$ at $k=4,8,16$. Dense array $n_1n_2n_3$ entries against $k(n_1+n_2+1)$ per frequency.</p>
+<h3 id="3-the-guard">3. The guard</h3>
+<p>At a frequency with $\mathcal X_+(f)=0$ the slice is a zero divisor: the rank is not a single matrix's rank, and a truncation on the sum can drop a channel.</p>
+<h3 id="4-the-arithmetic">4. The arithmetic</h3>
+<p>Per slice: the SVD $O(n^3)$ in each complex channel; per pixel one reduced product $6$ real multiplications against $3$ per complex channel.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a compression gain from the algebra (the rank is the pair), nor that the band correlation is created by the packing, nor that the truncation is optimal for the spectral fidelity.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The reduced-biquaternion t-product splits into two complex t-products, so the tubal rank is a pair.</li>
+<li>The compression ratio $n_1n_2/[k(n_1+n_2+1)]$ gives $7.94$, $3.97$, $1.99$ for $n_1=n_2=64$ and $k=4,8,16$.</li>
+<li>The gain comes from the band-to-band correlation (small rank), not from the algebra.</li>
+<li>The guard is the transform-domain zero divisor $\mathcal X_+(f)=0$.</li>
+<li>One reduced product costs $6$ real multiplications against $3$ per complex channel.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The packed hyperspectral tensor splits into two complex t-SVDs with a paired tubal rank and ratio $n_1n_2/[k(n_1+n_2+1)]$ ($7.94,3.97,1.99$ at $k=4,8,16$, $64\times64$), the gain being the bands' correlation, the guard the frequency zero divisor.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proof of the componentwise t-product; the notation table; the further reading; the SVD cost discussion.</li>
+</ul>
+<p>Kept: the claim; the symbols; the split; the ratio numbers; the guard; the arithmetic.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

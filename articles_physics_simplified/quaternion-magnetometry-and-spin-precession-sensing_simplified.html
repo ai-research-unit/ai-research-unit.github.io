@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion Magnetometry and Spin-Precession Sensing (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The precession quaternion gives with; with a field gives; the shot-noise limit gives at,; the reduced record&#x27;s guard is.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-magnetometry-and-spin-precession-sensing-simplified"><strong>Quaternion Magnetometry and Spin-Precession Sensing (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-magnetometry-and-spin-precession-sensing.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The precession quaternion $\tilde q(t)=\cos\frac{\omega t}{2}+\vec u_{\mathrm{fld}}\sin\frac{\omega t}{2}$ gives $B=\theta/(\gamma t)$ with $\theta=2\arccos q_0$; with $\gamma/2\pi=28\,\mathrm{GHz/T}$ a $1\,\mathrm{fT}$ field gives $\omega=1.759\times10^{-4}\,\mathrm{rad/s}$; the shot-noise limit $\delta B=\delta\theta/(\gamma t)$ gives $2.84\times10^{-16}\,\mathrm{T}$ at $N=10^8$, $t=1\,\mathrm{s}$; the reduced record's guard is $\breve Q_\pm\neq0$.</p>
+<p><strong>Symbols:</strong> $\vec B=B\vec u_{\mathrm{fld}}$ the field; $\gamma$ the gyromagnetic ratio; $\omega=\gamma B$ the Larmor frequency; $\tilde q(t)$ the precession quaternion; $\delta\theta$ and $\delta B$ the resolutions.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-precession-quaternion">1. The precession quaternion</h3>
+<p>$\tilde q(t)=\cos\frac{\omega t}{2}+\vec u_{\mathrm{fld}}\sin\frac{\omega t}{2}$, $\vec s(t)=R(\tilde q(t))\vec s(0)$, $B=\theta/(\gamma t)$, $\theta=2\arccos q_0$.</p>
+<h3 id="2-the-numbers">2. The numbers</h3>
+<p>$\gamma=2\pi\times28\times10^9=1.759\times10^{11}\,\mathrm{rad\,s^{-1}T^{-1}}$; $B=1\,\mathrm{fT}$: $f=2.8\times10^{-5}\,\mathrm{Hz}$, $\omega=1.759\times10^{-4}\,\mathrm{rad/s}$, angle $1.759\times10^{-4}\,\mathrm{rad}$ in $1\,\mathrm{s}$.</p>
+<h3 id="3-the-sensitivity">3. The sensitivity</h3>
+<p>$\delta B=\delta\theta/(\gamma t)$, $\delta\theta=1/(2\sqrt N)$: $N=10^8\to\delta\theta=5\times10^{-5}$, $\delta B=2.84\times10^{-16}\,\mathrm{T}=0.284\,\mathrm{fT}$ at $t=1\,\mathrm{s}$.</p>
+<h3 id="4-the-arithmetic-and-the-guard">4. The arithmetic and the guard</h3>
+<p>Precession: one quaternion product per step ($16$, or $12$ bilinear) plus $\cos,\sin$; the $3\times3$ matrix route is $9$ multiplications plus renormalisation. $\mathbb H$: unit $\tilde q$, no guard. Reduced: unit iff $|\breve Q_+|=|\breve Q_-|=1$; the zero divisors $\breve Q_\pm=0$ leave $2\arccos q_0$ undefined.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a quantum advantage from the encoding, nor a measured $0.284\,\mathrm{fT}$, nor a sensitivity gain in the reduced carrier; $\gamma$ is the proton's.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The precession quaternion $\tilde q(t)=\cos\frac{\omega t}{2}+\vec u_{\mathrm{fld}}\sin\frac{\omega t}{2}$ carries the Bloch rotation and $B=\theta/(\gamma t)$, $\theta=2\arccos q_0$.</li>
+<li>At $\gamma/2\pi=28\,\mathrm{GHz/T}$ a $1\,\mathrm{fT}$ field gives $\omega=1.759\times10^{-4}\,\mathrm{rad/s}$.</li>
+<li>The shot-noise limit gives $\delta\theta=5\times10^{-5}$, $\delta B=2.84\times10^{-16}\,\mathrm{T}$ for $N=10^8$, $t=1\,\mathrm{s}$.</li>
+<li>The update is one quaternion product per step ($16$ or $12$ bilinear multiplications).</li>
+<li>The reduced record is a unit iff $|\breve Q_+|=|\breve Q_-|=1$ and is undefined on the zero divisors $\breve Q_\pm=0$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The precession quaternion turns the Larmor rotation into $B=\theta/(\gamma t)$ ($\theta=2\arccos q_0$), with $\omega=1.759\times10^{-4}\,\mathrm{rad/s}$ at $1\,\mathrm{fT}$ and $\delta B=2.84\times10^{-16}\,\mathrm{T}$ at $N=10^8$, $t=1\,\mathrm{s}$, the reduced record guarded by $\breve Q_\pm\neq0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the angle formula and of the shot-noise limit; the notation table; the further reading; the NV-centre context.</li>
+</ul>
+<p>Kept: the claim; the symbols; the precession; the numbers; the sensitivity; the guard.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

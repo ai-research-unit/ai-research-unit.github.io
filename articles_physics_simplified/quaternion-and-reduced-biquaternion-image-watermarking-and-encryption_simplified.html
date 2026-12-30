@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quaternion and Reduced-Biquaternion Image Watermarking and Encryption (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. An additive quaternion watermark has and; the detectability is; the multiplicative cipher has a 3-parameter key and falls to two known pairs; the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="quaternion-and-reduced-biquaternion-image-watermarking-and-encryption-simplified"><strong>Quaternion and Reduced-Biquaternion Image Watermarking and Encryption (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/quaternion-and-reduced-biquaternion-image-watermarking-and-encryption.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> An additive quaternion watermark $c'_n=c_n+\alpha w_n$ has $\mathrm{MSE}=f\alpha^2/3$ and $\mathrm{PSNR}=10\log_{10}(255^2/(f\alpha^2/3))$; the detectability is $\alpha\sqrt N/\sigma_c$; the multiplicative cipher $x\mapsto qx$ has a 3-parameter key and falls to two known pairs; the reduced carrier's key must satisfy $h_+\neq0$, $h_-\neq0$.</p>
+<p><strong>Symbols:</strong> $c_n$ carrier, $w_n$ keyed watermark sequence, $\alpha$ amplitude, $f$ affected fraction, $\rho=\sum c_nw_n^*$, $q$ and $h$ the keys.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-distortion-law">1. The distortion law</h3>
+<p>$\mathrm{PSNR}=10\log_{10}(255^2/(f\alpha^2/3))$. Numbers ($f=1$): $\alpha=1\to52.90$, $2\to46.88$, $4\to40.86$, $8\to34.84\,\mathrm{dB}$; $f=1/64$, $\alpha=4\to58.92\,\mathrm{dB}$: each doubling of $\alpha$ costs $6\,\mathrm{dB}$.</p>
+<h3 id="2-detectability">2. Detectability</h3>
+<p>$\rho=\sum c_nw_n^*$ has mean $\alpha N$ and standard deviation $\sigma_c\sqrt N$, index $\alpha\sqrt N/\sigma_c=17.1$ at $\alpha=4$, $\sigma_c=15$, $N=4096$.</p>
+<h3 id="3-the-cipher">3. The cipher</h3>
+<p>$x'=qx$ gives $q=x'x^{-1}$ in the division algebra: a 3-parameter key, broken by two known pairs. Security needs the finite-field constructions of <em>Quaternion and Reduced-Biquaternion Cryptography</em>.</p>
+<h3 id="4-the-reduced-algebra-trap">4. The reduced-algebra trap</h3>
+<p>$h x$ with $h_+=0$ erases the $x_+$ channel: a projection, not a permutation. Guard: $h_+\neq0$, $h_-\neq0$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim invisibility at any amplitude ($6\,\mathrm{dB}$ per doubling), nor security of the multiplicative cipher, nor detectability independent of carrier statistics.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>An additive watermark has $\mathrm{MSE}=f\alpha^2/3$ and $\mathrm{PSNR}=10\log_{10}(255^2/(f\alpha^2/3))$.</li>
+<li>At $f=1$ the amplitudes $1,2,4,8$ give $52.90,46.88,40.86,34.84\,\mathrm{dB}$; at $f=1/64$, $\alpha=4$ gives $58.92\,\mathrm{dB}$.</li>
+<li>Detectability $\alpha\sqrt N/\sigma_c=17.1$ at $\alpha=4$, $\sigma_c=15$, $N=4096$.</li>
+<li>The cipher $x\mapsto qx$ has a 3-parameter key and falls to two known pairs.</li>
+<li>In the reduced algebra the key must have $h_+\neq0$, $h_-\neq0$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>An additive quaternion watermark trades $6\,\mathrm{dB}$ per doubling of amplitude ($52.90\to34.84\,\mathrm{dB}$ at $\alpha=1\dots8$), the cipher is a 3-parameter key broken by two known pairs, and the reduced key must avoid the idempotent zero divisors.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The proofs of the distortion law and of the cipher's key size; the notation table; the further reading; the spread-spectrum discussion.</li>
+</ul>
+<p>Kept: the claim; the symbols; the distortion numbers; detectability; the cipher; the reduced trap.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
