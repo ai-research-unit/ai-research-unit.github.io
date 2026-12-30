@@ -158,6 +158,22 @@ it is compatible with the product, with the identity, and with the determinant i
 
 The Clifford identification chooses which generator squares to $+1$ and which to $-1$; the quotient presentation chooses the names $x$ and $y$; the tensor presentation chooses which factor is the coefficient field; the array presentation chooses the size $n$. The first three choices are the choice of naming the two generators, and it does not change the algebra, only the order of the two factors of $\mathbb{C}\times\mathbb{C}$; the two factors can also be exchanged by the tessarine sign, which is the automorphism of *The Multiplication Operators of the Algebra of the Reduced Biquaternions*. The choice of $n$ changes the array ring but not the element representation, of which the array is the entrywise reading. No choice makes the algebra a division algebra: the zero divisors are present in every presentation, as the vanishing of one of the two coordinates.
 
+## The Split Cayley–Dickson Doubling and the Two Rungs
+
+The reduced biquaternion algebra arises from the Cayley–Dickson construction with the **split** sign: starting from $\mathbb R$ and doubling with the parameter $+1$ gives $\mathbb C_{\mathrm{split}}=\mathbb R\oplus\mathbb R$, and doubling again gives
+$$
+\mathbb B_{\mathrm{red}}=A\oplus A\vec u_{\mathrm r},\qquad A=\mathbb C_{\mathrm{split}},\qquad \vec u_{\mathrm r}^{\,2}=+1 ,
+$$
+so $\mathbb B_{\mathrm{red}}\cong(\mathbb R\oplus\mathbb R)\oplus(\mathbb R\oplus\mathbb R)$: the two rungs of the ladder are the split complex numbers and their split doubling.
+
+**Theorem.** The Cayley–Dickson doubling with the parameter $+1$ of $\mathbb R$ is $\mathbb C_{\mathrm{split}}$; its second doubling is $\mathbb B_{\mathrm{red}}$; with the parameter $-1$ the same double doubling gives $\mathbb H$ and $\mathbb B$ (the classical division path). The path from $\mathbb R$ to $\mathbb B_{\mathrm{red}}$ stays split at both rungs, and the path to $\mathbb B$ is the classical (negative) one; the two algebras differ at the first rung.
+
+*Proof.* The Cayley–Dickson product $(a,b)(c,d)=(ac+\mu\bar d b, \bar a d+cb)$ with $\mu=+1$ on $\mathbb R$ gives the multiplication $(a,b)(c,d)=(ac+db,ad+cb)=\mathbb R\oplus\mathbb R$; the same formula with $\mu=+1$ on $\mathbb C_{\mathrm{split}}$ gives the four coordinates with the idempotents $\Pi_{\mathrm{id},\pm\pm}$.
+
+**Theorem (the two rungs).** The first rung is $\mathbb R\oplus\mathbb R$ (the split complex numbers, the algebra of the two idempotents $\tfrac12(1\pm j)$); the second rung is the tensor product $(\mathbb R\oplus\mathbb R)\otimes(\mathbb R\oplus\mathbb R)\cong\mathbb R^{4}=\mathbb C\oplus\mathbb C$. Both rungs are split; there is no division stage.
+
+*Proof.* The tensor product of the two split algebras; the Cayley–Dickson doubling as the tensor product with the split algebra in this case.
+
 ## Summary
 
 The reduced biquaternions carry three algebraic presentations beside the four-vector, the matrix and the polar readings: the **Clifford identification** $\mathbb{B}_{\mathrm{red}}\cong Cl_{1,0}\otimes_{\mathbb{R}}Cl_{0,1}$, with $Cl_{1,0}\cong\mathbb{R}\times\mathbb{R}$ split and $Cl_{0,1}\cong\mathbb{C}$ definite; the **idempotent-coordinate representation** $\breve Q\mapsto(Q_+,Q_-)$, the algebra isomorphism onto $\mathbb{C}\times\mathbb{C}$ whose two coordinates are the two characters; and the **quotient presentation** $\mathbb{R}[x,y]/(x^{2}+1,y^{2}-1)\cong\mathbb{C}\times\mathbb{C}$. To these the **array representation** adds $M_{n}(\mathbb{B}_{\mathrm{red}})\cong M_{n}(\mathbb{C})\times M_{n}(\mathbb{C})$, with $\det M=(\det M^{+},\det M^{-})$ and the invertibility read on the two complex matrices. The four agree on the two coordinates $Q_+$ and $Q_-$; they involve only the choice of naming the two generators, which does not change the algebra, and the multiplication is **commutative**, **has zero divisors** and is **not a division algebra** in every presentation.

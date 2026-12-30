@@ -8,11 +8,11 @@ A state of the reduced biquaternion algebra is a point of the segment $\Delta=\{
 1. **The states.** $\rho(p)=(p,1-p)$ in the idempotent coordinates; $\tau(\rho)=1$; the state set is the closed segment $\Delta$; the affine coordinate is $p\in[0,1]$.
 2. **The pure states.** The extreme points $\rho(1)=\Pi_{\mathrm{id},++}$ and $\rho(0)=\Pi_{\mathrm{id},--}$; no other state is pure (the segment has no other extreme point).
 3. **The maximally mixed state.** $\rho(\tfrac12)=\tfrac12=(\tfrac12,\tfrac12)$: the centre of the segment; the unique state invariant under the star (which exchanges $p$ and $1-p$).
-4. **The Shannon entropy.** $H(p)=-p\log p-(1-p)\log(1-p)$: the entropy of the state $\rho(p)$; $H\ge0$, $H=0$ at the pure states, $H(\tfrac12)=\log2$ the maximum; concavity; symmetry $H(p)=H(1-p)$.
+4. **The Shannon entropy.** $H(p)=-p\log_2 p-(1-p)\log_2(1-p)$: the entropy of the state $\rho(p)$; $H\ge0$, $H=0$ at the pure states, $H(\tfrac12)=\log_2 2=1$ the maximum; concavity; symmetry $H(p)=H(1-p)$.
 5. **The relative entropy.** $D(p\|q)=p\log\tfrac pq+(1-p)\log\tfrac{1-p}{1-q}$ for $p,q\in(0,1)$; $D\ge0$ (Gibbs inequality); $D(p\|q)=0$ iff $p=q$; $D(p\|q)\le+\infty$ with the convention $0\log 0=0$, and $D(p\|q)=+\infty$ when $p\not\ll q$.
 6. **The Gibbs inequality.** $D(p\|q)\ge0$ from $\log x\le x-1$: $D(p\|q)=-\sum p_i\log\tfrac{q_i}{p_i}\ge -(\sum q_i-\sum p_i)=0$.
 7. **The data processing.** A channel (a stochastic $2\times2$ matrix) maps $\Delta$ affinely into itself; $D(Tp\|Tq)\le D(p\|q)$; the equality iff $T$ is reversible on the support or $p=q$.
-8. **The variational form.** $H(p)=\log2-D(p\|\tfrac12)$? — with the maximally mixed state $u=(\tfrac12,\tfrac12)$: $D(p\|u)=\log2-H(p)$ (the entropy is the negative relative entropy to the uniform state, shifted by $\log2$).
+8. **The variational form.** $H(p)=\log_2 2-D(p\|\tfrac12)=1-D(p\|\tfrac12)$; with the maximally mixed state $u=(\tfrac12,\tfrac12)$: $D(p\|u)=\log_2 2-H(p)=1-H(p)$ (the entropy is the negative relative entropy to the uniform state, shifted by $\log_2 2$).
 9. **The geometry of the segment.** The states form a $1$-simplex; the entropy is strictly concave on it and smooth in the interior; $D$ is the Bregman divergence of the negative entropy; the segment is the two-outcome classical probabilistic model.
 
 **The warning.** The logarithm is in base $2$ for the entropy (so $H(\tfrac12)=1$ bit) and in the natural base for the relative entropy conventions; the two must be used consistently: with the base-$2$ logarithm, $D(p\|u)=\log_2 2-H(p)=1-H(p)$ for the uniform state $u$.
@@ -73,7 +73,7 @@ A state of the reduced biquaternion algebra is a point of the segment $\Delta=\{
 
 *Proof.* The channel acts on the diagonal in the idempotent basis by the stochastic matrix.
 
-**Theorem (the data processing inequality).** For every channel $T$ and all states $p,q$: $D(Tp\|Tq)\le D(p\|q)$; the entropy is non-increasing: $H(Tp)\le H(p)$? — no: the entropy may increase (a channel can mix toward the uniform state); what is monotone are $H(Tp)\ge$ the entropy of the image of the pure states? — precisely: the entropy is **not** monotone, but $D(\cdot\|u)$ is: $D(Tp\|u)\le D(p\|u)$, i.e. $H(Tp)\ge H(p)-?$ — the correct statement: $D(Tp\|Tu)\le D(p\|u)$ since $T$ preserves $u$ (the channel fixes the maximally mixed state? — doubly stochastic ones do).
+**Theorem (the data processing inequality).** For every channel $T$ and all states $p,q$: $D(Tp\|Tq)\le D(p\|q)$. The entropy is **not** monotone under channels: a channel may increase it by mixing toward the uniform state. What is monotone is the relative entropy to the uniform state when the channel fixes it: if $T$ is doubly stochastic then $Tu=u$ and $D(Tp\|u)\le D(p\|u)$, i.e. $H(Tp)\ge H(p)$.
 
 *Proof.* The data processing for $f$-divergences: $D$ contracts under stochastic maps; for the two-outcome case the inequality is the convexity of $t\mapsto p'$ with the two terms; the uniform state is fixed precisely by the doubly stochastic matrices.
 

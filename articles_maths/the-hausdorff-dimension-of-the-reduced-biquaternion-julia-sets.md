@@ -112,7 +112,7 @@ a number in the open interval $(0,4)$, since each Cantor dimension lies in $(0,2
 **Proposition (the dimension of the singular part).** The singular part of the filled Julia set is
 
 $$
-\mathcal{K}_{C}\cap\mathscr{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
+\mathcal{K}_{C}\cap\mathcal{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
 $$
 
 and its dimension is the maximum of the dimensions of the non-empty members; each non-empty member is a full complex filled Julia set, of dimension $e_{2}$ or $e_{1}$.
@@ -142,7 +142,7 @@ The dimension theory of the reduced biquaternion quadratic fractal is the sum of
 | $\dim_{H}\mathcal{J}_{C}=2+\max(\dim_{H}J_{c_{1}},\dim_{H}J_{c_{2}})$ | both parameters in the interior of $\mathcal{M}$ |
 | $\dim_{H}\mathcal{J}_{C}=2+\dim_{H}K_{c_{2}}$ | one parameter inside, one outside |
 | $\mathcal{J}_{C}=\mathcal{K}_{C}$ | both parameters outside |
-| $\dim_{H}(\mathcal{K}_{C}\cap\mathscr{Z})\leq2$ | the singular part, of the dimension of one complex factor |
+| $\dim_{H}(\mathcal{K}_{C}\cap\mathcal{Z})\leq2$ | the singular part, of the dimension of one complex factor |
 
 ## Further Reading
 

@@ -85,3 +85,4 @@ and the image plane $\operatorname{span}_{\mathbb R}\{i\cosh2\theta\,e_t-\sinh2\
 - [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html), where the congruence is shown to preserve $N$ and to move radiality.
 - [The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra](the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html), the layer and its two rays.
 - [The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer](the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html), the section lead.
+- [The Four Strata of N-Regularity and Radiality in the Material Sector](the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

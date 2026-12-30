@@ -170,3 +170,4 @@ The article does not define a channel, an entropy, a tensor product or a normali
 - [The Informational Sector of an Algebra with Involution](the-informational-sector-of-an-algebra-with-involution.html), the general definition of the sector.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the glyphs and the two coordinate readings.
 - [The Centraliser in the Biquaternion Algebra](the-centraliser-in-the-biquaternion-algebra.html), where the radial–non-radial split is used to classify the centralisers.
+- [The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone](the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

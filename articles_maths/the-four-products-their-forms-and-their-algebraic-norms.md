@@ -228,3 +228,5 @@ The **multiplicative** one is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} +
 - [The Relations of the Four Products](the-plain-bilinear-product.html), for the four general products of the non-commutative companion and the two slots they carry.
 - [Comparison of the Four Products, Their Forms and Their Halves](comparison-of-the-four-products-their-forms-and-their-halves.html), for the forms and the Gram matrices of the companion.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html), for the algebraic norms of the companion.
+- [The Two Halves and the Jordan Eigenspace Decomposition of the Four Products of the Reduced Biquaternion Algebra](the-two-halves-and-the-jordan-eigenspace-decomposition-of-the-four-products-of-the-reduced-biquaternion-algebra.html), for the companion article of this section.
+

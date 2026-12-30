@@ -34,7 +34,7 @@ A **block code** on the reduced biquaternion register is a subset $\mathcal C\su
 
 *Proof.* $I(X:Y)=H(Y)-H(Y\mid X)=H(p(1-\epsilon)+(1-p)\epsilon)-H(\epsilon)\le1-H(\epsilon)$ with equality iff the output is uniform, i.e. $p=\tfrac12$ (for $\epsilon\ne\tfrac12$).
 
-**Theorem (Fano's inequality).** $H(X\mid Y)\le H(P_e)+P_e\log_2(M-1)$ for a code of size $M$; hence $P_e\ge\tfrac{R-C}{R}$? — for $R>C$, $P_e\ge1-\tfrac{C}{R}$.
+**Theorem (Fano's inequality).** $H(X\mid Y)\le H(P_e)+P_e\log_2(M-1)$ for a code of size $M$; hence $P_e\ge\tfrac{R-C}{R}$ — for $R>C$, $P_e\ge1-\tfrac{C}{R}$.
 
 *Proof.* The chain rule and the conditioning; the optimal decoder's error.
 

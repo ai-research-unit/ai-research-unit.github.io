@@ -6,8 +6,8 @@
 
 **The results.**
 1. **Shearer's inequality.** For $\mathcal S$ a family of subsets of $\{1,\dots,n\}$ with every factor in at least $k$ members: $H(p)\le\tfrac1k\sum_{S\in\mathcal S}H(p^S)$ for every distribution $p$ on the cube; the proof by the subadditivity and the induction on the family.
-2. **The equality.** The equality holds iff for every $S$ the conditional entropies coincide: $H(X_S\mid X_{S^{c}})$ additive; in particular for the product distributions the inequality is an equality? — for a product distribution $H(p^S)=\sum_{j\in S}H(p_j)$ and the sum is $kH(p)$: equality.
-3. **The independent-set form.** For the subsets $\mathcal S$ of the $n$ factors with every factor in at least $k$: $H(p)\le\tfrac1k\sum H(p^S)$; the **Loomis–Whitney** case: the family of the $n$ coordinate hyperplanes of the cube (each factor in $n-1$ members): $H(p)\le\tfrac1{1}$? — for the cube $\{0,1\}^{n}$ with the family of the complements of single factors (each factor in $n-1$), $H(p)\le\tfrac1{n-1}\sum_jH(p^{[n]\setminus j})$.
+2. **The equality.** The equality holds iff for every $S$ the conditional entropies coincide: $H(X_S\mid X_{S^{c}})$ additive; in particular for the product distributions the inequality is an equality — for a product distribution $H(p^S)=\sum_{j\in S}H(p_j)$ and the sum is $kH(p)$: equality.
+3. **The independent-set form.** For the subsets $\mathcal S$ of the $n$ factors with every factor in at least $k$: $H(p)\le\tfrac1k\sum H(p^S)$; the **Loomis–Whitney** case: the family of the $n$ complements of single factors of the cube $\{0,1\}^{n}$ (each factor in $n-1$ members): $H(p)\le\tfrac1{n-1}\sum_jH(p^{[n]\setminus j})$.
 4. **The weighted form.** For the weights $w_S\ge0$ with $\sum_{S\ni j}w_S\ge1$ for every $j$: $H(p)\le\sum_Sw_SH(p^S)$; the Shearer case $w_S=1/k$.
 5. **The entropy method.** The method: to bound the size of a combinatorial set $A\subset\{0,1\}^{n}$, put the uniform distribution on $A$ and apply Shearer to its marginals; the bound $|A|\le\prod_S|A^S|^{w_S}$.
 6. **The Loomis–Whitney inequality.** For $A\subset\{0,1\}^{n}$: $|A|^{n-1}\le\prod_{j=1}^{n}|A^{[n]\setminus j}|$ (with the projections $A^S$); the proof by Shearer with $w=1/(n-1)$.
@@ -26,7 +26,7 @@
 
 **Theorem (Shearer).** If every factor $j$ belongs to at least $k$ members of $\mathcal S$, then $H(p)\le\tfrac1k\sum_{S\in\mathcal S}H(p^S)$.
 
-*Proof.* Induction on $|\mathcal S|$: take a subset $S$ and the restriction of the family to $S^{c}$; the subadditivity $H(X_1,\dots,X_n)\le H(X_S)+H(X_{S^{c}})$ and the induction on the family restricted to $S^{c}$ with the multiplicity $k-1$ for the factors? — the standard proof orders the factors and charges each conditional entropy to one set containing the factor.
+*Proof.* Induction on $|\mathcal S|$: take a subset $S$ and the restriction of the family to $S^{c}$; the subadditivity $H(X_1,\dots,X_n)\le H(X_S)+H(X_{S^{c}})$ and the induction on the family restricted to $S^{c}$ with the multiplicity $k-1$ for the factors — the standard proof orders the factors and charges each conditional entropy to one set containing the factor.
 
 **Theorem (the weighted form).** If $\sum_{S\ni j}w_S\ge1$ for every $j$ then $H(p)\le\sum_Sw_SH(p^S)$.
 

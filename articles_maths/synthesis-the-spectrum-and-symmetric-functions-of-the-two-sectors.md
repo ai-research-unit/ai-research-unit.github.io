@@ -164,3 +164,4 @@ For $\tilde U\tilde U^{*}=e_t$ in the finite-dimensional algebra $\mathbb{B}$, o
 - [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). Multiplicativity and level sets of $N$.
 - [Norm and Unitary Conventions](norm-and-unitary-conventions.html). The unitary group and its conventions.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html). The sectors on which the four readings live.
+- [The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors](the-spectrum-the-symmetric-functions-and-the-one-identity-on-the-two-sectors.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

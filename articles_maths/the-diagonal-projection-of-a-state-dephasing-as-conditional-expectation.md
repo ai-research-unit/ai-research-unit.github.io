@@ -111,3 +111,4 @@ and the two pairs of projectors commute exactly when the axes are parallel or an
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html), for the Lüders channel and its identification with the pinching.
 - [Channels, Completely Positive Maps, Kraus, Choi and Stinespring](channels-completely-positive-maps-kraus-choi-and-stinespring.html), the general theory of the Kraus form.
 - [The Conditional Expectation Operator](the-conditional-expectation-operator.html), the operator form of the conditional expectation in the probability theory of the corpus.
+- [The Four Strata in the Informational Sector of the Reduced Biquaternions](the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

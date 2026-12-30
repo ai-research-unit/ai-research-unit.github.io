@@ -27,9 +27,7 @@ $$
 and there are no others. The two **trivial roots** $\pm1$ give the scalars $1$ and $0$, which are unipotent and nilpotent and not idempotents; the two **non-trivial roots** $\pm i\vec u_{\mathrm r}$ give the standard idempotents
 
 $$
-\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}).
-,\qquad 
-\Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r}).
+\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\qquad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r}).
 $$
 
 The excluded scalars $0$ and $1$ are Hermitian, fixed by the star; the standard idempotents are non-Hermitian, exchanged by it. Every idempotent is one of the two $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$; there are no positive-dimensional families, because the root equation reduces to the two complex equations $Ζ_{+}^{2}=1$ and $Ζ_{-}^{2}=1$, each with two solutions, hence four roots. The roots of $+1$ form the four-element group $(\mathbb{Z}/2\mathbb{Z})^{2}$ under multiplication, and every root is invertible. The roots of $-1$ are the four elements $\pm i$ and $\mp \vec u_{\mathrm r}$, the roots of $+1$ multiplied by $i$; they are not the roots of $+1$.

@@ -55,9 +55,7 @@ The algebra is therefore an **associative commutative unital $\mathbb{R}$-algebr
 
 **Definition.** The **$\mathbb{C}$ scalar part** of $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ is $Q_t$, the **axis part** is $Q_r\vec u_{\mathrm r}$, and the **idempotent coordinates** are $Q_t - iQ_r$ and $Q_t + iQ_r$,
 $$
-\boxed{ \; \breve Q = (Q_t - iQ_r)\Pi_{\mathrm{id},++} + (Q_t + iQ_r)\Pi_{\mathrm{id},--},  \qquad \Pi_{\mathrm{id},++} = \frac{1}{2}(1 + i\vec u_{\mathrm r}) \; }.
-,\qquad 
-\boxed{ \; \breve Q = (Q_t - iQ_r)\Pi_{\mathrm{id},++} + (Q_t + iQ_r)\Pi_{\mathrm{id},--},  \qquad \Pi_{\mathrm{id},--} = \frac{1}{2}(1 - i\vec u_{\mathrm r}) \; }.
+\boxed{ \; \breve Q = (Q_t - iQ_r)\Pi_{\mathrm{id},++} + (Q_t + iQ_r)\Pi_{\mathrm{id},--} \;},\qquad \Pi_{\mathrm{id},++} = \tfrac12(1 + i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--} = \tfrac12(1 - i\vec u_{\mathrm r}).
 $$
 
 The algebra carries one declared vector axis rather than the full three-direction vector sector: the two terms are the coefficients of the scalar unit $1$ and of the declared-axis product $i\vec u_{\mathrm r}$, both complex.

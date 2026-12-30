@@ -48,6 +48,8 @@
 
 ### [Biquaternion Universe Gravity and Cosmology](site_map/physics-biquaternion-universe-gravity-and-cosmology.html)
 
+### [Biquaternion Universe Technological Applications](site_map/physics-biquaternion-universe-technological-applications.html)
+
 
 ## Physics (simplified)
 
@@ -92,6 +94,8 @@
 ### [Biquaternion Universe Quantum Chromodynamics with Electrodynamics (QCD+QED)](site_map/physics_simplified-biquaternion-universe-quantum-chromodynamics-with-electrodynamics-qcd-qed.html)
 
 ### [Biquaternion Universe Gravity and Cosmology](site_map/physics_simplified-biquaternion-universe-gravity-and-cosmology.html)
+
+### [Biquaternion Universe Technological Applications](site_map/physics_simplified-biquaternion-universe-technological-applications.html)
 
 
 ## Mathematics

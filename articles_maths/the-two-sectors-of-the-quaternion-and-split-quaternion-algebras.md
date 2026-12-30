@@ -65,4 +65,4 @@ For the quaternions: sectors $\mathbb R$ and $\operatorname{Im}\mathbb H$; $N=|\
 - [The Forms and Norms of the Two Sectors Compared](the-forms-and-norms-of-the-two-sectors-compared.html). The general collapse conditions.
 - [The Inertias and Signatures of the Two Sectors](the-inertias-and-signatures-of-the-two-sectors.html). The inertia computations.
 - [The Orbits of the Two Actions on the Two Sectors](the-orbits-of-the-two-actions-on-the-two-sectors.html). The orbit descriptions.
-- [Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The complexified counterpart.
+- [Synthesis on Biquaternions: The Two Sectors, Comparison and Relations](the-two-sectors-and-informational-material-relations-on-biquaternions.html). The complexified counterpart.

@@ -40,7 +40,7 @@ The ten requirements (complex $\mathrm C^{*}$-algebra with positive involution; 
 |---|---|
 | Informational Theory on Biquaternions (19) | *Biquaternion Universe Quantum Physics* (52 entries) |
 | Material Theory on Biquaternions (10) | *Biquaternion Universe Algebra in the Material Sector* (9) and the material-sector groups of *Biquaternion Universe Relativity* |
-| The Two Sectors on Biquaternions (7) | *The sectors and the carriers* (6) and the informational-sector groups of *Biquaternion Universe Relativity* |
+| The Two Sectors and Informational-Material Relations on Biquaternions (7) | *The sectors and the carriers* (6) and the informational-sector groups of *Biquaternion Universe Relativity* |
 
 Of the informational series' nine lifts of Part V results, three are adapted in physics (entropy rates and tensor powers; large deviations and the rate function; codes, rate and capacity) and six are mathematics-only.
 

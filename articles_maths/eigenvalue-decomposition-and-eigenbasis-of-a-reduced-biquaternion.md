@@ -566,9 +566,7 @@ The algebra is $\mathbb{C}\times\mathbb{C}$, a product of fields, hence **reduce
 
 For a reduced biquaternion with $Q_r \neq 0$, the eigenvalue decomposition is the writing
 $$
-\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_+ = Q_+ = Q_t - iQ_r,  \quad \lambda_- = Q_- = Q_t + iQ_r,  \qquad \Pi_{\mathrm{id},++} = \frac{1}{2}(1 + i\vec u_{\mathrm r}).
-,\qquad 
-\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_+ = Q_+ = Q_t - iQ_r,  \quad \lambda_- = Q_- = Q_t + iQ_r,  \qquad \Pi_{\mathrm{id},--} = \frac{1}{2}(1 - i\vec u_{\mathrm r}).
+\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_+ = Q_+ = Q_t - iQ_r,  \quad \lambda_- = Q_- = Q_t + iQ_r,  \qquad \Pi_{\mathrm{id},\pm} = \tfrac12(1 \pm i\vec u_{\mathrm r}).
 $$
 The eigenvalues are distinct complex numbers, the idempotents are primitive, orthogonal, complete and central, and they are the eigenprojections. The decomposition is unique up to the exchange of the two labels by the tessarine sign $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$.
 

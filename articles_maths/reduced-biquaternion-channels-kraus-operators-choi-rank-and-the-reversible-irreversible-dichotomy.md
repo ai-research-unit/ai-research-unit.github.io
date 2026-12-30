@@ -10,7 +10,7 @@ A **channel** of the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$ i
 3. **The Choi matrix.** For the diagonal channel $\mathrm{diag}(\lambda_+,\lambda_-)$ the Choi matrix is $\mathrm{diag}(\lambda_+,\lambda_-)$, of rank the number of nonvanishing $\lambda_\pm$; for the general channel the Choi matrix in the classical basis is the channel matrix itself, of rank $1$ iff the channel is a **reset** (a constant map: a column equal to the other column), of rank $2$ otherwise.
 4. **The Choi rank.** $\operatorname{rank}\operatorname{Choi}\in\{1,2\}$; rank $1$ iff column $1$ equals column $2$; rank $2$ iff the channel is **irreducible** in the sense that the two columns differ.
 5. **The reversible channels.** The reversible channels are the two permutations: the identity and the flip $F=\begin{pmatrix}0&1\\1&0\end{pmatrix}$; they are the invertible elements of the monoid of stochastic matrices; they preserve the entropy.
-6. **The dichotomy.** Every channel is either the identity, the flip (reversible), or strictly entropy-increasing (irreversible): $H(Tp)\ge H(p)$ with equality iff $T$ is a permutation or $p$ is uniform? — the entropy increases strictly unless $T$ is a permutation or $p$ maps into the fixed subset; the **irreversible** channels contract the segment strictly toward an interior fixed point.
+6. **The dichotomy.** Every channel is one of: the identity, the flip (the two reversible channels), a reset $R_0,R_1$ (Choi rank $1$), or a strictly mixing channel (Choi rank $2$); the irreversible channels contract the segment strictly toward their fixed point. The entropy is not monotone under channels in general: it increases under the symmetric channels $T_t=(1-t)\mathrm{id}+tF$ and under the doubly stochastic ones, and a reset carries every state to a pure state.
 7. **The fixed points.** A channel fixes the uniform state $u=\tfrac12$ iff it is **doubly stochastic** ($a+d=1$); a reset channel fixes its constant state; a chatty channel has a unique fixed point.
 8. **The contraction.** Every non-permutation channel contracts the segment: there is $k<1$ with $|T(p)-T(q)|\le k|p-q|$ for all $p,q$ (the coefficient $|a-c|$); the contraction is strict unless the channel is a permutation.
 9. **The composition.** The channels compose as matrices; the monoid is **not commutative**: the flip and a reset do not commute, $F\circ R_0=R_1\ne R_0=R_0\circ F$; the centre of the monoid is trivial (the identity alone).
@@ -39,13 +39,13 @@ A **channel** of the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$ i
 
 *Proof.* $K\breve QK^{*}$ has the coordinates $K_+\overline{K_-}Q_+$ and $K_-\overline{K_+}Q_-$ (*The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone*); summing over $r$; the trace preservation column sums.
 
-**Theorem (the general channel is not of the algebra-Kraus form).** The reset $R_0=\begin{pmatrix}1&1\\0&0\end{pmatrix}$ mixes nothing? — it is not diagonal and cannot be written $\sum_rK_r\breve QK_r^{*}$ with $K_r\in A$; it is a channel, hence completely positive with the matrix amplification, and is only of the extended Kraus form $\Phi(\breve Q)_i=\sum_jm_{ij}\breve Q_j$ with $m_{ij}\ge0$ the entries of the matrix.
+**Theorem (the general channel is not of the algebra-Kraus form).** The reset $R_0=\begin{pmatrix}1&1\\0&0\end{pmatrix}$ mixes nothing — it is not diagonal and cannot be written $\sum_rK_r\breve QK_r^{*}$ with $K_r\in A$; it is a channel, hence completely positive with the matrix amplification, and is only of the extended Kraus form $\Phi(\breve Q)_i=\sum_jm_{ij}\breve Q_j$ with $m_{ij}\ge0$ the entries of the matrix.
 
 *Proof.* A diagonal map fixes the coordinate lines; the reset maps $(0,1)$ to $(1,0)$; the extended form is the displayed formula.
 
-**Corollary (the Kraus rank of the diagonal channels).** A diagonal channel $(\lambda_+Q_+,\lambda_-Q_-)$ has the Kraus rank $\le2$ (one Kraus operator per coordinate); it is a channel iff $0\le\lambda_\pm\le1$.
+**Corollary (the Kraus rank of the diagonal channels).** A diagonal map $(\lambda_+Q_+,\lambda_-Q_-)$ with $0\le\lambda_\pm\le1$ has the Kraus rank $\le2$ (one Kraus operator per coordinate); it is a channel (trace-preserving) iff $\lambda_+=\lambda_-=1$, so the diagonal channels are the identity alone.
 
-*Proof.* $\lambda_\pm=\sum_rK_{r\pm}$ real-positive; the trace preservation $\lambda_\pm=1$? — for the diagonal channel the trace preservation reads $(a+b)=1$ i.e. $a=1$ and $d=1$: the diagonal channel is the identity; more generally with the star $\Phi(Q)=(\lambda_+Q_+,\lambda_-Q_-)$ the trace is preserved iff $\lambda_+=\lambda_-=1$.
+*Proof.* $\lambda_\pm=\sum_r|K_{r\pm}|^{2}\ge0$; the trace $\tau(\Phi(Q))=\lambda_+Q_++\lambda_-Q_-$ equals $\tau(Q)=Q_++Q_-$ for all $Q$ iff $\lambda_+=\lambda_-=1$.
 
 ## The Choi Matrix and the Choi Rank
 
@@ -65,7 +65,7 @@ A **channel** of the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$ i
 
 *Proof.* The stochastic matrix is invertible iff its determinant $ad-bc\ne0$; with column sums one this forces $M$ to be a permutation matrix.
 
-**Theorem (the entropy behaviour).** For every channel $T$ and state $p$: $H(Tp)\ge\min(H(p),?)$ — the affine image of the segment is a subsegment: $H(Tp)\ge H(p)$ iff $Tp$ lies between $p$ and $1-p$; in particular the entropy is not monotone under channels in general, but $H(Tp)\ge H(p)$ holds for every $p$ iff $T$ is a convex combination of the identity and the flip (the "symmetric" channels $T_t=(1-t)\mathrm{id}+tF$).
+**Theorem (the entropy behaviour).** For every channel $T$ and state $p$: the affine image of the segment is a subsegment, and $H(Tp)\ge H(p)$ iff $Tp$ lies between $p$ and $1-p$; in particular the entropy is not monotone under channels in general, but $H(Tp)\ge H(p)$ holds for every $p$ iff $T$ is a convex combination of the identity and the flip (the "symmetric" channels $T_t=(1-t)\mathrm{id}+tF$).
 
 *Proof.* $H$ is concave and symmetric; the symmetric channels map $p$ toward $\tfrac12$; the other channels can map a point away from $\tfrac12$.
 

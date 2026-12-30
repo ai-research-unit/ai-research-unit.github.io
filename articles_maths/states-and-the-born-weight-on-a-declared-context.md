@@ -97,3 +97,4 @@ that is, an element of $\mathbb{B}_{\mathrm{red}}$ whose two idempotent coordina
 - [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html), for the sector and its strata.
 - [Biquaternion Measurements: POVMs, Effects and the Positive Cone](biquaternion-measurements-povms-effects-and-the-positive-cone.html), where the weight appears as the probability of an effect.
 - [The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer](the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html), for the idempotent coordinates of the copy.
+- [Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy](informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

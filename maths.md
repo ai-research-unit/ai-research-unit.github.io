@@ -5320,7 +5320,7 @@
 
 ## The Two Sectors and Informational-Material Relations
 
-<!-- the comparison of the informational and material sectors of the same algebra with involution: the pair $(A^+,A^-)$, the restrictions of $N$ and $H$ compared, the shared spectrum and symmetric functions, the invariant identity, the discriminant, the two group actions and the orbits, the two null cones and the squaring map, the idempotents, and the classification of what transfers and what does not. The common setting — the sectors, the exchange, the orthogonality, the forms, the trace, the cone, the standing hypotheses — is in Foundations of Informational-Material Theory. No state, no channel, no entropy and no probability is defined here. The particular case is The Two Sectors on Biquaternions in Part VIII. -->
+<!-- the comparison of the informational and material sectors of the same algebra with involution: the pair $(A^+,A^-)$, the restrictions of $N$ and $H$ compared, the shared spectrum and symmetric functions, the invariant identity, the discriminant, the two group actions and the orbits, the two null cones and the squaring map, the idempotents, and the classification of what transfers and what does not. The common setting — the sectors, the exchange, the orthogonality, the forms, the trace, the cone, the standing hypotheses — is in Foundations of Informational-Material Theory. No state, no channel, no entropy and no probability is defined here. The particular case is The Two Sectors and Informational-Material Relations on Biquaternions in Part VIII. -->
 
 <a href="articles_maths/informational-material-synthesis-the-two-sectors-and-their-comparison.html">The Two Sectors and Their Comparison</a>
 <!-- lead: the pair $(A^+,A^-)$ of an algebra with involution; the standing hypotheses; the comparison questions; the division of labour with Material Theory and Informational Theory; the guide to the series. -->
@@ -7517,6 +7517,9 @@
 
 #### The Algebra and Its Vector Spaces
 
+<a href="articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html">Introduction to the Algebra of the Reduced Biquaternions</a>
+<!-- the definition, the data and the plan. -->
+
 <a href="articles_maths/reduced-biquaternion-space.html">Reduced Biquaternion Space</a>
 <!-- the algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C} \cong \mathbb{C}\oplus\mathbb{C}$, the basis $1, i, \vec u_{\mathrm r}, i\vec u_{\mathrm r}$, the defining relations and the two idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$. -->
 
@@ -7529,42 +7532,27 @@
 <a href="articles_maths/the-four-products-their-forms-and-their-algebraic-norms.html">The Four Products, Their Forms and Their Algebraic Norms</a>
 <!-- the four general products on the coordinates, the forms they carry and the algebraic norms they define; the relations and the comparison between them. -->
 
+<a href="articles_maths/the-two-halves-and-the-jordan-eigenspace-decomposition-of-the-four-products-of-the-reduced-biquaternion-algebra.html">The Two Halves and the Jordan Eigenspace Decomposition of the Four Products of the Reduced Biquaternion Algebra</a>
+
+<a href="articles_maths/the-complex-structures-of-the-reduced-biquaternion-space-the-four-roots-of-minus-one-and-the-two-planes.html">The Complex Structures of the Reduced Biquaternion Space: the Four Roots of Minus One and the Two Planes</a>
+
 <a href="articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html">The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions</a>
 <!-- The reduced biquaternion algebra carries, besides its product and its four forms, a cone of positivity that the four real coordinates alone define. An element $\breve Q=q_t+iq'_t+\vec u_{\mathrm r}(q_r+iq'_r)$ is declared non-negative when all four of its coordinates are non-negative, and the set of the non-negative elements is the coordinatewise cone -->
 
-#### The Products and the Classes
-
-<a href="articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html">Introduction to the Algebra of the Reduced Biquaternions</a>
-<!-- the definition, the data and the plan. -->
-
-<a href="articles_maths/the-specificities-of-the-algebra-of-the-reduced-biquaternions.html">The Specificities of the Algebra of the Reduced Biquaternions</a>
-<!-- what the structure adds to the shared theory and what it shares with the others. -->
-
-<a href="articles_maths/square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</a>
-<!-- the roots of $1$, the idempotents and the projections they carry. -->
-
-<a href="articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions</a>
-<!-- the roots of $0$ and the nilpotents, product by product. -->
-
-<a href="articles_maths/square-roots-of-a-general-element-in-the-algebra-of-the-reduced-biquaternions.html">Square Roots of a General Element in the Algebra of the Reduced Biquaternions</a>
-<!-- the roots of a general element, with the existence and the count. -->
-
-<a href="articles_maths/ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html">Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions</a>
-<!-- the two minimal ideals and the Peirce decomposition along the two idempotents. -->
-
-<a href="articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a>
-<!-- the algebra $\mathbb{B}^{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^2+1)$ of complex dimension $2$; the family $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, so the mixed components vanish; the two lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ and the componentwise product; the roots $\pm1,\pm i\vec u_{\mathrm r}$; the product decomposition $\mathbb{B}^{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$; the degenerate case of the general construction. -->
-
-<a href="articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html">The Peirce Basis of the Reduced Biquaternion Algebra</a>
-<!-- the pair $\{\Pi_+,\Pi_-\}$ as the Peirce basis, forced because the mixed lines are zero; no frame freedom; the coordinates $\breve Q_\pm=u\pm v$ and the diagonal array; the dimension count $0=0+0$; the automorphism $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$ swapping the two lines. -->
-
-<a href="articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html">Spinors as Peirce Coordinates in the Reduced Biquaternion Algebra</a>
-<!-- the rows $(\breve Q_+,0)$ and $(0,\breve Q_-)$; a spinor as a single complex scalar; no frame freedom because the basis is canonical; no graded split, the two rows being the two factors; no half-angle, the family having no continuous parameter. -->
-
-#### The Forms and the Reduced Norm
+#### The Forms and the Algebraic Norms
 
 <a href="articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>
 <!-- the bilinear and sesquilinear forms the structure carries. -->
+
+<a href="articles_maths/the-sesquilinear-forms-on-the-reduced-biquaternion-space.html">The Sesquilinear Forms on the Reduced Biquaternion Space</a>
+
+<a href="articles_maths/the-algebraic-norms-of-the-reduced-biquaternion-algebra-cones-and-level-sets.html">The Algebraic Norms of the Reduced Biquaternion Algebra: Cones and Level Sets</a>
+
+<a href="articles_maths/the-krein-norm-and-its-partition-of-the-reduced-biquaternion-algebra.html">The Krein Norm and Its Partition of the Reduced Biquaternion Algebra</a>
+
+<a href="articles_maths/hermitian-forms-over-the-reduced-biquaternion-algebra-and-the-unitary-witt-group.html">Hermitian Forms over the Reduced Biquaternion Algebra and the Unitary Witt Group</a>
+
+#### Algebra with the Reduced Norm
 
 <a href="articles_maths/norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html">Norm and Invertibility in the Algebra of the Reduced Biquaternions</a>
 <!-- the algebraic norm, the invertibility criterion and the group of invertibles. -->
@@ -7578,32 +7566,45 @@
 <a href="articles_maths/annihilators-of-the-algebra-of-the-reduced-biquaternions.html">Annihilators of the Algebra of the Reduced Biquaternions</a>
 <!-- the annihilators of an element and the two-sided annihilator of the structure. -->
 
-#### Algebra with the Reduced Norm
-
 <a href="articles_maths/modulus-unit-polar-decomposition-of-reduced-biquaternions.html">Modulus–Unit Polar Decomposition of Reduced Biquaternions</a>
 <!-- This article treats the modulus–unit polar decomposition of a reduced biquaternion: the writing The decomposition is the polar decomposition of the algebra for the coefficient conjugation. The bar fixes $1$ and $i\vec u_{\mathrm r}$ and conjugates the complex coefficients, and the modulus is the unique positive square root -->
 
 <a href="articles_maths/rational-chart-polar-decomposition-of-reduced-biquaternions.html">Rational-Chart Polar Decomposition of Reduced Biquaternions</a>
 <!-- The modulus–unit polar decomposition of *Modulus–Unit Polar Decomposition of Reduced Biquaternions* writes every unit as This article names it. For real numbers $s_1,s_2$ put Nothing in the decomposition changes. The modulus is still $\breve M_{\mathrm{mod}}$, the element $u=u(s_1,s_2)$ is still the same unit factor, and the pair $(\breve M_{\mathrm{mod}},u)$ is still unique. The only new object is the pair of real numbers $(s_1,s_2)$, which replaces the point of the torus by a point of the plane. -->
 
-#### Spectral Algebra with the Reduced Norm
+#### The Squaring Map and Its Strata
+
+<a href="articles_maths/square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</a>
+<!-- the roots of $1$, the idempotents and the projections they carry. -->
+
+<a href="articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-algebra-of-the-reduced-biquaternions.html">Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions</a>
+<!-- the roots of $0$ and the nilpotents, product by product. -->
+
+<a href="articles_maths/square-roots-of-a-general-element-in-the-algebra-of-the-reduced-biquaternions.html">Square Roots of a General Element in the Algebra of the Reduced Biquaternions</a>
+<!-- the roots of a general element, with the existence and the count. -->
 
 <a href="articles_maths/radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</a>
 <!-- the eigenvalues $Q_+$ and $Q_-$ in idempotent coordinates; repeated eigenvalues exactly when $Q_+=Q_-$; every element semisimple; the absence of a defective set; the comparison with the biquaternion cone. -->
 
-<a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</a>
-<!-- the eigenvalue decomposition along the two fixed central idempotents, with the spectrum, the eigenprojections, the Peirce reading, the eigenbasis $(\Pi_+,\Pi_-)$ with the matrix of $L_{\breve Q}$ diagonal, the two spinor spaces as the two columns, the matrix reading in *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*, and the degenerate regimes. -->
-
-<a href="articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>
-<!-- This article computes the eigenvalue decomposition and the eigenbasis of eight reduced biquaternions, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Reduced Biquaternions*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; no definition or proof is repeated. -->
-
 <a href="articles_maths/relations-between-the-reduced-norm-and-the-n-regular-and-radial-strata.html">Relations between the Reduced Norm and the N-Regular and Radial Strata</a>
 <!-- the reduced norm $Q_+Q_-$ and the discriminant $(Q_+-Q_-)^2$; their independence; the zero divisors $Q_+=0$ or $Q_-=0$ are Radial; the central line as the N-Regular and Non-Radial set. -->
 
-<a href="articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The four strata of the Reduced Biquaternion Algebra</a>
+<a href="articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html">The Four Strata of the Reduced Biquaternion Algebra</a>
 <!-- the four strata in idempotent coordinates; all four nonempty; the two punctured hyperplanes, the central line and the origin; the absence of a defective stratum. -->
 
-#### Remarkable Subspaces
+#### The Peirce Decomposition and the Remarkable Subspaces
+
+<a href="articles_maths/ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html">Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions</a>
+<!-- the two minimal ideals and the Peirce decomposition along the two idempotents. -->
+
+<a href="articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a>
+<!-- the algebra $\mathbb{B}^{\mathrm{red}}=\mathbb{C}[\vec u_{\mathrm r}]/(\vec u_{\mathrm r}^2+1)$ of complex dimension $2$; the family $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, central, so the mixed components vanish; the two lines $\mathbb{C}\Pi_+$ and $\mathbb{C}\Pi_-$ and the componentwise product; the roots $\pm1,\pm i\vec u_{\mathrm r}$; the product decomposition $\mathbb{B}^{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$; the degenerate case of the general construction. -->
+
+<a href="articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html">The Peirce Basis of the Reduced Biquaternion Algebra</a>
+<!-- the pair $\{\Pi_+,\Pi_-\}$ as the Peirce basis, forced because the mixed lines are zero; no frame freedom; the coordinates $\breve Q_\pm=u\pm v$ and the diagonal array; the dimension count $0=0+0$; the automorphism $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$ swapping the two lines. -->
+
+<a href="articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html">Spinors as Peirce Coordinates in the Reduced Biquaternion Algebra</a>
+<!-- the rows $(\breve Q_+,0)$ and $(0,\breve Q_-)$; a spinor as a single complex scalar; no frame freedom because the basis is canonical; no graded split, the two rows being the two factors; no half-angle, the family having no continuous parameter. -->
 
 <a href="articles_maths/introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>
 <!-- the centre, the vector subspace, the Hermitian and the anti-Hermitian subspaces and the idempotent lines. -->
@@ -7613,6 +7614,35 @@
 
 <a href="articles_maths/comparison-of-the-remarkable-subspaces.html">Comparison of the Remarkable Subspaces</a>
 <!-- the subspaces at a glance, with defining conditions, bases, dimensions and closure. -->
+
+#### The Spectral Algebra
+
+<a href="articles_maths/reduced-biquaternion-spectral-theory.html">Reduced Biquaternion Spectral Theory</a>
+<!-- the spectrum of an element through the left multiplication, the characteristic quadratic, the similarity classification, the eigenspaces, the resolvent, the spectral radius and the exponential. -->
+
+<a href="articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</a>
+<!-- the eigenvalue decomposition along the two fixed central idempotents, with the spectrum, the eigenprojections, the Peirce reading, the eigenbasis $(\Pi_+,\Pi_-)$ with the matrix of $L_{\breve Q}$ diagonal, the two spinor spaces as the two columns, the matrix reading in *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*, and the degenerate regimes. -->
+
+<a href="articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html">Worked Examples of Eigenbasis of a Reduced Biquaternion</a>
+<!-- This article computes the eigenvalue decomposition and the eigenbasis of eight reduced biquaternions, one after another. The eight elements are those of *Worked Examples of Polar Decomposition of Reduced Biquaternions*, so that the spectral data and the polar data can be read side by side. The decomposition, the eigenprojections and the eigenbasis are those of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; no definition or proof is repeated. -->
+
+#### Polar Decomposition of the Reduced Biquaternions
+
+<a href="articles_maths/polar-decomposition-of-reduced-biquaternions.html">Polar Decomposition of Reduced Biquaternions</a>
+<!-- This article treats the polar decomposition of an invertible reduced biquaternion: the writing The exponential and the logarithm are those of *Reduced Biquaternion Elementary Functions*: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi(i-\vec u_{\mathrm r})\mathbb{Z}$, and the logarithm is its multivalued inverse. §*The Analytic Setting* states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates. -->
+
+<a href="articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition of Reduced Biquaternions</a>
+<!-- This article computes the polar decomposition of eight reduced biquaternions, one after another. It is the computational companion of *Polar Decomposition of Reduced Biquaternions*. The decomposition, its existence and uniqueness in the principal diamond, and the two factors are established there and in *Reduced Biquaternion Elementary Functions*; the proofs are not repeated. -->
+
+<a href="articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Relations between Polar Decomposition and Eigenbasis of a Reduced Biquaternion</a>
+<!-- A reduced biquaternion carries two decompositions of the same element. The eigenvalue decomposition of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_t+Q_r\vec u_{\mathrm r}$ as -->
+
+<a href="articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions</a>
+<!-- the eight reduced biquaternions of the polar worked examples read in the eigenbasis $(\Pi_+,\Pi_-)$: the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, the basis matrices $[L_1]$, $[L_{\vec u_{\mathrm r}}]$, $[L_i]$, $[L_{i\vec u_{\mathrm r}}]$, $[L_{\Pi_\pm}]$, the two spinors $\xi_+=A_1\Pi_+$ and $\xi_-=A_2\Pi_-$, and the diagonal matrix $\operatorname{diag}(C_+,C_-)$ in each case -->
+
+<a href="articles_maths/the-polar-decomposition-of-a-reduced-biquaternion-the-general-case-and-the-n-null-case.html">The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case</a>
+
+<a href="articles_maths/the-polar-decomposition-and-the-remarkable-subspaces-of-the-reduced-biquaternion-algebra.html">The Polar Decomposition and the Remarkable Subspaces of the Reduced Biquaternion Algebra</a>
 
 #### Element Representations
 
@@ -7633,6 +7663,96 @@
 <a href="articles_maths/m2c-reduced-representation-operators.html">$M_2(\mathbb{C})$ Reduced Representation : Operators</a>
 <!-- The carrier is a commutative semisimple algebra of complex dimension two, and every operator of the pair is a single multiplication, so the whole operator theory of this category is the theory of a two-dimensional subspace of a four-dimensional ambient. -->
 
+#### The Modules
+
+<a href="articles_maths/the-category-of-modules-over-the-reduced-biquaternion-algebra.html">The Category of Modules over the Reduced Biquaternion Algebra</a>
+
+#### The Structures of the Algebra
+
+<a href="articles_maths/the-specificities-of-the-algebra-of-the-reduced-biquaternions.html">The Specificities of the Algebra of the Reduced Biquaternions</a>
+<!-- what the structure adds to the shared theory and what it shares with the others. -->
+
+<a href="articles_maths/classification-of-the-real-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups.html">Classification of the Real Structures of the Reduced Biquaternion Algebra, including Lie Algebras and Lie Groups</a>
+
+<a href="articles_maths/classification-of-the-complex-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups.html">Classification of the Complex Structures of the Reduced Biquaternion Algebra, including Lie Algebras and Lie Groups</a>
+
+#### Endomorphisms and Operators
+
+<a href="articles_maths/the-endomorphisms-of-the-reduced-biquaternion-algebra.html">The Endomorphisms of the Reduced Biquaternion Algebra</a>
+
+<a href="articles_maths/introduction-to-the-operators-of-the-reduced-biquaternion-algebra.html">Introduction to the Operators of the Reduced Biquaternion Algebra</a>
+
+<a href="articles_maths/the-multiplication-operators-of-the-algebra-of-the-reduced-biquaternions.html">The Multiplication Operators of the Algebra of the Reduced Biquaternions</a>
+
+<a href="articles_maths/the-svd-decomposition-of-endomorphisms-of-the-reduced-biquaternion-algebra.html">The SVD Decomposition of Endomorphisms of the Reduced Biquaternion Algebra</a>
+
+<a href="articles_maths/classification-of-the-structures-of-the-operators-of-the-reduced-biquaternion-algebra.html">Classification of the Structures of the Operators of the Reduced Biquaternion Algebra</a>
+
+<a href="articles_maths/end-b-red-as-an-algebra-the-regular-representation.html">End(B_red) as an Algebra: the Regular Representation</a>
+
+#### Operators on the Operators
+
+<a href="articles_maths/the-two-sided-operators-of-the-operator-space-and-the-segre-cone.html">The Two-Sided Operators of the Operator Space and the Segre Cone</a>
+
+<a href="articles_maths/the-sylvester-operator-and-the-kronecker-sum-in-the-reduced-biquaternion-algebra.html">The Sylvester Operator and the Kronecker Sum in the Reduced Biquaternion Algebra</a>
+
+<a href="articles_maths/the-adjoints-the-polar-decomposition-and-the-symmetric-antisymmetric-parts-of-an-operator.html">The Adjoints, the Polar Decomposition and the Symmetric–Antisymmetric Parts of an Operator</a>
+
+<a href="articles_maths/the-adjoint-action-the-orbits-and-the-flag-variety-of-the-reduced-operator-space.html">The Adjoint Action, the Orbits and the Flag Variety of the Reduced Operator Space</a>
+
+<a href="articles_maths/the-anti-hermitian-derivations-of-the-operators-of-the-reduced-biquaternion-algebra-as-su-2.html">The Anti-Hermitian Derivations of the Operators of the Reduced Biquaternion Algebra as su(2)</a>
+
+<a href="articles_maths/the-clebsch-gordan-decomposition-of-the-operators-of-the-reduced-biquaternion-algebra.html">The Clebsch–Gordan Decomposition of the Operators of the Reduced Biquaternion Algebra</a>
+
+#### Tensor Products, Registers and Partial Trace
+
+<a href="articles_maths/tensor-products-of-reduced-biquaternion-algebras-the-real-splitting-the-algebras-c-2n-and-the-subsystem-cuts.html">Tensor Products of Reduced Biquaternion Algebras: the Real Splitting, the Algebras C^{2^n} and the Subsystem Cuts</a>
+
+<a href="articles_maths/registers-of-two-level-factors-the-peirce-families-and-the-partial-trace-of-a-reduced-register.html">Registers of Two-Level Factors: the Peirce Families and the Partial Trace of a Reduced Register</a>
+
+#### Matrix Equations and Factorizations over the Reduced Biquaternions
+
+<a href="articles_maths/least-squares-and-total-least-squares-over-the-reduced-biquaternions.html">Least Squares and Total Least Squares over the Reduced Biquaternions</a>
+<!-- The approximation of an inconsistent linear system by a solvable one is the least squares problem, and its two refinements are the total least squares problem, in which the data matrix as well as the right-hand side is allowed to be wrong, and the mixed problem, in which only some of the columns of the data matrix are wrong. This article reads the three problems over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$, where the system is -->
+
+<a href="articles_maths/matrix-equations-and-structured-solutions-over-the-reduced-biquaternions.html">Matrix Equations and Structured Solutions over the Reduced Biquaternions</a>
+<!-- The linear matrix equation over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ is The algebra is commutative, and this is what makes the constrained problem linear. The classical vec identity $\mathrm{vec}(AXB)=(B^{\mathsf T}\otimes A)\mathrm{vec}(X)$ holds over $\mathbb{B}_{\mathrm{red}}$ unchanged, because the coefficients of the algebra commute, so a linear condition on the entries of an unknown is carried into the coefficient matrix by the Kronecker product:… -->
+
+<a href="articles_maths/hermitian-solutions-of-the-pair-matrix-equation-over-the-reduced-biquaternions.html">Hermitian Solutions of the Pair Matrix Equation over the Reduced Biquaternions</a>
+<!-- The pair equation over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ is Hermitian is taken in the source's sense, and the corpus's sense is a different condition. The corpus calls Hermitian an element fixed by the star, the plane $\mathbb{R}\{1,ij\}$ of *The Group of Invertibles of the Algebra of the Reduced Biquaternions*. -->
+
+<a href="articles_maths/non-negative-matrix-factorization-over-the-reduced-biquaternions.html">Non-Negative Matrix Factorization over the Reduced Biquaternions</a>
+<!-- Non-negative matrix factorization writes a non-negative matrix as a product of two non-negative matrices of lower rank and reads the result as a basis and a coefficient matrix. Over the reduced biquaternions the same construction is available, and it is constrained by the algebra in a way the real and the complex cases are not: the product of two non-negative reduced biquaternion matrices need not be non-negative, so the constraint must be placed on the structure of one of the two factors and not on its non-negativity alone. The model of the literature is -->
+
+#### Tensors over the Reduced Biquaternion Algebra
+
+<a href="articles_maths/reduced-biquaternion-tensors-as-a-vector-space.html">Reduced Biquaternion Tensors as a Vector Space</a>
+<!-- A reduced biquaternion tensor is a rectangular array of reduced biquaternions indexed by three modes. This article fixes the set of such arrays, its slices, its four real coefficient tensors, its two complex readings, its module structure, its transpose and conjugate transpose, and its norms. It is the first article of the tensor branch: no product of tensors is defined here. -->
+
+<a href="articles_maths/the-einstein-product-of-reduced-biquaternion-tensors.html">The Einstein Product of Reduced Biquaternion Tensors</a>
+<!-- A tensor over the reduced biquaternion algebra is an array $A$ of elements of $\mathbb{B}_{\mathrm{red}}$ indexed by several modes, and a product of two tensors is a rule that sums one set of indices of the first against one set of the second. The Einstein product sums the trailing indices of the first tensor against the leading indices of the second, pair by pair, each pair over the same range. It is the Einstein summation convention read as an operation on arrays. -->
+
+<a href="articles_maths/the-t-product-of-reduced-biquaternion-tensors.html">The t-Product of Reduced Biquaternion Tensors</a>
+<!-- The t-product is a product of third-order tensors that keeps the order at three. It contracts the second mode of the first tensor against the first mode of the second, as the matrix product does, and couples the third mode by a circular convolution. This article defines the product by its block circulant matrix, gives its equivalent form under the discrete Fourier transform along the third mode, proves the algebraic laws, identifies the identity and the inverse, and fixes the conjugate transpose that makes the product an adjoint operation. -->
+
+<a href="articles_maths/the-singular-value-decomposition-of-a-reduced-biquaternion-tensor.html">The Singular Value Decomposition of a Reduced Biquaternion Tensor</a>
+<!-- Every matrix has a singular value decomposition, and every third-order tensor has one under the t-product. This article proves the existence of the decomposition $A=U\ast S\ast V^{\mathsf H}$ for a reduced biquaternion tensor, gives the algorithm that computes it from the two complex idempotent coordinates, and records the norm identity that makes the decomposition useful for approximation. The middle factor $S$ is f-diagonal, and the two outer factors are $*$-unitary under the t-product. -->
+
+<a href="articles_maths/eigenvalues-and-eigentensors-of-a-reduced-biquaternion-tensor-and-the-gershgorin-theorem.html">Eigenvalues and Eigentensors of a Reduced Biquaternion Tensor and the Gershgorin Theorem</a>
+<!-- A square tensor of even order acts on the tensors of half its order by the Einstein product of *The Einstein Product of Reduced Biquaternion Tensors*, and an eigentensor $X$ with eigenvalue $\lambda$ satisfies $AX=\lambda X$. The eigenvalue is written on the right as well as on the left, because the algebra is commutative; there is no separate left spectrum as in the quaternion case. But the algebra has zero divisors, and an eigentensor may lie in a single idempotent coordinate of the algebra; the other coordinate of the eigenvalue is then free. -->
+
+<a href="articles_maths/the-moore-penrose-inverse-of-a-reduced-biquaternion-tensor.html">The Moore-Penrose Inverse of a Reduced Biquaternion Tensor</a>
+<!-- The Moore-Penrose inverse of a matrix is the unique matrix satisfying the four Penrose equations. This article defines the same four equations for a reduced biquaternion tensor under the t-product, proves that their solution exists and is unique, computes it from the t-SVD, and records its main properties. The inverse is written $A^\dagger$; the dagger here is the Moore-Penrose inverse of a tensor, not the adjoint of an operator. -->
+
+<a href="articles_maths/tensor-equations-over-the-reduced-biquaternions.html">Tensor Equations over the Reduced Biquaternions</a>
+<!-- This article solves the tensor equation $A\ast X=B$ over the reduced biquaternions. It gives the solvability criterion, the general solution, the Hermitian solution, the least-squares solutions and the minimum-norm least-squares solution, and it treats the right-handed equation $X\ast A=B$. Every statement reduces to the pair of complex tensor equations carried by the two idempotent coordinates. -->
+
+<a href="articles_maths/the-rank-of-a-reduced-biquaternion-tensor-and-its-low-rank-approximation.html">The Rank of a Reduced Biquaternion Tensor and its Low-Rank Approximation</a>
+<!-- the rank of a tensor read on its decomposition of *The Singular Value Decomposition of a Reduced Biquaternion Tensor*, the tubal rank $\mathrm{rank}_{\mathrm{t}}(A)=\#\{i:\lVert S(i,i,:)\rVert_{\mathrm{F}}>0\}$; its equality with the largest rank among the frontal slices of the transform; the truncation to the leading indices and the best rank-$k$ approximation $A_{k}$; the error of the approximation and its minimality over the tensors of that rank; and the comparison with the rank of the matrix case and with the tensor ring decomposition. The matrix approximation it extends is *Least Squares and Total Least Squares over the Reduced Biquaternions*. -->
+
+<a href="articles_maths/zero-divisors-of-the-reduced-biquaternion-tensor-algebra.html">Zero Divisors of the Reduced Biquaternion Tensor Algebra</a>
+<!-- The square reduced biquaternion tensors of a fixed shape form a finite-dimensional algebra under the t-product. This article identifies its units, its zero divisors, and the left and right annihilators of an element. The answer is read on the Fourier transform: a tensor is invertible exactly when every transform slice is an invertible matrix, and a nonzero tensor is a zero divisor exactly when some transform slice is singular in one of the two idempotent coordinates. The article also defines the t-determinant and the t-algebraic norm that decide invertibility. -->
+
 ### Topology
 
 #### Introduction to Topology on the Reduced Biquaternions
@@ -7643,7 +7763,13 @@
 #### Topology of the Reduced Biquaternion Algebra
 
 <a href="articles_maths/the-euclidean-topology-of-the-reduced-biquaternion-algebra.html">The Euclidean Topology of the Reduced Biquaternion Algebra</a>
-<!-- the Euclidean topology, the group of invertibles as a topological group and the topology of the zero-divisor cone. -->
+<!-- the Euclidean norm, the isometry onto $\mathbb{R}^{4}$, the sharp constant $\sqrt2$, the contractibility, the Euclidean unit sphere and the duality. -->
+
+<a href="articles_maths/the-reduced-biquaternion-group-of-invertibles-as-a-topological-group.html">The Reduced Biquaternion Group of Invertibles as a Topological Group</a>
+<!-- the group of invertibles as a topological group: the idempotent coordinates, the homeomorphism with the torus times the plane, the reduced norm as a homomorphism, the exponential as the universal cover, the torsion and the retraction onto the norm-one group. -->
+
+<a href="articles_maths/the-topology-of-the-zero-divisor-cone-of-the-reduced-biquaternions.html">The Topology of the Zero-Divisor Cone of the Reduced Biquaternions</a>
+<!-- the shape as two planes, the cone and its link (two linked circles on the sphere), the two punctured components, the singular origin, the complement, the distance to the set and the two planes as the maximal ideals. -->
 
 #### Metrics of the Reduced Biquaternion Algebra
 
@@ -7652,17 +7778,24 @@
 
 ### Analysis
 
+#### General Analysis
+
 <a href="articles_maths/reduced-biquaternion-analysis.html">Reduced Biquaternion Analysis</a>
 <!-- the analysis on the space and the part the two idempotent factors play. -->
 
 <a href="articles_maths/reduced-biquaternion-regular-functions.html">Reduced Biquaternion Regular Functions</a>
 <!-- regular functions and the Cauchy-Riemann system of the algebra. -->
 
-<a href="articles_maths/reduced-biquaternion-spectral-theory.html">Reduced Biquaternion Spectral Theory</a>
-<!-- spectral theory for the operators on the algebra. -->
+<a href="articles_maths/fueter-theory-for-reduced-biquaternions.html">Fueter Theory for Reduced Biquaternions</a>
+<!-- the Fueter operator and its square, the reduced Dirac operator, the Fueter-regular functions, the axial and slice approach and why the construction degenerates. -->
 
 <a href="articles_maths/reduced-biquaternion-integration.html">Reduced Biquaternion Integration</a>
 <!-- integration and the integral theorems. -->
+
+<a href="articles_maths/the-remarkable-subspaces-and-the-analysis-of-the-reduced-biquaternions.html">The Remarkable Subspaces and the Analysis of the Reduced Biquaternions</a>
+
+<a href="articles_maths/reduced-biquaternion-lie-group-and-exponential-structure.html">Reduced Biquaternion Lie Group and Exponential Structure</a>
+<!-- the exponential and the Lie group structure of the group of invertibles. -->
 
 <a href="articles_maths/reduced-biquaternion-elementary-functions.html">Reduced Biquaternion Elementary Functions</a>
 <!-- This article defines the elementary functions of a reduced biquaternion variable: the exponential, the logarithm, the powers and roots, and the trigonometric and hyperbolic functions. Each function is defined once, its basic properties are recorded, and its value is read on the two eigenvalues. -->
@@ -7670,31 +7803,13 @@
 <a href="articles_maths/reduced-biquaternion-higher-special-functions.html">Reduced Biquaternion Higher Special Functions</a>
 <!-- the higher special functions over the algebra. -->
 
-<a href="articles_maths/reduced-biquaternion-lie-group-and-exponential-structure.html">Reduced Biquaternion Lie Group and Exponential Structure</a>
-<!-- the exponential and the Lie group structure of the group of invertibles. -->
+#### Harmonic Analysis
 
 <a href="articles_maths/reduced-biquaternion-discrete-harmonic-analysis.html">Reduced Biquaternion Discrete Harmonic Analysis</a>
 <!-- the discrete reduced biquaternion Fourier transform and the idempotent reduction. -->
 
 <a href="articles_maths/reduced-biquaternion-continuous-harmonic-analysis.html">Reduced Biquaternion Continuous Harmonic Analysis</a>
 <!-- the continuous transform, the convolution theorem and the Bochner theorem. -->
-
-<a href="articles_maths/fueter-theory-for-reduced-biquaternions.html">Fueter Theory for Reduced Biquaternions</a>
-<!-- the Fueter theory on the algebra. -->
-
-#### Polar Decomposition of Reduced Biquaternions
-
-<a href="articles_maths/polar-decomposition-of-reduced-biquaternions.html">Polar Decomposition of Reduced Biquaternions</a>
-<!-- This article treats the polar decomposition of an invertible reduced biquaternion: the writing The exponential and the logarithm are those of *Reduced Biquaternion Elementary Functions*: the exponential is a homomorphism onto the group of invertibles, with kernel the rank-two lattice $2\pi i\mathbb{Z}\oplus\pi(i-\vec u_{\mathrm r})\mathbb{Z}$, and the logarithm is its multivalued inverse. §*The Analytic Setting* states them in the form used below, and they are not derived again. What the article owns is the decomposition itself, its existence and uniqueness, the matrix picture and the exponential coordinates. -->
-
-<a href="articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition of Reduced Biquaternions</a>
-<!-- This article computes the polar decomposition of eight reduced biquaternions, one after another. It is the computational companion of *Polar Decomposition of Reduced Biquaternions*. The decomposition, its existence and uniqueness in the principal diamond, and the two factors are established there and in *Reduced Biquaternion Elementary Functions*; the proofs are not repeated. -->
-
-<a href="articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html">Relations between Polar Decomposition and Eigenbasis of a Reduced Biquaternion</a>
-<!-- A reduced biquaternion carries two decompositions of the same element. The eigenvalue decomposition of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q=Q_t+Q_r\vec u_{\mathrm r}$ as -->
-
-<a href="articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html">Worked Examples of Polar Decomposition with Eigenbasis of Reduced Biquaternions</a>
-<!-- the eight reduced biquaternions of the polar worked examples read in the eigenbasis $(\Pi_+,\Pi_-)$: the idempotents $\Pi_\pm=\tfrac12(1\pm i\vec u_{\mathrm r})$, the basis matrices $[L_1]$, $[L_{\vec u_{\mathrm r}}]$, $[L_i]$, $[L_{i\vec u_{\mathrm r}}]$, $[L_{\Pi_\pm}]$, the two spinors $\xi_+=A_1\Pi_+$ and $\xi_-=A_2\Pi_-$, and the diagonal matrix $\operatorname{diag}(C_+,C_-)$ in each case -->
 
 ### Geometry
 
@@ -7742,51 +7857,169 @@
 <a href="articles_maths/the-hausdorff-dimension-of-the-reduced-biquaternion-julia-sets.html">The Hausdorff Dimension of the Reduced Biquaternion Julia Sets</a>
 <!-- the Hausdorff dimension of the Julia sets. -->
 
-### Applications
+#### Fractal Geometry: the Escape Radius and the Dynamics
 
-<a href="articles_maths/least-squares-and-total-least-squares-over-the-reduced-biquaternions.html">Least Squares and Total Least Squares over the Reduced Biquaternions</a>
-<!-- The approximation of an inconsistent linear system by a solvable one is the least squares problem, and its two refinements are the total least squares problem, in which the data matrix as well as the right-hand side is allowed to be wrong, and the mixed problem, in which only some of the columns of the data matrix are wrong. This article reads the three problems over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$, where the system is -->
+<a href="articles_maths/the-escape-radius-and-the-greens-function-for-the-reduced-biquaternions.html">The Escape Radius and the Green's Function for the Reduced Biquaternions</a>
 
-<a href="articles_maths/matrix-equations-and-structured-solutions-over-the-reduced-biquaternions.html">Matrix Equations and Structured Solutions over the Reduced Biquaternions</a>
-<!-- The linear matrix equation over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ is The algebra is commutative, and this is what makes the constrained problem linear. The classical vec identity $\mathrm{vec}(AXB)=(B^{\mathsf T}\otimes A)\mathrm{vec}(X)$ holds over $\mathbb{B}_{\mathrm{red}}$ unchanged, because the coefficients of the algebra commute, so a linear condition on the entries of an unknown is carried into the coefficient matrix by the Kronecker product:… -->
+<a href="articles_maths/the-holomorphic-dynamics-and-the-jacobian-of-the-reduced-biquaternion-quadratic-map.html">The Holomorphic Dynamics and the Jacobian of the Reduced Biquaternion Quadratic Map</a>
 
-<a href="articles_maths/hermitian-solutions-of-the-pair-matrix-equation-over-the-reduced-biquaternions.html">Hermitian Solutions of the Pair Matrix Equation over the Reduced Biquaternions</a>
-<!-- The pair equation over the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\oplus\mathbb{C}$ is Hermitian is taken in the source's sense, and the corpus's sense is a different condition. The corpus calls Hermitian an element fixed by the star, the plane $\mathbb{R}\{1,ij\}$ of *The Group of Invertibles of the Algebra of the Reduced Biquaternions*. -->
+### Informational-Material Theory on Reduced Biquaternions
 
-<a href="articles_maths/non-negative-matrix-factorization-over-the-reduced-biquaternions.html">Non-Negative Matrix Factorization over the Reduced Biquaternions</a>
-<!-- Non-negative matrix factorization writes a non-negative matrix as a product of two non-negative matrices of lower rank and reads the result as a basis and a coefficient matrix. Over the reduced biquaternions the same construction is available, and it is constrained by the algebra in a way the real and the complex cases are not: the product of two non-negative reduced biquaternion matrices need not be non-negative, so the constraint must be placed on the structure of one of the two factors and not on its non-negativity alone. The model of the literature is -->
+#### The Lead
 
-#### Tensors
+<a href="articles_maths/informational-material-theory-on-reduced-biquaternions.html">Informational-Material Theory on Reduced Biquaternions: The Common Setting</a>
+<!-- parent lead: the reduced biquaternion particular case, the algebra $A=\mathbb C\oplus\mathbb C$, the bar, the trace, the cone and the state segment, the two sectors and the exchange, the classification and the guide to the three series; the reduced biquaternions are prior and independent of the biquaternion algebra. -->
 
-<a href="articles_maths/reduced-biquaternion-tensors-as-a-vector-space.html">Reduced Biquaternion Tensors as a Vector Space</a>
-<!-- A reduced biquaternion tensor is a rectangular array of reduced biquaternions indexed by three modes. This article fixes the set of such arrays, its slices, its four real coefficient tensors, its two complex readings, its module structure, its transpose and conjugate transpose, and its norms. It is the first article of the tensor branch: no product of tensors is defined here. -->
+#### The Common Object
 
-<a href="articles_maths/the-einstein-product-of-reduced-biquaternion-tensors.html">The Einstein Product of Reduced Biquaternion Tensors</a>
-<!-- A tensor over the reduced biquaternion algebra is an array $A$ of elements of $\mathbb{B}_{\mathrm{red}}$ indexed by several modes, and a product of two tensors is a rule that sums one set of indices of the first against one set of the second. The Einstein product sums the trailing indices of the first tensor against the leading indices of the second, pair by pair, each pair over the same range. It is the Einstein summation convention read as an operation on arrays. -->
+<a href="articles_maths/the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html">The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>
+<!-- the common object of the pair: the space $\mathbb C\oplus\mathbb C$, the bar and the star, the four forms $Q_t^2\pm Q_r^2$, $|Q_t|^2\pm|Q_r|^2$ and their inertias, the trace $q_++q_-$, the cone $C_+=\{q_\pm\ge0\}$ against the coordinatewise order. -->
 
-<a href="articles_maths/the-t-product-of-reduced-biquaternion-tensors.html">The t-Product of Reduced Biquaternion Tensors</a>
-<!-- The t-product is a product of third-order tensors that keeps the order at three. It contracts the second mode of the first tensor against the first mode of the second, as the matrix product does, and couples the third mode by a circular convolution. This article defines the product by its block circulant matrix, gives its equivalent form under the discrete Fourier transform along the third mode, proves the algebraic laws, identifies the identity and the inverse, and fixes the conjugate transpose that makes the product an adjoint operation. -->
+#### The Two Sectors and the Exchange
 
-<a href="articles_maths/the-singular-value-decomposition-of-a-reduced-biquaternion-tensor.html">The Singular Value Decomposition of a Reduced Biquaternion Tensor</a>
-<!-- Every matrix has a singular value decomposition, and every third-order tensor has one under the t-product. This article proves the existence of the decomposition $A=U\ast S\ast V^{\mathsf H}$ for a reduced biquaternion tensor, gives the algorithm that computes it from the two complex idempotent coordinates, and records the norm identity that makes the decomposition useful for approximation. The middle factor $S$ is f-diagonal, and the two outer factors are $*$-unitary under the t-product. -->
+<a href="articles_maths/the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html">The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</a>
+<!-- the splitting $A=A^{+}\oplus A^{-}$ (eigenspaces of the bar), the coordinates, the exchange $J$ the multiplication by $i$, the signs of the four forms under $J$, the trace vanishing on $A^{-}$, the star and the plane $i\vec u_{\mathrm r}$. -->
 
-<a href="articles_maths/eigenvalues-and-eigentensors-of-a-reduced-biquaternion-tensor-and-the-gershgorin-theorem.html">Eigenvalues and Eigentensors of a Reduced Biquaternion Tensor and the Gershgorin Theorem</a>
-<!-- A square tensor of even order acts on the tensors of half its order by the Einstein product of *The Einstein Product of Reduced Biquaternion Tensors*, and an eigentensor $X$ with eigenvalue $\lambda$ satisfies $AX=\lambda X$. The eigenvalue is written on the right as well as on the left, because the algebra is commutative; there is no separate left spectrum as in the quaternion case. But the algebra has zero divisors, and an eigentensor may lie in a single idempotent coordinate of the algebra; the other coordinate of the eigenvalue is then free. -->
+#### Classification of the Finite-Dimensional Cases
 
-<a href="articles_maths/the-moore-penrose-inverse-of-a-reduced-biquaternion-tensor.html">The Moore-Penrose Inverse of a Reduced Biquaternion Tensor</a>
-<!-- The Moore-Penrose inverse of a matrix is the unique matrix satisfying the four Penrose equations. This article defines the same four equations for a reduced biquaternion tensor under the t-product, proves that their solution exists and is unique, computes it from the t-SVD, and records its main properties. The inverse is written $A^\dagger$; the dagger here is the Moore-Penrose inverse of a tensor, not the adjoint of an operator. -->
+<a href="articles_maths/classification-of-the-finite-dimensional-cases-the-reduced-biquaternion-algebra.html">Classification of the Finite-Dimensional Cases: The Reduced Biquaternion Algebra</a>
+<!-- the five requirements (involution, positive trace, cone, state set, order unit) verified at $\mathbb C\oplus\mathbb C$, the symmetric slice $\mathbb R\oplus\mathbb R$, the state segment and the minimality of $\mathbb C\oplus\mathbb C$ among the classical algebras. -->
 
-<a href="articles_maths/tensor-equations-over-the-reduced-biquaternions.html">Tensor Equations over the Reduced Biquaternions</a>
-<!-- This article solves the tensor equation $A\ast X=B$ over the reduced biquaternions. It gives the solvability criterion, the general solution, the Hermitian solution, the least-squares solutions and the minimum-norm least-squares solution, and it treats the right-handed equation $X\ast A=B$. Every statement reduces to the pair of complex tensor equations carried by the two idempotent coordinates. -->
+#### Informational Theory on Reduced Biquaternions
 
-<a href="articles_maths/the-rank-of-a-reduced-biquaternion-tensor-and-its-low-rank-approximation.html">The Rank of a Reduced Biquaternion Tensor and its Low-Rank Approximation</a>
-<!-- the rank of a tensor read on its decomposition of *The Singular Value Decomposition of a Reduced Biquaternion Tensor*, the tubal rank $\mathrm{rank}_{\mathrm{t}}(A)=\#\{i:\lVert S(i,i,:)\rVert_{\mathrm{F}}>0\}$; its equality with the largest rank among the frontal slices of the transform; the truncation to the leading indices and the best rank-$k$ approximation $A_{k}$; the error of the approximation and its minimality over the tensors of that rank; and the comparison with the rank of the matrix case and with the tensor ring decomposition. The matrix approximation it extends is *Least Squares and Total Least Squares over the Reduced Biquaternions*. -->
+<a href="articles_maths/informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>
+<!-- lead: the states on the segment $\Delta$, the pure and maximally mixed states, the binary Shannon entropy $H(p)$, the relative entropy $D(p\|q)$, the Gibbs inequality, the data processing and the geometry of the segment. -->
 
-<a href="articles_maths/zero-divisors-of-the-reduced-biquaternion-tensor-algebra.html">Zero Divisors of the Reduced Biquaternion Tensor Algebra</a>
-<!-- The square reduced biquaternion tensors of a fixed shape form a finite-dimensional algebra under the t-product. This article identifies its units, its zero divisors, and the left and right annihilators of an element. The answer is read on the Fourier transform: a tensor is invertible exactly when every transform slice is an invertible matrix, and a nonzero tensor is a zero divisor exactly when some transform slice is singular in one of the two idempotent coordinates. The article also defines the t-determinant and the t-algebraic norm that decide invertibility. -->
+<a href="articles_maths/the-informational-sector-of-the-reduced-biquaternions.html">The Informational Sector of the Reduced Biquaternions</a>
+<!-- $A^{\Psi}=\mathbb R\oplus\mathbb R$: the coordinates $(q_+,q_-)$, the cone $C_+$ and its light-cone description, the trace, the state segment, the effects, the Lorentzian geometry and the star as the reflection $(q_t,q'_r)\mapsto(q_t,-q'_r)$. -->
 
-<a href="articles_maths/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors</a>
-<!-- A color video is a stack of frames, and a stack of frames is a third-order tensor. Encoding the three color channels as the three imaginary units of a reduced biquaternion puts the whole video into one reduced biquaternion tensor, whose t-SVD compresses it and whose tensor equations deblur it. This article describes the encoding, the compression by the rank-$k$ truncation, the peak signal-to-noise ratio, the deblurring by the tensor equation, and the cost of the algorithms against the quaternion tensor algorithms they improve on. -->
+<a href="articles_maths/the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html">The Four Strata in the Informational Sector of the Reduced Biquaternions</a>
+<!-- the four cells $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$, the signs of the forms and of the trace, the boundaries, the idempotent rays, the origin and the star exchange of the lateral cells. -->
+
+<a href="articles_maths/reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
+<!-- the column-stochastic matrix form, the diagonal channels $p\mapsto(1-r)p+r q_0$, the Choi matrix and its rank, the two reversible channels, the reversible–irreversible dichotomy, the fixed points and the non-commutativity of the monoid. -->
+
+<a href="articles_maths/reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html">Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>
+<!-- the effects $0\le q_\pm\le1$ (the unit square), the Born weights $\tau(\rho e)$, the POVMs as pairs of probability vectors, the two-outcome measurements, the sharp idempotents and the informationally complete measurements. -->
+
+<a href="articles_maths/reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html">Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</a>
+<!-- the tensor product $A^{\otimes n}\cong\mathbb C^{2^n}$, the atomic coordinates $f_\sigma$, the partial trace and the marginals, the product states and the absence of entangled states. -->
+
+<a href="articles_maths/reduced-biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Reduced Biquaternion Multi-Factor Registers: the Chain, the Central Involution and the Cut Bound</a>
+<!-- the chain and the adjacent cuts, the central involution $\iota$, the count of the cuts $2^n-2$, the cut bound $I(S:S^{c})\le\min(|S|,|S^{c}|)$ and its saturation. -->
+
+<a href="articles_maths/reduced-biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Reduced Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
+<!-- subadditivity, strong subadditivity, the cut bound, the data processing, the failure of monogamy ($t>1$), the Rényi moments, the additivity and the area law. -->
+
+<a href="articles_maths/reduced-biquaternion-accessible-information-and-discord.html">Reduced Biquaternion Accessible Information and Discord</a>
+<!-- the ensemble $(p_x,\rho_x)$, the accessible information, the Holevo quantity and its saturation, the idempotent measurement, the vanishing discord and the additivity. -->
+
+<a href="articles_maths/reduced-biquaternion-thermality-gibbs-states-kms-and-modular-hamiltonian.html">Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</a>
+<!-- the Gibbs states of the segment, the limit temperatures, the partition function and the free energy, the KMS condition in the commutative algebra, the modular Hamiltonian and the variational principle. -->
+
+<a href="articles_maths/reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html">Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</a>
+<!-- Landauer's principle for the erasure to the Gibbs state, the Szilard engine, the free energy $F(\rho)=\langle H\rangle-TS$, the entropy production as relative entropy and the fluctuation relation. -->
+
+<a href="articles_maths/reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html">Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</a>
+<!-- the empirical distribution, Sanov's theorem, the rate $D(q\|p)$, the method of the likelihood ratio and the Bregman geometry of the segment. -->
+
+<a href="articles_maths/reduced-biquaternion-description-length-and-prefix-codes.html">Reduced Biquaternion Description Length and Prefix Codes</a>
+<!-- the prefix codes and the Kraft inequality, the Huffman code, the typical sequences, the optimal average length and its redundancy. -->
+
+<a href="articles_maths/reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>
+<!-- the block codes and their rate, the binary symmetric channel and the capacity, Fano's inequality, the Hamming bound and the asymptotic capacity picture. -->
+
+<a href="articles_maths/reduced-biquaternion-method-of-types-and-the-counting-of-errors.html">Reduced Biquaternion Method of Types and the Counting of Errors</a>
+<!-- the type class of a sequence, its size, the typical set, the large-deviation estimate and the conditional type with the data processing of the exponent. -->
+
+<a href="articles_maths/reduced-biquaternion-shearers-inequality-and-the-entropy-method.html">Reduced Biquaternion Shearer's Inequality and the Entropy Method</a>
+<!-- Shearer's inequality, the weighted form, the Loomis–Whitney and independent-set corollaries and the entropy method of this register. -->
+
+<a href="articles_maths/reduced-biquaternion-bit-accounting-congruence-dyadic-approximation-bit-loss-and-the-two-error-bound.html">Reduced Biquaternion Bit Accounting: Congruence, Dyadic Approximation, Bit Loss and the Two-Error Bound</a>
+<!-- the congruence and the dyadic approximation, the bit loss of a channel, the two-error bound and the count of the dyadic states. -->
+
+<a href="articles_maths/reduced-biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Reduced Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</a>
+<!-- the tensor rank and the flattening bounds, the asymptotic rank, the asymptotic spectrum and its collapse to the max-norm on the diagonal tensors. -->
+
+<a href="articles_maths/reduced-biquaternion-spectral-points-and-the-restriction-order.html">Reduced Biquaternion Spectral Points and the Restriction Order</a>
+<!-- the restriction order, the spectral points, the entropy and the rank as spectral points, the mutual information and the vanishing entanglement entropy. -->
+
+<a href="articles_maths/reduced-biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Reduced Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
+<!-- the atom copy channel and the classical no-cloning, the teleportation through the copy state, the correlation cost and the error correction. -->
+
+<a href="articles_maths/reduced-biquaternion-resource-theories.html">Reduced Biquaternion Resource Theories</a>
+<!-- the resource theories of the athermality, the purity, the asymmetry and the entanglement, the free operations, the monotones and the reversibility. -->
+
+<a href="articles_maths/reduced-biquaternion-redundancy-and-the-classical-record.html">Reduced Biquaternion Redundancy and the Classical Record</a>
+<!-- the fragments of the register, the redundancy of the classical record, the classical Darwinism, the branching and the non-Darwinist product states. -->
+
+<a href="articles_maths/reduced-biquaternion-decoherence-and-the-pointer-states.html">Reduced Biquaternion Decoherence and the Pointer States</a>
+<!-- the sector coordinates, the decoherence (dephasing) map $\delta$, its idempotence and complete positivity, and the pointer states of the atomic idempotents. -->
+
+<a href="articles_maths/reduced-biquaternion-reference-frames-and-the-relative-sectors.html">Reduced Biquaternion Reference Frames and the Relative Sectors</a>
+<!-- the frames and the relative frames (star), the invariant unordered pair $\{q_+,q_-\}$, the symmetric functions and the superselection of the sectors. -->
+
+<a href="articles_maths/reduced-biquaternion-black-hole-information-and-the-page-curve.html">Reduced Biquaternion Black-Hole Information and the Page Curve</a>
+<!-- the black hole and the radiation partitions of the register, the marginal entropies, the Page curve as the symmetry of a pure bipartition, the scrambling and the information recovery. -->
+
+<a href="articles_maths/reduced-biquaternion-thermodynamics-of-computation.html">Reduced Biquaternion Thermodynamics of Computation</a>
+<!-- the computation as a channel, the logical reversibility, the Landauer cost of the irreversible steps, the algorithmic entropy and the reversible-computation accounting. -->
+
+<a href="articles_maths/reduced-biquaternion-metrology-the-fisher-information-and-the-cramer-rao-bound.html">Reduced Biquaternion Metrology: the Fisher Information and the Cramér–Rao Bound</a>
+<!-- the Fisher–Rao metric $g_{pp}=\tfrac{1}{p(1-p)}$, the Fisher information and the Cramér–Rao bound, the trace distance and the Helstrom error. -->
+
+<a href="articles_maths/reduced-biquaternion-experimental-tests.html">Reduced Biquaternion Experimental Tests</a>
+<!-- the measurable objects of the two-level classical system, the idempotent measurement, the locality and the CHSH bound, the operational tests of the model. -->
+
+#### Material Theory on Reduced Biquaternions
+
+<a href="articles_maths/material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</a>
+<!-- the lead of the material theory: the anti-fixed plane $A^{-}=iA^{+}$, the element and the conjugations, the two forms $E$ and $N$, the $N$-null cone, the four strata and the congruence action. -->
+
+<a href="articles_maths/the-element-the-conjugations-the-lie-algebra-and-the-adjoint-action-in-the-material-sector.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a>
+<!-- the element $ix_+\Pi_{\mathrm{id},++}+ix_-\Pi_{\mathrm{id},--}$, the four conjugations of the Klein group, the abelian Lie algebra, the Jordan pair with $A^{+}$, the absence of idempotents and nilpotents and the adjoint action. -->
+
+<a href="articles_maths/the-forms-the-polarizations-and-the-norms-in-the-material-sector.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
+<!-- the restrictions of the four forms to $A^{-}$: the Euclidean form $E=\tfrac12(x_+^2+x_-^2)$, the indefinite form $N=\langle\cdot\rangle_{\mathrm{ts}}=-x_+x_-$, the polarizations, the norms, the isometries and the trace pairing. -->
+
+<a href="articles_maths/the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector.html">The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</a>
+<!-- the squaring map $A^{-}\to A^{+}$, its fibres, the level sets of $N$ and the topology of the $N$-null cone. -->
+
+<a href="articles_maths/the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>
+<!-- the partition of $A^{-}$ by the $N$-regularity and the radiality: the four strata S1–S4, their dimensions, signs, closures, incidence and images under the squaring. -->
+
+<a href="articles_maths/the-congruence-group-the-operators-and-the-orbits-of-the-material-sector.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
+<!-- the congruence action of the invertible group, its operators and its orbits on the material plane, the invariants and the uniformizers. -->
+
+<a href="articles_maths/the-derivative-regularity-and-the-dalembertian-in-the-material-sector.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>
+<!-- the partial derivatives in the idempotent coordinates, the holomorphic and the smooth regularity, the d'Alembertian and the wave equation. -->
+
+<a href="articles_maths/the-fourier-transform-and-plancherel-in-the-material-sector.html">The Fourier Transform and Plancherel in the Material Sector</a>
+<!-- the Fourier transform on $A^{-}$, the inverse, Plancherel, the convolution, the transforms of the d'Alembertian and of the quadratics and the Donoho–Stark uncertainty. -->
+
+#### The Two Sectors and Informational-Material Relations on Reduced Biquaternions
+
+<a href="articles_maths/the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>
+<!-- the two planes as the eigenspaces of the bar, the grading, the cone, the forms, the spectra, the null cones and the squaring comparison of the informational and the material sector. -->
+
+<a href="articles_maths/the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html">The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</a>
+<!-- the restriction table of the four forms to $A^{+}$ and $A^{-}$, the signs, the four sector invariants, the two norms and the sign of the trace pairing. -->
+
+<a href="articles_maths/the-spectrum-the-symmetric-functions-and-the-one-identity-on-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>
+<!-- the spectra of the two sectors (real on $A^{+}$, purely imaginary on $A^{-}$), the symmetric functions of the coordinates and the one identity of the characteristic polynomial. -->
+
+<a href="articles_maths/similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>
+<!-- similarity is trivial (the algebra is commutative); the congruence $A\breve Q A^{*}$ acts by $q_\pm\mapsto|A_\pm|^2q_\pm$ on both sectors and its orbits. -->
+
+<a href="articles_maths/the-n-null-cones-the-idempotents-and-the-squaring-map-on-the-two-sectors.html">The N-Null Cones, the Idempotents and the Squaring Map on the Two Sectors</a>
+<!-- the $N$-null cones of the two sectors, the idempotents against the zero-divisor rays and the comparison of the squaring images. -->
+
+<a href="articles_maths/what-transfers-between-the-two-theories-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
+<!-- the transfer table between the informational and the material theory: the same statements, the sign-change statements and the statements existing only on one side. -->
+
+<a href="articles_maths/the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>
+<!-- the sign of $N$ on the two sectors, the sign quadrants and the zero sets. -->
+
 
 ## $\mathbb{C}^{3}$ Space
 
@@ -8270,6 +8503,8 @@ eq0$ and $0$, the Peirce form $\operatorname{diag}(lpha,0)$ with the zero coeff
 <!-- The tensor product of $n$ planes: $\mathbb{C}^{2^{n}}$, the $2^{n}$ atoms, the parameters $(\mathbb{RP}^{2})^{n}$ (injective), the normaliser $\mathbb{T}^{2^{n}}\rtimes S_{2^{n}}$; the caution: the maximal abelian $*$-subalgebras of $M_{2^{n}}(\mathbb{C})$ form $U(2^{n})/(T^{2^{n}}\rtimes S_{2^{n}})$ (real dimension $4^{n}-2^{n}$). -->
 
 
+
+<a href="articles_maths/the-peirce-basis-as-a-morita-context-the-reduced-diagonal-the-duo-complex-carriers-and-the-generalized-matrix-algebra.html">The Peirce Basis as a Morita Context: the Reduced Diagonal, the Duo-Complex Carriers and the Generalized Matrix Algebra</a>
 #### Polar Decomposition of Biquaternions
 
 <a href="articles_maths/the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>
@@ -9066,6 +9301,8 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/examples-and-computed-tables-for-declared-contexts.html">Examples and Computed Tables for Declared Contexts</a>
 <!-- the tables at the standard axes and at the axis $\tfrac35\vec e_x+\tfrac45\vec e_z$; three worked cases; every entry recomputed by two routes. -->
 
+
+<a href="articles_maths/the-correspondence-between-the-reduced-informational-theory-on-biquaternions-and-the-informational-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions</a>
 #### Material Theory on Biquaternions
 
 <a href="articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>
@@ -9137,9 +9374,11 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html">The Normaliser of the Material Layer at a Declared Axis: The Torus and the Exchange</a>
 <!-- the unitaries that keep the layer are those that keep the context, $N(\mathbb A_{\vec u_{\mathrm r}})=\mathbb T^2\rtimes\mathbb Z_2$; the torus acts trivially and the exchange reflects $(a,b)\mapsto(a,-b)$; the induced group is the Weyl group $\mathbb Z_2$; the congruence stabiliser adds the boosts of angle $2\theta$. -->
 
-#### The Two Sectors on Biquaternions
 
-<a href="articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>
+<a href="articles_maths/the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</a>
+#### The Two Sectors and Informational-Material Relations on Biquaternions
+
+<a href="articles_maths/the-two-sectors-and-informational-material-relations-on-biquaternions.html">The Two Sectors and Informational-Material Relations on Biquaternions</a>
 <!-- lead: the pair $\mathbb B_\Psi,\mathbb B_\Phi$ inside $\mathbb B$; the exchange $J=L_{ie_t}$; forms, spectra, invariants, group actions, null cones and maps between the sectors; no physics. -->
 
 ##### Forms and Norms Compared
@@ -9183,6 +9422,8 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 <div id="matrix-algebras-c"></div>
 
+
+<a href="articles_maths/what-the-prior-reduced-category-contains-a-readers-map-for-the-biquaternions-category.html">What the Prior Reduced Category Contains: a Reader's Map for the Biquaternions Category</a>
 ## The Matrix Algebras $M_n(\mathbb{C})$
 
 <!-- the general-$n$ theory: the algebra and its two base fields, the involutions and the halves they cut, the triangular decomposition and its contrast with the symmetric one, the two products the split forces, the forms, the Peirce construction at arbitrary $n$, the spectrum, the exponential with the rotor, the operators and the topological and geometric readings. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->

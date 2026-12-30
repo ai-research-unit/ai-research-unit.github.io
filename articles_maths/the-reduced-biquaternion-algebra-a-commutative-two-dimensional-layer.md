@@ -121,3 +121,4 @@ and $\breve Q_1\succeq\breve Q_2$ when $\breve Q_1-\breve Q_2\in\mathcal C_+$.
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html), for the difference between the algebraic norm of the multiplication and the reduced norm.
 - [The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions](the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html), for the cone $\mathcal C_+$ and the failure of compatibility with the product.
 - [The Two Involutions and the Group of Involutions](the-two-involutions-and-the-group-of-involutions.html), for the four conjugations of the layer.
+- [Reduced Biquaternion Space](reduced-biquaternion-space.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

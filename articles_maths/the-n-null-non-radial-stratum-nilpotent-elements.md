@@ -203,7 +203,7 @@ Both alternatives occur: the square of any element of the stratum is $0$, and th
 
 **The stratum is the intersection.** As point sets, $\Sigma_{00}=\mathcal{N}\cap\mathcal S$; as schemes, the ideal is $(Q_t^2,B^2)$, as computed in §*Geometry*. It is the only stratum contained in both cones.
 
-**The unique coincidence of the two degenerations.** $\Sigma_{00}$ is the only stratum on which both questions of the arrangement — can $\tilde Q$ be inverted? can its two eigenvalues be told apart? — receive the negative answer. It is what the two cones have in common beyond their shared apex.
+**The unique coincidence of the two degenerations.** $\Sigma_{00}$ is the only stratum on which both questions of the arrangement — can $\tilde Q$ be inverted? can its two eigenvalues be told apart — receive the negative answer. It is what the two cones have in common beyond their shared apex.
 
 ## Position
 

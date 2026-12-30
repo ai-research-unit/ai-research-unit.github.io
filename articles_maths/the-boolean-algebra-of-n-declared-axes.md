@@ -144,3 +144,4 @@ The triple product of three of them has complex trace $\tau\bigl(\tilde\Pi_{\mat
 - [The Peirce Basis at the Direction $\vec e_z$ and the Pauli Matrix Representation](the-peirce-basis-at-the-direction-ez-and-the-pauli-matrix-representation.html), the frame at the standard axes.
 - [The Rotation Group and Orientation](the-rotation-group-and-orientation.html), for the frames and the orientation in the corpus.
 - [The Orientation Bit: The One Discrete Datum of a Frame](../articles_physics/the-orientation-bit-the-one-discrete-datum-of-a-frame.html), for the discrete datum of a frame.
+- [Tensor Products of Reduced Biquaternion Algebras: the Real Splitting, the Algebras C^{2^n} and the Subsystem Cuts](tensor-products-of-reduced-biquaternion-algebras-the-real-splitting-the-algebras-c-2n-and-the-subsystem-cuts.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

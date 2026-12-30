@@ -131,7 +131,7 @@ both slices being unit discs; every affine real line slice is an interval, the i
 
 **Proof.** The complex filled Julia set of the parameter zero is the closed unit disc, so the products give the bidisc and the slices give the discs and the intersections of discs with lines, which are intervals.
 
-**Remark (the singular slices).** The slice of the Julia set with the zero-divisor cone $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ is the singular slice, of dimension one at the parameter zero and at most two in general; at the parameter zero it is the union of the two circles $\{0\}\times S^{1}$ and $S^{1}\times\{0\}$ cut out by the two coordinate discs, in agreement with *The Reduced Biquaternion Quadratic Map and Its Julia Sets*. The zero divisors therefore enter the slice theory only through this thin singular slice, the algebra being commutative and having no division but being the product of two fields.
+**Remark (the singular slices).** The slice of the Julia set with the zero-divisor cone $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ is the singular slice, of dimension one at the parameter zero and at most two in general; at the parameter zero it is the union of the two circles $\{0\}\times S^{1}$ and $S^{1}\times\{0\}$ cut out by the two coordinate discs, in agreement with *The Reduced Biquaternion Quadratic Map and Its Julia Sets*. The zero divisors therefore enter the slice theory only through this thin singular slice, the algebra being commutative and having no division but being the product of two fields.
 
 ## The Slices of the Connectedness Locus
 

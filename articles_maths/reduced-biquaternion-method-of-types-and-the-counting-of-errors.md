@@ -10,10 +10,10 @@ A **type** of a string $\sigma\in\{0,1\}^{n}$ is the pair of counts $(k,n-k)$ of
 3. **The exact size.** $\tfrac{1}{n+1}2^{nH(q)}\le|T_q|\le2^{nH(q)}$; $\binom{n}{k}\le2^{nH(q)}$.
 4. **The number of types.** The types are the points $q\in\Delta$ with denominators $n$: there are $n+1$ of them; the total number of strings is $2^{n}=\sum_{q}|T_q|$.
 5. **The typical set.** For the source $p$: $T_n^\epsilon=\{q:|\hat q-p|\le\epsilon\}$; $P(T_n^\epsilon)\to1$; $|T_n^\epsilon|\le2^{n(H(p)+\epsilon)}$ and $\ge(1-o(1))2^{n(H(p)-\epsilon)}$.
-6. **The large-deviation estimate.** $P(q)=\tfrac12$? — $P(\hat q_n=q)=|T_q|p^{k}(1-p)^{n-k}=\binom nk p^k(1-p)^{n-k}$; the exponential rate $D(q\|p)$ (Sanov, *Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution*).
+6. **The large-deviation estimate.** For the type $q$ with $k=nq$: $P(\hat q_n=q)=|T_q|p^{k}(1-p)^{n-k}=\binom nk p^k(1-p)^{n-k}$; the exponential rate $D(q\|p)$ (Sanov, *Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution*).
 7. **The counting of errors.** For a code $\mathcal C$ and the channel $W$: the number of received words at distance $t$ from a codeword is $\binom nt$; the average error probability of a random code is bounded by $\tfrac{M}{2^{n}}\sum_{t}\binom nt W^{t}$ (the sphere-packing count); the Chernoff exponent follows.
 8. **The channel coding estimate.** For the general binary channel $W=|W(y\mid x)|$: the probability of a received string of type $r$ given a transmitted string of type $q$ is $\approx2^{-nD(r\|Wq)}$; the union bound over the codewords of the wrong type gives the random coding bound.
-9. **The conditional type.** For a joint type $q_{xy}$ of the pair $(X^{n},Y^{n})$: the conditional type $q_{y\mid x}$; the counting $2^{nH(Y\mid X)}$ of the conditionally typical sequences; the data processing $D(q_{xy}\|p\times W)\ge D(q_y\|pW)-$? — the relative entropy identity $D(q_{xy}\|p\times W)=D(q_x\|p)+D(q_{y\mid x}\|W\mid q_x)$.
+9. **The conditional type.** For a joint type $q_{xy}$ of the pair $(X^{n},Y^{n})$: the conditional type $q_{y\mid x}$; the counting $2^{nH(Y\mid X)}$ of the conditionally typical sequences; the relative entropy identity $D(q_{xy}\|p\times W)=D(q_x\|p)+D(q_{y\mid x}\|W\mid q_x)$, hence the data processing $D(q_{xy}\|p\times W)\ge D(q_y\|pW)$.
 10. **The interpretation.** The type is the empirical state of the reduced register; the entropy counts the strings; the relative entropy measures the bias; the error counting is the counting of the strings around the codewords.
 
 **The warning.** The number of types is $n+1$, polynomial in $n$, which is why the union bound over the types is sharp; the type class is the level set of the empirical distribution.
@@ -85,4 +85,4 @@ A **type** of a string $\sigma\in\{0,1\}^{n}$ is the pair of counts $(k,n-k)$ of
 - [Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution](reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html), for Sanov.
 - [Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture](reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html), for the coding theorems.
 - [Reduced Biquaternion Description Length and Prefix Codes](reduced-biquaternion-description-length-and-prefix-codes.html), for the description length.
-- [The Method of Types](the-method-of-types.html), for the general theory.
+- [The Method of Types and the Counting of Errors](the-method-of-types-and-the-counting-of-errors.html), for the general theory.

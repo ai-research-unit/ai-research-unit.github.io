@@ -159,3 +159,5 @@ as a direct sum of vector spaces. In the units of the table, $S_+=\mathbb{C}\{\t
 - [Peirce Decompositions of the Biquaternion Algebra](the-peirce-decomposition-of-the-biquaternion-algebra.html), for the decomposition in the general setting and the ideals.
 - [The Minimal Left Ideals of the Biquaternion Algebra](the-minimal-left-ideals-of-the-biquaternion-algebra.html), for the two-dimensional carrier as a spinor module.
 - [The Peirce Basis as a Morita Context of the Biquaternion Algebra](the-peirce-basis-as-a-morita-context-of-the-biquaternion-algebra.html), for the glue of the two minimal ideals.
+- [The Peirce Basis of the Reduced Biquaternion Algebra](the-peirce-basis-of-the-reduced-biquaternion-algebra.html). The reduced counterpart in the prior category *Reduced Biquaternions*.
+- [The Peirce Basis as a Morita Context: the Reduced Diagonal, the Duo-Complex Carriers and the Generalized Matrix Algebra](the-peirce-basis-as-a-morita-context-the-reduced-diagonal-the-duo-complex-carriers-and-the-generalized-matrix-algebra.html). The Morita reading of the Peirce basis at a declared axis and its comparison with the degenerate reduced context.

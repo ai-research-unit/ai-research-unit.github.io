@@ -34,7 +34,7 @@ This article collects the **operational predictions** of the reduced biquaternio
 
 ## The Distinguishing Tests
 
-**Theorem (the Bell bound).** For the register and the binary observables $\sigma_z$ on each factor: $\langle\sigma_z\otimes\sigma_z\rangle=2p_{++}+2p_{--}-1$? — in terms of the atomic probabilities: $\sigma_z(\sigma)=(-1)^{\sigma}$: $\langle\sigma_z\otimes\sigma_z\rangle=\sum_\sigma(-1)^{\sigma_1+\sigma_2}p_\sigma\le1$; the CHSH value with any local observables is $\le2$: the reduced model is local.
+**Theorem (the Bell bound).** For the register and the binary observables $\sigma_z$ on each factor: $\langle\sigma_z\otimes\sigma_z\rangle=2p_{++}+2p_{--}-1$ — in terms of the atomic probabilities: $\sigma_z(\sigma)=(-1)^{\sigma}$: $\langle\sigma_z\otimes\sigma_z\rangle=\sum_\sigma(-1)^{\sigma_1+\sigma_2}p_\sigma\le1$; the CHSH value with any local observables is $\le2$: the reduced model is local.
 
 *Proof.* The classical bound of the CHSH inequality for the local hidden-variable model.
 

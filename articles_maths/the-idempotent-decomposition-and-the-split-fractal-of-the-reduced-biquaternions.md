@@ -106,10 +106,10 @@ so the displayed set is a fixed point of the Hutchinson operator; it is compact,
 
 ## The Zero Divisors and the Singular Sets
 
-**Proposition (the singular slices).** The zero-divisor cone of the algebra is $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$, the union of the two coordinate planes, and for the quadratic family
+**Proposition (the singular slices).** The zero-divisor cone of the algebra is $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$, the union of the two coordinate planes, and for the quadratic family
 
 $$
-\mathcal{K}_{C}\cap\mathscr{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
+\mathcal{K}_{C}\cap\mathcal{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
 $$
 
 so each singular slice is either a full complex filled Julia set or empty, and it is a two-real-dimensional set.
@@ -121,6 +121,22 @@ so each singular slice is either a full complex filled Julia set or empty, and i
 **Corollary (the connectedness of the split fractal).** The quadratic filled set $\mathcal{K}_{C}$ is connected exactly when the two complex filled Julia sets are connected, that is exactly when $C$ belongs to the product of the two Mandelbrot sets; and the general split fractal is connected when the union of the products is connected, which is the condition that the pieces $f_{i}^{+}(K^{+})\times f_{i}^{-}(K^{-})$ meet along the union.
 
 **Proof.** A product of two compact sets is connected exactly when both are, and a finite union is connected exactly when its members form a chain of intersections; the connectedness locus of the complex quadratic family is the Mandelbrot set.
+
+## The Matrix Dynamics Is Diagonal
+
+The quadratic map $q(\breve Q)=\breve Q^2+c$ on $\mathbb B_{\mathrm{red}}\cong\mathbb C\oplus\mathbb C$ is, in the idempotent coordinates, the pair of the complex quadratic maps
+$$
+q(\breve Q)=(Q_+^2+c_+,\ Q_-^2+c_-),
+$$
+so the matrix $L_{q(\breve Q)}$ is block diagonal: the two $2\times2$ blocks evolve independently, with no coupling term.
+
+**Theorem (the matrix element reading).** The left-multiplication matrix $L_{\breve Q}\in M_4(\mathbb R)$ is block diagonal $L_{Q_+}\oplus L_{Q_-}$; the iteration $\breve Q\mapsto\breve Q^2+c$ gives $L_{\breve Q^{2}+c}=L_{Q_+^2+c_+}\oplus L_{Q_-^2+c_-}$: the two blocks are the complex quadratic dynamics in $Q_+$ and in $Q_-$.
+
+*Proof.* The multiplication is coordinatewise in the idempotent basis; the squaring the squaring of each block.
+
+**Theorem (the split fractal).** The Julia set of $q$ is the product $J_{c_+}\times J_{c_-}$ of the two complex Julia sets; the filled Julia set is $K_{c_+}\times K_{c_-}$; the dynamics is the product of the two one-variable dynamics, with no coupling.
+
+*Proof.* The coordinates are independent; the components of the product of the two complex maps are the two complex maps.
 
 ## Summary
 
@@ -136,8 +152,8 @@ The idempotent decomposition of the reduced biquaternion algebra is a direct sum
 | $f_{i}(Q_+,Q_-)=(f_{i}^{+}(Q_+),f_{i}^{-}(Q_-))$ | a generator of a system, a pair of complex maps |
 | $\mathcal{K}=\bigcup_{i}f_{i}(\mathcal{K})$ | the attractor, the split fractal |
 | $\mathcal{K}=\{(h^{+}(\sigma),h^{-}(\sigma)):\sigma\in\Sigma\}$ | the matched set of the coding space |
-| $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ | the zero-divisor cone, the singular set |
-| $\mathcal{K}_{C}\cap\mathscr{Z}$ | the singular slices, full complex filled sets or empty |
+| $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ | the zero-divisor cone, the singular set |
+| $\mathcal{K}_{C}\cap\mathcal{Z}$ | the singular slices, full complex filled sets or empty |
 
 ## Further Reading
 

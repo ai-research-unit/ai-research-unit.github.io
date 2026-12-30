@@ -124,3 +124,4 @@ The algebra, the characteristic quadratic, the norm identities and the invariant
 - [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The cone bridge and the idempotents.
 - [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html). The material series.
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The informational series.
+- [What Transfers Between the Two Theories and What Does Not](what-transfers-between-the-two-theories-and-what-does-not.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

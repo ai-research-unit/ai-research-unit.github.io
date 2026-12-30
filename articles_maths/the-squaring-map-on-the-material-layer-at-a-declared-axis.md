@@ -104,3 +104,4 @@ so the derivative is invertible off the four null rays and has rank one on them.
 - [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html), the comparison of the two cones under the squaring map.
 - [The Material Layer at a Declared Axis: The Plane, the Two Rays and the Cartan Subalgebra](the-material-layer-at-a-declared-axis-the-plane-the-two-rays-and-the-cartan-subalgebra.html), the layer and its two rays.
 - [The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer](the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html), the section lead.
+- [The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector](the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

@@ -117,4 +117,5 @@ and the two right-hand sides coincide because $ab'+ba'=a'b+b'a$.
 - [Material Theory on Biquaternions: The Material Sector, Forms and Strata](material-theory-on-biquaternions-the-material-sector-forms-and-strata.html), the sector and its forms.
 - [The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra](the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html), the Cartan subalgebra $\mathfrak h=\operatorname{span}_{\mathbb R}\{ie_t,\vec e_z\}$.
 - [The Centraliser in the Biquaternion Algebra](the-centraliser-in-the-biquaternion-algebra.html), the centraliser of a general element.
-- [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html), the comparison series.
+- [The Two Sectors and Informational-Material Relations on Biquaternions](the-two-sectors-and-informational-material-relations-on-biquaternions.html), the comparison series.
+- [Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata](material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

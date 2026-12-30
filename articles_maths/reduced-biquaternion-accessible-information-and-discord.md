@@ -8,10 +8,10 @@ An **ensemble** is a family $(p_x,\rho_x)$ of states of the reduced biquaternion
 1. **The ensemble.** $(p_x,\rho_x)$ with $\rho_x=\rho(p_x')=p_x'\Pi_{\mathrm{id},++}+(1-p_x')\Pi_{\mathrm{id},--}$: each state is a point of the segment, a Bernoulli law with parameter $p_x'\in[0,1]$.
 2. **The joint distribution.** Given a POVM $(e_y)=(e_{y+},e_{y-})$, $p_{xy}=p_x\,[p_x'e_{y+}+(1-p_x')e_{y-}]$; the mutual information $I(X:Y)=\sum_{x,y}p_{xy}\log_2\tfrac{p_{xy}}{p_xp_y}$.
 3. **The accessible information.** $I_{\mathrm{acc}}=\max_{\text{POVMs}}I(X:Y)$; the maximum is attained by a two-outcome POVM; the projective measurement $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$ is optimal and gives $p_{y|x}=p_x'$ for $y=+$.
-4. **The Holevo quantity.** $\chi=\sum_xp_xS(\rho_x^*)$? — in the reduced algebra, with $S$ the entropy of the binary law: $\chi=H\bigl(\sum_xp_x\rho_x\bigr)-\sum_xp_xH(\rho_x)$.
+4. **The Holevo quantity.** In the reduced algebra, with $S$ the entropy of the binary law: $\chi=H\bigl(\sum_xp_x\rho_x\bigr)-\sum_xp_xH(\rho_x)=H(\bar p)-\sum_xp_xH(p_x')$.
 5. **The Holevo bound.** $I(X:Y)\le\chi$ for every POVM; the bound is **saturated**: $I_{\mathrm{acc}}=\chi=H(\bar p)-\sum_xp_xH(p_x')$, with $\bar p=\sum_xp_xp_x'$; there is no "quantum deficit" in the accessible information.
 6. **The sufficiency of the idempotent measurement.** The measurement in the idempotent basis carries all the information about the ensemble: $I(X:Y)=I(X:\text{state})=H(\bar p)-\sum_xp_xH(p_x')$.
-7. **The discord.** The **discord** of a joint state $\rho^{XY}$ (a distribution on the product segment, i.e. on the square) is $D(\rho^{XY})=I(X:Y)-\max_{\text{measurements on }Y}I(X:Y)$; in the reduced algebra the idempotent measurement is optimal and the discord vanishes identically: $D=0$.
+7. **The discord.** The **discord** of a joint state $\rho^{XY}$ (a distribution on the product segment, i.e. on the square) is $D(\rho^{XY})=I(X:Y)-\max_{(e_y)}I(X:Y_e)$, where $Y_e$ is the outcome of the measurement $(e_y)$ on $Y$; in the reduced algebra the idempotent measurement is optimal and the discord vanishes identically: $D=0$.
 8. **The zero-discord property.** Every state of the algebra is "classical": the algebra is commutative; the measurement in the idempotent basis does not disturb the state; hence the discord and the one-way information deficit vanish.
 9. **The chain rule and the data processing.** $I(X:Y)$ is the mutual information of the classical joint distribution; the data processing holds; $\chi$ is monotone under channels; $\chi\ge I(X:Y)$ with equality iff the idempotent measurement is used.
 10. **The interpretation.** The accessible information is the classical mutual information between the preparation label $X$ and the measurement outcome $Y$; the Holevo bound is saturated because the ensemble lies on the classical segment; the discord measures the failure of the commutativity, which is total here.
@@ -40,7 +40,7 @@ An **ensemble** is a family $(p_x,\rho_x)$ of states of the reduced biquaternion
 
 **Theorem (the projective measurement is optimal).** For the ensemble $(p_x,\rho(p_x'))$ and the projective measurement $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$: $I(X:Y)=H(\bar p)-\sum_xp_xH(p_x')$; for every POVM $(e_y)$: $I(X:Y)\le H(\bar p)-\sum_xp_xH(p_x')$.
 
-*Proof.* The projective measurement gives $p_{y|x}=p_x'$ ($y=+$); the mutual information is the difference of the entropies. The bound: the data processing for $I(X:Y)$ under the channel $x\mapsto$ state $\mapsto$ outcome; the outcome is a stochastic map of the Bernoulli parameter $p_x'$: $p_{y|x}=p_x'e_{y+}+(1-p_x')e_{y-}$; the entropy of a stochastic map of a Bernoulli law does not exceed $H(p_x')$? — the entropy of the outcome is at most $H(p_x')$, so the conditional entropy is at most $\sum p_xH(p_x')$, and the mutual information is at most $H(\bar p)-\sum p_xH(p_x')$.
+*Proof.* The projective measurement gives $p_{y|x}=p_x'$ ($y=+$); the mutual information is the difference of the entropies. The bound: the data processing for $I(X:Y)$ under the channel $x\mapsto$ state $\mapsto$ outcome; the outcome is a stochastic map of the Bernoulli parameter $p_x'$: $p_{y|x}=p_x'e_{y+}+(1-p_x')e_{y-}$; the entropy of a stochastic map of a Bernoulli law does not exceed $H(p_x')$ — the entropy of the outcome is at most $H(p_x')$, so the conditional entropy is at most $\sum p_xH(p_x')$, and the mutual information is at most $H(\bar p)-\sum p_xH(p_x')$.
 
 ## The Holevo Quantity
 
@@ -56,7 +56,7 @@ An **ensemble** is a family $(p_x,\rho_x)$ of states of the reduced biquaternion
 
 ## The Discord
 
-**Definition (discord).** For a joint distribution on the square (a state of the two-factor register), the discord is $D=I(X:Y)-\max_{(e_y)}I(X:Y\mid Y)$? — the standard definition: $D=I(X:Y)-\max_{\text{measurements on }Y}I(X:Y)$, where the second term is the mutual information after a measurement on $Y$.
+**Definition (discord).** For a joint distribution on the square (a state of the two-factor register), the discord is $D=I(X:Y)-\max_{(e_y)}I(X:Y_e)$, where $Y_e$ is the outcome of the measurement $(e_y)$ on $Y$ and $I(X:Y_e)$ the mutual information after the measurement.
 
 **Theorem (the discord vanishes).** Every state of the reduced register has a joint probability law on the square; the measurement in the idempotent basis on $Y$ gives the same mutual information $I(X:Y)$ (the measurement does not disturb the state); hence $D=0$ for all states.
 

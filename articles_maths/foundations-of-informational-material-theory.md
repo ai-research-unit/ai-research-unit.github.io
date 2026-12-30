@@ -114,4 +114,4 @@ Foundations of Informational-Material Theory states the common setting of the al
 - [JB\*-Algebras and the Gelfand–Naimark Theorem](jb-star-algebras-and-the-gelfand-naimark-theorem.html). The Jordan side of $A^{+}$.
 - [Hilbert Spaces](hilbert-spaces.html) and [Hilbert Algebras](hilbert-algebras.html). The positive definite and complete case.
 - [Informational-Material Theory on Biquaternions: The Common Setting](informational-material-theory-on-biquaternions.html). The parent lead of the Part VIII instance.
-- [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The comparison series of the Part VIII instance.
+- [The Two Sectors and Informational-Material Relations on Biquaternions](the-two-sectors-and-informational-material-relations-on-biquaternions.html). The comparison series of the Part VIII instance.

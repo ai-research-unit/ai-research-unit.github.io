@@ -113,7 +113,9 @@ Only $\langle\cdot\rangle_{\mathrm{ts}*}$ gives a metric, the Euclidean one, pos
 ## Further Reading
 
 - [Topology in the Space of Reduced Biquaternions](topology-in-the-space-of-reduced-biquaternions.html), for the norm and the topology.
-- [The Euclidean Topology of the Reduced Biquaternion Algebra](the-euclidean-topology-of-the-reduced-biquaternion-algebra.html), for the Euclidean metric and the group of invertibles.
+- [The Euclidean Topology of the Reduced Biquaternion Algebra](the-euclidean-topology-of-the-reduced-biquaternion-algebra.html), for the Euclidean metric and the unit sphere.
+- [The Reduced Biquaternion Group of Invertibles as a Topological Group](the-reduced-biquaternion-group-of-invertibles-as-a-topological-group.html), for the group of invertibles and its topology.
+- [The Topology of the Zero-Divisor Cone of the Reduced Biquaternions](the-topology-of-the-zero-divisor-cone-of-the-reduced-biquaternions.html), for the zero-divisor set and its topology.
 - [The Forms of the Algebra of the Reduced Biquaternions](the-forms-of-the-algebra-of-the-reduced-biquaternions.html), for the four forms and their null sets.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the zero-divisor set.
 - [Reduced Biquaternion Analysis](reduced-biquaternion-analysis.html), for the analysis built on the Euclidean metric.

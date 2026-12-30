@@ -17,7 +17,7 @@ and the anti-fixed plane $A^{-}=\{\breve Q:\bar{\breve Q}=-\breve Q\}=iA^{+}\con
 6. **The forms on $A^{-}$.** $\langle\breve Q\rangle=-(p'_t)^{2}-q_r^{2}$ (negative definite), $\langle\breve Q\rangle_{\mathrm{ts}}=-(p'_t)^{2}+q_r^{2}$, $\langle\breve Q\rangle_{*}=(p'_t)^{2}-q_r^{2}$, $\langle\breve Q\rangle_{\mathrm{ts}*}=(p'_t)^{2}+q_r^{2}$.
 7. **The signs.** The **definite** forms: $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ positive definite on both sectors; $\langle\cdot,\cdot\rangle$ positive definite on $A^{+}$ and negative definite on $A^{-}$. The **indefinite** forms: $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ and $\langle\cdot,\cdot\rangle_{*}$, Lorentzian on each sector.
 8. **The cone in the sector.** $C_+\subset A^{+}$, $C_+\cap A^{-}=\{0\}$; $C_+=\{q_t\ge|q'_r|\}$ is the light cone of the Lorentzian form $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ in $A^{+}$, with the two idempotent rays as boundary rays.
-9. **The exchange and the forms.** $J$ is an isometry of $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$, an anti-isometry of $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$, $\langle\cdot,\cdot\rangle_{*}$: the signs of the forms change under $J$ exactly for the three indefinite ones? — no: $\langle J\breve Q,J\breve R\rangle_{\mathrm{ts}}=-\langle\breve Q,\breve R\rangle_{\mathrm{ts}}$ while $\langle J\breve Q,J\breve R\rangle_{\mathrm{ts}*}=\langle\breve Q,\breve R\rangle_{\mathrm{ts}*}$.
+9. **The exchange and the forms.** $J$ is an isometry of $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ and an anti-isometry of the other three forms: $\langle J\breve Q,J\breve R\rangle_{\mathrm{ts}*}=\langle\breve Q,\breve R\rangle_{\mathrm{ts}*}$ while $\langle J\breve Q,J\breve R\rangle=-\langle\breve Q,\breve R\rangle$, $\langle J\breve Q,J\breve R\rangle_{\mathrm{ts}}=-\langle\breve Q,\breve R\rangle_{\mathrm{ts}}$ and $\langle J\breve Q,J\breve R\rangle_{*}=-\langle\breve Q,\breve R\rangle_{*}$.
 
 **The warning.** "Hermitian" and "anti-Hermitian" are read with respect to the **bar**, not the star: the bar-fixed plane is $\mathbb R\{1,i\vec u_{\mathrm r}\}$ and the anti-fixed is $\mathbb R\{i,\vec u_{\mathrm r}\}$. The star preserves $A^{+}$ and exchanges its two coordinates; it is not the exchange of the two sectors.
 
@@ -35,7 +35,7 @@ and the anti-fixed plane $A^{-}=\{\breve Q:\bar{\breve Q}=-\breve Q\}=iA^{+}\con
 
 *Proof.* Expand $\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ and collect.
 
-**Corollary (the projections).** $P_{\pm}(\breve Q)=\tfrac12(\breve Q\pm\bar{\breve Q})$ are the projections onto $A^{\pm}$; $P_{+}+P_{-}=\mathrm{id}$; $P_\pm$ are $\mathbb R$-linear and commute with the algebra structure? — they are projections on the space, not algebra homomorphisms.
+**Corollary (the projections).** $P_{\pm}(\breve Q)=\tfrac12(\breve Q\pm\bar{\breve Q})$ are the projections onto $A^{\pm}$; $P_{+}+P_{-}=\mathrm{id}$; $P_\pm$ are $\mathbb R$-linear and commute with the algebra structure — they are projections on the space, not algebra homomorphisms.
 
 *Proof.* $\bar{\breve Q}=\breve Q^{+}-i\breve Q'$ in the decomposition of the theorem.
 
@@ -77,7 +77,7 @@ $$
 
 *Proof.* Substitute $Q_t=ip'_t$, $Q_r=q_r$ into the same four formulas.
 
-**Corollary (the signs).** $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite on **both** sectors (it is the Euclidean norm); $\langle\cdot,\cdot\rangle$ is positive definite on $A^{+}$ and **negative definite** on $A^{-}$: the sectors are its positive and negative eigenspaces, and it is the form $\langle\breve Q\rangle$ that is positive exactly on the light cone $\{q_t\ge|q'_r|\}\subset A^{+}$? — $\langle\breve Q\rangle$ is positive definite on $A^{+}$ and the cone is the light cone of $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$; $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ and $\langle\cdot,\cdot\rangle_{*}$ are Lorentzian on each sector.
+**Corollary (the signs).** $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite on **both** sectors (it is the Euclidean norm); $\langle\cdot,\cdot\rangle$ is positive definite on $A^{+}$ and **negative definite** on $A^{-}$: the sectors are its positive and negative eigenspaces, and it is the form $\langle\breve Q\rangle$ that is positive exactly on the light cone $\{q_t\ge|q'_r|\}\subset A^{+}$ — $\langle\breve Q\rangle$ is positive definite on $A^{+}$ and the cone is the light cone of $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$; $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ and $\langle\cdot,\cdot\rangle_{*}$ are Lorentzian on each sector.
 
 *Proof.* The diagonal forms above; the inertia of a diagonal form is the count of the signs.
 

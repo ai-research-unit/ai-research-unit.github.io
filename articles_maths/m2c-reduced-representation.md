@@ -398,6 +398,22 @@ which is a scalar operator only when the two moduli agree, and which is the oper
 
 **The invertibles and the four strata.** The group of invertibles is $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ in the frame, of four contractible components distinguished by the signs of the two idempotent coordinates, and it retracts onto $T^{2}$; the four strata of *The four strata of the Reduced Biquaternion Algebra* are the four sign patterns, read in the frame as the four quadrants of $\mathbb{R}^{2}$ and in the model as the four diagonal forms with positive or negative real entries. This is the difference from the split-complex category, where the four strata were four quadrants of a plane: here each sector is a product of two half-planes of a complex line.
 
+## The Real Regular Representation in $M_4(\mathbb R)$ and Its Operator Reading
+
+The regular representation of $\mathbb B_{\mathrm{red}}$ on itself is the real $4$-dimensional algebra $\mathbb R^4$ with the coordinatewise multiplication; in the real basis $(1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r})$ it is the algebra of the matrices
+$$
+L_{\breve Q}=\begin{pmatrix}L_{Q_+}&0\\0&L_{Q_-}\end{pmatrix},\qquad L_{Q_\pm}=\begin{pmatrix}a_\pm&-b_\pm\\b_\pm&a_\pm\end{pmatrix}\in M_2(\mathbb R)\otimes\mathbb C ,
+$$
+so the regular representation in $M_4(\mathbb R)$ is the direct sum of two copies of the $2\times2$ real representation of $\mathbb C$.
+
+**Theorem (the regular representation).** $\breve Q\mapsto L_{\breve Q}$ is a real algebra homomorphism $\mathbb B_{\mathrm{red}}\to M_4(\mathbb R)$; its image is $\{L_{Q_+}\oplus L_{Q_-}\colon Q_\pm\in\mathbb C\}$, a $4$-dimensional subalgebra of $M_4(\mathbb R)$ isomorphic to $\mathbb B_{\mathrm{red}}$; the trace of $L_{\breve Q}$ is $2\operatorname{Re}(Q_++Q_-)$, twice the algebra trace.
+
+*Proof.* The left multiplication in the real basis; the matrix of the multiplication by $Q_\pm$ is the $2\times2$ block; the trace is the sum of the diagonal blocks.
+
+**Theorem (the operator reading).** Every element of the image is a normal operator (the block is a conformal scaling-rotation); the determinant is $|Q_+\,Q_-|^{2}$; the operator is invertible iff $Q_+Q_-\ne0$; the spectrum is $\{Q_+,Q_-\}\cup\{\bar Q_+,\bar Q_-\}$ as a real operator.
+
+*Proof.* The blocks $L_{Q_\pm}$ are the matrices of the multiplication by a complex number; the eigenvalues $Q_\pm,\bar Q_\pm$; the determinant the product.
+
 ## Summary
 
 1. The model is $\mathsf M(\breve Q)=\begin{pmatrix}Q_t&-Q_r\\ Q_r&Q_t\end{pmatrix}$, a complex-rotation matrix, spanned by $\mathrm I_{2}$ and $\Omega=\mathsf M(\vec u_{\mathrm r})$ with $\Omega^{2}=-\mathrm I_{2}$; its image is the commutant of $\Omega$, a maximal commutative subalgebra of complex dimension two inside the four of $M_{2}(\mathbb{C})$.

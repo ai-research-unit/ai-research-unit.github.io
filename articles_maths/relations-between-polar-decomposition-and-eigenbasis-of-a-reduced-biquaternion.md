@@ -5,9 +5,7 @@
 A reduced biquaternion carries two decompositions of the same element. The **eigenvalue decomposition** of *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion* writes $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ as
 
 $$
-\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_{+} = Q_{+} = Q_t - iQ_r,  \quad \Pi_{\mathrm{id},++} = \frac{1}{2}(1 + i\vec u_{\mathrm r}), 
-,\qquad 
-\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_{-} = Q_{-} = Q_t + iQ_r,  \quad \Pi_{\mathrm{id},--} = \frac{1}{2}(1 - i\vec u_{\mathrm r}), 
+\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},\qquad \lambda_{\pm}=Q_{\pm}=Q_t\mp iQ_r,\qquad \Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$
 
 with $\lambda_\pm$ the complex eigenvalues and $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ the fixed central idempotents. The **polar decomposition** of *Polar Decomposition of Reduced Biquaternions* writes an invertible element $\breve Q$ as
@@ -84,13 +82,7 @@ $$
 \boxed{\;
 \breve Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--},
 \qquad
-\Pi_{\mathrm{id},++}=\frac{1+ i\vec u_{\mathrm r}}{2}
-\;},
-,\qquad 
-\boxed{\;
-\breve Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--},
-\qquad
-\Pi_{\mathrm{id},--}=\frac{1- i\vec u_{\mathrm r}}{2}
+\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})
 \;},
 $$
 
@@ -368,11 +360,7 @@ A nonzero zero divisor has $Q_t^{2} + Q_r^{2} = 0$ and $Q_r \neq 0$, so $\lambda
 $$
 \breve Q=\lambda_+\Pi_{\mathrm{id},++}\quad\text{or}\quad\breve Q=\lambda_-\Pi_{\mathrm{id},--},
 \qquad
-\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}).
-,\qquad 
-\breve Q=\lambda_+\Pi_{\mathrm{id},++}\quad\text{or}\quad\breve Q=\lambda_-\Pi_{\mathrm{id},--},
-\qquad
-\Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r}).
+\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$
 
 Its spectrum is distinct, and the eigenvalue decomposition exists. The polar decomposition does not: the boost formula diverges, $\theta_{\mathrm{bst}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert\to\pm\infty$, when one eigenvalue is zero, and the complex logarithm of the zero eigenvalue does not exist. The zero-divisor set is the boundary of the polar domain, not a spectral degeneration.

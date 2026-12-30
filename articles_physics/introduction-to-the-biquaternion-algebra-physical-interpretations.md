@@ -634,9 +634,9 @@ The headings are the menu's headings, not this category's. Where a menu section 
 - [The Fourier Transform and Plancherel in the Material Sector](../articles_maths/material-theory-fourier-transform-and-plancherel.html)
 - [The Symplectic Structure and the Exterior Square of the Material Sector](../articles_maths/material-theory-symplectic-structure-and-exterior-square.html)
 
-#### The Two Sectors on Biquaternions
+#### The Two Sectors and Informational-Material Relations on Biquaternions
 
-- [The Two Sectors on Biquaternions: Comparison and Relations](../articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html)
+- [The Two Sectors and Informational-Material Relations on Biquaternions](../articles_maths/the-two-sectors-and-informational-material-relations-on-biquaternions.html)
 
 ##### Forms and Norms Compared
 

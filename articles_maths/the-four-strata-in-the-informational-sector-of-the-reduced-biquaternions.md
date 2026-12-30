@@ -10,7 +10,7 @@ The informational sector $A^{\Psi}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\
 3. **The sign of the trace.** $\tau=q_++q_-=2q_t$: positive on $\Sigma_{11}$, negative on $\Sigma_{00}$; on $\Sigma_{10},\Sigma_{01}$ both signs occur, separated by the $i\vec u_{\mathrm r}$-line $q_+=-q_-$.
 4. **The strata.** The **timelike** strata $\Sigma_{11}\subset C_+$ (future cone) and $\Sigma_{00}\subset -C_+$ (past cone); the **spacelike** strata $\Sigma_{10}$, $\Sigma_{01}$ (the lateral cells), each with a $\tau>0$ and a $\tau<0$ half.
 5. **The cone.** $C_+=\overline{\Sigma_{11}}=\Sigma_{11}\cup\{\text{the two idempotent rays}\}\cup\{0\}$; the cone is the closure of the future timelike stratum.
-6. **The boundaries.** The axes $\{q_-=0\}=S_{0\xi}$? — $\{q_-=0\}=\mathbb C\Pi_{\mathrm{id},++}\cap A^{\Psi}$ and $\{q_+=0\}$ are the two idempotent rays; the origin is the vertex; the two diagonals are the lines $q_+=q_-$ ($\tau$-sign line) and $q_+=-q_-$ ($i\vec u_{\mathrm r}$).
+6. **The boundaries.** The axes $\{q_-=0\}=\mathbb R\Pi_{\mathrm{id},++}$ and $\{q_+=0\}=\mathbb R\Pi_{\mathrm{id},--}$ are the two idempotent lines; the origin is the vertex; the two diagonals are the lines $q_+=q_-$ (the $\tau$-sign line) and $q_+=-q_-$ (the $i\vec u_{\mathrm r}$-line).
 7. **The idempotent rays.** The rays $\mathbb R_{\ge0}\Pi_{\mathrm{id},++}=\Sigma_{11}$'s lower boundary and $\mathbb R_{\ge0}\Pi_{\mathrm{id},--}$; the two rays are the extreme rays of $C_+$; the rays $\mathbb R_{\le0}\Pi_{\mathrm{id},\pm\pm}$ generate $-C_+$.
 8. **The origin.** $0$ is the vertex: the closure of all four cells; $N(0)=0$; $\tau(0)=0$; $0$ is the unique point where the four strata meet.
 9. **The symmetry.** The star acts by the reflection $(q_+,q_-)\mapsto(q_-,q_+)$ and exchanges $\Sigma_{10}\leftrightarrow\Sigma_{01}$; it fixes $\Sigma_{11}$ and $\Sigma_{00}$; $-1$ exchanges $\Sigma_{11}\leftrightarrow\Sigma_{00}$ and $\Sigma_{10}\leftrightarrow\Sigma_{01}$.
@@ -45,7 +45,7 @@ The **strata** of the sector are the four cells $\Sigma_{11},\Sigma_{10},\Sigma_
 
 **Theorem (the sign of the trace).** $\tau=q_++q_-=2q_t$ is positive on $\Sigma_{11}$, negative on $\Sigma_{00}$; on $\Sigma_{10}$ the sign of $\tau$ is the sign of $q_+ - |q_-|$: positive on the half $\{q_+>|q_-|\}$, negative on $\{q_+<|q_-|\}$, zero on the $i\vec u_{\mathrm r}$-line; symmetrically on $\Sigma_{01}$.
 
-*Proof.* $\tau=q_++q_-$; on $\Sigma_{10}$, $q_->0$? — $q_->0$ replaced by $q_-<0$: $\tau=q_+-|q_-|$; the zero set $q_+=-q_-$.
+*Proof.* $\tau=q_++q_-$; on $\Sigma_{10}$, $q_-<0$, so $\tau=q_+-|q_-|$; the zero set is $q_+=-q_-$.
 
 **Corollary (the four cells and the two signs).** The sign pair $(\operatorname{sgn}N,\operatorname{sgn}\tau)$ takes the values $(+,+)$ on $\Sigma_{11}$, $(+,-)$ on $\Sigma_{00}$, $(-,\pm)$ on $\Sigma_{10}\cup\Sigma_{01}$: the lateral cells are cut by the $i\vec u_{\mathrm r}$-line into a positive-trace and a negative-trace half.
 
@@ -71,7 +71,7 @@ The **strata** of the sector are the four cells $\Sigma_{11},\Sigma_{10},\Sigma_
 
 *Proof.* The star's coordinate swap and $-1$'s sign change; the group $\{\mathrm{id},\mathrm{star},-\mathrm{id},-\mathrm{star}\}$.
 
-**Theorem (the reflection of the diagonals).** The diagonal $q_+=q_-$ ($1$-line) is fixed by the star; the anti-diagonal $q_+=-q_-$ ($i\vec u_{\mathrm r}$-line) is pointwise fixed by $-\mathrm{star}$; the star exchanges the two halves of $\Sigma_{10}$ and of $\Sigma_{01}$? — it maps the $\tau>0$ half of $\Sigma_{10}$ to the $\tau>0$ half of $\Sigma_{01}$ (the trace is star-invariant).
+**Theorem (the reflection of the diagonals).** The diagonal $q_+=q_-$ ($1$-line) is fixed by the star; the anti-diagonal $q_+=-q_-$ ($i\vec u_{\mathrm r}$-line) is pointwise fixed by $-\mathrm{star}$; the star exchanges the two halves of $\Sigma_{10}$ and of $\Sigma_{01}$ — it maps the $\tau>0$ half of $\Sigma_{10}$ to the $\tau>0$ half of $\Sigma_{01}$ (the trace is star-invariant).
 
 *Proof.* $\tau$ is the sum of the coordinates, invariant under the swap; the two lines.
 

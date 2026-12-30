@@ -189,6 +189,7 @@
 
 <a href="../articles_maths/the-tensor-product-of-n-chosen-planes.html">The Tensor Product of $n$ Chosen Planes</a>
 
+<a href="../articles_maths/the-peirce-basis-as-a-morita-context-the-reduced-diagonal-the-duo-complex-carriers-and-the-generalized-matrix-algebra.html">The Peirce Basis as a Morita Context: the Reduced Diagonal, the Duo-Complex Carriers and the Generalized Matrix Algebra</a>
 #### Polar Decomposition of Biquaternions
 
 <a href="../articles_maths/the-polar-decomposition-of-a-biquaternion.html">The Polar Decomposition of a Biquaternion</a>
@@ -744,6 +745,7 @@
 
 <a href="../articles_maths/examples-and-computed-tables-for-declared-contexts.html">Examples and Computed Tables for Declared Contexts</a>
 
+<a href="../articles_maths/the-correspondence-between-the-reduced-informational-theory-on-biquaternions-and-the-informational-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions</a>
 #### Material Theory on Biquaternions
 
 <a href="../articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Biquaternions: The Material Sector, Forms and Strata</a>
@@ -796,9 +798,10 @@
 
 <a href="../articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html">The Normaliser of the Material Layer at a Declared Axis: The Torus and the Exchange</a>
 
-#### The Two Sectors on Biquaternions
+<a href="../articles_maths/the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</a>
+#### The Two Sectors and Informational-Material Relations on Biquaternions
 
-<a href="../articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html">The Two Sectors on Biquaternions: Comparison and Relations</a>
+<a href="../articles_maths/the-two-sectors-and-informational-material-relations-on-biquaternions.html">The Two Sectors and Informational-Material Relations on Biquaternions</a>
 
 ##### Forms and Norms Compared
 
@@ -831,3 +834,5 @@
 <a href="../articles_maths/synthesis-examples-and-computed-tables.html">Examples and Computed Tables for the Two Sectors</a>
 
 <div id="matrix-algebras-c"></div>
+
+<a href="../articles_maths/what-the-prior-reduced-category-contains-a-readers-map-for-the-biquaternions-category.html">What the Prior Reduced Category Contains: a Reader's Map for the Biquaternions Category</a>

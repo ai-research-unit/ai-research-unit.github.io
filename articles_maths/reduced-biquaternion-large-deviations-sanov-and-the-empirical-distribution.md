@@ -56,7 +56,7 @@ For a register of $n$ factors the outcomes are i.i.d. copies of a distribution $
 
 ## The Geometry of the Segment
 
-**Theorem (the rate function is the Bregman divergence).** The negative entropy is the Bregman generator: $D(q\|p)=H(q)-$? — $D(q\|p)=\sum_jq_j\ln\tfrac{q_j}{p_j}$ is the Bregman divergence of the convex function $-\sum q_j\ln q_j$ (the negative entropy): $D(q\|p)=(-H^{\mathrm{nat}}(q))-(-H^{\mathrm{nat}}(p))-\langle\nabla(-H^{\mathrm{nat}})(p),q-p\rangle$? — the Bregman divergence is the relative entropy in the exponential family coordinates.
+**Theorem (the rate function is the Bregman divergence).** $D(q\|p)=\sum_jq_j\ln\tfrac{q_j}{p_j}$ is the Bregman divergence of the convex function $-\sum q_j\ln q_j=-H^{\mathrm{nat}}$ (the negative entropy): $D(q\|p)=(-H^{\mathrm{nat}}(q))-(-H^{\mathrm{nat}}(p))-\langle\nabla(-H^{\mathrm{nat}})(p),q-p\rangle$; the Bregman divergence is the relative entropy in the exponential family coordinates.
 
 *Proof.* The Legendre duality between the entropy and the log-partition function.
 

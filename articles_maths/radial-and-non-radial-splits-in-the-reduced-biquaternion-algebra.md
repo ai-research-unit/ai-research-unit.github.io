@@ -155,6 +155,22 @@ The algebra $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ is a prod
 
 **The role of the matrix algebra.** A matrix algebra is not reduced: $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ has square zero, so a matrix algebra that is not a product of matrix algebras has nonzero nilpotents and can have a defective cone. Here the algebra is a product of two copies of $\mathbb{C}$, and the product of reduced algebras is reduced; reducedness removes the defect.
 
+## The Discriminant $B_{\mathrm{red}}=2iQ_r$, a Square of a Coordinate
+
+The discriminant of the characteristic polynomial in the idempotent coordinates is $\Delta=(Q_+-Q_-)^2=-4Q_r^{2}$. The element $B_{\mathrm{red}}=\tfrac12(Q_+-Q_-)=Q_r i$ (the half-discriminant, the "difference coordinate") is thus a **square root of the discriminant**, and $Q_r=B_{\mathrm{red}}/i=-iB_{\mathrm{red}}$: the radial coordinate is the discriminant's square root up to the factor $i$.
+
+**Theorem.** $\Delta^{1/2}=\pm\tfrac12(Q_+-Q_-)=\pm B_{\mathrm{red}}$; $B_{\mathrm{red}}=2iQ_r\in A^{-}$ (the material plane); $\Delta=-4Q_r^{2}=-B_{\mathrm{red}}^{2}$.
+
+*Proof.* $Q_+-Q_-=-2iQ_r$; the square.
+
+**Theorem (the radial split).** $Q_r=0$ iff $\Delta=0$ iff $Q_+=Q_-$: the two eigenvalues coincide exactly on the radial line $\mathbb R\cdot 1$ (the fixed line of the star); the non-radial part is the open set $Q_r\ne0$ where $\Delta\ne0$ and the two eigenvalues are distinct.
+
+*Proof.* The formulas for $\Delta$ and for the eigenspace dimension (the spectral criterion of this article).
+
+**Corollary.** The discriminant vanishes on the scalar line only; the "defect" of the repeated eigenvalue is absent (no nonzero nilpotent); the repeated root is the scalar $\mathbb C\cdot1$.
+
+*Proof.* The section *Why There Is No Defective Cone*; the algebra is $\mathbb C\times\mathbb C$.
+
 ## Summary
 
 The reduced biquaternion algebra is $\mathbb{C}\oplus\mathbb{C}$, with element $\breve Q=Q_+\Pi_{\mathrm{id},++} +Q_-\Pi_{\mathrm{id},--}$. The eigenvalue problem is the pair of coordinates: $\sigma(\breve Q)=\{Q_+,Q_-\}$, because $\breve Q-\lambda1$ is invertible exactly when both $Q_+-\lambda$ and $Q_--\lambda$ are nonzero. The characteristic polynomial is $(X-Q_+)(X-Q_-)$, of discriminant $-4Q_r^{2}$; the minimal polynomial is its squarefree part, $(X-Q_+)(X-Q_-)$ when $Q_+\neq Q_-$ and $X-Q_+$ when $Q_+=Q_-$. In both cases it is squarefree, so every element is semisimple and there are no defective elements.

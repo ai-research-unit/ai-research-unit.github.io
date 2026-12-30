@@ -67,6 +67,48 @@ and each is a complex line of real dimension two.
 
 *Proof.* $0\cdot \breve Q_{2}=0$ for every $\breve Q_{2}$, so the annihilator of $0$ is the whole algebra. If $\breve Q_{2}$ annihilates every zero divisor, then in particular $\breve Q_{2}\Pi_{\mathrm{id},++}=0$ and $\breve Q_{2}\Pi_{\mathrm{id},--}=0$; expanding $\breve Q_{2}=Q_{2+}\Pi_{\mathrm{id},++}+Q_{2-}\Pi_{\mathrm{id},--}$ gives $Q_{2+}=Q_{2-}=0$, so $\breve Q_{2}=0$.
 
+## The Annihilator in the Peirce Coordinates
+
+**Proposition (the coordinate formula).** Let $\breve Q=\breve Q_+\Pi_{\mathrm{id},++}+\breve Q_-\Pi_{\mathrm{id},--}$ and $\breve R=\breve R_+\Pi_{\mathrm{id},++}+\breve R_-\Pi_{\mathrm{id},--}$. Then
+
+$$
+\breve Q\breve R=0\iff \breve Q_+\breve R_+=0\ \text{and}\ \breve Q_-\breve R_-=0,
+$$
+
+and therefore
+
+$$
+\operatorname{Ann}(\breve Q)=\begin{cases}\{0\}, & \breve Q_+\neq0,\ \breve Q_-\neq0,\\ \mathbb C\Pi_{\mathrm{id},++}, & \breve Q_+=0,\ \breve Q_-\neq0,\\ \mathbb C\Pi_{\mathrm{id},--}, & \breve Q_+\neq0,\ \breve Q_-=0,\\ \mathbb B_{\mathrm{red}}, & \breve Q_+=0,\ \breve Q_-=0.\end{cases}
+$$
+
+*Proof.* The product is componentwise in the idempotent coordinates, $\breve Q\breve R=\breve Q_+\breve R_+\Pi_{\mathrm{id},++}+\breve Q_-\breve R_-\Pi_{\mathrm{id},--}$, so it vanishes iff both coordinates vanish. If $\breve Q_+\neq0$ then $\breve R_+=0$, that is $\breve R\in\mathbb C\Pi_{\mathrm{id},--}$; if $\breve Q_+=0$ the coordinate $\breve R_+$ is free. Reading the four cases gives the display.
+
+**Corollary (the annihilator is the sum of the lines of the vanished coordinates).** The annihilator of $\breve Q$ is the direct sum of the idempotent lines attached to the coordinates of $\breve Q$ that vanish; it is the other line for a nonzero element of one line, the whole algebra for $0$, and $\{0\}$ for an invertible element.
+
+*Proof.* The display of the proposition: each vanishing coordinate releases the corresponding line $\mathbb C\Pi_{\mathrm{id},\pm\pm}$, and the non-vanishing coordinate forces the corresponding coordinate of $\breve R$ to vanish. The released lines are a direct sum because $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$.
+
+**Corollary (the annihilator of a line in the coordinates).** For $a,b\in\mathbb C^{\times}$,
+
+$$
+\operatorname{Ann}(a\Pi_{\mathrm{id},++}+b\Pi_{\mathrm{id},--})=\{0\},\qquad \operatorname{Ann}(a\Pi_{\mathrm{id},++})=\mathbb C\Pi_{\mathrm{id},--},\qquad \operatorname{Ann}(b\Pi_{\mathrm{id},--})=\mathbb C\Pi_{\mathrm{id},++}.
+$$
+
+*Proof.* The cases $(\breve Q_+,\breve Q_-)=(a,b)$, $(a,0)$ and $(0,b)$ of the display.
+
+## Annihilators and the Zero Divisors
+
+**Theorem (the annihilator characterizes the zero divisors).** For $\breve Q\in\mathbb B_{\mathrm{red}}$,
+
+$$
+\breve Q\ \text{is a zero divisor}\iff \operatorname{Ann}(\breve Q)\neq\{0\}.
+$$
+
+*Proof.* A zero divisor is a nonzero element $\breve Q$ with a nonzero $\breve R$ such that $\breve Q\breve R=0$, that is $\operatorname{Ann}(\breve Q)\neq\{0\}$; conversely a nonzero annihilator gives such a $\breve R$. The coordinate display identifies the elements with $\operatorname{Ann}(\breve Q)\neq\{0\}$: those with $\breve Q_+=0$ or $\breve Q_-=0$, which are the nonzero elements of the two idempotent lines, the zero divisors of the algebra.
+
+**Corollary (the annihilator is one of the two lines).** A nonzero zero divisor has the annihilator equal to the other idempotent line, a complex line of real dimension two; in particular $\operatorname{Ann}(\breve Q)$ is never $\mathbb B_{\mathrm{red}}$ for a nonzero $\breve Q$, and the pair $(\mathbb C\Pi_{\mathrm{id},++},\mathbb C\Pi_{\mathrm{id},--})$ annihilates itself.
+
+*Proof.* By the coordinate display, a nonzero zero divisor has exactly one vanishing coordinate; its annihilator is the line of the vanished coordinate, of complex dimension one and real dimension two. The two lines annihilate each other because $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$.
+
 ## The Two-Sided Annihilator of the Structure
 
 **The two-sided annihilator of the algebra is $\{0\}$, because the algebra is unital.**

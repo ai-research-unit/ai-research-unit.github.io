@@ -129,3 +129,4 @@ because $\vec u_{\mathrm r}$ is pure and real. So the copy's star is the reduced
 - [Introduction to the Algebra of the Reduced Biquaternions](introduction-to-the-algebra-of-the-reduced-biquaternions.html), the reduced algebra in its own category.
 - [The Peirce Decomposition of the Reduced Biquaternion Algebra](the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html), for the reduced layer's own decomposition.
 - [The Two Involutions and the Group of Involutions](the-two-involutions-and-the-group-of-involutions.html), for the reduced bar and the tessarine sign used under the identification.
+- [Reduced Biquaternion Space](reduced-biquaternion-space.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

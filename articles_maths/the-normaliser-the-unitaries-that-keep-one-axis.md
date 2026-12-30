@@ -111,3 +111,4 @@ $$
 - [The Clifford Group and the Frame Stabiliser](the-clifford-group-and-the-frame-stabiliser.html), for the stabilisers of a frame.
 - [The Centraliser in the Biquaternion Algebra](the-centraliser-in-the-biquaternion-algebra.html), where $C(S)=\mathbb{A}_{\vec u_{\mathrm r}}$ is proved in the general classification.
 - [The Group of Invertibles of the Algebra of the Reduced Biquaternions](the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html), for the invertible group of the reduced layer whose unitaries appear here.
+- [The Unitary Group of the Reduced Biquaternion Algebra](the-unitary-group-of-the-reduced-biquaternion-algebra.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

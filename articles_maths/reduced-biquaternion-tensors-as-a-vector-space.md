@@ -43,9 +43,7 @@ $$
 where $A_{1,i}$ and $A_{j,k}$ are complex tensors. The subscripts $1,i$ and $i\vec u_{\mathrm r},k$ name the units that build the two complex tensors; they are the notation of the source and are kept here. The idempotent form is
 
 $$
-A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),
-,\qquad 
-A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r}),
+A=A_{(1)}\Pi_{\mathrm{id},++}+A_{(2)}\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}),
 $$
 
 with

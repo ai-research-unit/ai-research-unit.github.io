@@ -48,7 +48,7 @@ $$
 
 **Proof.** $Q_t^{2} = -Q_r^{2}$ in the field $\mathbb{C}$ has the two solutions $Q_t = \pm iQ_r$, and $Q_t^{2} = Q_r^{2}$ the two solutions $Q_t = \pm Q_r$; $\langle\cdot\rangle_{*}$ is the difference of the two non-negative quantities $|Q_t|^{2}$ and $|Q_r|^{2}$; and $\langle\cdot\rangle_{\mathrm{ts}*}$ is their sum, which vanishes only at the origin.
 
-**Corollary (the two lines of the reduced norm).** Each of $\{Q_t = -iQ_r\}$ and $\{Q_t = iQ_r\}$ is a complex line through the origin of $\mathbb{C}^{2}$, hence a real two-plane in $\mathbb{B}_{\mathrm{red}}$, hence a projective line in $\mathbb{P}^{3}_{\mathbb{R}}$; the two lines meet only at the origin of $\mathbb{B}_{\mathrm{red}}$, so they are anti-Hermitian in $\mathbb{P}^{3}_{\mathbb{R}}$. They are the two minimal ideals
+**Corollary (the two lines of the reduced norm).** Each of $\{Q_t = -iQ_r\}$ and $\{Q_t = iQ_r\}$ is a complex line through the origin of $\mathbb{C}^{2}$, hence a real two-plane in $\mathbb{B}_{\mathrm{red}}$, hence a projective line in $\mathbb{P}^{3}_{\mathbb{R}}$; the two lines meet only at the origin of $\mathbb{B}_{\mathrm{red}}$, so in $\mathbb{P}^{3}_{\mathbb{R}}$ they are skew. They are the two minimal ideals
 
 $$
 \boxed{ \; \mathbb{C}\Pi_{\mathrm{id},++} = \{Q_- = 0\} = \{Q_t = -iQ_r\},  \qquad \mathbb{C}\Pi_{\mathrm{id},--} = \{Q_+ = 0\} = \{Q_t = iQ_r\} \; }, 
@@ -72,7 +72,7 @@ the two summands of the direct product, and the null cone of the reduced norm is
 
 **Theorem (the quadric of $\langle\cdot,\cdot\rangle_{*}$ is smooth).** The real form $\langle \cdot, \cdot\rangle_* = q_t^{2} + q'_t{}^{2} - q'_r{}^{2} - q_r^{2}$ is non-degenerate of inertia $(2,2)$, its null cone is a real three-dimensional cone, and its projectivisation is a smooth quadric surface in $\mathbb{P}^{3}_{\mathbb{R}}$.
 
-**Proof.** The gradient of $\langle\cdot\rangle_{*}$ is $2(q_t, q'_t, -q'_r, q_r)$, which vanishes only at the origin, so the cone is a smooth hypersurface and its projectivisation is a smooth quadric; the inertia is read from the diagonal form $\operatorname{diag}(1,1,-1,-1)$.
+**Proof.** The gradient of $\langle\cdot\rangle_{*}$ in the coordinates $(q_t, q'_t, q_r, q'_r)$ is $2(q_t, q'_t, -q_r, -q'_r)$, which vanishes only at the origin, so the cone is a smooth hypersurface and its projectivisation is a smooth quadric; the inertia is read from the diagonal form $\operatorname{diag}(1,1,-1,-1)$.
 
 **Theorem (the two rulings).** The quadric $\{H=0\}$ is doubly ruled. Its two families of lines are the projectivisations of the two families of totally null two-planes
 
@@ -132,6 +132,6 @@ The reduced biquaternion algebra carries four algebraic norms. The definite one,
 
 - [Reduced Biquaternion Space](reduced-biquaternion-space.html), above this article in this category, for the idempotent coordinates and the isomorphism $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$.
 - [The Four Products, Their Forms and Their Algebraic Norms](the-four-products-their-forms-and-their-algebraic-norms.html), above this article, for the four norms, their Gram matrices and their inertias.
-- [Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions](ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html), below this article, for the two minimal ideals that are the lines of the degenerate quadric.
-- [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), below this article, for the null cone of the reduced norm as the set of zero divisors.
+- [Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions](ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html), in the Algebra section, for the two minimal ideals that are the lines of the degenerate quadric.
+- [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), in the Algebra section, for the null cone of the reduced norm as the set of zero divisors.
 - [Split-Biquaternion Null Quadric and Projective Geometry](split-biquaternion-null-quadric-and-projective-geometry.html), for the split-complex companion.

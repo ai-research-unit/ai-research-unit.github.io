@@ -9,7 +9,7 @@ The **information problem** of a black hole is the question whether the informat
 2. **Information conservation.** The channels of the reduced algebra are conservative (trace-preserving): $\tau$ is conserved; the pure global state $\delta_\sigma$ remains pure under reversible channels; the information is never destroyed by a permutation.
 3. **The Page curve.** For the pure global state $p=\delta_\sigma$: $S(p^{\mathrm{rad}})=S(p^{\mathrm{BH}})$ (the Araki–Lieb inequality with equality for pure states); in the reduced model the entropy of the radiation is the entropy of its marginal: a curve rising to the Page time and falling to $0$ is replaced by the discrete law $H(p^{\mathrm{rad}})$.
 4. **The Page time.** The Page time is the slice at which the radiation has half the total entropy: $|S(\mathrm{rad})|=|S(\mathrm{BH})|$; in the reduced model the Page time is the cut at $|S_{\mathrm{rad}}|=|S_{\mathrm{BH}}|$: the cut with equal numbers of factors.
-5. **The scrambling.** The scrambling is the mixing of the channel: a permutation scrambles the atomic labels; the scrambling time is the time to reach the marginal distribution? — in the reduced model the scrambling is trivial (the channel permutes the atoms): no chaos, no exponential.
+5. **The scrambling.** The scrambling is the mixing of the channel: a permutation scrambles the atomic labels; the scrambling time is the time to reach the marginal distribution — in the reduced model the scrambling is trivial (the channel permutes the atoms): no chaos, no exponential.
 6. **The information recovery.** The recovery is the measurement of the radiation in the atomic basis; the information is recoverable iff the channel is reversible; the recovery map exists (the Petz map = the inverse permutation).
 7. **The Page theorem in the reduced model.** For the pure global state the entropy of the marginal is bounded by the smaller side: $S(p^{\mathrm{rad}})\le\min(|S|,|S_{\mathrm{BH}}|)$: the curve rises until the Page time and then falls (in the reduced model: at most the size of the smaller side).
 8. **The non-unitarity.** The only non-unitary channel of the reduced model is the irreversible one: after an irreversible channel the global state is no longer pure, and the radiation carries the mixedness: the Page curve does not return to $0$ unless the channel is a permutation.
@@ -26,11 +26,11 @@ The **information problem** of a black hole is the question whether the informat
 
 **Definition.** The black hole–radiation system is the bipartition of the register; the global state $p$; the radiation and hole marginals.
 
-**Theorem (conservation).** A channel conserves $\tau$; a permutation conserves the purity of the global state; an irreversible channel decreases the pure-state entropy? — the entropy of the global state is the entropy of the marginal and increases under an irreversible channel (data processing).
+**Theorem (conservation).** A channel conserves $\tau$; a permutation conserves the purity of the global state; an irreversible channel decreases the pure-state entropy — the entropy of the global state is the entropy of the marginal and increases under an irreversible channel (data processing).
 
 *Proof.* The trace preservation; the permutation is bijective on the atoms; the data processing.
 
-**Theorem (the pure bipartition).** For a pure global state $\delta_\sigma$: $H(p^{\mathrm{rad}})=H(p^{\mathrm{BH}})=$? — for a point mass the marginals are point masses: $H=0$; for the maximally correlated pure? — the reduced model has no superpositions: the pure global states are the point masses; the "pure state" of the bipartite system is $\delta_{(\sigma_S,\sigma_{S^{c}})}$, the marginals are point masses, $S=0$.
+**Theorem (the pure bipartition).** For a pure global state $\delta_\sigma$: the marginals $p^{\mathrm{rad}}$ and $p^{\mathrm{BH}}$ are point masses, so $H(p^{\mathrm{rad}})=H(p^{\mathrm{BH}})=0$; the reduced model has no superpositions, so a "pure state" of the bipartite system is the point mass $\delta_{(\sigma_S,\sigma_{S^{c}})}$ and $S=0$.
 
 *Proof.* The point mass's marginals.
 

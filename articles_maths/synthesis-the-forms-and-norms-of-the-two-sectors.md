@@ -176,3 +176,4 @@ On $\mathbb{B}_\Psi$, $P=H$ and $N=\mathrm{Kr}$; on $\mathbb{B}_\Phi$, $P=-H$ an
 - [The Forms, the Polarizations and the Norms in the Material Sector](material-theory-forms-polarizations-and-norms.html). The material restriction table.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html). The two sectors.
 - [The Table of the Four Algebraic Norms](the-table-of-the-four-algebraic-norms.html). The four norms and their relations.
+- [The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra](the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

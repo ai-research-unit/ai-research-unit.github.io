@@ -448,7 +448,7 @@ Thus $\Sigma_{11}$ is the doubly N-regular stratum and $\Sigma_{00}$ the doubly 
 | $\Sigma_{01}$ | $3$ | $6$ | $\alpha p$ with $p^2=p$, $p\notin\{0,e_t\}$ | $\{\alpha,0\}$, $\alpha\neq0$ |
 | $\Sigma_{00}$ | $2$ | $4$ | non-zero elements with square zero, and the origin | $\{0\}$ |
 
-**The four situations.** Each stratum answers the two questions of the arrangement — can $\tilde Q$ be inverted, and can its two eigenvalues be told apart? — differently:
+**The four situations.** Each stratum answers the two questions of the arrangement — can $\tilde Q$ be inverted, and can its two eigenvalues be told apart — differently:
 
 - $\Sigma_{11}$ is the generic stratum: invertible, with two distinct non-zero eigenvalues, a unique two-term spectral decomposition and a finite polar word. It is open and dense, and it is the only stratum on which both the spectral decomposition and the polar decomposition are available at once.
 - $\Sigma_{10}$ is the N-regular non-radial stratum: invertible with a repeated non-zero eigenvalue, and no two-term eigenbasis. It is the independence witness on the invertible side.

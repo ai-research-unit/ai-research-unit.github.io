@@ -109,3 +109,4 @@ The $*$-unitary similarity $\mathrm{Ad}_{\tilde U}$ with $\tilde U\tilde U^{*}=e
 - [Norm and Unitary Conventions](norm-and-unitary-conventions.html). $*$-unitary elements and norm conventions.
 - [The Algebraic Norm of the Quaternionic Bilinear Product](the-algebraic-norm-of-the-quaternionic-bilinear-product.html). Multiplicativity of $N$.
 - [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html). The sectors preserved by both actions.
+- [Similarity and Congruence on the Two Sectors](similarity-and-congruence-on-the-two-sectors.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

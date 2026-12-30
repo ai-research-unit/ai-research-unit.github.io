@@ -82,10 +82,10 @@ $$
 
 ## The Zero Divisors and the Singular Parameters
 
-**Proposition (the critical set and the singular slices).** The derivative of $F_{C}$ is the multiplication by $2\breve Q$, singular exactly on the zero-divisor cone $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ and vanishing only at the origin; the singular slices of the fractal are
+**Proposition (the critical set and the singular slices).** The derivative of $F_{C}$ is the multiplication by $2\breve Q$, singular exactly on the zero-divisor cone $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ and vanishing only at the origin; the singular slices of the fractal are
 
 $$
-\mathcal{K}_{C}\cap\mathscr{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
+\mathcal{K}_{C}\cap\mathcal{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
 $$
 
 of the Hausdorff dimension of the surviving complex factor, at most two, and non-empty exactly when the corresponding coordinate parameter lies in $\mathcal{M}$.
@@ -125,7 +125,7 @@ The connectedness locus of the reduced biquaternion quadratic family is the prod
 | $\mathcal{M}$ | the complex Mandelbrot set |
 | $\mathfrak{M}=\mathcal{M}\times\mathcal{M}$ | the connectedness locus of the reduced biquaternion family |
 | $\partial\mathfrak{M}=(\partial\mathcal{M}\times\mathcal{M})\cup(\mathcal{M}\times\partial\mathcal{M})$ | the boundary of the locus |
-| $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ | the critical set, the zero-divisor cone |
+| $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ | the critical set, the zero-divisor cone |
 | $C_{0}$ | the complex parameters whose critical orbit returns to the origin, the centres |
 | $\mathfrak{S}=(C_{0}\times\mathbb{C})\cup(\mathbb{C}\times C_{0})$ | the singular parameters |
 | escape time | the smaller of the two coordinate escape times |

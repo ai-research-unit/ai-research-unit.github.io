@@ -30,7 +30,7 @@
 
 *Proof.* The idempotent outcome $p_1=p(\theta)$; the derivative; the monotonicity of the Fisher information under the stochastic map $p\mapsto(p_y)$ (the data processing for the Fisher information).
 
-**Theorem (the metric).** The Fisher–Rao metric of the segment is $g_{pp}=\tfrac{1}{p(1-p)}$; the Fisher information is $F=g_{pp}p'^{2}$; the distance is the Fisher–Rao distance $2\arcsin\sqrt q$? — the Hellinger/Fisher–Rao distance between $p,q$: $\arccos\sqrt{pq}+\sqrt{(1-p)(1-q)}$.
+**Theorem (the metric).** The Fisher–Rao metric of the segment is $g_{pp}=\tfrac{1}{p(1-p)}$; the Fisher information is $F=g_{pp}p'^{2}$; the distance is the Fisher–Rao distance $d(p,q)=2|\arcsin\sqrt p-\arcsin\sqrt q|=2\arcsin\sqrt{|p-q|}=2\arccos\bigl(\sqrt{pq}+\sqrt{(1-p)(1-q)}\bigr)$.
 
 *Proof.* The second derivative of the relative entropy; the standard Fisher–Rao geometry of the Bernoulli family.
 
@@ -46,7 +46,7 @@
 
 ## The Two-Point Discrimination
 
-**Theorem (the trace distance).** $\tfrac12\|\rho(p)-\rho(q)\|$ in the reduced algebra is $|p-q|$; the optimal error probability of the symmetric discrimination is $\tfrac12(1-|p-q|)$? — the Helstrom bound in the classical case: $P_{\mathrm{err}}=\tfrac12(1-\|p-q\|_1)$ with $\|p-q\|_1=2|p-q|$: $P_{\mathrm{err}}=\tfrac12-|p-q|$? — with the total variation distance $|p-q|$: $P_{\mathrm{err}}=\tfrac12(1-|p-q|)$.
+**Theorem (the trace distance).** $\tfrac12\|\rho(p)-\rho(q)\|_1=|p-q|$ in the reduced algebra (the trace distance equals the total variation distance); the optimal error probability of the symmetric discrimination is $P_{\mathrm{err}}=\tfrac12(1-|p-q|)$ (the classical Helstrom bound).
 
 *Proof.* The Neyman–Pearson test of two distributions: the error is the minimum of the two tail masses.
 

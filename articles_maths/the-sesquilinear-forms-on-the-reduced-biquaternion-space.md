@@ -205,3 +205,5 @@ They agree for every $F$ only if every operator is real, which is false; they ag
 - [The Two Involutions and the Group of Involutions of the Reduced Biquaternions](the-two-involutions-and-the-group-of-involutions.html), for the star and the bar used in the two slots.
 - [The Endomorphisms of the Reduced Biquaternion Algebra](the-endomorphisms-of-the-reduced-biquaternion-algebra.html), for the operator side of the bijection $F\mapsto h(F\cdot,\cdot)$.
 - [The Unitary Group of the Reduced Biquaternion Algebra](the-unitary-group-of-the-reduced-biquaternion-algebra.html), for the group of the definite form as a subgroup of $\mathrm{GL}_2(\mathbb C)$.
+- [Hermitian Forms over the Reduced Biquaternion Algebra and the Unitary Witt Group](hermitian-forms-over-the-reduced-biquaternion-algebra-and-the-unitary-witt-group.html), for the companion article of this section.
+

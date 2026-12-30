@@ -6,7 +6,7 @@
 
 **The results.**
 1. **The pointer basis.** The idempotents $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$: the basis in which every state is diagonal; the pointer observables are the elements of the symmetric slice $A^{+}=\mathbb R\Pi_{++}\oplus\mathbb R\Pi_{--}$.
-2. **The sector coordinates.** The "off-diagonal" part of an element is the material sector $A^{-}=iA^{+}$; the decoherence map $\delta$ sets the sector coordinates to zero: $\delta(q_+,q_-)$? — $\delta(Q_+,Q_-)=(\mathrm{Re}\,Q_+,\mathrm{Re}\,Q_-)$: the bar-to-self projection.
+2. **The sector coordinates.** The "off-diagonal" part of an element is the material sector $A^{-}=iA^{+}$; the decoherence map $\delta$ sets the sector coordinates to zero: $\delta(Q_+,Q_-)=(\mathrm{Re}\,Q_+,\mathrm{Re}\,Q_-)$, the bar-to-self projection.
 3. **The decoherence map.** $\delta(\breve Q)=\tfrac12(\breve Q+\bar{\breve Q})$: the projection onto the symmetric slice, an idempotent channel; $\delta^{2}=\delta$; $\delta$ is trace-preserving and positivity-preserving; it is the **complete dephasing** in the idempotent basis.
 4. **The pointer states.** The states fixed by $\delta$: all the states of the segment (they are symmetric); the symmetric slice is the fixed algebra.
 5. **The decoherence dynamics.** The channel $\Phi_t=\delta$ for all $t>0$: the decoherence is instantaneous in the reduced algebra (there is no coherent evolution: the algebra is commutative); the pointer states are stable.
@@ -46,7 +46,7 @@
 
 ## The Environment and the Partial Trace
 
-**Theorem (the environmental decoherence).** For the register $A\otimes A_E$ and the environment in a state $\rho_E$: the channel $\breve Q\mapsto\operatorname{tr}_E(\breve Q\otimes\rho_E)$ is a channel; in the reduced algebra it is the identity on the diagonal and the dephasing on the sector part? — $\operatorname{tr}_E$ is the marginal sum; on the atomic coordinates it is the marginal.
+**Theorem (the environmental decoherence).** For the register $A\otimes A_E$ and the environment in a state $\rho_E$: the channel $\breve Q\mapsto\operatorname{tr}_E(\breve Q\otimes\rho_E)$ is a channel; in the reduced algebra it is the identity on the diagonal and the dephasing on the sector part — $\operatorname{tr}_E$ is the marginal sum; on the atomic coordinates it is the marginal.
 
 *Proof.* The partial trace of *Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement*.
 

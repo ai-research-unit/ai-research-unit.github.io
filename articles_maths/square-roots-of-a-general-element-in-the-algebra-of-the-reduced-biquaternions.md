@@ -20,9 +20,7 @@ The four roots are $\pm p\Pi_{\mathrm{id},++}\pm q\Pi_{\mathrm{id},--}$ with the
 
 Throughout, an element is $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$, the idempotent coordinates are
 $$
-Q_+ = Q_t - iQ_r,  \qquad Q_- = Q_t + iQ_r,  \qquad \breve Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--},  \qquad \Pi_{\mathrm{id},++} = \frac{1}{2}(1 + i\vec u_{\mathrm r}), 
-,\qquad 
-Q_+ = Q_t - iQ_r,  \qquad Q_- = Q_t + iQ_r,  \qquad \breve Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--},  \qquad \Pi_{\mathrm{id},--} = \frac{1}{2}(1 - i\vec u_{\mathrm r}), 
+Q_+ = Q_t - iQ_r,  \qquad Q_- = Q_t + iQ_r,  \qquad \breve Q = Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--},\qquad \Pi_{\mathrm{id},\pm} = \tfrac12(1 \pm i\vec u_{\mathrm r}).
 $$
 and a root is written $X=p\Pi_{\mathrm{id},++}+q\Pi_{\mathrm{id},--}$ with the same letters. The square is the one of the general plain product $\breve Q_{1}\breve Q_{2}$, the multiplication of the algebra.
 

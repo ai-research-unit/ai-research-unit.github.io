@@ -17,7 +17,7 @@ This article develops the sector: its coordinates, its cone, its trace, its stat
 6. **The effects.** $\{e:0\le e_\pm\le1\}$: the unit square in $(q_+,q_-)$; the complement $1-e$; the Born weights $\tau(\rho e)$.
 7. **The coordinatewise order.** In the idempotent coordinates the cone **is** the coordinatewise non-negative orthant; in the real coordinates $(q_t,q'_r)$ the coordinatewise orthant $\{q_t\ge0,\ q'_r\ge0\}$ is strictly smaller: the cone is the full light cone, and $C_+\cup(-C_+)$ is the union of the two light cones, not the whole plane.
 8. **The Lorentzian geometry.** $N=q_+q_-=q_t^{2}-q'_r{}^{2}$ is the Minkowski quadratic form of the sector: the timelike vectors are the interior of $C_+$ and of $-C_+$, the spacelike are the two lateral cells of the strata, the null are the idempotent rays.
-9. **The star on the sector.** The star maps $(q_+,q_-)\mapsto(q_-,q_+)$: it preserves $A^{\Psi}$ and the cone, and exchanges $q_t$ and $q'_r$? — it fixes $q_t$ and negates $q'_r$: the reflection in the timelike axis $q_t$.
+9. **The star on the sector.** The star maps $(q_+,q_-)\mapsto(q_-,q_+)$: it preserves $A^{\Psi}$ and the cone, fixes $q_t$ and negates $q'_r$: the reflection in the timelike axis $q_t$.
 
 **The warning.** The cone is not the coordinatewise cone of the real basis: the coordinatewise order in $(q_t,q'_r)$ would give the quarter-plane $\{q_t\ge0,\ q'_r\ge0\}$, whereas the algebraic cone is the whole wedge $|q'_r|\le q_t$. The star is not the identity on the sector: it is the reflection $(q_t,q'_r)\mapsto(q_t,-q'_r)$ and it preserves the cone.
 
@@ -45,7 +45,7 @@ This article develops the sector: its coordinates, its cone, its trace, its stat
 
 *Proof.* $q_\pm=q_t\pm q'_r\ge0$ is $q_t\ge|q'_r|$; the boundary cases $q_+=0$ or $q_-=0$; the trace $q_++q_-=2q_t\ge0$.
 
-**Theorem (the trace).** $\tau=2q_t$ is the sum of the coordinates; it is the order unit functional: $\tau\le0$ on $-C_+$, $\tau>0$ on $C_+\setminus\{0\}$; the function $\tau$ is the unique (up to a factor) positive linear functional vanishing on no interior point? — the positive linear functionals on $A^{\Psi}$ are $a q_++b q_-$ with $a,b\ge0$; $\tau$ is the one with $a=b=1$.
+**Theorem (the trace).** $\tau=2q_t$ is the sum of the coordinates; it is the order unit functional: $\tau\le0$ on $-C_+$, $\tau>0$ on $C_+\setminus\{0\}$; the function $\tau$ is the unique (up to a factor) positive linear functional vanishing on no interior point — the positive linear functionals on $A^{\Psi}$ are $a q_++b q_-$ with $a,b\ge0$; $\tau$ is the one with $a=b=1$.
 
 *Proof.* The dual cone of the orthant is the orthant itself: positive functionals have non-negative coordinate weights.
 
@@ -65,7 +65,7 @@ This article develops the sector: its coordinates, its cone, its trace, its stat
 
 ## The Coordinatewise Order
 
-**Theorem (the cone against the coordinatewise cone).** In the idempotent coordinates $(q_+,q_-)$, $C_+$ **is** the coordinatewise non-negative orthant; in the real coordinates $(q_t,q'_r)$, the coordinatewise non-negative orthant is the quarter-plane $\{q_t\ge0,\ q'_r\ge0\}$, strictly inside $C_+=\{q_t\ge|q'_r|\}$; the cone $C_+$ contains vectors with $q'_r<0$ (for instance $\Pi_{\mathrm{id},--}=\tfrac12(1-i\vec u_{\mathrm r})$, of coordinates $q_t=\tfrac12$, $q'_r=-\tfrac12$) and $-C_+$ contains vectors with $q'_r>0$? — $-C_+=\{q_t\le-|q'_r|\}$.
+**Theorem (the cone against the coordinatewise cone).** In the idempotent coordinates $(q_+,q_-)$, $C_+$ **is** the coordinatewise non-negative orthant; in the real coordinates $(q_t,q'_r)$, the coordinatewise non-negative orthant is the quarter-plane $\{q_t\ge0,\ q'_r\ge0\}$, strictly inside $C_+=\{q_t\ge|q'_r|\}$; the cone $C_+$ contains vectors with $q'_r<0$ (for instance $\Pi_{\mathrm{id},--}=\tfrac12(1-i\vec u_{\mathrm r})$, of coordinates $q_t=\tfrac12$, $q'_r=-\tfrac12$) and $-C_+$ contains vectors with $q'_r>0$ — $-C_+=\{q_t\le-|q'_r|\}$.
 
 *Proof.* The half-angle of the light cone is $\pi/4$; $\Pi_{--}$ has $q_\pm=(0,1)$, $q_t=\tfrac12$, $q'_r=-\tfrac12$; the description of $-C_+$ by the two inequalities.
 
@@ -75,7 +75,7 @@ This article develops the sector: its coordinates, its cone, its trace, its stat
 
 ## The Lorentzian Geometry
 
-**Theorem (the types of vectors).** In $A^{\Psi}$ with the form $N=q_t^{2}-q'_r{}^{2}$: the **timelike** vectors are $N>0$: the interior of $C_+$ and of $-C_+$; the **spacelike** are $N<0$: the two lateral cells $\{q_t>0>q_-\}$? — precisely $\{q_+>0,\ q_-<0\}$ and $\{q_+<0,\ q_->0\}$; the **null** are the idempotent rays $q_+=0$ or $q_-=0$.
+**Theorem (the types of vectors).** In $A^{\Psi}$ with the form $N=q_t^{2}-q'_r{}^{2}$: the **timelike** vectors are $N>0$: the interior of $C_+$ and of $-C_+$; the **spacelike** are $N<0$: the two lateral cells $\{q_+>0,\ q_-<0\}$ and $\{q_+<0,\ q_->0\}$; the **null** are the idempotent rays $q_+=0$ or $q_-=0$.
 
 *Proof.* $N=q_+q_-$ and the sign of a product.
 
@@ -83,9 +83,9 @@ This article develops the sector: its coordinates, its cone, its trace, its stat
 
 *Proof.* The star's coordinates $\breve Q^{*}=\bar Q_-\Pi_{++}+\bar Q_+\Pi_{--}$ for real $Q_\pm$ gives the swap; $q_t$ is symmetric and $q'_r$ antisymmetric under the swap.
 
-**Corollary (the two null directions and the symmetry group).** The stabiliser of the cone in the linear maps preserving $N$ is the group generated by the star-reflection and $-1$? — the isometry group of $N$ preserving $C_+$ is the Klein four group $\{\mathrm{id},\mathrm{star},-\mathrm{id},-\mathrm{star}\}$.
+**Corollary (the two null directions and the symmetry group).** The isometry group of $N$ on $A^{\Psi}$ is $O(1,1)$, of four components; the stabiliser of the cone $C_+$ is its index-two subgroup $O^{+}(1,1)$, generated by the boost $(q_+,q_-)\mapsto(aq_+,a^{-1}q_-)$, $a>0$, and the star-reflection; the discrete subgroup generated by the star-reflection and $-1$ is the Klein four group $\{\mathrm{id},\mathrm{star},-\mathrm{id},-\mathrm{star}\}$, in which $-\mathrm{id}$ and $-\mathrm{star}$ act on $-C_+$.
 
-*Proof.* The Lorentzian plane $O(1,1)$ has four components; the cone-preserving ones are the two (identity and the reflection in the timelike axis) and their negatives act on $-C_+$.
+*Proof.* The Lorentzian plane $O(1,1)$ has four components; the cone-preserving ones are the identity component (the boosts) and the component of the star-reflection; the negatives of the two act on $-C_+$.
 
 ## Summary
 

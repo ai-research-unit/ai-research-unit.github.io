@@ -117,3 +117,4 @@ The six representative elements show the four restriction rules, the two types o
 - [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html). The exchange computations.
 - [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The squaring map and its image.
 - [The Characteristic Quadratic of the Biquaternion Algebra](the-characteristic-quadratic-of-the-biquaternion-algebra.html). The spectral formula used above.
+- [Examples and Computed Tables for the Two Sectors](examples-and-computed-tables-for-the-two-sectors.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

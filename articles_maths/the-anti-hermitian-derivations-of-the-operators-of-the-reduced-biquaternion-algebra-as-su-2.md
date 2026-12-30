@@ -152,3 +152,5 @@ $$
 - [The Sylvester Operator and the Kronecker Sum in the Reduced Biquaternion Algebra](the-sylvester-operator-and-the-kronecker-sum-in-the-reduced-biquaternion-algebra.html), for the commutator operator $C_P$.
 - [The Adjoint Action, the Orbits and the Flag Variety of the Reduced Operator Space](the-adjoint-action-the-orbits-and-the-flag-variety-of-the-reduced-operator-space.html), for the adjoint orbits.
 - [Classification of the Structures of the Operators of the Reduced Biquaternion Algebra](classification-of-the-structures-of-the-operators-of-the-reduced-biquaternion-algebra.html), for the Lie subalgebras of the operator space.
+- [The Clebsch–Gordan Decomposition of the Operators of the Reduced Biquaternion Algebra](the-clebsch-gordan-decomposition-of-the-operators-of-the-reduced-biquaternion-algebra.html), for the companion article of this section.
+

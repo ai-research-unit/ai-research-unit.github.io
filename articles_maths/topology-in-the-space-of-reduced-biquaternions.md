@@ -103,6 +103,8 @@ The reduced biquaternion algebra carries the Euclidean topology of $\mathbb{R}^{
 - [The Forms of the Algebra of the Reduced Biquaternions](the-forms-of-the-algebra-of-the-reduced-biquaternions.html), for the definiteness of $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$.
 - [The Four Products, Their Forms and Their Algebraic Norms](the-four-products-their-forms-and-their-algebraic-norms.html), for the four products and the norms.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the two lines.
-- [The Euclidean Topology of the Reduced Biquaternion Algebra](the-euclidean-topology-of-the-reduced-biquaternion-algebra.html), for the metric, the unit sphere and the group of invertibles as a topological group.
+- [The Euclidean Topology of the Reduced Biquaternion Algebra](the-euclidean-topology-of-the-reduced-biquaternion-algebra.html), for the metric and the Euclidean unit sphere.
+- [The Reduced Biquaternion Group of Invertibles as a Topological Group](the-reduced-biquaternion-group-of-invertibles-as-a-topological-group.html), for the group of invertibles as a topological group and its fundamental group.
+- [The Topology of the Zero-Divisor Cone of the Reduced Biquaternions](the-topology-of-the-zero-divisor-cone-of-the-reduced-biquaternions.html), for the zero-divisor set, its link and the singular origin.
 - [Topology and Metric for Each of the Operations](topology-and-metric-for-each-of-the-operations.html), for the metric of each product.
 - [Topology in the Space of Biquaternions](topology-in-the-space-of-biquaternions.html), for the non-commutative companion.

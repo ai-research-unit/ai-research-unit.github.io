@@ -75,3 +75,4 @@ $$
 - [The Congruence Group, the Operators and the Orbits of the Material Sector](material-theory-congruence-group-operators-and-orbits.html), the congruence group $|N(\tilde Q)|=1\cong\mathrm{PSL}_2(\mathbb C)$.
 - [The Cartan Subalgebras, the Roots and the Real Forms of a Material Lie Algebra](the-cartan-subalgebras-the-roots-and-the-real-forms-of-a-material-lie-algebra.html), the Cartan subalgebra and its Weyl group.
 - [The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer](the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html), the section lead.
+- [The Congruence Group, the Operators and the Orbits of the Material Sector](the-congruence-group-the-operators-and-the-orbits-of-the-material-sector.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

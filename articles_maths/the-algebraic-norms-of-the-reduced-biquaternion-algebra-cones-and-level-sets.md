@@ -193,3 +193,5 @@ The first matrix has trace $2Q_t$ and eigenvalues $Q_+,Q_-$; the third is Hermit
 - [Norm and Invertibility in the Algebra of the Reduced Biquaternions](norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html), for the multiplicative norm and the invertibility criterion.
 - [The Four Strata of the Reduced Biquaternion Algebra](the-four-strata-of-the-reduced-biquaternion-algebra.html), for the N- and Kr- strata used in the last corollary.
 - [Reduced Biquaternion Objects and Their Matrix Correspondences](reduced-biquaternion-objects-and-their-matrix-correspondences.html), for the matrix model and its determinant.
+- [The Krein Norm and Its Partition of the Reduced Biquaternion Algebra](the-krein-norm-and-its-partition-of-the-reduced-biquaternion-algebra.html), for the companion article of this section.
+

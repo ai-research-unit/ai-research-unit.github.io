@@ -7804,3 +7804,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html">The Algebrodynamical Programme: Nonlinear Cauchy–Riemann Conditions, Self-Quantized Charge, and Induced Causal Geometry</a>
 <!-- The algebrodynamical programme of Vladimir Kassandrov and his collaborators takes the quaternion and biquaternion algebra as the primary object and asks what equation a differentiable function of an algebraic variable obeys. The answer is not the Fueter equation and not the Dirac equation. It is a nonlinear generalisation of the Cauchy–Riemann conditions, whose integrability conditions turn out to be the free Maxwell and Yang–Mills equations, and whose singular solutions the programme reads as particles — with their electric charge, in the programme's headline claim, self-quantized. -->
+
+## Biquaternion Universe Technological Applications
+
+### Color Video Processing with Reduced Biquaternion Tensors
+
+<a href="articles_physics/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors</a>
+<!-- A color video is encoded as one reduced biquaternion tensor, the three imaginary units of the algebra carrying the three color channels; the t-SVD of that tensor compresses the video by rank-$k$ truncation and deblurs it by the tensor equation $H\ast X=B$. The encoding, the compression ratio $n_1n_2/[k(n_1+n_2+1)]$, the per-frame PSNR and its limits, the exact and the regularised deblurring, the cost against the quaternion tensor algorithms, and the verification numbers. -->

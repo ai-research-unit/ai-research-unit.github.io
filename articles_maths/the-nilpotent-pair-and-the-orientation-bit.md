@@ -143,3 +143,4 @@ so the first unit is $-i$ times the second old unit. The second unit is its star
 - [The Chosen Axis — From One Axis to the Oriented Orthonormal and Peirce Bases, and the Consequences](the-chosen-axis-from-one-axis-to-the-oriented-orthonormal-and-peirce-bases-and-the-consequences.html), for the price ledger in its original form.
 - [The Peirce Basis at Every Nontrivial Root of One in the Biquaternion Algebra](the-peirce-basis-at-a-root-of-one-in-the-biquaternion-algebra.html), for the nilpotents at an arbitrary axis.
 - [Special Element and Peirce Conventions](special-element-and-peirce-conventions.html), for the frame group $t_at_b^{-1}$ of the Peirce units.
+- [The Four Strata in the Informational Sector of the Reduced Biquaternions](the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

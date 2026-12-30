@@ -124,3 +124,4 @@ so the product of the two images is minus the weight: it is not a probability, a
 - [The Sign of the Norm on the Two Sectors](synthesis-the-sign-of-the-norm-on-the-two-sectors.html), for the two inertias and the sign rule of the exchange.
 - [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html), for the decomposition and the exchange in the general setting.
 - [The Switch and the Corners: How Multiplication by $i$ Meets a Peirce Basis](../articles_physics/the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html), for the action of the switch on a Peirce basis.
+- [The Two Sectors and the Exchange on the Reduced Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

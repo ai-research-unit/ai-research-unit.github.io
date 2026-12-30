@@ -7630,3 +7630,10 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry_simplified.html">The Algebrodynamical Programme: Nonlinear Cauchy–Riemann Conditions, Self-Quantized Charge, and Induced Causal Geometry (simplified)</a>
 <!-- Taking the quaternion algebra as primary, Kassandrov's programme replaces naive holomorphy by a two-sided derivative whose degenerate-conformal case forces a rank-one gradient — the complex eikonal, $(\partial\Sigma/\partial z_0)^{2}-(\partial\Sigma/\partial z_1)^{2}-(\partial\Sigma/\partial z_2)^{2}-(\partial\Sigma/\partial z_3)^{2}=0$ — and from that nonlinear equation it derives a charge lattice $ϙ=N/(2b)$ with the elementary value $|ϙ|=\frac14$ attained, an induced Minkowski geometry $S^{2}=T^{2}-\lvert\vec X\rvert^{2}$, and a classical, non-Lagrangian, over-determined theory with no… -->
+
+## Biquaternion Universe Technological Applications
+
+### Color Video Processing with Reduced Biquaternion Tensors
+
+<a href="articles_physics_simplified/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors_simplified.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors (simplified)</a>
+<!-- A color video is one reduced biquaternion tensor, its three imaginary units carrying the red, green and blue channels; the rank-$k$ t-SVD truncation compresses it at ratio $n_1n_2/[k(n_1+n_2+1)]$ against the encoded tensor, and the tensor equation $H\ast X=B$ deblurs it, optimal for the tubal rank and never for perceptual quality. -->

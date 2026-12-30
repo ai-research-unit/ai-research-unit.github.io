@@ -93,3 +93,4 @@ and a $\tilde U$ in the exchange coset sends the state with Bloch vector $s\vec 
 - [The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer](the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html), for the pointwise calculus of the reduced layer.
 - [Dual-Numbers Algebra](dual-numbers-algebra.html), for the calculus of the nilpotent row.
 - [The Rotation Group and Orientation](the-rotation-group-and-orientation.html), for the orientation of a frame and the rotations that carry one frame to another.
+- [Reduced Biquaternion Elementary Functions](reduced-biquaternion-elementary-functions.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

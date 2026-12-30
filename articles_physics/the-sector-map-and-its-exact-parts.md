@@ -188,4 +188,4 @@ In the upstream categories. [The Element: the Six Subspaces and the Two Ledgers]
 
 In the mathematics corpus. [The Plain Bilinear Product](../articles_maths/the-plain-bilinear-product.html) supplies the product laws that the sign reversal violates, and the opposite-algebra statement is there.
 
-*The synthesis series.* [The Two Sectors on Biquaternions: Comparison and Relations](../articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) is the lead of the comparison series of the two sectors.
+*The synthesis series.* [The Two Sectors and Informational-Material Relations on Biquaternions](../articles_maths/the-two-sectors-and-informational-material-relations-on-biquaternions.html) is the lead of the comparison series of the two sectors.

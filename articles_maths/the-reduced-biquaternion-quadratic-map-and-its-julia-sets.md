@@ -36,7 +36,7 @@ and the reading is unique: the algebra being commutative, there is only one prod
 
 $$
 \boxed{\;
-\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}
+\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}
 \;},
 $$
 
@@ -106,7 +106,7 @@ so $g$ maps the dynamics of $C$ to the dynamics of $g(C)$; in particular $g$ map
 
 ## The Critical Set and the Central Parameter
 
-**Proposition (the critical orbits).** The critical set is the zero-divisor cone $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$, and the critical orbits are the orbits of its elements; the orbit of the origin is the orbit of the pair $(0,0)$, that is of the pair of the critical points of the two complex maps.
+**Proposition (the critical orbits).** The critical set is the zero-divisor cone $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$, and the critical orbits are the orbits of its elements; the orbit of the origin is the orbit of the pair $(0,0)$, that is of the pair of the critical points of the two complex maps.
 
 **Proof.** The critical set is the set where the derivative is not invertible, which is the zero-divisor cone by the corollary above, and the origin is the unique point where the derivative vanishes.
 
@@ -117,7 +117,7 @@ so $g$ maps the dynamics of $C$ to the dynamics of $g(C)$; in particular $g$ map
 **Corollary (the singular part at the parameter zero).** The intersection of the Julia set at the parameter zero with the zero-divisor cone is the union of the two circles
 
 $$
-\mathcal{J}_{0}\cap\mathscr{Z}=\bigl(\{0\}\times S^{1}\bigr)\cup\bigl(S^{1}\times\{0\}\bigr),
+\mathcal{J}_{0}\cap\mathcal{Z}=\bigl(\{0\}\times S^{1}\bigr)\cup\bigl(S^{1}\times\{0\}\bigr),
 $$
 
 of real dimension one.
@@ -140,7 +140,7 @@ The quadratic map of the reduced biquaternion algebra is $F_{C}(\breve Q)=\breve
 | $f_{c}(\omega)=\omega^{2}+c$ | the complex quadratic map |
 | $\mathcal{K}_{C}=K_{c_{1}}\times K_{c_{2}}$ | the filled Julia set, the product of the two complex filled Julia sets |
 | $\mathcal{J}_{C}=\partial(K_{c_{1}}\times K_{c_{2}})$ | the Julia set |
-| $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ | the critical set, the zero-divisor cone |
+| $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$ | the critical set, the zero-divisor cone |
 | $\langle \breve Q\rangle_{\mathrm{ts}*}=\tfrac12(\lvert Q_+\rvert^{2}+\lvert Q_-\rvert^{2})$ | the topological norm that measures the escape |
 | $F_{C}\circ g=g\circ F_{g(C)}$ | the equivariance under an involution $g$ |
 

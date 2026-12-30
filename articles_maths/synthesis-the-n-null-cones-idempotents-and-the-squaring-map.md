@@ -161,3 +161,4 @@ The material N-null cone is exactly the set $\{2iq'_t\tilde\Pi_{\mathrm{id},--}(
 - [The Squaring Map, the Level Sets of $N$ and the Topology of the N-Null Cone in the Material Sector](material-theory-squaring-map-and-level-sets-of-n.html). The image, fibres and differential.
 - [The Topology of the Zero-Divisor Cone](the-topology-of-the-zero-divisor-cone.html). The topology of the ambient cone.
 - [The Four Strata of N-Regularity and Radiality in the Material Sector](material-theory-four-strata-of-n-regularity-and-radiality.html). The strata and the idempotent identity.
+- [The N-Null Cones, the Idempotents and the Squaring Map on the Two Sectors](the-n-null-cones-the-idempotents-and-the-squaring-map-on-the-two-sectors.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

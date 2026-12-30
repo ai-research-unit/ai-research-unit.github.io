@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Euclidean topology of the reduced biquaternion algebra is the topology of the norm $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}$, and this article develops it: the isometry onto $\mathbb{R}^{4}$, the algebra read as a normed algebra, the contractibility, the group of invertibles as a topological group, the Euclidean unit sphere and the topology of the zero-divisor set. The algebra is **commutative**, and the two facts that shape the topology are that the multiplication **has zero divisors** — so the norm is not submultiplicative with constant one, and the group of invertibles is the complement of the zero-divisor set — and that the algebra is **not a division algebra**. The Euclidean topology is the subject; the algebraic norm $\langle\cdot\rangle_{\mathrm{ts}*}$ is only the tool, and the four algebraic norms are distinguished from it throughout.
+The Euclidean topology of the reduced biquaternion algebra is the topology of the norm $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}$, and this article develops it: the isometry onto $\mathbb{R}^{4}$, the algebra read as a normed algebra, the contractibility and the Euclidean unit sphere; the group of invertibles and the zero-divisor set are named here and treated in their own articles. The algebra is **commutative**, and the two facts that shape the topology are that the multiplication **has zero divisors** — so the norm is not submultiplicative with constant one, and the group of invertibles is the complement of the zero-divisor set — and that the algebra is **not a division algebra**. The Euclidean topology is the subject; the algebraic norm $\langle\cdot\rangle_{\mathrm{ts}*}$ is only the tool, and the four algebraic norms are distinguished from it throughout.
 
 ## The Euclidean Norm and the Isometry onto $\mathbb{R}^{4}$
 
@@ -66,31 +66,13 @@ $$
 
 *Proof.* The contraction collapses every loop and every sphere in the algebra; the sphere $S^{3}$ is a compact level set, and its group structure is examined in the next section and fails.
 
-## The Group of Invertibles as a Topological Group
+## The Group of Invertibles
 
-**The group of invertibles is an open dense subset, and with the multiplication and the inversion it is a topological group homeomorphic to the torus times a plane.**
+The group of invertibles ${\mathbb{B}_{\mathrm{red}}}^{\times}=\{\breve Q:Q_+\neq0,\ Q_-\neq0\}$ is the complement of the zero-divisor set, an open dense subset of the algebra, and a topological group under the multiplication and the inversion. It is homeomorphic to $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ through the two idempotent coordinates, hence connected and non-compact; its topology, its fundamental group $\mathbb{Z}^{2}$ and its exponential are *The Reduced Biquaternion Group of Invertibles as a Topological Group*, and the two zero-divisor circles of the sphere below are the frontier of the group inside the sphere.
 
-**Theorem (the group of invertibles).** The group of invertibles
-$$
-\boxed{\;
-{\mathbb{B}_{\mathrm{red}}}^{\times}=\{\breve Q:\langle \breve Q\rangle_{\mathrm{ts}}\neq0\}=\{\breve Q:Q_+\neq0,\ Q_-\neq0\}
-\;}
-$$
-is open and dense, and it is a topological group: the multiplication and the inversion are continuous.
+**Proposition (the coordinate homeomorphism).** The map $\breve Q\mapsto(Q_+,Q_-)$ is a homeomorphism of $\mathbb{B}_{\mathrm{red}}$ onto $\mathbb{C}^{2}$ and carries ${\mathbb{B}_{\mathrm{red}}}^{\times}$ onto $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$; its restriction to the group is an isomorphism of topological groups.
 
-*Proof.* The group of invertibles is the complement of the closed zero-divisor set, hence open, and the set has empty interior, hence the group of invertibles is dense, by *Topology in the Space of Reduced Biquaternions*. The multiplication is continuous as a product in a topological algebra, and the inversion is continuous because it is given by $\breve Q^{-1} = \frac{(Q_t - Q_r\vec u_{\mathrm r})}{\langle \breve Q\rangle_{\mathrm{ts}}}$ with $\langle \breve Q\rangle_{\mathrm{ts}}$ a continuous non-vanishing function, hence a continuous map.
-
-**Theorem (the homeomorphism).** The group of invertibles is homeomorphic to
-$$
-\mathbb{C}^{\times}\times\mathbb{C}^{\times}\cong(S^{1}\times S^{1})\times(\mathbb{R}_{>0}\times\mathbb{R}_{>0}),
-$$
-through the two idempotent coordinates; it is connected, abelian, non-compact, and its fundamental group is $\mathbb{Z}^{2}$.
-
-*Proof.* The map $\breve Q\mapsto(Q_+,Q_-)$ is a homeomorphism of the group of invertibles onto $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, an isomorphism of groups by *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; each $\mathbb{C}^{\times}$ is homeomorphic to $S^{1}\times\mathbb{R}_{>0}$ by modulus and argument, so the group is homeomorphic to the display. It is connected as a product of connected sets, abelian as a product of abelian groups, non-compact because $\mathbb{R}_{>0}$ is not compact, and its fundamental group is $\pi_{1}(S^{1})^{2}=\mathbb{Z}^{2}$, the two positive factors being contractible.
-
-**Corollary (the group of invertibles is not the whole space and not compact).** The group of invertibles is a proper open subset, homotopy equivalent to the two-torus, and its complement, the zero-divisor set, is its boundary. The group of invertibles deformation-retracts onto its torus factor, and no retraction of the space onto the group of invertibles exists, the space being contractible and the group of invertibles not.
-
-*Proof.* The complement is the zero-divisor set of the next section; a retraction of the contractible space onto the non-contractible group of invertibles would make the group of invertibles contractible, which it is not since $\pi_{1}=\mathbb{Z}^{2}\neq0$.
+*Proof.* The map is real-linear and bijective and its inverse $(z_+,z_-)\mapsto z_+\Pi_{\mathrm{id},++}+z_-\Pi_{\mathrm{id},--}$ is real-linear, so it is a homeomorphism; the invertibility criterion identifies the pairs with both coordinates nonzero, and the coordinates multiply componentwise.
 
 ## The Euclidean Unit Sphere
 
@@ -118,27 +100,9 @@ which are disjoint; the complement of the two circles in $S^{3}$ is the set of *
 
 *Proof.* The quaternion norm is multiplicative, so its sphere is closed under the multiplication and is a group; here the norm is not multiplicative, by the first theorem of this section, and the zero divisors, absent in the quaternions, cut two circles out of the sphere.
 
-## The Topology of the Zero-Divisor Set
+## The Zero-Divisor Set
 
-**The zero-divisor set is the union of two real planes meeting at the origin; it is closed, connected, of empty interior and minute, and it is not a manifold at the origin.**
-
-**Theorem (the shape).** The zero-divisor set is
-$$
-\boxed{\;
-\mathcal Z=\{\langle \breve Q\rangle_{\mathrm{ts}}=0\}=\{Q_+=0\}\cup\{Q_-=0\}=P_-\cup P_+
-\;},
-$$
-where $P_-=\mathbb{C}\Pi_{\mathrm{id},--}$ is the plane $\{Q_t - iQ_r = 0\}$ and $P_+=\mathbb{C}\Pi_{\mathrm{id},++}$ is the plane $\{Q_t + iQ_r = 0\}$, each a copy of $\mathbb{C}$, meeting only at the origin.
-
-*Proof.* $\langle \breve Q\rangle_{\mathrm{ts}}=Q_+Q_-$ and a product of complex numbers vanishes exactly when one factor does; $\{Q_+=0\}$ is $\{Q_t = iQ_r\}$, the set of $\breve Q = Q_r(-i - \vec u_{\mathrm r})$ for $Q_r \in \mathbb{C}$, a real two-dimensional subspace; similarly $\{Q_- = 0\} = \{\breve Q = Q_r(-i + \vec u_{\mathrm r})\}$; their intersection is $\{Q_r(-i - \vec u_{\mathrm r}) = Q_r(-i + \vec u_{\mathrm r})\}$, which forces $Q_r = 0$.
-
-**Theorem (the topological properties).** The set $\mathcal Z$ is closed, connected, path-connected, of empty interior and of Lebesgue measure zero; it is not compact; it is the boundary of the group of invertibles; and it is not a topological manifold at the origin, where it is a crossing of two planes.
-
-*Proof.* Closed as the vanishing set of the continuous functions $Q_+,Q_-$; connected because the two planes meet at the origin, and path-connected because each point of one plane reaches the origin by a straight line; empty interior and measure zero because each plane is a proper subspace; not compact because a subspace through the origin of positive dimension is unbounded; the boundary because it is the complement and the closure of the group of invertibles, the group of invertibles being dense. At the origin a neighbourhood of $\mathcal Z$ is the union of two planes meeting at that single point, which is not locally Euclidean of a single dimension, so $\mathcal Z$ is not a manifold there.
-
-**Corollary (the zero-divisor set).** The zero-divisor set is the union of two planes of real dimension two, the factoring $\langle \cdot\rangle_{\mathrm{ts}} = (Q_t - iQ_r)(Q_t + iQ_r)$ being the idempotent splitting read on the norm, as *The Group of Invertibles of the Algebra of the Reduced Biquaternions* records.
-
-*Proof.* The complex-valued reduced norm of the reduced algebra factors and its zero set splits; the biquaternion reduced norm is an irreducible quadratic, whose zero set does not split, so its zero-divisor set is an irreducible cone.
+The zero-divisor set $\mathcal Z=\{Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}:Q_+Q_-=0\}=\{Q_+=0\}\cup\{Q_-=0\}$ is the union of two real planes meeting at the origin, a real cone of real dimension two, closed, connected and of empty interior; it is the boundary of the group of invertibles, and it is not a manifold at the origin. Its shape, its link (the two circles of the sphere above, linked with linking number one), the distance from an element to it and the reading of the two planes as the maximal ideals are *The Topology of the Zero-Divisor Cone of the Reduced Biquaternions*.
 
 ## The Euclidean Space and the Duality
 
@@ -158,14 +122,14 @@ is a conjugate-linear isomorphism of $\mathbb{B}_{\mathrm{red}}$ onto its dual; 
 
 ## Summary
 
-The Euclidean topology of the reduced biquaternion algebra is the topology of the norm $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}$, and the coordinate map is an isometry onto $\mathbb{R}^{4}$, which makes the space complete, locally compact and non-compact, contractible, with one-point compactification $S^{4}$. The multiplication satisfies $\lVert \breve Q_{1}\breve Q_{2}\rVert\le\sqrt2\lVert \breve Q_{1}\rVert\lVert \breve Q_{2}\rVert$ with the sharp constant $\sqrt2$, and the algebra is a normed algebra only up to that constant; there is no positive lower bound, the failure being exactly the zero divisors. The group of invertibles is open and dense, a topological group homeomorphic to the torus times a plane, connected and abelian with fundamental group $\mathbb{Z}^{2}$, not compact. The Euclidean unit sphere $S^{3}$ is not a group: the product of two norm-one elements can leave it, the norm not being multiplicative, and the sphere meets the zero-divisor set in two disjoint circles, whose complement is the set of norm-one units. The zero-divisor set is the union of two real planes meeting at the origin, closed, connected, of empty interior and measure zero, not a manifold at the origin, and it is the boundary of the group of invertibles. The form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ identifies the space with its dual, and the algebra is **not a division algebra**.
+The Euclidean topology of the reduced biquaternion algebra is the topology of the norm $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}$, and the coordinate map is an isometry onto $\mathbb{R}^{4}$, which makes the space complete, locally compact and non-compact, contractible, with one-point compactification $S^{4}$. The multiplication satisfies $\lVert \breve Q_{1}\breve Q_{2}\rVert\le\sqrt2\lVert \breve Q_{1}\rVert\lVert \breve Q_{2}\rVert$ with the sharp constant $\sqrt2$, and the algebra is a normed algebra only up to that constant; there is no positive lower bound, the failure being exactly the zero divisors. The Euclidean unit sphere $S^{3}$ is not a group: the product of two norm-one elements can leave it, the norm not being multiplicative, and the sphere meets the zero-divisor set in two disjoint circles, whose complement is the set of norm-one units. The zero-divisor set is the union of two real planes meeting at the origin, the link of its punctured part on the sphere being the two circles, and it is the boundary of the group of invertibles; its topology is *The Topology of the Zero-Divisor Cone of the Reduced Biquaternions*, and the topology of the group is *The Reduced Biquaternion Group of Invertibles as a Topological Group*. The form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ identifies the space with its dual, and the algebra is **not a division algebra**.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
 | $\lVert \breve Q\rVert=\sqrt{\langle \breve Q\rangle_{\mathrm{ts}*}}$ | the Euclidean norm |
-| $\mathcal Z=P_-\cup P_+$ | the zero-divisor set, the union of the two planes $Q_+=0$ and $Q_-=0$ |
+| $\mathcal Z=\mathcal I_-\cup\mathcal I_+$ | the zero-divisor set, the union of the two planes $Q_+=0$ and $Q_-=0$ |
 | $S^{3}=\{\langle \breve Q\rangle_{\mathrm{ts}*}=1\}$ | the Euclidean unit sphere |
 | $\{Q_+=0,\lvert Q_-\rvert=\sqrt2\}\cup\{Q_-=0,\lvert Q_+\rvert=\sqrt2\}$ | the two circles of zero divisors on the sphere |
 | ${\mathbb{B}_{\mathrm{red}}}^{\times}\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ | the group of invertibles, a topological group |
@@ -175,5 +139,7 @@ The Euclidean topology of the reduced biquaternion algebra is the topology of th
 - [Topology in the Space of Reduced Biquaternions](topology-in-the-space-of-reduced-biquaternions.html), for the norm, the topology and the continuity of the products.
 - [Topology and Metric for Each of the Operations](topology-and-metric-for-each-of-the-operations.html), for the metric of each product.
 - [Zero Divisors of the Algebra of the Reduced Biquaternions](zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html), for the two lines.
-- [The Group of Invertibles of the Algebra of the Reduced Biquaternions](the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html), for the group of invertibles.
+- [The Group of Invertibles of the Algebra of the Reduced Biquaternions](the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html), for the algebraic side of the group of invertibles.
+- [The Reduced Biquaternion Group of Invertibles as a Topological Group](the-reduced-biquaternion-group-of-invertibles-as-a-topological-group.html), for the topology of the group, its fundamental group and the exponential.
+- [The Topology of the Zero-Divisor Cone of the Reduced Biquaternions](the-topology-of-the-zero-divisor-cone-of-the-reduced-biquaternions.html), for the link, the singular origin and the distance to the set.
 - [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html), for the non-commutative companion and its zero-divisor cone.

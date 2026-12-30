@@ -170,3 +170,4 @@ The biquaternion algebra has two spectral functions, $2\,\mathrm{Sc}$ and $N$, f
 - [The Euclidean Topology of the Biquaternion Algebra](the-euclidean-topology-of-the-biquaternion-algebra.html). The Euclidean norm and the metric.
 - [Similarity and Congruence on the Two Sectors](synthesis-similarity-and-congruence-on-the-two-sectors.html). The two groups and their preservation table.
 - [The Four Sector Invariants and the Two Norms](the-four-sector-invariants-and-the-two-norms.html). The general statement.
+- [The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra](the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

@@ -162,3 +162,4 @@ neither real nor a probability; the pairwise weights are $\tfrac12$.
 
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html), for the worked channel computations in the corpus.
 - [The Conditional Expectation Operator](the-conditional-expectation-operator.html), for the same computation in the general setting.
+- [Examples and Computed Tables for the Two Sectors](examples-and-computed-tables-for-the-two-sectors.html). The reduced counterpart in the prior category *Reduced Biquaternions*.

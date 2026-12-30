@@ -20,7 +20,7 @@ This article defines the cell, proves its dimension and its three components, co
 | the two predicates and the four strata | [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html) |
 | the stratum over the whole algebra | [The N-Regular Radial Stratum: Apotent Elements](the-n-regular-radial-stratum-apotent-elements.html) |
 | the potency assignment | [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html) |
-| the sectors and their forms | [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) |
+| the sectors and their forms | [The Two Sectors and Informational-Material Relations on Biquaternions](the-two-sectors-and-informational-material-relations-on-biquaternions.html) |
 | the informational sector and the positive cone | [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html) |
 | the states, the purity and the trace-one section | [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html) |
 | the characteristic polynomial and the eigenbasis | [The Biquaternion Eigenvalue Decomposition](the-biquaternion-eigenvalue-decomposition.html) |
@@ -242,7 +242,7 @@ The informational cell $\Sigma_{11}\cap\mathbb B_\Psi=\{\vec q'\neq0,\ q_t^2\neq
 
 - [Informational Theory on Biquaternions: States, Entropy and Relative Entropy](biquaternion-information-theory-states-entropy-and-relative-entropy.html). The informational lead: states, the positive cone and the strata of the state space.
 - [The Informational Sector of the Biquaternions](the-informational-sector-of-the-biquaternions.html). The sector article.
-- [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The comparison of the two sectors.
+- [The Two Sectors and Informational-Material Relations on Biquaternions](the-two-sectors-and-informational-material-relations-on-biquaternions.html). The comparison of the two sectors.
 - [The N-Regular Radial Stratum: Apotent Elements](the-n-regular-radial-stratum-apotent-elements.html). The same stratum over the whole algebra.
 - [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html). The two predicates and the partition.
 - [The Potencies of the Four Strata](the-potencies-of-the-four-strata.html). The four potency classes.

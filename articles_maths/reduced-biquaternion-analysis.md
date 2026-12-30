@@ -129,6 +129,18 @@ each component being annihilated by the conjugate derivative of its own coordina
 
 The quaternion variable admits the Fueter class of regular functions, driven by the non-commutative structure and the single complex analysis of the operator $\partial/\partial\bar z$; the reduced biquaternion variable, being commutative with zero divisors, does not reproduce that class: its differentiable functions are the pairs of holomorphic functions of §*The Reduction to Two Complex Analyses*, and the Cauchy–Riemann system decouples. The operator theory that replaces the Fueter construction, with the reduced Dirac-type operator and its solutions, is *Fueter Theory for Reduced Biquaternions*, and the integral theory based on the decoupled system is *Reduced Biquaternion Integration*.
 
+## The Two-Sided Derivative Coincides with the One-Sided Derivative
+
+In $\mathbb B_{\mathrm{red}}\cong\mathbb C\oplus\mathbb C$ the derivative of $f$ at $\breve Q$ in the direction $\breve H$ is the coordinatewise complex derivative: $Df(\breve Q)\breve H=(f'(Q_+)H_+,\,f'(Q_-)H_-)$ when the two components are holomorphic. In the non-commutative algebra the two-sided derivative (the left and the right definition) may differ; here they coincide.
+
+**Theorem.** For $f$ regular in the idempotent sense: the left derivative $\lim_{t\to0}t^{-1}(f(\breve Q+t\breve H)-f(\breve Q))$ and the right derivative (with $\breve H$ on the other side) are equal, both equal to $(f'(Q_+)H_+,f'(Q_-)H_-)$.
+
+*Proof.* The algebra is commutative: $f(\breve Q+t\breve H)-f(\breve Q)=t(f'(Q_+)H_+)\Pi_{++}+t(f'(Q_-)H_-)\Pi_{--}+o(t)$ from either side.
+
+**Corollary.** The two-sided differentiability is the coordinatewise holomorphy in the two complex coordinates; the differential is $\mathbb C$-linear in each coordinate and $\mathbb R$-linear on the algebra; there is no distinction between the two one-sided notions.
+
+*Proof.* The theorem; the sections on the reduction to two complex analyses.
+
 ## Summary
 
 Reduced biquaternion analysis works on a domain of the Euclidean space with metric $d(\breve Q_{1},\breve Q_{2})=\sqrt{\langle\breve Q_{1}-\breve Q_{2}\rangle_{\mathrm{ts}*}}$. Limits and continuity are coordinatewise for the two idempotent coordinates, and the continuous functions form a commutative algebra closed under the three conjugations. The difference quotient requires a division by the increment, and the increments that are zero divisors cannot divide; the quotient is defined on the dense set of invertible increments, the polynomials in $\breve Q$ are differentiable with the formal derivative, and the conjugation $\bar{\breve Q}$ is not differentiable, the quotient depending on the direction. Differentiable functions decouple into the two idempotent coordinates, $f(\breve Q)=G_{1}(Q_+)\Pi_{\mathrm{id},++}+G_{2}(Q_-)\Pi_{\mathrm{id},--}$ with $G_{1}$ and $G_{2}$ holomorphic, and the reduced Cauchy–Riemann system is the pair of complex equations $\partial/\partial\bar Q_+g_{1}=0$ and $\partial/\partial\bar Q_-g_{2}=0$. The differential operators are the Wirtinger derivatives of the two coordinates, with Laplacian $\Delta=8(\partial^2/\partial Q_+\partial\bar Q_++\partial^2/\partial Q_-\partial\bar Q_-)$ and components harmonic. On a two-dimensional subspace the analysis is the complex or the split-complex analysis of one variable, and the Fueter theory of the quaternions is replaced by the operator theory of *Fueter Theory for Reduced Biquaternions*. The multiplication is **commutative**, **has zero divisors** and is **not a division algebra**, which is why the analysis is a pair of complex analyses and not a single four-dimensional one.
@@ -146,7 +158,8 @@ Reduced biquaternion analysis works on a domain of the Euclidean space with metr
 
 ## Further Reading
 
-- [The Euclidean Topology of the Reduced Biquaternion Algebra](the-euclidean-topology-of-the-reduced-biquaternion-algebra.html), for the metric and the group of invertibles.
+- [The Euclidean Topology of the Reduced Biquaternion Algebra](the-euclidean-topology-of-the-reduced-biquaternion-algebra.html), for the metric and the coordinate homeomorphism.
+- [The Reduced Biquaternion Group of Invertibles as a Topological Group](the-reduced-biquaternion-group-of-invertibles-as-a-topological-group.html), for the group of invertibles and its topology.
 - [Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions](ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html), for the two coordinate projections.
 - [Topology and Metric for Each of the Operations](topology-and-metric-for-each-of-the-operations.html), for the metric of each product.
 - [The Four Products, Their Forms and Their Algebraic Norms](the-four-products-their-forms-and-their-algebraic-norms.html), for the products and the norms used throughout.

@@ -9,7 +9,7 @@ On the register $A^{\otimes n}\cong\mathbb C^{2^{n}}$ the states are probability
 2. **Strong subadditivity.** $H(p^{ABC})+H(p^B)\le H(p^{AB})+H(p^{BC})$; equivalently $I(A:C\mid B)\ge0$; the proof by the chain rule and conditioning.
 3. **The cut bound.** $I(S:S^{c})\le\min(|S|,|S^{c}|)$ bits (*Reduced Biquaternion Multi-Factor Registers: the Chain, the Central Involution and the Cut Bound*).
 4. **The data processing.** For every stochastic map $T$ on the cube: $I(TA:TB)\le I(A:B)$; the mutual information is monotone under local channels.
-5. **The failure of monogamy.** For three factors, $I(A:BC)\ge I(A:B)+I(A:C)$ is **false** in general: the fully correlated distribution $\tfrac12(\delta_{000}+\delta_{111})$? — no: monogamy would be the inequality $I(A:BC)\ge I(A:B)+I(A:C)$; counterexample: a distribution with $A$ perfectly correlated with $B$ and with $C$: $p=\tfrac12(\delta_{000}+\delta_{111})$ gives $I(A:B)=1$, $I(A:C)=1$, $I(A:BC)=1$: $1\ge2$ fails; the "monogamy" holds only for the classical *shared* correlations in the form $I(A:BC)\ge\max(I(A:B),I(A:C))$, which is true (the data processing: $I(A:BC)\ge I(A:B)$).
+5. **The failure of monogamy.** For three factors, the monogamy inequality $I(A:BC)\ge I(A:B)+I(A:C)$ is **false** in general: $p=\tfrac12(\delta_{000}+\delta_{111})$ gives $I(A:B)=1$, $I(A:C)=1$, $I(A:BC)=1$, so $1\ge2$ fails; what holds is the monotonicity $I(A:BC)\ge\max(I(A:B),I(A:C))$ (the data processing).
 6. **The Rényi moments.** $H_\alpha(p)=\tfrac{1}{1-\alpha}\log_2\sum_\sigma p_\sigma^{\alpha}$; $H_1=H$ (Shannon); $H_0=\log_2|\operatorname{supp}p|$; $H_\infty=-\log_2\max p_\sigma$; the monotonicity in $\alpha$ and the inequalities between the moments (the Rényi sandwiching).
 7. **The trivial area law.** For the register with a cut $S|S^{c}$: the entropy of the marginal $H(p^S)\le|S|$ bits: the "area" is the number of cut factors, not the number of edges; hence the area law holds with the trivial bound $|S|$ and there is no volume-to-area transition.
 8. **The additivity.** $S(\rho\otimes\sigma)=S(\rho)+S(\sigma)$; inductively $S(\rho^{\otimes m})=mS(\rho)$; the entropy is additive and not only subadditive: equality in the subadditivity for the tensor powers.
@@ -27,7 +27,7 @@ On the register $A^{\otimes n}\cong\mathbb C^{2^{n}}$ the states are probability
 
 *Proof.* $H(p^{AB})-H(p^A)-H(p^B)=-I(A:B)\le0$ since $I(A:B)=D(p^{AB}\|p^A\otimes p^B)\ge0$ (Gibbs); equality iff $p^{AB}=p^A\otimes p^B$.
 
-**Theorem (strong subadditivity).** $H(p^{ABC})+H(p^B)\le H(p^{AB})+H(p^{BC})$, equivalently $I(A:C\mid B)=H(p^{AC}\mid B)-H(p^A\mid B)-H(p^C\mid B)\ge0$? — $I(A:C\mid B)=H(p^{AB})+H(p^{BC})-H(p^{ABC})-H(p^B)\ge0$.
+**Theorem (strong subadditivity).** $H(p^{ABC})+H(p^B)\le H(p^{AB})+H(p^{BC})$, equivalently $I(A:C\mid B)=H(p^{AB})+H(p^{BC})-H(p^{ABC})-H(p^B)\ge0$.
 
 *Proof.* $H(p^{ABC})-H(p^{BC})=H(p^A\mid BC)$ and $H(p^{AB})-H(p^B)=H(p^A\mid B)$; the conditional information $H(p^A\mid B)-H(p^A\mid BC)=I(A:C\mid B)\ge0$ from the convexity of $t\log t$ (conditioning on a larger variable decreases the conditional entropy).
 
@@ -53,7 +53,7 @@ On the register $A^{\otimes n}\cong\mathbb C^{2^{n}}$ the states are probability
 
 *Proof.* Every $2$-factor marginal is $\tfrac12(\delta_{00}+\delta_{11})$, of entropy $1$, with uniform marginals; $H(p)=1$; $I(A:B)=1+1-1=1$; the same for $A:C$ and $A:BC$.
 
-**Theorem (what holds).** The modular (monotone) inequalities $I(A:BC)\ge I(A:B)$, $I(A:BC)\ge I(A:C)$ and the subadditivity of the residual correlations hold; the **shared** correlation satisfies $I(A:B)+I(A:C)-I(A:BC)\le\min(|B|,|C|)$? — the triple interaction $I(A:B:C)=I(A:B)+I(A:C)-I(A:BC)\ge0$? — the triple information is $I(A:B:C)=I(A:B)+I(B:C)+I(A:C)-I(A:BC)-H(A)-H(B)-H(C)+H(ABC)$, which can be negative; in the example it is $1$.
+**Theorem (what holds).** The modular (monotone) inequalities $I(A:BC)\ge I(A:B)$, $I(A:BC)\ge I(A:C)$ and the subadditivity of the residual correlations hold; the **shared** correlation satisfies $I(A:B)+I(A:C)-I(A:BC)\le\min(|B|,|C|)$; the triple interaction $I(A:B:C)=I(A:B)+I(A:C)-I(A:BC)$ can be negative (it is $1$ in the example).
 
 *Proof.* The monotonicity from the data processing; the triple information computed from the definitions in the example.
 
@@ -61,7 +61,7 @@ On the register $A^{\otimes n}\cong\mathbb C^{2^{n}}$ the states are probability
 
 **Definition (Rényi).** $H_\alpha(p)=\tfrac{1}{1-\alpha}\log_2\sum_\sigma p_\sigma^{\alpha}$ for $\alpha\ge0$, $\alpha\ne1$; $H_1=H$ (limit); $H_0=\log_2|\operatorname{supp}p|$; $H_\infty=-\log_2\max p_\sigma$.
 
-**Theorem (the monotonicity in $\alpha$).** $H_\alpha\ge H_\beta$ for $\alpha\le\beta$; $H_\alpha$ is concave in $p$ for $\alpha\ge1$? — the concavity holds for $\alpha\in[0,1]$; $H_0\ge H\ge H_\infty$; $H_\alpha(\rho\otimes\sigma)$? — the additivity holds for all $\alpha$: $H_\alpha(p\otimes q)=H_\alpha(p)+H_\alpha(q)$.
+**Theorem (the monotonicity in $\alpha$).** $H_\alpha\ge H_\beta$ for $\alpha\le\beta$; $H_\alpha$ is concave in $p$ for $\alpha\in[0,1]$; $H_0\ge H\ge H_\infty$; the additivity holds for all $\alpha$: $H_\alpha(p\otimes q)=H_\alpha(p)+H_\alpha(q)$.
 
 *Proof.* The monotonicity in $\alpha$ from $\sum p^\alpha\ge(\sum p^\beta)^{\alpha/\beta}$ (Hölder); additivity from the multiplicativity of the power sums on product distributions.
 
@@ -75,7 +75,7 @@ On the register $A^{\otimes n}\cong\mathbb C^{2^{n}}$ the states are probability
 
 *Proof.* $H(p^S)\le\log_2 2^{|S|}=|S|$.
 
-**Theorem (the additivity).** $S(\rho\otimes\sigma)=S(\rho)+S(\sigma)$ for all states; hence $S(\rho^{\otimes m})=mS(\rho)$; the entropy of the register is additive and the subadditivity is an equality on the tensor powers? — on $\rho^{\otimes m}$ the two factor marginals $\rho^{\otimes k}$ and $\rho^{\otimes(m-k)}$ satisfy $S(\rho^{\otimes m})=S(\rho^{\otimes k})+S(\rho^{\otimes(m-k)})$, i.e. $I=0$: the tensor power has no correlations.
+**Theorem (the additivity).** $S(\rho\otimes\sigma)=S(\rho)+S(\sigma)$ for all states; hence $S(\rho^{\otimes m})=mS(\rho)$; the entropy of the register is additive and the subadditivity is an equality on the tensor powers — on $\rho^{\otimes m}$ the two factor marginals $\rho^{\otimes k}$ and $\rho^{\otimes(m-k)}$ satisfy $S(\rho^{\otimes m})=S(\rho^{\otimes k})+S(\rho^{\otimes(m-k)})$, i.e. $I=0$: the tensor power has no correlations.
 
 *Proof.* The product distribution's entropy is the sum; the marginal of $\rho^{\otimes m}$ on any factor subset is the tensor power of the marginal.
 

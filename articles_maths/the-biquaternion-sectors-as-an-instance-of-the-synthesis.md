@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This article records how the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ realizes the general synthesis of the two sectors, sector by sector and construction by construction. It is a pointer article: each item of the general theory is matched with its biquaternion computation in the biquaternion series, and the general formulas are evaluated in the biquaternion coordinates. The biquaternion lead is [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html); the general theory is [The Two Sectors and Their Comparison](informational-material-synthesis-the-two-sectors-and-their-comparison.html).
+This article records how the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ realizes the general synthesis of the two sectors, sector by sector and construction by construction. It is a pointer article: each item of the general theory is matched with its biquaternion computation in the biquaternion series, and the general formulas are evaluated in the biquaternion coordinates. The biquaternion lead is [The Two Sectors and Informational-Material Relations on Biquaternions](the-two-sectors-and-informational-material-relations-on-biquaternions.html); the general theory is [The Two Sectors and Their Comparison](informational-material-synthesis-the-two-sectors-and-their-comparison.html).
 
 **Conventions.** $\mathbb B$ has basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_k^{2}=-e_t$, central $i$, quaternion conjugation ${}^{\natural}$ and Hermitian conjugation $\tilde Q^{*}=\bar{\cdot}\circ{}^{\natural}$. The sectors are
 $$
@@ -15,7 +15,7 @@ with real coordinates $q_t,q'_t\in\mathbb R$ and $\vec q,\vec q'\in\mathbb R^{3}
 
 | general object | biquaternion realization | source |
 | --- | --- | --- |
-| $(A,\sigma)$ | $(\mathbb B,{}^{*})$ | [The Two Sectors on Biquaternions](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html) |
+| $(A,\sigma)$ | $(\mathbb B,{}^{*})$ | [The Two Sectors and Informational-Material Relations on Biquaternions](the-two-sectors-and-informational-material-relations-on-biquaternions.html) |
 | $A^{+}$ | $\mathbb B_\Psi$, dim $4$ | [The Hermitian Subspace and the Anti-Hermitian Subspace](the-hermitian-subspace-and-the-anti-hermitian-subspace.html) |
 | $A^{-}$ | $\mathbb B_\Phi$, dim $4$ | the same |
 | $N$ | $N(\tilde Q)=\mathrm{Sc}(\tilde Q^{\natural}\tilde Q)$, complex-valued | [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html) |
@@ -69,7 +69,7 @@ The biquaternion algebra realizes the general synthesis with $\mathbb B_\Psi$ an
 
 ## Further Reading
 
-- [The Two Sectors on Biquaternions: Comparison and Relations](synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html). The biquaternion lead.
+- [The Two Sectors and Informational-Material Relations on Biquaternions](the-two-sectors-and-informational-material-relations-on-biquaternions.html). The biquaternion lead.
 - [The Forms and Norms of the Two Sectors Compared](synthesis-the-forms-and-norms-of-the-two-sectors.html). The four forms on the two sectors.
 - [The Two Sectors and the Exchange on the Biquaternion Algebra](the-two-sectors-and-the-exchange-on-the-biquaternion-algebra.html). The exchange and the sign rules.
 - [The N-Null Cones, the Idempotents and the Squaring Map](synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html). The cones, idempotents and squaring map.
