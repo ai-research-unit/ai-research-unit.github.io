@@ -38,6 +38,24 @@
 
 <a href="../articles_maths/what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>
 
+#### Material Thermal Structure: The Congruence Action on the Material Sector
+
+<a href="../articles_maths/the-internal-lie-algebra-of-the-material-sector-is-compact.html">The Internal Lie Algebra of the Material Sector Is Compact</a>
+
+<a href="../articles_maths/the-congruence-group-and-its-four-parameter-classes.html">The Congruence Group and Its Four Classes of One-Parameter Subgroups</a>
+
+<a href="../articles_maths/the-hyperbolic-congruence-orbit-on-the-material-sector.html">The Hyperbolic Congruence Orbit on the Material Sector</a>
+
+<a href="../articles_maths/rapidity-as-the-material-thermal-parameter.html">Rapidity as the Material Thermal Parameter</a>
+
+<a href="../articles_maths/exponential-weights-and-the-laplace-half-plane.html">Exponential Weights and the Laplace Half-Plane</a>
+
+<a href="../articles_maths/kms-type-analytic-identities-without-positivity.html">KMS-type Analytic Identities without Positivity</a>
+
+<a href="../articles_maths/the-imaginary-time-direction-and-the-heat-semigroup.html">The Imaginary-Time Direction and the Heat Semigroup</a>
+
+<a href="../articles_maths/the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>
+
 ### Finite-Dimensional Theory
 
 <a href="../articles_maths/material-theory-the-material-sector-forms-and-strata.html">Finite-Dimensional Material Theory: The Material Sector, Forms and Strata</a>

@@ -108,23 +108,11 @@
 
 <a href="../articles_physics_simplified/coarse-graining-and-the-biquaternion-entropy-functional_simplified.html">Coarse-Graining and the Biquaternion Entropy Functional (simplified)</a>
 
-<a href="../articles_physics_simplified/the-partition-function-in-biquaternionic-form_simplified.html">The Partition Function in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-free-energy-functional-at-finite-temperature_simplified.html">The Free-Energy Functional at Finite Temperature (simplified)</a>
-
-<a href="../articles_physics_simplified/equilibrium-partition-function-in-a-moving-frame_simplified.html">Equilibrium Partition Function in a Moving Frame (simplified)</a>
-
-<a href="../articles_physics_simplified/impurity-in-a-boosted-frame_simplified.html">Impurity in a Boosted Frame: The Invariant and the Read Value (simplified)</a>
-
-<a href="../articles_physics_simplified/inverse-temperature-as-a-rapidity_simplified.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound (simplified)</a>
-
 #### Modular Theory, KMS and Thermal Time
 
 <a href="../articles_physics_simplified/thermality-kms-states-and-the-modular-flow-in-biquaternionic-form_simplified.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/temperature-as-a-period-and-thermal-time-in-biquaternionic-form_simplified.html">Temperature as a Period and Thermal Time in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-kms-condition-and-the-biquaternion-framework_simplified.html">The KMS Condition and the Biquaternion Framework (simplified)</a>
 
 <a href="../articles_physics_simplified/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework_simplified.html">The Hermitian Tomita–Takesaki Theory under the Biquaternion Framework (simplified)</a>
 
@@ -133,18 +121,6 @@
 <a href="../articles_physics_simplified/thermal-time-and-the-modular-flow-in-the-biquaternion-framework_simplified.html">Thermal Time and the Modular Flow in the Biquaternion Framework (simplified)</a>
 
 <a href="../articles_physics_simplified/the-thermal-circle-inverse-temperature-is-an-inverse-time_simplified.html">The Thermal Circle: Inverse Temperature Is an Inverse Time (simplified)</a>
-
-#### Material Thermal Formalisms
-
-<a href="../articles_physics_simplified/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time_simplified.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time (simplified)</a>
-
-<a href="../articles_physics_simplified/the-matsubara-thermal-formalism-in-biquaternionic-form_simplified.html">The Matsubara Thermal Formalism in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-closed-time-path-action-one-action-on-two-branches_simplified.html">The Closed-Time-Path Action: One Action on Two Branches (simplified)</a>
-
-<a href="../articles_physics_simplified/the-schwinger-keldysh-formalism-in-biquaternionic-form_simplified.html">The Schwinger–Keldysh Formalism in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-discrete-lattice-and-the-thermal-circle_simplified.html">The Discrete Lattice and the Thermal Circle (simplified)</a>
 
 #### Information Thermodynamics: Erasure, Work and the Demon
 

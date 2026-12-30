@@ -45,3 +45,17 @@
 <a href="../articles_physics/the-fluid-equations-and-the-informational-sector-the-local-entropy-current.html">The Fluid Equations and the Informational Sector: The Local Entropy Current</a>
 
 <a href="../articles_physics/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms.html">The Thermodynamic Closure and the Informational Sector: Coarse-Graining and KMS</a>
+
+### Thermal States, Boosted Frames and the Material Direction
+
+<a href="../articles_physics/the-partition-function-in-biquaternionic-form.html">The Partition Function in Biquaternionic Form</a>
+
+<a href="../articles_physics/the-free-energy-functional-at-finite-temperature.html">The Free-Energy Functional at Finite Temperature</a>
+
+<a href="../articles_physics/equilibrium-partition-function-in-a-moving-frame.html">Equilibrium Partition Function in a Moving Frame</a>
+
+<a href="../articles_physics/impurity-in-a-boosted-frame.html">Impurity in a Boosted Frame: The Invariant and the Read Value</a>
+
+<a href="../articles_physics/inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a>
+
+<a href="../articles_physics/the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a>

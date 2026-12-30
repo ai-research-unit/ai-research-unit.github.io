@@ -49,3 +49,9 @@
 <a href="../articles_maths/the-biquaternion-sectors-as-an-instance-of-the-synthesis.html">The Biquaternion Sectors as an Instance of the Synthesis</a>
 
 <a href="../articles_maths/examples-and-computed-tables-for-the-two-sectors.html">Examples and Computed Tables for the Two Sectors</a>
+
+### Thermality Compared: Circle, Hyperbola and the Exchange
+
+<a href="../articles_maths/the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>
+
+<a href="../articles_maths/what-the-material-congruence-flow-transfers-and-what-it-refuses.html">What the Material Congruence Flow Transfers and What It Refuses</a>

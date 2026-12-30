@@ -5221,6 +5221,36 @@
 <a href="articles_maths/what-survives-and-what-fails-in-infinite-dimension.html">What Survives and What Fails in Infinite Dimension</a>
 <!-- the dimension-free statements that survive (decomposition, closure table, no idempotent, no positive element, the exchange, the unitary tangent space, the borrowed spectrum); the table of finite-dimensional statements and their general substitutes (finite spectral resolution, trace, states, entropy, Choi rank, tensor products, primitive idempotents, the forms $N$ and $H$). -->
 
+#### Material Thermal Structure: The Congruence Action on the Material Sector
+
+<!-- Material thermal structure: no state, no positive cone, no Gibbs state, no entropy. -->
+
+<a href="articles_maths/the-internal-lie-algebra-of-the-material-sector-is-compact.html">The Internal Lie Algebra of the Material Sector Is Compact</a>
+<!-- the compact material Lie algebra $\mathfrak u(2)$; compact torus closure; no internal hyperbolic flow; the boost acts by congruence from $A^+_{\mathrm{tr}}$. -->
+
+<a href="articles_maths/the-congruence-group-and-its-four-parameter-classes.html">The Congruence Group and Its Four Classes of One-Parameter Subgroups</a>
+<!-- $G_N$; the effective Lorentz group; the congruence Lie algebra $\mathfrak{sl}(2,\mathbb C)_{\mathbb R}=A^-_{\mathrm{tr}}\oplus A^+_{\mathrm{tr}}$; elliptic, hyperbolic, parabolic and loxodromic classes; the signature convention $N=-q_t'^2+|\vec q|^2$. -->
+
+<a href="articles_maths/the-hyperbolic-congruence-orbit-on-the-material-sector.html">The Hyperbolic Congruence Orbit on the Material Sector</a>
+<!-- the boost congruence on $A^-$; invariant $N$; scalar and parallel components on a hyperbola; level sets; comparison with the Bloch ball. -->
+
+<a href="articles_maths/rapidity-as-the-material-thermal-parameter.html">Rapidity as the Material Thermal Parameter</a>
+<!-- additive hyperbolic parameter; range $\mathbb R$; boundary at the null cone; displacement of the informational $\beta$; a length, not a period. -->
+
+<a href="articles_maths/exponential-weights-and-the-laplace-half-plane.html">Exponential Weights and the Laplace Half-Plane</a>
+<!-- the weight $\theta\mapsto\tau(e^{-\theta X})$; elliptic oscillation and hyperbolic growth; Laplace convergence $\mathrm{Re}\,\beta>\lambda$; no strip without a state; Legendre transform. -->
+
+<a href="articles_maths/kms-type-analytic-identities-without-positivity.html">KMS-type Analytic Identities without Positivity</a>
+<!-- an analytic-continuation identity for a linear functional; no state assumed; no Gibbs form; existence and non-existence examples. -->
+
+<a href="articles_maths/the-imaginary-time-direction-and-the-heat-semigroup.html">The Imaginary-Time Direction and the Heat Semigroup</a>
+<!-- Wick rotation of the material symbol; elliptic operator; heat kernel on the material coordinate space $\mathbb R^4$; continuous spectrum; no Matsubara ladder. -->
+
+<a href="articles_maths/the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>
+<!-- signature $(3,1)$ $\to$ no positive cone $\to$ no state $\to$ no KMS $\to$ no circle; non-periodicity as a corollary; internal rotations are not thermal. -->
+
+
+
 ### Finite-Dimensional Theory
 
 <!-- the finite-dimensional wing: a finite-dimensional unital complex $\mathrm{C}^*$-algebra with involution, its informational sector $A^+$, positive cone $C_+$, trace $\tau$ and states, the derived anti-fixed complement $A^-$, the forms and signatures, the four strata, the null cone, the congruence action, the analysis and the instances. The biquaternion series in Part VIII is the instance at $M_2(\mathbb C)$. -->
@@ -5388,6 +5418,18 @@
 
 <a href="articles_maths/examples-and-computed-tables-for-the-two-sectors.html">Examples and Computed Tables for the Two Sectors</a>
 <!-- computed examples: matrix, quaternion, split-quaternion and biquaternion elements; the reduced polynomial, the discriminant, the forms, the strata, the cones and the squaring map. -->
+
+### Thermality Compared: Circle, Hyperbola and the Exchange
+
+<!-- Material thermal structure: no state, no positive cone, no Gibbs state, no entropy. -->
+
+<a href="articles_maths/the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>
+<!-- one congruence group on the two sectors; period $\beta$ on $A^+$ and rapidity $\theta$ on $A^-$; shared $N$; the exchange $J=L_{{ie_t}}$ is an anti-homomorphism and exchanges generator classes, not flows. -->
+
+<a href="articles_maths/what-the-material-congruence-flow-transfers-and-what-it-refuses.html">What the Material Congruence Flow Transfers and What It Refuses</a>
+<!-- what transfers: $N$, generator classes, additive parameter, formal analytic identity, heat semigroup; what is refused: positive cone, Gibbs state, entropy, thermal circle, Matsubara ladder. -->
+
+
 
 ## PART VI : CATALOGUES
 
@@ -9573,6 +9615,33 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <a href="articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
 <!-- alternating forms on the real slice; the exterior square and the $3+3$ split; the commutator as the vector-valued $2$-form; nondegenerate forms and the Pfaffian; the complex exterior square and the Klein quadric. -->
 
+##### Material Thermal Structure: The Congruence Action on the Biquaternion Material Sector
+
+<!-- Material thermal structure: no state, no positive cone, no Gibbs state, no entropy. -->
+
+<a href="articles_maths/biquaternion-material-internal-lie-algebra-u2-and-its-periodic-flows.html">The Biquaternion Material Internal Lie Algebra $\mathfrak u(2)$ and Its Periodic Flows</a>
+<!-- $\mathbb B_\Phi\cong\mathfrak u(2)$; compact torus closure; no internal hyperbolic flow; the boost generator is in $\mathbb B_\Psi$. -->
+
+<a href="articles_maths/biquaternion-material-congruence-group-and-generator-classes.html">Biquaternion Material: The Congruence Group and Generator Classes</a>
+<!-- $G_N$ in $\mathbb B$; effective $\mathrm{SL}(2,\mathbb C)$; traceless decomposition; four classes; signature $N=-q_t'^2+|\vec q|^2$. -->
+
+<a href="articles_maths/biquaternion-material-hyperbolic-orbits-and-level-sets.html">Biquaternion Material: Hyperbolic Orbits and the Level Sets of $N$</a>
+<!-- explicit boost congruence; invariant $N$; hyperbola against the Bloch ball; level sets and strata. -->
+
+<a href="articles_maths/biquaternion-material-rapidity-and-the-thermal-parameter.html">Biquaternion Material Rapidity and the Thermal Parameter</a>
+<!-- rapidity additive and unbounded; no period; displacement of the informational $\beta$; no Matsubara ladder. -->
+
+<a href="articles_maths/biquaternion-material-exponential-weights-and-the-laplace-half-plane.html">Biquaternion Material Exponential Weights and the Laplace Half-Plane</a>
+<!-- weight asymptotics; Laplace half-plane $\mathrm{Re}\,\beta>\lambda$; no strip and no Gibbs weight. -->
+
+<a href="articles_maths/biquaternion-material-imaginary-time-and-the-heat-semigroup.html">Biquaternion Material Imaginary Time and the Heat Semigroup</a>
+<!-- Wick-rotated d'Alembertian; heat kernel on the material coordinate space; continuous spectrum; no Matsubara ladder. -->
+
+<a href="articles_maths/biquaternion-material-signature-obstruction-to-a-thermal-circle.html">Biquaternion Material: The Signature Obstruction to a Thermal Circle</a>
+<!-- signature $(3,1)$ on $\mathbb B_\Phi$; no positive cone, no state, no KMS, no circle; comparison with $\mathbb B_\Psi$. -->
+
+
+
 ##### The Reduced Material Theory on Biquaternions
 
 <a href="articles_maths/the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>
@@ -9592,6 +9661,18 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 
 <a href="articles_maths/the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</a>
+##### The Reduced Material Thermal Structure on Biquaternions
+
+<!-- Material thermal structure: no state, no positive cone, no Gibbs state, no entropy. -->
+
+<a href="articles_maths/reduced-biquaternion-material-thermal-structure-rapidity-and-the-axis.html">Reduced Biquaternion Material Thermal Structure: Rapidity and the Declared Axis</a>
+<!-- the layer $\mathcal M_{{\vec u_{{\mathrm r}}}}=\operatorname{{span}}_{{\mathbb R}}\{{ie_t,\vec u_{{\mathrm r}}\}}$; $N=-a^2+b^2$; hyperbolic orbit and rapidity; no thermal state. -->
+
+<a href="articles_maths/reduced-biquaternion-material-imaginary-time-on-the-declared-axis.html">Reduced Biquaternion Material Imaginary Time on the Declared Axis</a>
+<!-- reduced Wick rotation; heat semigroup on the plane; null rays; no thermal circle. -->
+
+
+
 #### The Two Sectors and Informational-Material Relations on Biquaternions
 
 <a href="articles_maths/the-two-sectors-and-informational-material-relations-on-biquaternions.html">The Two Sectors and Informational-Material Relations on Biquaternions</a>
@@ -9640,6 +9721,18 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 
 
 <a href="articles_maths/what-the-prior-reduced-category-contains-a-readers-map-for-the-biquaternions-category.html">What the Prior Reduced Category Contains: a Reader's Map for the Biquaternions Category</a>
+##### Thermality Compared: The Circle and the Hyperbola on Biquaternions
+
+<!-- Material thermal structure: no state, no positive cone, no Gibbs state, no entropy. -->
+
+<a href="articles_maths/biquaternion-the-circle-and-the-hyperbola-in-the-two-sectors.html">Biquaternion: The Circle and the Hyperbola in the Two Sectors</a>
+<!-- one group, two actions; $\beta$ on $\mathbb B_\Psi$ and rapidity on $\mathbb B_\Phi$; the exchange $J$ exchanges generator classes. -->
+
+<a href="articles_maths/biquaternion-what-the-material-congruence-flow-transfers-and-refuses.html">Biquaternion: What the Material Congruence Flow Transfers and Refuses</a>
+<!-- the transfer list and the refusal list in the biquaternion instance; no positive cone, no Gibbs state, no thermal circle. -->
+
+
+
 ## The Matrix Algebras $M_n(\mathbb{C})$
 
 <!-- the general-$n$ theory: the algebra and its two base fields, the involutions and the halves they cut, the triangular decomposition and its contrast with the symmetric one, the two products the split forces, the forms, the Peirce construction at arbitrary $n$, the spectrum, the exponential with the rotor, the operators and the topological and geometric readings. The entries marked NEW are planned and not yet written; each becomes an anchor line with its own comment when the article exists. -->

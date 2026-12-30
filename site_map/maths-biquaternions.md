@@ -786,6 +786,22 @@
 
 <a href="../articles_maths/material-theory-symplectic-structure-and-exterior-square.html">The Symplectic Structure and the Exterior Square of the Material Sector</a>
 
+##### Material Thermal Structure: The Congruence Action on the Biquaternion Material Sector
+
+<a href="../articles_maths/biquaternion-material-internal-lie-algebra-u2-and-its-periodic-flows.html">The Biquaternion Material Internal Lie Algebra $\mathfrak u(2)$ and Its Periodic Flows</a>
+
+<a href="../articles_maths/biquaternion-material-congruence-group-and-generator-classes.html">Biquaternion Material: The Congruence Group and Generator Classes</a>
+
+<a href="../articles_maths/biquaternion-material-hyperbolic-orbits-and-level-sets.html">Biquaternion Material: Hyperbolic Orbits and the Level Sets of $N$</a>
+
+<a href="../articles_maths/biquaternion-material-rapidity-and-the-thermal-parameter.html">Biquaternion Material Rapidity and the Thermal Parameter</a>
+
+<a href="../articles_maths/biquaternion-material-exponential-weights-and-the-laplace-half-plane.html">Biquaternion Material Exponential Weights and the Laplace Half-Plane</a>
+
+<a href="../articles_maths/biquaternion-material-imaginary-time-and-the-heat-semigroup.html">Biquaternion Material Imaginary Time and the Heat Semigroup</a>
+
+<a href="../articles_maths/biquaternion-material-signature-obstruction-to-a-thermal-circle.html">Biquaternion Material: The Signature Obstruction to a Thermal Circle</a>
+
 ##### The Reduced Material Theory on Biquaternions
 
 <a href="../articles_maths/the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>
@@ -799,6 +815,12 @@
 <a href="../articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html">The Normaliser of the Material Layer at a Declared Axis: The Torus and the Exchange</a>
 
 <a href="../articles_maths/the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</a>
+##### The Reduced Material Thermal Structure on Biquaternions
+
+<a href="../articles_maths/reduced-biquaternion-material-thermal-structure-rapidity-and-the-axis.html">Reduced Biquaternion Material Thermal Structure: Rapidity and the Declared Axis</a>
+
+<a href="../articles_maths/reduced-biquaternion-material-imaginary-time-on-the-declared-axis.html">Reduced Biquaternion Material Imaginary Time on the Declared Axis</a>
+
 #### The Two Sectors and Informational-Material Relations on Biquaternions
 
 <a href="../articles_maths/the-two-sectors-and-informational-material-relations-on-biquaternions.html">The Two Sectors and Informational-Material Relations on Biquaternions</a>
@@ -836,3 +858,8 @@
 <div id="matrix-algebras-c"></div>
 
 <a href="../articles_maths/what-the-prior-reduced-category-contains-a-readers-map-for-the-biquaternions-category.html">What the Prior Reduced Category Contains: a Reader's Map for the Biquaternions Category</a>
+##### Thermality Compared: The Circle and the Hyperbola on Biquaternions
+
+<a href="../articles_maths/biquaternion-the-circle-and-the-hyperbola-in-the-two-sectors.html">Biquaternion: The Circle and the Hyperbola in the Two Sectors</a>
+
+<a href="../articles_maths/biquaternion-what-the-material-congruence-flow-transfers-and-refuses.html">Biquaternion: What the Material Congruence Flow Transfers and Refuses</a>

@@ -380,6 +380,18 @@
 
 <a href="../articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html">The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert (simplified)</a>
 
+#### Material Thermal Formalisms
+
+<a href="../articles_physics_simplified/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time_simplified.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time (simplified)</a>
+
+<a href="../articles_physics_simplified/the-matsubara-thermal-formalism-in-biquaternionic-form_simplified.html">The Matsubara Thermal Formalism in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-closed-time-path-action-one-action-on-two-branches_simplified.html">The Closed-Time-Path Action: One Action on Two Branches (simplified)</a>
+
+<a href="../articles_physics_simplified/the-schwinger-keldysh-formalism-in-biquaternionic-form_simplified.html">The Schwinger–Keldysh Formalism in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-discrete-lattice-and-the-thermal-circle_simplified.html">The Discrete Lattice and the Thermal Circle (simplified)</a>
+
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 #### Neighbouring Objects
