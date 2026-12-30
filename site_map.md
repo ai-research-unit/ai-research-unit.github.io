@@ -246,6 +246,8 @@
 
 #### [Split-Biquaternions](site_map/maths-split-biquaternions.html)
 
+#### [Dual Quaternions](site_map/maths-dual-quaternions.html)
+
 #### [The Matrix Algebras $M_n(\mathbb{R})$](site_map/maths-the-matrix-algebras-m-n-mathbb-r.html)
 
 ### [PART VIII : STRUCTURES WITH COMPLEX COEFFICIENTS](maths.html#part-viii-structures-with-complex-coefficients)

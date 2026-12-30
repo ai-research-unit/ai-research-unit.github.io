@@ -6915,6 +6915,185 @@
 <a href="articles_maths/the-split-biquaternion-iterated-function-systems.html">The Split-Biquaternion Iterated Function Systems</a>
 <!-- the contractions of the split-biquaternion algebra in the indefinite metric and the self-similar sets they produce; the systems compatible with the Clifford splitting, whose attractors are the union of two Clifford attractors; the failure of the open set condition at the null cone and the self-similar sets that meet it; the comparison with the biquaternion and the split-quaternion systems. -->
 
+<div id="dual-quaternions"></div>
+
+## Dual Quaternions
+
+<!-- the dual quaternion algebra $\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}_{\mathrm{dln}}=\mathbb{H}[\varepsilon]/(\varepsilon^2)$: the space, the products, the norm and invertibility, the radical and zero divisors, the spectral algebra, representations, modules, operators, topology, analysis, geometry of rigid motions and screw theory, and fractal geometry. -->
+
+### Algebra
+
+#### The Algebra and Its Vector Spaces
+
+<a href="articles_maths/dual-quaternion-space.html">Dual-Quaternion Space</a>
+<!-- The basis $1,e_1,e_2,e_3,\varepsilon,\varepsilon e_1,\varepsilon e_2,\varepsilon e_3$, the relations $e_k^2=-1$, $e_1e_2=e_3$ cyclic, $\varepsilon$ central with $\varepsilon^2=0$, the eight real coordinates, the primary and dual parts, the scalar, vector, dual-scalar and dual-vector subspaces, the radical $\varepsilon\mathbb{H}$ and the quotient $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/(\varepsilon)\cong\mathbb{H}$; the distinction from $\mathbb{H}$, $\mathbb{B}$ and $\mathbb{B}_{\mathrm{red}}$. -->
+
+<a href="articles_maths/introduction-to-the-dual-quaternion-algebra.html">Introduction to the Dual-Quaternion Algebra</a>
+<!-- The algebra as $\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}_{\mathrm{dln}}$, its universal property as the quaternion algebra extended by a central square-zero element, the product formula $(p_0+\varepsilon p_1)(q_0+\varepsilon q_1)=p_0q_0+\varepsilon(p_0q_1+p_1q_0)$, the two components, and the place of the category among the quaternion-derived categories. -->
+
+<a href="articles_maths/dual-quaternions-as-a-vector-space-over-r.html">Dual Quaternions as a Vector Space over $\mathbb{R}$</a>
+<!-- The coordinates, the filtration $0\subset\varepsilon\mathbb{H}\subset\mathbb{C}_{\mathrm{dln}}\mathbb{H}$, the quotient map, the real dimension eight, the two distinguished four-dimensional subspaces, and the linear endomorphisms defined by the units. -->
+
+<a href="articles_maths/worked-examples-in-the-dual-quaternion-algebra.html">Worked Examples in the Dual-Quaternion Algebra</a>
+<!-- Products, inverses, zero divisors, units and square roots, with every number kept. -->
+
+<a href="articles_maths/the-ideal-and-the-radical-of-the-dual-quaternion-algebra.html">The Ideal and the Radical of the Dual-Quaternion Algebra</a>
+<!-- The ideals $(0)$, $(\varepsilon)=\varepsilon\mathbb{H}$ and the whole algebra; the maximal ideal $(\varepsilon)$; the nilradical; the quotient $\mathbb{H}$; the algebra is local with residue division ring $\mathbb{H}$. -->
+
+<a href="articles_maths/dual-quaternion-zero-divisors.html">Dual-Quaternion Zero Divisors</a>
+<!-- The criterion $q_0=0$ for a zero divisor, the annihilators of an element, the ideal $\varepsilon\mathbb{H}$ of nilpotents, and the contrast with the division algebra $\mathbb{H}$ and the zero-divisor sets of $\mathbb{B}$ and $\mathbb{B}_{\mathrm{red}}$. -->
+
+<a href="articles_maths/idempotents-and-nilpotents-of-the-dual-quaternion-algebra.html">Idempotents and Nilpotents of the Dual-Quaternion Algebra</a>
+<!-- The idempotents lift from the quotient $\mathbb{H}$ and the only idempotents are $0$ and $1$; the nilpotents are exactly $\varepsilon\mathbb{H}$; the square roots of $0$ and of $1$, and the absence of a nontrivial Peirce decomposition. -->
+
+<a href="articles_maths/the-dual-quaternion-involutions-and-conjugations.html">The Dual-Quaternion Involutions and Conjugations</a>
+<!-- The quaternion conjugation on the coefficients, the dual conjugation $\varepsilon\mapsto-\varepsilon$, the combined conjugate $q^\dagger$, the reversion and the relation with the involution of $\mathrm{Cl}_{3,0,1}$. -->
+
+#### The Products and the Classes
+
+<a href="articles_maths/the-dual-quaternion-product-and-its-two-parts.html">The Dual-Quaternion Product and Its Two Parts</a>
+<!-- The product formula, the primary and dual components, the multiplication table of the eight basis elements, the non-commutativity and the associativity, the arithmetic count (eight quaternion products against sixty-four real multiplications), and the distinction between the algebra product and the componentwise product. -->
+
+<a href="articles_maths/the-symmetric-and-antisymmetric-parts-of-the-dual-quaternion-product.html">The Symmetric and Antisymmetric Parts of the Dual-Quaternion Product</a>
+<!-- The Jordan and Lie halves of the product, the Lie algebra of the group of invertibles, the identification of the dual part with the tangent space of $\mathbb{H}$, and the bracket. -->
+
+<a href="articles_maths/dual-quaternion-norm-and-invertibility.html">The Dual-Quaternion Norm and Invertibility</a>
+<!-- The dual-number norm $q q^c$, its form $\langle q_0\rangle+\varepsilon\,2B(q_0,q_1)$, the invertibility criterion $\langle q_0\rangle\neq0$ equivalently $q_0\neq0$, the inverse formula, and the unit conditions $\langle q_0\rangle=1$, $B(q_0,q_1)=0$. -->
+
+<a href="articles_maths/the-unit-dual-quaternions-and-the-group-of-invertibles.html">The Unit Dual Quaternions and the Group of Invertibles</a>
+<!-- The group $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}$, its real dimension eight, the subgroup of unit dual quaternions of dimension six, the two-sheeted cover of $SE(3)$, and the quotient by $\{\pm1\}$. -->
+
+<a href="articles_maths/dual-quaternion-spectral-theory.html">The Dual-Quaternion Spectral Theory</a>
+<!-- The eigenvalue problem over $\mathbb{C}_{\mathrm{dln}}$, the characteristic polynomial, the repeated primary eigenvalue and the dual correction, the eigenbasis and the degenerate case, and the comparison with the quaternion spectrum. -->
+
+<a href="articles_maths/square-roots-and-the-exponential-of-a-dual-quaternion.html">Square Roots and the Exponential of a Dual Quaternion</a>
+<!-- The truncation of the power series at $\varepsilon^2$, $\exp(q_0+\varepsilon q_1)=\exp(q_0)+\varepsilon\,\mathrm{d}\exp_{q_0}(q_1)$, the logarithm, the square roots and the branches, and the convergence conditions. -->
+
+#### The Forms and the Dual-Quaternion Norm
+
+<a href="articles_maths/forms-on-the-dual-quaternion-algebra.html">Forms on the Dual-Quaternion Algebra</a>
+<!-- The bilinear forms on the eight-dimensional real space, the dual-number-valued forms, the Hermitian form with respect to quaternion conjugation $c$, the radical of the forms and the form induced on the quotient $\mathbb{H}$. -->
+
+<a href="articles_maths/polar-decomposition-of-dual-quaternions.html">Polar Decomposition of Dual Quaternions</a>
+<!-- The modulus-unit decomposition $q=|q|\,u$ over the dual numbers, the dual modulus, the rational chart, and the comparison with the quaternion polar decomposition. -->
+
+<a href="articles_maths/the-dual-quaternion-null-cone-and-the-radical.html">The Dual-Quaternion Null Cone and the Radical</a>
+<!-- The zero set of the dual-number norm $\langle q_0\rangle+\varepsilon\,2B(q_0,q_1)$; since $\mathbb{H}$ is a division algebra, $q_0=0$, so the null set is the radical $\varepsilon\mathbb{H}$; its dimension four, its ideal property and its role as the zero-divisor set. -->
+
+#### Element Representations
+
+<a href="articles_maths/dual-quaternion-element-representations.html">Dual-Quaternion Element Representations</a>
+<!-- The element as an eight-vector, as a pair of quaternions, as a pair of dual scalars and a dual vector, and as a polynomial in $\varepsilon$ with quaternion coefficients. -->
+
+<a href="articles_maths/dual-quaternion-linear-representations.html">Dual-Quaternion Linear Representations</a>
+<!-- The left and right regular representations, the ranks over $\mathbb{H}$ and over $\mathbb{C}_{\mathrm{dln}}$, the intertwiners and the irreducible real representations. -->
+
+<a href="articles_maths/dual-quaternion-matrix-representations.html">Dual-Quaternion Matrix Representations</a>
+<!-- The faithful $8\times8$ real matrices, the $4\times4$ matrices over $\mathbb{C}_{\mathrm{dln}}$, the blocks $\begin{pmatrix}A&0\\B&A\end{pmatrix}$ of the dual extension, the trace and the determinant, and the comparison with $M_2(\mathbb{C})$ of $\mathbb{B}$. -->
+
+<a href="articles_maths/modules-over-the-dual-quaternion-algebra.html">Modules over the Dual-Quaternion Algebra</a>
+<!-- The free modules, the rank over the local ring, the submodules and the quotient by $\varepsilon$, and the modules over $\mathbb{H}[\varepsilon]$ as extensions of $\mathbb{H}$-modules. -->
+
+<a href="articles_maths/the-category-of-modules-over-the-dual-quaternion-algebra.html">The Category of Modules over the Dual-Quaternion Algebra</a>
+<!-- The category, the projective and injective objects, the short exact sequences and the reduction functor to the category of modules over $\mathbb{H}$. -->
+
+#### Operators
+
+<a href="articles_maths/two-sided-operators-on-the-dual-quaternion-algebra.html">Two-Sided Operators on the Dual-Quaternion Algebra</a>
+<!-- The operators $L_p$ and $R_p$, their adjoints with respect to the form, the two-sided action $q\mapsto pqp^{-1}$ and its Lie algebra, and the kernels on the radical. -->
+
+<a href="articles_maths/one-sided-operators-on-the-dual-quaternion-algebra.html">One-Sided Operators on the Dual-Quaternion Algebra</a>
+<!-- The left and right regular operators, their spectra, the kernels and cokernels, and the relation to the dual-number extension of the quaternion operators. -->
+
+<a href="articles_maths/dual-quaternion-automorphisms-and-derivations.html">Dual-Quaternion Automorphisms and Derivations</a>
+<!-- The automorphisms over $\mathbb{R}$ and over $\mathbb{C}_{\mathrm{dln}}$: the nilpotent $\varepsilon$ is fixed, so the automorphism group is that of $\mathbb{H}$; the derivations, the outer derivation $\varepsilon\partial_\varepsilon$ and the inner derivations. -->
+
+<a href="articles_maths/the-lie-algebra-of-the-dual-quaternion-group-of-invertibles.html">The Lie Algebra of the Dual-Quaternion Group of Invertibles</a>
+<!-- The Lie algebra of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}$, its identification with the tangent algebra $\mathfrak{se}(3)\ltimes$ the dual part, the bracket, and the exponential map to the group. -->
+
+### Topology
+
+<a href="articles_maths/introduction-to-topology-on-the-dual-quaternions.html">Introduction to Topology on the Dual Quaternions</a>
+<!-- The topology of $\mathbb{R}^8$, the subspace topology of the radical, the quotient topology of $\mathbb{H}$, the convergence and the comparison with the quaternion topology. -->
+
+<a href="articles_maths/dual-quaternion-topology.html">Dual-Quaternion Topology</a>
+<!-- The algebra as a topological ring, the components, the closures of the strata, the ideal $\varepsilon\mathbb{H}$ as a closed subspace, and the local structure at the zero divisors. -->
+
+<a href="articles_maths/the-dual-quaternion-group-of-invertibles-as-a-topological-group.html">The Dual-Quaternion Group of Invertibles as a Topological Group</a>
+<!-- The group of invertibles, its open subset $\{q_0\neq0\}$, the deformation retraction onto the quaternion group, the connected components and the topological group operations. -->
+
+<a href="articles_maths/dual-quaternion-metrics.html">Dual-Quaternion Metrics</a>
+<!-- The Euclidean metric of $\mathbb{R}^8$, the dual-number norm and its modulus, the left-invariant metrics on the group of invertibles, and the pseudo-metrics that vanish on the radical. -->
+
+<a href="articles_maths/the-dual-quaternion-unit-sphere-and-the-rigid-motion-group.html">The Dual-Quaternion Unit Sphere and the Rigid-Motion Group</a>
+<!-- The unit dual quaternions as a six-dimensional manifold diffeomorphic to $S^3\times\mathbb{R}^3$, the two-sheeted covering of $SE(3)$, and the quotient by the sign. -->
+
+### Analysis
+
+#### General Analysis
+
+<a href="articles_maths/dual-quaternion-analysis.html">Dual-Quaternion Analysis</a>
+<!-- Functions of a dual quaternion variable, differentiability in the dual direction, the dual-number derivative, and the functions of the quaternion primary part with the dual part as their differential. -->
+
+<a href="articles_maths/dual-quaternion-regular-functions.html">Dual-Quaternion Regular Functions</a>
+<!-- The regular functions on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$, the monogenic and Fueter-type equations, the dual part as the linearised quaternion equation, and the relation to the kinematics of the rigid motion. -->
+
+<a href="articles_maths/dual-quaternion-integration.html">Dual-Quaternion Integration</a>
+<!-- The line and surface integrals, the fundamental theorem, the residues at the radical, and the integrals of dual-number-valued functions. -->
+
+<a href="articles_maths/dual-quaternion-special-functions.html">Dual-Quaternion Special Functions</a>
+<!-- The powers, the exponential and the logarithm, the trigonometric and hyperbolic functions, the binomial expansion in $\varepsilon$, and the dual trigonometric identities. -->
+
+<a href="articles_maths/the-dual-quaternion-exponential-and-lie-group-structure.html">The Dual-Quaternion Exponential and Lie Group Structure</a>
+<!-- The exponential and logarithm on the algebra, the Lie group of unit dual quaternions, the Lie algebra $\mathfrak{se}(3)$ of the dual part, the BCH formula, and the surjectivity of the exponential onto the units. -->
+
+<a href="articles_maths/the-dual-quaternion-algebra-as-the-tangent-algebra-of-the-quaternions.html">The Dual-Quaternion Algebra as the Tangent Algebra of the Quaternions</a>
+<!-- The identification of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ with the tangent bundle of $\mathbb{H}$ at the identity, the dual part as a tangent vector, the product as the semidirect product of the base and the tangent, and the reading of every dual-quaternion identity as a pair of an identity and its derivative. -->
+
+#### Harmonic Analysis
+
+<a href="articles_maths/dual-quaternion-harmonic-analysis.html">Dual-Quaternion Harmonic Analysis</a>
+<!-- The Fourier transform of functions on the dual quaternion algebra, the transform in the dual-number variable, the kernels and the invertibility, with the dual-number transform as the primary case and the quaternion transform as the primary part. -->
+
+<a href="articles_maths/the-dual-quaternion-fourier-transform-and-its-degenerate-set.html">The Dual-Quaternion Fourier Transform and Its Degenerate Set</a>
+<!-- The kernel, the frequencies, the invertibility criterion, the set where the kernel meets a zero divisor, and the reduction to the quaternion Fourier transform on the quotient. -->
+
+### Geometry
+
+#### Rigid Motions and Screw Theory
+
+<a href="articles_maths/dual-quaternion-versors-and-the-rigid-motions.html">Dual-Quaternion Versors and the Rigid Motions</a>
+<!-- The unit dual quaternions as versors, the action $P\mapsto qPq^{-1}$ on $P=1+\varepsilon p$, the composition of rotations and translations, the identity and the inverse, and the comparison with the rotation action of the quaternions. -->
+
+<a href="articles_maths/the-dual-quaternion-double-cover-of-se3.html">The Dual-Quaternion Double Cover of $SE(3)$</a>
+<!-- The map $\{q:\langle q\rangle=1\}\to SE(3)$, its kernel $\{\pm1\}$, the topological and group-theoretic double cover, the local sections, and the relation to the spin cover of $SO(3)$. -->
+
+<a href="articles_maths/the-dual-quaternion-screw-theory.html">The Dual-Quaternion Screw Theory</a>
+<!-- The screw axis, the pitch, the dual angle, the Plücker coordinates of a line, the reciprocal screws, Chasles' theorem, and the exponential presentation of a screw motion. -->
+
+<a href="articles_maths/dual-quaternion-interpolation-and-motion-blending.html">Dual-Quaternion Interpolation and Motion Blending</a>
+<!-- The logarithm and exponential of a unit dual quaternion, the geodesic interpolation (ScLERP), the normalized linear blend and its failure away from small angles, the sign alignment of the double cover, and the error comparison. -->
+
+<a href="articles_maths/dual-quaternion-curves-and-their-differential-geometry.html">Dual-Quaternion Curves and Their Differential Geometry</a>
+<!-- Curves in the unit dual quaternions, the dual part as the translation curve, the moving frame, the curvature and the torsion, and the differential invariants of a rigid-motion curve. -->
+
+<a href="articles_maths/dual-quaternions-and-the-degenerate-clifford-algebra.html">Dual Quaternions and the Degenerate Clifford Algebra</a>
+<!-- The identification $\mathrm{Cl}^0_{3,0,1}\cong\mathbb{C}_{\mathrm{dln}}\mathbb{H}$, the ideal element and the radical, the planes, lines and points as blades, and the pointer to *Projective Geometric Algebra and Dual Quaternions* for the projective incidence and the conformal comparison. -->
+
+<a href="articles_maths/dual-quaternion-geometry.html">Dual-Quaternion Geometry</a>
+<!-- The geometry of the algebra: the spheres and planes read through the versors, the orbits of the unit group, the invariant forms, and the comparison with the quaternion geometry of $S^3$ and the biquaternion geometry. -->
+
+#### Fractal Geometry
+
+<a href="articles_maths/the-dual-quaternion-quadratic-family.html">The Dual-Quaternion Quadratic Family</a>
+<!-- The iteration $z\mapsto z^2+c$ in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$: writing $z_n=a_n+\varepsilon b_n$, the pair $a_{n+1}=a_n^2+c_0$, $b_{n+1}=2a_n b_n+c_1$ is the base quaternion iteration and its derivative; the two components, the dependence on the dual part and the failure of a separate escape radius. -->
+
+<a href="articles_maths/the-dual-quaternion-julia-sets.html">The Dual-Quaternion Julia Sets</a>
+<!-- The Fatou and Julia sets of a dual-quaternion quadratic polynomial, their projection to the quaternion Julia set, the tangent dynamics on the fibres, and the slices. -->
+
+<a href="articles_maths/the-dual-quaternion-iterated-function-systems.html">The Dual-Quaternion Iterated Function Systems</a>
+<!-- The contractions of the dual quaternion algebra under the dual metric, the self-similar sets, the compatibility with the tangent structure, and the comparison with the quaternion and biquaternion systems. -->
+
 <div id="matrix-algebras-r"></div>
 
 ## The Matrix Algebras $M_n(\mathbb{R})$

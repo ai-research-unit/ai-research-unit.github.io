@@ -110,4 +110,4 @@
 
 <a href="../articles_maths/the-split-biquaternion-iterated-function-systems.html">The Split-Biquaternion Iterated Function Systems</a>
 
-<div id="matrix-algebras-r"></div>
+<div id="dual-quaternions"></div>
