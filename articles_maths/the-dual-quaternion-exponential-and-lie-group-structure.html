@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Exponential and Lie Group Structure — Biquaternion Universe</title>
+  <meta name="description" content="The unit dual quaternions form a six-dimensional Lie group with Lie algebra. This article describes the exponential and logarithm, the Lie algebra, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-exponential-and-lie-group-structure"><strong>The Dual-Quaternion Exponential and Lie Group Structure</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The unit dual quaternions form a six-dimensional Lie group with Lie algebra $\mathfrak{se}(3)$. This article describes the exponential and logarithm, the Lie algebra, the bracket and the Baker-Campbell-Hausdorff formula, and the domain of surjectivity.</p>
+<h2 id="the-lie-group-and-its-lie-algebra">The Lie Group and Its Lie Algebra</h2>
+<p><strong>Proposition.</strong> $\mathrm{UDQ}$ is a Lie group; its Lie algebra at the identity is
+$$
+\mathfrak{udq}=\{x=x_0+\varepsilon x_1:\operatorname{Sc}(x_0)=0,\ \operatorname{Sc}(x_1)=0\}
+=\operatorname{Im}\mathbb{H}\oplus\varepsilon\operatorname{Im}\mathbb{H},
+$$
+of real dimension six.</p>
+<p><em>Proof.</em> Tangent at $1$: $q(t)=1+tx+\cdots$ satisfies $\langle q_0\rangle=1$ and $B(q_0,q_1)=0$ to first order in $t$ exactly when $\operatorname{Sc}(x_0)=0$ and $\operatorname{Sc}(x_1)=0$.</p>
+<p><strong>Proposition.</strong> The Lie algebra is isomorphic to $\mathfrak{se}(3)=\mathfrak{so}(3)\ltimes\mathbb{R}^3$; the primary vector part gives rotations and the dual vector part translations, with the bracket
+$$
+[(u,v),(u',v')]=(2u\times u',\;2(u\times v'-u'\times v))
+$$
+under the identification of pure quaternions with $\mathbb{R}^3$ and the quaternion commutator.</p>
+<p><em>Proof.</em> The commutator in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ gives $[x,y]=[x_0,y_0]+\varepsilon([x_0,y_1]+[x_1,y_0])$; for pure quaternions $[u,u']=2u\times u'$, giving the displayed bracket. The semidirect product is the standard Lie algebra of rigid motions.</p>
+<h2 id="the-exponential-and-the-logarithm">The Exponential and the Logarithm</h2>
+<p><strong>Theorem.</strong> For $x=x_0+\varepsilon x_1$,
+$$
+\exp(x)=\exp(x_0)+\varepsilon\,\mathrm{d}\exp_{x_0}(x_1),
+\qquad
+\mathrm{d}\exp_{x_0}(x_1)=\int_0^1 e^{(1-s)x_0}x_1e^{sx_0}\,ds.
+$$
+The exponential is a local diffeomorphism at $0$ with inverse the logarithm from a neighbourhood of $1$.</p>
+<p><em>Proof.</em> The derivative of $\exp$ at $0$ is the identity, so the inverse function theorem gives a local inverse; the formula is the derivative of the exponential in a non-commutative algebra.</p>
+<p><strong>Corollary.</strong> On $\mathfrak{udq}$, the exponential maps a neighbourhood of $0$ onto a neighbourhood of $1$ in $\mathrm{UDQ}$; for a pure rotation $x_0=v$ with $|v|$ small, $\exp(x)$ is the unit dual quaternion of the screw motion with half-angle vector $v$ and translation encoded by $x_1$.</p>
+<p><em>Proof.</em> The Lie algebra of the unit group is $\mathfrak{udq}$; the exponential of a Lie-algebra element lies in the group and is locally invertible.</p>
+<p><strong>Proposition (the cut locus).</strong> The exponential is not globally surjective onto $\mathrm{UDQ}$: at a primary part equal to $-1$, the derivative of the exponential in the dual direction has a nontrivial kernel, so arbitrary dual parts are not attained by $\exp$.</p>
+<p><em>Proof.</em> At $x_0=\pi u$ with $u$ a pure unit quaternion and $e^{x_0}=-1$, the operator $\mathrm{d}\exp_{x_0}$ is the integral of rotation by $2s\pi$ around $u$; its image is the span of $1$ and $u$, not all of $\mathbb{H}$, so some $x_1$ are not in the image.</p>
+<h2 id="the-baker-campbell-hausdorff-formula">The Baker-Campbell-Hausdorff Formula</h2>
+<p><strong>Proposition.</strong> For $x,y$ in a neighbourhood of $0$ of the Lie algebra, the product $\exp x\exp y$ is the exponential of
+$$
+\log(\exp x\exp y)=x+y+\tfrac12[x,y]+\tfrac1{12}\bigl([x,[x,y]]+[y,[y,x]]\bigr)-\tfrac1{24}[y,[x,[x,y]]]+\cdots,
+$$
+the series converging for sufficiently small $x,y$.</p>
+<p><em>Proof.</em> The BCH formula for an associative algebra with the commutator bracket.</p>
+<h2 id="summary">Summary</h2>
+<p>The unit dual quaternions form a six-dimensional Lie group with Lie algebra $\mathfrak{udq}\cong\mathfrak{se}(3)$, spanned by pure primary and pure dual quaternions. The exponential is $\exp(x_0)+\varepsilon\,\mathrm{d}\exp_{x_0}(x_1)$ and is a local diffeomorphism; its cut locus obstructs global surjectivity. The BCH formula gives the product in exponential coordinates.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak{udq}=\operatorname{Im}\mathbb{H}\oplus\varepsilon\operatorname{Im}\mathbb{H}$</td>
+<td>Lie algebra, $\dim=6$</td>
+</tr>
+<tr>
+<td>$\mathrm{d}\exp_{x_0}$</td>
+<td>Derivative of the exponential</td>
+</tr>
+<tr>
+<td>$\mathfrak{se}(3)$</td>
+<td>Rigid-motion Lie algebra</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Brian C. Hall, <em>Lie Groups, Lie Algebras, and Representations</em> (Springer, 2015), for BCH.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

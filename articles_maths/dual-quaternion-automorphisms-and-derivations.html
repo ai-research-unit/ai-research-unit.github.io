@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Automorphisms and Derivations — Biquaternion Universe</title>
+  <meta name="description" content="The -algebra automorphisms of preserve the center and send to a nonzero real multiple of itself; the derivations are the inner quaternion derivations…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-automorphisms-and-derivations"><strong>Dual-Quaternion Automorphisms and Derivations</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The $\mathbb{R}$-algebra automorphisms of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ preserve the center and send $\varepsilon$ to a nonzero real multiple of itself; the derivations are the inner quaternion derivations together with the outer derivation $\varepsilon\partial_\varepsilon$. This article states both descriptions.</p>
+<h2 id="automorphisms">Automorphisms</h2>
+<p><strong>Theorem.</strong> Every $\mathbb{R}$-algebra automorphism $\phi$ of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ has the form
+$$
+\phi(q_0+\varepsilon q_1)=\alpha(q_0)+b\,\varepsilon\,\alpha(q_1),
+\qquad \alpha\in\operatorname{Aut}_{\mathbb{R}}(\mathbb{H}),\ b\in\mathbb{R}^\times,
+$$
+and conversely every such map is an automorphism.</p>
+<p><em>Proof.</em> The center of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is $\mathbb{R}[\varepsilon]=\{a+b\varepsilon\}$; $\phi$ preserves it and fixes $\mathbb{R}$, so $\phi(\varepsilon)=b\varepsilon$ with $b\neq0$ because $\phi$ is invertible. On the quotient $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/(\varepsilon)\cong\mathbb{H}$, $\phi$ induces $\alpha\in\operatorname{Aut}_{\mathbb{R}}(\mathbb{H})$. The displayed formula is multiplicative:
+$(\alpha(q_0)+b\varepsilon\alpha(q_1))(\alpha(r_0)+b\varepsilon\alpha(r_1))=\alpha(q_0r_0)+b\varepsilon(\alpha(q_0r_1)+\alpha(q_1r_0))$.
+Conversely such a map is a bijection with inverse given by $\alpha^{-1}$ and $b^{-1}$.</p>
+<p><strong>Corollary.</strong> $\operatorname{Aut}_{\mathbb{R}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H})\cong\mathbb{R}^\times\times SO(3)$, and the automorphisms over the center $\mathbb{C}_{\mathrm{dln}}$ are
+$$
+\operatorname{Aut}_{\mathbb{C}_{\mathrm{dln}}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H})\cong\operatorname{Aut}_{\mathbb{R}}(\mathbb{H})\cong SO(3).
+$$</p>
+<p><em>Proof.</em> Every $\mathbb{R}$-algebra automorphism of $\mathbb{H}$ is inner, hence conjugation by a unit quaternion, giving $SO(3)$; the central automorphisms fix $\varepsilon$, so $b=1$.</p>
+<h2 id="derivations">Derivations</h2>
+<p><strong>Definition.</strong> A derivation of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ over $\mathbb{R}$ is an $\mathbb{R}$-linear map $D:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\to \mathbb{C}_{\mathrm{dln}}\mathbb{H}$ satisfying $D(xy)=D(x)y+xD(y)$.</p>
+<p><strong>Proposition.</strong> The map
+$$
+\partial:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\to \mathbb{C}_{\mathrm{dln}}\mathbb{H},\qquad \partial(q_0+\varepsilon q_1)=\varepsilon q_1,
+$$
+is a derivation; it is not inner.</p>
+<p><em>Proof.</em> For $x=x_0+\varepsilon x_1$, $y=y_0+\varepsilon y_1$,
+$\partial(xy)=\varepsilon(x_0y_1+x_1y_0)=\partial(x)y+x\partial(y)$.
+If $\partial=\operatorname{ad}_z$ for $z=z_0+\varepsilon z_1$, then $\partial(\varepsilon x_1)=\varepsilon x_1$ while $\operatorname{ad}_z(\varepsilon x_1)=\varepsilon[z_0,x_1]$, which cannot equal $\varepsilon x_1$ for all $x_1$: $[z_0,x_1]$ has zero scalar part while $x_1$ has a scalar part.</p>
+<p><strong>Theorem.</strong> Every derivation of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is uniquely of the form
+$$
+D=\operatorname{ad}_x+c\,\partial,\qquad x\in\mathbb{H},\ c\in\mathbb{R},
+$$
+where $x$ is taken modulo the center, giving
+$$
+\operatorname{Der}_{\mathbb{R}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H})\cong\operatorname{Der}_{\mathbb{R}}(\mathbb{H})\oplus\mathbb{R}\cdot\partial,
+\qquad \dim_{\mathbb{R}}\operatorname{Der}_{\mathbb{R}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H})=4.
+$$</p>
+<p><em>Proof.</em> Restrict $D$ to $\mathbb{H}\subset \mathbb{C}_{\mathrm{dln}}\mathbb{H}$; since $D$ fixes $\varepsilon$, the restriction is a derivation of $\mathbb{H}$, and every derivation of $\mathbb{H}$ is inner, $D|_{\mathbb{H}}=\operatorname{ad}_x$ for some $x\in\mathbb{H}$. The difference $D-\operatorname{ad}_x$ kills $\mathbb{H}$; on $\varepsilon q_1$ it is $\varepsilon D(q_1)=0$ by the Leibniz rule and the fact that it kills $\mathbb{H}$, so it is determined by its value on $\varepsilon$, which is $\varepsilon c$ for some $c\in\mathbb{R}$, hence $c\,\partial$. Uniqueness follows because $\partial$ does not vanish on $\varepsilon$ while $\operatorname{ad}_x$ kills the center.</p>
+<h2 id="summary">Summary</h2>
+<p>The $\mathbb{R}$-automorphisms are $\phi(q_0+\varepsilon q_1)=\alpha(q_0)+b\varepsilon\alpha(q_1)$ with $\alpha\in SO(3)$ and $b\in\mathbb{R}^\times$; over $\mathbb{C}_{\mathrm{dln}}$ they are $SO(3)$. The derivations are $\operatorname{ad}_x+c\,\varepsilon\partial_\varepsilon$ with $x\in\mathbb{H}$ modulo the center and $c\in\mathbb{R}$, giving a four-dimensional derivation algebra.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\phi(q_0+\varepsilon q_1)=\alpha(q_0)+b\varepsilon\alpha(q_1)$</td>
+<td>General automorphism</td>
+</tr>
+<tr>
+<td>$\operatorname{Aut}_{\mathbb{R}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H})\cong\mathbb{R}^\times\times SO(3)$</td>
+<td>Automorphism group</td>
+</tr>
+<tr>
+<td>$\partial(q_0+\varepsilon q_1)=\varepsilon q_1$</td>
+<td>Outer derivation</td>
+</tr>
+<tr>
+<td>$\operatorname{ad}_x$</td>
+<td>Inner derivation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Richard S. Pierce, <em>Associative Algebras</em> (Springer, 1982).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

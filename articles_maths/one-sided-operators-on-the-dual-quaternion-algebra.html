@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One-Sided Operators on the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The left and right multiplications by are the one-sided operators of the algebra. This article computes their kernels, images, spectra and the relation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-sided-operators-on-the-dual-quaternion-algebra"><strong>One-Sided Operators on the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The left and right multiplications by $p$ are the one-sided operators of the algebra. This article computes their kernels, images, spectra and the relation with the dual-number extension of the quaternion operators.</p>
+<h2 id="kernels-and-images">Kernels and Images</h2>
+<p><strong>Proposition.</strong> Let $p=p_0+\varepsilon p_1$.
+- If $p_0\neq0$, then $L_p$ and $R_p$ are invertible on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$.
+- If $p_0=0$ and $p_1\neq0$, then $\ker L_p=\varepsilon\mathbb{H}$, $\operatorname{im}L_p=\varepsilon\mathbb{H}$, and similarly for $R_p$; the rank is four.
+- If $p=0$, then $L_p=R_p=0$.</p>
+<p><em>Proof.</em> $L_p(q_0+\varepsilon q_1)=p_0q_0+\varepsilon(p_0q_1+p_1q_0)$. If $p_0\neq0$, the map is triangular with invertible diagonal $L_{p_0}$ on both parts. If $p_0=0$, it is $\varepsilon p_1q_0$: the kernel is $q_0=0$, that is $\varepsilon\mathbb{H}$, and the image is $\varepsilon p_1\mathbb{H}=\varepsilon\mathbb{H}$ for $p_1\neq0$.</p>
+<p><strong>Corollary.</strong> The cokernel of $L_p$ or $R_p$ is zero when $p_0\neq0$ and has dimension four when $p_0=0$, $p_1\neq0$.</p>
+<p><em>Proof.</em> Rank-nullity over $\mathbb{R}^8$.</p>
+<h2 id="spectra">Spectra</h2>
+<p><strong>Definition.</strong> The spectrum of $L_p$ is the set of real numbers $\lambda$ for which $L_p-\lambda I$ is not invertible; the spectrum of $R_p$ is defined similarly.</p>
+<p><strong>Proposition.</strong> The real spectrum of $L_p$ is nonempty only when $p_0$ is a real scalar $a$; in that case
+$$
+\sigma(L_p)=\{a\},
+$$
+and the spectrum is empty when $p_0$ is not a real scalar.</p>
+<p><em>Proof.</em> $L_p-\lambda I=L_{p-\lambda}$, which is invertible iff $(p-\lambda)_0=p_0-\lambda\neq0$. For real $\lambda$ and non-scalar $p_0$, $p_0-\lambda$ is never zero, so the operator is invertible; for $p_0=a$, the value $\lambda=a$ makes the primary part zero and the operator non-invertible.</p>
+<p><strong>Proposition.</strong> The complex spectrum of $L_p$ as a complex-linear operator on $\mathbb{C}\otimes \mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is the set of complex roots of the quaternion characteristic polynomial of $p_0$, each with algebraic multiplicity two.</p>
+<p><em>Proof.</em> The complex representation of $L_p$ is the block matrix $\begin{pmatrix}L_{p_0}&amp;0\\L_{p_1}&amp;L_{p_0}\end{pmatrix}$; its characteristic polynomial is the square of that of $L_{p_0}$.</p>
+<h2 id="the-quaternion-extension">The Quaternion Extension</h2>
+<p><strong>Proposition.</strong> The operator $L_p$ is the dual-number extension of $L_{p_0}$:
+$$
+L_{p_0+\varepsilon p_1}=L_{p_0}+\varepsilon L_{p_1},
+\qquad
+L_{p_0+\varepsilon p_1}(q_0+\varepsilon q_1)=L_{p_0}q_0+\varepsilon(L_{p_0}q_1+L_{p_1}q_0).
+$$
+The same formula holds with $R_{p_k}$ in place of $L_{p_k}$.</p>
+<p><em>Proof.</em> Expand the product and collect the primary and dual parts.</p>
+<h2 id="summary">Summary</h2>
+<p>$L_p$ and $R_p$ are invertible iff $p_0\neq0$; if $p_0=0$ and $p_1\neq0$, both have kernel and image $\varepsilon\mathbb{H}$ of dimension four. The real spectrum is $\{a\}$ when $p_0=a$ and empty otherwise; the complex spectrum is the quaternion characteristic spectrum of $p_0$ with multiplicity two. The operators are the dual-number extension $L_{p_0}+\varepsilon L_{p_1}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$L_p$, $R_p$</td>
+<td>Left and right multiplication</td>
+</tr>
+<tr>
+<td>$\varepsilon\mathbb{H}$</td>
+<td>Kernel and image in the singular case</td>
+</tr>
+<tr>
+<td>$\sigma(L_p)$</td>
+<td>Spectrum</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

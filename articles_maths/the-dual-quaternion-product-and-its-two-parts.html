@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Product and Its Two Parts — Biquaternion Universe</title>
+  <meta name="description" content="The product of two dual quaternions is a quaternion product in the primary part and a sum of two quaternion products in the dual part. This article states…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-product-and-its-two-parts"><strong>The Dual-Quaternion Product and Its Two Parts</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The product of two dual quaternions is a quaternion product in the primary part and a sum of two quaternion products in the dual part. This article states the formula, the multiplication table, associativity, non-commutativity and the arithmetic count.</p>
+<h2 id="the-formula">The Formula</h2>
+<p><strong>Definition.</strong> For $p=p_0+\varepsilon p_1$ and $q=q_0+\varepsilon q_1$,
+$$
+pq=p_0q_0+\varepsilon(p_0q_1+p_1q_0).
+$$
+The <strong>primary part</strong> of $pq$ is $p_0q_0$ and the <strong>dual part</strong> is $p_0q_1+p_1q_0$.</p>
+<p><strong>Proposition (the multiplication table).</strong> In the basis $1,e_1,e_2,e_3,\varepsilon,\varepsilon e_1,\varepsilon e_2,\varepsilon e_3$,
+$$
+e_ie_j=\begin{cases}-1,&amp;i=j,\\ e_k,&amp;(i,j,k)\text{ cyclic},\\ -e_k,&amp;(i,j,k)\text{ anticyclic},\end{cases}
+\qquad
+(\varepsilon e_i)(\varepsilon e_j)=0,
+$$
+and $\varepsilon$ commutes with every basis element.</p>
+<p><em>Proof.</em> The quaternion rules give the first display; $\varepsilon^2=0$ gives $(\varepsilon e_i)(\varepsilon e_j)=\varepsilon^2e_ie_j=0$; and $\varepsilon$ is central by construction.</p>
+<p><strong>Proposition (associativity).</strong> The product is associative: $(pq)r=p(qr)$.</p>
+<p><em>Proof.</em> The algebra is the quotient of the polynomial ring $\mathbb{H}[\varepsilon]$ by the two-sided ideal $(\varepsilon^2)$, hence associative. Directly, the primary part of both sides is $p_0q_0r_0$ and the dual part is $p_0q_0r_1+p_0q_1r_0+p_1q_0r_0$.</p>
+<p><strong>Proposition (non-commutativity).</strong> The product is not commutative: $e_1e_2=e_3$ while $e_2e_1=-e_3$.</p>
+<p><strong>Proposition (the arithmetic count).</strong> A general dual-quaternion product uses three quaternion products, $3\cdot4=12$ dual multiplications or $48$ real multiplications; the quaternion product has the bilinear reduction to $8$ real multiplications, which gives $24$ real multiplications for the pair. The storage is eight real numbers per element, or four dual numbers.</p>
+<p><em>Proof.</em> The primary product is one quaternion product; the dual part is the sum of two quaternion products; each quaternion product is four complex-equivalent real products; the bilinear count is standard.</p>
+<h2 id="the-two-parts">The Two Parts</h2>
+<p><strong>Proposition.</strong> The map $\pi:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\to\mathbb{H}$, $\pi(q)=q_0$, is an algebra homomorphism with kernel $\varepsilon\mathbb{H}$. For $q=\varepsilon q_1$ and $p=p_0+\varepsilon p_1$,
+$$
+pq=\varepsilon p_0q_1,\qquad qp=\varepsilon q_1p_0.
+$$</p>
+<p><em>Proof.</em> The primary part of a product is the product of the primary parts; the formula for the products with a pure dual element follows from $\varepsilon^2=0$.</p>
+<p><strong>Corollary (the two-component product rule).</strong> The pair $(q_0,q_1)$ multiplies by
+$$
+(p_0,p_1)(q_0,q_1)=(p_0q_0,\;p_0q_1+p_1q_0).
+$$</p>
+<h2 id="summary">Summary</h2>
+<p>The dual-quaternion product is $pq=p_0q_0+\varepsilon(p_0q_1+p_1q_0)$; it is associative, non-commutative, and uses three quaternion products. The primary part is a quotient $\mathbb{H}$ and the dual part is an $\mathbb{H}$-bimodule of square zero.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$pq=p_0q_0+\varepsilon(p_0q_1+p_1q_0)$</td>
+<td>The product</td>
+</tr>
+<tr>
+<td>$p_0,q_0$</td>
+<td>Primary parts</td>
+</tr>
+<tr>
+<td>$p_1,q_1$</td>
+<td>Dual parts</td>
+</tr>
+<tr>
+<td>$\varepsilon\mathbb{H}$</td>
+<td>Radical</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>John Conway and Derek Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

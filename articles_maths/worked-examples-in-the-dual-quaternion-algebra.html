@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Examples in the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="Every number in this article is kept. The examples fix the arithmetic of the algebra and the tests for invertibility and zero divisors.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-examples-in-the-dual-quaternion-algebra"><strong>Worked Examples in the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Every number in this article is kept. The examples fix the arithmetic of the algebra and the tests for invertibility and zero divisors.</p>
+<h2 id="products-and-inverses">Products and Inverses</h2>
+<p><strong>Example 1 (a product).</strong> Let $p=1+e_1+\varepsilon(2+e_2)$ and $q=e_1+\varepsilon(1-e_1)$. Then
+$$
+pq=(1+e_1)e_1+\varepsilon\bigl((1+e_1)(1-e_1)+(2+e_2)e_1\bigr).
+$$
+The primary part is $(1+e_1)e_1=e_1+e_1^2=e_1-1$. The dual part is
+$$
+(1+e_1)(1-e_1)+(2+e_2)e_1=(1-1)+(2e_1+e_2e_1)=2e_1+e_3,
+$$
+using $e_1^2=e_2^2=-1$ and $e_2e_1=-e_3$. Hence
+$$
+pq=(e_1-1)+\varepsilon(2e_1+e_3).
+$$</p>
+<p><strong>Example 2 (a unit).</strong> Let $q=\cos\tfrac\theta2+\sin\tfrac\theta2\,e_3+\varepsilon\tfrac d2(\cos\tfrac\theta2+\sin\tfrac\theta2\,e_3)e_3$ with $d\in\mathbb{R}$. Its primary part $q_0=\cos\tfrac\theta2+\sin\tfrac\theta2e_3$ has norm $1$, and its dual part $q_1=\tfrac d2 q_0e_3$ satisfies
+$$
+B(q_0,q_1)=\operatorname{Sc}(\bar q_0 q_1)=\tfrac d2\operatorname{Sc}(\bar q_0 q_0 e_3)=\tfrac d2\operatorname{Sc}(e_3)=0,
+$$
+so $q$ is a unit dual quaternion; it represents the translation $d$ along the axis $e_3$ together with the rotation by $\theta$.</p>
+<p><strong>Example 3 (the inverse).</strong> Let $q=q_0+\varepsilon q_1$ with $q_0=1+e_1$ and $q_1=e_2$. Then $\langle q_0\rangle=1^2+1^2=2$, and
+$$
+q^{-1}=q_0^{-1}-\varepsilon q_0^{-1}q_1q_0^{-1},
+\qquad
+q_0^{-1}=\frac{1-e_1}{2}.
+$$
+The dual part is
+$$
+-\frac{1-e_1}{2}\,e_2\,\frac{1-e_1}{2}
+=-\frac14(1-e_1)e_2(1-e_1)
+=-\frac14(e_2-e_3)(1-e_1)
+=-\frac14(e_2-e_3-e_2e_1+e_3e_1).
+$$
+Using $e_2e_1=-e_3$ and $e_3e_1=e_2$, the bracket is $e_2-e_3+e_3+e_2=2e_2$, so the dual part is $-\tfrac12e_2$. Hence
+$$
+q^{-1}=\frac{1-e_1}{2}-\varepsilon\frac{e_2}{2}.
+$$
+Check: $(1+e_1+\varepsilon e_2)(\tfrac{1-e_1}{2}-\varepsilon\tfrac{e_2}{2})=(1+e_1)\tfrac{1-e_1}{2}+\varepsilon\bigl(-(1+e_1)\tfrac{e_2}{2}+e_2\tfrac{1-e_1}{2}\bigr)$. The primary part is $\tfrac{1-1}{2}=1$. The dual part is $-\tfrac12(e_2+e_1e_2)+\tfrac12(e_2-e_2e_1)=-\tfrac12(e_2+e_3)+\tfrac12(e_2+e_3)=0$. The check holds.</p>
+<h2 id="zero-divisors">Zero Divisors</h2>
+<p><strong>Example 4 (a zero divisor).</strong> The element $\varepsilon e_1$ is nonzero and $(\varepsilon e_1)^2=0$, so it is a zero divisor. More generally every element $\varepsilon q_1$ is a zero divisor, because $(\varepsilon q_1)(\varepsilon p_1)=0$ for every $p_1$.</p>
+<p><strong>Example 5 (non-invertibility).</strong> Let $q=\varepsilon(1+e_1)$. Its primary part is zero, so $q$ is not invertible and is a zero divisor; its annihilator contains every element of $\varepsilon\mathbb{H}$.</p>
+<h2 id="summary">Summary</h2>
+<p>The product $pq=p_0q_0+\varepsilon(p_0q_1+p_1q_0)$ is illustrated by $(1+e_1+\varepsilon(2+e_2))(e_1+\varepsilon(1-e_1))=(e_1-1)+\varepsilon(2e_1+e_3)$. A unit dual quaternion has $\langle q_0\rangle=1$ and $B(q_0,q_1)=0$. The inverse of $1+e_1+\varepsilon e_2$ is $\tfrac{1-e_1}{2}-\varepsilon\tfrac{e_2}{2}$, verified by multiplication. The elements $\varepsilon q_1$ are the nonzero zero divisors of the radical.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$p,q$</td>
+<td>Dual quaternions</td>
+</tr>
+<tr>
+<td>$\langle q_0\rangle$</td>
+<td>Quaternion norm</td>
+</tr>
+<tr>
+<td>$B(p,q)$</td>
+<td>Quaternion inner product, $\operatorname{Sc}(\bar p q)$</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>Dual unit, $\varepsilon^2=0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+<li>Ladislav Kavan, Steven Collins, Jiří Žára and Carol O'Sullivan, <em>Dual quaternions for rigid transformation blending</em> (2006).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

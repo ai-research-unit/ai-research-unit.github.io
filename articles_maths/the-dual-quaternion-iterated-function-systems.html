@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Iterated Function Systems — Biquaternion Universe</title>
+  <meta name="description" content="An iterated function system in the dual quaternion algebra is a finite family of contractions in the Euclidean metric. This article describes the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-iterated-function-systems"><strong>The Dual-Quaternion Iterated Function Systems</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>An iterated function system in the dual quaternion algebra is a finite family of contractions in the Euclidean metric. This article describes the contractions, the self-similar attractors, compatibility with the tangent structure and the failure of the open set condition at the radical.</p>
+<h2 id="contractions-and-attractors">Contractions and Attractors</h2>
+<p><strong>Definition.</strong> An <strong>iterated function system</strong> in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is a finite family of maps $F_i:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\to \mathbb{C}_{\mathrm{dln}}\mathbb{H}$ of the form
+$$
+F_i(q)=A_iqB_i+C_i,\qquad A_i,B_i,C_i\in \mathbb{C}_{\mathrm{dln}}\mathbb{H},
+$$
+with Lipschitz constant $\|A_i\|_{\mathbb{R}}\|B_i\|_{\mathbb{R}}&lt;1$.</p>
+<p><strong>Proposition.</strong> The maps $F_i$ are contractions with respect to the Euclidean metric, and the Hutchinson attractor
+$$
+K=\bigcup_iF_i(K)
+$$
+exists, is unique, compact and is the limit of the iteration $K_{n+1}=\bigcup_iF_i(K_n)$ from any compact initial set.</p>
+<p><em>Proof.</em> The Lipschitz constant of $q\mapsto AqB$ is at most $\|A\|\|B\|$; a finite union of contractions is a contraction on the Hausdorff metric, and the Hutchinson theorem gives existence and uniqueness.</p>
+<p><strong>Proposition.</strong> The dual-number norm and the modulus are not metrics on the whole algebra (their kernel is the radical), so the contraction hypothesis must be stated in the Euclidean metric; the maps act on the radical by the linear part.</p>
+<p><em>Proof.</em> The pseudo-metric $d_0$ vanishes on $\varepsilon\mathbb{H}$; a fixed point can move inside a fibre without being detected by $d_0$.</p>
+<h2 id="compatibility-with-the-tangent-structure">Compatibility with the Tangent Structure</h2>
+<p><strong>Proposition.</strong> The maps that preserve the projection to $\mathbb{H}$ have the form
+$$
+F(q_0+\varepsilon q_1)=\phi(q_0)+\varepsilon\bigl(\mathrm{d}\phi_{q_0}(q_1)+\psi(q_0)\bigr),
+$$
+where $\phi$ is an affine contraction of $\mathbb{H}$, $\mathrm{d}\phi$ its derivative, and $\psi:\mathbb{H}\to\mathbb{H}$ is a translation field; these are the maps compatible with the tangent structure.</p>
+<p><em>Proof.</em> Preservation of the projection means $F(q)_0=\phi(q_0)$; the dual part is linear in $q_1$ with coefficient the derivative of $\phi$ and an affine term $\psi$.</p>
+<p><strong>Corollary.</strong> For such a system, the attractor projects onto the attractor of the system $\{\phi_i\}$ in $\mathbb{H}$; the fibre over each point is governed by a bounded affine cocycle.</p>
+<p><em>Proof.</em> The primary part iterates by the quaternion maps $\phi_i$; the dual part obeys the linearised iteration with the same symbolic sequence.</p>
+<h2 id="the-open-set-condition-at-the-radical">The Open Set Condition at the Radical</h2>
+<p><strong>Proposition.</strong> The open set condition can fail at the radical: if two images $F_i(U)$ and $F_j(U)$ intersect in a set that meets $\varepsilon\mathbb{H}$, the intersections cannot be separated by the Euclidean open sets of the standard condition because the radical is a common direction of the tangent fibres.</p>
+<p><em>Proof.</em> Near the radical the maps have derivatives with block triangular form; two contractions with the same primary derivative can have overlapping images in the dual direction while their primary images overlap only at the boundary; the Euclidean open set condition fails to separate the dual directions.</p>
+<p><strong>Proposition.</strong> The attractors compatible with the tangent structure are unions over the primary symbolic dynamics of fibres; when the cocycle is uniformly contracting the fibre is a singleton and the attractor is the graph of a continuous function over the quaternion attractor.</p>
+<p><em>Proof.</em> For each symbolic sequence the dual iteration is a contraction with a unique bounded solution; continuity follows from the contraction estimate.</p>
+<h2 id="summary">Summary</h2>
+<p>An iterated function system of affine contractions $F_i(q)=A_iqB_i+C_i$ has a compact self-similar attractor. The systems compatible with the tangent structure have the form $\phi(q_0)+\varepsilon(\mathrm{d}\phi_{q_0}(q_1)+\psi(q_0))$, project onto quaternion attractors and have fibres given by bounded affine cocycles. The open set condition fails at the radical when primary images overlap; under uniform contraction the attractor is a graph over the quaternion attractor.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$F_i(q)=A_iqB_i+C_i$</td>
+<td>Affine contraction</td>
+</tr>
+<tr>
+<td>$\phi(q_0)+\varepsilon(\mathrm{d}\phi_{q_0}(q_1)+\psi(q_0))$</td>
+<td>Tangent-compatible map</td>
+</tr>
+<tr>
+<td>$K=\bigcup_iF_i(K)$</td>
+<td>Attractor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>John E. Hutchinson, <em>Fractals and Self-Similarity</em> (Indiana University Mathematics Journal, 1981).</li>
+<li>Michael F. Barnsley, <em>Fractals Everywhere</em> (Academic Press, 1988).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

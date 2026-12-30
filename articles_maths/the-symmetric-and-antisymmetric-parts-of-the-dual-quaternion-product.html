@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Symmetric and Antisymmetric Parts of the Dual-Quaternion Product — Biquaternion Universe</title>
+  <meta name="description" content="Every product in an associative algebra splits into a symmetric and an antisymmetric part. In the dual quaternion algebra the symmetric part gives a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-symmetric-and-antisymmetric-parts-of-the-dual-quaternion-product"><strong>The Symmetric and Antisymmetric Parts of the Dual-Quaternion Product</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Every product in an associative algebra splits into a symmetric and an antisymmetric part. In the dual quaternion algebra the symmetric part gives a Jordan algebra and the antisymmetric part a Lie algebra; the Lie algebra is the tangent algebra of the group of invertibles and contains the rigid-motion algebra.</p>
+<h2 id="the-splitting">The Splitting</h2>
+<p><strong>Definition.</strong> For $p,q\in\mathbb{C}_{\mathrm{dln}}\mathbb{H}$,
+$$
+p\circ q=\tfrac12(pq+qp),\qquad [p,q]=\tfrac12(pq-qp),
+$$
+the <strong>symmetric</strong> and <strong>antisymmetric</strong> parts, so that $pq=p\circ q+[p,q]$.</p>
+<p><strong>Proposition.</strong> The symmetric part is commutative and the antisymmetric part is anticommutative; both are bilinear. The primary part of the antisymmetric part is the quaternion commutator:
+$$
+[p,q]_0=\tfrac12(p_0q_0-q_0p_0).
+$$</p>
+<p><em>Proof.</em> The formulas are immediate from the definitions and the product rule.</p>
+<h2 id="the-lie-algebra">The Lie Algebra</h2>
+<p><strong>Proposition.</strong> The antisymmetric part with the commutator bracket is a Lie algebra, and the Lie algebra of the group of invertibles is isomorphic to $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ with the bracket $[p,q]=pq-qp$.</p>
+<p><em>Proof.</em> The commutator of an associative algebra satisfies bilinearity, antisymmetry and the Jacobi identity. The Lie algebra of the unit group of a finite-dimensional real algebra is the algebra with the commutator bracket.</p>
+<p><strong>Proposition (the structure of the Lie algebra).</strong> The Lie algebra is
+$$
+\mathfrak{g}=\mathbb{H}\oplus\varepsilon\mathbb{H},
+\qquad
+[(p_0,p_1),(q_0,q_1)]=([p_0,q_0]_{\mathbb{H}},\;[p_0,q_1]_{\mathbb{H}}+[p_1,q_0]_{\mathbb{H}}),
+$$
+a semidirect product of $\mathfrak{so}(3)\oplus\mathbb{R}$ with the bimodule $\mathbb{H}$.</p>
+<p><em>Proof.</em> The bracket is the antisymmetrisation of the product formula; the primary bracket is the quaternion commutator, which is $\mathfrak{so}(3)$ on the vector part and zero on the scalar; the dual part transforms by the adjoint action.</p>
+<p><strong>Corollary.</strong> The vector part of the primary part and the vector part of the dual part generate a Lie algebra containing $\mathfrak{se}(3)$: the rotation algebra $\mathfrak{so}(3)$ and the translation algebra $\mathbb{R}^3$.</p>
+<h2 id="the-jordan-algebra">The Jordan Algebra</h2>
+<p><strong>Proposition.</strong> The symmetric part with the product $\circ$ is a Jordan algebra: it is commutative and satisfies $(p\circ q)\circ p^2=p\circ(q\circ p^2)$.</p>
+<p><em>Proof.</em> The symmetrised product of an associative algebra satisfies the Jordan identity.</p>
+<h2 id="summary">Summary</h2>
+<p>The product splits into a commutative Jordan part $p\circ q=\tfrac12(pq+qp)$ and an anticommutative Lie part $[p,q]=\tfrac12(pq-qp)$. The Lie algebra is the semidirect product $\mathbb{H}\oplus\varepsilon\mathbb{H}$ with primary bracket the quaternion commutator; its rotation and translation parts give $\mathfrak{se}(3)$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$p\circ q$</td>
+<td>Symmetric part</td>
+</tr>
+<tr>
+<td>$[p,q]$</td>
+<td>Antisymmetric part</td>
+</tr>
+<tr>
+<td>$\mathfrak{se}(3)$</td>
+<td>Lie algebra of rigid motions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Nathan Jacobson, <em>Structure and Representations of Jordan Algebras</em> (American Mathematical Society, 1968), for the symmetrised product.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

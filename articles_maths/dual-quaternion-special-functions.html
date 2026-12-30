@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Special Functions — Biquaternion Universe</title>
+  <meta name="description" content="The exponential, the logarithm, the powers and the trigonometric and hyperbolic functions of a dual quaternion are defined by their power series; the dual…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-special-functions"><strong>Dual-Quaternion Special Functions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The exponential, the logarithm, the powers and the trigonometric and hyperbolic functions of a dual quaternion are defined by their power series; the dual part is always the derivative of the primary part because $\varepsilon^2=0$. This article collects the formulas and the dual trigonometric identities.</p>
+<h2 id="powers-and-the-binomial-expansion">Powers and the Binomial Expansion</h2>
+<p><strong>Theorem.</strong> For $q=q_0+\varepsilon q_1$ and integer $n\ge1$,
+$$
+q^n=q_0^n+\varepsilon\sum_{k=0}^{n-1}q_0^kq_1q_0^{n-1-k}.
+$$</p>
+<p><em>Proof.</em> Induction on $n$, or expansion of the product using $\varepsilon^2=0$.</p>
+<p><strong>Corollary.</strong> $(1+\varepsilon q_1)^n=1+n\varepsilon q_1$, and if $q_0$ is invertible,
+$$
+(q_0+\varepsilon q_1)^{-1}=q_0^{-1}-\varepsilon q_0^{-1}q_1q_0^{-1}.
+$$</p>
+<p><em>Proof.</em> Expand the product with $1$ in place of $q_0$; the inverse formula is the case $n=-1$ obtained by solving $(q_0+\varepsilon q_1)(x_0+\varepsilon x_1)=1$.</p>
+<h2 id="exponential-and-logarithm">Exponential and Logarithm</h2>
+<p><strong>Proposition.</strong> For $q=q_0+\varepsilon q_1$,
+$$
+\exp q=\exp q_0+\varepsilon\,\mathrm{d}\exp_{q_0}(q_1),\qquad
+\mathrm{d}\exp_{q_0}(q_1)=\int_0^1 e^{(1-s)q_0}q_1e^{sq_0}\,ds.
+$$
+The logarithm on a domain avoiding the cut locus is the inverse:
+$$
+\log(q_0+\varepsilon q_1)=\log q_0+\varepsilon\,(\mathrm{d}\exp_{\log q_0})^{-1}(q_0^{-1}q_1).
+$$</p>
+<p><em>Proof.</em> The analytic rule $f(q_0+\varepsilon q_1)=f(q_0)+\varepsilon\,\mathrm{d}f_{q_0}(q_1)$ applied to $f=\exp$ and $f=\log$; the derivative of the exponential is the Duhamel integral.</p>
+<h2 id="trigonometric-and-hyperbolic-functions">Trigonometric and Hyperbolic Functions</h2>
+<p><strong>Definition.</strong> The functions are the power series
+$$
+\cos q=\sum_{n\ge0}\frac{(-1)^nq^{2n}}{(2n)!},\quad
+\sin q=\sum_{n\ge0}\frac{(-1)^nq^{2n+1}}{(2n+1)!},
+$$
+$$
+\cosh q=\sum_{n\ge0}\frac{q^{2n}}{(2n)!},\quad
+\sinh q=\sum_{n\ge0}\frac{q^{2n+1}}{(2n+1)!}.
+$$</p>
+<p><strong>Proposition.</strong> For $q=q_0+\varepsilon q_1$,
+$$
+\cos(q)=\cos q_0+\varepsilon\,\mathrm{d}\cos_{q_0}(q_1),
+$$
+with
+$$
+\mathrm{d}\cos_{q_0}(q_1)
+=-\sum_{n\ge1}\frac{(-1)^{n-1}}{(2n)!}\sum_{k=0}^{2n-1}q_0^kq_1q_0^{2n-1-k}.
+$$
+When $q_1$ commutes with $q_0$, this reduces to $-\sin(q_0)q_1$.</p>
+<p><em>Proof.</em> Differentiate the power series term by term using the power formula.</p>
+<p><strong>Corollary (dual-number trigonometric identities).</strong> For a dual number $\theta+\varepsilon d$ with real $\theta$ and $d$,
+$$
+\cos(\theta+\varepsilon d)=\cos\theta-\varepsilon d\sin\theta,\qquad
+\sin(\theta+\varepsilon d)=\sin\theta+\varepsilon d\cos\theta,
+$$
+and
+$$
+\cosh(\theta+\varepsilon d)=\cosh\theta+\varepsilon d\sinh\theta,\qquad
+\sinh(\theta+\varepsilon d)=\sinh\theta+\varepsilon d\cosh\theta.
+$$</p>
+<p><em>Proof.</em> The scalar case of the analytic rule: $\frac{d}{d\theta}\cos\theta=-\sin\theta$ and so on.</p>
+<p><strong>Proposition (Euler formulas).</strong> For a pure imaginary quaternion $x$,
+$$
+e^x=\cos|x|+\frac{x}{|x|}\sin|x|;
+$$
+for a dual number $\theta+\varepsilon d$,
+$$
+e^{\theta+\varepsilon d}=e^\theta(1+\varepsilon d).
+$$
+In the commutative subalgebra generated by a single element the power-series exponential reduces to the scalar formulas; for general non-commuting $q_0,q_1$ there is no single Euler formula $\exp q=\cos q+\sin q$.</p>
+<p><em>Proof.</em> The power series of $\exp$, $\cos$ and $\sin$ in the commuting pure direction; the dual-number exponential truncates because $\varepsilon^2=0$.</p>
+<h2 id="summary">Summary</h2>
+<p>Powers satisfy $q^n=q_0^n+\varepsilon\sum_{k=0}^{n-1}q_0^kq_1q_0^{n-1-k}$ and $(1+\varepsilon q_1)^n=1+n\varepsilon q_1$; the exponential and logarithm are the analytic rule with the Duhamel derivative; the trigonometric and hyperbolic functions are their power series, with the commutative dual-number identities $\cos(\theta+\varepsilon d)=\cos\theta-\varepsilon d\sin\theta$ and $\sin(\theta+\varepsilon d)=\sin\theta+\varepsilon d\cos\theta$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{d}f_{q_0}(q_1)$</td>
+<td>Derivative of the analytic function</td>
+</tr>
+<tr>
+<td>$\cos,\sin,\cosh,\sinh$</td>
+<td>Power-series functions</td>
+</tr>
+<tr>
+<td>$\theta+\varepsilon d$</td>
+<td>Dual number</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>John Conway and Derek Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003).</li>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

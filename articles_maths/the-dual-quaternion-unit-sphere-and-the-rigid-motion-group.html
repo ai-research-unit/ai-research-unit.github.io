@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Unit Sphere and the Rigid-Motion Group — Biquaternion Universe</title>
+  <meta name="description" content="The unit dual quaternions form a six-dimensional manifold diffeomorphic to and double-cover the rigid-motion group. This article states the manifold…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-unit-sphere-and-the-rigid-motion-group"><strong>The Dual-Quaternion Unit Sphere and the Rigid-Motion Group</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The unit dual quaternions form a six-dimensional manifold diffeomorphic to $S^3\times\mathbb{R}^3$ and double-cover the rigid-motion group $SE(3)$. This article states the manifold structure, the covering and the quotient by sign.</p>
+<h2 id="the-unit-sphere">The Unit Sphere</h2>
+<p><strong>Definition.</strong> The <strong>unit dual-quaternion sphere</strong> is
+$$
+\mathrm{UDQ}=\{q=q_0+\varepsilon q_1:\langle q_0\rangle=1,\ B(q_0,q_1)=0\}.
+$$</p>
+<p><strong>Theorem.</strong> $\mathrm{UDQ}$ is a closed embedded submanifold of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}\cong\mathbb{R}^8$ of dimension six, diffeomorphic to $S^3\times\mathbb{R}^3$.</p>
+<p><em>Proof.</em> The equation $\langle q_0\rangle=1$ restricts $q_0$ to the unit sphere $S^3\subset\mathbb{H}$. For $q_0\in S^3$, write $q_1=q_0x$ with $x=\bar q_0q_1\in\mathbb{H}$. The condition $B(q_0,q_1)=\operatorname{Sc}(\bar q_0q_1)=\operatorname{Sc}(x)=0$ says that $x$ is a pure imaginary quaternion, so $x\in\operatorname{Im}\mathbb{H}\cong\mathbb{R}^3$. The map $(q_0,x)\mapsto q_0+\varepsilon q_0x$ is a diffeomorphism $S^3\times\mathbb{R}^3\to\mathrm{UDQ}$, with inverse $q\mapsto(q_0,\bar q_0q_1)$.</p>
+<p><strong>Corollary.</strong> $\mathrm{UDQ}$ is connected, simply connected and non-compact; it is a topological group under multiplication.</p>
+<p><em>Proof.</em> $S^3\times\mathbb{R}^3$ is connected and simply connected, non-compact because of $\mathbb{R}^3$; the product of units is a unit and the inverse of a unit is $q^c$, continuous.</p>
+<h2 id="the-covering-of-math22">The Covering of $SE(3)$</h2>
+<p><strong>Proposition.</strong> The action
+$$
+\Psi:\mathrm{UDQ}\to SE(3),\qquad q\longmapsto\bigl(p\mapsto q(1+\varepsilon p)q^\dagger-1\bigr)/\varepsilon
+$$
+is a surjective group homomorphism with kernel $\{\pm1\}$, hence a two-sheeted covering.</p>
+<p><em>Proof.</em> The homomorphism and surjectivity are computed in <em>The Unit Dual Quaternions and the Group of Invertibles</em>: the rotation is $p\mapsto q_0pq_0^{-1}$ and the translation is $2q_1\bar q_0$; the two choices $q$ and $-q$ give the same action.</p>
+<p><strong>Corollary.</strong> $\mathrm{UDQ}$ is the universal cover of $SE(3)$ and the quotient by the sign is $SE(3)\cong\mathrm{UDQ}/\{\pm1\}$.</p>
+<p><em>Proof.</em> $\mathrm{UDQ}$ is simply connected, so the two-sheeted cover is universal; the quotient by the kernel of the action is the image.</p>
+<h2 id="the-quotient-by-sign">The Quotient by Sign</h2>
+<p><strong>Proposition.</strong> The involution $q\mapsto -q$ is free on $\mathrm{UDQ}$ and the quotient is the manifold $SE(3)$ of dimension six; the quotient map is the covering projection of degree two.</p>
+<p><em>Proof.</em> $-q=q$ would imply $q=0$, impossible for a unit; the quotient of a manifold by a free finite group action is a manifold and the map is a covering.</p>
+<h2 id="summary">Summary</h2>
+<p>The unit dual quaternions form the six-dimensional manifold $S^3\times\mathbb{R}^3$, a connected simply connected topological group; they double-cover $SE(3)$ with kernel $\{\pm1\}$ and are its universal cover. The quotient by the sign is the rigid-motion group.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{UDQ}\cong S^3\times\mathbb{R}^3$</td>
+<td>Unit dual-quaternion sphere</td>
+</tr>
+<tr>
+<td>$\Psi:\mathrm{UDQ}\to SE(3)$</td>
+<td>Two-sheeted covering</td>
+</tr>
+<tr>
+<td>$\{\pm1\}$</td>
+<td>Kernel and deck group</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

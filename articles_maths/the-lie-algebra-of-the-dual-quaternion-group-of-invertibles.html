@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lie Algebra of the Dual-Quaternion Group of Invertibles — Biquaternion Universe</title>
+  <meta name="description" content="The group of invertibles of the dual-quaternion algebra is an eight-dimensional Lie group whose Lie algebra is with the commutator bracket. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lie-algebra-of-the-dual-quaternion-group-of-invertibles"><strong>The Lie Algebra of the Dual-Quaternion Group of Invertibles</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The group of invertibles $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ of the dual-quaternion algebra is an eight-dimensional Lie group whose Lie algebra is $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ with the commutator bracket. This article identifies the algebra, its decomposition, the bracket and the exponential map.</p>
+<h2 id="the-lie-algebra">The Lie Algebra</h2>
+<p><strong>Theorem.</strong> The Lie algebra of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ is
+$$
+\mathfrak{g}=\mathbb{C}_{\mathrm{dln}}\mathbb{H}\quad\text{with bracket}\quad [x,y]=xy-yx.
+$$
+It has real dimension eight.</p>
+<p><em>Proof.</em> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times=\{x_0+\varepsilon x_1:x_0\neq0\}$ is an open subset of $\mathbb{R}^8$; its tangent space at the identity is $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$. The Lie algebra of the unit group of an associative algebra with the commutator bracket is the algebra itself.</p>
+<p><strong>Proposition (the bracket in components).</strong> For $x=x_0+\varepsilon x_1$ and $y=y_0+\varepsilon y_1$,
+$$
+[x,y]=[x_0,y_0]+\varepsilon\bigl([x_0,y_1]+[x_1,y_0]\bigr).
+$$</p>
+<p><em>Proof.</em> Expand $xy-yx$ using $\varepsilon^2=0$.</p>
+<h2 id="the-decomposition">The Decomposition</h2>
+<p><strong>Proposition.</strong> Write $\mathbb{H}=\mathbb{R}1\oplus\mathfrak{so}(3)$ and $\varepsilon\mathbb{H}=\mathbb{R}\varepsilon\oplus\varepsilon\mathbb{R}^3$; then
+$$
+\mathfrak{g}\cong\mathfrak{se}(3)\oplus\mathbb{R}^2
+$$
+as Lie algebras, where $\mathfrak{se}(3)=\mathfrak{so}(3)\ltimes\mathbb{R}^3$ is the Lie algebra of rigid motions and the two central directions are spanned by $1$ and $\varepsilon$.</p>
+<p><em>Proof.</em> The vector part of $\mathbb{H}$ acts on the vector part of $\varepsilon\mathbb{H}$ by $[v,\varepsilon w]=\varepsilon[v,w]$, the standard action of $\mathfrak{so}(3)$ on $\mathbb{R}^3$; the scalars $1$ and $\varepsilon$ are central. Hence the semidirect product is $\mathfrak{so}(3)\ltimes\mathbb{R}^3$ plus two central abelian directions.</p>
+<p><strong>Corollary.</strong> The Lie algebra contains $\mathfrak{se}(3)$ as the subalgebra spanned by the vector part of $\mathbb{H}$ and the vector part of $\varepsilon\mathbb{H}$; the remaining directions are the scalar and the dual scalar.</p>
+<p><em>Proof.</em> The bracket of two elements of $\mathfrak{so}(3)\ltimes\varepsilon\mathbb{R}^3$ stays in it, and the action is the standard one.</p>
+<h2 id="the-exponential-map">The Exponential Map</h2>
+<p><strong>Proposition.</strong> The exponential map is
+$$
+\exp(x_0+\varepsilon x_1)=\exp(x_0)+\varepsilon\,\mathrm{d}\exp_{x_0}(x_1),
+\qquad
+\mathrm{d}\exp_{x_0}(x_1)=\int_0^1 e^{(1-s)x_0}x_1e^{sx_0}\,ds.
+$$
+It is a local diffeomorphism at $0$ with inverse the logarithm, and it maps a neighbourhood of $0$ onto a neighbourhood of $1$ in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$.</p>
+<p><em>Proof.</em> The derivative of the exponential at $0$ is the identity, so the inverse function theorem gives a local inverse; the derivative formula is the Duhamel formula.</p>
+<p><strong>Proposition.</strong> On the subgroup of unit dual quaternions, the exponential maps the subalgebra $\mathfrak{se}(3)$ into $\mathrm{UDQ}$ and is locally surjective; globally the logarithm requires branch choices for the primary part and fails at the cut locus.</p>
+<p><em>Proof.</em> The exponential of a rotation-translation generator is a unit dual quaternion because the unit conditions are compatible with the Lie subalgebra; locally the logarithm exists. Globally the primary quaternion has logarithm branches except at the cut locus, and the dual correction is solved by $\mathrm{d}\exp$ where that derivative is invertible.</p>
+<h2 id="summary">Summary</h2>
+<p>The Lie algebra of the invertibles is $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ with the commutator bracket, eight-dimensional, and decomposes as $\mathfrak{se}(3)\oplus\mathbb{R}^2$ with the two central scalar directions. The exponential is $\exp(x_0)+\varepsilon\,\mathrm{d}\exp_{x_0}(x_1)$ and is a local diffeomorphism; on the unit subgroup it maps $\mathfrak{se}(3)$ locally onto $\mathrm{UDQ}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathfrak{g}=\mathbb{C}_{\mathrm{dln}}\mathbb{H}$</td>
+<td>Lie algebra of the invertibles</td>
+</tr>
+<tr>
+<td>$[x,y]=xy-yx$</td>
+<td>Commutator bracket</td>
+</tr>
+<tr>
+<td>$\mathfrak{se}(3)$</td>
+<td>Rigid-motion algebra</td>
+</tr>
+<tr>
+<td>$\mathrm{d}\exp_{x_0}$</td>
+<td>Derivative of the exponential</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

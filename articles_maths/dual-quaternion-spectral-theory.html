@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Spectral Theory — Biquaternion Universe</title>
+  <meta name="description" content="The spectrum of a dual quaternion is the set of dual scalars for which is not invertible. Because invertibility depends only on the primary part and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-spectral-theory"><strong>Dual-Quaternion Spectral Theory</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The spectrum of a dual quaternion is the set of dual scalars $\lambda$ for which $q-\lambda$ is not invertible. Because invertibility depends only on the primary part and the quaternion algebra is a division algebra, the spectrum is empty for a non-scalar primary part and a line in the dual numbers for a scalar primary part. The complex eigenvalues of the primary part are a separate notion and are recorded at the end.</p>
+<h2 id="the-right-spectrum-over-the-dual-scalars">The Right Spectrum over the Dual Scalars</h2>
+<p><strong>Definition.</strong> The <strong>spectrum</strong> of $q=q_0+\varepsilon q_1$ over $\mathbb{C}_{\mathrm{dln}}$ is
+$$
+\sigma(q)=\{\lambda=\lambda_0+\varepsilon\lambda_1\in\mathbb{C}_{\mathrm{dln}}:\ \lambda_0,\lambda_1\in\mathbb{R},\ q-\lambda\text{ is not invertible}\}.
+$$</p>
+<p><strong>Theorem.</strong> Let $q=q_0+\varepsilon q_1$.
+- If $q_0$ is not a real scalar, then $\sigma(q)=\varnothing$.
+- If $q_0=a1$ with $a\in\mathbb{R}$, then
+$$
+\sigma(q)=\{a+\varepsilon\lambda_1:\lambda_1\in\mathbb{R}\},
+$$
+a real line in $\mathbb{C}_{\mathrm{dln}}$.</p>
+<p><em>Proof.</em> By the invertibility criterion, $q-\lambda$ is non-invertible exactly when $q_0-\lambda_0$ is non-invertible in $\mathbb{H}$. Since $\mathbb{H}$ is a division algebra, $q_0-\lambda_0$ is non-invertible exactly when $q_0=\lambda_0$. As $\lambda_0$ is real, this requires $q_0$ to be the real scalar $\lambda_0$. If $q_0$ is not scalar the condition never holds, so the spectrum is empty. If $q_0=a1$, then for $\lambda_0=a$ every $\lambda_1\in\mathbb{R}$ gives $q-\lambda=\varepsilon(q_1-\lambda_1)$, which has zero primary part and is non-invertible; hence the whole line.</p>
+<p><strong>Corollary.</strong> The spectral radius, defined as the supremum of $|\lambda_0|$ over the spectrum, is $|a|$ when $q_0=a1$ and $0$ when the spectrum is empty (with the convention that the spectral radius of an element with empty real spectrum is $0$).</p>
+<h2 id="the-complex-eigenvalues-of-the-primary-part">The Complex Eigenvalues of the Primary Part</h2>
+<p><strong>Definition.</strong> The <strong>complex eigenvalues</strong> of $q$ are the eigenvalues of the primary quaternion $q_0$ in its complex representation: the roots of
+$$
+\lambda^2-2a\lambda+|q_0|^2=0,\qquad q_0=a+v,\ a\in\mathbb{R},\ v\in\mathbb{R}^3,
+$$
+namely
+$$
+\lambda_{\pm}=a\pm i|v|.
+$$</p>
+<p><strong>Proposition.</strong> When $v\neq0$ the eigenvalues $a\pm i|v|$ are non-real complex numbers; they are not elements of the real dual-number spectrum, which is empty in this case. When $v=0$ the two eigenvalues coincide at $a$, the dual-number spectrum is the line through $a$, and the secondary (dual) part $q_1$ does not enter the spectrum.</p>
+<p><em>Proof.</em> The characteristic polynomial of left multiplication by $q_0$ on $\mathbb{C}\otimes\mathbb{H}$ is $(\lambda-a)^2+|v|^2$, with roots $a\pm i|v|$; the comparison with the dual-number spectrum is the theorem above.</p>
+<h2 id="summary">Summary</h2>
+<p>The dual-number spectrum of $q=q_0+\varepsilon q_1$ is empty unless the primary part is a real scalar $a$, in which case it is the line $a+\varepsilon\mathbb{R}$. The complex eigenvalues of the primary quaternion are $a\pm i|v|$ for $q_0=a+v$; they are not in the real dual-number spectrum. The dual part $q_1$ does not affect the spectrum.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sigma(q)$</td>
+<td>Dual-number spectrum</td>
+</tr>
+<tr>
+<td>$\lambda=\lambda_0+\varepsilon\lambda_1$, $\lambda_0,\lambda_1\in\mathbb{R}$</td>
+<td>Dual scalar</td>
+</tr>
+<tr>
+<td>$q_0=a+v$</td>
+<td>Primary scalar and vector parts</td>
+</tr>
+<tr>
+<td>$a\pm i|v|$</td>
+<td>Complex eigenvalues of $q_0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>John Conway and Derek Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003), for the quaternion spectrum.</li>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

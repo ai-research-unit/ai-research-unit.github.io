@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Interpolation and Motion Blending — Biquaternion Universe</title>
+  <meta name="description" content="Interpolation of rigid motions uses the logarithm and exponential of unit dual quaternions. This article states the geodesic interpolation (screw linear…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-interpolation-and-motion-blending"><strong>Dual-Quaternion Interpolation and Motion Blending</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Interpolation of rigid motions uses the logarithm and exponential of unit dual quaternions. This article states the geodesic interpolation (screw linear interpolation), the normalised linear blend and its failure away from small angles, and the sign alignment of the double cover.</p>
+<h2 id="geodesic-interpolation">Geodesic Interpolation</h2>
+<p><strong>Definition.</strong> For unit dual quaternions $q,r$, the <strong>screw linear interpolation</strong> is
+$$
+q_t=\exp\bigl((1-t)\log q+t\log r\bigr)
+$$
+for $t\in[0,1]$, with the logarithm taken in a common domain and the sign of $r$ chosen so that the geodesic is the shorter.</p>
+<p><em>Proof.</em> The exponential and logarithm are inverse near the identity; the path is the one-parameter subgroup of the Lie algebra interpolating the two logarithms, and its image in $SE(3)$ is the screw motion interpolating the two motions.</p>
+<p><strong>Proposition.</strong> For $q=1$ and $r=\exp(\hat\theta u)$ the formula gives $\exp(t\hat\theta u)$, the screw motion with the fraction $t$ of angle and translation; it is independent of the choice of logarithm branch up to the sign of the double cover.</p>
+<p><em>Proof.</em> The logarithm of $\exp(\hat\theta u)$ is $\hat\theta u$, and the exponential of $t\hat\theta u$ is the fractional screw motion.</p>
+<h2 id="normalised-linear-blending">Normalised Linear Blending</h2>
+<p><strong>Definition.</strong> The <strong>normalised linear blend</strong> is
+$$
+q_t=\frac{(1-t)q+tr}{\|(1-t)q+tr\|},
+$$
+where the norm is the dual-number norm with positive real part.</p>
+<p><strong>Proposition (the failure).</strong> The normalised linear blend does not reproduce a uniform rotation or a constant screw motion except for small angles; its primary part is the normalised quaternion linear blend and its dual part is penalised by the denominator. The geodesic interpolation agrees with it to first order at $t=0$ and $t=1$.</p>
+<p><em>Proof.</em> The primary part is the standard spherical linear interpolation's linear approximation; the denominator's variation contributes a non-constant speed. The first-order agreement follows from the derivatives at the endpoints.</p>
+<h2 id="sign-alignment">Sign Alignment</h2>
+<p><strong>Proposition.</strong> Since $q$ and $-q$ represent the same motion, the blend requires choosing the sign of $r$ so that $B(q_0,r_0)\ge0$; with the opposite sign the linear blend passes near zero and the normalisation is unstable.</p>
+<p><em>Proof.</em> If $B(q_0,r_0)&lt;0$, the primary parts are obtuse, so the segment passes near the origin and the norm is small; replacing $r$ by $-r$ changes the sign of the inner product.</p>
+<h2 id="summary">Summary</h2>
+<p>Screw linear interpolation is $q_t=\exp((1-t)\log q+t\log r)$ with sign-aligned $\log r$; the normalised linear blend $(1-t)q+tr$ normalised is not a constant-speed motion and fails away from small angles. The double cover requires the sign choice $B(q_0,r_0)\ge0$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q_t$</td>
+<td>Interpolated unit dual quaternion</td>
+</tr>
+<tr>
+<td>$\log$, $\exp$</td>
+<td>Dual-quaternion logarithm and exponential</td>
+</tr>
+<tr>
+<td>$B(q_0,r_0)$</td>
+<td>Quaternion inner product</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ladislav Kavan, Steven Collins, Jiří Žára and Carol O'Sullivan, <em>Dual quaternions for rigid transformation blending</em> (2006).</li>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

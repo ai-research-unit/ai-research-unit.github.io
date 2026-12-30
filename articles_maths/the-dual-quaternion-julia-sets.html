@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Julia Sets — Biquaternion Universe</title>
+  <meta name="description" content="The filled Julia set of a dual-quaternion quadratic polynomial is defined by boundedness of the full orbit in the Euclidean norm; the Julia set is its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-julia-sets"><strong>The Dual-Quaternion Julia Sets</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The filled Julia set of a dual-quaternion quadratic polynomial is defined by boundedness of the full orbit in the Euclidean norm; the Julia set is its boundary. This article describes the projection to the quaternion Julia set, the tangent dynamics on the fibres and the slices.</p>
+<h2 id="definitions-and-projection">Definitions and Projection</h2>
+<p><strong>Definition.</strong> For $f_c(z)=z^2+c$ with $c\in \mathbb{C}_{\mathrm{dln}}\mathbb{H}$, the <strong>filled Julia set</strong> is
+$$
+K_c=\{z\in \mathbb{C}_{\mathrm{dln}}\mathbb{H}:\{f_c^n(z)\}_{n\ge0}\text{ is bounded in }\|z\|_{\mathbb{R}}\},
+$$
+and the <strong>Julia set</strong> is $J_c=\partial K_c$.</p>
+<p><strong>Proposition.</strong> Under the primary projection $\pi(z)=\operatorname{Re}_{\mathbb{H}}(z)=a$, the image of $K_c$ is contained in the quaternion filled Julia set $K_{c_0}$:
+$$
+\pi(K_c)\subseteq K_{c_0}.
+$$</p>
+<p><em>Proof.</em> If $(a_n)$ is the primary orbit and $z\in K_c$, then $a_n$ is bounded because $\|z\|^2=|a|^2+|b|^2$ is bounded; hence $a_0\in K_{c_0}$.</p>
+<p><strong>Proposition.</strong> For $c_1=0$, every $a_0\in K_{c_0}$ has the point $a_0$ (with $b_0=0$) in $K_c$; hence $\pi(K_c)=K_{c_0}$.</p>
+<p><em>Proof.</em> If $b_0=0$ and $c_1=0$, the recursion gives $b_n=0$ for all $n$; boundedness is that of the quaternion orbit.</p>
+<h2 id="fibres-and-tangent-dynamics">Fibres and Tangent Dynamics</h2>
+<p><strong>Theorem.</strong> For fixed $a_0$ with bounded primary orbit $(a_n)$, the fibre
+$$
+K_c(a_0)=\{b_0\in\mathbb{H}:(a_0,b_0)\in K_c\}
+$$
+is the set of initial vectors for which the affine cocycle
+$$
+b_{n+1}=D_a(a_n)b_n+c_1
+$$
+remains bounded. It is closed and invariant under the fibre recurrence.</p>
+<p><em>Proof.</em> The recurrence is linear-affine in $b_0$; boundedness of the orbit is a countable intersection of closed conditions, hence closed, and the recurrence maps the fibre into itself.</p>
+<p><strong>Proposition.</strong> If the primary orbit is uniformly contracting, the affine cocycle has a unique bounded solution and the fibre is a singleton; if the cocycle is uniformly expanding, the fibre is empty or a singleton; if the cocycle is neutral, the fibre can be an affine subspace.</p>
+<p><em>Proof.</em> For a uniformly contracting linear cocycle the affine fixed point is unique; for a uniformly expanding cocycle the bounded sets are at most one; for the neutral case the boundedness condition is linear and defines an affine subspace.</p>
+<p><strong>Proposition.</strong> The tangent vector $b$ to the primary orbit obeys the linearised dynamics: along a primary orbit $a_n$, the pair $(a_n,b_n)$ is the value and derivative of the quaternion quadratic iteration.</p>
+<p><em>Proof.</em> The dual component recurrence is precisely $b_{n+1}=D_a(a_n)b_n+c_1$, the derivative of the primary recurrence in the direction $b_n$.</p>
+<h2 id="slices">Slices</h2>
+<p><strong>Definition.</strong> A <strong>slice</strong> of the Julia set is the intersection with an affine subspace of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ of real dimension two (complex slice) or four (quaternion slice).</p>
+<p><strong>Proposition.</strong> The slices through the primary plane $b=0$ give the quaternion Julia set at $c_1=0$; the slices with fixed $a$ give the fibre sets $K_c(a)$; the pictures depend on the slice, and no single slice determines the full set.</p>
+<p><em>Proof.</em> The primary plane slice is the square of the quaternion quadratic family when $c_1=0$; the fixed-$a$ slice is the fibre described above.</p>
+<h2 id="summary">Summary</h2>
+<p>The filled Julia set of the dual-quaternion quadratic map projects into the quaternion filled Julia set, with equality when $c_1=0$; the fibre over a bounded primary orbit is the boundedness set of the linear cocycle $b_{n+1}=D_a(a_n)b_n+c_1$, a closed invariant set whose hyperbolic fibres are singletons or empty and whose neutral fibres can be affine subspaces. Slices through the primary plane recover the quaternion Julia set, while fixed-primary slices see the fibre dynamics.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$K_c$, $J_c$</td>
+<td>Filled Julia and Julia sets</td>
+</tr>
+<tr>
+<td>$\pi(z)=a$</td>
+<td>Primary projection</td>
+</tr>
+<tr>
+<td>$D_a(a_n)$</td>
+<td>Derivative cocycle</td>
+</tr>
+<tr>
+<td>$K_c(a_0)$</td>
+<td>Fibre over $a_0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>John Milnor, <em>Dynamics in One Complex Variable</em> (Princeton University Press, 2006).</li>
+<li>John Conway and Derek Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

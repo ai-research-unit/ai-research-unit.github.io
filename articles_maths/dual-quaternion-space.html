@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Space — Biquaternion Universe</title>
+  <meta name="description" content="The dual quaternion algebra is the quaternion algebra extended by a central square-zero element. It is the carrier of the rigid motions of space: a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-space"><strong>Dual-Quaternion Space</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The dual quaternion algebra is the quaternion algebra extended by a central square-zero element. It is the carrier of the rigid motions of space: a rotation and a translation are one element, and the group of unit elements is the double cover of $SE(3)$. This article fixes the space and the notation. The algebra is eight-dimensional over $\mathbb{R}$; the products, the norm and the geometry are the subjects of the other articles of the category.</p>
+<p>The dual numbers are from <em>Dual-Numbers Algebra</em>; the quaternions, their basis and their norm are from <em>Quaternion Algebra</em> and <em>Norm and Invertibility in the Quaternion Algebra</em>. Nothing owned by those articles is re-derived.</p>
+<h2 id="the-algebra">The Algebra</h2>
+<p><strong>Definition.</strong> The <strong>dual numbers</strong> are $\mathbb{C}_{\mathrm{dln}}=\mathbb{R}[\varepsilon]/(\varepsilon^2)$. The <strong>dual quaternion algebra</strong> is
+$$
+\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}_{\mathrm{dln}}=\mathbb{H}[\varepsilon]/(\varepsilon^2),
+$$
+with $\varepsilon$ central and $\varepsilon^2=0$. The basis is
+$$
+1,\quad e_1,\quad e_2,\quad e_3,\quad \varepsilon,\quad \varepsilon e_1,\quad \varepsilon e_2,\quad \varepsilon e_3,
+$$
+where $e_1,e_2,e_3$ are the quaternion units, $e_k^2=-1$ and $e_1e_2=e_3$ cyclically. A general element is
+$$
+q=q_0+\varepsilon q_1,\qquad q_0,q_1\in\mathbb{H},
+$$
+and is written in coordinates
+$$
+q=(q_{0t}+\varepsilon q_{1t})1+(q_{0x}+\varepsilon q_{1x})e_1+(q_{0y}+\varepsilon q_{1y})e_2+(q_{0z}+\varepsilon q_{1z})e_3 .
+$$</p>
+<p><strong>Definition.</strong> The <strong>primary part</strong> of $q$ is $q_0$, the <strong>dual part</strong> is $q_1$. The <strong>scalar</strong>, <strong>vector</strong>, <strong>dual-scalar</strong> and <strong>dual-vector</strong> parts are the components of $q_0$ and $q_1$ in the quaternion decomposition $\mathbb{H}=\mathbb{R}1\oplus\mathbb{R}^3$:
+$$
+q=(a+\varepsilon a')1+(v+\varepsilon v'),\qquad a,a'\in\mathbb{R},\quad v,v'\in\mathbb{R}^3 .
+$$</p>
+<p><strong>Proposition (the radical).</strong> The set $\varepsilon\mathbb{H}=\{\varepsilon q_1:q_1\in\mathbb{H}\}$ is a two-sided ideal, has square zero, and is the radical of the algebra. The quotient is
+$$
+\mathbb{C}_{\mathrm{dln}}\mathbb{H}/(\varepsilon)\cong\mathbb{H}.
+$$</p>
+<p><em>Proof.</em> The element $\varepsilon$ is central and $\varepsilon^2=0$, so $\varepsilon\mathbb{H}$ is an ideal and $(\varepsilon\mathbb{H})^2=0$. The map $q_0+\varepsilon q_1\mapsto q_0$ is a surjective ring homomorphism with kernel $\varepsilon\mathbb{H}$, hence the quotient is $\mathbb{H}$. The ideal $\varepsilon\mathbb{H}$ is nilpotent, and the quotient $\mathbb{H}$ is simple; every proper ideal meets $\mathbb{H}$ trivially, since $\mathbb{H}$ is a division algebra, hence lies in $\varepsilon\mathbb{H}$. The radical is $\varepsilon\mathbb{H}$.</p>
+<p><strong>Remark.</strong> The algebra is <strong>not</strong> the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, whose central scalar is the complex unit $i$ with $i^2=-1$; it is <strong>not</strong> the reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$, which is commutative; it is <strong>not</strong> the quaternion algebra $\mathbb{H}$, which is four-dimensional. The nilpotent $\varepsilon$ is the whole distinction.</p>
+<h2 id="the-subspaces">The Subspaces</h2>
+<p><strong>Proposition.</strong> The following subsets are $\mathbb{R}$-subspaces of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Subspace</th>
+<th>Description</th>
+<th>Dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{H}$</td>
+<td>the primary part, $q_1=0$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\varepsilon\mathbb{H}$</td>
+<td>the dual part, $q_0=0$, the radical</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\mathbb{R}1\oplus\mathbb{R}\varepsilon$</td>
+<td>the dual scalars</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\mathbb{R}^3\oplus\varepsilon\mathbb{R}^3$</td>
+<td>the dual vectors</td>
+<td>$6$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The primary and dual parts give the direct sum $\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}\oplus\varepsilon\mathbb{H}$ of vector spaces, and $\varepsilon\mathbb{H}$ is not a direct summand as an algebra.</p>
+<p><em>Proof.</em> The direct sum is the decomposition $q=q_0+\varepsilon q_1$; the dimensions are those of the quaternion vector spaces; $\varepsilon\mathbb{H}$ is an ideal and not a subalgebra with identity, so it is not an algebra direct summand.</p>
+<h2 id="remark-on-the-convention">Remark on the Convention</h2>
+<p>The nilpotent generator of the dual numbers is $\varepsilon$, with $\varepsilon^2=0$. The quaternion units are $e_1,e_2,e_3$, with $e_1e_2=e_3$ cyclic. The corpus reserves $i$ for the complex imaginary unit, occurring here only as the scalar imaginary of Fourier kernels, and $\vec u_{\mathrm r}$ for the reduced-biquaternion axis; the quaternion units are not written $i,j,k$. The quaternion conjugation on $\mathbb{H}$ is written $\bar q$, and the inner product is $B(p,q)=\operatorname{Sc}(\bar p q)$; the norm is $\langle q\rangle=q\bar q$.</p>
+<h2 id="summary">Summary</h2>
+<p>The dual quaternion algebra $\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}[\varepsilon]/(\varepsilon^2)$ is the eight-dimensional real algebra with basis the four quaternion units and their $\varepsilon$ multiples. An element is $q=q_0+\varepsilon q_1$ with $q_0,q_1\in\mathbb{H}$, its primary and dual parts. The ideal $\varepsilon\mathbb{H}$ is the radical, has square zero, and has quotient $\mathbb{H}$. The dual quaternion algebra is distinct from $\mathbb{H}$, $\mathbb{B}$ and $\mathbb{B}_{\mathrm{red}}$: it has the central nilpotent $\varepsilon$ and no complex scalar.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}=\mathbb{R}[\varepsilon]/(\varepsilon^2)$</td>
+<td>Dual numbers, $\varepsilon^2=0$</td>
+</tr>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}[\varepsilon]/(\varepsilon^2)$</td>
+<td>Dual quaternion algebra, real dimension $8$</td>
+</tr>
+<tr>
+<td>$q=q_0+\varepsilon q_1$</td>
+<td>Dual quaternion, $q_0,q_1\in\mathbb{H}$</td>
+</tr>
+<tr>
+<td>$q_0$, $q_1$</td>
+<td>Primary and dual parts</td>
+</tr>
+<tr>
+<td>$\varepsilon\mathbb{H}$</td>
+<td>Radical, the dual part</td>
+</tr>
+<tr>
+<td>$1,e_1,e_2,e_3$</td>
+<td>Quaternion units, $e_k^2=-1$, $e_1e_2=e_3$ cyclic</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995), for the dual quaternion algebra and its Clifford identification.</li>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985), and Ladislav Kavan, Steven Collins, Jiří Žára and Carol O'Sullivan, <em>Dual quaternions for rigid transformation blending</em> (2006), for the unit conditions and the action.</li>
+<li>John Conway and Derek Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003), for the quaternions and the double covers.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

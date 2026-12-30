@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modules over the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The dual-quaternion algebra is a local ring with maximal ideal and residue division ring. This article describes free modules, rank, submodules and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="modules-over-the-dual-quaternion-algebra"><strong>Modules over the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The dual-quaternion algebra $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is a local ring with maximal ideal $\varepsilon\mathbb{H}$ and residue division ring $\mathbb{H}$. This article describes free modules, rank, submodules and the reduction by $\varepsilon$, and reads a $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-module as an $\mathbb{H}$-module with a square-zero operator.</p>
+<h2 id="free-modules-and-rank">Free Modules and Rank</h2>
+<p><strong>Definition.</strong> For an integer $n\ge0$, the free $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-module $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n$ has the standard basis $e_1,\dots,e_n$.</p>
+<p><strong>Theorem (rank).</strong> Over the local ring $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$, every finitely generated projective $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-module is free; the rank is the dimension of $M/\varepsilon M$ over $\mathbb{H}$.</p>
+<p><em>Proof.</em> The ring $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is local with maximal ideal $\mathfrak{m}=\varepsilon\mathbb{H}$; Kaplansky's theorem gives that finitely generated projectives over a local ring are free. The quotient $M/\varepsilon M$ is an $\mathbb{H}$-vector space whose dimension is the rank.</p>
+<p><strong>Proposition.</strong> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n$ has real dimension $8n$ and quaternion dimension $2n$ as a right $\mathbb{H}$-module; it is free of rank $n$ over $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$.</p>
+<p><em>Proof.</em> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}\cong\mathbb{H}\oplus\varepsilon\mathbb{H}$ as a quaternion vector space; $n$ copies give the dimension count.</p>
+<h2 id="the-filtration-and-the-quotient">The Filtration and the Quotient</h2>
+<p><strong>Proposition.</strong> For every $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-module $M$, the set $\varepsilon M$ is a $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-submodule contained in $\mathfrak{m}M$, and there is an exact sequence of $\mathbb{H}$-modules
+$$
+0\longrightarrow \varepsilon M\longrightarrow M\longrightarrow M/\varepsilon M\longrightarrow 0.
+$$
+Both $\varepsilon M$ and $M/\varepsilon M$ are annihilated by $\varepsilon$, hence are $\mathbb{H}$-modules.</p>
+<p><em>Proof.</em> Multiplication by $\varepsilon$ is $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-linear and has square zero; image and quotient are annihilated by $\varepsilon$. Since $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/(\varepsilon)\cong\mathbb{H}$, they are $\mathbb{H}$-modules.</p>
+<p><strong>Proposition.</strong> For $M=\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n$, the sequence splits as $\mathbb{H}$-modules and $\varepsilon M\cong\mathbb{H}^n$; $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n$ is the trivial extension of those two $\mathbb{H}$-modules.</p>
+<p><em>Proof.</em> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n=\mathbb{H}^n\oplus\varepsilon\mathbb{H}^n$, and multiplication by $\varepsilon$ maps the first summand isomorphically onto the second; the natural splitting gives the result.</p>
+<p><strong>Proposition.</strong> An arbitrary $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-module need not split: it is an $\mathbb{H}$-module $M/\varepsilon M$ together with the $\mathbb{H}$-linear map induced by $\varepsilon$ and an extension class in $\operatorname{Ext}^1_{\mathbb{H}}(M/\varepsilon M,\varepsilon M)$.</p>
+<p><em>Proof.</em> The exact sequence determines $M$ by its extension class; the action of $\varepsilon$ vanishes on $\varepsilon M$ and induces the connecting map.</p>
+<h2 id="modules-over-math58">Modules over $\mathbb{H}[\varepsilon]$</h2>
+<p><strong>Definition.</strong> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is $\mathbb{H}[\varepsilon]/(\varepsilon^2)$; a $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-module is a pair $(M,T)$ with $M$ an $\mathbb{H}$-module and $T\in\operatorname{End}_{\mathbb{H}}(M)$ satisfying $T^2=0$.</p>
+<p><strong>Proposition.</strong> The functor $(M,T)\mapsto(\ker T,\operatorname{im}T)$ identifies $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-modules with $\mathbb{H}$-modules equipped with a square-zero endomorphism; the free module $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n$ is $(V\oplus V,\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix})$ with $V=\mathbb{H}^n$.</p>
+<p><em>Proof.</em> The action of $\varepsilon$ is $T$; the relation $\varepsilon^2=0$ is $T^2=0$. For $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n$, writing $q_0+\varepsilon q_1$, the operator $T$ sends $(q_0,q_1)$ to $(0,q_0)$.</p>
+<h2 id="summary">Summary</h2>
+<p>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is local with maximal ideal $\varepsilon\mathbb{H}$ and residue $\mathbb{H}$; finitely generated projectives are free and have rank. Every $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-module has the exact sequence $0\to\varepsilon M\to M\to M/\varepsilon M\to0$ with $\mathbb{H}$-modules, split for free modules, and is equivalently an $\mathbb{H}$-module with a square-zero endomorphism $T$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}$</td>
+<td>Dual quaternion algebra</td>
+</tr>
+<tr>
+<td>$\mathfrak{m}=\varepsilon\mathbb{H}$</td>
+<td>Maximal ideal</td>
+</tr>
+<tr>
+<td>$M/\varepsilon M$</td>
+<td>Residue module over $\mathbb{H}$</td>
+</tr>
+<tr>
+<td>$T^2=0$</td>
+<td>Action of $\varepsilon$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Irving Kaplansky, <em>Projective Modules and Integral Extensions</em> (1958).</li>
+<li>Charles W. Curtis and Irving Reiner, <em>Representation Theory of Finite Groups and Associative Algebras</em> (Wiley, 1962).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

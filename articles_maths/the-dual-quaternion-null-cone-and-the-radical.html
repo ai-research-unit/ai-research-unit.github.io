@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Null Cone and the Radical — Biquaternion Universe</title>
+  <meta name="description" content="The null set of the norm of the dual quaternion algebra is the radical. This article proves the identification and records the geometry of the null set…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-null-cone-and-the-radical"><strong>The Dual-Quaternion Null Cone and the Radical</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The null set of the norm of the dual quaternion algebra is the radical. This article proves the identification and records the geometry of the null set and its complement.</p>
+<h2 id="the-null-cone">The Null Cone</h2>
+<p><strong>Definition.</strong> The <strong>null cone</strong> of the dual quaternion algebra is
+$$
+\mathcal{N}=\{q\in\mathbb{C}_{\mathrm{dln}}\mathbb{H}:\langle q\rangle=0\}.
+$$</p>
+<p><strong>Theorem.</strong> $\mathcal{N}=\varepsilon\mathbb{H}$. Its dimension is four, it is a linear subspace, and it is the radical of the algebra.</p>
+<p><em>Proof.</em> $\langle q\rangle=\langle q_0\rangle+\varepsilon\,2B(q_0,q_1)$. This is zero iff $\langle q_0\rangle=0$ and $B(q_0,q_1)=0$. Since $\mathbb{H}$ is a division algebra and $\langle q_0\rangle=q_0\bar q_0$ is the square of the Euclidean norm of $q_0$, $\langle q_0\rangle=0$ iff $q_0=0$. Then $B(0,q_1)=0$ automatically. Hence $\mathcal{N}=\{q_0=0\}=\varepsilon\mathbb{H}$.</p>
+<p><strong>Corollary.</strong> The null cone is not a cone in the usual sense of a union of lines through a non-zero vector with a quadratic equation: it is the linear subspace $\varepsilon\mathbb{H}$. Every element of $\mathcal{N}$ is a zero divisor; the complement $\mathbb{C}_{\mathrm{dln}}\mathbb{H}\setminus\mathcal{N}$ is the group of invertibles.</p>
+<p><em>Proof.</em> The null condition reduces to a linear condition $q_0=0$ because the quaternion norm is positive definite; the rest follows from the zero-divisor criterion.</p>
+<h2 id="the-geometry">The Geometry</h2>
+<p><strong>Proposition.</strong> The set $\mathcal{N}$ is closed and has real codimension four. The quotient $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\mathcal{N}$ is the Euclidean space $\mathbb{H}$ with the positive-definite quaternion norm. In the real coordinates $(a,b)\in\mathbb{R}^4\times\mathbb{R}^4$, $\mathcal{N}=\{a=0\}$.</p>
+<p><em>Proof.</em> The coordinates identify the algebra with $\mathbb{R}^8$; $\langle q\rangle$ is the dual number $|a|^2+2\varepsilon(a\cdot b)$; it vanishes iff $a=0$.</p>
+<h2 id="summary">Summary</h2>
+<p>The null cone of the dual quaternion norm is the four-dimensional radical $\varepsilon\mathbb{H}$, the subspace $\{a=0\}$ in real coordinates. Its complement is the group of invertibles, and the quotient is $\mathbb{H}$ with the positive-definite norm.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{N}=\{q:\langle q\rangle=0\}=\varepsilon\mathbb{H}$</td>
+<td>Null cone, radical</td>
+</tr>
+<tr>
+<td>$q=a+\varepsilon b$</td>
+<td>Real coordinates</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

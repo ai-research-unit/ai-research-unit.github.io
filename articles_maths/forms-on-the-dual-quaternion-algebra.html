@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forms on the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The quaternion inner product extends to a dual-number-valued bilinear form on the dual quaternion algebra. This article defines the bilinear and Hermitian…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="forms-on-the-dual-quaternion-algebra"><strong>Forms on the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The quaternion inner product extends to a dual-number-valued bilinear form on the dual quaternion algebra. This article defines the bilinear and Hermitian forms, computes their radicals, and identifies the induced form on the quotient $\mathbb{H}$.</p>
+<h2 id="bilinear-forms">Bilinear Forms</h2>
+<p><strong>Definition.</strong> For $p=p_0+\varepsilon p_1$ and $q=q_0+\varepsilon q_1$, the <strong>dual-number bilinear form</strong> is
+$$
+\mathcal{B}(p,q)=B(p_0,q_0)+\varepsilon\bigl(B(p_1,q_0)+B(p_0,q_1)\bigr),
+\qquad B(p,q)=\operatorname{Sc}(\bar p q).
+$$</p>
+<p><strong>Proposition.</strong> $\mathcal{B}$ is a symmetric $\mathbb{R}$-bilinear form with values in $\mathbb{C}_{\mathrm{dln}}$. Its scalar part is $\mathcal{B}_0(p,q)=B(p_0,q_0)$, with radical $\varepsilon\mathbb{H}$; the full form $\mathcal{B}$ has no radical.</p>
+<p><em>Proof.</em> Symmetry and bilinearity follow from those of $B$. The scalar part vanishes for all $q$ iff $p_0=0$, i.e. $p\in\varepsilon\mathbb{H}$. For the full form, if $p=\varepsilon p_1\neq0$, choose $q_0$ with $B(p_1,q_0)\neq0$; then $\mathcal{B}(p,q)=\varepsilon B(p_1,q_0)\neq0$ because $\varepsilon c=0$ in $\mathbb{C}_{\mathrm{dln}}$ implies $c=0$. Hence the radical is zero.</p>
+<p><strong>Proposition (the quotient form).</strong> The form $\mathcal{B}$ induces on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon\mathbb{H}\cong\mathbb{H}$ the quaternion inner product $B$.</p>
+<p><em>Proof.</em> The induced form is the scalar part evaluated on representatives, which is $B(p_0,q_0)$.</p>
+<h2 id="hermitian-forms">Hermitian Forms</h2>
+<p><strong>Definition.</strong> With respect to the quaternion conjugation $c$, the <strong>Hermitian form</strong> is the dual-number-valued form
+$$
+H(p,q)=\tfrac12\bigl(p q^c+q p^c\bigr),
+$$
+which is symmetric and coincides with $\mathcal{B}$.</p>
+<p><strong>Proposition.</strong> The scalar part of $H(p,p)$ is $\langle p_0\rangle\ge0$, and $H(p,p)=0$ implies $p_0=0$. The radical of the scalar part is $\varepsilon\mathbb{H}$.</p>
+<p><em>Proof.</em> The diagonal is $H(p,p)=p p^c=\langle p_0\rangle+\varepsilon(p_1\bar p_0+p_0\bar p_1)$; its scalar part is $\langle p_0\rangle\ge0$, vanishing iff $p_0=0$.</p>
+<h2 id="the-polar-form-of-the-norm">The Polar Form of the Norm</h2>
+<p><strong>Proposition.</strong> The norm $\langle q\rangle=q q^c=H(q,q)$ is a quadratic form with values in $\mathbb{C}_{\mathrm{dln}}$; its polarisation is
+$$
+H(p,q)=\tfrac12\bigl(\langle p+q\rangle-\langle p\rangle-\langle q\rangle\bigr),
+$$
+and the scalar part of the associated bilinear form is the quaternion inner product.</p>
+<p><em>Proof.</em> Expand $\langle p+q\rangle=(p+q)(p+q)^c$; the cross terms are $pq^c+qp^c=2H(p,q)$.</p>
+<h2 id="summary">Summary</h2>
+<p>The bilinear form $\mathcal{B}(p,q)=B(p_0,q_0)+\varepsilon(B(p_1,q_0)+B(p_0,q_1))$ is symmetric with values in the dual numbers; its scalar part has radical $\varepsilon\mathbb{H}$ and the full form has no radical. The Hermitian form $H(p,q)=\tfrac12(pq^c+qp^c)$ has diagonal $\langle q\rangle$ with scalar part the quaternion norm, and is the polar form of the norm.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{B}(p,q)$</td>
+<td>Dual-number bilinear form</td>
+</tr>
+<tr>
+<td>$\mathcal{B}_0(p,q)=B(p_0,q_0)$</td>
+<td>Scalar part, radical $\varepsilon\mathbb{H}$</td>
+</tr>
+<tr>
+<td>$H(p,q)=\tfrac12(pq^c+qp^c)$</td>
+<td>Hermitian form</td>
+</tr>
+<tr>
+<td>$\langle q\rangle=H(q,q)$</td>
+<td>Norm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Max-Albert Knus, <em>Quadratic and Hermitian Forms over Rings</em> (Springer, 1991).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

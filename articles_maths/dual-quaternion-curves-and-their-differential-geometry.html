@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Curves and Their Differential Geometry — Biquaternion Universe</title>
+  <meta name="description" content="A curve in the unit dual quaternions represents a time-dependent rigid motion. This article describes the primary rotation curve, the dual translation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-curves-and-their-differential-geometry"><strong>Dual-Quaternion Curves and Their Differential Geometry</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A curve in the unit dual quaternions represents a time-dependent rigid motion. This article describes the primary rotation curve, the dual translation data, the moving frame and the differential invariants of the motion.</p>
+<h2 id="curves-in-the-unit-dual-quaternions">Curves in the Unit Dual Quaternions</h2>
+<p><strong>Definition.</strong> A <strong>dual-quaternion curve</strong> is a smooth map $q:I\to\mathrm{UDQ}$, $q(t)=q_0(t)+\varepsilon q_1(t)$, on an interval $I$.</p>
+<p><strong>Proposition.</strong> The unit conditions are
+$$
+q_0(t)\bar q_0(t)=1,\qquad B(q_0(t),q_1(t))=0,
+$$
+and for unit $q_0$ the dual part has the form
+$$
+q_1(t)=\tfrac12 T(t)q_0(t),
+$$
+where $T(t)=2q_1(t)\bar q_0(t)$ is a pure imaginary quaternion, the translation vector of the motion.</p>
+<p><em>Proof.</em> The unit conditions are those of <em>Dual-Quaternion Norm and Invertibility</em>. For unit $q_0$, $T=2q_1\bar q_0$ satisfies $T=-\bar T$ because $B(q_0,q_1)=\operatorname{Sc}(\bar q_0q_1)=0$; conversely $2q_1\bar q_0=T$ gives $q_1=\tfrac12Tq_0$.</p>
+<p><strong>Proposition.</strong> The primary part $q_0:I\to S^3$ is a curve in the unit quaternions, the rotation curve; the pair $(q_0,T)$ determines the curve in $\mathrm{UDQ}$ uniquely.</p>
+<p><em>Proof.</em> $q_1=\tfrac12Tq_0$ recovers the dual part from $q_0$ and $T$.</p>
+<h2 id="the-moving-frame-and-the-twist">The Moving Frame and the Twist</h2>
+<p><strong>Definition.</strong> The <strong>spatial angular velocity</strong> and the <strong>body angular velocity</strong> of the curve are the pure imaginary quaternions
+$$
+\Omega(t)=2\dot q_0(t)\bar q_0(t),\qquad \omega(t)=2\bar q_0(t)\dot q_0(t),
+$$
+related by $\omega=\bar q_0\Omega q_0$.</p>
+<p><strong>Proposition.</strong> The velocity of the motion has the twist
+$$
+\xi(t)=q(t)^{-1}\dot q(t)=\tfrac12\omega(t)+\tfrac12\varepsilon\dot T_{\mathrm{body}}(t),
+$$
+where $\dot T_{\mathrm{body}}$ is the body-frame translation velocity; in the spatial frame the twist is $\dot q q^{-1}$.</p>
+<p><em>Proof.</em> Differentiate $q=q_0+\varepsilon q_1$ with $q_1=\tfrac12Tq_0$ and use $q^{-1}=q^c=\bar q_0+\varepsilon\bar q_1$ for a unit; the primary part is $\bar q_0\dot q_0=\tfrac12\omega$; the dual part is the expression for the body translation velocity.</p>
+<p><strong>Proposition.</strong> The curve is a constant screw motion if and only if its body twist $\xi$ is constant; then $q(t)=\exp(t\xi)q(0)$.</p>
+<p><em>Proof.</em> A curve with constant left-invariant velocity is the exponential of the corresponding Lie-algebra element; conversely a one-parameter subgroup has constant body twist.</p>
+<h2 id="differential-invariants">Differential Invariants</h2>
+<p><strong>Definition.</strong> The <strong>angular speed</strong>, the <strong>linear speed</strong>, the <strong>pitch</strong> and the <strong>screw axis</strong> of the motion at $t$ are
+$$
+|\omega(t)|,\qquad |\dot T(t)|,\qquad h(t)=\frac{\omega(t)\cdot\dot T(t)}{|\omega(t)|^2},
+$$
+and the line with direction $\omega$ through the point determined by $\omega\times\dot T$.</p>
+<p><strong>Proposition.</strong> The angular speed and the linear speed are first-order invariants of the curve in $\mathrm{UDQ}$; the pitch is invariant under the choice of spatial or body frame; the screw axis is the instantaneous axis of the twist.</p>
+<p><em>Proof.</em> Under a change of frame the twist transforms by the adjoint action of $SE(3)$, which preserves the rotation and the scalar product; the pitch is the ratio of the parallel translation component to the rotation speed.</p>
+<p><strong>Proposition.</strong> For a curve with $\omega\neq0$, the acceleration gives the curvature of the rotation curve on $S^3$ and the torsion of the translation curve; the pair of speeds and the pitch determines the first-order kinematics completely.</p>
+<p><em>Proof.</em> On $S^3$ the geodesic curvature of the rotation curve is the component of $\dot\omega$ orthogonal to $\omega$; the translation curve in $\mathbb{R}^3$ has the classical curvature and torsion from its derivatives.</p>
+<h2 id="summary">Summary</h2>
+<p>A curve in $\mathrm{UDQ}$ is a rotation curve $q_0:I\to S^3$ together with the translation $T=2q_1\bar q_0$. Its body twist is $\xi=q^{-1}\dot q$ with angular part $\omega=2\bar q_0\dot q_0$ and dual translation part; constant body twist is a constant screw motion. The angular speed, linear speed, pitch and screw axis are the differential invariants.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q(t)=q_0(t)+\varepsilon q_1(t)$</td>
+<td>Curve in $\mathrm{UDQ}$</td>
+</tr>
+<tr>
+<td>$T=2q_1\bar q_0$</td>
+<td>Translation vector</td>
+</tr>
+<tr>
+<td>$\omega=2\bar q_0\dot q_0$</td>
+<td>Body angular velocity</td>
+</tr>
+<tr>
+<td>$\xi=q^{-1}\dot q$</td>
+<td>Body twist</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+<li>Ladislav Kavan, Steven Collins, Jiří Žára and Carol O'Sullivan, <em>Dual quaternions for rigid transformation blending</em> (2006).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

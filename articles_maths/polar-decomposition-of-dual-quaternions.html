@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polar Decomposition of Dual Quaternions — Biquaternion Universe</title>
+  <meta name="description" content="An invertible dual quaternion factors into a positive real modulus and a unit dual quaternion. This article states the decomposition, the dual modulus and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="polar-decomposition-of-dual-quaternions"><strong>Polar Decomposition of Dual Quaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>An invertible dual quaternion factors into a positive real modulus and a unit dual quaternion. This article states the decomposition, the dual modulus and the chart.</p>
+<h2 id="the-decomposition">The Decomposition</h2>
+<p><strong>Theorem.</strong> Every invertible dual quaternion $q=q_0+\varepsilon q_1$ has a unique decomposition
+$$
+q=|q|\,u,\qquad |q|=\sqrt{\langle q_0\rangle}\in(0,\infty),\quad u\in\mathrm{UDQ},
+$$
+where $|q|$ is the positive square root of the scalar part of the norm and $u=q/|q|$.</p>
+<p><em>Proof.</em> The scalar part $\langle q_0\rangle=q_0\bar q_0$ is positive because $q_0\neq0$. Set $u=q/|q|$. Then $\langle u_0\rangle=1$ and $B(u_0,u_1)=0$, so $u$ is a unit dual quaternion; uniqueness follows because $|q|$ is determined by the scalar part and $u=q/|q|$.</p>
+<p><strong>Corollary.</strong> The group of invertibles is diffeomorphic to $(0,\infty)\times\mathrm{UDQ}$.</p>
+<p><em>Proof.</em> The map $(r,u)\mapsto ru$ is a bijection with inverse $q\mapsto(|q|,q/|q|)$, and both maps are smooth.</p>
+<h2 id="the-dual-modulus">The Dual Modulus</h2>
+<p><strong>Definition.</strong> The <strong>dual modulus</strong> is the dual number
+$$
+\mu(q)=\sqrt{\langle q\rangle}=\sqrt{\langle q_0\rangle}+\varepsilon\,\frac{B(q_0,q_1)}{\sqrt{\langle q_0\rangle}},
+$$
+where the square root of the dual number $\langle q_0\rangle+\varepsilon\,2B(q_0,q_1)$ is taken with positive real part.</p>
+<p><strong>Proposition.</strong> The dual modulus is multiplicative: $\mu(pq)=\mu(p)\mu(q)$.</p>
+<p><em>Proof.</em> $\mu(q)^2=\langle q\rangle$ and $\langle\cdot\rangle$ is multiplicative; the positive square root is multiplicative on dual numbers with positive real part.</p>
+<h2 id="summary">Summary</h2>
+<p>Every invertible dual quaternion is uniquely $q=|q|u$ with $|q|=\sqrt{\langle q_0\rangle}&gt;0$ and $u$ a unit dual quaternion; the group of invertibles is $(0,\infty)\times\mathrm{UDQ}$. The dual modulus $\mu(q)=\sqrt{\langle q_0\rangle}+\varepsilon B(q_0,q_1)/\sqrt{\langle q_0\rangle}$ is multiplicative.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\|q\|=|q|=\sqrt{\langle q_0\rangle}$</td>
+<td>Real modulus</td>
+</tr>
+<tr>
+<td>$u=q/|q|$</td>
+<td>Unit part</td>
+</tr>
+<tr>
+<td>$\mu(q)=\sqrt{\langle q\rangle}$</td>
+<td>Dual modulus</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

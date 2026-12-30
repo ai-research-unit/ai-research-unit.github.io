@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Topology — Biquaternion Universe</title>
+  <meta name="description" content="The dual quaternion algebra as a topological ring has a single closed maximal ideal, an open group of units and two natural strata. This article records…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-topology"><strong>Dual-Quaternion Topology</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The dual quaternion algebra as a topological ring has a single closed maximal ideal, an open group of units and two natural strata. This article records the ring operations, the strata and the local structure at the zero divisors.</p>
+<h2 id="the-topological-ring">The Topological Ring</h2>
+<p><strong>Proposition.</strong> With the Euclidean topology of $\mathbb{R}^8$, the dual quaternion algebra $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is a topological ring: addition, multiplication, negation and scalar multiplication are continuous.</p>
+<p><em>Proof.</em> In the real coordinates, the product formula $pq=p_0q_0+\varepsilon(p_0q_1+p_1q_0)$ is bilinear, hence continuous; addition is linear and continuous.</p>
+<p><strong>Proposition.</strong> The radical $\varepsilon\mathbb{H}$ is a closed two-sided ideal and a closed subspace of real dimension four; the quotient $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon\mathbb{H}\cong\mathbb{H}$ is a Hausdorff topological division ring.</p>
+<p><em>Proof.</em> The ideal is the kernel of the continuous projection $\pi$; a quotient of a topological group by a closed subgroup is Hausdorff. The quotient is the quaternion division algebra with its Euclidean topology.</p>
+<h2 id="the-strata">The Strata</h2>
+<p><strong>Definition.</strong> The algebra is the union of the two subsets
+$$
+\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times=\{q_0\neq0\},\qquad \varepsilon\mathbb{H}=\{q_0=0\},
+$$
+the <strong>group of invertibles</strong> and the <strong>radical</strong>.</p>
+<p><strong>Theorem.</strong> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ is open in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$, $\varepsilon\mathbb{H}$ is closed, and $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ is dense in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$; hence the closure of the units is the whole algebra.</p>
+<p><em>Proof.</em> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ is the complement of the closed set $\varepsilon\mathbb{H}$, hence open. Every element $\varepsilon q_1$ is the limit of the units $t+\varepsilon q_1$ as $t\to0^+$, so $\varepsilon\mathbb{H}$ lies in the closure of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$, and $\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\varepsilon\mathbb{H}\cup \mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ gives density.</p>
+<p><strong>Corollary.</strong> The set of zero divisors is exactly the closed radical $\varepsilon\mathbb{H}$; the set of non-zero-divisors is the open group of units.</p>
+<p><em>Proof.</em> The zero-divisor criterion is $q_0=0$.</p>
+<h2 id="local-structure-at-the-zero-divisors">Local Structure at the Zero Divisors</h2>
+<p><strong>Proposition.</strong> At $q=\varepsilon q_1\in\varepsilon\mathbb{H}$, every neighbourhood contains units and radical elements; the local ring of the topological ring at the maximal ideal is the ring $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ itself.</p>
+<p><em>Proof.</em> The ring $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ has the unique maximal ideal $\varepsilon\mathbb{H}$; the localization at that ideal is $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ because every element outside the ideal is already invertible.</p>
+<p><strong>Proposition.</strong> The algebra is connected and locally path-connected; the radical and the group of units are connected; the group of units is path-connected.</p>
+<p><em>Proof.</em> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}\cong\mathbb{R}^8$ is connected and locally path-connected; the radical is a linear subspace; $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ is homeomorphic to $\mathbb{H}^\times\times\mathbb{H}$ via $q_0+\varepsilon q_1\mapsto(q_0,q_0^{-1}q_1)$ and $\mathbb{H}^\times$ is connected because $\mathbb{H}\setminus\{0\}\cong S^3\times(0,\infty)$.</p>
+<h2 id="summary">Summary</h2>
+<p>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is a topological ring with the closed maximal ideal $\varepsilon\mathbb{H}$; the group of units is open and dense, the radical is closed and is the zero-divisor set, and the units are connected and path-connected. The quotient by the radical is the quaternion division ring.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times=\{q_0\neq0\}$</td>
+<td>Open group of units</td>
+</tr>
+<tr>
+<td>$\varepsilon\mathbb{H}$</td>
+<td>Closed radical</td>
+</tr>
+<tr>
+<td>$\pi:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\to\mathbb{H}$</td>
+<td>Quotient map</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

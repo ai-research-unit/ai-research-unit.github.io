@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Metrics — Biquaternion Universe</title>
+  <meta name="description" content="The dual quaternion algebra carries the Euclidean metric of, the degenerate metric from the scalar part of the dual-number norm, and left-invariant…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-metrics"><strong>Dual-Quaternion Metrics</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The dual quaternion algebra carries the Euclidean metric of $\mathbb{R}^8$, the degenerate metric from the scalar part of the dual-number norm, and left-invariant metrics on the group of invertibles. This article distinguishes the positive definite metrics from the pseudo-metrics vanishing on the radical.</p>
+<h2 id="the-euclidean-metric">The Euclidean Metric</h2>
+<p><strong>Definition.</strong> The <strong>Euclidean metric</strong> on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is
+$$
+d_{\mathrm{E}}(p,q)=\|p-q\|_{\mathbb{R}}=\sqrt{|p_0-q_0|^2+|p_1-q_1|^2}.
+$$</p>
+<p><strong>Proposition.</strong> $d_{\mathrm{E}}$ is a complete metric, invariant under the central scalar addition and under the action of the unit quaternions by left and right multiplication; it is not bi-invariant under the full group of invertibles.</p>
+<p><em>Proof.</em> $\mathbb{R}^8$ with the Euclidean metric is complete; multiplication by a unit quaternion is an orthogonal transformation of $\mathbb{H}$; multiplication by a non-unit scales the norm.</p>
+<h2 id="the-dual-number-norm-and-its-modulus">The Dual-Number Norm and Its Modulus</h2>
+<p><strong>Definition.</strong> The <strong>modulus</strong> of $q$ is
+$$
+|q|_0=\sqrt{\langle q_0\rangle}=|q_0|,
+$$
+the positive square root of the scalar part of the dual-number norm.</p>
+<p><strong>Proposition.</strong> The function $d_0(p,q)=|(p-q)_0|$ is a pseudo-metric on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$; its kernel is the radical $\varepsilon\mathbb{H}$, and the quotient metric on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon\mathbb{H}\cong\mathbb{H}$ is the quaternion Euclidean metric.</p>
+<p><em>Proof.</em> $(p-q)_0$ is the difference of the primary parts and $|\cdot|$ is a metric on $\mathbb{H}$; $d_0=0$ iff the primary parts agree, that is $p-q\in\varepsilon\mathbb{H}$.</p>
+<p><strong>Definition.</strong> The <strong>dual-number distance</strong> is the function
+$$
+d_{\mathrm{dln}}(p,q)=\sqrt{\langle p-q\rangle}
+=\sqrt{\langle (p-q)_0\rangle}
++\varepsilon\frac{B((p-q)_0,(p-q)_1)}{\sqrt{\langle (p-q)_0\rangle}},
+$$
+defined when $(p-q)_0\neq0$.</p>
+<p><strong>Proposition.</strong> $d_{\mathrm{dln}}$ is a dual-number-valued version of $d_0$; its scalar part is $d_0$ and it is undefined on pairs whose difference lies in the radical.</p>
+<p><em>Proof.</em> This is the square root of $\langle q\rangle$ from <em>Dual-Quaternion Norm and Invertibility</em>, and its real part is the positive square root of $\langle q_0\rangle$.</p>
+<h2 id="left-invariant-metrics-on-the-group-of-invertibles">Left-Invariant Metrics on the Group of Invertibles</h2>
+<p><strong>Definition.</strong> Take an inner product $g_1$ on $T_1\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times=\mathbb{C}_{\mathrm{dln}}\mathbb{H}$; the <strong>left-invariant metric</strong> is
+$$
+g_p(v,w)=g_1(p^{-1}v,p^{-1}w),\qquad p\in \mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times,\ v,w\in T_p(\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times).
+$$</p>
+<p><strong>Proposition.</strong> $g_p$ is well defined, positive definite and left-invariant; it is not right-invariant in general, and its restriction to the subgroup of unit dual quaternions is a left-invariant Riemannian metric.</p>
+<p><em>Proof.</em> Left translation by $a$ has derivative $v\mapsto av$, so
+$g_{ap}(av,aw)=g_1(p^{-1}a^{-1}av,p^{-1}a^{-1}aw)=g_p(v,w)$.
+Right translation does not cancel the left factor $p^{-1}$, and non-commutativity obstructs right invariance. The restriction to $\mathrm{UDQ}$ is positive definite because $\mathrm{UDQ}$ is a submanifold.</p>
+<h2 id="summary">Summary</h2>
+<p>The Euclidean metric $d_{\mathrm{E}}$ is complete and positive definite; the modulus $|(p-q)_0|$ gives a pseudo-metric with kernel the radical $\varepsilon\mathbb{H}$ and quotient metric the quaternion metric. The dual-number distance is defined away from the radical, and the group of invertibles carries left-invariant but not right-invariant Riemannian metrics.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$d_{\mathrm{E}}$</td>
+<td>Euclidean metric on $\mathbb{R}^8$</td>
+</tr>
+<tr>
+<td>$d_0(p,q)=|(p-q)_0|$</td>
+<td>Pseudo-metric, kernel $\varepsilon\mathbb{H}$</td>
+</tr>
+<tr>
+<td>$d_{\mathrm{dln}}$</td>
+<td>Dual-number distance</td>
+</tr>
+<tr>
+<td>$g_p$</td>
+<td>Left-invariant metric</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Quadratic Family — Biquaternion Universe</title>
+  <meta name="description" content="The quadratic family in the dual quaternion algebra is a skew product over the quaternion quadratic family. This article writes the two components, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-quadratic-family"><strong>The Dual-Quaternion Quadratic Family</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The quadratic family $z\mapsto z^2+c$ in the dual quaternion algebra is a skew product over the quaternion quadratic family. This article writes the two components, the derivative cocycle and the escape behaviour, and records the open questions.</p>
+<h2 id="the-family-and-its-components">The Family and Its Components</h2>
+<p><strong>Definition.</strong> For $c=c_0+\varepsilon c_1\in \mathbb{C}_{\mathrm{dln}}\mathbb{H}$, the <strong>quadratic map</strong> is
+$$
+f_c(z)=z^2+c,\qquad z=a+\varepsilon b\in \mathbb{C}_{\mathrm{dln}}\mathbb{H}.
+$$</p>
+<p><strong>Theorem.</strong> In components $a,b\in\mathbb{H}$, the iteration is
+$$
+a_{n+1}=a_n^2+c_0,\qquad b_{n+1}=a_nb_n+b_na_n+c_1,
+$$
+with $a_{n+1}$ independent of $b_n$ and $b_{n+1}$ linear in $b_n$.</p>
+<p><em>Proof.</em> Expand $(a+\varepsilon b)^2+c=a^2+\varepsilon(ab+ba)+c_0+\varepsilon c_1$ using $\varepsilon^2=0$.</p>
+<p><strong>Corollary.</strong> The primary component is the quaternion quadratic iteration $a\mapsto a^2+c_0$; the dual component is the linear cocycle
+$$
+b_{n+1}=D_a(a_n)b_n+c_1,\qquad D_a(a_n)b=a_nb+ba_n,
+$$
+the derivative of the quaternion square in the direction $b$.</p>
+<p><em>Proof.</em> The derivative of $z^2$ at $a$ in the direction $b$ is $ab+ba$.</p>
+<h2 id="escape-and-the-absence-of-a-single-escape-radius">Escape and the Absence of a Single Escape Radius</h2>
+<p><strong>Proposition.</strong> If the primary orbit $(a_n)$ is bounded, then the dual orbit $(b_n)$ is bounded if and only if the linear cocycle applied to $b_0$ with the forced term $c_1$ is bounded; in particular $b_n$ can grow exponentially while $a_n$ remains bounded.</p>
+<p><em>Proof.</em> The recurrence for $b_n$ is linear with coefficients $a_n$; the growth is governed by the product of the operators $D_a(a_n)$ and the forcing $c_1$. If the products grow exponentially, $b_n$ escapes despite bounded $a_n$.</p>
+<p><strong>Corollary.</strong> There is no single escape radius in the dual quaternion norm: a point can have bounded primary part and unbounded dual part, so the Euclidean escape criterion is governed by the cocycle rather than by a spherically symmetric radius.</p>
+<p><em>Proof.</em> The Euclidean norm satisfies $\|z\|^2=|a|^2+|b|^2$; the example above gives $|a|$ bounded while $|b|\to\infty$.</p>
+<h2 id="the-connectedness-locus">The Connectedness Locus</h2>
+<p><strong>Definition.</strong> The <strong>connectedness locus</strong> is the set of $c\in \mathbb{C}_{\mathrm{dln}}\mathbb{H}$ for which the filled Julia set of $f_c$ is connected.</p>
+<p><strong>Proposition.</strong> The projection of the connectedness locus to the $c_0$-plane is contained in the quaternion connectedness locus; the fibres over a fixed $c_0$ are the sets of $c_1$ for which the cocycle has bounded orbits above the bounded primary orbit.</p>
+<p><em>Proof.</em> The dual part does not affect the primary orbit; boundedness of the pair implies boundedness of the primary orbit. The fibre condition is the boundedness of the affine cocycle.</p>
+<p><strong>Open questions.</strong> The structure of the fibres over the quaternion connectedness locus, the dependence of the connectedness locus on $c_1$, and the existence of a computable escape criterion adapted to the cocycle remain open; the family is the least developed of the dual-quaternion fractal constructions.</p>
+<h2 id="summary">Summary</h2>
+<p>The quadratic family is the skew product $a_{n+1}=a_n^2+c_0$, $b_{n+1}=a_nb_n+b_na_n+c_1$; the primary part is the quaternion iteration and the dual part a linear derivative cocycle. The dual part can escape while the primary part stays bounded, so no single escape radius exists; the connectedness locus projects into the quaternion connectedness locus, with fibres controlled by the cocycle.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$f_c(z)=z^2+c$</td>
+<td>Quadratic map</td>
+</tr>
+<tr>
+<td>$c=c_0+\varepsilon c_1$</td>
+<td>Parameter</td>
+</tr>
+<tr>
+<td>$z=a+\varepsilon b$</td>
+<td>Orbit</td>
+</tr>
+<tr>
+<td>$D_a(a)b=ab+ba$</td>
+<td>Derivative cocycle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>John Milnor, <em>Dynamics in One Complex Variable</em> (Princeton University Press, 2006).</li>
+<li>John Conway and Derek Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

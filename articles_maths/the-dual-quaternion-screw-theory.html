@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Screw Theory — Biquaternion Universe</title>
+  <meta name="description" content="Every rigid motion is a rotation about an axis together with a translation along that axis, a screw motion. This article states Chasles&#x27; theorem in…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-screw-theory"><strong>The Dual-Quaternion Screw Theory</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Every rigid motion is a rotation about an axis together with a translation along that axis, a screw motion. This article states Chasles' theorem in dual-quaternion form, the screw axis and the pitch.</p>
+<h2 id="screw-motions">Screw Motions</h2>
+<p><strong>Theorem (Chasles).</strong> Every element of $SE(3)$ is a screw motion: a rotation by an angle $\theta$ about an axis $L$ and a translation by a distance $d$ along $L$. In dual-quaternion form the motion is
+$$
+q=\cos\frac{\theta}{2}+\sin\frac{\theta}{2}\,u+\varepsilon\left(-\frac d2\sin\frac\theta2+\frac d2\cos\frac\theta2\,u\right),
+$$
+with $u$ the unit vector of the axis and $d$ the pitch, and the dual angle is $\hat\theta=\theta+\varepsilon d$.</p>
+<p><em>Proof.</em> In dual-number trigonometry $\cos(\hat\theta/2)=\cos(\theta/2)+\varepsilon(-d/2)\sin(\theta/2)$ and $\sin(\hat\theta/2)=\sin(\theta/2)+\varepsilon(d/2)\cos(\theta/2)$; the unit dual quaternion of a rotation about the axis $u$ by the dual angle $\hat\theta$ is $\cos(\hat\theta/2)+\sin(\hat\theta/2)u$. Expanding gives the displayed element.</p>
+<p><strong>Proposition.</strong> The primary part determines the rotation, the dual part determines the axis position and the translation; the pitch is the ratio of the dual angle's dual part to its real part, $d=\operatorname{Inf}(\hat\theta)/\operatorname{Re}(\hat\theta)$ when $\operatorname{Re}\neq0$.</p>
+<p><em>Proof.</em> The real part of the dual angle is the rotation angle and the dual part is the translation along the axis.</p>
+<h2 id="the-axis-and-the-plucker-coordinates">The Axis and the Plücker Coordinates</h2>
+<p><strong>Definition.</strong> A line $L$ with direction $u$ and moment $m=p\times u$ has Plücker coordinates $(u,m)$; the dual quaternion of the rotation about $L$ is
+$$
+q=\cos\frac\theta2+\sin\frac\theta2\,u+\varepsilon\,\sin\frac\theta2\,m,
+$$
+where $m=p\times u$ is the moment of the line.</p>
+<p><strong>Proposition.</strong> Under a screw motion the axis is an invariant line, and the pitch is the component of the translation along the axis.</p>
+<p><em>Proof.</em> The axis is fixed by the rotation and the translation along it; the pitch is the component of the translation parallel to the axis.</p>
+<h2 id="summary">Summary</h2>
+<p>Every rigid motion is a screw motion, represented by the unit dual quaternion $q=\cos(\hat\theta/2)+\sin(\hat\theta/2)u$ with dual angle $\hat\theta=\theta+\varepsilon d$ and axis $u$. The primary part gives the rotation and the dual part the translation along the axis.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\hat\theta=\theta+\varepsilon d$</td>
+<td>Dual angle</td>
+</tr>
+<tr>
+<td>$u$</td>
+<td>Unit axis vector</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>Pitch</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

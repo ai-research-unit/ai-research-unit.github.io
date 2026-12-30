@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Category of Modules over the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The category of modules over is an abelian category with a reduction functor to the category of -modules. This article records the projectives and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-category-of-modules-over-the-dual-quaternion-algebra"><strong>The Category of Modules over the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The category of modules over $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is an abelian category with a reduction functor to the category of $\mathbb{H}$-modules. This article records the projectives and injectives, the exact sequences and the properties of the reduction functor.</p>
+<h2 id="the-abelian-category">The Abelian Category</h2>
+<p><strong>Definition.</strong> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}\text{-}\mathrm{Mod}$ is the category of all left $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-modules with $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-linear maps.</p>
+<p><strong>Proposition.</strong> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}\text{-}\mathrm{Mod}$ is an abelian category with all limits and colimits; kernels, cokernels and images are computed as ordinary vector-space operations.</p>
+<p><em>Proof.</em> It is a module category over a ring; module categories are abelian and complete and cocomplete.</p>
+<h2 id="projectives-and-injectives">Projectives and Injectives</h2>
+<p><strong>Proposition.</strong> The finitely generated projective $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-modules are exactly the free modules $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^n$; the ring $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is projective as a module over itself.</p>
+<p><em>Proof.</em> Kaplansky's theorem over the local ring $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$; $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is free of rank one.</p>
+<p><strong>Proposition.</strong> The ring $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is self-injective: the regular module $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is injective, and the finite-dimensional injective $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-modules are the free modules.</p>
+<p><em>Proof.</em> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}[\varepsilon]/(\varepsilon^2)$ with $\mathbb{H}$ a finite-dimensional semisimple algebra; $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is a Frobenius ring, hence self-injective. For a finite-dimensional algebra, self-injective is equivalent to projective and injective modules coinciding, and the finitely generated projectives are free.</p>
+<p><strong>Corollary.</strong> The finite-dimensional injective modules are direct summands of finite sums of copies of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$; for finite-dimensional modules this gives the free modules.</p>
+<p><em>Proof.</em> The algebra is finite-dimensional over $\mathbb{R}$, and finite-dimensional injectives are summands of finite sums of the regular module.</p>
+<h2 id="exact-sequences-and-the-reduction-functor">Exact Sequences and the Reduction Functor</h2>
+<p><strong>Definition.</strong> The reduction functor is
+$$
+\mathcal{R}:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\text{-}\mathrm{Mod}\longrightarrow\mathbb{H}\text{-}\mathrm{Mod},\qquad M\longmapsto M/\varepsilon M.
+$$</p>
+<p><strong>Proposition.</strong> $\mathcal{R}$ is right exact and preserves direct sums and colimits; it is not left exact.</p>
+<p><em>Proof.</em> $\mathcal{R}(M)\cong (\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon)\otimes_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}} M$; tensor products are right exact and preserve colimits. For the failure of left exactness, tensor $0\to\varepsilon \mathbb{C}_{\mathrm{dln}}\mathbb{H}\to \mathbb{C}_{\mathrm{dln}}\mathbb{H}\to \mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon\to0$ with $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon$: the left term becomes $\varepsilon \mathbb{C}_{\mathrm{dln}}\mathbb{H}\otimes_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}} \mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon\cong\varepsilon \mathbb{C}_{\mathrm{dln}}\mathbb{H}\neq0$, so exactness fails.</p>
+<p><strong>Proposition.</strong> The kernel functor
+$$
+\mathcal{S}:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\text{-}\mathrm{Mod}\longrightarrow\mathbb{H}\text{-}\mathrm{Mod},\qquad M\longmapsto \operatorname{Hom}_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon,M)=\{m\in M:\varepsilon m=0\}
+$$
+is left exact; the image of $\varepsilon$ on $M$ is contained in $\mathcal{S}(M)$.</p>
+<p><em>Proof.</em> $\operatorname{Hom}_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon,-)$ is left exact; the annihilator of $\varepsilon$ is the kernel of multiplication by $\varepsilon$, and $\varepsilon M$ is annihilated by $\varepsilon$.</p>
+<h2 id="summary">Summary</h2>
+<p>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}\text{-}\mathrm{Mod}$ is abelian; the finitely generated projectives are the free modules, and $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is self-injective so the finite-dimensional injectives are also free. The reduction functor $M\mapsto M/\varepsilon M$ is right exact but not left exact, and the kernel functor $M\mapsto\operatorname{Hom}_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon,M)$ is left exact.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}\text{-}\mathrm{Mod}$</td>
+<td>Module category</td>
+</tr>
+<tr>
+<td>$\mathcal{R}(M)=M/\varepsilon M$</td>
+<td>Reduction functor</td>
+</tr>
+<tr>
+<td>$\mathcal{S}(M)=\operatorname{Hom}_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon,M)$</td>
+<td>Kernel functor</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Charles W. Curtis and Irving Reiner, <em>Representation Theory of Finite Groups and Associative Algebras</em> (Wiley, 1962).</li>
+<li>Irving Kaplansky, <em>Projective Modules and Integral Extensions</em> (1958).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

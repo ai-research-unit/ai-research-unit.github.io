@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Norm and Invertibility — Biquaternion Universe</title>
+  <meta name="description" content="The norm of a dual quaternion is the dual-number product, where is quaternion conjugation; invertibility depends only on the primary part. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-norm-and-invertibility"><strong>Dual-Quaternion Norm and Invertibility</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The norm of a dual quaternion is the dual-number product $q q^c$, where $c$ is quaternion conjugation; invertibility depends only on the primary part. This article defines the norm and the inner product, proves the invertibility criterion and gives the inverse formula.</p>
+<h2 id="the-norm-and-the-inner-product">The Norm and the Inner Product</h2>
+<p><strong>Definition.</strong> For $q=q_0+\varepsilon q_1$ the <strong>dual-number norm</strong> is
+$$
+\langle q\rangle=q q^c=(q_0+\varepsilon q_1)(\bar q_0+\varepsilon\bar q_1)
+=\langle q_0\rangle+\varepsilon(q_1\bar q_0+q_0\bar q_1),
+$$
+where $\langle q_0\rangle=q_0\bar q_0\in\mathbb{R}$ is the quaternion norm. Equivalently
+$$
+\langle q\rangle=\langle q_0\rangle+\varepsilon\,2B(q_0,q_1),\qquad B(p,q)=\operatorname{Sc}(\bar p q).
+$$</p>
+<p><em>Proof.</em> Expanding and using $\varepsilon^2=0$: $q q^c=q_0\bar q_0+\varepsilon(q_1\bar q_0+q_0\bar q_1)$. The identity $q_1\bar q_0+q_0\bar q_1=2\operatorname{Sc}(\bar q_0 q_1)$ is the standard identity for the scalar part of $q_1\bar q_0$ in $\mathbb{H}$.</p>
+<p><strong>Proposition.</strong> The norm is multiplicative, $\langle pq\rangle=\langle p\rangle\langle q\rangle$, and its values are dual numbers. Its scalar part $\langle q_0\rangle$ is non-negative, and $\langle q\rangle=0$ exactly when $q_0=0$.</p>
+<p><em>Proof.</em> $\langle pq\rangle=(pq)(pq)^c=pq q^c p^c=p\langle q\rangle p^c=\langle p\rangle\langle q\rangle$, because $\langle q\rangle$ is a dual scalar and hence central. The scalar part of $\langle q\rangle$ is $\langle q_0\rangle\ge0$; the dual part is $2B(q_0,q_1)$; hence $\langle q\rangle=0$ iff $q_0=0$.</p>
+<p><strong>Definition.</strong> The <strong>inner product</strong> is the dual-number-valued form
+$$
+B_{\mathrm{dln}}(p,q)=\operatorname{Sc}(p q^c)
+=B(p_0,q_0)+\varepsilon\bigl(B(p_1,q_0)+B(p_0,q_1)\bigr).
+$$</p>
+<h2 id="invertibility">Invertibility</h2>
+<p><strong>Theorem.</strong> A dual quaternion $q=q_0+\varepsilon q_1$ is invertible if and only if $q_0\neq0$, equivalently if and only if the scalar part of $\langle q\rangle$ is nonzero.</p>
+<p><em>Proof.</em> If $q_0\neq0$, then $q=q_0(1+\varepsilon q_0^{-1}q_1)$ and $1+\varepsilon q_0^{-1}q_1$ has inverse $1-\varepsilon q_0^{-1}q_1$. If $q_0=0$, then $q^2=0$, so $q$ is a zero divisor and not invertible unless $q=0$.</p>
+<p><strong>Corollary (the inverse).</strong> If $q_0\neq0$, then
+$$
+q^{-1}=q_0^{-1}-\varepsilon\,q_0^{-1}q_1q_0^{-1}.
+$$</p>
+<p><em>Proof.</em> Multiply $q_0+\varepsilon q_1$ by the displayed element: the primary part is $q_0q_0^{-1}=1$; the dual part is $q_0(-q_0^{-1}q_1q_0^{-1})+q_1q_0^{-1}=0$. Uniqueness of the inverse in an associative algebra gives the result.</p>
+<p><strong>Corollary.</strong> When $\langle q_0\rangle\neq0$,
+$$
+q^{-1}=\frac{q^c}{\langle q\rangle}.
+$$</p>
+<p><em>Proof.</em> $q q^c=\langle q\rangle$ and $\langle q\rangle$ is a dual scalar with invertible real part $\langle q_0\rangle$.</p>
+<h2 id="the-unit-conditions">The Unit Conditions</h2>
+<p><strong>Definition.</strong> $q$ is a <strong>unit dual quaternion</strong> when $\langle q\rangle=1$, equivalently
+$$
+\langle q_0\rangle=1,\qquad B(q_0,q_1)=0.
+$$</p>
+<p><strong>Proposition.</strong> The unit dual quaternions form a group under multiplication, and the inverse of a unit is its quaternion conjugate $q^c$.</p>
+<p><em>Proof.</em> The product of units is a unit by multiplicativity of the norm; $q q^c=1$ for a unit; the norm of $q^c$ is the norm of $q$.</p>
+<h2 id="summary">Summary</h2>
+<p>The norm $\langle q\rangle=\langle q_0\rangle+\varepsilon\,2B(q_0,q_1)$ is a multiplicative dual number vanishing exactly on the radical $\varepsilon\mathbb{H}$. An element is invertible exactly when $q_0\neq0$, with inverse $q_0^{-1}-\varepsilon q_0^{-1}q_1q_0^{-1}$. A unit dual quaternion satisfies $\langle q_0\rangle=1$ and $B(q_0,q_1)=0$; the units form a group and the inverse is $q^c$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\langle q\rangle=\langle q_0\rangle+\varepsilon\,2B(q_0,q_1)$</td>
+<td>Dual-number norm</td>
+</tr>
+<tr>
+<td>$B(p,q)=\operatorname{Sc}(\bar p q)$</td>
+<td>Quaternion inner product</td>
+</tr>
+<tr>
+<td>$q^c=\bar q_0+\varepsilon\bar q_1$</td>
+<td>Quaternion conjugation</td>
+</tr>
+<tr>
+<td>$q^\dagger=\bar q_0-\varepsilon\bar q_1$</td>
+<td>Dual conjugate, the antiautomorphism of the point action</td>
+</tr>
+<tr>
+<td>$\langle q_0\rangle=1$, $B(q_0,q_1)=0$</td>
+<td>Unit conditions</td>
+</tr>
+<tr>
+<td>$q^{-1}=q_0^{-1}-\varepsilon q_0^{-1}q_1q_0^{-1}$</td>
+<td>Inverse</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Ken Shoemake, <em>Animating rotation with quaternion curves</em> (SIGGRAPH 1985).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

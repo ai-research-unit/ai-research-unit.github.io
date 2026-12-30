@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Introduction to the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This article states what the dual quaternion algebra is, how it is built from the quaternions and the dual numbers, and where it sits among the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="introduction-to-the-dual-quaternion-algebra"><strong>Introduction to the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article states what the dual quaternion algebra is, how it is built from the quaternions and the dual numbers, and where it sits among the quaternion-derived algebras. It is the entry point of the category; the vector-space description is <em>Dual-Quaternion Space</em>, and the products are <em>The Dual-Quaternion Product and Its Two Parts</em>.</p>
+<h2 id="the-construction">The Construction</h2>
+<p><strong>Definition.</strong> The dual quaternion algebra is the tensor product
+$$
+\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}_{\mathrm{dln}},
+$$
+where $\mathbb{H}$ is the quaternion algebra and $\mathbb{C}_{\mathrm{dln}}=\mathbb{R}[\varepsilon]/(\varepsilon^2)$ is the dual-number algebra. Equivalently it is the quotient
+$$
+\mathbb{C}_{\mathrm{dln}}\mathbb{H}\cong\mathbb{H}[\varepsilon]/(\varepsilon^2),
+$$
+the polynomial ring in one central indeterminate modulo $\varepsilon^2$.</p>
+<p><strong>Proposition (universal property).</strong> Let $A$ be an associative unital $\mathbb{R}$-algebra and let $\varphi:\mathbb{H}\to A$ and $\eta\in A$ be such that $\varphi$ is an algebra homomorphism and $\eta$ is central in $A$ with $\eta^2=0$. Then there is a unique algebra homomorphism $\Phi:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\to A$ extending $\varphi$ and sending $\varepsilon\mapsto\eta$.</p>
+<p><em>Proof.</em> The map $\sum_k q_k\otimes\varepsilon^k\mapsto\varphi(q_0)+\varphi(q_1)\eta$ is well defined because $\eta^2=0$; additivity and multiplicativity follow from centrality of $\eta$; uniqueness follows because the algebra is spanned by $\mathbb{H}$ and $\varepsilon\mathbb{H}$.</p>
+<p><strong>Corollary.</strong> $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is the universal associative algebra over $\mathbb{H}$ with a central square-zero element, and every $\mathbb{R}$-algebra endomorphism of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ fixes $\varepsilon$ and is determined by its restriction to $\mathbb{H}$.</p>
+<h2 id="the-multiplication">The Multiplication</h2>
+<p>For $p=p_0+\varepsilon p_1$ and $q=q_0+\varepsilon q_1$,
+$$
+pq=p_0q_0+\varepsilon(p_0q_1+p_1q_0),
+$$
+since $\varepsilon^2=0$. The product is not commutative: $e_1e_2=e_3$ while $e_2e_1=-e_3$. It is associative because the algebra is a quotient of the polynomial ring in a central indeterminate over the associative algebra $\mathbb{H}$.</p>
+<p><strong>Proposition (the tower of subalgebras).</strong>
+$$
+\mathbb{R}\subset\mathbb{H}\subset\mathbb{C}_{\mathrm{dln}}\mathbb{H},
+\qquad
+\mathbb{R}\subset\mathbb{C}_{\mathrm{dln}}\subset\mathbb{C}_{\mathrm{dln}}\mathbb{H},
+$$
+and the two intermediate subalgebras intersect in $\mathbb{R}$. The algebra is eight-dimensional over $\mathbb{R}$, four-dimensional over $\mathbb{C}_{\mathrm{dln}}$, and has no proper two-sided ideal except $(0)$, $\varepsilon\mathbb{H}$ and the whole algebra.</p>
+<p><em>Proof.</em> The intersections and dimensions follow from the bases; the ideals are stated in <em>The Ideal and the Radical of the Dual-Quaternion Algebra</em> and proved there.</p>
+<h2 id="the-name">The Name</h2>
+<p><strong>Remark.</strong> The name is not interchangeable with its neighbours. The quaternion algebra $\mathbb{H}$ is a division algebra of dimension four and carries rotations alone. The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ adjoins the complex unit $i$ with $i^2=-1$; it is simple and isomorphic to $M_2(\mathbb{C})$. The reduced biquaternion algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}$ is commutative and has two idempotent lines of zero divisors. The dual quaternion algebra has the central nilpotent $\varepsilon$ with $\varepsilon^2=0$, has the radical $\varepsilon\mathbb{H}$, and has the quotient $\mathbb{H}$. No complex scalar occurs.</p>
+<h2 id="summary">Summary</h2>
+<p>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}\otimes_{\mathbb{R}}\mathbb{C}_{\mathrm{dln}}=\mathbb{H}[\varepsilon]/(\varepsilon^2)$ is the universal quaternion algebra with a central square-zero element, of real dimension eight, with multiplication $pq=p_0q_0+\varepsilon(p_0q_1+p_1q_0)$. It contains $\mathbb{H}$ and $\mathbb{C}_{\mathrm{dln}}$ as subalgebras intersecting in $\mathbb{R}$, has the radical $\varepsilon\mathbb{H}$ and the quotient $\mathbb{H}$, and is distinct from $\mathbb{H}$, $\mathbb{B}$ and $\mathbb{B}_{\mathrm{red}}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}$</td>
+<td>Dual numbers, unit $\varepsilon$, $\varepsilon^2=0$</td>
+</tr>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}$</td>
+<td>Dual quaternion algebra</td>
+</tr>
+<tr>
+<td>$q=q_0+\varepsilon q_1$</td>
+<td>Element, $q_0,q_1\in\mathbb{H}$</td>
+</tr>
+<tr>
+<td>$\varepsilon\mathbb{H}$</td>
+<td>Radical</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>John Conway and Derek Smith, <em>On Quaternions and Octonions</em> (A K Peters, 2003).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

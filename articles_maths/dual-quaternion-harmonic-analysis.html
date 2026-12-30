@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Harmonic Analysis — Biquaternion Universe</title>
+  <meta name="description" content="The additive group of the dual quaternion algebra is, so harmonic analysis is the Fourier analysis of with values in or in its complexification. This…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-harmonic-analysis"><strong>Dual-Quaternion Harmonic Analysis</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The additive group of the dual quaternion algebra is $\mathbb{R}^8$, so harmonic analysis is the Fourier analysis of $\mathbb{R}^8$ with values in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ or in its complexification. This article defines the full Fourier transform, its kernel and its invertibility, and separates the primary and dual variables.</p>
+<h2 id="the-fourier-transform">The Fourier Transform</h2>
+<p><strong>Definition.</strong> For $f:\mathbb{C}_{\mathrm{dln}}\mathbb{H}\to\mathbb{C}$ in $L^1(\mathbb{C}_{\mathrm{dln}}\mathbb{H})$, the <strong>Fourier transform</strong> is
+$$
+\hat f(\xi)=\int_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}} f(x)e^{-2\pi i\langle x,\xi\rangle}\,dx,
+\qquad x,\xi\in \mathbb{C}_{\mathrm{dln}}\mathbb{H},
+$$
+where the pairing is the dual-number-valued form
+$$
+\langle x,\xi\rangle=\operatorname{Sc}(\xi^c x)
+=B(\xi_0,q_0)+\varepsilon\bigl(B(\xi_0,q_1)+B(\xi_1,q_0)\bigr)
+$$
+for $x=q_0+\varepsilon q_1$ and $\xi=\xi_0+\varepsilon\xi_1$. Its eight real components form a non-degenerate real bilinear form, so the characters are the characters of the additive group $\mathbb{R}^8$.</p>
+<p><strong>Proposition.</strong> The kernel $\chi_\xi(x)=e^{-2\pi i\langle x,\xi\rangle}$ is a character of the additive group $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$; the transform is linear and bounded on $L^1$, and for $f$ in the Schwartz class the inversion formula holds:
+$$
+f(x)=\int_{\mathbb{C}_{\mathrm{dln}}\mathbb{H}}\hat f(\xi)e^{2\pi i\langle x,\xi\rangle}\,d\xi.
+$$</p>
+<p><em>Proof.</em> The additive group of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is $\mathbb{R}^8$; the characters of $\mathbb{R}^8$ are the exponentials of a non-degenerate real pairing, and the Fourier inversion theorem for $\mathbb{R}^8$ gives the formula. For $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-valued $f$, apply the transform to the eight real components.</p>
+<p><strong>Proposition.</strong> The transform is an isometry of $L^2$ up to the Plancherel constant, and convolution in the additive group becomes multiplication.</p>
+<p><em>Proof.</em> Plancherel and the convolution theorem for $\mathbb{R}^8$.</p>
+<h2 id="the-transform-in-the-dual-direction">The Transform in the Dual Direction</h2>
+<p><strong>Definition.</strong> Write $x=q_0+\varepsilon q_1$ and $\xi=p_0+\varepsilon p_1$ with $q_0,q_1,p_0,p_1\in\mathbb{H}$; the pairing separates as
+$$
+\langle x,\xi\rangle=B(p_0,q_0)+\varepsilon\bigl(B(p_0,q_1)+B(p_1,q_0)\bigr).
+$$</p>
+<p><strong>Proposition.</strong> When $f$ depends only on the primary part, the transform reduces to the quaternion Fourier transform in $q_0$ with kernel $e^{-2\pi i B(p_0,q_0)}$; when $f$ depends only on the dual part, the transform is the quaternion Fourier transform in $q_1$ with the dual-number correction.</p>
+<p><em>Proof.</em> Substitute $f(q_0,q_1)=g(q_0)$ or $f(q_0,q_1)=h(q_1)$ in the integral; the pairing becomes the corresponding quaternion inner product.</p>
+<p><strong>Proposition.</strong> The full transform on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is invertible on $L^2$; the dual-number dependence is first order in $\varepsilon$, so the dual component of $\hat f$ is the linearisation of the quaternion transform in the dual direction.</p>
+<p><em>Proof.</em> Invertibility is that of the Fourier transform on $\mathbb{R}^8$. Expanding the exponential using $\varepsilon^2=0$ shows that the dual part of the transform is linear in the dual component of $f$ and in the dual part of the frequency.</p>
+<h2 id="summary">Summary</h2>
+<p>The Fourier transform on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is the Fourier transform on $\mathbb{R}^8$ with the non-degenerate pairing $\langle x,\xi\rangle=\operatorname{Sc}(\xi^c x)=B(\xi_0,q_0)+\varepsilon(B(\xi_0,q_1)+B(\xi_1,q_0))$. It is unitary on $L^2$, turns convolution into multiplication, reduces to the quaternion transforms on the primary and dual parts, and its dual part is the linearisation in the dual direction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\hat f(\xi)=\int f(x)e^{-2\pi i\langle x,\xi\rangle}dx$</td>
+<td>Fourier transform</td>
+</tr>
+<tr>
+<td>$\langle x,\xi\rangle=B(\xi_0,q_0)+\varepsilon(B(\xi_0,q_1)+B(\xi_1,q_0))$</td>
+<td>Pairing</td>
+</tr>
+<tr>
+<td>$\chi_\xi(x)=e^{-2\pi i\langle x,\xi\rangle}$</td>
+<td>Character</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Elias M. Stein and Rami Shakarchi, <em>Fourier Analysis: An Introduction</em> (Princeton University Press, 2003).</li>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

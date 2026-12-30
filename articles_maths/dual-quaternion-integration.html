@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Integration — Biquaternion Universe</title>
+  <meta name="description" content="Integration of dual-quaternion-valued functions is integration of eight real component functions. This article records line and surface integrals, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-integration"><strong>Dual-Quaternion Integration</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Integration of dual-quaternion-valued functions is integration of eight real component functions. This article records line and surface integrals, the fundamental theorem for exact forms, the splitting into primary and dual parts and the residue convention at the radical.</p>
+<h2 id="componentwise-integration">Componentwise Integration</h2>
+<p><strong>Definition.</strong> For a function $f:\Omega\subset \mathbb{C}_{\mathrm{dln}}\mathbb{H}\to \mathbb{C}_{\mathrm{dln}}\mathbb{H}$ and a measurable set or a parametrised curve, the integral is defined componentwise in the eight real coordinates.</p>
+<p><strong>Proposition.</strong> If $f=f_0+\varepsilon f_1$, then
+$$
+\int_\gamma f=\int_\gamma f_0+\varepsilon\int_\gamma f_1,
+$$
+and the integral is linear and satisfies the usual estimate $\|\int_\gamma f\|\le\int_\gamma\|f\|$.</p>
+<p><em>Proof.</em> The coordinates of $f$ are the coordinates of $f_0$ and $f_1$; linearity and the estimate are the real integral properties componentwise.</p>
+<h2 id="line-and-surface-integrals">Line and Surface Integrals</h2>
+<p><strong>Definition.</strong> Along a piecewise smooth curve $\gamma(t)$, $t\in[a,b]$, the line integral of a function times the path element is ordered:
+$$
+\int_\gamma f\,dq=\int_a^b f(q(t))\,q'(t)\,dt.
+$$</p>
+<p><strong>Proposition.</strong> The line integral splits into the primary and dual integrals; the order $f\,dq$ is essential because $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is non-commutative.</p>
+<p><em>Proof.</em> Substitute $q(t)=q_0(t)+\varepsilon q_1(t)$ and $q'(t)=q_0'(t)+\varepsilon q_1'(t)$; multiply and collect the primary and dual parts. The multiplication is non-commutative, so $f\,dq$ differs from $dq\,f$.</p>
+<p><strong>Theorem (fundamental theorem for exact forms).</strong> If $F$ is $C^1$ on a domain of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ and $dF$ denotes its Frechet derivative, then
+$$
+\int_\gamma dF=\int_a^b\frac{d}{dt}F(q(t))\,dt=F(q(b))-F(q(a)).
+$$
+For a closed curve the integral vanishes.</p>
+<p><em>Proof.</em> The chain rule gives $dF(q(t))q'(t)=\frac{d}{dt}F(q(t))$; integrate in $t$.</p>
+<p><strong>Proposition (Stokes).</strong> For a $C^1$ $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$-valued $k$-form on a domain, the Stokes theorem holds componentwise, with the wedge product taken in the coefficient algebra:
+$$
+\int_{\partial M}\omega=\int_M d\omega.
+$$</p>
+<p><em>Proof.</em> Each real coordinate of $\omega$ is an ordinary real-valued form and satisfies Stokes; assemble the components with the algebra coefficients.</p>
+<h2 id="residues-at-the-radical">Residues at the Radical</h2>
+<p><strong>Definition.</strong> On the commutative dual-number line $\{a+\varepsilon b:a,b\in\mathbb{R}\}$ a function has a Laurent expansion in a dual parameter; its <strong>residue</strong> at a pole $a$ is the coefficient of $(q-a)^{-1}$.</p>
+<p><strong>Proposition.</strong> In the full dual quaternion algebra, the residue theorem does not hold in the naive form: the non-commutative Cauchy problem and the zero divisors obstruct contour deformation. The residue at the radical $\varepsilon\mathbb{H}$ is the coefficient of $\varepsilon$ in a normal form, and integrals of functions with values in the radical reduce to real-valued integrals of the dual component.</p>
+<p><em>Proof.</em> The obstruction to the Cauchy theorem is the absence of a contour-independent primitive when the path surrounds zero divisors; on the commutative subalgebra $\mathbb{R}[\varepsilon]$ the ordinary dual-number calculus applies and the residue is the coefficient of $\varepsilon$.</p>
+<h2 id="summary">Summary</h2>
+<p>Integration is componentwise: $\int f=\int f_0+\varepsilon\int f_1$; line integrals are ordered and the fundamental theorem gives $\int_\gamma dF=F(b)-F(a)$. Stokes holds componentwise, while the residue at the radical is understood in the commutative dual-number subalgebra as the coefficient of $(q-a)^{-1}$; non-commutativity and zero divisors preclude a full quaternion residue theorem.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\int_\gamma f\,dq$</td>
+<td>Ordered line integral</td>
+</tr>
+<tr>
+<td>$dF$</td>
+<td>Frechet derivative</td>
+</tr>
+<tr>
+<td>$\operatorname{Res}_a$</td>
+<td>Residue in the commutative dual-number subalgebra</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

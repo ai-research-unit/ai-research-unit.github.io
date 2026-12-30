@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dual-Quaternion Involutions and Conjugations — Biquaternion Universe</title>
+  <meta name="description" content="The dual quaternion algebra has three involutions: the quaternion conjugation on the coefficients, the dual conjugation, and their product. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dual-quaternion-involutions-and-conjugations"><strong>The Dual-Quaternion Involutions and Conjugations</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The dual quaternion algebra has three involutions: the quaternion conjugation on the coefficients, the dual conjugation $\varepsilon\mapsto-\varepsilon$, and their product. This article defines them, records their fixed subspaces and states the relation with the involution of the degenerate Clifford algebra.</p>
+<h2 id="the-involutions">The Involutions</h2>
+<p><strong>Definition.</strong> For $q=q_0+\varepsilon q_1$:
+- the <strong>quaternion conjugation</strong> is $q^{c}=\bar q_0+\varepsilon\bar q_1$, where $\bar q_0,\bar q_1$ are the quaternion conjugates;
+- the <strong>dual conjugation</strong> is $q^{\varepsilon}=q_0-\varepsilon q_1$;
+- the <strong>combined conjugation</strong> is $q^{\dagger}=\bar q_0-\varepsilon\bar q_1$;
+- the <strong>identity</strong> is $\operatorname{id}(q)=q$.</p>
+<p>Each is an $\mathbb{R}$-linear involution: $(q^{c})^{c}=q$, $(q^{\varepsilon})^{\varepsilon}=q$, $(q^{\dagger})^{\dagger}=q$.</p>
+<p><strong>Proposition (the group).</strong> The four maps form a group under composition, isomorphic to $\mathbb{Z}_2\times\mathbb{Z}_2$:
+$$
+q^{\dagger}=q^{c\varepsilon}=q^{\varepsilon c},\qquad
+\operatorname{id}=c^2=\varepsilon^2=\dagger^2 .
+$$</p>
+<p><em>Proof.</em> The two conjugations commute, since $\bar q$ and $\varepsilon$ act on different variables, and each squares to the identity. The products are as displayed.</p>
+<h2 id="fixed-subspaces">Fixed Subspaces</h2>
+<p><strong>Proposition.</strong> The fixed $\mathbb{R}$-subspaces are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Involution</th>
+<th>Fixed subspace</th>
+<th>Dimension</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{id}$</td>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>$\mathbb{R}1\oplus\varepsilon\mathbb{R}1$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>$\mathbb{H}$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\dagger$</td>
+<td>$\mathbb{R}1\oplus\varepsilon\mathbb{R}^3$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The quaternion conjugation fixes the real scalars on each coefficient, so $c$ fixes the dual scalars. The dual conjugation fixes $q_1=0$, namely $\mathbb{H}$. The combined conjugation fixes $q_0=\bar q_0$ and $q_1=-\bar q_1$. The first condition gives $q_0\in\mathbb{R}1$. In the quaternion algebra a vector part satisfies $\bar v=-v$, so $q_1=-\bar q_1$ holds exactly when $q_1\in\mathbb{R}^3$. Hence the fixed subspace is $\{a1+\varepsilon v:a\in\mathbb{R},v\in\mathbb{R}^3\}$, of dimension four.</p>
+<h2 id="the-relation-with-the-clifford-involution">The Relation with the Clifford Involution</h2>
+<p><strong>Proposition.</strong> Under the identification $\mathbb{C}_{\mathrm{dln}}\mathbb{H}\cong\mathrm{Cl}^0_{3,0,1}$ of <em>Projective Geometric Algebra and Dual Quaternions</em>, the quaternion conjugation $c$ is the reversion of the Clifford algebra (and coincides with the Clifford conjugation on the even part), the dual conjugation is the sign reversal of the null generator $e_0\mapsto-e_0$, and the combined conjugation $\dagger$ is their composite.</p>
+<p><em>Proof.</em> The even part of $\mathrm{Cl}_{3,0,1}$ is spanned by $1$, the bivectors $e_2e_3,e_3e_1,e_1e_2$, the products $e_0e_1,e_0e_2,e_0e_3$ and the nilpotent volume element $\omega=e_1e_2e_3e_0$; the quaternion units are the Euclidean bivectors and $\varepsilon$ corresponds to $\omega$. Reversion reverses every product, sending each Euclidean bivector to its negative, $e_0e_k\mapsto e_ke_0=-e_0e_k$, and fixing the four-blade $\omega$. On the dual quaternion coordinates this is $\bar q_0+\varepsilon\bar q_1$. The sign reversal $e_0\mapsto-e_0$ fixes the Euclidean bivectors and negates $e_0e_k$ and $\omega$, which is $q_0-\varepsilon q_1$. Their composite is $\bar q_0-\varepsilon\bar q_1$.</p>
+<h2 id="summary">Summary</h2>
+<p>The dual quaternion algebra has the Klein four group of involutions $\{\operatorname{id},c,\varepsilon,\dagger\}$. The fixed subspaces are the whole algebra, the dual scalars of dimension two, the primary quaternions of dimension four, and the subspace $\{a1+\varepsilon v\}$ of dimension four. Under the Clifford identification, $c$ is reversion, $\varepsilon$ is the sign reversal of the null generator, and $\dagger$ is their composite.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q^c=\bar q_0+\varepsilon\bar q_1$</td>
+<td>Quaternion conjugation</td>
+</tr>
+<tr>
+<td>$q^\varepsilon=q_0-\varepsilon q_1$</td>
+<td>Dual conjugation</td>
+</tr>
+<tr>
+<td>$q^\dagger=\bar q_0-\varepsilon\bar q_1$</td>
+<td>Combined conjugation</td>
+</tr>
+<tr>
+<td>$\mathrm{Cl}^0_{3,0,1}$</td>
+<td>Even part of the degenerate Clifford algebra</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Leo Dorst, Daniel Fontijne and Stephen Mann, <em>Geometric Algebra for Computer Science</em> (Morgan Kaufmann, 2007), for the degenerate Clifford algebra and its even part.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

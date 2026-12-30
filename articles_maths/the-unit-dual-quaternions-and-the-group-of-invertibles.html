@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Unit Dual Quaternions and the Group of Invertibles — Biquaternion Universe</title>
+  <meta name="description" content="The invertible elements of the dual quaternion algebra form a group of real dimension eight; the unit dual quaternions form a subgroup of dimension six…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-unit-dual-quaternions-and-the-group-of-invertibles"><strong>The Unit Dual Quaternions and the Group of Invertibles</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The invertible elements of the dual quaternion algebra form a group of real dimension eight; the unit dual quaternions form a subgroup of dimension six that double-covers the rigid-motion group $SE(3)$. This article states both groups and their relation.</p>
+<h2 id="the-group-of-invertibles">The Group of Invertibles</h2>
+<p><strong>Theorem.</strong> The group of invertibles of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is
+$$
+\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}=\{q_0+\varepsilon q_1:q_0\neq0\},
+$$
+an open subset of $\mathbb{R}^8$, hence a Lie group of dimension eight.</p>
+<p><em>Proof.</em> The invertibility criterion is $q_0\neq0$; the set $\{q_0\neq0\}=\mathbb{H}\setminus\{0\}\times\mathbb{H}$ is open in $\mathbb{R}^8$. Multiplication and inversion are rational maps in the coordinates, hence smooth.</p>
+<p><strong>Proposition (the reduction).</strong> The map
+$$
+\pi:\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}\to\mathbb{H}^{\times},\qquad q_0+\varepsilon q_1\mapsto q_0
+$$
+is a surjective group homomorphism with kernel
+$$
+1+\varepsilon\mathbb{H}=\{1+\varepsilon q_1\},
+$$
+a normal subgroup isomorphic as a group to $(\mathbb{H},+)$.</p>
+<p><em>Proof.</em> The primary part of a product is the product of the primary parts, and $q_0=1$ for an element with primary part one. The inverse of $1+\varepsilon q_1$ is $1-\varepsilon q_1$, so the kernel is the additive group of $\mathbb{H}$. The kernel is normal because $1+\varepsilon\mathbb{H}=\ker\pi$.</p>
+<p><strong>Corollary.</strong> There is a split short exact sequence
+$$
+1\to(\mathbb{H},+)\to\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}\to\mathbb{H}^{\times}\to1,
+$$
+and as a manifold the group is $\mathbb{H}^{\times}\times\mathbb{H}\cong(\mathbb{R}^4\setminus\{0\})\times\mathbb{R}^4$.</p>
+<h2 id="the-unit-dual-quaternions">The Unit Dual Quaternions</h2>
+<p><strong>Definition.</strong> The group of <strong>unit dual quaternions</strong> is
+$$
+\mathrm{UDQ}=\{q:\langle q_0\rangle=1,\;B(q_0,q_1)=0\}.
+$$</p>
+<p><strong>Theorem.</strong> $\mathrm{UDQ}$ is a closed subgroup of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}$, a Lie group of dimension six, diffeomorphic to $S^3\times\mathbb{R}^3$.</p>
+<p><em>Proof.</em> The conditions are two real equations, one on $q_0\in S^3\subset\mathbb{R}^4$ and one linear in $q_1$ orthogonal to $q_0$; the solution set is $S^3$ times the three-dimensional orthogonal complement of $q_0$ in $\mathbb{H}$, which is $\mathbb{R}^3$; hence $S^3\times\mathbb{R}^3$, dimension six. It is a subgroup because the norm is multiplicative and the dual part of a product of units has zero scalar part.</p>
+<p><strong>Proposition (the action on space).</strong> The map
+$$
+\Psi:\mathrm{UDQ}\to SE(3),\qquad q\mapsto\bigl(P\mapsto qPq^\dagger\bigr),
+$$
+for $P=1+\varepsilon p$ with $p\in\mathbb{R}^3$, is a surjective group homomorphism with kernel $\{\pm1\}$.</p>
+<p><em>Proof.</em> For a unit $q=q_0+\varepsilon q_1$ and $P=1+\varepsilon p$,
+$$
+qPq^\dagger=1+\varepsilon(q_0p q_0^{-1}+2q_1\bar q_0).
+$$
+The primary part $q_0$ acts by rotation; the dual part gives the translation. The kernel consists of the $q$ acting trivially on every $P$, namely $q_0=\pm1$ and $q_1=0$, hence $\{\pm1\}$. Surjectivity holds because every rotation is $q_0p q_0^{-1}$ and the translation is achieved by choosing $q_1$ accordingly.</p>
+<p><strong>Corollary.</strong> $\mathrm{UDQ}$ is the two-sheeted covering group of $SE(3)$, and since $S^3\times\mathbb{R}^3$ is simply connected it is the universal cover, with deck group $\{\pm1\}$.</p>
+<h2 id="summary">Summary</h2>
+<p>The invertibles $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}$ form an eight-dimensional Lie group with the split exact sequence $1\to(\mathbb{H},+)\to\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}\to\mathbb{H}^{\times}\to1$. The unit dual quaternions form the six-dimensional subgroup $S^3\times\mathbb{R}^3$ and double-cover $SE(3)$ with kernel $\{\pm1\}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}^{\times}$</td>
+<td>Group of invertibles, dimension $8$</td>
+</tr>
+<tr>
+<td>$1+\varepsilon\mathbb{H}$</td>
+<td>Kernel of reduction to $\mathbb{H}^{\times}$</td>
+</tr>
+<tr>
+<td>$\mathrm{UDQ}$</td>
+<td>Group of unit dual quaternions, dimension $6$</td>
+</tr>
+<tr>
+<td>$SE(3)$</td>
+<td>Rigid-motion group</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>Ladislav Kavan, Steven Collins, Jiří Žára and Carol O'Sullivan, <em>Dual quaternions for rigid transformation blending</em> (2006).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

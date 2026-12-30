@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two-Sided Operators on the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The left and right multiplications by an element carry adjoints with respect to the Hermitian form, and their combinations give the two-sided action by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-sided-operators-on-the-dual-quaternion-algebra"><strong>Two-Sided Operators on the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The left and right multiplications by an element carry adjoints with respect to the Hermitian form, and their combinations give the two-sided action by conjugation. This article records the adjoints, the two-sided action and the kernels on the radical.</p>
+<h2 id="the-operators-and-their-adjoints">The Operators and Their Adjoints</h2>
+<p><strong>Definition.</strong> For $p\in\mathbb{C}_{\mathrm{dln}}\mathbb{H}$, the operators are
+$$
+L_p(q)=pq,\qquad R_p(q)=qp.
+$$</p>
+<p><strong>Proposition.</strong> With respect to the Hermitian form $\mathcal{B}(q,r)=\operatorname{Sc}(q^c r)$, the adjoints are
+$$
+L_p^\ast=L_{p^c},\qquad R_p^\ast=R_{p^c}.
+$$</p>
+<p><em>Proof.</em> $\mathcal{B}(L_pq,r)=\operatorname{Sc}((pq)^c r)=\operatorname{Sc}(q^c p^c r)=\mathcal{B}(q,L_{p^c}r)$. Similarly $\mathcal{B}(R_pq,r)=\operatorname{Sc}((qp)^c r)=\operatorname{Sc}(p^c q^c r)=\operatorname{Sc}(q^c p^c r)=\mathcal{B}(q,R_{p^c}r)$.</p>
+<p><strong>Corollary.</strong> $L_p$ and $R_p$ are self-adjoint when $p^c=p$, and they commute:
+$$
+L_pR_q=R_qL_p.
+$$</p>
+<p><em>Proof.</em> Both sides send $r$ to $prq$.</p>
+<h2 id="the-two-sided-action">The Two-Sided Action</h2>
+<p><strong>Definition.</strong> For invertible $p$, the <strong>two-sided action</strong> is
+$$
+\Phi_p(q)=pqp^{-1}.
+$$</p>
+<p><strong>Proposition.</strong> $\Phi_p$ is an $\mathbb{R}$-algebra automorphism with inverse $\Phi_{p^{-1}}$; the map $p\mapsto\Phi_p$ is a group homomorphism from $\mathbb{C}_{\mathrm{dln}}\mathbb{H}^\times$ to $\operatorname{Aut}_{\mathbb{R}}(\mathbb{C}_{\mathrm{dln}}\mathbb{H})$.</p>
+<p><em>Proof.</em> Conjugation by $p$ preserves products and the unit and is invertible; composition is multiplication.</p>
+<p><strong>Proposition (the Lie algebra).</strong> The infinitesimal two-sided action is the inner derivation
+$$
+\operatorname{ad}_x(q)=xq-qx,\qquad x\in \mathbb{C}_{\mathrm{dln}}\mathbb{H};
+$$
+the kernel of $\operatorname{ad}$ is the center $\mathbb{R}[\varepsilon]$.</p>
+<p><em>Proof.</em> Differentiate $p(t)qp(t)^{-1}$ at $t=0$ with $p(0)=1$ and $\dot p(0)=x$: the derivative is $xq-qx$. An element commutes with every $q$ exactly when it lies in the center, which is $\mathbb{R}[\varepsilon]$ because the center of $\mathbb{H}$ is $\mathbb{R}$.</p>
+<h2 id="kernels-on-the-radical">Kernels on the Radical</h2>
+<p><strong>Proposition.</strong> For $p=p_0+\varepsilon p_1$ and $x=\varepsilon q_1\in\varepsilon\mathbb{H}$,
+$$
+L_p(x)=\varepsilon p_0q_1,\qquad R_p(x)=\varepsilon q_1p_0.
+$$
+If $p_0\neq0$, both maps are invertible on $\varepsilon\mathbb{H}$. If $p_0=0$, both vanish on $\varepsilon\mathbb{H}$.</p>
+<p><em>Proof.</em> $\varepsilon^2=0$ gives the formulas; multiplication by $p_0$ on the left and right of $\mathbb{H}$ is invertible exactly when $p_0\neq0$.</p>
+<p><strong>Corollary.</strong> For invertible $p$, the two-sided action $\Phi_p$ preserves the radical $\varepsilon\mathbb{H}$ and acts on it by the quaternion conjugation $q_1\mapsto p_0q_1p_0^{-1}$.</p>
+<p><em>Proof.</em> $\Phi_p(\varepsilon q_1)=p(\varepsilon q_1)p^{-1}=\varepsilon p_0q_1p_0^{-1}$.</p>
+<h2 id="summary">Summary</h2>
+<p>The left and right multiplications satisfy $L_p^\ast=L_{p^c}$ and $R_p^\ast=R_{p^c}$ for the Hermitian form, and they commute. The two-sided action $\Phi_p(q)=pqp^{-1}$ has Lie algebra the inner derivations $\operatorname{ad}_x$ with kernel the center $\mathbb{R}[\varepsilon]$; on the radical it acts by $p_0q_1p_0^{-1}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$L_p$, $R_p$</td>
+<td>Left and right multiplication</td>
+</tr>
+<tr>
+<td>$\mathcal{B}(q,r)=\operatorname{Sc}(q^c r)$</td>
+<td>Hermitian form</td>
+</tr>
+<tr>
+<td>$\Phi_p(q)=pqp^{-1}$</td>
+<td>Two-sided action</td>
+</tr>
+<tr>
+<td>$\operatorname{ad}_x(q)=xq-qx$</td>
+<td>Inner derivation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

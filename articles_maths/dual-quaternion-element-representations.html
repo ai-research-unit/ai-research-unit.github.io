@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Element Representations — Biquaternion Universe</title>
+  <meta name="description" content="A dual quaternion is an element of an eight-dimensional real algebra and admits several faithful descriptions: as eight real coordinates, as a pair of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-element-representations"><strong>Dual-Quaternion Element Representations</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A dual quaternion is an element of an eight-dimensional real algebra and admits several faithful descriptions: as eight real coordinates, as a pair of quaternions, as a dual scalar and a dual vector, and as a polynomial of degree one in $\varepsilon$. This article records them and the transitions between them.</p>
+<h2 id="the-representations">The Representations</h2>
+<p><strong>Definition.</strong> For $q=q_0+\varepsilon q_1$ with $q_0=a+v$, $q_1=b+w$, $a,b\in\mathbb{R}$, $v,w\in\mathbb{R}^3$:</p>
+<ol>
+<li><strong>Real coordinates:</strong> $(a,v_x,v_y,v_z,b,w_x,w_y,w_z)\in\mathbb{R}^8$.</li>
+<li><strong>Pair of quaternions:</strong> $(q_0,q_1)\in\mathbb{H}\times\mathbb{H}$.</li>
+<li><strong>Dual scalar and dual vector:</strong> $q=(a+\varepsilon b)1+(v+\varepsilon w)$.</li>
+<li><strong>Polynomial:</strong> $q_0+\varepsilon q_1\in\mathbb{H}[\varepsilon]/(\varepsilon^2)$.</li>
+</ol>
+<p><strong>Proposition.</strong> Each map is a bijection onto its image and all four are $\mathbb{R}$-linear isomorphisms onto $\mathbb{R}^8$ in coordinates.</p>
+<p><em>Proof.</em> The quaternion basis gives $q_0$ four real coordinates and $q_1$ four; the scalar-vector decomposition of $\mathbb{H}$ gives the third; the polynomial representation is the definition of the algebra. Linear independence of the eight basis elements gives bijectivity.</p>
+<p><strong>Proposition (the transitions).</strong> The pair and the real coordinates are related by
+$$
+q=(a,b;v,w),\qquad a=\operatorname{Sc}(q_0),\ b=\operatorname{Sc}(q_1),\ v=\operatorname{Vec}(q_0),\ w=\operatorname{Vec}(q_1).
+$$
+The dual scalar is $a+\varepsilon b$ and the dual vector is $v+\varepsilon w$.</p>
+<p><em>Proof.</em> Direct from the quaternion decomposition $\mathbb{H}=\mathbb{R}1\oplus\mathbb{R}^3$.</p>
+<h2 id="summary">Summary</h2>
+<p>A dual quaternion is represented as eight real coordinates, a pair of quaternions, a dual scalar and dual vector, or a degree-one polynomial in $\varepsilon$; all four descriptions are $\mathbb{R}$-linear isomorphisms onto $\mathbb{R}^8$ in coordinates.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Sc},\operatorname{Vec}$</td>
+<td>Quaternion scalar and vector parts</td>
+</tr>
+<tr>
+<td>$q=(a+\varepsilon b)1+(v+\varepsilon w)$</td>
+<td>Dual scalar and vector form</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

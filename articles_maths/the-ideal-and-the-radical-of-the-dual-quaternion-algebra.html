@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ideal and the Radical of the Dual-Quaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The dual quaternion algebra is local: it has one proper nonzero two-sided ideal, the radical, and its quotient is the division algebra. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ideal-and-the-radical-of-the-dual-quaternion-algebra"><strong>The Ideal and the Radical of the Dual-Quaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The dual quaternion algebra is local: it has one proper nonzero two-sided ideal, the radical $\varepsilon\mathbb{H}$, and its quotient is the division algebra $\mathbb{H}$. This article proves the classification of the ideals and identifies the maximal ideal and the residue algebra.</p>
+<h2 id="ideals">Ideals</h2>
+<p><strong>Theorem.</strong> The two-sided ideals of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ over $\mathbb{R}$ are
+$$
+(0),\qquad \varepsilon\mathbb{H},\qquad \mathbb{C}_{\mathrm{dln}}\mathbb{H}.
+$$</p>
+<p><em>Proof.</em> Let $I$ be a nonzero two-sided ideal and let $q=q_0+\varepsilon q_1\in I$ with $q\neq0$. If $q_0\neq0$, then $q_0$ is invertible in $\mathbb{H}$ and
+$$
+q_0^{-1}q=1+\varepsilon q_0^{-1}q_1=1+\varepsilon r
+$$
+lies in $I$. Multiplying by $1-\varepsilon r$ gives $1$, so $I$ is the whole algebra. If $q_0=0$, then $q=\varepsilon q_1\in\varepsilon\mathbb{H}$; if $q_1\neq0$, then for every $h\in\mathbb{H}$,
+$$
+\varepsilon h=(\varepsilon q_1)\,(q_1^{-1}h)\in I,
+$$
+so $\varepsilon\mathbb{H}\subset I$; and every element with primary part zero lies in $\varepsilon\mathbb{H}$. Hence $I=\varepsilon\mathbb{H}$. The zero ideal is a case of the same dichotomy.</p>
+<p><strong>Corollary.</strong> The algebra has a unique maximal two-sided ideal, the radical $\varepsilon\mathbb{H}$, and the quotient $\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon\mathbb{H}\cong\mathbb{H}$ is a simple artinian ring, indeed a division algebra.</p>
+<p><em>Proof.</em> The ideals are linearly ordered and $\varepsilon\mathbb{H}$ is proper, so it is the unique maximal ideal; the quotient is $\mathbb{H}$ by the first isomorphism theorem.</p>
+<p><strong>Corollary (local ring).</strong> An element $q=q_0+\varepsilon q_1$ is invertible exactly when $q_0\neq0$, and the non-units are exactly the elements of $\varepsilon\mathbb{H}$.</p>
+<p><em>Proof.</em> If $q_0\neq0$, the element $1+\varepsilon q_0^{-1}q_1$ has inverse $1-\varepsilon q_0^{-1}q_1$, so $q=q_0(1+\varepsilon q_0^{-1}q_1)$ is a product of units. If $q_0=0$, then $q^2=0$ and $q$ is not a unit unless $q=0$; in a local ring the non-units form the maximal ideal, here $\varepsilon\mathbb{H}$.</p>
+<h2 id="the-radical">The Radical</h2>
+<p><strong>Definition.</strong> The <strong>Jacobson radical</strong> of the algebra is the intersection of its maximal two-sided ideals, hence $\varepsilon\mathbb{H}$. It is nilpotent of index two: $(\varepsilon\mathbb{H})^2=0$.</p>
+<p><strong>Proposition.</strong> The radical is $\varepsilon\mathbb{H}=\{q\in\mathbb{C}_{\mathrm{dln}}\mathbb{H}:q^n=0\text{ for some }n\}$, the set of nilpotent elements.</p>
+<p><em>Proof.</em> Every $\varepsilon q_1$ has square zero. Conversely if $q=q_0+\varepsilon q_1$ is nilpotent then its image $q_0$ in the quotient $\mathbb{H}$ is nilpotent; $\mathbb{H}$ is a division algebra and has no nonzero nilpotents, so $q_0=0$.</p>
+<h2 id="summary">Summary</h2>
+<p>The two-sided ideals of $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ are $(0)$, $\varepsilon\mathbb{H}$ and the whole algebra; $\varepsilon\mathbb{H}$ is the unique maximal ideal, the Jacobson radical, and the nilradical, with square zero. The quotient is $\mathbb{H}$, and an element is invertible exactly when its primary part is nonzero.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon\mathbb{H}$</td>
+<td>Radical, maximal ideal</td>
+</tr>
+<tr>
+<td>$\mathbb{C}_{\mathrm{dln}}\mathbb{H}/\varepsilon\mathbb{H}\cong\mathbb{H}$</td>
+<td>Quotient by the radical</td>
+</tr>
+<tr>
+<td>$q_0$</td>
+<td>Primary part</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+<li>T. Y. Lam, <em>A First Course in Noncommutative Rings</em> (Springer, 2001), for local rings, radicals and nilpotents.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

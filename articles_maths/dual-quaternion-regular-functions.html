@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dual-Quaternion Regular Functions — Biquaternion Universe</title>
+  <meta name="description" content="Regular functions on the dual quaternion algebra are the solutions of the Fueter-type equations in the primary quaternion variable and their linearised…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dual-quaternion-regular-functions"><strong>Dual-Quaternion Regular Functions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Regular functions on the dual quaternion algebra are the solutions of the Fueter-type equations in the primary quaternion variable and their linearised equations in the dual variable. This article states the equations, the splitting into primary and dual parts, and the relation to infinitesimal rigid motions.</p>
+<h2 id="the-fueter-operator-on-the-quaternions">The Fueter Operator on the Quaternions</h2>
+<p><strong>Definition.</strong> For a function $f:\mathbb{H}\to\mathbb{H}$ with coordinates $x_0,x_1,x_2,x_3$, the <strong>left Fueter operator</strong> is
+$$
+\mathcal{F}=\partial_{x_0}+e_1\partial_{x_1}+e_2\partial_{x_2}+e_3\partial_{x_3},
+$$
+and $f$ is <strong>left regular</strong> if $\mathcal{F}f=0$; the right operator is defined with the derivatives on the right.</p>
+<p><strong>Proposition.</strong> The Fueter operator satisfies $\mathcal{F}\bar{\mathcal{F}}=\Delta$ up to sign, where $\Delta$ is the Laplacian; hence the real and imaginary parts of a regular function are harmonic.</p>
+<p><em>Proof.</em> The symbols of $\mathcal{F}$ and its quaternion conjugate multiply to the quadratic form $x_0^2+x_1^2+x_2^2+x_3^2$; the Cauchy-Riemann-Fueter system implies harmonicity componentwise.</p>
+<h2 id="regular-functions-on-the-dual-quaternions">Regular Functions on the Dual Quaternions</h2>
+<p><strong>Definition.</strong> Write a function $f:\mathbb{H}\times\mathbb{H}\to \mathbb{C}_{\mathrm{dln}}\mathbb{H}$ as
+$$
+f(q_0,q_1)=f_0(q_0,q_1)+\varepsilon f_1(q_0,q_1).
+$$
+It is <strong>regular</strong> if
+$$
+\mathcal{F}_{q_0}f_0=0,\qquad \mathcal{F}_{q_0}f_1+\mathcal{F}_{q_1}f_0=0,
+$$
+where $\mathcal{F}_{q_0}$ is the Fueter operator in the primary coordinates and $\mathcal{F}_{q_1}$ is the Fueter operator in the dual coordinates.</p>
+<p><strong>Proposition.</strong> The regularity equations are the linearisation of the quaternion Fueter equation: if $\mathcal{F}f=0$ for a family $f(q_0+t q_1)$ and one differentiates at $t=0$, the derivative satisfies the displayed pair.</p>
+<p><em>Proof.</em> The operator $\mathcal{F}_{q_0}+\varepsilon\mathcal{F}_{q_1}$ acts on $f_0+\varepsilon f_1$; collecting the two coefficients gives the pair. Differentiation of $\mathcal{F}_{q_0}f(q_0+t q_1)=0$ in $t$ gives the second equation with $f_1=\partial_t f|_{t=0}$.</p>
+<p><strong>Proposition.</strong> For a function of the form
+$$
+f(q_0+\varepsilon q_1)=g(q_0)+\varepsilon\,\mathrm{d}g_{q_0}(q_1)
+$$
+with $g$ quaternion-regular, the primary part is regular and the dual part satisfies the linearised equation.</p>
+<p><em>Proof.</em> Substitution in the pair of equations; the term $\mathcal{F}_{q_0}\mathrm{d}g_{q_0}(q_1)$ is the derivative of $\mathcal{F}g=0$ in the direction $q_1$ and vanishes.</p>
+<h2 id="kinematics">Kinematics</h2>
+<p><strong>Proposition.</strong> An infinitesimal rigid motion is a pair $(q_0,q_1)$ with $q_0\in S^3$ and $B(q_0,q_1)=0$; the tangent vector $q_1$ satisfies the linearised unit equation and evolves by a regular linear equation along a motion.</p>
+<p><em>Proof.</em> The unit conditions for $q_0+\varepsilon q_1$ are $\langle q_0\rangle=1$ and $B(q_0,q_1)=0$; differentiating along a one-parameter family gives the linearised condition for the tangent. The quaternion kinematic equation $\dot q_0=\tfrac12\omega q_0$ has the dual counterpart $\dot q_1=\tfrac12(\omega q_1+v q_0)$, a linear regular equation.</p>
+<h2 id="summary">Summary</h2>
+<p>The left Fueter operator on $\mathbb{H}$ defines quaternion-regular functions; a function on $\mathbb{C}_{\mathrm{dln}}\mathbb{H}$ is regular when its primary part is Fueter-regular and its dual part solves the linearised equation $\mathcal{F}_{q_0}f_1+\mathcal{F}_{q_1}f_0=0$. The linearised equation is the infinitesimal rigid-motion equation.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal{F}$</td>
+<td>Left Fueter operator</td>
+</tr>
+<tr>
+<td>$f_0$, $f_1$</td>
+<td>Primary and dual parts of a function</td>
+</tr>
+<tr>
+<td>$\mathcal{F}_{q_0}f_0=0$</td>
+<td>Primary regularity</td>
+</tr>
+<tr>
+<td>$\mathcal{F}_{q_0}f_1+\mathcal{F}_{q_1}f_0=0$</td>
+<td>Linearised regularity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Rudolf Fueter, <em>Die Funktionentheorie der Differentialgleichungen</em> (1935).</li>
+<li>Ian R. Porteous, <em>Clifford Algebras and the Classical Groups</em> (Cambridge University Press, 1995).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
