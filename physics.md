@@ -371,6 +371,9 @@
 <a href="articles_physics/states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>
 <!-- This entry is the third of section I.12, and it reads the informational sector as a state space. The sector is the Hermitian half of the algebra, four real dimensions, and it carries both of the objects that a physical theory of probability needs: the thing that is measured and the thing that is prepared. The entry states what the algebra supplies to each of them, what it refuses, and which of the standard quantum statements are theorems rather than postulates. -->
 
+<a href="articles_physics/the-hermitian-gns-construction-in-the-biquaternion-framework.html">The Hermitian GNS Construction in the Biquaternion Framework</a>
+<!-- the GNS theorem; the states of the biquaternion algebra; the GNS data of a state of $\mathbb{B}$; the Hermitian modular structure; the trace state and the canonical state of the algebra; a state from a measure and the Fourier route, with the failure of the biquaternion norm positivity and the Hermitian pairing that replaces it. -->
+
 <a href="articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form — Derivation and Comparison</a>
 <!-- the normalised Hermitian pairing; reality, positivity, normalisation and the spectral law; the pure-state overlap; comparison with the Hilbert-space postulate; the frequency interpretation stated as empirical. -->
 
@@ -393,10 +396,8 @@
 <a href="articles_physics/the-heisenberg-ferromagnet-in-biquaternionic-form.html">The Heisenberg Ferromagnet in Biquaternionic Form</a>
 <!-- the exchange Hamiltonian with the corpus's spin operators; the polarised ground state; spin waves and the $T^{3/2}$ Bloch law; the spherical model; spontaneous magnetisation in $d\le2$ and $d=3$; the Gibbs/KMS reading. -->
 
-
 <a href="articles_physics/the-exceptional-point-of-a-boosted-state.html">The Exceptional Point of a Boosted State</a>
 <!-- the state's spectrum $\tfrac12(1\pm r)$ and its single degeneration at the centre $\tfrac12e_t$; the centre as the unique state fixed by every frame change up to normalisation, of no axis and of maximal entropy; the exact boost action, the rescaling by $\cosh\theta+s_\parallel\sinh\theta$, the untouched transverse vector and the axial part $s_\parallel\cosh\theta+\sinh\theta$, the renormalised radius driven to one, and the theorem that no finite boost reaches the trace-zero plane; the comparison with the material exceptional point, a Jordan defect off the real slice against a semi-simple point every frame agrees on. -->
-
 
 <a href="articles_physics/the-berry-phase-and-geometric-phases-in-biquaternionic-form.html">The Berry Phase and Geometric Phases in Biquaternionic Form</a>
 <!-- the adiabatic setting and the two phases; the eigenstate as a spinor, not an idempotent; the Berry connection and curvature in biquaternion form; spin-1/2 in a slowly rotating field; quantisation on a closed surface; when the eigenbundle exists — the three cross-sections $s_1$, $s_2$, $s_3$ of the spectral bundle and what each obstructs; degenerate levels and the abelian case; a second, independent occurrence of the transport factor $\sqrt{(1-w_r)/(1+w_r)}$ under a change of observer, kept apart from the Berry phase; a neighbouring, distinct sense of "geometric phase" — the Lorentz-invariant $\alpha=\arg\sigma$ of the complex 3-metric, which is a function of the point and no holonomy. -->
@@ -521,33 +522,97 @@
 
 ### Thermality and Information Thermodynamics
 
-<!-- finite-dimensional Gibbs and KMS states, the modular Hamiltonian, temperature as a period, and the information-thermodynamic ledger: erasure, work and the demon. -->
+<!-- finite-dimensional Gibbs and KMS states, the modular Hamiltonian, temperature as a period, the
+     partition function and the state functionals, the thermal formalisms and the thermal circle, and the
+     information-thermodynamic ledger: erasure, work and the demon. The block carries the nineteen general
+     thermality and state articles together with the six original informational thermality articles: the
+     thermal state is an informational-sector object, and the material sector contributes its imaginary-time
+     direction, its boost and its real-time formalisms. -->
 
 <!-- adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
+
+#### Thermal States and Their Functionals
 
 <a href="articles_physics/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form.html">Gibbs States and the Modular Hamiltonian in Biquaternionic Form</a>
 <!-- finite-dimensional Gibbs states and free energy; the finite-dimensional KMS boundary relation; the modular Hamiltonian $K=-\log\tilde\rho$; Umegaki relative entropy; adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
-<!-- adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
+<a href="articles_physics/quantum-thermodynamics-in-biquaternionic-form.html">Quantum Thermodynamics in Biquaternionic Form</a>
+<!-- the Gibbs state and the convergence of $Z$; thermodynamic quantities as functionals of the state; the variational characterisation; Legendre structure and thermodynamic identities; low- and high-temperature limits; the KMS condition as the characterisation of the same state. -->
+
+<a href="articles_physics/the-gibbs-path-is-not-a-group-orbit.html">The Gibbs Path Is Not a Group Orbit</a>
+<!-- A state at temperature $1/\beta$ is a point of the Bloch ball, and the family over $\beta$ is a curve in it. The question of this article is what kind of curve. The answer decides whether a temperature change is a motion of the reversible group or an operation of the channel category, and the two answers are mutually exclusive. -->
+
+<a href="articles_physics/curies-law-for-the-bloch-radius-expansion-error-and-saturation.html">Curie's Law for the Bloch Radius: Expansion, Error and Saturation</a>
+<!-- The Gibbs state of a two-level Hamiltonian has a radius $\lvert\vec s_\Psi\rvert=\tanh\Theta$ with $\Theta=\beta\lvert\vec h_\Psi\rvert$. That single line contains two laws and they live at opposite ends of the same curve. At small $\Theta$ the tangent is its own argument and the radius is proportional to the inverse temperature: that is Curie's law. At large $\Theta$ the tangent is its own asymptote and the radius approaches the bound without reaching it: that is saturation. -->
+
+<a href="articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.html">Coarse-Graining and the Biquaternion Entropy Functional</a>
+<!-- the state space of the informational sector; the entropy functional; the entropy as a function of the biquaternion norm; coarse-graining on the informational sector; monotonicity under coarse-graining; fine and coarse, Liouville and the second law; preparations and partitions. -->
+
+<a href="articles_physics/the-partition-function-in-biquaternionic-form.html">The Partition Function in Biquaternionic Form</a>
+<!-- the partition function and the thermal state; the trace as a scalar extraction; the thermal operator and the partition function; what the trace discards; imaginary time and where the material sector enters; whether there is a genuine modification.  The logarithm of the norm is read as a chemical potential, the total potential being $\log\lvert N\rvert+V$. -->
+
+<a href="articles_physics/the-free-energy-functional-at-finite-temperature.html">The Free-Energy Functional at Finite Temperature</a>
+<!-- The closure of this corpus's chain — from the fluid's equations to its thermodynamics — needs one object that the chain has been assuming and never writing: a functional whose stationarity is the fluid's state and whose value is its thermodynamic potential. That object is the free-energy functional, the Legendre transform of $\log Z$ at inverse temperature $\beta$, and in the effective-action language it is $\Gamma_\beta$. It is the finite-temperature face of the action: the same stationarity, one Legendre transform later, with the thermodynamic potential as the on-shell value. -->
+
+<a href="articles_physics/equilibrium-partition-function-in-a-moving-frame.html">Equilibrium Partition Function in a Moving Frame</a>
+<!-- the thermal state read in a frame where $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$; what the boost does to $Z$ and to the temperature; the rest-frame object of the partition-function article as the special case; transcription. -->
+
+<a href="articles_physics/impurity-in-a-boosted-frame.html">Impurity in a Boosted Frame: The Invariant and the Read Value</a>
+<!-- the congruence as an action on the cone and not on the slice, with $t'=\cosh\theta+s_{\parallel}\sinh\theta$ to $1.3\times10^{-13}$; $N$ of the element invariant to $4.1\times10^{-15}$ as the exact mirror of $m^{2}$; the read impurity $N'=N/t'^{2}$ to $2.5\times10^{-16}$; the closed form $\tfrac14\operatorname{sech}^{2}(\Theta-\theta)$ along the axis, maximised at $\theta=\Theta$ where it is $\tfrac14$ exactly; the bound $N'\le\tfrac14$ with equality only at the centre; the Möbius law $z'=(z+t)/(1+zt)$ and its failure off the axis, where the formula nonetheless holds; no boost purifies the object while every strong boost purifies the reading. -->
+
+<a href="articles_physics/inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a>
+<!-- A boost of rapidity $\theta_{\mathrm{rap}}$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta_{\mathrm{rap}}/\lvert\vec h_\Psi\rvert$. The statement is exact, and it says that the quantity that a boost translates is not the temperature but the product of the temperature's reciprocal with the Hamiltonian magnitude. That product is dimensionless, it is additive under composition of boosts, and it is the distance from the maximally mixed state in the Klein metric of the ball. It is a rapidity. -->
+
+#### Modular Theory, KMS and Thermal Time
 
 <a href="articles_physics/thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html">Thermality: KMS States and the Modular Flow in Biquaternionic Form</a>
 <!-- the KMS analytic-continuation condition; uniqueness of the Gibbs KMS state; modular flow and modular conjugation; the Tomita operator; adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
-
-<!-- adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
 <a href="articles_physics/temperature-as-a-period-and-thermal-time-in-biquaternionic-form.html">Temperature as a Period and Thermal Time in Biquaternionic Form</a>
 <!-- inverse temperature as the circumference of the thermal circle; periodicity and reflection of analytically continued correlation functions; Matsubara frequencies; the modular flow normalised to the thermal parameter; adaptation of the mathematics *Biquaternion Thermality: Gibbs States, KMS and Thermal Time*. -->
 
 <!-- the Lyapunov exponents of the informational sector; reversible rotor flow is neutral; channel semigroups are contractions; the dephasing spectrum; no positive exponents and zero Kolmogorov–Sinai entropy. -->
 
+<a href="articles_physics/the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a>
+<!-- the KMS condition; the material sector and its intrinsic imaginary time; the KMS condition in the biquaternion framework; directions for future work. -->
 
-<!-- adaptation of the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*, with the absorbed Landauer and Maxwell-demon articles. -->
+<a href="articles_physics/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework.html">The Hermitian Tomita–Takesaki Theory under the Biquaternion Framework</a>
+<!-- the Tomita–Takesaki construction; why the hypotheses are load-bearing; the modular flow as the KMS flow; the finite-dimensional realisation in the biquaternion algebra; the biquaternion candidate for $S$; the type of the algebra and inner versus outer modular flow. -->
+
+<a href="articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html">The Modular Hamiltonian in Biquaternionic Form</a>
+<!-- the generator of the modular flow; the modular Hamiltonian in the biquaternion algebra; verification that $\tilde K$ generates the modular flow; the trace formula and the Gibbs form; whether the modular Hamiltonian is local. -->
+
+<a href="articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.html">Thermal Time and the Modular Flow in the Biquaternion Framework</a>
+<!-- the modular flow; the thermal time hypothesis; the modular flow of a biquaternion state; thermal time in the framework; the field case. -->
+
+<a href="articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.html">The Thermal Circle: Inverse Temperature Is an Inverse Time</a>
+<!-- the thermal state as the congruence of the centre by $e^{-\beta\tilde H/2}$, the Gibbs path as the radial segment from the maximally mixed state to a pure one, and the semigroup that generates it; the continuation $\beta\mapsto i\tau$, the $*$-unitary flow it produces, its period $2\pi/\omega$ and the thermal circle of circumference $\beta$; inverse temperature as an inverse time; the two limits as the two exceptional loci; the absence of the circle on the material slice, where the flow is a boost. -->
+
+#### Material Thermal Formalisms
+
+<a href="articles_physics/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time</a>
+<!-- The local complex structure of the framework attaches one number to the algebraic imaginary-time direction: the local speed of light $c=1/\sqrt{\epsilon\mu}$. The imaginary phase is the algebra's fixed $i$, the scale is $c$, and the map $t'\mapsto i c t'\,e_t$ is what turns "the temporal direction is imaginary" into a statement about lengths. The positivity of $c$ is what makes it a rescaling of the imaginary axis rather than a rotation of it (*The Local Complex Structure and the Speed of Light*). -->
+
+<a href="articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.html">The Matsubara Thermal Formalism in Biquaternionic Form</a>
+<!-- material time and the thermal circle; the Matsubara frequencies and the thermal propagator; the partition function and the free energy; Matsubara sums and thermal factors; the Matsubara Green's function and its continuation; finite-temperature Feynman rules.  The computation is done in the material sector: the wave biquaternion is $i\omega_ne_0+\mathbf p\in\mathbb{B}_{\Phi}$, the mass-shell operator is the Hermitian form of that element (positive) and not the biquaternion norm (indefinite), and the thermal correlator's positivity is the Bochner theorem at the central root $\rho=i$, the root of the kernel $e^{i\omega_n\tau}$. physical readings. -->
+
+<a href="articles_physics/the-closed-time-path-action-one-action-on-two-branches.html">The Closed-Time-Path Action: One Action on Two Branches</a>
+<!-- A dissipative equation has no action on one history — that is Helmholtz's theorem, and it is exact. It has an action on two histories: one forward along the contour and one backward, with the two branches identified at the final time. The closed-time-path action is that object, and it is how the corpus's dissipative fluid acquires a variational origin without pretending that the theorem does not hold. -->
+
+<a href="articles_physics/the-schwinger-keldysh-formalism-in-biquaternionic-form.html">The Schwinger–Keldysh Formalism in Biquaternionic Form</a>
+<!-- the closed-time-path contour and the doubled fields; the branch doubling and the algebra's doubling; the Keldysh rotation and the matrix of Green's functions; equilibrium and the fluctuation–dissipation relation; the Kadanoff–Baym equations; the contour generating functional. -->
+
+<a href="articles_physics/the-discrete-lattice-and-the-thermal-circle.html">The Discrete Lattice and the Thermal Circle</a>
+<!-- The corpus has two disciplines of discreteness, and they have never been compared. The algebraic discipline is the discrete lattice: the integral structures of the algebra, the Lipschitz and Hurwitz orders, and the finite groups of invertibles attached to them — the quaternion group of order eight, the binary tetrahedral group of order twenty-four and the binary polyhedral groups — all owned by *Quaternion Orders and Finite Groups of Invertibles*. -->
+
+#### Information Thermodynamics: Erasure, Work and the Demon
 
 <a href="articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html">Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form</a>
 <!-- Landauer's principle; the two ledgers; erasure in biquaternionic form; the material cost and the exchange rate; reversible and irreversible operations. -->
 
 <a href="articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.html">Maxwell's Demon and the Informational Sector in Biquaternionic Form</a>
 <!-- the demon's cycle in two sectors; measurement, correlation and the idempotent projection; extractable work; erasure and the closing of the cycle; where the demon fails. -->
+
 <a href="articles_physics/information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form.html">Information Thermodynamics: Erasure, Work and the Demon in Biquaternionic Form</a>
 <!-- finite-dimensional Hamiltonians and Gibbs/free energy; erasure and Landauer's $\beta^{-1}\ln 2$; work; the Szilard/demon ledger; adapted from the mathematics *Biquaternion Information Thermodynamics: Erasure, Work and the Demon*. -->
 
@@ -1083,8 +1148,9 @@
      the minimal left ideal it defines, and the vacuum manifold as the set of idempotents the algebra admits. The
      grading is intrinsic — the ambient Clifford algebra splits into even and odd, and the parity is a scalar sign
      and never a factor of an operator — so the fermionic mode is one-dimensional and lives inside the algebra while
-     the bosonic tower is imported. The GNS construction is stated in its Hermitian form, because the bilinear the
-     algebra carries is not positive and the modular structure is what replaces positivity. Bogoliubov
+     the bosonic tower is imported. The GNS construction is stated in its Hermitian form in *Biquaternion Universe
+     Informational Quantum Physics*, because the bilinear the algebra carries is not positive and the modular
+     structure is what replaces positivity; it is no longer listed here. Bogoliubov
      transformations close the section: the one-mode group is algebraic and the many-mode coset is not, which is the
      exact shape of the import elsewhere. -->
 
@@ -1099,9 +1165,6 @@
 
 <a href="articles_physics/the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form.html">The Superalgebra Reading and the Odd Extension in Biquaternionic Form</a>
 <!-- the graded commutator and the Lie superalgebra; the dagger as an even anti-involution, and the adjoint of the graded bracket up to the parity sign; the Koszul-signed super-* that the corpus does not use; the supercharge paired with its adjoint, $\{\mathcal{Q},\mathcal{Q}^{*}\}=2H$; the supercharge in the module $\mathrm{Cl}^1=\mathbb{B}\gamma$; the Grassmann envelope and the one fermionic mode; one graded algebra and one odd generator. -->
-
-<a href="articles_physics/the-hermitian-gns-construction-in-the-biquaternion-framework.html">The Hermitian GNS Construction in the Biquaternion Framework</a>
-<!-- the GNS theorem; the states of the biquaternion algebra; the GNS data of a state of $\mathbb{B}$; the Hermitian modular structure; the trace state and the canonical state of the algebra; a state from a measure and the Fourier route, with the failure of the biquaternion norm positivity and the Hermitian pairing that replaces it. -->
 
 <a href="articles_physics/bogoliubov-transformations-in-biquaternionic-form.html">Bogoliubov Transformations in Biquaternionic Form</a>
 <!-- the standard Bogoliubov transformation; the one-mode transformation inside the algebra; the one-mode canonical group; what the surviving transformations do; the many-mode case and the coset; thermal Bogoliubov and the Unruh and Hawking connection; quadratic Hamiltonians. -->
@@ -1119,6 +1182,7 @@
 
 <a href="articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html">The Spin–Statistics Theorem in Biquaternionic Form</a>
 <!-- the theorem and its ingredients; spin as a representation of $SU(2)$; the sign of the two-pi rotation; the algebra's own one fermionic mode; microcausality and the equal-time brackets; the energy and the norm; the four quantizations. -->
+
 ### The Chain
 
 <!-- the objects the promotion exists to build, in the order a computation uses them: the vacuum and its amplitude,
@@ -1655,111 +1719,19 @@
      fail: determinacy, which holds exactly for a rigid flow and to zeroth order in the expansion otherwise;
      consistency, which needs Euler's and Gibbs–Duhem's relations at the event and in the corpus's variable $\beta$,
      where the sign of the derivative is the one a reader gets wrong; and integrability, which needs one potential
-     per proper volume and is what a fitted equation of state violates. The definition of thermality is not
-     restated here: it opens the section, and the parameter, the rapidity, the bound and the circle are `#### Thermality`,
-     its first subsection. What the general theory contributes is two results of its
-     own — the count of independent local data, which is the standard one only because the entropy is not a field,
-     and the quantum part of the pressure, which fails determinacy in a stated way at a stated order, the failure
-     being the content rather than the defect. The band's slot follows its fluid slot and carries the instance; it
-     is emitted in every band that has a fluid slot — twenty-four of them, at the band's own rung where the band is a
-     category and at the sub-rung where the band splits by spin — and each carries its own instance rather than
-     restating the tests.
-     The order is the order of the closure: the definition, the state, the bridge that makes it local data, the closure and its
-     tests, the departures when the tests fail, and the ledger. **The two articles the section owed, both inputs it names and does not
-     derive, are written.** *The Free-Energy Functional at Finite
-     Temperature* is the potential whose stationarity is the state and whose value is the grand potential: it turns the
-     equation of state from a stipulation into a variation, it makes Euler, Gibbs–Duhem and the Maxwell relations one
-     functional's calculus, and it shows the three tests to be its integrability, its consistency and its truncated
-     determinacy. *The Chemical Potential Is the Phase's Frequency* identifies $\mu_{\mathrm{chm}}=-\partial_{t'}S =\frac{h}{2\pi}\omega_\mu$, the last parameter the closure writes without deriving and the same object every
-     charged band couples to, and thereby justifies the count of three. The closure above can now be read as
-     generated rather than stipulated; its three tests did not depend on the two, and they now have a derivation
-     behind them. -->
-
-#### Thermality
-
-<!-- the parameter, stated twice because there are two ways to state it. Geometrically it is the radius of the
-     ball and the rapidity of a boost; algebraically it is the period of the modular flow, the Tomita–Takesaki
-     generator being the Hamiltonian the Gibbs weight is built from. The two statements are one object, and the
-     corpus keeps them here together rather than splitting them, because a reader who has only the geometric
-     one cannot say why the temperature is a period and a reader who has only the algebraic one cannot say
-     which boost. The five articles after the geometric five are the algebraic statement: the KMS condition that
-     fixes the period, the $k_B$ that converts it into a time, the modular theory that produces the flow, the
-     modular Hamiltonian that generates it, and the hypothesis that the flow is the time. -->
-
-<a href="articles_physics/impurity-in-a-boosted-frame.html">Impurity in a Boosted Frame: The Invariant and the Read Value</a>
-<!-- the congruence as an action on the cone and not on the slice, with $t'=\cosh\theta+s_{\parallel}\sinh\theta$ to $1.3\times10^{-13}$; $N$ of the element invariant to $4.1\times10^{-15}$ as the exact mirror of $m^{2}$; the read impurity $N'=N/t'^{2}$ to $2.5\times10^{-16}$; the closed form $\tfrac14\operatorname{sech}^{2}(\Theta-\theta)$ along the axis, maximised at $\theta=\Theta$ where it is $\tfrac14$ exactly; the bound $N'\le\tfrac14$ with equality only at the centre; the Möbius law $z'=(z+t)/(1+zt)$ and its failure off the axis, where the formula nonetheless holds; no boost purifies the object while every strong boost purifies the reading. -->
-
-<a href="articles_physics/inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a>
-<!-- A boost of rapidity $\theta_{\mathrm{rap}}$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta_{\mathrm{rap}}/\lvert\vec h_\Psi\rvert$. The statement is exact, and it says that the quantity that a boost translates is not the temperature but the product of the temperature's reciprocal with the Hamiltonian magnitude. That product is dimensionless, it is additive under composition of boosts, and it is the distance from the maximally mixed state in the Klein metric of the ball. It is a rapidity. -->
-
-<a href="articles_physics/the-gibbs-path-is-not-a-group-orbit.html">The Gibbs Path Is Not a Group Orbit</a>
-<!-- A state at temperature $1/\beta$ is a point of the Bloch ball, and the family over $\beta$ is a curve in it. The question of this article is what kind of curve. The answer decides whether a temperature change is a motion of the reversible group or an operation of the channel category, and the two answers are mutually exclusive. -->
-
-<a href="articles_physics/curies-law-for-the-bloch-radius-expansion-error-and-saturation.html">Curie's Law for the Bloch Radius: Expansion, Error and Saturation</a>
-<!-- The Gibbs state of a two-level Hamiltonian has a radius $\lvert\vec s_\Psi\rvert=\tanh\Theta$ with $\Theta=\beta\lvert\vec h_\Psi\rvert$. That single line contains two laws and they live at opposite ends of the same curve. At small $\Theta$ the tangent is its own argument and the radius is proportional to the inverse temperature: that is Curie's law. At large $\Theta$ the tangent is its own asymptote and the radius approaches the bound without reaching it: that is saturation. -->
-
-<a href="articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.html">The Thermal Circle: Inverse Temperature Is an Inverse Time</a>
-<!-- the thermal state as the congruence of the centre by $e^{-\beta\tilde H/2}$, the Gibbs path as the radial segment from the maximally mixed state to a pure one, and the semigroup that generates it; the continuation $\beta\mapsto i\tau$, the $*$-unitary flow it produces, its period $2\pi/\omega$ and the thermal circle of circumference $\beta$; inverse temperature as an inverse time; the two limits as the two exceptional loci; the absence of the circle on the material slice, where the flow is a boost. -->
-
-<a href="articles_physics/the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a>
-<!-- the KMS condition; the material sector and its intrinsic imaginary time; the KMS condition in the biquaternion framework; directions for future work. -->
-
-<a href="articles_physics/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time</a>
-<!-- The local complex structure of the framework attaches one number to the algebraic imaginary-time direction: the local speed of light $c=1/\sqrt{\epsilon\mu}$. The imaginary phase is the algebra's fixed $i$, the scale is $c$, and the map $t'\mapsto i c t'\,e_t$ is what turns "the temporal direction is imaginary" into a statement about lengths. The positivity of $c$ is what makes it a rescaling of the imaginary axis rather than a rotation of it (*The Local Complex Structure and the Speed of Light*). -->
-
-<a href="articles_physics/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework.html">The Hermitian Tomita–Takesaki Theory under the Biquaternion Framework</a>
-<!-- the Tomita–Takesaki construction; why the hypotheses are load-bearing; the modular flow as the KMS flow; the finite-dimensional realisation in the biquaternion algebra; the biquaternion candidate for $S$; the type of the algebra and inner versus outer modular flow. -->
-
-<a href="articles_physics/the-modular-hamiltonian-in-biquaternionic-form.html">The Modular Hamiltonian in Biquaternionic Form</a>
-<!-- the generator of the modular flow; the modular Hamiltonian in the biquaternion algebra; verification that $\tilde K$ generates the modular flow; the trace formula and the Gibbs form; whether the modular Hamiltonian is local. -->
-
-<a href="articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.html">Thermal Time and the Modular Flow in the Biquaternion Framework</a>
-<!-- the modular flow; the thermal time hypothesis; the modular flow of a biquaternion state; thermal time in the framework; the field case. -->
-
-#### The State and Its Functionals
-
-<!-- the thermal state as an object, before it is a fluid: the partition function as a trace on the rung's module and what that
-     trace discards, the factor two being the central column's; the Gibbs state, its convergence and its relation to the equilibrium thermodynamics; the
-     Matsubara circle, where imaginary time has period $\beta$ and the lattice discretises the circle; the same
-     trace taken in a moving frame; and the two real-time formulations, the ones that keep a history and are therefore
-     the ones that can be read kinetically — the closed-time-path action on its two branches, and the Keldysh rotation
-     that turns the doubled kernel into a retarded, an advanced and a noise part. What the algebra supplies is the central scalar
-     and the direction of the trace; what it does not supply is a spectrum, and no temperature is derived in this
-     subsection. **The subsection also carries the closure's variational principle**, *The Free-Energy Functional at
-     Finite Temperature*: the Legendre transform of $\log Z$, whose stationarity is the field equation at $\beta$
-     and whose value is $\Omega_\beta=-pV_0$, so that Euler's relation, Gibbs–Duhem and the Maxwell relations are one
-     functional's calculus and the three tests of the local state are its properties. **The subsection also carries the
-     entropy functional**, *Coarse-Graining and the Biquaternion Entropy Functional*: the state space of the informational
-     sector, the entropy as a function of the biquaternion norm alone, and monotonicity under coarse-graining, which is the
-     second law that *The Local Entropy Current* states below as one divergence and cites here rather than re-derives. -->
-
-<a href="articles_physics/the-partition-function-in-biquaternionic-form.html">The Partition Function in Biquaternionic Form</a>
-<!-- the partition function and the thermal state; the trace as a scalar extraction; the thermal operator and the partition function; what the trace discards; imaginary time and where the material sector enters; whether there is a genuine modification.  The logarithm of the norm is read as a chemical potential, the total potential being $\log\lvert N\rvert+V$. -->
-
-<a href="articles_physics/the-free-energy-functional-at-finite-temperature.html">The Free-Energy Functional at Finite Temperature</a>
-<!-- The closure of this corpus's chain — from the fluid's equations to its thermodynamics — needs one object that the chain has been assuming and never writing: a functional whose stationarity is the fluid's state and whose value is its thermodynamic potential. That object is the free-energy functional, the Legendre transform of $\log Z$ at inverse temperature $\beta$, and in the effective-action language it is $\Gamma_\beta$. It is the finite-temperature face of the action: the same stationarity, one Legendre transform later, with the thermodynamic potential as the on-shell value. -->
-
-<a href="articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.html">Coarse-Graining and the Biquaternion Entropy Functional</a>
-<!-- the state space of the informational sector; the entropy functional; the entropy as a function of the biquaternion norm; coarse-graining on the informational sector; monotonicity under coarse-graining; fine and coarse, Liouville and the second law; preparations and partitions. -->
-
-<a href="articles_physics/quantum-thermodynamics-in-biquaternionic-form.html">Quantum Thermodynamics in Biquaternionic Form</a>
-<!-- the Gibbs state and the convergence of $Z$; thermodynamic quantities as functionals of the state; the variational characterisation; Legendre structure and thermodynamic identities; low- and high-temperature limits; the KMS condition as the characterisation of the same state. -->
-
-<a href="articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.html">The Matsubara Thermal Formalism in Biquaternionic Form</a>
-<!-- material time and the thermal circle; the Matsubara frequencies and the thermal propagator; the partition function and the free energy; Matsubara sums and thermal factors; the Matsubara Green's function and its continuation; finite-temperature Feynman rules.  The computation is done in the material sector: the wave biquaternion is $i\omega_ne_0+\mathbf p\in\mathbb{B}_{\Phi}$, the mass-shell operator is the Hermitian form of that element (positive) and not the biquaternion norm (indefinite), and the thermal correlator's positivity is the Bochner theorem at the central root $\rho=i$, the root of the kernel $e^{i\omega_n\tau}$. physical readings. -->
-
-<a href="articles_physics/equilibrium-partition-function-in-a-moving-frame.html">Equilibrium Partition Function in a Moving Frame</a>
-<!-- the thermal state read in a frame where $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$; what the boost does to $Z$ and to the temperature; the rest-frame object of the partition-function article as the special case; transcription. -->
-
-<a href="articles_physics/the-closed-time-path-action-one-action-on-two-branches.html">The Closed-Time-Path Action: One Action on Two Branches</a>
-<!-- A dissipative equation has no action on one history — that is Helmholtz's theorem, and it is exact. It has an action on two histories: one forward along the contour and one backward, with the two branches identified at the final time. The closed-time-path action is that object, and it is how the corpus's dissipative fluid acquires a variational origin without pretending that the theorem does not hold. -->
-
-<a href="articles_physics/the-schwinger-keldysh-formalism-in-biquaternionic-form.html">The Schwinger–Keldysh Formalism in Biquaternionic Form</a>
-<!-- the closed-time-path contour and the doubled fields; the branch doubling and the algebra's doubling; the Keldysh rotation and the matrix of Green's functions; equilibrium and the fluctuation–dissipation relation; the Kadanoff–Baym equations; the contour generating functional. -->
-
-<a href="articles_physics/the-discrete-lattice-and-the-thermal-circle.html">The Discrete Lattice and the Thermal Circle</a>
-<!-- The corpus has two disciplines of discreteness, and they have never been compared. The algebraic discipline is the discrete lattice: the integral structures of the algebra, the Lipschitz and Hurwitz orders, and the finite groups of invertibles attached to them — the quaternion group of order eight, the binary tetrahedral group of order twenty-four and the binary polyhedral groups — all owned by *Quaternion Orders and Finite Groups of Invertibles*. -->
-
+     per proper volume and is what a fitted equation of state violates. The thermality definition and the state
+     functionals — partition function, free-energy functional, coarse-grained entropy, Gibbs and KMS states, modular
+     theory, the thermal formalisms and the thermal circle — are carried by *Biquaternion Universe Informational
+     Quantum Physics*; this block keeps the kinetic bridge, the local thermal state and its tests, the departures and
+     the ledger. The band's slot follows
+     its fluid slot and carries the instance; it is emitted in every band that has a fluid slot — twenty-four of them,
+     at the band's own rung where the band is a category and at the sub-rung where the band splits by spin — and each
+     carries its own instance rather than restating the tests.
+     The order is the order of the closure: the bridge that makes the state local data, the
+     closure and its tests, the departures when the tests fail, and the ledger. *The Chemical Potential Is the Phase's
+     Frequency* identifies $\mu_{\mathrm{chm}}=-\partial_{t'}S =\frac{h}{2\pi}\omega_\mu$, the last parameter the
+     closure writes without deriving and the same object every charged band couples to, and thereby justifies the
+     count of three. -->
 #### The Kinetic Bridge
 
 <!-- the two articles that turn a state into something a fluid can be read from: the Wigner object, whose
@@ -2004,7 +1976,6 @@ ledger plus a fifth column, the error. -->
 
 <a href="articles_physics/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms.html">The Thermodynamic Closure and the Informational Sector: Coarse-Graining and KMS</a>
 <!-- the thermodynamic closure of Material Physics as the field-level wing of the information-theory thermodynamics: the partition function, free energy, coarse-graining, the local thermal state, the KMS condition and the modular Hamiltonian at the field level; what the closure adds to the finite-dimensional Gibbs/KMS/modular articles of Informational Quantum Physics; the boundary: the field-level statements are cited from the thermodynamic section, not restated. -->
-
 ## Biquaternion Universe Relativity
 
 <!-- **The Lorentz group read in general and on the two sectors.** The category carries the general Lorentz transformation — the group, its generators, decompositions, representations and larger groups — and the Lorentz transformation on the material sector — the arena and its shell, the objects on the arena, the observer's frame and measurements, what the group classifies, the motion and the exercises — and on the informational sector — the Wigner rotation and the comparison of the two readings. The action on the Bloch ball is in *Biquaternion Universe Informational Quantum Physics*; the states, the traced pairs and the entropy used by the informational reading are in *Biquaternion Universe Informational Quantum Physics*. -->

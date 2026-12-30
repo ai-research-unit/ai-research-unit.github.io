@@ -126,8 +126,6 @@
 
 <a href="../articles_physics_simplified/the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form_simplified.html">The Superalgebra Reading and the Odd Extension in Biquaternionic Form (simplified)</a>
 
-<a href="../articles_physics_simplified/the-hermitian-gns-construction-in-the-biquaternion-framework_simplified.html">The Hermitian GNS Construction in the Biquaternion Framework (simplified)</a>
-
 <a href="../articles_physics_simplified/bogoliubov-transformations-in-biquaternionic-form_simplified.html">Bogoliubov Transformations in Biquaternionic Form (simplified)</a>
 
 <a href="../articles_physics_simplified/the-reeh-schlieder-theorem-under-the-biquaternion-framework_simplified.html">The Reeh–Schlieder Theorem under the Biquaternion Framework (simplified)</a>
@@ -341,48 +339,6 @@
 <a href="../articles_physics_simplified/interacting-bose-gases-condensate-and-depletion_simplified.html">Interacting Bose Gases: Condensate and Depletion (simplified)</a>
 
 ### From the Fluid Equations to the Thermodynamic Equations
-
-#### Thermality
-
-<a href="../articles_physics_simplified/impurity-in-a-boosted-frame_simplified.html">Impurity in a Boosted Frame: The Invariant and the Read Value (simplified)</a>
-
-<a href="../articles_physics_simplified/inverse-temperature-as-a-rapidity_simplified.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound (simplified)</a>
-
-<a href="../articles_physics_simplified/the-gibbs-path-is-not-a-group-orbit_simplified.html">The Gibbs Path Is Not a Group Orbit (simplified)</a>
-
-<a href="../articles_physics_simplified/curies-law-for-the-bloch-radius-expansion-error-and-saturation_simplified.html">Curie's Law for the Bloch Radius: Expansion, Error and Saturation (simplified)</a>
-
-<a href="../articles_physics_simplified/the-thermal-circle-inverse-temperature-is-an-inverse-time_simplified.html">The Thermal Circle: Inverse Temperature Is an Inverse Time (simplified)</a>
-
-<a href="../articles_physics_simplified/the-kms-condition-and-the-biquaternion-framework_simplified.html">The KMS Condition and the Biquaternion Framework (simplified)</a>
-
-<a href="../articles_physics_simplified/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time_simplified.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time (simplified)</a>
-
-<a href="../articles_physics_simplified/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework_simplified.html">The Hermitian Tomita–Takesaki Theory under the Biquaternion Framework (simplified)</a>
-
-<a href="../articles_physics_simplified/the-modular-hamiltonian-in-biquaternionic-form_simplified.html">The Modular Hamiltonian in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/thermal-time-and-the-modular-flow-in-the-biquaternion-framework_simplified.html">Thermal Time and the Modular Flow in the Biquaternion Framework (simplified)</a>
-
-#### The State and Its Functionals
-
-<a href="../articles_physics_simplified/the-partition-function-in-biquaternionic-form_simplified.html">The Partition Function in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-free-energy-functional-at-finite-temperature_simplified.html">The Free-Energy Functional at Finite Temperature (simplified)</a>
-
-<a href="../articles_physics_simplified/coarse-graining-and-the-biquaternion-entropy-functional_simplified.html">Coarse-Graining and the Biquaternion Entropy Functional (simplified)</a>
-
-<a href="../articles_physics_simplified/quantum-thermodynamics-in-biquaternionic-form_simplified.html">Quantum Thermodynamics in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-matsubara-thermal-formalism-in-biquaternionic-form_simplified.html">The Matsubara Thermal Formalism in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/equilibrium-partition-function-in-a-moving-frame_simplified.html">Equilibrium Partition Function in a Moving Frame (simplified)</a>
-
-<a href="../articles_physics_simplified/the-closed-time-path-action-one-action-on-two-branches_simplified.html">The Closed-Time-Path Action: One Action on Two Branches (simplified)</a>
-
-<a href="../articles_physics_simplified/the-schwinger-keldysh-formalism-in-biquaternionic-form_simplified.html">The Schwinger–Keldysh Formalism in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-discrete-lattice-and-the-thermal-circle_simplified.html">The Discrete Lattice and the Thermal Circle (simplified)</a>
 
 #### The Kinetic Bridge
 
