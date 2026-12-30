@@ -76,7 +76,7 @@
 <p>This article defines the elementary functions of a reduced biquaternion variable: the exponential, the logarithm, the powers and roots, and the trigonometric and hyperbolic functions. Each function is defined once, its basic properties are recorded, and its value is read on the two eigenvalues.</p>
 <p>The article rests on <em>Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</em>, §<em>The Spectrum and the Characteristic Polynomial</em>, §<em>The Eigenprojections</em> and §<em>Powers, Polynomial Calculus, and the Group of Invertibles</em>: the eigenvalues $\lambda_1=Q_+$ and $\lambda_2=Q_-$, the central idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$, the decomposition $\breve Q=\lambda_1\Pi_{\mathrm{id},++}+\lambda_2\Pi_{\mathrm{id},--}$, and the spectral calculus. They are collected in §<em>The Eigenvalue Data</em> and used here without proof. The algebra and its bar are <em>Introduction to the Algebra of the Reduced Biquaternions</em>; the norm and the unit criterion are <em>Norm and Invertibility in the Algebra of the Reduced Biquaternions</em>; the zero divisors are <em>Zero Divisors of the Algebra of the Reduced Biquaternions</em>.</p>
 <p>Every claim is either proved or stated as a definition. Complex analysis is assumed: holomorphic functions, power series, the complex exponential and logarithm, and the branch structure of the argument are used throughout.</p>
-<p><strong>Plan.</strong> The spectral setting is recalled first, with the two regimes and the Idempotent Principle (§<em>The Spectral Setting</em>). The exponential and the logarithm follow, with their kernels, images and fibres (§<em>The Exponential</em>, §<em>The Logarithm</em>); the powers and roots follow from the logarithm (§<em>Powers and Roots</em>); the trigonometric and hyperbolic functions and their inverses follow (§<em>The Trigonometric and Hyperbolic Functions</em>); the relations to the complex line and the split-complex plane close the theory (§<em>Relations to the Neighbouring Cases</em>). The results are collected in tables in §<em>Summary</em>, including the comparison with the split-complex and biquaternion cases.</p>
+<p><strong>Plan.</strong> The spectral setting is recalled first, with the two regimes and the Idempotent Principle (§<em>The Spectral Setting</em>). The exponential and the logarithm follow, with their kernels, images and fibres (§<em>The Exponential</em>, §<em>The Logarithm</em>); the powers and roots follow from the logarithm (§<em>Powers and Roots</em>); the trigonometric and hyperbolic functions and their inverses follow (§<em>The Trigonometric and Hyperbolic Functions</em>); the relations to the complex line and the split-complex plane close the theory (§<em>Relations to the Neighbouring Cases</em>). The results are collected in tables in §<em>Summary</em>, including the comparison with the split-complex case.</p>
 <p>Every numerical value displayed below was recomputed in double precision.</p>
 <p><strong>Notation.</strong> A reduced biquaternion is written $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ with $Q_t, Q_r \in \mathbb{C}$ and $(i\vec u_{\mathrm r})^{2}=1$. The bar is $\bar{\breve Q} = \bar Q_t - \vec u_{\mathrm r}\bar Q_r$, and the norm is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2}$.</p>
 <h2 id="the-spectral-setting">The Spectral Setting</h2>
@@ -166,7 +166,7 @@ and the reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=\lambda_1\lambda_2
 </tr>
 </tbody>
 </table></div>
-<p>The algebra is <strong>reduced</strong>: if $\breve X^{2}=0$, both eigenvalues of $\breve X$ are zero, hence $\breve X=0$. There is no nilpotent regime, in contrast with the biquaternions. The distinct regime splits into the invertibles and the zero divisors according to whether the norm vanishes, and the scalar regime is the only spectral degeneration. In the scalar regime the two-term spectral form is a non-unique refinement of the one-term decomposition; the functions below are unaffected, because their spectral form is continuous in $\lambda_1,\lambda_2$.</p>
+<p>The algebra is <strong>reduced</strong>: if $\breve X^{2}=0$, both eigenvalues of $\breve X$ are zero, hence $\breve X=0$. There is no nilpotent regime. The distinct regime splits into the invertibles and the zero divisors according to whether the norm vanishes, and the scalar regime is the only spectral degeneration. In the scalar regime the two-term spectral form is a non-unique refinement of the one-term decomposition; the functions below are unaffected, because their spectral form is continuous in $\lambda_1,\lambda_2$.</p>
 <h3 id="the-idempotent-principle">The Idempotent Principle</h3>
 <p>Every elementary function of this article is the spectral function of its complex counterpart. The rule is stated once.</p>
 <p><strong>Theorem (Idempotent Principle).</strong> Let $f(x)=\sum c_nx^n$ be a complex power series with radius of convergence $\rho$, and let $\lvert\lambda_1\rvert,\lvert\lambda_2\rvert&lt;\rho$. Then</p>
@@ -421,7 +421,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The fibre does not shrink in the scalar regime. Even when $\lambda_1=\lambda_2$, the two eigenvalue logarithms may be chosen independently, and a difference of $2\pi i$ between them produces a nonzero split coefficient $\pi i(k-l)$ in the logarithm. The scalar regime of the algebra is not the scalar case of the biquaternion logarithm: here the centraliser is the whole algebra in both regimes, because the algebra is commutative, and the two integers survive.</p>
+<p>The fibre does not shrink in the scalar regime. Even when $\lambda_1=\lambda_2$, the two eigenvalue logarithms may be chosen independently, and a difference of $2\pi i$ between them produces a nonzero split coefficient $\pi i(k-l)$ in the logarithm. In the scalar regime the centraliser is the whole algebra, because the algebra is commutative, and the two integers survive.</p>
 <h3 id="the-principal-logarithm">The Principal Logarithm</h3>
 <p>The principal logarithm is defined on the whole group of invertibles by the formula with the principal argument in each eigenvalue. It is real-analytic on the complement of the two walls</p>
 <p>$$
@@ -1036,14 +1036,13 @@ for the principal branch. The fibre is a coset of the kernel, so the logarithm i
 </tbody>
 </table></div>
 <h3 id="comparison-with-the-neighbouring-cases">Comparison with the Neighbouring Cases</h3>
-<p>The table compares the elementary functions across the three algebras; in the biquaternion column, $B^2=Q_x^2+Q_y^2+Q_z^2$, $\vec U=\vec Q/B$ and $\lambda_\pm=Q_t\pm iB$.</p>
+<p>The table compares the elementary functions across the two commutative algebras; in the split-complex column, $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ are the two idempotents of $\mathbb{R}[x]/(x^2-1)$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Feature</th>
 <th>Split-complex</th>
 <th>Reduced biquaternion</th>
-<th>Biquaternion</th>
 </tr>
 </thead>
 <tbody>
@@ -1051,79 +1050,66 @@ for the principal branch. The fibre is a coset of the kernel, so the logarithm i
 <td>Algebra</td>
 <td>$\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$</td>
 <td>$\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$</td>
-<td>$\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$</td>
 </tr>
 <tr>
 <td>Element</td>
 <td>$Q=q+i\vec u_{\mathrm r}q'$</td>
 <td>$\breve Q = Q_t + Q_r\vec u_{\mathrm r}$</td>
-<td>$\tilde Q=Q_te_t+\vec Q$</td>
 </tr>
 <tr>
 <td>Eigenvalues</td>
 <td>$\lambda_\pm=q\pm q'$</td>
 <td>$\lambda_1 = Q_t - iQ_r$, $\lambda_2 = Q_t + iQ_r$</td>
-<td>$\lambda_\pm=Q_t\pm iB$</td>
 </tr>
 <tr>
 <td>Spectral calculus</td>
 <td>$\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}$</td>
 <td>$f(\breve Q)=f(\lambda_1)\Pi_{\mathrm{id},++}+f(\lambda_2)\Pi_{\mathrm{id},--}$</td>
-<td>$f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},++}+f(\lambda_-)\tilde\Pi_{\mathrm{id},--}$ if $B\neq0$; truncated if $B=0$</td>
 </tr>
 <tr>
 <td>Exponential</td>
 <td>$\exp q(\cosh q'+i\vec u_{\mathrm r}\sinh q')$</td>
 <td>$\exp Q_t(\cos Q_r + \vec u_{\mathrm r}\sin Q_r)$</td>
-<td>$\exp Q_t(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp Q_t(e_t+\vec Q)$ if $B=0$</td>
 </tr>
 <tr>
 <td>Kernel</td>
 <td>$\{0\}$</td>
 <td>$2\pi i(\mathbb{Z}\Pi_{\mathrm{id},++}\oplus\mathbb{Z}\Pi_{\mathrm{id},--})$</td>
-<td>diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup</td>
 </tr>
 <tr>
 <td>Image</td>
 <td>$F=\{\lambda_\pm&gt;0\}$</td>
 <td>$\{\lambda_1\lambda_2\neq0\}$</td>
-<td>$\{\langle\tilde Q\rangle_{\natural}\neq0\}$</td>
 </tr>
 <tr>
 <td>Logarithm domain</td>
 <td>$q&gt;\lvert q'\rvert$</td>
 <td>$\lambda_1\lambda_2\neq0$</td>
-<td>$\langle\tilde Q\rangle_{\natural}\neq0$</td>
 </tr>
 <tr>
 <td>Logarithm</td>
 <td>$\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$</td>
 <td>$\log\lambda_1\Pi_{\mathrm{id},++}+\log\lambda_2\Pi_{\mathrm{id},--}$</td>
-<td>$\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; truncated formula if $B=0$</td>
 </tr>
 <tr>
 <td>Powers</td>
 <td>$Q^P=\lambda_+^P\Pi_{\mathrm{id},++}+\lambda_-^P\Pi_{\mathrm{id},--}$, $P\in\mathbb{R}$, single-valued</td>
 <td>$\breve Q^s=\lambda_1^s\Pi_{\mathrm{id},++}+\lambda_2^s\Pi_{\mathrm{id},--}$, multivalued for non-integer $s$</td>
-<td>$\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$, multivalued; continuous families on the scalar axis</td>
 </tr>
 <tr>
 <td>Square roots</td>
 <td>$4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$</td>
 <td>$4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$</td>
-<td>$4$ for a generic unit, $2$ for a zero divisor or a scaled unipotent element, none for a nonzero nilpotent, a continuous family in the scalar case</td>
 </tr>
 <tr>
 <td>Trigonometric</td>
 <td>$\sin q\cos q'+i\vec u_{\mathrm r}\cos q\sin q'$</td>
 <td>$\sin Q_t\cosh Q_r + \vec u_{\mathrm r}\cos Q_t\sinh Q_r$</td>
-<td>$\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$</td>
 </tr>
 <tr>
 <td>Hyperbolic</td>
 <td>$\sinh q\cosh q'+i\vec u_{\mathrm r}\cosh q\sinh q'$</td>
 <td>$\sinh Q_t\cos Q_r + \vec u_{\mathrm r}\cosh Q_t\sin Q_r$</td>
-<td>$\sinh Q_t\cos B\,e_t+\cosh Q_t\sin B\,\vec U$</td>
 </tr>
 </tbody>
 </table></div>

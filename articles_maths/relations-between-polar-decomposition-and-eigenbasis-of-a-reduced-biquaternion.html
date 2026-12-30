@@ -696,7 +696,7 @@ $$</p>
 <h3 id="the-scalar-regime">The Scalar Regime</h3>
 <p>For $\breve Q = Q_t$ with $Q_t \neq 0$, the two eigenvalues coincide at $Q_t$. The polar data are $\varrho = \lvert Q_t\rvert$, $\theta_{\mathrm{bst}}=0$, $\theta_{\mathrm{phb}}=0$ and $\theta_{\mathrm{pha}} = \operatorname{Arg} Q_t$; the unit factor is $e^{i\theta_{\mathrm{pha}}}$, the complex phase of $Q_t$. The repeated eigenvalue is therefore not a repeated polar datum: the boost and the relative phase vanish, and the two-term spectral writing collapses to $\breve Q = Q_t\Pi_{\mathrm{id},++} + Q_t\Pi_{\mathrm{id},--}$, while the polar writing keeps the modulus and the single phase.</p>
 <h3 id="the-absence-of-the-defective-and-nilpotent-regimes">The Absence of the Defective and Nilpotent Regimes</h3>
-<p>The algebra is $\mathbb{C}\times\mathbb{C}$, hence reduced. There is no nonzero nilpotent, so there is no defective regime and no nilpotent boundary. Every element is semisimple; the only Non-Radiality is the scalar case, and the only polar boundary is the zero-divisor set. This is the structural difference from the biquaternion dictionary, where the defective and nilpotent regimes are nonempty and the eigenprojections vary.</p>
+<p>The algebra is $\mathbb{C}\times\mathbb{C}$, hence reduced. There is no nonzero nilpotent, so there is no defective regime and no nilpotent boundary. Every element is semisimple; the only Non-Radiality is the scalar case, and the only polar boundary is the zero-divisor set.</p>
 <h2 id="the-exponential-and-the-logarithm">The Exponential and the Logarithm</h2>
 <h3 id="the-kernel">The Kernel</h3>
 <p>The exponential of $\mathbb{B}_{\mathrm{red}}$ has kernel</p>
@@ -1038,14 +1038,13 @@ $$</p>
 </tbody>
 </table></div>
 <h3 id="the-dictionary-across-the-three-algebras">The Dictionary Across the Three Algebras</h3>
-<p>The table compares the three relation articles; in the split-complex column, $\sigma_\pm=\operatorname{sgn}\lambda_\pm$; in the biquaternion column, $\tilde U=U_te_t+\vec U=\tilde Q/(\varrho e^{i\theta_{\mathrm{pha}}})$ is the unit factor and $\vec{Ζ}=-i\vec Q\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{-1/2}$.</p>
+<p>The table compares the two commutative relation articles; in the split-complex column, $\sigma_\pm=\operatorname{sgn}\lambda_\pm$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>Feature</th>
 <th>Split-complex</th>
 <th>Reduced biquaternion</th>
-<th>Biquaternion</th>
 </tr>
 </thead>
 <tbody>
@@ -1053,53 +1052,44 @@ $$</p>
 <td>Eigenvalues</td>
 <td>$\lambda_\pm=q\pm q'$</td>
 <td>$\lambda_{\pm} = Q_t \mp iQ_r$</td>
-<td>$\lambda_\pm=Q_t\pm i\bigl(Q_x^2+Q_y^2+Q_z^2\bigr)^{1/2}$</td>
 </tr>
 <tr>
 <td>Eigenprojections</td>
 <td>fixed $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$</td>
 <td>fixed $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$</td>
-<td>variable $\tilde\Pi_{\mathrm{id},++},\quad \tilde\Pi_{\mathrm{id},--}$</td>
 </tr>
 <tr>
 <td>Polar parameters</td>
 <td>$\varrho,\theta_{\mathrm{bst}},\epsilon$</td>
 <td>$\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}}$</td>
-<td>$\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{bst}},\theta_{\mathrm{rot}},\vec u_{\mathrm b},\vec u_{\mathrm r}$</td>
 </tr>
 <tr>
 <td>Eigenvalues from polar data</td>
 <td>$\sigma_\pm \varrho e^{\pm\theta_{\mathrm{bst}}}$</td>
 <td>$\varrho e^{i\theta_{\mathrm{pha}}}e^{\pm(\theta_{\mathrm{bst}}+i\theta_{\mathrm{phb}})}$</td>
-<td>$\varrho e^{i\theta_{\mathrm{pha}}}\bigl(U_t\pm i(\vec U\cdot\vec U)^{1/2}\bigr)$</td>
 </tr>
 <tr>
 <td>Polar factors from spectrum</td>
 <td>$\varrho$, $\epsilon=\sigma_+\Pi_{\mathrm{id},++}+\sigma_-\Pi_{\mathrm{id},--}$, $e^{\theta_{\mathrm{bst}} i\vec u_{\mathrm r}}=e^{\theta_{\mathrm{bst}}}\Pi_{\mathrm{id},++}+e^{-\theta_{\mathrm{bst}}}\Pi_{\mathrm{id},--}$</td>
 <td>$\breve M_{\mathrm{mod}}=\varrho_+\Pi_{\mathrm{id},++}+\varrho_-\Pi_{\mathrm{id},--}$, $u=e^{i\theta_+}\Pi_{\mathrm{id},++}+e^{i\theta_-}\Pi_{\mathrm{id},--}$</td>
-<td>$\tilde U=\dfrac{\lambda_+}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},++}+\dfrac{\lambda_-}{\varrho e^{i\theta_{\mathrm{pha}}}}\tilde\Pi_{\mathrm{id},--}$, $\tilde U_{\mathrm b}=(\tilde U\tilde U^*)^{1/2}$, $\tilde u_{\mathrm r}=\tilde U_{\mathrm b}^{-1}\tilde U$</td>
 </tr>
 <tr>
 <td>Discrete data</td>
 <td>$\epsilon\in(\mathbb{Z}/2)^2$</td>
 <td>lattice $\Lambda$ in $(\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$</td>
-<td>none</td>
 </tr>
 <tr>
 <td>Polar domain</td>
 <td>$q^2-q'{}^2\neq0$</td>
 <td>$Q_t^{2} + Q_r^{2} \neq 0$</td>
-<td>$Q_t^2+Q_x^2+Q_y^2+Q_z^2\neq0$</td>
 </tr>
 <tr>
 <td>Spectral domain</td>
 <td>all $Q$</td>
 <td>all $\breve Q$</td>
-<td>$Q_x^2+Q_y^2+Q_z^2\neq0$, or $\vec Q=0$</td>
 </tr>
 <tr>
 <td>Zero divisors</td>
-<td>spectral, no polar word</td>
 <td>spectral, no polar word</td>
 <td>spectral, no polar word</td>
 </tr>
@@ -1107,19 +1097,16 @@ $$</p>
 <td>Zero element</td>
 <td>spectral, no polar word</td>
 <td>spectral, no polar word</td>
-<td>spectral, no polar word</td>
 </tr>
 <tr>
 <td>non-semisimple elements</td>
 <td>absent</td>
 <td>absent</td>
-<td>polar word, no two-term spectrum</td>
 </tr>
 <tr>
 <td>Nilpotent elements</td>
 <td>absent</td>
 <td>absent</td>
-<td>no polar word, no spectrum</td>
 </tr>
 </tbody>
 </table></div>
