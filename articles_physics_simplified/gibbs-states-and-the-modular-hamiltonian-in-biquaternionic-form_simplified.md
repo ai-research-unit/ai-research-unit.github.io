@@ -19,7 +19,7 @@ $K=-\log\tilde\rho_\beta=\beta\tilde H_{\Psi,\mathrm{ham}}+\log Z\,e_t$ generate
 
 ### 3. The boundary
 
-The field-level Gibbs state, field partition function and free-energy functional belong to the Generic Model's thermodynamic section; this article is the finite-dimensional statement on $\mathbb{B}_\Psi$.
+The field-level Gibbs state, field partition function and free-energy functional belong to Material Physics's thermodynamic section; this article is the finite-dimensional statement on $\mathbb{B}_\Psi$.
 
 ## What the Article Does Not Claim
 

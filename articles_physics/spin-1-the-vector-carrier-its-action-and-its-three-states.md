@@ -64,7 +64,7 @@ The generators are the same three units. The inner derivation $\mathrm{ad}_{\vec
 
 **Why three matters.** The dimension is $2\cdot 1+1$. A massive vector has three independent polarization directions, and the corpus does not add the third by hand: it is the number of dimensions the carrier has. The companion article on the third polarization reads the same fact from the field strength, where the longitudinal mode is the one the self-dual split cannot reach. The third state is a dimension of the carrier, and a carrier that had two dimensions could not have it.
 
-## What the Generic Model Fixes and What It Does Not
+## What Material Physics Fixes and What It Does Not
 
 The generic model fixes the carrier, its dimension, its action, its closure and its three states. It does not fix four things:
 

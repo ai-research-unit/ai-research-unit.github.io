@@ -5,11 +5,11 @@
 
 ## Introduction
 
-The Generic Model is built by four declarations: a carrier, an action, a promotion and a fluid. This article isolates the first two against the informational sector. The Lagrangian fixes the carrier, the wave operator and the interactions; the state is what carries the information about the system. The question is where the boundary lies: what does the action determine, and what does the state supply that the action alone does not?
+Material Physics is built by four declarations: a carrier, an action, a promotion and a fluid. This article isolates the first two against the informational sector. The Lagrangian fixes the carrier, the wave operator and the interactions; the state is what carries the information about the system. The question is where the boundary lies: what does the action determine, and what does the state supply that the action alone does not?
 
 **Statement.** An action $S[\Phi]=\int d^4x\,\mathcal L(\Phi,\partial\Phi)$ and a variational principle $\delta S/\delta\Phi=0$ fix the carrier fields, the kinetic and interaction terms, the wave operator and the classical equations of motion. They do not fix a state: the state is a positive functional on the algebra of observables, supplied by the framework's informational sector, evolving under the Hamiltonian that the action's promotion provides. The finite-dimensional information measures — entropy, relative entropy, mutual information, the Gibbs state — are properties of the state, not terms in the action.
 
-**Status.** Framework statement, Generic Model. The action's role is standard classical field theory; the state's role is standard quantum mechanics; the article's content is the boundary between them.
+**Status.** Framework statement, Material Physics. The action's role is standard classical field theory; the state's role is standard quantum mechanics; the article's content is the boundary between them.
 
 ## What the Lagrangian Fixes
 
@@ -35,7 +35,7 @@ The action becomes a quantum generator only after promotion: the Peierls bracket
 
 ## The Four Declarations and Where the Action Sits
 
-The Generic Model is declared in four steps, and the action is the first of them:
+Material Physics is declared in four steps, and the action is the first of them:
 
 1. **The carrier.** One algebra, one module and one set of fields. The carrier fixes what can be written in the action and what its terms are allowed to be.
 2. **The action.** A scalar functional of the carrier and its derivatives, with a measure, a boundary condition and a truncation. Variation gives the field equations and the Noether currents.

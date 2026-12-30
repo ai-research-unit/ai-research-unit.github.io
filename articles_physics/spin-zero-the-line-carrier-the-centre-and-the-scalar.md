@@ -46,7 +46,7 @@ What the physics does with it. The vacuum value of the corpus's scalar sector is
 
 The scalar can be read as an invariant or as a rotor. As an invariant, it is a function on the frame with values in the centre; as a rotor, it is the magnitude and phase that multiply the other carriers. The carrier is the same one state in both readings; the difference is the sector's choice of how to write it.
 
-## What the Generic Model Fixes and What It Does Not
+## What Material Physics Fixes and What It Does Not
 
 The generic model fixes the carrier, its dimension, its trivial action, its closure and its one state. It does not fix five things:
 

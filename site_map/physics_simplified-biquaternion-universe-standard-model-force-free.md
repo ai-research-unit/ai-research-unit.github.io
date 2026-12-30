@@ -42,7 +42,21 @@
 
 <a href="../articles_physics_simplified/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form_simplified.html">The Petiau System and the Quantisation of Mass in Biquaternionic Form (simplified)</a>
 
+<a href="../articles_physics_simplified/the-free-klein-gordon-equation-in-biquaternionic-form_simplified.html">The Free Klein–Gordon Equation in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-free-dirac-equation-in-biquaternionic-form_simplified.html">The Free Dirac Equation in Biquaternionic Form (simplified)</a>
+
+<a href="../articles_physics_simplified/the-dirac-field-in-a-particular-spatial-direction_simplified.html">The Dirac Field in a Particular Spatial Direction: The Oriented Orthonormal Basis and the Peirce Basis (simplified)</a>
+
 ### The Solutions
+
+<a href="../articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-proca-equation_simplified.html">Degenerate Solutions of the Biquaternionic Proca Equation (simplified)</a>
+
+<a href="../articles_physics_simplified/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit_simplified.html">The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit (simplified)</a>
+
+<a href="../articles_physics_simplified/explicit-solutions-of-the-biquaternionic-dirac-equation_simplified.html">Explicit Solutions of the Biquaternionic Dirac Equation (simplified)</a>
+
+<a href="../articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-dirac-equation_simplified.html">Degenerate Solutions of the Biquaternionic Dirac Equation (simplified)</a>
 
 ### The Applications
 

@@ -16,8 +16,6 @@
 
 <a href="../articles_physics/quantum-physics-in-biquaternionic-form.html">Quantum Physics in Biquaternionic Form</a>
 
-<a href="../articles_physics/relativity-in-biquaternionic-form.html">Relativity in Biquaternionic Form</a>
-
 <a href="../articles_physics/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html">The Biquaternion Universe as an Improvement of the Quaternionic Quantum Theory</a>
 
 <a href="../articles_physics/a-brief-history-of-biquaternions-in-physics.html">A Brief History of Biquaternions in Physics</a>

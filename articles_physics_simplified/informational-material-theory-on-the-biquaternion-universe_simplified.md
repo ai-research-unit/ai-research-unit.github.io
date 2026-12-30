@@ -38,7 +38,7 @@ The ten requirements (complex $\mathrm C^{*}$-algebra with positive involution; 
 
 | mathematics series (entries) | physics category |
 |---|---|
-| Informational Theory on Biquaternions (19) | *Biquaternion Universe Quantum Physics* (52 entries) |
+| Informational Theory on Biquaternions (19) | *Biquaternion Universe Informational Quantum Physics* (52 entries) |
 | Material Theory on Biquaternions (10) | *Biquaternion Universe Algebra in the Material Sector* (9) and the material-sector groups of *Biquaternion Universe Relativity* |
 | The Two Sectors and Informational-Material Relations on Biquaternions (7) | *The sectors and the carriers* (6) and the informational-sector groups of *Biquaternion Universe Relativity* |
 
@@ -54,7 +54,7 @@ The series covers $d=2$ and $d=2^n$ registers; the general-dimension theorems an
 2. Its common setting is $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with ${}^{*}=\overline{\cdot}\circ{}^{\natural}$, carrier $S=\mathbb C^2$, the four forms $H,P,N,\mathrm{Kr}$, the trace $2\,\mathrm{Sc}$ and the positive cone in $\mathbb B_\Psi$.
 3. Its two sectors are $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ and $\mathbb B_\Phi=\mathfrak u(2)$, each of real dimension four; $\mathbb B_\Phi$ is a Lie algebra and $\mathbb B_\Psi$ a Jordan algebra, neither closed under the plain product; the central exchange $J=L_{ie_t}$ satisfies $J^2=-\mathrm{id}$.
 4. The ten requirements of the complex information theory hold exactly for $\mathbb B$, the minimal complex case of complex dimension $4$; the smaller number systems fail or are weaker; minimality is algebraic.
-5. The three series are read in *Biquaternion Universe Quantum Physics*, in the material-sector groups of *Biquaternion Universe Algebra* and *Biquaternion Universe Relativity*, and in *The sectors and the carriers*; six lifts are mathematics-only.
+5. The three series are read in *Biquaternion Universe Informational Quantum Physics*, in the material-sector groups of *Biquaternion Universe Algebra* and *Biquaternion Universe Relativity*, and in *The sectors and the carriers*; six lifts are mathematics-only.
 
 ## One-Sentence Version
 

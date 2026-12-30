@@ -215,7 +215,7 @@ Only the two Hermitian sectors carry an indefinite norm; the two quaternion halv
 
 ## The Limits
 
-- The slice is an element-level object. It carries no dynamics, no selection of the Born weight and no measurement; the identification of the state slice as a probability space belongs to *Biquaternion Universe Quantum Physics*.
+- The slice is an element-level object. It carries no dynamics, no selection of the Born weight and no measurement; the identification of the state slice as a probability space belongs to *Biquaternion Universe Informational Quantum Physics*.
 - The collapse of the conjugation group is a property of the slice and not a claim that the algebra loses its involutions. On the full algebra the four maps remain distinct and the Klein group remains faithful.
 - The idempotents in the informational slice are rank-one Hermitian projections; the name *idempotent* is shared with the complex algebra, but the absence of material idempotents is a statement about the other slice and not about this one.
 - The identification of $2\,\mathrm{Sc}$ with a matrix trace uses the two-by-two matrix model, $e_t\mapsto I_2$, $\vec e_k\mapsto-i\sigma_k$; it is a representation statement and not an identity of the abstract algebra.

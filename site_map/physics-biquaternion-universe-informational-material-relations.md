@@ -33,3 +33,15 @@
 <a href="../articles_physics/worked-case-frame-field-and-the-hermitian-frame.html">Worked Case: The Frame Field and the Hermitian Frame</a>
 
 <a href="../articles_physics/worked-case-the-schrodinger-equation-and-the-central-switch.html">Worked Case: The Schrödinger Equation and the Central Switch</a>
+
+### What the Action Layer Adds to the Informational Sector
+
+<a href="../articles_physics/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds.html">The Action and the Informational Sector: What the Lagrangian Fixes and What the State Adds</a>
+
+<a href="../articles_physics/what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state.html">What the Promotion Adds to the Informational Sector: Peierls Brackets, Commutators and the State</a>
+
+<a href="../articles_physics/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys.html">The Field Equation and the Informational Sector: The Dynamics the State Obeys</a>
+
+<a href="../articles_physics/the-fluid-equations-and-the-informational-sector-the-local-entropy-current.html">The Fluid Equations and the Informational Sector: The Local Entropy Current</a>
+
+<a href="../articles_physics/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms.html">The Thermodynamic Closure and the Informational Sector: Coarse-Graining and KMS</a>

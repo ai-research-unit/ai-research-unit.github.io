@@ -218,4 +218,4 @@ In *Biquaternion Universe Informational-Material Relations*. [The Switch Between
 
 In *Biquaternion Universe Relativity*. *The Three Wavenumbers of a Particle* defines $\nu_m$, $\nu_\Phi$, $\nu'_t$, the triangle and the physical readings of each; *Wave–Particle Duality and the Fourier Transform* derives the gradient as left multiplication, the plane-wave phase, the mass-shell level set and the continuity dot product.
 
-In *Biquaternion Universe Quantum Physics*. *The Klein–Gordon Equation in Biquaternionic Polar Variables* supplies the polar current and the quantum potential; *The Feynman Propagator in Biquaternionic Form* supplies the propagator and its pole set; *The Mass Shell and the Scalar Part* states the mass shell and the Lorentz invariance of the norm.
+In *Biquaternion Universe Informational Quantum Physics*. *The Klein–Gordon Equation in Biquaternionic Polar Variables* supplies the polar current and the quantum potential; *The Feynman Propagator in Biquaternionic Form* supplies the propagator and its pole set; *The Mass Shell and the Scalar Part* states the mass shell and the Lorentz invariance of the norm.

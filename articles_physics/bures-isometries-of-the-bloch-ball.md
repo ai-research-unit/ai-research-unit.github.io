@@ -29,7 +29,7 @@ The companion articles supply the pieces:
 - [The Lorentz Group on the Bloch Ball: Projective Action and Two Metrics](the-lorentz-group-on-the-bloch-ball.html), for the congruence as a Lorentz transformation, the projective action and the two metrics.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice and the statement that it is preserved by the unitary group and by nothing larger.
 - [Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy](../articles_maths/biquaternion-channels-kraus-choi-and-the-reversible-irreversible-dichotomy.html), for the channel category and the unitary channels inside it.
-- [Quantum Relative Entropy and Data Processing in the Biquaternion Framework](quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html), for the data-processing inequality that replaces entropy monotonicity when the channel is not unital; the field-level promotion is Generic Model's [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html).
+- [Quantum Relative Entropy and Data Processing in the Biquaternion Framework](quantum-relative-entropy-and-data-processing-in-the-biquaternion-framework.html), for the data-processing inequality that replaces entropy monotonicity when the channel is not unital; the field-level promotion is Material Physics's [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html).
 - *Fisher Information and the Biquaternion Norm*, for the Fisher form as four times the Bures form (a recorded missing companion; no public file).
 
 ## The Polar Split

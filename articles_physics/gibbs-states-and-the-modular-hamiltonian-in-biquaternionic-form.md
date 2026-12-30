@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The thermal state of a finite-dimensional quantum system is the Gibbs state $\tilde\rho_\beta = e^{-\beta \tilde H_{\Psi,\mathrm{ham}}}/Z$. At fixed $\beta$ it is the state of maximal entropy at fixed mean energy, equivalently the minimiser of the free-energy functional. Its negative logarithm is the modular Hamiltonian $K=-\log\tilde\rho_\beta$, which generates the modular flow. This article states the finite-dimensional objects in the biquaternion algebra; the field-level thermal state and partition function belong to the Generic Model's thermodynamic section and are cited, not repeated.
+The thermal state of a finite-dimensional quantum system is the Gibbs state $\tilde\rho_\beta = e^{-\beta \tilde H_{\Psi,\mathrm{ham}}}/Z$. At fixed $\beta$ it is the state of maximal entropy at fixed mean energy, equivalently the minimiser of the free-energy functional. Its negative logarithm is the modular Hamiltonian $K=-\log\tilde\rho_\beta$, which generates the modular flow. This article states the finite-dimensional objects in the biquaternion algebra; the field-level thermal state and partition function belong to Material Physics's thermodynamic section and are cited, not repeated.
 
 **Statement.** For a Hermitian $\tilde H_{\Psi,\mathrm{ham}}\in\mathbb{B}_{\Psi}$ and $\beta>0$,
 
@@ -453,7 +453,7 @@ These exclusions are not defects of the biquaternion formulation. They are the b
 
 ## Boundary with the Thermodynamic Section
 
-The Generic Model's thermodynamic section owns the field-level Gibbs state, the partition function of a field, the free-energy functional at finite temperature and the KMS structure of the thermal state on the full algebra. This article owns the finite-dimensional quantum-information statement: the finite-dimensional Gibbs state, the variational principle, the modular Hamiltonian and the modular flow on $\mathbb{B}_{\Psi}$. The two are connected by the level of the carrier: the finite-dimensional article is what a band's state or a qubit register obeys; the field-level article is the closure of the fluid.
+Material Physics's thermodynamic section owns the field-level Gibbs state, the partition function of a field, the free-energy functional at finite temperature and the KMS structure of the thermal state on the full algebra. This article owns the finite-dimensional quantum-information statement: the finite-dimensional Gibbs state, the variational principle, the modular Hamiltonian and the modular flow on $\mathbb{B}_{\Psi}$. The two are connected by the level of the carrier: the finite-dimensional article is what a band's state or a qubit register obeys; the field-level article is the closure of the fluid.
 
 ## Status Ledger
 
@@ -464,7 +464,7 @@ The Generic Model's thermodynamic section owns the field-level Gibbs state, the 
 | Modular Hamiltonian $K=-\log\rho$; modular flow | standard finite-dimensional modular theory |
 | Two-level population ratio | standard; the numerical check |
 | Framework reading | identification of trace with twice the scalar part |
-| Field-level thermodynamics | owned by the Generic Model, cited |
+| Field-level thermodynamics | owned by Material Physics, cited |
 
 ## Summary of Notation
 
@@ -482,4 +482,4 @@ The Generic Model's thermodynamic section owns the field-level Gibbs state, the 
 - [Biquaternion Thermality: Gibbs States, KMS and Thermal Time](../articles_maths/biquaternion-gibbs-states-and-the-modular-hamiltonian.html), the proof primary.
 - [Gibbs States and the Modular Hamiltonian](../articles_maths/gibbs-states-and-the-modular-hamiltonian.html), the Part V primary.
 - [Thermality: KMS States and the Modular Flow in Biquaternionic Form](thermality-kms-states-and-the-modular-flow-in-biquaternionic-form.html), the KMS property.
-- Generic Model's [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html), the field-level thermodynamic input.
+- Material Physics's [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html), the field-level thermodynamic input.

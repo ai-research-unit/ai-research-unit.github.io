@@ -27,7 +27,7 @@ Action → promotion (commutator and Hamiltonian operator) → state on the alge
 
 ## What the Article Does Not Claim
 
-It does not claim the action determines the state, nor that information measures require a modification of the Lagrangian; it records the boundary between the Generic Model's action and its informational sector.
+It does not claim the action determines the state, nor that information measures require a modification of the Lagrangian; it records the boundary between Material Physics's action and its informational sector.
 
 ## Five-Sentence Summary
 

@@ -57,7 +57,7 @@ The carrier has $2\cdot\tfrac12+1=2$ states, and its module is four real dimensi
 
 The distinction between a state and an operator is the distinction between the ideal and the algebra. An operator statement is a statement about $\mathfrak{k}$ or about the algebra, and it can be made without choosing anything. A state statement needs the ideal, because an amplitude is a component, and a component is a coefficient in a basis of an ideal. The cost of a state is one idempotent, and it is paid once per frame.
 
-## What the Generic Model Fixes and What It Does Not
+## What Material Physics Fixes and What It Does Not
 
 The generic model fixes the carrier, its dimension, its action, its closure, the idempotent and the two states. It does not fix five things:
 

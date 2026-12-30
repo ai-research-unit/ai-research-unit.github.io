@@ -6,7 +6,7 @@
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Status, 2026-11-27.** The category this article audits is dissolved. Seventeen of its articles are now the section
-`### From the Fluid Equations to the Thermodynamic Equations` in *Biquaternion Universe Generic Model* — the state and its
+`### From the Fluid Equations to the Thermodynamic Equations` in *Biquaternion Universe Material Physics* — the state and its
 functionals, the kinetic bridge, the local thermal state and the three tests, the departures from equilibrium, and this
 ledger; and the five that define thermality, `#### Thermality`, now open that section, where the parameter is
 defined geometrically and algebraically; four are in *Horizons and Their Thermodynamics* under *Biquaternion Universe Gravity and
@@ -35,7 +35,7 @@ The entropy inequalities are real. [The Local Entropy Current](the-local-entropy
 
 ## The Category's Three Layers
 
-The category is ordered, and the order is a dependency chain rather than a sequence of topics. Each layer uses the layer above it and adds one object. The field's own stress and flow, which used to be the first of those layers, now sit where their objects are: the ordinary equations in *The Skeleton*'s classical layer, in *From the Element to the Fluid Equations*, the general statements about them extracted into *The Skeleton* in *Biquaternion Universe Generic Model*, and the chart of the element in *The Polar Chart*, the subsection immediately above it in the same category. The chain here begins where a state is put on the field.
+The category is ordered, and the order is a dependency chain rather than a sequence of topics. Each layer uses the layer above it and adds one object. The field's own stress and flow, which used to be the first of those layers, now sit where their objects are: the ordinary equations in *The Skeleton*'s classical layer, in *From the Element to the Fluid Equations*, the general statements about them extracted into *The Skeleton* in *Biquaternion Universe Material Physics*, and the chart of the element in *The Polar Chart*, the subsection immediately above it in the same category. The chain here begins where a state is put on the field.
 
 The three articles that no longer open it are the whole of that layer: [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), which writes $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ and shows that the quantum potential is its divergence; The Spin-Half Fluid of the Biquaternion Dirac Field, which assembles the Dirac field's triple — density, frame element, spin direction — and shows that its flow is not a gradient; and The Nodal Set and Quantized Circulation, which proves that the flow is irrotational except on the zero-divisor cone and that the circulation there is $h n/m$.
 

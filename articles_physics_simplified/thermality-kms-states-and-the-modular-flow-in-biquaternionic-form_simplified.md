@@ -23,7 +23,7 @@ The modular flow is inner, conjugation by $\tilde\rho^{it}$; the Tomita operator
 
 ## What the Article Does Not Claim
 
-It does not prove Tomita–Takesaki (the field-level theorem belongs to the Generic Model and is cited), does not treat phase transitions, and makes no prediction beyond standard finite-dimensional statistical mechanics.
+It does not prove Tomita–Takesaki (the field-level theorem belongs to Material Physics and is cited), does not treat phase transitions, and makes no prediction beyond standard finite-dimensional statistical mechanics.
 
 ## Five-Sentence Summary
 

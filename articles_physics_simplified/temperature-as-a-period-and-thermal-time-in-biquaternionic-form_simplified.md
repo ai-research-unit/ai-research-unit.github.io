@@ -23,7 +23,7 @@ The thermal time hypothesis says physical time is the modular flow; it is interp
 
 ## What the Article Does Not Claim
 
-It does not derive the thermal time hypothesis and does not claim a temperature for non-equilibrium states; the field-level circle is cited from the Generic Model.
+It does not derive the thermal time hypothesis and does not claim a temperature for non-equilibrium states; the field-level circle is cited from Material Physics.
 
 ## Five-Sentence Summary
 

@@ -19,7 +19,7 @@ State: a positive Hermitian element of weight one. Observable/effect: Hermitian 
 
 ### 3. The frontier table and the master map
 
-Each axiom of the operational core is paired with its algebra object and its theorem, correspondence or postulate; the framework's own content is the identification of the sector and the norm with the state cone. The master map is mathematics primary $\to$ lift $\to$ adaptation $\to$ instance: Part V and Part VIII prove, this category adapts, the Generic Model and the bands instantiate.
+Each axiom of the operational core is paired with its algebra object and its theorem, correspondence or postulate; the framework's own content is the identification of the sector and the norm with the state cone. The master map is mathematics primary $\to$ lift $\to$ adaptation $\to$ instance: Part V and Part VIII prove, this category adapts, Material Physics and the bands instantiate.
 
 ### 4. Scope
 
@@ -35,11 +35,11 @@ It does not derive Hilbert-space structure from the biquaternion algebra: $\math
 2. Observables, effects, probabilities and evolution are read off the Hermitian form and the $*$-unitary congruence.
 3. Measurement is a POVM, composition is the tensor product.
 4. The frontier table states which statements are standard correspondences and which are the framework's identifications.
-5. The proofs are in Part V and Part VIII mathematics; the Generic Model supplies the dynamics.
+5. The proofs are in Part V and Part VIII mathematics; Material Physics supplies the dynamics.
 
 ## One-Sentence Version
 
-The category is the physical adaptation of the mathematics Part VIII *Informational Theory on Biquaternions* series, stating the five operations of the formalism on the cone slice of $\mathbb{B}_{\Psi}$ and marking the frontier with Algebra, Relativity, the Generic Model and mathematics.
+The category is the physical adaptation of the mathematics Part VIII *Informational Theory on Biquaternions* series, stating the five operations of the formalism on the cone slice of $\mathbb{B}_{\Psi}$ and marking the frontier with Algebra, Relativity, Material Physics and mathematics.
 
 ## What This Simplification Omits
 

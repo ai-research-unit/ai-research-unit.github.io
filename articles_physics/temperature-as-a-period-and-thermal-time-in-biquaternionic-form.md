@@ -5,7 +5,7 @@
 
 ## Introduction
 
-In ordinary quantum mechanics the inverse temperature is a parameter. In the Euclidean formulation it is a period: time is imaginary and periodic with circumference $\beta$, and finite-temperature correlation functions are the periodic ones on a circle. The modular theory identifies the same circle as the flow of the modular Hamiltonian. This article states the identification on $\mathbb{B}_{\Psi}$: the thermal circle, the Matsubara frequencies, and thermal time as modular time. The field-level thermal circle and local thermal structure belong to the Generic Model's thermodynamic section and are cited.
+In ordinary quantum mechanics the inverse temperature is a parameter. In the Euclidean formulation it is a period: time is imaginary and periodic with circumference $\beta$, and finite-temperature correlation functions are the periodic ones on a circle. The modular theory identifies the same circle as the flow of the modular Hamiltonian. This article states the identification on $\mathbb{B}_{\Psi}$: the thermal circle, the Matsubara frequencies, and thermal time as modular time. The field-level thermal circle and local thermal structure belong to Material Physics's thermodynamic section and are cited.
 
 **Statement.** At inverse temperature $\beta$ the Euclidean time coordinate $\tau$ is periodic, $\tau\sim\tau+\beta$. The Matsubara frequencies are $\omega_n=2\pi n/\beta$ for bosonic operators and $\omega_n=(2n+1)\pi/\beta$ for fermionic ones; the Matsubara sum is the Fourier decomposition of a periodic function on the circle. In the modular formulation the flow $\sigma_t(\tilde X)=\tilde\rho^{it}\tilde X\tilde\rho^{-it}$ has generator $\tilde K=-\log\tilde\rho$, and the thermal time parameter is modular time; the thermal circle is the imaginary-time period of the flow.
 
@@ -284,7 +284,7 @@ The article has used the phrase “temperature is a period” in three related s
 
 ## The Boundary with the Thermodynamic Section
 
-The Generic Model's thermodynamic section owns the field-level thermal circle, the local thermal state of a fluid, the Matsubara formalism in the biquaternion field and the thermal-time hypothesis in the presence of a metric. This article owns the finite-dimensional statement on $\mathbb{B}_{\Psi}$: the circle, the frequencies, the finite-dimensional two-point check and the identification of thermal with modular time.
+Material Physics's thermodynamic section owns the field-level thermal circle, the local thermal state of a fluid, the Matsubara formalism in the biquaternion field and the thermal-time hypothesis in the presence of a metric. This article owns the finite-dimensional statement on $\mathbb{B}_{\Psi}$: the circle, the frequencies, the finite-dimensional two-point check and the identification of thermal with modular time.
 
 ## Status Ledger
 

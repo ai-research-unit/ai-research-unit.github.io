@@ -3,11 +3,11 @@
 ----> <a href="../articles_physics/the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Standard Model adds no new field equation. Its twelve connections obey the Yang–Mills equation with the fermion and scalar currents, its twelve fermion species obey the Dirac equation with the Yukawa mass matrix, and its one Higgs doublet obeys the Klein–Gordon equation with the potential. The general derivations are the Generic Model's; the strong and electroweak articles are the instances.
+**Claim.** The Standard Model adds no new field equation. Its twelve connections obey the Yang–Mills equation with the fermion and scalar currents, its twelve fermion species obey the Dirac equation with the Yukawa mass matrix, and its one Higgs doublet obeys the Klein–Gordon equation with the potential. The general derivations are Material Physics's; the strong and electroweak articles are the instances.
 
 **Symbols:** $A_{\imath}$ a connection; $G_{a},W_{a},B$ the three factors; $F_{\imath\jmath}$ the curvature; $D_{\imath}=\partial_{\imath}+i\kappa A_{\imath}$ the covariant derivative; $J_{\jmath}$ the total current; $\xi_{f}$ a fermion of species $f$; $M_{f}=y_{f}v/\sqrt2$ the Yukawa mass matrix at the vacuum; $H$ the Higgs doublet; $V=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$; $v$ the vacuum value; $m_{h}$ the Higgs mass.
 
-Standing: a synthesis of the Generic Model's derivations and the Standard Model's content. It derives no equation and solves none; it states the three equations, the currents and the count.
+Standing: a synthesis of Material Physics's derivations and the Standard Model's content. It derives no equation and solves none; it states the three equations, the currents and the count.
 
 ## The Load-Bearing Ideas
 
@@ -61,7 +61,7 @@ The strong and electroweak field equations are the same equation read on differe
 
 ## Five-Sentence Summary
 
-1. The Standard Model's field equations are the Generic Model's equations applied to its own fields: twelve connections, twelve fermions and one scalar doublet.
+1. The Standard Model's field equations are Material Physics's equations applied to its own fields: twelve connections, twelve fermions and one scalar doublet.
 2. The connections obey the Yang–Mills equation with the fermion and scalar currents; the scalar current is the term a pure gauge theory lacks and the reason the electroweak connections acquire mass.
 3. The fermions obey the Dirac equation with the Yukawa mass matrix $M_{f}=y_{f}v/\sqrt2$, so the masses and the $h\bar ff$ couplings are one object.
 4. The Higgs doublet obeys the Klein–Gordon equation with $V=-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$; the broken minimum gives three eaten Goldstones and $m_{h}^{2}=2\lambda v^{2}$.
@@ -69,7 +69,7 @@ The strong and electroweak field equations are the same equation read on differe
 
 ## One-Sentence Version
 
-The Standard Model is one Yang–Mills equation on twelve connections, one Dirac equation on twelve fermions with the Yukawa mass matrix, and one Klein–Gordon equation on the Higgs doublet — the Generic Model's equations read on the Standard Model's content.
+The Standard Model is one Yang–Mills equation on twelve connections, one Dirac equation on twelve fermions with the Yukawa mass matrix, and one Klein–Gordon equation on the Higgs doublet — Material Physics's equations read on the Standard Model's content.
 
 ## What This Simplification Omits
 

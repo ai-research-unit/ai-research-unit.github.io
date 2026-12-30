@@ -9,7 +9,7 @@
 
 **The answer.** None is new. The Standard Model is the generic field equations applied to its own fields. The connection sector obeys the Yang–Mills equation with the fermion and scalar currents; the fermion sector obeys the Dirac equation with the Yukawa mass matrix; the Higgs doublet obeys the Klein–Gordon equation with the potential. The general derivations are [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html) and [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html); the sector instances are the strong and electroweak field equations below.
 
-**What is new is the content, not the grammar.** The Standard Model supplies twelve connection fields, twelve fermion species and one scalar doublet, and it supplies the couplings and the vacuum that tie them together. The equations themselves are the ones the Generic Model already writes. An article that presented them as a new derivation would be claiming a result the algebra does not give.
+**What is new is the content, not the grammar.** The Standard Model supplies twelve connection fields, twelve fermion species and one scalar doublet, and it supplies the couplings and the vacuum that tie them together. The equations themselves are the ones Material Physics already writes. An article that presented them as a new derivation would be claiming a result the algebra does not give.
 
 **The count, stated once.** Twelve connection fields in three factors — eight gluons, three weak vectors and one hypercharge vector; twelve fermion species in twenty-four fields, with colour and value; one complex doublet, four real components. The equations are coupled: the fermion and scalar currents source the connections, the connections enter the covariant derivatives of the fermions and the scalar, and the Yukawa block couples the fermions to the scalar.
 
@@ -99,7 +99,7 @@ The strong and electroweak field equations are the same equation read on differe
 
 ## What the Article Does Not Do
 
-It does not derive the Yang–Mills equation, the Dirac equation or the Klein–Gordon equation. The derivations are the Generic Model's, and the links above are the derivation. It does not solve the equations: no propagator, no cross section, no bound state, no non-perturbative solution. It does not quantise: the path integral, the regulator and the one-loop coefficient are later rungs. It does not include gravity: the frame is not a connection of the Standard Model, and the gravitational equation is the Gravity and Cosmology category's.
+It does not derive the Yang–Mills equation, the Dirac equation or the Klein–Gordon equation. The derivations are Material Physics's, and the links above are the derivation. It does not solve the equations: no propagator, no cross section, no bound state, no non-perturbative solution. It does not quantise: the path integral, the regulator and the one-loop coefficient are later rungs. It does not include gravity: the frame is not a connection of the Standard Model, and the gravitational equation is the Gravity and Cosmology category's.
 
 **What it does do.** It states the three equations in one place, fixes the count, and names the current that each connection equation carries. That is the content the removed menu overview carried, and the content a reader needs before the strong and electroweak instances.
 

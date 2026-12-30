@@ -15,7 +15,7 @@ $$
 
 equivalently the observables obey $i\hbar\dot{\hat A}=[\hat A,\hat H]$. The field equation fixes $\hat H$ and hence the flow; the state is the initial condition and the information content, supplied by the informational sector. In the fluid picture the same dynamics is written as the Schrödinger fluid equations: continuity for the density and the Hamilton–Jacobi equation for the phase, with the quantum potential.
 
-**Status.** Standard canonical and fluid formulations, at the Generic Model's level. The article states the relation between the promoted field equation and the finite-dimensional state flow; it adds no new equation.
+**Status.** Standard canonical and fluid formulations, at Material Physics's level. The article states the relation between the promoted field equation and the finite-dimensional state flow; it adds no new equation.
 
 ## The Field Equation's Role
 
@@ -25,7 +25,7 @@ equivalently the observables obey $i\hbar\dot{\hat A}=[\hat A,\hat H]$. The fiel
 
 ## From the Action to the State's Flow
 
-**The chain.** Action $\to$ Euler–Lagrange equation $\to$ canonical Hamiltonian $\to$ promotion (commutator) $\to$ promoted Hamiltonian $\hat H$ $\to$ unitary flow of the state. The chain is the Generic Model's four declarations; the informational sector lives on the last two links.
+**The chain.** Action $\to$ Euler–Lagrange equation $\to$ canonical Hamiltonian $\to$ promotion (commutator) $\to$ promoted Hamiltonian $\hat H$ $\to$ unitary flow of the state. The chain is Material Physics's four declarations; the informational sector lives on the last two links.
 
 **The finite-dimensional form.** For a finite-dimensional factor the state evolves by $\tilde\rho\mapsto\tilde U\tilde\rho\tilde U^{*}$ with $\tilde U=e^{-it\tilde H_{\Psi,\mathrm{ham}}}$; the generator $\tilde H_{\Psi,\mathrm{ham}}$ is the promoted Hamiltonian. The informational quantities — entropy, relative entropy, mutual information — are computed on $\tilde\rho(t)$ and are conserved or monotone according to the channel; the unitary flow preserves the spectrum and hence the entropy.
 

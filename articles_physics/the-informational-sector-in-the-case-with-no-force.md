@@ -13,7 +13,7 @@ $$
 \boxed{\;\text{the grading is unchanged, the density chain is intact, the entropy is additive, and no inter-sector reduced state exists — for a structural reason, not a deletion.}\;}
 $$
 
-**Two statements.** The construction is *Biquaternion Universe Generic Model*'s and [the parent's informational article](the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html)'s, and the case does not repeat it: it states the instance in a paragraph and spends its pages on what the value changes and on one negative statement that is the layer's own contribution. And that negative statement is worth making: a decoupled sector is not an absent one, and a reader who takes additive entropy as a sign that the informational layer has nothing to say here has drawn a conclusion the case does not support.
+**Two statements.** The construction is *Biquaternion Universe Material Physics*'s and [the parent's informational article](the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html)'s, and the case does not repeat it: it states the instance in a paragraph and spends its pages on what the value changes and on one negative statement that is the layer's own contribution. And that negative statement is worth making: a decoupled sector is not an absent one, and a reader who takes additive entropy as a sign that the informational layer has nothing to say here has drawn a conclusion the case does not support.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, on the same algebra the parent uses. Nothing here is a new construction; the section is the case's reading of a construction that already exists.
 

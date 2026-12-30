@@ -75,7 +75,7 @@ $$
 J=L_{ie_t},\qquad J(\tilde Q)=i\tilde Q,\qquad
 J(\mathbb B_\Phi)=\mathbb B_\Psi,\quad J(\mathbb B_\Psi)=\mathbb B_\Phi,\quad J^2=-\mathrm{id}.
 $$
-It is central, so multiplicative; it anticommutes with the star, $(J\tilde Q)^{*}=-J(\tilde Q^{*})$. On the forms, $H$ and $\mathrm{Kr}$ are preserved while $P$ and $N$ are negated. The same algebra carries the Lorentz action on both sectors: the unit-norm biquaternions act on the material sector by the two-sided map and on the informational sector by congruence, and the one action has the two readings the corpus develops in *Biquaternion Universe Relativity* and *Biquaternion Universe Quantum Physics*.
+It is central, so multiplicative; it anticommutes with the star, $(J\tilde Q)^{*}=-J(\tilde Q^{*})$. On the forms, $H$ and $\mathrm{Kr}$ are preserved while $P$ and $N$ are negated. The same algebra carries the Lorentz action on both sectors: the unit-norm biquaternions act on the material sector by the two-sided map and on the informational sector by congruence, and the one action has the two readings the corpus develops in *Biquaternion Universe Relativity* and *Biquaternion Universe Informational Quantum Physics*.
 
 The names are the corpus's: the material sector is the home of the four-vectors and the invariant interval, the informational sector that of the states, observables and the Born weight, and the central imaginary is the switch. The mathematics calls the two sectors the Hermitian and the anti-Hermitian subspace. The physics entries are [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html) for the split and the four bridges, and [The Switch and the Corners: Multiplication by $i$ and the Peirce Basis](the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html) for the switch at the corner level.
 
@@ -101,7 +101,7 @@ The three series and the physics categories that read them:
 
 | mathematics series (entries) | physics category |
 |---|---|
-| Informational Theory on Biquaternions (19) | *Biquaternion Universe Quantum Physics* (52 entries): the operational core, the multi-qubit group, thermality and information thermodynamics, the entropy rates, large deviations and codes group |
+| Informational Theory on Biquaternions (19) | *Biquaternion Universe Informational Quantum Physics* (52 entries): the operational core, the multi-qubit group, thermality and information thermodynamics, the entropy rates, large deviations and codes group |
 | Material Theory on Biquaternions (10) | *Biquaternion Universe Algebra in the Material Sector* (9 entries) and the material-sector groups of *Biquaternion Universe Relativity* |
 | The Two Sectors and Informational-Material Relations on Biquaternions (7) | *The sectors and the carriers* (6 entries) and the informational-sector groups of *Biquaternion Universe Relativity* |
 
@@ -125,7 +125,7 @@ The Foundations entries have no series of their own, and their reading is distri
 - The common setting is $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H\cong M_2(\mathbb C)$ with ${}^{*}=\overline{\cdot}\circ{}^{\natural}$, the carrier $S=\mathbb C^2$, the four forms $H,P,N,\mathrm{Kr}$, the trace $\tau=2\,\mathrm{Sc}$ and the positive cone in $\mathbb B_\Psi$ with order unit $e_t$.
 - The sectors are $\mathbb B_\Psi=\mathrm{Herm}_2(\mathbb C)$ and $\mathbb B_\Phi=\mathfrak u(2)$, each of real dimension four; $\mathbb B_\Phi$ is a Lie algebra and not a Jordan algebra, $\mathbb B_\Psi$ a Jordan algebra and not a Lie algebra; the central exchange $J=L_{ie_t}$ satisfies $J^2=-\mathrm{id}$ and anticommutes with the star; the unit-norm biquaternions act on both sectors.
 - The classification: the ten requirements hold exactly for $\mathbb B\cong M_2(\mathbb C)$, the minimal complex case of complex dimension $4$; $\mathbb R$, $\mathbb C$, $\mathbb H$ and the split quaternions fail or are weaker; minimality is algebraic.
-- The reading map: informational series 19 to *Biquaternion Universe Quantum Physics* (52), material series 10 to the material-sector groups of *Biquaternion Universe Algebra* (9) and *Biquaternion Universe Relativity*, comparison series 7 to *The sectors and the carriers* (6) and the informational-sector groups of *Biquaternion Universe Relativity*; six lifts are mathematics-only.
+- The reading map: informational series 19 to *Biquaternion Universe Informational Quantum Physics* (52), material series 10 to the material-sector groups of *Biquaternion Universe Algebra* (9) and *Biquaternion Universe Relativity*, comparison series 7 to *The sectors and the carriers* (6) and the informational-sector groups of *Biquaternion Universe Relativity*; six lifts are mathematics-only.
 
 ## Summary of Notation
 
