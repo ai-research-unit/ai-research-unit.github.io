@@ -9,7 +9,7 @@
 
 ### 1. The cut
 
-$\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$: the Hermitian half carries states, observables and Born weights; the anti-Hermitian half carries four-vectors, the interval and the Lorentz action.
+$\mathbb{B}=\mathbb{B}_\Psi\oplus\mathbb{B}_\Phi$: the Hermitian half carries states, observables and Born weights; the anti-Hermitian half carries the four-vectors and the interval, and is where the whole-algebra Lorentz group is read as the material action (the group also acts on $\mathbb{B}_\Psi$).
 
 ### 2. The map
 

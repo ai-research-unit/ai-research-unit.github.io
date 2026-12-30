@@ -32,7 +32,7 @@ $$
 h_t,h'_x,h'_y,h'_z\in\mathbb{R}.
 $$
 
-Each sector is four real dimensional. The material sector carries the four-vectors, the interval and the Lorentz action, and it is the domain of the biquaternionic gradient; an element of it with $q'_t=0$ is pure and is written with the arrow and without the tilde, $\vec Q_\Phi$. The informational sector carries the states, the observables and the Born weight, and its positive cone meets the state slice $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi)=1$ in the Bloch ball; it is the space in which the spectrum of a Hermitian element is read.
+Each sector is four real dimensional. The material sector carries the four-vectors and the interval, is the domain of the biquaternionic gradient, and is where the whole-algebra Lorentz group is read as the material action (the group also acts on $\mathbb{B}_{\Psi}$); an element of it with $q'_t=0$ is pure and is written with the arrow and without the tilde, $\vec Q_\Phi$. The informational sector carries the states, the observables and the Born weight, and its positive cone meets the state slice $2\,\mathrm{Sc}(\tilde{Ϛ}_\Psi)=1$ in the Bloch ball; it is the space in which the spectrum of a Hermitian element is read.
 
 **The switch.** The central scalar $i$ is the complex structure of the carrier, $J(\tilde Q)=i\tilde Q$, with $J^{2}=-I$ and $J^{-1}=-J$, and its restrictions are the two readings:
 

@@ -113,7 +113,7 @@ Two features of $\mathcal{Z}$ are used below. First, it is the common boundary o
 
 ### Invariance of the Biquaternion Norm
 
-The Lorentz group acts on the material sector by rotor conjugation with the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, where $\tilde U_{\Psi,\mathrm b}$ is the Hermitian positive boost and $\tilde u_{\mathrm r}$ the rotation,
+The Lorentz group acts on both sectors; on the material sector it acts by rotor conjugation with the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, where $\tilde U_{\Psi,\mathrm b}$ is the Hermitian positive boost and $\tilde u_{\mathrm r}$ the rotation,
 
 $$
 \tilde R_\Phi \;\longmapsto\; \tilde{R}_{\Phi,2} = \tilde U_{\mathrm{lor}}\,\tilde R_\Phi\,\tilde U_{\mathrm{lor}}{}^{*},

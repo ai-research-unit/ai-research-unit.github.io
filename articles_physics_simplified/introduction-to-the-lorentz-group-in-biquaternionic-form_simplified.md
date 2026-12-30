@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/introduction-to-the-lorentz-group-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The restricted Lorentz group $\mathrm{SO}_{+}(1,3)$ — the linear maps of flat spacetime that keep the interval and preserve spatial orientation and the direction of time — sits inside the biquaternion algebra as the unit elements acting by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators so obtained are *exactly* its transformations.
+**Claim.** The restricted Lorentz group $\mathrm{SO}_{+}(1,3)$ — the linear maps of flat spacetime that keep the interval and preserve spatial orientation and the direction of time — sits inside the biquaternion algebra as the unit elements acting by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators so obtained are *exactly* its transformations. The unit-norm condition is imposed on the full algebra and the congruence acts on both sectors; the material four-vector action is the reading used here, and the same group acts on $\mathbb{B}_{\Psi}$ as frame change.
 
 ## The Load-Bearing Ideas
 

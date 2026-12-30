@@ -11,7 +11,7 @@
 
 **What this article is.** One entry point, not a new category. It states the common setting, the two sectors and the exchange, and the classification on the physics side, points to the physics entries that state each object at length, and maps every series to the physics category that reads it. The account of the algebra is the mathematics corpus's; this article adds no algebra, proves no theorem and verifies no number. Nothing in the mathematics block links a physics article: the block is proved from the definitions, and the reading is this corpus's.
 
-**What is not claimed.** This article does not propose a physics category for the block. The physics layering (algebra, then quantum physics and relativity) is the physical reading of the mathematics layering (informational, material, comparison); a separate physics category would either move articles out of the by-subject groups where they are read, or duplicate them. Neither is proposed here.
+**What is not claimed.** This article does not propose a physics category for the block. The physics layering is the five-category reading of the mathematics layering: Algebra; Informational Quantum Physics (state and observable content); Material Physics (action and field dynamics, and the state-free congruence structure); Informational-Material Relations; and Relativity (the norm-kinematics of the whole algebra, acting on both sectors). A separate physics category for the mathematics block would either move articles out of the by-subject groups where they are read, or duplicate them. Neither is proposed here.
 
 ## The Common Setting on the Physics Side
 

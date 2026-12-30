@@ -7,7 +7,7 @@
 
 The restricted Lorentz group, written $\mathrm{SO}_{+}(1,3)$, is the group of the Lorentz transformations that preserve both the orientation of space and the direction of time in the theory of relativity. It is the group of the changes of inertial frame: the linear maps of flat spacetime that keep the interval between two events.
 
-Every element of the group is a boost times a rotation. The same group sits inside the biquaternion algebra: its unit elements act on a four-vector by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators obtained that way are exactly the transformations of $\mathrm{SO}_{+}(1,3)$.
+Every element of the group is a boost times a rotation. The same group sits inside the biquaternion algebra: its unit elements act on a four-vector by the two-sided product $\tilde X\mapsto\tilde U\tilde X\tilde U^{*}$, and the operators obtained that way are exactly the transformations of $\mathrm{SO}_{+}(1,3)$. The unit-norm condition is imposed on the full algebra; the congruence acts on both sectors. The material four-vector action is the reading used here; the same group acts on $\mathbb{B}_{\Psi}$ as frame change.
 
 ## The Source Table
 

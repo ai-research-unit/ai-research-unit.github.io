@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/four-vectors-and-the-interval.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The material sector $\mathbb{B}_\Phi$ — the anti-Hermitian half of the algebra, four real dimensions — is the only part of the algebra in which the order of events is written: the interval is its quaternionic norm, $-r_t'^{2}+r_x^{2}+r_y^{2}+r_z^{2}$, whose one negative sign is nothing but the square of the central imaginary placed on the time coordinate, and the sector is a Lie algebra rather than an algebra, with the Lorentz action coming from outside it.
+**Claim.** The material sector $\mathbb{B}_\Phi$ — the anti-Hermitian half of the algebra, four real dimensions — is the only part of the algebra in which the order of events is written: the interval is its quaternionic norm, $-r_t'^{2}+r_x^{2}+r_y^{2}+r_z^{2}$, whose one negative sign is nothing but the square of the central imaginary placed on the time coordinate, and the sector is a Lie algebra rather than an algebra, with the Lorentz action coming from outside it. The group is a norm condition on the whole algebra and acts on both sectors; this entry treats its material four-vector content.
 
 ## The Load-Bearing Ideas
 

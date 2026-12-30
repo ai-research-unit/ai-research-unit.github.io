@@ -10,7 +10,7 @@ $$
 \mathbb{B}_{\Phi}=\bigl\{\tilde Q\in\mathbb{B}:\tilde Q^{*}=-\tilde Q\bigr\},
 $$
 
-four real dimensions each. The material sector $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the Lorentz action; the informational sector $\mathbb{B}_{\Psi}$ carries the states, the observables and the Born weight.
+four real dimensions each. The material sector $\mathbb{B}_{\Phi}$ carries the four-vectors and the interval, and is the domain on which the whole-algebra Lorentz group is read as the material action; the group also acts on $\mathbb{B}_{\Psi}$. The informational sector $\mathbb{B}_{\Psi}$ carries the states, the observables and the Born weight.
 
 **The switch.** The two halves are joined by one map, multiplication by the central scalar $i$:
 
