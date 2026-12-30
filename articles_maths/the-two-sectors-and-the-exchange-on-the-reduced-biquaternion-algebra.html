@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="Under the informational involution (the bar) the reduced biquaternion algebra splits into the fixed plane and the anti-fixed plane. This article develops…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra"><strong>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>Under the informational involution (the bar) the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$ splits into the fixed plane
+$$
+A^{+}=\{\breve Q:\bar{\breve Q}=\breve Q\}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\Pi_{\mathrm{id},--}\cong\mathbb R^{2}
+$$
+and the anti-fixed plane $A^{-}=\{\breve Q:\bar{\breve Q}=-\breve Q\}=iA^{+}\cong\mathbb R^{2}$. This article develops the two sectors, the <strong>exchange</strong> between them (the multiplication by $i$), the restriction of the forms and the comparison of the two sectors.</p>
+<p><strong>The results.</strong>
+1. <strong>The sectors.</strong> $A^{+}=\{q_\pm\in\mathbb R\}=\mathbb R\{1,i\vec u_{\mathrm r}\}$; $A^{-}=\{q_\pm=0\}=iA^{+}=\mathbb R\{i,\vec u_{\mathrm r}\}$; $A=A^{+}\oplus A^{-}$, $\dim_{\mathbb R}A^{\pm}=2$, $A^{+}\cap A^{-}=\{0\}$; the projections are $P_{\pm}(\breve Q)=\tfrac12(\breve Q\pm\bar{\breve Q})$.
+2. <strong>The coordinates.</strong> $\breve Q=(q_++ip_+)\Pi_{\mathrm{id},++}+(q_-+ip_-)\Pi_{\mathrm{id},--}$; on $A^{+}$: $\breve Q=q_t+q'_r\,i\vec u_{\mathrm r}$ with $q_t=\tfrac12(q_++q_-)$, $q'_r=\tfrac12(q_+-q_-)$; on $A^{-}$: $\breve Q=ip'_t+q_r\vec u_{\mathrm r}$ with $p'_t=\tfrac12(p_++p_-)$, $q_r=\tfrac12(p_--p_+)$.
+3. <strong>The exchange.</strong> $J$: multiplication by $i$, a real-linear isomorphism $A^{+}\to A^{-}$ with $J^{2}=-\mathrm{id}$; $J(A^{-})=-A^{+}$; the bar and $J$ anticommute, $\overline{i\breve Q}=-i\bar{\breve Q}$.
+4. <strong>The trace.</strong> $\tau|_{A^{+}}=q_++q_-=2q_t$, $\tau|_{A^{-}}=0$: the trace vanishes identically on the material sector; no element of $A^{-}$ is a state and $\tau$ is not positive on $A^{-}$.
+5. <strong>The forms on $A^{+}$.</strong> $\langle\breve Q\rangle=q_t^{2}+q'_r{}^{2}$ (positive definite), $\langle\breve Q\rangle_{\mathrm{ts}}=q_t^{2}-q'_r{}^{2}$ (Lorentzian), $\langle\breve Q\rangle_{*}=q_t^{2}-q'_r{}^{2}$, $\langle\breve Q\rangle_{\mathrm{ts}*}=q_t^{2}+q'_r{}^{2}$.
+6. <strong>The forms on $A^{-}$.</strong> $\langle\breve Q\rangle=-(p'_t)^{2}-q_r^{2}$ (negative definite), $\langle\breve Q\rangle_{\mathrm{ts}}=-(p'_t)^{2}+q_r^{2}$, $\langle\breve Q\rangle_{*}=(p'_t)^{2}-q_r^{2}$, $\langle\breve Q\rangle_{\mathrm{ts}*}=(p'_t)^{2}+q_r^{2}$.
+7. <strong>The signs.</strong> The <strong>definite</strong> forms: $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ positive definite on both sectors; $\langle\cdot,\cdot\rangle$ positive definite on $A^{+}$ and negative definite on $A^{-}$. The <strong>indefinite</strong> forms: $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ and $\langle\cdot,\cdot\rangle_{*}$, Lorentzian on each sector.
+8. <strong>The cone in the sector.</strong> $C_+\subset A^{+}$, $C_+\cap A^{-}=\{0\}$; $C_+=\{q_t\ge|q'_r|\}$ is the light cone of the Lorentzian form $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ in $A^{+}$, with the two idempotent rays as boundary rays.
+9. <strong>The exchange and the forms.</strong> $J$ is an isometry of $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$, an anti-isometry of $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$, $\langle\cdot,\cdot\rangle_{*}$: the signs of the forms change under $J$ exactly for the three indefinite ones? — no: $\langle J\breve Q,J\breve R\rangle_{\mathrm{ts}}=-\langle\breve Q,\breve R\rangle_{\mathrm{ts}}$ while $\langle J\breve Q,J\breve R\rangle_{\mathrm{ts}*}=\langle\breve Q,\breve R\rangle_{\mathrm{ts}*}$.</p>
+<p><strong>The warning.</strong> "Hermitian" and "anti-Hermitian" are read with respect to the <strong>bar</strong>, not the star: the bar-fixed plane is $\mathbb R\{1,i\vec u_{\mathrm r}\}$ and the anti-fixed is $\mathbb R\{i,\vec u_{\mathrm r}\}$. The star preserves $A^{+}$ and exchanges its two coordinates; it is not the exchange of the two sectors.</p>
+<p><strong>The boundaries.</strong> The lead: <em>Informational-Material Theory on Reduced Biquaternions: The Common Setting</em>; the common object: <em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em>; the planes: <em>Introduction to the Remarkable Subspaces</em>; the material sector: <em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em>.</p>
+<p><strong>Notation.</strong> $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$, $Q_\pm=q_\pm+ip_\pm$; $A^{+}$, $A^{-}$; $J$ the multiplication by $i$; $P_\pm$ the sector projections; $\tau=q_++q_-$.</p>
+<h2 id="the-sectors">The Sectors</h2>
+<p><strong>Theorem (the sector decomposition).</strong> $A^{+}=\{q_\pm\in\mathbb R\}=\mathbb R\{1,i\vec u_{\mathrm r}\}$, $A^{-}=\{q_\pm=0\}=iA^{+}=\mathbb R\{i,\vec u_{\mathrm r}\}$; $A=A^{+}\oplus A^{-}$; both have real dimension $2$ and $A^{+}\cap A^{-}=\{0\}$.</p>
+<p><em>Proof.</em> $\breve Q=(q_++ip_+)\Pi_{\mathrm{id},++}+(q_-+ip_-)\Pi_{\mathrm{id},--}=\breve Q^{+}+i\breve Q'$ with $\breve Q^{+}=q_+\Pi_{++}+q_-\Pi_{--}\in A^{+}$ and $\breve Q'\in A^{+}$; $\Pi_{++}+\Pi_{--}=1$ and $\Pi_{++}-\Pi_{--}=i\vec u_{\mathrm r}$; the four real parameters $q_\pm,p_\pm$ are independent.</p>
+<p><strong>Theorem (the coordinate forms of the sectors).</strong> On $A^{+}$: $\breve Q=q_t+q'_r\,i\vec u_{\mathrm r}$ with $q_t=\tfrac12(q_++q_-)$, $q'_r=\tfrac12(q_+-q_-)$; on $A^{-}$: $\breve Q=ip'_t+q_r\vec u_{\mathrm r}$ with $p'_t=\tfrac12(p_++p_-)$, $q_r=\tfrac12(p_--p_+)$.</p>
+<p><em>Proof.</em> Expand $\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ and collect.</p>
+<p><strong>Corollary (the projections).</strong> $P_{\pm}(\breve Q)=\tfrac12(\breve Q\pm\bar{\breve Q})$ are the projections onto $A^{\pm}$; $P_{+}+P_{-}=\mathrm{id}$; $P_\pm$ are $\mathbb R$-linear and commute with the algebra structure? — they are projections on the space, not algebra homomorphisms.</p>
+<p><em>Proof.</em> $\bar{\breve Q}=\breve Q^{+}-i\breve Q'$ in the decomposition of the theorem.</p>
+<h2 id="the-exchange">The Exchange</h2>
+<p><strong>Theorem (the exchange).</strong> The multiplication by $i$ maps $A^{+}$ isomorphically onto $A^{-}$ and $A^{-}$ onto $iA^{-}=-A^{+}$; $J^{2}=-\mathrm{id}$; $J$ is real-linear and bijective; $\bar J=-J\bar{\cdot}$, i.e. the bar and $J$ anticommute.</p>
+<p><em>Proof.</em> $i\cdot\mathbb R\{1,i\vec u_{\mathrm r}\}=\mathbb R\{i,\vec u_{\mathrm r}\}$; $i\cdot\mathbb R\{i,\vec u_{\mathrm r}\}=-\mathbb R\{1,i\vec u_{\mathrm r}\}$; $i^{2}=-1$; the bar is $\mathbb C$-antilinear: $\overline{i\breve Q}=-i\bar{\breve Q}$.</p>
+<p><strong>Theorem (the exchange and the trace).</strong> $\tau(J\breve Q)=0$ for every $\breve Q\in A^{+}$; $\tau|_{A^{-}}=0$.</p>
+<p><em>Proof.</em> $J\breve Q$ has purely imaginary coordinates, whose real parts vanish.</p>
+<p><strong>Theorem (the exchange and the forms).</strong> For all $X,Y\in A$:
+$$
+\langle JX,JY\rangle_{\mathrm{ts}*}=\langle X,Y\rangle_{\mathrm{ts}*},\qquad \langle JX,JY\rangle=-\langle X,Y\rangle,\qquad \langle JX,JY\rangle_{\mathrm{ts}}=-\langle X,Y\rangle_{\mathrm{ts}},\qquad \langle JX,JY\rangle_{*}=-\langle X,Y\rangle_{*}.
+$$
+The sesquilinear forms are Hermitian ($\mathbb C$-linear in the first slot, antilinear in the second), hence $\langle iX,iY\rangle=i\bar i\langle X,Y\rangle=\langle X,Y\rangle$; the bilinear forms satisfy $\langle iX,iY\rangle=i^{2}\langle X,Y\rangle=-\langle X,Y\rangle$.</p>
+<p><em>Proof.</em> The polar forms are homogeneous of degree $2$; for the Hermitian forms the scalar $i$ cancels; for the bilinear ones it gives $i^{2}$.</p>
+<p><strong>Corollary (the automorphisms of the sectors).</strong> A real-linear algebra automorphism of $A$ either fixes or swaps the idempotents and conjugates the coefficients: the group is generated by the bar, the ts and the swap, of order $8$; the automorphisms commuting with the bar are the coordinatewise conjugations of the two real coordinates.</p>
+<p><em>Proof.</em> An automorphism of $\mathbb C^{2}$ fixing $1$ permutes the idempotents and acts on each coefficient field by the identity or the conjugation (over $\mathbb R$); the count $2\cdot2\cdot2$.</p>
+<h2 id="the-forms-on-the-sectors">The Forms on the Sectors</h2>
+<p><strong>Theorem (the restriction table on $A^{+}$).</strong> For $\breve Q=q_t+q'_r\,i\vec u_{\mathrm r}$ (so $Q_t=q_t$, $Q_r=iq'_r$):
+$$
+\langle\breve Q\rangle=q_t^{2}+q'_r{}^{2},\quad \langle\breve Q\rangle_{\mathrm{ts}}=q_t^{2}-q'_r{}^{2},\quad \langle\breve Q\rangle_{*}=q_t^{2}-q'_r{}^{2},\quad \langle\breve Q\rangle_{\mathrm{ts}*}=q_t^{2}+q'_r{}^{2}.
+$$</p>
+<p><em>Proof.</em> Substitute $Q_t=q_t$, $Q_r=iq'_r$ into $Q_t^{2}-Q_r^{2}$, $Q_t^{2}+Q_r^{2}$, $|Q_t|^{2}-|Q_r|^{2}$, $|Q_t|^{2}+|Q_r|^{2}$.</p>
+<p><strong>Theorem (the restriction table on $A^{-}$).</strong> For $\breve Q=ip'_t+q_r\vec u_{\mathrm r}$ (so $Q_t=ip'_t$, $Q_r=q_r$):
+$$
+\langle\breve Q\rangle=-(p'_t)^{2}-q_r^{2},\quad \langle\breve Q\rangle_{\mathrm{ts}}=-(p'_t)^{2}+q_r^{2},\quad \langle\breve Q\rangle_{*}=(p'_t)^{2}-q_r^{2},\quad \langle\breve Q\rangle_{\mathrm{ts}*}=(p'_t)^{2}+q_r^{2}.
+$$</p>
+<p><em>Proof.</em> Substitute $Q_t=ip'_t$, $Q_r=q_r$ into the same four formulas.</p>
+<p><strong>Corollary (the signs).</strong> $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is positive definite on <strong>both</strong> sectors (it is the Euclidean norm); $\langle\cdot,\cdot\rangle$ is positive definite on $A^{+}$ and <strong>negative definite</strong> on $A^{-}$: the sectors are its positive and negative eigenspaces, and it is the form $\langle\breve Q\rangle$ that is positive exactly on the light cone $\{q_t\ge|q'_r|\}\subset A^{+}$? — $\langle\breve Q\rangle$ is positive definite on $A^{+}$ and the cone is the light cone of $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$; $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$ and $\langle\cdot,\cdot\rangle_{*}$ are Lorentzian on each sector.</p>
+<p><em>Proof.</em> The diagonal forms above; the inertia of a diagonal form is the count of the signs.</p>
+<h2 id="the-cone-in-the-sector">The Cone in the Sector</h2>
+<p><strong>Theorem (the cone lies in the informational sector).</strong> $C_+\subset A^{+}$ and $C_+\cap A^{-}=\{0\}$; $C_+=\{q_t\ge|q'_r|\}$, the light cone of the Lorentzian form $\langle\cdot,\cdot\rangle_{\mathrm{ts}}=q_t^{2}-q'_r{}^{2}$ in $A^{+}$, with the two idempotent rays as boundary rays.</p>
+<p><em>Proof.</em> $C_+=\{q_\pm\ge0\}$; $q_\pm=q_t\pm q'_r$ gives $q_t\ge|q'_r|$; the boundary $q_t=\pm q'_r$ is $\{q_+=0\}$ or $\{q_-=0\}$, the idempotent lines.</p>
+<p><strong>Corollary (no material state).</strong> Since $\tau|_{A^{-}}=0$, every state has zero material component: $\Delta\subset A^{+}$, and every state is a convex combination of the two idempotents; the same holds for the effects.</p>
+<p><em>Proof.</em> $\tau(\rho)=1$ with $\rho=q_\pm$ real and $p_\pm=0$: $\rho=p_+\Pi_{++}+p_-\Pi_{--}$, $p_++p_-=1$; for an effect $0\le e\le1$ the imaginary parts vanish coordinatewise.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{+}$</td>
+<td>$\mathbb R\oplus\mathbb R=\mathbb R\{1,i\vec u_{\mathrm r}\}$, dim $2$</td>
+</tr>
+<tr>
+<td>$A^{-}$</td>
+<td>$iA^{+}=\mathbb R\{i,\vec u_{\mathrm r}\}$, dim $2$</td>
+</tr>
+<tr>
+<td>exchange $J$</td>
+<td>multiplication by $i$; $J^{2}=-\mathrm{id}$; $\bar\cdot$ and $J$ anticommute</td>
+</tr>
+<tr>
+<td>trace on the sectors</td>
+<td>$\tau|_{A^{+}}=q_++q_-$; $\tau|_{A^{-}}=0$</td>
+</tr>
+<tr>
+<td>cone</td>
+<td>$C_+\subset A^{+}=\{q_t\ge|q'_r|\}$; $C_+\cap A^{-}=\{0\}$</td>
+</tr>
+<tr>
+<td>states</td>
+<td>$\Delta\subset A^{+}$: segment with endpoints $\Pi_{\mathrm{id},\pm\pm}$</td>
+</tr>
+<tr>
+<td>forms on $A^{+}$</td>
+<td>$\langle\cdot\rangle$ definite $+$; $\langle\cdot\rangle_{\mathrm{ts}}$, $\langle\cdot\rangle_{*}$ Lorentzian</td>
+</tr>
+<tr>
+<td>forms on $A^{-}$</td>
+<td>$\langle\cdot\rangle$ definite $-$; $\langle\cdot\rangle_{\mathrm{ts}}$, $\langle\cdot\rangle_{*}$ Lorentzian</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>the informational and material sectors</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$J$</td>
+<td>the exchange (multiplication by $i$)</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$P_\pm$</td>
+<td>the sector projections $\tfrac12(\breve Q\pm\bar{\breve Q})$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$q_\pm,p_\pm$</td>
+<td>real and imaginary parts of $Q_\pm$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="informational-material-theory-on-reduced-biquaternions.html">Informational-Material Theory on Reduced Biquaternions: The Common Setting</a>, for the lead.</li>
+<li><a href="the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html">The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>, for the forms and the cone.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the four forms.</li>
+<li><a href="introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>, for the Hermitian and anti-Hermitian planes.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

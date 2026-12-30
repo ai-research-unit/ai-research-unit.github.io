@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Informational-Material Theory on Reduced Biquaternions: The Common Setting — Biquaternion Universe</title>
+  <meta name="description" content="The reduced biquaternion algebra is the commutative two-dimensional complex algebra with basis,,, and the two idempotents, (Reduced Biquaternion Space).…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="informational-material-theory-on-reduced-biquaternions-the-common-setting"><strong>Informational-Material Theory on Reduced Biquaternions: The Common Setting</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reduced biquaternion algebra $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$ is the commutative two-dimensional complex algebra with basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, $i^{2}=\vec u_{\mathrm r}^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=1$, and the two idempotents $\Pi_{\mathrm{id},++}=\tfrac12(1+i\vec u_{\mathrm r})$, $\Pi_{\mathrm{id},--}=\tfrac12(1-i\vec u_{\mathrm r})$ (<em>Reduced Biquaternion Space</em>). This is the <strong>lead</strong> of the Informational-Material Theory on the reduced biquaternions: it fixes the common setting — the algebra, the involution, the trace, the cone, the state set, the two sectors and the exchange — and lists the series.</p>
+<p><strong>The setting.</strong> $A=\mathbb C\Pi_{\mathrm{id},++}\oplus\mathbb C\Pi_{\mathrm{id},--}$; the informational involution is the <strong>bar</strong> $\overline{\breve Q}=\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$ (it fixes the idempotents and conjugates the two complex coordinates); the trace is $\tau(\breve Q)=q_++q_-=2\,\mathrm{Sc}(\breve Q)$ with $q_\pm=\operatorname{Re}Q_\pm$; the positive cone is $C_+=\{\breve Q:q_+\ge0,\ q_-\ge0\}$; the state set is the slice $\tau=1$: the segment $\Delta=\{(p_+,p_-):p_\pm\ge0,\ p_++p_-=1\}$.</p>
+<p><strong>The two sectors.</strong> The <strong>informational sector</strong> is the fixed plane $A^{+}=\{\breve Q:\bar{\breve Q}=\breve Q\}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\Pi_{\mathrm{id},--}\cong\mathbb R^{2}$; the <strong>material sector</strong> is the anti-fixed plane $A^{-}=iA^{+}=\mathbb R\{i,\vec u_{\mathrm r}\}\cong\mathbb R^{2}$; the <strong>exchange</strong> is the multiplication by $i$, $A^{+}\to A^{-}$, a real-linear isomorphism of square $-1$; $A=A^{+}\oplus A^{-}$.</p>
+<p><strong>The results.</strong>
+1. $A$ is a commutative $\mathrm{C}^{*}$-algebra of complex dimension $2$; in the idempotent coordinates it is the coordinatewise product $\mathbb C^{2}$.
+2. The bar is a $\mathbb C$-antilinear involutive algebra automorphism; the involution group of the algebra is the Klein four group $\{\mathrm{id},\mathrm{bar},\mathrm{ts},\mathrm{star}\}$; the bar is the involution of the informational side, the star (which swaps the idempotents) is the involution of the sesquilinear form (<em>The Forms of the Algebra of the Reduced Biquaternions</em>).
+3. $\tau=2\,\mathrm{Sc}=q_++q_-$ is positive: $\tau(\bar{\breve Q}\breve Q)=|Q_+|^{2}+|Q_-|^{2}&gt;0$ for $\breve Q\ne0$.
+4. $C_+=\{q_\pm\ge0\}$ is a pointed closed convex cone with interior $\{q_\pm&gt;0\}$ containing $1$; it is the coordinatewise non-negative orthant in the idempotent coordinates, and the light cone $\{q_t\ge|q'_r|\}$ of the plane $A^{+}$.
+5. The states are the points of the segment $\Delta$; the pure states are the two endpoints $(1,0)$, $(0,1)$ (the two idempotents); the maximally mixed state is $(\tfrac12,\tfrac12)=\tfrac12$.
+6. The informational sector $A^{+}\cong\mathbb R^{2}$ carries the two-outcome <strong>classical</strong> theory: there is no quantum layer (no matrix block $M_n(\mathbb C)$, $n\ge2$).
+7. The material sector $A^{-}\cong\mathbb R^{2}$ carries the abelian Lie algebra of dimension $2$ and the trivial adjoint action; the four forms restrict with their signs; $\tau|_{A^{-}}=0$.
+8. The series: this lead; the common object (P30); the two sectors and the exchange (P31); the classification of the finite-dimensional cases (P32); the informational theory: states, entropy, relative entropy (P33); the informational sector (P34); the four strata (P35); the channels (P36); the measurements (P37); the registers (P38); the multi-factor registers (P39); the entropy inequalities (P40); the accessible information (P41); thermality (P42); information thermodynamics (P43); large deviations (P44); description length (P45); the codes (P46); the method of types (P47); Shearer (P48); bit accounting (P49); the asymptotic tensor rank (P50); the spectral points (P51); the information protocols (P52); the material theory (P53); its element (P54); the forms (P55); the squaring map (P56); the strata (P57); the congruence group (P58); the derivative (P59); the Fourier transform (P60); the two sectors compared (P61); the forms and norms compared (P62); the spectrum (P63); similarity and congruence (P64); the null cones (P65); what transfers (P66); the sign of the norm (P67).</p>
+<p><strong>The warning.</strong> The theory is <strong>classical</strong>, not quantum: the algebra is commutative, the cone is the orthant, the states form a segment, the entropy is the binary Shannon entropy; every quantum phenomenon (noncommutation, entanglement, discord, no-cloning) is absent and is replaced by its classical shadow. The star is not the involution of the informational sector: it swaps the idempotents, does not preserve the cone, and $\breve Q\breve Q^{*}$ has trace $2\operatorname{Re}(Q_+\overline{Q_-})$ of either sign.</p>
+<p><strong>The boundaries.</strong> The algebra: <em>Reduced Biquaternion Space</em>; the forms: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the planes: <em>Introduction to the Remarkable Subspaces</em>; the classical informational theory: <em>Finite-Dimensional Classical Information Theory</em></p>
+<p><strong>Notation.</strong> $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$; $Q_\pm=q_\pm+ip_\pm$; $\bar{\breve Q}=\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$; $\tau(\breve Q)=q_++q_-$; $C_+=\{q_\pm\ge0\}$; $\Delta$ the state segment; $A^{+}$, $A^{-}$ the two sectors.</p>
+<h2 id="the-algebra-and-the-coordinates">The Algebra and the Coordinates</h2>
+<p><strong>Theorem (the coordinatewise form).</strong> In the idempotent coordinates $\breve Q\mapsto(Q_+,Q_-)$, the algebra $A$ is $\mathbb C^{2}$ with the componentwise product.</p>
+<p><em>Proof.</em> $\Pi_{\mathrm{id},\pm\pm}$ are orthogonal idempotents with sum $1$ and each $Q_\pm\Pi_{\mathrm{id},\pm\pm}$ has square $Q_\pm^{2}\Pi_{\mathrm{id},\pm\pm}$; the product formula $\breve Q\breve R=Q_+R_+\Pi_{\mathrm{id},++}+Q_-R_-\Pi_{\mathrm{id},--}$.</p>
+<p><strong>Theorem (the bar).</strong> The bar maps $\breve Q$ to $\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$: it fixes the idempotents, conjugates the two coordinates, is a $\mathbb C$-antilinear involutive algebra automorphism.</p>
+<p><em>Proof.</em> The bar fixes $1$ and $i\vec u_{\mathrm r}$, negates $i$ and $\vec u_{\mathrm r}$ (<em>The Forms of the Algebra of the Reduced Biquaternions</em>); $\overline{\Pi_{\mathrm{id},\pm\pm}}=\Pi_{\mathrm{id},\pm\pm}$; the coordinate action is the complex conjugation.</p>
+<p><strong>Theorem (the trace relation).</strong> $Q_t=\tfrac12(Q_++Q_-)$ and $Q_r=\tfrac i2(Q_+-Q_-)$; hence $q_++q_-=2\,\operatorname{Re}Q_t=2\,\mathrm{Sc}(\breve Q)$.</p>
+<p><em>Proof.</em> $\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$; expanding $\breve Q=Q_t+Q_r\vec u_{\mathrm r}$.</p>
+<h2 id="the-trace">The Trace</h2>
+<p><strong>Definition (the trace).</strong> $\tau(\breve Q)=q_++q_-=2\,\mathrm{Sc}(\breve Q)$.</p>
+<p>*<em>Theorem (positivity and the C<em>-property).</em></em> $\tau(1)=2$; $\tau(\bar{\breve Q}\breve Q)=|Q_+|^{2}+|Q_-|^{2}$, which is $&gt;0$ for $\breve Q\ne0$ and vanishes only at $0$.</p>
+<p><em>Proof.</em> $\bar{\breve Q}\breve Q=|Q_+|^{2}\Pi_{\mathrm{id},++}+|Q_-|^{2}\Pi_{\mathrm{id},--}$, and the trace is the sum of the coordinates; the coordinates of $1$ are $1$, so $\tau(1)=2$.</p>
+<p><strong>Corollary (normalisation).</strong> $\tau(\Pi_{\mathrm{id},++})=\tau(\Pi_{\mathrm{id},--})=1$: each idempotent is a state, and the states are the convex combinations of the two.</p>
+<p><em>Proof.</em> $\Pi_{\mathrm{id},++}$ has coordinates $(1,0)$, so $\tau=1$; the same for $\Pi_{\mathrm{id},--}$.</p>
+<h2 id="the-positive-cone-and-the-states">The Positive Cone and the States</h2>
+<p><strong>Definition (the cone).</strong> $C_+=\{\breve Q:\breve Q=\sum_j\bar a_j a_j\}=\{\breve Q:q_+\ge0,\ q_-\ge0\}$.</p>
+<p><strong>Theorem (the cone is the orthant).</strong> $C_+=\{\breve Q:q_+\ge0,\ q_-\ge0\}$: the positive cone of $A$ is the coordinatewise non-negative orthant in the idempotent coordinates; its interior is $\{q_\pm&gt;0\}$; it is pointed ($C_+\cap(-C_+)=\{0\}$), closed, convex, with $1$ interior; it is the cone generated by the two idempotents.</p>
+<p><em>Proof.</em> $\bar a a=|a_+|^{2}\Pi_{\mathrm{id},++}+|a_-|^{2}\Pi_{\mathrm{id},--}$ has non-negative real coordinates, and every pair $(q_+,q_-)\ge0$ is $\bar a a$ with $a=\sqrt{q_+}\Pi_{\mathrm{id},++}+\sqrt{q_-}\Pi_{\mathrm{id},--}$; the sums of such elements are the orthant; pointed: $q_\pm\ge0$ and $\le0$ forces $0$.</p>
+<p><strong>Definition (state).</strong> A <strong>state</strong> is $\rho\in C_+$ with $\tau(\rho)=1$; the state set is $\Delta$.</p>
+<p><strong>Theorem (the segment).</strong> $\Delta=\{(p_+,p_-):p_\pm\ge0,\ p_++p_-=1\}$, a closed segment with endpoints $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$; every state is $p\Pi_{\mathrm{id},++}+(1-p)\Pi_{\mathrm{id},--}$ with $p\in[0,1]$; the pure states are the endpoints; the maximally mixed state $(\tfrac12,\tfrac12)=\tfrac12$.</p>
+<p><em>Proof.</em> $\tau$ is the sum of the two coordinates; the slice of the orthant at sum $1$ is the segment; the segment has two extreme points; $\tfrac12\Pi_{\mathrm{id},++}+\tfrac12\Pi_{\mathrm{id},--}=\tfrac12$.</p>
+<h2 id="the-two-sectors-and-the-exchange">The Two Sectors and the Exchange</h2>
+<p><strong>Theorem (the sectors).</strong> $A^{+}=\{\breve Q:\bar{\breve Q}=\breve Q\}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\Pi_{\mathrm{id},--}=\mathbb R\{1,i\vec u_{\mathrm r}\}$; $A^{-}=iA^{+}=\mathbb R\{i,\vec u_{\mathrm r}\}$; $A=A^{+}\oplus A^{-}$; both are of real dimension $2$ with intersection $\{0\}$.</p>
+<p><em>Proof.</em> $\bar{\breve Q}=\breve Q$ iff $\overline{Q_\pm}=Q_\pm$, i.e. $q_\pm$ real: the real span of the idempotents, which is $\mathbb R\{1,i\vec u_{\mathrm r}\}$ (the bar-fixed plane, the Hermitian plane of <em>Introduction to the Remarkable Subspaces</em>); $i\cdot\mathbb R\{1,i\vec u_{\mathrm r}\}=\mathbb R\{i,\vec u_{\mathrm r}\}$; the sum is direct: $\breve Q=\breve Q^{+}+i\breve Q'$ with $\breve Q^{+}\in A^{+}$, $\breve Q'\in A^{+}$.</p>
+<p><strong>Theorem (the exchange).</strong> The multiplication by $i$ is a real-linear isomorphism $A^{+}\to A^{-}$ with $J^{2}=-\mathrm{id}$ on $A$; the bar and $J$ anticommute: $\overline{i\breve Q}=-i\bar{\breve Q}$; $\tau(J\breve Q)=0$ for $\breve Q\in A^{+}$, and $\tau$ vanishes identically on $A^{-}$.</p>
+<p><em>Proof.</em> $q_\pm$ real gives $iQ_\pm$ purely imaginary, whose real part is $0$; the bar is antilinear.</p>
+<p><strong>Corollary (the real vector space).</strong> $A$ is the realification of $\mathbb C^{2}$: $A^{+}$ is the real part and $A^{-}$ the imaginary part of the complex coordinates; the trace is the real part of the sum of the coordinates.</p>
+<p><em>Proof.</em> The decomposition $Q_\pm=q_\pm+ip_\pm$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>algebra</td>
+<td>$A=\mathbb C\oplus\mathbb C$ in $\Pi_{\mathrm{id},\pm\pm}$</td>
+</tr>
+<tr>
+<td>involution</td>
+<td>bar: fixes the idempotents, conjugates $Q_\pm$</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$\tau=q_++q_-=2\,\mathrm{Sc}$</td>
+</tr>
+<tr>
+<td>cone</td>
+<td>$C_+=\{q_+\ge0,\ q_-\ge0\}$</td>
+</tr>
+<tr>
+<td>states</td>
+<td>segment $\Delta=\{(p_+,p_-):p_\pm\ge0,\ p_++p_-=1\}$</td>
+</tr>
+<tr>
+<td>informational sector</td>
+<td>$A^{+}=\mathbb R\oplus\mathbb R=\mathbb R\{1,i\vec u_{\mathrm r}\}$</td>
+</tr>
+<tr>
+<td>material sector</td>
+<td>$A^{-}=iA^{+}=\mathbb R\{i,\vec u_{\mathrm r}\}$</td>
+</tr>
+<tr>
+<td>exchange</td>
+<td>multiplication by $i$; $J^{2}=-\mathrm{id}$; $\tau|_{A^{-}}=0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tau$</td>
+<td>the trace $q_++q_-$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>the positive cone</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>the state segment</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>the informational and material sectors</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>the two idempotents</td>
+<td><em>Reduced Biquaternion Space</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-space.html">Reduced Biquaternion Space</a>, for the algebra and the idempotents.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the bar and the four forms.</li>
+<li><a href="introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>, for the eight planes.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>, for the general informational theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

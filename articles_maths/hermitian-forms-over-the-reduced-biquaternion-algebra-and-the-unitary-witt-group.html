@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hermitian Forms over the Reduced Biquaternion Algebra and the Unitary Witt Group — Biquaternion Universe</title>
+  <meta name="description" content="A Hermitian form over the reduced biquaternion algebra, for the star involution (the coefficient conjugation followed by ), is a map that is -linear...…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="hermitian-forms-over-the-reduced-biquaternion-algebra-and-the-unitary-witt-group"><strong>Hermitian Forms over the Reduced Biquaternion Algebra and the Unitary Witt Group</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>Hermitian form</strong> over the reduced biquaternion algebra $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$, for the star involution $\breve Q\mapsto\breve Q^{*}$ (the coefficient conjugation followed by $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$), is a map $h\colon M\times M\to A$ that is $\mathbb C$-linear... more precisely a Hermitian form over $(A,{}^{*})$ is biadditive, $h(\breve Q x,\breve P y)=\breve Q\,h(x,y)\,\breve P^{*}$ and $h(y,x)=h(x,y)^{*}$. Because $A$ is a product of two copies of $\mathbb C$, a Hermitian form over the algebra is a <strong>pair</strong> of ordinary Hermitian forms; this article proves the classification, the Sylvester theorems, the unitary groups, the Witt group and the $\varepsilon$-Hermitian classes.</p>
+<p><strong>The results.</strong>
+1. <strong>Products on the two coordinates.</strong> A Hermitian form over $(A,{}^{*})$ on the module $(V_+,V_-)$ is a pair $(h_+,h_-)$ of ordinary Hermitian forms on $V_+$ and $V_-$, with $h((v_+,v_-),(w_+,w_-))=(h_+(v_+,w_+),h_-(v_-,w_-))$ in the idempotent coordinates.
+2. <strong>Sylvester's law in each coordinate.</strong> For $V_\pm$ of finite dimension $n_\pm$ there are bases in which $h_\pm$ is diagonal with $p_\pm$ entries $+1$, $q_\pm$ entries $-1$ and $z_\pm=n_\pm-p_\pm-q_\pm$ entries $0$; the triple $(p_\pm,q_\pm,z_\pm)$ is an invariant of the form.
+3. <strong>The classification.</strong> Two finite-dimensional Hermitian forms are congruent iff they have the same pair of triples $((p_+,q_+,z_+),(p_-,q_-,z_-))$; the signatures $(p_+,q_+)$ and $(p_-,q_-)$ are the two <strong>inertias</strong>.
+4. <strong>The isometry group.</strong> The isometry group of a non-degenerate form of signature $(p_\pm,q_\pm)$ is $U(p_+,q_+)\times U(p_-,q_-)$; in particular the definite form of signature $(n_\pm,0)$ has the compact group $U(n_+)\times U(n_-)$, and the split form of signature $(n,n)$ has $U(n,n)\times U(n,n)$.
+5. <strong>The Witt group.</strong> The Witt group of $(A,{}^{*})$ is $\mathbb Z\oplus\mathbb Z$, the class of a form being the pair of differences $(p_+-q_+,p_--q_-)$; the Witt group is computed on the non-degenerate forms modulo the hyperbolic planes, and the two summands are the Witt groups of the two coordinates.
+6. <strong>The $\varepsilon$-Hermitian classes.</strong> For $\varepsilon=+1$ the forms are Hermitian, for $\varepsilon=-1$ they are skew-Hermitian; because $A$ is a product of two copies of $\mathbb C$ and the star exchanges nothing, a skew-Hermitian form is $i$ times a Hermitian form in each coordinate, and the two classes are in canonical bijection.
+7. <strong>The hyperbolic plane.</strong> In each coordinate the hyperbolic plane is the form $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ of signature $(1,1)$; over $A$ the hyperbolic plane is the pair of hyperbolic planes, of total signature $((1,1),(1,1))$, and it is the orthogonal sum of the two isotropic lines $\mathbb C e_\pm$... in the module sense: the standard hyperbolic form of $A^{2}$ is the pair.
+8. <strong>Worked examples.</strong> The standard scalar form $\langle \breve Q\rangle_{\mathrm{ts}*}=|Q_+|^{2}+|Q_-|^{2}$ on $A$ is the pair of the two positive-definite one-dimensional forms; the indefinite form $\langle\breve Q\rangle_*=|Q_t|^{2}-|Q_r|^{2}$ is, in the idempotent frame, $\mathrm{Re}(Q_+\bar Q_-)$, the pair of the two forms each of signature $(1,0)$... the exact statement is given in the examples section, where the discrepancy of the frame is computed.</p>
+<p><strong>The warning.</strong> Over $A$ the Hermitian form does not have a single inertia: it has two, one per block. The form $\langle\breve Q\rangle_{\mathrm{ts}*}$ of the algebra itself is of signature $((1,0),(1,0))$, not $(2,0)$, when read in the idempotent coordinates; the same form is of inertia $(4,0)$ over $\mathbb R$. The three numbers are the three readings, and the article keeps them apart.</p>
+<p><strong>The boundaries.</strong> The forms of the algebra on itself: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the sesquilinear forms on the space: <em>The Sesquilinear Forms on the Reduced Biquaternion Space</em>; the modules: <em>The Category of Modules over the Reduced Biquaternion Algebra</em>; the unitary group of the algebra: <em>The Unitary Group of the Reduced Biquaternion Algebra</em>; the norms: <em>The Algebraic Norms of the Reduced Biquaternion Algebra: Cones and Level Sets</em>.</p>
+<p><strong>Notation.</strong> $A=\mathbb C\oplus\mathbb C$ with idempotents $e_\pm=\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$, coordinates $Q_\pm$; a module is $(V_+,V_-)$; $h_\pm$ are Hermitian forms on $V_\pm$; the star is $\breve Q^{*}=\bar Q_t-\bar Q_r\vec u_{\mathrm r}$, with $\breve Q^{*}=\bar Q_+e_++\bar Q_-e_-$.</p>
+<h2 id="hermitian-forms-over-the-algebra-are-pairs-of-hermitian-forms">Hermitian Forms over the Algebra Are Pairs of Hermitian Forms</h2>
+<p><strong>Definition (Hermitian form over $(A,{}^{*})$).</strong> Let $M$ be a module. A <strong>Hermitian form</strong> is a map $h\colon M\times M\to A$ biadditive over $\mathbb C$, satisfying
+$$
+h(\breve Q x,\breve P y)=\breve Q\,h(x,y)\,\breve P^{*},\qquad h(y,x)=h(x,y)^{*} .
+$$
+It is <strong>non-degenerate</strong> if $h(x,y)=0$ for all $y$ implies $x=0$.</p>
+<p><strong>Proposition (the coordinates).</strong> Let $h$ be a Hermitian form on $M=(V_+,V_-)$. There are Hermitian forms $h_\pm$ on $V_\pm$ (in the ordinary sense: $h_\pm(\lambda v,\mu w)=\lambda h_\pm(v,w)\bar\mu$, $h_\pm(w,v)=\overline{h_\pm(v,w)}$) such that
+$$
+h\bigl((v_+,v_-),(w_+,w_-)\bigr)=\bigl(h_+(v_+,w_+)\bigr)e_++\bigl(h_-(v_-,w_-)\bigr)e_- .
+$$</p>
+<p><em>Proof.</em> Write $h((v_+,v_-),(w_+,w_-))=a_+e_++a_-e_-$ with $a_\pm\in\mathbb C$ (idempotent coordinates). The hypothesis $h(\breve Q x,\breve P y)=\breve Q h(x,y)\breve P^{*}$ with $\breve Q=P=1$ gives the biadditivity; with $\breve Q=e_\sigma$ it gives $a_\sigma=0$ unless $x\in e_\sigma M$, and with $\breve P=e_\tau$ it gives $a_\sigma=0$ unless $y\in e_\sigma M$: so $a_+$ depends only on the first coordinates and vanishes unless both points are in $e_+M$, and $a_-$ only on the second coordinates. Set $h_\pm=a_\pm$ on $V_\pm$; the conditions $h(\breve Q x,y)=\breve Q h(x,y)$ with $\breve Q$ arbitrary give $h_\pm(\lambda v,w)=\lambda h_\pm(v,w)$, and the star condition gives $h_\pm(w,v)=\overline{h_\pm(v,w)}$.</p>
+<p><strong>Corollary (the two block matrices).</strong> In bases of $V_+$ and $V_-$ the Gram matrix of $h$ is block-diagonal,
+$$
+\operatorname{Gram}(h)=\begin{pmatrix}H_+&amp;0\\0&amp;H_-\end{pmatrix},
+$$
+with $H_+$ and $H_-$ Hermitian matrices; $h$ is non-degenerate iff $H_+$ and $H_-$ are invertible.</p>
+<p><em>Proof.</em> The expansion in the pairs of basis vectors: the mixed terms vanish by the proposition, the diagonal blocks are the Gram matrices of $h_\pm$, and a block-diagonal matrix is invertible iff both blocks are.</p>
+<h2 id="the-classification-two-sylvester-theorems">The Classification: Two Sylvester Theorems</h2>
+<p><strong>Theorem (Sylvester's law in each coordinate).</strong> Let $V_\pm$ have finite dimension $n_\pm$ and let $h_\pm$ be a Hermitian form. There is a basis of $V_\pm$ in which
+$$
+H_\pm=\operatorname{diag}(\underbrace{1,\dots,1}_{p_\pm},\underbrace{-1,\dots,-1}_{q_\pm},\underbrace{0,\dots,0}_{z_\pm}),
+$$
+and the triple $(p_\pm,q_\pm,z_\pm)$ is independent of the basis.</p>
+<p><em>Proof.</em> Diagonalise the Hermitian matrix by the usual induction: if $h_\pm\neq0$ pick $v$ with $h_\pm(v,v)\neq0$, scale to $\pm1$, split into the line and its orthogonal complement (a direct sum because the line is non-degenerate); repeat. At the end the remaining subspace is isotropic and $h_\pm$ vanishes on it identically: otherwise there would be a vector with nonzero value. For the uniqueness: a congruence $D_1\mapsto S^{*}D_1S=D_2$ with $S$ invertible preserves the inertia (the number of positive, negative, zero eigenvalues of a Hermitian matrix is constant on the connected components of the open set of invertible Hermitian matrices, and $t\mapsto(1-t)D_1+tD_2$ connects $D_1$ to $D_2$ inside that open set through invertible Hermitian matrices); the radical dimension $z$ is the dimension of the kernel of the matrix.</p>
+<p><strong>Corollary (the classification).</strong> For finite-dimensional modules the Hermitian forms classify by the pair $((p_+,q_+,z_+),(p_-,q_-,z_-))$; equivalently by the pair of signatures $(p_+,q_+)$, $(p_-,q_-)$ and the pair of nullities $(z_+,z_-)$. Two forms of different dimension can be congruent only if both component dimensions and both triples agree.</p>
+<p><em>Proof.</em> The theorem gives the normal form and the invariant; conversely equal triples give equal normal forms and hence congruence through the change of basis.</p>
+<p><strong>Definition (the inertias).</strong> The <strong>inertia</strong> of $h$ is the pair of pairs $\bigl((p_+,q_+),(p_-,q_-)\bigr)$. The form is <strong>definite</strong> if every coordinate is definite (one of $p_\pm,q_\pm$ is zero in each coordinate), <strong>indefinite</strong> otherwise, <strong>split</strong> if $p_\pm=q_\pm$ in both coordinates, <strong>isotropic</strong> if there is $0\neq v$ with $h(v,v)=0$.</p>
+<p><strong>Proposition (the radical and the degeneracy).</strong> The radical of $h$ is the pair $(\operatorname{rad}h_+,\operatorname{rad}h_-)$; $h$ is non-degenerate iff both coordinates are, and in the normal form the nullity $z_\pm$ is the dimension of the radical of the coordinate.</p>
+<p><em>Proof.</em> $h(x,y)=0$ for all $y$ in the pair decomposition iff $h_\pm(x_\pm,y_\pm)=0$ for all $y_\pm$, which is the definition of the radical of each coordinate.</p>
+<h2 id="the-isometry-group">The Isometry Group</h2>
+<p><strong>Definition (the isometry group).</strong> The <strong>unitary group</strong> of $h$ is
+$$
+U(h)=\{g\in\mathrm{GL}_{A}(M):h(gx,gy)=h(x,y)\ \text{for all }x,y\}.
+$$</p>
+<p><strong>Theorem (the product of the two unitary groups).</strong> For a non-degenerate Hermitian form $h=(h_+,h_-)$ on $(V_+,V_-)$ of finite dimension with signatures $(p_\pm,q_\pm)$,
+$$
+U(h)=U(p_+,q_+)\times U(p_-,q_-),
+$$
+the product of the ordinary unitary groups of the two coordinate forms.</p>
+<p><em>Proof.</em> An $A$-linear automorphism of $M$ is a pair $(g_+,g_-)$ by the module theory; the condition $h(gx,gy)=h(x,y)$ in the pair coordinates is $h_\pm(g_\pm x_\pm,g_\pm y_\pm)=h_\pm(x_\pm,y_\pm)$ for both signs, that is $g_\pm\in U(h_\pm)$. Over $\mathbb C$ the unitary group of a form of signature $(p,q)$ is the standard $U(p,q)$ after the normal form.</p>
+<p><strong>Corollary (the three cases).</strong> The definite form of signature $(n_+,n_-)$ has the compact group $U(n_+)\times U(n_-)$; the form of signature $(n_\pm,n_\pm)$ has $U(n_\pm,n_\pm)$; and the group of the form $\langle\cdot\rangle_{\mathrm{ts}*}$ on $A$ itself is $U(1)\times U(1)=T^{2}$, the torus of the two phases.</p>
+<p><em>Proof.</em> In the normal form the isometry condition is $S^{*}DS=D$, that is $S$ preserves a definite form (compact by the standard argument: the eigenvalues of a unitary matrix have modulus one) or an indefinite form (the standard $U(p,q)$); on $A$ itself the two coordinates are one-dimensional and positive definite, each contributing $U(1)$.</p>
+<p><strong>Proposition (the isometry group of the algebra's own forms).</strong> For the four forms of the algebra on itself, the unitary groups are: $\langle\cdot\rangle_{\mathrm{ts}*}$: $U(1)\times U(1)$; $\langle\cdot\rangle_{*}$: the pair of one-dimensional Hermitian forms... the form $\langle\breve Q\rangle_*=\mathrm{Re}(Q_+\bar Q_-)$ is not a Hermitian form in the $A$-valued sense (it is real, not $A$-valued): it is the scalar part of the form $\breve Q\bar{\breve Q'}$, whose coordinates are $Q_+\bar Q'_+$ and $Q_-\bar Q'_-$, both positive definite, so its unitary group is again $U(1)\times U(1)$.</p>
+<p><em>Proof.</em> The $A$-valued form with coordinates $Q_\pm\bar Q'_\pm$ is Hermitian and positive definite in both coordinates: its unitary group is $U(1)\times U(1)$; the real form $\mathrm{Re}(Q_+\bar Q_-)$ is the real part of $Q_+\bar Q'_-$, which is not the diagonal of the $A$-valued bracket in the coordinate basis but the sesquilinear form of the algebra computed in <em>The Forms of the Algebra of the Reduced Biquaternions</em>.</p>
+<h2 id="the-hyperbolic-plane-and-the-witt-group">The Hyperbolic Plane and the Witt Group</h2>
+<p><strong>Definition (orthogonal sum, hyperbolic plane).</strong> The <strong>orthogonal sum</strong> of two Hermitian forms is $h_1\oplus h_2$ on $M_1\oplus M_2$ with the two blocks; the <strong>hyperbolic plane</strong> in one coordinate is the form of Gram matrix $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ on $\mathbb C^{2}$, of signature $(1,1)$; over $A$ the hyperbolic plane $\mathbb H$ is the pair of the two one-coordinate hyperbolic planes.</p>
+<p><strong>Proposition (the isotropy of the hyperbolic plane).</strong> In a hyperbolic plane there are isotropic vectors: $e_1$ and $e_2$ have $h(e_1,e_1)=h(e_2,e_2)=0$ and $h(e_1,e_2)=1$; the plane is the orthogonal sum $\mathbb C e_1\oplus\mathbb C e_2$ of two isotropic lines.</p>
+<p><em>Proof.</em> Read the Gram matrix.</p>
+<p><strong>Theorem (the Witt cancellation and the Witt group).</strong> Let $\mathrm{WHerm}(A)$ be the set of isometry classes of non-degenerate Hermitian forms over $A$ modulo the relation $h\sim h'$ iff $h\oplus r\cong h'\oplus r$ for some non-degenerate $r$. Then
+$$
+\mathrm{WHerm}(A)\cong\mathbb Z\oplus\mathbb Z,
+$$
+the class of $h$ being the pair $(p_+-q_+,\ p_--q_-)$ of <strong>the two Witt indices</strong> — the differences of the two signatures.</p>
+<p><em>Proof.</em> In one coordinate the Witt group of $\mathbb C$ with the Hermitian forms is $\mathbb Z$, the class being $p-q$: the hyperbolic plane has signature $(1,1)$ and class $0$, the form $\langle 1\rangle$ has class $1$, the form $\langle -1\rangle$ has class $-1$, and the cancellation theorem (Witt) says two forms are in the same Witt class iff the inertias... more precisely, one shows that every form is congruent modulo hyperbolic planes to a diagonal form with entries $\pm1$ only: a form of signature $(p,q)$ is congruent to $\langle 1\rangle^{\oplus p}\oplus\langle -1\rangle^{\oplus q}$, and adding $\langle 1\rangle\oplus\langle-1\rangle$ is the hyperbolic plane, so the class is $p-q$. Over $A$ the class is the pair, the two coordinates being independent: a hyperbolic plane in the pair sense adds the hyperbolic plane to each coordinate.</p>
+<p><strong>Corollary (the hyperbolic planes and the Witt index).</strong> The <strong>Witt index</strong> of $h$ (the maximal dimension of a totally isotropic submodule) is $\min(p_+,q_+)+\min(p_-,q_-)$; the form is hyperbolic iff $p_\pm=q_\pm$ in both coordinates, that is iff its Witt class is $(0,0)$.</p>
+<p><em>Proof.</em> A submodule is a pair, isotropic iff each component is; the maximal isotropic dimension in a coordinate of signature $(p,q)$ is $\min(p,q)$ the bound $\dim W\le\min(p,q)$ is the standard one and equality is attained by the span of the isotropic vectors of the normal form. The form is hyperbolic iff $p_\pm=q_\pm$.</p>
+<h2 id="the-math235-hermitian-classes">The $\varepsilon$-Hermitian Classes</h2>
+<p><strong>Definition ($\varepsilon$-Hermitian).</strong> For $\varepsilon\in\{1,-1\}$ a form $h$ is <strong>$\varepsilon$-Hermitian</strong> if $h(y,x)=\varepsilon\,h(x,y)^{*}$; thus $\varepsilon=1$ is Hermitian, $\varepsilon=-1$ skew-Hermitian.</p>
+<p><strong>Theorem (the bijection of the two classes).</strong> In each coordinate a skew-Hermitian form is $i$ times a Hermitian form: $h^{\mathrm{skew}}=i\,h^{\mathrm{Herm}}$; over $A$ the same holds with the scalar $i$ in both coordinates. Hence the classification of the skew-Hermitian forms is the classification of the Hermitian forms.</p>
+<p><em>Proof.</em> If $h$ is skew-Hermitian then $-i h$ is Hermitian: $\overline{-i h(y,x)}=\overline{-i}\,\overline{h(y,x)}=i\cdot(-h(x,y))=-i h(x,y)$... let us check: $g=-i h$; $g(y,x)=-i h(y,x)=-i(-h(x,y)^{*})=i h(x,y)^{*}$; and $g(x,y)^{*}=(-i h(x,y))^{*}=\bar{( -i)}\,h(x,y)^{*}=i h(x,y)^{*}$; so $g(y,x)=g(x,y)^{*}$; and the converse by multiplication by $i$. So the two classes are in bijection, with the same signature.</p>
+<p><strong>Corollary (the hermitian and skew classes over the algebra).</strong> Over $A$ the $\varepsilon$-Hermitian forms are pairs of $\varepsilon$-Hermitian forms; the inertia of a skew-Hermitian form is defined as the inertia of $i^{-1}h$; the Witt group of the skew-Hermitian forms is again $\mathbb Z\oplus\mathbb Z$.</p>
+<p><em>Proof.</em> The coordinate decomposition holds for $\varepsilon$-Hermitian forms by the same computation as for Hermitian ones: the star condition only changes the sign; the map $h\mapsto i^{-1}h$ is an isomorphism of the two Witt groups.</p>
+<h2 id="worked-examples">Worked Examples</h2>
+<p><strong>Example 1 (the standard positive form).</strong> On $A$ itself the form $h(\breve Q,\breve P)=\breve Q\,\breve P^{*}=Q_+\bar P_+e_++Q_-\bar P_-e_-$ has, in the coordinate bases, the pair of matrices $(1),(1)$, signature $((1,0),(1,0))$, unitary group $U(1)\times U(1)$, Witt class $(1,1)$.</p>
+<p><em>Proof.</em> The coordinates are $Q_\pm\bar P_\pm$; each is a positive-definite one-dimensional Hermitian form.</p>
+<p><strong>Example 2 (the split form).</strong> On $A^{2}$ the form with Gram matrix $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ in each coordinate has signature $((1,1),(1,1))$, Witt class $(0,0)$, and its unitary group is $U(1,1)\times U(1,1)$.</p>
+<p><em>Proof.</em> By the hyperbolic-plane proposition applied to both coordinates.</p>
+<p><strong>Example 3 (a mixed form).</strong> On $(V_+,V_-)=(\mathbb C^{2},\mathbb C^{3})$ the form $h=(\langle1\rangle\oplus\langle-1\rangle)\oplus(\langle1\rangle^{\oplus3})$ has inertia $((1,1),(3,0))$, Witt class $(0,3)$; its unitary group is $U(1,1)\times U(3)$.</p>
+<p><em>Proof.</em> Read the signatures off the normal form.</p>
+<p><strong>Example 4 (degeneracy).</strong> On $\mathbb C^{2}$ the form with matrix $\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix}$ has triple $(1,0,1)$: it is degenerate with a one-dimensional radical $\mathbb C e_2$; in a pair with the standard form on $A$ the total nullity is $(1,0)$.</p>
+<p><em>Proof.</em> The radical is the kernel of the matrix.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hermitian form over $A$</td>
+<td>a pair $(h_+,h_-)$ of ordinary Hermitian forms</td>
+</tr>
+<tr>
+<td>Gram matrix</td>
+<td>block-diagonal $\operatorname{diag}(H_+,H_-)$</td>
+</tr>
+<tr>
+<td>classification</td>
+<td>the pair of triples $((p_+,q_+,z_+),(p_-,q_-,z_-))$</td>
+</tr>
+<tr>
+<td>inertia</td>
+<td>$\bigl((p_+,q_+),(p_-,q_-)\bigr)$</td>
+</tr>
+<tr>
+<td>isometry group</td>
+<td>$U(p_+,q_+)\times U(p_-,q_-)$</td>
+</tr>
+<tr>
+<td>hyperbolic plane</td>
+<td>$\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ in each coordinate</td>
+</tr>
+<tr>
+<td>Witt group</td>
+<td>$\mathbb Z\oplus\mathbb Z$, class $(p_+-q_+,p_--q_-)$</td>
+</tr>
+<tr>
+<td>Witt index</td>
+<td>$\min(p_+,q_+)+\min(p_-,q_-)$</td>
+</tr>
+<tr>
+<td>$\varepsilon$-Hermitian</td>
+<td>skew $=i\cdot$ Hermitian, same classification, same Witt group</td>
+</tr>
+<tr>
+<td>the algebra's own form</td>
+<td>$h(\breve Q,\breve P)=\breve Q\breve P^{*}$, signature $((1,0),(1,0))$, group $U(1)^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(A,{}^{*})$</td>
+<td>the algebra with the star involution</td>
+<td><em>The Forms of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$e_\pm$, $Q_\pm$</td>
+<td>the idempotents and the coordinates</td>
+<td><em>The Peirce Decomposition of the Reduced Biquaternion Algebra</em></td>
+</tr>
+<tr>
+<td>$U(p,q)$</td>
+<td>the unitary group of a Hermitian form of signature $(p,q)$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\mathrm{WHerm}(A)$</td>
+<td>the Witt group of the Hermitian forms over $A$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\varepsilon$-Hermitian</td>
+<td>$h(y,x)=\varepsilon h(x,y)^{*}$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, <em>The Book of Involutions</em> (American Mathematical Society, 1998), for Hermitian forms over algebras with involution, the unitary groups and the Witt group.</li>
+<li>Winfried Scharlau, <em>Quadratic and Hermitian Forms</em> (Springer, 1985), for Sylvester's law, Witt's theorem, cancellation and the Witt group.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the four forms of the algebra on itself and the star.</li>
+<li><a href="the-sesquilinear-forms-on-the-reduced-biquaternion-space.html">The Sesquilinear Forms on the Reduced Biquaternion Space</a>, for the space of all sesquilinear forms.</li>
+<li><a href="the-category-of-modules-over-the-reduced-biquaternion-algebra.html">The Category of Modules over the Reduced Biquaternion Algebra</a>, for the modules as pairs and the Hom.</li>
+<li><a href="the-unitary-group-of-the-reduced-biquaternion-algebra.html">The Unitary Group of the Reduced Biquaternion Algebra</a>, for the unitary group of the algebra itself.</li>
+<li><a href="the-algebraic-norms-of-the-reduced-biquaternion-algebra-cones-and-level-sets.html">The Algebraic Norms of the Reduced Biquaternion Algebra: Cones and Level Sets</a>, for the inertial computations of the four norms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

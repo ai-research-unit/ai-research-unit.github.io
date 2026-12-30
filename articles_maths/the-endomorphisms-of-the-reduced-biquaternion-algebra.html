@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Endomorphisms of the Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="An endomorphism of the reduced biquaternion algebra is a -linear map that is a homomorphism of the algebra: and. The space of all -linear endomorphisms of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-endomorphisms-of-the-reduced-biquaternion-algebra"><strong>The Endomorphisms of the Reduced Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>An <strong>endomorphism</strong> of the reduced biquaternion algebra is a $\mathbb C$-linear map $F\colon\mathbb B_{\mathrm{red}}\to\mathbb B_{\mathrm{red}}$ that is a homomorphism of the algebra: $F(xy)=F(x)F(y)$ and $F(1)=1$. The space of all $\mathbb C$-linear endomorphisms of the algebra is $\operatorname{End}_{\mathbb C}(A)=M_2(\mathbb C)$, of complex dimension $4$; the endomorphisms that are multiplicative form a much smaller set, the group $\{\mathrm{id},\mathrm{ts}\}$. This article treats the two objects separately: the <strong>linear</strong> endomorphisms (the matrix algebra $M_2(\mathbb C)$), whose structure theorem is the content of the article, and the <strong>multiplicative</strong> ones (the automorphisms, an order-two group).</p>
+<p><strong>The results.</strong>
+1. <strong>The endomorphism algebra.</strong> $\operatorname{End}_{\mathbb C}(A)\cong M_2(\mathbb C)$: in the idempotent basis $e_+,e_-$ an endomorphism is a $2\times2$ complex matrix, and the matrix algebra is simple, of centre $\mathbb C\cdot\mathrm I$.
+2. <strong>The multiplication by an element.</strong> The multiplication operators $L_{\breve Q}$ are the <strong>diagonal</strong> matrices $\operatorname{diag}(Q_+,Q_-)$ in the idempotent frame; they form a commutative subalgebra of dimension $2$, isomorphic to $A$; the off-diagonal entries are the "exchange" operators.
+3. <strong>The four basis endomorphisms.</strong> The matrix units $E_{\sigma\tau}$ ($\sigma,\tau\in\{+,-\}$) in the idempotent frame: $E_{\sigma\tau}(e_\tau)=e_\sigma$; the algebra is $M_2(\mathbb C)$ with the matrix product; the diagonal family is the multiplication algebra.
+4. <strong>The centre.</strong> $\{F\in\operatorname{End}_{\mathbb C}(A):FG=GF\ \forall G\}=\mathbb C\cdot\mathrm I$; the centre of $M_2(\mathbb C)$ is the scalar line.
+5. <strong>The rank and the spectrum.</strong> The rank takes the values $0,1,2$; the rank-one matrices are the decomposable $u\otimes\varphi$; the characteristic polynomial is $\lambda^{2}-(\operatorname{tr}F)\lambda+\det F$; the eigenvalues are the roots; the trace-form adjoint is the conjugate transpose.
+6. <strong>The involutions of the algebra and their induced operators.</strong> $\mathrm{ts}$ induces the swap $S=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$ by conjugation; the star and the coefficient conjugation induce the antilinear maps $\sigma_*$ and $\sigma_{\bar{\cdot}}$, which are the entrywise conjugations composed with $S$ and with $\mathrm I$.
+7. <strong>The automorphisms of the operator algebra.</strong> Every $\mathbb C$-algebra automorphism of $M_2(\mathbb C)$ is inner: $\operatorname{Aut}(M_2(\mathbb C))\cong\mathrm{PGL}_2(\mathbb C)=\mathrm{GL}_2(\mathbb C)/\mathbb C^{*}\mathrm I$, by $F\mapsto G F G^{-1}$.
+8. <strong>The diagonal torus.</strong> $\mathrm{PGL}_2(\mathbb C)$ contains the diagonal torus $T=(\mathbb C^{*})^{2}/\mathbb C^{*}\cong\mathbb C^{*}$ (the image of the diagonal matrices); it is the group that acts on the idempotent frame by scaling the two idempotents, that is the group of the module category acting on the frame.
+9. <strong>The automorphisms of the algebra acting on the operators.</strong> The order-two group $\{\mathrm{id},\mathrm{ts}\}$ acts on $M_2(\mathbb C)$ by $F\mapsto SFS$; the antilinear involutions act by conjugation and transposition.
+10. <strong>The two-sided operators.</strong> $L_{\breve Q}R_{\breve P}=L_{\breve Q\breve P}$, so the two-sided operators on the algebra are the multiplication operators themselves: the diagonal algebra of complex dimension $2$ inside the endomorphism algebra of dimension $4$.</p>
+<p><strong>The warning.</strong> $\operatorname{End}_{\mathbb C}(A)=M_2(\mathbb C)$ is the algebra of all linear endomorphisms, not the algebra of multiplicative endomorphisms. The multiplicative ones are two; the linear ones are the four-dimensional matrix algebra. The two uses of the word "endomorphism" must be kept apart by the article.</p>
+<p><strong>The boundaries.</strong> The algebra: <em>Reduced Biquaternion Space</em>; the idempotents: <em>The Peirce Decomposition of the Reduced Biquaternion Algebra</em>; the operators of the algebra (the framework, the envelope, the two-sided operators): <em>Introduction to the Operators of the Reduced Biquaternion Algebra</em>; the multiplication operators: <em>The Multiplication Operators of the Algebra of the Reduced Biquaternions</em>; the structures of the operators: <em>Classification of the Structures of the Operators of the Reduced Biquaternion Algebra</em>; the SVD: <em>The SVD Decomposition of Endomorphisms of the Reduced Biquaternion Algebra</em>; the automorphisms of the algebra: <em>Reduced Biquaternion Automorphisms and Derivations</em>.</p>
+<p><strong>Notation.</strong> $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$; $e_\pm=\Pi_{\mathrm{id},\pm}$; the idempotent frame $(e_+,e_-)$; the matrix of $F$ in the frame is $[F]=\begin{pmatrix}F_{++}&amp;F_{+-}\\F_{-+}&amp;F_{--}\end{pmatrix}$ with $F(e_\tau)=\sum_\sigma F_{\sigma\tau}e_\sigma$; $E_{\sigma\tau}$ the matrix units; $L_{\breve Q}(x)=\breve Q x$; $S=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$.</p>
+<h2 id="the-endomorphism-algebra">The Endomorphism Algebra</h2>
+<p><strong>Theorem (the identification).</strong> The map $\operatorname{End}_{\mathbb C}(A)\to M_2(\mathbb C)$ that sends $F$ to its matrix in the idempotent basis $(e_+,e_-)$ is an isomorphism of complex algebras, where the product on $\operatorname{End}_{\mathbb C}(A)$ is composition.</p>
+<p><em>Proof.</em> A linear map is determined by its values on a basis; the assignment to the matrix is bijective and $\mathbb C$-linear; composition corresponds to matrix product; the identity corresponds to $\mathrm I$. The injectivity and the surjectivity follow from the dimension: $\dim_{\mathbb C}\operatorname{End}_{\mathbb C}(A)=4=\dim M_2(\mathbb C)$.</p>
+<p><strong>Corollary (the matrix of a multiplication).</strong> For $\breve Q=Q_+e_++Q_-e_-$ the multiplication operator $L_{\breve Q}\colon x\mapsto\breve Q x$ has the diagonal matrix $\operatorname{diag}(Q_+,Q_-)$.</p>
+<p><em>Proof.</em> $L_{\breve Q}(e_+)=\breve Q e_+=Q_+e_+$ and $L_{\breve Q}(e_-)=Q_-e_-$: the first column is $(Q_+,0)^{T}$, the second $(0,Q_-)^{T}$.</p>
+<p><strong>Proposition (the matrix units).</strong> The endomorphisms $E_{\sigma\tau}$ defined by $E_{\sigma\tau}(e_\tau)=e_\sigma$, $E_{\sigma\tau}(e_{\tau'})=0$ for $\tau'\neq\tau$, satisfy $E_{\sigma\tau}E_{\tau\rho}=E_{\sigma\rho}$ and $E_{\sigma\tau}E_{\tau'\rho}=0$ for $\tau\neq\tau'$; they form a basis of $\operatorname{End}_{\mathbb C}(A)$.</p>
+<p><em>Proof.</em> Compute on the basis: the matrix units.</p>
+<p><strong>Corollary (the exchange operators).</strong> The two off-diagonal units $E_{+-},E_{-+}$ exchange the idempotents: $E_{+-}(e_-)=e_+$ and $E_{+-}(e_+)=0$, $E_{-+}(e_+)=e_-$ and $E_{-+}(e_-)=0$; their sum $S=E_{+-}+E_{-+}$ is the swap of the two idempotents, the matrix of $\mathrm{ts}$.</p>
+<p><em>Proof.</em> The definitions and the addition of matrices.</p>
+<p><strong>Theorem (the centre).</strong> The centre of $\operatorname{End}_{\mathbb C}(A)=M_2(\mathbb C)$ is the scalar line $\mathbb C\cdot\mathrm I$: an operator commuting with every operator is $\lambda\,\mathrm{id}$.</p>
+<p><em>Proof.</em> If $F$ commutes with every $E_{\sigma\tau}$: the condition $FE_{++}=E_{++}F$ forces $F_{+-}=0$ (the $(+,+)$-entry of $FE_{++}$ is $F_{++}$, of $E_{++}F$ is $F_{++}$, the $(-,+)$-entry of $FE_{++}$ is $F_{-+}$ and that of $E_{++}F$ is $0$) and $F_{-+}=0$ (from $FE_{--}=E_{--}F$); $FE_{+-}=E_{+-}F$ then forces $F_{++}=F_{--}$. Conversely a scalar matrix commutes with everything.</p>
+<p><strong>Theorem (simplicity).</strong> $M_2(\mathbb C)$ is simple: its only two-sided ideals are $0$ and the whole algebra; it is the direct sum of its two minimal left ideals (the two columns), each of complex dimension $2$.</p>
+<p><em>Proof.</em> A nonzero ideal $I$ contains a nonzero matrix $F$, hence there are $\sigma,\tau$ with $F_{\sigma\tau}\neq0$; then $E_{\sigma\sigma}FE_{\tau\tau}=F_{\sigma\tau}E_{\sigma\tau}\in I$, so $E_{\sigma\tau}\in I$; then every matrix unit $E_{\rho\mu}=E_{\rho\sigma}E_{\sigma\tau}E_{\tau\mu}$ is in $I$; so $I=M_2$. The left ideals of the form $\{*\text{first column}\}$ and $\{*\text{second column}\}$ are minimal (a nonzero element of a column generates the column by matrix multiplication on the left by arbitrary $2\times2$ matrices).</p>
+<h2 id="the-multiplicative-endomorphisms">The Multiplicative Endomorphisms</h2>
+<p><strong>Theorem (the multiplicative ones).</strong> The $\mathbb C$-algebra endomorphisms of $A$ that are bijective are the two maps $\mathrm{id}$ and $\mathrm{ts}$; the multiplicative endomorphisms that are not bijective are the projections $x\mapsto x_+e_+$, $x\mapsto x_-e_-$, and the zero map (and the maps obtained by composing the projections with the two automorphisms).</p>
+<p><em>Proof.</em> A unital homomorphism fixes $1$ and permutes $e_+,e_-$: two choices, both bijective. A non-unital homomorphism sends $1$ to an idempotent $p\in\{0,e_+,e_-,1\}$; the image lies in $pA$ and $f(x)=f(px)=f(p)f(x)$: for $p=e_+$ the image is $\mathbb C e_+$ and $f$ is the projection composed with an automorphism (two choices); similarly for $e_-$; for $p=0$ the map is zero.</p>
+<p><strong>Corollary (the group).</strong> The group of algebra automorphisms is $\{\mathrm{id},\mathrm{ts}\}\cong\mathbb Z/2$; its action on $\operatorname{End}_{\mathbb C}(A)$ is $F\mapsto SFS$ (with $S$ the swap matrix).</p>
+<p><em>Proof.</em> The automorphisms are the two maps; the conjugation $F\mapsto\mathrm{ts}\circ F\circ\mathrm{ts}^{-1}$ on endomorphisms is the conjugation by the matrix $S$ since $\mathrm{ts}$ is $S$ in the idempotent frame.</p>
+<h2 id="the-involutions-of-the-algebra-as-operators">The Involutions of the Algebra as Operators</h2>
+<p><strong>Definition (the induced operator, C-linear case).</strong> For the $\mathbb C$-linear involution $\mathrm{ts}$ of $A$, define $\Phi_{\mathrm{ts}}(F)=\mathrm{ts}\circ F\circ\mathrm{ts}$ on $\operatorname{End}_{\mathbb C}(A)$.</p>
+<p><strong>Definition (the induced operator, antilinear case).</strong> For an antilinear involution $\psi$ (namely $*$ or $\bar{\cdot}$), define $\Phi_\psi(F)=\psi\circ F\circ\psi$; the composition is $\mathbb C$-linear because the two conjugations of $\psi$ cancel on the scalars: for $\lambda\in\mathbb C$, $\psi\circ F\circ\psi(\lambda x)=\psi(F(\bar\lambda\,\psi(x)))=\psi(\bar\lambda F(\psi(x)))=\lambda\,\psi(F(\psi(x)))$.</p>
+<p><strong>Theorem (the three operators).</strong> Let $S$ be the swap matrix and $c$ the entrywise conjugation $F\mapsto\bar F$ of matrices. Then:
+- for $\mathrm{ts}$: $\Phi_{\mathrm{ts}}(F)=SFS$ (a $\mathbb C$-linear involution);
+- for $*$: $\Phi_{*}(F)=S\bar F S$ (an antilinear involution);
+- for $\bar{\cdot}$: $\Phi_{\bar{\cdot}}(F)=\bar F$ (an antilinear involution).</p>
+<p><em>Proof.</em> In the idempotent frame $\mathrm{ts}$ is the swap $S$ and the composition $\mathrm{ts}\circ F\circ\mathrm{ts}$ is $SFS$ because $S^{2}=\mathrm I$; the coefficient conjugation $\bar{\cdot}$ acts on the matrix entries by conjugation: $\bar{\cdot}\circ F\circ\bar{\cdot}=\bar F$; and $*=\mathrm{ts}\circ\bar{\cdot}$ gives the composition of the two: $S\bar F S$.</p>
+<p><strong>Corollary (the fixed spaces of the operators).</strong> $\operatorname{Fix}(\Phi_{\mathrm{ts}})=\{\begin{pmatrix}a&amp;b\\c&amp;a\end{pmatrix}:a,b,c\in\mathbb C\}$, of complex dimension $3$; the fixed space of the antilinear $\Phi_{\bar{\cdot}}$ is $\operatorname{Fix}(\Phi_{\bar{\cdot}})=\{F:\bar F=F\}=M_2(\mathbb R)$, a real form of dimension $4$ over $\mathbb R$; and $\operatorname{Fix}(\Phi_*)=S\,M_2(\mathbb R)\,S$.</p>
+<p><em>Proof.</em> The condition $SFS=F$: writing $SFS=\begin{pmatrix}F_{--}&amp;F_{-+}\\F_{+-}&amp;F_{++}\end{pmatrix}$, equality gives $F_{++}=F_{--}$ with the off-diagonal free: three complex parameters. $\Phi_{\bar{\cdot}}(F)=F$ is $\bar F=F$, that is $F\in M_2(\mathbb R)$; and $\Phi_*=S\Phi_{\bar{\cdot}}S$.</p>
+<h2 id="the-automorphisms-of-the-operator-algebra">The Automorphisms of the Operator Algebra</h2>
+<p><strong>Theorem (the inner automorphisms).</strong> Every $\mathbb C$-algebra automorphism $\alpha$ of $M_2(\mathbb C)$ is inner: there is $G\in\mathrm{GL}_2(\mathbb C)$ with $\alpha(F)=GFG^{-1}$; $G$ is determined up to a nonzero scalar, and $\operatorname{Aut}(M_2(\mathbb C))\cong\mathrm{PGL}_2(\mathbb C)=\mathrm{GL}_2(\mathbb C)/\mathbb C^{*}\mathrm I$.</p>
+<p><em>Proof.</em> An automorphism permutes the minimal left ideals (the two columns); it takes the matrix units to a full set of matrix units, hence there is $G$ with $\alpha(E_{\sigma\tau})=GE_{\sigma\tau}G^{-1}$ (choose $G$ mapping the basis vectors as the images of $E_{++}$ prescribe); two such $G$ differ by a scalar.</p>
+<p><strong>Corollary (the diagonal torus).</strong> The subgroup of $\mathrm{PGL}_2(\mathbb C)$ of the diagonal matrices is $T=(\mathbb C^{*})^{2}/\mathbb C^{*}\cong\mathbb C^{*}$; it acts on the endomorphism algebra by $F\mapsto DFD^{-1}$, that is rescaling $F_{+-}\mapsto (a/b)F_{+-}$, $F_{-+}\mapsto(b/a)F_{-+}$, and it is the group of the frame rescalings.</p>
+<p><em>Proof.</em> $D=\operatorname{diag}(a,b)$, $DFD^{-1}$ has entries $F_{\sigma\tau}a_\sigma/a_\tau$.</p>
+<p><strong>Theorem (the automorphisms of the algebra and those of the operator algebra).</strong> The group of the algebra automorphisms of $A$ is $\mathbb Z/2$ and acts on $\operatorname{End}_{\mathbb C}(A)$ by conjugation by $S$; the group of the algebra automorphisms of $\operatorname{End}_{\mathbb C}(A)$ is $\mathrm{PGL}_2(\mathbb C)$; the two groups are different in size and role, and the first is embedded in the second as the class of $S$.</p>
+<p><em>Proof.</em> The first group is $\{\mathrm{id},\mathrm{ts}\}$; the embedding sends the non-trivial element to the class of $S$ in $\mathrm{PGL}_2(\mathbb C)$; the conjugation action on the matrix algebra is the inner action of that class.</p>
+<h2 id="the-rank-the-spectrum-and-the-canonical-forms">The Rank, the Spectrum and the Canonical Forms</h2>
+<p><strong>Theorem (the rank).</strong> The rank of $F\in\operatorname{End}_{\mathbb C}(A)$ takes the values $0,1,2$. Rank $0$: $F=0$. Rank $1$: $F=u\otimes\varphi$ for $u\in A$ and $\varphi\in A^{*}$ nonzero (the decomposable tensors). Rank $2$: invertible.</p>
+<p><em>Proof.</em> The rank of a matrix; a matrix of rank one is the outer product of a column and a row.</p>
+<p><strong>Theorem (the characteristic polynomial).</strong> For $F$ with matrix in the idempotent frame,
+$$
+\chi_F(\lambda)=\lambda^{2}-(\operatorname{tr}F)\lambda+\det F,
+\qquad \det F=F_{++}F_{--}-F_{+-}F_{-+},
+$$
+and the eigenvalues are the roots of $\chi_F$; the spectrum is $\{0\}$ for the nilpotent class, $\{0,\lambda\}$ for the rank-one non-nilpotent, and $\{\lambda,\mu\}$ (possibly equal) for the invertible.</p>
+<p><em>Proof.</em> The characteristic polynomial of a $2\times2$ matrix; the cases by the rank.</p>
+<p><strong>Corollary (the four similarity classes of $M_2(\mathbb C)$).</strong> Up to similarity (the conjugation by $\mathrm{GL}_2(\mathbb C)$): the scalar matrices $\lambda\mathrm I$; the diagonalisable with distinct eigenvalues $\operatorname{diag}(\lambda,\mu)$; the single Jordan class $\begin{pmatrix}\lambda&amp;1\\0&amp;\lambda\end{pmatrix}$ ($\lambda$ with a Jordan block); the nilpotent nonzero class $\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}$. The zero matrix and the invertibles belong to the first two classes.</p>
+<p><em>Proof.</em> The Jordan normal form of a $2\times2$ matrix.</p>
+<h2 id="the-two-sided-operators-on-the-algebra">The Two-Sided Operators on the Algebra</h2>
+<p><strong>Definition (the two-sided operator).</strong> A <strong>two-sided operator</strong> on $A$ is the map $x\mapsto\breve Q\,x\,\breve P$ for $\breve Q,\breve P\in A$; since $A$ is commutative it is $L_{\breve Q\breve P}$.</p>
+<p><strong>Theorem (the two-sided family is the multiplication algebra).</strong> $\{L_{\breve Q}R_{\breve P}\}=\{L_{\breve Q}:\breve Q\in A\}$, of complex dimension $2$; it is the diagonal subalgebra of $\operatorname{End}_{\mathbb C}(A)$.</p>
+<p><em>Proof.</em> $L_{\breve Q}R_{\breve P}(x)=\breve Q(\breve P x)=\breve Q\breve P x=L_{\breve Q\breve P}(x)$; the diagonal matrices form the two-dimensional space $\{\operatorname{diag}(a,b)\}$.</p>
+<p><strong>Corollary (the two subspaces).</strong> The endomorphism algebra is the direct sum of the diagonal algebra $\{\operatorname{diag}(a,b)\}$ (the two-sided operators) and the off-diagonal span $\{E_{+-},E_{-+}\}$ (the exchange operators); the second is not an algebra (the product of two exchange units is diagonal).</p>
+<p><em>Proof.</em> The matrix decomposition; $E_{+-}E_{-+}=E_{++}$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{End}_{\mathbb C}(A)$</td>
+<td>$M_2(\mathbb C)$, complex dimension $4$</td>
+</tr>
+<tr>
+<td>multiplication operators $L_{\breve Q}$</td>
+<td>diagonal matrices $\operatorname{diag}(Q_+,Q_-)$</td>
+</tr>
+<tr>
+<td>centre</td>
+<td>$\mathbb C\cdot\mathrm I$</td>
+</tr>
+<tr>
+<td>simplicity</td>
+<td>$M_2(\mathbb C)$ simple; minimal left ideals: the two columns</td>
+</tr>
+<tr>
+<td>multiplicative endomorphisms</td>
+<td>$\mathrm{id}$, $\mathrm{ts}$ (bijective); the two projections and the zero map</td>
+</tr>
+<tr>
+<td>induced operators</td>
+<td>$\Phi_{\mathrm{ts}}(F)=SFS$, $\Phi_*(F)=S\bar F S$, $\Phi_{\bar{\cdot}}(F)=\bar F$</td>
+</tr>
+<tr>
+<td>fixed space of $\Phi_{\mathrm{ts}}$</td>
+<td>$\{\begin{pmatrix}a&amp;b\\c&amp;a\end{pmatrix}\}$, dimension $3$</td>
+</tr>
+<tr>
+<td>$\operatorname{Aut}(M_2(\mathbb C))$</td>
+<td>$\mathrm{PGL}_2(\mathbb C)$; diagonal torus $T\cong\mathbb C^{*}$</td>
+</tr>
+<tr>
+<td>rank</td>
+<td>$0,1,2$; rank one: $u\otimes\varphi$</td>
+</tr>
+<tr>
+<td>characteristic polynomial</td>
+<td>$\lambda^{2}-(\operatorname{tr}F)\lambda+\det F$</td>
+</tr>
+<tr>
+<td>two-sided operators</td>
+<td>$L_{\breve Q\breve P}$, the diagonal algebra (dimension $2$)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e_\pm=\Pi_{\mathrm{id},\pm}$</td>
+<td>the idempotents, the frame $(e_+,e_-)$</td>
+<td><em>The Peirce Decomposition of the Reduced Biquaternion Algebra</em></td>
+</tr>
+<tr>
+<td>$[F]$</td>
+<td>the matrix of $F$ in the idempotent frame</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$E_{\sigma\tau}$</td>
+<td>the matrix unit, $e_\tau\mapsto e_\sigma$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$S=E_{+-}+E_{-+}$</td>
+<td>the swap, the matrix of $\mathrm{ts}$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Phi_\varphi$</td>
+<td>the operator induced by an involution $\varphi$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Charles W. Curtis and Irving Reiner, <em>Representation Theory of Finite Groups and Associative Algebras</em> (Interscience, 1962), for the structure of $M_n(\mathbb C)$, its ideals and its automorphisms.</li>
+<li>Roger A. Horn and Charles R. Johnson, <em>Matrix Analysis</em> (Cambridge University Press, second edition, 2013), for rank, spectral and similarity normal forms.</li>
+<li><a href="the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a>, for the idempotent frame and the coordinates.</li>
+<li><a href="introduction-to-the-operators-of-the-reduced-biquaternion-algebra.html">Introduction to the Operators of the Reduced Biquaternion Algebra</a>, for the framework of the operators and the envelope.</li>
+<li><a href="the-multiplication-operators-of-the-algebra-of-the-reduced-biquaternions.html">The Multiplication Operators of the Algebra of the Reduced Biquaternions</a>, for $L_{\breve Q}$ as an operator.</li>
+<li><a href="the-svd-decomposition-of-endomorphisms-of-the-reduced-biquaternion-algebra.html">The SVD Decomposition of Endomorphisms of the Reduced Biquaternion Algebra</a>, for the singular-value decomposition of $F$.</li>
+<li><a href="classification-of-the-structures-of-the-operators-of-the-reduced-biquaternion-algebra.html">Classification of the Structures of the Operators of the Reduced Biquaternion Algebra</a>, for the subalgebras of $M_2(\mathbb C)$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

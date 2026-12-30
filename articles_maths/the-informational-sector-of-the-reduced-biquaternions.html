@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector of the Reduced Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="The informational sector of the reduced biquaternion algebra is the fixed plane of the informational involution (the bar): This article develops the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-of-the-reduced-biquaternions"><strong>The Informational Sector of the Reduced Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The <strong>informational sector</strong> of the reduced biquaternion algebra $A=\mathbb B_{\mathrm{red}}$ is the fixed plane of the informational involution (the bar):
+$$
+A^{\Psi}=\{\breve Q:\bar{\breve Q}=\breve Q\}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\Pi_{\mathrm{id},--}=\mathbb R\oplus\mathbb R.
+$$
+This article develops the sector: its coordinates, its cone, its trace, its state set, its effects and its relation to the coordinatewise non-negative cone.</p>
+<p><strong>The results.</strong>
+1. <strong>The sector.</strong> $A^{\Psi}=\{q_+\Pi_{\mathrm{id},++}+q_-\Pi_{\mathrm{id},--}:q_\pm\in\mathbb R\}$; real dimension $2$; it is the plane $\mathbb R\{1,i\vec u_{\mathrm r}\}$ of <em>Introduction to the Remarkable Subspaces</em>.
+2. <strong>The coordinates.</strong> $(q_+,q_-)$ the idempotent coordinates; $(q_t,q'_r)$ the real coordinates with $q_t=\tfrac12(q_++q_-)$ (the coefficient of $1$) and $q'_r=\tfrac12(q_+-q_-)$ (the coefficient of $i\vec u_{\mathrm r}$).
+3. <strong>The cone.</strong> $C_+=\{q_\pm\ge0\}=\{q_t\ge|q'_r|\}$: the light cone of the Lorentzian form $N=q_+q_-=q_t^{2}-q'_r{}^{2}$; its boundary is the two idempotent rays; its interior $\{q_t&gt;|q'_r|\}$.
+4. <strong>The trace.</strong> $\tau=q_++q_-=2q_t$: twice the $1$-coordinate; positive on the cone except at $0$.
+5. <strong>The state set.</strong> $\Delta=\{q_\pm\ge0,\ q_++q_-=1\}$: the segment with endpoints the idempotents; the pure states the endpoints; the uniform state $\tfrac12$.
+6. <strong>The effects.</strong> $\{e:0\le e_\pm\le1\}$: the unit square in $(q_+,q_-)$; the complement $1-e$; the Born weights $\tau(\rho e)$.
+7. <strong>The coordinatewise order.</strong> In the idempotent coordinates the cone <strong>is</strong> the coordinatewise non-negative orthant; in the real coordinates $(q_t,q'_r)$ the coordinatewise orthant $\{q_t\ge0,\ q'_r\ge0\}$ is strictly smaller: the cone is the full light cone, and $C_+\cup(-C_+)$ is the union of the two light cones, not the whole plane.
+8. <strong>The Lorentzian geometry.</strong> $N=q_+q_-=q_t^{2}-q'_r{}^{2}$ is the Minkowski quadratic form of the sector: the timelike vectors are the interior of $C_+$ and of $-C_+$, the spacelike are the two lateral cells of the strata, the null are the idempotent rays.
+9. <strong>The star on the sector.</strong> The star maps $(q_+,q_-)\mapsto(q_-,q_+)$: it preserves $A^{\Psi}$ and the cone, and exchanges $q_t$ and $q'_r$? — it fixes $q_t$ and negates $q'_r$: the reflection in the timelike axis $q_t$.</p>
+<p><strong>The warning.</strong> The cone is not the coordinatewise cone of the real basis: the coordinatewise order in $(q_t,q'_r)$ would give the quarter-plane $\{q_t\ge0,\ q'_r\ge0\}$, whereas the algebraic cone is the whole wedge $|q'_r|\le q_t$. The star is not the identity on the sector: it is the reflection $(q_t,q'_r)\mapsto(q_t,-q'_r)$ and it preserves the cone.</p>
+<p><strong>The boundaries.</strong> The lead: <em>Informational-Material Theory on Reduced Biquaternions: The Common Setting</em>; the common object: <em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em>; the strata: <em>The Four Strata in the Informational Sector of the Reduced Biquaternions</em>; the material sector: <em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em>.</p>
+<p><strong>Notation.</strong> $q_\pm\in\mathbb R$; $q_t=\tfrac12(q_++q_-)$; $q'_r=\tfrac12(q_+-q_-)$; $N=q_+q_-=q_t^{2}-q'_r{}^{2}$; $\tau=q_++q_-=2q_t$.</p>
+<h2 id="the-sector-and-its-coordinates">The Sector and its Coordinates</h2>
+<p><strong>Theorem (the coordinate planes).</strong> $A^{\Psi}=\{q_\pm\in\mathbb R\}=\{q_t+q'_r\,i\vec u_{\mathrm r}\}$; the map $(q_+,q_-)\mapsto(q_t,q'_r)$ is an invertible $\mathbb R$-linear map with matrix $\tfrac12\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}$ of determinant $-\tfrac12$; the inverse is $q_\pm=q_t\pm q'_r$.</p>
+<p><em>Proof.</em> $\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$; expanding; the inverse by summing and subtracting.</p>
+<p><strong>Theorem (the form $N$ on the sector).</strong> $N(\breve Q)=Q_+Q_-$ restricted to $A^{\Psi}$ is the real quadratic form $N=q_+q_-=q_t^{2}-q'_r{}^{2}$; it is the restriction of $\langle\breve Q\rangle_{\mathrm{ts}}$: $\langle\breve Q\rangle_{\mathrm{ts}}=N$ on $A^{\Psi}$.</p>
+<p><em>Proof.</em> $Q_\pm=q_\pm$ real; $q_t^{2}-q'_r{}^{2}=\tfrac14((q_++q_-)^{2}-(q_+-q_-)^{2})=q_+q_-$; $\langle\breve Q\rangle_{\mathrm{ts}}=Q_t^{2}+Q_r^{2}$ with $Q_t=q_t$, $Q_r=iq'_r$ gives $q_t^{2}-q'_r{}^{2}$.</p>
+<p><strong>Corollary (the other forms on the sector).</strong> $\langle\breve Q\rangle=q_t^{2}+q'_r{}^{2}=\tfrac12(q_+^{2}+q_-^{2})$; $\langle\breve Q\rangle_{*}=q_t^{2}-q'_r{}^{2}=N$; $\langle\breve Q\rangle_{\mathrm{ts}*}=q_t^{2}+q'_r{}^{2}=\tfrac12(q_+^{2}+q_-^{2})$.</p>
+<p><em>Proof.</em> The same substitutions into the four diagonal forms.</p>
+<h2 id="the-cone-and-the-trace">The Cone and the Trace</h2>
+<p><strong>Theorem (the cone).</strong> $C_+=\{q_\pm\ge0\}=\{q_t\ge|q'_r|\}$; its boundary is the pair of idempotent rays $\mathbb R_{\ge0}\Pi_{\mathrm{id},\pm\pm}$; its interior is $\{q_t&gt;|q'_r|\}$; it is pointed, closed, convex; $\tau\ge0$ on $C_+$ with $\tau=0$ only at $0$.</p>
+<p><em>Proof.</em> $q_\pm=q_t\pm q'_r\ge0$ is $q_t\ge|q'_r|$; the boundary cases $q_+=0$ or $q_-=0$; the trace $q_++q_-=2q_t\ge0$.</p>
+<p><strong>Theorem (the trace).</strong> $\tau=2q_t$ is the sum of the coordinates; it is the order unit functional: $\tau\le0$ on $-C_+$, $\tau&gt;0$ on $C_+\setminus\{0\}$; the function $\tau$ is the unique (up to a factor) positive linear functional vanishing on no interior point? — the positive linear functionals on $A^{\Psi}$ are $a q_++b q_-$ with $a,b\ge0$; $\tau$ is the one with $a=b=1$.</p>
+<p><em>Proof.</em> The dual cone of the orthant is the orthant itself: positive functionals have non-negative coordinate weights.</p>
+<h2 id="the-state-set-and-the-effects">The State Set and the Effects</h2>
+<p><strong>Theorem (the state set).</strong> $\Delta=\{\rho\in A^{\Psi}:\rho\in C_+,\ \tau(\rho)=1\}=\{(p,1-p):p\in[0,1]\}$; the endpoints are the idempotents; the relative interior is $\{0&lt;p&lt;1\}$.</p>
+<p><em>Proof.</em> $\tau=q_++q_-=1$ with $q_\pm\ge0$: the segment.</p>
+<p><strong>Theorem (the effects).</strong> $E=\{e\in C_+:1-e\in C_+\}=\{0\le q_\pm\le1\}$: the unit square in the coordinates $(q_+,q_-)$; its extreme points are $0$, $\Pi_{++}$, $\Pi_{--}$, $1$; the Born weight of the state $\rho(p)$ on the effect $e$ is $\tau(\rho e)=p\,e_++(1-p)e_-$.</p>
+<p><em>Proof.</em> $1-e$ has the coordinates $1-q_\pm$; the inequalities are coordinatewise; the product $\rho e$ has the coordinates $p e_\pm$, $(1-p)e_\pm$, whose trace is the displayed sum.</p>
+<p><strong>Corollary (the outcome distribution).</strong> A two-outcome measurement $(e,1-e)$ gives the outcome distribution $\bigl(p e_++(1-p)e_-,\ p(1-e_+)+(1-p)(1-e_-)\bigr)$: a pair of two stochastic linear functions of $p$.</p>
+<p><em>Proof.</em> The Born formula on $e$ and on $1-e$; the two weights sum to $\tau(\rho)=1$.</p>
+<h2 id="the-coordinatewise-order">The Coordinatewise Order</h2>
+<p><strong>Theorem (the cone against the coordinatewise cone).</strong> In the idempotent coordinates $(q_+,q_-)$, $C_+$ <strong>is</strong> the coordinatewise non-negative orthant; in the real coordinates $(q_t,q'_r)$, the coordinatewise non-negative orthant is the quarter-plane $\{q_t\ge0,\ q'_r\ge0\}$, strictly inside $C_+=\{q_t\ge|q'_r|\}$; the cone $C_+$ contains vectors with $q'_r&lt;0$ (for instance $\Pi_{\mathrm{id},--}=\tfrac12(1-i\vec u_{\mathrm r})$, of coordinates $q_t=\tfrac12$, $q'_r=-\tfrac12$) and $-C_+$ contains vectors with $q'_r&gt;0$? — $-C_+=\{q_t\le-|q'_r|\}$.</p>
+<p><em>Proof.</em> The half-angle of the light cone is $\pi/4$; $\Pi_{--}$ has $q_\pm=(0,1)$, $q_t=\tfrac12$, $q'_r=-\tfrac12$; the description of $-C_+$ by the two inequalities.</p>
+<p><strong>Corollary (the null set).</strong> $N=0$ on $A^{\Psi}$ iff $q_+=0$ or $q_-=0$: the two idempotent lines; these are the boundary rays of $C_+$ and of $-C_+$.</p>
+<p><em>Proof.</em> $N=q_+q_-$ real.</p>
+<h2 id="the-lorentzian-geometry">The Lorentzian Geometry</h2>
+<p><strong>Theorem (the types of vectors).</strong> In $A^{\Psi}$ with the form $N=q_t^{2}-q'_r{}^{2}$: the <strong>timelike</strong> vectors are $N&gt;0$: the interior of $C_+$ and of $-C_+$; the <strong>spacelike</strong> are $N&lt;0$: the two lateral cells $\{q_t&gt;0&gt;q_-\}$? — precisely $\{q_+&gt;0,\ q_-&lt;0\}$ and $\{q_+&lt;0,\ q_-&gt;0\}$; the <strong>null</strong> are the idempotent rays $q_+=0$ or $q_-=0$.</p>
+<p><em>Proof.</em> $N=q_+q_-$ and the sign of a product.</p>
+<p><strong>Theorem (the reflection of the star).</strong> The star acts on $A^{\Psi}$ by $(q_+,q_-)\mapsto(q_-,q_+)$, i.e. $(q_t,q'_r)\mapsto(q_t,-q'_r)$: the reflection in the timelike axis; it preserves $C_+$, $\tau$ and $N$; the bar and the ts act trivially on $A^{\Psi}$.</p>
+<p><em>Proof.</em> The star's coordinates $\breve Q^{*}=\bar Q_-\Pi_{++}+\bar Q_+\Pi_{--}$ for real $Q_\pm$ gives the swap; $q_t$ is symmetric and $q'_r$ antisymmetric under the swap.</p>
+<p><strong>Corollary (the two null directions and the symmetry group).</strong> The stabiliser of the cone in the linear maps preserving $N$ is the group generated by the star-reflection and $-1$? — the isometry group of $N$ preserving $C_+$ is the Klein four group $\{\mathrm{id},\mathrm{star},-\mathrm{id},-\mathrm{star}\}$.</p>
+<p><em>Proof.</em> The Lorentzian plane $O(1,1)$ has four components; the cone-preserving ones are the two (identity and the reflection in the timelike axis) and their negatives act on $-C_+$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sector</td>
+<td>$A^{\Psi}=\mathbb R\oplus\mathbb R=\mathbb R\{1,i\vec u_{\mathrm r}\}$</td>
+</tr>
+<tr>
+<td>coordinates</td>
+<td>$(q_+,q_-)$; $(q_t,q'_r)=(\tfrac{q_++q_-}{2},\tfrac{q_+-q_-}{2})$</td>
+</tr>
+<tr>
+<td>cone</td>
+<td>$C_+=\{q_\pm\ge0\}=\{q_t\ge|q'_r|\}$; boundary the idempotent rays</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$\tau=q_++q_-=2q_t\ge0$ on $C_+$</td>
+</tr>
+<tr>
+<td>states</td>
+<td>$\Delta=\{(p,1-p)\}$ segment</td>
+</tr>
+<tr>
+<td>effects</td>
+<td>unit square $0\le q_\pm\le1$</td>
+</tr>
+<tr>
+<td>form $N$</td>
+<td>$N=q_+q_-=q_t^{2}-q'_r{}^{2}$</td>
+</tr>
+<tr>
+<td>star</td>
+<td>reflection $(q_t,q'_r)\mapsto(q_t,-q'_r)$; preserves $C_+$, $\tau$, $N$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{\Psi}$</td>
+<td>the informational sector</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>the cone in the sector</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>the norm $q_+q_-=q_t^{2}-q'_r{}^{2}$ on the sector</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>the effect square</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="informational-material-theory-on-reduced-biquaternions.html">Informational-Material Theory on Reduced Biquaternions: The Common Setting</a>, for the lead.</li>
+<li><a href="the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html">The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>, for the forms.</li>
+<li><a href="the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html">The Four Strata in the Informational Sector of the Reduced Biquaternions</a>, for the cells.</li>
+<li><a href="introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>, for the plane $\mathbb R\{1,i\vec u_{\mathrm r}\}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

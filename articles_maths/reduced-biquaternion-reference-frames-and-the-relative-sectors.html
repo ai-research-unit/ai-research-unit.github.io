@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Reference Frames and the Relative Sectors — Biquaternion Universe</title>
+  <meta name="description" content="A reference frame is a system with respect to which the sectors are defined; the exchange (the star) sends the sector coordinates to their negatives. This…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-reference-frames-and-the-relative-sectors"><strong>Reduced Biquaternion Reference Frames and the Relative Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>reference frame</strong> is a system with respect to which the sectors are defined; the exchange (the star) sends the sector coordinates to their negatives. This article develops the reference-frame structure of the reduced biquaternion algebra: the frames, the relative frames, the invariant quantities and the superselection of the sectors.</p>
+<p><strong>The results.</strong>
+1. <strong>The frames.</strong> A frame is a choice of an idempotent $\Pi_{\mathrm{id},++}$ (the "first" sector); the star sends it to $\Pi_{\mathrm{id},--}$: a relative frame.
+2. <strong>The star and the frame.</strong> Under the star, $(q_+,q_-)\mapsto(q_-,q_+)$: the frame label is exchanged; the invariant is the unordered pair $\{q_+,q_-\}$ (equivalently the symmetric functions $q_++q_-$, $q_+q_-$).
+3. <strong>The relative coordinates.</strong> For two frames: the relative state is the ratio $q_+/q_-$ (for $q_-\ne0$), invariant under the scalar normalization; the relative frame is the pair of labels.
+4. <strong>The invariant quantities.</strong> The trace $\tau=q_++q_-$, the norm $N=q_+q_-$, and the unordered pair: the star-invariant functions of the state.
+5. <strong>The superselection.</strong> The sectors $A^{+},A^{-}$ are the superselected sectors: the observables are the symmetric elements; the sector coordinate $q_+-q_-$ is unobservable.
+6. <strong>The frame-invariant states.</strong> The star-fixed state $u=\tfrac12$: the conditions $q_+=q_-$; the star-invariant states are the single point $u$; the "frame-independent" state is the uniform one.
+7. <strong>The gauge group.</strong> The star generates the group $\mathbb Z_2$; the physical quantities are the invariants; the orbit of a state $\rho(p)$ is the pair $\{\rho(p),\rho(1-p)\}$.
+8. <strong>The relative entropy between the frames.</strong> $D(p\|1-p)$: the divergence between a state and its star image; $D(p\|1-p)=0$ iff $p=\tfrac12$.
+9. <strong>The comparison of the frames.</strong> A frame is "equivalent" to another when the star maps one to the other; the quotient space is the half-segment $[0,\tfrac12]$.
+10. <strong>The interpretation.</strong> The star is an internal $\mathbb Z_2$ exchange of the two sectors; a frame names one sector; the physical (star-invariant) quantities are the trace, the norm, the unordered pair; the relative state is the ratio of the coordinates.</p>
+<p><strong>The warning.</strong> The frame is not a continuous gauge group: it is discrete $\mathbb Z_2$, and the only frame-invariant state is the uniform one; the quotient of the segment by the star is the half-segment.</p>
+<p><strong>The boundaries.</strong> The sectors: <em>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</em>; the forms: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the general theory: <em>Reference Frames and the Relative Sectors</em>.</p>
+<p><strong>Notation.</strong> $\star$ the star; $q_\pm$; the quotient $[0,\tfrac12]$; $D$.</p>
+<h2 id="the-frames">The Frames</h2>
+<p><strong>Definition.</strong> A frame is a choice of idempotent $\Pi_{\mathrm{id},++}$; the star exchanges the frames.</p>
+<p><strong>Theorem (the orbits).</strong> The star has the orbits $\{\breve Q,\breve Q^{*}\}$ with $\breve Q^{*}=(q_-,q_+)$; the fixed set is $\{q_+=q_-\}$ (in the segment, the point $u$).</p>
+<p><em>Proof.</em> The star's coordinate expression; the fixed points.</p>
+<p><strong>Theorem (the invariants).</strong> The star-invariant polynomial functions are generated by $\tau=q_++q_-$ and $N=q_+q_-$: the elementary symmetric functions of the pair.</p>
+<p><em>Proof.</em> The invariant ring of the transposition on two variables.</p>
+<h2 id="the-relative-sectors-and-the-quotient">The Relative Sectors and the Quotient</h2>
+<p><strong>Theorem (the relative coordinate).</strong> The ratio $q_+/q_-$ (for $q_-\ne0$) is invariant under the scalar normalization and inverted by the star; the relative state of two frames is the pair of coordinates.</p>
+<p><em>Proof.</em> The star's swap; the normalization.</p>
+<p><strong>Theorem (the quotient).</strong> The quotient of the segment by the star is the half-segment $[0,\tfrac12]$; the quotient map is $p\mapsto\min(p,1-p)$.</p>
+<p><em>Proof.</em> The star's action $p\mapsto1-p$.</p>
+<p><strong>Theorem (the relative entropy between the frames).</strong> $D(p\|1-p)=p\log_2\tfrac{p}{1-p}+(1-p)\log_2\tfrac{1-p}{p}=(2p-1)\log_2\tfrac{p}{1-p}\ge0$, vanishing iff $p=\tfrac12$.</p>
+<p><em>Proof.</em> The binary relative entropy; the sign by the Gibbs inequality.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>frame</td>
+<td>a choice of idempotent</td>
+</tr>
+<tr>
+<td>star action</td>
+<td>$(q_+,q_-)\mapsto(q_-,q_+)$</td>
+</tr>
+<tr>
+<td>invariants</td>
+<td>$\tau=q_++q_-$, $N=q_+q_-$</td>
+</tr>
+<tr>
+<td>orbits</td>
+<td>$\{\rho(p),\rho(1-p)\}$</td>
+</tr>
+<tr>
+<td>quotient</td>
+<td>half-segment $[0,\frac12]$</td>
+</tr>
+<tr>
+<td>relative entropy</td>
+<td>$D(p\|1-p)=0$ iff $p=\frac12$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\star$</td>
+<td>the star (the exchange)</td>
+<td><em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em></td>
+</tr>
+<tr>
+<td>$[0,\frac12]$</td>
+<td>the quotient segment</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html">The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>, for the star.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the invariant forms.</li>
+<li><a href="entropy-and-relative-entropy-on-an-informational-sector.html">Entropy and Relative Entropy on an Informational Sector</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

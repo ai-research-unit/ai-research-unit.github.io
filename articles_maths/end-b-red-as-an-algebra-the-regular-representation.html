@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>End(B_red) as an Algebra: the Regular Representation — Biquaternion Universe</title>
+  <meta name="description" content="The reduced biquaternion algebra acts on itself by multiplication. The map, (with ), is the left regular representation of; this article studies as an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="endb_red-as-an-algebra-the-regular-representation"><strong>End(B_red) as an Algebra: the Regular Representation</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reduced biquaternion algebra $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$ acts on itself by multiplication. The map $\lambda\colon A\to\operatorname{End}_{\mathbb C}(A)$, $x\mapsto L_x$ (with $L_x(y)=xy$), is the <strong>left regular representation</strong> of $A$; this article studies $\operatorname{End}_{\mathbb C}(A)\cong M_2(\mathbb C)$ as an algebra together with the regular representation of $A$ inside it, the commutant, the two-sided operators and the $\mathbb Z/2$-grading.</p>
+<p><strong>The results.</strong>
+1. <strong>The left regular representation.</strong> $\lambda\colon A\to\operatorname{End}_{\mathbb C}(A)$ is an injective homomorphism of complex algebras; its image is the diagonal subalgebra $\{\operatorname{diag}(Q_+,Q_-)\}\cong A$, of complex dimension $2$.
+2. <strong>The commutant.</strong> The commutant of the image is the image: $\operatorname{End}_A(A)=\lambda(A)$. The double centraliser theorem holds for the regular module $A$ itself: $\operatorname{End}_{\lambda(A)}(A)=\lambda(A)=A$. (For the endomorphism space $\operatorname{End}_{\mathbb C}(A)=M_2(\mathbb C)$ as a $\lambda(A)$-module the centraliser is bigger: $\operatorname{End}_{\lambda(A)}(M_2(\mathbb C))\cong M_2(\mathbb C)\oplus M_2(\mathbb C)$, since $M_2$ is the sum of two copies of each of the two simple module types.)
+3. <strong>The right regular representation.</strong> $R_x(y)=yx$ coincides with $L_x$ because $A$ is commutative: the left and right regular representations are equal, with common image $\lambda(A)$.
+4. <strong>The graded decomposition.</strong> In the idempotent frame $\operatorname{End}_{\mathbb C}(A)=M_2(\mathbb C)$ decomposes as
+$$
+M_2(\mathbb C)=\lambda(A)\oplus N,\qquad \lambda(A)=\{\operatorname{diag}(a,b)\},\quad N=\{\text{off-diagonal}\}=\operatorname{span}\{E_{+-},E_{-+}\},
+$$
+with $\lambda(A)\cdot N\subset N$, $N\cdot N\subset\lambda(A)$ and $N\cdot N=\lambda(A)$: a $\mathbb Z/2$-grading.
+5. <strong>The grading automorphism.</strong> The grading is the eigenspace decomposition of the conjugation action of the swap $S$ (the matrix of $\mathrm{ts}$): $M_2=M_2^{+}\oplus M_2^{-}$ with $M_2^{+}=\lambda(A)$ (the $+1$-eigenspace of $F\mapsto SFS$) and $M_2^{-}=N$ (the $-1$-eigenspace).
+6. <strong>The Morita context.</strong> The multiplication $N\otimes_{\lambda(A)}N\to\lambda(A)$ is an isomorphism, making $(A,N,N,A)$ a Morita context (a "split" Morita context) whose associated algebra is $M_2(\mathbb C)$; the matrix units $E_{+-},E_{-+}$ are the standard Morita data.
+7. <strong>The two-sided operators at the algebra level.</strong> $\operatorname{span}\{L_aR_b\}=\lambda(A)$ because $L_aR_b=L_{ab}$; the two-sided operators of $A$ are the diagonal algebra, not all of $\operatorname{End}_{\mathbb C}(A)$.
+8. <strong>The operator level.</strong> On the operator space $V=\operatorname{End}(A)$ (complex dimension $4$), the two-sided operators $X\mapsto PXQ$ form the whole endomorphism algebra $\operatorname{End}(V)\cong M_4(\mathbb C)$ (complex dimension $16$), and the decomposable ones are the rank-one endomorphisms, the cone over the Segre variety; this is the subject of <em>The Two-Sided Operators of the Operator Space and the Segre Cone</em>.
+9. <strong>The algebra is the envelope.</strong> $\operatorname{End}_{\mathbb C}(A)=M_2(\mathbb C)$ is the smallest algebra containing $\lambda(A)$ and the off-diagonal exchange unit $E_{+-}$; it is not generated by $\lambda(A)$ alone ($\lambda(A)$ is commutative).</p>
+<p><strong>The warning.</strong> "The regular representation of $A$" is a representation of the two-dimensional algebra $A$ on the two-dimensional space $A$: its image is the two-dimensional diagonal algebra inside the four-dimensional endomorphism algebra. The endomorphism algebra is not the regular representation; it <strong>contains</strong> it, as the degree-zero part of a grading.</p>
+<p><strong>The boundaries.</strong> The algebra: <em>Reduced Biquaternion Space</em>; the idempotent frame: <em>The Peirce Decomposition of the Reduced Biquaternion Algebra</em>; the endomorphism algebra: <em>The Endomorphisms of the Reduced Biquaternion Algebra</em>; the two-sided operators on the operator space: <em>The Two-Sided Operators of the Operator Space and the Segre Cone</em>; the multiplication operators: <em>The Multiplication Operators of the Algebra of the Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$; $e_\pm=\Pi_{\mathrm{id},\pm}$; $L_x(y)=xy$; $E_{\sigma\tau}$ the matrix units in the frame $(e_+,e_-)$; $S=E_{+-}+E_{-+}$; $\lambda(A)=\{L_x:x\in A\}$.</p>
+<h2 id="the-left-regular-representation">The Left Regular Representation</h2>
+<p><strong>Theorem (the regular representation is injective).</strong> The map $\lambda\colon A\to\operatorname{End}_{\mathbb C}(A)$, $x\mapsto L_x$, is an injective homomorphism of complex algebras; its matrix in the idempotent frame is $\operatorname{diag}(Q_+,Q_-)$ for $x=Q_+e_++Q_-e_-$.</p>
+<p><em>Proof.</em> $L_{x+y}=L_x+L_y$ and $L_{xy}(z)=xyz=x(yz)=(L_xL_y)(z)$: a homomorphism; $L_x(1)=x$, so $L_x=0$ implies $x=0$: injective. In the frame: $L_x(e_+)=Q_+e_+$, $L_x(e_-)=Q_-e_-$.</p>
+<p><strong>Corollary (the image).</strong> $\lambda(A)=\{\operatorname{diag}(a,b):a,b\in\mathbb C\}$, of complex dimension $2$; it is a commutative subalgebra isomorphic to $A$; its elements are diagonalizable with the two idempotents $e_+,e_-$ as eigenvectors.</p>
+<p><em>Proof.</em> The image of the basis $e_+,e_-$ is $E_{++},E_{--}$; the two-dimensional space spanned by them is the diagonal algebra, isomorphic to $\mathbb C\oplus\mathbb C$.</p>
+<p><strong>Proposition (the trace and the determinant of the regular representation).</strong> For $x=Q_+e_++Q_-e_-$, $\operatorname{tr}L_x=Q_++Q_-$ and $\det L_x=Q_+Q_-$; in the original coordinates, with $x=Q_t+Q_r\vec u_{\mathrm r}$ and $Q_\pm=Q_t\mp iQ_r$, one has $\operatorname{tr}L_x=2Q_t$ and $\det L_x=Q_t^{2}+Q_r^{2}$.</p>
+<p><em>Proof.</em> The trace and the determinant of the diagonal matrix $\operatorname{diag}(Q_+,Q_-)$; the products $Q_+Q_-=(Q_t-iQ_r)(Q_t+iQ_r)=Q_t^{2}+Q_r^{2}$.</p>
+<p><strong>Theorem (commutativity of the representation).</strong> Since $A$ is commutative, the right regular representation $R_x(y)=yx$ equals $L_x$; the opposite algebra $A^{\mathrm{op}}$ is $A$ itself and the two-sided action $x\cdot y\cdot z=xyz$ of $A\times A^{\mathrm{op}}$ on $A$ factors through the single algebra $A$.</p>
+<p><em>Proof.</em> $R_x(y)=yx=xy=L_x(y)$; $A^{\mathrm{op}}=A$ since $A$ is commutative.</p>
+<p><strong>Theorem (the commutant).</strong> The algebra of $A$-linear endomorphisms of the regular module is
+$$
+\operatorname{End}_A(A)=\{F\in\operatorname{End}_{\mathbb C}(A):F(ax)=aF(x)\ \forall a,x\}=\lambda(A).
+$$</p>
+<p><em>Proof.</em> For $F$ commuting with all $L_a$: $F(a)=F(L_a(1))=L_a(F(1))=aF(1)$, so $F=L_{F(1)}\in\lambda(A)$; conversely every $L_b$ commutes with every $L_a$ (commutativity of $A$). In the idempotent frame: the commutant of the diagonal algebra is the diagonal algebra.</p>
+<p><strong>Corollary (the double centraliser for the regular module).</strong> For the regular module $M=A$ one has $\operatorname{End}_{\lambda(A)}(A)=\lambda(A)=A$: a $\lambda(A)$-linear map of $A$ is the multiplication by an element, and the double centraliser of the regular representation is the regular representation itself.</p>
+<p><em>Proof.</em> Let $F\colon A\to A$ be $\lambda(A)$-linear, and put $b=F(1)$. For $x\in A$, $F(x)=F(L_x(1))=L_x(F(1))=xb=bx$ since $x=L_x\in\lambda(A)$: so $F=L_b$. Conversely every $L_b$ is $\lambda(A)$-linear by the commutativity of $A$.</p>
+<h2 id="the-graded-decomposition">The Graded Decomposition</h2>
+<p><strong>Definition (the two parts).</strong> Let $\lambda(A)=\{\operatorname{diag}(a,b)\}$ and $N=\{\text{off-diagonal matrices}\}=\{aE_{+-}+bE_{-+}\}$.</p>
+<p><strong>Theorem (the $\mathbb Z/2$-grading).</strong> $\operatorname{End}_{\mathbb C}(A)=\lambda(A)\oplus N$ (direct sum of complex vector spaces, dimensions $2+2=4$); the products satisfy
+$$
+\lambda(A)\cdot\lambda(A)\subset\lambda(A),\qquad \lambda(A)\cdot N\subset N,\quad N\cdot\lambda(A)\subset N,\qquad N\cdot N\subset\lambda(A),
+$$
+with $N\cdot N=\lambda(A)$: the product of $E_{+-}$ and $E_{-+}$ is $E_{++}$, and that of $E_{-+}$ and $E_{+-}$ is $E_{--}$.</p>
+<p><em>Proof.</em> The block structure of $2\times2$ matrices: diagonal times diagonal is diagonal, diagonal times off-diagonal is off-diagonal, and $(aE_{+-}+bE_{-+})(cE_{+-}+dE_{-+})=adE_{++}+bcE_{--}$.</p>
+<p><strong>Corollary ($N$ is a $\lambda(A)$-bimodule isomorphic to $A$).</strong> The map $A\to N$, $(a,b)\mapsto aE_{+-}+bE_{-+}$ is an isomorphism of $\lambda(A)$-bimodules (the diagonal algebra acts by multiplying the entries); $N^{2}=0$ as a subspace of the algebra, but $N\cdot N\neq0$ (the product is $\lambda(A)$).</p>
+<p><em>Proof.</em> The action of $\operatorname{diag}(a,b)$ on $E_{+-}$ is $aE_{+-}$ from the left and $bE_{+-}$ from the right (in the bimodule sense); the products are computed above.</p>
+<p><strong>Theorem (the grading automorphism).</strong> Let $D=\operatorname{diag}(1,-1)$. The map $\gamma\colon M_2(\mathbb C)\to M_2(\mathbb C)$, $\gamma(F)=DFD^{-1}=DFD$, is an algebra automorphism of order $2$ with $\operatorname{Fix}(\gamma)=\lambda(A)$ (the diagonal algebra); the $-1$-eigenspace of $\gamma$ is $N$ (the off-diagonal space).</p>
+<p><em>Proof.</em> $\gamma$ is the conjugation by the invertible matrix $D$, hence an algebra automorphism; $D^{2}=\mathrm I$ gives $\gamma^{2}=\mathrm{id}$. On the matrix units, $DE_{\sigma\tau}D=\varepsilon_\sigma\varepsilon_\tau E_{\sigma\tau}$ with $\varepsilon_+=1$, $\varepsilon_-=-1$: the condition $\varepsilon_\sigma\varepsilon_\tau=1$ is $\sigma=\tau$ (the diagonal), and $\varepsilon_\sigma\varepsilon_\tau=-1$ is $\sigma\neq\tau$ (the off-diagonal).</p>
+<p><strong>Corollary (the automorphism induced by the tessarine sign).</strong> The conjugation by the swap $S$ (the matrix of $\mathrm{ts}$) is the second inner involution $\gamma'(F)=SFS$; its fixed space is $\{\begin{pmatrix}a&amp;b\\b&amp;a\end{pmatrix}\}$ and its $(-1)$-eigenspace is $\{\begin{pmatrix}a&amp;b\\-b&amp;-a\end{pmatrix}\}$, both of dimension $2$. The two involutions $\gamma$ and $\gamma'$ commute and generate a Klein group in $\mathrm{Aut}(M_2(\mathbb C))$.</p>
+<p><em>Proof.</em> The eigenspace computation above.</p>
+<h2 id="the-morita-context">The Morita Context</h2>
+<p><strong>Definition (the Morita data).</strong> The pairings of the bimodules $(N,N)$ over $\lambda(A)$ are the products $\langle x,y\rangle=xy$ in $M_2(\mathbb C)$: they define the map
+$$
+N\otimes_{\lambda(A)}N\longrightarrow\lambda(A),\qquad x\otimes y\longmapsto xy .
+$$
+<strong>Theorem (the pairing is surjective with a two-dimensional kernel).</strong> The product map $N\otimes_{\lambda(A)}N\to\lambda(A)$ is surjective; on the basis $E_{+-}\otimes E_{+-}$, $E_{+-}\otimes E_{-+}$, $E_{-+}\otimes E_{+-}$, $E_{-+}\otimes E_{-+}$ it is given by
+$$
+E_{+-}\otimes E_{-+}\longmapsto E_{++},\quad E_{-+}\otimes E_{+-}\longmapsto E_{--},\quad E_{+-}\otimes E_{+-}\longmapsto0,\quad E_{-+}\otimes E_{-+}\longmapsto0,
+$$
+so the kernel is $\operatorname{span}\{E_{+-}\otimes E_{+-},\ E_{-+}\otimes E_{-+}\}$, of complex dimension $2$.
+<em>Proof.</em> $E_{\sigma\tau}E_{\tau'\rho}=\delta_{\tau\tau'}E_{\sigma\rho}$ computed on the basis $e_+,e_-$: $E_{+-}E_{-+}=E_{++}$, $E_{-+}E_{+-}=E_{--}$, $E_{+-}^{2}=E_{-+}^{2}=0$. The images $E_{++},E_{--}$ span $\lambda(A)$.
+<strong>Theorem (the associated algebra).</strong> The algebra of the Morita context $\begin{pmatrix}\lambda(A)&amp;N\\N&amp;\lambda(A)\end{pmatrix}$ is $M_2(\mathbb C)$ itself: the block decomposition of $M_2(\mathbb C)$ into its diagonal blocks $\lambda(A)$ and its off-diagonal blocks $N$ is the block matrix form of the context.
+<em>Proof.</em> Write $F=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}$; the four entries are the diagonal algebra (for the diagonal blocks) and the off-diagonal space $N$ (for the off-diagonal blocks); the products follow the block multiplication, which is the multiplication table of the context.</p>
+<p><strong>Corollary (the matrix units).</strong> The four matrix units $E_{++},E_{+-},E_{-+},E_{--}$ are the standard Morita data: $E_{\sigma\tau}E_{\tau\rho}=E_{\sigma\rho}$; they generate $M_2$ as an algebra; the diagonal ones generate $\lambda(A)$; the off-diagonal pair generates $N$.</p>
+<p><em>Proof.</em> The matrix-unit multiplication.</p>
+<h2 id="the-two-sided-operators">The Two-Sided Operators</h2>
+<p><strong>Theorem (the two-sided operators on $A$).</strong> For $a,b\in A$ the operator $L_aR_b$ equals $L_{ab}$; hence $\{L_aR_b\}=\lambda(A)$, the diagonal algebra of dimension $2$, strictly smaller than $\operatorname{End}_{\mathbb C}(A)$.</p>
+<p><em>Proof.</em> $L_aR_b(x)=a(xb)=abx=L_{ab}(x)$ since $A$ is commutative; the image is $\lambda(A)$ by the injectivity of $\lambda$.</p>
+<p><strong>Corollary (the two-sided operators are the $A$-linear ones).</strong> The two-sided operators coincide with the commutant of the regular representation: $\{L_aR_b\}=\operatorname{End}_A(A)$.</p>
+<p><em>Proof.</em> Both are $\lambda(A)$ by the commutant theorem and the theorem above.</p>
+<p><strong>Theorem (one level up).</strong> For the operator space $V=\operatorname{End}_{\mathbb C}(A)\cong M_2(\mathbb C)$ (complex dimension $4$), the two-sided operators $X\mapsto PXQ$ ($P,Q\in M_2$) form the whole endomorphism algebra $\operatorname{End}(V)\cong M_4(\mathbb C)$ (complex dimension $16$); the decomposable two-sided operators $X\mapsto PXQ$ with $P,Q$ of rank one are the rank-one endomorphisms of $V$, that is the cone over the Segre variety $\mathbb P^{3}\times\mathbb P^{3}\subset\mathbb P^{15}$.</p>
+<p><em>Proof.</em> The map $P\otimes Q\mapsto (X\mapsto PXQ)$ is a linear map $M_2\otimes M_2\to\operatorname{End}(V)$ between $16$-dimensional spaces; it is injective: the operators $T_{E_{\sigma\tau},E_{\rho\mu}}$ send the matrix unit $E_{\tau\rho}$ to $E_{\sigma\mu}$ and are the elementary endomorphisms in the basis $\{E_{\sigma\mu}\}$, hence linearly independent. The rank-one tensors $P\otimes Q$ map to the operators of rank $\operatorname{rank}P\cdot\operatorname{rank}Q$ (the rank formula of <em>The Two-Sided Operators of the Operator Space and the Segre Cone</em>), so the rank-one tensors map to the rank-one endomorphisms of $V$; the set of rank-one endomorphisms is the affine cone over the Segre variety $\mathbb P(V)\times\mathbb P(V^{*})\subset\mathbb P(\operatorname{End}(V))$.</p>
+<p><strong>Corollary (the difference of levels).</strong> At the algebra level the two-sided operators are $2$-dimensional (the diagonal algebra); at the operator level they are $16$-dimensional (all of $\operatorname{End}(V)$); the Segre cone is the cone of the rank-one operators of the operator space.</p>
+<p><em>Proof.</em> The two theorems.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lambda\colon A\to\operatorname{End}_{\mathbb C}(A)$</td>
+<td>$L_x$, injective, image $\lambda(A)=\{\operatorname{diag}(a,b)\}$</td>
+</tr>
+<tr>
+<td>$\det L_x$, $\operatorname{tr}L_x$</td>
+<td>$Q_+Q_-=Q_t^{2}+Q_r^{2}$; $Q_++Q_-=2Q_t$</td>
+</tr>
+<tr>
+<td>commutant $\operatorname{End}_A(A)$</td>
+<td>$\lambda(A)$</td>
+</tr>
+<tr>
+<td>double centraliser</td>
+<td>$\operatorname{End}_{\lambda(A)}(A)=\lambda(A)$ (regular module); $\operatorname{End}_{\lambda(A)}(M_2)=M_2\oplus M_2$</td>
+</tr>
+<tr>
+<td>graded decomposition</td>
+<td>$M_2=\lambda(A)\oplus N$, $N^{2}=\lambda(A)$</td>
+</tr>
+<tr>
+<td>grading automorphism</td>
+<td>$\gamma(F)=SFS$, $\operatorname{Fix}=\lambda(A)$, $-1$-eigenspace $N$</td>
+</tr>
+<tr>
+<td>Morita pairing</td>
+<td>$N\otimes_{\lambda(A)}N\to\lambda(A)$ surjective, kernel $\langle E_{+-}\otimes E_{+-},E_{-+}\otimes E_{-+}\rangle$</td>
+</tr>
+<tr>
+<td>two-sided operators on $A$</td>
+<td>$\lambda(A)$</td>
+</tr>
+<tr>
+<td>two-sided operators on $V=\operatorname{End}(A)$</td>
+<td>$\operatorname{End}(V)=M_4(\mathbb C)$, Segre cone of rank-one maps</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$L_x$</td>
+<td>the multiplication operator</td>
+<td><em>The Multiplication Operators of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$\lambda(A)$</td>
+<td>the regular representation image, the diagonal algebra</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>the off-diagonal space $\operatorname{span}\{E_{+-},E_{-+}\}$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\gamma$</td>
+<td>the grading automorphism $F\mapsto SFS$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Charles W. Curtis and Irving Reiner, <em>Representation Theory of Finite Groups and Associative Algebras</em> (Interscience, 1962), for the regular representation and the double centraliser.</li>
+<li><a href="the-endomorphisms-of-the-reduced-biquaternion-algebra.html">The Endomorphisms of the Reduced Biquaternion Algebra</a>, for $M_2(\mathbb C)$ and the matrix units.</li>
+<li><a href="the-multiplication-operators-of-the-algebra-of-the-reduced-biquaternions.html">The Multiplication Operators of the Algebra of the Reduced Biquaternions</a>, for the multiplication operators at the level of the algebra.</li>
+<li><a href="the-two-sided-operators-of-the-operator-space-and-the-segre-cone.html">The Two-Sided Operators of the Operator Space and the Segre Cone</a>, for the operator level.</li>
+<li><a href="the-sylvester-operator-and-the-kronecker-sum-in-the-reduced-biquaternion-algebra.html">The Sylvester Operator and the Kronecker Sum in the Reduced Biquaternion Algebra</a>, for the derived operators of the operator algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

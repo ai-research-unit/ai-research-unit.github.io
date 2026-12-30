@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classification of the Complex Structures of the Reduced Biquaternion Algebra, including Lie Algebras and Lie Groups — Biquaternion Universe</title>
+  <meta name="description" content="The reduced biquaternion algebra as a complex algebra is with the idempotent basis and the coordinates. This article classifies the complex structures of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="classification-of-the-complex-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups"><strong>Classification of the Complex Structures of the Reduced Biquaternion Algebra, including Lie Algebras and Lie Groups</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reduced biquaternion algebra as a complex algebra is $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$ with the idempotent basis $e_\pm=\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$ and the coordinates $Q_\pm=Q_t\mp iQ_r$. This article classifies the <strong>complex structures</strong> of $A$: its complex subalgebras, its complex Lie subalgebras, its Jordan subalgebras, its involutions and their fixed spaces, its automorphism group and its Lie group. The classification is short, because the algebra is a product of two copies of the field; the article makes the shortness explicit and compares it with the real case.</p>
+<p><strong>The results.</strong>
+1. <strong>The complex subalgebras.</strong> The complex subalgebras of $A$ are
+$$
+0,\qquad \mathbb C e_+,\qquad \mathbb C e_-,\qquad \mathbb C\cdot1,\qquad A=\mathbb C e_+\oplus\mathbb C e_-,
+$$
+five, forming the lattice: $0$ at the bottom, $A$ at the top, and the three lines ($\mathbb C e_+$, $\mathbb C e_-$, $\mathbb C\cdot1$) in the middle; the meet of $\mathbb C e_+$ and $\mathbb C e_-$ is $0$, their join is $A$; the diagonal $\mathbb C\cdot1$ meets both lines at $0$ and joins both to $A$.
+2. <strong>The complex ideals.</strong> The ideals are $0$, $\mathbb C e_+$, $\mathbb C e_-$, $A$: the diagonal $\mathbb C\cdot1$ is a subalgebra and <strong>not</strong> an ideal.
+3. <strong>The Lie subalgebras.</strong> The bracket vanishes identically: every complex subspace of $A$ is a Lie subalgebra and a Lie ideal; the Lie algebra is abelian of complex dimension $2$, the derived algebra is $0$, the centre is $A$.
+4. <strong>The Killing form.</strong> The Killing form is identically zero; the Lie algebra is not semisimple; its radical and nilradical are the whole algebra.
+5. <strong>The Jordan subalgebras.</strong> $A$ is commutative, so the Jordan product $x\circ y=\tfrac12(xy+yx)=xy$ is the algebra product: the Jordan subalgebras are exactly the associative subalgebras, the five of result 1.
+6. <strong>The three involutions.</strong> The three involutions of $A$: the tessarine sign $\mathrm{ts}$ (the unique nontrivial $\mathbb C$-linear algebra automorphism), the star $*$, and the bar $\bar{\cdot}$; they form the Klein four group $\{\mathrm{id},\mathrm{ts},*,\bar{\cdot}\}$ with $\mathrm{ts}\circ\bar{\cdot}=*$.
+7. <strong>The fixed spaces.</strong> $\operatorname{Fix}(\mathrm{ts})=\mathbb C\cdot1$ (a complex line); $\operatorname{Fix}(*)=\mathbb R\cdot1\oplus\mathbb R\cdot(i\vec u_{\mathrm r})$ (a real plane); $\operatorname{Fix}(\bar{\cdot})=\mathbb R\cdot1\oplus\mathbb R\cdot\vec u_{\mathrm r}$ (a real plane). The star and the bar are the antilinear involutions.
+8. <strong>The automorphism group.</strong> The group of $\mathbb C$-algebra automorphisms (unital) is $\{\mathrm{id},\mathrm{ts}\}$, the order-two group generated by the tessarine sign. The group of <strong>scalings</strong> (non-unital algebra automorphisms) is the torus $(\mathbb C^{*})^{2}$, $(x_+,x_-)\mapsto(\lambda x_+,\mu x_-)$.
+9. <strong>The Lie groups.</strong> The complex Lie group of the algebra's units is $(\mathbb C^{*})^{2}\cong(S^{1})^{2}\times\mathbb R^{2}$ (the connected complex torus with its non-compact directions); the complex Lie algebra is abelian of complex dimension $2$, and the exponential is the identity coordinatewise.
+10. <strong>The comparison with the real case.</strong> The complex algebra has five subalgebras and four ideals; the split real form has five subalgebras and four ideals; the compact real form has three subalgebras (a chain) and two ideals. The complex structure of the algebra is the choice of one of the two real forms being complexified; the two complex involutions $*$ and $\bar{\cdot}$ interchange the two real planes and preserve the complex line $\mathbb C\cdot1$.</p>
+<p><strong>The warning.</strong> The automorphism group is the order-two group, not a torus. The torus $(\mathbb C^{*})^{2}$ acts by scalings on the <em>modules</em>, not by algebra automorphisms: a scaling does not fix $1$. The two groups must be distinguished in the statements that follow.</p>
+<p><strong>The boundaries.</strong> The algebra and its idempotents: <em>Reduced Biquaternion Space</em>, <em>Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</em>; the forms and the star: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the real forms: <em>Classification of the Real Structures of the Reduced Biquaternion Algebra, including Lie Algebras and Lie Groups</em>; the automorphisms and derivations: <em>Reduced Biquaternion Automorphisms and Derivations</em>; the complex structures of the underlying space: <em>The Complex Structures of the Reduced Biquaternion Space: the Four Roots of Minus One and the Two Planes</em>; the group of invertibles: <em>The Group of Invertibles of the Algebra of the Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $A=\mathbb C\oplus\mathbb C$; $e_\pm=\Pi_{\mathrm{id},\pm}$; $\breve Q=\breve Q_t+\breve Q_r\vec u_{\mathrm r}=Q_+e_++Q_-e_-$; $\mathrm{ts}$: $\breve Q\mapsto\breve Q_t-\breve Q_r\vec u_{\mathrm r}$ (equivalently $Q_+\leftrightarrow Q_-$); $*$: $\breve Q\mapsto\bar Q_t-\bar Q_r\vec u_{\mathrm r}$ (equivalently $(Q_+,Q_-)^{*}=(\bar Q_-,\bar Q_+)$); $\bar{\cdot}$: $\breve Q\mapsto\bar Q_t+\bar Q_r\vec u_{\mathrm r}$ (equivalently $(Q_+,Q_-)\mapsto(\bar Q_+,\bar Q_-)$).</p>
+<h2 id="the-complex-subalgebras">The Complex Subalgebras</h2>
+<p><strong>Theorem (the subalgebra list).</strong> The complex subalgebras of $A$ are exactly the five spaces
+$$
+0,\qquad \mathbb C e_+,\qquad \mathbb C e_-,\qquad \mathbb C\cdot1,\qquad A .
+$$</p>
+<p><em>Proof.</em> Let $B\subset A$ be a complex subalgebra, of complex dimension $0$, $1$ or $2$. Dimension $0$ gives $B=0$; dimension $2$ gives $B=A$. If $\dim B=1$ then $B=\mathbb C w$ with $w=w_+e_++w_-e_-$ and $w^{2}\in\mathbb C w$: there is $\lambda\in\mathbb C$ with $w_+^{2}=\lambda w_+$ and $w_-^{2}=\lambda w_-$. For $w\neq0$: either $w_+=0$ (so $B=\mathbb C e_-$), or $w_-=0$ ($B=\mathbb C e_+$), or both are nonzero and then $\lambda=w_+=w_-$ (so $w\in\mathbb C\cdot1$ and $B=\mathbb C\cdot1$). This gives the five, and the list is the same for unital and non-unital subalgebras (a $2$-dimensional complex subspace is $A$).</p>
+<p><strong>Corollary (the lattice).</strong> The lattice of subalgebras has five elements. The two idempotent lines are atoms, the diagonal $\mathbb C\cdot1$ is an atom, and the whole algebra is the join of any two of the three atoms except that $\mathbb C e_+\vee\mathbb C e_-=A$ while $\mathbb C e_+\vee\mathbb C\cdot1=\mathbb C e_+\oplus\mathbb C\cdot1=\mathbb C e_+\oplus\mathbb C e_-=A$ (the sum of two distinct lines of $A$ is $A$).</p>
+<p><em>Proof.</em> A two-dimensional complex subspace of the two-dimensional complex space $A$ is $A$; the three lines are distinct, and the sum of any two distinct lines is $A$.</p>
+<p><strong>Theorem (the ideals).</strong> The complex ideals of $A$ are $0$, $\mathbb C e_+$, $\mathbb C e_-$, $A$. The diagonal $\mathbb C\cdot1$ is not an ideal.</p>
+<p><em>Proof.</em> From the ideal list of <em>Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions</em>: an ideal is a sum of the two idempotent lines; the diagonal is not. Equivalently: $e_+(\alpha\cdot1)=e_+ \alpha$ is in the ideal generated by $1$ only if $e_+\in$ it, so the ideal generated by $\mathbb C\cdot1$ is $A$.</p>
+<h2 id="the-lie-subalgebras-and-the-killing-form">The Lie Subalgebras and the Killing Form</h2>
+<p><strong>Theorem (the Lie algebra).</strong> The commutator $[x,y]=xy-yx$ vanishes on $A$. Every complex subspace of $A$ is a Lie subalgebra and a Lie ideal; the Lie algebra is abelian of complex dimension $2$; the derived algebra $[A,A]=0$; the centre is $A$; the lower central series terminates at step one.</p>
+<p><em>Proof.</em> $A$ is commutative; the bracket is zero; the derived algebra is spanned by the brackets.</p>
+<p><strong>Theorem (the Killing form).</strong> $\operatorname{tr}(\operatorname{ad}x\circ\operatorname{ad}y)=0$ for all $x,y$; the Killing form is identically zero; the algebra is not semisimple; its radical and its nilradical are $A$ itself.</p>
+<p><em>Proof.</em> $\operatorname{ad}x=0$ for all $x$; the trace of zero is zero; a semisimple Lie algebra has a non-degenerate Killing form (Cartan's criterion), so the algebra is not semisimple; the radical (the largest solvable ideal) is $A$ because $A$ is abelian (hence solvable), the nilradical is $A$ because the bracket is zero (hence nilpotent).</p>
+<p><strong>Corollary (the Lie subalgebra classification).</strong> The Lie subalgebras of $A$ are the complex subspaces: $0$, the complex lines (the three of the subalgebra list and the others: every one-dimensional complex subspace is a Lie subalgebra since the bracket vanishes), and $A$. In particular the Lie subalgebra lattice is the lattice of subspaces of $\mathbb C^{2}$ (a projective line with a bottom), and the Lie classification carries no information beyond the dimension.</p>
+<p><em>Proof.</em> The bracket is zero, so all subspaces are subalgebras; the complex subspaces of $\mathbb C^{2}$ are $0$, the lines, $A$.</p>
+<h2 id="the-jordan-subalgebras">The Jordan Subalgebras</h2>
+<p><strong>Definition (the Jordan product).</strong> For a commutative associative algebra the <strong>Jordan product</strong> is $x\circ y=\tfrac12(xy+yx)=xy$.</p>
+<p><strong>Theorem (the Jordan subalgebras).</strong> Since $A$ is commutative, the Jordan subalgebras coincide with the associative subalgebras: the five of the subalgebra list. The Jordan algebra $A$ is not simple: it is the product $\mathbb C e_+\oplus\mathbb C e_-$ of the two one-dimensional Jordan algebras, each isomorphic to the field $\mathbb C$.</p>
+<p><em>Proof.</em> The Jordan product is the algebra product; a Jordan subalgebra is an associative subalgebra; the list is the theorem of subalgebras. The decomposition $A=\mathbb C e_+\oplus\mathbb C e_-$ is a decomposition of Jordan algebras because the idempotents multiply: $(x e_+)\circ(y e_-)=xye_+e_-=0$.</p>
+<p><strong>Corollary (the Jordan simples).</strong> The Jordan algebra $A$ has exactly two Jordan-simple ideals, the two idempotent lines; the Jordan algebra is the direct sum of two copies of the Jordan algebra $\mathbb C$.</p>
+<p><em>Proof.</em> The ideals of the Jordan algebra $A$ (the subspaces $J$ with $A\circ J\subset J$) are the same as the associative ideals: $0$, the two idempotent lines, $A$; the diagonal is not an ideal since $e_+\circ(\alpha\cdot1)=\alpha e_+$ requires $e_+\in$ the space. So the two simple ideals are the lines.</p>
+<h2 id="the-three-involutions-and-their-fixed-spaces">The Three Involutions and Their Fixed Spaces</h2>
+<p><strong>Theorem (the involutions).</strong> The involutions of $A$ as a ring are exactly four: $\mathrm{id}$, $\mathrm{ts}$, $*$, $\bar{\cdot}$, and they form the Klein four group; the three nontrivial ones are
+$$
+\mathrm{ts}(\breve Q)=\breve Q_t-\breve Q_r\vec u_{\mathrm r},\qquad
+*(\breve Q)=\bar Q_t-\bar Q_r\vec u_{\mathrm r},\qquad
+\bar{\cdot}(\breve Q)=\bar Q_t+\bar Q_r\vec u_{\mathrm r},
+$$
+with $\mathrm{ts}$ $\mathbb C$-linear and $*$, $\bar{\cdot}$ $\mathbb C$-antilinear; $\mathrm{ts}\circ\bar{\cdot}=*$, $*\circ\bar{\cdot}=\mathrm{ts}$, $\mathrm{ts}\circ*= \bar{\cdot}$.</p>
+<p><em>Proof.</em> Any ring involution fixes $1$ and permutes the two nontrivial idempotents $e_+,e_-$. A $\mathbb C$-linear involution is determined by the permutation: the identity and the transposition $e_+\leftrightarrow e_-$; the transposition is $\mathrm{ts}$, whose coordinates are $(Q_+,Q_-)\mapsto(Q_-,Q_+)$. An antilinear involution is the composition of the coefficient conjugation $\bar{\cdot}$ (which sends $e_+\leftrightarrow e_-$: $\bar{\cdot}$ fixes $\breve Q_t$ and sends $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$) with a $\mathbb C$-linear one, giving $\bar{\cdot}$ itself and $\bar{\cdot}\circ\mathrm{ts}=*$. So the four maps are $\mathrm{id}$, $\mathrm{ts}$, $*$, $\bar{\cdot}$; in the coordinates $(Q_+,Q_-)^{\mathrm{ts}}=(Q_-,Q_+)$, $(Q_+,Q_-)^{*}=(\bar Q_-,\bar Q_+)$, $(Q_+,Q_-)^{\bar{\cdot}}=(\bar Q_+,\bar Q_-)$, and they commute with all products equal to $\mathrm{id}$.</p>
+<p><strong>Corollary (the fixed spaces).</strong> The fixed sets are
+$$
+\operatorname{Fix}(\mathrm{ts})=\mathbb C\cdot1,\qquad
+\operatorname{Fix}(*)=\mathbb R\cdot1\oplus\mathbb R\cdot(i\vec u_{\mathrm r}),\qquad
+\operatorname{Fix}(\bar{\cdot})=\mathbb R\cdot1\oplus\mathbb R\cdot\vec u_{\mathrm r}.
+$$</p>
+<p><em>Proof.</em> $\mathrm{ts}(\breve Q)=\breve Q$ iff $Q_r=0$: the line $\mathbb C\cdot1$. $*(\breve Q)=\breve Q$ iff $Q_t\in\mathbb R$ and $Q_r=-\bar Q_r$, i.e. $Q_r\in i\mathbb R$: the real plane $\mathbb R\oplus i\mathbb R\vec u_{\mathrm r}$. $\bar{\cdot}(\breve Q)=\breve Q$ iff $Q_t,Q_r\in\mathbb R$: the real plane $\mathbb R\oplus\mathbb R\vec u_{\mathrm r}$.</p>
+<p><strong>Proposition (the two antilinear planes and the line).</strong> The two real planes $\operatorname{Fix}(*)$ and $\operatorname{Fix}(\bar{\cdot})$ meet in $\mathbb R\cdot1$; their sum is the three-dimensional space $\mathbb R\cdot1\oplus\mathbb R\vec u_{\mathrm r}\oplus\mathbb R(i\vec u_{\mathrm r})$; the fourth real direction $i\cdot1$ is fixed by $\mathrm{ts}$ and negated by both antilinear involutions.</p>
+<p><em>Proof.</em> Direct computation of the spans: $\vec u_{\mathrm r}$, $i\vec u_{\mathrm r}$, $1$ are in the sum, $i$ is not (a fixed vector of $*$ or $\bar{\cdot}$ has real part in $\mathbb R$... $\lambda i$ is fixed by $\bar{\cdot}$ only if $\lambda=0$), and the intersection is $\mathbb R\cdot1$.</p>
+<h2 id="the-automorphism-group-and-the-scaling-torus">The Automorphism Group and the Scaling Torus</h2>
+<p><strong>Theorem (the automorphisms).</strong> The group of $\mathbb C$-algebra automorphisms of $A$ is $\{\mathrm{id},\mathrm{ts}\}$, of order $2$; the tessarine sign is the unique nontrivial automorphism. There is no diagonal torus of algebra automorphisms: a multiplicative bijection fixes $1$ and hence is unital.</p>
+<p><em>Proof.</em> Let $f\colon A\to A$ be a $\mathbb C$-algebra automorphism. It fixes $1$ and permutes the two nontrivial idempotents $e_+,e_-$ (the only solutions of $x^{2}=x$ other than $0,1$): $f(e_\pm)=e_{\pi(\pm)}$ with $\pi\in S_2$, and $f$ is determined: $f(Q_+e_++Q_-e_-)=Q_+e_{\pi(+)}+Q_-e_{\pi(-)}$. The identity and the transposition are the two maps; the transposition is $\mathrm{ts}$ in the coordinates. For the last assertion: a multiplicative bijection satisfies $f(1)=f(1)^{2}$ and $f(x)=f(1)f(x)$; since $f$ is onto, $f(1)$ is a left unit and $f(1)=1$; then $f$ is an automorphism. The scalings $(x_+,x_-)\mapsto(\lambda x_+,\mu x_-)$ with $(\lambda,\mu)\neq(1,1)$ are not multiplicative: $( \lambda x_+)(\lambda y_+)=\lambda^{2}x_+y_+$ is not $\lambda x_+y_+$ unless $\lambda\in\{0,1\}$, and $\lambda\neq0$ gives $\lambda=1$.</p>
+<p><strong>Remark (the torus that acts).</strong> The torus $(\mathbb C^{*})^{2}$ acts on the modules $(V_+,V_-)$, not on the algebra: the action $(v_+,v_-)\mapsto(\lambda v_+,\mu v_-)$ is $\mathbb C$-linear and invertible and commutes with the module structure; it is the group of linear automorphisms of the module commuting with the two idempotents, the <strong>diagonal torus</strong> of the module category, and it is the group that appears in the classification of the modules (<em>The Category of Modules over the Reduced Biquaternion Algebra</em>).</p>
+<h2 id="the-lie-group-and-the-exponential">The Lie Group and the Exponential</h2>
+<p><strong>Theorem (the complex Lie group of the units).</strong> The unit group of $A$ is
+$$
+A^{\times}=\mathbb C^{*}\times\mathbb C^{*}\cong (S^{1})^{2}\times\mathbb R^{2},
+$$
+a complex Lie group of complex dimension $2$, connected, not compact; its Lie algebra is the abelian complex Lie algebra $\mathbb C^{2}$, and the exponential map is the entrywise exponential $\exp(x_+,x_-)=(e^{x_+},e^{x_-})$, which is surjective onto $A^{\times}$ with kernel $2\pi i\mathbb Z^{2}$.</p>
+<p><em>Proof.</em> $A^{\times}$ is the set of pairs of nonzero numbers, the group is the product; $z\mapsto e^{z}$ is a surjective homomorphism $\mathbb C\to\mathbb C^{*}$ with kernel $2\pi i\mathbb Z$; the product of two copies gives the statement.</p>
+<p><strong>Corollary (the compact and the non-compact directions).</strong> The maximal compact subgroup of $A^{\times}$ is $(S^{1})^{2}$; the quotient by it is $\mathbb R^{2}$, the "modulus" direction; the polar decomposition is the isomorphism displayed in the theorem.</p>
+<p><em>Proof.</em> The decomposition $z\mapsto(z/|z|,\log|z|)$ is the theorem; the compact factor is the first.</p>
+<p><strong>Proposition (the two antilinear fixed planes are the two real forms).</strong> The fixed space of $*$ is $\mathbb R\cdot1\oplus\mathbb R\cdot(i\vec u_{\mathrm r})$, which is isomorphic as a real algebra to $\mathbb R\oplus\mathbb R$ (the split form); the fixed space of $\bar{\cdot}$ is $\mathbb R\cdot1\oplus\mathbb R\cdot\vec u_{\mathrm r}$, which is isomorphic as a real algebra to $\mathbb C$ (the compact form).</p>
+<p><em>Proof.</em> In the idempotent coordinates: if $\breve Q\in\operatorname{Fix}(*)$ then $Q_t\in\mathbb R$ and $Q_r=ib$ ($b\in\mathbb R$), so $Q_\pm=Q_t\mp iQ_r=Q_t\pm b\in\mathbb R$: the coordinates are real, and the map $\operatorname{Fix}(*)\to\mathbb R\oplus\mathbb R$, $Q_t+ib\vec u_{\mathrm r}\mapsto(Q_t+b,Q_t-b)$, is a real algebra isomorphism. If $\breve Q\in\operatorname{Fix}(\bar{\cdot})$ then $Q_t,Q_r\in\mathbb R$, so $Q_-=\overline{Q_+}$; the map $z\mapsto (z,\bar z)$ from $\mathbb C$ is a real algebra isomorphism onto $\operatorname{Fix}(\bar{\cdot})$.</p>
+<h2 id="the-comparison-with-the-real-case">The Comparison with the Real Case</h2>
+<p><strong>Theorem (the three lattices).</strong> The complex algebra, the split real form and the compact real form compare as follows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>complex $\mathbb C\oplus\mathbb C$</th>
+<th>real split $\mathbb R\oplus\mathbb R$</th>
+<th>real compact $\mathbb C$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>subalgebras</td>
+<td>$0$, $\mathbb C e_+$, $\mathbb C e_-$, $\mathbb C\cdot1$, $A$ (5)</td>
+<td>$0$, the three real lines, the algebra (5)</td>
+<td>$0$, $\mathbb R$, $\mathbb C$ (3, chain)</td>
+</tr>
+<tr>
+<td>ideals</td>
+<td>$0$, the two idempotent lines, $A$ (4)</td>
+<td>$0$, the two coordinate lines, the algebra (4)</td>
+<td>$0$, $\mathbb C$ (2)</td>
+</tr>
+<tr>
+<td>nontrivial involutions</td>
+<td>$\mathrm{ts}$, $*$, $\bar{\cdot}$ (3)</td>
+<td>exchange (1)</td>
+<td>conjugation (1)</td>
+</tr>
+<tr>
+<td>automorphism group</td>
+<td>$\{\mathrm{id},\mathrm{ts}\}$</td>
+<td>$\{\mathrm{id},\text{exchange}\}$</td>
+<td>$\{\mathrm{id},\text{conj}\}$</td>
+</tr>
+<tr>
+<td>Lie algebra</td>
+<td>abelian $\mathbb C^{2}$</td>
+<td>abelian $\mathbb R^{2}$</td>
+<td>abelian $\mathbb R^{2}$</td>
+</tr>
+<tr>
+<td>Killing form</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The three lists are the theorems above and those of <em>Classification of the Real Structures of the Reduced Biquaternion Algebra</em>: the complex list is the $(2+3)$-line list, the split real list is the three-line list (the real lines $\mathbb R(1,0)$, $\mathbb R(0,1)$, $\mathbb R(1,1)$), the compact list is the chain.</p>
+<p><strong>Corollary (the complex structures of the space).</strong> The complex structures of the <strong>underlying real space</strong> $A_{\mathbb R}\cong\mathbb R^{4}$ that are compatible with the algebra's own complex line are the four roots of $-1$ in the algebra (the elements $J$ with $J^{2}=-1$) of <em>The Complex Structures of the Reduced Biquaternion Space: the Four Roots of Minus One and the Two Planes</em>: there are four, $\pm i\vec u_{\mathrm r}$, $\pm i$; the two planes they span are the plane of the scalar line and the plane of the axis.</p>
+<p><em>Proof.</em> The roots of $-1$ in $A=\mathbb C\oplus\mathbb C$ are the elements $J$ with $J^{2}=-1$; in the coordinates $J_\pm^{2}=-1$, so $J_\pm=\pm i$: the four combinations are $\pm i$ (the coordinates $(i,i)$ and $(-i,-i)$) and $\pm i\vec u_{\mathrm r}$ (the coordinates $(i,-i)$ and $(-i,i)$).</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>algebra</td>
+<td>$\mathbb C\oplus\mathbb C$, complex dimension $2$</td>
+</tr>
+<tr>
+<td>subalgebras</td>
+<td>$0$, $\mathbb C e_+$, $\mathbb C e_-$, $\mathbb C\cdot1$, $A$ (5)</td>
+</tr>
+<tr>
+<td>ideals</td>
+<td>$0$, $\mathbb C e_+$, $\mathbb C e_-$, $A$ (4)</td>
+</tr>
+<tr>
+<td>Lie subalgebras</td>
+<td>every complex subspace; abelian; derived algebra $0$</td>
+</tr>
+<tr>
+<td>Killing form</td>
+<td>$0$; radical $=$ nilradical $=A$</td>
+</tr>
+<tr>
+<td>Jordan subalgebras</td>
+<td>the same five as the associative ones</td>
+</tr>
+<tr>
+<td>involutions</td>
+<td>$\mathrm{ts}$, $*$, $\bar{\cdot}$, the Klein four with $\mathrm{id}$</td>
+</tr>
+<tr>
+<td>fixed spaces</td>
+<td>$\mathbb C\cdot1$; $\mathbb R\cdot1\oplus i\mathbb R\vec u_{\mathrm r}$; $\mathbb R\cdot1\oplus\mathbb R\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>automorphism group</td>
+<td>$\{\mathrm{id},\mathrm{ts}\}$, order $2$</td>
+</tr>
+<tr>
+<td>unit group</td>
+<td>$\mathbb C^{*}\times\mathbb C^{*}\cong(S^{1})^{2}\times\mathbb R^{2}$, connected</td>
+</tr>
+<tr>
+<td>exponential</td>
+<td>entrywise $z\mapsto e^{z}$, surjective, kernel $2\pi i\mathbb Z^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A=\mathbb C\oplus\mathbb C$</td>
+<td>the complex reduced algebra</td>
+<td><em>Reduced Biquaternion Space</em></td>
+</tr>
+<tr>
+<td>$e_\pm=\Pi_{\mathrm{id},\pm}$</td>
+<td>the idempotents</td>
+<td><em>Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$\mathrm{ts}$, $*$, $\bar{\cdot}$</td>
+<td>the tessarine sign, the star, the coefficient conjugation</td>
+<td><em>The Forms of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$\operatorname{Fix}(\varphi)$</td>
+<td>the fixed space of an involution</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$A^{\times}$</td>
+<td>the unit group</td>
+<td><em>The Group of Invertibles of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Nathan Jacobson, <em>Structure Theory of Jordan Algebras</em> and <em>Lie Algebras</em> (Dover, 1979), for the Jordan subalgebras, the Killing form and Cartan's criterion.</li>
+<li>Max-Albert Knus, Alexander Merkurjev, Markus Rost and Jean-Pierre Tignol, <em>The Book of Involutions</em> (American Mathematical Society, 1998), for the classification of involutions and their fixed spaces.</li>
+<li><a href="classification-of-the-real-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups.html">Classification of the Real Structures of the Reduced Biquaternion Algebra, including Lie Algebras and Lie Groups</a>, for the two real forms and their lists.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the three involutions and their action on the four forms.</li>
+<li><a href="the-complex-structures-of-the-reduced-biquaternion-space-the-four-roots-of-minus-one-and-the-two-planes.html">The Complex Structures of the Reduced Biquaternion Space: the Four Roots of Minus One and the Two Planes</a>, for the complex structures of the underlying space.</li>
+<li><a href="reduced-biquaternion-automorphisms-and-derivations.html">Reduced Biquaternion Automorphisms and Derivations</a>, for the derivations and the automorphisms of the algebra.</li>
+<li><a href="the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html">The Group of Invertibles of the Algebra of the Reduced Biquaternions</a>, for the unit group and its exponential.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

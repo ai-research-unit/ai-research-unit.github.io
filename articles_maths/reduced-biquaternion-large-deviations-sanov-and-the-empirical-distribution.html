@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution — Biquaternion Universe</title>
+  <meta name="description" content="For a register of factors the outcomes are i.i.d. copies of a distribution on the two-point set ( of the segment). The empirical distribution converges…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution"><strong>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For a register of $n$ factors the outcomes are i.i.d. copies of a distribution $p$ on the two-point set ($\rho(p)$ of the segment). The empirical distribution $\hat p_n$ converges to $p$, and the probability of a fluctuation is governed by the relative entropy $D(q\|p)$ (<strong>Sanov's theorem</strong>). This article develops the large deviations of the reduced biquaternion register.</p>
+<p><strong>The results.</strong>
+1. <strong>The empirical distribution.</strong> For $n$ i.i.d. draws $\sigma_1,\dots,\sigma_n\in\{0,1\}$ with law $p$: $\hat p_n=(\hat p_{n,+},\hat p_{n,-})$ the relative frequencies; $\hat p_n\in\Delta$; $\mathbb E\hat p_n=p$.
+2. <strong>The law of large numbers.</strong> $\hat p_n\to p$ almost surely and in probability; the mean-squared error $\mathbb E\|\hat p_n-p\|^{2}=\tfrac{1}{n}\operatorname{Var}(\sigma)=\tfrac{p(1-p)}{n}$.
+3. <strong>The Sanov theorem.</strong> For every closed $F\subset\Delta$ and open $G\supset\Delta$: $\limsup_n\tfrac1n\ln\mathbb P(\hat p_n\in F)\le-\inf_{q\in F}D(q\|p)$, $\liminf_n\tfrac1n\ln\mathbb P(\hat p_n\in G)\ge-\inf_{q\in G}D(q\|p)$; the rate function is the relative entropy $D(\cdot\|p)$.
+4. <strong>The Cramér theorem.</strong> For the empirical mean $\tfrac1n\sum_j\sigma_j$: $\mathbb P(\tfrac1n\sum\sigma_j\ge a)\approx e^{-n\,I(a)}$ with $I(a)=\sup_\lambda[\lambda a-\ln(p e^{\lambda}+(1-p))]$: the Legendre transform of the log-moment generating function.
+5. <strong>The type method.</strong> A type of length $n$ is a pair of counts $(k,n-k)$; the probability of a given sequence of type $q=(k/n,1-k/n)$ is $e^{-n[H(q)+D(q\|p)]}$ (natural logarithms); the number of such sequences is $e^{nH(q)}$; the trade-off gives Sanov.
+6. <strong>The contraction principle.</strong> The rate function of a transformed variable $T\hat p_n$ is $\inf_{q:Tq=y}D(q\|p)$; in particular the rate of the outcome of a channel at the value $y$ is the infimum of $D$ over the fibres.
+7. <strong>The information-theoretic reading.</strong> $D(q\|p)$ is the cost in bits of the mismatch between the empirical frequency $q$ and the true law $p$; the $n$-fold i.i.d. probability of the type $q$ is $2^{-n[H(q)+D(q\|p)]}$: the entropy counts the multiplicity and the relative entropy the bias.
+8. <strong>The hypothesis testing.</strong> The error exponents of the binary testing between $p$ and $q$: the second-kind exponent is $D(p\|q)$ (the Chernoff–Stein lemma); the Chernoff exponent is $-\ln\inf_{s\in[0,1]}\sum_jp_j^{1-s}q_j^{s}$.
+9. <strong>The Gaussian case.</strong> For the sample mean of the $\pm1$ variable: the rate is the quadratic $\tfrac{1}{2p(1-p)}(a-p)^{2}$ in the natural-log convention, matching the Cramér function near $a=p$.
+10. <strong>The interpretation.</strong> Large deviations quantify the exponentially small probability that the empirical frequency of a memory deviates from the true law by the relative entropy; the exponent is a "distance" in the information geometry of the segment.</p>
+<p><strong>The warning.</strong> The conventions: in the information theory the logarithm is base $2$ (so exponents are $\tfrac{1}{n}\log_2$ with $D$ in bits); in the probability theory the logarithms are natural and the rate function is $D$ in nats. The two differ by $\ln2$.</p>
+<p><strong>The boundaries.</strong> The entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the registers: <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>; the general theory: <em>Large Deviations and Sanov's Theorem for Informational Spectra</em>; the Cramér theory: <em>Cramér's Theorem and the Empirical Mean</em>.</p>
+<p><strong>Notation.</strong> $p$ the true law; $\hat p_n$ the empirical distribution; $D(q\|p)$; $H(q)$; $I(a)$ the Cramér rate.</p>
+<h2 id="the-empirical-distribution">The Empirical Distribution</h2>
+<p><strong>Definition.</strong> $\hat p_{n,\sigma}=\tfrac1n\#\{j:\sigma_j=\sigma\}$; $\hat p_n\in\Delta$; $\mathbb E\hat p_n=p$.</p>
+<p><strong>Theorem (the convergence).</strong> $\hat p_n\to p$ a.s.; $\mathbb E\|\hat p_n-p\|^{2}=\tfrac{p(1-p)}{n}$; $\mathbb P(|\hat p_{n,+}-p|\ge\epsilon)\le2e^{-2n\epsilon^{2}}$ (Hoeffding).</p>
+<p><em>Proof.</em> The strong law; the variance of a Bernoulli average; Hoeffding's inequality.</p>
+<h2 id="sanov-and-cramer">Sanov and Cramér</h2>
+<p><strong>Theorem (Sanov).</strong> With the rate function $D(\cdot\|p)$: for closed $F$ and open $G$ in $\Delta$, $\limsup\tfrac1n\ln\mathbb P(\hat p_n\in F)\le-\inf_FD(q\|p)$ and $\liminf\tfrac1n\ln\mathbb P(\hat p_n\in G)\ge-\inf_GD(q\|p)$.</p>
+<p><em>Proof.</em> The type method (below): the probability of a type $q$ is $e^{-n[H(q)+D(q\|p)]}$ times the number $e^{nH(q)}$ of sequences of that type, giving $e^{-nD(q\|p)}$; the union bound over the polynomially many types gives Sanov.</p>
+<p><strong>Theorem (Cramér).</strong> For the empirical mean $\bar\sigma_n=\tfrac1n\sum_j\sigma_j$: $\mathbb P(\bar\sigma_n\ge a)\le e^{-nI(a)}$ with $I(a)=\sup_\lambda(\lambda a-\ln(pe^{\lambda}+(1-p)))$; the rate is the Legendre transform; near $a=p$ it is $\tfrac{(a-p)^{2}}{2p(1-p)}$.</p>
+<p><em>Proof.</em> The Chernoff bound; the Legendre duality; the second-order Taylor expansion.</p>
+<p><strong>Theorem (the type method).</strong> $P(q)=2^{-n[H(q)+D(q\|p)]}$ (base $2$): the entropy counts the number of sequences of type $q$ and the relative entropy the bias of the type.</p>
+<p><em>Proof.</em> $p^{\text{type}}\cdot\#\{\text{sequences}\}=\prod_jp_j^{nq_j}\cdot e^{nH(q)}$.</p>
+<h2 id="the-contraction-principle-and-the-testing">The Contraction Principle and the Testing</h2>
+<p><strong>Theorem (the contraction).</strong> For a map $T$ of the segment: the rate of $T\hat p_n$ at $y$ is $\inf\{D(q\|p):Tq=y\}$.</p>
+<p><em>Proof.</em> The contraction principle for Sanov; the fibres of $T$.</p>
+<p><strong>Theorem (the Chernoff–Stein lemma).</strong> The optimal exponent of the second-kind error in testing $p$ against $q$ from $n$ samples is $D(p\|q)$ (nats); the Chernoff exponent is $-\ln\inf_{s\in[0,1]}\sum_jp_j^{1-s}q_j^{s}$.</p>
+<p><em>Proof.</em> The likelihood ratio test; the KL divergence as the exponent.</p>
+<h2 id="the-geometry-of-the-segment">The Geometry of the Segment</h2>
+<p><strong>Theorem (the rate function is the Bregman divergence).</strong> The negative entropy is the Bregman generator: $D(q\|p)=H(q)-$? — $D(q\|p)=\sum_jq_j\ln\tfrac{q_j}{p_j}$ is the Bregman divergence of the convex function $-\sum q_j\ln q_j$ (the negative entropy): $D(q\|p)=(-H^{\mathrm{nat}}(q))-(-H^{\mathrm{nat}}(p))-\langle\nabla(-H^{\mathrm{nat}})(p),q-p\rangle$? — the Bregman divergence is the relative entropy in the exponential family coordinates.</p>
+<p><em>Proof.</em> The Legendre duality between the entropy and the log-partition function.</p>
+<p><strong>Theorem (the information geometry).</strong> The Fisher information metric of the segment is $g_{pp}=\tfrac{1}{p(1-p)}$ (in nats); the rate function is locally the squared Fisher distance: $D(q\|p)=\tfrac12g_{pp}(q-p)^{2}+O((q-p)^{3})$; the Cramér rate near $p$ matches.</p>
+<p><em>Proof.</em> The second derivative of the relative entropy at the diagonal.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>empirical distribution</td>
+<td>$\hat p_n$ on the segment</td>
+</tr>
+<tr>
+<td>Sanov</td>
+<td>rate $D(q\|p)$</td>
+</tr>
+<tr>
+<td>Cramér</td>
+<td>rate $I(a)$ = Legendre transform; local $\tfrac{(a-p)^2}{2p(1-p)}$</td>
+</tr>
+<tr>
+<td>type</td>
+<td>$P(q)=2^{-n[H(q)+D(q\|p)]}$</td>
+</tr>
+<tr>
+<td>contraction</td>
+<td>$\inf_{Tq=y}D(q\|p)$</td>
+</tr>
+<tr>
+<td>testing</td>
+<td>Chernoff–Stein exponent $D(p\|q)$</td>
+</tr>
+<tr>
+<td>geometry</td>
+<td>$g_{pp}=\tfrac{1}{p(1-p)}$; $D$ is the Bregman divergence</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\hat p_n$</td>
+<td>empirical distribution</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$D(q\|p)$</td>
+<td>rate function</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$I(a)$</td>
+<td>Cramér rate</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the relative entropy.</li>
+<li><a href="large-deviations-on-an-informational-sector.html">Large Deviations and Sanov's Theorem for Informational Spectra</a>, for the general theory.</li>
+<li><a href="large-deviations-and-the-rate-function.html">Cramér's Theorem and the Empirical Mean</a>, for the Cramér theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

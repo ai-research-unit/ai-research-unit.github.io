@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case — Biquaternion Universe</title>
+  <meta name="description" content="For an invertible reduced biquaternion the modulus–unit polar decomposition writes with the modulus and a unit (Modulus–Unit Polar Decomposition of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-polar-decomposition-of-a-reduced-biquaternion-the-general-case-and-the-n-null-case"><strong>The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>For an invertible reduced biquaternion $\breve Q$ the modulus–unit polar decomposition writes $\breve Q=\breve M_{\mathrm{mod}}\,u$ with $\breve M_{\mathrm{mod}}$ the modulus and $u$ a unit (<em>Modulus–Unit Polar Decomposition of Reduced Biquaternions</em>). A general element of the reduced biquaternion algebra is invertible or lies on the $N$-null set $\{N(\breve Q)=0\}$, the union of the two idempotent lines. This article gives the <strong>general two-factor polar decomposition</strong>
+$$
+\breve Q=\breve Q_H\,\breve Q_0,
+\qquad \breve Q_H=(\breve Q\bar{\breve Q})^{1/2}\ \text{(positive semidefinite)},\quad \breve Q_0\ \text{a partial isometry},
+$$
+for <strong>every</strong> element of $A=\mathbb B_{\mathrm{red}}$, including the $N$-null case, and its <strong>Moore–Penrose inverse</strong>. The algebra is $A=\mathbb C\oplus\mathbb C$ in the idempotent coordinates $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$, with the bar acting as the complex conjugation in each coordinate.</p>
+<p><strong>The results.</strong>
+1. <strong>The bar and the module.</strong> With the bar $\bar{\breve Q}=\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$: $\breve Q\bar{\breve Q}=|Q_+|^{2}\Pi_{\mathrm{id},++}+|Q_-|^{2}\Pi_{\mathrm{id},--}$; $\breve Q\bar{\breve Q}$ is positive semidefinite, $=0$ iff $\breve Q=0$, and $Q\bar{\breve Q}=\bar{\breve Q}\breve Q$ (the algebra is commutative).
+2. <strong>The modulus.</strong> $\breve Q_H=(\breve Q\bar{\breve Q})^{1/2}=|Q_+|\Pi_{\mathrm{id},++}+|Q_-|\Pi_{\mathrm{id},--}$ is Hermitian and positive semidefinite (the principal semidefinite square root).
+3. <strong>The two-sided identity.</strong> $\breve Q_H^{2}=\breve Q\bar{\breve Q}=\bar{\breve Q}\breve Q$, so also $(\bar{\breve Q}\breve Q)^{1/2}=\breve Q_H$: the modulus is the same on both sides (the algebra is commutative).
+4. <strong>The general polar decomposition.</strong> There is a partial isometry $\breve Q_0$ with
+$$
+(\breve Q_0)_\pm=\begin{cases}Q_\pm/|Q_\pm|&amp;\text{if }Q_\pm\neq0,\ 0&amp;\text{if } Q_\pm=0,\end{cases}
+$$
+i.e. $\breve Q_0=\epsilon_+\Pi_{\mathrm{id},++}+\epsilon_-\Pi_{\mathrm{id},--}$ with $|\epsilon_\pm|=1$ on the support and $0$ off it; then $\breve Q=\breve Q_H\breve Q_0$ and $\bar{\breve Q_0}\breve Q_0=\breve Q_0\bar{\breve Q_0}=\mathbf 1_{\mathrm{sup}}$, where $\mathbf 1_{\mathrm{sup}}=\sum_{\pm:\,Q_\pm\neq0}\Pi_{\mathrm{id},\pm\pm}$ is the support projector (rank $2$, $1$ or $0$).
+5. <strong>The kernel condition.</strong> $\operatorname{ker}\breve Q_0=\operatorname{ker}\breve Q$ and $\operatorname{im}\breve Q_0=\operatorname{im}\bar{\breve Q}$; the decomposition is <strong>unique</strong> among the pairs $(\breve Q_H,\breve Q_0)$ with $\breve Q_H\ge0$ Hermitian and $\breve Q_0$ a partial isometry with $\operatorname{ker}\breve Q_0=\operatorname{ker}\breve Q$.
+6. <strong>The four rank strata.</strong> $\breve Q$ is invertible ($Q_\pm\neq0$ both): $\mathbf 1_{\mathrm{sup}}=1$, $\breve Q_0$ a unit — the invertible case; $Q_+=0$, $Q_-\neq0$: the <strong>$N$-null sector of $\mathbb C\Pi_{\mathrm{id},--}$</strong>, $\breve Q_H=|Q_-|\Pi_{\mathrm{id},--}$, $\breve Q_0=\epsilon_-\Pi_{\mathrm{id},--}$; $Q_-=0$, $Q_+\neq0$: the <strong>$N$-null sector of $\mathbb C\Pi_{\mathrm{id},++}$</strong>; $\breve Q=0$: $\breve Q_H=\breve Q_0=0$. The rank of the multiplication operator by $\breve Q$ is $2,1,1,0$.
+7. <strong>The $N$-null case.</strong> On the punctured idempotent line $\mathbb C\Pi_{\mathrm{id},--}\setminus\{0\}$: $\breve Q=Q_-\Pi_{\mathrm{id},--}$, $\breve Q_H=|Q_-|\Pi_{\mathrm{id},--}$ (modulus), $\breve Q_0=e^{i\theta}\Pi_{\mathrm{id},--}$ (phase), $\Pi_{\mathrm{id},--}$ (the projector); the polar data of $\breve Q$ is the ordinary complex polar data of the single number $Q_-\in\mathbb C^{*}$ times the projector.
+8. <strong>The sectors.</strong> The two $N$-null sectors $S_+=\{Q_-=0,\ Q_+\neq0\}$ and $S_-=\{Q_+=0,\ Q_-\neq0\}$ are the punctured idempotent lines; each has real dimension $2$; each carries a complex coordinate (the surviving $Q_\pm$) and the polar decomposition $|Q_\pm|e^{i\theta}\Pi_{\pm\pm}$; the two sectors meet only at $0$.
+9. <strong>The Moore–Penrose inverse.</strong> $\breve Q^{+}=\bar{\breve Q_0}(\breve Q_H)^{+}$ in the idempotent coordinates: $(Q^{+})_\pm=1/Q_\pm$ if $Q_\pm\neq0$ and $0$ otherwise; it satisfies the four Moore–Penrose equations $\breve Q\breve Q^{+}\breve Q=\breve Q$, $\breve Q^{+}\breve Q\breve Q^{+}=\breve Q^{+}$, $\overline{\breve Q\breve Q^{+}}=\breve Q\breve Q^{+}$, $\overline{\breve Q^{+}\breve Q}=\breve Q^{+}\breve Q$; on the invertible part $\breve Q^{+}=\breve Q^{-1}$.
+10. <strong>The relation to the invertible modulus–unit and exponential decompositions.</strong> When $Q_\pm\neq0$: $\breve Q_H=\breve M_{\mathrm{mod}}$ and $\breve Q_0=u$ is a unit, so the general decomposition specialises to the modulus–unit decomposition, and $\breve Q_0$ is written $\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ by the exponential polar decomposition; on the $N$-null sectors the exponential factor of the surviving coordinate is present while the vanishing coordinate carries no phase.</p>
+<p><strong>The warning.</strong> The partial isometry $\breve Q_0$ is <strong>not</strong> unique without the kernel condition: on the kernel one may compose with any unitary (in the idempotent coordinates, on the corner where $Q_\pm=0$ the value of $\epsilon_\pm$ is arbitrary of modulus $\le1$ for a partial isometry); the uniqueness statement is the one of theorem 5. On the commutative algebra $A$ the two-sided forms $\breve Q=\breve Q_H\breve Q_0=\breve Q_0'\breve Q_H'$ coincide, and the left/right distinction of the matrix case is empty.</p>
+<p><strong>The boundaries.</strong> The invertible case: <em>Modulus–Unit Polar Decomposition of Reduced Biquaternions</em>, <em>Polar Decomposition of Reduced Biquaternions</em>; the bar and the forms: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the strata: <em>Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</em>; the planes: <em>The Polar Decomposition and the Remarkable Subspaces of the Reduced Biquaternion Algebra</em>; the zero divisors: <em>Zero Divisors of the Algebra of the Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $A=\mathbb B_{\mathrm{red}}$; $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$; $\bar{\breve Q}=\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$; $\breve Q_H$ the modulus; $\breve Q_0$ the partial isometry; $\breve Q^{+}$ the Moore–Penrose inverse; $\mathbf 1_{\mathrm{sup}}$ the support projector; $S_\pm$ the two $N$-null sectors.</p>
+<h2 id="the-star-and-the-modulus">The Star and the Modulus</h2>
+<p><strong>Theorem (the bar in the idempotent coordinates).</strong> The bar of the algebra acts by $\bar{\breve Q}=\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$: it fixes $\Pi_{\mathrm{id},\pm\pm}$ and conjugates the two complex coordinates.</p>
+<p><em>Proof.</em> The bar fixes $1$ and $i\vec u_{\mathrm r}$ and conjugates the complex coefficients; hence $\bar{\breve Q}=\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$; the idempotents are fixed since $\overline{i\vec u_{\mathrm r}}=i\vec u_{\mathrm r}$.</p>
+<p><strong>Theorem (the product $Q\bar{\breve Q}$).</strong> $\breve Q\bar{\breve Q}=|Q_+|^{2}\Pi_{\mathrm{id},++}+|Q_-|^{2}\Pi_{\mathrm{id},--}$, of real coordinates; $\breve Q\bar{\breve Q}=0$ iff $\breve Q=0$; it is Hermitian and positive semidefinite ($\ge0$ in the Hermitian plane).</p>
+<p><em>Proof.</em> The idempotents are orthogonal, so the product is componentwise; $Q_\pm\overline{Q_\pm}=|Q_\pm|^{2}\ge0$.</p>
+<p><strong>Theorem (the modulus).</strong> $\breve Q_H=(\breve Q\bar{\breve Q})^{1/2}=|Q_+|\Pi_{\mathrm{id},++}+|Q_-|\Pi_{\mathrm{id},--}$ is the unique square root in the fixed plane $\mathbb R\{1,i\vec u_{\mathrm r}\}$ of the bar that is positive semidefinite: writing $\breve Q\bar{\breve Q}=x+i\vec u_{\mathrm r}y$ one has $x=(|Q_+|^{2}+|Q_-|^{2})/2$, $y=(|Q_+|^{2}-|Q_-|^{2})/2$, $x\ge|y|$ (the cone $\{x+i\vec u_{\mathrm r}y:x\ge|y|\}$, the closure of the cone $P$ of <em>Modulus–Unit Polar Decomposition of Reduced Biquaternions</em>), with $x=|y|$ exactly when one of the two coordinates vanishes; $\breve Q_H$ is fixed by the bar and $\breve Q_H^{2}=\breve Q\bar{\breve Q}$.</p>
+<p><em>Proof.</em> In the idempotent coordinates the square root is componentwise: the equation $r_\pm^{2}=|Q_\pm|^{2}$ has the unique nonnegative solution $r_\pm=|Q_\pm|$; the sum of the two terms is fixed by the bar since $\Pi_{\mathrm{id},\pm\pm}$ are fixed and the coefficients $|Q_\pm|$ are real; $(x,y)$ read from the idempotent coordinates give $x=\tfrac12(|Q_+|^{2}+|Q_-|^{2})\ge\tfrac12||Q_+|^{2}-|Q_-|^{2}|=|y|$.</p>
+<p><strong>Corollary (the two-sided identity).</strong> $\bar{\breve Q}\breve Q=\breve Q\bar{\breve Q}=|Q_+|^{2}\Pi_{\mathrm{id},++}+|Q_-|^{2}\Pi_{\mathrm{id},--}$, hence $(\bar{\breve Q}\breve Q)^{1/2}=\breve Q_H$: the modulus is the same on the left and on the right.</p>
+<p><em>Proof.</em> The algebra is commutative and the bar is an anti-involution: $\bar{\breve Q}\breve Q=|Q_+|^{2}\Pi_{++}+|Q_-|^{2}\Pi_{--}$ by the same computation.</p>
+<h2 id="the-general-polar-decomposition">The General Polar Decomposition</h2>
+<p><strong>Definition (partial isometry).</strong> An element $\breve Q_0\in A$ is a <strong>partial isometry</strong> when $\bar{\breve Q_0}\breve Q_0$ is a projector ($p^{2}=p$, $\bar p=p$).</p>
+<p><strong>Theorem (the general decomposition).</strong> For every $\breve Q\in A$ there is a partial isometry $\breve Q_0$ with $\breve Q=\breve Q_H\breve Q_0$ and $\bar{\breve Q_0}\breve Q_0=\breve Q_0\bar{\breve Q_0}=\mathbf 1_{\mathrm{sup}}=\sum_{\pm:\,Q_\pm\neq0}\Pi_{\mathrm{id},\pm\pm}$; explicitly $(\breve Q_0)_\pm=Q_\pm/|Q_\pm|$ if $Q_\pm\neq0$ and $0$ otherwise.</p>
+<p><em>Proof.</em> In the idempotent coordinates $\breve Q\breve Q_0=|Q_\pm|\cdot(Q_\pm/|Q_\pm|)=Q_\pm$ on the support and $0$ off it; $\bar{\breve Q_0}\breve Q_0$: the components are $|Q_\pm/|Q_\pm||^{2}=1$ on the support and $0$ off it, i.e. the projector $\mathbf 1_{\mathrm{sup}}$; the algebra being commutative, $\bar{\breve Q_0}\breve Q_0=\breve Q_0\bar{\breve Q_0}$.</p>
+<p><strong>Theorem (the kernel condition).</strong> $\operatorname{ker}\breve Q_0=\operatorname{ker}\breve Q$ and $\operatorname{im}\breve Q_0=\operatorname{im}\bar{\breve Q}$; moreover $\breve Q_0=\mathbf 1_{\mathrm{sup}}$ composed with the unit $\sum_{\pm:\,Q_\pm\neq0}e^{i\theta_\pm}\Pi_{\mathrm{id},\pm\pm}$ on the support.</p>
+<p><em>Proof.</em> On the corner where $Q_\pm\neq0$ the factor $\epsilon_\pm$ is unimodular; on the corner where $Q_\pm=0$ the value is $0$; the kernel of the multiplication by $\breve Q$ is the direct sum of the corners with $Q_\pm=0$, which is the kernel of $\breve Q_0$.</p>
+<p><strong>Theorem (uniqueness).</strong> If $\breve Q=\breve A\breve B$ with $\breve A$ Hermitian positive semidefinite and $\breve B$ a partial isometry with $\operatorname{ker}\breve B=\operatorname{ker}\breve Q$, then $\breve A=\breve Q_H$ and $\breve B=\breve Q_0$.</p>
+<p><em>Proof.</em> $\breve Q\bar{\breve Q}=\breve A\breve B\bar{\breve B}\breve A$; since $\breve B$ is a partial isometry with the kernel of $\breve Q$, $\breve B\bar{\breve B}$ is the support projector $\mathbf 1_{\mathrm{sup}}=\mathbf 1_{\mathrm{im}\breve Q}$; so $\breve Q\bar{\breve Q}=\breve A\mathbf 1_{\mathrm{sup}}\breve A=\breve A^{2}$ (the kernel condition puts $\breve A$ to vanish on the orthogonal complement); hence $\breve A=(\breve Q\bar{\breve Q})^{1/2}=\breve Q_H$ by the uniqueness of the positive semidefinite square root; then $\breve B=\breve Q_H^{+}\breve Q=\breve Q_0$.</p>
+<p><strong>Theorem (the two-sided form).</strong> $\breve Q=\breve Q_0'\breve Q_H$ with $\breve Q_0'$ the partial isometry $\sum_{\pm:Q_\pm\neq0}\epsilon_\pm\Pi_{\mathrm{id},\pm\pm}=\breve Q_0$: the right polar factor equals the left one (commutativity).</p>
+<p><em>Proof.</em> $\breve Q_0'\breve Q_H=\breve Q_H\breve Q_0$ by commutativity.</p>
+<h2 id="the-four-rank-strata">The Four Rank Strata</h2>
+<p><strong>Theorem (the strata).</strong> The following four cases exhaust the algebra:
+$$
+\begin{aligned}
+&amp;\text{(i)}\ Q_+\neq0,\ Q_-\neq0: &amp;&amp; \mathbf 1_{\mathrm{sup}}=1,\quad \breve Q_0\ \text{unitary},\quad \operatorname{rank}L_{\breve Q}=2,\\
+&amp;\text{(ii)}\ Q_+=0,\ Q_-\neq0: &amp;&amp; \mathbf 1_{\mathrm{sup}}=\Pi_{\mathrm{id},--},\quad \breve Q_0=\epsilon_-\Pi_{\mathrm{id},--},\quad \operatorname{rank}L_{\breve Q}=1,\\
+&amp;\text{(iii)}\ Q_-=0,\ Q_+\neq0: &amp;&amp; \mathbf 1_{\mathrm{sup}}=\Pi_{\mathrm{id},++},\quad \breve Q_0=\epsilon_+\Pi_{\mathrm{id},++},\quad \operatorname{rank}L_{\breve Q}=1,\\
+&amp;\text{(iv)}\ \breve Q=0: &amp;&amp; \mathbf 1_{\mathrm{sup}}=0,\quad \breve Q_0=0,\quad \operatorname{rank}L_{\breve Q}=0 .
+\end{aligned}
+$$
+The strata (ii) and (iii) are the two punctured idempotent lines; (iv) is the origin; (i) is the group of invertibles.</p>
+<p><em>Proof.</em> The support projector is the sum of the idempotents of the nonvanishing coordinates; the rank of the multiplication operator is the number of nonvanishing coordinates; the cases coincide with the $N$-null stratification $\{N=Q_+Q_-=0\}$ and its complement.</p>
+<h2 id="the-n-null-case">The N-Null Case</h2>
+<p><strong>Theorem (the $N$-null sector $S_-$).</strong> On $S_-=\{Q_+=0,\ Q_-\neq0\}=\mathbb C\Pi_{\mathrm{id},--}\setminus\{0\}$: writing $Q_-=re^{i\theta}$, $r&gt;0$,
+$$
+\breve Q=r\,e^{i\theta}\,\Pi_{\mathrm{id},--};
+\qquad \breve Q_H=r\,\Pi_{\mathrm{id},--}\ (\text{modulus}),\quad \breve Q_0=e^{i\theta}\Pi_{\mathrm{id},--}\ (\text{phase}),\quad \Pi_{\mathrm{id},--}\ (\text{projector}),
+$$
+and $\bar{\breve Q_0}\breve Q_0=\Pi_{\mathrm{id},--}$; the polar data of $\breve Q$ is the ordinary polar data of $Q_-\in\mathbb C^{*}$ multiplied by the idempotent.</p>
+<p><em>Proof.</em> The idempotent coordinates: the component $Q_+$ vanishes so the formulas of the general case give $(\breve Q_H)_+=0$, $(\breve Q_0)_+=0$; the component $Q_-=re^{i\theta}$ gives $r$ and $e^{i\theta}$.</p>
+<p><strong>Theorem (the sector $S_+$).</strong> On $S_+=\{Q_-=0,\ Q_+\neq0\}=\mathbb C\Pi_{\mathrm{id},++}\setminus\{0\}$: the same with the roles exchanged: $\breve Q=re^{i\theta}\Pi_{\mathrm{id},++}$, $\breve Q_H=r\Pi_{\mathrm{id},++}$, $\breve Q_0=e^{i\theta}\Pi_{\mathrm{id},++}$.</p>
+<p><em>Proof.</em> The same computation.</p>
+<p><strong>Theorem (the geometry of the sectors).</strong> Each of $S_+$, $S_-$ is a punctured real plane (real dimension $2$); $S_+\cap S_-=\emptyset$; the closures meet at the origin; $S_+\cup S_-\cup\{0\}=\{N=0\}$ is the $N$-null cone; the polar decomposition on the sectors is the product of the polar coordinates $(r,\theta)$ with the projector.</p>
+<p><em>Proof.</em> The sectors are the two idempotent lines with the origin removed; the lines are planes of real dimension two; the null set $\{Q_+Q_-=0\}$ is their union.</p>
+<p><strong>Corollary (the sectors and the strata of the algebra).</strong> The strata (ii) and (iii) of the polar decomposition are exactly the $N$-null sectors; on them the modulus has rank one and the partial isometry is a phase times the projector; the boundary $\{0\}$ is the stratum (iv).</p>
+<p><em>Proof.</em> The support projectors computed above.</p>
+<h2 id="the-moorepenrose-inverse">The Moore–Penrose Inverse</h2>
+<p><strong>Definition (Moore–Penrose inverse).</strong> The Moore–Penrose inverse $\breve Q^{+}$ is the unique element satisfying
+$$
+\breve Q\breve Q^{+}\breve Q=\breve Q,\quad \breve Q^{+}\breve Q\breve Q^{+}=\breve Q^{+},\quad \overline{\breve Q\breve Q^{+}}=\breve Q\breve Q^{+},\quad \overline{\breve Q^{+}\breve Q}=\breve Q^{+}\breve Q .
+$$</p>
+<p><strong>Theorem (the formula).</strong> $(\breve Q^{+})_\pm=1/Q_\pm$ if $Q_\pm\neq0$ and $0$ otherwise; equivalently $\breve Q^{+}=\bar{\breve Q_0}\breve Q_H^{+}$ with $\breve Q_H^{+}$ the Moore–Penrose inverse of the modulus (the reciprocal of $|Q_\pm|$ on the support).</p>
+<p><em>Proof.</em> In the idempotent coordinates the four equations are the four equations for the scalar $Q_\pm$ on each corner; for $Q_\pm\neq0$ the Moore–Penrose inverse of the scalar is $1/Q_\pm$ (the four equations read $Q(1/Q)Q=Q$, $|Q/Q|$ real, $|Q(1/Q)|$ real); for $Q_\pm=0$ the second equation forces $0$.</p>
+<p><strong>Corollary (the invertible part).</strong> On the group of invertibles $\breve Q^{+}=\breve Q^{-1}$; on the $N$-null sectors $\breve Q\breve Q^{+}$ is the projector onto the surviving idempotent line: $\breve Q\breve Q^{+}=\Pi_{\mathrm{id},--}$ on $S_-$ and $\Pi_{\mathrm{id},++}$ on $S_+$; $\breve Q\breve Q^{+}=0$ at the origin.</p>
+<p><em>Proof.</em> $\breve Q\breve Q^{+}$ has the coordinates $|Q_\pm|^{2}/|Q_\pm|^{2}=1$ on the support and $0$ off it.</p>
+<p><strong>Theorem (the relation with the modulus).</strong> $\breve Q^{+}=\bar{\breve Q_0}(\breve Q_H)^{+}$: the components are $\overline{\epsilon_\pm}/|Q_\pm|=\overline{Q_\pm}/|Q_\pm|^{2}=1/Q_\pm$ on the support and $0$ off it; hence $\breve Q^{+}=\bar{\breve Q_0}(\breve Q_H)^{+}$ and $(\breve Q_H)^{+}=\breve Q_H^{+}$ is the reciprocal of the modulus on the support.</p>
+<p><em>Proof.</em> The components: $\bar{\breve Q_0}$ has the components $\overline{\epsilon_\pm}$; $\breve Q_H^{+}$ has the components $1/|Q_\pm|$ on the support; the product is $\overline{Q_\pm}/|Q_\pm|^{2}=1/Q_\pm$, i.e. the formula of the theorem above.</p>
+<h2 id="the-relation-to-the-invertible-decompositions">The Relation to the Invertible Decompositions</h2>
+<p><strong>Theorem (the specialisation).</strong> When $Q_\pm\neq0$ both: $\breve Q_H=\breve M_{\mathrm{mod}}=r_+\Pi_{\mathrm{id},++}+r_-\Pi_{\mathrm{id},--}$ with $r_\pm=|Q_\pm|&gt;0$, and $\breve Q_0=u$ is a unit of $A$; the general decomposition is the modulus–unit decomposition $\breve Q=\breve M_{\mathrm{mod}}\,u$.</p>
+<p><em>Proof.</em> On the invertible part the support projector is $1$, and $\breve Q_0$ has the two unimodular coordinates $e^{i\theta_+}$, $e^{i\theta_-}$: a unit.</p>
+<p><strong>Theorem (the exponential form).</strong> For the invertible case $u=\exp(i\theta_{\mathrm{pha}})\exp(-\vec u_{\mathrm r}\theta_{\mathrm{phb}})$ (<em>Polar Decomposition of Reduced Biquaternions</em>); on an $N$-null sector only the surviving coordinate carries a phase: $\breve Q_0=e^{i\theta_\pm}\Pi_{\mathrm{id},\pm\pm}$, the phase of the one complex number, and its exponential form is the ordinary one-dimensional exponential $e^{i\theta_\pm}$.</p>
+<p><em>Proof.</em> The invertible case is the exponential polar decomposition; on the sector the formula collapses to the scalar exponential of the surviving coordinate.</p>
+<p><strong>Corollary (the comparison of the three decompositions).</strong> On the invertible part the three decompositions (modulus–unit, exponential, general polar) agree; on the $N$-null sectors only the general polar decomposition exists, with modulus $r\Pi_{\mathrm{id},\pm\pm}$, partial isometry $e^{i\theta}\Pi_{\mathrm{id},\pm\pm}$ and projector $\Pi_{\mathrm{id},\pm\pm}$; at $0$ all the data vanish.</p>
+<p><em>Proof.</em> The specialisation theorems and the sector theorems.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bar</td>
+<td>$\bar{\breve Q}=\overline{Q_+}\Pi_{++}+\overline{Q_-}\Pi_{--}$</td>
+</tr>
+<tr>
+<td>$\breve Q\bar{\breve Q}$</td>
+<td>$|Q_+|^{2}\Pi_{++}+|Q_-|^{2}\Pi_{--}$</td>
+</tr>
+<tr>
+<td>modulus</td>
+<td>$\breve Q_H=|Q_+|\Pi_{++}+|Q_-|\Pi_{--}$</td>
+</tr>
+<tr>
+<td>partial isometry</td>
+<td>$\epsilon_\pm=Q_\pm/|Q_\pm|$ on the support, $0$ off it</td>
+</tr>
+<tr>
+<td>support projector</td>
+<td>$\mathbf 1_{\mathrm{sup}}=\sum_{Q_\pm\neq0}\Pi_{\pm\pm}$; rank $2,1,1,0$</td>
+</tr>
+<tr>
+<td>uniqueness</td>
+<td>unique with $\breve Q_H\ge0$ and $\operatorname{ker}\breve Q_0=\operatorname{ker}\breve Q$</td>
+</tr>
+<tr>
+<td>$N$-null sectors</td>
+<td>$\mathbb C\Pi_{++}\setminus\{0\}$, $\mathbb C\Pi_{--}\setminus\{0\}$; real dim $2$ each</td>
+</tr>
+<tr>
+<td>Moore–Penrose</td>
+<td>$(Q^{+})_\pm=1/Q_\pm$; $=\breve Q^{-1}$ on the invertibles</td>
+</tr>
+<tr>
+<td>invertible case</td>
+<td>$\breve Q_H=\breve M_{\mathrm{mod}}$, $\breve Q_0=u$ unit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\breve Q_H$</td>
+<td>the modulus $(\breve Q\bar{\breve Q})^{1/2}$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\breve Q_0$</td>
+<td>the partial isometry</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\breve Q^{+}$</td>
+<td>the Moore–Penrose inverse</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\mathbf 1_{\mathrm{sup}}$</td>
+<td>the support projector</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$S_+,S_-$</td>
+<td>the two $N$-null sectors</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Rajendra Bhatia, <em>Matrix Analysis</em> (Springer, 1997), for the matrix polar decomposition and the Moore–Penrose inverse.</li>
+<li><a href="modulus-unit-polar-decomposition-of-reduced-biquaternions.html">Modulus–Unit Polar Decomposition of Reduced Biquaternions</a>, for the invertible case.</li>
+<li><a href="polar-decomposition-of-reduced-biquaternions.html">Polar Decomposition of Reduced Biquaternions</a>, for the exponential form of the invertible case.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the bar.</li>
+<li><a href="radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</a>, for the strata.</li>
+<li><a href="zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html">Zero Divisors of the Algebra of the Reduced Biquaternions</a>, for the $N$-null set.</li>
+<li><a href="the-polar-decomposition-and-the-remarkable-subspaces-of-the-reduced-biquaternion-algebra.html">The Polar Decomposition and the Remarkable Subspaces of the Reduced Biquaternion Algebra</a>, for the polar data on the eight planes.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

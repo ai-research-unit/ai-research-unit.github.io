@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Method of Types and the Counting of Errors — Biquaternion Universe</title>
+  <meta name="description" content="A type of a string is the pair of counts of the two atomic idempotent labels, i.e. the empirical distribution of the reduced biquaternion register…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-method-of-types-and-the-counting-of-errors"><strong>Reduced Biquaternion Method of Types and the Counting of Errors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>type</strong> of a string $\sigma\in\{0,1\}^{n}$ is the pair of counts $(k,n-k)$ of the two atomic idempotent labels, i.e. the empirical distribution $\hat p_n\in\Delta$ of the reduced biquaternion register (<em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>). The <strong>method of types</strong> organizes the strings by their type and yields the exact combinatorial proofs of the description length, the large deviations and the coding theorems. This article develops the types, the counting, the typical set and the counting of errors.</p>
+<p><strong>The results.</strong>
+1. <strong>The type.</strong> For $\sigma\in\{0,1\}^{n}$: the type $q=(k/n,1-k/n)\in\Delta$; the set $T_Q$ of the strings of type $q$; the <strong>type class size</strong> $|T_q|=\binom{n}{k}$.
+2. <strong>The probability of a type class.</strong> For the source $\rho(p)$: $P(T_q)=|T_q|\,p^{k}(1-p)^{n-k}$; in base $2$, $\tfrac1n\log_2P(T_q)=-H(q)-D(q\|p)+O(\tfrac{\log n}{n})$.
+3. <strong>The exact size.</strong> $\tfrac{1}{n+1}2^{nH(q)}\le|T_q|\le2^{nH(q)}$; $\binom{n}{k}\le2^{nH(q)}$.
+4. <strong>The number of types.</strong> The types are the points $q\in\Delta$ with denominators $n$: there are $n+1$ of them; the total number of strings is $2^{n}=\sum_{q}|T_q|$.
+5. <strong>The typical set.</strong> For the source $p$: $T_n^\epsilon=\{q:|\hat q-p|\le\epsilon\}$; $P(T_n^\epsilon)\to1$; $|T_n^\epsilon|\le2^{n(H(p)+\epsilon)}$ and $\ge(1-o(1))2^{n(H(p)-\epsilon)}$.
+6. <strong>The large-deviation estimate.</strong> $P(q)=\tfrac12$? — $P(\hat q_n=q)=|T_q|p^{k}(1-p)^{n-k}=\binom nk p^k(1-p)^{n-k}$; the exponential rate $D(q\|p)$ (Sanov, <em>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</em>).
+7. <strong>The counting of errors.</strong> For a code $\mathcal C$ and the channel $W$: the number of received words at distance $t$ from a codeword is $\binom nt$; the average error probability of a random code is bounded by $\tfrac{M}{2^{n}}\sum_{t}\binom nt W^{t}$ (the sphere-packing count); the Chernoff exponent follows.
+8. <strong>The channel coding estimate.</strong> For the general binary channel $W=|W(y\mid x)|$: the probability of a received string of type $r$ given a transmitted string of type $q$ is $\approx2^{-nD(r\|Wq)}$; the union bound over the codewords of the wrong type gives the random coding bound.
+9. <strong>The conditional type.</strong> For a joint type $q_{xy}$ of the pair $(X^{n},Y^{n})$: the conditional type $q_{y\mid x}$; the counting $2^{nH(Y\mid X)}$ of the conditionally typical sequences; the data processing $D(q_{xy}\|p\times W)\ge D(q_y\|pW)-$? — the relative entropy identity $D(q_{xy}\|p\times W)=D(q_x\|p)+D(q_{y\mid x}\|W\mid q_x)$.
+10. <strong>The interpretation.</strong> The type is the empirical state of the reduced register; the entropy counts the strings; the relative entropy measures the bias; the error counting is the counting of the strings around the codewords.</p>
+<p><strong>The warning.</strong> The number of types is $n+1$, polynomial in $n$, which is why the union bound over the types is sharp; the type class is the level set of the empirical distribution.</p>
+<p><strong>The boundaries.</strong> The large deviations: <em>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</em>; the description length: <em>Reduced Biquaternion Description Length and Prefix Codes</em>; the codes: <em>Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</em>; the method of types: <em>The Method of Types</em>.</p>
+<p><strong>Notation.</strong> $q$ a type; $T_q$ the type class; $|T_q|=\binom nk$; $H(q)$; $D(q\|p)$; $T_n^\epsilon$ the typical set.</p>
+<h2 id="the-types-and-the-counting">The Types and the Counting</h2>
+<p><strong>Definition.</strong> The type of $\sigma$ is $q_\sigma=(\tfrac1n\#\{j:\sigma_j=1\},\tfrac1n\#\{j:\sigma_j=0\})$; $T_q=\{\sigma:q_\sigma=q\}$.</p>
+<p><strong>Theorem (the size).</strong> $|T_q|=\binom{n}{k}$ for $q=(k/n,1-k/n)$; $\tfrac{1}{n+1}2^{nH(q)}\le|T_q|\le2^{nH(q)}$; $\sum_q|T_q|=2^{n}$.</p>
+<p><em>Proof.</em> The number of the positions of the ones: $\binom nk$; the binomial estimate by Stirling; the sum over the $n+1$ types.</p>
+<p><strong>Theorem (the probability of a type class).</strong> $P(T_q)=\binom nk p^{k}(1-p)^{n-k}$; $\tfrac1n\log_2P(T_q)=-H(q)-D(q\|p)+O(\tfrac{\log n}{n})$.</p>
+<p><em>Proof.</em> Each string of the type has the probability $p^{k}(1-p)^{n-k}$; the product of the size and the probability; the logarithm.</p>
+<p><strong>Theorem (the number of types).</strong> $n+1$ types; the maximum of $|T_q|$ is at $q=\tfrac12$ with $|T_{1/2}|\approx2^{n}/\sqrt{\pi n/2}$.</p>
+<p><em>Proof.</em> The type is the integer $k\in\{0,\dots,n\}$; the central binomial.</p>
+<h2 id="the-typical-set">The Typical Set</h2>
+<p><strong>Theorem (the typical set).</strong> For $\epsilon&gt;0$: $P(T_n^\epsilon)\to1$; every $\sigma\in T_n^\epsilon$ has $p^{\otimes n}(\sigma)\approx2^{-nH(p)}$; $|T_n^\epsilon|\le2^{n(H(p)+\epsilon)}$; $|T_n^\epsilon|\ge(1-o(1))2^{n(H(p)-\epsilon)}$.</p>
+<p><em>Proof.</em> The law of large numbers for $\hat q_n$; the product probability; the counting of the strings of the typical types.</p>
+<p><strong>Corollary (the typical-set description).</strong> Describing a typical string by its index in $T_n^\epsilon$ costs $nH(p)+o(n)$ bits; this is the achievability of the source coding theorem.</p>
+<p><em>Proof.</em> The size bound and the prefix code on the typical set (<em>Reduced Biquaternion Description Length and Prefix Codes</em>).</p>
+<h2 id="the-counting-of-errors">The Counting of Errors</h2>
+<p><strong>Theorem (the sphere count).</strong> For a code $\mathcal C$ of size $M$ and the symmetric channel: the probability of error of the maximum-likelihood decoder is bounded by the union bound over the codewords; the expected error probability of the uniform random code is $\le(M-1)\sum_{t:\text{decided}}\binom nt\epsilon^{t}(1-\epsilon)^{n-t}$.</p>
+<p><em>Proof.</em> The union bound; the counts of the words at distance $t$.</p>
+<p><strong>Theorem (the conditional type).</strong> For the joint type $q_{xy}$: $D(q_{xy}\|p\times W)=D(q_x\|p)+D(q_{y\mid x}\|W\mid q_x)$; the number of the conditionally typical sequences of the conditional type is $2^{nH(Y\mid X)}$.</p>
+<p><em>Proof.</em> The chain rule for the relative entropy; the counting of the conditionally typical strings.</p>
+<p><strong>Corollary (the data processing of the exponent).</strong> $D(q_{xy}\|p\times W)\ge D(q_y\|pW)$: the channel cannot increase the divergence; this is the method-of-types proof of the data processing.</p>
+<p><em>Proof.</em> The conditional expectation of the log-likelihood ratio.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>type</td>
+<td>$q=(\frac kn,1-\frac kn)$; $n+1$ types</td>
+</tr>
+<tr>
+<td>type class</td>
+<td>$|T_q|=\binom nk$; $2^{nH(q)}/(n+1)\le|T_q|\le2^{nH(q)}$</td>
+</tr>
+<tr>
+<td>type probability</td>
+<td>$\binom nkp^k(1-p)^{n-k}\approx2^{-n(H(q)+D(q\|p))}$</td>
+</tr>
+<tr>
+<td>typical set</td>
+<td>size $2^{n(H(p)\pm\epsilon)}$</td>
+</tr>
+<tr>
+<td>error count</td>
+<td>union bound $\binom nt$; conditional types $2^{nH(Y\mid X)}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T_q$</td>
+<td>the type class</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$T_n^\epsilon$</td>
+<td>the typical set</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$D(q\|p)$</td>
+<td>the relative entropy</td>
+<td><em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html">Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</a>, for Sanov.</li>
+<li><a href="reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>, for the coding theorems.</li>
+<li><a href="reduced-biquaternion-description-length-and-prefix-codes.html">Reduced Biquaternion Description Length and Prefix Codes</a>, for the description length.</li>
+<li><a href="the-method-of-types.html">The Method of Types</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

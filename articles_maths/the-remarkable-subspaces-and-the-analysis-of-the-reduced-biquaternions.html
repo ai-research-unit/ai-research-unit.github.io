@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Remarkable Subspaces and the Analysis of the Reduced Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="The reduced biquaternion algebra is with basis, where,,, and the scalar is central. The eight remarkable planes of (Introduction to the Remarkable…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-remarkable-subspaces-and-the-analysis-of-the-reduced-biquaternions"><strong>The Remarkable Subspaces and the Analysis of the Reduced Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reduced biquaternion algebra is $A=\mathbb B_{\mathrm{red}}$ with basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$, where $i^{2}=-1$, $\vec u_{\mathrm r}^{2}=-1$, $(i\vec u_{\mathrm r})^{2}=1$, and the scalar $i$ is central. The eight <strong>remarkable planes</strong> of $A$ (<em>Introduction to the Remarkable Subspaces</em>) are the fixed and anti-fixed spaces of the three involutions (bar, tessarine sign, star) together with the two idempotent lines. On the algebra the reduced Cauchy–Riemann operator is
+$$
+\bar\partial=\Pi_{\mathrm{id},++}\,\partial/\partial\bar Q_+ + \Pi_{\mathrm{id},--}\,\partial/\partial\bar Q_-,\qquad
+\Delta=8\Big(\partial^{2}/\partial Q_+\partial\bar Q_+ + \partial^{2}/\partial Q_-\partial\bar Q_-\Big),
+$$
+with $Q_+=Q_t-iQ_r$, $Q_-=Q_t+iQ_r$ the idempotent coordinates (<em>Reduced Biquaternion Regular Functions</em>). This article <strong>restricts the analysis to each of the eight planes</strong>: the shape of the CR system and of the Laplacian on each plane, the three types that occur, and the characteristic sets.</p>
+<p><strong>The results.</strong>
+1. <strong>The coordinate table.</strong> Writing $\breve Q=q_t+q'_t i+q_r\vec u_{\mathrm r}+q'_r i\vec u_{\mathrm r}$ and $Q_\pm$ as above: on the eight planes the pairs $(Q_+,Q_-)$ are as in the table of §<em>The Eight Planes</em>; the restriction $Q_\pm|_L$ is either a real-linear isomorphism $L\to\mathbb C$ or has rank $1$ or $0$ (a real line, an imaginary line or the point $0$).
+2. <strong>The three types.</strong> Every remarkable plane is of one of three types: <strong>(E)</strong> both $Q_+$ and $Q_-$ are isomorphisms (the four complex planes); <strong>(D)</strong> both have rank $1$ with real or imaginary image (the two split planes); <strong>(I)</strong> one is an isomorphism and the other vanishes identically (the two idempotent lines).
+3. <strong>The Laplacian.</strong> On every one of the eight planes the restriction of $\Delta$ to functions of the plane is the ordinary two-dimensional Laplacian of that plane, up to a positive constant; in particular the restriction of $\Delta$ is always elliptic and never degenerate.
+4. <strong>Type (E): the ordinary Cauchy–Riemann equation.</strong> On a plane of type (E) the two operators $\partial_{Q_+}$, $\partial_{Q_-}$ restrict to the ordinary complex Wirtinger derivatives in the plane; the CR system reduces to the single ordinary complex equation $\partial_{\bar\zeta}g=0$; the regular functions are the holomorphic functions of the plane coordinate, and they are harmonic.
+5. <strong>The coincidences.</strong> On $\mathbb C=\mathbb R\{1,i\}$ one has $Q_-=Q_+$; on $\mathbb C\vec u_{\mathrm r}$ one has $Q_-=-Q_+$; on the Hermitian plane $\mathbb R\{1,\vec u_{\mathrm r}\}$ one has $Q_-=\overline{Q_+}$; on the anti-Hermitian plane $\mathbb R\{i,i\vec u_{\mathrm r}\}$ one has $Q_-=-\overline{Q_+}$. In the first two cases the two idempotent equations are <strong>identical</strong>; in the last two they are <strong>conjugate</strong>.
+6. <strong>Type (D): the split-complex analysis.</strong> On the split plane $\mathbb R\{1,i\vec u_{\mathrm r}\}\cong\mathbb R[t]/(t^{2}-1)$ (and on its $i$-multiple $\mathbb R\{i,\vec u_{\mathrm r}\}$) both $Q_\pm$ are real: the CR system becomes the pair of <strong>real transport equations</strong> $(\partial_{q_t}-\partial_{q'_r})g_1=0$, $(\partial_{q_t}+\partial_{q'_r})g_1=0$; its solutions are the functions of one real variable, $g_1=\phi(Q_+)$; the characteristic set is the pair of characteristic lines $\xi_t=\pm\xi_r$; a solution of the degenerate system is harmonic only when affine.
+7. <strong>Type (I): the two complex analyses on the idempotent lines.</strong> On $\mathbb C\Pi_{\mathrm{id},++}$ one has $Q_-=0$ identically and $Q_+=\lambda$ (the coordinate on the line); the CR system reduces to the <strong>single ordinary complex equation</strong> $\partial_{\bar\lambda}g_1=0$: the analysis of the line is the ordinary complex analysis, and the regular functions are $g_1(\lambda)\Pi_{\mathrm{id},++}+c\,\Pi_{\mathrm{id},--}$ with $g_1$ holomorphic and $c$ constant. On $\mathbb C\Pi_{\mathrm{id},--}$ the same with the roles exchanged.
+8. <strong>The characteristic sets.</strong> On the type (E) planes the characteristic set is empty (elliptic system); on the type (D) planes it is two lines in the cotangent space (the two characteristic families); on the type (I) lines it is empty for the surviving equation and the whole cotangent space for the vanishing equation (the degenerate component of the characteristic set of the full algebra), the full characteristic set of the algebra being the union of the two planes $\zeta_{a}+\zeta_{b}=0$, $\zeta_{a'}+\zeta_{b'}=0$ and $\zeta_{a}-\zeta_{b}=0$, $\zeta_{a'}-\zeta_{b'}=0$.
+9. <strong>The comparison of the eight analyses.</strong> Four complex analyses (the four type (E) planes), two degenerate systems (the split planes), two <strong>one-dimensional complex analyses</strong> (the idempotent lines); the count of the planes of each type is $4+2+2=8$.
+10. <strong>The incidence with the strata and the zero divisors.</strong> The idempotent lines are the $N$-null set (the zero-divisor set); the split planes are the $N$-indefinite planes, the type (E) complex planes are the $N$-definite planes; the restriction of the analysis to the $N$-null set is the type (I) analysis.</p>
+<p><strong>The warning.</strong> The restriction of $\bar\partial$ to a plane is <strong>not</strong> the intrinsic Cauchy–Riemann operator of the plane in general: it is the pull-back of the ambient operator, and on the degenerate planes it is a system of real equations; the "analysis on the plane" is the analysis of that pull-back, not an algebra-valued analysis of a smaller algebra (except on the planes that are subalgebras).</p>
+<p><strong>The boundaries.</strong> The algebra: <em>Reduced Biquaternion Space</em>; the planes: <em>Introduction to the Remarkable Subspaces</em>, <em>Comparison of the Remarkable Subspaces</em>; the CR operator: <em>Reduced Biquaternion Regular Functions</em>; the strata: <em>Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</em>; the polar decomposition on the planes: <em>The Polar Decomposition and the Remarkable Subspaces of the Reduced Biquaternion Algebra</em>.</p>
+<p><strong>Notation.</strong> $\breve Q=q_t+q'_t i+q_r\vec u_{\mathrm r}+q'_r i\vec u_{\mathrm r}$; $Q_t=q_t+iq'_t$, $Q_r=q_r+iq'_r$; $Q_\pm=Q_t\mp iQ_r$; $\Pi_{\mathrm{id},\pm\pm}$ the idempotents; $\Pi_{\mathrm{id},++}=\tfrac12(1+i\vec u_{\mathrm r})$, $\Pi_{\mathrm{id},--}=\tfrac12(1-i\vec u_{\mathrm r})$; $\bar\partial$ the reduced Cauchy–Riemann operator; $\Delta$ the Laplacian; $L$ a remarkable plane; $\zeta$ the complex plane coordinate on a type (E) plane.</p>
+<h2 id="the-eight-planes">The Eight Planes</h2>
+<p><strong>Definition (the eight planes).</strong> The eight remarkable planes are:
+$$
+\begin{aligned}
+&amp;\mathbb C=\mathbb R\{1,i\}, &amp;&amp;\mathbb C\vec u_{\mathrm r}=\mathbb R\{\vec u_{\mathrm r},i\vec u_{\mathrm r}\},\\
+&amp;\mathbb R\{1,i\vec u_{\mathrm r}\} \ (\text{the real subalgebra, bar-fixed}), &amp;&amp; \mathbb R\{i,\vec u_{\mathrm r}\}\ (\text{bar-anti-fixed}),\\
+&amp;\mathbb R\{1,\vec u_{\mathrm r}\}\ (\text{Hermitian, star-fixed}), &amp;&amp; \mathbb R\{i,i\vec u_{\mathrm r}\}\ (\text{anti-Hermitian}),\\
+&amp;\mathbb C\Pi_{\mathrm{id},++}, &amp;&amp; \mathbb C\Pi_{\mathrm{id},--}\ (\text{the idempotent lines}).
+\end{aligned}
+$$
+The first six are the fixed and anti-fixed planes of the three involutions; the last two are the eigenlines of the multiplication by $i\vec u_{\mathrm r}$.</p>
+<p><strong>Theorem (the coordinate table).</strong> On each plane the idempotent coordinates $(Q_+,Q_-)$ are given by the following table, where $a,b$ are the real coordinates of the plane and $(Q_+,Q_-)$ are the corresponding values:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>plane</th>
+<th>parametrisation</th>
+<th>$Q_+$</th>
+<th>$Q_-$</th>
+<th>type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb R\{1,i\}$</td>
+<td>$a+bi$</td>
+<td>$a+bi$</td>
+<td>$a+bi$</td>
+<td>E</td>
+</tr>
+<tr>
+<td>$\mathbb C\vec u_{\mathrm r}$</td>
+<td>$a\vec u_{\mathrm r}+bi\vec u_{\mathrm r}$</td>
+<td>$b-ia$</td>
+<td>$-b+ia$</td>
+<td>E</td>
+</tr>
+<tr>
+<td>$\mathbb R\{1,\vec u_{\mathrm r}\}$</td>
+<td>$a+b\vec u_{\mathrm r}$</td>
+<td>$a+ib$</td>
+<td>$a-ib$</td>
+<td>E</td>
+</tr>
+<tr>
+<td>$\mathbb R\{i,i\vec u_{\mathrm r}\}$</td>
+<td>$ai+bi\vec u_{\mathrm r}$</td>
+<td>$b+ia$</td>
+<td>$-b+ia$</td>
+<td>E</td>
+</tr>
+<tr>
+<td>$\mathbb R\{1,i\vec u_{\mathrm r}\}$</td>
+<td>$a+b\,i\vec u_{\mathrm r}$</td>
+<td>$a+b$</td>
+<td>$a-b$</td>
+<td>D</td>
+</tr>
+<tr>
+<td>$\mathbb R\{i,\vec u_{\mathrm r}\}$</td>
+<td>$ai+b\vec u_{\mathrm r}$</td>
+<td>$i(b-a)$</td>
+<td>$i(a+b)$</td>
+<td>D</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},++}$</td>
+<td>$\lambda\Pi_{\mathrm{id},++}$, $\lambda\in\mathbb C$</td>
+<td>$\lambda$</td>
+<td>$0$</td>
+<td>I</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},--}$</td>
+<td>$\lambda\Pi_{\mathrm{id},--}$, $\lambda\in\mathbb C$</td>
+<td>$0$</td>
+<td>$\lambda$</td>
+<td>I</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> $Q_+=Q_t-iQ_r$, $Q_-=Q_t+iQ_r$ with $Q_t=q_t+iq'_t$, $Q_r=q_r+iq'_r$ and the four coordinates read on the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$. On $\mathbb R\{1,i\}$: $q_r=q'_r=0$, so $Q_t=Q_t$ and $Q_\pm=Q_t=a+bi$. On $\mathbb C\vec u_{\mathrm r}$: $q_t=q'_t=0$, $Q_r=a+bi$, $Q_+=-iQ_r=b-ia$, $Q_-=iQ_r=-b+ia$. On $\mathbb R\{1,\vec u_{\mathrm r}\}$: $q'_t=q'_r=0$, $Q_t=a$, $Q_r=b$, $Q_\pm=a\mp ib$. On $\mathbb R\{i,i\vec u_{\mathrm r}\}$: $q_t=q_r=0$, $Q_t=ia$, $Q_r=ib$, $Q_+=-i(ib)+ia=b+ia$, $Q_-=ia+i(ib)=-b+ia$. On $\mathbb R\{1,i\vec u_{\mathrm r}\}$: $Q_r=b\,i$, $Q_+=a-i(ib)=a+b$, $Q_-=a+i(ib)=a-b$. On $\mathbb R\{i,\vec u_{\mathrm r}\}$: $Q_t=ia$, $Q_r=b$, $Q_+=ia-ib=i(a-b)$, $Q_-=i(a+b)$. On the idempotent line: $\breve Q=\lambda\Pi_{\mathrm{id},++}=\tfrac\lambda2(1+i\vec u_{\mathrm r})$, so $Q_t=\lambda/2$, $Q_r=i\lambda/2$, $Q_+=\lambda/2-i(i\lambda/2)=\lambda$, $Q_-=\lambda/2+i(i\lambda/2)=0$; the exchange $\Pi_{++}\leftrightarrow\Pi_{--}$ gives the last row.</p>
+<p><strong>Corollary (the type is a rank condition).</strong> The type of a plane is read on the two real-linear maps $Q_\pm|_L$: type (E) both are bijections onto $\mathbb C$; type (D) both have rank $1$ with image a real or imaginary line; type (I) one is a bijection and the other vanishes.</p>
+<p><em>Proof.</em> From the table: a bijection gives $\mathbb C$ (rank $2$ over $\mathbb R$), a real or imaginary line (rank $1$), a point (rank $0$).</p>
+<h2 id="the-laplacian-on-the-planes">The Laplacian on the Planes</h2>
+<p><strong>Theorem (the restriction of the Laplacian).</strong> Let $L$ be a remarkable plane and $f$ a function depending only on the coordinates of $L$. Then
+$$
+\Delta\big|_L=\partial^{2}_{a}+\partial^{2}_{b}
+$$
+in the coordinates $a,b$ of the plane (i.e. the restriction of $\Delta$ is the ordinary two-dimensional Laplacian of the plane), for all the eight planes.</p>
+<p><em>Proof.</em> $\Delta=\partial^2_{q_t}+\partial^2_{q'_t}+\partial^2_{q_r}+\partial^2_{q'_r}$; on a plane two of the four coordinates are held at zero and the other two are $a,b$; the Laplacian is the sum of the four squares of the partial derivatives, so the restriction is the sum of the two squares $\partial_a^2+\partial_b^2$.</p>
+<p><strong>Corollary (ellipticity).</strong> The restriction $\Delta|_L$ is elliptic on every remarkable plane; no remarkable plane is characteristic for the Laplacian.</p>
+<p><em>Proof.</em> The principal symbol of $\partial_a^2+\partial_b^2$ is $\xi_a^2+\xi_b^2$, which vanishes for real covectors only at $\xi=0$.</p>
+<p><strong>Corollary (the factorization on the planes).</strong> On every plane one has $\Delta|_L=8\big(\partial_{Q_+}\partial_{\bar Q_+}+\partial_{Q_-}\partial_{\bar Q_-}\big)$ read through the table; on the type (E) planes this is $4\partial_{\zeta}\partial_{\bar\zeta}$ in the plane coordinate $\zeta$ up to a positive constant; on the type (I) lines it is $8\partial_\lambda\partial_{\bar\lambda}$; on the type (D) planes it is $4(\partial_{Q_+}\partial_{\bar Q_+})$ with $Q_+$ real, i.e. $4\partial_{Q_+}^{2}$ on functions of $Q_+$ alone.</p>
+<p><em>Proof.</em> The factorization theorem of <em>Reduced Biquaternion Regular Functions</em> restricted to the plane, using the table for the values of $Q_\pm$.</p>
+<h2 id="type-e-the-four-complex-planes">Type (E): the Four Complex Planes</h2>
+<p><strong>Theorem (the ordinary Cauchy–Riemann equation).</strong> Let $L$ be a plane of type (E), with plane coordinate $\zeta$ such that $Q_+|_L=\zeta$ (or $\zeta$ times a unimodular constant) and $Q_-|_L$ is $\zeta$, $-\zeta$, $\bar\zeta$ or $-\bar\zeta$. Then the restriction of $\bar\partial$ to functions $f=g_1(Q_+)\Pi_{\mathrm{id},++}+g_2(Q_-)\Pi_{\mathrm{id},--}$ of the plane is the pair of equations
+$$
+\partial_{\bar\zeta}g_1=0,\qquad \partial_{\bar\zeta}g_2=0\ (\text{for } Q_-=\pm\zeta),\qquad
+\partial_\zeta g_2=0\ (\text{for } Q_-=\pm\bar\zeta),
+$$
+i.e. an <strong>elliptic</strong> system equivalent to the ordinary complex CR equation, with the solutions the holomorphic functions of $\zeta$.</p>
+<p><em>Proof.</em> By the table $Q_+$ and $Q_-$ are each $\zeta$, $-\zeta$, $\bar\zeta$ or $-\bar\zeta$; the ordinary Wirtinger rules give $\partial_{\bar Q_\pm}=\pm\partial_{\bar\zeta}$ for $Q_\pm=\pm\zeta$ (the same equation) and $\partial_{\bar Q_\pm}=\pm\partial_\zeta$ for $Q_\pm=\pm\bar\zeta$ (the antiholomorphic equation).</p>
+<p><strong>Corollary (the four complex planes and the coincidences).</strong> On $\mathbb R\{1,i\}$: $Q_-=Q_+$; on $\mathbb C\vec u_{\mathrm r}$: $Q_-=-Q_+$; on $\mathbb R\{1,\vec u_{\mathrm r}\}$: $Q_-=\overline{Q_+}$; on $\mathbb R\{i,i\vec u_{\mathrm r}\}$: $Q_-=-\overline{Q_+}$. In the first two planes the two idempotent equations are <strong>identical</strong> (both say $\partial_{\bar\zeta}(\cdot)=0$); in the last two they are <strong>conjugate</strong> (the two holomorphic/antiholomorphic readings), and the regular function on the plane is determined by a single holomorphic function of $\zeta$.</p>
+<p><em>Proof.</em> The table: the four rows of type (E) give the four relations; the equation $\partial_{\bar Q_\pm}g=0$ in the four cases: for $Q_-=Q_+$: the same equation twice; for $Q_-=-Q_+$: $\partial_{\overline{-\zeta}}=\partial_{-\bar\zeta}$ up to sign, again the same equation; for $Q_-=\bar\zeta$: $\partial_{\bar Q_-}=\partial_{\zeta}$, so the second equation is the first for the conjugate function; for $Q_-=-\bar\zeta$: the same.</p>
+<p><strong>Theorem (harmonicity on the type (E) planes).</strong> On a type (E) plane a regular function is harmonic for $\Delta|_L$, and conversely every harmonic function of the plane is the sum of a holomorphic and an antiholomorphic function (the representation $f=g_1(\zeta)\Pi_{\mathrm{id},++}+g_2(\bar\zeta)\Pi_{\mathrm{id},--}$).</p>
+<p><em>Proof.</em> $\Delta|_L=4\partial_\zeta\partial_{\bar\zeta}$ on the plane (up to a positive constant) and $\partial_{\bar\zeta}g_1=0$ gives $\Delta g_1=0$; conversely a harmonic function is the sum of a holomorphic and an antiholomorphic part, which is the general solution of the CR system on the plane.</p>
+<h2 id="type-d-the-split-planes">Type (D): the Split Planes</h2>
+<p><strong>Theorem (the split-complex analysis).</strong> Let $L=\mathbb R\{1,i\vec u_{\mathrm r}\}$ with coordinates $\breve Q=a+b\,i\vec u_{\mathrm r}$; then $Q_+=a+b$, $Q_-=a-b$, and the CR system restricts to the two <strong>real transport equations</strong>
+$$
+(\partial_{a}-\partial_{b})g_1=0,\qquad (\partial_{a}+\partial_{b})g_2=0 :
+$$
+the solutions are $g_1=\phi(a+b)=\phi(Q_+)$ and $g_2=\psi(a-b)=\psi(Q_-)$, i.e. the functions of the two characteristic variables; the system is <strong>hyperbolic</strong> with the characteristic lines $da+db=0$ and $da-db=0$.</p>
+<p><em>Proof.</em> $\partial_{Q_+}=\tfrac12(\partial_{Q_t}+i\partial_{Q_r})$ with $Q_t=a$, $Q_r=b\,i$: $\partial_{Q_r}=-i\partial_b$, so $\partial_{Q_+}=\tfrac12(\partial_a+i(-i\partial_b))=\tfrac12(\partial_a+\partial_b)$ and $\partial_{\bar Q_+}=\tfrac12(\partial_a-\partial_b)$; the equation $\partial_{\bar Q_+}g_1=0$ is $(\partial_a-\partial_b)g_1=0$, whose solutions are $\phi(a+b)$; the equation $\partial_{\bar Q_-}g_2=0$ with $Q_-=a-b$ gives $(\partial_a+\partial_b)g_2=0$ and $g_2=\psi(a-b)$.</p>
+<p><strong>Corollary (the characteristic set of the split plane).</strong> The principal symbol of the restricted system vanishes on the two lines $\xi_a-\xi_b=0$ and $\xi_a+\xi_b=0$ in the cotangent space of the plane.</p>
+<p><em>Proof.</em> The symbols of $\partial_a-\partial_b$ and $\partial_a+\partial_b$ are $\xi_a-\xi_b$ and $\xi_a+\xi_b$.</p>
+<p><strong>Theorem (harmonicity of the split solutions).</strong> A solution $f=\phi(a+b)\Pi_{\mathrm{id},++}+\psi(a-b)\Pi_{\mathrm{id},--}$ of the split system satisfies $\Delta|_Lf=2(\phi''\Pi_{\mathrm{id},++}+\psi''\Pi_{\mathrm{id},--})$; hence $f$ is harmonic iff $\phi$ and $\psi$ are affine.</p>
+<p><em>Proof.</em> $\Delta|_L=\partial_a^2+\partial_b^2$; $\partial_a^2\phi(a+b)=\phi''$, $\partial_b^2\phi(a+b)=\phi''$, so $\Delta\phi=2\phi''$; the same for $\psi$.</p>
+<p><strong>Theorem (the $i$-multiple plane).</strong> On $\mathbb R\{i,\vec u_{\mathrm r}\}$ with $\breve Q=ai+b\vec u_{\mathrm r}$: $Q_+=i(a-b)$, $Q_-=i(a+b)$; the restricted system is the pair of real transport equations $(\partial_a+\partial_b)g_1=0$, $(\partial_a-\partial_b)g_2=0$, with the characteristic variables $a-b$ and $a+b$; the type is again (D).</p>
+<p><em>Proof.</em> From the table $Q_+=i(a-b)$, $Q_-=i(a+b)$; $Q_t=ia$ gives $\partial_{Q_t}=-i\partial_a$ and $Q_r=b$ gives $\partial_{Q_r}=\partial_b$; hence $\partial_{\bar Q_+}=\tfrac12(-i\partial_a-i\partial_b)$ and $\partial_{\bar Q_-}=\tfrac12(-i\partial_a+i\partial_b)$, which vanish on functions of $a-b$ and of $a+b$ respectively.</p>
+<p><em>Proof.</em> From the table $Q_+=i(a-b)$, $Q_-=i(a+b)$; $\partial_{Q_t}=-i\partial_a$ (since $Q_t=ia$), $\partial_{Q_r}=\partial_b$: $\partial_{\bar Q_+}=\tfrac12(-i\partial_a-i\partial_b)$ and $\partial_{\bar Q_-}=\tfrac12(-i\partial_a+i\partial_b)$, i.e. the transport equations in the variables $a\mp b$.</p>
+<h2 id="type-i-the-two-complex-analyses-on-the-idempotent-lines">Type (I): the Two Complex Analyses on the Idempotent Lines</h2>
+<p><strong>Theorem (the analysis on $\mathbb C\Pi_{\mathrm{id},++}$).</strong> On the line $L=\mathbb C\Pi_{\mathrm{id},++}$ with $\breve Q=\lambda\Pi_{\mathrm{id},++}$, $\lambda\in\mathbb C$: $Q_+=\lambda$ and $Q_-=0$ identically. The CR system restricts to the <strong>single</strong> ordinary complex equation
+$$
+\partial_{\bar\lambda}g_1=0,
+$$
+while the equation for $g_2$ is $\partial_{\bar Q_-}g_2=0$ with $Q_-=0$ identically, i.e. is satisfied by every function of the plane; hence the regular functions on the line are
+$$
+f=g_1(\lambda)\,\Pi_{\mathrm{id},++}+c\,\Pi_{\mathrm{id},--},\qquad g_1\ \text{holomorphic in}\ \lambda,\ c\in\mathbb C .
+$$</p>
+<p><em>Proof.</em> The table (last rows): $Q_+=\lambda$, $Q_-=0$; the operator $\partial_{\bar Q_-}$ with $Q_-=0$ acts on functions of $\lambda$: a function $g_2$ of the plane has $g_2=g_2(Q_-)=g_2(0)=c$ constant, and its derivative vanishes; the equation for $g_1$ is the ordinary complex one in $\lambda$.</p>
+<p><strong>Corollary (the two complex analyses).</strong> The two idempotent lines carry <strong>two</strong> ordinary complex analyses, one per line: on $\mathbb C\Pi_{\mathrm{id},++}$ the variable is $Q_+=\lambda$, on $\mathbb C\Pi_{\mathrm{id},--}$ the variable is $Q_-=\lambda$; they are the two complex analyses of the algebra, and they are the restriction of the idempotent decomposition $f=g_1(Q_+)\Pi_{++}+g_2(Q_-)\Pi_{--}$ to the $N$-null set.</p>
+<p><em>Proof.</em> The table; the idempotent lines are the $N$-null set (the zero-divisor set), on which one of the two coordinates vanishes.</p>
+<p><strong>Theorem (harmonicity on the idempotent line).</strong> On $\mathbb C\Pi_{\mathrm{id},++}$ the Laplacian restricts to $\Delta|_L=8\partial_\lambda\partial_{\bar\lambda}$ and every regular function is harmonic.</p>
+<p><em>Proof.</em> On the line the coordinate $Q_-$ is identically zero, so the second term of $\Delta=8(\partial_{Q_+}\partial_{\bar Q_+}+\partial_{Q_-}\partial_{\bar Q_-})$ acts on the constant term $c$ and gives $0$; the remaining term is $\partial_\lambda\partial_{\bar\lambda}$, which annihilates the holomorphic $g_1$.</p>
+<p><strong>Theorem (the null set and the type).</strong> The union $\mathbb C\Pi_{\mathrm{id},++}\cup\mathbb C\Pi_{\mathrm{id},--}$ is the $N$-null set $\{N(\breve Q)=0\}$; the type of a plane is invariant under the three involutions (which permute the eight planes), and the involutions exchange the two idempotent lines (tessarine sign and star) or fix them (bar).</p>
+<p><em>Proof.</em> $Q_+Q_-=(Q_t-iQ_r)(Q_t+iQ_r)=Q_t^2+Q_r^2=N$; the null set is $\{Q_+Q_-=0\}=\{Q_+=0\}\cup\{Q_-=0\}$; the remark on the involutions is <em>Introduction to the Remarkable Subspaces</em>.</p>
+<h2 id="the-characteristic-sets">The Characteristic Sets</h2>
+<p><strong>Theorem (the characteristic sets of the eight analyses).</strong> For the restricted system on a remarkable plane:
+- type (E): the characteristic set is <strong>empty</strong> (elliptic system);
+- type (D): the characteristic set is the two lines $\xi_a=\pm\xi_b$, i.e. the pair of characteristic covectors of the two transport equations;
+- type (I): the characteristic set is <strong>empty</strong> for the equation $\partial_{\bar\lambda}g_1=0$ (it is the ordinary complex CR equation), and the <strong>whole cotangent space</strong> for the equation of the vanishing coordinate (which is trivially satisfied).</p>
+<p><em>Proof.</em> The symbols: on (E), the ordinary complex CR symbol $\tfrac12(\xi_a+i\xi_b)$ vanishes only at $\xi=0$; on (D), the symbols $\xi_a\mp\xi_b$; on (I), the symbol of $\partial_{\bar\lambda}$ is $\tfrac12(\xi_\alpha+i\xi_\beta)$ (non-zero off the origin) and the symbol of the vanishing equation is $0$.</p>
+<p><strong>Corollary (the characteristic set of the full algebra).</strong> The characteristic set of the reduced Cauchy–Riemann operator $\bar\partial$ on $A$ is the union of the two planes of covectors $\zeta_a+\zeta_b=0$, $\zeta_{a'}+\zeta_{b'}=0$ and $\zeta_a-\zeta_b=0$, $\zeta_{a'}-\zeta_{b'}=0$; its intersection with the cotangent space of each of the eight planes is the characteristic set of the restricted analysis computed above.</p>
+<p><em>Proof.</em> The symbol of $\bar\partial$ is the product of the two symbols of $\partial_{\bar Q_+}$ and $\partial_{\bar Q_-}$ (the idempotents being the eigen-coordinates); the zero set of the product is the union of the two planes; restricting the covectors to the cotangent space of a plane gives the intersections, which are the sets above.</p>
+<p><strong>Corollary (the count).</strong> The eight analyses: $4$ elliptic-type complex analyses (the type (E) planes), $2$ hyperbolic degenerate systems (the split planes), $2$ one-dimensional complex analyses (the idempotent lines); $4+2+2=8$.</p>
+<p><em>Proof.</em> The table of types.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>plane</th>
+<th>$Q_+$</th>
+<th>$Q_-$</th>
+<th>type</th>
+<th>restriction of the CR system</th>
+<th>characteristic set</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb R\{1,i\}$</td>
+<td>$\zeta$</td>
+<td>$\zeta$</td>
+<td>E</td>
+<td>$\partial_{\bar\zeta}g=0$</td>
+<td>empty</td>
+</tr>
+<tr>
+<td>$\mathbb C\vec u_{\mathrm r}$</td>
+<td>$\zeta$</td>
+<td>$-\zeta$</td>
+<td>E</td>
+<td>$\partial_{\bar\zeta}g=0$</td>
+<td>empty</td>
+</tr>
+<tr>
+<td>$\mathbb R\{1,\vec u_{\mathrm r}\}$</td>
+<td>$\zeta$</td>
+<td>$\bar\zeta$</td>
+<td>E</td>
+<td>$\partial_{\bar\zeta}g=0$</td>
+<td>empty</td>
+</tr>
+<tr>
+<td>$\mathbb R\{i,i\vec u_{\mathrm r}\}$</td>
+<td>$\zeta$</td>
+<td>$-\bar\zeta$</td>
+<td>E</td>
+<td>$\partial_{\bar\zeta}g=0$</td>
+<td>empty</td>
+</tr>
+<tr>
+<td>$\mathbb R\{1,i\vec u_{\mathrm r}\}$</td>
+<td>$a+b$</td>
+<td>$a-b$</td>
+<td>D</td>
+<td>$(\partial_a\mp\partial_b)g=0$</td>
+<td>$\xi_a=\pm\xi_b$</td>
+</tr>
+<tr>
+<td>$\mathbb R\{i,\vec u_{\mathrm r}\}$</td>
+<td>$i(a-b)$</td>
+<td>$i(a+b)$</td>
+<td>D</td>
+<td>transport</td>
+<td>$\xi_a=\pm\xi_b$</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},++}$</td>
+<td>$\lambda$</td>
+<td>$0$</td>
+<td>I</td>
+<td>$\partial_{\bar\lambda}g_1=0$</td>
+<td>empty / all</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},--}$</td>
+<td>$0$</td>
+<td>$\lambda$</td>
+<td>I</td>
+<td>$\partial_{\bar\lambda}g_2=0$</td>
+<td>empty / all</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>restriction of $\Delta$</td>
+<td>the plane Laplacian $\partial_a^2+\partial_b^2$ on every plane (elliptic)</td>
+</tr>
+<tr>
+<td>type (E) planes</td>
+<td>holomorphic functions are harmonic; $\Delta=4\partial_\zeta\partial_{\bar\zeta}$</td>
+</tr>
+<tr>
+<td>type (D) planes</td>
+<td>solutions $\phi(a+b),\psi(a-b)$; harmonic iff affine</td>
+</tr>
+<tr>
+<td>type (I) lines</td>
+<td>regular functions $g_1(\lambda)\Pi_{++}+c\Pi_{--}$; harmonic</td>
+</tr>
+<tr>
+<td>characteristic set of $A$</td>
+<td>two planes of covectors in the cotangent space of $A$</td>
+</tr>
+<tr>
+<td>null set</td>
+<td>$\mathbb C\Pi_{++}\cup\mathbb C\Pi_{--}=\{N=0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$L$</td>
+<td>a remarkable plane</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$Q_\pm$</td>
+<td>the idempotent coordinates</td>
+<td><em>Reduced Biquaternion Regular Functions</em></td>
+</tr>
+<tr>
+<td>$\bar\partial$</td>
+<td>the reduced Cauchy–Riemann operator</td>
+<td><em>Reduced Biquaternion Regular Functions</em></td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>the Euclidean Laplacian</td>
+<td><em>Reduced Biquaternion Analysis</em></td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>the algebraic norm $Q_t^2+Q_r^2=Q_+Q_-$</td>
+<td><em>Introduction to the Remarkable Subspaces</em></td>
+</tr>
+<tr>
+<td>type (E), (D), (I)</td>
+<td>the three types of planes</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Lars Hörmander, <em>The Analysis of Linear Partial Differential Operators I</em> (Springer, 1983), for the characteristic set and the types of first-order systems.</li>
+<li>William Fulton and Joe Harris, <em>Representation Theory</em> (Springer, 1991), for the ordinary Cauchy–Riemann equation and the harmonic functions of one complex variable.</li>
+<li><a href="introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>, for the eight planes.</li>
+<li><a href="comparison-of-the-remarkable-subspaces.html">Comparison of the Remarkable Subspaces</a>, for the spaces at a glance.</li>
+<li><a href="reduced-biquaternion-regular-functions.html">Reduced Biquaternion Regular Functions</a>, for the operator $\bar\partial$ and the regularity system.</li>
+<li><a href="reduced-biquaternion-analysis.html">Reduced Biquaternion Analysis</a>, for the Laplacian and the metric setting.</li>
+<li><a href="radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</a>, for the strata and the zero divisors.</li>
+<li><a href="the-polar-decomposition-and-the-remarkable-subspaces-of-the-reduced-biquaternion-algebra.html">The Polar Decomposition and the Remarkable Subspaces of the Reduced Biquaternion Algebra</a>, for the polar data on the planes.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

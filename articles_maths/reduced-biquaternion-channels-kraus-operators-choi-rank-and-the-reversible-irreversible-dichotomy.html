@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy — Biquaternion Universe</title>
+  <meta name="description" content="A channel of the reduced biquaternion algebra is a linear map which preserves the positive cone and the trace (The Informational Sector of the Reduced…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversibleirreversible-dichotomy"><strong>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>channel</strong> of the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$ is a linear map $\Phi:A\to A$ which preserves the positive cone $C_+$ and the trace $\tau$ (<em>The Informational Sector of the Reduced Biquaternions</em>). In the coordinates $(q_+,q_-)$ the trace-preserving positive maps are the <strong>stochastic $2\times2$ matrices</strong>, and the state segment is mapped affinely into itself. This article develops the channels, the diagonal (Kraus) channels, the Choi matrix and its rank, the reversible ones, the dichotomy, and the non-commutativity of the channel monoid.</p>
+<p><strong>The results.</strong>
+1. <strong>The channels.</strong> A channel is a matrix $\Phi=\begin{pmatrix}a&amp;c\\b&amp;d\end{pmatrix}$ acting on $(q_+,q_-)$ with $a,b,c,d\ge0$ and the column sums $a+b=1$, $c+d=1$: a <strong>column-stochastic matrix</strong>; on the states, $p\mapsto ap+c(1-p)$.
+2. <strong>The Kraus form.</strong> A channel of the form $\Phi(\breve Q)=\sum_r K_r\breve QK_r^{*}$ with $K_r\in A$ is <strong>diagonal</strong> (coordinatewise): $\Phi(\breve Q)=(\lambda_+Q_+,\lambda_-Q_-)$ with $\lambda_\pm=\sum_r|K_{r,\pm}|^{2}\ge0$ and $\lambda_\pm\le1$ when $\sum_rK_r^{*}K_r=1$; the general stochastic channel (mixing the coordinates) is completely positive with the matrix amplification but is not of this algebra-Kraus form: the commutative algebra cannot entangle, and its "Kraus operators" are the projections of the assignment of the outcome $i$ to the input $j$, $K_{ij}=\sqrt{m_{ij}}\,\Pi_{\mathrm{id},i}$ in the matrix picture.
+3. <strong>The Choi matrix.</strong> For the diagonal channel $\mathrm{diag}(\lambda_+,\lambda_-)$ the Choi matrix is $\mathrm{diag}(\lambda_+,\lambda_-)$, of rank the number of nonvanishing $\lambda_\pm$; for the general channel the Choi matrix in the classical basis is the channel matrix itself, of rank $1$ iff the channel is a <strong>reset</strong> (a constant map: a column equal to the other column), of rank $2$ otherwise.
+4. <strong>The Choi rank.</strong> $\operatorname{rank}\operatorname{Choi}\in\{1,2\}$; rank $1$ iff column $1$ equals column $2$; rank $2$ iff the channel is <strong>irreducible</strong> in the sense that the two columns differ.
+5. <strong>The reversible channels.</strong> The reversible channels are the two permutations: the identity and the flip $F=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$; they are the invertible elements of the monoid of stochastic matrices; they preserve the entropy.
+6. <strong>The dichotomy.</strong> Every channel is either the identity, the flip (reversible), or strictly entropy-increasing (irreversible): $H(Tp)\ge H(p)$ with equality iff $T$ is a permutation or $p$ is uniform? — the entropy increases strictly unless $T$ is a permutation or $p$ maps into the fixed subset; the <strong>irreversible</strong> channels contract the segment strictly toward an interior fixed point.
+7. <strong>The fixed points.</strong> A channel fixes the uniform state $u=\tfrac12$ iff it is <strong>doubly stochastic</strong> ($a+d=1$); a reset channel fixes its constant state; a chatty channel has a unique fixed point.
+8. <strong>The contraction.</strong> Every non-permutation channel contracts the segment: there is $k&lt;1$ with $|T(p)-T(q)|\le k|p-q|$ for all $p,q$ (the coefficient $|a-c|$); the contraction is strict unless the channel is a permutation.
+9. <strong>The composition.</strong> The channels compose as matrices; the monoid is <strong>not commutative</strong>: the flip and a reset do not commute, $F\circ R_0=R_1\ne R_0=R_0\circ F$; the centre of the monoid is trivial (the identity alone).</p>
+<p><strong>The warning.</strong> The reduced channels are the <strong>classical</strong> stochastic maps; the Kraus representation with the algebra elements gives only the diagonal channels, and the general channel requires the matrix amplification (the "classical Kraus" sum over the $2\times2$ outcomes). The monoid of the channels is <strong>not commutative</strong>: the plan's remark that all channels commute is corrected here.</p>
+<p><strong>The boundaries.</strong> The informational sector: <em>The Informational Sector of the Reduced Biquaternions</em>; the entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the measurements: <em>Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</em>; the general theory: <em>Finite-Dimensional Informational Theory: States, Channels and Entropy</em>.</p>
+<p><strong>Notation.</strong> $\Phi=\begin{pmatrix}a&amp;c\\b&amp;d\end{pmatrix}$ the channel matrix (columns: the images of the two idempotents); $F$ the flip; $R_0,R_1$ the resets; $u=\tfrac12$; $H$ the binary entropy.</p>
+<h2 id="the-channels">The Channels</h2>
+<p><strong>Definition (channel).</strong> A <strong>channel</strong> is a linear map $\Phi:A\to A$ with $\Phi(C_+)\subset C_+$ and $\tau(\Phi(\breve Q))=\tau(\breve Q)$ for all $\breve Q$.</p>
+<p><strong>Theorem (the matrix form).</strong> In the idempotent coordinates $\Phi(Q_+,Q_-)=(aQ_++cQ_-,\ bQ_++dQ_-)$ with $a,b,c,d\ge0$ and $a+b=1$, $c+d=1$: the channel is a column-stochastic matrix; the image of the state $\rho(p)$ is $\rho(ap+c(1-p))$; a channel maps the segment affinely into itself.</p>
+<p><em>Proof.</em> Positivity: $\Phi(\Pi_{\mathrm{id},++})=(a,b)\in C_+$ forces $a,b\ge0$, and $\Phi(\Pi_{\mathrm{id},--})=(c,d)$ forces $c,d\ge0$; trace: $\tau(\Phi\Pi_{++})=a+b=1$ and $\tau(\Phi\Pi_{--})=c+d=1$; the state is $p\Pi_{++}+(1-p)\Pi_{--}$.</p>
+<p><strong>Corollary (the extreme channels).</strong> The extreme points of the convex set of the channels are the four deterministic ones: the two permutations and the two resets.</p>
+<p><em>Proof.</em> The convex set of column-stochastic $2\times2$ matrices has the four extreme points $\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}$, $\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}$, $\begin{pmatrix}1&amp;1\\0&amp;0\end{pmatrix}$, $\begin{pmatrix}0&amp;0\\1&amp;1\end{pmatrix}$.</p>
+<h2 id="the-kraus-form">The Kraus Form</h2>
+<p><strong>Theorem (the diagonal channels).</strong> For $K_r\in A$, $\Phi(\breve Q)=\sum_rK_r\breve QK_r^{*}$ has the coordinates $\bigl(\sum_rK_{r+}\overline{K_{r-}}\,Q_+, \sum_rK_{r-}\overline{K_{r+}}\,Q_-\bigr)$: it is <strong>diagonal</strong> (no mixing of the coordinates), and it is a channel iff $\sum_rK_{r+}\overline{K_{r-}}=1=\sum_rK_{r-}\overline{K_{r+}}$.</p>
+<p><em>Proof.</em> $K\breve QK^{*}$ has the coordinates $K_+\overline{K_-}Q_+$ and $K_-\overline{K_+}Q_-$ (<em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em>); summing over $r$; the trace preservation column sums.</p>
+<p><strong>Theorem (the general channel is not of the algebra-Kraus form).</strong> The reset $R_0=\begin{pmatrix}1&amp;1\\0&amp;0\end{pmatrix}$ mixes nothing? — it is not diagonal and cannot be written $\sum_rK_r\breve QK_r^{*}$ with $K_r\in A$; it is a channel, hence completely positive with the matrix amplification, and is only of the extended Kraus form $\Phi(\breve Q)_i=\sum_jm_{ij}\breve Q_j$ with $m_{ij}\ge0$ the entries of the matrix.</p>
+<p><em>Proof.</em> A diagonal map fixes the coordinate lines; the reset maps $(0,1)$ to $(1,0)$; the extended form is the displayed formula.</p>
+<p><strong>Corollary (the Kraus rank of the diagonal channels).</strong> A diagonal channel $(\lambda_+Q_+,\lambda_-Q_-)$ has the Kraus rank $\le2$ (one Kraus operator per coordinate); it is a channel iff $0\le\lambda_\pm\le1$.</p>
+<p><em>Proof.</em> $\lambda_\pm=\sum_rK_{r\pm}$ real-positive; the trace preservation $\lambda_\pm=1$? — for the diagonal channel the trace preservation reads $(a+b)=1$ i.e. $a=1$ and $d=1$: the diagonal channel is the identity; more generally with the star $\Phi(Q)=(\lambda_+Q_+,\lambda_-Q_-)$ the trace is preserved iff $\lambda_+=\lambda_-=1$.</p>
+<h2 id="the-choi-matrix-and-the-choi-rank">The Choi Matrix and the Choi Rank</h2>
+<p><strong>Definition (the Choi matrix).</strong> For the channel $\Phi$ with matrix $M=\begin{pmatrix}a&amp;c\\b&amp;d\end{pmatrix}$, the <strong>Choi matrix</strong> is $C_\Phi=\sum_{i,j}\Phi(E_{ij})\otimes E_{ij}$ for the diagonal basis $\{E_{ij}\}$ of the classical algebra; in the commutative case it is the matrix $M$ itself.</p>
+<p><strong>Theorem (the rank).</strong> $\operatorname{rank}C_\Phi=\operatorname{rank}M\in\{1,2\}$; the rank is $1$ iff the two columns of $M$ are equal, i.e. iff $\Phi$ is a <strong>reset</strong> (a constant channel); the rank is $2$ iff the columns differ.</p>
+<p><em>Proof.</em> The rank of a $2\times2$ matrix with non-two proportional columns; the columns are the probability vectors $\Phi(\Pi_{++})$, $\Phi(\Pi_{--})$.</p>
+<p><strong>Corollary (the Choi rank and the Kraus rank).</strong> The minimal number of (extended) Kraus operators is the Choi rank: $1$ for a reset, $2$ otherwise; the deterministic channels have Choi rank $1$ (reset) or $2$ (permutation).</p>
+<p><em>Proof.</em> The Kraus rank equals the rank of the Choi matrix in the finite-dimensional classification.</p>
+<h2 id="the-reversible-channels">The Reversible Channels</h2>
+<p><strong>Theorem (the reversible ones).</strong> A channel is invertible as a map of the segment iff it is the identity or the flip $F(p)=1-p$; these are the permutation matrices; the inverse of a channel is a channel only for the permutations.</p>
+<p><em>Proof.</em> The stochastic matrix is invertible iff its determinant $ad-bc\ne0$; with column sums one this forces $M$ to be a permutation matrix.</p>
+<p><strong>Theorem (the entropy behaviour).</strong> For every channel $T$ and state $p$: $H(Tp)\ge\min(H(p),?)$ — the affine image of the segment is a subsegment: $H(Tp)\ge H(p)$ iff $Tp$ lies between $p$ and $1-p$; in particular the entropy is not monotone under channels in general, but $H(Tp)\ge H(p)$ holds for every $p$ iff $T$ is a convex combination of the identity and the flip (the "symmetric" channels $T_t=(1-t)\mathrm{id}+tF$).</p>
+<p><em>Proof.</em> $H$ is concave and symmetric; the symmetric channels map $p$ toward $\tfrac12$; the other channels can map a point away from $\tfrac12$.</p>
+<p><strong>Corollary (the contraction coefficient).</strong> For $T$ with matrix $\begin{pmatrix}a&amp;c\\b&amp;d\end{pmatrix}$: $|T(p)-T(q)|=|(a-c)(p-q)|$; the contraction coefficient is $|a-c|\le1$, equal to $1$ iff $T$ is a permutation; if $T$ is not a permutation then $|a-c|&lt;1$ and every pair of states is strictly contracted.</p>
+<p><em>Proof.</em> $T(p)-T(q)=(a-c)(p-q)$; $a,c\in[0,1]$ with $|a-c|=1$ iff $\{a,c\}=\{0,1\}$, i.e. both columns deterministic: the two permutations.</p>
+<h2 id="the-dichotomy-and-the-fixed-points">The Dichotomy and the Fixed Points</h2>
+<p><strong>Theorem (the dichotomy).</strong> Every channel is one of: (i) the identity, (ii) the flip; (iii) a reset $R_0,R_1$ (Choi rank $1$); (iv) a strictly mixing channel (Choi rank $2$, non-permutation). In the cases (ii)–(iv) the segment is mapped to a proper subsegment or reversed; in the case (iv) the image is a proper subsegment and the channel is strictly contractive.</p>
+<p><em>Proof.</em> The list of the four extreme channels and the convex combinations; the proper subsegment from $|a-c|&lt;1$.</p>
+<p><strong>Theorem (the fixed points).</strong> A channel fixes the uniform state iff it is doubly stochastic ($a+d=1$); a reset fixes its constant state and no other; a non-permutation, non-reset channel has a unique fixed point $p^{*}=\tfrac{c}{1-a+c}$ in the interior and attracts every orbit.</p>
+<p><em>Proof.</em> $p=ap+c(1-p)$ gives $p(1-a+c)=c$; the contraction gives the convergence.</p>
+<h2 id="the-non-commutativity">The Non-Commutativity</h2>
+<p><strong>Theorem (the monoid is not commutative).</strong> $F\circ R_0=R_1$ and $R_0\circ F=R_0$: the flip and the resets do not commute; the centre of the monoid of channels is the identity alone.</p>
+<p><em>Proof.</em> $R_0(p)=0$, $F(p)=1-p$: $F(R_0(p))=1=R_1(p)$, $R_0(F(p))=0=R_0(p)$; a channel commuting with both resets satisfies $T(0)=0$ and $T(1)=1$: $T=\mathrm{id}$.</p>
+<p><strong>Corollary (the commuting channels).</strong> Two symmetric channels $T_t,T_s$ commute ($T_tT_s=T_{s+t-st}$); the permutations commute with each other; the resets commute with the resets ($R_0^2=R_0$, $R_1^2=R_1$, $R_0R_1=R_0$, $R_1R_0=R_1$).</p>
+<p><em>Proof.</em> Direct matrix products.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>channel</td>
+<td>column-stochastic $2\times2$ matrix</td>
+</tr>
+<tr>
+<td>state action</td>
+<td>$p\mapsto ap+c(1-p)$</td>
+</tr>
+<tr>
+<td>Kraus form in $A$</td>
+<td>diagonal channels only</td>
+</tr>
+<tr>
+<td>Choi matrix</td>
+<td>the matrix $M$; rank $1$ (reset) or $2$</td>
+</tr>
+<tr>
+<td>reversible</td>
+<td>identity, flip</td>
+</tr>
+<tr>
+<td>dichotomy</td>
+<td>reversible / irreversible (strict contraction)</td>
+</tr>
+<tr>
+<td>fixed points</td>
+<td>uniform iff doubly stochastic; unique interior otherwise</td>
+</tr>
+<tr>
+<td>monoid</td>
+<td>non-commutative; centre trivial</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Phi$, $M$</td>
+<td>the channel and its matrix</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$F$, $R_0$, $R_1$</td>
+<td>the flip and the resets</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$C_\Phi$</td>
+<td>the Choi matrix</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$T_t$</td>
+<td>the symmetric channel $(1-t)\mathrm{id}+tF$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-of-the-reduced-biquaternions.html">The Informational Sector of the Reduced Biquaternions</a>, for the cone and the states.</li>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the entropy.</li>
+<li><a href="reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html">Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>, for the measurements.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

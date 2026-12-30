@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Resource Theories — Biquaternion Universe</title>
+  <meta name="description" content="A resource theory on the reduced biquaternion algebra is specified by a set of free states and a set of free operations; the resource is measured by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-resource-theories"><strong>Reduced Biquaternion Resource Theories</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>resource theory</strong> on the reduced biquaternion algebra is specified by a set of <strong>free states</strong> and a set of <strong>free operations</strong>; the resource is measured by monotones non-increasing under the free operations. This article develops the resource theory of the two-level reduced algebra: the athermality, the purity, the reversibility, and the general structure of the monotones.</p>
+<p><strong>The results.</strong>
+1. <strong>The general schema.</strong> A resource theory is a pair (free states, free operations); a monotone is a function $M:\Delta\to\mathbb R$ with $M(\Phi\rho)\le M(\rho)$ for the free $\Phi$; a free state has $M=0$ for all monotones; the resource of $\rho$ is its distance to the free set.
+2. <strong>The athermality (the thermodynamic resource).</strong> Free states: the Gibbs state $\rho_\beta$; free operations: the thermal channels; the monotone: $A(\rho)=D(\rho\|\rho_\beta)$; complete: $\rho\to\sigma$ iff $A(\sigma)\le A(\rho)$ (<em>Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</em>).
+3. <strong>The purity (the information resource).</strong> Free states: the uniform state $\tfrac12$; free operations: the doubly stochastic channels (the unital ones); the monotone: the negative entropy $-H(p)$; the pure states are the maximally resourceful ($-H=0$); the unital channels cannot increase $-H$? — the unital channels increase the entropy, hence $-H$ decreases: the negative entropy is a monotone.
+4. <strong>The reversibility.</strong> The resource theory of the purity on the segment is reversible: $\rho\to\sigma$ iff $-H(\sigma)\le-H(\rho)$? — the unital channels can spread any state to any state with larger entropy; the order is the order of the entropy: total order on the segment, so the purity is a complete monotone.
+5. <strong>The coherence (the sector resource).</strong> Free states: the symmetric slice $A^{+}$; free operations: the star-invariant operations; the monotone: the "sector weight" $\tfrac12|q_+ - q_-|$ (the asymmetry of the state): it vanishes iff $p=\tfrac12$? — in the segment the star exchanges $p\leftrightarrow1-p$, so the star-invariant states are the fixed point $u=\tfrac12$; the asymmetry $|p-\tfrac12|$ is a monotone.
+6. <strong>The entanglement (the register resource).</strong> On the register the free operations are the local channels; the monotone: the entanglement vanishes identically (all states are separable); the resource theory is trivial: no resource.
+7. <strong>The asymmetry (the reference frame resource).</strong> The star as a "reference frame": free states star-invariant (the uniform state $u$); free operations the star-covariant channels; the monotone $|p-\tfrac12|$; the resource is the breaking of the star symmetry.
+8. <strong>The conversion order.</strong> The athermality orders the states by the distance to $\rho_\beta$; the purity by the entropy; the asymmetry by $|p-\tfrac12|$; the three orders differ unless the states coincide; each is complete for its own resource theory.
+9. <strong>The joint constraints.</strong> The three monotones $(A,-H,|p-\tfrac12|)$ satisfy the relation $A(\rho)=?$ — for the degenerate Hamiltonian ($\beta\to0$) the Gibbs state is $u$ and $A=D(p\|u)=1-H(p)$ (base $2$): the athermality and the purity are the same monotone; in general they differ by the Hamiltonian term.
+10. <strong>The interpretation.</strong> The resource theories of the reduced algebra are the resource theories of a classical bit: the thermodynamic resource (distance to the equilibrium), the information resource (distance to the uniform), the asymmetry resource (distance to the symmetric state).</p>
+<p><strong>The warning.</strong> On the segment all the resource theories are classical, single-bit, and complete with a single monotone: there is no analogue of the quantum resource theories where the monotones fail to be complete.</p>
+<p><strong>The boundaries.</strong> The athermality: <em>Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</em>; the entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the sectors: <em>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</em>; the general theory: <em>Resource Theories: Entanglement, Asymmetry and Thermodynamics</em>.</p>
+<p><strong>Notation.</strong> $\rho_\beta$ the Gibbs state; $u=\tfrac12$; $A(\rho)=D(\rho\|\rho_\beta)$; $|p-\tfrac12|$ the asymmetry; $H$ the entropy.</p>
+<h2 id="the-general-schema">The General Schema</h2>
+<p><strong>Definition.</strong> A resource theory is a pair $(\mathcal F,\mathcal O)$ with $\mathcal F\subset\Delta$ the free states and $\mathcal O$ the free operations; a monotone is $M$ with $M(\Phi\rho)\le M(\rho)$ for $\Phi\in\mathcal O$; $M$ is complete if $M(\sigma)\le M(\rho)$ implies $\rho\to\sigma$ by the free operations.</p>
+<p><strong>Theorem (the distance is a monotone).</strong> For the free set a single point $\rho_*$ and the free operations the channels fixing $\rho_*$: $D(\rho\|\rho_*)$ is a monotone, vanishes iff $\rho=\rho_*$, and is complete.</p>
+<p><em>Proof.</em> The data processing; the equality case; the interpolation on the segment.</p>
+<h2 id="the-three-resource-theories">The Three Resource Theories</h2>
+<p><strong>Theorem (athermality).</strong> Free states $\{\rho_\beta\}$; free operations the thermal channels; $A=D(\rho\|\rho_\beta)$ complete.</p>
+<p><em>Proof.</em> The previous theorem with $\rho_*=\rho_\beta$.</p>
+<p><strong>Theorem (purity).</strong> Free states $\{u\}$; free operations the doubly stochastic channels; $M=-H$ (or equivalently $D(p\|u)=1-H(p)$) is a monotone and complete: the states are totally ordered by the entropy.</p>
+<p><em>Proof.</em> The doubly stochastic channels map $p\mapsto$ toward $u$; the entropy increases; the interpolation is available.</p>
+<p><strong>Theorem (asymmetry).</strong> Free states $\{u\}$; free operations the star-invariant channels; the monotone $|p-\tfrac12|$ is complete.</p>
+<p><em>Proof.</em> The star acts as $p\mapsto1-p$; the invariant channels fix the midpoint; the distance to the midpoint decreases.</p>
+<h2 id="the-trivial-and-the-register-cases">The Trivial and the Register Cases</h2>
+<p><strong>Theorem (the entanglement resource is trivial).</strong> On the register the local channels cannot create entanglement; since every state is separable (the whole state set is separable), the entanglement vanishes identically: $E(\rho)=0$ for all $\rho$.</p>
+<p><em>Proof.</em> <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>.</p>
+<p><strong>Theorem (the relations).</strong> For $H=0$ and $\beta\to0$: $A=D(p\|u)=1-H(p)$: the athermality and the purity coincide; in general $A(\rho)=\beta(\langle H\rangle_\rho-F_\beta)-H(\rho)$, the sum of the energy term and the purity.</p>
+<p><em>Proof.</em> The relative entropy formula.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>resource theory</th>
+<th>free state</th>
+<th>monotone</th>
+<th>complete</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>athermality</td>
+<td>$\rho_\beta$</td>
+<td>$D(\rho\|\rho_\beta)$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>purity</td>
+<td>$u$</td>
+<td>$1-H(p)$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>asymmetry</td>
+<td>$u$</td>
+<td>$|p-\frac12|$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>entanglement</td>
+<td>—</td>
+<td>$0$</td>
+<td>trivial</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A(\rho)$</td>
+<td>athermality</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$u=\frac12$</td>
+<td>uniform state</td>
+<td><em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html">Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</a>, for the athermality.</li>
+<li><a href="the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html">The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</a>, for the sectors.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

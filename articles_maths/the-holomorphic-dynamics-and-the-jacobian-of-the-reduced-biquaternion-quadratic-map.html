@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Holomorphic Dynamics and the Jacobian of the Reduced Biquaternion Quadratic Map — Biquaternion Universe</title>
+  <meta name="description" content="The reduced biquaternion quadratic map is, i.e. in the idempotent coordinates the pair (The Reduced Biquaternion Quadratic Map and Its Julia Sets). The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-holomorphic-dynamics-and-the-jacobian-of-the-reduced-biquaternion-quadratic-map"><strong>The Holomorphic Dynamics and the Jacobian of the Reduced Biquaternion Quadratic Map</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reduced biquaternion quadratic map is $F_C(\breve Q)=\breve Q^2+C$, i.e. in the idempotent coordinates the pair $F_{c_1,c_2}(Q_+,Q_-)=(Q_+^2+c_1,Q_-^2+c_2)$ (<em>The Reduced Biquaternion Quadratic Map and Its Julia Sets</em>). The algebra carries the complex structure $J$ of the multiplication by $i$; in the complex coordinates $Q_t=q_t+iq'_t$, $Q_r=q_r+iq'_r$ the map is a <strong>holomorphic</strong> polynomial map of $\mathbb C^2$, and in the idempotent coordinates it splits as two complex polynomials. This article develops the <strong>holomorphic dynamics</strong>: the derivative $DF_{\breve Q}(H)=2\breve QH$, the complex Jacobian determinant $4Q_+Q_-=4N$, the real Jacobian $16|Q_+Q_-|^{2}$, the critical set (the null cone), the local inverse and its four branches, the critical values and critical orbits, the fixed points and the equilibrium measure.</p>
+<p><strong>The results.</strong>
+1. <strong>The complex structure and holomorphy.</strong> $J$ (multiplication by $i$) has $J^2=-\mathrm{id}$; the complex coordinates are $(Q_t,Q_r)\in\mathbb C^2$ and $Q_\pm=Q_t\mp iQ_r$ are $\mathbb C$-linear; $F_C$ is a polynomial of degree $2$ in $(Q_t,Q_r)$, hence holomorphic (entire) on $\mathbb C^2$.
+2. <strong>The derivative.</strong> $DF_{\breve Q}(H)=2\breve QH$ (the multiplication by $2\breve Q$); it is $\mathbb C$-linear for $J$; in the idempotent coordinates it acts by $H_\pm\mapsto2Q_\pm H_\pm$.
+3. <strong>The complex Jacobian.</strong> In the complex coordinates $(Q_t,Q_r)$:
+$$
+J_{\mathbb C}=\begin{pmatrix}2Q_t &amp; -2Q_r\\ 2Q_r &amp; 2Q_t\end{pmatrix},\qquad \det J_{\mathbb C}=4(Q_t^{2}+Q_r^{2})=4Q_+Q_-=4N(\breve Q).
+$$
+4. <strong>The real Jacobian.</strong> For a $\mathbb C$-linear map of $\mathbb C^2$ the real determinant is $|\det J_{\mathbb C}|^{2}$, so the real Jacobian determinant of $F_C$ is $16|Q_+Q_-|^{2}=16|N(\breve Q)|^{2}\ge0$: the map is orientation preserving and its real Jacobian vanishes exactly on the null set.
+5. <strong>The critical set.</strong> $\{\det J_{\mathbb C}=0\}=\{N=0\}=\mathbb C\Pi_{\mathrm{id},++}\cup\mathbb C\Pi_{\mathrm{id},--}$: the critical set is the $N$-null cone, the union of the two idempotent lines (the zero divisors); the map is a local biholomorphism exactly at the invertible elements.
+6. <strong>The critical values.</strong> $F_C(\{Q_+=0\})=\{Q_+=c_1\}$ and $F_C(\{Q_-=0\})=\{Q_-=c_2\}$: the critical values form the two complex lines through $C$ parallel to the idempotent lines; the map is $4$-to-$1$ on the complement of the critical values (the four sign choices of the square roots).
+7. <strong>The local inverse.</strong> At every invertible $\breve Q$ the inverse function theorem gives a local inverse; globally the equation $F_C(\breve Q)=\breve W$ has the four solutions $Q_\pm=\pm\sqrt{W_\pm-c_\pm}$ on the invertible part; on the null set the squaring of a line is the $2$-to-$1$ map $\lambda\mapsto\lambda^{2}$ branched at $0$.
+8. <strong>The critical orbits.</strong> The critical point $0$ has the orbit $0\mapsto C\mapsto F_C(C)\mapsto\cdots$ (the pair of the complex critical orbits of $0$ under $f_{c_1}$ and $f_{c_2}$); the connectedness locus is $\{c_1\in\mathcal M\}\times\{c_2\in\mathcal M\}=\mathcal M\times\mathcal M$ (<em>The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus</em>).
+9. <strong>The fixed points.</strong> $F_C(\breve Q)=\breve Q$ iff $Q_\pm^{2}-Q_\pm+c_\pm=0$: four fixed points (the two roots in each coordinate); the multiplier is the pair $(2Q_+,2Q_-)$; a fixed point is attracting iff $|2Q_\pm|&lt;1$ in both coordinates.
+10. <strong>The Julia set of the product.</strong> $J_C=\partial K_C=(J_{c_1}\times K_{c_2})\cup(K_{c_1}\times J_{c_2})$; $J_C$ is the boundary of the filled set and the support of the equilibrium measure.
+11. <strong>The equilibrium measure.</strong> With $G$ the reduced Green's function of <em>The Escape Radius and the Green's Function for the Reduced Biquaternions</em>: $\mu_C=(dd^{c}G)^{2}$ (the Monge–Ampère measure of $G$ in the two complex coordinates) is the product $\mu_{c_1}\otimes\mu_{c_2}$ of the complex equilibrium measures of $K_{c_1},K_{c_2}$; total mass $1$; supported on $J_{c_1}\times J_{c_2}\subset J_C$.
+12. <strong>The holomorphic dynamics is the product dynamics.</strong> $F_C$ is a holomorphic endomorphism of $\mathbb C^2$ of degree $2$ that splits as the product of two degree-$2$ polynomials; every invariant of the holomorphic dynamics (the Julia set, the filled set, the equilibrium measure, the Green function, the connectedness locus) is the corresponding product or maximum of the two complex invariants.</p>
+<p><strong>The warning.</strong> The complex structure $J$ is one of the two natural complex structures of the algebra (the multiplication by $i$; the other, the multiplication by $i\vec u_{\mathrm r}$, has square $+1$ and is not a complex structure); the holomorphy is read in $(Q_t,Q_r)$, not in the idempotent coordinates $(Q_+,Q_-)$ separately, where the map is holomorphic but the coordinates are oblique with respect to the real structure. The complex Jacobian $4N$ and the real Jacobian $16|N|^{2}$ agree in their zero set (the null cone) but the complex one is the determinant of the $\mathbb C$-linear map and the real one the determinant of the $\mathbb R$-linear map: the "Jacobian" of the theorems below is always specified.</p>
+<p><strong>The boundaries.</strong> The map: <em>The Reduced Biquaternion Quadratic Map and Its Julia Sets</em>; the Green's function: <em>The Escape Radius and the Green's Function for the Reduced Biquaternions</em>; the connectedness locus: <em>The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus</em>; the critical set: <em>Zero Divisors of the Algebra of the Reduced Biquaternions</em>; the complex structure: <em>Reduced Biquaternion Analysis</em>; the differentiability: <em>Reduced Biquaternion Analysis</em>.</p>
+<p><strong>Notation.</strong> $J$ the multiplication by $i$; $(Q_t,Q_r)\in\mathbb C^2$ the complex coordinates; $Q_\pm=Q_t\mp iQ_r$; $N=Q_+Q_-$; $J_{\mathbb C}$ the complex Jacobian matrix; $K_C$ the filled Julia set; $J_C$ the Julia set; $\mu_C$ the equilibrium measure; $dd^{c}$ the complex Monge–Ampère operator in $(Q_t,Q_r)$.</p>
+<h2 id="the-complex-structure-and-holomorphy">The Complex Structure and Holomorphy</h2>
+<p><strong>Theorem (the complex structure).</strong> The multiplication by $i$ on $A$ is a real-linear map $J$ with $J^{2}=-\mathrm{id}$; the complex coordinates are $Q_t=q_t+iq'_t$ and $Q_r=q_r+iq'_r$; the maps $Q_\pm=Q_t\mp iQ_r$ are $\mathbb C$-linear and the algebra is $\mathbb C^2$ in them.</p>
+<p><em>Proof.</em> $i$ is central with $i^{2}=-1$, so $J^{2}=-\mathrm{id}$; the coordinate identification is <em>Reduced Biquaternion Space</em>; $Q_t\mp iQ_r$ are complex-linear combinations of the complex coordinates.</p>
+<p><strong>Theorem (holomorphy).</strong> $F_C$ is a polynomial of degree $2$ in $(Q_t,Q_r)$ with complex coefficients, hence holomorphic on $\mathbb C^2$.</p>
+<p><em>Proof.</em> $Q_+'=Q_+^{2}+c_1$ and $Q_-'=Q_-^{2}+c_2$ with $Q_\pm$ complex-linear in $(Q_t,Q_r)$; $Q_t'$ and $Q_r'$ are their complex-linear combinations, hence polynomials of degree $2$.</p>
+<p><strong>Corollary (the idempotent coordinates).</strong> In the idempotent coordinates $F_C$ is the pair of complex polynomials $(Q_+,Q_-)\mapsto(Q_+^{2}+c_1,Q_-^{2}+c_2)$; the change of coordinates $(Q_t,Q_r)\leftrightarrow(Q_+,Q_-)$ is $\mathbb C$-linear and invertible.</p>
+<p><em>Proof.</em> $Q_+ = Q_t - iQ_r$, $Q_- = Q_t + iQ_r$: the matrix $\begin{pmatrix}1&amp;-i\\ 1&amp;i\end{pmatrix}$ has determinant $2i\neq0$.</p>
+<h2 id="the-derivative-and-the-jacobian">The Derivative and the Jacobian</h2>
+<p><strong>Theorem (the derivative).</strong> $DF_{\breve Q}(H)=2\breve QH$; in the idempotent coordinates $(DF_{\breve Q}(H))_\pm=2Q_\pm H_\pm$.</p>
+<p><em>Proof.</em> $F_C(\breve Q+H)-F_C(\breve Q)=2\breve QH+H^{2}=2\breve QH+o(H)$; the componentwise reading in the idempotent coordinates.</p>
+<p><strong>Corollary (the rank of the derivative).</strong> $DF_{\breve Q}$ is invertible iff $Q_+\neq0$ and $Q_-\neq0$ (the invertible elements); the rank drops by one on each punctured idempotent line and is $0$ at the origin.</p>
+<p><em>Proof.</em> The multiplication by $2\breve Q$ is invertible iff $\breve Q$ is invertible (<em>The Group of Invertibles of the Algebra of the Reduced Biquaternions</em>); in the idempotent coordinates the operator is diagonal with the entries $2Q_\pm$, of rank $2$, $1$ or $0$ according to the number of nonvanishing coordinates.</p>
+<p><strong>Theorem (the complex Jacobian).</strong> In the complex coordinates $(Q_t,Q_r)$,
+$$
+J_{\mathbb C}=\frac{\partial(Q_t',Q_r')}{\partial(Q_t,Q_r)}=\begin{pmatrix}2Q_t &amp; -2Q_r\\ 2Q_r &amp; 2Q_t\end{pmatrix},
+\qquad \det J_{\mathbb C}=4(Q_t^{2}+Q_r^{2})=4Q_+Q_-=4N(\breve Q).
+$$</p>
+<p><em>Proof.</em> $Q_t'=\tfrac12(Q_+^{2}+Q_-^{2})+\mathrm{const}$ and $Q_r'=\tfrac1{2i}(Q_-^{2}-Q_+^{2})+\mathrm{const}$; differentiating with respect to $Q_t,Q_r$ using $\partial Q_+/\partial Q_t=1$, $\partial Q_+/\partial Q_r=-i$, $\partial Q_-/\partial Q_t=1$, $\partial Q_-/\partial Q_r=i$: $\partial_{Q_t}Q_t'=Q_++Q_-=2Q_t$, $\partial_{Q_r}Q_t'=i(Q_--Q_+)=-2Q_r$, $\partial_{Q_t}Q_r'=(Q_--Q_+)/i=2Q_r$, $\partial_{Q_r}Q_r'=Q_++Q_-=2Q_t$; the determinant $4Q_t^{2}+4Q_r^{2}=4(Q_t^{2}+Q_r^{2})=4Q_+Q_-$ (since $Q_+Q_-=Q_t^{2}+Q_r^{2}=N$).</p>
+<p><strong>Theorem (the real Jacobian).</strong> The real Jacobian determinant of $F_C$ on $\mathbb R^4$ is
+$$
+\det_{\mathbb R}DF_{\breve Q}=|4N(\breve Q)|^{2}=16|Q_+Q_-|^{2}\ge0;
+$$
+the map is orientation preserving everywhere and its real Jacobian vanishes exactly on the $N$-null set.</p>
+<p><em>Proof.</em> A $\mathbb C$-linear map of $\mathbb C^2$ has real determinant $|\det_{\mathbb C}|^{2}$ (the determinant of the realification is the square of the modulus of the complex determinant); the zero set of $|4N|^{2}$ is $\{N=0\}$.</p>
+<p><strong>Theorem (the critical set).</strong> $\operatorname{Crit}F_C=\{N=0\}=\mathbb C\Pi_{\mathrm{id},++}\cup\mathbb C\Pi_{\mathrm{id},--}$: the critical set is the $N$-null cone, the union of the two idempotent lines; $F_C$ is a local biholomorphism exactly on the invertible elements.</p>
+<p><em>Proof.</em> $\det J_{\mathbb C}=4N$; $N=Q_+Q_-$ vanishes iff one coordinate vanishes, i.e. on the union of the two idempotent lines; the invertibility of $DF$ on the complement.</p>
+<h2 id="the-local-inverse-and-the-critical-values">The Local Inverse and the Critical Values</h2>
+<p><strong>Theorem (the local inverse).</strong> At every invertible $\breve Q$ there is a neighbourhood on which $F_C$ is a biholomorphism onto a neighbourhood of $F_C(\breve Q)$ (the inverse function theorem for the holomorphic map); the local inverse is the branch of $\breve W\mapsto\breve W- C$ followed by a square root.</p>
+<p><em>Proof.</em> $\det J_{\mathbb C}=4N(\breve Q)\neq0$ off the null set; the holomorphic inverse function theorem.</p>
+<p><strong>Theorem (the four branches).</strong> On the invertible part, the equation $F_C(\breve Q)=\breve W$ has exactly the four solutions $Q_\pm=\pm\sqrt{W_\pm-c_\pm}$ (independent sign choices); $F_C$ is $4$-to-$1$ from the invertible part of the source onto the complement of the critical values.</p>
+<p><em>Proof.</em> $Q_\pm^{2}=W_\pm-c_\pm$ has two roots in $\mathbb C$ when $W_\pm\neq c_\pm$; the four combinations; the map is injective on each branch and its derivative is invertible there.</p>
+<p><strong>Theorem (the critical values).</strong> $F_C(\{Q_+=0\})=\{Q_+=c_1\}$ and $F_C(\{Q_-=0\})=\{Q_-=c_2\}$: the critical value set is the union of the two complex lines through $C$ parallel to the idempotent lines; on each critical line the map is the $2$-to-$1$ complex squaring, branched at the critical point $0$ (the origin of the line).</p>
+<p><em>Proof.</em> On $\{Q_+=0\}$: $F_C(0\Pi_{++}+Q_-\Pi_{--})=c_1\Pi_{++}+(Q_-^{2}+c_2)\Pi_{--}$; as $Q_-$ ranges over $\mathbb C$, $Q_-^{2}+c_2$ ranges over $\mathbb C$ twice (branched at $Q_-=0$); the two lines.</p>
+<p><strong>Theorem (the null set and the squaring).</strong> On the punctured idempotent line the map is $\lambda\Pi_{\mathrm{id},\pm\pm}\mapsto(\lambda^{2}+c_\pm)\Pi_{\mathrm{id},\pm\pm}$: the $2$-to-$1$ complex squaring on the line, branched at $\lambda=0$.</p>
+<p><em>Proof.</em> $(Q_+\Pi_{++})^{2}=Q_+^{2}\Pi_{++}$; the square of a complex number.</p>
+<h2 id="the-critical-orbits">The Critical Orbits</h2>
+<p><strong>Theorem (the orbit of the critical point).</strong> The origin is critical; its orbit is $\breve Q_1=C$, $\breve Q_2=F_C(C)$, ..., i.e. the pair of the complex orbits of $0$ under $f_{c_1}$ and $f_{c_2}$; the orbit stays bounded iff the two coordinate orbits stay bounded.</p>
+<p><em>Proof.</em> $F_C(0)=C$; in the idempotent coordinates $F_C^{n}(0)=(f_{c_1}^{n}(0),f_{c_2}^{n}(0))$; boundedness coordinatewise.</p>
+<p><strong>Theorem (the connectedness locus).</strong> $K_C$ is connected iff $c_1\in\mathcal M$ and $c_2\in\mathcal M$: the connectedness locus of the reduced biquaternion family is $\mathcal M\times\mathcal M$.</p>
+<p><em>Proof.</em> $K_C=K_{c_1}\times K_{c_2}$ is connected iff both factors are connected (product of compact sets); the complex criterion $c\in\mathcal M$ iff the orbit of $0$ is bounded.</p>
+<p><strong>Theorem (the postcritical set).</strong> The postcritical set is $\bigcup_{n\ge0}F_C^{n}(\{N=0\})=\bigcup_{n\ge0}\bigl(\{Q_+=f_{c_1}^{\,n}(c_1)\}\cup\{Q_-=f_{c_2}^{\,n}(c_2)\}\bigr)$: a countable union of pairs of complex lines, the images of the two critical lines.</p>
+<p><em>Proof.</em> $F_C(\{Q_+=c_1\})=\{Q_+=f_{c_1}(c_1)\}$ and $F_C(\{Q_-=c_2\})=\{Q_-=f_{c_2}(c_2)\}$, iterated.</p>
+<p><strong>Corollary (the bifurcation locus).</strong> The bifurcation locus of the family is the product $\partial\mathcal M\times\partial\mathcal M$ together with the pairs with one coordinate on $\partial\mathcal M$; the hyperbolic parameters are those with both coordinates in hyperbolic components of $\mathcal M$.</p>
+<p><em>Proof.</em> The product structure and the complex criterion.</p>
+<h2 id="the-fixed-points">The Fixed Points</h2>
+<p><strong>Theorem (the fixed points).</strong> $\breve Q$ is fixed by $F_C$ iff $Q_\pm^{2}-Q_\pm+c_\pm=0$: four fixed points in the invertible stratum (two roots in each coordinate, distinct unless $c_\pm=1/4$).</p>
+<p><em>Proof.</em> $Q_\pm^{2}+c_\pm=Q_\pm$: a quadratic equation in each coordinate.</p>
+<p><strong>Theorem (the multiplier).</strong> The multiplier of a fixed point is the derivative $2\breve Q$, the pair $(2Q_+,2Q_-)$ of complex numbers; the fixed point is attracting iff $|2Q_\pm|&lt;1$ in both coordinates.</p>
+<p><em>Proof.</em> The derivative is the multiplication by $2\breve Q$; the spectral radius in the product structure is $\max(|2Q_+|,|2Q_-|)$.</p>
+<p><strong>Corollary (the attracting fixed points).</strong> $Q_\pm$ is the root $Q_\pm=(1-\sqrt{1-4c_\pm})/2$ of smaller modulus for the attracting branch of the complex quadratic as long as $c_\pm$ lies in the corresponding hyperbolic component; the attracting fixed point of the algebra is the pair of the attracting coordinates.</p>
+<p><em>Proof.</em> The complex theory of the attracting fixed point $z=(1-\sqrt{1-4c})/2$ with $|z|&lt;1/2$.</p>
+<h2 id="the-julia-set-and-the-equilibrium-measure">The Julia Set and the Equilibrium Measure</h2>
+<p><strong>Theorem (the Julia set of the product).</strong> $J_C=\partial K_C=(J_{c_1}\times K_{c_2})\cup(K_{c_1}\times J_{c_2})$.</p>
+<p><em>Proof.</em> For compact sets $A,B$: $\partial(A\times B)=(\partial A\times B)\cup(A\times\partial B)$; the Julia set is the boundary of the filled set.</p>
+<p><strong>Theorem (the equilibrium measure).</strong> Let $G$ be the reduced Green's function and $\mu_C=(dd^{c}G)^{2}$ the Monge–Ampère measure of $G$ in the complex coordinates $(Q_t,Q_r)$; then $\mu_C$ is a probability measure on $J_C$, it is the equilibrium measure of $K_C$, and
+$$
+\mu_C=\mu_{c_1}\otimes\mu_{c_2},
+$$
+the product of the complex equilibrium measures of $K_{c_1}$ and $K_{c_2}$, supported on $J_{c_1}\times J_{c_2}$.</p>
+<p><em>Proof.</em> $G=\max(G_{c_1}(Q_+),G_{c_2}(Q_-))$ is the pluricomplex Green function of $K_C=K_{c_1}\times K_{c_2}$ with pole at infinity; the equilibrium measure of a product of compact sets is the product of the equilibrium measures; the total mass $\mu_{c_1}(\mathbb C)\mu_{c_2}(\mathbb C)=1$; the support of the product is $J_{c_1}\times J_{c_2}$.</p>
+<p><strong>Corollary (the capacity).</strong> $\mathrm{cap}(K_C)=\mathrm{cap}(K_{c_1})\,\mathrm{cap}(K_{c_2})&gt;0$: the filled Julia set is of positive capacity in $\mathbb C^2$, hence non-polar; it is the product of the capacities.</p>
+<p><em>Proof.</em> The capacity of a product of compact sets is the product of the capacities; the complex filled Julia set has capacity $\ge1$ (equal to $1$ for $c\in\mathcal M$).</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>complex structure</td>
+<td>$J=$ multiplication by $i$, $J^{2}=-\mathrm{id}$; coordinates $(Q_t,Q_r)$</td>
+</tr>
+<tr>
+<td>derivative</td>
+<td>$DF_{\breve Q}(H)=2\breve QH$</td>
+</tr>
+<tr>
+<td>complex Jacobian</td>
+<td>$\det J_{\mathbb C}=4Q_+Q_-=4N$</td>
+</tr>
+<tr>
+<td>real Jacobian</td>
+<td>$16|N|^{2}\ge0$</td>
+</tr>
+<tr>
+<td>critical set</td>
+<td>$\{N=0\}=\mathbb C\Pi_{++}\cup\mathbb C\Pi_{--}$</td>
+</tr>
+<tr>
+<td>critical values</td>
+<td>$\{Q_+=c_1\}\cup\{Q_-=c_2\}$</td>
+</tr>
+<tr>
+<td>map on the invertible part</td>
+<td>$4$-to-$1$, branches $\pm\sqrt{W_\pm-c_\pm}$</td>
+</tr>
+<tr>
+<td>critical orbit</td>
+<td>$0\mapsto C\mapsto F_C(C)\mapsto\cdots$, pair of complex orbits</td>
+</tr>
+<tr>
+<td>connectedness locus</td>
+<td>$\mathcal M\times\mathcal M$</td>
+</tr>
+<tr>
+<td>fixed points</td>
+<td>$Q_\pm^{2}-Q_\pm+c_\pm=0$; multiplier $(2Q_+,2Q_-)$</td>
+</tr>
+<tr>
+<td>Julia set</td>
+<td>$(J_{c_1}\times K_{c_2})\cup(K_{c_1}\times J_{c_2})$</td>
+</tr>
+<tr>
+<td>equilibrium measure</td>
+<td>$\mu_C=\mu_{c_1}\otimes\mu_{c_2}$; mass $1$; support $J_{c_1}\times J_{c_2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$J$</td>
+<td>the complex structure (multiplication by $i$)</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$J_{\mathbb C}$</td>
+<td>the complex Jacobian matrix</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$N=Q_+Q_-$</td>
+<td>the algebraic norm</td>
+<td><em>Reduced Biquaternion Space</em></td>
+</tr>
+<tr>
+<td>$J_C,\ K_C$</td>
+<td>the Julia set and the filled Julia set</td>
+<td><em>The Reduced Biquaternion Quadratic Map and Its Julia Sets</em></td>
+</tr>
+<tr>
+<td>$\mu_C$</td>
+<td>the equilibrium measure $(dd^{c}G)^{2}$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$G$</td>
+<td>the reduced Green's function</td>
+<td><em>The Escape Radius and the Green's Function for the Reduced Biquaternions</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>John Milnor, <em>Dynamics in One Complex Variable</em> (Princeton University Press, third edition, 2006), for the complex quadratic dynamics.</li>
+<li>Eric Bedford and John Smillie, <em>Polynomial diffeomorphisms of $\mathbb C^2$</em> (Invent. Math. 87, 1987), for holomorphic dynamics in two complex variables.</li>
+<li><a href="the-reduced-biquaternion-quadratic-map-and-its-julia-sets.html">The Reduced Biquaternion Quadratic Map and Its Julia Sets</a>, for the map and its filled Julia set.</li>
+<li><a href="the-escape-radius-and-the-greens-function-for-the-reduced-biquaternions.html">The Escape Radius and the Green's Function for the Reduced Biquaternions</a>, for the Green's function.</li>
+<li><a href="the-reduced-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus</a>, for the connectedness locus.</li>
+<li><a href="zero-divisors-of-the-algebra-of-the-reduced-biquaternions.html">Zero Divisors of the Algebra of the Reduced Biquaternions</a>, for the null cone.</li>
+<li><a href="reduced-biquaternion-analysis.html">Reduced Biquaternion Analysis</a>, for the difference quotient and the differentiability.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

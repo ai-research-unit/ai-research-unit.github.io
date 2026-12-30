@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Anti-Hermitian Derivations of the Operators of the Reduced Biquaternion Algebra as su(2) — Biquaternion Universe</title>
+  <meta name="description" content="The operator algebra of the reduced biquaternion algebra is with the commutator bracket; it is the Lie algebra. A derivation of is a linear map satisfying…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-anti-hermitian-derivations-of-the-operators-of-the-reduced-biquaternion-algebra-as-su2"><strong>The Anti-Hermitian Derivations of the Operators of the Reduced Biquaternion Algebra as su(2)</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The operator algebra of the reduced biquaternion algebra is $V=\operatorname{End}_{\mathbb C}(A)\cong M_2(\mathbb C)$ with the commutator bracket $[F,G]=FG-GF$; it is the Lie algebra $\mathfrak{gl}_2(\mathbb C)$. A <strong>derivation</strong> of $V$ is a linear map $D\colon V\to V$ satisfying the Leibniz rule $D(FG)=D(F)G+FD(G)$. The <strong>anti-Hermitian derivations</strong> are the derivations $D$ satisfying $D^{*}=-D$ for the Hermitian trace form $\langle X,Y\rangle=\operatorname{tr}(X^{*}Y)$ of the operator space. This article proves that they form, as a real Lie algebra, the compact form $\mathfrak{su}(2)$.</p>
+<p><strong>The results.</strong>
+1. <strong>Every derivation is inner.</strong> For the algebra $V=M_2(\mathbb C)$: $\operatorname{Der}(V)=\{\operatorname{ad}_P:P\in V\}$; the kernel of $P\mapsto\operatorname{ad}_P$ is the scalars; hence $\operatorname{Der}(V)\cong\mathfrak{sl}_2(\mathbb C)$ (complex dimension $3$).
+2. <strong>The Lie algebra structure.</strong> $[\operatorname{ad}_P,\operatorname{ad}_Q]=\operatorname{ad}_{[P,Q]}$; the map $\operatorname{ad}\colon\mathfrak{sl}_2\to\operatorname{Der}(V)$ is an isomorphism of Lie algebras.
+3. <strong>The derivations of the algebra $A$.</strong> $A=\mathbb C\oplus\mathbb C$ is commutative, hence $\operatorname{Der}(A)=0$: at the level of the algebra there are no derivations; at the level of the operator algebra there are $3$ complex dimensions.
+4. <strong>The anti-Hermitian derivations.</strong> $D=\operatorname{ad}_P$ is anti-Hermitian iff $P^{*}=-P$; hence the anti-Hermitian derivations are
+$$
+\mathfrak{su}(2)=\{\operatorname{ad}_P:P\in M_2(\mathbb C),\ P^{*}=-P,\ \operatorname{tr}P=0\},
+$$
+a real Lie algebra of dimension $3$, closed under the bracket.
+5. <strong>The compact form.</strong> $\mathfrak{su}(2)=\{X\in M_2(\mathbb C):X^{*}=-X,\ \operatorname{tr}X=0\}$ is the compact real form of $\mathfrak{sl}_2(\mathbb C)$; the Killing form is $B(X,Y)=4\operatorname{tr}(XY)$ on $\mathfrak{sl}_2$ and $B(X,Y)=-4\operatorname{tr}(X^{*}Y)$ on $\mathfrak{su}(2)$, negative definite.
+6. <strong>The Pauli basis.</strong> With the Pauli matrices $\sigma_1,\sigma_2,\sigma_3$ and $x_a=\tfrac{i}{2}\sigma_a$ ($a=1,2,3$): the $x_a$ form a real basis of $\mathfrak{su}(2)$ with
+$$
+[x_a,x_b]=-\varepsilon_{abc}\,x_c,
+$$
+$[x_1,x_2]=-x_3$ and cyclic permutations; equivalently $[ix_a,ix_b]=$ the standard relations with the opposite sign; with the signs reversed the basis $y_a=-x_a$ gives $[y_a,y_b]=\varepsilon_{abc}y_c$.
+7. <strong>The adjoint isomorphism.</strong> $\mathfrak{su}(2)\cong\mathfrak{so}(3)$: the adjoint action of $\mathfrak{su}(2)$ on itself preserves the Killing form, an inner product; $\operatorname{ad}$ maps $\mathfrak{su}(2)$ isomorphically onto $\mathfrak{so}(\mathfrak{su}(2),\langle\cdot,\cdot\rangle_{\mathrm K})\cong\mathfrak{so}(3)$; the adjoint action of the group is the double cover $\mathrm{SU}(2)\to\mathrm{SO}(3)$, of kernel $\{\pm\mathrm I\}$.
+8. <strong>The orbits.</strong> The adjoint orbits of $\mathrm{SU}(2)$ on $\mathfrak{su}(2)$ are the spheres $\{X:\operatorname{tr}(X^{*}X)=r^{2}\}$ ($r&gt;0$) inside $\mathfrak{su}(2)\cong\mathbb R^{3}$, together with the origin; the invariant is the quadratic Casimir $c(X)=-\operatorname{tr}(X^{2})=\operatorname{tr}(X^{*}X)$; the orbit space is $[0,\infty)$.
+9. <strong>The decomposition under the adjoint action.</strong> $V=\mathbb C\mathrm I\oplus\mathfrak{sl}_2$; the $\mathfrak{su}(2)$-module $\mathfrak{sl}_2$ is the complexified adjoint module (the spin-$1$ representation of dimension $3$); the trace is invariant and the summands are orthogonal.
+10. <strong>The operator level.</strong> For the operator algebra $\operatorname{End}(V)\cong M_4(\mathbb C)$: $\operatorname{Der}(\operatorname{End}(V))=\operatorname{ad}(\operatorname{End}(V))/\mathbb C\mathrm I\cong\mathfrak{sl}_4(\mathbb C)$ (complex dimension $15$); the anti-Hermitian derivations form $\mathfrak{su}(4)$ (real dimension $15$).</p>
+<p><strong>The warning.</strong> The derivation is a derivation of the <strong>operator algebra</strong>; the derivation algebra of the algebra $A$ itself is zero because $A$ is commutative. The derivation $\operatorname{ad}_P$ of $V$ corresponds to the operator $C_P$ of the Sylvester article; the anti-Hermitian ones are those with $P$ skew-Hermitian.</p>
+<p><strong>The boundaries.</strong> The operator space: <em>The Endomorphisms of the Reduced Biquaternion Algebra</em>; the commutator operator: <em>The Sylvester Operator and the Kronecker Sum in the Reduced Biquaternion Algebra</em>; the adjoint action: <em>The Adjoint Action, the Orbits and the Flag Variety of the Reduced Operator Space</em>; the structures of the operators: <em>Classification of the Structures of the Operators of the Reduced Biquaternion Algebra</em>; the complex structures: <em>Classification of the Complex Structures of the Reduced Biquaternion Algebra, including Lie Algebras and Lie Groups</em>.</p>
+<p><strong>Notation.</strong> $A=\mathbb B_{\mathrm{red}}$; $V=M_2(\mathbb C)$; $\operatorname{ad}_P(F)=[P,F]$; $\operatorname{Der}(V)$ the derivations of the algebra $V$; $\sigma_a$ the Pauli matrices; $x_a=\frac{i}{2}\sigma_a$; $B$ the Killing form; $c(X)=-\operatorname{tr}(X^{2})$ the Casimir.</p>
+<h2 id="derivations-of-the-operator-algebra">Derivations of the Operator Algebra</h2>
+<p><strong>Definition (derivation).</strong> A derivation of $V$ is a linear map $D\colon V\to V$ with $D(FG)=D(F)G+FD(G)$ for all $F,G\in V$.</p>
+<p><strong>Theorem (every derivation of $M_2(\mathbb C)$ is inner).</strong> For $V=M_2(\mathbb C)$, $\operatorname{Der}(V)=\{\operatorname{ad}_P:P\in V\}$; the kernel of $P\mapsto\operatorname{ad}_P$ is the scalars; $\operatorname{Der}(V)\cong\mathfrak{sl}_2(\mathbb C)$, complex dimension $3$.</p>
+<p><em>Proof.</em> $D(\mathrm I)=D(\mathrm I^{2})=2D(\mathrm I)$ gives $D(\mathrm I)=0$. Write $A=D(E_{++})$ and $H=D(E_{--})=-A$. From $E_{++}^{2}=E_{++}$: $A=AE_{++}+E_{++}A$, so $A=\begin{pmatrix}0&amp;b\\c&amp;0\end{pmatrix}$. From $E_{+-}=E_{++}E_{+-}$: $B=D(E_{+-})$ satisfies $B=AE_{+-}+E_{++}B$, so $B=\begin{pmatrix}p&amp;q\\0&amp;c\end{pmatrix}$. From $E_{-+}=E_{--}E_{-+}$: $C=D(E_{-+})=\begin{pmatrix}-b&amp;0\\t&amp;u\end{pmatrix}$. From $E_{+-}E_{-+}=E_{++}$: $A=BE_{-+}+E_{+-}C=\begin{pmatrix}q+t&amp;u\\c&amp;0\end{pmatrix}$, so $q+t=0$ and $u=b$. From $E_{-+}E_{+-}=E_{--}$: $H=CE_{+-}+E_{-+}B=\begin{pmatrix}0&amp;-b\\p&amp;q+t\end{pmatrix}$, so $p=-c$. Hence $D$ is determined by the three numbers $(b,c,q)$ and equals $\operatorname{ad}_P$ for $P=\begin{pmatrix}x&amp;-b\\c&amp;w\end{pmatrix}$ with $x-w=q$ (checked on the matrix units: $[P,E_{++}]=\begin{pmatrix}0&amp;-b\\c&amp;0\end{pmatrix}=A$, $[P,E_{+-}]=\begin{pmatrix}-c&amp;x-w\\0&amp;c\end{pmatrix}=B$ with $p=-c$, $q=x-w$); $P$ is determined up to a scalar. So $\operatorname{Der}(V)=\operatorname{ad}(V)$ and $\operatorname{ad}$ induces an isomorphism $V/\mathbb C\mathrm I\xrightarrow{\sim}\operatorname{Der}(V)$, of complex dimension $3$.</p>
+<p><strong>Theorem (the Lie algebra of the derivations).</strong> $[\operatorname{ad}_P,\operatorname{ad}_Q]=\operatorname{ad}_{[P,Q]}$; hence $\operatorname{Der}(V)\cong\mathfrak{sl}_2(\mathbb C)$ as a complex Lie algebra.</p>
+<p><em>Proof.</em> The commutator of derivations is a derivation and $[\operatorname{ad}_P,\operatorname{ad}_Q](F)=[P,[Q,F]]-[Q,[P,F]]=[[P,Q],F]$ by the Jacobi identity.</p>
+<p><strong>Theorem (the derivations of the algebra $A$ are zero).</strong> $\operatorname{Der}(A)=0$ for $A=\mathbb C\oplus\mathbb C$.</p>
+<p><em>Proof.</em> $D(\mathrm I)=0$; $D(e_+)=D(e_+^{2})=2e_+D(e_+)$; for $D(e_+)=\alpha e_++\beta e_-$ this gives $\beta=0$; similarly $D(e_-)\in\mathbb Ce_-$; and $0=D(\mathrm I)=D(e_+)+D(e_-)$ forces both to vanish.</p>
+<p><strong>Corollary (the contrast of the two levels).</strong> $\operatorname{Der}(A)=0$ (dimension $0$), $\operatorname{Der}(V)=3$ (complex), $\operatorname{Der}(\operatorname{End}(V))\cong\mathfrak{sl}_4$ (complex dimension $15$): the derivation algebra of the operator algebra is nontrivial, that of the algebra is zero.</p>
+<p><em>Proof.</em> The three computed cases.</p>
+<h2 id="the-anti-hermitian-derivations">The Anti-Hermitian Derivations</h2>
+<p><strong>Theorem (the adjoint of $\operatorname{ad}_P$).</strong> For the Hermitian form $\langle X,Y\rangle=\operatorname{tr}(X^{*}Y)$: $(\operatorname{ad}_P)^{*}=\operatorname{ad}_{P^{*}}$ in the sense $\langle\operatorname{ad}_P(X),Y\rangle=\langle X,\operatorname{ad}_{P^{*}}(Y)\rangle$.</p>
+<p><em>Proof.</em> $\langle[P,X],Y\rangle=\operatorname{tr}((PX-XP)^{*}Y)=\operatorname{tr}((X^{*}P^{*}-P^{*}X^{*})Y)=\operatorname{tr}(X^{*}(P^{*}Y-YP^{*}))=\langle X,[P^{*},Y]\rangle$.</p>
+<p><strong>Theorem (the anti-Hermitian derivations).</strong> $\operatorname{ad}_P$ is anti-Hermitian iff $P^{*}=-P$; the anti-Hermitian derivations are
+$$
+\{\operatorname{ad}_P:P^{*}=-P\}=\mathfrak{su}(2),
+$$
+real dimension $3$, closed under the commutator: $[\operatorname{ad}_P,\operatorname{ad}_Q]=\operatorname{ad}_{[P,Q]}$ with $[P,Q]^{*}=-[P,Q]$ when $P^{*}=-P$, $Q^{*}=-Q$.</p>
+<p><em>Proof.</em> By the theorem above, $(\operatorname{ad}_P)^{*}=\operatorname{ad}_{P^{*}}=-\operatorname{ad}_P$ iff $P^{*}=-P$ (since $\operatorname{ad}$ is injective on the traceless part); the computation $[P,Q]^{*}=(PQ-QP)^{*}=Q^{*}P^{*}-P^{*}Q^{*}=QP-PQ=-[P,Q]$.</p>
+<p><strong>Theorem (the compact form and the Killing form).</strong> On $\mathfrak{sl}_2(\mathbb C)$ the Killing form is $B(X,Y)=4\operatorname{tr}(XY)$; on $\mathfrak{su}(2)$ it is $B(X,Y)=4\operatorname{tr}(XY)=-4\operatorname{tr}(X^{*}Y)$, negative definite; $\mathfrak{su}(2)$ is the compact real form of $\mathfrak{sl}_2(\mathbb C)$.</p>
+<p><em>Proof.</em> The Killing form of $\mathfrak{sl}_n$ is $B(X,Y)=2n\operatorname{tr}(XY)$; for $n=2$: $4\operatorname{tr}(XY)$; for $X,Y\in\mathfrak{su}(2)$: $\operatorname{tr}(XY)=-\operatorname{tr}(X^{*}Y)$, which is negative definite since $\langle X,X\rangle=\operatorname{tr}(X^{*}X)&gt;0$ for $X\neq0$.</p>
+<h2 id="the-pauli-basis">The Pauli Basis</h2>
+<p><strong>Theorem (the basis and the relations).</strong> With the Pauli matrices
+$$
+\sigma_1=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix},\quad \sigma_2=\begin{pmatrix}0&amp;-i\\i&amp;0\end{pmatrix},\quad \sigma_3=\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix},
+$$
+the matrices $x_a=\tfrac{i}{2}\sigma_a$ form a real basis of $\mathfrak{su}(2)$; $\sigma_a^{2}=\mathrm I$, $\sigma_a\sigma_b=\delta_{ab}\mathrm I+i\varepsilon_{abc}\sigma_c$; hence
+$$
+x_a^{2}=-\tfrac14\mathrm I,\qquad [x_a,x_b]=-\varepsilon_{abc}x_c .
+$$</p>
+<p><em>Proof.</em> The Pauli relations $\sigma_a\sigma_b=\delta_{ab}+i\varepsilon_{abc}\sigma_c$; then $[x_a,x_b]=-\tfrac14[\sigma_a,\sigma_b]=-\tfrac14(2i\varepsilon_{abc}\sigma_c)=-\varepsilon_{abc}\tfrac{i}{2}\sigma_c=-\varepsilon_{abc}x_c$; the $x_a$ are skew-Hermitian ($x_a^{*}=\overline{(i/2)}\sigma_a^{*}=-\tfrac{i}{2}\sigma_a=-x_a$) and traceless, and real-linearly independent.</p>
+<p><strong>Corollary (the sign convention).</strong> With $y_a=-x_a=-\tfrac{i}{2}\sigma_a$ the relations are $[y_a,y_b]=\varepsilon_{abc}y_c$; both conventions are the standard presentation of $\mathfrak{su}(2)$.</p>
+<p><em>Proof.</em> $[y_a,y_b]=[x_a,x_b]=-\varepsilon_{abc}x_c=\varepsilon_{abc}y_c$.</p>
+<p><strong>Corollary (the Casimir element).</strong> $c=-\operatorname{tr}(X^{2})=\operatorname{tr}(X^{*}X)$ on $\mathfrak{su}(2)$; in the basis $X=\sum\xi_a x_a$: $c=\tfrac12(\xi_1^{2}+\xi_2^{2}+\xi_3^{2})$; $c$ is the $\mathfrak{su}(2)$-invariant quadratic form, the Killing form being $B=-8c$.</p>
+<p><em>Proof.</em> For $X=\sum\xi_a x_a\in\mathfrak{su}(2)$: $X^{2}=-\tfrac14\sum_{a,b}\xi_a\xi_b\sigma_a\sigma_b=-\tfrac14|\xi|^{2}\mathrm I$ using $\sigma_a\sigma_b+\sigma_b\sigma_a=2\delta_{ab}$; so $\operatorname{tr}(X^{2})=-\tfrac12|\xi|^{2}=-c(X)$ and $c(X)=\operatorname{tr}(X^{*}X)=\tfrac12|\xi|^{2}$; the Killing form is $B=4\operatorname{tr}(X^{2})=-4c$.</p>
+<h2 id="the-adjoint-isomorphism-and-the-orbits">The Adjoint Isomorphism and the Orbits</h2>
+<p><strong>Theorem ($\mathfrak{su}(2)\cong\mathfrak{so}(3)$).</strong> The adjoint representation of $\mathfrak{su}(2)$ on itself preserves $c$; it gives the isomorphism $\operatorname{ad}\colon\mathfrak{su}(2)\xrightarrow{\sim}\mathfrak{so}(\mathfrak{su}(2),c)\cong\mathfrak{so}(3)$; on the group level $\mathrm{SU}(2)\to\mathrm{SO}(3)$ has kernel $\{\pm\mathrm I\}$ (the double cover).</p>
+<p><em>Proof.</em> $\operatorname{ad}$ is injective since $\mathfrak{su}(2)$ has trivial centre; $\operatorname{ad}_X$ is $c$-skew: $c([X,Y],Z)+c(Y,[X,Z])=0$ by the invariance of the trace; the dimensions agree ($3=3$); the kernel of $\mathrm{SU}(2)\to\mathrm{SO}(3)$ is the centre $\{\pm\mathrm I\}$.</p>
+<p><strong>Theorem (the adjoint orbits).</strong> The adjoint orbits of $\mathrm{SU}(2)$ on $\mathfrak{su}(2)$ are the spheres $\{X:c(X)=r^{2}\}$ ($r&gt;0$, $2$-spheres) and the origin; the orbit space is $\mathfrak{su}(2)/\mathrm{SU}(2)\cong[0,\infty)$ with the invariant $r^{2}=c(X)$.</p>
+<p><em>Proof.</em> $\mathrm{SU}(2)$ is compact and acts transitively on each sphere $\{c=r^{2}\}$ (the sphere is the orbit of $r x_3$: the stabiliser is the circle $\mathrm{diag}(e^{i\theta},e^{-i\theta})$); the invariant $c$ separates the orbits.</p>
+<p><strong>Theorem (the module decomposition).</strong> As a complex $\mathfrak{su}(2)$-module, $V=\mathbb C\mathrm I\oplus\mathfrak{sl}_2$: the scalars are the trivial module and $\mathfrak{sl}_2$ is the adjoint module (spin $1$, dimension $3$); the two summands are $\mathfrak{su}(2)$-stable and orthogonal for $\langle\cdot,\cdot\rangle$.</p>
+<p><em>Proof.</em> The commutator with traceless matrices preserves $\mathbb C\mathrm I$ and $\mathfrak{sl}_2$ (trace); $\langle \mathrm I,F\rangle=\operatorname{tr}(F)=0$ for $F$ traceless.</p>
+<h2 id="the-operator-level">The Operator Level</h2>
+<p><strong>Theorem (the derivations of the operator algebra).</strong> For $\operatorname{End}(V)\cong M_4(\mathbb C)$: $\operatorname{Der}(\operatorname{End}(V))=\operatorname{ad}(\operatorname{End}(V))\cong\mathfrak{sl}_4(\mathbb C)$ (complex dimension $15$); the anti-Hermitian derivations form $\mathfrak{su}(4)$ (real dimension $15$); the Killing form is $B(X,Y)=8\operatorname{tr}(XY)$.</p>
+<p><em>Proof.</em> The same theorems with $n=4$: every derivation of $M_n$ is inner, $\operatorname{ad}$ has kernel the scalars, $\dim\mathfrak{sl}_n=n^{2}-1=15$.</p>
+<p><strong>Corollary (the comparison of the derivation algebras).</strong> The table:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>algebra</th>
+<th>derivations</th>
+<th>dimension</th>
+<th>compact form</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A=\mathbb C\oplus\mathbb C$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$V=M_2(\mathbb C)$</td>
+<td>$\mathfrak{sl}_2(\mathbb C)$</td>
+<td>$3$</td>
+<td>$\mathfrak{su}(2)$</td>
+</tr>
+<tr>
+<td>$\operatorname{End}(V)=M_4(\mathbb C)$</td>
+<td>$\mathfrak{sl}_4(\mathbb C)$</td>
+<td>$15$</td>
+<td>$\mathfrak{su}(4)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The theorems above.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Der}(V)$</td>
+<td>$\{\operatorname{ad}_P\}=\mathfrak{sl}_2(\mathbb C)$, dim $3$</td>
+</tr>
+<tr>
+<td>$\operatorname{Der}(A)$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>anti-Hermitian derivations</td>
+<td>$\operatorname{ad}_P$ with $P\in\mathfrak{su}(2)$, dim $3$</td>
+</tr>
+<tr>
+<td>Pauli basis</td>
+<td>$x_a=\frac{i}{2}\sigma_a$, $[x_a,x_b]=-\varepsilon_{abc}x_c$</td>
+</tr>
+<tr>
+<td>Killing form</td>
+<td>$B(X,Y)=4\operatorname{tr}(XY)=-4\operatorname{tr}(X^{*}Y)$ on $\mathfrak{su}(2)$</td>
+</tr>
+<tr>
+<td>compact form</td>
+<td>$\mathfrak{su}(2)$ is the compact form of $\mathfrak{sl}_2(\mathbb C)$</td>
+</tr>
+<tr>
+<td>isomorphism</td>
+<td>$\mathfrak{su}(2)\cong\mathfrak{so}(3)$; $\mathrm{SU}(2)\to\mathrm{SO}(3)$ double cover</td>
+</tr>
+<tr>
+<td>orbits</td>
+<td>spheres $\{c=r^{2}\}$; orbit space $[0,\infty)$</td>
+</tr>
+<tr>
+<td>module</td>
+<td>$V=\mathbb C\mathrm I\oplus\mathfrak{sl}_2$, spin $1$</td>
+</tr>
+<tr>
+<td>operator level</td>
+<td>$\mathfrak{sl}_4$, $\mathfrak{su}(4)$, dim $15$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{Der}(V)$</td>
+<td>the derivations of the operator algebra</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\operatorname{ad}_P$</td>
+<td>the inner derivation $[P,\cdot]$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\sigma_a$</td>
+<td>the Pauli matrices</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$x_a=\frac{i}{2}\sigma_a$</td>
+<td>the Pauli basis of $\mathfrak{su}(2)$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$c(X)$</td>
+<td>the Casimir $-\operatorname{tr}X^{2}$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Nathan Jacobson, <em>Lie Algebras</em> (Interscience, 1962), for the theorem that every derivation of a full matrix algebra is inner.</li>
+<li>William Fulton and Joe Harris, <em>Representation Theory</em> (Springer, 1991), for $\mathfrak{sl}_2$, $\mathfrak{su}(2)$ and the adjoint representations.</li>
+<li><a href="the-endomorphisms-of-the-reduced-biquaternion-algebra.html">The Endomorphisms of the Reduced Biquaternion Algebra</a>, for $V=M_2(\mathbb C)$.</li>
+<li><a href="the-sylvester-operator-and-the-kronecker-sum-in-the-reduced-biquaternion-algebra.html">The Sylvester Operator and the Kronecker Sum in the Reduced Biquaternion Algebra</a>, for the commutator operator $C_P$.</li>
+<li><a href="the-adjoint-action-the-orbits-and-the-flag-variety-of-the-reduced-operator-space.html">The Adjoint Action, the Orbits and the Flag Variety of the Reduced Operator Space</a>, for the adjoint orbits.</li>
+<li><a href="classification-of-the-structures-of-the-operators-of-the-reduced-biquaternion-algebra.html">Classification of the Structures of the Operators of the Reduced Biquaternion Algebra</a>, for the Lie subalgebras of the operator space.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

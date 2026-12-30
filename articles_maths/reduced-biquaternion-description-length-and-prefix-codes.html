@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Description Length and Prefix Codes — Biquaternion Universe</title>
+  <meta name="description" content="A message of the reduced biquaternion register is a string of atomic idempotent labels (Reduced Biquaternion Registers: Tensor Products, Partial Trace and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-description-length-and-prefix-codes"><strong>Reduced Biquaternion Description Length and Prefix Codes</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A message of the reduced biquaternion register is a string $\sigma_1\cdots\sigma_n\in\{0,1\}^{n}$ of atomic idempotent labels (<em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>). A <strong>code</strong> assigns to each string a binary word; a <strong>prefix code</strong> is one whose words no one is a prefix of another. This article develops the description length, the Kraft inequality, the Shannon code, the source coding theorem and the optimal expected length for the Bernoulli source $\rho(p)$.</p>
+<p><strong>The results.</strong>
+1. <strong>The prefix codes.</strong> A binary prefix code on a finite set of $M$ strings assigns words $w_\sigma$ with lengths $\ell_\sigma$ satisfying the <strong>Kraft inequality</strong> $\sum_\sigma2^{-\ell_\sigma}\le1$; the inequality is sufficient for the existence of a prefix code (Kraft's theorem).
+2. <strong>The expected length.</strong> $L=\sum_\sigma p_\sigma\ell_\sigma$; the lower bound $L\ge H(p)$ for every prefix code; the equality iff $2^{-\ell_\sigma}=p_\sigma$.
+3. <strong>The Shannon code.</strong> $\ell_\sigma=\lceil\log_2\tfrac{1}{p_\sigma}\rceil$: a prefix code (by Kraft); $L&lt;H(p)+1$.
+4. <strong>The source coding theorem.</strong> For the Bernoulli source of parameter $p$: the minimum expected length of a block code on $n$ symbols is $\tfrac{1}{n}L_n$ with $L_n\ge H(p)$ and $L_n&lt;H(p)+1$; hence $\lim_n\tfrac1nL_n=H(p)$.
+5. <strong>The single-symbol code.</strong> For the two-outcome alphabet: the code words $\{0,1\}$ (lengths $1,1$) give $L=1$; the code $\{0,10\}$? — the code $\{0,\ 1\}$ is optimal for $p=\tfrac12$; the Huffman code for the Bernoulli law: lengths $(1,1)$ for $p\in[\tfrac13,\tfrac23]$, and the unbalanced codes $\{0,10\}$? — with a one-word alphabet $M=2$ the Huffman code always has lengths $(1,1)$, since the two symbols are the tree's children: the improvement requires blocking.
+6. <strong>The Huffman code on blocks.</strong> For the $n$-fold source the Huffman code has expected length $L_n$ with $H(p)\le L_n&lt;H(p)+1$; the redundancy $L_n-H(p)$ is bounded by $1$ bit per block.
+7. <strong>The typical sequences.</strong> The typical set $T_n^\epsilon=\{|\hat p_n-p|\le\epsilon\}$ has probability $\to1$ and size $2^{n(H(p)+O(\epsilon))}$; the description length of a typical sequence is $nH(p)+O(n\epsilon)$; the converse: no code can beat $H(p)$ on the average by the Gibb's inequality.
+8. <strong>The two-outcome description length.</strong> The number of bits to describe an outcome of $\rho(p)$ is $-\log_2p$ or $-\log_2(1-p)$: the expected length $H(p)$; the "Kullback–Leibler" cost of using the wrong code length $\ell_\sigma$ is $\mathbb E\ell-H(p)=D(p\|2^{-\ell})$.
+9. <strong>The algebraic reading.</strong> The code assigns to each atomic idempotent $f_\sigma$ a word length; the Kraft inequality is $\sum_\sigma2^{-\ell_\sigma}\le\tau(\sum_\sigma p_\sigma)$? — the Kraft sum is $\sum_\sigma2^{-\ell_\sigma}\le1$; the probabilities are the coordinates of the state $\rho$.
+10. <strong>The interpretation.</strong> The description length is the number of bits needed to name the atomic idempotent; the entropy is the optimal average length; the structure is the classical source coding of the Bernoulli law.</p>
+<p><strong>The warning.</strong> On the two-symbol alphabet the optimal single-symbol prefix code has length $1$ bit for both symbols; the entropy $H(p)$ is approached only by blocking (the source coding theorem), not by single-symbol codes.</p>
+<p><strong>The boundaries.</strong> The states: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the registers: <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>; the logarithms: <em>Entropy and Description Length</em>.</p>
+<p><strong>Notation.</strong> $\sigma\in\{0,1\}^{n}$; $w_\sigma$ the code word; $\ell_\sigma$ its length; $L$ the expected length; $H(p)$ the binary entropy.</p>
+<h2 id="the-prefix-codes-and-the-kraft-inequality">The Prefix Codes and the Kraft Inequality</h2>
+<p><strong>Definition (prefix code).</strong> A map $\sigma\mapsto w_\sigma\in\{0,1\}^{*}$ with no word a prefix of another.</p>
+<p><strong>Theorem (Kraft).</strong> The lengths $\ell_\sigma$ are the lengths of a prefix code iff $\sum_\sigma2^{-\ell_\sigma}\le1$.</p>
+<p><em>Proof.</em> Necessity: the cylinders $[w_\sigma]$ are disjoint in the boundary of the binary tree and have measure $2^{-\ell_\sigma}$ under the fair measure. Sufficiency: assign the words in the lexicographic order of the intervals of lengths $2^{-\ell_\sigma}$.</p>
+<p><strong>Theorem (the lower bound).</strong> For every prefix code: $L=\sum_\sigma p_\sigma\ell_\sigma\ge H(p)=-\sum_\sigma p_\sigma\log_2p_\sigma$, with equality iff $p_\sigma=2^{-\ell_\sigma}$ for all $\sigma$.</p>
+<p><em>Proof.</em> $L-H(p)=\sum_\sigma p_\sigma\log_2\tfrac{p_\sigma}{2^{-\ell_\sigma}}=D(p\|q)\ge0$ with $q_\sigma=2^{-\ell_\sigma}/Z$ and $Z=\sum_\sigma2^{-\ell_\sigma}\le1$; the Gibbs inequality (<em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>).</p>
+<h2 id="the-shannon-code-and-the-source-coding-theorem">The Shannon Code and the Source Coding Theorem</h2>
+<p><strong>Definition (the Shannon code).</strong> $\ell_\sigma=\lceil\log_2\tfrac{1}{p_\sigma}\rceil$.</p>
+<p><strong>Theorem (the Shannon code exists and is near-optimal).</strong> $\sum_\sigma2^{-\ell_\sigma}\le\sum_\sigma p_\sigma=1$ (Kraft); $L&lt;\sum_\sigma p_\sigma(\log_2\tfrac1{p_\sigma}+1)=H(p)+1$.</p>
+<p><em>Proof.</em> $2^{-\lceil\log 1/p\rceil}\le p$; the ceiling bound.</p>
+<p><strong>Theorem (the source coding theorem, single letter).</strong> For the Bernoulli source of parameter $p$ on $n$ i.i.d. symbols: there is a prefix code with $\tfrac1nL_n&lt;H(p)+\tfrac1n$ and every prefix code has $\tfrac1nL_n\ge H(p)$; hence $\lim_n\tfrac1nL_n=H(p)$.</p>
+<p><em>Proof.</em> The Shannon code on the $n$-fold alphabet with $H(p^{\otimes n})=nH(p)$; the lower bound from the single-letter inequality.</p>
+<p><strong>Theorem (the Huffman code on the two-symbol alphabet).</strong> The Huffman code of the two-symbol alphabet has lengths $(1,1)$ and $L=1$ for every $p$; the entropy is attained on the blocks: $L_n\le nH(p)+1$.</p>
+<p><em>Proof.</em> The binary tree with two leaves; the block code bound.</p>
+<h2 id="the-typical-sequences-and-the-description-length">The Typical Sequences and the Description Length</h2>
+<p><strong>Theorem (the typical set).</strong> For $\epsilon&gt;0$: $\mathbb P(|\hat p_n-p|&gt;\epsilon)\to0$; every sequence of the typical set has $|\tfrac1n\log_2\tfrac1{p^{\otimes n}(\sigma)}-H(p)|\le\epsilon$; the number of the typical sequences is between $2^{n(H(p)-\epsilon)}$ and $2^{n(H(p)+\epsilon)}$.</p>
+<p><em>Proof.</em> The law of large numbers; the counting of the sequences with empirical frequency near $p$ (the type method, <em>Reduced Biquaternion Method of Types and the Counting of Errors</em>).</p>
+<p><strong>Theorem (the description length of a typical sequence).</strong> The code word of a typical sequence has length $\approx nH(p)$; the converse: a code of expected length $&lt;nH(p)$ cannot have small error probability.</p>
+<p><em>Proof.</em> The typical set's size and probability; the Kraft inequality.</p>
+<p><strong>Theorem (the cost of a wrong code).</strong> For a fixed length assignment $\ell_\sigma$: $\mathbb E_\rho\ell-H(\rho)=D(\rho\|2^{-\ell})$; the excess length is the relative entropy to the sub-probability law $2^{-\ell}$.</p>
+<p><em>Proof.</em> The same computation as the lower bound.</p>
+<h2 id="the-algebraic-reading">The Algebraic Reading</h2>
+<p><strong>Theorem (the code and the register).</strong> A code is a function on the atomic idempotents $f_\sigma$ of the register; the expected length is the pairing $L=\tau(\rho\,\ell)$ with the "length observable" $\ell=\sum_\sigma\ell_\sigma f_\sigma$ in the symmetric slice; the entropy is the infimum of $L$ over the length observables satisfying the Kraft inequality.</p>
+<p><em>Proof.</em> $\rho=\sum_\sigma p_\sigma f_\sigma$ and $\tau(f_\sigma)=1$; the sum.</p>
+<p><strong>Corollary (the length observable is an effect up to scale).</strong> $\ell_\sigma\ge0$; $\ell$ is a positive element of the symmetric slice; the Kraft constraint is on the exponential $2^{-\ell}$.</p>
+<p><em>Proof.</em> The coordinates.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>prefix code</td>
+<td>words $w_\sigma$; Kraft $\sum_\sigma2^{-\ell_\sigma}\le1$</td>
+</tr>
+<tr>
+<td>expected length</td>
+<td>$L\ge H(p)$; equality iff $p_\sigma=2^{-\ell_\sigma}$</td>
+</tr>
+<tr>
+<td>Shannon code</td>
+<td>$\ell_\sigma=\lceil\log_2\frac1{p_\sigma}\rceil$; $L&lt;H+1$</td>
+</tr>
+<tr>
+<td>source coding</td>
+<td>$\frac1nL_n\to H(p)$</td>
+</tr>
+<tr>
+<td>two-symbol code</td>
+<td>Huffman $(1,1)$; blocking reaches $H(p)$</td>
+</tr>
+<tr>
+<td>typical set</td>
+<td>size $2^{n(H(p)\pm\epsilon)}$</td>
+</tr>
+<tr>
+<td>wrong code</td>
+<td>excess $=D(\rho\|2^{-\ell})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\ell_\sigma$</td>
+<td>code word length</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$L$</td>
+<td>expected length</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$H(p)$</td>
+<td>binary entropy</td>
+<td><em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the entropy.</li>
+<li><a href="reduced-biquaternion-method-of-types-and-the-counting-of-errors.html">Reduced Biquaternion Method of Types and the Counting of Errors</a>, for the typical set.</li>
+<li><a href="reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>, for the block codes.</li>
+<li><a href="entropy-and-description-length.html">Entropy and Description Length</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

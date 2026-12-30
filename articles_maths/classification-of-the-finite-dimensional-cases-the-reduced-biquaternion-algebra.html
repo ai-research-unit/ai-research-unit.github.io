@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classification of the Finite-Dimensional Cases: The Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The Informational-Material Theory on a finite-dimensional algebra requires five structures: an involution, a positive trace, a positive cone, a state set…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="classification-of-the-finite-dimensional-cases-the-reduced-biquaternion-algebra"><strong>Classification of the Finite-Dimensional Cases: The Reduced Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The Informational-Material Theory on a finite-dimensional algebra requires five structures: an involution, a positive trace, a positive cone, a state set and the order unit. This article states the requirements, checks that the reduced biquaternion algebra $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$ satisfies them, identifies the symmetric slice with $\mathbb R\oplus\mathbb R$, and states the classification: the commutative case is the <strong>two-outcome classical theory</strong>.</p>
+<p><strong>The results.</strong>
+1. <strong>The requirements.</strong> On a finite-dimensional real algebra $A$ with unit $1$: an $\mathbb R$-linear involution $\dagger$ (anti-automorphism of square one); a trace $\tau$ real on the symmetric elements with $\tau(a^{\dagger}a)&gt;0$ for $a\ne0$; the cone $C_+=\{a^{\dagger}a\}$; the state set $\Delta=\{a\in C_+:\tau(a)=1\}$; the order unit $1$.
+2. <strong>The involution of the reduced biquaternion algebra.</strong> The bar: an $\mathbb R$-linear involution, an anti-automorphism (the algebra is commutative), $\mathbb C$-antilinear.
+3. <strong>The trace.</strong> $\tau=q_++q_-=2\,\mathrm{Sc}$ satisfies $\tau(\bar{\breve Q}\breve Q)=|Q_+|^{2}+|Q_-|^{2}&gt;0$ for $\breve Q\ne0$.
+4. <strong>The cone.</strong> $C_+=\{q_\pm\ge0\}$: pointed, closed, convex, generating, with interior containing $1$.
+5. <strong>The state set.</strong> $\Delta$ is the segment with endpoints the two idempotents.
+6. <strong>The symmetric slice.</strong> $A^{\dagger}=\{\breve Q:\bar{\breve Q}=\breve Q\}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\Pi_{\mathrm{id},--}\cong\mathbb R\oplus\mathbb R$; the cone is the orthant $\mathbb R_{\ge0}^{2}$; the trace is the sum of the coordinates.
+7. <strong>The classification statement.</strong> A finite-dimensional commutative complex algebra with the six structures is $\mathbb C^{k}$ with the coordinatewise conjugation, the sum trace and the orthant; for $k=2$ it is the reduced biquaternion instance; the symmetric slice is $\mathbb R^{2}$ and the state set the $1$-simplex: the two-outcome classical theory.
+8. <strong>The exceptional involution.</strong> On $\mathbb C^{2}$ the other antilinear involutive automorphism is the star $(Q_+,Q_-)\mapsto(\overline{Q_-},\overline{Q_+})$, which swaps the idempotents; it does <strong>not</strong> give a positive trace: $\tau(\breve Q\breve Q^{*})=2\operatorname{Re}(Q_+\overline{Q_-})$ has either sign.
+9. <strong>The two-outcome classical theory.</strong> States $(p,1-p)$; observables diagonal; channels the stochastic $2\times2$ matrices; entropy the binary Shannon entropy.</p>
+<p><strong>The warning.</strong> The algebra $\mathbb B_{\mathrm{red}}$ is not a division algebra: it has the zero divisors of the two punctured idempotent lines ($S_{0\xi}$); the theory is the commutative classical theory $\mathbb C^{2}$ with the bar as involution, not a quantum theory of a division algebra.</p>
+<p><strong>The boundaries.</strong> The lead: <em>Informational-Material Theory on Reduced Biquaternions: The Common Setting</em>; the common object: <em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em>; the general classification: <em>Classification of the Finite-Dimensional Cases of Informational-Material Theory</em>; the classical theory: <em>Finite-Dimensional Classical Information Theory</em>; the zero divisors: <em>Zero Divisors of the Algebra of the Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $A=\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$; $\dagger$ the bar; $\tau=q_++q_-$; $C_+$ the cone; $\Delta$ the state set; $A^{\dagger}=\mathbb R\oplus\mathbb R$ the symmetric slice.</p>
+<h2 id="the-requirements">The Requirements</h2>
+<p><strong>Definition (finite-dimensional informational structure).</strong> A tuple $(A,\dagger,\tau,C_+,\Delta)$: a finite-dimensional real unital algebra $A$; an $\mathbb R$-linear involution $\dagger$; a trace $\tau$, real on the $\dagger$-symmetric elements, with $\tau(a^{\dagger}a)&gt;0$ for $a\ne0$; the cone $C_+=\{a^{\dagger}a\}$ (the cone generated by the $\dagger$-positive elements); the state set $\Delta=\{a\in C_+:\tau(a)=1\}$; the order unit $1$.</p>
+<p><strong>Theorem (the consistency of the requirements).</strong> If $\tau$ is strictly positive then the canonical state $1/\tau(1)$ lies in the relative interior of $\Delta$; $\Delta$ is compact and convex; the extreme points of $\Delta$ generate the cone.</p>
+<p><em>Proof.</em> $\Delta$ is the slice $\tau=1$ of the closed convex cone; compact: closed inside the compact set $\{a\in C_+:\tau(a)=1\}$ since $\tau$ is continuous and positive; convex: immediate; the interior: $\tau(1)&gt;0$ gives $1/\tau(1)$ interior with respect to the affine hull $\{\tau=1\}$.</p>
+<h2 id="the-identification-of-the-symmetric-slice">The Identification of the Symmetric Slice</h2>
+<p><strong>Theorem (the symmetric slice).</strong> $A^{\dagger}=\{\breve Q:\bar{\breve Q}=\breve Q\}=\{Q_\pm\in\mathbb R\}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\Pi_{\mathrm{id},--}\cong\mathbb R\oplus\mathbb R$; the cone is $\mathbb R_{\ge0}^{2}$; the trace is $(q_+,q_-)\mapsto q_++q_-$; the state set is the standard $1$-simplex.</p>
+<p><em>Proof.</em> The bar fixes the idempotents and conjugates the coordinates; the fixed elements have real coordinates; the product in the idempotent basis is coordinatewise.</p>
+<p><strong>Corollary (the symmetric slice as an algebra).</strong> $A^{\dagger}=\mathbb R^{2}$ with the coordinatewise product; its two minimal idempotents are $\Pi_{\mathrm{id},\pm\pm}$; the outcome algebra of the theory is the two-point algebra $\mathbb R^{2}$.</p>
+<p><em>Proof.</em> $\Pi_{\mathrm{id},\pm\pm}^{2}=\Pi_{\mathrm{id},\pm\pm}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, $\Pi_{++}+\Pi_{--}=1$.</p>
+<h2 id="the-classification">The Classification</h2>
+<p><strong>Theorem (the involution on $\mathbb C^{2}$).</strong> Let $\dagger$ be a $\mathbb C$-antilinear involutive automorphism of $\mathbb C^{2}$. Either $\dagger$ fixes the two minimal idempotents, and then $\dagger(x,y)=(\bar x,\bar y)$ (the bar), or it swaps them, and then $\dagger(x,y)=(\bar y,\bar x)$ (the star). In the second case $\tau(\breve Q\breve Q^{\dagger})=2\operatorname{Re}(Q_+\overline{Q_-})$ takes both signs, so $\dagger$ is not the involution of a positive trace of the form $\tau(\breve Q\breve Q^{\dagger})$; in the first case $\tau(\bar{\breve Q}\breve Q)=|Q_+|^{2}+|Q_-|^{2}&gt;0$.</p>
+<p><em>Proof.</em> The minimal idempotents of $\mathbb C^{2}$ are $(1,0)$ and $(0,1)$, and an automorphism permutes them; antilinearity forces the conjugation on each factor; the traces are the sums of the real parts of the coordinates.</p>
+<p><strong>Theorem (the classification statement).</strong> The reduced biquaternion algebra with the bar, $\tau=q_++q_-$ and the orthant is isomorphic, as a finite-dimensional informational structure, to $\mathbb C^{2}$ with the coordinatewise conjugation, the sum trace and the orthant; its symmetric slice is $\mathbb R^{2}$; its state set is the segment; the theory is the two-outcome classical theory of the Bernoulli law.</p>
+<p><em>Proof.</em> The map $\breve Q\mapsto(Q_+,Q_-)$ carries the bar to the coordinatewise conjugation, $\tau$ to the sum, $C_+$ to the orthant, $\Delta$ to the segment; uniqueness: any such algebra is $\mathbb C^{k}$ with $k$ the number of minimal idempotents, and $k=2$ is the reduced instance.</p>
+<p><strong>Corollary (uniqueness of the two-outcome theory).</strong> Every commutative finite-dimensional instance of the theory with $k=2$ outcomes is isomorphic to the reduced biquaternion instance.</p>
+<p><em>Proof.</em> The classification theorem with $k=2$.</p>
+<h2 id="the-other-finite-dimensional-cases">The Other Finite-Dimensional Cases</h2>
+<p><strong>Theorem (the list of cases).</strong> The finite-dimensional cases of the theory: (i) $\mathbb R^{k}$ with the identity involution: the real classical theory on $k$ outcomes; (ii) $\mathbb C^{k}$ with the conjugation: the complex classical theory; (iii) $M_n(\mathbb C)$ with the conjugate transpose: the quantum theory of $n$ levels; (iv) finite direct sums of these: the general finite-dimensional case. The reduced biquaternion case is (ii) with $k=2$.</p>
+<p><em>Proof.</em> The finite-dimensional classification of the $\dagger$-algebras (Wedderburn–Artin with involution): the simple summands are $\mathbb R$, $\mathbb C$, $\mathbb H$, $M_n(\mathbb R)$, $M_n(\mathbb C)$, $M_n(\mathbb H)$.</p>
+<p><strong>Theorem (the invariants by case).</strong> The state set is a simplex for the classical cases and a convex set of non-simplicial geometry for the quantum ones; the entropy is the Shannon entropy in the classical case and the von Neumann entropy in the quantum case; the channels are the stochastic matrices in the classical case and the completely positive maps in the quantum case; the reduced biquaternion case has the binary Shannon entropy and the stochastic $2\times2$ matrices.</p>
+<p><em>Proof.</em> The standard finite-dimensional informational theory; the commutative case has the diagonal observables and the classical probability.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>requirement</th>
+<th>reduced biquaternion instance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>involution</td>
+<td>bar $\bar{\breve Q}=\overline{Q_+}\Pi_{++}+\overline{Q_-}\Pi_{--}$</td>
+</tr>
+<tr>
+<td>positive trace</td>
+<td>$\tau=q_++q_-=2\,\mathrm{Sc}$; $\tau(\bar QQ)=|Q_+|^2+|Q_-|^2$</td>
+</tr>
+<tr>
+<td>cone</td>
+<td>$C_+=\{q_\pm\ge0\}$ = orthant</td>
+</tr>
+<tr>
+<td>state set</td>
+<td>segment $\Delta$; extreme points the idempotents</td>
+</tr>
+<tr>
+<td>symmetric slice</td>
+<td>$A^{\dagger}=\mathbb R\oplus\mathbb R\cong\mathbb R^2$</td>
+</tr>
+<tr>
+<td>classification</td>
+<td>$\mathbb C^2$ with coordinatewise conjugation: the two-outcome classical theory</td>
+</tr>
+<tr>
+<td>star</td>
+<td>not positive: $\tau(\breve Q\breve Q^{*})=2\operatorname{Re}(Q_+\overline{Q_-})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\dagger$</td>
+<td>the bar</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>the trace $q_++q_-$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$A^{\dagger}$</td>
+<td>the symmetric slice $\mathbb R\oplus\mathbb R$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>the state segment</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html">The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</a>, for the structures.</li>
+<li><a href="the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html">The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</a>, for the sectors.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>, for the general theory.</li>
+<li><a href="classification-of-the-finite-dimensional-cases.html">Classification of the Finite-Dimensional Cases of Informational-Material Theory</a>, for the classification.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the bar and the star.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

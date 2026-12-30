@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Thermodynamics of Computation — Biquaternion Universe</title>
+  <meta name="description" content="The thermodynamics of computation relates the logical irreversibility of a computation to the entropy production. In the reduced biquaternion algebra the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-thermodynamics-of-computation"><strong>Reduced Biquaternion Thermodynamics of Computation</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The <strong>thermodynamics of computation</strong> relates the logical irreversibility of a computation to the entropy production. In the reduced biquaternion algebra the states are classical bits and the channels are stochastic matrices; this article develops the computation, the logical reversibility, the Landauer cost, and the reversible-computation accounting on the reduced bit.</p>
+<p><strong>The results.</strong>
+1. <strong>The computation.</strong> A computation is a channel (a stochastic matrix) acting on a register of bits; the input state is $\rho(p)$, the output $\Phi\rho(p)$; the entropy change is $H(\Phi\rho)-H(\rho)$.
+2. <strong>The logical irreversibility.</strong> A computation is logically reversible iff its channel is a permutation; the reduced bit has two reversible channels (the identity and the flip) and all the others are logically irreversible (the reset, the mixing).
+3. <strong>The Landauer cost.</strong> The erasure of one bit (the reset to a fixed state) costs $kT\ln2$; the irreversible channel's entropy production is $D(\Phi\rho\|\rho_\beta)-D(\rho\|\rho_\beta)\ge0$; the cost is the free-energy difference.
+4. <strong>The reversible computation.</strong> A reversible computation is a permutation of the register; it conserves the entropy; no Landauer cost is paid for the permutation itself; the cost arises only when the garbage is erased (Bennett's accounting).
+5. <strong>The clock.</strong> The clock is a register of $n$ bits; the time is the number of permutations applied; the thermodynamics of the clock: the cyclic clock must be reset, incurring the Landauer cost.
+6. <strong>The algorithmic entropy.</strong> The Kolmogorov complexity $K(\sigma)$ of the outcome: the algorithmic entropy $K(\sigma)+$? — the algorithmic entropy is a monotone of the state: a state generated by a short program has low entropy; the reduced state $\delta_\sigma$ has $K(\sigma)$ finite.
+7. <strong>The computation and the entropy.</strong> The maximum entropy principle: among the states produced by a given computation, the output entropy is $H(\Phi\rho)\ge H(\rho)$ for the doubly stochastic maps.
+8. <strong>The loss of information.</strong> The reduced channel $\Phi$ loses the information $I(X:Y)$; the mutual information between input and output equals the entropy of the input iff $\Phi$ is a permutation.
+9. <strong>The measurement.</strong> The idempotent measurement of the bit is reversible: it leaves the state; the readout costs no entropy.
+10. <strong>The interpretation.</strong> Reversible computation pays no entropy cost; the cost is the erasure of the garbage; the reduced algebra is the two-level classical computer.</p>
+<p><strong>The warning.</strong> No quantum reversibility is invoked: the reduced bit computations are the classical computations, and the Landauer cost is the classical one.</p>
+<p><strong>The boundaries.</strong> The information thermodynamics: <em>Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</em>; the channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the general theory: <em>The Thermodynamics of Computation</em>.</p>
+<p><strong>Notation.</strong> $\Phi$ the computation channel; $H$; $D$; $\rho_\beta$ the Gibbs state.</p>
+<h2 id="the-computation-and-the-irreversibility">The Computation and the Irreversibility</h2>
+<p><strong>Theorem (the reversible = permutation).</strong> A computation is logically reversible iff the matrix is a permutation: the identity and the flip; otherwise the map is many-to-one and the information is lost.</p>
+<p><em>Proof.</em> The channels of <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>: invertible iff a permutation.</p>
+<p><strong>Theorem (the entropy production of a reset).</strong> The reset $R_0$ sends every state to $\Pi_{\mathrm{id},--}$: the entropy decreases from $H(p)$ to $0$, and the environment's gain is $H(p)$: the total entropy production $\Sigma=H(p)\ge0$; the Landauer cost $kT\ln2\,H(p)$.</p>
+<p><em>Proof.</em> The entropy balance; the reset channel.</p>
+<h2 id="the-reversible-accounting">The Reversible Accounting</h2>
+<p><strong>Theorem (Bennett's accounting).</strong> A reversible computation on the register (a permutation) costs no work; the erasure of the garbage after the computation costs the Landauer amount; the total cost equals the cost of the erasure, not the number of gates.</p>
+<p><em>Proof.</em> The permutation preserves the entropy; the erasure is the irreversible step.</p>
+<p><strong>Theorem (the entropy balance of a general computation).</strong> $\Delta S_{\mathrm{tot}}=H(\text{output})-H(\text{input})+H(\text{env})\ge0$ with the environment supplying the difference; the equality for the reversible permutations.</p>
+<p><em>Proof.</em> The total entropy production of a channel is the relative entropy increase.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>computation</td>
+<td>a stochastic matrix</td>
+</tr>
+<tr>
+<td>logical reversibility</td>
+<td>a permutation</td>
+</tr>
+<tr>
+<td>Landauer cost</td>
+<td>$kT\ln2$ per bit erased</td>
+</tr>
+<tr>
+<td>reversible computation</td>
+<td>no cost; the garbage erasure pays</td>
+</tr>
+<tr>
+<td>measurement</td>
+<td>the idempotent; reversible cost zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Phi$</td>
+<td>the computation channel</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\rho_\beta$</td>
+<td>the Gibbs state</td>
+<td><em>Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html">Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</a>, for the free energy and Landauer.</li>
+<li><a href="reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>, for the channels.</li>
+<li><a href="information-thermodynamics-erasure-work-and-the-demon.html">Information Thermodynamics: Erasure, Work and the Demon</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

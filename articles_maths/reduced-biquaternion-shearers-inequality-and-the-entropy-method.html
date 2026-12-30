@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Shearer&#x27;s Inequality and the Entropy Method — Biquaternion Universe</title>
+  <meta name="description" content="Shearer&#x27;s inequality bounds the entropy of a distribution by the entropies of its marginals: for a family of subsets of the factor set such that every…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-shearers-inequality-and-the-entropy-method"><strong>Reduced Biquaternion Shearer's Inequality and the Entropy Method</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>Shearer's inequality</strong> bounds the entropy of a distribution by the entropies of its marginals: for a family of subsets $\mathcal S$ of the factor set such that every factor belongs to at least $k$ of the subsets, $H(p)\le\tfrac1k\sum_{S\in\mathcal S}H(p^S)$. On the reduced biquaternion register (<em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>) the inequality is the <strong>entropy method</strong> of the combinatorics of the Boolean cube. This article develops Shearer's inequality, its equality cases, the entropy method, and the applications to the counting and to the Loomis–Whitney inequality.</p>
+<p><strong>The results.</strong>
+1. <strong>Shearer's inequality.</strong> For $\mathcal S$ a family of subsets of $\{1,\dots,n\}$ with every factor in at least $k$ members: $H(p)\le\tfrac1k\sum_{S\in\mathcal S}H(p^S)$ for every distribution $p$ on the cube; the proof by the subadditivity and the induction on the family.
+2. <strong>The equality.</strong> The equality holds iff for every $S$ the conditional entropies coincide: $H(X_S\mid X_{S^{c}})$ additive; in particular for the product distributions the inequality is an equality? — for a product distribution $H(p^S)=\sum_{j\in S}H(p_j)$ and the sum is $kH(p)$: equality.
+3. <strong>The independent-set form.</strong> For the subsets $\mathcal S$ of the $n$ factors with every factor in at least $k$: $H(p)\le\tfrac1k\sum H(p^S)$; the <strong>Loomis–Whitney</strong> case: the family of the $n$ coordinate hyperplanes of the cube (each factor in $n-1$ members): $H(p)\le\tfrac1{1}$? — for the cube $\{0,1\}^{n}$ with the family of the complements of single factors (each factor in $n-1$), $H(p)\le\tfrac1{n-1}\sum_jH(p^{[n]\setminus j})$.
+4. <strong>The weighted form.</strong> For the weights $w_S\ge0$ with $\sum_{S\ni j}w_S\ge1$ for every $j$: $H(p)\le\sum_Sw_SH(p^S)$; the Shearer case $w_S=1/k$.
+5. <strong>The entropy method.</strong> The method: to bound the size of a combinatorial set $A\subset\{0,1\}^{n}$, put the uniform distribution on $A$ and apply Shearer to its marginals; the bound $|A|\le\prod_S|A^S|^{w_S}$.
+6. <strong>The Loomis–Whitney inequality.</strong> For $A\subset\{0,1\}^{n}$: $|A|^{n-1}\le\prod_{j=1}^{n}|A^{[n]\setminus j}|$ (with the projections $A^S$); the proof by Shearer with $w=1/(n-1)$.
+7. <strong>The applications.</strong> The vertex-isoperimetric type bounds; the count of the subsets of the cube with restricted projections; the entropy-method bound on the number of the independent sets.
+8. <strong>The non-Shannon case.</strong> The reduced register is classical: all the Shannon inequalities hold; the non-Shannon inequalities of the quantum/entropy cone do not arise here (the classical entropy cone is the Shannon cone for $n\le3$; for $n\ge4$ the Shannon cone is not complete).
+9. <strong>The matrix form.</strong> For the joint distributions on the register: the submodularity $H(X)+H(Y)\ge H(X\cup Y)+H(X\cap Y)$; the conditional forms.
+10. <strong>The interpretation.</strong> Shearer's inequality is the subadditivity of the entropy applied to the overlapping marginals; the entropy method is the counting of the strings by the entropy of their projections.</p>
+<p><strong>The warning.</strong> Shearer's inequality is an inequality for the Shannon entropy of the register; it is not the statement about the "quantum" entropies (the subadditivity in the matrix case would need the strong subadditivity and is a different inequality).</p>
+<p><strong>The boundaries.</strong> The registers: <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>; the entropy inequalities: <em>Reduced Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</em>; the general theory: <em>Shearer's Inequality and the Entropy Method</em>.</p>
+<p><strong>Notation.</strong> $p$ a distribution on $\{0,1\}^{n}$; $\mathcal S$ a family of subsets; $k$ the covering multiplicity; $p^S$ the marginal; $H$ the Shannon entropy.</p>
+<h2 id="shearers-inequality">Shearer's Inequality</h2>
+<p><strong>Theorem (Shearer).</strong> If every factor $j$ belongs to at least $k$ members of $\mathcal S$, then $H(p)\le\tfrac1k\sum_{S\in\mathcal S}H(p^S)$.</p>
+<p><em>Proof.</em> Induction on $|\mathcal S|$: take a subset $S$ and the restriction of the family to $S^{c}$; the subadditivity $H(X_1,\dots,X_n)\le H(X_S)+H(X_{S^{c}})$ and the induction on the family restricted to $S^{c}$ with the multiplicity $k-1$ for the factors? — the standard proof orders the factors and charges each conditional entropy to one set containing the factor.</p>
+<p><strong>Theorem (the weighted form).</strong> If $\sum_{S\ni j}w_S\ge1$ for every $j$ then $H(p)\le\sum_Sw_SH(p^S)$.</p>
+<p><em>Proof.</em> Charging the chain rule: $H(p)=\sum_jH(X_j\mid X_{&lt;j})\le\sum_j\sum_{S\ni j}w_SH(X_j\mid X_{&lt;j})\le\sum_Sw_SH(p^S)$ by the conditioning decreasing the entropy.</p>
+<p><strong>Theorem (the equality).</strong> Equality holds iff for every factor the conditional entropy $H(X_j\mid X_{&lt;j})$ equals the sum of the conditional entropies $\sum_{S\ni j}w_SH(X_j\mid X_{&lt;j})$: the marginals are conditionally independent given the earlier factors (the product case).</p>
+<p><em>Proof.</em> The chain of inequalities of the weighted proof.</p>
+<h2 id="the-entropy-method-and-the-applications">The Entropy Method and the Applications</h2>
+<p><strong>Definition (the entropy method).</strong> For a set $A\subset\{0,1\}^{n}$ with the uniform distribution: $\log_2|A|=H(p)\le\sum_Sw_S\log_2|A^S|$.</p>
+<p><strong>Theorem (Loomis–Whitney).</strong> $|A|^{n-1}\le\prod_{j=1}^{n}|A^{[n]\setminus j}|$.</p>
+<p><em>Proof.</em> Shearer with the family of the complements of the factors, the multiplicity $n-1$, and $\log_2|A^S|\le\log_2$ of the projection.</p>
+<p><strong>Theorem (the vertex bound).</strong> For $A$ with the projections of sizes $K_j$: $|A|\le\prod_jK_j^{1/(n-1)}$.</p>
+<p><em>Proof.</em> The Loomis–Whitney inequality with the projections.</p>
+<p><strong>Theorem (the conditional forms).</strong> For the three-factor case: $H(XYZ)\le\tfrac12[H(XY)+H(XZ)+H(YZ)]$ (Shearer with the pairs).</p>
+<p><em>Proof.</em> Shearer with the family of the three pairs, the multiplicity $2$.</p>
+<h2 id="the-non-shannon-case-and-the-matrix-form">The Non-Shannon Case and the Matrix Form</h2>
+<p><strong>Theorem (the Shannon cone).</strong> In the reduced register every inequality among the entropies of the marginals is a Shannon inequality (the submodularity and the subadditivity); for $n\ge4$ the Shannon cone is strictly larger than the entropy cone; the reduced register realizes the Shannon cone as the closure of the entropies of the distributions on the cube.</p>
+<p><em>Proof.</em> The Shannon inequalities hold for every distribution; the realization by the distributions on the cube.</p>
+<p><strong>Theorem (the submodularity).</strong> $H(X)+H(Y)\ge H(X\cup Y)+H(X\cap Y)$ for the sets of variables; the equivalent conditional form $H(X\setminus Y\mid Y)\ge H(X\setminus Y\mid Y\cup Z)$.</p>
+<p><em>Proof.</em> The chain rule and the conditioning.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shearer</td>
+<td>$H(p)\le\frac1k\sum_SH(p^S)$</td>
+</tr>
+<tr>
+<td>weighted</td>
+<td>$H(p)\le\sum_Sw_SH(p^S)$ for $\sum_{S\ni j}w_S\ge1$</td>
+</tr>
+<tr>
+<td>equality</td>
+<td>product distributions</td>
+</tr>
+<tr>
+<td>entropy method</td>
+<td>$|A|\le\prod_S|A^S|^{w_S}$</td>
+</tr>
+<tr>
+<td>Loomis–Whitney</td>
+<td>$|A|^{n-1}\le\prod_j|A^{[n]\setminus j}|$</td>
+</tr>
+<tr>
+<td>three factors</td>
+<td>$H(XYZ)\le\frac12[H(XY)+H(XZ)+H(YZ)]$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal S$</td>
+<td>the family of subsets</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$k$</td>
+<td>the multiplicity</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$A^S$</td>
+<td>the projection of $A$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html">Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</a>, for the marginals.</li>
+<li><a href="reduced-biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Reduced Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>, for the Shannon inequalities.</li>
+<li><a href="shearers-inequality-and-the-entropy-method.html">Shearer's Inequality and the Entropy Method</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Category of Modules over the Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The reduced biquaternion algebra is the commutative complex algebra, written with the idempotent basis, and the coordinates. A module over it is a complex…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-category-of-modules-over-the-reduced-biquaternion-algebra"><strong>The Category of Modules over the Reduced Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reduced biquaternion algebra is the commutative complex algebra $\mathbb B_{\mathrm{red}}=\mathbb C\oplus\mathbb C$, written with the idempotent basis $\Pi_{\mathrm{id},++}=\tfrac12(1+i\vec u_{\mathrm r})$, $\Pi_{\mathrm{id},--}=\tfrac12(1-i\vec u_{\mathrm r})$ and the coordinates $Q_\pm=Q_t\mp iQ_r$. A <strong>module</strong> over it is a complex vector space $M$ with a multiplication $\mathbb B_{\mathrm{red}}\times M\to M$ that is $\mathbb C$-bilinear, associative and unital. This article describes the whole category $\mathrm{Mod}(\mathbb B_{\mathrm{red}})$: its objects, its arrows, its simples, its projectives, its length, and the bimodule layer. The category is small in the technical sense that every object is determined by a pair of complex vector spaces, and the article proves the equivalence
+$$
+\mathrm{Mod}(\mathbb B_{\mathrm{red}})\simeq \mathrm{Vect}_{\mathbb C}\times\mathrm{Vect}_{\mathbb C}
+$$
+with the product category of complex vector spaces.</p>
+<p><strong>The results.</strong>
+1. <strong>The pair decomposition.</strong> Every module is of the form $(V_+,V_-)$ with $V_\pm=\Pi_{\mathrm{id},\pm}M$; the action is $\breve Q\cdot(v_+,v_-)=(Q_+v_+,Q_-v_-)$.
+2. <strong>The identifications.</strong> A module is equivalently a complex vector space $V$ with a decomposition $V=V_+\oplus V_-$, equivalently a pair of commuting idempotent endomorphisms; the pair of dimensions $(\dim V_+,\dim V_-)$ is the <strong>signature of the module</strong>.
+3. <strong>The simples.</strong> There are exactly two isomorphism classes of simple modules: $S_+=( \mathbb C,0)$ and $S_-=(0,\mathbb C)$, each of complex dimension $1$.
+4. <strong>The regular module.</strong> $\mathbb B_{\mathrm{red}}$ itself is $( \mathbb C,\mathbb C)=S_+\oplus S_-$: the two idempotent lines are the two simple direct summands, and the algebra is the product of the two lines.
+5. <strong>The ideals.</strong> The ideals of the algebra are $0$, $\mathbb C\Pi_{\mathrm{id},++}$, $\mathbb C\Pi_{\mathrm{id},--}$, $\mathbb B_{\mathrm{red}}$; they form the four-element Boolean lattice. Every ideal is a direct summand; the algebra has no square-zero ideal and no nilpotent ideal.
+6. <strong>Submodules, quotients, sums.</strong> Submodules of $(V_+,V_-)$ are the pairs $(W_+,W_-)$ of subspaces; quotients are $(V_+/W_+,V_-/W_-)$; the intersection and the sum are taken componentwise; the lattice of submodules is the product of the two subspace lattices.
+7. <strong>Hom and the equivalence.</strong> $\operatorname{Hom}_A((V_+,V_-),(W_+,W_-))=\operatorname{Hom}(V_+,W_+)\times\operatorname{Hom}(V_-,W_-)$; the functor $M\mapsto(\Pi_+M,\Pi_-M)$ is an equivalence of categories with quasi-inverse $(V_+,V_-)\mapsto V_+\oplus V_-$.
+8. <strong>Semisimplicity.</strong> Every module is a direct sum of simples, hence projective and injective; every short exact sequence splits; the global dimension is $0$.
+9. <strong>The length.</strong> The length of $(V_+,V_-)$ is $\dim_{\mathbb C}V_++\dim_{\mathbb C}V_-$; a finite-length module is a finite-dimensional one, and $( \mathbb C,\mathbb C)$ has length $2$ with composition factors $S_+,S_-$.
+10. <strong>The bimodule layer.</strong> A $\mathbb B_{\mathrm{red}}$-bimodule is a quadruple $(V_{++},V_{+-},V_{-+},V_{--})$ with the two idempotents acting on the two sides; the bimodule category is the category of $\mathbb C^{4}$-modules, and the regular bimodule is the sum of the four rank-one corners.
+11. <strong>The comparison with the matrix side.</strong> In $\mathrm{Mod}(M_2(\mathbb C))$ there is a single simple module $\mathbb C^{2}$, the algebra is simple, and every module is a sum of copies of one simple; the reduced category has two simples of dimension $1$, and the multiplicity of the two is independent.</p>
+<p><strong>The warning.</strong> The reduced category is <strong>not</strong> semisimple for the wrong reason: it is semisimple because it is a product of two fields, not because of any compactness or averaging argument. In a product algebra the two simple blocks are the two lines, and the two dimensions $(\dim V_+,\dim V_-)$ are the only invariants of an object.</p>
+<p><strong>The boundaries.</strong> The algebra, its basis and the multiplication: <em>Reduced Biquaternion Space</em>; the idempotents and the Peirce decomposition: <em>The Peirce Decomposition of the Reduced Biquaternion Algebra</em>, <em>Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</em>; the ideals: <em>Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions</em>; the units: <em>The Group of Invertibles of the Algebra of the Reduced Biquaternions</em>; the algebra's own matrix model: <em>Reduced Biquaternion Objects and Their Matrix Correspondences</em>; the linear representations: <em>Introduction to Reduced Biquaternion Linear Representations</em>.</p>
+<p><strong>Notation.</strong> $\breve Q=Q_t+Q_r\vec u_{\mathrm r}=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$, $Q_\pm=Q_t\mp iQ_r$; $A=\mathbb B_{\mathrm{red}}$; $e_+=\Pi_{\mathrm{id},++}$, $e_-=\Pi_{\mathrm{id},--}$; $e_\pm^{2}=e_\pm$, $e_+e_-=0$, $e_++e_-=1$.</p>
+<h2 id="modules-are-pairs-of-complex-vector-spaces">Modules Are Pairs of Complex Vector Spaces</h2>
+<p><strong>Theorem (the decomposition).</strong> Let $M$ be a module over $A$. Then
+$$
+M=e_+M\oplus e_-M,
+$$
+and the two summands are $A$-submodules on which $e_+$ and $e_-$ act as the identity and the zero map respectively: for $v\in e_+M$ one has $e_+v=v$, $e_-v=0$; for $v\in e_-M$ one has $e_-v=v$, $e_+v=0$.</p>
+<p><em>Proof.</em> The identity $1=e_++e_-$ gives $M=e_+M+e_-M$ for the image of an idempotent: $v=1\cdot v=e_+v+e_-v$. If $v\in e_+M\cap e_-M$, write $v=e_+w=e_-w'$; then $e_+v=e_+^{2}w=e_+w=v$ and $e_+v=e_+e_-w'=0$, so $v=0$: the sum is direct. For $v=e_+w$, $e_+v=e_+^{2}w=v$ and $e_-v=e_-e_+w=0$. The summands are $A$-submodules because $A$ is commutative and $e_\pm a\in Ae_\pm$, so $a\,e_\pm w=e_\pm(a w)\in e_\pm M$.</p>
+<p><strong>Corollary (the coordinates).</strong> For $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ and $m=m_++m_-$ with $m_\pm\in e_\pm M$,
+$$
+\breve Q\cdot m=Q_+\,m_++Q_-\,m_-.
+$$</p>
+<p><em>Proof.</em> $\breve Q\cdot m=(e_+\breve Q+e_-\breve Q)m=Q_+e_+m+Q_-e_-m$ because $e_\pm\breve Q=Q_\pm e_\pm$ (the identity of the Peirce decomposition: $e_\pm\breve Q=Q_\pm e_\pm$).</p>
+<p><strong>Definition (the signature).</strong> The <strong>signature of the module</strong> $M$ is the ordered pair $(\dim_{\mathbb C}e_+M,\dim_{\mathbb C}e_-M)$, possibly infinite.</p>
+<p><strong>Proposition (the module is a pair).</strong> The assignment $M\mapsto(e_+M,e_-M)$ is a bijection between the isomorphism classes of $A$-modules and the pairs $(V_+,V_-)$ of complex vector spaces, with the action $\breve Q\cdot(v_+,v_-)=(Q_+v_+,Q_-v_-)$.</p>
+<p><em>Proof.</em> Given $(V_+,V_-)$ the formula defines a module: $1\cdot(v_+,v_-)=(v_+,v_-)$ since $1_+=1_-=1$; $(\breve Q\breve P)_\pm=Q_\pm P_\pm$, so $(\breve Q\breve P)\cdot v=Q_+P_+v_++Q_-P_-v_-=\breve Q\cdot(\breve P\cdot v)$; the map is $\mathbb C$-bilinear. Conversely a module gives the pair by the theorem. The two constructions are inverse up to the canonical isomorphism $M\cong e_+M\oplus e_-M$ and the identity on pairs.</p>
+<p><strong>Corollary (the module is a decomposition of one space).</strong> An $A$-module is equivalent to a complex vector space $V$ together with an idempotent endomorphism $p$ (set $V_+=pV$, $V_-=(1-p)V$); the algebra acts by $a\mapsto a_+p+a_-(1-p)$.</p>
+<p><em>Proof.</em> Given $(V_+,V_-)$, set $V=V_+\oplus V_-$ and let $p$ be the projection on the first summand; given $(V,p)$, set $V_+=pV$, $V_-=(1-p)V$.</p>
+<h2 id="the-simple-modules">The Simple Modules</h2>
+<p><strong>Definition (simple).</strong> A module $S\neq0$ is <strong>simple</strong> if its only submodules are $0$ and $S$.</p>
+<p><strong>Theorem (the classification of the simples).</strong> A module $(V_+,V_-)$ is simple if and only if it is $(\mathbb C,0)$ or $(0,\mathbb C)$; these two modules are not isomorphic, and the simple modules are exactly
+$$
+S_+=( \mathbb C,0),\qquad S_-=(0,\mathbb C),
+$$
+both of complex dimension $1$.</p>
+<p><em>Proof.</em> The submodules of $(V_+,V_-)$ are the pairs $(W_+,W_-)$ with $W_\pm\subset V_\pm$ (this is the content of the theorem on submodules below, used in the elementary direction: any subspace of $V_+$ with $V_-\supset\{0\}$ exactly gives a submodule). The pair $(V_+,V_-)$ has a submodule other than $0$ and itself iff one of the two components has a proper nonzero subspace or the other component is nonzero: that is, iff $\dim V_++\dim V_-\ge 2$. Hence the simple modules are exactly those with $\dim V_++\dim V_-=1$. The two cases are the two listed modules; they are non-isomorphic because the idempotents act differently: on $S_+$ the idempotent $e_+$ acts as the identity, on $S_-$ as zero.</p>
+<p><strong>Theorem (every module is a sum of simples).</strong> Every module $M$ is a direct sum of copies of $S_+$ and copies of $S_-$:
+$$
+M\cong S_+^{(\dim V_+)}\oplus S_-^{(\dim V_-)}.
+$$</p>
+<p><em>Proof.</em> Choose bases $(u_i)$ of $V_+$ and $(w_j)$ of $V_-$; the modules $\mathbb C u_i$ with the action of $S_+$ and $\mathbb C w_j$ with the action of $S_-$ are submodules isomorphic to $S_+$ and $S_-$, and $M$ is their direct sum by the definition of the sum in pairs.</p>
+<p><strong>Corollary (the simples are the two characters of dimension one).</strong> The simple modules are precisely the two algebra homomorphisms $A\to\mathbb C$, $\breve Q\mapsto Q_\pm$: the simple modules of complex dimension one are the characters, and there are exactly two.</p>
+<p><em>Proof.</em> A one-dimensional module is a homomorphism $A\to\operatorname{End}_{\mathbb C}(\mathbb C)=\mathbb C$; an algebra homomorphism sends $1$ to $1$ and the idempotents to idempotents of $\mathbb C$: $e_+\mapsto\epsilon_+\in\{0,1\}$, $e_-\mapsto1-\epsilon_+$. Two choices give the two characters.</p>
+<h2 id="the-regular-module-and-the-ideals">The Regular Module and the Ideals</h2>
+<p><strong>Theorem (the regular module).</strong> As a module over itself, $A$ is the direct sum $Ae_+\oplus Ae_-$ of two simple modules; the left multiplication is the regular action, the module $A$ has signature $(1,1)$, and its length is $2$.</p>
+<p><em>Proof.</em> $A=e_+A\oplus e_-A$ by the theorem of decomposition; $e_\pm A=\mathbb C e_\pm$ is the complex line spanned by the idempotent, of dimension $1$, and the action on it is the character $\breve Q\mapsto Q_\pm$: so $e_\pm A\cong S_\pm$. The signature $(1,1)$ and the length $2$ follow.</p>
+<p><strong>Theorem (the ideals).</strong> The ideals of $A$ are exactly
+$$
+0,\qquad \mathbb C e_+,\qquad \mathbb C e_-,\qquad A=\mathbb C e_+\oplus\mathbb C e_-,
+$$
+and they form a lattice isomorphic to the Boolean lattice of the four subsets of $\{+,-\}$.</p>
+<p><em>Proof.</em> Let $I$ be an ideal and $\breve Q=Q_+e_++Q_-e_-\in I$. Multiply by $e_+$: $e_+\breve Q=Q_+e_+\in I$. So inside $I$ one finds $Q_+e_+$ for every spot where the coordinate $Q_+\neq0$; if $I$ contains an element with $Q_+\neq0$ then $e_+\in I$ (divide by $Q_+$) and hence $\mathbb C e_+\subset I$. Likewise for $e_-$. Thus $I$ is the sum of the subset of the two lines $\{ \mathbb C e_+,\mathbb C e_-\}$ corresponding to nonzero coordinates appearing in $I$: four possibilities, the four listed.</p>
+<p><strong>Corollary (the lattice).</strong> The lattice of ideals is distributive, has four elements, and is complemented: $0$ is the bottom, $A$ the top, the two lines are the atoms and the coatoms at once. The algebra is the direct sum of its two minimal ideals, and each minimal ideal is generated by an idempotent.</p>
+<p><em>Proof.</em> The meet of the two lines is $0$ (the coordinates cannot both be nonzero), their join is $A$; there are no other ideals by the theorem. Each line is generated by its idempotent, $e_\pm A=\mathbb C e_\pm$.</p>
+<h2 id="submodules-quotients-sums">Submodules, Quotients, Sums</h2>
+<p><strong>Theorem (submodules).</strong> The submodules of the module $(V_+,V_-)$ are exactly the pairs $(W_+,W_-)$ of complex subspaces $W_\pm\subset V_\pm$. The submodule lattice is the product of the two subspace lattices, with componentwise intersection, sum, $0=(0,0)$ and top $(V_+,V_-)$.</p>
+<p><em>Proof.</em> A submodule is a subset stable under the two characters; it splits as the two intersections with the two summands by the decomposition theorem; conversely a pair of subspaces is stable. The lattice operations are componentwise because the action is componentwise.</p>
+<p><strong>Corollary (quotients).</strong> For a submodule $(W_+,W_-)\subset(V_+,V_-)$ the quotient is $(V_+/W_+,V_-/W_-)$, and the short exact sequence splits: $(V_+,V_-)\cong(W_+,W_-)\oplus((V_+/W_+),(V_-/W_-))$.</p>
+<p><em>Proof.</em> The quotient module is defined by the universal property and the decomposition of the quotient $V_+/W_+\oplus V_-/W_-$ gives the stated pair; a splitting is given by choosing complements of $W_\pm$ in $V_\pm$ (the axiom of choice in the infinite-dimensional case).</p>
+<p><strong>Theorem (the product of modules).</strong> For a family $(M_i)_{i\in I}$ with $M_i=(V_{i+},V_{i-})$, the direct product and the direct sum are
+$$
+\prod_i M_i=\Bigl(\prod_i V_{i+},\prod_i V_{i-}\Bigr),\qquad \bigoplus_i M_i=\Bigl(\bigoplus_i V_{i+},\bigoplus_i V_{i-}\Bigr).
+$$</p>
+<p><em>Proof.</em> The two characters act coordinatewise, and a submodule of a product is a subproduct of submodules by the submodule theorem; the sum is the subset of families with finite support in each of the two coordinates.</p>
+<p><strong>Proposition (the Hom).</strong> For two modules $(V_+,V_-)$ and $(W_+,W_-)$,
+$$
+\operatorname{Hom}_A\bigl((V_+,V_-),(W_+,W_-)\bigr)=\operatorname{Hom}_{\mathbb C}(V_+,W_+)\times\operatorname{Hom}_{\mathbb C}(V_-,W_-),
+$$
+a complex vector space of dimension $\dim V_+\dim W_++\dim V_-\dim W_-$ in the finite-dimensional case; and $\operatorname{End}_A(V_+,V_-)=\operatorname{End}_{\mathbb C}(V_+)\times\operatorname{End}_{\mathbb C}(V_-)$.</p>
+<p><em>Proof.</em> A homomorphism $f$ must satisfy $f(\breve Q v)=\breve Q f(v)$ for all $\breve Q$; taking $\breve Q=e_\pm$ gives $f(e_\pm V_\pm)\subset e_\pm W_\pm$, so $f=f_+\oplus f_-$ with $f_\pm\in\operatorname{Hom}(V_\pm,W_\pm)$; conversely any such pair commutes with every $\breve Q$ because the action on each summand is the scalar multiplication by $Q_\pm$.</p>
+<h2 id="the-equivalence-of-categories">The Equivalence of Categories</h2>
+<p><strong>Theorem (the equivalence).</strong> The functor $F\colon\mathrm{Mod}(A)\to\mathrm{Vect}_{\mathbb C}\times\mathrm{Vect}_{\mathbb C}$, $M\mapsto(e_+M,e_-M)$, $f\mapsto(f|_{e_+M},f|_{e_-M})$, is an equivalence of categories, with quasi-inverse $G(V_+,V_-)=V_+\oplus V_-$ and the two characters as action.</p>
+<p><em>Proof.</em> $F$ is defined on arrows by the Hom proposition and is a functor because restriction is additive and preserves composition. $FG=\mathrm{id}$ the functor because $e_\pm(V_+\oplus V_-)=V_\pm$. $GF$ is naturally isomorphic to the identity: the natural transformation is the canonical map $e_+M\oplus e_-M\to M$, $(u,v)\mapsto u+v$, which is an isomorphism by the decomposition theorem and is natural because a module map is diagonal.</p>
+<p><strong>Corollary (the categorical properties are read coordinatewise).</strong> A sequence of modules is exact iff both component sequences are exact; a module is projective iff both components are projective complex vector spaces, hence iff both are free; a module is injective iff both components are injective; a module is of finite length iff it is finite-dimensional; a module is finitely generated iff both components are finite-dimensional.</p>
+<p><em>Proof.</em> The functor $F$ is an equivalence, so it preserves and reflects exact sequences; over a field every vector space is projective and injective (a basis gives a splitting for projections; every space embeds in a space with a retraction), hence every module is both; finite generation in each coordinate is finite dimension.</p>
+<p><strong>Theorem (every module is projective and injective).</strong> The algebra $A$ is semisimple, the global dimension is $0$, and every short exact sequence of $A$-modules splits.</p>
+<p><em>Proof.</em> Every module is a sum of simple modules by the theorem on modules, and the exact sequence splits by the splitting of quotients. The global dimension is the supremum of the projective dimensions, all $0$.</p>
+<p><strong>Corollary (simplicity of the algebra in the categorical sense).</strong> The algebra $A$ is the product of two simple algebras $\mathbb C$, hence semisimple, and its two simple modules are the two blocks; the centre is $\mathbb C\oplus\mathbb C=A$ itself.</p>
+<p><em>Proof.</em> $A=\mathbb C e_+\oplus\mathbb C e_-$ with the product in the two factors; the centre of a product of commutative algebras is the product.</p>
+<h2 id="the-length-and-the-composition-factors">The Length and the Composition Factors</h2>
+<p><strong>Theorem (the length).</strong> For a finite-dimensional module $(V_+,V_-)$ the length is $\dim V_++\dim V_-$, and the composition factors are $S_+$ repeated $\dim V_+$ times and $S_-$ repeated $\dim V_-$ times. In particular the regular module has the composition series $0\subset\mathbb C e_+\subset A$ with factors $S_+,S_-$.</p>
+<p><em>Proof.</em> Refine a direct sum decomposition into simples: any maximal chain of submodules adds one dimension at a time by the submodule theorem, so it has $\dim V_++\dim V_-$ steps; the Jordan–Hölder theorem makes the length independent of the chain. The series displayed for $A$ has the quotient $A/\mathbb C e_+\cong\mathbb C e_-\cong S_-$.</p>
+<p><strong>Corollary (the length is not the dimension).</strong> $\dim_{\mathbb C}(\mathbb C,\mathbb C)=2$ and length $2$; $\dim_{\mathbb C}(0,\mathbb C)=1$ and length $1$; the length of the module and the complex dimension coincide, and both are the sum of the two coordinates.</p>
+<p><em>Proof.</em> Both formulas give the sum of the dimensions of the two coordinates.</p>
+<h2 id="the-bimodule-layer">The Bimodule Layer</h2>
+<p><strong>Definition (the bimodule).</strong> A <strong>bimodule</strong> over $A$ is a complex vector space $M$ with a left and a right action by $A$ that are both unital and associative and commute. The two-sided idempotents $e_+,e_-$ act on the left and on the right, and the <strong>corners</strong> are the four spaces
+$$
+M_{\sigma\tau}=e_\sigma M e_\tau,\qquad \sigma,\tau\in\{+,-\}.
+$$</p>
+<p><strong>Theorem (the four corners).</strong>
+$$
+M=\bigoplus_{\sigma,\tau}M_{\sigma\tau},\qquad a\cdot m_{\sigma\tau}\cdot b=(a_\sigma b_\tau)\,m_{\sigma\tau},
+$$
+so a bimodule is the same thing as a quadruple $(M_{++},M_{+-},M_{-+},M_{--})$ of complex vector spaces, and $\mathrm{Bimod}(A)\simeq\mathrm{Mod}(\mathbb C^{4})$ as categories.</p>
+<p><em>Proof.</em> $1=e_++e_-$ on both sides gives $M=\bigoplus_{\sigma,\tau}e_\sigma Me_\tau$, with the four summands pairwise disjoint: an element of $M_{\sigma\tau}$ is characterised by $e_\sigma m=m$ and $m e_\tau=m$, and a different pair would force it to be $0$. On $M_{\sigma\tau}$ the left action of $\breve Q$ is multiplication by $Q_\sigma e_\sigma$ and the right by $P_\tau e_\tau$, so the formula is $Q_\sigma P_\tau m_{\sigma\tau}$: the action factors through the four characters of $A\otimes_{\mathbb C}A^{\mathrm{op}}\cong\mathbb C^{4}$, and the two actions commute because the scalars do.</p>
+<p><strong>Corollary (the regular bimodule).</strong> $A$ as a bimodule over itself is the sum of the two corners $A_{\sigma\sigma}=\mathbb C e_\sigma$ ($\sigma=\pm$) and the two off-diagonal corners $A_{+-}=A_{-+}=0$. The algebra is <strong>not</strong> the sum of four nonzero corners: the two off-diagonal corners vanish because $e_+e_-=0$ in $A$ itself.</p>
+<p><em>Proof.</em> Compute $e_\sigma A e_\tau=\mathbb C e_\sigma e_\tau$; for $\sigma\neq\tau$ the product of the idempotents vanishes; for $\sigma=\tau$ it is $\mathbb C e_\sigma$.</p>
+<p><strong>Theorem (the relation between the two levels).</strong> The category of left modules and the category of bimodules are not the same: a left module has two corners $e_\sigma M$, a bimodule has four, and the bimodule category is $\mathrm{Mod}(\mathbb C^{4})$. A left module, viewed as a bimodule with the trivial right action, has the two corners $M_{\sigma\sigma}=e_\sigma M$ and the two off-diagonal corners zero.</p>
+<p><em>Proof.</em> The left action of $A$ has the two characters, the two-sided action has the four products of characters; a left module is a special bimodule where the right action is absent.</p>
+<h2 id="the-comparison-with-the-matrix-side">The Comparison with the Matrix Side</h2>
+<p><strong>Theorem (the two kinds of simple).</strong> In $\mathrm{Mod}(M_2(\mathbb C))$ there is a single simple module of complex dimension $2$, $S=\mathbb C^{2}$, and every module is a direct sum of copies of $S$; in $\mathrm{Mod}(A)$ there are two simples of complex dimension $1$, $S_+$ and $S_-$, and the two multiplicities are independent. Both categories are semisimple with global dimension $0$.</p>
+<p><em>Proof.</em> $M_2(\mathbb C)$ is simple: its ideals are $0$ and the whole algebra (the matrix units generate it), so the only simple module is $\mathbb C^{2}$ and the Wedderburn theory gives the unique simple module; the reduced algebra is the product of two copies of $\mathbb C$, so its simples are the two one-dimensional ones, one per block. Semisimplicity: in the matrix case every module is $\operatorname{Hom}_{M_2}(M_2,V)$... equivalently a sum of copies of $\mathbb C^{2}$; in the reduced case the theorem above.</p>
+<p><strong>Corollary (the invariants of an object).</strong> On the matrix side the invariant of a finite module is a single integer, the multiplicity of $S$ (the complex dimension divided by $2$); on the reduced side the invariant is a pair of integers, the signature $(\dim V_+,\dim V_-)$. The reduced category therefore has strictly more isomorphism classes in every complex dimension.</p>
+<p><em>Proof.</em> The two classifications of the finite modules; for a fixed complex dimension $n$ the reduced side has $n+1$ isomorphism classes $( \mathbb C^{k},\mathbb C^{n-k})$... precisely the pairs $(\dim V_+,\dim V_-)$ with sum $n$, and the matrix side has one class.</p>
+<p><strong>Remark (the two sides carry the same algebra of operators).</strong> The algebra $\operatorname{End}_{\mathbb C}(A)=M_2(\mathbb C)$ is the same at the two levels: the endomorphisms of the algebra $A$ as a complex space are the $2\times2$ complex matrices in the idempotent frame, and the left and right multiplications become the two diagonal operators on that frame. This is the content of <em>The Endomorphisms of the Reduced Biquaternion Algebra</em>, where the operator space is treated for itself.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>module</td>
+<td>a pair $(V_+,V_-)$, the action $\breve Q\cdot(v_+,v_-)=(Q_+v_+,Q_-v_-)$</td>
+</tr>
+<tr>
+<td>simples</td>
+<td>$S_+=( \mathbb C,0)$, $S_-=(0,\mathbb C)$; two classes, dimension $1$</td>
+</tr>
+<tr>
+<td>regular module</td>
+<td>$A=S_+\oplus S_-$, signature $(1,1)$, length $2$</td>
+</tr>
+<tr>
+<td>ideals</td>
+<td>$0$, $\mathbb C e_+$, $\mathbb C e_-$, $A$; the four-element Boolean lattice</td>
+</tr>
+<tr>
+<td>submodules</td>
+<td>pairs of subspaces; lattice product</td>
+</tr>
+<tr>
+<td>Hom</td>
+<td>$\operatorname{Hom}(V_+,W_+)\times\operatorname{Hom}(V_-,W_-)$</td>
+</tr>
+<tr>
+<td>equivalence</td>
+<td>$\mathrm{Mod}(A)\simeq\mathrm{Vect}_{\mathbb C}\times\mathrm{Vect}_{\mathbb C}$</td>
+</tr>
+<tr>
+<td>semisimplicity</td>
+<td>yes; every module projective and injective; global dimension $0$</td>
+</tr>
+<tr>
+<td>length</td>
+<td>$\dim V_++\dim V_-$; factors $S_\pm$ with multiplicities $\dim V_\pm$</td>
+</tr>
+<tr>
+<td>bimodule</td>
+<td>quadruple $(V_{++},V_{+-},V_{-+},V_{--})$; $\mathrm{Bimod}(A)\simeq\mathrm{Mod}(\mathbb C^{4})$</td>
+</tr>
+<tr>
+<td>matrix side</td>
+<td>one simple of dimension $2$; invariant the multiplicity; reduced side invariant the pair</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A=\mathbb B_{\mathrm{red}}$</td>
+<td>the reduced biquaternion algebra $\mathbb C\oplus\mathbb C$</td>
+<td><em>Reduced Biquaternion Space</em></td>
+</tr>
+<tr>
+<td>$e_\pm=\Pi_{\mathrm{id},\pm}$</td>
+<td>the two idempotents $\tfrac12(1\pm i\vec u_{\mathrm r})$</td>
+<td><em>Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$Q_\pm$</td>
+<td>the idempotent coordinates $Q_t\mp iQ_r$</td>
+<td><em>The Peirce Decomposition of the Reduced Biquaternion Algebra</em></td>
+</tr>
+<tr>
+<td>$S_\pm=( \mathbb C,0),(0,\mathbb C)$</td>
+<td>the two simple modules</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$M_{\sigma\tau}=e_\sigma Me_\tau$</td>
+<td>the four corners of a bimodule</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Frank W. Anderson and Kent R. Fuller, <em>Rings and Categories of Modules</em> (Springer, 1992), for modules, simple and projective modules, composition series and the Jordan–Hölder theorem.</li>
+<li>Charles A. Weibel, <em>An Introduction to Homological Algebra</em> (Cambridge University Press, 1994), for global dimension and semisimple rings.</li>
+<li><a href="ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html">Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions</a>, for the ideals and the Peirce decomposition in the algebra itself.</li>
+<li><a href="the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html">The Peirce Decomposition of the Reduced Biquaternion Algebra</a>, for the identity $e_\pm\breve Q=Q_\pm e_\pm$ and the coordinates.</li>
+<li><a href="introduction-to-reduced-biquaternion-linear-representations.html">Introduction to Reduced Biquaternion Linear Representations</a>, for the representations as algebra homomorphisms.</li>
+<li><a href="the-group-of-invertibles-of-the-algebra-of-the-reduced-biquaternions.html">The Group of Invertibles of the Algebra of the Reduced Biquaternions</a>, for the units and the group of the algebra.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

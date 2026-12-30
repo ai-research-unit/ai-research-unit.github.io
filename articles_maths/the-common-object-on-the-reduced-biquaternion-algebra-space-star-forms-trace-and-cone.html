@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone — Biquaternion Universe</title>
+  <meta name="description" content="The common object of the Informational-Material Theory on the reduced biquaternions is the algebra equipped with its space, its involution, its four…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone"><strong>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The common object of the Informational-Material Theory on the reduced biquaternions is the algebra $A=\mathbb B_{\mathrm{red}}$ equipped with its space, its involution, its four forms, its trace and its cone. This article fixes these structures and compares the cone with the coordinatewise order.</p>
+<p><strong>The results.</strong>
+1. <strong>The space.</strong> $A=\mathbb R\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}=\mathbb C\oplus\mathbb C$: real dimension $4$, complex dimension $2$; the Euclidean norm is $\|\breve Q\|^{2}=\tfrac12(|Q_+|^{2}+|Q_-|^{2})=\langle\breve Q\rangle_{\mathrm{ts}*}$.
+2. <strong>The involution.</strong> The bar $\bar{\breve Q}=\overline{Q_+}\Pi_{\mathrm{id},++}+\overline{Q_-}\Pi_{\mathrm{id},--}$: it fixes the idempotents, conjugates the two complex coordinates, is $\mathbb C$-antilinear, of square one, an algebra automorphism; the fixed space is $A^{+}=\mathbb R\oplus\mathbb R$, the anti-fixed space $A^{-}=i(\mathbb R\oplus\mathbb R)$.
+3. <strong>The star.</strong> The star $\breve Q^{*}=\bar Q_-\Pi_{\mathrm{id},++}+\bar Q_+\Pi_{\mathrm{id},--}$: it swaps the two idempotents and conjugates the coefficients; it is the involution of the sesquilinear form $\langle\cdot,\cdot\rangle_{*}$; $\mathrm{star}=\mathrm{bar}\circ\mathrm{ts}$; the two involutions commute.
+4. <strong>The four forms.</strong> $\langle\cdot,\cdot\rangle$, $\langle\cdot,\cdot\rangle_{\mathrm{ts}}$, $\langle\cdot,\cdot\rangle_{*}$, $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$; in the coordinates $\langle\breve Q\rangle=Q_t^{2}-Q_r^{2}$, $\langle\breve Q\rangle_{\mathrm{ts}}=Q_t^{2}+Q_r^{2}$, $\langle\breve Q\rangle_{*}=|Q_t|^{2}-|Q_r|^{2}$, $\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_t|^{2}+|Q_r|^{2}=\tfrac12(|Q_+|^{2}+|Q_-|^{2})$; the inertias over $\mathbb R$ are $(2,2)$, $(2,2)$, $(2,2)$, $(4,0)$.
+5. <strong>The trace.</strong> $\tau(\breve Q)=q_++q_-=2\,\mathrm{Sc}(\breve Q)=2\operatorname{Re}Q_t$; $\tau(\Pi_{\mathrm{id},\pm\pm})=1$; $\tau(\bar{\breve Q}\breve Q)=|Q_+|^{2}+|Q_-|^{2}$.
+6. <strong>The cone.</strong> $C_+=\{\breve Q:q_+\ge0,\ q_-\ge0\}=\{\bar a a\}$; pointed, closed, convex, with $1$ interior; the state set $\Delta=\{\rho\in C_+:\tau(\rho)=1\}$ is the segment.
+7. <strong>The cone against the coordinatewise order.</strong> In the idempotent coordinates the cone <strong>is</strong> the coordinatewise non-negative orthant (the case $A=\mathbb C\oplus\mathbb C$ is classical); in the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the coordinatewise orthant is strictly smaller, and $C_+=\{q_t\ge|q'_r|\}$ with $q_t,q'_r$ the real parts of the $1$- and $i\vec u_{\mathrm r}$-coefficients: the light cone of the plane $\mathbb R\{1,i\vec u_{\mathrm r}\}$.
+8. <strong>The isomorphism.</strong> $A\cong\mathbb C\oplus\mathbb C$; $A^{+}\cong\mathbb R^{2}$; the cone maps to the orthant; the state set to the segment; the trace to the sum of the coordinates.
+9. <strong>The duality.</strong> Under the trace pairing $\tau(\breve Q\breve R)$ the cone is self-dual; the dual of the state set is the set of effects.</p>
+<p><strong>The warning.</strong> The involution of the informational side is the <strong>bar</strong>; the star of the corpus swaps the idempotents and does <strong>not</strong> preserve the cone: $\tau(\breve Q\breve Q^{*})=2\operatorname{Re}(Q_+\overline{Q_-})$ has either sign. The four forms are listed for completeness; the informational cone is the cone of the bar.</p>
+<p><strong>The boundaries.</strong> The algebra and planes: <em>Reduced Biquaternion Space</em>, <em>Introduction to the Remarkable Subspaces</em>; the forms: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the lead: <em>Informational-Material Theory on Reduced Biquaternions: The Common Setting</em>; the sectors: <em>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</em>.</p>
+<p><strong>Notation.</strong> $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$, $Q_\pm=q_\pm+ip_\pm$, $Q_t=q_t+ip'_t$, $Q_r=q_r+iq'_r$; $\tau=q_++q_-$; $C_+=\{q_\pm\ge0\}$; $\langle\breve Q,\breve R\rangle_{\tau}=\tau(\breve Q\breve R)$.</p>
+<h2 id="the-space">The Space</h2>
+<p><strong>Theorem (the space and the norm).</strong> $A=\mathbb R^{4}$ with the Euclidean norm $\|\breve Q\|^{2}=\langle\breve Q\rangle_{\mathrm{ts}*}=\tfrac12(|Q_+|^{2}+|Q_-|^{2})=\tfrac12\tau(\bar{\breve Q}\breve Q)$; $\|\breve Q\breve R\|\le\|\breve Q\|\,\|\breve R\|$.</p>
+<p><em>Proof.</em> $\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_t|^{2}+|Q_r|^{2}$, positive definite; $\bar{\breve Q}\breve Q$ has the coordinates $|Q_\pm|^{2}$, whose sum is $2\|\breve Q\|^{2}$; the multiplicative inequality is the coordinatewise Cauchy–Schwarz inequality.</p>
+<h2 id="the-involution-and-the-star">The Involution and the Star</h2>
+<p><strong>Theorem (the bar).</strong> The bar is a $\mathbb C$-antilinear involution and an algebra automorphism; its fixed space is $A^{+}=\{\breve Q:Q_\pm\in\mathbb R\}=\mathbb R\{1,i\vec u_{\mathrm r}\}$; its anti-fixed space is $A^{-}=iA^{+}$.</p>
+<p><em>Proof.</em> Coordinatewise conjugation in $\mathbb C^{2}$; the fixed space has real coordinates and the anti-fixed has purely imaginary coordinates.</p>
+<p><strong>Theorem (the star).</strong> The star, $\breve Q^{*}=\bar Q_-\Pi_{\mathrm{id},++}+\bar Q_+\Pi_{\mathrm{id},--}$, is a $\mathbb C$-antilinear involution and an algebra automorphism which <strong>swaps</strong> the two idempotents; $\breve Q\breve Q^{*}$ has the coordinates $Q_+\overline{Q_-}$ and $Q_-\overline{Q_+}$, and $\tau(\breve Q\breve Q^{*})=2\operatorname{Re}(Q_+\overline{Q_-})$ can have either sign; $\breve Q\breve Q^{*}$ is positive iff $Q_+=\lambda Q_-$ with $\lambda\in\mathbb R$.</p>
+<p><em>Proof.</em> From the coordinates of the star (<em>The Forms of the Algebra of the Reduced Biquaternions</em>); the product has the coordinates $Q_+\overline{Q_-}$ and $Q_-\overline{Q_+}$; the sum of the real parts is $2\operatorname{Re}(Q_+\overline{Q_-})$, positive iff $Q_+$ and $Q_-$ are positive real multiples.</p>
+<p><strong>Corollary (the involution group).</strong> $\mathrm{bar}\circ\mathrm{star}=\mathrm{star}\circ\mathrm{bar}=\mathrm{ts}$; the involution group is the Klein four group; the bar fixes the idempotents and the star swaps them.</p>
+<p><em>Proof.</em> The actions on the coordinates and on the idempotents.</p>
+<h2 id="the-four-forms">The Four Forms</h2>
+<p><strong>Theorem (the four forms in the coordinates).</strong>
+$$
+\langle\breve Q\rangle=Q_t^{2}-Q_r^{2},\qquad \langle\breve Q\rangle_{\mathrm{ts}}=Q_t^{2}+Q_r^{2},\qquad \langle\breve Q\rangle_{*}=|Q_t|^{2}-|Q_r|^{2},\qquad \langle\breve Q\rangle_{\mathrm{ts}*}=|Q_t|^{2}+|Q_r|^{2}.
+$$
+The Hermitian form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is $\tfrac12(Q_{1+}\bar Q_{2+}+Q_{1-}\bar Q_{2-})$; over $\mathbb R$ the inertias are $(2,2)$, $(2,2)$, $(2,2)$, $(4,0)$; the only definite form is $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$.</p>
+<p><em>Proof.</em> The formulas of <em>The Forms of the Algebra of the Reduced Biquaternions</em>; $Q_t\mp iQ_r=Q_\pm$ gives $\tfrac12(Q_{1+}\bar Q_{2+}+Q_{1-}\bar Q_{2-})=Q_{1t}\bar Q_{2t}+Q_{1r}\bar Q_{2r}$.</p>
+<p><strong>Theorem (the trace pairing).</strong> $\tau(\breve Q\breve R)=q_+r_++q_-r_-+p_+s_++p_-s_-$ (with $R_\pm=r_\pm+is_\pm$) is a symmetric bilinear form of signature $(2,2)$; it is not positive.</p>
+<p><em>Proof.</em> The coordinates multiply coordinatewise and $\tau$ sums the real parts.</p>
+<h2 id="the-trace-and-the-cone">The Trace and the Cone</h2>
+<p><strong>Theorem (the trace).</strong> $\tau(\breve Q)=q_++q_-=2q_t$ is positive linear, $\tau(1)=2$, $\tau(\bar{\breve Q}\breve Q)=|Q_+|^{2}+|Q_-|^{2}$.</p>
+<p><em>Proof.</em> $Q_t=\tfrac12(Q_++Q_-)$ gives $2\operatorname{Re}Q_t=q_++q_-$.</p>
+<p><strong>Theorem (the cone).</strong> $C_+=\{\breve Q:q_\pm\ge0\}=\{\bar a a\}$; it is pointed, closed, convex, with $\operatorname{int}C_+=\{q_\pm&gt;0\}$ and $1$ interior; $C_+=\mathbb R_{\ge0}\Pi_{\mathrm{id},++}\oplus\mathbb R_{\ge0}\Pi_{\mathrm{id},--}$.</p>
+<p><em>Proof.</em> $\bar a a=|a_+|^{2}\Pi_{\mathrm{id},++}+|a_-|^{2}\Pi_{\mathrm{id},--}$; conversely the square roots; the generation by the two idempotent rays.</p>
+<p><strong>Theorem (the cone against the coordinatewise order).</strong> In the idempotent coordinates the cone <strong>is</strong> the coordinatewise non-negative orthant; in the real basis $\{1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}\}$ the coordinatewise orthant is the strictly smaller cone $\{q_t,p'_t,q_r,q'_r\ge0\}$, while $C_+=\{q_t\ge|q'_r|\}=\{q_t+q'_r\ge0,\ q_t-q'_r\ge0\}$: the light cone of the bar-fixed plane $\mathbb R\{1,i\vec u_{\mathrm r}\}$.</p>
+<p><em>Proof.</em> $Q_+=\tfrac12(1-i\vec u_{\mathrm r})$ substitution: $Q_\pm=q_t\pm q'_r+i(p'_t\mp q_r)$; hence $q_\pm=q_t\pm q'_r$ and $q_\pm\ge0$ is $q_t\ge|q'_r|$.</p>
+<p><strong>Corollary (the dual cone).</strong> Under the trace pairing the dual cone of $C_+$ is $C_+$: $C_+^{*}=\{\breve R:\tau(\breve Q\breve R)\ge0\ \forall\,\breve Q\in C_+\}=C_+$.</p>
+<p><em>Proof.</em> $\tau(\breve Q\breve R)=q_+r_++q_-r_-$ on the real coordinates; the dual of an orthant is itself.</p>
+<h2 id="the-state-set-and-the-effects">The State Set and the Effects</h2>
+<p><strong>Theorem (the state set).</strong> $\Delta=\{\rho\in C_+:\tau(\rho)=1\}$ is the segment with endpoints $\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}$; its affine hull is the line $\tau=1$ in $A^{+}$; the relative interior corresponds to $p_\pm&gt;0$.</p>
+<p><em>Proof.</em> The slice of the orthant at sum one; the affine hull is the intersection of the hyperplane $\tau=1$ with $A^{+}$.</p>
+<p><strong>Theorem (the effects).</strong> An <strong>effect</strong> is $e\in C_+$ with $1-e\in C_+$: in coordinates $0\le e_\pm\le1$; the Born weight of the state $\rho$ is $\tau(\rho e)$; a two-outcome measurement is a pair $(e_1,e_2)$ of effects with $e_1+e_2=1$.</p>
+<p><em>Proof.</em> The inequalities are coordinatewise; $e_1+e_2=1$ makes the weights sum to $\tau(\rho)=1$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>reduced</th>
+<th>biquaternion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>space</td>
+<td>$\mathbb R^{4}$, $\|\breve Q\|^{2}=\tfrac12(|Q_+|^{2}+|Q_-|^{2})$</td>
+<td>$\mathbb R^{8}$</td>
+</tr>
+<tr>
+<td>informational involution</td>
+<td>bar; fixed plane $\mathbb R\oplus\mathbb R$</td>
+<td>quaternion conjugation</td>
+</tr>
+<tr>
+<td>forms</td>
+<td>four; the definite one $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$</td>
+<td>four forms</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$\tau=q_++q_-=2\,\mathrm{Sc}$</td>
+<td>$\tau=2\,\mathrm{Sc}$</td>
+</tr>
+<tr>
+<td>cone</td>
+<td>orthant in $(q_+,q_-)$ = light cone $\{q_t\ge|q'_r|\}$</td>
+<td>positive cone, strictly larger than the orthant</td>
+</tr>
+<tr>
+<td>states</td>
+<td>segment</td>
+<td>convex set of pairs of density matrices</td>
+</tr>
+<tr>
+<td>dual cone</td>
+<td>$C_+$</td>
+<td>the cone itself</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tau$</td>
+<td>the trace $q_++q_-$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$C_+$</td>
+<td>the positive cone</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\bar{\breve Q}$, $\breve Q^{*}$</td>
+<td>the bar, the star</td>
+<td><em>The Forms of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$\langle\cdot,\cdot\rangle_{\tau}$</td>
+<td>the trace pairing</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-space.html">Reduced Biquaternion Space</a>, for the algebra.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the four forms, the bar and the star.</li>
+<li><a href="introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>, for the planes and the light cone.</li>
+<li><a href="informational-material-theory-on-reduced-biquaternions.html">Informational-Material Theory on Reduced Biquaternions: The Common Setting</a>, for the lead of the series.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

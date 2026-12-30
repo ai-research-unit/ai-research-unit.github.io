@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Experimental Tests — Biquaternion Universe</title>
+  <meta name="description" content="This article collects the operational predictions of the reduced biquaternion informational theory: the quantities that an experiment can measure on a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-experimental-tests"><strong>Reduced Biquaternion Experimental Tests</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article collects the <strong>operational predictions</strong> of the reduced biquaternion informational theory: the quantities that an experiment can measure on a two-level classical system, and the tests that distinguish the reduced biquaternion model from the other finite-dimensional models.</p>
+<p><strong>The results.</strong>
+1. <strong>The measurable objects.</strong> The states are the Bernoulli laws $\rho(p)$; the observables the effects $e=(e_+,e_-)\in[0,1]^{2}$; the outcome probabilities the Born weights $p e_++(1-p)e_-$.
+2. <strong>The idempotent measurement.</strong> The projective measurement gives the distribution $(p,1-p)$; a second measurement in the same basis reproduces the same distribution (the non-disturbing property): a testable repetition.
+3. <strong>The two-outcome test.</strong> A general POVM gives the distribution $(pe_++(1-p)e_-,\ \dots)$: a family of affine functions of $p$: the test is the linearity in $p$ of the outcome probabilities (the "no-interference" test).
+4. <strong>The no-interference test.</strong> In the reduced (commutative) model the outcome probability is affine in the state parameter: $\partial_p^2 P=0$; the matrix case has the quadratic (interference) terms: the test distinguishes the commutative from the non-commutative models.
+5. <strong>The channel test.</strong> The channels are the stochastic matrices; the test of a channel is the stochasticity and the mixing: the image of the segment; the reversible channels are the permutations: the test of the reversibility.
+6. <strong>The entropy test.</strong> The entropy is the binary Shannon entropy; the test $D(p\|\tfrac12)=1-H(p)$; the additivity $H(\rho_1\otimes\rho_2)=H(\rho_1)+H(\rho_2)$.
+7. <strong>The correlation test.</strong> For the copy distribution $\tfrac12(\delta_{00}+\delta_{11})$ the correlators $\langle\sigma_z\otimes\sigma_z\rangle$ equal $\pm1$: perfect classical correlation; a Bell test on such a model always satisfies the classical bound (no violation).
+8. <strong>The Bell test.</strong> In the reduced algebra the CHSH value is $\le2$: the model is local and classical; a measured violation ($S&gt;2$) excludes the reduced model.
+9. <strong>The discord test.</strong> The discord vanishes: the test $D=0$ for all states; a measured positive discord excludes the reduced model.
+10. <strong>The interpretation.</strong> The reduced model is the classical two-level model: affine statistics, non-disturbing idempotent measurement, stochastic channels, classical correlations, zero discord; the experimental tests are the tests of classicality.</p>
+<p><strong>The warning.</strong> The model is a commutative algebra with a distinguished idempotent basis; the tests are stated in terms of the outcome statistics; the conclusion "the model is classical" is an empirical one: a violation of the affine law or of the CHSH bound excludes it.</p>
+<p><strong>The boundaries.</strong> The measurements: <em>Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</em>; the entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the registers: <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>; the general theory: <em>Experimental Tests of Finite-Dimensional Informational Theories</em>.</p>
+<p><strong>Notation.</strong> $p$ the state parameter; $e$ the effect; $S_{\mathrm{CHSH}}$ the Bell value; $D$ the discord.</p>
+<h2 id="the-operational-predictions">The Operational Predictions</h2>
+<p><strong>Theorem (affine statistics).</strong> For every POVM and every state: the outcome probability is affine in $p$: $P(y)=p\,e_{y+}+(1-p)e_{y-}$; the second derivative in $p$ vanishes.</p>
+<p><em>Proof.</em> The Born weight formula (<em>Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</em>).</p>
+<p><strong>Theorem (the repetition test).</strong> The idempotent measurement is non-disturbing: the state after the measurement equals the state before; the sequence of two idempotent measurements gives identical outcomes with probability $1$.</p>
+<p><em>Proof.</em> The state is diagonal in the idempotent basis.</p>
+<h2 id="the-distinguishing-tests">The Distinguishing Tests</h2>
+<p><strong>Theorem (the Bell bound).</strong> For the register and the binary observables $\sigma_z$ on each factor: $\langle\sigma_z\otimes\sigma_z\rangle=2p_{++}+2p_{--}-1$? — in terms of the atomic probabilities: $\sigma_z(\sigma)=(-1)^{\sigma}$: $\langle\sigma_z\otimes\sigma_z\rangle=\sum_\sigma(-1)^{\sigma_1+\sigma_2}p_\sigma\le1$; the CHSH value with any local observables is $\le2$: the reduced model is local.</p>
+<p><em>Proof.</em> The classical bound of the CHSH inequality for the local hidden-variable model.</p>
+<p><strong>Theorem (the discord vanishes).</strong> For every state of the two-factor register, $D=0$; a measured $D&gt;0$ excludes the reduced model.</p>
+<p><em>Proof.</em> <em>Reduced Biquaternion Accessible Information and Discord</em>.</p>
+<p><strong>Theorem (the affine test).</strong> A measured outcome probability with a non-vanishing second derivative in $p$ excludes the reduced model; the matrix case has such terms.</p>
+<p><em>Proof.</em> The previous affine theorem.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>test</th>
+<th>reduced prediction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>outcome statistics</td>
+<td>affine in $p$</td>
+</tr>
+<tr>
+<td>repetition</td>
+<td>idempotent measurement non-disturbing</td>
+</tr>
+<tr>
+<td>channels</td>
+<td>stochastic matrices; reversible = permutations</td>
+</tr>
+<tr>
+<td>correlations</td>
+<td>CHSH $\le2$; perfect classical correlation</td>
+</tr>
+<tr>
+<td>discord</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>entropy</td>
+<td>binary Shannon; additive</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S_{\mathrm{CHSH}}$</td>
+<td>the Bell value</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>the discord</td>
+<td><em>Reduced Biquaternion Accessible Information and Discord</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html">Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>, for the statistics.</li>
+<li><a href="reduced-biquaternion-accessible-information-and-discord.html">Reduced Biquaternion Accessible Information and Discord</a>, for the discord.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

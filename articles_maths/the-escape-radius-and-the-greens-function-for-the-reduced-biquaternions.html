@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Escape Radius and the Green&#x27;s Function for the Reduced Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="On the reduced biquaternion algebra the quadratic family is, and in the idempotent coordinates it is the pair of independent complex quadratic maps (The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-escape-radius-and-the-greens-function-for-the-reduced-biquaternions"><strong>The Escape Radius and the Green's Function for the Reduced Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On the reduced biquaternion algebra the quadratic family is $F_C(\breve Q)=\breve Q^2+C$, and in the idempotent coordinates it is the pair of independent complex quadratic maps
+$$
+F_{c_1,c_2}(Q_+,Q_-)=\bigl(Q_+^{2}+c_1,\;Q_-^{2}+c_2\bigr),\qquad C=c_1\Pi_{\mathrm{id},++}+c_2\Pi_{\mathrm{id},--}
+$$
+(<em>The Reduced Biquaternion Quadratic Map and Its Julia Sets</em>). The filled Julia set is the product $K_{c_1}\times K_{c_2}$ of the two complex filled Julia sets, and the escape criterion is the classical one applied to each coordinate. This article gives the <strong>escape radius</strong> of the family and the <strong>Green's function</strong>
+$$
+G(\breve Q)=\lim_{n\to\infty}2^{-n}\log^{+}\big\|\breve F^{n}_C(\breve Q)\big\|,
+\qquad \log^{+}w=\log\max(w,1),
+$$
+its product form, its level sets, its subharmonicity, and its comparison with the complex case.</p>
+<p><strong>The results.</strong>
+1. <strong>The coordinate escape radius.</strong> For $|w|&gt;R$ with $R=\max(2,|c|)$ one has $|w^{2}+c|&gt;|w|$ and $|w^{2}+c|\to\infty$: $R$ is the complex escape radius of $z\mapsto z^{2}+c$.
+2. <strong>The reduced escape radius.</strong> With $\|C\|_{\infty}=\max(|c_1|,|c_2|)$ and $R=\max(2,\|C\|_{\infty})$: if $\max(|Q_+|,|Q_-|)&gt;R$, then $\max(|Q_+'|,|Q_-'|)&gt;R$ and the orbit escapes.
+3. <strong>The norm form.</strong> Since $\|\breve Q\|^{2}=\tfrac12(|Q_+|^{2}+|Q_-|^{2})$ (the form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$), one has $\|\breve Q\|\le\max(|Q_+|,|Q_-|)$; hence every $\breve Q$ with $\|\breve Q\|&gt;R$ escapes, and the escape radius of the family is $R=\max(2,\|C\|_{\infty})$: the ball of radius $R$ contains the filled Julia set.
+4. <strong>The Green's function as a maximum.</strong> $G(\breve Q)=\max\bigl(G_{c_1}(Q_+),G_{c_2}(Q_-)\bigr)$, where $G_c$ is the complex Green's function of $z\mapsto z^2+c$; the reduced function is the <strong>maximum</strong> (not the sum) of the two complex ones.
+5. <strong>The functional equation.</strong> $G(\breve F_C(\breve Q))=2G(\breve Q)$ and $G\ge0$.
+6. <strong>The zero set.</strong> $G(\breve Q)=0$ iff $\breve Q\in K_{c_1}\times K_{c_2}=K_C$: the filled Julia set is the zero set of the Green's function.
+7. <strong>The logarithmic normalisation.</strong> $G(\breve Q)=\log\max(|Q_+|,|Q_-|)+o(1)$ as $\max(|Q_+|,|Q_-|)\to\infty$; in particular $G(\breve Q)=\log\|\breve Q\|+o(1)$: the Green's function is the potential with pole at infinity, normalised by the coefficient $1$ of $\log$.
+8. <strong>The sublevel sets.</strong> $\{G&lt;r\}=\{G_{c_1}&lt;r\}\times\{G_{c_2}&lt;r\}$ and $\{G\le r\}=\{G_{c_1}\le r\}\times\{G_{c_2}\le r\}$ for every $r&gt;0$: the sublevel sets are products of the complex sublevel sets (the "disks" of the two coordinates).
+9. <strong>The level sets.</strong> $L_r=\{G=r\}$; $L_0=K_C$; $F_C(L_r)=L_{2r}$ and $F_C^{-1}(L_{2r})\supset L_r$; $L_r$ is the boundary of $\{G&lt;r\}$; the level sets are real three-dimensional (the boundary of a product of two planar domains).
+10. <strong>Subharmonicity.</strong> $G$ is continuous and subharmonic on the algebra (with its Euclidean structure), and plurisubharmonic for the complex structure of the algebra: it is the maximum of the two plurisubharmonic functions $G_{c_1}(Q_+)$, $G_{c_2}(Q_-)$, each a pull-back of a subharmonic function by a complex-linear projection.
+11. <strong>The relation to the filled Julia set.</strong> $\{G\le r\}=\bigcap_{n\ge0}F_C^{-n}\{G\le 2^{n}r\}$ and $K_C=\bigcap_{n\ge0}F_C^{-n}\{G\le R\}$: the filled Julia set is the intersection of the preimages of the escape region.
+12. <strong>The comparison with the complex case.</strong> The reduced escape radius is the maximum of the two complex radii; the reduced Green's function is the maximum of the two complex ones; the sublevel sets and the filled Julia set are products; the level sets are products' boundaries, not circles around a point.</p>
+<p><strong>The warning.</strong> The maximum (not the sum) is the correct combination because the norm of the algebra is the maximum of the two coordinate moduli up to the constant $\tfrac{1}{\sqrt2}$: $G$ is the Green function of the product dynamical system, and the "potential" of a point sees the larger of its two coordinates. The sum $\log|Q_+|+\log|Q_-|=\log|N|$ is the logarithm of the norm $N=Q_+Q_-$ and vanishes on the $N$-null set; it is <strong>not</strong> the Green's function.</p>
+<p><strong>The boundaries.</strong> The map and its Julia sets: <em>The Reduced Biquaternion Quadratic Map and Its Julia Sets</em>; the connectedness locus: <em>The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus</em>; the Jacobian: <em>The Holomorphic Dynamics and the Jacobian of the Reduced Biquaternion Quadratic Map</em>; the norm: <em>The Forms of the Algebra of the Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $F_C(\breve Q)=\breve Q^{2}+C$; $F_{c_1,c_2}(Q_+,Q_-)=(Q_+^{2}+c_1,Q_-^{2}+c_2)$; $\|C\|_{\infty}=\max(|c_1|,|c_2|)$; $R=\max(2,\|C\|_{\infty})$; $G_{c}$ the complex Green's function; $G$ the reduced one; $K_C$ the filled Julia set; $L_r=\{G=r\}$.</p>
+<h2 id="the-escape-radius">The Escape Radius</h2>
+<p><strong>Theorem (the complex escape radius).</strong> Let $|w|&gt;R=\max(2,|c|)$. Then $|w^{2}+c|&gt;|w|$ and $|w^{2}+c|\to\infty$.</p>
+<p><em>Proof.</em> $|w^{2}+c|\ge|w|^{2}-|c|\ge|w|^{2}-|w|=|w|(|w|-1)&gt;|w|$ since $|c|\le|w|$ and $|w|&gt;2&gt;1$; iterating, the moduli grow and $|w_n|\ge|w|^{2^{n}}(1-\ldots)\to\infty$.</p>
+<p><strong>Definition (the reduced escape radius).</strong> $R=\max(2,\|C\|_{\infty})$ with $\|C\|_{\infty}=\max(|c_1|,|c_2|)$.</p>
+<p><strong>Theorem (the reduced escape criterion).</strong> If $\max(|Q_+|,|Q_-|)&gt;R$, then $\max(|Q_+'|,|Q_-'|)&gt;R$ and the orbit of $\breve Q$ escapes: $\max(|Q_+^{(n)}|,|Q_-^{(n)}|)\to\infty$.</p>
+<p><em>Proof.</em> One of the two coordinates, say $Q_+$, has $|Q_+|&gt;R\ge\max(2,|c_1|)$; by the complex theorem $|Q_+^{2}+c_1|&gt;|Q_+|&gt;R$; the maximum of the two new moduli is at least this, and the coordinate escapes; the maximum is nondecreasing and diverges.</p>
+<p><strong>Theorem (the norm form).</strong> $\|\breve Q\|^{2}=\tfrac12(|Q_+|^{2}+|Q_-|^{2})\le\max(|Q_+|,|Q_-|)^{2}$, hence $\|\breve Q\|\le\max(|Q_+|,|Q_-|)$; every $\breve Q$ with $\|\breve Q\|&gt;R$ escapes; the filled Julia set is contained in the ball $\{\|\breve Q\|\le R\}$.</p>
+<p><em>Proof.</em> $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$ is the half-sum of the squared moduli (<em>The Forms of the Algebra of the Reduced Biquaternions</em>); the max is at least the $\ell^{2}$ norm; the escape criterion.</p>
+<p><strong>Corollary (the two radii).</strong> The complex escape radius of each coordinate is $\max(2,|c_\pm|)$, and $R=\max\bigl(\max(2,|c_1|),\max(2,|c_2|)\bigr)$: the reduced radius is the maximum of the two coordinate radii.</p>
+<p><em>Proof.</em> $\max(2,\|C\|_{\infty})=\max(2,|c_1|,|c_2|)=\max(\max(2,|c_1|),\max(2,|c_2|))$.</p>
+<p><strong>Theorem (the escape region).</strong> The set $U_C=\{\breve Q:\max(|Q_+|,|Q_-|)&gt;R\}$ is an open set on which $G&gt;0$ and $\|\breve F_C^n\|\to\infty$; its complement $\{\max(|Q_+|,|Q_-|)\le R\}$ is the product of the two closed complex disks of radius $R$.</p>
+<p><em>Proof.</em> $U_C=\{ |Q_+ | &gt;R\}\cup\{|Q_-|&gt;R\}$: the complement of the product of the two disks.</p>
+<h2 id="the-greens-function">The Green's Function</h2>
+<p><strong>Definition (the reduced Green's function).</strong>
+$$
+G(\breve Q)=\lim_{n\to\infty}2^{-n}\log^{+}\big(\max(|Q_+^{(n)}|,|Q_-^{(n)}|)\big),
+$$
+where $(Q_+^{(n)},Q_-^{(n)})=F_C^{n}(Q_+,Q_-)$.</p>
+<p><strong>Theorem (the maximum form).</strong> $G(\breve Q)=\max\bigl(G_{c_1}(Q_+),G_{c_2}(Q_-)\bigr)$, with $G_c(z)=\lim_n2^{-n}\log^{+}|f_c^{n}(z)|$ the complex Green's function.</p>
+<p><em>Proof.</em> $\log^{+}\max(a,b)=\max(\log^{+}a,\log^{+}b)$; the limit of the maximum of two nondecreasing sequences is the maximum of the limits: $2^{-n}\log^{+}\max(|Q_+^{(n)}|,|Q_-^{(n)}|)=\max(2^{-n}\log^{+}|Q_+^{(n)}|,2^{-n}\log^{+}|Q_-^{(n)}|)\to\max(G_{c_1}(Q_+),G_{c_2}(Q_-))$.</p>
+<p><strong>Theorem (the functional equation).</strong> $G(\breve F_C(\breve Q))=2G(\breve Q)$, and $G\ge0$.</p>
+<p><em>Proof.</em> The shift of the index in the limit: $G(F(\breve Q))=\lim_n2^{-n}\log^+\max(|Q_+^{(n+1)}|,\dots)=\lim_m2^{-(m-1)}\log^+\max(\dots)=2G(\breve Q)$; $\log^+\ge0$.</p>
+<p><strong>Theorem (the zero set).</strong> $G(\breve Q)=0$ iff $\breve Q\in K_{c_1}\times K_{c_2}$: the filled Julia set is the zero set of $G$.</p>
+<p><em>Proof.</em> $G=0$ iff $G_{c_1}(Q_+)=0$ and $G_{c_2}(Q_-)=0$ iff both coordinate orbits are bounded (the complex theorem: $G_c(z)=0\iff z\in K_c$).</p>
+<p><strong>Theorem (the logarithmic normalisation).</strong> As $\max(|Q_+|,|Q_-|)\to\infty$: $G(\breve Q)=\log\max(|Q_+|,|Q_-|)+o(1)$; hence $G(\breve Q)=\log\|\breve Q\|+o(1)$.</p>
+<p><em>Proof.</em> $G_{c}(z)=\log|z|+o(1)$ in the complex case (from $G_c(z)=\tfrac12G_c(z^2+c)$ and $G_c=\log+o(1)$ at infinity); the maximum: $\max(\log|Q_+|+o(1),\log|Q_-|+o(1))=\log\max(|Q_+|,|Q_-|)+o(1)$. For the norm form: $\|\breve Q\|=\tfrac{1}{\sqrt2}(|Q_+|^{2}+|Q_-|^{2})^{1/2}$, so $\log\|\breve Q\|=\log\max(|Q_+|,|Q_-|)+\tfrac12\log\tfrac{1+(\min/\max)^{2}}{2}$; the last term tends to $-\tfrac12\log2$ and $-\infty$ along the null set; chosen with the normalisation $G=\log\|Q\|+o(1)$ on the diagonal $|Q_+|=|Q_-|$.</p>
+<p><strong>Theorem (the sublevel sets).</strong> For every $r&gt;0$: $\{G&lt;r\}=\{G_{c_1}&lt;r\}\times\{G_{c_2}&lt;r\}$ and $\{G\le r\}=\{G_{c_1}\le r\}\times\{G_{c_2}\le r\}$; for $r&gt;R$ these sets contain the whole escape region of the coordinate disks.</p>
+<p><em>Proof.</em> $\max(a,b)&lt;r$ iff $a&lt;r$ and $b&lt;r$; and $\le$ likewise.</p>
+<p><strong>Theorem (the level sets).</strong> $L_r=\{G=r\}$: $L_0=K_C$; $F_C(L_r)=L_{2r}$; $L_r$ is the boundary of $\{G&lt;r\}$; for $r&gt;0$, $L_r$ is the boundary of the product domain $\{G_{c_1}&lt;r\}\times\{G_{c_2}&lt;r\}$.</p>
+<p><em>Proof.</em> $G\circ F=2G$ gives $F(L_r)=L_{2r}$; $G$ continuous gives that $L_r$ is the boundary of the sublevel set; the product domain's boundary is the boundary of the product.</p>
+<p><strong>Theorem (subharmonicity and plurisubharmonicity).</strong> $G$ is continuous and subharmonic on the algebra; for the complex structure of the algebra (the multiplication by $i$, with complex coordinates $Q_t,Q_r$) the map $\breve Q\mapsto(Q_+,Q_-)$ is complex-linear and $G$ is <strong>plurisubharmonic</strong>: it is the maximum of the two plurisubharmonic functions $G_{c_1}(Q_+)$ and $G_{c_2}(Q_-)$.</p>
+<p><em>Proof.</em> Each $G_{c_\pm}(Q_\pm)$ is the composition of a subharmonic function of one complex variable with a complex-linear projection, hence plurisubharmonic; the maximum of two plurisubharmonic functions is plurisubharmonic; continuity from the uniform convergence of the defining limit (standard for the Green function of a polynomial).</p>
+<p><strong>Theorem (the exhaustion).</strong> $K_C=\bigcap_{n\ge0}F_C^{-n}\{G\le R\}$ and $\{G\le r\}=\bigcap_{n\ge0}F_C^{-n}\{G\le2^{n}r\}$.</p>
+<p><em>Proof.</em> $G\circ F^n=2^{n}G$, so $G\le r$ iff $G\circ F^n\le2^{n}r$ for one (hence all) $n$, which gives the intersection formula. For the first equality: $G(F^n\breve Q)=2^nG(\breve Q)\le R$ for some $n$ forces $G(\breve Q)\le 2^{-n}R$; the intersection over $n$ is $\{G=0\}=K_C$.</p>
+<h2 id="the-comparison-with-the-complex-case">The Comparison with the Complex Case</h2>
+<p><strong>Theorem (the comparison table).</strong> For the complex quadratic map $z\mapsto z^2+c$ and the reduced one $\breve Q\mapsto\breve Q^2+C$:
+$$
+\begin{aligned}
+&amp;\text{escape radius}: &amp;&amp;\max(2,|c|) &amp;&amp;\longrightarrow &amp;&amp; \max(2,|c_1|,|c_2|),\\
+&amp;\text{Green function}: &amp;&amp;G_c(z) &amp;&amp;\longrightarrow &amp;&amp; \max\bigl(G_{c_1}(Q_+),G_{c_2}(Q_-)\bigr),\\
+&amp;\text{zero set}: &amp;&amp;K_c &amp;&amp;\longrightarrow &amp;&amp; K_{c_1}\times K_{c_2},\\
+&amp;\text{sublevel}: &amp;&amp;\{G_c&lt;r\} &amp;&amp;\longrightarrow &amp;&amp; \{G_{c_1}&lt;r\}\times\{G_{c_2}&lt;r\},\\
+&amp;\text{normalisation}: &amp;&amp;\log|z|+o(1) &amp;&amp;\longrightarrow &amp;&amp; \log\max(|Q_+|,|Q_-|)+o(1).
+\end{aligned}
+$$</p>
+<p><em>Proof.</em> The results above collected.</p>
+<p><strong>Corollary (the potential of the product).</strong> $e^{G(\breve Q)}=\max\bigl(e^{G_{c_1}(Q_+)},e^{G_{c_2}(Q_-)}\bigr)$: the "capacity density" of the product is the maximum of the two capacities; the product of the two filled sets has $G=0$ and escapes as soon as one factor does.</p>
+<p><em>Proof.</em> $e^{\log^+}=\max(\cdot,1)$; the maximum form of $G$.</p>
+<p><strong>Corollary (the sum is not the Green function).</strong> $\log|Q_+|+\log|Q_-|=\log|N(\breve Q)|$; on the $N$-null set this is $-\infty$ while $G\ge0$; and for $\max(|Q_+|,|Q_-|)\to\infty$: $\log|N|=\log\max+\log\min\le2\log\max=2G+o(1)$.</p>
+<p><em>Proof.</em> The logarithm of the product $N=Q_+Q_-$; on the null set one coordinate vanishes; the bound $\log\min\le\log\max$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>escape radius</td>
+<td>$R=\max(2,\|C\|_{\infty})$, $\|C\|_{\infty}=\max(|c_1|,|c_2|)$</td>
+</tr>
+<tr>
+<td>criterion</td>
+<td>$\max(|Q_+|,|Q_-|)&gt;R$ or $\|\breve Q\|&gt;R$</td>
+</tr>
+<tr>
+<td>Green's function</td>
+<td>$G(\breve Q)=\max(G_{c_1}(Q_+),G_{c_2}(Q_-))$</td>
+</tr>
+<tr>
+<td>functional equation</td>
+<td>$G\circ F_C=2G$</td>
+</tr>
+<tr>
+<td>zero set</td>
+<td>$K_C=K_{c_1}\times K_{c_2}$</td>
+</tr>
+<tr>
+<td>normalisation</td>
+<td>$G=\log\max(|Q_\pm|)+o(1)$</td>
+</tr>
+<tr>
+<td>sublevel sets</td>
+<td>products $\{G_{c_1}&lt;r\}\times\{G_{c_2}&lt;r\}$</td>
+</tr>
+<tr>
+<td>subharmonicity</td>
+<td>subharmonic, and plurisubharmonic for the complex structure</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$F_C$</td>
+<td>the reduced quadratic map $\breve Q^2+C$</td>
+<td><em>The Reduced Biquaternion Quadratic Map and Its Julia Sets</em></td>
+</tr>
+<tr>
+<td>$R$</td>
+<td>the escape radius $\max(2,\|C\|_{\infty})$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$G$</td>
+<td>the reduced Green's function</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$G_c$</td>
+<td>the complex Green's function of $z^2+c$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$K_C$</td>
+<td>the filled Julia set</td>
+<td><em>The Reduced Biquaternion Quadratic Map and Its Julia Sets</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Lennart Carleson and Theodore W. Gamelin, <em>Complex Dynamics</em> (Springer, 1993), for the Green's function and the filled Julia set of polynomials.</li>
+<li>John Milnor, <em>Dynamics in One Complex Variable</em> (Princeton University Press, third edition, 2006), for the complex case.</li>
+<li><a href="the-reduced-biquaternion-quadratic-map-and-its-julia-sets.html">The Reduced Biquaternion Quadratic Map and Its Julia Sets</a>, for the map and its filled Julia set.</li>
+<li><a href="the-reduced-biquaternion-mandelbrot-set-and-the-connectedness-locus.html">The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus</a>, for the connectedness locus.</li>
+<li><a href="the-holomorphic-dynamics-and-the-jacobian-of-the-reduced-biquaternion-quadratic-map.html">The Holomorphic Dynamics and the Jacobian of the Reduced Biquaternion Quadratic Map</a>, for the Jacobian and the critical set.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the norm and the forms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

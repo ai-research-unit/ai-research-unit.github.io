@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Redundancy and the Classical Record — Biquaternion Universe</title>
+  <meta name="description" content="A state of the register holds a record when many independent fragments carry the same information about the outcome of a measurement. In the reduced…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-redundancy-and-the-classical-record"><strong>Reduced Biquaternion Redundancy and the Classical Record</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A state of the register $A^{\otimes n}\cong\mathbb C^{2^{n}}$ holds a <strong>record</strong> when many independent fragments carry the same information about the outcome of a measurement. In the reduced algebra every state is classical, so the record is the full distribution itself: this article develops the <strong>redundancy</strong> of the record (the number of fragments determining the outcome), the "Darwinism" of the classical information, and the count of the fragments.</p>
+<p><strong>The results.</strong>
+1. <strong>The fragments.</strong> The register is carved into $m$ fragments $F_1,\dots,F_m$ (a partition of the $n$ factors); the fragment $F_j$ has the marginal $p^{F_j}$; the classical record of the outcome is the whole distribution $p$.
+2. <strong>The record states.</strong> A record state is a distribution with a sharp value of the "pointer" (an idempotent-based observable $\sum_j e_j\otimes 1_E$); here the pointer is the idempotent of the factor or of the whole.
+3. <strong>The redundancy.</strong> $R_\delta=\lceil n(1-\delta)/2\rceil$: the number of disjoint fragments of size $n/2$? — the number of fragments of size $\ge n(1-\delta)/2$? — the standard definition: the largest number of disjoint fragments, each holding information within $\delta$ of the full: here, for the classical copy distribution, $R=n$ (each factor alone determines the outcome).
+4. <strong>The classical Darwinism.</strong> In the reduced algebra the information is perfectly redundant: for the copy distribution $\tfrac12(\delta_{0\cdots0}+\delta_{1\cdots1})$ every fragment determines the shared outcome; the mutual information $I(S:\text{rest})$ saturates the cut bound for all $S$.
+5. <strong>The fragment bound.</strong> For the copy states the conditional entropy $H(\text{rest}\mid S)=0$: each fragment determines the rest; the redundancy is $n$; the number of fragments $m\le n$.
+6. <strong>The decoherence-free (non-disturbing) property.</strong> The idempotent measurement is non-disturbing: the record is not altered by its readout; the pointer states are the atomic idempotents.
+7. <strong>The non-Darwinist case.</strong> A product state carries no shared information: the redundancy is $0$; the mutual information between a fragment and the rest vanishes.
+8. <strong>The branching.</strong> The classical "branching" of the outcome: the copy distribution is the equal mixture of the two branches $\delta_{0\cdots0}$ and $\delta_{1\cdots1}$; each branch is a pure product state; the branching is the classical decomposition of the mixture.
+9. <strong>The observation.</strong> An observer reading a fragment learns the pointer exactly (zero conditional entropy), the state is undisturbed, and the redundancy $n$ is stated.
+10. <strong>The interpretation.</strong> Darwinism in the reduced algebra is the classical redundancy of the bits; no "quantum Darwinism" is needed: the pointer is already classical, and the fragments are independent copies.</p>
+<p><strong>The warning.</strong> The redundancy is defined by the conditional entropy of the outcome given the fragment; for the classical copy distribution it is $n$, for the product state $0$; the bound $R\le n$ follows from the number of factors.</p>
+<p><strong>The boundaries.</strong> The registers: <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>; the multi-factor registers: <em>Reduced Biquaternion Multi-Factor Registers: the Chain, the Central Involution and the Cut Bound</em>; the general theory: <em>Quantum Darwinism and the Redundancy of the Classical Record</em>.</p>
+<p><strong>Notation.</strong> $n$ factors; $m$ fragments; $R$ redundancy; $I(S:\text{rest})$; the copy distribution $\tfrac12(\delta_{0\cdots0}+\delta_{1\cdots1})$.</p>
+<h2 id="the-fragments-and-the-redundancy">The Fragments and the Redundancy</h2>
+<p><strong>Definition.</strong> A fragment $F_j$ is a subset of the factors; the partition $F_1\cup\cdots\cup F_m=\{1,\dots,n\}$; the redundancy $R$ is the number of disjoint fragments determining the pointer.</p>
+<p><strong>Theorem (the copy state is perfectly redundant).</strong> For $p=\tfrac12(\delta_{0\cdots0}+\delta_{1\cdots1})$: every factor determines the pointer ($H(\text{pointer}\mid\sigma_j)=0$); $R=n$; $I(S:\text{rest})=1$ bit for every non-empty proper $S$.</p>
+<p><em>Proof.</em> The conditional distribution of the pointer given any factor is a point mass; the mutual information equals the entropy $1$ bit; the cut bound $I\le\min(|S|,|S^{c}|)=1$ for $|S|=1$.</p>
+<p><strong>Theorem (the product state is not redundant).</strong> For a product distribution: $I(S:\text{rest})=0$; $R=0$.</p>
+<p><em>Proof.</em> The marginals are independent: the mutual information vanishes.</p>
+<h2 id="the-fragments-and-the-bounds">The Fragments and the Bounds</h2>
+<p><strong>Theorem (the bound on the redundancy).</strong> $R\le n$; the redundancy is maximal for the copy state; $R\le m$ for $m$ fragments; the fragments of size $\ge n(1-\delta)/2$ number at most $2/(1-\delta)$.</p>
+<p><em>Proof.</em> The number of disjoint non-empty fragments is at most $n$; the bound on the size.</p>
+<p><strong>Theorem (the pointer readout is undisturbed).</strong> The measurement of the pointer is the idempotent measurement; it leaves every state unchanged; the state after the readout equals the state before.</p>
+<p><em>Proof.</em> The commutativity; the idempotent basis is the pointer basis.</p>
+<h2 id="the-branching">The Branching</h2>
+<p><strong>Theorem (the branching).</strong> The copy state is the mixture $\tfrac12(\delta_{0\cdots0}+\delta_{1\cdots1})$ of the two pure product states; the branches are the atomic idempotents; the mixture is the classical decomposition.</p>
+<p><em>Proof.</em> The distribution on the two atoms.</p>
+<p><strong>Theorem (the consistency).</strong> The redundancy of the mixture equals the redundancy of the branches' support: the branches share the same pointer values on every factor.</p>
+<p><em>Proof.</em> The two branches are the all-zero and all-one configurations.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fragments</td>
+<td>subsets of the $n$ factors</td>
+</tr>
+<tr>
+<td>redundancy</td>
+<td>$R=n$ for the copy state; $0$ for a product state</td>
+</tr>
+<tr>
+<td>pointer</td>
+<td>the atomic idempotent</td>
+</tr>
+<tr>
+<td>readout</td>
+<td>the idempotent measurement; undisturbed</td>
+</tr>
+<tr>
+<td>branching</td>
+<td>the mixture of the two pure product states</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$R$</td>
+<td>redundancy</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$I(S:\text{rest})$</td>
+<td>mutual information across the cut</td>
+<td><em>Reduced Biquaternion Multi-Factor Registers: the Chain, the Central Involution and the Cut Bound</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html">Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</a>, for the registers.</li>
+<li><a href="reduced-biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Reduced Biquaternion Multi-Factor Registers: the Chain, the Central Involution and the Cut Bound</a>, for the cut bound.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

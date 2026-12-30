@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Polar Decomposition and the Remarkable Subspaces of the Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="The general polar decomposition of the reduced biquaternion algebra writes every element as with the modulus and a partial isometry (The Polar…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-polar-decomposition-and-the-remarkable-subspaces-of-the-reduced-biquaternion-algebra"><strong>The Polar Decomposition and the Remarkable Subspaces of the Reduced Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The general polar decomposition of the reduced biquaternion algebra writes every element as $\breve Q=\breve Q_H\breve Q_0$ with $\breve Q_H=(\breve Q\bar{\breve Q})^{1/2}=|Q_+|\Pi_{\mathrm{id},++}+|Q_-|\Pi_{\mathrm{id},--}$ the modulus and $\breve Q_0=\epsilon_+\Pi_{\mathrm{id},++}+\epsilon_-\Pi_{\mathrm{id},--}$ a partial isometry (<em>The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case</em>). This article <strong>reads the polar data on the eight remarkable planes</strong> of the algebra: the modulus, the partial isometry and the strata on each plane, the modulus–unit form on the Hermitian plane, the split-complex form on the split plane, the phases on the idempotent lines, the incidence with the $N$-null set, and the behaviour under the three involutions.</p>
+<p><strong>The results.</strong>
+1. <strong>The general rule.</strong> On every remarkable plane $L$ the polar decomposition of $\breve Q\in L$ is the polar decomposition of the pair $(Q_+,Q_-)$ of the coordinate table of <em>The Remarkable Subspaces and the Analysis of the Reduced Biquaternions</em>: $\breve Q_H=|Q_+|\Pi_{\mathrm{id},++}+|Q_-|\Pi_{\mathrm{id},--}$, $\breve Q_0=\epsilon_+\Pi_{\mathrm{id},++}+\epsilon_-\Pi_{\mathrm{id},--}$, and $\breve Q_H$ and $\breve Q_0$ both lie in the plane $L$ in the cases of the table (in the type (E) planes the modulus is scalar and the isometry lies in the plane; in the type (D) planes the modulus lies in the closed positive cone of the plane; in the type (I) planes the modulus is a rank-one multiple of the projector).
+2. <strong>The complex planes (type (E)).</strong> On $\mathbb C$ and $\mathbb C\vec u_{\mathrm r}$ the polar decomposition is the ordinary complex polar decomposition $\breve Q=r\,e^{i\theta}$ with $\breve Q_H=r$ and $\breve Q_0=e^{i\theta}$ (on $\mathbb C$) or $\breve Q_0=e^{i\theta}i\vec u_{\mathrm r}$ (on $\mathbb C\vec u_{\mathrm r}$, the square-1 unit $i\vec u_{\mathrm r}=\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--}$); on $\mathbb C$ the isometry is a complex phase, on $\mathbb C\vec u_{\mathrm r}$ the phase is composed with the involution $i\vec u_{\mathrm r}$.
+3. <strong>The Hermitian plane.</strong> On $\mathbb R\{1,\vec u_{\mathrm r}\}$, with $\breve Q=a+b\vec u_{\mathrm r}=\sqrt{a^2+b^2}(\cos\theta+\vec u_r\sin\theta)$: the modulus is the scalar $r=\sqrt{a^2+b^2}$ and the isometry is the unit $\cos\theta+\vec u_{\mathrm r}\sin\theta$ ($\theta$ the ordinary angle); the plane is a copy of $\mathbb C$ through the identification $\vec u_{\mathrm r}\leftrightarrow i$; the modulus–unit form is the ordinary complex one; the idempotent coordinates are $Q_+=re^{-i\theta}$, $Q_-=re^{i\theta}$.
+4. <strong>The anti-Hermitian plane.</strong> On $\mathbb R\{i,i\vec u_{\mathrm r}\}$: $\breve Q=i\sqrt{a^2+b^2}(\cos\theta+\vec u_{\mathrm r}\sin\theta)$: the same modulus and the isometry $i(\cos\theta+\vec u_{\mathrm r}\sin\theta)$; the plane is the $i$-multiple of the Hermitian plane.
+5. <strong>The split plane.</strong> On $\mathbb R\{1,i\vec u_{\mathrm r}\}$, $\breve Q=a+b\,i\vec u_{\mathrm r}$: the modulus $\breve Q_H$ ranges in the closed positive cone $P_0=\{x+i\vec u_{\mathrm r}y:x\ge|y|\}$ and the partial isometry in the Klein four-group $K=\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$; the four regions of the plane (the signs of $Q_+=a+b$ and $Q_-=a-b$) give $\breve Q_0=1$ (a timelike, $a&gt;|b|$), $\breve Q_0=-1$ ($-a&gt;|b|$), $\breve Q_0=i\vec u_{\mathrm r}$ ($b&gt;|a|$), $\breve Q_0=-i\vec u_{\mathrm r}$ ($b&lt;-|a|$); the four isometries are the four corners of the real square, and the light cone $a=\pm b$ is the boundary $x=|y|$.
+6. <strong>The split plane, the modulus explicitly.</strong> In the four regions: $\breve Q_H=\breve Q$ ($a&gt;|b|$), $\breve Q_H=-\breve Q$ ($-a&gt;|b|$), $\breve Q_H=b+ai\vec u_{\mathrm r}$ ($b&gt;|a|$), $\breve Q_H=-b-ai\vec u_{\mathrm r}$ ($b&lt;-|a|$); in every case $\breve Q=\breve Q_H\breve Q_0$ with $\breve Q_H\in P_0$.
+7. <strong>The idempotent lines.</strong> On $\mathbb C\Pi_{\mathrm{id},\pm\pm}\setminus\{0\}$: $\breve Q=\lambda\Pi_{\mathrm{id},\pm\pm}$, $\lambda=re^{i\theta}$: the modulus is $r\Pi_{\mathrm{id},\pm\pm}$ (rank one), the partial isometry $e^{i\theta}\Pi_{\mathrm{id},\pm\pm}$, the projector $\Pi_{\mathrm{id},\pm\pm}$: the phase lives on the line and the modulus is a ray, not a cone.
+8. <strong>The incidence with the strata.</strong> The $N$-null set meets the planes as follows: the type (E) planes at the origin only; the type (D) planes in the two null lines $a=\pm b$ (the light cone) and the origin; the type (I) lines in the whole plane. The invertible stratum meets every plane except the two idempotent lines.
+9. <strong>The conjugation behaviour.</strong> The three involutions (bar, tessarine sign, star) commute with the bar-based polar decomposition: $(\breve Q^{\tau})_H=(\breve Q_H)^{\tau}$ and $(\breve Q^{\tau})_0=(\breve Q_0)^{\tau}$ for $\tau$ bar, tessarine sign or star; they fix the six coordinate planes as sets and fix (bar) or exchange (tessarine sign, star) the two idempotent lines; the reflection $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ induced by the bar on the Hermitian plane sends $\theta\mapsto-\theta$.
+10. <strong>The count of the polar types on the planes.</strong> Four ordinary complex polar decompositions (type (E)), two split-complex polar decompositions with the Klein four-group of isometries (type (D)), two rank-one polar decompositions with a circle of phases (type (I)); the count $4+2+2=8$.</p>
+<p><strong>The warning.</strong> The positive cone $P_0$ of the split plane is the cone of the bar, not a cone of the plane $\mathbb R\{1,\vec u_{\mathrm r}\}$: on the Hermitian plane the modulus is a single scalar $r$ and the isometry a circle; on the split plane the modulus is a two-dimensional cone and the isometry a finite set: the two planes carry <strong>different</strong> polar geometries and must not be read one into the other.</p>
+<p><strong>The boundaries.</strong> The general case: <em>The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case</em>; the planes: <em>The Remarkable Subspaces and the Analysis of the Reduced Biquaternions</em>, <em>Introduction to the Remarkable Subspaces</em>; the invertible case: <em>Modulus–Unit Polar Decomposition of Reduced Biquaternions</em>; the positive cone: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the strata: <em>Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</em>.</p>
+<p><strong>Notation.</strong> $\breve Q=a+b\,i\vec u_{\mathrm r}$ on the split plane; $\breve Q=a+b\vec u_{\mathrm r}$ on the Hermitian plane; $Q_\pm$ the idempotent coordinates; $\Pi_{\mathrm{id},\pm\pm}$ the idempotents; $\Pi_{\mathrm{id},++}-\Pi_{\mathrm{id},--}=i\vec u_{\mathrm r}$; $P_0=\{x+i\vec u_{\mathrm r}y:x\ge|y|\}$; $K=\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$.</p>
+<h2 id="the-polar-data-on-the-planes">The Polar Data on the Planes</h2>
+<p><strong>Theorem (the general rule).</strong> Let $L$ be a remarkable plane and $\breve Q\in L$ with coordinates $(Q_+,Q_-)$ of the table. Then in the polar decomposition of $\breve Q$: $\breve Q_H=|Q_+|\Pi_{\mathrm{id},++}+|Q_-|\Pi_{\mathrm{id},--}$, $\breve Q_0=\epsilon_+\Pi_{\mathrm{id},++}+\epsilon_-\Pi_{\mathrm{id},--}$ with $\epsilon_\pm=Q_\pm/|Q_\pm|$ or $0$, and the rank of $\breve Q$ is the number of nonvanishing coordinates.</p>
+<p><em>Proof.</em> The general polar decomposition restricted to the plane: the formulas of <em>The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case</em> hold for every element and depend only on the pair $(Q_+,Q_-)$.</p>
+<p><strong>Theorem (the plane of the polar data).</strong> In the type (E) and type (I) planes the modulus and the partial isometry lie in the plane; in the type (D) planes the modulus lies in the closed positive cone $P_0$ of the plane and the partial isometry in $K$; on every plane $\breve Q_H$ and $\breve Q_0$ are functions of $\breve Q$ alone.</p>
+<p><em>Proof.</em> Read the coefficients from the table: modulus $|Q_+|\Pi_{++}+|Q_-|\Pi_{--}$, isometry $\epsilon_+\Pi_{++}+\epsilon_-\Pi_{--}$; in the type (D) planes $|Q_\pm|$ are the absolute values of the real numbers $a\pm b$ and $\epsilon_\pm=\pm1$, so the two factors lie in the plane.</p>
+<h2 id="type-e-the-four-complex-planes">Type (E): the Four Complex Planes</h2>
+<p><strong>Theorem (the complex planes).</strong> On $\mathbb C=\mathbb R\{1,i\}$: $\breve Q=\zeta=re^{i\theta}$, $\breve Q_H=r$, $\breve Q_0=e^{i\theta}$. On $\mathbb C\vec u_{\mathrm r}$: $\breve Q=r\,e^{i\theta}\vec u_{\mathrm r}$ ($\vec u_{\mathrm r}^{2}=-1$, so the plane is the complex line $\mathbb C\vec u_{\mathrm r}$), $\breve Q_H=r$, $\breve Q_0=e^{i\theta}\vec u_{\mathrm r}$.</p>
+<p><em>Proof.</em> On $\mathbb C$: $Q_+=Q_-=\zeta$, so $|Q_\pm|=|\zeta|$ and $\epsilon_\pm=e^{i\theta}$: $\breve Q_H=|\zeta|(\Pi_{++}+\Pi_{--})=|\zeta|$, $\breve Q_0=e^{i\theta}$. On $\mathbb C\vec u_{\mathrm r}$: $\breve Q=re^{i\theta}\vec u_{\mathrm r}=(a+bi)\vec u_{\mathrm r}$ with $a=r\cos\theta$, $b=r\sin\theta$; the table gives $Q_+=b-ia=-ire^{i\theta}$, $Q_-=-b+ia=ire^{i\theta}$; $|Q_\pm|=r$, $\epsilon_+=-ie^{i\theta}$, $\epsilon_-=ie^{i\theta}$, so $\breve Q_0=-ie^{i\theta}(\Pi_{++}-\Pi_{--})=-ie^{i\theta}i\vec u_{\mathrm r}=e^{i\theta}\vec u_{\mathrm r}$.</p>
+<p><strong>Corollary (the circles of the isometries).</strong> On $\mathbb C$ the isometry runs over the circle $\{e^{i\theta}\}$ and on $\mathbb C\vec u_{\mathrm r}$ over the circle $\{e^{i\theta}\vec u_{\mathrm r}\}$; on both planes the modulus is the scalar $r$ and the isometry lies in the plane.</p>
+<p><em>Proof.</em> The circles $\{e^{i\theta}\}$ and $\{e^{i\theta}\vec u_{\mathrm r}\}$; the scalar modulus from the theorem.</p>
+<h2 id="type-d-the-split-plane">Type (D): the Split Plane</h2>
+<p><strong>Theorem (the split polar decomposition).</strong> On $\mathbb R\{1,i\vec u_{\mathrm r}\}$ with $\breve Q=a+b\,i\vec u_{\mathrm r}$:
+$$
+\breve Q=\breve Q_H\breve Q_0,\qquad \breve Q_H\in P_0=\{x+i\vec u_{\mathrm r}y:x\ge|y|\},\quad \breve Q_0\in K=\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\},
+$$
+with the four regions:
+$$
+\begin{aligned}
+a&gt;|b|:&amp;\quad \breve Q_H=\breve Q, &amp;&amp; \breve Q_0=1,\\
+-a&gt;|b|:&amp;\quad \breve Q_H=-\breve Q, &amp;&amp; \breve Q_0=-1,\\
+b&gt;|a|:&amp;\quad \breve Q_H=b+a\,i\vec u_{\mathrm r}, &amp;&amp; \breve Q_0=i\vec u_{\mathrm r},\\
+b&lt;-|a|:&amp;\quad \breve Q_H=-b-a\,i\vec u_{\mathrm r}, &amp;&amp; \breve Q_0=-i\vec u_{\mathrm r}.
+\end{aligned}
+$$</p>
+<p><em>Proof.</em> $Q_+=a+b$, $Q_-=a-b$ are real, so $\breve Q_H=|a+b|\Pi_{++}+|a-b|\Pi_{--}$ and $\breve Q_0=\operatorname{sign}(a+b)\Pi_{++}+\operatorname{sign}(a-b)\Pi_{--}$. In the region $a&gt;|b|$ both $a\pm b&gt;0$: $\breve Q_H=(a+b)\Pi_{++}+(a-b)\Pi_{--}=a+b\,i\vec u_{\mathrm r}=\breve Q$ and $\breve Q_0=\Pi_{++}+\Pi_{--}=1$. In $-a&gt;|b|$ both $a\pm b&lt;0$: $\breve Q_H=-(a+b)\Pi_{++}-(a-b)\Pi_{--}=-\breve Q$ and $\breve Q_0=-1$. In $b&gt;|a|$: $a+b&gt;0&gt;a-b$: $\breve Q_H=(a+b)\Pi_{++}+(b-a)\Pi_{--}=b+a\,i\vec u_{\mathrm r}$ and $\breve Q_0=\Pi_{++}-\Pi_{--}=i\vec u_{\mathrm r}$. In $b&lt;-|a|$: $a+b&lt;0&lt;a-b$: $\breve Q_H=-(a+b)\Pi_{++}+(a-b)\Pi_{--}=-b-a\,i\vec u_{\mathrm r}$ and $\breve Q_0=-\Pi_{++}+\Pi_{--}=-i\vec u_{\mathrm r}$. In each case the modulus has the form $x+i\vec u_{\mathrm r}y$ with $x&gt;|y|$: e.g. in the region $b&gt;|a|$: $x=b$, $y=a$, and $b&gt;|a|$.</p>
+<p><strong>Corollary (the Klein four-group of the isometries).</strong> The four values of $\breve Q_0$ on the split plane form the Klein four-group $K=\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$ with $(i\vec u_{\mathrm r})^{2}=1$; the isometries are the four corners of the real square, and the boundary of the regions is the light cone $a=\pm b$.</p>
+<p><em>Proof.</em> $(\pm1)^{2}=1$, $(i\vec u_{\mathrm r})^{2}=1$, and the products of $1$, $i\vec u_{\mathrm r}$ give the four elements; the region boundaries $a=\pm b$ are the two lines $Q_\pm=0$.</p>
+<p><strong>Theorem (the four regions and the signs).</strong> The four regions of the split plane are the four sign patterns of $(Q_+,Q_-)$; their common boundary is the union of the two null lines $Q_+=0$ and $Q_-=0$, on which the modulus has $x=|y|$ and the partial isometry is a partial isometry of rank one.</p>
+<p><em>Proof.</em> The sign patterns of $(a+b,a-b)$; on $a=b$, $Q_-=0$ and $\breve Q_H=|a+b|\Pi_{++}$, $\breve Q_0=\pm\Pi_{++}$ (rank one); on $a=-b$, the exchange.</p>
+<p><strong>Corollary (the comparison with the cone $P$ of the modulus–unit decomposition).</strong> For $\breve Q$ invertible in the split plane, $a\neq\pm b$: $\breve Q_H\in P$ (the open positive cone $x&gt;|y|$) and $\breve Q_0\in K$; the modulus–unit decomposition of <em>Modulus–Unit Polar Decomposition of Reduced Biquaternions</em> and the general polar decomposition coincide on the invertibles of the split plane, with the unit factor reduced from the torus to the four points of $K$.</p>
+<p><em>Proof.</em> The isometry $\breve Q_0\in K$ satisfies $\breve Q_0\bar{\breve Q_0}=1$ since $K$ consists of units with $\bar{\breve Q_0}=\breve Q_0$; and $\breve Q_H\in P$ in the four open regions.</p>
+<h2 id="type-i-the-idempotent-lines">Type (I): the Idempotent Lines</h2>
+<p><strong>Theorem (the polar data on the idempotent lines).</strong> On $\mathbb C\Pi_{\mathrm{id},++}\setminus\{0\}$: $\breve Q=\lambda\Pi_{\mathrm{id},++}$, $\lambda=re^{i\theta}$, $r&gt;0$:
+$$
+\breve Q_H=r\,\Pi_{\mathrm{id},++},\qquad \breve Q_0=e^{i\theta}\Pi_{\mathrm{id},++},\qquad \breve Q_0\bar{\breve Q_0}=\Pi_{\mathrm{id},++};
+$$
+on $\mathbb C\Pi_{\mathrm{id},--}\setminus\{0\}$ the same with $\Pi_{\mathrm{id},--}$.</p>
+<p><em>Proof.</em> The idempotent coordinates of $\lambda\Pi_{++}$ are $(\lambda,0)$; the general formulas give $|Q_+|\Pi_{++}+0= r\Pi_{++}$ and $\epsilon_+=e^{i\theta}$.</p>
+<p><strong>Corollary (the rank-one modulus).</strong> On an idempotent line the modulus is a ray $r\Pi_{\mathrm{id},\pm\pm}$ with $r&gt;0$, not a cone; the partial isometry runs over the circle $e^{i\theta}\Pi_{\mathrm{id},\pm\pm}$ of the phases of the line; the projector $\Pi_{\mathrm{id},\pm\pm}$ is the support projector $\mathbf 1_{\mathrm{sup}}$.</p>
+<p><em>Proof.</em> The support projector of an element of the punctured line is the projector of the line; the modulus and isometry have one nonvanishing coordinate.</p>
+<p><strong>Corollary (the phases on the two lines).</strong> The two idempotent lines carry the two circles of phases $\{e^{i\theta}\Pi_{\mathrm{id},++}\}$ and $\{e^{i\theta}\Pi_{\mathrm{id},--}\}$; the polar data of $\breve Q$ on the line is the complex polar data of the single coordinate $\lambda$ times the projector.</p>
+<p><em>Proof.</em> The same theorem on each line.</p>
+<h2 id="the-definite-plane-the-modulusunit-form">The Definite Plane: the Modulus–Unit Form</h2>
+<p><strong>Theorem (the Hermitian plane).</strong> On $\mathbb R\{1,\vec u_{\mathrm r}\}$ with $\breve Q=a+b\vec u_{\mathrm r}$ ($\vec u_{\mathrm r}^{2}=-1$): $\breve Q=\sqrt{a^2+b^2}\bigl(\cos\theta+\vec u_{\mathrm r}\sin\theta\bigr)$ with $a=r\cos\theta$, $b=r\sin\theta$; $\breve Q_H=r$ is a scalar and $\breve Q_0=\cos\theta+\vec u_{\mathrm r}\sin\theta$; the plane is the copy of $\mathbb C$ (the identification $\vec u_{\mathrm r}\leftrightarrow i$); the idempotent coordinates are $Q_+=re^{-i\theta}$, $Q_-=re^{i\theta}$.</p>
+<p><em>Proof.</em> $|Q_\pm|^{2}=a^2+b^2=r^2$; $\breve Q_H=r(\Pi_{++}+\Pi_{--})=r$; $Q_+=a-ib=re^{-i\theta}$ gives $\epsilon_+=e^{-i\theta}$, $\epsilon_-=e^{i\theta}$, so $\breve Q_0=e^{-i\theta}\Pi_{++}+e^{i\theta}\Pi_{--}=\cos\theta(\Pi_{++}+\Pi_{--})-i\sin\theta(\Pi_{++}-\Pi_{--})=\cos\theta-i\sin\theta\,(i\vec u_{\mathrm r})=\cos\theta+\vec u_{\mathrm r}\sin\theta$.</p>
+<p><strong>Corollary (the circle of the isometries).</strong> On the Hermitian plane the isometries $\cos\theta+\vec u_{\mathrm r}\sin\theta$ form the circle group $\{\breve Q:\breve Q\bar{\breve Q}=1,\ \breve Q\in\mathbb R\{1,\vec u_{\mathrm r}\}\}$; the modulus is the ray $\{r:r\ge0\}$; this is the ordinary complex polar decomposition of the plane.</p>
+<p><em>Proof.</em> $\vec u_{\mathrm r}$ is anti-fixed by the bar ($\overline{\vec u_{\mathrm r}}=-\vec u_{\mathrm r}$), so $\cos\theta+\vec u_{\mathrm r}\sin\theta$ has $\breve Q\bar{\breve Q}=\cos^{2}\theta+\sin^{2}\theta=1$; the modulus $r\ge0$ is the scalar ray.</p>
+<p><strong>Theorem (the anti-Hermitian plane).</strong> On $\mathbb R\{i,i\vec u_{\mathrm r}\}$: $\breve Q=i(a+b\vec u_{\mathrm r})=i\sqrt{a^2+b^2}(\cos\theta+\vec u_{\mathrm r}\sin\theta)$: the modulus is $r=\sqrt{a^2+b^2}$ and the isometry $i(\cos\theta+\vec u_{\mathrm r}\sin\theta)$; the plane is the $i$-multiple of the Hermitian plane and its isometry circle is the coset $i\{\cos\theta+\vec u_{\mathrm r}\sin\theta\}$.</p>
+<p><em>Proof.</em> The plane is $i\cdot\mathbb R\{1,\vec u_{\mathrm r}\}$; the table gives $|Q_\pm|=r$; the isometry is $i$ times the Hermitian one.</p>
+<h2 id="the-incidence-with-the-strata-and-the-null-set">The Incidence with the Strata and the Null Set</h2>
+<p><strong>Theorem (the null set on the planes).</strong> Let $N=Q_+Q_-$. On the planes: on $\mathbb C$: $N=\zeta^{2}$; on $\mathbb C\vec u_{\mathrm r}$: $N=-\zeta^{2}$; on $\mathbb R\{1,\vec u_{\mathrm r}\}$: $N=|\zeta|^{2}&gt;0$; on $\mathbb R\{i,i\vec u_{\mathrm r}\}$: $N=-|\zeta|^{2}&lt;0$; on $\mathbb R\{1,i\vec u_{\mathrm r}\}$: $N=a^{2}-b^{2}$; on $\mathbb R\{i,\vec u_{\mathrm r}\}$: $N=a^{2}-b^{2}$; on the idempotent lines: $N\equiv0$. Hence the $N$-null set meets the planes as follows: the type (E) planes in the origin only; the type (D) planes in the two null lines $a=\pm b$ and the origin; the type (I) lines in the whole plane.</p>
+<p><em>Proof.</em> Multiply the two columns of the table (long table of <em>The Remarkable Subspaces and the Analysis of the Reduced Biquaternions</em>): on $\mathbb C$, $Q_+=Q_-=\zeta$ gives $\zeta^{2}$; on $\mathbb C\vec u_{\mathrm r}$, $Q_-=-Q_+$ gives $-\zeta^2$; on the Hermitian plane $Q_-=\bar Q_+$ gives $|Q_+|^{2}$; on the anti-Hermitian plane $Q_-=-\bar Q_+$ gives $-|Q_+|^{2}$; on the split plane $Q_\pm=a\mp b$ gives $a^{2}-b^{2}$; on the idempotent lines one coordinate is $0$.</p>
+<p><strong>Theorem (the strata on the planes).</strong> The invertible stratum meets every remarkable plane except the two idempotent lines; the $N$-null sectors $S_+$, $S_-$ are the two punctured idempotent lines themselves; the origin is the stratum (iv) on every plane.</p>
+<p><em>Proof.</em> The invertibles are $\{Q_+\neq0,\ Q_-\neq0\}$; from the table the planes where one of the coordinates always vanishes are the two idempotent lines (type (I)); on the split planes both vanish only at $a=b=0$ (two lines) and on the type (E) planes only at the origin; the sectors are $\{Q_-=0,Q_+\neq0\}=S_+$ and $\{Q_+=0,Q_-\neq0\}=S_-$, which are the punctured type (I) planes.</p>
+<p><strong>Corollary (the polar strata on the split plane).</strong> On the split plane the four regions of the polar decomposition are separated by the two null lines; the light cone is the boundary of the positive cone $P_0$; on the null lines the modulus has rank one and the partial isometry is a rank-one partial isometry of $K$.</p>
+<p><em>Proof.</em> The region boundaries $a=\pm b$ are the null lines; on them one of $Q_\pm$ vanishes.</p>
+<h2 id="the-conjugation-behaviour">The Conjugation Behaviour</h2>
+<p><strong>Theorem (the equivariance).</strong> For $\tau$ the bar, the tessarine sign or the star: $(\breve Q^{\tau})_H=(\breve Q_H)^{\tau}$ and $(\breve Q^{\tau})_0=(\breve Q_0)^{\tau}$.</p>
+<p><em>Proof.</em> Each of the three involutions is a real-linear isometry of the algebra commuting with the bar (the group $\{\mathrm{id},\mathrm{bar},\mathrm{ts},\mathrm{star}\}$ is Klein four), fixes the idempotents permuted by it, and sends the complex coordinates to conjugates or to the other coordinate; the modulus is built from $|Q_\pm|$ and the isometry from $\epsilon_\pm=Q_\pm/|Q_\pm|$; the absolute values are unchanged and the phases are conjugated or exchanged compatibly. Explicitly: bar: $\overline{\breve Q}=\bar Q_+\Pi_{++}+\bar Q_-\Pi_{--}$ and $\overline{\breve Q}_H=\breve Q_H$, $\overline{\breve Q}_0=\bar\epsilon_+\Pi_{++}+\bar\epsilon_-\Pi_{--}$; ts: $\breve Q^{\mathrm{ts}}=Q_+\Pi_{--}+Q_-\Pi_{++}$ and the modulus, isometry are exchanged accordingly; star $=$ bar$\,\circ\,$ts.</p>
+<p><strong>Theorem (the action on the eight planes).</strong> The three involutions fix the six coordinate planes of the algebra as sets: bar and star fix them pointwise up to the reflection of the plane, the tessarine sign fixes $\mathbb C$ pointwise; the tessarine sign and the star exchange the two idempotent lines and the bar fixes each of them.</p>
+<p><em>Proof.</em> On the planes: bar: $i\mapsto-i$, $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ preserves each of the six coordinate planes as a set; ts: $i\mapsto i$, $\vec u_{\mathrm r}\mapsto-\vec u_{\mathrm r}$ preserves them and fixes $\mathbb C$ pointwise; star: $i\mapsto-i$, $\vec u_{\mathrm r}\mapsto\vec u_{\mathrm r}$ preserves them; the idempotents $\Pi_{\mathrm{id},\pm\pm}$ are fixed by the bar and exchanged by the ts and the star (<em>Introduction to the Remarkable Subspaces</em>), hence the lines.</p>
+<p><strong>Corollary (the reflection of the Hermitian plane).</strong> On the Hermitian plane the bar acts by $a+b\vec u_{\mathrm r}\mapsto a-b\vec u_{\mathrm r}$, i.e. $\theta\mapsto-\theta$; the modulus is fixed and the isometry is conjugated.</p>
+<p><em>Proof.</em> $\overline{\vec u_{\mathrm r}}=-\vec u_{\mathrm r}$ and $\overline{\breve Q}_H=\breve Q_H$; $\cos\theta+\vec u_{\mathrm r}\sin\theta\mapsto\cos\theta-\vec u_{\mathrm r}\sin\theta$.</p>
+<p><strong>Corollary (the split plane and the Klein group).</strong> The bar fixes $1$ and $i\vec u_{\mathrm r}$, hence fixes the split plane pointwise; the tessarine sign fixes $1$ and negates $i\vec u_{\mathrm r}$, i.e. $a+b\,i\vec u_{\mathrm r}\mapsto a-b\,i\vec u_{\mathrm r}$; it exchanges the regions $b&gt;|a|$ and $b&lt;-|a|$ and exchanges the isometries $i\vec u_{\mathrm r}$ and $-i\vec u_{\mathrm r}$.</p>
+<p><em>Proof.</em> The action on the basis $1,i\vec u_{\mathrm r}$: bar fixes both; ts fixes $1$ and negates $i\vec u_{\mathrm r}$; the region description is in terms of the sign of $b$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>plane</th>
+<th>type</th>
+<th>modulus $\breve Q_H$</th>
+<th>isometry $\breve Q_0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb C$</td>
+<td>E</td>
+<td>$r$</td>
+<td>$e^{i\theta}$</td>
+</tr>
+<tr>
+<td>$\mathbb C\vec u_{\mathrm r}$</td>
+<td>E</td>
+<td>$r$</td>
+<td>phase $\times i\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>$\mathbb R\{1,\vec u_{\mathrm r}\}$</td>
+<td>E</td>
+<td>$r=\sqrt{a^2+b^2}$</td>
+<td>$\cos\theta+\vec u_{\mathrm r}\sin\theta$</td>
+</tr>
+<tr>
+<td>$\mathbb R\{i,i\vec u_{\mathrm r}\}$</td>
+<td>E</td>
+<td>$r$</td>
+<td>$i(\cos\theta+\vec u_{\mathrm r}\sin\theta)$</td>
+</tr>
+<tr>
+<td>$\mathbb R\{1,i\vec u_{\mathrm r}\}$</td>
+<td>D</td>
+<td>$\in P_0$</td>
+<td>$\in\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$</td>
+</tr>
+<tr>
+<td>$\mathbb R\{i,\vec u_{\mathrm r}\}$</td>
+<td>D</td>
+<td>$\in P_0$</td>
+<td>$i$ times the Klein group</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},++}$</td>
+<td>I</td>
+<td>$r\Pi_{\mathrm{id},++}$</td>
+<td>$e^{i\theta}\Pi_{\mathrm{id},++}$</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},--}$</td>
+<td>I</td>
+<td>$r\Pi_{\mathrm{id},--}$</td>
+<td>$e^{i\theta}\Pi_{\mathrm{id},--}$</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>complex planes</td>
+<td>4 ordinary complex polar decompositions</td>
+</tr>
+<tr>
+<td>split planes</td>
+<td>2; modulus in $P_0$, isometry in $K$</td>
+</tr>
+<tr>
+<td>idempotent lines</td>
+<td>2; rank-one modulus, circle of phases</td>
+</tr>
+<tr>
+<td>null set on the planes</td>
+<td>origin (E), two null lines (D), whole plane (I)</td>
+</tr>
+<tr>
+<td>equivariance</td>
+<td>$(\breve Q^\tau)_H=(\breve Q_H)^\tau$, $(\breve Q^\tau)_0=(\breve Q_0)^\tau$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\breve Q_H,\breve Q_0$</td>
+<td>modulus and partial isometry</td>
+<td><em>The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case</em></td>
+</tr>
+<tr>
+<td>$P_0$</td>
+<td>closed positive cone $\{x+i\vec u_{\mathrm r}y:x\ge|y|\}$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$K$</td>
+<td>Klein four-group $\{1,-1,i\vec u_{\mathrm r},-i\vec u_{\mathrm r}\}$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$Q_\pm$</td>
+<td>idempotent coordinates</td>
+<td><em>Reduced Biquaternion Space</em></td>
+</tr>
+<tr>
+<td>$N=Q_+Q_-$</td>
+<td>the algebraic norm</td>
+<td><em>Introduction to the Remarkable Subspaces</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Roger A. Horn and Charles R. Johnson, <em>Matrix Analysis</em> (Cambridge University Press, second edition, 2013), for the polar decomposition in the complex and real cases.</li>
+<li><a href="the-polar-decomposition-of-a-reduced-biquaternion-the-general-case-and-the-n-null-case.html">The Polar Decomposition of a Reduced Biquaternion: the General Case and the N-Null Case</a>, for the general polar decomposition.</li>
+<li><a href="the-remarkable-subspaces-and-the-analysis-of-the-reduced-biquaternions.html">The Remarkable Subspaces and the Analysis of the Reduced Biquaternions</a>, for the coordinate table of the eight planes.</li>
+<li><a href="modulus-unit-polar-decomposition-of-reduced-biquaternions.html">Modulus–Unit Polar Decomposition of Reduced Biquaternions</a>, for the inertible modulus–unit form and the cone $P$.</li>
+<li><a href="introduction-to-the-remarkable-subspaces.html">Introduction to the Remarkable Subspaces</a>, for the eight planes.</li>
+<li><a href="radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html">Radial and Non-Radial Splits in the Reduced Biquaternion Algebra</a>, for the strata.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the bar and the forms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

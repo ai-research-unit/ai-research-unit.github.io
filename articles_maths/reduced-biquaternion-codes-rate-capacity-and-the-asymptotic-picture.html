@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture — Biquaternion Universe</title>
+  <meta name="description" content="A block code on the reduced biquaternion register is a subset of the atomic strings (the codewords), transmitted through a channel (a binary symmetric…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture"><strong>Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>block code</strong> on the reduced biquaternion register is a subset $\mathcal C\subset\{0,1\}^{n}$ of the atomic strings (the codewords), transmitted through a <strong>channel</strong> $W:\{0,1\}\to\{0,1\}$ (a binary symmetric channel or a general binary channel, a stochastic $2\times2$ matrix, <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>). This article develops the rate, the minimum distance, the capacity, the error exponents and the asymptotic picture for the binary Peirce alphabet.</p>
+<p><strong>The results.</strong>
+1. <strong>The block code.</strong> A code $\mathcal C\subset\{0,1\}^{n}$ of size $M$; the <strong>rate</strong> $R=\tfrac1n\log_2M$; the minimum distance $d=\min_{\sigma\ne\tau\in\mathcal C}\operatorname{dist}(\sigma,\tau)$ (the Hamming distance); the code corrects $t$ errors iff $2t&lt;d$.
+2. <strong>The binary symmetric channel.</strong> The channel $W=\begin{pmatrix}1-\epsilon&amp;\epsilon\\\epsilon&amp;1-\epsilon\end{pmatrix}$; the <strong>capacity</strong> $C=1-H(\epsilon)$; the capacity is the maximum of the mutual information $\max_pI(X:Y)$ attained at $p=\tfrac12$ and equal to $1-H(\epsilon)$.
+3. <strong>The capacity of the general binary channel.</strong> $C=\max_{p\in[0,1]}[H(p(1-\epsilon_0-\epsilon_1)+\epsilon_1)-pH(\epsilon_0)-(1-p)H(\epsilon_1)]$; the maximizing $p$ solves $W$'s symmetry; for the symmetric channel $C=1-H(\epsilon)$.
+4. <strong>The coding theorem.</strong> For every rate $R&lt;C$ there are codes of rate $\ge R$ with error probability $\to0$; for every rate $R&gt;C$ every code has error probability $\to1$ (Fano's converse).
+5. <strong>The Hamming bound.</strong> For a code correcting $t$ errors: $M\sum_{j=0}^{t}\binom{n}{j}\le2^{n}$; asymptotically $R\le1-H(t/n)$.
+6. <strong>The Gilbert–Varshamov bound.</strong> There are codes of distance $d$ and size $M\ge2^{n}/\sum_{j=0}^{d-1}\binom{n}{j}$; asymptotically $R\ge1-H(d/n)$.
+7. <strong>The error exponent.</strong> For the symmetric channel the optimal error exponent is $-\ln\inf_{s\in[0,1]}\sum_jp_j^{1-s}q_j^{s}$ at the relevant pair (the Chernoff exponent); the random coding exponent $E_r(R)$ is positive exactly below the capacity.
+8. <strong>The random coding.</strong> A random code with i.i.d. uniform codewords has expected error probability $\le (M-1)\mathbb P[\text{a fixed wrong word is confused}]$, giving the random coding bound.
+9. <strong>The rate–distance trade-off.</strong> The two bounds meet at the capacity: $1-H(\delta)=C$ for the symmetric channel with $d\approx n\delta$; the two-region picture (small $d$ linear, then the entropy curve).
+10. <strong>The interpretation.</strong> The alphabet is the two atomic idempotent labels of the reduced register; the capacity is $1-H(\epsilon)$ bits per symbol; the coding theorems are the classical Shannon theorems for the binary channel.</p>
+<p><strong>The warning.</strong> The capacity equals $1$ bit exactly for the noiseless channel ($\epsilon=0$, $\epsilon=1$): the reduced bit carries at most one bit, and the reversible channels (the identity and the flip) are the two capacity-achieving noiseless channels.</p>
+<p><strong>The boundaries.</strong> The channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the description length: <em>Reduced Biquaternion Description Length and Prefix Codes</em>; the method of types: <em>Reduced Biquaternion Method of Types and the Counting of Errors</em>; the capacity: <em>Information Theory: Entropy Rate and Capacity</em>.</p>
+<p><strong>Notation.</strong> $\mathcal C\subset\{0,1\}^{n}$; $M$ the size; $R$ the rate; $d$ the distance; $W$ the channel; $C$ the capacity; $\epsilon$ the error probability of the symmetric channel.</p>
+<h2 id="the-codes-and-the-channel">The Codes and the Channel</h2>
+<p><strong>Definition.</strong> A block code $\mathcal C\subset\{0,1\}^{n}$, $|\mathcal C|=M$, rate $R=\tfrac1n\log_2M$, distance $d$.</p>
+<p><strong>Theorem (the correction radius).</strong> The code corrects $t$ errors for every $t$ with $2t&lt;d$; the Hamming balls of radius $t$ are disjoint.</p>
+<p><em>Proof.</em> The triangle inequality for the Hamming distance.</p>
+<p><strong>Theorem (the capacity of the binary symmetric channel).</strong> $C=\max_pI(X:Y)=1-H(\epsilon)$, attained at $p=\tfrac12$.</p>
+<p><em>Proof.</em> $I(X:Y)=H(Y)-H(Y\mid X)=H(p(1-\epsilon)+(1-p)\epsilon)-H(\epsilon)\le1-H(\epsilon)$ with equality iff the output is uniform, i.e. $p=\tfrac12$ (for $\epsilon\ne\tfrac12$).</p>
+<p><strong>Theorem (Fano's inequality).</strong> $H(X\mid Y)\le H(P_e)+P_e\log_2(M-1)$ for a code of size $M$; hence $P_e\ge\tfrac{R-C}{R}$? — for $R&gt;C$, $P_e\ge1-\tfrac{C}{R}$.</p>
+<p><em>Proof.</em> The chain rule and the conditioning; the optimal decoder's error.</p>
+<h2 id="the-bounds">The Bounds</h2>
+<p><strong>Theorem (Hamming).</strong> $M\sum_{j=0}^{t}\binom{n}{j}\le2^{n}$; hence $R\le1-\tfrac1n\log_2\sum_{j\le t}\binom{n}{j}\approx1-H(t/n)$.</p>
+<p><em>Proof.</em> The disjoint balls of radius $t$; the asymptotics by Stirling.</p>
+<p><strong>Theorem (Gilbert–Varshamov).</strong> $M\ge2^{n}/\sum_{j=0}^{d-1}\binom{n}{j}$; asymptotically $R\ge1-H(d/n)$.</p>
+<p><em>Proof.</em> The greedy choice of the codewords.</p>
+<p><strong>Theorem (the random coding bound).</strong> For the symmetric channel the expected error probability of a random code is $\le$ $\exp(-nE_r(R))$ with $E_r(R)&gt;0$ for $R&lt;C$.</p>
+<p><em>Proof.</em> The union bound over the wrong codewords and the Chernoff bound.</p>
+<h2 id="the-ratedistance-trade-off">The Rate–Distance Trade-off</h2>
+<p><strong>Theorem (the symmetry).</strong> At $R=1-H(\delta)$ one has $d\approx n\delta$: the two bounds of Hamming and Gilbert–Varshamov meet at the capacity; for $R&lt;C$ codes of linear distance exist.</p>
+<p><em>Proof.</em> The asymptotics of the binomial sums; the substitution $\delta=t/n$.</p>
+<p><strong>Theorem (the error exponent).</strong> $E_r(R)\ge C-R$ near the capacity; the exponent is positive for every $R&lt;C$ and vanishes at $C$.</p>
+<p><em>Proof.</em> The random coding exponent's expansion at $R=C$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>code</td>
+<td>$\mathcal C\subset\{0,1\}^{n}$, rate $R=\frac1n\log_2M$, distance $d$</td>
+</tr>
+<tr>
+<td>symmetric channel</td>
+<td>$C=1-H(\epsilon)$, at $p=\frac12$</td>
+</tr>
+<tr>
+<td>Hamming</td>
+<td>$R\le1-H(t/n)$</td>
+</tr>
+<tr>
+<td>Gilbert–Varshamov</td>
+<td>$R\ge1-H(d/n)$</td>
+</tr>
+<tr>
+<td>coding theorem</td>
+<td>$R&lt;C$: error $\to0$; $R&gt;C$: error $\to1$</td>
+</tr>
+<tr>
+<td>error exponent</td>
+<td>$E_r(R)&gt;0$ iff $R&lt;C$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W$</td>
+<td>the binary channel</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>the capacity</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>the minimum distance</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>, for the channels.</li>
+<li><a href="reduced-biquaternion-description-length-and-prefix-codes.html">Reduced Biquaternion Description Length and Prefix Codes</a>, for the prefix codes.</li>
+<li><a href="reduced-biquaternion-method-of-types-and-the-counting-of-errors.html">Reduced Biquaternion Method of Types and the Counting of Errors</a>, for the error counting.</li>
+<li><a href="information-theory-entropy-rate-and-capacity.html">Information Theory: Entropy Rate and Capacity</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

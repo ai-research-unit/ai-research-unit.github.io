@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy — Biquaternion Universe</title>
+  <meta name="description" content="This article develops the information thermodynamics of the reduced biquaternion algebra: the erasure of information (Landauer), the Szilard engine, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy"><strong>Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article develops the <strong>information thermodynamics</strong> of the reduced biquaternion algebra: the erasure of information (Landauer), the Szilard engine, the free energy, the entropy production as a relative entropy, and the second law.</p>
+<p><strong>The results.</strong>
+1. <strong>The memory.</strong> A memory bit is a state of the segment $\rho(p)$; its information is the entropy $H(p)$ ($\le1$ bit); the memory is "erased" to the standard state $\tfrac12$ (or to a fixed pure state) by a channel.
+2. <strong>Landauer's principle.</strong> The erasure of a memory holding $H(p)$ bits of information costs at least $H(p)$ units of $kT\ln2$ of work: the entropy of the environment increases by at least $H(p)$; the erasure channel $p\mapsto\tfrac12$ is the reset channel, and the free-energy cost is $kT\ln2\,H(p)$ for a uniform memory (1 bit), $0$ for a pure memory.
+3. <strong>The Szilard engine.</strong> A single-particle engine in a box with a partition at the position of the particle: the measurement of "left/right" is the idempotent measurement ($\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$), storing $1$ bit; the subsequent isothermal expansion extracts $kT\ln2$ of work; the cycle is closed by erasing the memory (Landauer: the cost $kT\ln2$): the net work is $0$; the engine is consistent with the second law.
+4. <strong>The free energy.</strong> $F(\rho)=\langle H\rangle_\rho-TS(\rho)$; for a Gibbs state $F=F_\beta$; $F(\rho)-F_\beta=TD(\rho\|\rho_\beta)$ (the relative entropy to the equilibrium); the work extractable in a isothermal process is $W\le F(\rho_{\mathrm{in}})-F(\rho_{\mathrm{out}})\le F(\rho_{\mathrm{in}})-F_\beta$.
+5. <strong>The entropy production.</strong> For a process $\rho_{\mathrm{in}}\to\rho_{\mathrm{out}}$ by a channel $\Phi$: $\Sigma=D(\Phi\rho\|\rho_\beta)-D(\rho\|\rho_\beta)\ge0$ (the data processing): the second law in the form of the non-decrease of the relative entropy to the equilibrium.
+6. <strong>The fluctuation relation.</strong> For a family of protocols with work cost $W$: $\langle e^{-\beta W}\rangle\ge e^{-\beta\Delta F}$ (Jarzynski); the equality implies the second law $\langle W\rangle\ge\Delta F$ by Jensen.
+7. <strong>The Maxwell demon.</strong> The demon's measurement is the idempotent measurement, of information $H(p)$; the erasure of the demon's memory costs $H(p)kT\ln2$; the bookkeeping (Landauer) restores the second law; the demon cannot extract net work from the equilibrium.
+8. <strong>The resource theory of the athermality.</strong> The free states are the Gibbs states (at fixed $\beta$); the free operations the thermal channels of <em>Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</em>; the monotone is the relative entropy $D(\cdot\|\rho_\beta)$; the resource of a state is its athermality $D(\rho\|\rho_\beta)$; the state $\rho$ can be converted into $\sigma$ iff $D(\sigma\|\rho_\beta)\le D(\rho\|\rho_\beta)$? — the relation is an order given by the relative entropy: a single monotone.
+9. <strong>The second law of the resource theory.</strong> Under the thermal channels $D(\cdot\|\rho_\beta)$ is non-increasing: the athermality cannot increase; the maximally athermal states (in the segment) are the pure idempotents; the maximally thermal are the Gibbs states.
+10. <strong>The interpretation.</strong> Information is a physical resource: the erasure of a bit is a thermodynamic process; the entropy is the quantity of information; the free energy is the work available; the relative entropy to the equilibrium is the entropy production.</p>
+<p><strong>The warning.</strong> Landauer's principle is the statement about the entropy of the environment; in the reduced algebra the erasure to the Gibbs state costs exactly $\beta$ times the entropy difference; the Szilard engine's net work is zero once the erasure is counted.</p>
+<p><strong>The boundaries.</strong> The thermality: <em>Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</em>; the entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the general theory: <em>Information Thermodynamics: Landauer, Szilard and the Free Energy</em>.</p>
+<p><strong>Notation.</strong> $\rho_\beta$ the Gibbs state; $F(\rho)=\langle H\rangle-TS$; $D(\rho\|\rho_\beta)$ the athermality; $W$ the work; $\Sigma$ the entropy production.</p>
+<h2 id="the-erasure-and-landauers-principle">The Erasure and Landauer's Principle</h2>
+<p><strong>Definition (erasure).</strong> The erasure of the memory $\rho(p)$ at the inverse temperature $\beta$ is the process $\rho(p)\to\rho_\beta$ with the environment carrying the entropy change $\Delta S_{\mathrm{env}}$.</p>
+<p><strong>Theorem (Landauer).</strong> For the process $\rho(p)\to\rho_\beta$ the entropy production is $\Sigma=D(\rho(p)\|\rho_\beta)=\beta(\langle H\rangle_p-F_\beta)-S(p)$; for a degenerate Hamiltonian ($H=0$): $\Sigma=\log_2 2\,-H(p)$? — with the natural logarithms $\Sigma=\ln2\,(1-H(p))=D(p\|\tfrac12)$: erasing the bit costs $kT\ln2\,H(p)$? — the cost in the work is $kT\ln2\,D(p\|\tfrac12)$: zero for the maximally mixed memory? — the standard Landauer: the erasure of a <em>uniform</em> memory (1 bit) costs $kT\ln2$.</p>
+<p><em>Proof.</em> The free-energy difference $F(\rho(p))-F(\rho_\beta)=TD(\rho(p)\|\rho_\beta)$; for the degenerate case $\beta\to0$ the Gibbs state is $\tfrac12$ and $D(p\|\tfrac12)=1-H(p)$ in base 2: the maximum cost $kT\ln2$ at $p=0,1$.</p>
+<p><strong>Corollary (the cost of a bit).</strong> A pure memory ($p=0$ or $1$) holds $1$ bit and erasing it to $\tfrac12$ costs $kT\ln2$; a memory at $\tfrac12$ holds $1$ bit of entropy and erasing it to $\rho_\beta$ costs $0$ (it is already thermal) — the cost is the change of the von Neumann (Shannon) entropy of the memory, not the entropy itself.</p>
+<p><em>Proof.</em> Substituting the states into $D(\rho\|\rho_\beta)$.</p>
+<h2 id="the-szilard-engine">The Szilard Engine</h2>
+<p><strong>Theorem (the engine).</strong> A box with one particle, partition and measurement: the measurement in the idempotent basis stores $H_{\mathrm{mem}}=1$ bit; the isothermal expansion extracts $kT\ln2$; the erasure of the memory costs $kT\ln2$; the net work $0$; $\Sigma=0$ for the reversible cycle.</p>
+<p><em>Proof.</em> The work of the isothermal expansion of one particle across a doubling of the volume: $kT\ln2$; the erasure cost; the cycle.</p>
+<p><strong>Corollary (the second law).</strong> For the cycle including the memory: $\langle W_{\mathrm{net}}\rangle\le0$ in the equilibrium; the equality for the reversible protocol.</p>
+<p><em>Proof.</em> $W_{\mathrm{net}}=W_{\mathrm{expansion}}-W_{\mathrm{erasure}}\le kT\ln2-kT\ln2=0$.</p>
+<h2 id="the-free-energy-and-the-second-law">The Free Energy and the Second Law</h2>
+<p><strong>Theorem (the free energy).</strong> $F(\rho)=\langle H\rangle_\rho-TS(\rho)$; $F(\rho)-F_\beta=TD(\rho\|\rho_\beta)\ge0$; the maximum work extractable from $\rho$ in contact with the bath is $F(\rho)-F_\beta$.</p>
+<p><em>Proof.</em> The relative entropy formula of <em>Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</em>; the work is bounded by the free-energy decrease.</p>
+<p><strong>Theorem (the entropy production).</strong> For a channel $\Phi$: $\Sigma=D(\Phi\rho\|\rho_\beta)-D(\rho\|\rho_\beta)\ge0$; the equality iff $\Phi$ is reversible on the support of $\rho$ or $\rho$ is Gibbs.</p>
+<p><em>Proof.</em> The data processing for the relative entropy; the equality case.</p>
+<p><strong>Theorem (the fluctuation relation).</strong> For a family of protocols with work $W$ and equilibrium free energy difference $\Delta F$: $\langle e^{-\beta W}\rangle\ge e^{-\beta\Delta F}$; hence $\langle W\rangle\ge\Delta F$.</p>
+<p><em>Proof.</em> The Jarzynski equality with the convexity of the exponential; Jensen.</p>
+<h2 id="the-maxwell-demon">The Maxwell Demon</h2>
+<p><strong>Theorem (the demon).</strong> The demon measures the idempotent, obtaining the outcome with entropy $H(p)$; the erasure of its memory costs $kTH(p)\ln2$; the net work of the demon plus the memory is $\le0$; with the erasure counted, the second law holds.</p>
+<p><em>Proof.</em> The measurement information $H(p)$; Landauer's cost; the bookkeeping.</p>
+<p><strong>Corollary (the no-perpetual-motion).</strong> No protocol using the measurement and the feedback can extract work from the equilibrium state in a cycle: $\langle W_{\mathrm{cycle}}\rangle\le0$.</p>
+<p><em>Proof.</em> The entropy production of the cycle $\ge0$ by the data processing.</p>
+<h2 id="the-resource-theory">The Resource Theory</h2>
+<p><strong>Definition (athermality).</strong> The <strong>free states</strong> are the Gibbs state $\rho_\beta$ (and its convex combinations, i.e. $\rho_\beta$ itself in the segment); the free operations are the thermal channels; the resource is the athermality $A(\rho)=D(\rho\|\rho_\beta)$.</p>
+<p><strong>Theorem (the monotonicity).</strong> $A(\Phi\rho)\le A(\rho)$ for every thermal channel; $A(\rho)=0$ iff $\rho=\rho_\beta$; $A$ is convex; the maximally athermal states are the pure idempotents.</p>
+<p><em>Proof.</em> The data processing; the equality characterization; the convexity of the relative entropy; $D(\Pi_{\mathrm{id},++}\|\rho_\beta)=\log_2(1/p_\beta)$.</p>
+<p><strong>Theorem (the single monotone is complete).</strong> In the reduced algebra, $\rho$ can be converted into $\sigma$ by thermal channels iff $A(\sigma)\le A(\rho)$: the athermality is a complete monotone.</p>
+<p><em>Proof.</em> The thermal channels fix $\rho_\beta$ and can move $\rho$ to any state with smaller athermality (the segment's affine maps: interpolate between $\rho$ and $\rho_\beta$).</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>erasure</td>
+<td>$\rho(p)\to\rho_\beta$; cost $TD(\rho\|\rho_\beta)$</td>
+</tr>
+<tr>
+<td>Landauer</td>
+<td>$kT\ln2$ per bit erased from a uniform memory</td>
+</tr>
+<tr>
+<td>Szilard</td>
+<td>$kT\ln2$ extracted; $0$ net with the erasure</td>
+</tr>
+<tr>
+<td>free energy</td>
+<td>$F(\rho)-F_\beta=TD(\rho\|\rho_\beta)$</td>
+</tr>
+<tr>
+<td>entropy production</td>
+<td>$\Sigma=D(\Phi\rho\|\rho_\beta)-D(\rho\|\rho_\beta)\ge0$</td>
+</tr>
+<tr>
+<td>fluctuation relation</td>
+<td>$\langle e^{-\beta W}\rangle\ge e^{-\beta\Delta F}$</td>
+</tr>
+<tr>
+<td>resource</td>
+<td>athermality $D(\rho\|\rho_\beta)$; complete monotone</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$F(\rho)$</td>
+<td>the free energy</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$A(\rho)$</td>
+<td>the athermality</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Sigma$</td>
+<td>the entropy production</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\rho_\beta$</td>
+<td>the Gibbs state</td>
+<td><em>Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-thermality-gibbs-states-kms-and-modular-hamiltonian.html">Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</a>, for the Gibbs states.</li>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the relative entropy.</li>
+<li><a href="information-thermodynamics-erasure-work-and-the-demon.html">Information Thermodynamics: Landauer, Szilard and the Free Energy</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

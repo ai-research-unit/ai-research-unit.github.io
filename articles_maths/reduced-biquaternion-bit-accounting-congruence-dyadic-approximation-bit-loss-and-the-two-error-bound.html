@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Bit Accounting: Congruence, Dyadic Approximation, Bit Loss and the Two-Error Bound — Biquaternion Universe</title>
+  <meta name="description" content="Bit accounting is the bookkeeping of the bits of the reduced biquaternion register: the congruence of the lengths, the dyadic approximation of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-bit-accounting-congruence-dyadic-approximation-bit-loss-and-the-two-error-bound"><strong>Reduced Biquaternion Bit Accounting: Congruence, Dyadic Approximation, Bit Loss and the Two-Error Bound</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>Bit accounting</strong> is the bookkeeping of the bits of the reduced biquaternion register: the congruence of the lengths, the dyadic approximation of the probabilities, the bit loss of a channel and the two-error bound. The states are the points of the segment $\Delta$ with the binary entropy $H(p)$ (<em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>); the bits are counted in the dyadic lattice of the coordinates.</p>
+<p><strong>The results.</strong>
+1. <strong>The congruence.</strong> The entropy is a continuous function on the segment with $H(0)=H(1)=0$ and $H(\tfrac12)=1$; the dyadic points $p=k/2^{m}$ are the lattice points; the bit content of a dyadic state $p=k/2^{m}$ is $H(p)=m-\tfrac{1}{2^{m}}\sum_{j}\dots$? — precisely $H(k/2^{m})=m-\tfrac{1}{2^{m}}[k\log_2k+(2^{m}-k)\log_2(2^{m}-k)]$.
+2. <strong>The dyadic approximation.</strong> For every $p$ and every $m$ there is a dyadic $q=k/2^{m}$ with $|p-q|\le2^{-m}$; the continuity modulus: $|H(p)-H(q)|\le|p-q|\log_2\tfrac{e}{|p-q|}$; hence the dyadic approximation of the entropy up to $\epsilon$ needs $m=O(\log\tfrac1\epsilon)$.
+3. <strong>The bit loss.</strong> A channel $\Phi$ (a stochastic matrix) loses the information $\Delta I=I(X:Y)$ between the input and the output; the loss is $H(p)-H(\Phi p)$ for the symmetric channels; it vanishes iff $\Phi$ is a permutation; the maximal loss is on the pure states (the reset kills $1$ bit).
+4. <strong>The two-error bound.</strong> For the estimation of the state from $n$ samples: $\mathbb P(|\hat p_n-p|\ge\epsilon)\le2e^{-2n\epsilon^{2}}$ (Hoeffding); the dyadic rounding contributes at most $2^{-m}$; the total error $\le2e^{-2n\epsilon^{2}}+2^{-m}$: the "two errors" are the sampling error and the rounding error.
+5. <strong>The accounting identity.</strong> For the prefix code: $L=H(p)+\text{redundancy}$, the redundancy $\le1$ bit per symbol and $=D(p\|2^{-\ell})$; for $n$ symbols the redundancy $\le1$ bit per block: $L_n=nH(p)+\theta$ with $\theta\in[0,1]$.
+6. <strong>The congruence of the code lengths.</strong> The code lengths $\ell_\sigma$ satisfy the Kraft congruence $\sum2^{-\ell_\sigma}\le1$; the "congruence" of the bit accounting is the equality of the two counts: the entropy of the source and the length of the code, modulo the redundancy.
+7. <strong>The counting of the dyadic states.</strong> The dyadic states of denominator $2^{m}$: $2^{m}+1$ points; the entropy at the dyadic point is the length of the binary expansion of $k$ in the $m$ bits; the sum $\sum_{k=0}^{2^{m}}H(k/2^{m})$? — the average entropy of the dyadic states of level $m$ is $m-\tfrac{1}{2^{m}}\sum\binom{m}{j}j$? — by the binomial expectation, the average over the dyadic grid is $m-2^{m-1}\dots$? — precisely $\mathbb E_k[-\log_2(k/2^{m})]$ with the uniform $k$.
+8. <strong>The bit loss of the reversible channels.</strong> The permutations lose $0$ bits; the symmetric channels lose $H(p)-H(Tp)$; the resets lose $H(p)$; the loss is the athermality at $\beta=0$: $\Delta=D(p\|u)-D(Tp\|u)$.
+9. <strong>The two-error accounting.</strong> The total cost of the protocol: sampling ($n$ samples, error $2e^{-2n\epsilon^{2}}$) + rounding ($2^{-m}$) + coding (redundancy $\le1$): the total bit budget $nH(p)+1+O(n\epsilon+m2^{-m})$.
+10. <strong>The interpretation.</strong> The bit accounting counts the bits: the entropy of the source, the length of the code, the loss of the channel, the error of the estimate; the congruence is the equality of the counts up to the redundancies.</p>
+<p><strong>The warning.</strong> The "congruence" refers to the compatibility of the two bit counts (source and code) and to the Kcraf congruence $\sum2^{-\ell}\le1$; the two-error bound is the sum of the sampling and rounding errors, not a single exponential.</p>
+<p><strong>The boundaries.</strong> The description length: <em>Reduced Biquaternion Description Length and Prefix Codes</em>; the states: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the general theory: <em>Bit Accounting on an Informational Sector</em>.</p>
+<p><strong>Notation.</strong> $p\in[0,1]$; $H(p)$; the dyadic $q=k/2^{m}$; $\hat p_n$ the sample frequency; $\Phi$ a channel; $\Delta$ the bit loss.</p>
+<h2 id="the-congruence-and-the-dyadic-approximation">The Congruence and the Dyadic Approximation</h2>
+<p><strong>Theorem (the dyadic formula).</strong> For $p=k/2^{m}$: $H(p)=m-\tfrac{1}{2^{m}}[k\log_2k+(2^{m}-k)\log_2(2^{m}-k)]$.</p>
+<p><em>Proof.</em> $-p\log_2p=\tfrac{k}{2^{m}}(m-\log_2k)$ and similarly for $1-p$.</p>
+<p><strong>Theorem (the dyadic approximation).</strong> For every $p$ there is $q=k/2^{m}$ with $|p-q|\le2^{-m}$; $|H(p)-H(q)|\le|p-q|(\log_2\tfrac1{|p-q|}+1)$; the approximation up to $\epsilon$ needs $m\ge\log_2\tfrac1\epsilon+O(\log\log\tfrac1\epsilon)$.</p>
+<p><em>Proof.</em> The grid; the modulus of continuity of the entropy on the segment (the derivative $\log_2\tfrac{1-p}{p}$ is unbounded at the endpoints: the bound with the $\log$ factor).</p>
+<p><strong>Theorem (the count of the dyadic states).</strong> The dyadic points of level $m$ are $2^{m}+1$; the entropy is symmetric about $\tfrac12$; the average entropy over the grid $\sum_{k=0}^{2^{m}}H(k/2^{m})/(2^{m}+1)$ is between $m-2$ and $m$ for large $m$.</p>
+<p><em>Proof.</em> The symmetry $H(p)=H(1-p)$; the estimate of the sum by the integral $\int_0^1H(p)dp=\tfrac{1}{2\ln2}$ times $2^{m}$.</p>
+<h2 id="the-bit-loss-and-the-two-error-bound">The Bit Loss and the Two-Error Bound</h2>
+<p><strong>Theorem (the bit loss).</strong> For a channel $\Phi$: the loss of the mutual information is $\Delta=H(p)-H(\Phi p)$ for the symmetric channels; $\Delta\ge0$; $\Delta=0$ iff $\Phi=\mathrm{id}$ or $F$ (the permutations); the reset gives $\Delta=H(p)$.</p>
+<p><em>Proof.</em> The entropy of the image; the contraction; the equality case (<em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>).</p>
+<p><strong>Theorem (the accounting).</strong> $\Delta=D(p\|u)-D(\Phi p\|u)$: the bit loss is the decrease of the relative entropy to the uniform state.</p>
+<p><em>Proof.</em> $D(p\|u)=1-H(p)$; the difference.</p>
+<p><strong>Theorem (the two-error bound).</strong> $|\hat p_n$ rounded to the grid $-p|\le\epsilon+2^{-m}$ with probability $\ge1-2e^{-2n\epsilon^{2}}$; the total error $\le2e^{-2n\epsilon^{2}}+2^{-m}$.</p>
+<p><em>Proof.</em> The Hoeffding inequality for the sample frequency; the triangle inequality with the rounding.</p>
+<p><strong>Corollary (the bit budget).</strong> The round-trip (sample, round, code) costs $nH(p)+1+O(n\epsilon+m2^{-m})$ bits with error $\le2e^{-2n\epsilon^{2}}+2^{-m}$; optimizing $\epsilon$ and $m$ gives the budget $nH(p)+1+O(\sqrt n)$.</p>
+<p><em>Proof.</em> The coding redundancy $\le1$; the two-error bound; the choice $\epsilon=\sqrt{\tfrac{\ln n}{2n}}$, $m=\lceil\log_2 n\rceil$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dyadic state</td>
+<td>$p=k/2^m$; $H(p)=m-\frac{1}{2^m}[k\log k+(2^m-k)\log(2^m-k)]$</td>
+</tr>
+<tr>
+<td>dyadic approximation</td>
+<td>error $\le 2^{-m}$; entropy error $\le|p-q|(\log\frac{1}{|p-q|}+1)$</td>
+</tr>
+<tr>
+<td>bit loss</td>
+<td>$\Delta=H(p)-H(\Phi p)=D(p\|u)-D(\Phi p\|u)$</td>
+</tr>
+<tr>
+<td>reset loss</td>
+<td>$1$ bit (maximal)</td>
+</tr>
+<tr>
+<td>two-error bound</td>
+<td>$2e^{-2n\epsilon^2}+2^{-m}$</td>
+</tr>
+<tr>
+<td>bit budget</td>
+<td>$nH(p)+1+O(\sqrt n)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q=k/2^m$</td>
+<td>the dyadic state</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>the bit loss</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\hat p_n$</td>
+<td>the sample frequency</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-description-length-and-prefix-codes.html">Reduced Biquaternion Description Length and Prefix Codes</a>, for the code length.</li>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the entropy.</li>
+<li><a href="bit-accounting-on-an-informational-sector.html">Bit Accounting on an Informational Sector</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

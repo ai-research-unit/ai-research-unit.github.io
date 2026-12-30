@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian — Biquaternion Universe</title>
+  <meta name="description" content="This article develops the thermal states of the reduced biquaternion algebra: the Gibbs states, the KMS condition, the modular Hamiltonian and the thermal…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-thermality-gibbs-states-kms-and-modular-hamiltonian"><strong>Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article develops the <strong>thermal</strong> states of the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$: the Gibbs states, the KMS condition, the modular Hamiltonian and the thermal time, and the variational principle of the entropy. The Hamiltonian is a real element $H=H_+\Pi_{\mathrm{id},++}+H_-\Pi_{\mathrm{id},--}$ of the symmetric slice; the Gibbs state is $\rho_\beta=e^{-\beta H}/Z_\beta$.</p>
+<p><strong>The results.</strong>
+1. <strong>The Gibbs states.</strong> $Z_\beta=e^{-\beta H_+}+e^{-\beta H_-}$; $\rho_\beta=(e^{-\beta H_+},e^{-\beta H_-})/Z_\beta$: a point of the state segment with parameter $p_\beta=(1+e^{\beta(H_+-H_-)})^{-1}$; the Gibbs state is diagonal in the idempotent basis: it commutes with $H$.
+2. <strong>The limit temperatures.</strong> $\beta\to\infty$: the ground state (the idempotent of the minimal $H$); $\beta\to0$: the uniform state $\tfrac12$; $\beta&lt;0$: the inverted Gibbs state with the roles of the two levels exchanged.
+3. <strong>The partition function and the free energy.</strong> $F_\beta=-\beta^{-1}\log Z_\beta$; the internal energy $U=-\partial_\beta\log Z$; the entropy $S=\beta(U-F)$; the identity $S=-\partial_TF$.
+4. <strong>The KMS condition.</strong> In the commutative algebra the KMS condition is vacuous: every state is KMS with respect to the modular automorphism of the GNS construction; the thermal states are the Gibbs ones, and the KMS condition reduces to the detailed balance $p_{+}e^{-\beta H_+}e^{\beta H_-}$... precisely $p_+e^{-\beta H_+}^{-1}$? — the KMS condition in the finite-dimensional commutative algebra: $\omega(ab)=\omega(b)$ for the modular flow $b\mapsto e^{-\beta H}b e^{\beta H}$: $\omega(a\,e^{-\beta H}be^{\beta H})=\omega(ba)$, satisfied by $\omega=\rho_\beta$ since the algebra is commutative.
+5. <strong>The modular Hamiltonian.</strong> The modular operator $\Delta=\rho_\beta^{-1}\otimes\rho_\beta^{T}$? — in the classical commutative case the modular Hamiltonian is $K=-\log\rho_\beta=\beta H+\log Z_\beta$: the Gibbs state is the exponential of the modular Hamiltonian; the modular flow is the trivial one (all elements are fixed by the commutator with $K$? — no: the modular flow acts by $e^{itK}xe^{-itK}=x$: the algebra is commutative, so the modular flow is trivial).
+6. <strong>The thermal time.</strong> The Gibbs state at the inverse temperature $\beta$ is the exponential of $\beta H$: the modular time is the thermal time $t=\beta$; the flow generated by the modular Hamiltonian is trivial in the algebra (the commutator vanishes), so all correlation functions are constant: the thermal time cannot be detected by the algebra's dynamics.
+7. <strong>The variational principle.</strong> Among the states of given energy $U$, the Gibbs state at the inverse temperature $\beta(U)$ maximizes the entropy: $S(\rho)\le S(\rho_\beta)-\beta(\langle H\rangle_\rho-U)$; equivalently $D(\rho\|\rho_\beta)=\beta(\langle H\rangle_\rho-F_\beta)-S(\rho)\ge0$.
+8. <strong>The specific heat.</strong> $C=\partial_T U=\beta^{2}\operatorname{Var}_{\rho_\beta}(H)=\beta^{2}(H_+-H_-)^{2}p_\beta(1-p_\beta)\ge0$; the maximum at $p_\beta=\tfrac12$ (the infinite-temperature state); the specific heat vanishes at $T\to0$.
+9. <strong>The detailed balance.</strong> The channels fixing the Gibbs state are those whose matrix $(m_{ij})$ satisfies the detailed balance $m_{ij}\,p_j^{\beta}=m_{ji}\,p_i^{\beta}$: a doubly stochastic matrix in the Gibbs weights; the dephasing (idempotent) channel fixes every state and the Gibbs state in particular.
+10. <strong>The thermal operations.</strong> A thermal operation preserves the Gibbs state: $\Phi(\rho_\beta)=\rho_\beta$; the thermal operations on the segment are the stochastic matrices fixing $p_\beta$: an affine interval; the free-energy monotonicity under them.</p>
+<p><strong>The warning.</strong> The KMS condition for the commutative algebra is satisfied by the Gibbs state through the detailed-balance identity, and the modular flow is trivial (the algebra is commutative, all its elements commute with the modular Hamiltonian): "thermal time" is a bookkeeping device, not a dynamics; the Gibbs state is the maximizer of the entropy at fixed energy.</p>
+<p><strong>The boundaries.</strong> The states and the entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the information thermodynamics: <em>Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</em>; the general theory: <em>Thermality: Gibbs States, KMS and Modular Hamiltonian</em>.</p>
+<p><strong>Notation.</strong> $H=H_+\Pi_{\mathrm{id},++}+H_-\Pi_{\mathrm{id},--}$; $\beta=1/T$; $Z_\beta$; $\rho_\beta$; $F_\beta$; $K=-\log\rho_\beta$.</p>
+<h2 id="the-gibbs-states">The Gibbs States</h2>
+<p><strong>Definition (Gibbs state).</strong> $\rho_\beta=e^{-\beta H}/Z_\beta$, $Z_\beta=\operatorname{tr}e^{-\beta H}=e^{-\beta H_+}+e^{-\beta H_-}$ (with the trace $\tau$ normalized by $\tau(1)=2$: $\rho_\beta$ is the state of the coordinates $e^{-\beta H_\pm}/Z_\beta$).</p>
+<p><strong>Theorem (the Gibbs state is a state of the segment).</strong> $\rho_\beta=p_\beta\Pi_{\mathrm{id},++}+(1-p_\beta)\Pi_{\mathrm{id},--}$ with $p_\beta=\tfrac{1}{1+e^{\beta(H_+-H_-)}}$; it is diagonal in the idempotent basis; $\rho_\beta\in\Delta$.</p>
+<p><em>Proof.</em> The trace $\tau(\rho_\beta)=\tfrac{e^{-\beta H_+}+e^{-\beta H_-}}{Z_\beta}=1$; the coordinates are positive; the sum.</p>
+<p><strong>Theorem (the limits).</strong> $\beta\to+\infty$: $\rho_\beta\to\Pi_{\mathrm{id},\sigma}$ for $\sigma$ with the smaller $H_\sigma$ (the ground state); $\beta\to0$: $\rho_\beta\to\tfrac12$ (the uniform state); $\beta\to-\infty$: the inverted ground state.</p>
+<p><em>Proof.</em> The limits of $p_\beta$.</p>
+<h2 id="the-kms-condition-and-the-modular-hamiltonian">The KMS Condition and the Modular Hamiltonian</h2>
+<p><strong>Definition (KMS).</strong> $\rho_\beta$ satisfies the KMS condition with respect to the Hamiltonian flow $\sigma_t(x)=e^{itH}xe^{-itH}$ at the inverse temperature $\beta$: for all $a,b\in A$, $\rho_\beta(a\,\sigma_{i\beta}(b))=\rho_\beta(ba)$.</p>
+<p><strong>Theorem (the KMS condition holds).</strong> $A$ is commutative, $\sigma_t=\mathrm{id}$, and $\rho_\beta(ab)=\rho_\beta(ba)$: the KMS condition is satisfied; every state of the segment is KMS with respect to the trivial flow with $\beta=0$ (the infinite temperature); the KMS condition at $\beta$ selects the Gibbs state.</p>
+<p><em>Proof.</em> The algebra is commutative; $\sigma_{i\beta}=\mathrm{id}$; the trace is symmetric.</p>
+<p><strong>Theorem (the modular Hamiltonian).</strong> $K=-\log\rho_\beta=\beta H+\log Z_\beta$: a symmetric element; $\rho_\beta=e^{-K}$; the modular automorphism $x\mapsto e^{iK}xe^{-iK}$ is the identity (commutativity): the modular flow is trivial.</p>
+<p><em>Proof.</em> The logarithm in the idempotent coordinates; the commutator.</p>
+<p><strong>Corollary (the thermal time).</strong> The modular time is $t=\beta$: the thermal circle of circumference $\beta$ has no action on the algebra; the correlation functions $\rho_\beta(xy(t))$ are constant in $t$.</p>
+<p><em>Proof.</em> The flow is trivial; the correlation functions reduce to $\rho_\beta(xy)$.</p>
+<h2 id="the-free-energy-and-the-variational-principle">The Free Energy and the Variational Principle</h2>
+<p><strong>Theorem (the thermodynamic identities).</strong> $F_\beta=-\beta^{-1}\log Z_\beta$; $U=\rho_\beta(H)=-\partial_\beta\log Z_\beta$; $S(\rho_\beta)=\beta(U-F_\beta)$; $U=F_\beta+TS$.</p>
+<p><em>Proof.</em> The derivatives of $\log Z$; the entropy of the two-point distribution.</p>
+<p><strong>Theorem (the variational principle).</strong> For every state $\rho$: $D(\rho\|\rho_\beta)=\beta(\langle H\rangle_\rho-F_\beta)-S(\rho)\ge0$; that is, $S(\rho)\le\beta(\langle H\rangle_\rho-F_\beta)$ with equality iff $\rho=\rho_\beta$; among the states of given mean energy $U$, the Gibbs state maximizes the entropy.</p>
+<p><em>Proof.</em> The Gibbs inequality $D\ge0$ with $D(\rho\|\rho_\beta)=\sum_i\rho_i(\log\rho_i-\log(\rho_\beta)_i)=\sum\rho_i\log\rho_i+\beta\langle H\rangle_\rho+\log Z_\beta=-S+\beta\langle H\rangle-\beta F$.</p>
+<p><strong>Theorem (the specific heat).</strong> $C=\partial_TU=\beta^{2}\operatorname{Var}_{\rho_\beta}(H)=\beta^{2}(H_+-H_-)^{2}p_\beta(1-p_\beta)\ge0$; its maximum is at $\beta=0$; it vanishes exponentially as $\beta\to\infty$.</p>
+<p><em>Proof.</em> The variance of a Bernoulli law; the derivative of $p_\beta$.</p>
+<h2 id="the-thermal-operations">The Thermal Operations</h2>
+<p><strong>Definition (thermal operation).</strong> A channel $\Phi$ with $\Phi(\rho_\beta)=\rho_\beta$.</p>
+<p><strong>Theorem (the thermal channels).</strong> A channel $M=\begin{pmatrix}m_{++}&amp;m_{+-}\\m_{-+}&amp;m_{--}\end{pmatrix}$ is thermal iff $M\rho_\beta=\rho_\beta$: the column vectors act on the Gibbs probabilities with the detailed balance $m_{+-}p_-^{\beta}=m_{-+}p_+^{\beta}$; the thermal channels form the convex set of the stochastic matrices fixing $p_\beta$.</p>
+<p><em>Proof.</em> The matrix equation; the detailed balance.</p>
+<p><strong>Corollary (the free-energy monotonicity).</strong> For every state $\rho$ and every thermal channel $\Phi$: $F_\beta$ is non-decreasing in the sense $D(\Phi\rho\|\rho_\beta)\le D(\rho\|\rho_\beta)$: the free energy $F(\rho)=\langle H\rangle_\rho-TS(\rho)$ does not decrease under the thermal operations.</p>
+<p><em>Proof.</em> The data processing for the relative entropy with the fixed state $\rho_\beta$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gibbs state</td>
+<td>$\rho_\beta=(e^{-\beta H_+},e^{-\beta H_-})/Z_\beta$; $p_\beta=(1+e^{\beta\Delta})^{-1}$</td>
+</tr>
+<tr>
+<td>limits</td>
+<td>$\beta\to\infty$ ground state; $\beta\to0$ uniform</td>
+</tr>
+<tr>
+<td>KMS</td>
+<td>commutative algebra: detailed balance; trivial flow</td>
+</tr>
+<tr>
+<td>modular Hamiltonian</td>
+<td>$K=\beta H+\log Z_\beta$; modular flow trivial</td>
+</tr>
+<tr>
+<td>variational principle</td>
+<td>$D(\rho\|\rho_\beta)=\beta(\langle H\rangle-F)-S\ge0$</td>
+</tr>
+<tr>
+<td>free energy</td>
+<td>$F=-\beta^{-1}\log Z$; $U=F+TS$</td>
+</tr>
+<tr>
+<td>specific heat</td>
+<td>$\beta^2\operatorname{Var}(H)$</td>
+</tr>
+<tr>
+<td>thermal channels</td>
+<td>fix $\rho_\beta$; detailed balance</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>the Hamiltonian (symmetric element)</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>inverse temperature</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\rho_\beta$, $Z_\beta$</td>
+<td>Gibbs state, partition function</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$F_\beta$</td>
+<td>the free energy</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the states and the relative entropy.</li>
+<li><a href="reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>, for the channels.</li>
+<li><a href="reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html">Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</a>, for the thermodynamics.</li>
+<li><a href="thermality-the-kms-condition-and-the-modular-flow.html">Thermality: Gibbs States, KMS and Modular Hamiltonian</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

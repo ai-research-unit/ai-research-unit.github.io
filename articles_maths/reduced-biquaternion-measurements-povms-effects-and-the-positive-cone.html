@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone — Biquaternion Universe</title>
+  <meta name="description" content="A measurement of the reduced biquaternion algebra is an assignment of a probability to each outcome, affine in the state, of the Born form with an effect…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-measurements-povms-effects-and-the-positive-cone"><strong>Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>measurement</strong> of the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$ is an assignment of a probability to each outcome, affine in the state, of the Born form $\rho\mapsto\tau(\rho e)$ with $e$ an <strong>effect</strong>, i.e. an element of the cone with $1-e$ in the cone. This article develops the effects, the two-outcome and the $n$-outcome POVMs, the Born weights, the outcome distributions and the comparison of the cone with the coordinatewise cone.</p>
+<p><strong>The results.</strong>
+1. <strong>The effects.</strong> $E=\{e\in C_+:1-e\in C_+\}=\{0\le q_\pm\le1\}$: the <strong>unit square</strong> in the coordinates $(q_+,q_-)$, i.e. the order interval $[0,1]$; its extreme points are $0,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--},1$.
+2. <strong>The Born weights.</strong> For the state $\rho(p)$ and the effect $e=(e_+,e_-)$: $\tau(\rho e)=pe_++(1-p)e_-\in[0,1]$; the map $(p,e)\mapsto\tau(\rho e)$ is bilinear in $(p,e)$ and is a probability.
+3. <strong>The POVMs.</strong> A <strong>POVM</strong> is a finite family $(e_j)$ of effects with $\sum_je_j=1$; in the coordinates it is a family of pairs $(e_{j+},e_{j-})\in[0,1]^{2}$ with $\sum_je_{j+}=1=\sum_je_{j-}$: a pair of probability vectors; the outcome probabilities are $p_j=pe_{j+}+(1-p)e_{j-}$.
+4. <strong>The two-outcome measurements.</strong> A POVM $(e,1-e)$: the outcome distribution $(pe_++(1-p)e_-,1-\dots)$, a pair of two stochastic affine functions of $p$; the distributions range over the set of pairs of affine maps of the segment.
+5. <strong>The outcome distribution.</strong> For a POVM $(e_j)$: $p_j=pe_{j+}+(1-p)e_{j-}$, $\sum_jp_j=1$; the map $p\mapsto(p_j)$ is an affine map from the segment into the simplex of $n$ outcomes; its image is the segment with endpoints $(e_{j+})_j$ and $(e_{j-})_j$ (the two "pure outcomes").
+6. <strong>The projective measurements.</strong> The projective (sharp) two-outcome measurement: $e=\Pi_{\mathrm{id},++}=e^{2}$: the distribution $(p,1-p)$; the only sharp effects are $0$, $\Pi_{++}$, $\Pi_{--}$, $1$ (the idempotents of the algebra).
+7. <strong>The cone against the coordinatewise cone.</strong> The effect square in the idempotent coordinates is the coordinatewise box $[0,1]^{2}$; in the real coordinates $(q_t,q'_r)$ the effects are the parallelogram $\{0\le q_t\pm q'_r\le1\}$ inside the light cone; a coordinatewise condition $0\le q_t,q'_r\le1$ would give only a quarter of that parallelogram: the algebraic order is strictly larger than the coordinatewise order in the real basis.
+8. <strong>The informationally complete measurements.</strong> A POVM is <strong>informationally complete</strong> iff the map $p\mapsto(p_j)$ is injective: iff at least two outcomes with different $e_{j+}-e_{j-}$; the minimal informationally complete POVM has two outcomes with $e_+-e_-=$ nonzero, i.e. a two-outcome sharp measurement.
+9. <strong>The non-disturbing measurements.</strong> A measurement is <strong>non-disturbing</strong> on a state iff it leaves the state: the only non-disturbing sharp measurement is the projective measurement on the two idempotents, under which every state of the segment is diagonal; the statistics are the classical Bernoulli statistics.</p>
+<p><strong>The warning.</strong> The cone of the effects is the orthant in the idempotent coordinates; the coordinatewise order in the real basis $(1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r})$ is strictly smaller, and a coordinatewise condition would exclude the idempotents $\Pi_{\mathrm{id},\pm\pm}$ (which have a negative real coordinate) while they are the extreme effects.</p>
+<p><strong>The boundaries.</strong> The informational sector: <em>The Informational Sector of the Reduced Biquaternions</em>; the channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the states and entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the general theory: <em>Finite-Dimensional Informational Theory: States, Channels and Entropy</em>.</p>
+<p><strong>Notation.</strong> $e=(e_+,e_-)$ an effect; $\tau(\rho e)$ the Born weight; $\rho(p)$ the state; $E=[0,1]^{2}$ the effect square; $u=\tfrac12$.</p>
+<h2 id="the-effects">The Effects</h2>
+<p><strong>Definition (effect).</strong> An <strong>effect</strong> is an element $e\in A$ with $e\in C_+$ and $1-e\in C_+$.</p>
+<p><strong>Theorem (the effect square).</strong> $E=\{e:0\le e_+\le1,\ 0\le e_-\le1\}$: a closed convex square with vertices $0,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--},1$; it is the order interval $[0,1]$ of the algebra order; its interior is $\{0&lt;e_\pm&lt;1\}$.</p>
+<p><em>Proof.</em> $e\in C_+$ is $e_\pm\ge0$; $1-e\in C_+$ is $1-e_\pm\ge0$; the vertices.</p>
+<p><strong>Theorem (the sharp effects).</strong> The <strong>sharp</strong> effects, $e^{2}=e$, are the four vertices $0,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--},1$.</p>
+<p><em>Proof.</em> $e^{2}=e$ in the coordinates is $e_\pm^{2}=e_\pm$, i.e. $e_\pm\in\{0,1\}$.</p>
+<p><strong>Theorem (the Born weight).</strong> $\tau(\rho(p)e)=pe_++(1-p)e_-\in[0,1]$; it is affine in $p$, affine in $e$, and equals $1$ at $e=1$ for every state.</p>
+<p><em>Proof.</em> $\rho e$ has the coordinates $pe_\pm$, $(1-p)e_\pm$; the trace is the sum; the bounds from $0\le e_\pm\le1$.</p>
+<h2 id="the-povms">The POVMs</h2>
+<p><strong>Definition (POVM).</strong> A <strong>POVM</strong> is a finite family $(e_1,\dots,e_n)$ of effects with $\sum_je_j=1$.</p>
+<p><strong>Theorem (the coordinate form).</strong> A POVM is a family of pairs $(e_{j+},e_{j-})\in[0,1]^{2}$ with $\sum_je_{j+}=1$ and $\sum_je_{j-}=1$: <strong>two probability vectors</strong> indexed by the outcomes; the outcome probability of the state $\rho(p)$ is $p_j=pe_{j+}+(1-p)e_{j-}$, a convex combination of the two probability vectors with weights $p,1-p$.</p>
+<p><em>Proof.</em> The sum condition $\sum_je_j=1$ in the coordinates is $\sum_je_{j\pm}=1$; the Born weight formula.</p>
+<p><strong>Corollary (the outcome distribution).</strong> The map $p\mapsto(p_1,\dots,p_n)$ is affine from the segment into the standard $(n-1)$-simplex; its image is the segment with endpoints the two probability vectors $(e_{j+})_j$, $(e_{j-})_j$; the distribution is a mixture of two probability vectors with weights $p$ and $1-p$.</p>
+<p><em>Proof.</em> $p_j=pe_{j+}+(1-p)e_{j-}$; the endpoints at $p=1,0$.</p>
+<p><strong>Theorem (the two-outcome measurements).</strong> For $n=2$: $e_1=e$, $e_2=1-e$, and the distribution is $(pe_++(1-p)e_-,\ 1-pe_+-(1-p)e_-)$; the set of two-outcome measurements is the effect square $E$; the sharp ones are the two projective measurements $\{\Pi_{++},\Pi_{--}\}$ and the trivial ones $\{0,1\}$.</p>
+<p><em>Proof.</em> The complement $e_2=1-e_1$; the sharpness above.</p>
+<h2 id="the-projective-measurements">The Projective Measurements</h2>
+<p><strong>Theorem (the projective measurement).</strong> The projective measurement in the idempotent basis is the pair $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$; on the state $\rho(p)$ it gives the distribution $(p,1-p)$: the classical Bernoulli statistics of the state.</p>
+<p><em>Proof.</em> $\tau(\rho\Pi_{\mathrm{id},++})=p\cdot1+(1-p)\cdot0=p$; similarly $1-p$.</p>
+<p><strong>Theorem (the non-disturbing property).</strong> Every state is diagonal in the idempotent basis: $\rho=p\Pi_{++}+(1-p)\Pi_{--}$; the projective measurement leaves every state invariant and is the unique sharp measurement with that property among the sharp two-outcome POVMs (the trivial measurement $(1,0)$ leaves no state invariant except the pure ones? — it leaves every state invariant only in the trivial sense).</p>
+<p><em>Proof.</em> The state's coordinates; the only sharp effects are the four vertices; the projective one is the only sharp pair summing to $1$ with both factors nontrivial.</p>
+<h2 id="the-cone-against-the-coordinatewise-cone">The Cone against the Coordinatewise Cone</h2>
+<p><strong>Theorem (the effect square in the two coordinate systems).</strong> In the idempotent coordinates the effects are the square $[0,1]^{2}$; in the real coordinates $(q_t,q'_r)$ the effects are the parallelogram $\{0\le q_t+q'_r\le1,\ 0\le q_t-q'_r\le1\}=\{|q'_r|\le\min(q_t,1-q_t)\}$: the intersection of the light cone with its reflection about the line $q_t=\tfrac12$; the coordinatewise square $\{0\le q_t\le1,\ 0\le q'_r\le1\}$ is strictly smaller (it contains no point with $q'_r&lt;0$, while $\Pi_{\mathrm{id},--}=(\tfrac12,-\tfrac12)$ is an extreme effect).</p>
+<p><em>Proof.</em> $e_\pm=q_t\pm q'_r$; the condition $0\le e_\pm\le1$; the diagonal vertices: $\Pi_{--}$ has $q_t=\tfrac12$, $q'_r=-\tfrac12$.</p>
+<p><strong>Corollary (the order).</strong> The algebraic order $e\le f$ ($f-e\in C_+$) is the coordinatewise order in the idempotent coordinates; in the real coordinates it is the order of the Lorentzian cone, not the coordinatewise order.</p>
+<p><em>Proof.</em> $f-e\in C_+$ iff $f_\pm-e_\pm\ge0$.</p>
+<h2 id="the-informational-completeness">The Informational Completeness</h2>
+<p><strong>Theorem (informational completeness).</strong> A POVM $(e_j)$ is <strong>informationally complete</strong> iff the affine map $p\mapsto(p_j)$ is injective iff there are $j,k$ with $e_{j+}-e_{j-}\ne e_{k+}-e_{k-}$; the minimal informationally complete POVM has two outcomes with $e_+-e_-\ne0$.</p>
+<p><em>Proof.</em> The map is affine in $p$: $p_j-p_{k}=p(e_{j+}-e_{j-})+(e_{j-}-e_{k-})$; injectivity iff some slope $e_{j+}-e_{j-}-(e_{k+}-e_{k-})\ne0$; for two outcomes the condition is $e_+\ne e_-$.</p>
+<p><strong>Theorem (the minimal one).</strong> The projective measurement $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$ is informationally complete with two outcomes; every informationally complete POVM dominates it affinely (its outcome statistics determine $p$).</p>
+<p><em>Proof.</em> The projective outcome $p_1=p$; any injective affine map of the segment determines $p$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>effect</td>
+<td>$e\in[0,1]^{2}$ in $(e_+,e_-)$</td>
+</tr>
+<tr>
+<td>sharp effects</td>
+<td>$0,\Pi_{++},\Pi_{--},1$</td>
+</tr>
+<tr>
+<td>Born weight</td>
+<td>$\tau(\rho e)=pe_++(1-p)e_-$</td>
+</tr>
+<tr>
+<td>POVM</td>
+<td>two probability vectors $(e_{j\pm})_j$</td>
+</tr>
+<tr>
+<td>outcome distribution</td>
+<td>convex mixture with weights $p,1-p$</td>
+</tr>
+<tr>
+<td>projective measurement</td>
+<td>$(\Pi_{++},\Pi_{--})$; distribution $(p,1-p)$</td>
+</tr>
+<tr>
+<td>informational completeness</td>
+<td>the outcome statistics determine $p$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E$</td>
+<td>the effect square $[0,1]^2$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$(e_j)$</td>
+<td>a POVM</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$p_j$</td>
+<td>the outcome probability</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\rho(p)$</td>
+<td>the state</td>
+<td><em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-of-the-reduced-biquaternions.html">The Informational Sector of the Reduced Biquaternions</a>, for the cone.</li>
+<li><a href="reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>, for the channels.</li>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the states.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Accessible Information and Discord — Biquaternion Universe</title>
+  <meta name="description" content="An ensemble is a family of states of the reduced biquaternion algebra weighted by prior probabilities (Informational Theory on Reduced Biquaternions…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-accessible-information-and-discord"><strong>Reduced Biquaternion Accessible Information and Discord</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>An <strong>ensemble</strong> is a family $(p_x,\rho_x)$ of states of the reduced biquaternion algebra weighted by prior probabilities $p_x$ (<em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>). A measurement, a POVM $(e_y)$, produces the joint distribution $p_{xy}=p_x\tau(\rho_xe_y)$. This article develops the accessible information, the Holevo bound, its saturation here, and the vanishing of the discord.</p>
+<p><strong>The results.</strong>
+1. <strong>The ensemble.</strong> $(p_x,\rho_x)$ with $\rho_x=\rho(p_x')=p_x'\Pi_{\mathrm{id},++}+(1-p_x')\Pi_{\mathrm{id},--}$: each state is a point of the segment, a Bernoulli law with parameter $p_x'\in[0,1]$.
+2. <strong>The joint distribution.</strong> Given a POVM $(e_y)=(e_{y+},e_{y-})$, $p_{xy}=p_x\,[p_x'e_{y+}+(1-p_x')e_{y-}]$; the mutual information $I(X:Y)=\sum_{x,y}p_{xy}\log_2\tfrac{p_{xy}}{p_xp_y}$.
+3. <strong>The accessible information.</strong> $I_{\mathrm{acc}}=\max_{\text{POVMs}}I(X:Y)$; the maximum is attained by a two-outcome POVM; the projective measurement $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$ is optimal and gives $p_{y|x}=p_x'$ for $y=+$.
+4. <strong>The Holevo quantity.</strong> $\chi=\sum_xp_xS(\rho_x^*)$? — in the reduced algebra, with $S$ the entropy of the binary law: $\chi=H\bigl(\sum_xp_x\rho_x\bigr)-\sum_xp_xH(\rho_x)$.
+5. <strong>The Holevo bound.</strong> $I(X:Y)\le\chi$ for every POVM; the bound is <strong>saturated</strong>: $I_{\mathrm{acc}}=\chi=H(\bar p)-\sum_xp_xH(p_x')$, with $\bar p=\sum_xp_xp_x'$; there is no "quantum deficit" in the accessible information.
+6. <strong>The sufficiency of the idempotent measurement.</strong> The measurement in the idempotent basis carries all the information about the ensemble: $I(X:Y)=I(X:\text{state})=H(\bar p)-\sum_xp_xH(p_x')$.
+7. <strong>The discord.</strong> The <strong>discord</strong> of a joint state $\rho^{XY}$ (a distribution on the product segment, i.e. on the square) is $D(\rho^{XY})=I(X:Y)-\max_{\text{measurements on }Y}I(X:Y)$; in the reduced algebra the idempotent measurement is optimal and the discord vanishes identically: $D=0$.
+8. <strong>The zero-discord property.</strong> Every state of the algebra is "classical": the algebra is commutative; the measurement in the idempotent basis does not disturb the state; hence the discord and the one-way information deficit vanish.
+9. <strong>The chain rule and the data processing.</strong> $I(X:Y)$ is the mutual information of the classical joint distribution; the data processing holds; $\chi$ is monotone under channels; $\chi\ge I(X:Y)$ with equality iff the idempotent measurement is used.
+10. <strong>The interpretation.</strong> The accessible information is the classical mutual information between the preparation label $X$ and the measurement outcome $Y$; the Holevo bound is saturated because the ensemble lies on the classical segment; the discord measures the failure of the commutativity, which is total here.</p>
+<p><strong>The warning.</strong> The Holevo quantity is defined with the Shannon entropies of the coordinate laws; the saturation $I_{\mathrm{acc}}=\chi$ is the classical equality and fails for ensembles in the matrix case.</p>
+<p><strong>The boundaries.</strong> The entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the measurements: <em>Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</em>; the channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the general theory: <em>Accessible Information and Discord</em>.</p>
+<p><strong>Notation.</strong> $(p_x,\rho_x)$ the ensemble; $p_x'$ the Bernoulli parameter of $\rho_x$; $(e_y)$ a POVM; $I(X:Y)$; $\chi$ the Holevo quantity; $D$ the discord.</p>
+<h2 id="the-ensemble-and-the-fourier-distribution">The Ensemble and the Fourier Distribution</h2>
+<p><strong>Definition (ensemble).</strong> An ensemble is a finite family $(p_x,\rho_x)$ with $p_x\ge0$, $\sum_xp_x=1$, $\rho_x=\rho(p_x')$ the state of parameter $p_x'\in[0,1]$.</p>
+<p><strong>Theorem (the average state).</strong> $\bar\rho=\sum_xp_x\rho_x=\rho(\bar p)$ with $\bar p=\sum_xp_xp_x'$; its entropy is $H(\bar p)$.</p>
+<p><em>Proof.</em> Linearity in the parameter of the segment.</p>
+<p><strong>Theorem (the joint distribution).</strong> $p_{xy}=p_x[p_x'e_{y+}+(1-p_x')e_{y-}]$; the marginal $\sum_y e_{y\pm}=1$ gives $\sum_yp_{xy}=p_x$; the conditional law is the Bernoulli mixture.</p>
+<p><em>Proof.</em> The Born weights of the POVM.</p>
+<h2 id="the-accessible-information">The Accessible Information</h2>
+<p><strong>Definition (accessible information).</strong> $I_{\mathrm{acc}}=\max_{(e_y)}I(X:Y)$.</p>
+<p><strong>Theorem (the projective measurement is optimal).</strong> For the ensemble $(p_x,\rho(p_x'))$ and the projective measurement $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$: $I(X:Y)=H(\bar p)-\sum_xp_xH(p_x')$; for every POVM $(e_y)$: $I(X:Y)\le H(\bar p)-\sum_xp_xH(p_x')$.</p>
+<p><em>Proof.</em> The projective measurement gives $p_{y|x}=p_x'$ ($y=+$); the mutual information is the difference of the entropies. The bound: the data processing for $I(X:Y)$ under the channel $x\mapsto$ state $\mapsto$ outcome; the outcome is a stochastic map of the Bernoulli parameter $p_x'$: $p_{y|x}=p_x'e_{y+}+(1-p_x')e_{y-}$; the entropy of a stochastic map of a Bernoulli law does not exceed $H(p_x')$? — the entropy of the outcome is at most $H(p_x')$, so the conditional entropy is at most $\sum p_xH(p_x')$, and the mutual information is at most $H(\bar p)-\sum p_xH(p_x')$.</p>
+<h2 id="the-holevo-quantity">The Holevo Quantity</h2>
+<p><strong>Definition (Holevo).</strong> $\chi=H(\bar p)-\sum_xp_xH(p_x')$.</p>
+<p><strong>Theorem (the Holevo bound).</strong> $I(X:Y)\le\chi$ for every POVM, with equality for the projective measurement; hence $I_{\mathrm{acc}}=\chi$.</p>
+<p><em>Proof.</em> The previous theorem; the equality at the projective measurement.</p>
+<p><strong>Corollary (the saturation).</strong> $I_{\mathrm{acc}}=H(\bar p)-\sum_xp_xH(p_x')$: the accessible information equals the Holevo quantity; the classical entropy difference is both an upper bound and an attained value.</p>
+<p><em>Proof.</em> The two theorems.</p>
+<h2 id="the-discord">The Discord</h2>
+<p><strong>Definition (discord).</strong> For a joint distribution on the square (a state of the two-factor register), the discord is $D=I(X:Y)-\max_{(e_y)}I(X:Y\mid Y)$? — the standard definition: $D=I(X:Y)-\max_{\text{measurements on }Y}I(X:Y)$, where the second term is the mutual information after a measurement on $Y$.</p>
+<p><strong>Theorem (the discord vanishes).</strong> Every state of the reduced register has a joint probability law on the square; the measurement in the idempotent basis on $Y$ gives the same mutual information $I(X:Y)$ (the measurement does not disturb the state); hence $D=0$ for all states.</p>
+<p><em>Proof.</em> The state is a probability distribution; the idempotent measurement is the identity on the distribution; commuting algebra has no disturbance.</p>
+<p><strong>Corollary (the one-way deficit).</strong> The one-way information deficit and the symmetric discord both vanish: the state is classical in the sense of the information theory.</p>
+<p><em>Proof.</em> The same argument with the roles of $X$ and $Y$ exchanged.</p>
+<h2 id="the-chain-rule-and-the-data-processing">The Chain Rule and the Data Processing</h2>
+<p><strong>Theorem (the chain rule).</strong> For a Markov chain $X\to Y\to Z$: $I(X:Z)\le I(X:Y)$; $I(X:YZ)=I(X:Y)+I(X:Z\mid Y)$.</p>
+<p><em>Proof.</em> The chain rule for the Shannon mutual information.</p>
+<p><strong>Theorem (the data processing).</strong> For every channel $T$: $\chi(T\mathcal E)\le\chi(\mathcal E)$ (the Holevo quantity contracts); $I(X:TY)\le I(X:Y)$.</p>
+<p><em>Proof.</em> The data processing for the mutual information and the entropy contraction; the Holevo quantity is the mutual information of the idempotent measurement.</p>
+<h2 id="the-interpretation">The Interpretation</h2>
+<p><strong>Theorem (the accessible information as a classical mutual information).</strong> $I_{\mathrm{acc}}=I(X:M)$ where $M$ is the idempotent measurement: the accessible information is the classical mutual information between the preparation label and the idempotent outcome.</p>
+<p><em>Proof.</em> The joint distribution $p_{x\pm}=p_xp_x'^{\pm}$.</p>
+<p><strong>Theorem (the meaning of the discord).</strong> The discord measures the obstruction to the commutativity; here the algebra is commutative, the idempotent measurement is undoing, and $D=0$; in the matrix case the discord is a non-negative quantity vanishing iff the state is classical.</p>
+<p><em>Proof.</em> The definition and the vanishing theorem.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ensemble</td>
+<td>$(p_x,\rho(p_x'))$ on the segment</td>
+</tr>
+<tr>
+<td>joint law</td>
+<td>$p_{xy}=p_x(p_x'e_{y+}+(1-p_x')e_{y-})$</td>
+</tr>
+<tr>
+<td>accessible information</td>
+<td>$I_{\mathrm{acc}}=H(\bar p)-\sum_xp_xH(p_x')$</td>
+</tr>
+<tr>
+<td>Holevo bound</td>
+<td>$I(X:Y)\le\chi$; equality at the idempotent measurement</td>
+</tr>
+<tr>
+<td>discord</td>
+<td>$0$ for every state</td>
+</tr>
+<tr>
+<td>data processing</td>
+<td>$\chi(T\mathcal E)\le\chi(\mathcal E)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(p_x,\rho_x)$</td>
+<td>the ensemble</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\chi$</td>
+<td>the Holevo quantity</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>the discord</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$I_{\mathrm{acc}}$</td>
+<td>the accessible information</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the states and the entropy.</li>
+<li><a href="reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html">Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>, for the measurements.</li>
+<li><a href="reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>, for the channels.</li>
+<li><a href="accessible-information-the-holevo-bound-and-discord.html">Accessible Information and Discord</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

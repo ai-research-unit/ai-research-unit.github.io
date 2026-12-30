@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Decoherence and the Pointer States — Biquaternion Universe</title>
+  <meta name="description" content="Decoherence is the suppression of the off-diagonal (non-classical) part of a state by the interaction with an environment. In the reduced biquaternion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-decoherence-and-the-pointer-states"><strong>Reduced Biquaternion Decoherence and the Pointer States</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p><strong>Decoherence</strong> is the suppression of the off-diagonal (non-classical) part of a state by the interaction with an environment. In the reduced biquaternion algebra the state is already diagonal in the idempotent basis, so decoherence acts as the selection of the <strong>pointer</strong> coordinates: the channels fix the idempotent basis and damp the "sector" coordinates. This article develops the decoherence in the reduced algebra.</p>
+<p><strong>The results.</strong>
+1. <strong>The pointer basis.</strong> The idempotents $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$: the basis in which every state is diagonal; the pointer observables are the elements of the symmetric slice $A^{+}=\mathbb R\Pi_{++}\oplus\mathbb R\Pi_{--}$.
+2. <strong>The sector coordinates.</strong> The "off-diagonal" part of an element is the material sector $A^{-}=iA^{+}$; the decoherence map $\delta$ sets the sector coordinates to zero: $\delta(q_+,q_-)$? — $\delta(Q_+,Q_-)=(\mathrm{Re}\,Q_+,\mathrm{Re}\,Q_-)$: the bar-to-self projection.
+3. <strong>The decoherence map.</strong> $\delta(\breve Q)=\tfrac12(\breve Q+\bar{\breve Q})$: the projection onto the symmetric slice, an idempotent channel; $\delta^{2}=\delta$; $\delta$ is trace-preserving and positivity-preserving; it is the <strong>complete dephasing</strong> in the idempotent basis.
+4. <strong>The pointer states.</strong> The states fixed by $\delta$: all the states of the segment (they are symmetric); the symmetric slice is the fixed algebra.
+5. <strong>The decoherence dynamics.</strong> The channel $\Phi_t=\delta$ for all $t&gt;0$: the decoherence is instantaneous in the reduced algebra (there is no coherent evolution: the algebra is commutative); the pointer states are stable.
+6. <strong>The classicality.</strong> Every state is classical: the decoherence map fixes every state; the off-diagonal information is zero (the sector part of a state is zero).
+7. <strong>The environment.</strong> The environment is modeled by the tensor register $A^{\otimes m}$; the channel $\operatorname{id}\otimes\operatorname{tr}_{E}$ (the partial trace) is the decoherence; the pointer states are the product states with the atomic idempotents.
+8. <strong>The entanglement-free decoherence.</strong> In the reduced register there is no entanglement to destroy: the "decoherence" is the marginalization (the partial trace), and the loss of information is the loss of correlations.
+9. <strong>The timescale.</strong> The decoherence time is $0$ (instantaneous) or the time of the marginalization channel; the classicality is structural, not dynamical.
+10. <strong>The interpretation.</strong> The pointer basis is the idempotent basis; the classicality is a consequence of the commutativity; the "einselection" selects nothing because every state is already diagonal.</p>
+<p><strong>The warning.</strong> There is no superposition to decohere: the reduced algebra is commutative, and the coherences are absent from the start. The decoherence map $\delta$ is the identity on the states and the projection on the algebra.</p>
+<p><strong>The boundaries.</strong> The states: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the sectors: <em>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</em>; the registers: <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>; the general theory: <em>Decoherence and the Pointer States</em>.</p>
+<p><strong>Notation.</strong> $\delta$ the dephasing map; $A^{+}$, $A^{-}$ the sectors; $\Pi_{\mathrm{id},\pm\pm}$ the pointer idempotents.</p>
+<h2 id="the-dephasing-map">The Dephasing Map</h2>
+<p><strong>Definition.</strong> $\delta(\breve Q)=\tfrac12(\breve Q+\bar{\breve Q})$: the projection onto the symmetric slice.</p>
+<p><strong>Theorem (the properties).</strong> $\delta$ is $\mathbb R$-linear, idempotent, trace-preserving ($\tau(\delta\breve Q)=\tau(\breve Q)$), positivity-preserving ($\delta(C_+)\subset C_+$), and it fixes the symmetric slice pointwise.</p>
+<p><em>Proof.</em> The bar is an involution; the trace is bar-invariant; the coordinates of $\delta\breve Q$ are $\tfrac12(Q_++\overline{Q_+})=\operatorname{Re}Q_+\in[-|Q_+|,|Q_+|]$; for $q_\pm\ge0$ the real parts remain $\ge0$.</p>
+<p><strong>Theorem (the fixed points).</strong> $\delta\breve Q=\breve Q$ iff $\breve Q\in A^{+}$; the states of the segment are fixed; the material sector $A^{-}$ is annihilated.</p>
+<p><em>Proof.</em> $\delta$ is the projection with image $A^{+}$ and kernel $A^{-}$.</p>
+<h2 id="the-pointer-states-and-the-classicality">The Pointer States and the Classicality</h2>
+<p><strong>Theorem (all states are pointer states).</strong> Every state $\rho(p)$ is symmetric: $\delta\rho(p)=\rho(p)$; the decoherence map is the identity on the state segment.</p>
+<p><em>Proof.</em> The state is a real idempotent combination.</p>
+<p><strong>Theorem (the einselection is trivial).</strong> The stable states of the decoherence map are all the states; there is no preferred pointer basis besides the idempotent basis of the algebra; the pointer observable is the element $P=\Pi_{\mathrm{id},++}$ (the indicator).</p>
+<p><em>Proof.</em> The fixed algebra is the symmetric slice; its minimal idempotents are the two pointer states.</p>
+<h2 id="the-environment-and-the-partial-trace">The Environment and the Partial Trace</h2>
+<p><strong>Theorem (the environmental decoherence).</strong> For the register $A\otimes A_E$ and the environment in a state $\rho_E$: the channel $\breve Q\mapsto\operatorname{tr}_E(\breve Q\otimes\rho_E)$ is a channel; in the reduced algebra it is the identity on the diagonal and the dephasing on the sector part? — $\operatorname{tr}_E$ is the marginal sum; on the atomic coordinates it is the marginal.</p>
+<p><em>Proof.</em> The partial trace of <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>.</p>
+<p><strong>Theorem (no entanglement loss).</strong> The environmental decoherence destroys no entanglement, since there is none: the register is separable; the "decoherence" is the loss of correlations of a classical distribution.</p>
+<p><em>Proof.</em> Every state is separable.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dephasing map</td>
+<td>$\delta(\breve Q)=\frac12(\breve Q+\bar{\breve Q})$</td>
+</tr>
+<tr>
+<td>fixed algebra</td>
+<td>$A^{+}=\mathbb R\Pi_{++}\oplus\mathbb R\Pi_{--}$</td>
+</tr>
+<tr>
+<td>pointer states</td>
+<td>all the states of the segment</td>
+</tr>
+<tr>
+<td>kernel</td>
+<td>the material sector $A^{-}$</td>
+</tr>
+<tr>
+<td>decoherence time</td>
+<td>$0$ (structural)</td>
+</tr>
+<tr>
+<td>environment</td>
+<td>the partial trace; no entanglement loss</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\delta$</td>
+<td>the dephasing map</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$A^{+},A^{-}$</td>
+<td>the sectors</td>
+<td><em>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html">The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</a>, for the sectors.</li>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the states.</li>
+<li><a href="finite-dimensional-informational-theory-states-channels-and-entropy.html">Finite-Dimensional Informational Theory: States, Channels and Entropy</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

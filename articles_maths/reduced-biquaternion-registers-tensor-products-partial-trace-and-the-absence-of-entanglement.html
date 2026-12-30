@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement — Biquaternion Universe</title>
+  <meta name="description" content="A register of binary factors is the tensor power of the reduced biquaternion algebra. By the real splitting of the tensor products, (Tensor Products of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement"><strong>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>register</strong> of $n$ binary factors is the tensor power $A^{\otimes n}$ of the reduced biquaternion algebra $A=\mathbb C\oplus\mathbb C$. By the real splitting of the tensor products, $A^{\otimes n}\cong\mathbb C^{2^{n}}$ (<em>Tensor Products of Reduced Biquaternion Algebras: the Real Splitting, the Algebras $\mathbb C^{2^{n}}$ and the Subsystem Cuts</em>): the register is the commutative algebra of the $2^{n}$ "atomic" idempotents (the corners $f_\sigma$, $\sigma\in\{0,1\}^{n}$), and its states are the <strong>probability distributions on the Boolean cube</strong> $\{0,1\}^{n}$. This article develops the registers: the tensor products, the partial trace, the marginals, the product states, the absence of entangled states and the replacement of the GHZ/W/tangle apparatus by classical perfect correlations.</p>
+<p><strong>The results.</strong>
+1. <strong>The register.</strong> $A^{\otimes n}\cong\mathbb C^{2^{n}}$, with the $2^{n}$ atomic idempotents $f_\sigma$ (the corners of the Peirce families: $f_\sigma=\bigotimes_{j=1}^{n}\Pi_{\mathrm{id},\sigma_j\sigma_j}$); the trace is $\tau(\breve Q)=\sum_\sigma\breve Q_\sigma$ in the atomic coordinates; the states are the probability vectors $(p_\sigma)_{\sigma}$ on the cube.
+2. <strong>The partial trace.</strong> For a subset $S\subset\{1,\dots,n\}$: $\operatorname{tr}_{S^{c}}(\breve Q)_{(\sigma_S)}=\sum_{\sigma_{S^{c}}}\breve Q_{(\sigma_S,\sigma_{S^{c}})}$: the <strong>marginal</strong> on the cube of $S$; $\tau_{S}(\operatorname{tr}_{S^{c}}\breve Q)=\tau(\breve Q)$; $\operatorname{tr}_{S^{c}}(1)=2^{|S^{c}|}\,1_{S}$.
+3. <strong>The marginals.</strong> The marginal of a state is the marginal distribution of the Boolean cube; the family of marginals of a distribution is consistent (the marginal of a marginal is a marginal); the full set of $1$-factor marginals is the family of the $n$ bias parameters $p_j=P(\sigma_j=1)$.
+4. <strong>The product states.</strong> $\rho=\bigotimes_j\rho_j$ is a product state iff its distribution is a product distribution $p_\sigma=\prod_jp_j(\sigma_j)$; the product state is determined by the $n$ factor states; $\tau(\otimes\rho_j)=\prod_j\tau(\rho_j)$.
+5. <strong>The tensor product of states is a state.</strong> If $\rho_j$ are states then $\otimes_j\rho_j$ is a state; the product states are the extreme points of the set of states with given marginals? — the product states form a subset of the state set of dimension $n$ inside the simplex of dimension $2^{n}-1$.
+6. <strong>The absence of entangled states.</strong> Every state of the register is a probability distribution on the cube; for every state there exist product states whose convex hull contains it (the simplex of the cube is the convex hull of the $2^{n}$ point masses, which are product states); hence <strong>no state is entangled</strong>: the set of separable states is the whole state set.
+7. <strong>The rank-one (pure) states.</strong> The pure states are the point masses $\delta_\sigma$ (the atomic idempotents $f_\sigma$): $2^{n}$ of them, all product states; a pure state of the register is a product of pure factor states.
+8. <strong>The GHZ/W states.</strong> The GHZ and W superpositions do not exist in the register: there is no superposition of the atomic idempotents (the algebra is commutative and the states are probability vectors, not vectors of a Hilbert space); the <strong>classical replacement</strong> is the perfectly correlated distribution $\tfrac12(\delta_{00\cdots0}+\delta_{11\cdots1})$, whose marginals are uniform and whose pairwise correlations are perfect.
+9. <strong>The tangle (concurrence).</strong> The tangle of a $2$-factor state is identically $0$: with the concurrence $C(\rho)$ defined from the $4$ atomic coordinates, every distribution of two bits has $C=0$ (the rank of the $2\times2$ probability matrix is at most $2$ and the separable decomposition is explicit); no monogamy can hold with a zero quantity.</p>
+<p><strong>The warning.</strong> "Entanglement" is a property of the convex structure of the states relative to the product states: here the simplex of the cube is the convex hull of the point masses and every point mass is a product state, so the separable set is the whole state set; the perfect correlations of the classical distribution $\tfrac12(\delta_{00}+\delta_{11})$ are the exact classical shadow of the GHZ correlations and carry no entanglement.</p>
+<p><strong>The boundaries.</strong> The tensor products: <em>Tensor Products of Reduced Biquaternion Algebras: the Real Splitting, the Algebras $\mathbb C^{2^{n}}$ and the Subsystem Cuts</em>; the registers of two-level factors: <em>Registers of Two-Level Factors: the Peirce Families and the Partial Trace of a Reduced Register</em>; the entropy: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the general theory: <em>Registers, Tensor Products and Entanglement</em>.</p>
+<p><strong>Notation.</strong> $\sigma\in\{0,1\}^{n}$; $f_\sigma$ the atomic idempotents; $\operatorname{tr}_{S^{c}}$ the partial trace; $p_\sigma$ the atomic probabilities; $\delta_\sigma$ the point mass.</p>
+<h2 id="the-register-and-its-coordinates">The Register and its Coordinates</h2>
+<p><strong>Theorem (the register is $\mathbb C^{2^{n}}$).</strong> $A^{\otimes n}\cong\mathbb C^{2^{n}}$ with the atomic idempotents $f_\sigma=\bigotimes_{j=1}^{n}\Pi_{\mathrm{id},\sigma_j\sigma_j}$, $\sigma\in\{0,1\}^{n}$; $f_\sigma f_\tau=\delta_{\sigma\tau}f_\sigma$, $\sum_\sigma f_\sigma=1$.</p>
+<p><em>Proof.</em> The real splitting of the tensor product of the reduced biquaternion algebras (<em>Tensor Products of Reduced Biquaternion Algebras: the Real Splitting, the Algebras $\mathbb C^{2^{n}}$ and the Subsystem Cuts</em>); the product of the idempotents is the tensor product of the products.</p>
+<p><strong>Theorem (the trace and the states).</strong> $\tau(\breve Q)=\sum_\sigma\breve Q_\sigma$ in the coordinates $\breve Q=\sum_\sigma\breve Q_\sigma f_\sigma$; the states are the probability vectors $(p_\sigma)$ on the cube; the pure states are the $2^{n}$ point masses $\delta_\sigma$; the uniform state is $2^{-n}1$.</p>
+<p><em>Proof.</em> $\tau(\Pi_{\mathrm{id},\pm\pm})=1$ gives $\tau(f_\sigma)=1$; the cone is the orthant in the atomic coordinates; the slice $\tau=1$ is the simplex of the cube.</p>
+<h2 id="the-partial-trace-and-the-marginals">The Partial Trace and the Marginals</h2>
+<p><strong>Definition (the partial trace).</strong> For $S\subset\{1,\dots,n\}$: $\operatorname{tr}_{S^{c}}\breve Q=\sum_{\sigma_{S^{c}}}\breve Q_{(\sigma_S,\sigma_{S^{c}})}f_{\sigma_S}^{S}$ in the atomic coordinates, an element of $A^{\otimes S}$.</p>
+<p><strong>Theorem (the properties).</strong> $\operatorname{tr}_{S^{c}}$ is linear and trace-preserving: $\tau_S(\operatorname{tr}_{S^{c}}\breve Q)=\tau(\breve Q)$; $\operatorname{tr}_{S^{c}}(1)=2^{|S^{c}|}1_{S}$; $\operatorname{tr}_{S^{c}}\circ\operatorname{tr}_{T^{c}}=\operatorname{tr}_{(S\cup T)^{c}}$ for $S\subset T$; the partial trace of a product is the product of the traces: $\operatorname{tr}_{S^{c}}(\breve Q_S\otimes\breve R_{S^{c}})=\breve Q_S\,\tau_{S^{c}}(\breve R_{S^{c}})$.</p>
+<p><em>Proof.</em> Summing over the atomic coordinates; the counts $2^{|S^{c}|}$; the iterated sums; the multiplicativity of the sum over a product.</p>
+<p><strong>Corollary (the marginals).</strong> The marginal distribution of a state on $S$ is $p^S_{\sigma_S}=\sum_{\sigma_{S^{c}}}p_{(\sigma_S,\sigma_{S^{c}})}$; it is a probability vector on $\{0,1\}^{|S|}$; the marginals are consistent; the one-factor marginals are the $n$ biases.</p>
+<p><em>Proof.</em> The partial trace in the atomic coordinates is the marginal sum.</p>
+<h2 id="the-product-states-and-the-absence-of-entanglement">The Product States and the Absence of Entanglement</h2>
+<p><strong>Theorem (the product states).</strong> The states of the form $\rho=\otimes_{j=1}^{n}\rho_j$ are exactly the product distributions $p_\sigma=\prod_jp_j(\sigma_j)$; $\tau(\otimes\rho_j)=\prod_j$; the product states form a submanifold of dimension $n$ in the simplex of dimension $2^{n}-1$.</p>
+<p><em>Proof.</em> $(\otimes\rho_j)_\sigma=\prod_j(\rho_j)_{\sigma_j}$; the trace of a tensor product is the product of the traces.</p>
+<p><strong>Theorem (no entanglement).</strong> Every state of the register is separable: it is a convex combination of the point masses $\delta_\sigma$, which are product states; the set of separable states equals the whole state set; every pure state is a product of pure factor states.</p>
+<p><em>Proof.</em> $p=\sum_\sigma p_\sigma\delta_\sigma$; $\delta_\sigma=\otimes_j\delta_{\sigma_j}$; the pure states are the point masses.</p>
+<p><strong>Corollary (the entanglement entropy vanishes).</strong> For every state and every cut $S|S^{c}$: $S(\rho)=H(p)\le H(p^S)+H(p^{S^{c}})$ with equality iff the state is a product across the cut? — the mutual information $I(S:S^{c})=H(p^S)+H(p^{S^{c}})-H(p)\ge0$, and the entanglement entropy (the von Neumann entropy of the reduced state of a pure state of a bipartite system) is identically $0$ on the pure states.</p>
+<p><em>Proof.</em> The pure states are the point masses: their marginals are point masses, of entropy $0$.</p>
+<h2 id="the-ghzw-states-and-the-classical-replacement">The GHZ/W States and the Classical Replacement</h2>
+<p><strong>Theorem (no GHZ/W superposition).</strong> The register has no superposition of the atomic idempotents: every state is a probability distribution; the GHZ and W combinations do not exist.</p>
+<p><em>Proof.</em> The algebra is commutative and the states are the points of the simplex; a superposition $\alpha f_{00}+\beta f_{11}$ is not a state, not being of trace $1$ and positive unless one coefficient vanishes.</p>
+<p><strong>Theorem (the classical perfect correlations).</strong> The distribution $p=\tfrac12(\delta_{00\cdots0}+\delta_{11\cdots1})$ is a state; every one-factor marginal is uniform; every pair of factors is perfectly correlated; the entropy is $H(p)=1$ bit while each factor's entropy is $1$ bit and each pair's joint entropy is $1$ bit: $I(\text{any two})=1$ bit.</p>
+<p><em>Proof.</em> $\tfrac12(\delta_0+\delta_1)$ is a probability vector; the marginals are uniform; the joint distribution of any pair is $\tfrac12(\delta_{00}+\delta_{11})$, of entropy $1$.</p>
+<p><strong>Corollary (the tangle vanishes).</strong> The tangle (concurrence) of a $2$-factor state is identically $0$; hence no monogamy inequality can be non-trivial, and the monogamy is replaced by the trivial identity $0\le0$.</p>
+<p><em>Proof.</em> The concurrence is defined as a function of the state vanishing on the separable states; here all states are separable.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>register</td>
+<td>$A^{\otimes n}\cong\mathbb C^{2^{n}}$, atomic idempotents $f_\sigma$</td>
+</tr>
+<tr>
+<td>states</td>
+<td>probability vectors on the cube $\{0,1\}^{n}$</td>
+</tr>
+<tr>
+<td>partial trace</td>
+<td>marginal sum $\sum_{\sigma_{S^{c}}}$</td>
+</tr>
+<tr>
+<td>product states</td>
+<td>product distributions</td>
+</tr>
+<tr>
+<td>separable states</td>
+<td>the whole state set</td>
+</tr>
+<tr>
+<td>GHZ/W</td>
+<td>absent; the classical $\tfrac12(\delta_{0\cdots0}+\delta_{1\cdots1})$</td>
+</tr>
+<tr>
+<td>tangle</td>
+<td>identically $0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$f_\sigma$</td>
+<td>the atomic idempotents</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}_{S^{c}}$</td>
+<td>the partial trace</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$p_\sigma$</td>
+<td>the atomic probabilities</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\delta_\sigma$</td>
+<td>the point mass state</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="tensor-products-of-reduced-biquaternion-algebras-the-real-splitting-the-algebras-c-2n-and-the-subsystem-cuts.html">Tensor Products of Reduced Biquaternion Algebras: the Real Splitting, the Algebras $\mathbb C^{2^{n}}$ and the Subsystem Cuts</a>, for the register algebra.</li>
+<li><a href="registers-of-two-level-factors-the-peirce-families-and-the-partial-trace-of-a-reduced-register.html">Registers of Two-Level Factors: the Peirce Families and the Partial Trace of a Reduced Register</a>, for the Peirce families and the partial trace.</li>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the entropy.</li>
+<li><a href="registers-tensor-products-partial-trace-and-entanglement.html">Registers, Tensor Products and Entanglement</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
