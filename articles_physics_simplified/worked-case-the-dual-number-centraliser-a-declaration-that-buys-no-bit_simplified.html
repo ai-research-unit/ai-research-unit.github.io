@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The isotropic vector has; has minimal polynomial and is neither Hermitian nor anti-Hermitian. Its centraliser is the dual numbers: commutative…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit-simplified"><strong>Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The isotropic vector $\vec N=\vec e_x+i\vec e_y$ has $\vec N^2=0$; $\tilde Q=e_t+\vec N$ has minimal polynomial $(X-1)^2$ and is neither Hermitian nor anti-Hermitian. Its centraliser is the dual numbers $\mathbb{C}e_t\oplus\mathbb{C}\vec N\cong\mathbb{C}[\varepsilon]/(\varepsilon^2)$: commutative, two-dimensional, not semisimple, with only the idempotents $0$ and $e_t$. Every non-scalar Hermitian element is radial, so the dual-number row is reached only off the real forms; the reality condition, not the dimension, supplies the bit.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-an-isotropic-vector">1. An isotropic vector</h3>
+<p>$\vec N=\vec e_x+i\vec e_y$ satisfies $\vec N^2=0$; the element $\tilde Q=e_t+\vec N$ has minimal polynomial $(X-1)^2$.</p>
+<h3 id="2-the-centraliser">2. The centraliser</h3>
+<p>It is $\mathbb{C}e_t\oplus\mathbb{C}\vec N\cong\mathbb{C}[\varepsilon]/(\varepsilon^2)$, the dual numbers: commutative, two-dimensional, not semisimple.</p>
+<h3 id="3-no-idempotent">3. No idempotent</h3>
+<p>The only idempotents are $0$ and $e_t$: no atoms, no bit.</p>
+<h3 id="4-why-the-hermitian-row-is-different">4. Why the Hermitian row is different</h3>
+<p>Every non-scalar Hermitian element is radial, $(i\vec h)^2=\lvert\vec h\rvert^2e_t$, and its centraliser is $\mathbb{C}\oplus\mathbb{C}$ with its two projectors.</p>
+<h3 id="5-the-lesson">5. The lesson</h3>
+<p>The declared context is the centraliser of a Hermitian root; the reality condition, not the dimension, supplies the bit.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim that commutative two-dimensional subalgebras are rare, only that this one carries no non-trivial idempotent.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>An isotropic vector gives a non-Hermitian element with a repeated minimal polynomial.</li>
+<li>Its centraliser is the two-dimensional commutative dual numbers.</li>
+<li>That algebra has no idempotent beyond zero and one, so no bit.</li>
+<li>Hermitian non-scalars are radial and have two-pointed centralisers.</li>
+<li>What supplies the bit is the Hermitian reality condition, not the dimension.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A dual-number centraliser shows that a two-dimensional commutative declaration without a Hermitian root yields no two-valued observable.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The component checks, the idempotent solving, the comparison table and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: One Axis, Two Sectors — the Projector and the Null Ray (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One axis: in it is the Hermitian root and the two projectors; in it is the two -null elements. The projector is idempotent, Hermitian and of trace…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-one-axis-two-sectors-the-projector-and-the-null-ray-simplified"><strong>Worked Case: One Axis, Two Sectors — the Projector and the Null Ray (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-one-axis-two-sectors-the-projector-and-the-null-ray.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> One axis $\vec u$: in $\mathbb{B}_\Psi$ it is the Hermitian root $i\vec u$ and the two projectors $\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u)$; in $\mathbb{B}_\Phi$ it is the two $N$-null elements $\nu_\pm=i\tilde\Pi_\pm=\tfrac12(ie_t\mp\vec u)$. The projector is idempotent, Hermitian and of trace $1$; its image is anti-Hermitian, $N$-null, of square $-\tilde\Pi$ and trace $i$. The switch $i\cdot$ is a real-linear bijection with $(iX)(iY)=-XY$: it preserves neither product nor idempotence.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-informational-reading">1. The informational reading</h3>
+<p>In $\mathbb{B}_\Psi$ the axis gives the Hermitian root $i\vec u$ and the two projectors $\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u)$: idempotent, Hermitian, trace one.</p>
+<h3 id="2-the-material-reading">2. The material reading</h3>
+<p>In $\mathbb{B}_\Phi$ the same datum is the pair of $N$-null elements $\nu_\pm=i\tilde\Pi_\pm=\tfrac12(ie_t\mp\vec u)$: anti-Hermitian, square $-\tilde\Pi_\pm$, trace $i$.</p>
+<h3 id="3-the-switch-is-not-a-homomorphism">3. The switch is not a homomorphism</h3>
+<p>Multiplication by $i$ is a real-linear bijection but $(iX)(iY)=-XY$. It carries no product and no idempotent to a product and an idempotent: a Boolean bit becomes a pair of null elements.</p>
+<h3 id="4-what-the-two-readings-share">4. What the two readings share</h3>
+<p>The datum and nothing else; neither reading authenticates the other.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not define a map of algebras and claims no identification of the two sectors.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>One axis is read as a Hermitian root and its projectors in the informational sector.</li>
+<li>The same axis is read as two null elements in the material sector.</li>
+<li>Multiplication by i preserves neither product nor idempotence.</li>
+<li>So a Boolean bit is not a material bit and no algebra maps to an algebra.</li>
+<li>The two readings share only the declared datum.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One declared axis appears as two Hermitian projectors in the informational sector and as two null elements in the material sector, and the switch between them is a linear bijection that is not an algebra map.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The sector conventions, the explicit component checks, the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

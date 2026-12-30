@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Four-Velocity, Rapidity and the Wigner Gyration (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material four-velocity has norm; collinear rapidities add; two boosts compose to a boost times the gyration, and the velocity ball is rotated…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-four-velocity-rapidity-and-the-wigner-gyration-simplified"><strong>Worked Case: The Four-Velocity, Rapidity and the Wigner Gyration (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-four-velocity-rapidity-and-the-wigner-gyration.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material four-velocity $\tilde V_\Phi=i\gamma e_t+\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ has norm $-1$; collinear rapidities add; two boosts compose to a boost times the gyration, and the velocity ball is rotated by $\operatorname{gyr}[\vec u,\vec v]$, the rational 9--40--41 rotation for $(0.6\vec e_x,0.6\vec e_y)$. The reading $i\tilde V_\Phi=-\gamma e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ has eigenvalues $-e^{\mp\theta_{\mathrm{rap}}}$ and determinant one; its positive representative $\mathcal B_\Psi=-i\tilde V_\Phi$ is the inverse square of the boost rotor. On a state the boost congruence gives $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}$, equal to one only at zero rapidity: a boost is not a channel. The gyration rotor is real, its congruence is its adjoint, it preserves the slice and the Bures distance, and it acts on the Bloch ball by the same matrix as on the velocity ball.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-velocity">1. The four-velocity</h3>
+<p>$\tilde V_\Phi=i\gamma e_t+\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$, norm $-1$; collinear rapidities add.</p>
+<h3 id="2-the-reading">2. The reading</h3>
+<p>$i\tilde V_\Phi=-\gamma e_t+i\sinh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ has eigenvalues $-e^{\mp\theta_{\mathrm{rap}}}$ and determinant one; its positive representative is the inverse square of the boost rotor.</p>
+<h3 id="3-a-boost-is-not-a-channel">3. A boost is not a channel</h3>
+<p>On a state the boost congruence gives $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rap}}+s_\parallel\sinh\theta_{\mathrm{rap}}$, equal to one only at zero rapidity.</p>
+<h3 id="4-the-wigner-gyration">4. The Wigner gyration</h3>
+<p>Two boosts compose to a boost times the gyration; the velocity ball is rotated by $\operatorname{gyr}[\vec u,\vec v]$, the rational 9--40--41 rotation for $(0.6\vec e_x,0.6\vec e_y)$.</p>
+<h3 id="5-what-is-shared">5. What is shared</h3>
+<p>The gyration rotor is real, its congruence is its adjoint, it preserves the slice and the Bures distance, and it acts on the Bloch ball by the same matrix as on the velocity ball.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim that a boost maps states to states; the boost is not a channel on the state slice.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The four-velocity is a timelike material element of unit norm.</li>
+<li>Its Hermitian reading has determinant one and exponential eigenvalues.</li>
+<li>A boost changes the state normalization and is therefore not a channel.</li>
+<li>Two boosts compose to a boost times the Wigner gyration.</li>
+<li>The gyration is the one operation that is the same isometry in both sectors.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The four-velocity and the boost are material; the boost fails as a state channel, while the Wigner gyration is the shared Bures isometry of the two sectors.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit rapidity composition, the gyration matrix, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

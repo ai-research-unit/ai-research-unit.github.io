@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Wave Number and the Plane-Wave Momentum Eigenvalue (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material wave-number element is the four-momentum in inverse-length dress: norm, dispersion; the gradient acts on a plane wave by left…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-wave-number-and-the-plane-wave-momentum-eigenvalue-simplified"><strong>Worked Case: The Wave Number and the Plane-Wave Momentum Eigenvalue (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-wave-number-and-the-plane-wave-momentum-eigenvalue.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material wave-number element $\tilde\Upsilon_\Phi=i\nu'_te_t+\vec\nu_\Phi$ is the four-momentum in inverse-length dress: norm $-\nu_m^2$, dispersion $\nu_t'^2-\nu_\Phi^2=\nu_m^2$; the gradient acts on a plane wave by left multiplication by $2\pi i\tilde\Upsilon_\Phi$, the phase is $2\pi(\vec\nu_\Phi\cdot\vec r-\nu'_tr'_t)$, and wave numbers add with momenta. Its reading $i\tilde\Upsilon_\Phi=-\nu'_te_t+i\vec\nu_\Phi$ is Hermitian with eigenvalues $-\nu'_t\pm\nu_\Phi$ and determinant $\nu_m^2$; the positive representative $-i\tilde\Upsilon_\Phi$ has eigenvalues $\nu'_t\pm\nu_\Phi=\nu_me^{\pm\theta_{\mathrm{rap}}}$ on shell. On a plane wave the spatial eigenvalue is $\vec\nu_\Phi$, the temporal eigenvalue is $\nu'_t$, the de Broglie length is $1/\nu_\Phi$, and the mass shell is the pole set.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-wave-number-element">1. The wave-number element</h3>
+<p>$\tilde\Upsilon_\Phi=i\nu'_te_t+\vec\nu_\Phi$ has norm $-\nu_m^2$ and dispersion $\nu_t'^2-\nu_\Phi^2=\nu_m^2$.</p>
+<h3 id="2-the-plane-wave">2. The plane wave</h3>
+<p>The gradient acts by left multiplication by $2\pi i\tilde\Upsilon_\Phi$ and the phase is $2\pi(\vec\nu_\Phi\cdot\vec r-\nu'_tr'_t)$; wave numbers add with momenta.</p>
+<h3 id="3-the-reading">3. The reading</h3>
+<p>$i\tilde\Upsilon_\Phi=-\nu'_te_t+i\vec\nu_\Phi$ has eigenvalues $-\nu'_t\pm\nu_\Phi$ and determinant $\nu_m^2$; the positive representative has eigenvalues $\nu_me^{\pm\theta_{\mathrm{rap}}}$ on shell.</p>
+<h3 id="4-the-eigenvalues">4. The eigenvalues</h3>
+<p>The spatial eigenvalue is $\vec\nu_\Phi$, the temporal one $\nu'_t$, and the de Broglie length is $1/\nu_\Phi$.</p>
+<h3 id="5-the-mass-shell">5. The mass shell</h3>
+<p>The mass shell is the pole set of the propagator.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim that the wave number and the momentum are different objects; they are one element in different dress.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The wave-number element is the four-momentum in inverse-length units.</li>
+<li>Its norm gives the dispersion relation.</li>
+<li>The gradient acts on plane waves by left multiplication.</li>
+<li>The Hermitian reading has temporal and spatial eigenvalues on shell.</li>
+<li>The mass shell is the pole set and the de Broglie length fixes the wavelength.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>What the four-momentum is in inverse-length dress is a material wave-number element; its Hermitian reading has the plane-wave spectrum and its mass shell is the pole set.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit numerical 3-4-5 and massless mode calculations, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

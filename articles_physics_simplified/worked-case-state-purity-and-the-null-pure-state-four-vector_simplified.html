@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The State, Purity and the Null Pure-State Four-Vector (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The state has spectrum, Born weights, purity and linear entropy. Its material counterpart has norm: timelike for and null on. The pure-state sphere…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-state-purity-and-the-null-pure-state-four-vector-simplified"><strong>Worked Case: The State, Purity and the Null Pure-State Four-Vector (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-state-purity-and-the-null-pure-state-four-vector.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ has spectrum $\tfrac12(1\pm r)$, Born weights $p_\pm(\vec u)=\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$, purity $\tfrac12(1+r^2)$ and linear entropy $\tfrac12(1-r^2)=2N(\tilde{Ϛ}_\Psi)$. Its material counterpart $-i\tilde{Ϛ}_\Psi=\tfrac12(-ie_t+\vec s_\Psi)$ has norm $-\tfrac14(1-r^2)$: timelike for $r&lt;1$ and null on $r=1$. The pure-state sphere is the null cone; the mixed interior is the timelike interior. A boost preserves the material norm and moves the informational slice, which is why the interval is Lorentz invariant and the purity is not.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-state">1. The state</h3>
+<p>$\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ has spectrum $\tfrac12(1\pm r)$ and Born weights $p_\pm(\vec u)=\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$.</p>
+<h3 id="2-purity-and-linear-entropy">2. Purity and linear entropy</h3>
+<p>Purity is $\tfrac12(1+r^2)$ and linear entropy $\tfrac12(1-r^2)=2N(\tilde{Ϛ}_\Psi)$.</p>
+<h3 id="3-the-material-counterpart">3. The material counterpart</h3>
+<p>$-i\tilde{Ϛ}_\Psi=\tfrac12(-ie_t+\vec s_\Psi)$ has norm $-\tfrac14(1-r^2)$: timelike for $r&lt;1$, null on $r=1$.</p>
+<h3 id="4-the-two-spheres">4. The two spheres</h3>
+<p>The pure-state sphere $r=1$ is the null cone; the mixed interior $r&lt;1$ is the timelike interior.</p>
+<h3 id="5-why-the-split-matters">5. Why the split matters</h3>
+<p>A boost preserves the material norm and moves the informational slice: the interval is Lorentz invariant and the purity is not.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim that purity is a Lorentz scalar, nor that the material norm and the informational form are the same object.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A state has spectrum set by its Bloch radius and Born weights set by the chosen axis.</li>
+<li>Its purity and linear entropy are functions of that radius.</li>
+<li>The material counterpart has norm proportional to one minus the radius squared.</li>
+<li>Pure states lie on the null cone and mixed states in the timelike interior.</li>
+<li>Boosts preserve the material norm but not the informational purity.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The purity is a Hermitian form while the quaternionic norm of the material counterpart measures mixedness and causal type; the pure-state sphere is the null cone.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit component calculations, the boost check, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Schrödinger Equation and the Central Switch (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The pair is the Hermitian energy Hamiltonian and its material generator, with and. The material writing is (equivalently ); its flow is -unitary…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-schrodinger-equation-and-the-central-switch-simplified"><strong>Worked Case: The Schrödinger Equation and the Central Switch (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-the-schrodinger-equation-and-the-central-switch.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The pair is the Hermitian energy Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=H_Ee_t$ and its material generator $\tilde Q_{\Phi,\mathrm{gen}}=-i\tilde H_{\Psi,\mathrm{ham}}=-iH_Ee_t$, with $H_E=-\frac{1}{8\pi^2m}\Delta_\Phi+V$ and $\hat H=2\pi H_E=-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$. The material writing is $\partial_\theta\Xi=\tilde Q_{\Phi,\mathrm{gen}}\Xi$ (equivalently $\partial_{r'_t}\Xi=-2\pi iH_E\Xi$); its flow $\tilde U=\exp(\theta\tilde Q_{\Phi,\mathrm{gen}})=\exp(-2\pi iH_Er'_t)$ is $*$-unitary, preserves the norm and satisfies continuity with $\rho=|\Xi|^2$ and $\vec j=\rho\vec\nabla_\Phi S/m$. The informational writing is $i\partial_\theta\Xi=\tilde H_{\Psi,\mathrm{ham}}\Xi$ (equivalently $i\partial_{r'_t}\Xi=\hat H\Xi$); the reading has spectrum $E=k^2/(8\pi^2m)+V$ (or $2\pi E$ for $\hat H$), the unitary channel, Born weights $p_n=|c_n|^2$, position density $p(A)=\int_A|\Xi|^2d^3r$, expectation $\langle H_E\rangle=\sum p_nE_n$ and the current. The central $i$ in the equation is the switch, $i\tilde Q_{\Phi,\mathrm{gen}}=\tilde H_{\Psi,\mathrm{ham}}$; the factor $2\pi$ is $\hbar^{-1}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-pair">1. The pair</h3>
+<p>$\tilde H_{\Psi,\mathrm{ham}}=H_Ee_t$ and $\tilde Q_{\Phi,\mathrm{gen}}=-i\tilde H_{\Psi,\mathrm{ham}}=-iH_Ee_t$, with $H_E=-\frac{1}{8\pi^2m}\Delta_\Phi+V$ and $\hat H=2\pi H_E=-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$.</p>
+<h3 id="2-the-material-writing">2. The material writing</h3>
+<p>$\partial_\theta\Xi=\tilde Q_{\Phi,\mathrm{gen}}\Xi$ (equivalently $\partial_{r'_t}\Xi=-2\pi iH_E\Xi$); the flow $\exp(-2\pi iH_Er'_t)$ is $*$-unitary and preserves the norm, with continuity $\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec j=0$, $\rho=|\Xi|^2$, $\vec j=\rho\vec\nabla_\Phi S/m$.</p>
+<h3 id="3-the-informational-writing">3. The informational writing</h3>
+<p>$i\partial_\theta\Xi=\tilde H_{\Psi,\mathrm{ham}}\Xi$ (equivalently $i\partial_{r'_t}\Xi=\hat H\Xi$); the unitary channel, Born weights $p_n=|c_n|^2$, position density $p(A)=\int_A|\Xi|^2d^3r$, expectation $\langle H_E\rangle=\sum p_nE_n$.</p>
+<h3 id="4-the-switch-and-the-factor">4. The switch and the factor</h3>
+<p>The central $i$ in the equation is the switch, $i\tilde Q_{\Phi,\mathrm{gen}}=\tilde H_{\Psi,\mathrm{ham}}$; the factor $2\pi$ is $\hbar^{-1}$.</p>
+<h3 id="5-the-field-is-central">5. The field is central</h3>
+<p>The field is central and scalar; the Bloch ball, purity and linear entropy do not apply, and the density matrix collapses to $e_t$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim the Bloch-ball formalism applies to a scalar field; the density matrix here is a single central element.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The energy Hamiltonian is Hermitian and central.</li>
+<li>Multiplying by minus i gives the material generator.</li>
+<li>The material equation is the Schrödinger equation written with the generator.</li>
+<li>The informational writing is the same equation divided by i.</li>
+<li>The central i is the switch and 2 pi is inverse hbar.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Schrödinger equation is one equation read twice: the material generator and the Hermitian Hamiltonian differ by the central switch i, and the factor 2 pi is inverse hbar.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit operator conventions, the continuity calculation, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

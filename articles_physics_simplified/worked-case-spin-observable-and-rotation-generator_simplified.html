@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Spin Observable and the Rotation Generator (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material element is the anti-Hermitian generator of the rotation about; its rotor has unit norm and rotates vectors by twice the argument. Its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-spin-observable-and-the-rotation-generator-simplified"><strong>Worked Case: The Spin Observable and the Rotation Generator (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-spin-observable-and-rotation-generator.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material element $s\vec e_\imath$ is the anti-Hermitian generator of the rotation about $\vec e_\imath$; its rotor $\exp(\theta s\vec e_\imath)$ has unit norm and rotates vectors by twice the argument. Its reading $\tilde S_{\Psi,\imath}=is\vec e_\imath$ is the Hermitian spin observable: spectrum $\pm s$, matrix image $s\sigma_\imath$, expectation $s(\vec s_\Psi)_\imath$ and Born weights $\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$. The magnetic Hamiltonian $-\omega_L\tilde S_{\Psi,z}$ evolves the state by the same rotor; the material sector carries the arrow, the axis and the angle, the informational sector the outcomes, the expectation and the weights, and the number $s$ is shared.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-material-generator">1. The material generator</h3>
+<p>$s\vec e_\imath$ is anti-Hermitian; its rotor $\exp(\theta s\vec e_\imath)$ has unit norm and its congruence rotates vectors by twice the argument.</p>
+<h3 id="2-the-informational-observable">2. The informational observable</h3>
+<p>$\tilde S_{\Psi,\imath}=is\vec e_\imath$ is Hermitian, with spectrum $\pm s$ and matrix image $s\sigma_\imath$.</p>
+<h3 id="3-the-expectation-and-the-weights">3. The expectation and the weights</h3>
+<p>On a state the expectation is $s(\vec s_\Psi)_\imath$ and the Born weights are $\tfrac12(1\pm\vec u\cdot\vec s_\Psi)$.</p>
+<h3 id="4-the-evolution">4. The evolution</h3>
+<p>The magnetic Hamiltonian $-\omega_L\tilde S_{\Psi,z}$ evolves the state by the same rotor; the spin precession is read from the expectation.</p>
+<h3 id="5-what-each-sector-carries">5. What each sector carries</h3>
+<p>The material sector carries the arrow, the axis and the angle; the informational sector carries the outcomes, the expectation and the weights; the number $s$ is shared.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim that the generator and the observable are two objects: they are the two readings of one element under the switch.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The rotation generator is an anti-Hermitian material element.</li>
+<li>Its reading by i is the Hermitian spin observable.</li>
+<li>The observable has spectrum plus or minus s and spinor matrix image.</li>
+<li>The magnetic Hamiltonian evolves the state by the same rotor.</li>
+<li>The material and informational sectors share the number s and split the roles.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The material rotation generator and the Hermitian spin observable are one element read in two sectors; the rotor, the expectation and the Born weights agree.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit rotor algebra, the precession calculation, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

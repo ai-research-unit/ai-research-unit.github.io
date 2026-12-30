@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Correspondences between the Common Elements of the Material and the Informational Sectors (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Each sector is four real dimensional. A material element is; an informational element is. The central scalar switches between them: and. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors-simplified"><strong>Correspondences between the Common Elements of the Material and the Informational Sectors (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Each sector is four real dimensional. A material element is $\tilde Q_\Phi=iq'_te_t+\vec Q_\Phi$; an informational element is $\tilde Q_\Psi=h_te_t+i\vec h_\Psi$. The central scalar $i$ switches between them: $\tilde Q_\Phi\mapsto i\tilde Q_\Phi$ and $\tilde Q_\Psi\mapsto-i\tilde Q_\Psi$. The article lists the common elements the two sectors share --- the four-vector, the gradient, the Lorentz generators, the spin and the mass --- and states what has no counterpart.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-parameterizations">1. The two parameterizations</h3>
+<p>Material: $\tilde Q_\Phi=iq'_te_t+\vec Q_\Phi$. Informational: $\tilde Q_\Psi=h_te_t+i\vec h_\Psi$. Both have four real parameters.</p>
+<h3 id="2-the-switch">2. The switch</h3>
+<p>The central scalar $i$ gives the two readings; a reading constructs the second element from the same four real numbers.</p>
+<h3 id="3-the-common-list">3. The common list</h3>
+<p>The four-vector, the gradient, the Lorentz generators, the spin scale and the mass have counterparts; the article states each pair explicitly.</p>
+<h3 id="4-the-generators">4. The generators</h3>
+<p>The Lorentz generators act in both sectors by the same algebra; their informational reading is the Hermitian generator of the corresponding transformation.</p>
+<h3 id="5-what-is-not-an-element-of-either-list">5. What is not an element of either list</h3>
+<p>The state, the Born weight and the expectation are informational only; the four-potential as a connection and the material action are material only.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a one-to-one dictionary for every object in either sector, and it does not identify the two sectors.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Both sectors have four real dimensions and explicit parameterizations.</li>
+<li>Multiplication by i switches one parameterization into the other.</li>
+<li>A list of common elements pairs material and informational objects.</li>
+<li>The Lorentz generators appear in both, with different readings.</li>
+<li>States and Born weights have no material counterpart, and connections have no informational one.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The material and informational sectors share a common list of elements --- four-vector, gradient, generators, spin and mass --- read through the central switch, while states and connections stay in their own sectors.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The component-by-component correspondence tables; the checks; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

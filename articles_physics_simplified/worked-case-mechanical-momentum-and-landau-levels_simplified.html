@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Mechanical Momentum and the Landau Levels (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material element is the central anti-Hermitian temporal part of the minimally coupled four-momentum; its commutator is, the field strength as a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-mechanical-momentum-and-the-landau-levels-simplified"><strong>Worked Case: The Mechanical Momentum and the Landau Levels (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-mechanical-momentum-and-landau-levels.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material element $-i\tilde\pi_\imath$ is the central anti-Hermitian temporal part of the minimally coupled four-momentum; its commutator is $\frac{qB}{2\pi}(-ie_t)$, the field strength as a central curvature. Its reading $\tilde\pi_\imath=(p_\imath-qA_\imath)e_t$ is the central Hermitian mechanical momentum. The Hamiltonian $\frac{1}{2m}\sum_\imath\tilde\pi_\imath^2$ is central; the transverse pair has the commutator $i\frac{qB}{2\pi}e_t$, the ladder has $[a,a^\dagger]=e_t$, and the spectrum is $E_{n,\jmath_z}=f_{\mathrm{frq}}(n+\frac12)+\nu_z^2/(2m)$, with $f_{\mathrm{frq}}=\omega_c/(2\pi)$ and $\omega_c=qB/m$. The degeneracy is the flux count $N_{\mathrm{scl},\xi}=AB/\Xi_0$ with $\Xi_0=1/\lvert q\rvert$ and $\ell_B^2=1/(2\pi\lvert q\rvert B)$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-mechanical-momentum">1. The mechanical momentum</h3>
+<p>$-i\tilde\pi_\imath$ is the central anti-Hermitian temporal part of the minimally coupled four-momentum; its reading $\tilde\pi_\imath=(p_\imath-qA_\imath)e_t$ is central and Hermitian.</p>
+<h3 id="2-the-commutator">2. The commutator</h3>
+<p>The commutator is $\frac{qB}{2\pi}(-ie_t)$: the field strength as a central curvature.</p>
+<h3 id="3-the-hamiltonian-and-the-ladder">3. The Hamiltonian and the ladder</h3>
+<p>$\frac{1}{2m}\sum_\imath\tilde\pi_\imath^2$ is central; $[\tilde\pi_x,\tilde\pi_y]=i\frac{qB}{2\pi}e_t$, $[a,a^\dagger]=e_t$.</p>
+<h3 id="4-the-spectrum">4. The spectrum</h3>
+<p>$E_{n,\jmath_z}=f_{\mathrm{frq}}(n+\frac12)+\nu_z^2/(2m)$, with $f_{\mathrm{frq}}=\omega_c/(2\pi)$ and $\omega_c=qB/m$.</p>
+<h3 id="5-the-degeneracy">5. The degeneracy</h3>
+<p>$N_{\mathrm{scl},\xi}=AB/\Xi_0$ with $\Xi_0=1/\lvert q\rvert$ and $\ell_B^2=1/(2\pi\lvert q\rvert B)$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a derivation of the minimal coupling; it reads the coupling already stated in the material sector.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The mechanical momentum is a central Hermitian element obtained by the switch.</li>
+<li>Its commutator is the central field-strength curvature.</li>
+<li>The transverse pair forms an oscillator ladder.</li>
+<li>The spectrum is evenly spaced with the cyclotron frequency.</li>
+<li>The degeneracy is the flux count and the state module is a spectator.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The central mechanical momentum gives the Landau ladder and its flux-count degeneracy; the material sector carries the coupling and the curvature, the informational sector the spectrum.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit ladder algebra, the degeneracy count, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

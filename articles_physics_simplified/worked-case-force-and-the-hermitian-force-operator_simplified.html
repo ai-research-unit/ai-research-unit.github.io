@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Force and the Hermitian Force Operator (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material four-force is the proper-time derivative of the four-momentum; in the static magnetic gradient of the Stern--Gerlach geometry the beam…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-force-and-the-hermitian-force-operator-simplified"><strong>Worked Case: The Force and the Hermitian Force Operator (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-force-and-the-hermitian-force-operator.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=if'_te_t+\vec f_\Phi$ is the proper-time derivative of the four-momentum; in the static magnetic gradient of the Stern--Gerlach geometry the beam is transverse, $f'_t=0$, and the element is $F_0\vec e_z$ with $F_0=\gamma_{\mathrm{gyr}}(\partial B/\partial r_z)/(4\pi)$. Its norm is $F_0^2&gt;0$: the force is spacelike and orthogonal to the four-momentum, so mass is preserved; it deflects the beam by $\delta z_\pm=\pm F_0L^2/(2mv^2)$. Its reading $\tilde F_3=iF_0\vec e_z$ is the Hermitian force operator with spectrum $\pm F_0$, spectral decomposition $F_0(\tilde\Pi_{\mathrm{id},+}(\vec e_z)-\tilde\Pi_{\mathrm{id},-}(\vec e_z))$, expectation $F_0r_3$ and Born weights $p_\pm=\tfrac12(1\pm r_3)$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-force">1. The four-force</h3>
+<p>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=if'_te_t+\vec f_\Phi$ is the proper-time derivative of the four-momentum.</p>
+<h3 id="2-the-stern-gerlach-case">2. The Stern--Gerlach case</h3>
+<p>In the static magnetic gradient the beam is transverse, $f'_t=0$, and the force is $F_0\vec e_z$ with $F_0=\gamma_{\mathrm{gyr}}(\partial B/\partial r_z)/(4\pi)$.</p>
+<h3 id="3-the-causal-type">3. The causal type</h3>
+<p>Norm $F_0^2&gt;0$: the force is spacelike and orthogonal to the four-momentum, so the mass is preserved.</p>
+<h3 id="4-the-deflection">4. The deflection</h3>
+<p>$\delta z_\pm=\pm F_0L^2/(2mv^2)$.</p>
+<h3 id="5-the-hermitian-force-operator">5. The Hermitian force operator</h3>
+<p>$\tilde F_3=iF_0\vec e_z$ has spectrum $\pm F_0$, spectral decomposition $F_0(\tilde\Pi_{\mathrm{id},+}(\vec e_z)-\tilde\Pi_{\mathrm{id},-}(\vec e_z))$, expectation $F_0r_3$ and Born weights $\tfrac12(1\pm r_3)$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a dynamical derivation of the force; it reads the given force as a material element and an operator.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The four-force is the proper-time derivative of the four-momentum.</li>
+<li>In the Stern-Gerlach geometry it is purely spatial.</li>
+<li>It is spacelike and orthogonal to the momentum, preserving mass.</li>
+<li>It deflects the beam by an amount proportional to the force.</li>
+<li>Its Hermitian reading has two eigenvalues whose Born weights are the beam intensities.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The material four-force in the Stern-Gerlach geometry is spacelike and mass-preserving; its Hermitian reading is a two-valued operator whose spectrum gives the beam deflections.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit component checks, the deflection computation, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -37,10 +37,6 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/relativity-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -485,6 +481,14 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-four-corners-of-a-two-qubit-state.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -666,338 +670,6 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-lorentz-transformation-as-a-biquaternionic-rotation.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/introduction-to-the-lorentz-group-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-lorentz-group-in-biquaternionic-form-structure-and-representations.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-isomorphisms-and-their-dimensions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-group-of-unit-norm-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-lorentz-group-as-biquaternion-norm-automorphisms.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-two-actions-of-one-group-adjoint-and-congruence.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-two-sheeted-cover-and-the-topology-of-boosts.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-2x2-matrix-model.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-six-generators-and-their-commutators.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-two-commuting-complex-triples.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-two-casimirs-of-the-lorentz-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-noncompact-material-sectors-and-their-physical-reading.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/central-extensions-of-the-material-lie-algebra-and-the-parity-lock.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-exponential-map-from-algebra-to-group.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/similitudes-between-biquaternion-rotors-and-hamiltonian-flow.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/boosts-and-rotations-commute-on-collinear-axes.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/composition-of-two-boosts-the-commutator-table-and-non-additivity.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-wigner-angle-of-two-boosts.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-four-kinds-of-frame-transformation.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-majorana-representation-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/p-t-and-the-representation-labels.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-finite-dimensional-representations-and-their-unitarity-defect.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-principal-series-and-the-complementary-series.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-conformal-group-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/paravectors-and-the-geometry-of-spacetime.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/four-vectors-and-the-interval.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-material-layer-read-as-a-causal-structure-the-null-cone-as-the-union-of-the-layers.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-subalgebras-of-the-material-sector-over-the-declared-axes.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-dirac-pair-and-the-mass-term.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/length-contraction-and-time-dilation-projections-not-deformations.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-poincare-group-and-the-biquaternion-frame.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/wigners-classification-two-casimirs-three-orbits.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-little-group-of-a-massive-particle-su2.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-little-group-of-a-null-momentum-e2.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-invariant-measure-on-the-mass-shell.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/relativistic-mechanics-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-two-body-problem-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-central-force-problem-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/exercise-boosting-a-four-velocity-and-rapidity-composition.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-thomas-precession.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-relativistic-doppler-effect.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/exercise-four-momentum-conservation-in-a-collision.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-informational-reading-of-the-wigner-angle.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-sector-map-and-its-exact-parts.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/two-readings-of-one-transformation-a-comparison.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-switch-between-the-material-elements-and-their-informational-reading.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-state-purity-and-the-null-pure-state-four-vector.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-spin-observable-and-rotation-generator.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-momentum-and-the-mass-shell.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-mechanical-momentum-and-landau-levels.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-velocity-rapidity-and-the-wigner-gyration.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-potential-and-the-gauge-covariant-dirac-derivative.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-current-and-quantum-continuity.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-wave-number-and-the-plane-wave-momentum-eigenvalue.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-force-and-the-hermitian-force-operator.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-frame-field-and-the-hermitian-frame.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-the-schrodinger-equation-and-the-central-switch.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -1685,6 +1357,78 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/specialisation-restriction-and-unification-three-moves-that-change-the-theory-and-no-count.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/gauge-frame-and-total-derivative-the-moves-that-change-no-theory.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-switch-between-the-material-elements-and-their-informational-reading.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-state-purity-and-the-null-pure-state-four-vector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-spin-observable-and-rotation-generator.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-momentum-and-the-mass-shell.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-mechanical-momentum-and-landau-levels.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-velocity-rapidity-and-the-wigner-gyration.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-potential-and-the-gauge-covariant-dirac-derivative.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-four-current-and-quantum-continuity.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-wave-number-and-the-plane-wave-momentum-eigenvalue.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-force-and-the-hermitian-force-operator.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-frame-field-and-the-hermitian-frame.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/worked-case-the-schrodinger-equation-and-the-central-switch.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -1705,31 +1449,287 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-four-corners-of-a-two-qubit-state.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/relativity-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-modes-are-the-factors-of-a-multi-qubit-register.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-lorentz-transformation-as-a-biquaternionic-rotation.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/introduction-to-the-lorentz-group-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/specialisation-restriction-and-unification-three-moves-that-change-the-theory-and-no-count.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-lorentz-group-in-biquaternionic-form-structure-and-representations.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/gauge-frame-and-total-derivative-the-moves-that-change-no-theory.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-isomorphisms-and-their-dimensions.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-group-of-unit-norm-biquaternions.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-lorentz-group-as-biquaternion-norm-automorphisms.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-two-actions-of-one-group-adjoint-and-congruence.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-two-sheeted-cover-and-the-topology-of-boosts.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-2x2-matrix-model.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-six-generators-and-their-commutators.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-two-commuting-complex-triples.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-two-casimirs-of-the-lorentz-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-subalgebra-the-roots-and-the-three-real-forms.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-noncompact-material-sectors-and-their-physical-reading.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/central-extensions-of-the-material-lie-algebra-and-the-parity-lock.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-exponential-map-from-algebra-to-group.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/similitudes-between-biquaternion-rotors-and-hamiltonian-flow.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/boosts-and-rotations-commute-on-collinear-axes.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/composition-of-two-boosts-the-commutator-table-and-non-additivity.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-wigner-angle-of-two-boosts.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-four-kinds-of-frame-transformation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-majorana-representation-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/p-t-and-the-representation-labels.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-finite-dimensional-representations-and-their-unitarity-defect.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-principal-series-and-the-complementary-series.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-conformal-group-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/paravectors-and-the-geometry-of-spacetime.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/four-vectors-and-the-interval.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-material-layer-read-as-a-minkowski-plane-the-interval-the-rays-and-the-group.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-material-layer-read-as-a-causal-structure-the-null-cone-as-the-union-of-the-layers.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-cartan-subalgebras-of-the-material-sector-over-the-declared-axes.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-dirac-pair-and-the-mass-term.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/aberration-and-the-sky-the-boost-as-a-mobius-flow.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/length-contraction-and-time-dilation-projections-not-deformations.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-poincare-group-and-the-biquaternion-frame.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/wigners-classification-two-casimirs-three-orbits.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-little-group-of-a-massive-particle-su2.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-little-group-of-a-null-momentum-e2.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-invariant-measure-on-the-mass-shell.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/relativistic-mechanics-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-two-body-problem-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-relativistic-central-force-problem-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/exercise-boosting-a-four-velocity-and-rapidity-composition.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-thomas-precession.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-relativistic-doppler-effect.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/exercise-four-momentum-conservation-in-a-collision.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-informational-reading-of-the-wigner-angle.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-sector-map-and-its-exact-parts.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/two-readings-of-one-transformation-a-comparison.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -2197,10 +2197,6 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/anomalies-and-anomaly-cancellation.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -2214,10 +2210,6 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-informational-sector-in-the-case-with-no-force.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics/origin-of-the-model-the-de-gauging.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -3325,6 +3317,10 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/anomalies-and-anomaly-cancellation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -3670,6 +3666,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/three-is-not-an-approximation-the-only-count-no-experiment-can-move.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/origin-of-the-model-the-de-gauging.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -5881,10 +5881,6 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory_simplified.html</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
@@ -6258,7 +6254,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/quantum-foundations-in-the-biquaternion-framework-the-operational-core-and-the-frontier_simplified.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/von-neumann-entropy-and-the-biquaternion-norm_simplified.html</loc>
@@ -6329,6 +6325,14 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-four-corners-of-a-two-qubit-state_simplified.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-modes-are-the-factors-of-a-multi-qubit-register_simplified.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/entropy-inequalities-subadditivity-monogamy-and-the-cut-bound-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-25</lastmod>
   </url>
@@ -6370,15 +6374,15 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/gibbs-states-and-the-modular-hamiltonian-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/thermality-kms-states-and-the-modular-flow-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/temperature-as-a-period-and-thermal-time-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form_simplified.html</loc>
@@ -6489,272 +6493,28 @@
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lorentz-transformation-as-a-biquaternionic-rotation_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-declared-context-in-action-a-guide-to-the-five-worked-cases_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/introduction-to-the-lorentz-group-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-one-qubit-one-chosen-axis-the-bit-the-dephasing-and-the-transverse-part_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lorentz-group-in-biquaternionic-form-structure-and-representations_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-group-of-unit-norm-biquaternions_simplified.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-one-axis-two-sectors-the-projector-and-the-null-ray_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-actions-of-one-group-adjoint-and-congruence_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-sheeted-cover-and-the-topology-of-boosts_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-2x2-matrix-model_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state_simplified.html</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-commuting-complex-triples_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-casimirs-of-the-lorentz-algebra_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-three-real-forms_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector_simplified.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-noncompact-material-sectors-and-their-physical-reading_simplified.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/central-extensions-of-the-material-lie-algebra-and-the-parity-lock_simplified.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure_simplified.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-exponential-map-from-algebra-to-group_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/similitudes-between-biquaternion-rotors-and-hamiltonian-flow_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/boosts-and-rotations-commute-on-collinear-axes_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/composition-of-two-boosts-the-commutator-table-and-non-additivity_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-wigner-angle-of-two-boosts_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-four-kinds-of-frame-transformation_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-majorana-representation-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/p-t-and-the-representation-labels_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-finite-dimensional-representations-and-their-unitarity-defect_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-principal-series-and-the-complementary-series_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-conformal-group-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/paravectors-and-the-geometry-of-spacetime_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/four-vectors-and-the-interval_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-dirac-pair-and-the-mass-term_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/aberration-and-the-sky-the-boost-as-a-mobius-flow_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relational-time-from-the-sector-exchange-the-material-and-informational-clocks_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/length-contraction-and-time-dilation-projections-not-deformations_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-poincare-group-and-the-biquaternion-frame_simplified.html</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/wigners-classification-two-casimirs-three-orbits_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-little-group-of-a-massive-particle-su2_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relativistic-mechanics-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-relativistic-two-body-problem-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-relativistic-central-force-problem-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-boosting-a-four-velocity-and-rapidity-composition_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-thomas-precession_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-relativistic-doppler-effect_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-four-momentum-conservation-in-a-collision_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-informational-reading-of-the-wigner-angle_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-sector-map-and-its-exact-parts_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state_simplified.html</loc>
@@ -6889,34 +6649,6 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-klein-gordon-equation-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-dirac-equation-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-dirac-field-in-a-particular-spatial-direction_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-proca-equation_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/explicit-solutions-of-the-biquaternionic-dirac-equation_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-dirac-equation_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms_simplified.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -6974,7 +6706,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-chain-after-the-action-from-the-integral-to-the-cross-section_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n_simplified.html</loc>
@@ -7450,7 +7182,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it_simplified.html</loc>
@@ -7467,34 +7199,6 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html</loc>
     <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state_simplified.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys_simplified.html</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-fluid-equations-and-the-informational-sector-the-local-entropy-current_simplified.html</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-four-corners-of-a-two-qubit-state_simplified.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-modes-are-the-factors-of-a-multi-qubit-register_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit_simplified.html</loc>
@@ -7515,6 +7219,350 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes_simplified.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-switch-between-the-material-elements-and-their-informational-reading_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-state-purity-and-the-null-pure-state-four-vector_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-spin-observable-and-rotation-generator_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-four-momentum-and-the-mass-shell_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-mechanical-momentum-and-landau-levels_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-four-velocity-rapidity-and-the-wigner-gyration_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-four-potential-and-the-gauge-covariant-dirac-derivative_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-four-current-and-quantum-continuity_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-wave-number-and-the-plane-wave-momentum-eigenvalue_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-force-and-the-hermitian-force-operator_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-frame-field-and-the-hermitian-frame_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/worked-case-the-schrodinger-equation-and-the-central-switch_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state_simplified.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys_simplified.html</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-fluid-equations-and-the-informational-sector-the-local-entropy-current_simplified.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lorentz-transformation-as-a-biquaternionic-rotation_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/introduction-to-the-lorentz-group-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lorentz-group-in-biquaternionic-form-structure-and-representations_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-isomorphisms-and-their-dimensions_simplified.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-group-of-unit-norm-biquaternions_simplified.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lorentz-group-as-biquaternion-norm-automorphisms_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-actions-of-one-group-adjoint-and-congruence_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-sheeted-cover-and-the-topology-of-boosts_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-2x2-matrix-model_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/supersymmetric-matrix-quantum-mechanics-and-the-threshold-state_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-six-generators-and-their-commutators_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-commuting-complex-triples_simplified.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-casimirs-of-the-lorentz-algebra_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-three-real-forms_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-cartan-subalgebra-the-roots-and-the-real-forms-of-the-material-sector_simplified.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-noncompact-material-sectors-and-their-physical-reading_simplified.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/central-extensions-of-the-material-lie-algebra-and-the-parity-lock_simplified.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-material-sector-of-a-c-star-algebra-and-its-banach-lie-structure_simplified.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-exponential-map-from-algebra-to-group_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/similitudes-between-biquaternion-rotors-and-hamiltonian-flow_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined_simplified.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/boosts-and-rotations-commute-on-collinear-axes_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/composition-of-two-boosts-the-commutator-table-and-non-additivity_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-wigner-angle-of-two-boosts_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-four-kinds-of-frame-transformation_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-majorana-representation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/p-t-and-the-representation-labels_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-finite-dimensional-representations-and-their-unitarity-defect_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-principal-series-and-the-complementary-series_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-conformal-group-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/paravectors-and-the-geometry-of-spacetime_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/four-vectors-and-the-interval_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-strength-as-the-sum-of-two-self-dual-halves_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-dirac-pair-and-the-mass-term_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/velocity-space-as-hyperbolic-geometry-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-celestial-sphere-of-the-n-null-cone-null-directions-chirality-and-the-phase_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/aberration-and-the-sky-the-boost-as-a-mobius-flow_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relational-time-from-the-sector-exchange-the-material-and-informational-clocks_simplified.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/length-contraction-and-time-dilation-projections-not-deformations_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-poincare-group-and-the-biquaternion-frame_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/wigners-classification-two-casimirs-three-orbits_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-little-group-of-a-massive-particle-su2_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-little-group-of-a-null-momentum-e2_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-invariant-measure-on-the-mass-shell_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/relativistic-mechanics-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-relativistic-two-body-problem-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time_simplified.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-relativistic-central-force-problem-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-boosting-a-four-velocity-and-rapidity-composition_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-thomas-precession_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-relativistic-doppler-effect_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-four-momentum-conservation-in-a-collision_simplified.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-informational-reading-of-the-wigner-angle_simplified.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-sector-map-and-its-exact-parts_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/two-readings-of-one-transformation-a-comparison_simplified.html</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry_simplified.html</loc>
@@ -7981,10 +8029,6 @@
     <lastmod>2026-12-16</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/anomalies-and-anomaly-cancellation_simplified.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force_simplified.html</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -7999,10 +8043,6 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-informational-sector-in-the-case-with-no-force_simplified.html</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_physics_simplified/origin-of-the-model-the-de-gauging_simplified.html</loc>
-    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-neighbouring-objects-of-the-case-with-no-force_simplified.html</loc>
@@ -8930,7 +8970,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields_simplified.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-nonlinear-sigma-model-in-biquaternionic-form_simplified.html</loc>
@@ -9103,6 +9143,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model_simplified.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/anomalies-and-anomaly-cancellation_simplified.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form_simplified.html</loc>
@@ -9453,6 +9497,10 @@
     <lastmod>2026-12-21</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/origin-of-the-model-the-de-gauging_simplified.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first_simplified.html</loc>
     <lastmod>2026-12-22</lastmod>
   </url>
@@ -9498,6 +9546,34 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-klein-gordon-equation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-dirac-equation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-dirac-field-in-a-particular-spatial-direction_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-proca-equation_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/explicit-solutions-of-the-biquaternionic-dirac-equation_simplified.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-dirac-equation_simplified.html</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
   <url>

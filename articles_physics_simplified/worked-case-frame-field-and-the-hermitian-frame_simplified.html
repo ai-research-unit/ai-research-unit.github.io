@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: The Frame Field and the Hermitian Frame (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The frame field is four material legs whose Gram matrix is the metric,. It carries any Lorentzian metric; its local symmetry is rotor conjugation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-the-frame-field-and-the-hermitian-frame-simplified"><strong>Worked Case: The Frame Field and the Hermitian Frame (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-frame-field-and-the-hermitian-frame.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The frame field $\tilde E_{\Phi,\imath}\in\mathbb B_\Phi$ is four material legs whose Gram matrix is the metric, $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_\natural$. It carries any Lorentzian metric; its local symmetry is rotor conjugation by a copy of $SL(2,\mathbb C)$; its curvature is the part of the frame that is not a pure rotor field, and its dual frame $\tilde F_\imath=g_{\imath\jmath}\tilde E_{\Phi,\jmath}$ contracts with the connection to the curved Dirac operator $\tilde F_\imath D_\imath$, whose flat limit is $\tilde\nabla_\Phi$. The reading $\tilde E_{\Psi,\imath}=i\tilde E_{\Phi,\imath}$ is the Hermitian frame, flat $-e_t,i\vec e_k$, with matrix image $-I_2,\sigma_x,\sigma_y,\sigma_z$; the reading of the dual frame is the informational frame, flat $e_t,i\vec e_k$, whose contraction is $i\tilde\nabla_\Phi$. The four legs square to $e_t$, the spinor values carry the flat Dirac spectrum $E=\pm\sqrt{\vec p^2+\nu_m^2}$ and the current $j_0=2E$, $j_k=2p_k$, and the frame basis operators satisfy the Clifford relations whose representative square is $(\tilde F_\imath D_\imath)^2=-\Box_{g,\Phi}+\tfrac14\mathrm{Ric}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-frame-field">1. The frame field</h3>
+<p>$\tilde E_{\Phi,\imath}\in\mathbb B_\Phi$ is four material legs whose Gram matrix is the metric, $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_\natural$.</p>
+<h3 id="2-symmetry-and-curvature">2. Symmetry and curvature</h3>
+<p>It carries any Lorentzian metric; its local symmetry is rotor conjugation by a copy of $SL(2,\mathbb C)$; its curvature is the part that is not a pure rotor field.</p>
+<h3 id="3-the-curved-dirac-operator">3. The curved Dirac operator</h3>
+<p>The dual frame $\tilde F_\imath=g_{\imath\jmath}\tilde E_{\Phi,\jmath}$ contracts with the connection to $\tilde F_\imath D_\imath$, whose flat limit is $\tilde\nabla_\Phi$.</p>
+<h3 id="4-the-hermitian-frame">4. The Hermitian frame</h3>
+<p>$\tilde E_{\Psi,\imath}=i\tilde E_{\Phi,\imath}$ is the Hermitian frame, flat $-e_t,i\vec e_k$, with matrix image $-I_2,\sigma_x,\sigma_y,\sigma_z$; the dual informational frame contracts to $i\tilde\nabla_\Phi$.</p>
+<h3 id="5-the-flat-spectrum-and-current">5. The flat spectrum and current</h3>
+<p>The legs square to $e_t$; the spinor values carry $E=\pm\sqrt{\vec p^2+\nu_m^2}$ and $j_0=2E$, $j_k=2p_k$; the frame basis operators satisfy Clifford relations whose representative square is $(\tilde F_\imath D_\imath)^2=-\Box_{g,\Phi}+\tfrac14\mathrm{Ric}$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not claim a curved-space state or Born weight; those remain absent, and the flat spectrum is the only spectrum stated.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A Lorentzian frame field is four material legs whose Gram matrix is the metric.</li>
+<li>Its local symmetry is rotor conjugation and its curvature is its non-rotor part.</li>
+<li>The dual frame contracts with the connection to the curved Dirac operator.</li>
+<li>Its Hermitian reading is a Hermitian frame with the flat matrix images.</li>
+<li>The flat spectrum and current follow from the Clifford relations.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A frame field is a set of four material legs whose Gram matrix is the metric; its Hermitian reading is a frame of matrix units, and the flat Dirac spectrum and current follow from Clifford relations.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit flat frame matrices, the curved-space checks, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

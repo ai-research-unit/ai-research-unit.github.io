@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Universe Informational-Material Relations — Biquaternion Universe</title>
+  <meta name="description" content="The Switch Between the Material Elements and Their Informational Reading (simplified)">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body class="menu">
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-universe-informational-material-relations">Biquaternion Universe Informational-Material Relations</h1>
+
+
+<h3 id="the-switch-between-the-material-elements-and-their-informational-reading">The Switch Between the Material Elements and Their Informational Reading</h3>
+<p><a href="../articles_physics_simplified/the-switch-between-the-material-elements-and-their-informational-reading_simplified.html">The Switch Between the Material Elements and Their Informational Reading (simplified)</a></p>
+<h3 id="correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors">Correspondences between the Common Elements of the Material and the Informational Sectors</h3>
+<p><a href="../articles_physics_simplified/correspondences-between-the-common-elements-of-the-material-and-the-informational-sectors_simplified.html">Correspondences between the Common Elements of the Material and the Informational Sectors (simplified)</a></p>
+<h3 id="worked-cases">Worked Cases</h3>
+<p><a href="../articles_physics_simplified/worked-case-state-purity-and-the-null-pure-state-four-vector_simplified.html">Worked Case: The State, Purity and the Null Pure-State Four-Vector (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-spin-observable-and-rotation-generator_simplified.html">Worked Case: The Spin Observable and the Rotation Generator (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-four-momentum-and-the-mass-shell_simplified.html">Worked Case: The Four-Momentum and the Mass Shell (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-mechanical-momentum-and-landau-levels_simplified.html">Worked Case: The Mechanical Momentum and the Landau Levels (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-four-velocity-rapidity-and-the-wigner-gyration_simplified.html">Worked Case: The Four-Velocity, Rapidity and the Wigner Gyration (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-four-potential-and-the-gauge-covariant-dirac-derivative_simplified.html">Worked Case: The Four-Potential and the Gauge-Covariant Dirac Derivative (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-four-current-and-quantum-continuity_simplified.html">Worked Case: The Four-Current and Quantum Continuity (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-wave-number-and-the-plane-wave-momentum-eigenvalue_simplified.html">Worked Case: The Wave Number and the Plane-Wave Momentum Eigenvalue (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-force-and-the-hermitian-force-operator_simplified.html">Worked Case: The Force and the Hermitian Force Operator (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-frame-field-and-the-hermitian-frame_simplified.html">Worked Case: The Frame Field and the Hermitian Frame (simplified)</a></p>
+<p><a href="../articles_physics_simplified/worked-case-the-schrodinger-equation-and-the-central-switch_simplified.html">Worked Case: The Schrödinger Equation and the Central Switch (simplified)</a></p>
+<h3 id="what-the-action-layer-adds-to-the-informational-sector">What the Action Layer Adds to the Informational Sector</h3>
+<p><a href="../articles_physics_simplified/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds_simplified.html">The Action and the Informational Sector: What the Lagrangian Fixes and What the State Adds (simplified)</a></p>
+<p><a href="../articles_physics_simplified/what-the-promotion-adds-to-the-informational-sector-peierls-brackets-commutators-and-the-state_simplified.html">What the Promotion Adds to the Informational Sector: Peierls Brackets, Commutators and the State (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys_simplified.html">The Field Equation and the Informational Sector: The Dynamics the State Obeys (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-fluid-equations-and-the-informational-sector-the-local-entropy-current_simplified.html">The Fluid Equations and the Informational Sector: The Local Entropy Current (simplified)</a></p>
+<p><a href="../articles_physics_simplified/the-thermodynamic-closure-and-the-informational-sector-coarse-graining-and-kms_simplified.html">The Thermodynamic Closure and the Informational Sector: Coarse-Graining and KMS (simplified)</a></p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

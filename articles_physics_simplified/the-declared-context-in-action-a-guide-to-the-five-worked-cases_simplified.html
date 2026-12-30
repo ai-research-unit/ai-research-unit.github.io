@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Declared Context in Action: A Guide to the Five Worked Cases (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The declared context of a unit axis is the maximal commutative subalgebra. The five worked cases compute one link each in the chain from axis to…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-declared-context-in-action-a-guide-to-the-five-worked-cases-simplified"><strong>The Declared Context in Action: A Guide to the Five Worked Cases (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-declared-context-in-action-a-guide-to-the-five-worked-cases.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The declared context of a unit axis $\vec u$ is the maximal commutative subalgebra $\mathbb{A}_{\vec u}=\mathbb{C}e_t\oplus\mathbb{C}(i\vec u)$. The five worked cases compute one link each in the chain from axis to record, on small systems with rational numbers: the weights, dephasing and commutator of one qubit; the normaliser of the axis; the product context of two qubits; the axis read in the two sectors; and the dual-number centraliser that carries no bit. The negative control shows that dimension alone does not supply a bit: the Hermitian root does.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-chain-five-links">1. One chain, five links</h3>
+<p>The chain runs: axis $\vec u$ → involution $i\vec u$ → projectors $\tilde\Pi_\pm=\tfrac12(e_t\pm i\vec u)$ → Peirce corners → nilpotents at the price of one orientation bit → diagonal copy $\mathbb{C}\oplus\mathbb{C}$ → conditional expectation.</p>
+<h3 id="2-each-case-names-its-link">2. Each case names its link</h3>
+<p>Case 01 computes the bit, dephasing and commutator of one qubit; Case 02 the normaliser of the axis; Case 03 the product context of two qubits; Case 04 the same axis in the two sectors; Case 05 the dual-number centraliser.</p>
+<h3 id="3-the-axes-are-rational">3. The axes are rational</h3>
+<p>The cases use $\vec u=\tfrac35\vec e_x+\tfrac45\vec e_z$ or the coordinate axes, so every number is rational and exact.</p>
+<h3 id="4-the-negative-control">4. The negative control</h3>
+<p>Case 05 has a commutative two-dimensional centraliser with no non-trivial idempotent: a declaration of that kind names a plane and buys no bit.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It claims no dynamics, no einselection and no classical domain; each case stops at the link it names.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The declared context is a maximal commutative subalgebra generated by one Hermitian axis.</li>
+<li>The axis gives two projectors and therefore a bit.</li>
+<li>Five small cases compute the links from axis to record.</li>
+<li>Case 05 shows that dimension without the Hermitian root buys no bit.</li>
+<li>Every case stays at its link and claims no dynamics.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A declaration of one axis yields a two-pointed context; five rational worked cases compute the steps from the axis to the record, and a dual-number centraliser shows that the Hermitian reality condition is what supplies the bit.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full derivations and number tables of the five cases; the notation table and further reading.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

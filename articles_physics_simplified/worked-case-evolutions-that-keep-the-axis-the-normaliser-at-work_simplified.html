@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: Evolutions That Keep the Axis — the Normaliser at Work (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Conjugation by a rotor maps to, with the rotation by about. The axis is kept iff: rotations about (the diagonal torus ) and half turns about an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work-simplified"><strong>Worked Case: Evolutions That Keep the Axis — the Normaliser at Work (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-evolutions-that-keep-the-axis-the-normaliser-at-work.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> Conjugation by a rotor $\tilde U=c\,e_t+s\vec w$ maps $\mathbb{A}_{\vec u}$ to $\mathbb{A}_{R\vec u}$, with $R$ the rotation by $\theta=2\arcsin s$ about $\vec w$. The axis is kept iff $R\vec u=\pm\vec u$: rotations about $\vec u$ (the diagonal torus $\mathbb{T}^2$) and half turns about an axis orthogonal to $\vec u$ (the exchange $\mathbb{Z}_2$). The torus fixes both projectors and multiplies the nilpotents by the relative phase $d_+\bar d_-$; the exchange swaps the projectors and reads $(p_+,p_-)$ backwards.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-rotor-conjugation-rotates-the-axis">1. Rotor conjugation rotates the axis</h3>
+<p>The map sends $\mathbb{A}_{\vec u}$ to $\mathbb{A}_{R\vec u}$; keeping the context means keeping the axis up to sign.</p>
+<h3 id="2-the-diagonal-torus">2. The diagonal torus</h3>
+<p>Rotors about $\vec u$ fix both projectors and multiply the nilpotents by the relative phase $d_+\bar d_-$; at $d_+=i$, $d_-=1$ that phase is $i$.</p>
+<h3 id="3-the-exchange">3. The exchange</h3>
+<p>A half turn about an orthogonal axis, $\tilde U=\vec e_y$, swaps $\tilde\Pi_+$ and $\tilde\Pi_-$ and reverses the record pair.</p>
+<h3 id="4-the-hermitian-generator">4. The Hermitian generator</h3>
+<p>A Hermitian generator preserves the context iff it commutes with $i\vec u$, that is iff it lies in $\mathbb{A}_{\vec u}$; $[i\vec u,i\vec v]=-2\vec u\times\vec v$, here $-\tfrac85\vec e_y$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not classify all unitaries, and it claims no dynamics beyond the generator condition.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A rotor conjugation carries the declared context to the context of the rotated axis.</li>
+<li>The axis is kept only if the rotation sends it to itself or its negative.</li>
+<li>Rotations about the axis form the torus that fixes the projectors.</li>
+<li>Half turns about orthogonal axes exchange the two projectors.</li>
+<li>A Hermitian generator preserves the context exactly when it lies in the context.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The normaliser of a declared context is the torus about the axis together with the exchange; only generators inside the context leave it invariant.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit matrix and component calculations for the four unitaries; the checks; the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

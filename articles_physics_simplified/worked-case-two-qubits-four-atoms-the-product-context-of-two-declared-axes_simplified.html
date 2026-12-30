@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worked Case: Two Qubits, Four Atoms — the Product Context of Two Declared Axes (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The product context of two declared axes has four atoms: a Boolean algebra with four minimal projections and a three-dimensional simplex of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes-simplified"><strong>Worked Case: Two Qubits, Four Atoms — the Product Context of Two Declared Axes (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/worked-case-two-qubits-four-atoms-the-product-context-of-two-declared-axes.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The product context of two declared axes has four atoms $\tilde\Pi_{\varsigma_1}(\vec u_1)\otimes\tilde\Pi_{\varsigma_2}(\vec u_2)$: a Boolean algebra with four minimal projections and a three-dimensional simplex of records. For the Bell idempotent $\epsilon=(+,-,-)$ and axes $\vec e_z,\vec e_z$ the record is $p_{++}=p_{--}=0.5$, $p_{+-}=p_{-+}=0$; the product dephasing gives $\tfrac14(e_t\otimes e_t-\vec e_z\otimes\vec e_z)$ of purity $0.5$; both marginals are $\tfrac12e_t$ before and after.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-atoms">1. Four atoms</h3>
+<p>The product of two declared contexts has the four minimal projections $\tilde\Pi_{\varsigma_1}(\vec u_1)\otimes\tilde\Pi_{\varsigma_2}(\vec u_2)$.</p>
+<h3 id="2-the-record">2. The record</h3>
+<p>For the Bell idempotent $\epsilon=(+,-,-)$ and axes $\vec e_z,\vec e_z$: $p_{++}=p_{--}=0.5$, $p_{+-}=p_{-+}=0$. One correlation is the whole record.</p>
+<h3 id="3-the-dephasing">3. The dephasing</h3>
+<p>$\tfrac14(e_t\otimes e_t-\vec e_z\otimes\vec e_z)$, purity $1\to0.5$; the two transverse correlations are deleted and the $\vec e_z\otimes\vec e_z$ one kept.</p>
+<h3 id="4-the-marginal-is-blind">4. The marginal is blind</h3>
+<p>Both marginals are $\tfrac12e_t$ before and after: the pair's record lies in no factor.</p>
+<h3 id="5-other-axes">5. Other axes</h3>
+<p>$\vec e_x,\vec e_x$ gives the anti-correlated record; crossed axes the uniform one; a tilted axis a biased one. The axes decide what is a record.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It claims no dynamics, no einselection and no classical domain; the axes are declared.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Two declared axes give a product context with four atoms.</li>
+<li>On the Bell state the record has two equal weights and one correlation.</li>
+<li>The product dephasing deletes the transverse correlations and halves the purity.</li>
+<li>The marginals stay maximally mixed throughout.</li>
+<li>Different axis pairs turn different correlations into the record.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A product context on two qubits has four atoms; on the Bell state it records one correlation, and the dephasing deletes the others while leaving the marginals blind.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The explicit Bell-state components, the dephasing matrix entries, the axis table, the checks and the notation table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
