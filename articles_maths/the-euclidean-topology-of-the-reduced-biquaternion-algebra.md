@@ -136,7 +136,7 @@ where $P_-=\mathbb{C}\Pi_{\mathrm{id},--}$ is the plane $\{Q_t - iQ_r = 0\}$ and
 
 *Proof.* Closed as the vanishing set of the continuous functions $Q_+,Q_-$; connected because the two planes meet at the origin, and path-connected because each point of one plane reaches the origin by a straight line; empty interior and measure zero because each plane is a proper subspace; not compact because a subspace through the origin of positive dimension is unbounded; the boundary because it is the complement and the closure of the group of invertibles, the group of invertibles being dense. At the origin a neighbourhood of $\mathcal Z$ is the union of two planes meeting at that single point, which is not locally Euclidean of a single dimension, so $\mathcal Z$ is not a manifold there.
 
-**Corollary (the difference from the companion).** In the biquaternion algebra the zero-divisor set is an irreducible cone of real dimension three; here it is the union of two planes of real dimension two, the factoring $\langle \cdot\rangle_{\mathrm{ts}} = (Q_t - iQ_r)(Q_t + iQ_r)$ being the idempotent splitting read on the norm, as *The Group of Invertibles of the Algebra of the Reduced Biquaternions* records.
+**Corollary (the zero-divisor set).** The zero-divisor set is the union of two planes of real dimension two, the factoring $\langle \cdot\rangle_{\mathrm{ts}} = (Q_t - iQ_r)(Q_t + iQ_r)$ being the idempotent splitting read on the norm, as *The Group of Invertibles of the Algebra of the Reduced Biquaternions* records.
 
 *Proof.* The complex-valued reduced norm of the reduced algebra factors and its zero set splits; the biquaternion reduced norm is an irreducible quadratic, whose zero set does not split, so its zero-divisor set is an irreducible cone.
 

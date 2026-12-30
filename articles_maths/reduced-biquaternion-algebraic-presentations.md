@@ -47,7 +47,7 @@ The dictionary makes the two complex structures visible: the generator $i$ is de
 
 ### Why the Identification Is Useful
 
-It places the reduced biquaternions in the Clifford family as the commutative square, the tensor product of the two smallest Clifford algebras, and it exhibits the difference from the biquaternion algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, which carries the non-commutative quaternion factor. The four products and their forms, *The Four Products, Their Forms and Their Algebraic Norms*, are the Clifford products read through the two gradings.
+It places the reduced biquaternions in the Clifford family as the commutative square, the tensor product of the two smallest Clifford algebras, and it exhibits the two factors as the two smallest Clifford algebras, both commutative. The four products and their forms, *The Four Products, Their Forms and Their Algebraic Norms*, are the Clifford products read through the two gradings.
 
 ## The Idempotent-Coordinate Representation
 

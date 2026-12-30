@@ -10,7 +10,7 @@ $$
 
 The method needs no norm and no form. It uses the one structural fact the algebra carries, the **idempotent coordinates**: the multiplication is componentwise in the basis $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ of the two nontrivial idempotents, so the single equation $X^{2}=\breve Q$ splits into the **two independent complex equations** $p^{2}=Q_+$ and $q^{2}=Q_-$, where $X=(p,q)$ and $\breve Q=(Q_+,Q_-)$ are the pairs of idempotent coordinates. This is the same split that solves the central cases $X^{2}=1$ and $X^{2}=0$ in *Square Roots of One and the Idempotents of the Algebra of the Reduced Biquaternions* and *Square Roots of Zero and the Nilpotents of the Algebra of the Reduced Biquaternions*, carried to an arbitrary radicand.
 
-**The results.** Every element of the algebra has a square root, because every complex number does; there is **no rootless element**, in sharp contrast with the biquaternion algebra of *The Fibre Classification of the Squaring Map of the Biquaternion Algebra*, where a whole row of radicands has an empty root set. The count is read from the two idempotent coordinates alone:
+**The results.** Every element of the algebra has a square root, because every complex number does; there is **no rootless element**. The count is read from the two idempotent coordinates alone:
 
 - **four roots** when $\breve Q$ lies on neither of the two idempotent lines, that is when $Q_+\neq0$ and $Q_-\neq0$;
 - **two roots** when $\breve Q$ lies on exactly one of the two lines and is not $0$, that is when exactly one of $Q_+,Q_-$ vanishes;
@@ -47,7 +47,7 @@ $$
 
 *Proof.* The element $\breve Q$ has the unique idempotent coordinates $(Q_+,Q_-)$, and by the proposition $X^{2}$ has the coordinates $(p^{2},q^{2})$; two elements are equal exactly when their coordinates are equal. So the single algebra equation is the pair of equations in the field $\mathbb{C}$, and the two are **independent**: neither $p$ nor $q$ is constrained by the other.
 
-**Remark (why the reduction is complete).** The reduction is not an ansatz: every element of the algebra has a unique expression $p\Pi_{\mathrm{id},++}+q\Pi_{\mathrm{id},--}$, so every candidate root is of the displayed form, and the proposition computes its square. The problem in the four-dimensional real algebra is therefore exactly the problem in the complex field, taken twice, and the count of the roots is the product of the two complex counts. This is the structural reason the reduced biquaternion square-root problem is shorter than the biquaternion one: the biquaternion algebra $\mathbb{B}$ is not a direct product, its squaring couples its scalar part and its vector part, and its root set can be empty.
+**Remark (why the reduction is complete).** The reduction is not an ansatz: every element of the algebra has a unique expression $p\Pi_{\mathrm{id},++}+q\Pi_{\mathrm{id},--}$, so every candidate root is of the displayed form, and the proposition computes its square. The problem in the four-dimensional real algebra is therefore exactly the problem in the complex field, taken twice, and the count of the roots is the product of the two complex counts. This is the structural reason the square-root problem is short: the algebra is a direct product of two copies of $\mathbb{C}$, so the squaring acts on the two idempotent coordinates separately and the root count is the product of the two complex counts.
 
 ## The Roots
 

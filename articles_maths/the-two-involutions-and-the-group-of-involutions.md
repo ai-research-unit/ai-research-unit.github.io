@@ -6,9 +6,9 @@ The reduced biquaternion algebra carries **two** involutions of the coefficient 
 
 The two involutions are what make this layer richer than a single-conjugation algebra. The **tessarine sign** is the **intrinsic conjugate** of the space: it fixes the scalar line $\mathbb{C}$ and negates the axis line $\mathbb{C}\vec u_{\mathrm r}$ (*Algebra and Element Conventions*, §*The Conjugations*). The **bar** is the coefficient conjugation, and it exists because the coefficients are complex; the split-complex numbers $\mathbb{C}_{\mathrm{spl}}$ have no coefficient conjugation, their coefficients being real, and the complex numbers $\mathbb{C}$ have no tessarine sign, so the reduced biquaternions are the first layer carrying the two maps independently. The two are independent, they commute, and their composite is a third involution, the star, which is the one the two sesquilinear products use.
 
-This article fixes the four maps, their fixed and anti-fixed spaces and the group they generate, following *The Four Conjugations* of the biquaternion category article for article. The four general products and the forms and algebraic norms they carry are *The Four Products, Their Forms and Their Algebraic Norms*, below this article in this category; the four maps are named there and proved here. The remarkable subspaces as subspaces are *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*, below this article in this category; the fixed spaces are computed here because they are what fixes the involutions.
+This article fixes the four maps, their fixed and anti-fixed spaces and the group they generate, following the general definitions of the four conjugations. The four general products and the forms and algebraic norms they carry are *The Four Products, Their Forms and Their Algebraic Norms*, below this article in this category; the four maps are named there and proved here. The remarkable subspaces as subspaces are *The Centre Subspace and the Vector Subspace*, *The Quaternion Subspace and the Anti-Quaternion Subspace* and *The Hermitian Subspace and the Anti-Hermitian Subspace*, below this article in this category; the fixed spaces are computed here because they are what fixes the involutions.
 
-**The results.** The bar, the tessarine sign and the star are involutions of the algebra; they commute pairwise, and $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}$ is a Klein four-group with the multiplication ${}^{*}\circ{}^{*}=\mathrm{id}$, ${}^{*}\circ\bar{\cdot}={}_{\mathrm{ts}}$, ${}^{*}\circ{}_{\mathrm{ts}}=\bar{\cdot}$, so that each of the three non-identity marks is the composite of the other two. The bar and the star are $\mathbb{C}$-antilinear, the tessarine sign is $\mathbb{C}$-linear. Every one of the three is an **algebra automorphism**, because the algebra is commutative: the order-reversing character of the tessarine sign and of the star over the non-commutative biquaternions disappears. The flat is not an involution of the group; it is the negative of the star, it exchanges the star's fixed and anti-fixed spaces, and it is not multiplicative, $(\lambda \breve Q)^{\flat}=\bar\lambda \breve Q^{\flat}$ and $(\breve Q_{1}\breve Q_{2})^{\flat}=-\breve Q_{1}^{\flat}\breve Q_{2}^{\flat}$.
+**The results.** The bar, the tessarine sign and the star are involutions of the algebra; they commute pairwise, and $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*}\}$ is a Klein four-group with the multiplication ${}^{*}\circ{}^{*}=\mathrm{id}$, ${}^{*}\circ\bar{\cdot}={}_{\mathrm{ts}}$, ${}^{*}\circ{}_{\mathrm{ts}}=\bar{\cdot}$, so that each of the three non-identity marks is the composite of the other two. The bar and the star are $\mathbb{C}$-antilinear, the tessarine sign is $\mathbb{C}$-linear. Every one of the three is an **algebra automorphism**, because the algebra is commutative: the order of the factors never has to be reversed. The flat is not an involution of the group; it is the negative of the star, it exchanges the star's fixed and anti-fixed spaces, and it is not multiplicative, $(\lambda \breve Q)^{\flat}=\bar\lambda \breve Q^{\flat}$ and $(\breve Q_{1}\breve Q_{2})^{\flat}=-\breve Q_{1}^{\flat}\breve Q_{2}^{\flat}$.
 
 ## The Two Involutions
 
@@ -46,7 +46,7 @@ $$
 
 *Proof.* Applying the tessarine sign twice returns $Q_t + Q_r\vec u_{\mathrm r}$, so it is an involution; it is $\mathbb{C}$-linear because $\lambda(Q_t + Q_r\vec u_{\mathrm r}) = (\lambda Q_t) + i(-i\lambda Q_r)\vec u_{\mathrm r}$ maps to $(\lambda Q_t) - i(-i\lambda Q_r)\vec u_{\mathrm r} = \lambda(Q_t - Q_r\vec u_{\mathrm r})$; on the basis, $1_{\mathrm{ts}}=1$, $i_{\mathrm{ts}}=i$ (both have vanishing second coordinate), $(i\vec u_{\mathrm r})_{\mathrm{ts}}=-i\vec u_{\mathrm r}$ and $(-\vec u_{\mathrm r})_{\mathrm{ts}}=+\vec u_{\mathrm r}$ (both have vanishing first coordinate). Multiplicativity follows from the commutativity of the product and the sign rule $(i\vec u_{\mathrm r})^{2}=+1$.
 
-The tessarine sign is the **intrinsic conjugate** of the algebra in the sense of *Algebra and Element Conventions*: it fixes the scalars — its fixed space is the scalar line $\mathbb{C}$ — and negates the vectors — its anti-fixed space is the axis line. It is the map that the engineering literature writes on a reduced biquaternion, and it is the analogue of the quaternion conjugation ${}_{\mathrm{ts}}$ of the biquaternion layer, with the second slot in place of the three vector coordinates.
+The tessarine sign is the **intrinsic conjugate** of the algebra in the sense of *Algebra and Element Conventions*: it fixes the scalars — its fixed space is the scalar line $\mathbb{C}$ — and negates the vectors — its anti-fixed space is the axis line. It is the map that the engineering literature writes on a reduced biquaternion, 
 
 ### The Star and the Flat
 
@@ -90,7 +90,7 @@ $$
 
 *Proof.* The action on the real basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ is read from the three displays above: the bar fixes $1,\vec u_{\mathrm r}$ and negates $i,-\vec u_{\mathrm r}$; the tessarine sign fixes $1,i$ and negates $i\vec u_{\mathrm r},-\vec u_{\mathrm r}$; the star fixes $1,-\vec u_{\mathrm r}$ and negates $i,i\vec u_{\mathrm r}$. Each fixed space is therefore the real span of the two fixed basis elements, and each anti-fixed space the span of the two negated ones; a basis element is either fixed or negated, so the two spaces span the whole space and have real dimension two. The identifications with the real subalgebra, the scalar line and the axis line are the descriptions of *Reduced Biquaternions as a Vector Space over $\mathbb{R}$ and $\mathbb{C}$*.
 
-**Corollary (the flat reproduces the star's spaces).** The flat has the same fixed and anti-fixed spaces as the star with the two exchanged: the flat fixes $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ and negates $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$, so it adds no new space, exactly as in the biquaternion category.
+**Corollary (the flat reproduces the star's spaces).** The flat has the same fixed and anti-fixed spaces as the star with the two exchanged: the flat fixes $\mathbb{R}\{i,i\vec u_{\mathrm r}\}$ and negates $\mathbb{R}\{1,-\vec u_{\mathrm r}\}$, so it adds no new space.
 
 *Proof.* $\breve Q^{\flat}=\breve Q$ reads $-\breve Q^{*}=\breve Q$, that is $\breve Q^{*}=-\breve Q$, the anti-fixed condition of the star; so the fixed space of the flat is the anti-fixed space of the star, and its anti-fixed space is the fixed space of the star.
 
@@ -124,7 +124,7 @@ $$
 
 **The flat is not in the Klein group: it is the negative of the star, and it is closed under composition with itself but not with the others.**
 
-The flat satisfies ${}^{\flat}=-{}^{*}$, so it is not one of the four maps of the group; the set $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*},{}^{\flat}\}$ is not closed, because ${}^{\flat}\circ{}^{\flat}=\mathrm{id}$ but the flat composed with the bar is $-\mathrm{ts}$, which is not in the list. The reversal is the same as in the biquaternion category: the flat is the anti-Hermitian conjugation, its role is to exchange the star's eigenspaces, and it is written on elements and never on operators, the **dagger** being reserved for the adjoint of an operator (*Algebra and Element Conventions*, §*The Conjugations*).
+The flat satisfies ${}^{\flat}=-{}^{*}$, so it is not one of the four maps of the group; the set $\{\mathrm{id},\bar{\cdot},{}_{\mathrm{ts}},{}^{*},{}^{\flat}\}$ is not closed, because ${}^{\flat}\circ{}^{\flat}=\mathrm{id}$ but the flat composed with the bar is $-\mathrm{ts}$, which is not in the list. The flat is the anti-Hermitian conjugation, its role is to exchange the star's eigenspaces, and it is written on elements and never on operators, the **dagger** being reserved for the adjoint of an operator (*Algebra and Element Conventions*, §*The Conjugations*).
 
 ### The Linear and Antilinear Characters
 
@@ -141,7 +141,7 @@ The four displays are the four rows of *Reduced Biquaternions as a Vector Space 
 
 ## The Involutions and the Algebra
 
-**Because the algebra is commutative, the bar, the tessarine sign and the star are algebra automorphisms, and the order-reversing character they have over the non-commutative biquaternions does not occur.**
+**Because the algebra is commutative, the bar, the tessarine sign and the star are algebra automorphisms.**
 
 **Theorem (the three marks are automorphisms).** Each of the bar, the tessarine sign and the star satisfies
 $$
@@ -149,7 +149,7 @@ $$
 $$
 so each is a ring automorphism, the tessarine sign over $\mathbb{C}$ and the bar and the star over $\mathbb{C}$ with the conjugation.
 
-*Proof.* The multiplicativity of each is the last display of the three propositions above. The identity is fixed by all three, as read on the basis. For the scalar action, the tessarine sign is linear and the bar and the star are antilinear. The word **automorphism** replaces the word **anti-automorphism** of the biquaternion category because $\breve Q_{1}\breve Q_{2}=\breve Q_{2}\breve Q_{1}$, so the order of the factors never has to be reversed.
+*Proof.* The multiplicativity of each is the last display of the three propositions above. The identity is fixed by all three, as read on the basis. For the scalar action, the tessarine sign is linear and the bar and the star are antilinear. The word **automorphism** is available because $\breve Q_{1}\breve Q_{2}=\breve Q_{2}\breve Q_{1}$, so the order of the factors never has to be reversed.
 
 **Remark (what the automorphism group of the algebra is).** The three involutions of the group are automorphisms, and they are not all the automorphisms of $\mathbb{B}_{\mathrm{red}}$: the componentwise permutations of the two copies of $\mathbb{C}$ in $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ that are continuous, and the other automorphisms of the algebra, are *Reduced Biquaternion Automorphisms and Derivations*, below this article in this category. This article keeps only the four maps of the group and their eigenspaces.
 

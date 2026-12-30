@@ -479,7 +479,7 @@ In the phases the fibre is the orbit of $(\theta_{\mathrm{pha}},\theta_{\mathrm{
 
 ### The Exponent and the Logarithm
 
-On this algebra the exponent is a logarithm of the element, and the two objects coincide: the decomposition $\breve Q=\exp\breve Q_{\log}$ says exactly that $\breve Q_{\log}\in\exp^{-1}(\breve Q)$. The polar data $(\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ are the representative of that fibre in the principal diamond, so the uniqueness is uniqueness modulo the lattice $\Lambda$. There is no discrete factor as in the split-complex case, and no canonical word distinct from the logarithm as in the biquaternion case; the exponent is the logarithm, read in the coordinates of the modulus and the torus.
+On this algebra the exponent is a logarithm of the element, and the two objects coincide: the decomposition $\breve Q=\exp\breve Q_{\log}$ says exactly that $\breve Q_{\log}\in\exp^{-1}(\breve Q)$. The polar data $(\varrho,\theta_{\mathrm{bst}},\theta_{\mathrm{pha}},\theta_{\mathrm{phb}})$ are the representative of that fibre in the principal diamond, so the uniqueness is uniqueness modulo the lattice $\Lambda$. There is no discrete factor as in the split-complex case, and no canonical word distinct from the logarithm; the exponent is the logarithm, read in the coordinates of the modulus and the torus.
 
 ## The Group Law
 
@@ -865,17 +865,17 @@ The derivative is left multiplication by $\exp\breve Q_{\log}$; its determinant 
 
 ### Comparison with the Neighbouring Cases
 
-The table compares the three cases; in the split-complex column, $\epsilon$ is the component sign.
+The table compares the two cases; in the split-complex column, $\epsilon$ is the component sign.
 
-| Feature | Split-complex | Reduced biquaternion | Biquaternion |
-|---|---|---|---|
-| Algebra | $\mathbb{R}[i\vec u_{\mathrm r}]$, $(i\vec u_{\mathrm r})^2=1$ | $\mathbb{C}\otimes\mathbb{C}$ | $\mathbb{C}\otimes\mathbb{H}$ |
-| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ | $\tilde Q=Q_te_t+\vec Q$ |
-| Parameters | $\varrho>0$, $\theta_{\mathrm{bst}}$, $\epsilon$ | $\varrho>0$, $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{phb}}$ | $\varrho>0$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{bst}}$, $\theta$, two axes |
-| Discrete data | $(\mathbb{Z}/2)^2$ | lattice $\Lambda$ | none |
-| Kernel | trivial | $\mathbb{Z}^2$ | not a subgroup |
-| Matrix model | $2\times2$ real symmetric | $2\times2$ complex in $\{1,i\vec u_{\mathrm r}\}$ | $2\times2$ complex |
-| Group | $(\mathbb{Z}/2)^2\times\mathbb{R}^2$ | $\mathbb{R}^2\times T^2$ | $\mathbb{C}^{\times}\times SL(2,\mathbb{C})\cong\mathrm{GL}_2(\mathbb{C})$ |
+| Feature | Split-complex | Reduced biquaternion |
+|---|---|---|
+| Algebra | $\mathbb{R}[i\vec u_{\mathrm r}]$, $(i\vec u_{\mathrm r})^2=1$ | $\mathbb{C}\otimes\mathbb{C}$ |
+| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ |
+| Parameters | $\varrho>0$, $\theta_{\mathrm{bst}}$, $\epsilon$ | $\varrho>0$, $\theta_{\mathrm{bst}}$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{phb}}$ |
+| Discrete data | $(\mathbb{Z}/2)^2$ | lattice $\Lambda$ |
+| Kernel | trivial | $\mathbb{Z}^2$ |
+| Matrix model | $2\times2$ real symmetric | $2\times2$ complex in $\{1,i\vec u_{\mathrm r}\}$ |
+| Group | $(\mathbb{Z}/2)^2\times\mathbb{R}^2$ | $\mathbb{R}^2\times T^2$ |
 
 ## Summary of Notation
 

@@ -62,6 +62,17 @@ article of this section assumes a state or a measurement.
 
 **No dynamics, no interpretation.** The section has no derivation, no time, no selection rule for an axis and no physical postulate. The axis enters as a datum.
 
+## The Morita Reading
+
+The axis plane is the diagonal of a **Morita context**. The Peirce basis of the chosen axis is the quadruple
+$\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--}$; its two idempotents span the diagonal plane
+$\mathbb{A}_{\vec u_{\mathrm r}}=\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}\cong\mathbb{B}_{\mathrm{red}}$, its two Peirce carriers
+$\mathbb{B}\tilde\Pi_{\mathrm{id},++}$ and $\mathbb{B}\tilde\Pi_{\mathrm{id},--}$ are duo-complex algebras, and the two pairings
+$\vec\Pi_{\mathrm{nil},+-}\vec\Pi_{\mathrm{nil},-+}=\tilde\Pi_{\mathrm{id},++}$ and $\vec\Pi_{\mathrm{nil},-+}\vec\Pi_{\mathrm{nil},+-}=\tilde\Pi_{\mathrm{id},--}$ glue them. The biquaternion algebra is the generalized
+matrix algebra of that context, so $\mathbb{B}$ and its diagonal $\mathbb{B}_{\mathrm{red}}$ are Morita equivalent. The gluing is a pairing and not a product: the tensor product
+$\mathbb{B}_{\mathrm{red}}\otimes_{\mathbb{C}}\mathcal{D}$ is $\mathcal{D}\times\mathcal{D}$, with vanishing products between the two factors and no left identity, and $\mathbb{B}$ is not a
+direct product of algebras either. The reading is worked out in *The Peirce Basis as a Morita Context of the Biquaternion Algebra*.
+
 ## Conventions
 
 $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ with the basis $e_t,\vec e_x,\vec e_y,\vec e_z$ over $\mathbb{C}$, $\vec e_k^2=-e_t$ and $\vec e_x\vec e_y=\vec e_z$
@@ -81,6 +92,7 @@ Axis](the-plane-of-a-chosen-axis-the-copy-of-the-reduced-algebra.html).
 - On $X=a e_t+b S$: $B^2=-b^2$, $N=a^2-b^2$, characteristic polynomial $(X-a)^2-b^2$; radial $\iff b\neq0$.
 - The projection $\Xi_{\vec u_{\mathrm r}}=\tfrac12(\mathrm{id}+\mathrm{Ad}_S)$ has image $\mathbb{A}_{\vec u_{\mathrm r}}$ and kernel the two mixed corners.
 - The normaliser is $\mathbb{T}^2\rtimes\mathbb{Z}_2$; the planes form $\mathbb{CP}^2$, the axis planes $\mathbb{RP}^2$, the defective planes a conic disjoint from it.
+- The Peirce basis of the axis makes $\mathbb{B}$ the generalized matrix algebra of a Morita context with diagonal $\mathbb{B}_{\mathrm{red}}$, so the two are Morita equivalent; the gluing is a pairing, not the tensor product.
 - No state, no weight and no dynamics in this section; those belong to *The Reduced Informational Theory on Biquaternions*.
 
 ## Further Reading
@@ -90,3 +102,4 @@ Axis](the-plane-of-a-chosen-axis-the-copy-of-the-reduced-algebra.html).
 - [The Centraliser in the Biquaternion Algebra](the-centraliser-in-the-biquaternion-algebra.html), the three-row centraliser table.
 - [The Reduced Informational Theory on Biquaternions](the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html), the informational reading of the same layer.
 - [The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer](the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html), the intrinsic treatment of $\mathbb{B}_{\mathrm{red}}$.
+- [Reduced Biquaternion Space](reduced-biquaternion-space.html), the entry point of the reduced category: the space, the two idempotents and the direct-product form of the algebra that the diagonal plane copies.

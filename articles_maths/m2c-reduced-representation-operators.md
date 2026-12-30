@@ -8,7 +8,7 @@
 
 **What follows and what fails.** There is no length ladder beyond one: $\ell\in\{0,1\}$ inside the family, and no length outside it, because sums of multiplications are multiplications. There is no Kronecker support beyond a two-block pattern: the Kronecker display is $M_{2}(\mathbb{C})^{\mathsf T}\otimes M_{2}(\mathbb{C})$ of rank in $\{0,1,2,4\}$, so the second rank is not vacuous even though the first is. There is no derivation and no nonzero anti-self-adjoint member for the transpose form; the isometry groups are the torus $T^{2}$ for the Frobenius form and the four-group $\{\pm1,\pm i\vec u_{\mathrm r}\}$ for the transpose form; and the normaliser of the family in $GL_{2}(\mathbb{C})$ induces only the identity and the tessarine sign, so the outer automorphism group is $\mathbb{Z}_{2}$.
 
-**The boundaries.** The operator framework — the envelope, the two-sided operator, the Kronecker display, the coefficient matrix and the length — is set out in *Operators on the Biquaternions*, and this article uses its definitions without repeating them. The multiplication operators of the algebra, their kernels, their spectra and their semigroup, are *The Multiplication Operators of the Algebra of the Reduced Biquaternions*; the algebra side of the model is *$M_{2}(\mathbb{C})$ Reduced Representation*; the spectral operators are *Operators on the Reduced Biquaternions*. This article is the operator reading of the model, and it takes the model in the basis $(1,\vec u_{\mathrm r})$ throughout.
+**The boundaries.** The operator framework — the envelope, the two-sided operator, the Kronecker display, the coefficient matrix and the length — is set out in *Introduction to the Operators of the Reduced Biquaternion Algebra*, and this article uses its definitions without repeating them. The multiplication operators of the algebra, their kernels, their spectra and their semigroup, are *The Multiplication Operators of the Algebra of the Reduced Biquaternions*; the algebra side of the model is *$M_{2}(\mathbb{C})$ Reduced Representation*; the spectral operators are *Operators on the Reduced Biquaternions*. This article is the operator reading of the model, and it takes the model in the basis $(1,\vec u_{\mathrm r})$ throughout.
 
 ## The Carrier, the Ambient and the Rank Ladder
 
@@ -24,7 +24,7 @@ L(\mathbb{B}_{\mathrm{red}})=\{L_{\breve Q}:\breve Q\in\mathbb{B}_{\mathrm{red}}
 $$
 of complex dimension two: half of the ambient over $\mathbb{C}$ and half of it over $\mathbb{R}$, so the deficit is proportionally the same in the two readings and is larger in absolute terms over $\mathbb{R}$.
 
-**The carrier is not $M_{2}(\mathbb{C})$.** The carrier is an algebra, but it is not the matrix algebra of the ambient, and this is the single sentence in which this category differs from the biquaternion category: there the carrier was $M_{2}(\mathbb{C})$ itself and the operators were the multiplication by matrices; here the carrier is a product of two fields and the operators are the multiplication by its elements. The consequence is the whole of the operator theory: a multiplication by an element of a commutative algebra is diagonalisable in a fixed basis, so no derived operator — commutator, derivation, Kronecker commutant — can leave the family in a nontrivial way.
+**The carrier is not $M_{2}(\mathbb{C})$.** The carrier is an algebra, but it is not the matrix algebra of the ambient, and this is the structural fact of the category: the carrier is a product of two fields and the operators are the multiplication by its elements, not the multiplication by matrices of the ambient. The consequence is the whole of the operator theory: a multiplication by an element of a commutative algebra is diagonalisable in a fixed basis, so no derived operator — commutator, derivation, Kronecker commutant — can leave the family in a nontrivial way.
 
 **The rank ladder.** The operator rank is
 $$
@@ -40,7 +40,7 @@ so the family of two-sided operators is
 $$
 \{L_{\breve Q}R_{\breve P}\}=\mathrm{im}\,\beta=\{L_{\breve R}:\breve R\in\mathbb{B}_{\mathrm{red}}\}=L(\mathbb{B}_{\mathrm{red}}),
 $$
-the same two-dimensional family. The image of the bilinear map $\beta$ is therefore a **linear subspace** and not a cone, and the phrase "the cone of the two-sided operators", which is the correct one in the biquaternion and dual-number categories, is the wrong one here. The reason is the same in both commutative categories: the product of two elements is an element, and the set of products of a subspace with itself is a subspace.
+the same two-dimensional family. The image of the bilinear map $\beta$ is therefore a **linear subspace** and not a cone, and the phrase "the cone of the two-sided operators" is the wrong one here. The reason is the same in both commutative categories: the product of two elements is an element, and the set of products of a subspace with itself is a subspace.
 
 **The commutativity of the family.** For all $\breve Q,\breve P$,
 $$
@@ -118,7 +118,7 @@ $$
 $$
 so the two circular components of the unit are the sum and the difference of the two phases. The display is the polar decomposition of the matrix, realised inside the family and not by a theorem about general matrices: the Hermitian positive factor and the unitary factor are the models of two elements, and their product is the model of the product.
 
-**The full boost and the absent half-angle.** The eigenvalues of $\mathsf M(\breve r)$ are $e^{\pm\theta_{\mathrm{bst}}}$ and not $e^{\pm\theta_{\mathrm{bst}}/2}$, so the model carries the boost with the **full** rapidity. That is not a convention: the map $\breve Q\mapsto\mathsf M(\breve Q)$ is faithful, so there is no sign ambiguity, no kernel $\{\pm\mathrm I_{2}\}$, and no double cover. The contrast is with the Lorentz spinor of the biquaternion category, where the element of $SL_{2}(\mathbb{C})$ carried the half-angle and the map to the proper orthochronous Lorentz group had the kernel $\{\pm\mathrm I_{2}\}$: here there is no spin, and the matrix models the transformation and not its two-fold cover. This is the operator form of the sentence that the category has an idempotent frame and a matrix model and no spin.
+**The full boost and the absent half-angle.** The eigenvalues of $\mathsf M(\breve r)$ are $e^{\pm\theta_{\mathrm{bst}}}$ and not $e^{\pm\theta_{\mathrm{bst}}/2}$, so the model carries the boost with the **full** rapidity. That is not a convention: the map $\breve Q\mapsto\mathsf M(\breve Q)$ is faithful, so there is no sign ambiguity, no kernel $\{\pm\mathrm I_{2}\}$, and no double cover. Here there is no spin, and the matrix models the transformation and not its two-fold cover. This is the operator form of the sentence that the category has an idempotent frame and a matrix model and no spin.
 
 **The cancelled phases.** The modulus $\varrho$ absorbs the product of the two circular components, $|Q_+||Q_-|=\varrho^{2}$, and the boost absorbs their ratio, $|Q_+|/|Q_-|=e^{2\theta_{\mathrm{bst}}}$. So the two moduli carry one scale and one boost and no more, and the four real parameters of the reduced element are the scale, the boost and the two phases. In the model the two phases are the arguments of $Q_+$ and $Q_-$, that is the two diagonal entries of the frame, and the boost and the scale are their moduli: the polar word is the polar decomposition of the diagonal matrix, read back in the basis $(1,\vec u_{\mathrm r})$.
 
@@ -244,13 +244,13 @@ $$
 $$
 a two-dimensional subspace of the four-dimensional $M_{2}(\mathbb{C})$. So the dictionary operator $\leftrightarrow$ coefficient matrix is two-to-one in the strong sense: two arrays give the same operator exactly when their difference is of that form.
 
-**The criterion.** An operator of the ambient is a two-sided operator exactly when it is a multiple combination of $L_{e_1}R_{e_1}$ and $L_{e_1}R_{e_2}$, that is exactly when its coefficient array is at most one step away from the relation space, which in coordinates is the pair of linear conditions $a=d$ and $b=-c$ of the general article. The criterion is **linear** and not determinantal, and this is the reason the family is a subspace: the coefficient array of a pair is a rank-one array $qp^{\mathsf T}$, and the quotient of the four-dimensional array space by the two-dimensional relation space is two-dimensional, so the rank-one locus maps onto the whole family and the determinantal criterion of the biquaternion category has nothing to test here.
+**The criterion.** An operator of the ambient is a two-sided operator exactly when it is a multiple combination of $L_{e_1}R_{e_1}$ and $L_{e_1}R_{e_2}$, that is exactly when its coefficient array is at most one step away from the relation space, which in coordinates is the pair of linear conditions $a=d$ and $b=-c$ of the general article. The criterion is **linear** and not determinantal, and this is the reason the family is a subspace: the coefficient array of a pair is a rank-one array $qp^{\mathsf T}$, and the quotient of the four-dimensional array space by the two-dimensional relation space is two-dimensional, so the rank-one locus maps onto the whole family and there is no determinantal criterion to test.
 
 **The array of the pair.** For the pair $(\breve Q,\breve P)$ the coefficient array is the rank-one matrix
 $$
 c = q \, p^{\mathsf T},  \qquad q = (Q_t, Q_r),  \quad p = (P_t, P_r), 
 $$
-of rank one unless one of the two parameters vanishes, in which case it is zero. So the coefficient array of a two-sided operator is **always of rank at most one**, its rank is one on the complement of the four pieces of the zero set of the previous section, and the operator rank and the coefficient rank are as unrelated here as they are in the biquaternion category: the coefficient rank is one on the whole family except the zero operator, while the operator rank takes the three values $2,1,0$.
+of rank one unless one of the two parameters vanishes, in which case it is zero. So the coefficient array of a two-sided operator is **always of rank at most one**, its rank is one on the complement of the four pieces of the zero set of the previous section, and the operator rank and the coefficient rank are unrelated: the coefficient rank is one on the whole family except the zero operator, while the operator rank takes the three values $2,1,0$.
 
 ## The Length and the Two Ranks
 
@@ -270,7 +270,7 @@ Hence the length takes the two values $0$ and $1$ on the family and has no value
 
 *Proof.* Each term of a sum is a multiplication, and the family of multiplications is a linear subspace, so a sum of $r$ terms is a multiplication for every $r\ge1$; conversely every nonzero multiplication is one term, $L_{\breve R}=L_{1}R_{\breve R}$. So the sums of any number of terms are exactly the family, and no operator outside it is a finite sum.
 
-**Why the ladder stops at one.** In the biquaternion category the length ran over $1,4,7,16$, because the image of the two-sided operator was a **cone** and the sums of cone elements escaped the cone, producing a genuine ladder. Here the image is a subspace, so the ladder collapses at the first step, and the collapse is the operator-theoretic content of semisimplicity: a semisimple commutative algebra has a two-sided operator family which is closed under addition, and no additive theory of operators survives. The Cayley category of the block has the same collapse for the same reason, and the two articles agree word for word on the length.
+**Why the ladder stops at one.** The image of the two-sided operator is a **subspace**, so the sums of elements of the image stay in the image and the ladder collapses at the first step: a length ladder needs an image which is a cone and not a subspace, and the collapse is the operator-theoretic content of semisimplicity: a semisimple commutative algebra has a two-sided operator family which is closed under addition, and no additive theory of operators survives. The Cayley category of the block has the same collapse for the same reason, and the two articles agree word for word on the length.
 
 **What the second rank measures.** The two ranks of the article are the operator rank $\operatorname{rank}L_{\breve Q}\in\{0,1,2\}$ and the Kronecker rank $\operatorname{rank}\mathsf K(\breve Q,\breve P)\in\{0,1,2,4\}$. The first is the rank of the multiplication, which is the number of nonvanishing idempotent coordinates; the second is the product of that number for the two parameters, so it is the rank of the multiplication by $\breve Q$ multiplied by the rank of the multiplication by $\breve P$.
 
@@ -332,22 +332,22 @@ that is, the family is carried by a **unitary** change of basis to the diagonal 
 $$
 \mathsf M(\mathbb{B}_{\mathrm{red}})'=\mathsf M(\mathbb{B}_{\mathrm{red}}),\qquad \mathsf M(\mathbb{B}_{\mathrm{red}})''=\mathsf M(\mathbb{B}_{\mathrm{red}}),
 $$
-so the bicommutant theorem holds for a reason that has nothing to do with finite-dimensionality: the family is maximal commutative. In the biquaternion category the corresponding computation gave the whole of $M_{2}(\mathbb{C})$ on both sides, and the difference between the two answers is the difference between a maximal commutative subalgebra and a simple algebra.
+so the bicommutant theorem holds for a reason that has nothing to do with finite-dimensionality: the family is maximal commutative. The two answers coincide because the family is a maximal commutative subalgebra: its commutant is itself, and the commutant of that is itself again.
 
 ## What the Pair Buys and Does Not
 
 **The pair buys a canonical frame, a determinant and a $*$-structure, and it does not buy a cone, a length ladder or a spin.**
 
-| question | complex number | reduced biquaternion | biquaternion |
-|---|---|---|---|
-| the model | $\mathbb{C}$, of dimension one | the algebra in $\mathrm{End}$ of a two-dimensional space | the whole of $M_{2}(\mathbb{C})$ |
-| the image | a line | a two-dimensional subspace | the ambient |
-| the two-sided family | a subspace | a subspace | a cone |
-| the determinant of the image | a point of the plane | two planes in a four-space | a cone in a four-space |
-| idempotents | two | four | two, of the frame |
-| the length | $\{0,1\}$ inside the span | $\{0,1\}$ inside the span | $1,4,7,16$ |
-| the adjoint | inside | inside, for all three forms | inside, for the conjugation |
-| the spin | none | none | two-fold cover |
+| question | complex number | reduced biquaternion |
+|---|---|---|
+| the model | $\mathbb{C}$, of dimension one | the algebra in $\mathrm{End}$ of a two-dimensional space |
+| the image | a line | a two-dimensional subspace |
+| the two-sided family | a subspace | a subspace |
+| the determinant of the image | a point of the plane | two planes in a four-space |
+| idempotents | two | four |
+| the length | $\{0,1\}$ inside the span | $\{0,1\}$ inside the span |
+| the adjoint | inside | inside, for all three forms |
+| the spin | none | none |
 
 **What it buys.** A frame that is fixed and canonical, so the spectral decomposition is the same for every element and Lagrange's formula is a convenience and not a theorem. A determinant that is multiplicative and complex-valued, so the singular locus is a pair of transverse planes and the zero divisors are semisimple. A $*$-structure for the bar, and a second one for the tessarine sign through the $J$-adjoint, so the family is closed under three adjoints and every member is normal. A rank theory of two independent slots, so the operator rank and the Kronecker rank are proportional and computable.
 
@@ -365,7 +365,7 @@ so the bicommutant theorem holds for a reason that has nothing to do with finite
 6. The plain two-sided operator has trivial kernel and four-element fibres, the squaring map is surjective because the algebra is a product of two fields, and the modulus two-sided operator is onto a **quadrant** with the torus $T^{2}$ as fibre, the only cone of operators of the category.
 7. The Kronecker display is $\mathsf M(\breve P)^{\mathsf T}\otimes\mathsf M(\breve Q)$, with trace $4Q_tP_t$, determinant $(\langle\breve Q\rangle_{\mathrm{ts}}\langle\breve P\rangle_{\mathrm{ts}})^{2}$ and rank in $\{0,1,2,4\}$: the four values are all attained, so the second rank is not vacuous.
 8. The coefficient array in the basis $L_{e_{\mu}}R_{e_{\nu}}$ is defined only modulo a two-dimensional space of relations, $L_{e_1}R_{e_1}=L_{e_2}R_{e_2}$ and $L_{e_1}R_{e_2}=L_{e_2}R_{e_1}$, and the array of a pair is always of rank at most one.
-9. The length is $0$ or $1$ on the family and undefined outside it, because the family is a subspace: the ladder of the biquaternion category collapses, and the collapse is the operator-theoretic content of semisimplicity.
+9. The length is $0$ or $1$ on the family and undefined outside it, because the family is a subspace: the length ladder collapses at the first step, and the collapse is the operator-theoretic content of semisimplicity.
 10. The automorphism group is $\mathbb{Z}_{2}$, realised by the conjugation with $\sigma_{3}=J$, which is outer in the algebra and inner in the ambient; there is no derivation; the ambient splits into the family $\mathbb{C}\{\mathrm I_2,\Omega\}$ and the two traceless symmetric lines $\mathbb{C}\sigma_1\oplus\mathbb{C}\sigma_3$, and the frame is a fixed unitary change of basis carrying the family to the diagonal subalgebra.
 
 ## Summary of Notation

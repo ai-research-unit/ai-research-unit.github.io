@@ -31,7 +31,7 @@ $$
 
 *Proof.* The scalar part is $\mathbb{C}$-linear, and the slot maps are the ones of the preceding proposition; a $\mathbb{C}$-antilinear slot map makes the pairing antilinear in that slot, a linear one keeps it linear.
 
-**Remark (the two layers).** The bilinear pairings belong to the bilinear layer of *Bilinear Forms*; the sesquilinear pairings belong to the layer of *Sesqualgebras with a Form*, and the layer's involution is the star, as the next section shows. The dichotomy is not a property of the particular forms but of the two slot maps the algebra carries, exactly as in the biquaternion category.
+**Remark (the two layers).** The bilinear pairings belong to the bilinear layer of *Bilinear Forms*; the sesquilinear pairings belong to the layer of *Sesqualgebras with a Form*, and the layer's involution is the star, as the next section shows. The dichotomy is not a property of the particular forms but of the two slot maps the algebra carries.
 
 ### The Admissible Involution
 
@@ -110,7 +110,7 @@ equivalently $(L_{\breve Q})^{H}=L_{\breve Q^{*}}$, so the left multiplication b
 
 *Proof.* Expand both sides. On the one hand $\langle \breve Q_{1}\breve Q_{2},\breve Q_{3}\rangle_{*}=\mathrm{Sc}\bigl((\breve Q_{1}\breve Q_{2})\breve Q_{3}^{*}\bigr)$. On the other $\langle \breve Q_{2},\breve Q_{1}^{*}\breve Q_{3}\rangle_{*}=\mathrm{Sc}\bigl(\breve Q_{2}(\breve Q_{1}^{*}\breve Q_{3})^{*}\bigr)=\mathrm{Sc}(\breve Q_{2} \breve Q_{3}^{*}\breve Q_{1})=\mathrm{Sc}(\breve Q_{1}\breve Q_{2}\breve Q_{3}^{*})$, using $(\breve Q_{1}^{*}\breve Q_{3})^{*}=\breve Q_{3}^{*}\breve Q_{1}$ and the cyclicity $\mathrm{Sc}(XYZ)=\mathrm{Sc}(ZXY)$ of the scalar part, which holds because the scalar part is the trace of the regular representation and the algebra is commutative. The two expressions agree.
 
-**Remark (the layer's involution is the star).** The compatibility identity $\langle \breve Q_{1}\breve Q_{2},\breve Q_{3}\rangle_{*}=\langle \breve Q_{2},\breve Q_{1}^{*}\breve Q_{3}\rangle_{*}$ is the axiom that makes the left multiplications of the algebra the layer's adjointable operators, and it uses the star and no other conjugation: the bar and the tessarine sign produce the two bilinear pairings and the Hermitian form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$, whose adjoint rule is read in *The Multiplication Operators of the Algebra of the Reduced Biquaternions*. This is the sense in which $(\mathbb{B}_{\mathrm{red}},{}^{*},H)$ is an object of the layer of *Sesqualgebras with a Form*, exactly as $(\mathbb{B},{}^{*},h)$ is in the biquaternion category.
+**Remark (the layer's involution is the star).** The compatibility identity $\langle \breve Q_{1}\breve Q_{2},\breve Q_{3}\rangle_{*}=\langle \breve Q_{2},\breve Q_{1}^{*}\breve Q_{3}\rangle_{*}$ is the axiom that makes the left multiplications of the algebra the layer's adjointable operators, and it uses the star and no other conjugation: the bar and the tessarine sign produce the two bilinear pairings and the Hermitian form $\langle\cdot,\cdot\rangle_{\mathrm{ts}*}$, whose adjoint rule is read in *The Multiplication Operators of the Algebra of the Reduced Biquaternions*. This is the sense in which $(\mathbb{B}_{\mathrm{red}},{}^{*},H)$ is an object of the layer of *Sesqualgebras with a Form*.
 
 ## The $*$-Unitary Elements
 
@@ -124,7 +124,7 @@ is a group under the multiplication, isomorphic to $\mathbb{C}^{\times}$ through
 
 *Proof.* In the idempotent coordinates $U=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ one has $U^{*}=\bar Q_-\,\Pi_{\mathrm{id},++}+\bar Q_+\,\Pi_{\mathrm{id},--}$, since the star swaps the two idempotents and conjugates the scalars. Hence $U^{*}U=\bar Q_- Q_+\,\Pi_{\mathrm{id},++}+\bar Q_+ Q_-\,\Pi_{\mathrm{id},--}$, and $U^{*}U=1=\Pi_{\mathrm{id},++}+\Pi_{\mathrm{id},--}$ is the single equation $\bar Q_- Q_+=1$, equivalently $Q_-=Q_+/|Q_+|^{2}$. The parametrisation is a group homomorphism from $\mathbb{C}^{\times}$ because $Q_+\mapsto Q_+\Pi_{\mathrm{id},++}+|Q_+|^{-2}Q_+\Pi_{\mathrm{id},--}$ sends $Q_+ Q_+'$ to $Q_+Q_+'\Pi_{\mathrm{id},++}+|Q_+Q_+'|^{-2}Q_+Q_+'\Pi_{\mathrm{id},--}$, which is the product of the images. The isometry property is the compatibility of §*The Compatibility of the Plain Sesquilinear Form* read twice.
 
-**Remark (the slice is not compact).** The $*$-unitary elements form the group $\mathbb{C}^{\times}$, of topology that of a circle times a line, so the slice is not compact; this is a genuine specificity of the reduced biquaternion against the biquaternion category, where the slice $U^{*}U=e_t$ is the compact group $\mathrm{U}(2)$. The reason is the factoring of the algebra: the star swaps the two idempotents, so the unitarity couples the two coordinates by one equation and not by two, and the slice acquires the non-compact direction of $|Q_+|$.
+**Remark (the slice is not compact).** The $*$-unitary elements form the group $\mathbb{C}^{\times}$, of topology that of a circle times a line, so the slice is not compact; this is a genuine specificity of the reduced biquaternion algebra: the slice is not compact. The reason is the factoring of the algebra: the star swaps the two idempotents, so the unitarity couples the two coordinates by one equation and not by two, and the slice acquires the non-compact direction of $|Q_+|$.
 
 ## The Collapse at the Real Base
 

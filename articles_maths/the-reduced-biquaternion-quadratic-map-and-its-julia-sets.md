@@ -16,7 +16,7 @@ $$
 
 and the dynamics of the reduced biquaternion quadratic map is therefore the dynamics of a pair of independent complex quadratic maps. The square is unambiguous here, the algebra being commutative; the filled Julia set is the product of the two complex filled Julia sets; the Julia set is the boundary of that product; the critical set is the zero-divisor cone; and the escape is read from the topological norm.
 
-The article owns the map, the unique reading of the square, the family, the filled Julia set and the Julia set with their product description, the equivariance under the involutions, the critical set and the central parameter. The algebra and the idempotents are *Reduced Biquaternion Space*; the zero divisors that form the critical set are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the topological norm that measures the escape is *Topology and Metric for Each of the Operations*; the idempotent decomposition and its consequences for the dynamics are *The Idempotent Decomposition and the Split Fractal*; the slices are *The Slices of the Reduced Biquaternion Julia Sets*; the dimension is *The Hausdorff Dimension of the Reduced Biquaternion Julia Sets*; the iterated function systems are *The Reduced Biquaternion Iterated Function Systems*; the connectedness locus is *The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus*. The companion is *The Biquaternion Quadratic Map and Its Julia Sets*, where the non-commutativity makes the square ambiguous and the fractal is not a product.
+The article owns the map, the unique reading of the square, the family, the filled Julia set and the Julia set with their product description, the equivariance under the involutions, the critical set and the central parameter. The algebra and the idempotents are *Reduced Biquaternion Space*; the zero divisors that form the critical set are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the topological norm that measures the escape is *Topology and Metric for Each of the Operations*; the idempotent decomposition and its consequences for the dynamics are *The Idempotent Decomposition and the Split Fractal*; the slices are *The Slices of the Reduced Biquaternion Julia Sets*; the dimension is *The Hausdorff Dimension of the Reduced Biquaternion Julia Sets*; the iterated function systems are *The Reduced Biquaternion Iterated Function Systems*; the connectedness locus is *The Reduced Biquaternion Mandelbrot Set and the Connectedness Locus*.
 
 ## The Square and Its Unique Reading
 
@@ -30,7 +30,7 @@ $$
 
 and the reading is unique: the algebra being commutative, there is only one product of $\breve Q$ with itself, and the left, the right, the plain and the tessarine-sign products all give the same square.
 
-**Proof.** The multiplication is $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $\breve Q^{2}=Q_+^{2}\Pi_{\mathrm{id},++}+Q_-^{2}\Pi_{\mathrm{id},--}$; in a commutative algebra the products $\breve Q \breve Q$, $\breve Q \breve Q_{\mathrm{ts}}$ and $\breve Q^{*}\breve Q$ are related by the involutions and the coefficient conjugation, and $\breve Q \breve Q$ is the square of the algebra. The biquaternion square, by contrast, has several readings because the multiplication is not commutative.
+**Proof.** The multiplication is $\Pi_{\mathrm{id},++}^{2}=\Pi_{\mathrm{id},++}$, $\Pi_{\mathrm{id},--}^{2}=\Pi_{\mathrm{id},--}$, $\Pi_{\mathrm{id},++}\Pi_{\mathrm{id},--}=0$, so $\breve Q^{2}=Q_+^{2}\Pi_{\mathrm{id},++}+Q_-^{2}\Pi_{\mathrm{id},--}$; in a commutative algebra the products $\breve Q \breve Q$, $\breve Q \breve Q_{\mathrm{ts}}$ and $\breve Q^{*}\breve Q$ are related by the involutions and the coefficient conjugation, and $\breve Q \breve Q$ is the square of the algebra.
 
 **Corollary (the derivative and the critical set).** The derivative of the square is the multiplication by $2\breve Q$, an operator that is singular exactly when $\breve Q$ is a zero divisor; the derivative vanishes identically only at $\breve Q=0$. Hence the critical set of the map in the sense of the points where the derivative is not invertible is the zero-divisor cone
 
@@ -124,7 +124,7 @@ of real dimension one.
 
 **Proof.** On the plane $Q_+=0$ the pair is $(0,Q_-)$ and the boundary of the bidisc meets that plane in the circle $|Q_-|=1$; likewise for $Q_-=0$.
 
-**Remark (thin singular part).** In the reduced biquaternion dynamics the singular part of the fractal at the parameter zero is a pair of circles, of real dimension one; in the biquaternion dynamics the corresponding singular part contains a real four-dimensional manifold. The difference is the difference between a product of two one-complex-dimensional dynamics, where the singularities are the coordinate planes of the product, and a higher-dimensional dynamics with a genuine critical hypersurface.
+**Remark (thin singular part).** In the reduced biquaternion dynamics the singular part of the fractal at the parameter zero is a pair of circles, of real dimension one: the singularity is the coordinate plane of the product of two one-complex-dimensional dynamics, and there is no critical hypersurface.
 
 ## Summary
 

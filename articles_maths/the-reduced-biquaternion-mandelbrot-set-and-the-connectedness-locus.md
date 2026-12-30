@@ -12,7 +12,7 @@ The **connectedness locus** of the family is the set of parameters whose filled 
 
 The result is that the connectedness locus is the product of the Mandelbrot set with itself, that the escape-time algorithm is exact and decomposes into the two complex algorithms, and that there is no obstruction to the theory. The reduced biquaternion Mandelbrot set is therefore the square of the complex Mandelbrot set, a set in the two-dimensional complex parameter space; its complex line slices are degenerate, its real slices are intersections of the Mandelbrot set with translates of itself, and the bifurcation locus is the union of the two products of a boundary with the whole. The zero divisors enter through the critical set, which is the zero-divisor cone, and through the parameters whose critical orbit meets it.
 
-The article owns the connectedness locus, the bifurcation locus, the escape-time algorithm and its exactness, the singular parameters and the singular slices. The fractal and its product structure are *The Reduced Biquaternion Quadratic Map and Its Julia Sets*; the global decomposition is *The Idempotent Decomposition and the Split Fractal*; the slices are *The Slices of the Reduced Biquaternion Julia Sets*; the dimension is *The Hausdorff Dimension of the Reduced Biquaternion Julia Sets*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the topological norm that measures the escape is *Topology and Metric for Each of the Operations*. The companion is *The Biquaternion Mandelbrot Set and the Connectedness Locus*, where the escape criterion meets an obstruction.
+The article owns the connectedness locus, the bifurcation locus, the escape-time algorithm and its exactness, the singular parameters and the singular slices. The fractal and its product structure are *The Reduced Biquaternion Quadratic Map and Its Julia Sets*; the global decomposition is *The Idempotent Decomposition and the Split Fractal*; the slices are *The Slices of the Reduced Biquaternion Julia Sets*; the dimension is *The Hausdorff Dimension of the Reduced Biquaternion Julia Sets*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*; the topological norm that measures the escape is *Topology and Metric for Each of the Operations*.
 
 ## The Mandelbrot Set of the Complex Family
 
@@ -108,9 +108,9 @@ $C_{0}$ being the set of centres of the hyperbolic components of the Mandelbrot 
 
 **Remark (the slices).** The slices of the locus are those of *The Slices of the Reduced Biquaternion Julia Sets*: the complex line slices are empty or copies of the Mandelbrot set, the central line $\{c_{1}=c_{2}\}$ is a copy of the Mandelbrot set, the conjugate line $\{c_{2}=\bar c_{1}\}$ is again a copy, and the translated lines give the intersections of the Mandelbrot set with its translates. The two-dimensional real slices are the informative ones, and they are the intersections of two copies of the Mandelbrot set, one for each coordinate.
 
-## Comparison with the Biquaternion Case
+## Why the Criterion Is Exact
 
-**Remark (the obstruction).** The reduced biquaternion family has a connectedness locus, an escape-time algorithm and a slice theory, all exact, because the fractal is a product of two complex fractals and the complex theory is available for each factor. In the biquaternion algebra the corresponding family is not a product, the coupling term of the idempotent coordinates is nonzero, and the escape criterion and the connectedness locus are not known in the same generality; the reduced algebra is the case in which the obstruction disappears, and it disappears for the structural reason that the algebra is a direct product of two fields.
+**Remark (the product structure).** The reduced biquaternion family has a connectedness locus, an escape-time algorithm and a slice theory, all exact, because the fractal is a product of two complex fractals and the complex theory is available for each factor. The criterion is exact for the structural reason that the algebra is a direct product of two fields.
 
 ## Summary
 

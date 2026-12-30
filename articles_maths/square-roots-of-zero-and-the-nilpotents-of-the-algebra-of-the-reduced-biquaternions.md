@@ -80,7 +80,7 @@ and this vanishes iff $|Q_t|^{2} = |Q_r|^{2}$ and $iQ_t\bar Q_r = -iQ_r\bar Q_t$
 
 **The bilinear pair and the sesquilinear pair split in opposite ways: the plain bilinear product has no square-zero element while the tessarine bilinear product has the lines, and the plain sesquilinear product has the lines while the tessarine sesquilinear product has none.**
 
-**Remark (the reading of the table).** The table is the exact analogue for the reduced biquaternion layer of the tables of the biquaternion layer, with one difference: over the non-commutative quaternions the two nilpotent families are larger, while here the whole nilpotent set of every non-associative product is the two idempotent lines. The two lines are the null cone of the reduced norm, and the three products that have a nonzero square-zero element have it on the same cone; the distinction is only the **index**, two for the two bilinear-or-plain cases and three for the tessarine sesquilinear one.
+**Remark (the reading of the table).** The whole nilpotent set of every non-associative product is the two idempotent lines. The two lines are the null cone of the reduced norm, and the three products that have a nonzero square-zero element have it on the same cone; the distinction is only the **index**, two for the two bilinear-or-plain cases and three for the tessarine sesquilinear one.
 
 ## The Nilpotents
 
@@ -130,7 +130,7 @@ and the algebra is semisimple and Artinian.
 
 *Proof.* The radical of a commutative ring is the intersection of its maximal ideals; the maximal ideals are the two idempotent lines (*Zero Divisors of the Algebra of the Reduced Biquaternions*), and their intersection is $\{0\}$ because they meet only at the origin. The algebra is a direct product of two fields, hence Artinian and semisimple.
 
-**Remark (reduced against radical).** The absence of nilpotents and the triviality of the radical are the same fact here, because the algebra is commutative and a direct product of fields; both are read from the two coordinates, and both contrast with the biquaternion layer, whose algebra is simple with nilpotent elements and a nontrivial theory of nilpotents.
+**Remark (reduced against radical).** The absence of nilpotents and the triviality of the radical are the same fact here, because the algebra is commutative and a direct product of fields; both are read from the two coordinates.
 
 ## Summary
 

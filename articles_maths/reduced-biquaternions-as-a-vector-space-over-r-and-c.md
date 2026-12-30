@@ -106,7 +106,7 @@ and the passage is exactly the reading of the complex basis $\{1,i\vec u_{\mathr
 
 *Proof.* The real basis is obtained from the complex one by replacing each complex basis element by its real and imaginary parts: $1$ is already real, and $i\vec u_{\mathrm r}$ gives $i\vec u_{\mathrm r}$ and $-\vec u_{\mathrm r}$. The two complex coordinates $Q_t, Q_r$ give the four real coordinates $(q_t, q'_t, q_r, q'_r)$ of the proposition on the real coordinates. The inverse passage is the insertion of $J$, which reads two real directions as one complex one.
 
-**Remark (the ring-based readings are not this).** The realification and the complexification are passages between the two **field-based** readings of the same set. The set read as a module over the ring $\mathbb{B}_{\mathrm{red}}$ itself, with the scalar action the multiplication of the algebra, is a different object, and it is not part of this article. The warning is the one of the introduction, and the distinction is the same as in the biquaternion category between the complex vector space and the module over the algebra.
+**Remark (the ring-based readings are not this).** The realification and the complexification are passages between the two **field-based** readings of the same set. The set read as a module over the ring $\mathbb{B}_{\mathrm{red}}$ itself, with the scalar action the multiplication of the algebra, is a different object, and it is not part of this article. The warning is the one of the introduction: the complex vector space and the module over the algebra are two different objects.
 
 ## The Coordinate Systems
 
@@ -152,7 +152,7 @@ The six fixed and anti-fixed spaces of the bar, the tessarine sign and the star 
 - the anti-fixed space of the **tessarine sign** is the **axis line**, of real dimension two, spanned by $i\vec u_{\mathrm r},-\vec u_{\mathrm r}$;
 - the fixed space of the **bar** is the **real subalgebra** $\{a+bi\vec u_{\mathrm r}:a,b\in\mathbb{R}\}$, of real dimension two, the split-complex numbers inside $\mathbb{B}_{\mathrm{red}}$.
 
-**Remark (the algebra is commutative, so its ring centre is not a proper subspace).** Unlike the biquaternion algebra, whose centre is the scalar line $\mathbb{C}e_t$ and one of its remarkable subspaces, the reduced biquaternion algebra is commutative, so its **ring centre is the whole algebra** and the scalar line is not its centre but its scalar line. Where the biquaternion category reads a *central* subspace, this category reads the **scalar line**, and the difference is taken up in *The Centre Subspace and the Vector Subspace*. The warning is stated here because it bears on every later use of the word *central*: in this category *central* names an element of the scalar line $\mathbb{C}$, or the property of commuting with everything, which here is shared by every element.
+**Remark (the algebra is commutative, so its ring centre is not a proper subspace).** The algebra is commutative, so its **ring centre is the whole algebra** and the scalar line is not its centre but its scalar line. The warning is stated here because it bears on every later use of the word *central*: in this category *central* names an element of the scalar line $\mathbb{C}$, or the property of commuting with everything, which here is shared by every element.
 
 ## Summary
 
@@ -162,7 +162,7 @@ J(\breve Q)=i\breve Q,\qquad J^{2}=-\mathrm{id},
 $$
 and the passage between them is the realification and the restriction of scalars, which double and halve the dimension. The multiplication by $i\vec u_{\mathrm r}$ is a real-linear involution $S$, $S^{2}=+\mathrm{id}$, with the two idempotent lines $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$ as fixed and anti-fixed space; and the multiplication by $-\vec u_{\mathrm r}$ is a second non-scalar square root of $-\mathrm{id}$ commuting with $J$.
 
-A second complex coordinate system is the idempotent one, $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$, in which $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ and the space is the direct sum of the two complex idempotent lines. Of the four conjugations the **tessarine sign** is $\mathbb{C}$-linear and the **bar**, the **star** and the **flat** are $\mathbb{C}$-antilinear, and this is the clause that decides which slot of each of the four general products carries a conjugation. The remarkable subspaces are named and not developed; the scalar line $\mathbb{C}$ plays in this category the role the centre $\mathbb{C}e_t$ plays in the biquaternion category, the algebra being commutative.
+A second complex coordinate system is the idempotent one, $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$, in which $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$ and the space is the direct sum of the two complex idempotent lines. Of the four conjugations the **tessarine sign** is $\mathbb{C}$-linear and the **bar**, the **star** and the **flat** are $\mathbb{C}$-antilinear, and this is the clause that decides which slot of each of the four general products carries a conjugation. The remarkable subspaces are named and not developed; the scalar line $\mathbb{C}$ is the second of the remarkable subspaces, the algebra being commutative so that its ring centre is the whole algebra.
 
 ## Summary of Notation
 

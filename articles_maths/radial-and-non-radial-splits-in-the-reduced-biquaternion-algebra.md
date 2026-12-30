@@ -14,9 +14,9 @@ and the idempotents $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad
 $$
 \breve Q=Q_+\Pi_{\mathrm{id},++} + Q_-\Pi_{\mathrm{id},--}.
 $$
-This article studies the eigenvalue problem of $\breve Q$ and the one condition that decides whether its two eigenvalues can be told apart. The eigenvalues are $Q_+$ and $Q_-$. The element is **Radial** when $Q_+\neq Q_-$ and **Non-Radial** when $Q_+=Q_-$; equivalently, regular when $Q_r \neq 0$ and degenerate when $Q_r = 0$. The characteristic polynomial is $(X-Q_+)(X-Q_-)$, of discriminant $(Q_+ - Q_-)^{2} = -4Q_r^{2}$. The article proves the criterion, computes the characteristic and minimal polynomials, identifies the eigenspaces as the two idempotent lines, proves that every element is semisimple, and explains why the product structure $\mathbb{C}\oplus\mathbb{C}$ removes the defective cone that the biquaternion algebra possesses.
+This article studies the eigenvalue problem of $\breve Q$ and the one condition that decides whether its two eigenvalues can be told apart. The eigenvalues are $Q_+$ and $Q_-$. The element is **Radial** when $Q_+\neq Q_-$ and **Non-Radial** when $Q_+=Q_-$; equivalently, regular when $Q_r \neq 0$ and degenerate when $Q_r = 0$. The characteristic polynomial is $(X-Q_+)(X-Q_-)$, of discriminant $(Q_+ - Q_-)^{2} = -4Q_r^{2}$. The article proves the criterion, computes the characteristic and minimal polynomials, identifies the eigenspaces as the two idempotent lines, proves that every element is semisimple, and explains why the product structure $\mathbb{C}\oplus\mathbb{C}$ has no defective cone at all.
 
-**Notation.** The algebra and its idempotents are *Reduced Biquaternion Space*; the reduced norm $Q_+Q_-$ and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*. The eigenvalue decomposition is *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; the matrix reading is *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*; the computed cases are *Worked Examples of Eigenbasis of a Reduced Biquaternion*; left multiplication is *Reduced Biquaternion Spectral Theory*. The biquaternion comparison is *The Spectrum of a Biquaternion*. The companion articles are *Relations between the Reduced Norm and the N-Regular and Radial Strata* and *The four strata of the Reduced Biquaternion Algebra*.
+**Notation.** The algebra and its idempotents are *Reduced Biquaternion Space*; the reduced norm $Q_+Q_-$ and the unit criterion are *Norm and Invertibility in the Algebra of the Reduced Biquaternions*; the zero divisors are *Zero Divisors of the Algebra of the Reduced Biquaternions*. The eigenvalue decomposition is *Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion*; the matrix reading is *Eigenbasis of a Reduced Biquaternion in Matrix Elements Representations*; the computed cases are *Worked Examples of Eigenbasis of a Reduced Biquaternion*; left multiplication is *Reduced Biquaternion Spectral Theory*. The companion articles are *Relations between the Reduced Norm and the N-Regular and Radial Strata* and *The four strata of the Reduced Biquaternion Algebra*.
 
 ## The Eigenvalue Problem in Idempotent Coordinates
 
@@ -147,15 +147,13 @@ The spectral decomposition is the one-term writing $\breve Q = Q_t$, the eigensp
 
 **Remark (the two-term refinement).** A scalar can also be written $Q_t = Q_t\Pi_{\mathrm{id},++} + Q_t\Pi_{\mathrm{id},--}$, but the coefficients are equal, so this is not a spectral decomposition; it is the idempotent decomposition with a repeated eigenvalue.
 
-## Contrast with the Biquaternion Cone
+## Why There Is No Defective Cone
 
-**The biquaternion algebra has a defective cone; the product structure removes it.**
+**The algebra is a product of two fields, hence reduced, and a reduced finite-dimensional algebra has no nonzero nilpotent and therefore no defective element.**
 
-In the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$, write $\tilde Q=Q_te_t+\vec Q$ and $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$. The characteristic polynomial is $(X-Q_t)^{2}+B^{2}$, with eigenvalues $Q_t\pm iB$ and discriminant $-4B^{2}$. On the cone $\mathcal{S}=\{B^{2}=0\}$ with $\vec Q\neq0$ the minimal polynomial is $(X-Q_t)^{2}$: the element is defective, the left multiplication has Jordan type $(2,2)$, and there is no eigenbasis. This is a genuine defective cone, of complex dimension three and real dimension six, minus its scalar line. The details are *The Spectrum of a Biquaternion*, §*The Four Strata*.
+The algebra $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ is a product of two fields, hence **reduced**: its only nilpotent is zero, because a nilpotent has both idempotent coordinates nilpotent and a field has none. A defective element of a finite-dimensional algebra over $\mathbb{C}$ has a nonzero nilpotent part (*Nilpotent Elements and the Jordan–Chevalley Decomposition*). In $\mathbb{B}_{\mathrm{red}}$ the direct argument is shorter: a repeated eigenvalue means $Q_+=Q_-$, so $\breve Q=Q_+1$ is scalar, and a scalar is semisimple.
 
-**Why the reduced algebra has none.** The algebra $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\oplus\mathbb{C}$ is a product of two fields, hence **reduced**: its only nilpotent is zero, because a nilpotent has both idempotent coordinates nilpotent and a field has none. A defective element of a finite-dimensional algebra over $\mathbb{C}$ has a nonzero nilpotent part (*Nilpotent Elements and the Jordan–Chevalley Decomposition*). In $\mathbb{B}_{\mathrm{red}}$ the direct argument is shorter: a repeated eigenvalue means $Q_+=Q_-$, so $\breve Q=Q_+1$ is scalar, and a scalar is semisimple.
-
-**The role of the matrix algebra.** The algebra $M_2(\mathbb{C})$ is not reduced: $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ has square zero, and the nilpotent vector parts with $B^{2}=0$ are these nonzero nilpotents. Simplicity is not the point: $M_2(\mathbb{C})$ is simple and defective, while $\mathbb{C}\oplus\mathbb{C}$ is not simple and reduced. Both are semisimple; only the second is reduced, and reducedness removes the defect.
+**The role of the matrix algebra.** A matrix algebra is not reduced: $\begin{pmatrix}0&1\\0&0\end{pmatrix}$ has square zero, so a matrix algebra that is not a product of matrix algebras has nonzero nilpotents and can have a defective cone. Here the algebra is a product of two copies of $\mathbb{C}$, and the product of reduced algebras is reduced; reducedness removes the defect.
 
 ## Summary
 
@@ -163,7 +161,7 @@ The reduced biquaternion algebra is $\mathbb{C}\oplus\mathbb{C}$, with element $
 
 The criterion is $Q_+\neq Q_-$, equivalently $Q_r \neq 0$, equivalently a non-scalar element. Then the eigenspaces are the idempotent lines $\mathbb{C}\Pi_{\mathrm{id},++}$ and $\mathbb{C}\Pi_{\mathrm{id},--}$, each of complex dimension one, and the spectral decomposition is $\breve Q=Q_+\Pi_{\mathrm{id},++} +Q_-\Pi_{\mathrm{id},--}$, unique because $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ are the only nontrivial idempotents. The Non-Radial set is the scalar line $\mathbb{C} \cdot 1 = \{-iQ_r = 0\} = \{Q_+ = Q_-\}$; on it the spectrum is $\{Q_t\}$, the minimal polynomial is linear, the eigenspace is the whole algebra, and the spectral decomposition is $Q_t$.
 
-The biquaternion algebra $M_2(\mathbb{C})$ has a genuine defective cone at $B^{2}=0$ away from the scalar line; the reduced algebra $\mathbb{C}\times\mathbb{C}$ has no nonzero nilpotent, so a repeated eigenvalue forces a scalar, and a scalar is semisimple. The product structure removes the defect. The two conditions and their four combinations are the subjects of the two companion articles.
+The reduced algebra $\mathbb{C}\times\mathbb{C}$ has no nonzero nilpotent, so a repeated eigenvalue forces a scalar, and a scalar is semisimple. The product structure removes the defect. The two conditions and their four combinations are the subjects of the two companion articles.
 
 ## Summary of Notation
 
@@ -180,7 +178,6 @@ The biquaternion algebra $M_2(\mathbb{C})$ has a genuine defective cone at $B^{2
 | $E_\lambda=\{v:\breve Qv=\lambda v\}$ | the eigenspace |
 | $\mathbb{C} \cdot 1 = \{-iQ_r = 0\} = \{Q_+ = Q_-\}$ | the scalar line |
 | $Q_+Q_- = Q_t^{2} + Q_r^{2}$ | the reduced norm |
-| $\mathcal{S}=\{B^{2}=0\}$ | the biquaternion non-radial cone |
 
 ## Further Reading
 

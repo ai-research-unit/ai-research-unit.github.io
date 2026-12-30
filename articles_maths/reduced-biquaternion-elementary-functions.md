@@ -8,7 +8,7 @@ The article rests on *Eigenvalue Decomposition and Eigenbasis of a Reduced Biqua
 
 Every claim is either proved or stated as a definition. Complex analysis is assumed: holomorphic functions, power series, the complex exponential and logarithm, and the branch structure of the argument are used throughout.
 
-**Plan.** The spectral setting is recalled first, with the two regimes and the Idempotent Principle (§*The Spectral Setting*). The exponential and the logarithm follow, with their kernels, images and fibres (§*The Exponential*, §*The Logarithm*); the powers and roots follow from the logarithm (§*Powers and Roots*); the trigonometric and hyperbolic functions and their inverses follow (§*The Trigonometric and Hyperbolic Functions*); the relations to the complex line and the split-complex plane close the theory (§*Relations to the Neighbouring Cases*). The results are collected in tables in §*Summary*, including the comparison with the split-complex and biquaternion cases.
+**Plan.** The spectral setting is recalled first, with the two regimes and the Idempotent Principle (§*The Spectral Setting*). The exponential and the logarithm follow, with their kernels, images and fibres (§*The Exponential*, §*The Logarithm*); the powers and roots follow from the logarithm (§*Powers and Roots*); the trigonometric and hyperbolic functions and their inverses follow (§*The Trigonometric and Hyperbolic Functions*); the relations to the complex line and the split-complex plane close the theory (§*Relations to the Neighbouring Cases*). The results are collected in tables in §*Summary*, including the comparison with the split-complex case.
 
 Every numerical value displayed below was recomputed in double precision.
 
@@ -50,7 +50,7 @@ The characteristic polynomial is $(X-\lambda_1)(X-\lambda_2)$, and the algebra h
 | Zero divisor | $Q_r \neq 0$, $\lambda_1\lambda_2=0$ | $\exp$ does not reach it, so $\log$ is undefined; a trigonometric or hyperbolic value may be a zero divisor |
 | Scalar | $Q_r = 0$ | one eigenvalue; the two-term spectral form is a non-unique refinement |
 
-The algebra is **reduced**: if $\breve X^{2}=0$, both eigenvalues of $\breve X$ are zero, hence $\breve X=0$. There is no nilpotent regime, in contrast with the biquaternions. The distinct regime splits into the invertibles and the zero divisors according to whether the norm vanishes, and the scalar regime is the only spectral degeneration. In the scalar regime the two-term spectral form is a non-unique refinement of the one-term decomposition; the functions below are unaffected, because their spectral form is continuous in $\lambda_1,\lambda_2$.
+The algebra is **reduced**: if $\breve X^{2}=0$, both eigenvalues of $\breve X$ are zero, hence $\breve X=0$. There is no nilpotent regime. The distinct regime splits into the invertibles and the zero divisors according to whether the norm vanishes, and the scalar regime is the only spectral degeneration. In the scalar regime the two-term spectral form is a non-unique refinement of the one-term decomposition; the functions below are unaffected, because their spectral form is continuous in $\lambda_1,\lambda_2$.
 
 ### The Idempotent Principle
 
@@ -274,7 +274,7 @@ The logarithm exists on the whole group of invertibles and is never unique. The 
 | Principal domain | $\lvert\operatorname{Im}\lambda_1\rvert\le\pi$ and $\lvert\operatorname{Im}\lambda_2\rvert\le\pi$, boundary half-open |
 | Existence | always, on the invertibles |
 
-The fibre does not shrink in the scalar regime. Even when $\lambda_1=\lambda_2$, the two eigenvalue logarithms may be chosen independently, and a difference of $2\pi i$ between them produces a nonzero split coefficient $\pi i(k-l)$ in the logarithm. The scalar regime of the algebra is not the scalar case of the biquaternion logarithm: here the centraliser is the whole algebra in both regimes, because the algebra is commutative, and the two integers survive.
+The fibre does not shrink in the scalar regime. Even when $\lambda_1=\lambda_2$, the two eigenvalue logarithms may be chosen independently, and a difference of $2\pi i$ between them produces a nonzero split coefficient $\pi i(k-l)$ in the logarithm. In the scalar regime the centraliser is the whole algebra, because the algebra is commutative, and the two integers survive.
 
 ### The Principal Logarithm
 
@@ -678,23 +678,23 @@ The trigonometric and hyperbolic functions are read at the two eigenvalues. Thei
 
 ### Comparison with the Neighbouring Cases
 
-The table compares the elementary functions across the three algebras; in the biquaternion column, $B^2=Q_x^2+Q_y^2+Q_z^2$, $\vec U=\vec Q/B$ and $\lambda_\pm=Q_t\pm iB$.
+The table compares the elementary functions across the two commutative algebras; in the split-complex column, $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ are the two idempotents of $\mathbb{R}[x]/(x^2-1)$.
 
-| Feature | Split-complex | Reduced biquaternion | Biquaternion |
-|---|---|---|---|
-| Algebra | $\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}\cong M_2(\mathbb{C})$ |
-| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ | $\tilde Q=Q_te_t+\vec Q$ |
-| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_1 = Q_t - iQ_r$, $\lambda_2 = Q_t + iQ_r$ | $\lambda_\pm=Q_t\pm iB$ |
-| Spectral calculus | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}$ | $f(\breve Q)=f(\lambda_1)\Pi_{\mathrm{id},++}+f(\lambda_2)\Pi_{\mathrm{id},--}$ | $f(\tilde Q)=f(\lambda_+)\tilde\Pi_{\mathrm{id},++}+f(\lambda_-)\tilde\Pi_{\mathrm{id},--}$ if $B\neq0$; truncated if $B=0$ |
-| Exponential | $\exp q(\cosh q'+i\vec u_{\mathrm r}\sinh q')$ | $\exp Q_t(\cos Q_r + \vec u_{\mathrm r}\sin Q_r)$ | $\exp Q_t(\cos B\,e_t+\sin B\,\vec U)$ if $B\neq0$; $\exp Q_t(e_t+\vec Q)$ if $B=0$ |
-| Kernel | $\{0\}$ | $2\pi i(\mathbb{Z}\Pi_{\mathrm{id},++}\oplus\mathbb{Z}\Pi_{\mathrm{id},--})$ | diagonalisable elements with eigenvalues in $2\pi i\mathbb{Z}$; not a subgroup |
-| Image | $F=\{\lambda_\pm>0\}$ | $\{\lambda_1\lambda_2\neq0\}$ | $\{\langle\tilde Q\rangle_{\natural}\neq0\}$ |
-| Logarithm domain | $q>\lvert q'\rvert$ | $\lambda_1\lambda_2\neq0$ | $\langle\tilde Q\rangle_{\natural}\neq0$ |
-| Logarithm | $\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$ | $\log\lambda_1\Pi_{\mathrm{id},++}+\log\lambda_2\Pi_{\mathrm{id},--}$ | $\mu_+\tilde\Pi_{\mathrm{id},++}+\mu_-\tilde\Pi_{\mathrm{id},--}$, $\mu_\pm=\operatorname{Log}\lambda_\pm+2\pi i k_\pm$; truncated formula if $B=0$ |
-| Powers | $Q^P=\lambda_+^P\Pi_{\mathrm{id},++}+\lambda_-^P\Pi_{\mathrm{id},--}$, $P\in\mathbb{R}$, single-valued | $\breve Q^s=\lambda_1^s\Pi_{\mathrm{id},++}+\lambda_2^s\Pi_{\mathrm{id},--}$, multivalued for non-integer $s$ | $\tilde Q^\alpha=\exp(\alpha\operatorname{Log}\tilde Q)$, multivalued; continuous families on the scalar axis |
-| Square roots | $4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$ | $4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$ | $4$ for a generic unit, $2$ for a zero divisor or a scaled unipotent element, none for a nonzero nilpotent, a continuous family in the scalar case |
-| Trigonometric | $\sin q\cos q'+i\vec u_{\mathrm r}\cos q\sin q'$ | $\sin Q_t\cosh Q_r + \vec u_{\mathrm r}\cos Q_t\sinh Q_r$ | $\sin Q_t\cosh B\,e_t+\cos Q_t\sinh B\,\vec U$ |
-| Hyperbolic | $\sinh q\cosh q'+i\vec u_{\mathrm r}\cosh q\sinh q'$ | $\sinh Q_t\cos Q_r + \vec u_{\mathrm r}\cosh Q_t\sin Q_r$ | $\sinh Q_t\cos B\,e_t+\cosh Q_t\sin B\,\vec U$ |
+| Feature | Split-complex | Reduced biquaternion |
+|---|---|---|
+| Algebra | $\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ |
+| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ |
+| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_1 = Q_t - iQ_r$, $\lambda_2 = Q_t + iQ_r$ |
+| Spectral calculus | $\digamma_{\mathrm{fun}}(Q)=\digamma_{\mathrm{fun}}(\lambda_+)\Pi_{\mathrm{id},++}+\digamma_{\mathrm{fun}}(\lambda_-)\Pi_{\mathrm{id},--}$ | $f(\breve Q)=f(\lambda_1)\Pi_{\mathrm{id},++}+f(\lambda_2)\Pi_{\mathrm{id},--}$ |
+| Exponential | $\exp q(\cosh q'+i\vec u_{\mathrm r}\sinh q')$ | $\exp Q_t(\cos Q_r + \vec u_{\mathrm r}\sin Q_r)$ |
+| Kernel | $\{0\}$ | $2\pi i(\mathbb{Z}\Pi_{\mathrm{id},++}\oplus\mathbb{Z}\Pi_{\mathrm{id},--})$ |
+| Image | $F=\{\lambda_\pm>0\}$ | $\{\lambda_1\lambda_2\neq0\}$ |
+| Logarithm domain | $q>\lvert q'\rvert$ | $\lambda_1\lambda_2\neq0$ |
+| Logarithm | $\log\lambda_+\Pi_{\mathrm{id},++}+\log\lambda_-\Pi_{\mathrm{id},--}$ | $\log\lambda_1\Pi_{\mathrm{id},++}+\log\lambda_2\Pi_{\mathrm{id},--}$ |
+| Powers | $Q^P=\lambda_+^P\Pi_{\mathrm{id},++}+\lambda_-^P\Pi_{\mathrm{id},--}$, $P\in\mathbb{R}$, single-valued | $\breve Q^s=\lambda_1^s\Pi_{\mathrm{id},++}+\lambda_2^s\Pi_{\mathrm{id},--}$, multivalued for non-integer $s$ |
+| Square roots | $4$, $2$, $1$ or $0$, by the signs of $\lambda_\pm$ | $4$ for an invertible element, $2$ for a zero divisor, $1$ for $0$ |
+| Trigonometric | $\sin q\cos q'+i\vec u_{\mathrm r}\cos q\sin q'$ | $\sin Q_t\cosh Q_r + \vec u_{\mathrm r}\cos Q_t\sinh Q_r$ |
+| Hyperbolic | $\sinh q\cosh q'+i\vec u_{\mathrm r}\cosh q\sinh q'$ | $\sinh Q_t\cos Q_r + \vec u_{\mathrm r}\cosh Q_t\sin Q_r$ |
 
 ## Summary of Notation
 

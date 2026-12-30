@@ -8,7 +8,7 @@ $$
 \breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_+ = Q_+ = Q_t - iQ_r,  \quad \lambda_- = Q_- = Q_t + iQ_r, 
 $$
 
-Here the coefficients $\lambda_+,\lambda_-$ are the eigenvalues and the idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ are the eigenprojections. The eigenvalues are therefore the idempotent coordinates, and their values are displayed with them throughout. The article is the four-dimensional commutative counterpart of *The Biquaternion Eigenvalue Decomposition* and the complex analogue of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*. The general definition and the existence and uniqueness theorems are those of *The Eigenvalue Decomposition of an Element*. The reduced biquaternion content is threefold: for a non-scalar element the eigenprojections are the standard idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$; they are central and independent of the element; and the Peirce decomposition of *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions* relative to either of them is the decomposition of the whole algebra.
+Here the coefficients $\lambda_+,\lambda_-$ are the eigenvalues and the idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ are the eigenprojections. The eigenvalues are therefore the idempotent coordinates, and their values are displayed with them throughout. The article is the complex analogue of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*. The general definition and the existence and uniqueness theorems are those of *The Eigenvalue Decomposition of an Element*. The reduced biquaternion content is threefold: for a non-scalar element the eigenprojections are the standard idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$; they are central and independent of the element; and the Peirce decomposition of *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions* relative to either of them is the decomposition of the whole algebra.
 
 **The results.** The spectrum of $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ is $\{Q_t - iQ_r, Q_t + iQ_r\}$, and in the distinct case $Q_r \neq 0$ the two eigenprojections are the standard idempotents $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$. They are central and independent of $\breve Q$, the eigenvalue decomposition is the direct-product decomposition $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$ read on the element, and the Peirce decomposition relative to $\Pi_{\mathrm{id},++}$ has two vanishing off-diagonal corners. The polynomial calculus is the componentwise calculus on $\mathbb{C}\times\mathbb{C}$, and the group of invertibles is $\mathbb{C}^\times\times\mathbb{C}^\times$. The idempotents form a complex eigenbasis of the multiplication operator, with eigenvalues $\lambda_+$ and $\lambda_-$. The scalar regime has a repeated eigenvalue, the zero-divisor regime keeps a two-term decomposition with one zero eigenvalue, and there is no nilpotent regime. The two minimal ideals $S_+=\mathbb{C}\Pi_{\mathrm{id},++},\quad S_-=\mathbb{C}\Pi_{\mathrm{id},--}$ are the spinor spaces: a spinor is a single complex coefficient on one of them.
 
@@ -29,7 +29,7 @@ Here the coefficients $\lambda_+,\lambda_-$ are the eigenvalues and the idempote
 
 **Conventions.** The notation is fixed in *Algebra and Element Conventions*: the general element is $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$, with $Q_t = q_t + iq'_t$ and $Q_r = q_r + iq'_r$ complex; the idempotents are $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$; and the idempotent coordinates are $Q_+ = Q_t - iQ_r$ and $Q_- = Q_t + iQ_r$, so that $\breve Q=Q_+\Pi_{\mathrm{id},++}+Q_-\Pi_{\mathrm{id},--}$. The eigenvalues are $\lambda_+=Q_+$ and $\lambda_-=Q_-$, so that $\breve Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--}$. The reduced norm is $\langle \breve Q\rangle_{\mathrm{ts}} = Q_t^{2} + Q_r^{2} = \lambda_+\lambda_-$. The two spinor spaces are $S_+=\mathbb{C}\Pi_{\mathrm{id},++},\quad S_-=\mathbb{C}\Pi_{\mathrm{id},--}$, with complex spinor coordinates $A_1,A_2$, the two diagonal entries of the matrix in the eigenbasis. The base field is $\mathbb{C}$.
 
-**Boundaries.** The split-complex case is the subject of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*; the biquaternion case is *The Biquaternion Eigenvalue Decomposition*; the spectral theory is *Reduced Biquaternion Spectral Theory*; the Peirce and ideal theory is *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; the exponential and the logarithm built on the decomposition are those of *Reduced Biquaternion Elementary Functions*; and the polar forms are those of *Modulus–Unit Polar Decomposition of Reduced Biquaternions* and *Polar Decomposition of Reduced Biquaternions*. The general definition, existence and uniqueness of the eigenvalue decomposition are those of *The Eigenvalue Decomposition of an Element* and are not restated.
+**Boundaries.** The split-complex case is the subject of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*; the spectral theory is *Reduced Biquaternion Spectral Theory*; the Peirce and ideal theory is *Ideals and Peirce Decomposition of the Algebra of the Reduced Biquaternions*; the exponential and the logarithm built on the decomposition are those of *Reduced Biquaternion Elementary Functions*; and the polar forms are those of *Modulus–Unit Polar Decomposition of Reduced Biquaternions* and *Polar Decomposition of Reduced Biquaternions*. The general definition, existence and uniqueness of the eigenvalue decomposition are those of *The Eigenvalue Decomposition of an Element* and are not restated.
 
 ## The Spectrum and the Characteristic Polynomial
 
@@ -42,7 +42,7 @@ $$
 $$
 \lambda_- = Q_- = Q_t + iQ_r = (q_t - q'_r) + (iq'_t + iq_r).
 $$
-They are written $\lambda_\pm$ when their values are exhibited, and $Q_{\pm}$ when they are read as the idempotent coordinates. The test scalar of the definition is written $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues, as in the conventions of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*Introduction*. The pair is the analogue of $\lambda_\pm=Q_t\pm i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ of *The Biquaternion Eigenvalue Decomposition*, with the scalar part $Q_t$ replaced by $Q_t$ and the vector-part radical $i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ by $Q_r$.
+They are written $\lambda_\pm$ when their values are exhibited, and $Q_{\pm}$ when they are read as the idempotent coordinates. The test scalar of the definition is written $\mu$, so the letter $\lambda$ is reserved for the two eigenvalues, as in the conventions of *Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*Introduction*.
 
 **Theorem.** The spectrum of $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ is
 $$
@@ -69,7 +69,7 @@ The discriminant is
 $$
 (\lambda_+ - \lambda_-)^{2} = -4Q_r^{2} = -4Q_r^{2}, 
 $$
-so the eigenvalues are distinct exactly when $Q_r \neq 0$, the analogue of $Q_x^2+Q_y^2+Q_z^2\neq0$ in the biquaternion case and of $q'\neq0$ for $Q=q+i\vec u_{\mathrm r}q'$ in the split-complex case.
+so the eigenvalues are distinct exactly when $Q_r \neq 0$, the analogue of $q'\neq0$ for $Q=q+i\vec u_{\mathrm r}q'$ in the split-complex case.
 
 **Minimal polynomial.** When $Q_r \neq 0$, the characteristic polynomial is squarefree and is the minimal polynomial. In the zero-divisor subcase $\lambda_+\lambda_-=0$ with $\breve Q\neq0$ one factor is $X$: the polynomial is $X(X-\lambda_+)$ when $\lambda_-=0$ and $X(X-\lambda_-)$ when $\lambda_+=0$. When $Q_r = 0$, the element is the complex scalar $Q_t$ and the minimal polynomial is $X - Q_t$. In every case the minimal polynomial is squarefree, so every element is semisimple.
 
@@ -118,7 +118,7 @@ $$
 $$
 The formula applies when $Q_r \neq 0$; it exhibits $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ as polynomials in $\breve Q$. When $Q_r = 0$ the denominator vanishes and the formula does not apply.
 
-**Independence of the element.** The formulae collapse to the fixed idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$: the eigenprojections do not depend on $\breve Q$. This is the structural difference from the biquaternion case, where the eigenprojections are the idempotents built from the pure root $\vec{Ζ}=-i\vec Q/\sqrt{Q_x^2+Q_y^2+Q_z^2}$ of the vector part and therefore vary with $\tilde Q$ (*The Biquaternion Eigenvalue Decomposition*, §*The Eigenprojectors*). Here the pair $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ is fixed for the whole algebra, and the dependence on the element lies in the eigenvalues alone.
+**Independence of the element.** The formulae collapse to the fixed idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$: the eigenprojections do not depend on $\breve Q$. Here the pair $\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$ is fixed for the whole algebra, and the dependence on the element lies in the eigenvalues alone.
 
 The pair is collected in the table.
 
@@ -221,7 +221,7 @@ For $Q_r \neq 0$, *The Centraliser and the Diagonal Peirce Part*, §*The theorem
 $$
 C(\breve Q)=\mathbb{B}_{\mathrm{red}}
 $$
-for every $\breve Q$, because the algebra is commutative. The subalgebra generated by $\breve Q$ is $\mathbb{C}[\breve Q]=\operatorname{span}_{\mathbb{C}}\{1,\breve Q\}$; it equals the whole algebra when $Q_r \neq 0$, and it is the scalar line $\mathbb{C}\cdot1$ when $Q_r = 0$. This is the commutative shadow of the biquaternion Peirce decomposition: there the idempotents are noncentral, the mixed corners are nonzero, and the diagonal part is only the centraliser $\mathbb{C}[\tilde Q]$ (*Peirce Decompositions of the Biquaternion Algebra*, §*The Peirce Decompositions*).
+for every $\breve Q$, because the algebra is commutative. The subalgebra generated by $\breve Q$ is $\mathbb{C}[\breve Q]=\operatorname{span}_{\mathbb{C}}\{1,\breve Q\}$; it equals the whole algebra when $Q_r \neq 0$, and it is the scalar line $\mathbb{C}\cdot1$ when $Q_r = 0$.
 
 ## The Eigenbasis
 
@@ -344,7 +344,7 @@ A_2\longmapsto\lambda_-A_2.
 $$
 A general element $\breve Q_2=\zeta_++\zeta_-$ is not a spinor of one Peirce copy: it is the sum of one spinor of each Peirce copy, and its two components $\zeta_+,\zeta_-$ are the two summands in the direct sum.
 
-**One complex component per Peirce copy.** The base field is $\mathbb{C}$, so each spinor space is a one-dimensional complex vector space, of real dimension two. A spinor has a single complex component, not a pair: the two components displayed above belong to the two different chiralities. The biquaternion case is the one in which a single spinor space is two-dimensional over $\mathbb{C}$ and therefore carries a pair of complex components. The extra dimension there is supplied by the nilpotent direction $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$, which is absent here.
+**One complex component per Peirce copy.** The base field is $\mathbb{C}$, so each spinor space is a one-dimensional complex vector space, of real dimension two. A spinor has a single complex component, not a pair: the two components displayed above belong to the two different chiralities.
 
 ### The 2×2 Matrix Model and the Two Columns
 
@@ -483,7 +483,7 @@ $$
 \{\pi i m+\pi i n i\vec u_{\mathrm r}:\ m,n\in\mathbb{Z},\ m\equiv n\pmod2\},
 $$
 
-the parity-matched lattice, the analogue of the biquaternion lattice of the same name.
+the parity-matched lattice.
 
 ### The Split-Complex Plane
 
@@ -499,7 +499,7 @@ The reduced norm is $\langle\breve Q\rangle_{\mathrm{ts}}=q^2-q'{}^2=\lambda_+\l
 
 ## Degenerate Regimes
 
-An eigenvalue decomposition with distinct eigenvalues requires $Q_r \neq 0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the defective and nilpotent regimes of the biquaternion case are absent, because the algebra is reduced.
+An eigenvalue decomposition with distinct eigenvalues requires $Q_r \neq 0$, equivalently $\lambda_+\neq\lambda_-$. The scalar and zero-divisor cases remain; the defective and nilpotent regimes are absent, because the algebra is reduced.
 
 | Regime | Condition | Spectrum | Eigenvalue decomposition |
 |---|---|---|---|
@@ -526,7 +526,7 @@ A two-term writing with the repeated coefficient is
 $$
 \breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--} = Q_t\Pi_{\mathrm{id},++} + Q_t\Pi_{\mathrm{id},--}.
 $$
-It is unique, because $\{\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\}$ is the only nontrivial complementary pair of idempotents: the idempotents of the algebra are $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. This is a difference from the biquaternion scalar regime, where every complete orthogonal pair gives a two-term writing and the pair is not determined by the element; it agrees with the split-complex scalar regime (*Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*The Scalar Regime*).
+It is unique, because $\{\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\}$ is the only nontrivial complementary pair of idempotents: the idempotents of the algebra are $0,1,\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}$. It agrees with the split-complex scalar regime (*Eigenvalue Decomposition and Eigenbasis of a Split-Complex Number*, §*The Scalar Regime*).
 
 ### The Zero-Divisor Regime
 
@@ -544,19 +544,19 @@ $$
 \qquad
 (\lambda_+,\lambda_-)=(Q_+,0).
 $$
-In either case the eigenvalues are distinct, and the displayed writing is a genuine eigenvalue decomposition, even though $\breve Q$ is not invertible: the nonzero eigenvalue multiplies its eigenprojection and the zero eigenvalue multiplies the other. The element is a nonzero scalar multiple of an idempotent, and the minimal polynomial is $X(X-\lambda_-)$ in the first case and $X(X-\lambda_+)$ in the second; it is squarefree. This is the zero-divisor regime of the split-complex case, with $\mathbb{R}$ replaced by $\mathbb{C}$. This regime is distinct from the biquaternion nilpotent regime, which has no analogue here.
+In either case the eigenvalues are distinct, and the displayed writing is a genuine eigenvalue decomposition, even though $\breve Q$ is not invertible: the nonzero eigenvalue multiplies its eigenprojection and the zero eigenvalue multiplies the other. The element is a nonzero scalar multiple of an idempotent, and the minimal polynomial is $X(X-\lambda_-)$ in the first case and $X(X-\lambda_+)$ in the second; it is squarefree. This is the zero-divisor regime of the split-complex case, with $\mathbb{R}$ replaced by $\mathbb{C}$.
 
 ### The Nilpotent Regime
 
 **There are no nonzero nilpotent elements, so there is no defective regime.**
 
-The algebra is $\mathbb{C}\times\mathbb{C}$, a product of fields, hence **reduced** (no nonzero nilpotents). If $\breve Q^{2}=0$, then in the idempotent coordinates $\lambda_+^{2}=\lambda_-^{2}=0$, so $\lambda_+=\lambda_-=0$ and $\breve Q=0$. Therefore the nilpotent regime of the biquaternion case has no analogue. Every element is semisimple, and the only failure of distinct eigenvalues is the scalar case $Q_r = 0$.
+The algebra is $\mathbb{C}\times\mathbb{C}$, a product of fields, hence **reduced** (no nonzero nilpotents). If $\breve Q^{2}=0$, then in the idempotent coordinates $\lambda_+^{2}=\lambda_-^{2}=0$, so $\lambda_+=\lambda_-=0$ and $\breve Q=0$. Therefore there is no nilpotent regime. Every element is semisimple, and the only failure of distinct eigenvalues is the scalar case $Q_r = 0$.
 
 ## Remarks
 
 1. **Relation to the model algebra.** Under $\mathbb{B}_{\mathrm{red}}\cong\mathbb{C}\times\mathbb{C}$, the eigenvalue decomposition is literally the product decomposition: $\lambda_+=Q_+$ and $\lambda_-=Q_-$ are the two complex components, $\Pi_{\mathrm{id},++}$ and $\Pi_{\mathrm{id},--}$ are the standard minimal central idempotents, and the Lagrange–Sylvester formulas are the interpolation formulas in the product algebra.
 
-2. **Centrality and the Peirce decomposition.** The idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ are central, so the Peirce decomposition is a direct sum of two-sided ideals and the off-diagonal components vanish. This is the commutative shadow of the biquaternion Peirce decomposition, and it is structurally identical to the split-complex case with $\mathbb{R}$ replaced by $\mathbb{C}$.
+2. **Centrality and the Peirce decomposition.** The idempotents $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ are central, so the Peirce decomposition is a direct sum of two-sided ideals and the off-diagonal components vanish. It is structurally identical to the split-complex case with $\mathbb{R}$ replaced by $\mathbb{C}$.
 
 3. **Uniqueness and labelling.** The pair $\{\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--}\}$ is the unique nontrivial complementary pair of idempotents in the algebra. The labels are exchanged by the tessarine sign $i\vec u_{\mathrm r}\mapsto-i\vec u_{\mathrm r}$, which sends $Q_r$ to $iQ_r$ and $\lambda_+\leftrightarrow\lambda_-$. There is no non-discrete family of eigenprojections and no branch ambiguity: the decomposition is a direct-product decomposition.
 
@@ -602,30 +602,6 @@ The zero-divisor row is a subcase of the distinct row, separated because one eig
 | Nilpotent | absent; only $\breve Q=0$ | — | — | — |
 
 The Peirce decomposition relative to $\Pi_{\mathrm{id},++}$ has corners $\mathbb{B}_{\sigma\tau}=\Pi_{\mathrm{id},\sigma}\mathbb{B}_{\mathrm{red}}\Pi_{\mathrm{id},\tau}$. Its off-diagonal corners vanish, and its diagonal part is the whole algebra $\mathbb{B}_{\mathrm{red}}=\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$. The element $\breve Q$ has the diagonal coordinates $\lambda_+,\lambda_-$ and zero mixed coordinates. The centraliser of $\breve Q$ is the whole algebra; the subalgebra $\mathbb{C}[\breve Q]$ is the whole algebra exactly when $\breve Q$ is not scalar. The polynomial calculus, the inverse and the group isomorphism ${\mathbb{B}_{\mathrm{red}}}^{\times}\cong\mathbb{C}^{\times}\times\mathbb{C}^{\times}$ all follow from the decomposition. There is no Jordan or nilpotent regime, because the algebra is a product of fields.
-
-### Comparison with the Neighbouring Cases
-
-The table compares the decomposition across the three algebras; in the biquaternion column, the distinct case is $Q_x^2+Q_y^2+Q_z^2\neq0$, $\vec{Ζ}=-i\vec Q/\sqrt{Q_x^2+Q_y^2+Q_z^2}$, and $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$ are the two nilpotents of the eigenbasis, one in each mixed corner.
-
-| Feature | Split-complex | Reduced biquaternion | Biquaternion |
-|---|---|---|---|
-| Algebra | $\mathbb{R}[x]/(x^2-1)\cong\mathbb{R}\times\mathbb{R}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{C}\cong\mathbb{C}\times\mathbb{C}$ | $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, simple |
-| Element | $Q=q+i\vec u_{\mathrm r}q'$ | $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ | $\tilde Q=Q_te_t+\vec Q$ |
-| Eigenvalues | $\lambda_\pm=q\pm q'$ | $\lambda_{\pm} = Q_t \mp iQ_r$ | $\lambda_\pm=Q_t\pm i\sqrt{Q_x^2+Q_y^2+Q_z^2}$ |
-| Distinctness | $q'\neq0$ | $Q_r \neq 0$ | $Q_x^2+Q_y^2+Q_z^2\neq0$ |
-| Eigenprojections | $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$ | $\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}),\quad \Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r})$ | $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+\vec{Ζ}),\quad \tilde\Pi_{\mathrm{id},--}=\tfrac12(e_t-\vec{Ζ})$ |
-| Eigenprojections depend on the element? | no | no | yes |
-| Eigenprojections central? | yes | yes | no |
-| Peirce decomposition | $\mathbb{R}\Pi_{\mathrm{id},++}\oplus\mathbb{R}\Pi_{\mathrm{id},--}$ | $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$ | $\mathbb{C}\tilde\Pi_{\mathrm{id},++}\oplus\mathbb{C}\tilde\Pi_{\mathrm{id},--}$ plus two mixed square-zero lines |
-| Eigenbasis | $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$; eigenvalues $\lambda_+,\lambda_-$ | $(\Pi_{\mathrm{id},++},\Pi_{\mathrm{id},--})$; eigenvalues $\lambda_+,\lambda_-$ | $(\tilde\Pi_{\mathrm{id},++},\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+},\tilde\Pi_{\mathrm{id},--})$; eigenvalues $\lambda_+,\lambda_+,\lambda_-,\lambda_-$ |
-| Coordinates of a general element in the eigenbasis | $(a_1,a_2)$ | $(A_1,A_2)$ | $(a_{11},a_{12},a_{21},a_{22})$ |
-| Nilpotents in the eigenbasis | none | none | $\vec\Pi_{\mathrm{nil},-+},\quad \vec\Pi_{\mathrm{nil},+-}$ in the two mixed corners |
-| Spinor spaces | $S_+=\mathbb{R}\Pi_{\mathrm{id},++},\quad S_-=\mathbb{R}\Pi_{\mathrm{id},--}$, real lines | $S_+=\mathbb{C}\Pi_{\mathrm{id},++},\quad S_-=\mathbb{C}\Pi_{\mathrm{id},--}$, complex lines | $S_+=\mathbb{B}\tilde\Pi_{\mathrm{id},++}\cong\mathbb{C}^2,\quad S_-=\mathbb{B}\tilde\Pi_{\mathrm{id},--}\cong\mathbb{C}^2$, complex planes |
-| Spinor coordinates | one real coefficient per Peirce copy | one complex coefficient per Peirce copy | two complex coefficients per Peirce copy |
-| Action of $Q$ on a spinor | scalar: $\lambda_+$ on $S_+$, $\lambda_-$ on $S_-$ | scalar: $\lambda_+$ on $S_+$, $\lambda_-$ on $S_-$ | $\lambda_+$ on the first coordinate, $\lambda_-$ on the second |
-| Group of invertibles | $\cong\mathbb{R}^\times\times\mathbb{R}^\times$ | $\cong\mathbb{C}^\times\times\mathbb{C}^\times$ | $\mathbb{B}^\times$; eigenvalue map surjective, not injective, not a homomorphism |
-
-Read down a column for one algebra and across a row for one concept. The rows down to the eigenprojections follow one pattern; the rows below them record where the algebras part: whether the idempotents depend on the element and whether they are central, the two mixed square-zero lines of the biquaternion Peirce decomposition, and the biquaternion group of invertibles, which is no longer a product. The last rows record the spinor content: one real coefficient per Peirce copy for the split-complex algebra, one complex coefficient per Peirce copy for the reduced biquaternion algebra, and two complex coefficients per Peirce copy, forming a complex plane, for the biquaternion algebra.
 
 ## Summary of Notation
 
