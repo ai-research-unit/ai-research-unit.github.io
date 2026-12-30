@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="This synthesis article compares the restrictions of the forms of the reduced biquaternion algebra to the two sectors (informational) and (material), the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra"><strong>The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This synthesis article compares the restrictions of the forms of the reduced biquaternion algebra to the two sectors $A^{+}$ (informational) and $A^{-}$ (material), the four sector invariants and the two norms.</p>
+<p><strong>The results.</strong>
+1. <strong>The restriction table.</strong> With $\breve Q=q_+\Pi_{\mathrm{id},++}+q_-\Pi_{\mathrm{id},--}$ on $A^{+}$: $\langle\breve Q\rangle=\langle\breve Q\rangle_{\mathrm{ts}*}=E=\tfrac12(q_+^2+q_-^2)$ and $\langle\breve Q\rangle_{\mathrm{ts}}=\langle\breve Q\rangle_{*}=N=q_+q_-$.
+2. <strong>The material table.</strong> With $\breve Q=ix_+\Pi_{++}+ix_-\Pi_{--}$: $E=\tfrac12(x_+^2+x_-^2)$, $N=-x_+x_-$.
+3. <strong>The signs.</strong> $E&gt;0$ on both planes (positive definite); $N$ indefinite on both (signature $(1,1)$): $N=q_+q_-$ on $A^{+}$, $N=-x_+x_-$ on $A^{-}$.
+4. <strong>The four sector invariants.</strong> On $A^{+}$: $q_++q_-$ (trace), $q_+q_-$ (norm), $q_+^2+q_-^2$, $q_+-q_-$ (the "difference"); on $A^{-}$: $x_++x_-$ — the trace of a material element is $i(x_++x_-)$ (imaginary); the invariants $x_++x_-$, $x_+x_-$, $x_+^2+x_-^2$, $x_+-x_-$.
+5. <strong>The two norms.</strong> The Euclidean norm $\|\breve Q\|=\tfrac{1}{\sqrt2}\sqrt{q_+^2+q_-^2}$ on $A^{+}$ and $\tfrac{1}{\sqrt2}\sqrt{x_+^2+x_-^2}$ on $A^{-}$; the algebra's norm $N$ is indefinite.
+6. <strong>The trace pairing.</strong> On $A^{+}$: $\tau(\breve Q\breve R)=q_+r_++q_-r_-$ (positive); on $A^{-}$: $\tau(\breve Q\breve R)=-(x_+y_++x_-y_-)$ (negative): the sign flips between the sectors.
+7. <strong>The signatures.</strong> $E$: $(2,0)$ on both; $N$: $(1,1)$ on both; the trace form: $(2,0)$ on $A^{+}$, $(0,2)$ on $A^{-}$.
+8. <strong>The restriction map.</strong> $A^{-}=iA^{+}$; the forms combine: $E(ix)=E(x)$, $N(ix)=-N(x)$: the Euclidean invariant under the multiplication by $i$, the $N$ form negated.
+9. <strong>The norms and the strata.</strong> The level sets: on $A^{+}$ the $N$ hyperbolas $q_+q_-=c$ and the $E$ circles; on $A^{-}$ the same with the negated sign; the strata transfer.
+10. <strong>The interpretation.</strong> The two sectors are isometric for the Euclidean form and anti-isometric for $N$: the multiplication by $i$ is an isometry of $E$ and a reflection of $N$.</p>
+<p><strong>The warning.</strong> The sign conventions of the four forms are those of the common object ($\langle\cdot\rangle$ the plain form, $\langle\cdot\rangle_{\mathrm{ts}}$ the trace-star, $\langle\cdot\rangle_{*}$ the star, $\langle\cdot\rangle_{\mathrm{ts}*}$ the Euclidean); the restriction table must be read in the idempotent coordinates.</p>
+<p><strong>The boundaries.</strong> The lead: <em>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</em>; the forms: <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the material forms: <em>The Forms, the Polarizations and the Norms in the Material Sector</em>; the general theory: <em>Synthesis: The Forms and Norms of the Two Sectors</em>.</p>
+<p><strong>Notation.</strong> $q_\pm$ on $A^{+}$; $x_\pm$ on $A^{-}$; $E,N$; $\tau$.</p>
+<h2 id="the-restriction-table">The Restriction Table</h2>
+<p><strong>Theorem (the comparison).</strong> $E(ix)=E(x)$; $N(ix)=-N(x)$; the table above.</p>
+<p><em>Proof.</em> The substitution $q_\pm=ix_\pm$ and the signs of the imaginary squares.</p>
+<p><strong>Theorem (the trace pairing).</strong> $\tau(w^2)=q_+^2+q_-^2&gt;0$ for $w\in A^{+}$; $\tau(z^2)=-(x_+^2+x_-^2)&lt;0$ for $z\in A^{-}$.</p>
+<p><em>Proof.</em> The trace of the squared coordinates.</p>
+<h2 id="the-norms-and-the-strata">The Norms and the Strata</h2>
+<p><strong>Theorem (the level sets).</strong> On $A^{+}$: $E=c$ the circle, $N=c$ the hyperbola; on $A^{-}$ the same with $N$ negated; the null sets the rays.</p>
+<p><em>Proof.</em> The forms; the same equations.</p>
+<p><strong>Theorem (the isometry types).</strong> The pairs $(A^{+},E)$ and $(A^{-},E)$ are isometric (the map $\breve Q\mapsto i\breve Q$); the pairs $(A^{+},N)$ and $(A^{-},N)$ are anti-isometric.</p>
+<p><em>Proof.</em> The equalities $E(ix)=E(x)$, $N(ix)=-N(x)$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>form</th>
+<th>$A^{+}$</th>
+<th>$A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E$</td>
+<td>$\frac12(q_+^2+q_-^2)$</td>
+<td>$\frac12(x_+^2+x_-^2)$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$q_+q_-$</td>
+<td>$-x_+x_-$</td>
+</tr>
+<tr>
+<td>trace pairing</td>
+<td>positive</td>
+<td>negative</td>
+</tr>
+<tr>
+<td>signature $E$</td>
+<td>$(2,0)$</td>
+<td>$(2,0)$</td>
+</tr>
+<tr>
+<td>signature $N$</td>
+<td>$(1,1)$</td>
+<td>$(1,1)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$q_\pm$</td>
+<td>informational coordinates</td>
+<td><em>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$x_\pm$</td>
+<td>material coordinates</td>
+<td><em>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>, for the lead.</li>
+<li><a href="the-forms-the-polarizations-and-the-norms-in-the-material-sector.html">The Forms, the Polarizations and the Norms in the Material Sector</a>, for the material forms.</li>
+<li><a href="the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>, for the sign.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -92,7 +92,7 @@
 <p><strong>Definition.</strong> $F(\theta)=\sum_y\tfrac{(\partial_\theta p_y(\theta))^{2}}{p_y(\theta)}$ for the POVM $(e_y)$.</p>
 <p><strong>Theorem (the idempotent value).</strong> For the idempotent measurement: $F(\theta)=\tfrac{p'(\theta)^{2}}{p(\theta)(1-p(\theta))}$; for a general POVM: $F(\theta)\le$ this value.</p>
 <p><em>Proof.</em> The idempotent outcome $p_1=p(\theta)$; the derivative; the monotonicity of the Fisher information under the stochastic map $p\mapsto(p_y)$ (the data processing for the Fisher information).</p>
-<p><strong>Theorem (the metric).</strong> The Fisher–Rao metric of the segment is $g_{pp}=\tfrac{1}{p(1-p)}$; the Fisher information is $F=g_{pp}p'^{2}$; the distance is the Fisher–Rao distance $2\arcsin\sqrt q$? — the Hellinger/Fisher–Rao distance between $p,q$: $\arccos\sqrt{pq}+\sqrt{(1-p)(1-q)}$.</p>
+<p><strong>Theorem (the metric).</strong> The Fisher–Rao metric of the segment is $g_{pp}=\tfrac{1}{p(1-p)}$; the Fisher information is $F=g_{pp}p'^{2}$; the distance is the Fisher–Rao distance $d(p,q)=2|\arcsin\sqrt p-\arcsin\sqrt q|=2\arcsin\sqrt{|p-q|}=2\arccos\bigl(\sqrt{pq}+\sqrt{(1-p)(1-q)}\bigr)$.</p>
 <p><em>Proof.</em> The second derivative of the relative entropy; the standard Fisher–Rao geometry of the Bernoulli family.</p>
 <h2 id="the-cramerrao-bound">The Cramér–Rao Bound</h2>
 <p><strong>Theorem (the bound).</strong> For $N$ i.i.d. measurements and an unbiased estimator: $\operatorname{Var}(\hat\theta)\ge\tfrac{1}{NF(\theta)}$; the maximum-likelihood estimator attains the bound asymptotically.</p>
@@ -100,7 +100,7 @@
 <p><strong>Theorem (the efficiency).</strong> The sample frequency $\hat p=\tfrac1N\#\{1\}$ has variance $\tfrac{p(1-p)}{N}=\tfrac{1}{NF}$: it is efficient for the parameter $p$.</p>
 <p><em>Proof.</em> The binomial variance; the Fisher information $\tfrac{1}{p(1-p)}$.</p>
 <h2 id="the-two-point-discrimination">The Two-Point Discrimination</h2>
-<p><strong>Theorem (the trace distance).</strong> $\tfrac12\|\rho(p)-\rho(q)\|$ in the reduced algebra is $|p-q|$; the optimal error probability of the symmetric discrimination is $\tfrac12(1-|p-q|)$? — the Helstrom bound in the classical case: $P_{\mathrm{err}}=\tfrac12(1-\|p-q\|_1)$ with $\|p-q\|_1=2|p-q|$: $P_{\mathrm{err}}=\tfrac12-|p-q|$? — with the total variation distance $|p-q|$: $P_{\mathrm{err}}=\tfrac12(1-|p-q|)$.</p>
+<p><strong>Theorem (the trace distance).</strong> $\tfrac12\|\rho(p)-\rho(q)\|_1=|p-q|$ in the reduced algebra (the trace distance equals the total variation distance); the optimal error probability of the symmetric discrimination is $P_{\mathrm{err}}=\tfrac12(1-|p-q|)$ (the classical Helstrom bound).</p>
 <p><em>Proof.</em> The Neyman–Pearson test of two distributions: the error is the minimum of the two tail masses.</p>
 <p><strong>Theorem (the Chernoff exponent).</strong> The optimal asymptotic exponent of the discrimination error is the Chernoff information $-\ln\inf_{s}\sum_jp_j^{1-s}q_j^{s}$; the Stein exponent is $D(p\|q)$.</p>
 <p><em>Proof.</em> The Chernoff–Stein lemma (<em>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</em>).</p>

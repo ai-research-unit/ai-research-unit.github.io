@@ -105,7 +105,7 @@
 <p><strong>Theorem (the Chernoff–Stein lemma).</strong> The optimal exponent of the second-kind error in testing $p$ against $q$ from $n$ samples is $D(p\|q)$ (nats); the Chernoff exponent is $-\ln\inf_{s\in[0,1]}\sum_jp_j^{1-s}q_j^{s}$.</p>
 <p><em>Proof.</em> The likelihood ratio test; the KL divergence as the exponent.</p>
 <h2 id="the-geometry-of-the-segment">The Geometry of the Segment</h2>
-<p><strong>Theorem (the rate function is the Bregman divergence).</strong> The negative entropy is the Bregman generator: $D(q\|p)=H(q)-$? — $D(q\|p)=\sum_jq_j\ln\tfrac{q_j}{p_j}$ is the Bregman divergence of the convex function $-\sum q_j\ln q_j$ (the negative entropy): $D(q\|p)=(-H^{\mathrm{nat}}(q))-(-H^{\mathrm{nat}}(p))-\langle\nabla(-H^{\mathrm{nat}})(p),q-p\rangle$? — the Bregman divergence is the relative entropy in the exponential family coordinates.</p>
+<p><strong>Theorem (the rate function is the Bregman divergence).</strong> $D(q\|p)=\sum_jq_j\ln\tfrac{q_j}{p_j}$ is the Bregman divergence of the convex function $-\sum q_j\ln q_j=-H^{\mathrm{nat}}$ (the negative entropy): $D(q\|p)=(-H^{\mathrm{nat}}(q))-(-H^{\mathrm{nat}}(p))-\langle\nabla(-H^{\mathrm{nat}})(p),q-p\rangle$; the Bregman divergence is the relative entropy in the exponential family coordinates.</p>
 <p><em>Proof.</em> The Legendre duality between the entropy and the log-partition function.</p>
 <p><strong>Theorem (the information geometry).</strong> The Fisher information metric of the segment is $g_{pp}=\tfrac{1}{p(1-p)}$ (in nats); the rate function is locally the squared Fisher distance: $D(q\|p)=\tfrac12g_{pp}(q-p)^{2}+O((q-p)^{3})$; the Cramér rate near $p$ matches.</p>
 <p><em>Proof.</em> The second derivative of the relative entropy at the diagonal.</p>

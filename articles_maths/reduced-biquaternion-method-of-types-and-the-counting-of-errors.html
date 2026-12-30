@@ -80,10 +80,10 @@
 3. <strong>The exact size.</strong> $\tfrac{1}{n+1}2^{nH(q)}\le|T_q|\le2^{nH(q)}$; $\binom{n}{k}\le2^{nH(q)}$.
 4. <strong>The number of types.</strong> The types are the points $q\in\Delta$ with denominators $n$: there are $n+1$ of them; the total number of strings is $2^{n}=\sum_{q}|T_q|$.
 5. <strong>The typical set.</strong> For the source $p$: $T_n^\epsilon=\{q:|\hat q-p|\le\epsilon\}$; $P(T_n^\epsilon)\to1$; $|T_n^\epsilon|\le2^{n(H(p)+\epsilon)}$ and $\ge(1-o(1))2^{n(H(p)-\epsilon)}$.
-6. <strong>The large-deviation estimate.</strong> $P(q)=\tfrac12$? — $P(\hat q_n=q)=|T_q|p^{k}(1-p)^{n-k}=\binom nk p^k(1-p)^{n-k}$; the exponential rate $D(q\|p)$ (Sanov, <em>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</em>).
+6. <strong>The large-deviation estimate.</strong> For the type $q$ with $k=nq$: $P(\hat q_n=q)=|T_q|p^{k}(1-p)^{n-k}=\binom nk p^k(1-p)^{n-k}$; the exponential rate $D(q\|p)$ (Sanov, <em>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</em>).
 7. <strong>The counting of errors.</strong> For a code $\mathcal C$ and the channel $W$: the number of received words at distance $t$ from a codeword is $\binom nt$; the average error probability of a random code is bounded by $\tfrac{M}{2^{n}}\sum_{t}\binom nt W^{t}$ (the sphere-packing count); the Chernoff exponent follows.
 8. <strong>The channel coding estimate.</strong> For the general binary channel $W=|W(y\mid x)|$: the probability of a received string of type $r$ given a transmitted string of type $q$ is $\approx2^{-nD(r\|Wq)}$; the union bound over the codewords of the wrong type gives the random coding bound.
-9. <strong>The conditional type.</strong> For a joint type $q_{xy}$ of the pair $(X^{n},Y^{n})$: the conditional type $q_{y\mid x}$; the counting $2^{nH(Y\mid X)}$ of the conditionally typical sequences; the data processing $D(q_{xy}\|p\times W)\ge D(q_y\|pW)-$? — the relative entropy identity $D(q_{xy}\|p\times W)=D(q_x\|p)+D(q_{y\mid x}\|W\mid q_x)$.
+9. <strong>The conditional type.</strong> For a joint type $q_{xy}$ of the pair $(X^{n},Y^{n})$: the conditional type $q_{y\mid x}$; the counting $2^{nH(Y\mid X)}$ of the conditionally typical sequences; the relative entropy identity $D(q_{xy}\|p\times W)=D(q_x\|p)+D(q_{y\mid x}\|W\mid q_x)$, hence the data processing $D(q_{xy}\|p\times W)\ge D(q_y\|pW)$.
 10. <strong>The interpretation.</strong> The type is the empirical state of the reduced register; the entropy counts the strings; the relative entropy measures the bias; the error counting is the counting of the strings around the codewords.</p>
 <p><strong>The warning.</strong> The number of types is $n+1$, polynomial in $n$, which is why the union bound over the types is sharp; the type class is the level set of the empirical distribution.</p>
 <p><strong>The boundaries.</strong> The large deviations: <em>Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</em>; the description length: <em>Reduced Biquaternion Description Length and Prefix Codes</em>; the codes: <em>Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</em>; the method of types: <em>The Method of Types</em>.</p>
@@ -171,7 +171,7 @@
 <li><a href="reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html">Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</a>, for Sanov.</li>
 <li><a href="reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html">Reduced Biquaternion Codes: Rate, Capacity and the Asymptotic Picture</a>, for the coding theorems.</li>
 <li><a href="reduced-biquaternion-description-length-and-prefix-codes.html">Reduced Biquaternion Description Length and Prefix Codes</a>, for the description length.</li>
-<li><a href="the-method-of-types.html">The Method of Types</a>, for the general theory.</li>
+<li><a href="the-method-of-types-and-the-counting-of-errors.html">The Method of Types and the Counting of Errors</a>, for the general theory.</li>
 </ul>
       </div>
     </main>

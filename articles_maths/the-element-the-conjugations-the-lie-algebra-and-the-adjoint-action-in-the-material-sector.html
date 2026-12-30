@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="This article develops the element of the material sector of the reduced biquaternion algebra, the four conjugations acting on it, the Lie algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-element-the-conjugations-the-lie-algebra-and-the-adjoint-action-in-the-material-sector"><strong>The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article develops the element of the material sector $A^{-}=iA^{+}$ of the reduced biquaternion algebra, the four conjugations acting on it, the Lie algebra structure and the adjoint action.</p>
+<p><strong>The results.</strong>
+1. <strong>The element.</strong> $\breve Q=i x_+\Pi_{\mathrm{id},++}+i x_-\Pi_{\mathrm{id},--}$, $x_\pm\in\mathbb R$; the real basis $(i\Pi_{++},i\Pi_{--})$; $\dim_{\mathbb R}A^{-}=2$.
+2. <strong>The conjugations.</strong> The bar fixes the idempotents and sends $x_\pm\mapsto-x_\pm$; the star swaps the idempotents ($x_+\leftrightarrow x_-$); the ts is the product $\mathrm{bar}\circ\mathrm{star}$: $(x_+,x_-)\mapsto(-x_-, -x_+)$; the four involutions of the Klein group act on the plane: identity, $\mathrm{bar}=(-,-)$ on the coefficients with the fixed idempotents, $\mathrm{star}=$ swap, $\mathrm{ts}=$ the negative swap.
+3. <strong>The Lie algebra.</strong> The bracket is identically zero (the algebra is commutative): $A^{-}$ is the abelian Lie algebra $\mathbb R^{2}$; the centre is all of $A^{-}$; the derived algebra is $0$; $\operatorname{ad}=0$.
+4. <strong>The Jordan structure.</strong> The Jordan product $\tfrac12(\breve Q\breve R+\breve R\breve Q)=\breve Q\breve R$ coincides with the associative product; the product of two material elements lies in $A^{+}$: $\breve Q\breve R=-x_+y_+\Pi_{++}-x_-y_-\Pi_{--}\in A^{+}$, so $A^{-}$ is not closed under it: the material plane is a Jordan pair partner to $A^{+}$.
+5. <strong>The idempotents and nilpotents.</strong> No non-zero idempotent ($\breve Q^2=\breve Q$ forces $\breve Q\in A^{+}$); no non-zero square-zero ($\breve Q^2=0$ forces $x_\pm=0$); the minimal polynomial of $i\Pi_{++}$ is $t^2+1$.
+6. <strong>The adjoint action.</strong> $\operatorname{ad}_{\breve Q}=0$ for all $\breve Q\in A^{-}$: the adjoint representation of the Lie algebra $A^{-}$ is trivial; the orbits of the adjoint action of $A^{-}$ are the singletons.
+7. <strong>The adjoint action of the group.</strong> The invertible group of $A$ acting by the congruence $\breve Q\mapsto\breve A\breve Q\breve A^{*}$: the orbits of the material plane are the moduli classes; the "adjoint action" of the unitary group $\{\breve A:\breve A^{*}\breve A=1\}$: the diagonal torus $T^{2}$ acts by $x_\pm\mapsto|\breve A_\pm|^{2}x_\pm$; the orbits are the sign-quadrant classes.
+8. <strong>The Killing form.</strong> The Killing form of the abelian Lie algebra is identically zero; the trace form $\tau(\breve Q\breve R)=-(x_+y_++x_-y_-)$ of the algebra is non-degenerate and negative definite on $A^{-}$ (the trace form's signature: the product $A^{-}\cdot A^{-}\subset A^{+}$).
+9. <strong>The exponential.</strong> $\exp(\breve Q)=\cos x_+\Pi_{++}+\cos x_-\Pi_{--}+i\sin x_+\Pi_{++}+i\sin x_-\Pi_{--}$ (the coordinatewise exponential of the algebra $\mathbb C\oplus\mathbb C$); the exponential maps $A^{-}$ into the compact torus $U(1)^{2}$.
+10. <strong>The interpretation.</strong> The material plane is the imaginary part of the split algebra; the Lie structure is trivial (abelian); the conjugations generate the Klein group; the adjoint action vanishes.</p>
+<p><strong>The warning.</strong> No non-commutative Lie-algebra structure lives in $A^{-}$: the bracket, the adjoint action and the Killing form are all zero; the Lie-theoretic content is in the group $U(1)^{2}$ (the exponential) and in the congruence, not in the bracket.</p>
+<p><strong>The boundaries.</strong> The lead: <em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em>; the forms: <em>The Forms, the Polarizations and the Norms in the Material Sector</em>; the general theory: <em>The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</em>.</p>
+<p><strong>Notation.</strong> $x_\pm$; $\Pi_{\mathrm{id},\pm\pm}$; $\tau$; $\operatorname{ad}$; $\exp$.</p>
+<h2 id="the-element-and-the-conjugations">The Element and the Conjugations</h2>
+<p><strong>Theorem (the coordinates).</strong> $\breve Q=ix_+\Pi_{++}+ix_-\Pi_{--}$; the real basis $(i\Pi_{++},i\Pi_{--})$; the bar is $-(x_+,x_-)$; the star is the swap $(x_-,x_+)$; the ts is $(-x_-, -x_+)$.</p>
+<p><em>Proof.</em> The coordinatewise conjugation and the swap in $\mathbb C^{2}$.</p>
+<p><strong>Theorem (the orbits of the Klein group).</strong> The four involutions generate the Klein four group; a generic point has the orbit of four points $\{\pm(x_+,x_-),\pm(x_-,x_+)\}$; the fixed points of the bar: the origin; of the star: $x_+=x_-$; of the ts: $x_+=-x_-$.</p>
+<p><em>Proof.</em> The sign and swap patterns.</p>
+<h2 id="the-lie-and-jordan-structure">The Lie and Jordan Structure</h2>
+<p><strong>Theorem (abelian).</strong> $[\breve Q,\breve R]=0$; $A^{-}$ is abelian; the derived algebra is $0$; the centre is $A^{-}$; the Killing form is $0$.</p>
+<p><em>Proof.</em> The commutativity of the algebra.</p>
+<p><strong>Theorem (the Jordan product lands in $A^{+}$).</strong> $\breve Q\breve R=-x_+y_+\Pi_{++}-x_-y_-\Pi_{--}\in A^{+}$; $A^{-}A^{-}\subset A^{+}$; $A^{+}A^{-}\subset A^{-}$; $A^{+}A^{+}\subset A^{+}$: the $\mathbb Z_2$ grading by the bar.</p>
+<p><em>Proof.</em> The multiplication table of the idempotents.</p>
+<p><strong>Theorem (no idempotent and no nilpotent square-zero).</strong> For $\breve Q=ix_+\Pi_{++}+ix_-\Pi_{--}\in A^{-}$: $\breve Q^2=\breve Q$, $\breve Q^2=-\breve Q$ and $\breve Q^2=0$ each force $x_\pm=0$, so $A^{-}$ contains no non-zero idempotent and no non-zero square-zero element; the minimal polynomial of the non-zero elements is $t^2+1$, $t^4+1$, …; the algebra generated by a single material element is $\mathbb R[t]/(t^2+\lambda)$.</p>
+<p><em>Proof.</em> $\breve Q^2=-x_+^2\Pi_{++}-x_-^2\Pi_{--}$; the real equations $-x_\pm^2=\pm x_\pm$ reduce to $x_\pm=0$.</p>
+<h2 id="the-adjoint-action">The Adjoint Action</h2>
+<p><strong>Theorem (the adjoint of the Lie algebra).</strong> $\operatorname{ad}_{\breve Q}=0$; the adjoint action of $A^{-}$ on itself is trivial; the orbits are the points.</p>
+<p><em>Proof.</em> The bracket is zero.</p>
+<p><strong>Theorem (the torus action).</strong> For $\breve A$ unitary ($|\breve A_\pm|=1$): $\breve A\breve Q\breve A^{*}=ix_+\Pi_{++}+ix_-\Pi_{--}$: the unitary congruence fixes the material plane pointwise.</p>
+<p><em>Proof.</em> $|\breve A_\pm|^{2}=1$.</p>
+<p><strong>Theorem (the congruence orbits).</strong> For $\breve A$ invertible: $x_\pm\mapsto|\breve A_\pm|^{2}x_\pm$: the orbits are the pairs of the coordinate moduli; the sign of each coordinate is preserved; the null rays are the fixed rays.</p>
+<p><em>Proof.</em> The coordinatewise product.</p>
+<p><strong>Theorem (the exponential).</strong> $\exp\breve Q=(\cos x_++i\sin x_+)\Pi_{++}+(\cos x_-+i\sin x_-)\Pi_{--}$; $\exp$ is a group homomorphism $A^{-}\to U(1)^{2}$ with kernel $2\pi(\mathbb Z\Pi_{++}+\mathbb Z\Pi_{--})$.</p>
+<p><em>Proof.</em> The exponential of the split algebra; the Euler formula in each coordinate.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>element</td>
+<td>$ix_+\Pi_{++}+ix_-\Pi_{--}$; $\dim2$</td>
+</tr>
+<tr>
+<td>bar / star / ts</td>
+<td>$-(x_+,x_-)$ / $(x_-,x_+)$ / $(-x_-,-x_+)$</td>
+</tr>
+<tr>
+<td>bracket</td>
+<td>$0$; abelian; Killing $0$</td>
+</tr>
+<tr>
+<td>products</td>
+<td>$A^{-}A^{-}\subset A^{+}$, $A^{+}A^{-}\subset A^{-}$</td>
+</tr>
+<tr>
+<td>adjoint action</td>
+<td>trivial</td>
+</tr>
+<tr>
+<td>congruence</td>
+<td>$x_\pm\mapsto|A_\pm|^{2}x_\pm$</td>
+</tr>
+<tr>
+<td>exponential</td>
+<td>$A^{-}\to U(1)^{2}$, kernel $2\pi\mathbb Z^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{-}$</td>
+<td>the material plane</td>
+<td><em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em></td>
+</tr>
+<tr>
+<td>$\breve Q$</td>
+<td>the element $ix_+\Pi_{++}+ix_-\Pi_{--}$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</a>, for the lead.</li>
+<li><a href="the-forms-the-polarizations-and-the-norms-in-the-material-sector.html">The Forms, the Polarizations and the Norms in the Material Sector</a>, for the forms.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

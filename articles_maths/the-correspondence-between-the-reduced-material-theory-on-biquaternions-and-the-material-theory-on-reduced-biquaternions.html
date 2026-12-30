@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="The section The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer is self-contained. This article states the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions"><strong>The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The section <em>The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</em> is self-contained. This article states the object-by-object correspondence with the prior category <em>Reduced Biquaternions</em>: the material layer at a declared axis against the material sector of the reduced biquaternion algebra.</p>
+<p><strong>The results.</strong>
+1. <strong>The layer.</strong> $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}\subset\mathbb B_\Phi$; the reduced counterpart is the anti-Hermitian plane $A^{-}=iA^{+}$ of the reduced algebra (P53).
+2. <strong>The norm.</strong> $N(\tilde Q)=-a^{2}+b^{2}$ on the layer, inertia $(1,1)$; on the reduced plane $N=-x_+x_-$; the two are isometric by the coordinate change (P55).
+3. <strong>The four cells.</strong> The four cells of the layer's plane $\leftrightarrow$ the four strata S1–S4 of the material sector (P57).
+4. <strong>The squaring.</strong> $\tilde Q^{2}=-(a^{2}+b^{2})e_t+2ab(i\vec u_{\mathrm r})\in\mathcal H_{\vec u_{\mathrm r}}$ $\leftrightarrow$ the reduced squaring $s(x_+,x_-)=(-x_+^{2},-x_-^{2})$ (P56); the image is the negative orthant on both sides.
+5. <strong>The normaliser.</strong> The torus and the exchange $\leftrightarrow$ the congruence group of the material sector (P58).
+6. <strong>The null rays.</strong> The four null rays of the layer $\leftrightarrow$ the two zero-divisor rays (as a cross) of the reduced plane.
+7. <strong>The Cartan subalgebra.</strong> $\mathcal M_{\vec u_{\mathrm r}}$ is its own centraliser in $\mathbb B_\Phi$; on the reduced side the material plane is the abelian material sector.
+8. <strong>The order.</strong> The layer is a real two-plane; the reduced material plane is a real two-plane.
+9. <strong>The table.</strong> The correspondence is the table below.
+10. <strong>The interpretation.</strong> The material theory of the layer is the material theory of the reduced algebra transported along the isomorphism $\mathbb B_{\mathrm{red}}\to D_{\mathrm{diag}}$; the layer is not a copy of the biquaternion material sector (which is four-dimensional).</p>
+<p><strong>The warning.</strong> The material layer of the biquaternions is two-dimensional; the anti-Hermitian sector $\mathbb B_\Phi$ of the whole biquaternion algebra is four-dimensional. The correspondence is with the <strong>plane</strong> $\mathcal M_{\vec u_{\mathrm r}}$, not with $\mathbb B_\Phi$; the extra dimensions of $\mathbb B_\Phi$ have no reduced counterpart.</p>
+<p><strong>The boundaries.</strong> The lead: <em>The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</em>; the prior lead: <em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em>; the reduced counterpart of this article: <em>The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $\mathcal M_{\vec u_{\mathrm r}}$; $N$; the four cells; $s$.</p>
+<h2 id="the-correspondence-table">The Correspondence Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object of the material layer</th>
+<th>object of the reduced material sector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}\{ie_t,\vec u_{\mathrm r}\}$</td>
+<td>$A^{-}=iA^{+}$ (P53)</td>
+</tr>
+<tr>
+<td>$N=-a^{2}+b^{2}$</td>
+<td>$N=-x_+x_-$ (P55)</td>
+</tr>
+<tr>
+<td>the four cells</td>
+<td>the four strata S1–S4 (P57)</td>
+</tr>
+<tr>
+<td>the squaring map</td>
+<td>$s(x_+,x_-)=(-x_+^{2},-x_-^{2})$ (P56)</td>
+</tr>
+<tr>
+<td>the normaliser (torus and exchange)</td>
+<td>the congruence group (P58)</td>
+</tr>
+<tr>
+<td>the null rays</td>
+<td>the zero-divisor cross</td>
+</tr>
+<tr>
+<td>the Cartan subalgebra</td>
+<td>the abelian material plane</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the isomorphism).</strong> The isomorphism $\mathbb B_{\mathrm{red}}\to D_{\mathrm{diag}}$ carries $A^{-}$ onto $\mathcal M_{\vec u_{\mathrm r}}$; it preserves the form $N$, the strata, the squaring and the normaliser.</p>
+<p><em>Proof.</em> The isomorphism of the Morita article; the computation of the form on $D_{\mathrm{diag}}$ against the reduced form.</p>
+<p><strong>Theorem (the dimensional difference).</strong> $\dim\mathbb B_\Phi=4$; $\dim\mathcal M_{\vec u_{\mathrm r}}=2$; the map $A^{-}\to\mathbb B_\Phi$ has a two-dimensional cokernel (the transverse directions); the reduced material theory covers the plane and not the sector.</p>
+<p><em>Proof.</em> The dimensions; $\mathbb B_\Phi=\mathcal M_{\vec u_{\mathrm r}}\oplus$ (the transverse plane).</p>
+<h2 id="the-index-of-the-prior-articles">The Index of the Prior Articles</h2>
+<p><strong>The map.</strong> The lead P53, the element P54, the forms P55, the squaring P56, the strata P57, the congruence P58, the derivative P59, the Fourier P60.</p>
+<p><strong>Theorem (self-containment).</strong> The reduced material articles name no axis; the layer articles prove their statements inside $\mathbb B$.</p>
+<p><em>Proof.</em> The reduced articles; the layer's own conventions.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>layer</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the plane $\mathcal M_{\vec u_{\mathrm r}}$</td>
+<td>$A^{-}$</td>
+</tr>
+<tr>
+<td>$N=-a^2+b^2$</td>
+<td>$N=-x_+x_-$</td>
+</tr>
+<tr>
+<td>the four cells</td>
+<td>S1–S4</td>
+</tr>
+<tr>
+<td>the squaring</td>
+<td>$s(x_+,x_-)=(-x_+^2,-x_-^2)$</td>
+</tr>
+<tr>
+<td>the normaliser</td>
+<td>the congruence group</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal M_{\vec u_{\mathrm r}}$</td>
+<td>the material layer</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$D_{\mathrm{diag}}$</td>
+<td>the diagonal subalgebra</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-reduced-material-theory-on-biquaternions-a-declared-axis-and-its-material-layer.html">The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</a>, for the layer.</li>
+<li><a href="material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</a>, for the prior theory.</li>
+<li><a href="the-correspondence-between-the-reduced-informational-theory-on-biquaternions-and-the-informational-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions</a>, for the informational side.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

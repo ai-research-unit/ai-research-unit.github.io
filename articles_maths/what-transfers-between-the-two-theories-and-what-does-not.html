@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Transfers Between the Two Theories and What Does Not — Biquaternion Universe</title>
+  <meta name="description" content="This synthesis article collects the transfer table between the informational theory on and the material theory on of the reduced biquaternion algebra…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-transfers-between-the-two-theories-and-what-does-not"><strong>What Transfers Between the Two Theories and What Does Not</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This synthesis article collects the <strong>transfer table</strong> between the informational theory on $A^{+}$ and the material theory on $A^{-}$ of the reduced biquaternion algebra: which statements are the same, which are the same with a sign, and which exist only on one side.</p>
+<p><strong>The results.</strong>
+1. <strong>The same statements.</strong> The dimension $2$; the two-coordinate structure; the Euclidean form $E$ positive definite; the form $N$ of signature $(1,1)$; the coordinatewise squaring (up to a sign); the congruence orbits (the sign patterns); the linear algebra, the derivative and the Fourier transform.
+2. <strong>The sign-change statements.</strong> $N\mapsto-N$ under $\breve Q\mapsto i\breve Q$; the trace pairing positive on $A^{+}$ and negative on $A^{-}$; the spectra real on $A^{+}$ and purely imaginary on $A^{-}$; the squaring image the positive orthant on $A^{+}$ and the negative on $A^{-}$.
+3. <strong>The $A^{+}$-only statements.</strong> The cone $C_+$; the state segment $\Delta$; the idempotents $\Pi_{\pm\pm}$; the entropy and the relative entropy; the channels and the measurements; the trace-preserving condition; the order.
+4. <strong>The $A^{-}$-only statements.</strong> The absence of the idempotents and of the square-zero elements; the zero-divisor rays; the strata S1–S4; the radial split; the null cone $\mathcal N^{-}$ as the zero-divisor cross.
+5. <strong>The non-transfer.</strong> The convexity (no cone on $A^{-}$); the order (no positivity on $A^{-}$); the entropy (no state set on $A^{-}$); the projections $\tau$ (the trace is imaginary on the material side).
+6. <strong>The transfer principle.</strong> An algebraic identity involving the multiplication, the involutions and the coordinates transfers; an order-theoretic or spectral statement transfers only with the sign change and the loss of the reality.
+7. <strong>The table.</strong>
+8. <strong>The non-transfer of the cone.</strong> $C_+\cap A^{-}=\{0\}$: no non-zero cone point; the positive cone cannot be transported by the multiplication by $i$ (it would give $-C_+$).
+9. <strong>The non-transfer of the states.</strong> The state set $\Delta$ lives in $A^{+}$; the material plane has no state; the trace $\tau$ is unnormalized on $A^{-}$ ($\tau(ix)=-i(x_++x_-)$).
+10. <strong>The interpretation.</strong> The two theories share the linear algebra and differ in the order: the informational plane is the cone-theoretic wing of the algebra, the material plane the linear-algebraic one.</p>
+<p><strong>The warning.</strong> The transfer is not an isomorphism of theories: the multiplication by $i$ is a linear isometry of $E$ and an anti-isometry of $N$, but it does not preserve the cone or the trace's positivity; the "same statements" are the linear-algebraic ones.</p>
+<p><strong>The boundaries.</strong> The lead: <em>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</em>; the forms: <em>The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</em>; the general theory: <em>Synthesis: What Transfers Between the Two Theories and What Does Not</em>.</p>
+<p><strong>Notation.</strong> $A^{\pm}$; $C_+$; $\Delta$; $\tau$; $E,N$.</p>
+<h2 id="the-transfer-table">The Transfer Table</h2>
+<p><strong>Theorem (the transfer).</strong> The statements of the table hold on each side as indicated.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>$A^{+}$</th>
+<th>$A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dimension</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>positive definite</td>
+<td>positive definite</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>signature $(1,1)$</td>
+<td>signature $(1,1)$</td>
+</tr>
+<tr>
+<td>trace pairing</td>
+<td>positive</td>
+<td>negative</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>real</td>
+<td>purely imaginary</td>
+</tr>
+<tr>
+<td>cone</td>
+<td>$C_+$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>idempotents</td>
+<td>four</td>
+<td>none</td>
+</tr>
+<tr>
+<td>states</td>
+<td>segment</td>
+<td>none</td>
+</tr>
+<tr>
+<td>null cone</td>
+<td>the idempotent rays</td>
+<td>the zero-divisor rays</td>
+</tr>
+<tr>
+<td>squaring</td>
+<td>positive orthant</td>
+<td>negative orthant</td>
+</tr>
+<tr>
+<td>congruence orbits</td>
+<td>sign patterns</td>
+<td>sign patterns</td>
+</tr>
+<tr>
+<td>derivative, Fourier</td>
+<td>two-variable</td>
+<td>two-variable</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> The preceding synthesis articles.</p>
+<p><strong>Theorem (the non-transfer of the cone).</strong> $C_+\cap A^{-}=\{0\}$; $iC_+\cap C_+=\{0\}$; there is no cone on $A^{-}$.</p>
+<p><em>Proof.</em> $q_\pm\ge0$ and $x_\pm$ real; $iC_+\subset A^{-}$.</p>
+<p><strong>Theorem (the non-transfer of the trace positivity).</strong> For $z\in A^{-}$: $\tau(z^2)=-(x_+^2+x_-^2)&lt;0$; the trace pairing is negative definite on $A^{-}$.</p>
+<p><em>Proof.</em> The trace of the squares.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the same</td>
+<td>6 (dimension, coordinates, $E$, $N$, squaring up to sign, congruence)</td>
+</tr>
+<tr>
+<td>sign change</td>
+<td>4 ($N$, trace pairing, spectrum, squaring sign)</td>
+</tr>
+<tr>
+<td>$A^{+}$-only</td>
+<td>the cone, the states, the idempotents, the entropy, the order</td>
+</tr>
+<tr>
+<td>$A^{-}$-only</td>
+<td>the zero-divisor rays, the strata, the radial split</td>
+</tr>
+<tr>
+<td>non-transfer</td>
+<td>the convexity, the order, the states, the trace positivity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_+$</td>
+<td>the positive cone of $A^{+}$</td>
+<td><em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em></td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>the trace</td>
+<td><em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>, for the lead.</li>
+<li><a href="the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html">The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</a>, for the forms.</li>
+<li><a href="the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>, for the sign of $N$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="This article studies the squaring map,, its fibres and image, the level sets of the form on the material plane, and the topology of the -null cone.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector"><strong>The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article studies the squaring map $s:A^{-}\to A^{+}$, $\breve Q\mapsto\breve Q^2$, its fibres and image, the level sets of the form $N$ on the material plane, and the topology of the $N$-null cone.</p>
+<p><strong>The results.</strong>
+1. <strong>The squaring map.</strong> With $\breve Q=ix_+\Pi_{++}+ix_-\Pi_{--}$: $\breve Q^2=-x_+^2\Pi_{++}-x_-^2\Pi_{--}\in A^{+}$; in the coordinates of $A^{+}$: $(q_+,q_-)=(-x_+^2,-x_-^2)$.
+2. <strong>The image.</strong> The negative orthant $\{q_+\le0,q_-\le0\}$ of $A^{+}$; the image is a closed convex cone; the interior is the negative quadrant; the map is surjective onto it.
+3. <strong>The fibres.</strong> Over $(q_+,q_-)$ with $q_\pm&lt;0$: the four points $(\pm\sqrt{-q_+},\pm\sqrt{-q_-})$; over a point with one coordinate zero: two points (the sign of the other); over the origin: the origin (double).
+4. <strong>The level sets of $N$.</strong> $N=-x_+x_-=c$: for $c&gt;0$ the two branches of the hyperbola in the quadrants II, IV ($-x_+x_-&gt;0$ iff $x_+x_-&lt;0$), for $c&lt;0$ in the quadrants I, III; for $c=0$ the cross of the axes.
+5. <strong>The topology of the null cone.</strong> $\mathcal N=\{x_+x_-=0\}$: the union of the two lines; it is a cone (closed under the positive scalings); the complement has four connected components (the quadrants); the null cone separates the plane.
+6. <strong>The zero-divisor rays.</strong> The two rays $\mathbb R_{\ge0}\,i\Pi_{++}$ and $\mathbb R_{\ge0}\,i\Pi_{--}$ restricted to the material plane; the full zero-divisor set of the algebra is the union of the two coordinate planes $\{q_+=0\}$ and $\{q_-=0\}$ in $A$; its intersection with $A^{-}$ is the cross.
+7. <strong>The punctured plane and the sign.</strong> $A^{-}\setminus\mathcal N$ has four components with the signs $(\mathrm{sgn}\,x_+,\mathrm{sgn}\,x_-)$; the form $N$ has the sign $-\mathrm{sgn}(x_+x_-)$.
+8. <strong>The radial structure.</strong> The radial elements $x_+=x_-$ and the anti-radial $x_+=-x_-$: the two diagonals; the $N$-regular radial stratum $x_+=x_-\ne0$; the $N$-null radial stratum: the origin only.
+9. <strong>The squaring and the sectors.</strong> The squaring maps $A^{-}\to A^{+}$; the image is exactly the set of the negative elements of the informational sector, i.e. the "squares" that are not positive: $-A^{+}_{+}$.
+10. <strong>The interpretation.</strong> The squaring sends the material plane to the informational plane with the image the negative orthant; the fibres are the four sign choices; the null cone is the cross of the two zero-divisor rays and separates the plane into four quadrants.</p>
+<p><strong>The warning.</strong> The squaring map is not the squaring of the complex coordinates $Q_\pm$: it is the algebra's square $\breve Q^2$, whose coordinates are $-x_\pm^2$; the map is four-to-one on the interior of the image and not invertible on the axes.</p>
+<p><strong>The boundaries.</strong> The lead: <em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em>; the strata: <em>The Four Strata of N-Regularity and Radiality in the Material Sector</em>; the general theory: <em>The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</em>.</p>
+<p><strong>Notation.</strong> $s(\breve Q)=\breve Q^2$; $q_\pm=-x_\pm^2$; $\mathcal N=\{x_+x_-=0\}$; the quadrants.</p>
+<h2 id="the-squaring-map">The Squaring Map</h2>
+<p><strong>Theorem (the formula).</strong> $s(ix_+\Pi_{++}+ix_-\Pi_{--})=-x_+^2\Pi_{++}-x_-^2\Pi_{--}$; the image is the negative orthant $\{q_\pm\le0\}$; the kernel of the image is $\{0\}$ (the image is a cone).</p>
+<p><em>Proof.</em> The product of the idempotents; the signs of the squares.</p>
+<p><strong>Theorem (the fibres).</strong> For $q_+,q_-&lt;0$: $s^{-1}(q_+,q_-)=\{(\pm\sqrt{-q_+},\pm\sqrt{-q_-})\}$; for $q_+=0&gt;q_-$: $\{(0,\pm\sqrt{-q_-})\}$; for $q_+=q_-=0$: $\{(0,0)\}$.</p>
+<p><em>Proof.</em> The equations $x_\pm^2=-q_\pm$.</p>
+<p><strong>Theorem (the surjectivity onto the orthant).</strong> $s(A^{-})=\{q_\pm\le0\}$; the restriction to each quadrant is a bijection.</p>
+<p><em>Proof.</em> The square roots; the four sign choices.</p>
+<h2 id="the-level-sets-of-n">The Level Sets of N</h2>
+<p><strong>Theorem (the hyperbolas).</strong> $N=-x_+x_-$; the level $N=c$ is the hyperbola $x_+x_-=-c$; for $c\ne0$ it has two branches (in the quadrants with $x_+x_-&lt;0$ if $c&gt;0$); for $c=0$ it is the cross.</p>
+<p><em>Proof.</em> The equation of the rectangular hyperbola.</p>
+<p><strong>Theorem (the fibres of $N$).</strong> The restriction of $N$ to each quadrant is a diffeomorphism onto $(0,\infty)$ or $(-\infty,0)$; the values cover $(-\infty,\infty)$ on the plane.</p>
+<p><em>Proof.</em> The map $u=x_+x_-$ on each open quadrant.</p>
+<h2 id="the-topology-of-the-null-cone">The Topology of the Null Cone</h2>
+<p><strong>Theorem (the cross).</strong> $\mathcal N$ is the union of the two coordinate axes; it is closed, conic, and its complement has four connected components; $\mathcal N$ is path-connected.</p>
+<p><em>Proof.</em> The union of the lines; the quadrants; the two lines meet at the origin.</p>
+<p><strong>Theorem (the zero-divisor rays).</strong> The zero divisors of $A$ are $\{q_+=0\}\cup\{q_-=0\}$; the material zero-divisor set is the cross $\mathcal N$; the rays $\{x_+\ge0,x_-=0\}$ and $\{x_+=0,x_-\ge0\}$ are the two positive rays.</p>
+<p><em>Proof.</em> The product of the coordinates; the intersection with $A^{-}$.</p>
+<p><strong>Theorem (the radial split).</strong> The diagonals $x_+=x_-$ and $x_+=-x_-$ are the radial and anti-radial lines; the $N$-regular radial stratum is the diagonal minus the origin; the $N$-null radial stratum is the origin.</p>
+<p><em>Proof.</em> The substitution; $x_+x_-=x_+^2\ne0$ on the diagonal minus the origin.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>squaring</td>
+<td>$(x_+,x_-)\mapsto(-x_+^2,-x_-^2)\in A^{+}$</td>
+</tr>
+<tr>
+<td>image</td>
+<td>the negative orthant</td>
+</tr>
+<tr>
+<td>fibres</td>
+<td>four signs in the interior; two on the axes</td>
+</tr>
+<tr>
+<td>level sets of $N$</td>
+<td>hyperbolas $x_+x_-=-c$; cross at $c=0$</td>
+</tr>
+<tr>
+<td>null cone</td>
+<td>cross of the axes; four complementary quadrants</td>
+</tr>
+<tr>
+<td>radial lines</td>
+<td>$x_+=\pm x_-$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s$</td>
+<td>the squaring map</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\mathcal N$</td>
+<td>the null cone</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</a>, for the lead.</li>
+<li><a href="the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>, for the strata.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

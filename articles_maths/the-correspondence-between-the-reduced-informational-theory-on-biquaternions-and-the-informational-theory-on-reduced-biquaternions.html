@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="The section The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer is self-contained. This article states where its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-correspondence-between-the-reduced-informational-theory-on-biquaternions-and-the-informational-theory-on-reduced-biquaternions"><strong>The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The section <em>The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</em> is self-contained. This article states where its objects live in the <strong>prior</strong> category <em>Reduced Biquaternions</em>: an object-by-object table between the layer at a declared axis and the informational theory of the reduced biquaternion algebra.</p>
+<p><strong>The results.</strong>
+1. <strong>The layer is the reduced algebra.</strong> $\mathbb A_{\vec u_{\mathrm r}}=\mathbb C e_t\oplus\mathbb C(i\vec u_{\mathrm r})\cong\mathbb B_{\mathrm{red}}$; the correspondence is an isomorphism of algebras with involution, and every object of the layer is the image of an object of the reduced category.
+2. <strong>The state segment.</strong> The states of the layer are the segment $\{(p,1-p)\}$; the same segment is the state set of the reduced informational sector (P33/P34).
+3. <strong>The Born weight.</strong> $p_\pm=\tfrac12(1\pm\vec u_{\mathrm r}\cdot\vec s)$ in the layer $\leftrightarrow$ the probability pair $(p_+,p_-)$ of the reduced register; the weight map is the coordinate map.
+4. <strong>The diagonal projection.</strong> $\Xi_{\vec u_{\mathrm r}}$ dephases in $\mathbb B$; on the diagonal layer it acts as the <strong>identity</strong> (the reduced algebra is already diagonal), which is the reduced statement that the dephasing deletes nothing.
+5. <strong>The normaliser.</strong> The unitaries keeping the axis: a torus times one exchange $\leftrightarrow$ the unitary group of the reduced algebra and its split into the two circles (P07, <em>The Unitary Group of the Reduced Biquaternion Algebra</em>).
+6. <strong>The Boolean algebra of $n$ axes.</strong> $\mathbb C^{2^n}$ with its $2^n$ atoms $\leftrightarrow$ the $n$-fold register of the reduced category, the product weights, the coordinate diagonal (P38/P39).
+7. <strong>The channels.</strong> The channels of the layer (Kraus, Choi rank, the reversible/irreversible dichotomy) $\leftrightarrow$ the reduced channels (P36): the reduced channel is the pair of stochastic maps on the two coordinates.
+8. <strong>The measurements.</strong> The effects and POVMs of the layer $\leftrightarrow$ the reduced measurements and the positive cone of the reduced sector (P37).
+9. <strong>The entropy.</strong> The von Neumann entropy of a diagonal state is the Shannon entropy of the pair $\leftrightarrow$ the reduced entropy and relative entropy (P33).
+10. <strong>The table.</strong> The object-by-object correspondence is given below.</p>
+<p><strong>The warning.</strong> The correspondence is not a homomorphism $\mathbb B\to\mathbb B_{\mathrm{red}}$: the reduced algebra is a <strong>subalgebra</strong> (the diagonal), and the inclusion runs the other way; the table maps the objects of the layer onto the objects of the reduced category, not the whole biquaternion algebra.</p>
+<p><strong>The boundaries.</strong> The lead: <em>The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</em>; the prior lead: <em>Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</em>; the reduced counterpart of this article: <em>The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $\mathbb A_{\vec u_{\mathrm r}}$; $\Xi_{\vec u_{\mathrm r}}$; $(p_+,p_-)$; the two coordinate maps.</p>
+<h2 id="the-correspondence-table">The Correspondence Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object of the layer at a declared axis</th>
+<th>object of the reduced category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb A_{\vec u_{\mathrm r}}\cong\mathbb B_{\mathrm{red}}$</td>
+<td><em>The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer</em></td>
+</tr>
+<tr>
+<td>$\tilde\Pi_{\mathrm{id},\pm\pm}$</td>
+<td>$\Pi_{\mathrm{id},\pm\pm}$ (the two idempotents)</td>
+</tr>
+<tr>
+<td>the state segment $\{(p,1-p)\}$</td>
+<td>the state segment of the reduced sector (P34)</td>
+</tr>
+<tr>
+<td>the Born weight $p_\pm$</td>
+<td>the probability pair (P33)</td>
+</tr>
+<tr>
+<td>the diagonal projection $\Xi_{\vec u_{\mathrm r}}$</td>
+<td>the identity on the reduced sector</td>
+</tr>
+<tr>
+<td>the normaliser</td>
+<td>the unitary group of the reduced algebra</td>
+</tr>
+<tr>
+<td>the Boolean algebra of $n$ axes</td>
+<td>the $n$-fold reduced register (P38)</td>
+</tr>
+<tr>
+<td>the channels of the layer</td>
+<td>the reduced channels (P36)</td>
+</tr>
+<tr>
+<td>the measurements of the layer</td>
+<td>the reduced measurements (P37)</td>
+</tr>
+<tr>
+<td>the entropy of a diagonal state</td>
+<td>the reduced entropy (P33)</td>
+</tr>
+<tr>
+<td>the calculation of the layer</td>
+<td><em>Reduced Biquaternion Elementary Functions</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the functorial reading).</strong> The assignment "layer object $\mapsto$ reduced object" is given by the isomorphism $\mathbb B_{\mathrm{red}}\to D_{\mathrm{diag}}\subset\mathbb B$ of the Morita article; it preserves the algebra operations, the involution, the trace and the state condition.</p>
+<p><em>Proof.</em> <em>The Peirce Basis as a Morita Context: the Reduced Biquaternion Diagonal, the Duo-Complex Carriers and the Generalized Matrix Algebra</em>; the isomorphism carries the idempotents and the involution by construction.</p>
+<p><strong>Theorem (the identity of the diagonal projection).</strong> On the diagonal subalgebra $\Xi_{\vec u_{\mathrm r}}$ is the identity: for a state supported on $D_{\mathrm{diag}}$, the dephasing deletes nothing; the reduced theory has no nontrivial dephasing channel.</p>
+<p><em>Proof.</em> $\Xi_{\vec u_{\mathrm r}}$ projects onto $D_{\mathrm{diag}}$ along the nilpotent corners; on the diagonal it is the identity.</p>
+<h2 id="the-index-of-the-prior-category">The Index of the Prior Category</h2>
+<p><strong>The map of the prior articles.</strong> One article per object: the algebra, the involution and the idempotents; the sectors; the strata; the channels; the measurements; the registers; the entropy inequalities; the accessible information; the thermality; the thermodynamics; the large deviations; the description length; the codes; the method of types; the Shearers inequality; the bit accounting; the asymptotic tensor rank; the spectral points; the information protocols.</p>
+<p><strong>Theorem (self-containment).</strong> No statement of the layer requires a biquaternion object; conversely the reduced articles name no axis. The correspondence is stated here and nowhere in the reduced category: the reduced category is prior and independent.</p>
+<p><em>Proof.</em> The reduced articles are written without reference to $\mathbb B$; the layer articles prove their own statements inside $\mathbb B$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>layer</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb A_{\vec u_{\mathrm r}}$</td>
+<td>$\mathbb B_{\mathrm{red}}$</td>
+</tr>
+<tr>
+<td>the segment</td>
+<td>the segment</td>
+</tr>
+<tr>
+<td>the Born weight</td>
+<td>the probability pair</td>
+</tr>
+<tr>
+<td>the diagonal projection</td>
+<td>the identity</td>
+</tr>
+<tr>
+<td>the normaliser</td>
+<td>the unitary group</td>
+</tr>
+<tr>
+<td>the Boolean algebra of $n$ axes</td>
+<td>the $n$-fold register</td>
+</tr>
+<tr>
+<td>the channels and the measurements</td>
+<td>the reduced channels and measurements</td>
+</tr>
+<tr>
+<td>the entropy</td>
+<td>the Shannon entropy of the pair</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb A_{\vec u_{\mathrm r}}$</td>
+<td>the declared context</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Xi_{\vec u_{\mathrm r}}$</td>
+<td>the diagonal projection</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html">The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</a>, for the layer.</li>
+<li><a href="informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>, for the prior theory.</li>
+<li><a href="the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</a>, for the material side.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

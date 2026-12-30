@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Sectors and Informational-Material Relations on Reduced Biquaternions — Biquaternion Universe</title>
+  <meta name="description" content="This is the lead of the synthesis of the two sectors of the reduced biquaternion algebra: the informational plane (the fixed space of the bar) and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-sectors-and-informational-material-relations-on-reduced-biquaternions"><strong>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This is the lead of the <strong>synthesis of the two sectors</strong> of the reduced biquaternion algebra: the informational plane $A^{+}=\mathbb R\Pi_{\mathrm{id},++}\oplus\mathbb R\Pi_{\mathrm{id},--}$ (the fixed space of the bar) and the material plane $A^{-}=iA^{+}$. The article fixes the two objects, their relation to the involution, and the plan of the comparison.</p>
+<p><strong>The results.</strong>
+1. <strong>The two planes.</strong> $A^{+}=\{\bar{\breve Q}=\breve Q\}=\{q_+\Pi_{++}+q_-\Pi_{--}:q_\pm\in\mathbb R\}$; $A^{-}=\{\bar{\breve Q}=-\breve Q\}=\{i x_+\Pi_{++}+i x_-\Pi_{--}\}$; both of real dimension $2$; $A=A^{+}\oplus A^{-}$.
+2. <strong>The involution.</strong> The bar fixes $A^{+}$ and negates $A^{-}$; the star swaps the idempotents in both; the ts swaps and negates; the product is graded by the bar: $A^{+}A^{+}\subset A^{+}$, $A^{+}A^{-}\subset A^{-}$, $A^{-}A^{-}\subset A^{+}$ (the $\mathbb Z_2$ grading).
+3. <strong>The cone.</strong> $C_+=\{q_\pm\ge0\}\subset A^{+}$; $A^{-}$ contains no non-zero cone point, no idempotent and no non-zero square; the two planes are not symmetric: one carries the order, the other does not.
+4. <strong>The forms.</strong> On $A^{+}$: $E=\tfrac12(q_+^2+q_-^2)$ (positive definite) and $N=q_+q_-$ (indefinite); on $A^{-}$: $E=\tfrac12(x_+^2+x_-^2)$ and $N=-x_+x_-$; the isometry type of $E$ the same, of $N$ the same.
+5. <strong>The spectra.</strong> On $A^{+}$ the minimal polynomial is split: the eigenvalues are the real coordinates ($q_\pm$); on $A^{-}$ the minimal polynomial is $t^2+\alpha$: the eigenvalues are purely imaginary.
+6. <strong>The null cones.</strong> On $A^{+}$: the two coordinate rays $\{q_+=0\}$ and $\{q_-=0\}$ (the zero-divisor planes of the algebra in $A^{+}$ — the zero divisors are the planes in the whole algebra; the null cone in $A^{+}$ is their intersection); on $A^{-}$: the cross $\{x_+x_-=0\}$.
+7. <strong>The squaring.</strong> $(A^{-})^2=-A^{+}_{+}$: the squaring maps the material plane onto the negative orthant of the informational plane; the inverse is the four-valued square root.
+8. <strong>The comparison table.</strong> The dimension, the form signatures, the cone, the idempotents, the null cone, the squaring, the spectra: the same dimension, the same form types, opposite cones, opposite spectra.
+9. <strong>What transfers.</strong> The linear-algebraic statements (the dimension, the form types, the congruence orbits, the derivative and the Fourier transform) transfer; the order-theoretic and spectral statements (the cone, the idempotents, the real spectrum) do not.
+10. <strong>The plan of the synthesis.</strong> P62 the forms and the norms; P63 the spectrum; P64 the similarity and the congruence; P65 the null cones and the squaring; P66 the transfer table; P67 the sign of $N$.</p>
+<p><strong>The warning.</strong> The two sectors are two 2-planes of the same algebra, not "real and imaginary parts" of a complex plane: they are the eigenspaces of the bar; the names "informational" and "material" are the corpus's labels for the fixed and anti-fixed spaces.</p>
+<p><strong>The boundaries.</strong> The common object: <em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em>; the sectors and the exchange: <em>The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</em>; the general theory: <em>Synthesis: The Two Sectors on an Algebra</em>.</p>
+<p><strong>Notation.</strong> $A^{\pm}$; $q_\pm$, $x_\pm$; $\bar{\cdot}$; the forms $E,N$.</p>
+<h2 id="the-two-planes-and-the-involution">The Two Planes and the Involution</h2>
+<p><strong>Theorem (the decomposition).</strong> $A=A^{+}\oplus A^{-}$; the projections $\tfrac12(\breve Q+\bar{\breve Q})$ and $\tfrac12(\breve Q-\bar{\breve Q})$; the dimensions $2+2$.</p>
+<p><em>Proof.</em> The bar's eigenspaces; the algebra $\mathbb C\oplus\mathbb C$.</p>
+<p><strong>Theorem (the grading).</strong> $A^{+}A^{+}\subset A^{+}$, $A^{+}A^{-}\subset A^{-}$, $A^{-}A^{-}\subset A^{+}$; the star maps each plane to itself and swaps the idempotents.</p>
+<p><em>Proof.</em> The coordinatewise multiplication and the bar's multiplicativity.</p>
+<h2 id="the-comparison-and-the-plan">The Comparison and the Plan</h2>
+<p><strong>Theorem (the cone asymmetry).</strong> $C_+\subset A^{+}$; $C_+\cap A^{-}=\{0\}$; $A^{-}$ has no non-zero idempotent and no non-zero element of square zero.</p>
+<p><em>Proof.</em> $q_\pm\ge0$ and $x_\pm$ real; the square $\breve Q^2=-x_+^2\Pi_{++}-x_-^2\Pi_{--}$.</p>
+<p><strong>Theorem (the squaring).</strong> $s(A^{-})=-A^{+}_{+}=\{q_\pm\le0\}$; the fibres the four sign patterns.</p>
+<p><em>Proof.</em> <em>The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</em>.</p>
+<p><strong>Theorem (the spectra).</strong> On $A^{+}$ the elements are diagonalizable with the real eigenvalues $q_\pm$; on $A^{-}$ the non-zero elements have the eigenvalues $\pm i|x_\pm|$: purely imaginary.</p>
+<p><em>Proof.</em> The multiplication by $\breve Q$ on $A$; the eigenvalues $Q_\pm=ix_\pm$ for the material element.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>$A^{+}$</th>
+<th>$A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dimension</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>$\frac12(q_+^2+q_-^2)$</td>
+<td>$\frac12(x_+^2+x_-^2)$</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>$q_+q_-$</td>
+<td>$-x_+x_-$</td>
+</tr>
+<tr>
+<td>cone</td>
+<td>$C_+$</td>
+<td>$\{0\}$</td>
+</tr>
+<tr>
+<td>idempotents</td>
+<td>two</td>
+<td>none</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>real</td>
+<td>purely imaginary</td>
+</tr>
+<tr>
+<td>null cone</td>
+<td>the two rays</td>
+<td>the cross</td>
+</tr>
+<tr>
+<td>squaring</td>
+<td>image of $A^{-}$: the negative orthant</td>
+<td>$s(A^{-})=-A^{+}_{+}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A^{\pm}$</td>
+<td>the two sectors</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$E,N$</td>
+<td>the two quadratics</td>
+<td><em>The Common Object on the Reduced Biquaternion Algebra: Space, Star, Forms, Trace and Cone</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html">The Two Sectors and the Exchange on the Reduced Biquaternion Algebra</a>, for the sectors.</li>
+<li><a href="the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html">The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</a>, for the forms.</li>
+<li><a href="what-transfers-between-the-two-theories-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>, for the transfer table.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

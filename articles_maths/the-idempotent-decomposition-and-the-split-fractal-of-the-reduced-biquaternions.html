@@ -137,15 +137,25 @@ $$</p>
 <p><strong>Corollary (the quadratic case is a single product).</strong> For the quadratic family the filled Julia set is the product of the two complex filled Julia sets, because the orbit of an element is the pair of the orbits of its two coordinates; the difference from the system above is that the quadratic family has a single map, whose bounded orbit locus is the product, and not a system of contractions, whose attractor is only the matched subset of the product.</p>
 <p><strong>Proof.</strong> The bounded orbit locus of the quadratic map is the product by the direct computation of the orbits, and the attractor of a single contraction is the matched pair of the two fixed points, which is the product of the two one-point attractors.</p>
 <h2 id="the-zero-divisors-and-the-singular-sets">The Zero Divisors and the Singular Sets</h2>
-<p><strong>Proposition (the singular slices).</strong> The zero-divisor cone of the algebra is $\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$, the union of the two coordinate planes, and for the quadratic family</p>
+<p><strong>Proposition (the singular slices).</strong> The zero-divisor cone of the algebra is $\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$, the union of the two coordinate planes, and for the quadratic family</p>
 <p>$$
-\mathcal{K}_{C}\cap\mathscr{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
+\mathcal{K}_{C}\cap\mathcal{Z}=\bigl(\{0\}\cap K_{c_{1}}\bigr)\times K_{c_{2}}\;\cup\;K_{c_{1}}\times\bigl(\{0\}\cap K_{c_{2}}\bigr),
 $$</p>
 <p>so each singular slice is either a full complex filled Julia set or empty, and it is a two-real-dimensional set.</p>
 <p><strong>Proof.</strong> The singular set is the set of elements with a vanishing coordinate; intersecting a product with the plane $Q_+=0$ gives the product of the intersection of the first factor with $\{0\}$ and the whole second factor; the set $\{0\}\cap K_{c_{1}}$ is the filled Julia set of the parameter $c_{1}$ when the critical point $0$ belongs to it, and empty otherwise.</p>
 <p><strong>Remark (the singular codes).</strong> For a general system the same computation gives the singular slices as unions of products in which one coordinate is a point and the other a piece of the coordinate attractor; the singular part of the split fractal is therefore thin, of the dimension of one complex slice, and the zero divisors do not create a singular manifold of the dimension of the algebra. This is the sharp contrast with the non-commutative companion, where the idempotent manifold is a real four-dimensional subset of the fractal and its singular structure is genuinely higher-dimensional.</p>
 <p><strong>Corollary (the connectedness of the split fractal).</strong> The quadratic filled set $\mathcal{K}_{C}$ is connected exactly when the two complex filled Julia sets are connected, that is exactly when $C$ belongs to the product of the two Mandelbrot sets; and the general split fractal is connected when the union of the products is connected, which is the condition that the pieces $f_{i}^{+}(K^{+})\times f_{i}^{-}(K^{-})$ meet along the union.</p>
 <p><strong>Proof.</strong> A product of two compact sets is connected exactly when both are, and a finite union is connected exactly when its members form a chain of intersections; the connectedness locus of the complex quadratic family is the Mandelbrot set.</p>
+<h2 id="the-matrix-dynamics-is-diagonal">The Matrix Dynamics Is Diagonal</h2>
+<p>The quadratic map $q(\breve Q)=\breve Q^2+c$ on $\mathbb B_{\mathrm{red}}\cong\mathbb C\oplus\mathbb C$ is, in the idempotent coordinates, the pair of the complex quadratic maps
+$$
+q(\breve Q)=(Q_+^2+c_+,\ Q_-^2+c_-),
+$$
+so the matrix $L_{q(\breve Q)}$ is block diagonal: the two $2\times2$ blocks evolve independently, with no coupling term.</p>
+<p><strong>Theorem (the matrix element reading).</strong> The left-multiplication matrix $L_{\breve Q}\in M_4(\mathbb R)$ is block diagonal $L_{Q_+}\oplus L_{Q_-}$; the iteration $\breve Q\mapsto\breve Q^2+c$ gives $L_{\breve Q^{2}+c}=L_{Q_+^2+c_+}\oplus L_{Q_-^2+c_-}$: the two blocks are the complex quadratic dynamics in $Q_+$ and in $Q_-$.</p>
+<p><em>Proof.</em> The multiplication is coordinatewise in the idempotent basis; the squaring the squaring of each block.</p>
+<p><strong>Theorem (the split fractal).</strong> The Julia set of $q$ is the product $J_{c_+}\times J_{c_-}$ of the two complex Julia sets; the filled Julia set is $K_{c_+}\times K_{c_-}$; the dynamics is the product of the two one-variable dynamics, with no coupling.</p>
+<p><em>Proof.</em> The coordinates are independent; the components of the product of the two complex maps are the two complex maps.</p>
 <h2 id="summary">Summary</h2>
 <p>The idempotent decomposition of the reduced biquaternion algebra is a direct sum of rings, global because the idempotents are central: the algebra is $\mathbb{C}\Pi_{\mathrm{id},++}\oplus\mathbb{C}\Pi_{\mathrm{id},--}$, the two coordinates are the two characters, and every product, norm and polynomial map is computed coordinatewise. Consequently the quadratic map is the pair of two complex quadratic maps, the filled Julia set is exactly the product $K_{c_{1}}\times K_{c_{2}}$, and there is no coupling term mixing the two coordinates. For a finite system of generators the attractor is the set of the matched pairs, the image of the coding space under the pair of the two coding maps, a graph-like subset of the product of the two coordinate attractors, of the dimension of one coordinate attractor and not of the sum; the interaction between the two coordinates is exactly the identity of the coding. The singular sets are read from the two complex slices: for the quadratic family the slice on a coordinate plane is either a full complex filled Julia set or empty, so the singular part of the fractal is thin, of the dimension of a complex slice, whereas in the non-commutative companion the singular manifold has the dimension of the algebra. The connectedness of the quadratic filled set is exactly the connectedness of the two complex filled sets, that is the membership of the parameter in the product of the two Mandelbrot sets.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -182,11 +192,11 @@ $$</p>
 <td>the matched set of the coding space</td>
 </tr>
 <tr>
-<td>$\mathscr{Z}=\{Q_+=0\}\cup\{Q_-=0\}$</td>
+<td>$\mathcal{Z}=\{Q_+=0\}\cup\{Q_-=0\}$</td>
 <td>the zero-divisor cone, the singular set</td>
 </tr>
 <tr>
-<td>$\mathcal{K}_{C}\cap\mathscr{Z}$</td>
+<td>$\mathcal{K}_{C}\cap\mathcal{Z}$</td>
 <td>the singular slices, full complex filled sets or empty</td>
 </tr>
 </tbody>

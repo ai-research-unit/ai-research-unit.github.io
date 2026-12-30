@@ -75,9 +75,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>A reduced biquaternion carries two decompositions of the same element. The <strong>eigenvalue decomposition</strong> of <em>Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</em> writes $\breve Q = Q_t + Q_r\vec u_{\mathrm r}$ as</p>
 <p>$$
-\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_{+} = Q_{+} = Q_t - iQ_r,  \quad \Pi_{\mathrm{id},++} = \frac{1}{2}(1 + i\vec u_{\mathrm r}), 
-,\qquad 
-\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},  \qquad \lambda_{-} = Q_{-} = Q_t + iQ_r,  \quad \Pi_{\mathrm{id},--} = \frac{1}{2}(1 - i\vec u_{\mathrm r}), 
+\breve Q = \lambda_+\Pi_{\mathrm{id},++} + \lambda_-\Pi_{\mathrm{id},--},\qquad \lambda_{\pm}=Q_{\pm}=Q_t\mp iQ_r,\qquad \Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$</p>
 <p>with $\lambda_\pm$ the complex eigenvalues and $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ the fixed central idempotents. The <strong>polar decomposition</strong> of <em>Polar Decomposition of Reduced Biquaternions</em> writes an invertible element $\breve Q$ as</p>
 <p>$$
@@ -186,13 +184,7 @@ $$</p>
 \boxed{\;
 \breve Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--},
 \qquad
-\Pi_{\mathrm{id},++}=\frac{1+ i\vec u_{\mathrm r}}{2}
-\;},
-,\qquad 
-\boxed{\;
-\breve Q=\lambda_+\Pi_{\mathrm{id},++}+\lambda_-\Pi_{\mathrm{id},--},
-\qquad
-\Pi_{\mathrm{id},--}=\frac{1- i\vec u_{\mathrm r}}{2}
+\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})
 \;},
 $$</p>
 <p>with $\Pi_{\mathrm{id},++},\quad \Pi_{\mathrm{id},--}$ primitive, orthogonal, complete and central. These are the statements of <em>Eigenvalue Decomposition and Eigenbasis of a Reduced Biquaternion</em>, §<em>The Spectrum and the Characteristic Polynomial</em>, §<em>The Eigenprojections</em> and §<em>The Eigenvalue Decomposition</em>. In the scalar case $Q_r = 0$, the eigenvalue is repeated, $\lambda_+ = \lambda_- = Q_t$, and the decomposition is the one-term writing $\breve Q = Q_t \cdot $.</p>
@@ -686,11 +678,7 @@ $$</p>
 <p>$$
 \breve Q=\lambda_+\Pi_{\mathrm{id},++}\quad\text{or}\quad\breve Q=\lambda_-\Pi_{\mathrm{id},--},
 \qquad
-\Pi_{\mathrm{id},++}=\tfrac12(1+ i\vec u_{\mathrm r}).
-,\qquad 
-\breve Q=\lambda_+\Pi_{\mathrm{id},++}\quad\text{or}\quad\breve Q=\lambda_-\Pi_{\mathrm{id},--},
-\qquad
-\Pi_{\mathrm{id},--}=\tfrac12(1- i\vec u_{\mathrm r}).
+\Pi_{\mathrm{id},\pm\pm}=\tfrac12(1\pm i\vec u_{\mathrm r}).
 $$</p>
 <p>Its spectrum is distinct, and the eigenvalue decomposition exists. The polar decomposition does not: the boost formula diverges, $\theta_{\mathrm{bst}}=\tfrac12\ln\lvert\lambda_+/\lambda_-\rvert\to\pm\infty$, when one eigenvalue is zero, and the complex logarithm of the zero eigenvalue does not exist. The zero-divisor set is the boundary of the polar domain, not a spectral degeneration.</p>
 <h3 id="the-scalar-regime">The Scalar Regime</h3>

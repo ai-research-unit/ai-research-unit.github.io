@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Similarity and Congruence on the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="This synthesis article compares the similarity ( ) and the congruence ( ) on the two sectors and of the reduced biquaternion algebra.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="similarity-and-congruence-on-the-two-sectors"><strong>Similarity and Congruence on the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This synthesis article compares the <strong>similarity</strong> ($\breve Q\mapsto A\breve Q A^{-1}$) and the <strong>congruence</strong> ($\breve Q\mapsto A\breve Q A^{*}$) on the two sectors $A^{+}$ and $A^{-}$ of the reduced biquaternion algebra.</p>
+<p><strong>The results.</strong>
+1. <strong>Similarity is trivial.</strong> The algebra is commutative: $A\breve Q A^{-1}=\breve Q$ for every invertible $A$; the similarity classes are the singletons on both sectors.
+2. <strong>The congruence on the algebra.</strong> $A\breve Q A^{*}$ with $A$ invertible ($A_\pm\ne0$): on $A^{+}$: $q_\pm\mapsto|A_\pm|^2q_\pm$; on $A^{-}$: $x_\pm\mapsto|A_\pm|^2x_\pm$.
+3. <strong>The congruence orbits on $A^{+}$.</strong> The sign pattern $(\mathrm{sgn}\,q_+,\mathrm{sgn}\,q_-)$ and the vanishing: the open quadrants (four), the open rays (four), the origin; the invariant cone $C_+$ preserved.
+4. <strong>The congruence orbits on $A^{-}$.</strong> The same sign patterns: four open quadrants, four rays, the origin.
+5. <strong>The orbit tables.</strong> Refer to the tables below.
+6. <strong>The orbit invariants.</strong> The ratio $q_+/q_-$ is scaled by $|A_+/A_-|^2$: not invariant; the invariants are the signs and the vanishing; the quotient is the nine sign patterns.
+7. <strong>The congruence and the forms.</strong> On $A^{+}$: $E$ is not invariant (it scales by $|A_+|^2,|A_-|^2$ unequally); $N=q_+q_-$ scales by $|A_+A_-|^2$; the level sets of $N$ are invariant as the sets: the cone $C_+$ is invariant.
+8. <strong>The stabilizer.</strong> The stabilizer of a generic element: the torus $U(1)^2$; of the origin: the whole $G$.
+9. <strong>The similarity and the congruence compared.</strong> The similarity trivial, the congruence nontrivial; the congruence is the action of the group $G/U(1)^2$ by the positive diagonal matrices.
+10. <strong>The interpretation.</strong> The similarity is trivial (the algebra is commutative); the congruence has the sign patterns as the orbits on both sectors.</p>
+<p><strong>The warning.</strong> The congruence is not the similarity: the star in $A\breve Q A^{*}$ is the algebra involution, not the inverse; the orbits are not the classes of the algebra automorphisms.</p>
+<p><strong>The boundaries.</strong> The lead: <em>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</em>; the material congruence: <em>The Congruence Group, the Operators and the Orbits of the Material Sector</em>; the general theory: <em>Synthesis: Similarity and Congruence on the Two Sectors</em>.</p>
+<p><strong>Notation.</strong> $A\in G=A^{\times}$; the sign patterns; the quotient.</p>
+<h2 id="the-similarity">The Similarity</h2>
+<p><strong>Theorem (trivial).</strong> $A\breve Q A^{-1}=\breve Q$ for all invertible $A$; the similarity orbits are the singletons.</p>
+<p><em>Proof.</em> The commutativity of $A$.</p>
+<h2 id="the-congruence-and-the-orbits">The Congruence and the Orbits</h2>
+<p><strong>Theorem (the action).</strong> $A\breve Q A^{*}$ acts by $q_\pm\mapsto|A_\pm|^{2}q_\pm$ on $A^{+}$ and by $x_\pm\mapsto|A_\pm|^{2}x_\pm$ on $A^{-}$.</p>
+<p><em>Proof.</em> The coordinatewise multiplication.</p>
+<p><strong>Theorem (the orbits).</strong> The orbits are the sign patterns: the open quadrant of the signs, the open rays on the axes, the origin; nine orbits on each sector.</p>
+<p><em>Proof.</em> The positive scalings act transitively on the open quadrant.</p>
+<p><strong>Theorem (the stabilizer).</strong> The stabilizer of a generic point is $U(1)^2$; of the origin, $G$.</p>
+<p><em>Proof.</em> $|A_\pm|^2=1$ for the generic stabilizer.</p>
+<p><strong>Theorem (the congruence and the forms).</strong> $E$ scales by the two moduli; $N$ scales by $|A_+A_-|^2$; the cone $C_+$ is invariant; the sign pattern is the complete invariant.</p>
+<p><em>Proof.</em> The substitution in the forms.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>$A^{+}$</th>
+<th>$A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>similarity</td>
+<td>trivial</td>
+<td>trivial</td>
+</tr>
+<tr>
+<td>congruence</td>
+<td>$q_\pm\mapsto|A_\pm|^2q_\pm$</td>
+<td>$x_\pm\mapsto|A_\pm|^2x_\pm$</td>
+</tr>
+<tr>
+<td>orbits</td>
+<td>nine sign patterns</td>
+<td>nine sign patterns</td>
+</tr>
+<tr>
+<td>stabilizer</td>
+<td>$U(1)^2$ generic</td>
+<td>$U(1)^2$ generic</td>
+</tr>
+<tr>
+<td>invariant cone</td>
+<td>$C_+$</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G$</td>
+<td>$A^{\times}$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>sign pattern</td>
+<td>$(\mathrm{sgn}\,q_+,\mathrm{sgn}\,q_-)$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-congruence-group-the-operators-and-the-orbits-of-the-material-sector.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>, for the material congruence.</li>
+<li><a href="the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>, for the lead.</li>
+<li><a href="the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html">The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</a>, for the forms.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

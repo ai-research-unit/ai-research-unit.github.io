@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The N-Null Cones, the Idempotents and the Squaring Map on the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="This synthesis article compares the -null cones, the idempotents and the squaring map on the two sectors (informational) and (material) of the reduced…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-n-null-cones-the-idempotents-and-the-squaring-map-on-the-two-sectors"><strong>The N-Null Cones, the Idempotents and the Squaring Map on the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This synthesis article compares the $N$-null cones, the idempotents and the squaring map on the two sectors $A^{+}$ (informational) and $A^{-}$ (material) of the reduced biquaternion algebra.</p>
+<p><strong>The results.</strong>
+1. <strong>The $N$-null cone on $A^{+}$.</strong> $\mathcal N^{+}=\{q_+q_-=0\}$: the union of the two coordinate axes; the two rays are the idempotent rays ($\Pi_{\mathrm{id},\pm\pm}$).
+2. <strong>The $N$-null cone on $A^{-}$.</strong> $\mathcal N^{-}=\{-x_+x_-=0\}$: the cross; the rays are the zero-divisor rays $i\Pi_{\mathrm{id},\pm\pm}$, not idempotents.
+3. <strong>The idempotents on $A^{+}$.</strong> $\breve Q^2=\breve Q$ iff $q_\pm\in\{0,1\}$: the four idempotents $0,\Pi_{++},\Pi_{--},1$; the non-trivial two are the atomic idempotents.
+4. <strong>The idempotents on $A^{-}$.</strong> $\breve Q^2=-x_+^2\Pi_{++}-x_-^2\Pi_{--}\ne\breve Q$ for $\breve Q\ne0$: no idempotent, no square-zero element.
+5. <strong>The squaring from $A^{-}$ to $A^{+}$.</strong> $s(x_+,x_-)=(-x_+^2,-x_-^2)$: the image the negative orthant; the fibres four signs; the restriction to the diagonal two-to-one.
+6. <strong>The squaring on $A^{+}$.</strong> $s(q_+,q_-)=(q_+^2,q_-^2)$: the image the positive orthant of the squares; the fibres four signs; the idempotents are the fixed points $0,1$.
+7. <strong>The two squaring maps compared.</strong> Both coordinatewise; the sign of the image differs (negative orthant from $A^{-}$, positive orthant from $A^{+}$); the fibres the same sign patterns.
+8. <strong>The null cones and the strata.</strong> On $A^{+}$ the four cells: the regular quadrant interior, the axes, the origin; on $A^{-}$ the four strata (S1–S4) of the material sector.
+9. <strong>The idempotents and the cone.</strong> The idempotents are the extreme rays of the cone $C_+$ ($\Pi_{++}$ and $\Pi_{--}$) plus $0$ and $1$; the cone is the positive hull of the idempotents.
+10. <strong>The interpretation.</strong> The null cone of $A^{+}$ is the coordinate cross through the idempotent rays; the null cone of $A^{-}$ the cross through the zero-divisor rays; the squaring maps both planes to the coordinatewise squares; the idempotents exist only in $A^{+}$.</p>
+<p><strong>The warning.</strong> The "idempotent" in $A^{-}$ does not exist: the equation $\breve Q^2=\breve Q$ has the solutions in $A^{+}$ only; the rays of $\mathcal N^{-}$ are zero divisors, not idempotents.</p>
+<p><strong>The boundaries.</strong> The lead: <em>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</em>; the squaring: <em>The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</em>; the general theory: <em>Synthesis: The N-Null Cones, the Idempotents and the Squaring Map</em>.</p>
+<p><strong>Notation.</strong> $\mathcal N^{\pm}$; $s$; the idempotents $\Pi_{++},\Pi_{--}$.</p>
+<h2 id="the-null-cones-and-the-idempotents">The Null Cones and the Idempotents</h2>
+<p><strong>Theorem (the null cones).</strong> $\mathcal N^{+}=\{q_+q_-=0\}$; $\mathcal N^{-}=\{x_+x_-=0\}$; both the coordinate cross; the rays of $\mathcal N^{+}$ are the idempotent rays; the rays of $\mathcal N^{-}$ the zero-divisor rays.</p>
+<p><em>Proof.</em> The equations; the idempotents of $A$ are $q_\pm\in\{0,1\}$.</p>
+<p><strong>Theorem (the idempotents).</strong> $\{\breve Q\in A:\breve Q^2=\breve Q\}=\{0,\Pi_{++},\Pi_{--},1\}\subset A^{+}$; none in $A^{-}$.</p>
+<p><em>Proof.</em> The coordinate equations $q_\pm^2=q_\pm$; the material squares are negative.</p>
+<p><strong>Theorem (the cone hull).</strong> $C_+=\{\alpha\Pi_{++}+\beta\Pi_{--}:\alpha,\beta\ge0\}$: the positive hull of the two idempotents.</p>
+<p><em>Proof.</em> The coordinates.</p>
+<h2 id="the-squaring">The Squaring</h2>
+<p><strong>Theorem (the two squaring maps).</strong> On $A^{+}$: $(q_+,q_-)\mapsto(q_+^2,q_-^2)$, image the non-negative orthant; on $A^{-}$: $(x_+,x_-)\mapsto(-x_+^2,-x_-^2)$, image the non-positive orthant; the fibres the sign patterns.</p>
+<p><em>Proof.</em> The squares of the coordinates.</p>
+<p><strong>Theorem (the fixed points).</strong> The fixed points of $s$ on $A^{+}$ are the idempotents; none on $A^{-}$.</p>
+<p><em>Proof.</em> $q^2=q$; $-x^2=x$ forces $x=0$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>$A^{+}$</th>
+<th>$A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>null cone</td>
+<td>the axes of the idempotent rays</td>
+<td>the cross of the zero-divisor rays</td>
+</tr>
+<tr>
+<td>idempotents</td>
+<td>$0,\Pi_{++},\Pi_{--},1$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>squaring</td>
+<td>$(q_+^2,q_-^2)$, positive orthant</td>
+<td>$(-x_+^2,-x_-^2)$, negative orthant</td>
+</tr>
+<tr>
+<td>fixed points</td>
+<td>the idempotents</td>
+<td>the origin</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal N^{\pm}$</td>
+<td>the null cones</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>the squaring</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector.html">The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</a>, for the material squaring.</li>
+<li><a href="the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>, for the lead.</li>
+<li><a href="the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>, for the strata.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

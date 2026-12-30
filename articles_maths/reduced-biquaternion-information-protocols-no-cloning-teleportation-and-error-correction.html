@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction — Biquaternion Universe</title>
+  <meta name="description" content="This article develops the three basic information protocols for the reduced biquaternion register: cloning, teleportation and error correction. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-information-protocols-no-cloning-teleportation-and-error-correction"><strong>Reduced Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article develops the three basic <strong>information protocols</strong> for the reduced biquaternion register: cloning, teleportation and error correction. The register is the tensor product of the two-level factors (<em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>), the states are the distributions on the atomic basis, the channels are the stochastic matrices.</p>
+<p><strong>The results.</strong>
+1. <strong>The no-cloning question.</strong> In the matrix case the no-cloning theorem forbids the copying of an unknown state; in the reduced register the <strong>classical copy</strong> exists: the atom copy $\delta_\sigma\mapsto\delta_\sigma\otimes\delta_\sigma$, extended linearly to the mixtures as $\rho\mapsto\sum_\sigma p_\sigma\delta_\sigma\otimes\delta_\sigma$ (the copy of the <em>distribution's</em> atoms), is a channel; the product $\rho\otimes\rho$ is not linear in $\rho$, so the statistical state cannot be duplicated.
+2. <strong>The cloning of the atomic states.</strong> The cloning channel $C(\rho)=\sum_\sigma p_\sigma\delta_\sigma\otimes\delta_\sigma$ maps the state to the perfectly correlated copy state; $C$ is a channel, positive and trace-preserving; the correlation $\langle\sigma_z\otimes\sigma_z\rangle=1$.
+3. <strong>The no-cloning fails.</strong> The map $\rho\mapsto\rho\otimes\rho$ is not a channel (it is quadratic); the <em>cloning of the unknown state</em> means the latter; the reduced register admits the atom-copying but not the duplication of the statistical state: the copying is possible only in the atomic basis (the classical cloning).
+4. <strong>The teleportation.</strong> With the shared copy state $\Phi^{+}=\tfrac12(\delta_{00}+\delta_{11})$ and the idempotent measurement ($\sigma_z$ on the source pair), the outcome $(\sigma_z,\sigma_z)$ is obtained; the correction is the $F$ (flip) or the identity; the teleported state is the marginal, which equals the original state: <strong>teleportation works</strong>.
+5. <strong>The teleportation of the classical bit.</strong> The cost: 1 shared copy state (1 bit of mutual information) + 1 measurement (2 outcomes) + the classical message (1 bit) to send 1 bit of state: the teleportation conveys the $z$-statistics and no more; there is no advantage over the classical message.
+6. <strong>The no-cloning and teleportation relationship.</strong> The reduced (classical) teleportation does not violate the no-cloning: the classical "cloning" is possible, the teleportation is the classical private-channel protocol.
+7. <strong>The error correction.</strong> The three-bit repetition code: the logical states $0_L=000$, $1_L=111$; the majority measurement; the code corrects one bit-flip ($d=3$, $t=1$); the rate $1/3$; the bit-flip channel $X$ is a permutation.
+8. <strong>The error correction in the reduced register.</strong> The code is a subspace of the register $\{0,1\}^{3}$; the encoding is a channel; the correction is the majority channel; the transmissivity of the channel is the majority of the errors: the code corrects one error.
+9. <strong>The no-error-correction-cloning duality.</strong> The classical (reduced) error correction and the classical cloning are compatible: the quantum no-cloning/no-broadcast tension does not arise.
+10. <strong>The interpretation.</strong> The reduced register is classical: copying (of the atoms) is possible, teleportation reduces to the classical correlation, error correction is the classical repetition code.</p>
+<p><strong>The warning.</strong> The "cloning" in the reduced register is the copying of the atomic idempotent labels; the statistical state cannot be duplicated (the map $\rho\otimes\rho$ is not linear), so the no-cloning theorem has the reduced analogue: the <strong>statistical</strong> cloning is impossible, the atomic copying is possible.</p>
+<p><strong>The boundaries.</strong> The channels: <em>Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</em>; the registers: <em>Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</em>; the general theory: <em>Information Protocols: No-Cloning, Teleportation and Error Correction</em>.</p>
+<p><strong>Notation.</strong> $C$ the copy channel; $\Phi^{+}$ the copy state; $X$ the flip; $L$ the logical code state; $d$ the distance.</p>
+<h2 id="the-cloning">The Cloning</h2>
+<p><strong>Definition (the atom copy).</strong> $C(\rho(p))=p\,\delta_{11}+(1-p)\,\delta_{00}$ on the two-factor register: the distribution copied to the correlated pair.</p>
+<p><strong>Theorem (the copy is a channel).</strong> $C$ is a stochastic map, positive and trace-preserving; its image is the diagonal of the two-factor cube; the copy probability is exact: for every atomic state $\delta_\sigma$, $C(\delta_\sigma)=\delta_{\sigma\sigma}$.</p>
+<p><em>Proof.</em> The stochastic matrix of $C$ maps $p$ to $(p,0,0,1-p)$; the sum $1$.</p>
+<p><strong>Theorem (the statistical cloning is impossible).</strong> The map $\rho\mapsto\rho\otimes\rho$ is not affine in $\rho$: it is the quadratic map $p\mapsto(p^2,p(1-p),\dots)$; it is not a channel.</p>
+<p><em>Proof.</em> The product of the distributions; the nonlinearity.</p>
+<p><strong>Corollary (the reduced no-cloning).</strong> No channel $\Phi$ satisfies $\Phi(\rho)=\rho\otimes\rho$ for all $\rho$; the no-cloning theorem holds in the reduced register in the sense of the statistical state.</p>
+<p><em>Proof.</em> The previous theorem.</p>
+<h2 id="teleportation">Teleportation</h2>
+<p><strong>Theorem (teleportation works in the reduced register).</strong> For the copy state $\Phi^{+}$ on the pair (2,3) and an unknown state $\rho(p)$ on the factor 1: the idempotent measurement of $\sigma_z$ on the pair (1,2) yields two equal outcomes; the classical message of 1 bit and the controlled flip recover $\rho(p)$ on the factor 3.</p>
+<p><em>Proof.</em> The measurement collapses the pair to the same label; the correction $F$ if the outcome is $1$ copies the label to the third factor.</p>
+<p><strong>Theorem (the correlation cost).</strong> The teleportation uses 1 bit of pre-shared correlation (the copy state) + 1 bit of the classical message; the recovered state is exact.</p>
+<p><em>Proof.</em> The copy state's entropy $1$ bit; the message.</p>
+<p><strong>Theorem (no advantage).</strong> The classical message of 1 bit already conveys the state's label; the teleportation's shared correlation is the resource, not the message; the reduced teleportation is the one-time-pad-like protocol.</p>
+<p><em>Proof.</em> The state is a distribution over two labels; the label is the message.</p>
+<h2 id="error-correction">Error Correction</h2>
+<p><strong>Theorem (the three-bit code).</strong> The code $\mathcal C=\{000,111\}\subset\{0,1\}^{3}$ has distance $3$ and corrects $1$ bit-flip; the majority channel corrects the error; the rate $1/3$.</p>
+<p><em>Proof.</em> The distance $3$; the majority of three labels recovers the transmitted one under one error.</p>
+<p><strong>Theorem (the encoding and the decoding).</strong> The encoding $0\mapsto000$, $1\mapsto111$ is a channel (an isometry on the atoms); the decoding is the majority channel; the composition is the identity up to one error.</p>
+<p><em>Proof.</em> The stochastic maps.</p>
+<p><strong>Theorem (compatibility).</strong> The classically cloned state is error-correctible; the copying and the correction coexist; the reduced register admits both the broadcast (of the labels) and the error correction (the repetition code).</p>
+<p><em>Proof.</em> The previous theorems.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>atom copy</td>
+<td>$C(\rho)=p\delta_{11}+(1-p)\delta_{00}$: a channel</td>
+</tr>
+<tr>
+<td>statistical cloning</td>
+<td>$\rho\otimes\rho$: quadratic, not a channel; no-cloning</td>
+</tr>
+<tr>
+<td>teleportation</td>
+<td>works; 1 shared bit + 1 message + flip control</td>
+</tr>
+<tr>
+<td>three-bit code</td>
+<td>$000,111$; $d=3$, $t=1$, rate $1/3$</td>
+</tr>
+<tr>
+<td>compatibility</td>
+<td>cloning and correction coexist</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C$</td>
+<td>the atom copy channel</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Phi^{+}$</td>
+<td>the copy state $\frac12(\delta_{00}+\delta_{11})$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$X$</td>
+<td>the flip</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>, for the channels.</li>
+<li><a href="reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html">Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</a>, for the register.</li>
+<li><a href="information-protocols-no-cloning-teleportation-and-error-correction.html">Information Protocols: No-Cloning, Teleportation and Error Correction</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

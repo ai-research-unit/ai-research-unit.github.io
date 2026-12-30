@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Derivative, Regularity and the d&#x27;Alembertian in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The material sector of the reduced biquaternion algebra is the plane with the idempotent coordinates. This article develops the differential calculus on…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-derivative-regularity-and-the-dalembertian-in-the-material-sector"><strong>The Derivative, Regularity and the d'Alembertian in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material sector of the reduced biquaternion algebra is the plane $\mathbb R^{2}$ with the idempotent coordinates $(x_+,x_-)$. This article develops the differential calculus on it: the derivative, the regularity, the differential operators compatible with the algebra, and the d'Alembertian.</p>
+<p><strong>The results.</strong>
+1. <strong>The derivative.</strong> For $f:A^{-}\to A$: $Df(\breve Q)\in\operatorname{Hom}_{\mathbb R}(A^{-},A)$ with the coordinates $(\partial_+,\partial_-)$; the derivative is the pair of the partial derivatives in the two coordinates.
+2. <strong>The regularity.</strong> The two notions: the <strong>holomorphic</strong> regularity: $\partial_-f=0$ (the function of $Q_+$ alone) or $\partial_+f=0$ (of $Q_-$ alone); the general (smooth) regularity: the $C^{1}$ smoothness of $f$.
+3. <strong>The Cauchy–Riemann equations.</strong> In the complex coordinate $Q_+$: $\partial_{x_+}u=\partial_{y_+}v$, $\partial_{x_+}v=-\partial_{y_+}u$ for the components along $\Pi_{++}$; the same in $Q_-$.
+4. <strong>The algebra of the regular functions.</strong> A function regular in the idempotent sense is a pair $(f_+(Q_+),f_-(Q_-))$ of one-variable holomorphic functions evaluated at the two coordinates: the algebra $\mathcal O(\mathbb C)\oplus\mathcal O(\mathbb C)$.
+5. <strong>The derivative of the algebra's multiplication.</strong> The product rule: $\partial(fg)=\partial f\,g+f\,\partial g$ coordinatewise; the derivation is the coordinatewise partial derivative.
+6. <strong>The d'Alembertian.</strong> $\Box=\partial_+\partial_-$ on the material plane; the d'Alembertian of the form $N=-x_+x_-$: $\Box N=-1$; the d'Alembertian of the form $E=\tfrac12(x_+^2+x_-^2)$: $\Box E=0$ (the $E$ is the sum of the one-variable functions, $x_+^2+x_-^2$ has the mixed derivative zero).
+7. <strong>The wave equation.</strong> $\Box f=0$: the general smooth solution $f(x_+,x_-)=f_1(x_+)+f_2(x_-)$; the d'Alembert solution of the equation $\partial_+\partial_-f=0$ is the sum of the two one-variable functions.
+8. <strong>The Laplaceans.</strong> The Laplace operator $\Delta_+=\partial_+^2$ of the first coordinate; $\Delta_-=\partial_-^2$; the total $\Delta=\partial_+^2+\partial_-^2$; the harmonic functions of the plane: the harmonic polynomials of $E$ ($\Delta E=2$).
+9. <strong>The regularity and the strata.</strong> The regularity is defined on the open sets of the plane; the change to the idempotent coordinates is a linear isometry and has no singular set; the points $x_\pm=0$ are the zeros of the coordinate $Q_\pm$.
+10. <strong>The interpretation.</strong> The material plane has the two idempotent coordinates; the derivative is the pair of the partial derivatives; the regularity is the coordinatewise holomorphy; the d'Alembertian is the mixed derivative $\partial_+\partial_-$; the wave equation's solutions are the sums of the one-variable functions.</p>
+<p><strong>The warning.</strong> The "d'Alembertian" on the material plane is the mixed partial $\partial_+\partial_-$, not the wave operator $\partial_+^2-\partial_-^2$ of the Lorentz plane: the two coordinates are both "time-like" in the idempotent metric (the Euclidean form).</p>
+<p><strong>The boundaries.</strong> The lead: <em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em>; the forms: <em>The Forms, the Polarizations and the Norms in the Material Sector</em>; the general theory: <em>The Derivative, Regularity and the d'Alembertian in the Material Sector</em>.</p>
+<p><strong>Notation.</strong> $\partial_\pm$; $\Box=\partial_+\partial_-$; $\Delta=\partial_+^2+\partial_-^2$; $Q_\pm=ix_\pm$.</p>
+<h2 id="the-derivative-and-the-regularity">The Derivative and the Regularity</h2>
+<p><strong>Definition.</strong> $Df(\breve Q)=(\partial_+f,\partial_-f)$; the derivative is the pair of the partial derivatives in the coordinates $x_\pm$.</p>
+<p><strong>Theorem (the Cauchy–Riemann equations).</strong> For the component along $\Pi_{++}$: the holomorphy in $Q_+$ is $\partial_{x_+}u=\partial_{y_+}v$, $\partial_{x_+}v=-\partial_{y_+}u$; the component along $\Pi_{--}$ the same in $Q_-$; the function is regular iff its two idempotent components are holomorphic in their own variables.</p>
+<p><em>Proof.</em> The complex structure of the coordinate $\Pi_{++}$-component; the two coordinates are independent (the algebra is $\mathbb C\oplus\mathbb C$).</p>
+<p><strong>Theorem (the algebra of the regular functions).</strong> The regular functions form $\mathcal O(\mathbb C)\oplus\mathcal O(\mathbb C)$; the evaluation is $f\mapsto(f_+(Q_+),f_-(Q_-))$.</p>
+<p><em>Proof.</em> The direct product of the two one-variable algebras.</p>
+<h2 id="the-operators-and-the-dalembertian">The Operators and the d'Alembertian</h2>
+<p><strong>Theorem (the product rule).</strong> $\partial_\pm(fg)=\partial_\pm f\,g+f\,\partial_\pm g$; the commutativity of the derivatives $\partial_+\partial_-=\partial_-\partial_+$.</p>
+<p><em>Proof.</em> The coordinatewise product in $A$; the Schwarz theorem.</p>
+<p><strong>Theorem (the d'Alembertian).</strong> $\Box=\partial_+\partial_-$; $\Box N=-1$ — $N=-x_+x_-$: $\partial_+\partial_-N=-1$; $\Box E=0$; $\Box(x_+x_-)=1$.</p>
+<p><em>Proof.</em> The mixed partials.</p>
+<p><strong>Theorem (the wave equation).</strong> The smooth solutions of $\Box f=0$ are $f(x_+,x_-)=f_1(x_+)+f_2(x_-)$.</p>
+<p><em>Proof.</em> $\partial_+\partial_-f=0$ implies $\partial_-f$ depends only on $x_-$ — $\partial_+(\partial_-f)=0$ so $\partial_-f=g(x_-)$, integrating $f=\int g+f_1(x_+)$.</p>
+<h2 id="the-laplaceans-and-the-strata">The Laplaceans and the Strata</h2>
+<p><strong>Theorem (the Laplaceans).</strong> $\Delta_+E=1$, $\Delta_-E=1$, $\Delta E=2$; the harmonic polynomials of the plane are $x_+^2-x_-^2$, $x_+x_-$, and the linears.</p>
+<p><em>Proof.</em> The second derivatives; the harmonic quadratics.</p>
+<p><strong>Theorem (the coordinate change).</strong> The coordinates $(x_+,x_-)$ are the linear coordinates of the idempotent basis; the change from the real basis $(1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r})$ restricted to $A^{-}$ is linear and invertible: no singular set.</p>
+<p><em>Proof.</em> The linear change of basis; the determinant $2$.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>derivative</td>
+<td>$(\partial_+,\partial_-)$</td>
+</tr>
+<tr>
+<td>regularity</td>
+<td>$\mathcal O(\mathbb C)\oplus\mathcal O(\mathbb C)$: coordinatewise holomorphy</td>
+</tr>
+<tr>
+<td>Cauchy–Riemann</td>
+<td>the standard pair in each coordinate</td>
+</tr>
+<tr>
+<td>d'Alembertian</td>
+<td>$\Box=\partial_+\partial_-$; $\Box N=-1$, $\Box E=0$</td>
+</tr>
+<tr>
+<td>wave equation</td>
+<td>$f=f_1(x_+)+f_2(x_-)$</td>
+</tr>
+<tr>
+<td>Laplacian</td>
+<td>$\Delta=\partial_+^2+\partial_-^2$; $\Delta E=2$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Box$</td>
+<td>$\partial_+\partial_-$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Delta$</td>
+<td>$\partial_+^2+\partial_-^2$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</a>, for the lead.</li>
+<li><a href="the-forms-the-polarizations-and-the-norms-in-the-material-sector.html">The Forms, the Polarizations and the Norms in the Material Sector</a>, for the forms.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/informational-material-theory-on-the-biquaternion-universe.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-unit-metric-in-the-biquaternion-universe.html</loc>
@@ -270,7 +270,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-two-sectors-the-hermitian-split-and-the-four-bridges.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis.html</loc>
@@ -938,11 +938,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-sector-map-and-its-exact-parts.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/two-readings-of-one-transformation-a-comparison.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-n-null-cone-read-twice-the-speed-limit-and-the-third-law.html</loc>
@@ -5657,6 +5657,10 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/introduction-to-the-four-strata-of-regularity-and-radiality.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -5782,7 +5786,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/informational-material-theory-on-the-biquaternion-universe_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-unit-metric-in-the-biquaternion-universe_simplified.html</loc>
@@ -11239,6 +11243,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry_simplified.html</loc>
     <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/introduction-to-the-four-strata-of-regularity-and-radiality_simplified.html</loc>
@@ -17082,7 +17090,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/foundations-of-informational-material-theory.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-common-object-of-the-informational-and-material-theories.html</loc>
@@ -17658,7 +17666,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/informational-material-synthesis-the-two-sectors-and-their-comparison.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-forms-and-norms-of-the-two-sectors-compared.html</loc>
@@ -17718,11 +17726,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-two-sectors-of-the-quaternion-and-split-quaternion-algebras.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-biquaternion-sectors-as-an-instance-of-the-synthesis.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/examples-and-computed-tables-for-the-two-sectors.html</loc>
@@ -20061,6 +20069,10 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-space.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -20077,47 +20089,35 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-two-halves-and-the-jordan-eigenspace-decomposition-of-the-four-products-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-complex-structures-of-the-reduced-biquaternion-space-the-four-roots-of-minus-one-and-the-two-planes.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/introduction-to-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-specificities-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/square-roots-of-a-general-element-in-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-forms-of-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-sesquilinear-forms-on-the-reduced-biquaternion-space.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-algebraic-norms-of-the-reduced-biquaternion-algebra-cones-and-level-sets.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-krein-norm-and-its-partition-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/hermitian-forms-over-the-reduced-biquaternion-algebra-and-the-unitary-witt-group.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -20134,7 +20134,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/annihilators-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/modulus-unit-polar-decomposition-of-reduced-biquaternions.html</loc>
@@ -20145,16 +20145,20 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/square-roots-of-one-and-the-idempotents-of-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/square-roots-of-zero-and-the-nilpotents-of-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/square-roots-of-a-general-element-in-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/radial-and-non-radial-splits-in-the-reduced-biquaternion-algebra.html</loc>
     <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html</loc>
-    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/relations-between-the-reduced-norm-and-the-n-regular-and-radial-strata.html</loc>
@@ -20162,6 +20166,22 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-four-strata-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/ideals-and-peirce-decomposition-of-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-peirce-decomposition-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-peirce-basis-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/spinors-as-peirce-coordinates-in-the-reduced-biquaternion-algebra.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -20174,6 +20194,42 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/comparison-of-the-remarkable-subspaces.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-spectral-theory.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/eigenvalue-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/worked-examples-of-eigenbasis-of-a-reduced-biquaternion.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/polar-decomposition-of-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-polar-decomposition-of-a-reduced-biquaternion-the-general-case-and-the-n-null-case.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-polar-decomposition-and-the-remarkable-subspaces-of-the-reduced-biquaternion-algebra.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -20197,31 +20253,171 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-category-of-modules-over-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-specificities-of-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-real-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-complex-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-endomorphisms-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/introduction-to-the-operators-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-multiplication-operators-of-the-algebra-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-svd-decomposition-of-endomorphisms-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-structures-of-the-operators-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/end-b-red-as-an-algebra-the-regular-representation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-two-sided-operators-of-the-operator-space-and-the-segre-cone.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-sylvester-operator-and-the-kronecker-sum-in-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-adjoints-the-polar-decomposition-and-the-symmetric-antisymmetric-parts-of-an-operator.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-adjoint-action-the-orbits-and-the-flag-variety-of-the-reduced-operator-space.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-anti-hermitian-derivations-of-the-operators-of-the-reduced-biquaternion-algebra-as-su-2.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-clebsch-gordan-decomposition-of-the-operators-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/tensor-products-of-reduced-biquaternion-algebras-the-real-splitting-the-algebras-c-2n-and-the-subsystem-cuts.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/registers-of-two-level-factors-the-peirce-families-and-the-partial-trace-of-a-reduced-register.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/least-squares-and-total-least-squares-over-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/matrix-equations-and-structured-solutions-over-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/hermitian-solutions-of-the-pair-matrix-equation-over-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/non-negative-matrix-factorization-over-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-tensors-as-a-vector-space.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-einstein-product-of-reduced-biquaternion-tensors.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-t-product-of-reduced-biquaternion-tensors.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-singular-value-decomposition-of-a-reduced-biquaternion-tensor.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/eigenvalues-and-eigentensors-of-a-reduced-biquaternion-tensor-and-the-gershgorin-theorem.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-moore-penrose-inverse-of-a-reduced-biquaternion-tensor.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/tensor-equations-over-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-rank-of-a-reduced-biquaternion-tensor-and-its-low-rank-approximation.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/zero-divisors-of-the-reduced-biquaternion-tensor-algebra.html</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/topology-in-the-space-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-euclidean-topology-of-the-reduced-biquaternion-algebra.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-reduced-biquaternion-group-of-invertibles-as-a-topological-group.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-topology-of-the-zero-divisor-cone-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/topology-and-metric-for-each-of-the-operations.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-analysis.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-regular-functions.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-spectral-theory.html</loc>
+    <loc>https://ai-research-unit.github.io/articles_maths/fueter-theory-for-reduced-biquaternions.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-integration.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-remarkable-subspaces-and-the-analysis-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-lie-group-and-exponential-structure.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -20233,36 +20429,12 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-lie-group-and-exponential-structure.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-discrete-harmonic-analysis.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-continuous-harmonic-analysis.html</loc>
     <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/fueter-theory-for-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/polar-decomposition-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/worked-examples-of-polar-decomposition-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/relations-between-polar-decomposition-and-eigenbasis-of-a-reduced-biquaternion.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/worked-examples-of-polar-decomposition-with-eigenbasis-of-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-rotations-and-lorentz-transformations.html</loc>
@@ -20321,60 +20493,200 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/least-squares-and-total-least-squares-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-escape-radius-and-the-greens-function-for-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/matrix-equations-and-structured-solutions-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-holomorphic-dynamics-and-the-jacobian-of-the-reduced-biquaternion-quadratic-map.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/hermitian-solutions-of-the-pair-matrix-equation-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/informational-material-theory-on-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/non-negative-matrix-factorization-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-tensors-as-a-vector-space.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-einstein-product-of-reduced-biquaternion-tensors.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-finite-dimensional-cases-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-t-product-of-reduced-biquaternion-tensors.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-singular-value-decomposition-of-a-reduced-biquaternion-tensor.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-informational-sector-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/eigenvalues-and-eigentensors-of-a-reduced-biquaternion-tensor-and-the-gershgorin-theorem.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-moore-penrose-inverse-of-a-reduced-biquaternion-tensor.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/tensor-equations-over-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-rank-of-a-reduced-biquaternion-tensor-and-its-low-rank-approximation.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/zero-divisors-of-the-reduced-biquaternion-tensor-algebra.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-accessible-information-and-discord.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-thermality-gibbs-states-kms-and-modular-hamiltonian.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-description-length-and-prefix-codes.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-method-of-types-and-the-counting-of-errors.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-shearers-inequality-and-the-entropy-method.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-bit-accounting-congruence-dyadic-approximation-bit-loss-and-the-two-error-bound.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-spectral-points-and-the-restriction-order.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-resource-theories.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-redundancy-and-the-classical-record.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-decoherence-and-the-pointer-states.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-reference-frames-and-the-relative-sectors.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-black-hole-information-and-the-page-curve.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-thermodynamics-of-computation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-metrology-the-fisher-information-and-the-cramer-rao-bound.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-experimental-tests.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-element-the-conjugations-the-lie-algebra-and-the-adjoint-action-in-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-forms-the-polarizations-and-the-norms-in-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-congruence-group-the-operators-and-the-orbits-of-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-derivative-regularity-and-the-dalembertian-in-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-fourier-transform-and-plancherel-in-the-material-sector.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-spectrum-the-symmetric-functions-and-the-one-identity-on-the-two-sectors.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/similarity-and-congruence-on-the-two-sectors.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-n-null-cones-the-idempotents-and-the-squaring-map-on-the-two-sectors.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/what-transfers-between-the-two-theories-and-what-does-not.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-sign-of-the-norm-on-the-two-sectors.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-complex-three-dimensional-space.html</loc>
@@ -20770,7 +21082,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/introduction-to-the-four-strata-of-n-regularity-and-radiality.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-potencies-of-the-four-strata.html</loc>
@@ -20790,7 +21102,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-n-null-non-radial-stratum-nilpotent-elements.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-squaring-map-and-its-fibres-in-the-biquaternion-algebra.html</loc>
@@ -20927,6 +21239,10 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-tensor-product-of-n-chosen-planes.html</loc>
     <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-peirce-basis-as-a-morita-context-the-reduced-diagonal-the-duo-complex-carriers-and-the-generalized-matrix-algebra.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-polar-decomposition-of-a-biquaternion.html</loc>
@@ -21622,7 +21938,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/informational-material-theory-on-biquaternions.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-common-object-on-the-biquaternion-algebra.html</loc>
@@ -21638,11 +21954,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/biquaternion-information-theory-states-entropy-and-relative-entropy.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-n-regular-radial-stratum-in-the-informational-sector-apotent-elements.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-n-regular-non-radial-stratum-in-the-informational-sector-scaled-unipotent-elements.html</loc>
@@ -21750,11 +22066,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-biquaternion-algebra-and-its-involution-conventions-for-the-reduced-theory.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/one-declared-axis-the-involution-the-projectors-and-the-peirce-corners.html</loc>
@@ -21766,39 +22082,43 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/states-and-the-born-weight-on-a-declared-context.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-diagonal-projection-of-a-state-dephasing-as-conditional-expectation.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-normaliser-the-unitaries-that-keep-one-axis.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-boolean-algebra-of-n-declared-axes.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/one-axis-in-the-two-sectors-projectors-and-null-rays.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-calculus-of-a-declared-context-what-the-layer-supplies-and-what-it-does-not.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/examples-and-computed-tables-for-declared-contexts.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-correspondence-between-the-reduced-informational-theory-on-biquaternions-and-the-informational-theory-on-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/material-theory-on-biquaternions-the-material-sector-forms-and-strata.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/material-theory-element-conjugations-and-the-lie-algebra.html</loc>
@@ -21862,7 +22182,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-strata-on-the-material-layer-at-a-declared-axis-the-four-cells-in-the-plane.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-squaring-map-on-the-material-layer-at-a-declared-axis.html</loc>
@@ -21870,43 +22190,51 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-normaliser-of-the-material-layer-at-a-declared-axis-the-torus-and-the-exchange.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/synthesis-on-biquaternions-the-two-sectors-comparison-and-relations.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/the-two-sectors-and-informational-material-relations-on-biquaternions.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-the-forms-and-norms-of-the-two-sectors.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-the-spectrum-and-symmetric-functions-of-the-two-sectors.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-the-four-sector-invariants-and-the-two-norms.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-similarity-and-congruence-on-the-two-sectors.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-the-n-null-cones-idempotents-and-the-squaring-map.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-what-transfers-and-what-does-not.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-the-sign-of-the-norm-on-the-two-sectors.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/synthesis-examples-and-computed-tables.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_maths/what-the-prior-reduced-category-contains-a-readers-map-for-the-biquaternions-category.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-matrix-algebra-mnc.html</loc>
@@ -23553,44 +23881,8 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-complex-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-finite-dimensional-cases-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-real-structures-of-the-reduced-biquaternion-algebra-including-lie-algebras-and-lie-groups.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/classification-of-the-structures-of-the-operators-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/end-b-red-as-an-algebra-the-regular-representation.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/hermitian-forms-over-the-reduced-biquaternion-algebra-and-the-unitary-witt-group.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/informational-material-theory-on-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/introduction-to-the-four-strata-of-regularity-and-radiality.html</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/introduction-to-the-operators-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/m2c-pauli-representation-products-forms-norms.html</loc>
@@ -23633,98 +23925,6 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-accessible-information-and-discord.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-bit-accounting-congruence-dyadic-approximation-bit-loss-and-the-two-error-bound.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-black-hole-information-and-the-page-curve.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-codes-rate-capacity-and-the-asymptotic-picture.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-decoherence-and-the-pointer-states.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-description-length-and-prefix-codes.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-experimental-tests.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-method-of-types-and-the-counting-of-errors.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-metrology-the-fisher-information-and-the-cramer-rao-bound.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-redundancy-and-the-classical-record.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-reference-frames-and-the-relative-sectors.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-resource-theories.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-shearers-inequality-and-the-entropy-method.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-thermality-gibbs-states-kms-and-modular-hamiltonian.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/reduced-biquaternion-thermodynamics-of-computation.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/registers-of-two-level-factors-the-peirce-families-and-the-partial-trace-of-a-reduced-register.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/regular-elements-in-the-biquaternion-algebra.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -23765,48 +23965,16 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/tensor-products-of-reduced-biquaternion-algebras-the-real-splitting-the-algebras-c-2n-and-the-subsystem-cuts.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-absence-of-a-complex-structure-on-r3.html</loc>
     <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-adjoint-action-the-orbits-and-the-flag-variety-of-the-reduced-operator-space.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-adjoints-the-polar-decomposition-and-the-symmetric-antisymmetric-parts-of-an-operator.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-algebraic-norms-of-the-reduced-biquaternion-algebra-cones-and-level-sets.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-annihilators-of-a-non-regular-element.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-anti-hermitian-derivations-of-the-operators-of-the-reduced-biquaternion-algebra-as-su-2.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-cartan-hermitian-pairing-of-the-complete-polar-decomposition-of-a-regular-biquaternion.html</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-category-of-modules-over-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-clebsch-gordan-decomposition-of-the-operators-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-common-object-on-the-reduced-biquaternion-algebra-space-star-forms-trace-and-cone.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-compactifications-of-rn.html</loc>
@@ -23825,24 +23993,12 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-complex-structures-of-the-reduced-biquaternion-space-the-four-roots-of-minus-one-and-the-two-planes.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-complex-structures-on-r2.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-complex-structures-on-r4-and-the-quaternionic-triple.html</loc>
     <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-endomorphisms-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-escape-radius-and-the-greens-function-for-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-euclidean-and-lorentzian-metrics-on-r4.html</loc>
@@ -23853,10 +24009,6 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-four-strata-of-regularity-and-radiality.html</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
@@ -23865,16 +24017,8 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-holomorphic-dynamics-and-the-jacobian-of-the-reduced-biquaternion-quadratic-map.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-idempotents-of-the-informational-sector-and-the-material-null-cone.html</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-informational-sector-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-involutions-of-rn-and-their-fixed-spaces.html</loc>
@@ -23891,14 +24035,6 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-isotropic-cone-of-the-bilinear-form-on-c4.html</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-krein-norm-and-its-partition-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-multiplication-operators-of-the-algebra-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-n-dimensional-real-vector-space.html</loc>
@@ -23961,14 +24097,6 @@
     <lastmod>2026-12-26</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-polar-decomposition-and-the-remarkable-subspaces-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-polar-decomposition-of-a-reduced-biquaternion-the-general-case-and-the-n-null-case.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-quaternion-and-split-quaternion-structures-on-r4.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -23999,14 +24127,6 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-regular-radial-stratum-in-the-material-sector-apotent-elements.html</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-remarkable-subspaces-and-the-analysis-of-the-reduced-biquaternions.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-sesquilinear-forms-on-the-reduced-biquaternion-space.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-spin-half-biquaternion-space-and-the-regular-and-radial-strata.html</loc>
@@ -24061,14 +24181,6 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-svd-decomposition-of-endomorphisms-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-sylvester-operator-and-the-kronecker-sum-in-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-three-two-dimensional-associative-algebra-structures-on-r2.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -24079,18 +24191,6 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/the-topology-of-the-null-cone.html</loc>
     <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-two-halves-and-the-jordan-eigenspace-decomposition-of-the-four-products-of-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-two-sectors-and-the-exchange-on-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit.github.io/articles_maths/the-two-sided-operators-of-the-operator-space-and-the-segre-cone.html</loc>
-    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_maths/two-sided-operators-on-the-non-regular-stratum.html</loc>
@@ -24126,10 +24226,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/physics_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/site_map.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>

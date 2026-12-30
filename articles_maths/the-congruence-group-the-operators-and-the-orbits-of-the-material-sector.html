@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Congruence Group, the Operators and the Orbits of the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="This article studies the congruence acting on the material plane of the reduced biquaternion algebra: the group, the induced operators and the orbits.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-congruence-group-the-operators-and-the-orbits-of-the-material-sector"><strong>The Congruence Group, the Operators and the Orbits of the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This article studies the congruence $Q\mapsto AQA^{*}$ acting on the material plane $A^{-}$ of the reduced biquaternion algebra: the group, the induced operators and the orbits.</p>
+<p><strong>The results.</strong>
+1. <strong>The congruence.</strong> For $A$ in the invertible group $G=A^{\times}=(\mathbb C^{\times})^{2}$: $A\breve Q A^{*}$ acts on $\breve Q=ix_+\Pi_{++}+ix_-\Pi_{--}$ by $x_\pm\mapsto|A_\pm|^{2}x_\pm$ (the star swaps the idempotents and conjugates the coefficients).
+2. <strong>The group.</strong> $G=(\mathbb C^{\times})^{2}$; the normal subgroup acting trivially on $A^{-}$: the torus $U(1)^{2}$; the effective quotient $G/U(1)^{2}\cong(\mathbb R_{&gt;0})^{2}$.
+3. <strong>The orbit of a point.</strong> For $x_+,x_-\ne0$: the orbit is the open quadrant $\{(\mathrm{sgn}(x_+)\,u,\ \mathrm{sgn}(x_-)\,v):u,v&gt;0\}$ (the sign of each coordinate is invariant); for the axes: the two open rays; for the origin: the point.
+4. <strong>The sign patterns.</strong> Four open quadrants, four open rays, the origin: the orbits are the sign patterns of the coordinates (the $\mathbb Z_2^{2}$ strata).
+5. <strong>The saturation.</strong> The saturation of a point: the whole open quadrant; the orbit is the set of the points with the same coordinate signs.
+6. <strong>The operators.</strong> The congruence operator $\mathcal C_A:\breve Q\mapsto A\breve Q A^{*}$, linear on $A^{-}$: the matrix $\operatorname{diag}(|A_+|^{2},|A_-|^{2})$ in the basis $(i\Pi_{++},i\Pi_{--})$; the determinant $|A_+A_-|^{2}&gt;0$; the operators form the group $(\mathbb R_{&gt;0})^{2}$ (the positive diagonal matrices).
+7. <strong>The operator norms.</strong> $\mathcal C_A$ stretches the coordinates by $|A_\pm|^{2}$: the operator norm $\max_\pm|A_\pm|^{2}$; the uniformizers (the scalings by $c$ symmetric) form $\mathbb R_{&gt;0}$.
+8. <strong>The invariants.</strong> The invariant is the unordered sign pattern $(\mathrm{sgn}\,x_+,\mathrm{sgn}\,x_-)$ up to the swap, and the vanishing/non-vanishing of the coordinates; the ratio $x_+/x_-$ is not invariant: it is scaled by $|A_+/A_-|^{2}$.
+9. <strong>The orbits and the strata.</strong> The orbits of the congruence refine the four strata: within S2 the four quadrants; within S4 the four rays; within S1 the two half-diagonals; S3 the point.
+10. <strong>The interpretation.</strong> The congruence group acts on the material plane by the coordinatewise positive scalings; the orbits are the sign patterns; the operators are the positive diagonal matrices; the quotient of the plane is the space of sign patterns.</p>
+<p><strong>The warning.</strong> The congruence does not change the signs of the material coordinates and does not mix them: the group is the torus of the coordinatewise scalings; the orbits are not the level sets of $N$ (the congruence is not the isometry of $N$).</p>
+<p><strong>The boundaries.</strong> The strata: <em>The Four Strata of N-Regularity and Radiality in the Material Sector</em>; the element: <em>The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</em>; the general theory: <em>The Congruence Group, the Operators and the Orbits of the Material Sector</em>.</p>
+<p><strong>Notation.</strong> $G=A^{\times}$; $A_\pm$ the idempotent coordinates of $A$; $\mathcal C_A$ the congruence operator; the sign patterns.</p>
+<h2 id="the-group-and-the-action">The Group and the Action</h2>
+<p><strong>Theorem (the action).</strong> $A\breve Q A^{*}=i|A_+|^{2}x_+\Pi_{++}+i|A_-|^{2}x_-\Pi_{--}$; the group $G=(\mathbb C^{\times})^{2}$ acts through the effective quotient $(\mathbb R_{&gt;0})^{2}$.</p>
+<p><em>Proof.</em> The coordinatewise multiplication in the idempotent basis; the star's conjugation and swap.</p>
+<p><strong>Theorem (the kernel).</strong> $U(1)^{2}$ acts trivially on $A^{-}$; the kernel of the action is $U(1)^{2}$; the effective group is $(\mathbb R_{&gt;0})^{2}$.</p>
+<p><em>Proof.</em> $|A_\pm|^{2}=1$ for the unitary.</p>
+<h2 id="the-orbits-and-the-invariants">The Orbits and the Invariants</h2>
+<p><strong>Theorem (the orbits).</strong> The orbit of a point with the sign pattern $(\mathrm{sgn}\,x_+,\mathrm{sgn}\,x_-)$ is the open quadrant (or the ray, or the point) of that pattern.</p>
+<p><em>Proof.</em> The positive scalings act transitively on the open quadrant.</p>
+<p><strong>Theorem (the invariants).</strong> The invariants of the congruence are the sign of each coordinate and the vanishing of each coordinate: the quotient $A^{-}/G$ is the set of the nine sign patterns $\{-,0,+\}^{2}$.</p>
+<p><em>Proof.</em> The orbit classification.</p>
+<p><strong>Theorem (the refinement of the strata).</strong> The orbits refine S1 (two half-diagonals), S2 (four quadrants), S4 (four rays), S3 (one point); the number of the orbits is $9$.</p>
+<p><em>Proof.</em> The table of the sign patterns.</p>
+<h2 id="the-operators">The Operators</h2>
+<p><strong>Theorem (the operator group).</strong> $\mathcal C_A$ is represented by $\operatorname{diag}(|A_+|^{2},|A_-|^{2})$; the operator group is $(\mathbb R_{&gt;0})^{2}$; the determinant is $|A_+A_-|^{2}&gt;0$; the norm is $\max_\pm|A_\pm|^{2}$.</p>
+<p><em>Proof.</em> The coordinatewise scaling; the matrix.</p>
+<p><strong>Theorem (the uniformizer).</strong> The symmetric scalings $\mathcal C_A$ with $|A_+|=|A_-|$ form $\mathbb R_{&gt;0}$ and act by the homotheties of the plane; the quotients by the homotheties yield the projective ratio $x_+/x_-$.</p>
+<p><em>Proof.</em> The diagonal with the equal entries; the projective coordinate.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>group</td>
+<td>$G=(\mathbb C^{\times})^{2}$; kernel $U(1)^{2}$; effective $(\mathbb R_{&gt;0})^{2}$</td>
+</tr>
+<tr>
+<td>action</td>
+<td>$x_\pm\mapsto|A_\pm|^{2}x_\pm$</td>
+</tr>
+<tr>
+<td>orbits</td>
+<td>sign patterns: four quadrants, four rays, the origin</td>
+</tr>
+<tr>
+<td>quotient</td>
+<td>nine sign patterns $\in\{-,0,+\}^{2}$</td>
+</tr>
+<tr>
+<td>operators</td>
+<td>positive diagonal matrices; $\det=|A_+A_-|^{2}$</td>
+</tr>
+<tr>
+<td>uniformizer</td>
+<td>homotheties $\mathbb R_{&gt;0}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal C_A$</td>
+<td>the congruence operator</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$A_\pm$</td>
+<td>the idempotent coordinates of $A$</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>, for the strata.</li>
+<li><a href="the-element-the-conjugations-the-lie-algebra-and-the-adjoint-action-in-the-material-sector.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a>, for the element.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Spectral Points and the Restriction Order — Biquaternion Universe</title>
+  <meta name="description" content="A spectral point of the reduced biquaternion register is a real invariant of the tensors that is monotone under the restriction (the flattening)…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-spectral-points-and-the-restriction-order"><strong>Reduced Biquaternion Spectral Points and the Restriction Order</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>A <strong>spectral point</strong> of the reduced biquaternion register is a real invariant of the tensors that is monotone under the restriction (the flattening), multiplicative under the tensor product and additive under the direct sum. This is the order-theoretic reading of the entropy and of the rank. This article develops the spectral points, the restriction order, the entropy as a spectral point, and the vanishing of the entanglement-like invariants.</p>
+<p><strong>The results.</strong>
+1. <strong>The objects.</strong> The reduced register $A^{\otimes k}$; the restriction: $T'$ is a restriction of $T$ if $T'$ is a flattening or a partial trace of $T$; the order $T'\preceq T$.
+2. <strong>The spectral points.</strong> $\varphi$ on the tensors with: $\varphi(T\otimes T')=\varphi(T)\varphi(T')$ (multiplicative); $\varphi(T\oplus T')\le\varphi(T)+\varphi(T')$ (subadditive); $T'\preceq T\Rightarrow\varphi(T')\le\varphi(T)$ (monotone); $\varphi\ge0$; $\varphi\ne0$.
+3. <strong>The entropy is a spectral point.</strong> $\varphi(T)=2^{H(T)}$ with $H$ the entropy of the normalized coordinate distribution: the tensor power's entropy is additive ($H(T^{\otimes n})=nH(T)$ for the product distributions); the restriction decreases the entropy (the data processing); the direct sum is subadditive: $2^{H(T\oplus T')}\le2^{H(T)}+2^{H(T')}$ for the normalized weights.
+4. <strong>The rank is a spectral point.</strong> $\varphi(T)=R(T)$, the support size: multiplicative under $\otimes$ and subadditive under $\oplus$.
+5. <strong>The restriction order.</strong> The order $\preceq$ on the tensors: the flattening and the partial trace generate the preorder; the equivalence classes are the tensors with the same ranks of all the flattenings — the order is coarser than the rank: $T'\preceq T$ implies all the spectral points are monotone.
+6. <strong>The monotone invariants.</strong> The spectral points are the monotones of the resource theory of the restriction (the "no-signaling" resource, <em>Reduced Biquaternion Resource Theories</em>); the entropy and the rank are the basic ones.
+7. <strong>The entanglement-like invariants.</strong> The mutual information $E(T)=H(p^{\mathrm{red}})-H(p)$ is not zero in general: for a state on two factors it is the mutual information $I(1:2)=H_1+H_2-H\ge0$; the <strong>entanglement entropy</strong> $E_{\mathrm{ent}}$ (the entropy of the reduced state of a global pure state) is zero: the pure states are the point masses, so $E_{\mathrm{ent}}=H(\text{marginal})=0$.
+8. <strong>No equality of the entanglement entropy.</strong> The entanglement entropy is identically zero; hence no equality of it can hold (the statement: every equality of the entanglement entropies is trivial $0=0$).
+9. <strong>The spectral points of the two-factor register.</strong> The entropy $H(p)$, the mutual information $I$, the max-norm $\max_\sigma p_\sigma$ and the rank (the support size); the inequalities: $I\le\min(H_1,H_2)$ and $H\le\log_2|\operatorname{supp}p|$.
+10. <strong>The interpretation.</strong> The spectral points are the monotone, multiplicative, subadditive invariants of the reduced register; the entropy and the rank are the two basic ones; the restriction order is the order of the partial trace and the flattening; the entanglement entropy vanishes identically.</p>
+<p><strong>The warning.</strong> In the reduced register the "entanglement entropy" is identically zero (the pure states are point masses), so the spectral-point theory of this register is the <em>classical</em> theory: the entropy and the rank, together with the monotones built from them.</p>
+<p><strong>The boundaries.</strong> The tensors: <em>Reduced Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</em>; the entropy inequalities: <em>Reduced Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</em>; the general theory: <em>Spectral Points and the Restriction Order</em>.</p>
+<p><strong>Notation.</strong> $\varphi$ a spectral point; $T\preceq T'$ the restriction order; $H$ the entropy; $R$ the rank; $E_{\mathrm{ent}}$ the entanglement entropy.</p>
+<h2 id="the-spectral-points">The Spectral Points</h2>
+<p><strong>Definition (spectral point).</strong> $\varphi:[0,\infty)^{\text{tensors}}$, $\varphi\ge0$, $\varphi\ne0$, multiplicative under $\otimes$, subadditive under $\oplus$, monotone under $\preceq$.</p>
+<p><strong>Theorem (the entropy is a spectral point).</strong> For the normalized tensor (a state): $\varphi=2^{H}$ is multiplicative on the products, subadditive on the mixtures, and monotone under the partial trace.</p>
+<p><em>Proof.</em> $H(p\otimes q)=H(p)+H(q)$; $2^{H(\sum\lambda_ip_i)}\le\sum\lambda_i2^{H(p_i)}\le\sum_i2^{H(p_i)}$ (the convexity of $2^H$ is the log-sum inequality); the data processing.</p>
+<p><strong>Theorem (the rank is a spectral point).</strong> $R$ is multiplicative under $\otimes$ ($R(T\otimes T')=R(T)R(T')$ for the diagonal tensors) and subadditive under $\oplus$ ($R(T\oplus T')\le R(T)+R(T')$).</p>
+<p><em>Proof.</em> The support of the tensor product is the product of the supports (<em>Reduced Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</em>); the support of the direct sum.</p>
+<h2 id="the-restriction-order">The Restriction Order</h2>
+<p><strong>Definition (the order).</strong> $T'\preceq T$ iff $T'$ is obtained from $T$ by the flattening and the partial trace.</p>
+<p><strong>Theorem (the monotonicity).</strong> Every spectral point is monotone under $\preceq$; the order implies: $R(T')\le R(T)$, $H(T')\le H(T)$ for the normalized tensors.</p>
+<p><em>Proof.</em> The partial trace is a channel; the flattening is a projection onto a subset of the coordinates.</p>
+<p><strong>Theorem (the equivalence classes).</strong> $T\sim T'$ iff all the flattening ranks coincide: the equivalence classes of the order are the classes of the rank vectors $(R_S)_S$.</p>
+<p><em>Proof.</em> The order is generated by the flattenings; the flattening ranks are the full invariants of the order.</p>
+<h2 id="the-vanishing-of-the-entanglement-entropy">The Vanishing of the Entanglement Entropy</h2>
+<p><strong>Theorem (the pure states are point masses).</strong> In the reduced register every pure state is $\delta_\sigma$; the marginals of $\delta_\sigma$ are the point masses $\delta_{\sigma_S}$, $\delta_{\sigma_{S^{c}}}$; hence $H(p^S)=0$ and $E_{\mathrm{ent}}=H(p^S)=0$.</p>
+<p><em>Proof.</em> The states are the convex combinations of the atomic idempotents; the pure states are the extreme points, the atomic idempotents.</p>
+<p><strong>Theorem (no equality of the entanglement entropy).</strong> Every identity of the form $E_{\mathrm{ent}}(T_1)=E_{\mathrm{ent}}(T_2)$ or $E_{\mathrm{ent}}(T)+f(T)=g(T)$ involving $E_{\mathrm{ent}}$ is trivial ($0=0$ or $f=g$).</p>
+<p><em>Proof.</em> $E_{\mathrm{ent}}\equiv0$.</p>
+<p><strong>Theorem (the mutual information is not the entanglement).</strong> The mutual information $I(X:Y)$ does not vanish in general; $I=0$ iff $p=p^X\otimes p^Y$.</p>
+<p><em>Proof.</em> The formula $I=H(p^X)+H(p^Y)-H(p)$; the product characterization.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>spectral point</td>
+<td>monotone, multiplicative, subadditive invariant</td>
+</tr>
+<tr>
+<td>entropy</td>
+<td>$2^H$ is a spectral point</td>
+</tr>
+<tr>
+<td>rank</td>
+<td>support size; spectral point</td>
+</tr>
+<tr>
+<td>restriction order</td>
+<td>flattening and partial trace</td>
+</tr>
+<tr>
+<td>equivalence classes</td>
+<td>the rank vectors $(R_S)_S$</td>
+</tr>
+<tr>
+<td>entanglement entropy</td>
+<td>identically zero; no nontrivial equality</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varphi$</td>
+<td>spectral point</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\preceq$</td>
+<td>the restriction order</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$E_{\mathrm{ent}}$</td>
+<td>the entanglement entropy</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="reduced-biquaternion-asymptotic-tensor-rank-and-the-asymptotic-spectrum.html">Reduced Biquaternion Asymptotic Tensor Rank and the Asymptotic Spectrum</a>, for the rank.</li>
+<li><a href="reduced-biquaternion-resource-theories.html">Reduced Biquaternion Resource Theories</a>, for the monotones.</li>
+<li><a href="spectral-points-and-the-restriction-order.html">Spectral Points and the Restriction Order</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

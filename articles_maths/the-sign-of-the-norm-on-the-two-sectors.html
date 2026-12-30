@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sign of the Norm on the Two Sectors — Biquaternion Universe</title>
+  <meta name="description" content="This synthesis article computes the sign of the form on the two sectors and of the reduced biquaternion algebra, the regions of each sign, and the zero…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-sign-of-the-norm-on-the-two-sectors"><strong>The Sign of the Norm on the Two Sectors</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>This synthesis article computes the sign of the form $N$ on the two sectors $A^{+}$ and $A^{-}$ of the reduced biquaternion algebra, the regions of each sign, and the zero set.</p>
+<p><strong>The results.</strong>
+1. <strong>On $A^{+}$.</strong> $N(q_+,q_-)=q_+q_-$: positive in the quadrants I and III of the $(q_+,q_-)$-plane, negative in II and IV, zero on the axes; the trace $\tau=q_++q_-&gt;0$ on the positive quadrant.
+2. <strong>On $A^{-}$.</strong> $N(x_+,x_-)=-x_+x_-$: positive in II and IV, negative in I and III, zero on the axes.
+3. <strong>The signs compared.</strong> The multiplication by $i$ reverses the sign: $N(ix)=-N(x)$; the positive region of $A^{+}$ is the negative region of the material plane under the identification.
+4. <strong>The positive cones of $N$.</strong> $N&gt;0$ on $A^{+}$ = the quadrants of the equal signs; on $A^{-}$ = the quadrants of the opposite signs; each region has two connected components.
+5. <strong>The regions and the strata.</strong> On $A^{-}$ the four quadrants are the components of $S2$ (the $N$-regular non-radial stratum) plus the diagonals; the diagonal $x_+=x_-$ lies in the $N&lt;0$ region; the anti-diagonal in $N&gt;0$.
+6. <strong>The sign on the radial lines.</strong> On $A^{+}$ the diagonal $q_+=q_-$: $N=q^2&gt;0$; on $A^{-}$ the diagonal $x_+=x_-$: $N=-x^2&lt;0$; the anti-diagonal reverses.
+7. <strong>The sign and the squaring.</strong> $N(s(\breve Q))=N(\breve Q)^2$: on $A^{-}$, $s(\breve Q)\in A^{+}$ and $N(s)=(-x_+x_-)^2=x_+^2x_-^2&gt;0$ on the regular set.
+8. <strong>The sign and the cone.</strong> On $C_+\subset A^{+}$: $N\ge0$ (the cone is the closed positive quadrant); $N=0$ on the boundary rays; the material plane has no such cone.
+9. <strong>The zero sets.</strong> $N=0$ on the coordinate cross in both planes; the cross is the union of the two rays (idempotent rays on $A^{+}$, zero-divisor rays on $A^{-}$).
+10. <strong>The interpretation.</strong> The sign of $N$ is the sign of the product of the two coordinates; the multiplication by $i$ flips it; the positive regions are the quadrants of the equal signs on $A^{+}$ and of the opposite signs on $A^{-}$.</p>
+<p><strong>The warning.</strong> $N$ is indefinite on both sectors: the "norm" is not a norm; its sign regions are the quadrants; the zero set is the cross.</p>
+<p><strong>The boundaries.</strong> The lead: <em>The Two Sectors and Informational-Material Relations on Reduced Biquaternions</em>; the forms: <em>The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</em>; the general theory: <em>Synthesis: The Sign of the Norm on the Two Sectors</em>.</p>
+<p><strong>Notation.</strong> $N$; the quadrants; the cross.</p>
+<h2 id="the-signs-on-the-two-planes">The Signs on the Two Planes</h2>
+<p><strong>Theorem (the sign regions).</strong> On $A^{+}$: $N&gt;0$ on I $\cup$ III, $N&lt;0$ on II $\cup$ IV; on $A^{-}$: $N&gt;0$ on II $\cup$ IV, $N&lt;0$ on I $\cup$ III; the zero set the cross on both.</p>
+<p><em>Proof.</em> The formulas $N=q_+q_-$ and $N=-x_+x_-$.</p>
+<p><strong>Theorem (the sign under the multiplication by $i$).</strong> $N(i\breve Q)=-N(\breve Q)$: the positive region of $A^{+}$ maps to the negative of $A^{-}$.</p>
+<p><em>Proof.</em> The substitution $q_\pm=ix_\pm$.</p>
+<h2 id="the-sign-and-the-squaring">The Sign and the Squaring</h2>
+<p><strong>Theorem (the squaring and the sign).</strong> $N(s(\breve Q))=N(\breve Q)^2\ge0$ for $\breve Q\in A^{-}$; $N(s(\breve Q))=N(\breve Q)^2\ge0$ for $\breve Q\in A^{+}$; the image lies in the non-negative region.</p>
+<p><em>Proof.</em> $s(\breve Q)=(-x_+^2,-x_-^2)$ and $N=q_+q_-=x_+^2x_-^2$.</p>
+<p><strong>Theorem (the sign on the radial lines).</strong> On $A^{+}$ the diagonals: $N(q,q)=q^2&gt;0$, $N(q,-q)=-q^2&lt;0$; on $A^{-}$ the same with the opposite signs.</p>
+<p><em>Proof.</em> The substitution.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>region</th>
+<th>$A^{+}$</th>
+<th>$A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N&gt;0$</td>
+<td>quadrants I, III</td>
+<td>quadrants II, IV</td>
+</tr>
+<tr>
+<td>$N&lt;0$</td>
+<td>quadrants II, IV</td>
+<td>quadrants I, III</td>
+</tr>
+<tr>
+<td>$N=0$</td>
+<td>the cross</td>
+<td>the cross</td>
+</tr>
+<tr>
+<td>diagonal</td>
+<td>$N&gt;0$</td>
+<td>$N&lt;0$</td>
+</tr>
+<tr>
+<td>squaring</td>
+<td>$N(s)=N^2\ge0$</td>
+<td>$N(s)=N^2\ge0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>the form $q_+q_-$ / $-x_+x_-$</td>
+<td><em>The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>, for the lead.</li>
+<li><a href="the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html">The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</a>, for the forms.</li>
+<li><a href="the-n-null-cones-the-idempotents-and-the-squaring-map-on-the-two-sectors.html">The N-Null Cones, the Idempotents and the Squaring Map on the Two Sectors</a>, for the null cones.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

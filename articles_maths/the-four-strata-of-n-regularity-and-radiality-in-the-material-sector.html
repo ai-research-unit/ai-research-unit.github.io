@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Four Strata of N-Regularity and Radiality in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The material plane is partitioned by the -regularity (the vanishing of the form ) and the radiality (the proportionality of the coordinates). This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-four-strata-of-n-regularity-and-radiality-in-the-material-sector"><strong>The Four Strata of N-Regularity and Radiality in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material plane $A^{-}$ is partitioned by the $N$-regularity (the vanishing of the form $N=-x_+x_-$) and the radiality (the proportionality of the coordinates). This article computes the four strata, their topology and their incidence.</p>
+<p><strong>The results.</strong>
+1. <strong>The two dichotomies.</strong> $N$-regular: $x_+x_-\ne0$; $N$-null: $x_+x_-=0$. Radial: $x_+=x_-$ (or the signed radiality $x_+=-x_-$); non-radial: $x_+\ne\pm x_-$.
+2. <strong>The four strata.</strong> S1 = $N$-regular and radial: the diagonal minus the origin; S2 = $N$-regular and non-radial: the plane minus the cross and the diagonals; S3 = $N$-null and radial: the origin only; S4 = $N$-null and non-radial: the four open rays of the cross (each ray minus the origin).
+3. <strong>The dimensions.</strong> S1: a 1-dimensional line minus a point (two components); S2: an open dense set of dimension 2 (four components per quadrant split by the diagonals); S3: a point (dimension 0); S4: four open rays (dimension 1, four components).
+4. <strong>The signs of N on the strata.</strong> On S1: $N=-x_+^2&lt;0$; on S2: the sign varies by quadrant; on S3: $N=0$; on S4: $N=0$.
+5. <strong>The closure.</strong> $\overline{S1}=$ the diagonal; $\overline{S2}=$ the plane; $\overline{S3}=\{0\}$; $\overline{S4}=\mathcal N$; the strata are not closed: the boundaries are the cross and the diagonals.
+6. <strong>The incidence.</strong> S3 is a limit of all four; S4 adjoins the origin in its closure; S1 and S2 are disjoint, and the diagonal minus the origin is their shared boundary: it is the set S1 itself and lies in the closure of S2.
+7. <strong>The radiality signs.</strong> For the signed radiality $x_+=\pm x_-$ both lines; the $N$-regular radial stratum: the union of the two diagonals minus the origin (four components); the null radial stratum: the origin.
+8. <strong>The zero divisors.</strong> The $N$-null stratum is the zero-divisor cross; the $N$-regular stratum is the invertibility set — in the material plane $x_\pm\ne0$ is the condition for the element to be a non-zero-divisor: $\breve Q$ invertible iff $x_+\ne0$ and $x_-\ne0$ (since $Q_\pm=ix_\pm$).
+9. <strong>The squaring.</strong> $s$ maps S1 to the negative diagonal minus the origin; S2 onto the pairs of distinct negative coordinates; S4 onto the negative axes minus the origin; S3 to the origin.
+10. <strong>The interpretation.</strong> The four strata are the four cells of the partition by the regularity of $N$ and the radiality; the origin is the $N$-null radial stratum; the open rays the $N$-null non-radial; the diagonal the $N$-regular radial; the rest the $N$-regular non-radial.</p>
+<p><strong>The warning.</strong> The "radiality" is a sign-dependent notion: with the two diagonals $x_+=\pm x_-$ the strata merge; the article fixes the unsigned radiality $x_+=x_-$ and notes the signed variant.</p>
+<p><strong>The boundaries.</strong> The squaring: <em>The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</em>; the lead: <em>Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</em>; the general theory: <em>The Four Strata of N-Regularity and Radiality in the Material Sector</em>.</p>
+<p><strong>Notation.</strong> $N=-x_+x_-$; S1–S4; the diagonals; the cross $\mathcal N$.</p>
+<h2 id="the-strata">The Strata</h2>
+<p><strong>Theorem (the partition).</strong> $A^{-}=$ S1 $\sqcup$ S2 $\sqcup$ S3 $\sqcup$ S4 with the definitions above; the strata are pairwise disjoint and cover the plane.</p>
+<p><em>Proof.</em> The two independent dichotomies (the vanishing of the product; the equality of the coordinates).</p>
+<p><strong>Theorem (the dimensions and the components).</strong> $\dim S1=1$ (2 components); $\dim S2=2$ (4 components); $\dim S3=0$ (1 point); $\dim S4=1$ (4 components).</p>
+<p><em>Proof.</em> The equations $x_+=x_-$, the complement of the finite lines, the point, the four rays.</p>
+<h2 id="the-signs-the-closure-and-the-incidence">The Signs, the Closure and the Incidence</h2>
+<p><strong>Theorem (the signs of $N$).</strong> On S1: $N&lt;0$; on S2: $N&gt;0$ in the quadrants II, IV and $N&lt;0$ in I, III; on S3 and S4: $N=0$.</p>
+<p><em>Proof.</em> $N=-x_+x_-$ and $x_+=x_-$ on S1.</p>
+<p><strong>Theorem (the closures).</strong> $\overline{S1}=$ the diagonal; $\overline{S2}=A^{-}$; $\overline{S4}=\mathcal N$; $\overline{S3}=\{0\}$; S1, S2, S4 are not closed; each has its boundary in the union of the diagonals and the cross.</p>
+<p><em>Proof.</em> The density of S2; the limits along the lines.</p>
+<p><strong>Theorem (the zero divisors and invertibility).</strong> $\breve Q\in A^{-}$ is invertible in $A$ iff $x_+\ne0$ and $x_-\ne0$, i.e. iff $\breve Q\in S1\cup S2$; the null stratum is exactly the zero-divisor set.</p>
+<p><em>Proof.</em> The inverse of $Q_\pm$ exists iff $Q_\pm\ne0$, i.e. $x_\pm\ne0$.</p>
+<h2 id="the-squaring-of-the-strata">The Squaring of the Strata</h2>
+<p><strong>Theorem (the images).</strong> $s(S1)=$ the negative diagonal minus the origin; $s(S2)=$ the pairs $(q_+,q_-)$ with $q_+,q_-&lt;0$, $q_+\ne q_-$; $s(S4)=$ the negative axes minus the origin; $s(S3)=\{0\}$.</p>
+<p><em>Proof.</em> The formula $q_\pm=-x_\pm^2$; the equalities of the coordinates.</p>
+<p><strong>Theorem (the fibres on the strata).</strong> On S1: the fibre over a diagonal negative point has two points $(\pm x,\pm x)$ on the diagonals (one in S1, one in the opposite diagonal); on S2: four points; on S4: two points; on S3: one.</p>
+<p><em>Proof.</em> The square roots and the sign choices.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>definition</th>
+<th>dim</th>
+<th>components</th>
+<th>$N$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1</td>
+<td>$x_+x_-\ne0$, $x_+=x_-$</td>
+<td>1</td>
+<td>2</td>
+<td>$&lt;0$</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>$x_+x_-\ne0$, $x_+\ne x_-$</td>
+<td>2</td>
+<td>4</td>
+<td>$\pm$</td>
+</tr>
+<tr>
+<td>S3</td>
+<td>$x_+=x_-=0$</td>
+<td>0</td>
+<td>1</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>S4</td>
+<td>$x_+x_-=0$, not both $0$</td>
+<td>1</td>
+<td>4</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1–S4</td>
+<td>the four strata</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\mathcal N$</td>
+<td>the cross</td>
+<td><em>The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector.html">The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</a>, for the null cone.</li>
+<li><a href="the-congruence-group-the-operators-and-the-orbits-of-the-material-sector.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>, for the orbits.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

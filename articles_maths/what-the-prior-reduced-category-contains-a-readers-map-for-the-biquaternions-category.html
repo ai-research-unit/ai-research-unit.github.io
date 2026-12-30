@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Prior Reduced Category Contains: a Reader&#x27;s Map for the Biquaternions Category — Biquaternion Universe</title>
+  <meta name="description" content="The reduced biquaternion algebra is a prior algebra: its category is written first and names no axis and no biquaternion. This article is a reader&#x27;s map…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-prior-reduced-category-contains-a-readers-map-for-the-biquaternions-category"><strong>What the Prior Reduced Category Contains: a Reader's Map for the Biquaternions Category</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The reduced biquaternion algebra is a <strong>prior</strong> algebra: its category is written first and names no axis and no biquaternion. This article is a reader's map: for each block of the Biquaternions category's reduced machinery, the articles of the prior category that carry the corresponding theory.</p>
+<p><strong>The results.</strong>
+1. <strong>The relation.</strong> The reduced biquaternion algebra $\mathbb B_{\mathrm{red}}=\mathbb C\otimes_{\mathbb R}\mathbb C$ is defined in its own category; at a declared axis the diagonal subalgebra $D_{\mathrm{diag}}\subset\mathbb B$ is a copy of it; the inclusion runs $\mathbb B_{\mathrm{red}}\to\mathbb B$, never the other way.
+2. <strong>The algebra block.</strong> The prior category has the algebra, the involution, the idempotents, the products, the forms, the norms, the strata, the squaring, the Peirce basis and the representations.
+3. <strong>The operators block.</strong> The prior category has the multiplication operators, the endomorphisms, the SVD, the two-sided operators, the adjoint action and the Clebsch–Gordan decomposition.
+4. <strong>The topology and analysis blocks.</strong> The prior category has the Euclidean topology, the metric, the analysis, the harmonic analysis and the polar decomposition.
+5. <strong>The informational block.</strong> The prior category has the states, the entropy, the channels, the measurements, the registers, the entropy inequalities, the accessible information, the thermodynamics, the large deviations, the codes and the protocols (P29–P52).
+6. <strong>The material block.</strong> The prior category has the material sector, the forms, the squaring, the strata, the congruence group, the derivative and the Fourier transform (P53–P60).
+7. <strong>The synthesis block.</strong> The prior category has the two sectors compared, the forms of the two sectors, the spectrum, the similarity and the congruence, the null cones, the transfer table and the sign of the norm (P61–P67).
+8. <strong>The reading.</strong> A reader of the Biquaternions category who meets the diagonal layer at a declared axis finds its full theory in the prior category; the layer adds the axis, the Peirce corners and the nilpotent pair, and nothing else.
+9. <strong>The table.</strong> The map is the table below.
+10. <strong>The boundaries.</strong> The prior category names no biquaternion; this map is written from the biquaternion side only.</p>
+<p><strong>The warning.</strong> The map is not a homomorphism and not an equivalence: the reduced category is self-contained and prior; the layer at a declared axis is a subalgebra of the biquaternion algebra, and the reduced theory is the theory of the subalgebra.</p>
+<p><strong>The boundaries.</strong> The leads: <em>The Reduced Informational Theory on Biquaternions: A Declared Axis and Its Diagonal Layer</em>, <em>The Reduced Material Theory on Biquaternions: A Declared Axis and Its Material Layer</em>; the corresponding articles: <em>The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions</em>, <em>The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</em>.</p>
+<p><strong>Notation.</strong> $\mathbb B_{\mathrm{red}}$; $D_{\mathrm{diag}}$; the prior category.</p>
+<h2 id="the-map">The Map</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block of the biquaternions category</th>
+<th>what the prior category contains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>conventions and the involution</td>
+<td>the common object on the reduced algebra (P30)</td>
+</tr>
+<tr>
+<td>one declared axis and the Peirce corners</td>
+<td>the Peirce basis of the reduced algebra; the four roots of one</td>
+</tr>
+<tr>
+<td>the centraliser</td>
+<td><em>Reduced Biquaternion Space</em>; the two sectors and the exchange (P31)</td>
+</tr>
+<tr>
+<td>states and the Born weight</td>
+<td>informational theory on reduced biquaternions (P33)</td>
+</tr>
+<tr>
+<td>the diagonal projection</td>
+<td>the informational sector (P34); the projection is the identity</td>
+</tr>
+<tr>
+<td>the normaliser</td>
+<td>the unitary group of the reduced algebra; the congruence group (P58)</td>
+</tr>
+<tr>
+<td>the Boolean algebra of $n$ axes</td>
+<td>the tensor products and the $n$-fold register (P22, P23)</td>
+</tr>
+<tr>
+<td>the material layer</td>
+<td>material theory on reduced biquaternions (P53)</td>
+</tr>
+<tr>
+<td>the strata</td>
+<td>the four strata in the informational sector (P35); the material strata (P57)</td>
+</tr>
+<tr>
+<td>the squaring map</td>
+<td>the squaring, the level sets and the null-cone topology (P56)</td>
+</tr>
+<tr>
+<td>the synthesis of the two sectors</td>
+<td>P61–P67</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Theorem (the map is complete).</strong> Every block of the biquaternion-side reduced machinery has a block of the prior category carrying the same objects; the additional objects of the biquaternion side are the axis, the Peirce corners and the nilpotent pair.</p>
+<p><em>Proof.</em> The correspondence tables of the two correspondence articles; the Morita article for the corners.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>where is the theory of the diagonal layer?</td>
+<td>in the prior category, articles P29–P52</td>
+</tr>
+<tr>
+<td>where is the theory of the material layer?</td>
+<td>in the prior category, articles P53–P60</td>
+</tr>
+<tr>
+<td>where is the synthesis?</td>
+<td>in the prior category, articles P61–P67</td>
+</tr>
+<tr>
+<td>what does the biquaternion side add?</td>
+<td>the axis, the Peirce corners, the nilpotent pair</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D_{\mathrm{diag}}$</td>
+<td>the diagonal subalgebra at an axis</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>P29–P67</td>
+<td>the new reduced articles</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-correspondence-between-the-reduced-informational-theory-on-biquaternions-and-the-informational-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Informational Theory on Biquaternions and the Informational Theory on Reduced Biquaternions</a>, for the informational side.</li>
+<li><a href="the-correspondence-between-the-reduced-material-theory-on-biquaternions-and-the-material-theory-on-reduced-biquaternions.html">The Correspondence between the Reduced Material Theory on Biquaternions and the Material Theory on Reduced Biquaternions</a>, for the material side.</li>
+<li><a href="the-peirce-basis-as-a-morita-context-the-reduced-diagonal-the-duo-complex-carriers-and-the-generalized-matrix-algebra.html">The Peirce Basis as a Morita Context: the Reduced Diagonal, the Duo-Complex Carriers and the Generalized Matrix Algebra</a>, for the corners.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

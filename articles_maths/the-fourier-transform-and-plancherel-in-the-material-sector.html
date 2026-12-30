@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fourier Transform and Plancherel in the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="The material sector of the reduced biquaternion algebra is the plane with the idempotent coordinates. This article develops the Fourier transform on it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fourier-transform-and-plancherel-in-the-material-sector"><strong>The Fourier Transform and Plancherel in the Material Sector</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>The material sector of the reduced biquaternion algebra is the plane $\mathbb R^{2}$ with the idempotent coordinates $(x_+,x_-)$. This article develops the Fourier transform on it, the Plancherel theorem, the convolution and the transform of the quadratic forms.</p>
+<p><strong>The results.</strong>
+1. <strong>The Fourier transform.</strong> For $f\in L^{1}(A^{-})$: $\hat f(\xi)=\int_{\mathbb R^{2}}e^{-i(x_+\xi_++x_-\xi_-)}f(x)\,dx_+dx_-$; with the normalization $2\pi$: $\hat f(\xi)=(2\pi)^{-1}\int e^{-i\langle x,\xi\rangle}f$ (the two-variable transform).
+2. <strong>The inverse.</strong> $f(x)=(2\pi)^{-1}\int e^{i\langle x,\xi\rangle}\hat f(\xi)\,d\xi$; the inverse transform is the transform with the opposite sign divided by $2\pi$.
+3. <strong>Plancherel.</strong> For $f\in L^{2}$: $\|\hat f\|_2=\|f\|_2$ with the $(2\pi)^{-1}$ normalization; the transform extends to a unitary $L^2(A^{-})\to L^2(A^{-})$.
+4. <strong>The convolution.</strong> $\widehat{f*g}=\hat f\,\hat g$ with $(f*g)(x)=\int f(x-y)g(y)\,dy$; the product $\widehat{fg}=(2\pi)^{-1}\hat f*\hat g$.
+5. <strong>The derivative.</strong> $\widehat{\partial_\pm f}(\xi)=i\xi_\pm\hat f(\xi)$; the d'Alembertian $\widehat{\Box f}=-\xi_+\xi_-\hat f$; the wave equation transforms to the algebraic equation $\xi_+\xi_-\hat f=0$ supported on the cross.
+6. <strong>The transform of the quadratics.</strong> $\hat N$ and $\hat E$ are the distributions supported on the axes and the origin: the Fourier transform of $x_+x_-$ is the distribution $\propto\partial_{\xi_+}\partial_{\xi_-}\delta$; of $x_+^2+x_-^2$ the distribution $\propto(\partial_{\xi_+}^2+\partial_{\xi_-}^2)\delta$.
+7. <strong>The strata.</strong> The null cone $\mathcal N$ is the union of the axes; the transform of a function supported on $\mathcal N$ is the transform of the sum of the two one-variable distributions: $\hat f(\xi)=\hat f_+(\xi_+)+\hat f_-(\xi_-)$ (modulo the normalizations).
+8. <strong>The idempotent coordinates.</strong> $\xi_\pm$ are the dual idempotent coordinates; the Fourier transform is the coordinatewise transform: $\hat f(\xi_+,\xi_-)=\mathcal F_+f_+(\xi_+)+\mathcal F_-f_-(\xi_-)$ for the separated functions.
+9. <strong>The uncertainty.</strong> The support of $f$ and of $\hat f$ cannot both be small: $\mu(\operatorname{supp}f)\,\mu(\operatorname{supp}\hat f)\ge(2\pi)^{2}$ (the two-variable Donoho–Stark bound, the one-variable bound $2\pi$ applied twice); the equality holds at the indicators of the subgroups.
+10. <strong>The interpretation.</strong> The Fourier transform on the material plane is the two-variable transform in the idempotent coordinates; Plancherel holds with the $(2\pi)^{-1}$ normalization; the derivative becomes the multiplication by the dual coordinate; the d'Alembertian becomes the multiplication by $-\xi_+\xi_-$.</p>
+<p><strong>The warning.</strong> The normalization $(2\pi)^{-1}$ appears once in the transform, not twice: $\hat f=(2\pi)^{-1}\int e^{-i\langle x,\xi\rangle}f$ and $f=(2\pi)^{-1}\int e^{i\langle x,\xi\rangle}\hat f$; the Plancherel is then exactly $\|\hat f\|_2=\|f\|_2$.</p>
+<p><strong>The boundaries.</strong> The derivative: <em>The Derivative, Regularity and the d'Alembertian in the Material Sector</em>; the forms: <em>The Forms, the Polarizations and the Norms in the Material Sector</em>; the general theory: <em>The Fourier Transform and Plancherel in the Material Sector</em>.</p>
+<p><strong>Notation.</strong> $x=(x_+,x_-)$, $\xi=(\xi_+,\xi_-)$; $\hat f$; $\mathcal F$; $\Box=\partial_+\partial_-$.</p>
+<h2 id="the-transform-and-plancherel">The Transform and Plancherel</h2>
+<p><strong>Theorem (the transform and the inverse).</strong> $\mathcal F:L^1(A^{-})\to C_0$; the inverse formula; $\mathcal F^2f(x)=f(-x)$ (the reflection).</p>
+<p><em>Proof.</em> Fubini and the one-variable Fourier inversion in each coordinate.</p>
+<p><strong>Theorem (Plancherel).</strong> For $f\in L^{2}$: $\|\hat f\|_2=\|f\|_2$ with the $(2\pi)^{-1}$ normalization; $\mathcal F$ extends to a unitary of $L^{2}(A^{-})$.</p>
+<p><em>Proof.</em> The density of the Schwartz functions; the one-variable Plancherel twice.</p>
+<h2 id="the-convolution-and-the-derivative">The Convolution and the Derivative</h2>
+<p><strong>Theorem (the convolution).</strong> $\widehat{f*g}=\hat f\hat g$; $\widehat{fg}=(2\pi)^{-1}\hat f*\hat g$.</p>
+<p><em>Proof.</em> Fubini; the Fourier transform of the integral.</p>
+<p><strong>Theorem (the derivative and the d'Alembertian).</strong> $\widehat{\partial_\pm f}=i\xi_\pm\hat f$; $\widehat{\Box f}=-\xi_+\xi_-\hat f$; the wave equation $\Box f=0$ has the transform supported on $\{\xi_+\xi_-=0\}$: the cross of the dual axes.</p>
+<p><em>Proof.</em> Integration by parts; the multiplication by the coordinate.</p>
+<h2 id="the-quadratics-and-the-strata">The Quadratics and the Strata</h2>
+<p><strong>Theorem (the quadratics).</strong> $\widehat{x_+x_-}=-(2\pi)\partial_{\xi_+}\partial_{\xi_-}\delta$; $\widehat{x_+^2+x_-^2}=-(2\pi)(\partial_{\xi_+}^2+\partial_{\xi_-}^2)\delta$; the transform of a quadratic is supported at the origin.</p>
+<p><em>Proof.</em> The derivative of the exponential; the distributional transform.</p>
+<p><strong>Theorem (the separated functions).</strong> For $f(x_+,x_-)=f_+(x_+)+f_-(x_-)$: $\hat f(\xi)=2\pi[\hat f_+(\xi_+)\delta(\xi_-)+\hat f_-(\xi_-)\delta(\xi_+)]$; the support in the dual cross.</p>
+<p><em>Proof.</em> The one-variable transforms and the deltas.</p>
+<p><strong>Theorem (the Donoho–Stark uncertainty).</strong> For $f\ne0$ supported in $T$ and $\hat f$ supported in $\Omega$: $|T|\,|\Omega|\ge(2\pi)^{2}$; the equality holds at the indicators of the subgroups.</p>
+<p><em>Proof.</em> The one-variable Donoho–Stark, $|T_1|\,|\Omega_1|\ge2\pi$, applied twice; the two-variable counting.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>reduced</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fourier</td>
+<td>$\hat f=(2\pi)^{-1}\int e^{-i(x_+\xi_++x_-\xi_-)}f$</td>
+</tr>
+<tr>
+<td>inverse</td>
+<td>$f=(2\pi)^{-1}\int e^{i\langle x,\xi\rangle}\hat f$; $\mathcal F^2=$ reflection</td>
+</tr>
+<tr>
+<td>Plancherel</td>
+<td>$\|\hat f\|_2=\|f\|_2$; unitary</td>
+</tr>
+<tr>
+<td>derivative</td>
+<td>$\widehat{\partial_\pm f}=i\xi_\pm\hat f$; $\widehat{\Box f}=-\xi_+\xi_-\hat f$</td>
+</tr>
+<tr>
+<td>quadratics</td>
+<td>supported at $\xi=0$ (delta derivatives)</td>
+</tr>
+<tr>
+<td>uncertainty</td>
+<td>$|T||\Omega|\ge1$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal F$</td>
+<td>the Fourier transform</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\xi_\pm$</td>
+<td>the dual idempotent coordinates</td>
+<td>this article</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-derivative-regularity-and-the-dalembertian-in-the-material-sector.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>, for the derivative.</li>
+<li><a href="reduced-biquaternion-analysis.html">Reduced Biquaternion Analysis</a>, for the analysis of the algebra.</li>
+<li><a href="material-theory-general-and-finite-dimensional.html">Material Theory: The General and the Finite-Dimensional Cases</a>, for the general theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

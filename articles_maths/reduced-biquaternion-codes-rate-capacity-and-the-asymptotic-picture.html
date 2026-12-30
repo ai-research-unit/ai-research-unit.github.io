@@ -94,7 +94,7 @@
 <p><em>Proof.</em> The triangle inequality for the Hamming distance.</p>
 <p><strong>Theorem (the capacity of the binary symmetric channel).</strong> $C=\max_pI(X:Y)=1-H(\epsilon)$, attained at $p=\tfrac12$.</p>
 <p><em>Proof.</em> $I(X:Y)=H(Y)-H(Y\mid X)=H(p(1-\epsilon)+(1-p)\epsilon)-H(\epsilon)\le1-H(\epsilon)$ with equality iff the output is uniform, i.e. $p=\tfrac12$ (for $\epsilon\ne\tfrac12$).</p>
-<p><strong>Theorem (Fano's inequality).</strong> $H(X\mid Y)\le H(P_e)+P_e\log_2(M-1)$ for a code of size $M$; hence $P_e\ge\tfrac{R-C}{R}$? — for $R&gt;C$, $P_e\ge1-\tfrac{C}{R}$.</p>
+<p><strong>Theorem (Fano's inequality).</strong> $H(X\mid Y)\le H(P_e)+P_e\log_2(M-1)$ for a code of size $M$; hence $P_e\ge\tfrac{R-C}{R}$ — for $R&gt;C$, $P_e\ge1-\tfrac{C}{R}$.</p>
 <p><em>Proof.</em> The chain rule and the conditioning; the optimal decoder's error.</p>
 <h2 id="the-bounds">The Bounds</h2>
 <p><strong>Theorem (Hamming).</strong> $M\sum_{j=0}^{t}\binom{n}{j}\le2^{n}$; hence $R\le1-\tfrac1n\log_2\sum_{j\le t}\binom{n}{j}\approx1-H(t/n)$.</p>
