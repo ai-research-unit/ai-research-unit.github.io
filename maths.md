@@ -7865,8 +7865,6 @@
 
 ### Informational-Material Theory on Reduced Biquaternions
 
-#### The Lead
-
 <a href="articles_maths/informational-material-theory-on-reduced-biquaternions.html">Informational-Material Theory on Reduced Biquaternions: The Common Setting</a>
 <!-- parent lead: the reduced biquaternion particular case, the algebra $A=\mathbb C\oplus\mathbb C$, the bar, the trace, the cone and the state segment, the two sectors and the exchange, the classification and the guide to the three series; the reduced biquaternions are prior and independent of the biquaternion algebra. -->
 
@@ -7890,11 +7888,20 @@
 <a href="articles_maths/informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>
 <!-- lead: the states on the segment $\Delta$, the pure and maximally mixed states, the binary Shannon entropy $H(p)$, the relative entropy $D(p\|q)$, the Gibbs inequality, the data processing and the geometry of the segment. -->
 
+##### The Informational Sector
+
 <a href="articles_maths/the-informational-sector-of-the-reduced-biquaternions.html">The Informational Sector of the Reduced Biquaternions</a>
 <!-- $A^{\Psi}=\mathbb R\oplus\mathbb R$: the coordinates $(q_+,q_-)$, the cone $C_+$ and its light-cone description, the trace, the state segment, the effects, the Lorentzian geometry and the star as the reflection $(q_t,q'_r)\mapsto(q_t,-q'_r)$. -->
 
+<a href="articles_maths/reduced-biquaternion-reference-frames-and-the-relative-sectors.html">Reduced Biquaternion Reference Frames and the Relative Sectors</a>
+<!-- the frames and the relative frames (star), the invariant unordered pair $\{q_+,q_-\}$, the symmetric functions and the superselection of the sectors. -->
+
+##### N-Regularity and Radiality
+
 <a href="articles_maths/the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html">The Four Strata in the Informational Sector of the Reduced Biquaternions</a>
 <!-- the four cells $\Sigma_{11},\Sigma_{10},\Sigma_{01},\Sigma_{00}$, the signs of the forms and of the trace, the boundaries, the idempotent rays, the origin and the star exchange of the lateral cells. -->
+
+##### Channels and Measurements
 
 <a href="articles_maths/reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
 <!-- the column-stochastic matrix form, the diagonal channels $p\mapsto(1-r)p+r q_0$, the Choi matrix and its rank, the two reversible channels, the reversible–irreversible dichotomy, the fixed points and the non-commutativity of the monoid. -->
@@ -7902,11 +7909,21 @@
 <a href="articles_maths/reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html">Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>
 <!-- the effects $0\le q_\pm\le1$ (the unit square), the Born weights $\tau(\rho e)$, the POVMs as pairs of probability vectors, the two-outcome measurements, the sharp idempotents and the informationally complete measurements. -->
 
+<a href="articles_maths/reduced-biquaternion-decoherence-and-the-pointer-states.html">Reduced Biquaternion Decoherence and the Pointer States</a>
+<!-- the sector coordinates, the decoherence (dephasing) map $\delta$, its idempotence and complete positivity, and the pointer states of the atomic idempotents. -->
+
+##### Composite Systems and Registers
+
 <a href="articles_maths/reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html">Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</a>
 <!-- the tensor product $A^{\otimes n}\cong\mathbb C^{2^n}$, the atomic coordinates $f_\sigma$, the partial trace and the marginals, the product states and the absence of entangled states. -->
 
 <a href="articles_maths/reduced-biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Reduced Biquaternion Multi-Factor Registers: the Chain, the Central Involution and the Cut Bound</a>
 <!-- the chain and the adjacent cuts, the central involution $\iota$, the count of the cuts $2^n-2$, the cut bound $I(S:S^{c})\le\min(|S|,|S^{c}|)$ and its saturation. -->
+
+<a href="articles_maths/reduced-biquaternion-redundancy-and-the-classical-record.html">Reduced Biquaternion Redundancy and the Classical Record</a>
+<!-- the fragments of the register, the redundancy of the classical record, the classical Darwinism, the branching and the non-Darwinist product states. -->
+
+##### Entropy and Information
 
 <a href="articles_maths/reduced-biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Reduced Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
 <!-- subadditivity, strong subadditivity, the cut bound, the data processing, the failure of monogamy ($t>1$), the Rényi moments, the additivity and the area law. -->
@@ -7914,11 +7931,29 @@
 <a href="articles_maths/reduced-biquaternion-accessible-information-and-discord.html">Reduced Biquaternion Accessible Information and Discord</a>
 <!-- the ensemble $(p_x,\rho_x)$, the accessible information, the Holevo quantity and its saturation, the idempotent measurement, the vanishing discord and the additivity. -->
 
+<a href="articles_maths/reduced-biquaternion-black-hole-information-and-the-page-curve.html">Reduced Biquaternion Black-Hole Information and the Page Curve</a>
+<!-- the black hole and the radiation partitions of the register, the marginal entropies, the Page curve as the symmetry of a pure bipartition, the scrambling and the information recovery. -->
+
+##### Protocols
+
+<a href="articles_maths/reduced-biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Reduced Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
+<!-- the atom copy channel and the classical no-cloning, the teleportation through the copy state, the correlation cost and the error correction. -->
+
+##### Thermality and Information Thermodynamics
+
 <a href="articles_maths/reduced-biquaternion-thermality-gibbs-states-kms-and-modular-hamiltonian.html">Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</a>
 <!-- the Gibbs states of the segment, the limit temperatures, the partition function and the free energy, the KMS condition in the commutative algebra, the modular Hamiltonian and the variational principle. -->
 
 <a href="articles_maths/reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html">Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</a>
 <!-- Landauer's principle for the erasure to the Gibbs state, the Szilard engine, the free energy $F(\rho)=\langle H\rangle-TS$, the entropy production as relative entropy and the fluctuation relation. -->
+
+<a href="articles_maths/reduced-biquaternion-thermodynamics-of-computation.html">Reduced Biquaternion Thermodynamics of Computation</a>
+<!-- the computation as a channel, the logical reversibility, the Landauer cost of the irreversible steps, the algorithmic entropy and the reversible-computation accounting. -->
+
+<a href="articles_maths/reduced-biquaternion-resource-theories.html">Reduced Biquaternion Resource Theories</a>
+<!-- the resource theories of the athermality, the purity, the asymmetry and the entanglement, the free operations, the monotones and the reversibility. -->
+
+##### Asymptotics and Tensor Powers
 
 <a href="articles_maths/reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html">Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</a>
 <!-- the empirical distribution, Sanov's theorem, the rate $D(q\|p)$, the method of the likelihood ratio and the Bregman geometry of the segment. -->
@@ -7944,26 +7979,7 @@
 <a href="articles_maths/reduced-biquaternion-spectral-points-and-the-restriction-order.html">Reduced Biquaternion Spectral Points and the Restriction Order</a>
 <!-- the restriction order, the spectral points, the entropy and the rank as spectral points, the mutual information and the vanishing entanglement entropy. -->
 
-<a href="articles_maths/reduced-biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Reduced Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
-<!-- the atom copy channel and the classical no-cloning, the teleportation through the copy state, the correlation cost and the error correction. -->
-
-<a href="articles_maths/reduced-biquaternion-resource-theories.html">Reduced Biquaternion Resource Theories</a>
-<!-- the resource theories of the athermality, the purity, the asymmetry and the entanglement, the free operations, the monotones and the reversibility. -->
-
-<a href="articles_maths/reduced-biquaternion-redundancy-and-the-classical-record.html">Reduced Biquaternion Redundancy and the Classical Record</a>
-<!-- the fragments of the register, the redundancy of the classical record, the classical Darwinism, the branching and the non-Darwinist product states. -->
-
-<a href="articles_maths/reduced-biquaternion-decoherence-and-the-pointer-states.html">Reduced Biquaternion Decoherence and the Pointer States</a>
-<!-- the sector coordinates, the decoherence (dephasing) map $\delta$, its idempotence and complete positivity, and the pointer states of the atomic idempotents. -->
-
-<a href="articles_maths/reduced-biquaternion-reference-frames-and-the-relative-sectors.html">Reduced Biquaternion Reference Frames and the Relative Sectors</a>
-<!-- the frames and the relative frames (star), the invariant unordered pair $\{q_+,q_-\}$, the symmetric functions and the superselection of the sectors. -->
-
-<a href="articles_maths/reduced-biquaternion-black-hole-information-and-the-page-curve.html">Reduced Biquaternion Black-Hole Information and the Page Curve</a>
-<!-- the black hole and the radiation partitions of the register, the marginal entropies, the Page curve as the symmetry of a pure bipartition, the scrambling and the information recovery. -->
-
-<a href="articles_maths/reduced-biquaternion-thermodynamics-of-computation.html">Reduced Biquaternion Thermodynamics of Computation</a>
-<!-- the computation as a channel, the logical reversibility, the Landauer cost of the irreversible steps, the algorithmic entropy and the reversible-computation accounting. -->
+##### Metrology and Experiments
 
 <a href="articles_maths/reduced-biquaternion-metrology-the-fisher-information-and-the-cramer-rao-bound.html">Reduced Biquaternion Metrology: the Fisher Information and the Cramér–Rao Bound</a>
 <!-- the Fisher–Rao metric $g_{pp}=\tfrac{1}{p(1-p)}$, the Fisher information and the Cramér–Rao bound, the trace distance and the Helstrom error. -->
@@ -7976,11 +7992,17 @@
 <a href="articles_maths/material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</a>
 <!-- the lead of the material theory: the anti-fixed plane $A^{-}=iA^{+}$, the element and the conjugations, the two forms $E$ and $N$, the $N$-null cone, the four strata and the congruence action. -->
 
+##### The Material Sector
+
 <a href="articles_maths/the-element-the-conjugations-the-lie-algebra-and-the-adjoint-action-in-the-material-sector.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a>
 <!-- the element $ix_+\Pi_{\mathrm{id},++}+ix_-\Pi_{\mathrm{id},--}$, the four conjugations of the Klein group, the abelian Lie algebra, the Jordan pair with $A^{+}$, the absence of idempotents and nilpotents and the adjoint action. -->
 
+##### Forms and Signatures
+
 <a href="articles_maths/the-forms-the-polarizations-and-the-norms-in-the-material-sector.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
 <!-- the restrictions of the four forms to $A^{-}$: the Euclidean form $E=\tfrac12(x_+^2+x_-^2)$, the indefinite form $N=\langle\cdot\rangle_{\mathrm{ts}}=-x_+x_-$, the polarizations, the norms, the isometries and the trace pairing. -->
+
+##### N-Regularity and Radiality
 
 <a href="articles_maths/the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector.html">The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</a>
 <!-- the squaring map $A^{-}\to A^{+}$, its fibres, the level sets of $N$ and the topology of the $N$-null cone. -->
@@ -7988,8 +8010,12 @@
 <a href="articles_maths/the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>
 <!-- the partition of $A^{-}$ by the $N$-regularity and the radiality: the four strata S1–S4, their dimensions, signs, closures, incidence and images under the squaring. -->
 
+##### Congruence and Orbits
+
 <a href="articles_maths/the-congruence-group-the-operators-and-the-orbits-of-the-material-sector.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
 <!-- the congruence action of the invertible group, its operators and its orbits on the material plane, the invariants and the uniformizers. -->
+
+##### Analysis on a Material Sector
 
 <a href="articles_maths/the-derivative-regularity-and-the-dalembertian-in-the-material-sector.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>
 <!-- the partial derivatives in the idempotent coordinates, the holomorphic and the smooth regularity, the d'Alembertian and the wave equation. -->
@@ -8002,24 +8028,35 @@
 <a href="articles_maths/the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>
 <!-- the two planes as the eigenspaces of the bar, the grading, the cone, the forms, the spectra, the null cones and the squaring comparison of the informational and the material sector. -->
 
+##### Forms and Norms Compared
+
 <a href="articles_maths/the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html">The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</a>
 <!-- the restriction table of the four forms to $A^{+}$ and $A^{-}$, the signs, the four sector invariants, the two norms and the sign of the trace pairing. -->
+
+##### Spectrum, Invariants and the One Identity
 
 <a href="articles_maths/the-spectrum-the-symmetric-functions-and-the-one-identity-on-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>
 <!-- the spectra of the two sectors (real on $A^{+}$, purely imaginary on $A^{-}$), the symmetric functions of the coordinates and the one identity of the characteristic polynomial. -->
 
+##### Similarity and Congruence
+
 <a href="articles_maths/similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>
 <!-- similarity is trivial (the algebra is commutative); the congruence $A\breve Q A^{*}$ acts by $q_\pm\mapsto|A_\pm|^2q_\pm$ on both sectors and its orbits. -->
+
+##### Cones, Idempotents and Squaring
 
 <a href="articles_maths/the-n-null-cones-the-idempotents-and-the-squaring-map-on-the-two-sectors.html">The N-Null Cones, the Idempotents and the Squaring Map on the Two Sectors</a>
 <!-- the $N$-null cones of the two sectors, the idempotents against the zero-divisor rays and the comparison of the squaring images. -->
 
+##### Transfer and Limits
+
 <a href="articles_maths/what-transfers-between-the-two-theories-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
 <!-- the transfer table between the informational and the material theory: the same statements, the sign-change statements and the statements existing only on one side. -->
 
+##### The Sign of the Norm
+
 <a href="articles_maths/the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>
 <!-- the sign of $N$ on the two sectors, the sign quadrants and the zero sets. -->
-
 
 ## $\mathbb{C}^{3}$ Space
 

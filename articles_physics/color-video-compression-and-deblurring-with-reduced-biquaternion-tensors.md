@@ -30,17 +30,17 @@ $$
 The two idempotent coordinates are therefore
 
 $$
-A_{(1)}=A_{\mathfrak g}+i(A_{\mathrm R}+A_{\mathrm B}),\qquad
-A_{(2)}=-A_{\mathfrak g}+i(A_{\mathrm R}-A_{\mathrm B}),
+A_+=A_{\mathfrak g}+i(A_{\mathrm R}+A_{\mathrm B}),\qquad
+A_-=-A_{\mathfrak g}+i(A_{\mathrm R}-A_{\mathrm B}),
 $$
 
 and the color channels are recovered by
 
 $$
 \boxed{\;
-A_{\mathrm R}=\frac{A_{(1)}+A_{(2)}}{2i},\qquad
-A_{\mathfrak g}=\operatorname{Re}\frac{A_{(1)}-A_{(2)}}{2},\qquad
-A_{\mathrm B}=\operatorname{Im}\frac{A_{(1)}-A_{(2)}}{2}
+A_{\mathrm R}=\frac{A_++A_-}{2i},\qquad
+A_{\mathfrak g}=\operatorname{Re}\frac{A_+-A_-}{2},\qquad
+A_{\mathrm B}=\operatorname{Im}\frac{A_+-A_-}{2}
 \;}.
 $$
 
@@ -147,10 +147,10 @@ $$
 or the Tikhonov solution
 
 $$
-X=(H^{\mathsf H}\ast H+\lambda\mathrm I)^{-1}\ast H^{\mathsf H}\ast B
+X=(H^{\mathsf H}\ast H+\digamma_{\mathrm{reg}}\mathrm I)^{-1}\ast H^{\mathsf H}\ast B
 $$
 
-for a regularization parameter $\lambda>0$. The pseudoinverse is computed by the t-SVD of $H$; the Tikhonov solution is computed slicewise in the transform. The zero-divisor criterion says when the exact inverse exists: $H$ is invertible exactly when no transform slice is singular in either coordinate.
+for a regularization parameter $\digamma_{\mathrm{reg}}>0$. The pseudoinverse is computed by the t-SVD of $H$; the Tikhonov solution is computed slicewise in the transform. The zero-divisor criterion says when the exact inverse exists: $H$ is invertible exactly when no transform slice is singular in either coordinate.
 
 **The algorithm.**
 
@@ -199,7 +199,7 @@ A color video is encoded as $A_{\mathrm C}=A_{\mathrm R}i+A_{\mathfrak g}i\vec u
 | $\mathrm{PSNR}$ | The peak signal-to-noise ratio |
 | $B=H\ast X+N$ | The blur model |
 | $H^\dagger$ | The Moore-Penrose inverse of the blur tensor |
-| $\lambda$ | The Tikhonov regularization parameter |
+| $\digamma_{\mathrm{reg}}$ | The Tikhonov regularization parameter |
 
 ## Further Reading
 

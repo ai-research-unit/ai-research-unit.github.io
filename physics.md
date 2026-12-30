@@ -7807,7 +7807,98 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 ## Biquaternion Universe Technological Applications
 
-### Color Video Processing with Reduced Biquaternion Tensors
+### Arithmetic Ledger and Signal Processing
+
+<a href="articles_physics/the-arithmetic-ledger-of-biquaternion-and-reduced-biquaternion-algorithms.html">The Arithmetic Ledger of Biquaternion and Reduced-Biquaternion Algorithms</a>
+<!-- The count triple (multiplications, additions, storage) for one product, one inverse and one transform step in the quaternion, reduced-biquaternion and biquaternion algebras against the forced baselines $M_2(\mathbb C)$ and $\mathbb C\times\mathbb C$: $16$, $6$, $24$ real multiplications for one product; the zero-divisor sets; and the rule that the algebra buys storage and packing, not an asymptotic speedup. -->
+
+<a href="articles_physics/quaternion-and-reduced-biquaternion-signal-processing.html">Quaternion and Reduced-Biquaternion Signal Processing: Sampling, Filtering and Adaptive Systems</a>
+<!-- A three-axis record as a quaternion time series: the left-kernel transform is unitary (Parseval $4.8125$ on the worked record) but its cyclic convolution theorem fails for a non-commuting kernel (discrepancy $2.125$ and $0.75$); the reduced transform is two complex channels; the QLMS filter $w_{n+1}=w_n+\mu e_nx_n^*$ reaches its planted multiplier to $0.0$ in $200$ samples at $\mu=0.05$; the zero-divisor guard. -->
+
+<a href="articles_physics/quaternion-signal-processing-for-biomedical-time-series.html">Quaternion Signal Processing for Biomedical Time Series</a>
+<!-- A four-channel record as a quaternion series $x_n$; the left-kernel transform is unitary (Parseval $\sum|X_k|^2=37.0=4\times9.25$ on the worked record, spectrum $(3+0.5j,-1-2i+0.5j-2k,3+0.5j,-1+2i+0.5j+2k)$); the quaternion coherence $0.9833$ with numerator $8.25$ and phase $0$; the cost equals four real transforms; the reduced-norm guard. -->
+
+### Colour, Image and Tensor Computing
 
 <a href="articles_physics/color-video-compression-and-deblurring-with-reduced-biquaternion-tensors.html">Color Video Compression and Deblurring with Reduced Biquaternion Tensors</a>
 <!-- A color video is encoded as one reduced biquaternion tensor, the three imaginary units of the algebra carrying the three color channels; the t-SVD of that tensor compresses the video by rank-$k$ truncation and deblurs it by the tensor equation $H\ast X=B$. The encoding, the compression ratio $n_1n_2/[k(n_1+n_2+1)]$, the per-frame PSNR and its limits, the exact and the regularised deblurring, the cost against the quaternion tensor algorithms, and the verification numbers. -->
+
+<a href="articles_physics/color-image-filtering-with-reduced-biquaternions.html">Color Image Filtering with Reduced Biquaternions</a>
+<!-- A colour pixel as one reduced biquaternion $c=r\,k_1+g\,k_2+b\,k_3$ ($k_1^2=k_2^2=-1$, $k_3^2=1$, $k_1k_2=k_3$); the idempotent coordinates $x_\pm=(a\pm c)+(b_1\mp b_2)k_1$ with the componentwise product verified on $xy=-2.5-8.75k_1+7k_2+3.25k_3$; a real mask acts channel-wise ($24.034\to29.816\,\mathrm{dB}$ box denoising); the invertibility guard $x_+\neq0$, $x_-\neq0$. -->
+
+<a href="articles_physics/hyperspectral-image-compression-with-reduced-biquaternion-tensors.html">Hyperspectral Image Compression with Reduced Biquaternion Tensors</a>
+<!-- Bands grouped in triples as a reduced-biquaternion tensor whose t-product splits into two complex t-products; the tubal rank is a pair; the compression ratio $n_1n_2/[k(n_1+n_2+1)]$ is $7.94$, $3.97$, $1.99$ at $k=4,8,16$ for $64\times64$; the guard is the transform-domain zero divisor $\mathcal X_+(f)=0$. -->
+
+<a href="articles_physics/tensor-completion-in-the-quaternion-and-reduced-biquaternion-frameworks.html">Tensor Completion in the Quaternion and Reduced-Biquaternion Frameworks</a>
+<!-- The tubal-rank-$r$ sample law $r(n_1+n_2-r)$ ($7,12,15,16$ for $4\times4$; $496,960,1792$ for $64\times64$ at $r=4,8,16$); the reduced completion splits into two complex completions on a shared mask; the quaternion rank is one integer; the multiplicative parametrisation guard. -->
+
+<a href="articles_physics/quaternion-and-reduced-biquaternion-image-watermarking-and-encryption.html">Quaternion and Reduced-Biquaternion Image Watermarking and Encryption</a>
+<!-- An additive watermark $c_n\mapsto c_n+\alpha w_n$ with $\mathrm{MSE}=f\alpha^2/3$: PSNR $52.90$, $46.88$, $40.86$, $34.84\,\mathrm{dB}$ at $\alpha=1,2,4,8$ ($f=1$) and $58.92\,\mathrm{dB}$ at $f=1/64$, $\alpha=4$; detectability $\alpha\sqrt N/\sigma_c=17.1$; the cipher $x\mapsto qx$ is a 3-parameter key broken by two known pairs; the reduced key guard $h_\pm\neq0$. -->
+
+### Communications, Radar and Cryptography
+
+<a href="articles_physics/quaternion-and-reduced-biquaternion-cryptography.html">Quaternion and Reduced-Biquaternion Cryptography</a>
+<!-- Over a finite field $\mathbb{H}_q\cong M_2(\mathbb{F}_q)$: the norm $N(x)=\sum_i x_i^2$ decides invertibility, $x^{-1}=x^*/N(x)$, the unit group is $GL_2(\mathbb{F}_q)$ of order $(q^2-1)(q^2-q)$, and the zero divisors are the isotropic cone of $(q+1)(q^2-1)$ elements; the reduced biquaternion algebra is $\mathbb{F}_q^4$ or $\mathbb{F}_{q^2}\times\mathbb{F}_{q^2}$ with an abelian unit group and the idempotent-coordinate invertibility test. The conjugacy search in $GL_2(\mathbb{F}_q)$ as a linear system, the abelian collapse of the reduced-biquaternion schemes, the arithmetic ledger, and the worked toy example over $\mathbb{F}_5$ and $\mathbb{F}_7$. -->
+
+<a href="articles_physics/radar-polarimetry-and-polarimetric-sar-with-biquaternion-and-reduced-biquaternion-tensors.html">Radar Polarimetry and Polarimetric SAR with Biquaternion and Reduced-Biquaternion Tensors</a>
+<!-- The Pauli vector $(1.0607,0.3536,0.2828i)$ and the coherency matrix of a $12$-look ensemble with entropy $0.3272$ and mean angle $26.0^\circ$; the three Pauli channels carried as a reduced biquaternion with idempotent coordinates $A_{(1)}=k_2+i(k_1+k_3)$, $A_{(2)}=-k_2+i(k_1-k_3)$ and reduced norm $-(k_1^2+k_2^2-k_3^2)-2ik_2k_3$; the zero divisors $k_2=0$, $k_1=\pm k_3$; and the separation of the coherency average from the tensor t-product. -->
+
+<a href="articles_physics/quaternion-orthogonal-space-time-block-codes.html">Quaternion Orthogonal Space-Time Block Codes</a>
+<!-- A $4\times4$ quaternion orthogonal design (Hurwitz) with Gram diagonal $15.0$ and off-diagonal at most $4.0$; the per-stream gain $15.0$; the alternative design diagonal $27.5625$ and peak $22.5$; the steering vectors at azimuths $0,30,90,180^\circ$ and the $90^\circ$ rotation of $(1,1,0,0)$ to $(1,0,0,1)$. -->
+
+### Motion, Navigation and Control
+
+<a href="articles_physics/dual-quaternions-in-robot-kinematics-and-control.html">Dual Quaternions in Robot Kinematics and Control</a>
+<!-- A rigid motion is a unit dual quaternion $q=q_0+\varepsilon q_1$ in $\mathbb{C}_{\mathrm{dln}}\mathbb{H}=\mathbb{H}[\varepsilon]/(\varepsilon^2)$; a point $P=1+\varepsilon p$ transforms as $P\mapsto qPq^\dagger$ with the dual conjugate $q^\dagger=q_0^*-\varepsilon q_1^*$, a serial chain's pose is a product of exponentials of its screw axes, the planar two-link inverse kinematics is in closed form, and the error dual quaternion gives the proportional law with its Lyapunov function. The worked numbers, the cost table against the matrix baseline, and the zero-divisor guard. -->
+
+<a href="articles_physics/dual-quaternion-skinning-and-motion-blending-in-computer-graphics.html">Dual-Quaternion Skinning and Motion Blending in Computer Graphics</a>
+<!-- Linear blend skinning averages bone matrices and compresses the radius by $\cos(\theta/2)$, collapsing at $\theta=\pi$; dual-quaternion skinning averages the bone unit dual quaternions, normalizes by the dual-number square root of $\langle q\rangle=a+\varepsilon b$ with $a=\langle r\rangle>0$, and acts by $P\mapsto\hat q P\hat q^\dagger$, so the blend is rigid. The two-bone formula $\psi=2\operatorname{atan2}(w\sin\frac{\theta}{2},1-w+w\cos\frac{\theta}{2})$, the hemisphere sign alignment, the collapse and the blend numbers at $90^\circ$ and $180^\circ$, the zero-divisor guard $a>0$, and the cost against the matrix baseline. -->
+
+<a href="articles_physics/quaternion-attitude-determination-for-spacecraft-with-star-trackers.html">Quaternion Attitude Determination for Spacecraft with Star Trackers</a>
+<!-- The Wahba problem $L(R)=\sum_i w_i-\mathrm{tr}(RB)$ with the profile matrix $B=\sum_i w_i b_i r_i^{\mathsf T}$ is a quadratic form on the unit quaternion: the symmetric $4\times4$ Davenport matrix $K$ has the optimal rotation as its top eigenvector, with $\lambda_{\max}=\sum_i w_i$ for exact data; QUEST solves the quartic characteristic polynomial and extracts the eigenvector from the adjugate, TRIAD solves two vectors by orthonormal triads, and the covariance is $\varsigma^2J^{-1}$ with $J=\sum_i w_i(\mathrm I-b_ib_i^{\mathsf T})$. The four-star worked example, the eigenvalues $4,0,-2,-2$, the roundoffs, the information-matrix numbers and the distinction from the gyroscope-based estimation. -->
+
+<a href="articles_physics/quaternion-attitude-estimation-and-strapdown-inertial-navigation.html">Quaternion Attitude Estimation and Strapdown Inertial Navigation</a>
+<!-- The kinematics $\dot q=\frac12q\otimes(0,\omega)$ with the exact exponential boost ($57.29578^\circ$ after $1000$ steps at $0.1\,\mathrm{rad/s}$), the complementary filter $\omega_c=\omega_{\mathrm{gyro}}+k_p(\hat u_m\times\hat u_q)+\hat b$ with fixed-point offset $\Delta t\,b/\alpha=0.143^\circ$ and noise $\sqrt{\alpha/2}\,\sigma=0.071^\circ$ against a measured $30.148^\circ$ from $30^\circ$, the error budget $bT$ against $N\sqrt T$ with crossing at $4\,\mathrm{s}$, and why the reduced algebra cannot carry the rotation. -->
+
+<a href="articles_physics/quaternion-and-reduced-biquaternion-models-in-rigid-body-control.html">Quaternion and Reduced-Biquaternion Models in Rigid-Body Control</a>
+<!-- The quaternion PD law $\tau=k_p e_v-k_d\omega$ on $q_e=q^*\otimes q_d=(e_0,e_v)$ with $V=\frac12\omega^{\mathsf T}J\omega+2k_p(1-e_0)$ and $\dot V=-k_d\lVert\omega\rVert^2$; the rest-to-rest $60^\circ$ maneuver with $J=\operatorname{diag}(1,2,3)$: peak torques $1,2,3,4$, settling $4.726,3.056,2.463,2.362\,\mathrm{s}$, errors at $20\,\mathrm{s}$ from $0.0741^\circ$ to $9.4\times10^{-5}{}^\circ$; and the commutative reduced algebra as a carrier of the three-axis vector only. -->
+
+<a href="articles_physics/dual-quaternion-tool-path-planning-for-five-axis-machining.html">Dual-Quaternion Tool Path Planning for Five-Axis Machining</a>
+<!-- The pose $q=q_0+\varepsilon q_1$ with $q_1=\frac12(0,t)q_0$; DLB's angle $2\arctan\frac{w\sin(\theta/2)}{1-w+w\cos(\theta/2)}$ and the ScLERP screw $A(A^*B)^w$; the $90^\circ$ screw with $\lambda=0.5$: quarter-point errors $0.902^\circ$ and $0.01542$; the kinematic map's two branches and singularity; the joint limits as joint-space inequalities no algebra removes; $48$ against $36$ real multiplications; the guard $q_0\neq0$. -->
+
+<a href="articles_physics/quaternion-based-rigid-body-integrators-for-molecular-dynamics.html">Quaternion-Based Rigid-Body Integrators for Molecular Dynamics</a>
+<!-- The free rigid body split into three exact sub-flows (a plane rotation of $L$ and an exponential boost of $q$), composed by Strang; energy fluctuation $8.35\times10^{-6}$, $3.3\times10^{-7}$, $1.0\times10^{-8}$ at $h=0.05,0.01,0.002$, bounded at $3.3\times10^{-7}$ over $20000$ steps with $\lVert q\rVert-1=0.0$; explicit Euler $+11.6\%$ in energy and $+10.9\%$ in the Casimir; the rotational temperature $\frac32k_BT$; no constraint force needed; the reduced algebra cannot carry the orientation. -->
+
+### Optics, Waves, Fields and Energy
+
+<a href="articles_physics/three-phase-power-theory-and-the-reduced-biquaternion-calculus.html">Three-Phase Power Theory and the Reduced-Biquaternion Calculus</a>
+<!-- The voltage and current multivectors of a three-phase system in $\mathrm{Cl}_3$ multiply to the power multivector: scalar active power $p=v_0i_0+v_\alpha i_\alpha+v_\beta i_\beta$, bivector reactive power $-q\,e_1e_2$ and vector distortion $v_0\vec i+i_0\vec v$. The balanced sinusoidal case lies in the complex power plane $P+QJ$, $J=-e_1e_2$, and the reduced biquaternion display $\breve S=P+Q\vec u_{\mathrm r}$ carries it with idempotent coordinates $P\mp iQ$ and reduced norm $P^2+Q^2=(3VI)^2$; the display is an isomorphism of the plane only, the space vectors display as $\breve v\breve i^\star=p+q\vec u_{\mathrm r}$, the compensating current is $\breve i^\ast=v^{-2}p\,\breve v$, and the verification numbers at $230$ V, $10$ A, $30^\circ$ and in the unbalanced case. -->
+
+<a href="articles_physics/jones-mueller-and-stokes-calculus-in-biquaternion-form.html">Jones, Mueller and Stokes Calculus in Biquaternion Form</a>
+<!-- The Jones matrix as a biquaternion element under $\mathbb B\cong M_2(\mathbb C)$, the retarder as $\cos\frac\delta2 I-i\sin\frac\delta2\hat n\cdot\sigma$ rotating the Poincaré sphere, the Mueller matrices of the wave plates and polarisers, the state $(1,0.6,0,0.8)$ sent to $(1,0.6,\pm0.8,0)$, the six-setting polarimeter with normal matrix $\operatorname{diag}(6,2,2,2)$, estimate $(2,1,0.2,-0.8)$ and degree $0.648$, the arithmetic $12$ against $16$ multiplications, and the polariser as the zero divisor $\det J=0$. -->
+
+<a href="articles_physics/quaternion-rotations-for-ambisonic-sound-field-rendering.html">Quaternion Rotations for Ambisonic Sound-Field Rendering</a>
+<!-- The first-order ambisonic record $(1,\hat u)\in\mathbb H$ rotated by $b\mapsto q\otimes b\otimes q^*$ (pressure invariant); the plane rotation $\cos\theta,\sin\theta$ about $z$: $(1,1,0,0)\mapsto(1,0,1,0)$ at $90^\circ$, $0.866025$ at $30^\circ$; the Wigner-$D$ block $(2L+1)^2=9,25,49,81$ and cumulative $10,35,84,165$; the reduced algebra is too commutative for $SO(3)$. -->
+
+<a href="articles_physics/quaternion-finite-element-methods-for-electromagnetic-problems.html">Quaternion Finite Element Methods for Electromagnetic Problems</a>
+<!-- The 1D element matrices $K_e=\frac1h[[1,-1],[-1,1]]$, $M_e=\frac h6[[2,1],[1,2]]$; the first Dirichlet eigenvalue $12$, $10.384$, $10.000$, $9.901$ for $n=2,4,8,16$ against $\pi^2=9.8696$ (errors $2.130,0.514,0.130,0.031$, $O(h^2)$); the quaternion assembly is four identical copies; the reduced carrier two complex systems. -->
+
+<a href="articles_physics/reduced-biquaternion-finite-difference-time-domain-schemes.html">Reduced-Biquaternion Finite-Difference Time-Domain Schemes</a>
+<!-- The leapfrog CFL numbers $S\le1$ (1D), $0.7071$ (2D), $0.5774$ (3D); the quaternion FDTD is four real components and the reduced carrier two complex channels; the update is division-free; the norm normalisation guard $u_\pm\neq0$. -->
+
+<a href="articles_physics/quaternion-and-clifford-models-of-anisotropic-elasticity-and-seismic-imaging.html">Quaternion and Clifford Models of Anisotropic Elasticity and Seismic Imaging</a>
+<!-- The elasticity tensor's $21$ components ($1\oplus1\oplus5\oplus5\oplus9$ under $SO(3)$); a VTI medium ($C_{11}=30$, $C_{33}=20$, $C_{13}=8$, $C_{44}=6$, $C_{66}=9$ GPa, $\rho=2.5$) gives the three body-wave speeds $2.8284$, $1.5492$, $1.5492$ km/s at $\theta=0^\circ$ and $3.4641$, $1.8974$, $1.5492$ at $\theta=90^\circ$ ($\varepsilon=\gamma=0.5$, $\delta=0$); at $45^\circ$ the Christoffel eigenvalues $7.500$, $8.067$, $22.933$ GPa, the qP polarisation $54.83^\circ$ from the axis and the qP ray $58.95^\circ$ ($13.95^\circ$ off the normal); the polarisation triad as pure quaternions; the reduced-carrier guard $x_\pm\neq0$. -->
+
+### Machine Learning, Quantum Compilation and Sensing
+
+<a href="articles_physics/quaternion-valued-neural-network-compression.html">Quaternion-Valued Neural Network Compression</a>
+<!-- A quaternion dense layer $y_i=\sum_jW_{ij}\otimes x_j$ has $4mn$ real parameters against $16mn$ for the real layer ($1024\times1024$: $4{,}194{,}304$ against $16{,}777{,}216$) at the same $16mn$ ($12mn$ bilinear) multiplications; the weights act on one side; the reduced layer is two independent complex layers. -->
+
+<a href="articles_physics/compiling-quaternion-rotations-to-fault-tolerant-quantum-gates.html">Compiling Quaternion Rotations to Fault-Tolerant Quantum Gates</a>
+<!-- The gate $U(q)=q_0I-i\vec q\cdot\vec\sigma$ with the Euler angles $\cos\frac\beta2=\sqrt{q_0^2+q_3^2}$, $\alpha\pm\gamma=2\operatorname{atan2}(q_3,q_0)$, $2\operatorname{atan2}(q_2,q_1)$; the $T$-count $3\log_2(1/\varepsilon)$ per axis ($30$, $60$, $90$ at $\varepsilon=10^{-3},10^{-6},10^{-9}$), $90$ per quaternion rotation, $90{,}000$ for $K=1000$; the reduced gate guard $q_\pm\neq0$. -->
+
+<a href="articles_physics/quaternion-state-tomography-and-frame-operators.html">Quaternion-State Tomography and Frame Operators</a>
+<!-- The frame operator $S=\sum_ja_ja_j^{\mathsf T}$ invertible iff the directions span $\mathbb R^4$; the $\pm e_i$ design gives $S=2I_4$, $\hat x_i=(y_{+i}-y_{-i})/2$, variance $\sigma^2/2$; the $e_i$ design $S=I_4$, variance $\sigma^2$; the reduced carrier idempotent-line directions are rank-deficient. -->
+
+<a href="articles_physics/quaternion-magnetometry-and-spin-precession-sensing.html">Quaternion Magnetometry and Spin-Precession Sensing</a>
+<!-- The precession quaternion $q(t)=\cos\frac{\omega t}{2}+\hat n\sin\frac{\omega t}{2}$ with $B=\theta/(\gamma t)$, $\theta=2\arccos q_0$; at $\gamma/2\pi=28\,\mathrm{GHz/T}$ a $1\,\mathrm{fT}$ field gives $\omega=1.759\times10^{-4}\,\mathrm{rad/s}$; the shot-noise limit $\delta\theta=5\times10^{-5}$, $\delta B=2.84\times10^{-16}\,\mathrm{T}$ at $N=10^8$, $t=1\,\mathrm{s}$; the reduced record guard $q_\pm\neq0$. -->

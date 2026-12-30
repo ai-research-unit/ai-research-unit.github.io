@@ -274,8 +274,6 @@
 
 ### Informational-Material Theory on Reduced Biquaternions
 
-#### The Lead
-
 <a href="../articles_maths/informational-material-theory-on-reduced-biquaternions.html">Informational-Material Theory on Reduced Biquaternions: The Common Setting</a>
 
 #### The Common Object
@@ -294,25 +292,55 @@
 
 <a href="../articles_maths/informational-theory-on-reduced-biquaternions-states-entropy-and-relative-entropy.html">Informational Theory on Reduced Biquaternions: States, Entropy and Relative Entropy</a>
 
+##### The Informational Sector
+
 <a href="../articles_maths/the-informational-sector-of-the-reduced-biquaternions.html">The Informational Sector of the Reduced Biquaternions</a>
 
+<a href="../articles_maths/reduced-biquaternion-reference-frames-and-the-relative-sectors.html">Reduced Biquaternion Reference Frames and the Relative Sectors</a>
+
+##### N-Regularity and Radiality
+
 <a href="../articles_maths/the-four-strata-in-the-informational-sector-of-the-reduced-biquaternions.html">The Four Strata in the Informational Sector of the Reduced Biquaternions</a>
+
+##### Channels and Measurements
 
 <a href="../articles_maths/reduced-biquaternion-channels-kraus-operators-choi-rank-and-the-reversible-irreversible-dichotomy.html">Reduced Biquaternion Channels: Kraus Operators, Choi Rank and the Reversible–Irreversible Dichotomy</a>
 
 <a href="../articles_maths/reduced-biquaternion-measurements-povms-effects-and-the-positive-cone.html">Reduced Biquaternion Measurements: POVMs, Effects and the Positive Cone</a>
 
+<a href="../articles_maths/reduced-biquaternion-decoherence-and-the-pointer-states.html">Reduced Biquaternion Decoherence and the Pointer States</a>
+
+##### Composite Systems and Registers
+
 <a href="../articles_maths/reduced-biquaternion-registers-tensor-products-partial-trace-and-the-absence-of-entanglement.html">Reduced Biquaternion Registers: Tensor Products, Partial Trace and the Absence of Entanglement</a>
 
 <a href="../articles_maths/reduced-biquaternion-multi-factor-registers-the-chain-the-central-involution-and-the-cut-bound.html">Reduced Biquaternion Multi-Factor Registers: the Chain, the Central Involution and the Cut Bound</a>
+
+<a href="../articles_maths/reduced-biquaternion-redundancy-and-the-classical-record.html">Reduced Biquaternion Redundancy and the Classical Record</a>
+
+##### Entropy and Information
 
 <a href="../articles_maths/reduced-biquaternion-entropy-inequalities-subadditivity-monogamy-and-the-cut-bound.html">Reduced Biquaternion Entropy Inequalities: Subadditivity, Monogamy and the Cut Bound</a>
 
 <a href="../articles_maths/reduced-biquaternion-accessible-information-and-discord.html">Reduced Biquaternion Accessible Information and Discord</a>
 
+<a href="../articles_maths/reduced-biquaternion-black-hole-information-and-the-page-curve.html">Reduced Biquaternion Black-Hole Information and the Page Curve</a>
+
+##### Protocols
+
+<a href="../articles_maths/reduced-biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Reduced Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
+
+##### Thermality and Information Thermodynamics
+
 <a href="../articles_maths/reduced-biquaternion-thermality-gibbs-states-kms-and-modular-hamiltonian.html">Reduced Biquaternion Thermality: Gibbs States, KMS and Modular Hamiltonian</a>
 
 <a href="../articles_maths/reduced-biquaternion-information-thermodynamics-landauer-szilard-and-the-free-energy.html">Reduced Biquaternion Information Thermodynamics: Landauer, Szilard and the Free Energy</a>
+
+<a href="../articles_maths/reduced-biquaternion-thermodynamics-of-computation.html">Reduced Biquaternion Thermodynamics of Computation</a>
+
+<a href="../articles_maths/reduced-biquaternion-resource-theories.html">Reduced Biquaternion Resource Theories</a>
+
+##### Asymptotics and Tensor Powers
 
 <a href="../articles_maths/reduced-biquaternion-large-deviations-sanov-and-the-empirical-distribution.html">Reduced Biquaternion Large Deviations: Sanov and the Empirical Distribution</a>
 
@@ -330,19 +358,7 @@
 
 <a href="../articles_maths/reduced-biquaternion-spectral-points-and-the-restriction-order.html">Reduced Biquaternion Spectral Points and the Restriction Order</a>
 
-<a href="../articles_maths/reduced-biquaternion-information-protocols-no-cloning-teleportation-and-error-correction.html">Reduced Biquaternion Information Protocols: No-Cloning, Teleportation and Error Correction</a>
-
-<a href="../articles_maths/reduced-biquaternion-resource-theories.html">Reduced Biquaternion Resource Theories</a>
-
-<a href="../articles_maths/reduced-biquaternion-redundancy-and-the-classical-record.html">Reduced Biquaternion Redundancy and the Classical Record</a>
-
-<a href="../articles_maths/reduced-biquaternion-decoherence-and-the-pointer-states.html">Reduced Biquaternion Decoherence and the Pointer States</a>
-
-<a href="../articles_maths/reduced-biquaternion-reference-frames-and-the-relative-sectors.html">Reduced Biquaternion Reference Frames and the Relative Sectors</a>
-
-<a href="../articles_maths/reduced-biquaternion-black-hole-information-and-the-page-curve.html">Reduced Biquaternion Black-Hole Information and the Page Curve</a>
-
-<a href="../articles_maths/reduced-biquaternion-thermodynamics-of-computation.html">Reduced Biquaternion Thermodynamics of Computation</a>
+##### Metrology and Experiments
 
 <a href="../articles_maths/reduced-biquaternion-metrology-the-fisher-information-and-the-cramer-rao-bound.html">Reduced Biquaternion Metrology: the Fisher Information and the Cramér–Rao Bound</a>
 
@@ -352,15 +368,25 @@
 
 <a href="../articles_maths/material-theory-on-reduced-biquaternions-the-material-sector-forms-and-strata.html">Material Theory on Reduced Biquaternions: The Material Sector, Forms and Strata</a>
 
+##### The Material Sector
+
 <a href="../articles_maths/the-element-the-conjugations-the-lie-algebra-and-the-adjoint-action-in-the-material-sector.html">The Element, the Conjugations, the Lie Algebra and the Adjoint Action in the Material Sector</a>
 
+##### Forms and Signatures
+
 <a href="../articles_maths/the-forms-the-polarizations-and-the-norms-in-the-material-sector.html">The Forms, the Polarizations and the Norms in the Material Sector</a>
+
+##### N-Regularity and Radiality
 
 <a href="../articles_maths/the-squaring-map-the-level-sets-of-n-and-the-topology-of-the-null-cone-in-the-material-sector.html">The Squaring Map, the Level Sets of N and the Topology of the Null Cone in the Material Sector</a>
 
 <a href="../articles_maths/the-four-strata-of-n-regularity-and-radiality-in-the-material-sector.html">The Four Strata of N-Regularity and Radiality in the Material Sector</a>
 
+##### Congruence and Orbits
+
 <a href="../articles_maths/the-congruence-group-the-operators-and-the-orbits-of-the-material-sector.html">The Congruence Group, the Operators and the Orbits of the Material Sector</a>
+
+##### Analysis on a Material Sector
 
 <a href="../articles_maths/the-derivative-regularity-and-the-dalembertian-in-the-material-sector.html">The Derivative, Regularity and the d'Alembertian in the Material Sector</a>
 
@@ -370,14 +396,26 @@
 
 <a href="../articles_maths/the-two-sectors-and-informational-material-relations-on-reduced-biquaternions.html">The Two Sectors and Informational-Material Relations on Reduced Biquaternions</a>
 
+##### Forms and Norms Compared
+
 <a href="../articles_maths/the-forms-and-norms-of-the-two-sectors-of-the-reduced-biquaternion-algebra.html">The Forms and Norms of the Two Sectors of the Reduced Biquaternion Algebra</a>
+
+##### Spectrum, Invariants and the One Identity
 
 <a href="../articles_maths/the-spectrum-the-symmetric-functions-and-the-one-identity-on-the-two-sectors.html">The Spectrum, the Symmetric Functions and the One Identity on the Two Sectors</a>
 
+##### Similarity and Congruence
+
 <a href="../articles_maths/similarity-and-congruence-on-the-two-sectors.html">Similarity and Congruence on the Two Sectors</a>
+
+##### Cones, Idempotents and Squaring
 
 <a href="../articles_maths/the-n-null-cones-the-idempotents-and-the-squaring-map-on-the-two-sectors.html">The N-Null Cones, the Idempotents and the Squaring Map on the Two Sectors</a>
 
+##### Transfer and Limits
+
 <a href="../articles_maths/what-transfers-between-the-two-theories-and-what-does-not.html">What Transfers Between the Two Theories and What Does Not</a>
+
+##### The Sign of the Norm
 
 <a href="../articles_maths/the-sign-of-the-norm-on-the-two-sectors.html">The Sign of the Norm on the Two Sectors</a>
