@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Krein Norm and Its Partition of the Reduced Biquaternion Algebra — Biquaternion Universe</title>
+  <meta name="description" content="On the real four-space of the reduced biquaternion algebra the plain sesquilinear form is an indefinite Hermitian form of signature: its negative space is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-krein-norm-and-its-partition-of-the-reduced-biquaternion-algebra"><strong>The Krein Norm and Its Partition of the Reduced Biquaternion Algebra</strong></h1>
+<h2 id="introduction">Introduction</h2>
+<p>On the real four-space of the reduced biquaternion algebra the plain sesquilinear form
+$$
+\langle\breve Q_1,\breve Q_2\rangle_* = Q_{1t}\bar Q_{2t}-Q_{1r}\bar Q_{2r},\qquad \langle\breve Q\rangle_*=|Q_t|^{2}-|Q_r|^{2}
+$$
+is an indefinite Hermitian form of signature $(2,2)$: its negative space is one-dimensional as a complex space, its positive space one-dimensional, and the form is a <strong>Krein inner product</strong>, that is an indefinite inner product for which the space splits into two orthogonal definite parts. This article introduces the <strong>Krein norm</strong> $\langle\breve Q\rangle_*$, its <strong>partition</strong> of the algebra into the Kr-regular set $\{\langle\breve Q\rangle_*\neq0\}$ and the Kr-degenerate set $\{\langle\breve Q\rangle_*=0\}$, the two sign regions, the null cone, the Lagrangian planes and the Witt index, and it compares the Kr-partition with the algebraic (reduced-norm) partition of the four strata.</p>
+<p><strong>The results.</strong>
+1. <strong>The fundamental symmetry.</strong> The tessarine sign $\breve Q\mapsto\breve Q_{\mathrm{ts}}=Q_t-Q_r\vec u_{\mathrm r}$ is an $\langle\cdot,\cdot\rangle_*$-self-adjoint involution, and $\langle\breve Q_1,\breve Q_2\rangle_*=\langle\breve Q_1,\breve Q_{2,\mathrm{ts}}\rangle_{\mathrm{ts}*}$. In the orthogonal decomposition $\mathbb B_{\mathrm{red}}=\mathbb C\cdot1\oplus\mathbb C\cdot\vec u_{\mathrm r}$ the form $\langle\cdot,\cdot\rangle_*$ is $+|Q_t|^{2}$ on the scalar line and $-|Q_r|^{2}$ on the axis line: the Krein signature is $(1,1)$ over $\mathbb C$, that is $(2,2)$ over $\mathbb R$.
+2. <strong>The partition.</strong> $\mathbb B_{\mathrm{red}}=\{\langle\breve Q\rangle_*\neq0\}\sqcup\{\langle\breve Q\rangle_*=0\}$: the <strong>Kr-regular set</strong> $\{|Q_t|\neq|Q_r|\}$ and the <strong>Kr-degenerate cone</strong> $\{|Q_t|=|Q_r|\}$, a real cone of dimension $3$.
+3. <strong>The sign regions.</strong> The Kr-regular set splits into $\mathcal K_+=\{|Q_t|&gt;|Q_r|\}$ and $\mathcal K_-=\{|Q_t|&lt;|Q_r|\}$, both open, both invariant under multiplication by $\mathbb C^{*}$, and exchanged by multiplication by $\vec u_{\mathrm r}$ and by the star; $\mathcal K_+$ contains the scalar line minus the origin and $\mathcal K_-$ the axis line minus the origin.
+4. <strong>The cone.</strong> The Kr-degenerate cone is the cone over the Clifford torus $T^{2}$: its projectivisation is the torus $T^{2}$; the two idempotent lines and $\mathbb C(1\pm\vec u_{\mathrm r})$, $\mathbb C(i\pm\vec u_{\mathrm r})$ are complex lines of the cone.
+5. <strong>The Witt index.</strong> The Witt index of $\langle\cdot,\cdot\rangle_*$ is $2$: the maximal isotropic real planes are the Lagrangian planes, they form two circles (two rulings), and they are exactly the $2$-planes on which the form vanishes identically.
+6. <strong>The doubly-null set.</strong> $\{\langle\breve Q\rangle_*=0\}\cap\{\langle\breve Q\rangle_{\mathrm{ts}}=0\}=\mathbb C\Pi_{\mathrm{id},++}\cup\mathbb C\Pi_{\mathrm{id},--}$: the doubly-null set is the union of the two idempotent lines, that is $\Sigma_{01}\cup\Sigma_{00}$; it is <strong>not</strong> $\{0\}$.
+7. <strong>The comparison with the algebraic strata.</strong> The Kr-degenerate cone is not nested in the N-null set and conversely: $\Sigma_{10}\subset\mathcal K_+$, $\Sigma_{01}\cup\Sigma_{00}$ is contained in the cone, and the regular stratum $\Sigma_{11}$ meets all three sets $\mathcal K_+$, $\mathcal K_-$ and the cone.
+8. <strong>The definite twin.</strong> $\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_t|^{2}+|Q_r|^{2}$ has no degenerate locus except $0$: its Kr-degenerate set is the singleton $\{0\}$, and $\mathbb B_{\mathrm{red}}\setminus\{0\}$ is a single region of definite sign. This is the reduced-specific phenomenon: the two twins $\langle\cdot\rangle_*$ and $\langle\cdot\rangle_{\mathrm{ts}*}$ are the difference and the sum of the same two squares.</p>
+<p><strong>The warning.</strong> The Kr-partition (by the sign of $\langle\cdot\rangle_*$) is not the algebraic partition (by the reduced norm $Q_+Q_-$). The non-invertible set is the union of the two idempotent lines, a subset of the cone; but the generic point of the cone is a unit, and the generic point of the positive region is not a unit either.</p>
+<p><strong>The boundaries.</strong> The four forms are <em>The Forms of the Algebra of the Reduced Biquaternions</em>; the geometry of the cones and level sets is <em>The Algebraic Norms of the Reduced Biquaternion Algebra: Cones and Level Sets</em>; the four strata are <em>The Four Strata of the Reduced Biquaternion Algebra</em>; the invertibility criterion is <em>Norm and Invertibility in the Algebra of the Reduced Biquaternions</em>; the rank-one operators of the form are <em>The Sesquilinear Forms on the Reduced Biquaternion Space</em>.</p>
+<p><strong>Notation.</strong> $\breve Q=Q_t+Q_r\vec u_{\mathrm r}$, $Q_t,Q_r\in\mathbb C$; $Q_\pm=Q_t\mp iQ_r$; $Q_{\mathrm{ts}}=Q_t-Q_r\vec u_{\mathrm r}$; $\Pi_{\mathrm{id},\pm}=\tfrac12(1\pm i\vec u_{\mathrm r})$; $\Sigma_{ij}$ the four algebraic strata.</p>
+<h2 id="the-krein-inner-product-and-its-fundamental-symmetry">The Krein Inner Product and Its Fundamental Symmetry</h2>
+<p><strong>Theorem (the Krein structure).</strong> The form $\langle\cdot,\cdot\rangle_*$ is a Krein inner product on the real four-space: $\mathbb B_{\mathrm{red}}=\mathbb C\cdot1\oplus\mathbb C\cdot\vec u_{\mathrm r}$, the two lines are $\langle\cdot,\cdot\rangle_*$-orthogonal, and
+$$
+\langle\breve Q_1,\breve Q_2\rangle_*=\langle\breve Q_1,\breve Q_{2,\mathrm{ts}}\rangle_{\mathrm{ts}*}
+$$
+with $\breve Q_{2,\mathrm{ts}}=Q_{2t}-Q_{2r}\vec u_{\mathrm r}$. The tessarine sign is $\langle\cdot,\cdot\rangle_*$-self-adjoint, $\langle\breve Q_{1,\mathrm{ts}},\breve Q_2\rangle_*=\langle\breve Q_1,Q_{2,\mathrm{ts}}\rangle_*$, and its $\pm1$-eigenspaces are the scalar line and the axis line.</p>
+<p><em>Proof.</em> On the scalar line $\langle a\rangle_*=|a|^{2}$ and on the axis line $\langle a\vec u_{\mathrm r}\rangle_*=-|a|^{2}$: the two lines are non-degenerate and orthogonal (their inner product is $Q_{1t}\bar Q_{2t}-Q_{1r}\bar Q_{2r}$ with one of the two coordinates zero). For the identity, $\langle\breve Q_1,\breve Q_{2,\mathrm{ts}}\rangle_{\mathrm{ts}*}=Q_{1t}\bar Q_{2t}+Q_{1r}\overline{(-Q_{2r})}=Q_{1t}\bar Q_{2t}-Q_{1r}\bar Q_{2r}$. Self-adjointness is the computation $\langle\breve Q_{1,\mathrm{ts}},\breve Q_2\rangle_*=\bar Q_{1t}Q_{2t}+\bar Q_{1r}Q_{2r}$ — reordered, $Q_{1t}\bar Q_{2t}+Q_{1r}\bar Q_{2r}=\langle\breve Q_1,\breve Q_{2,\mathrm{ts}}\rangle_*$. The eigenspaces of the tessarine sign are the scalar line ($+1$) and the axis line ($-1$).</p>
+<p><strong>Corollary (the signature).</strong> Over $\mathbb R$ the form $\langle\cdot,\cdot\rangle_*$ has signature $(2,2)$: $q_1^{2}+q_2^{2}-q_3^{2}-q_4^{2}$ in the basis $1,i,\vec u_{\mathrm r},i\vec u_{\mathrm r}$ with $Q_t=q_1+iq_2$, $Q_r=q_3+iq_4$; over $\mathbb C$ the Hermitian form $\langle\cdot,\cdot\rangle_*$ has inertia $(1,1)$, with positive space $\mathbb C\cdot1$ and negative space $\mathbb C\cdot\vec u_{\mathrm r}$.</p>
+<p><em>Proof.</em> In the real basis the form is diagonal $(1,1,-1,-1)$ — the two squares of the components of $Q_t$ and the two negative squares of the components of $Q_r$. The complex inertia is read from the decomposition of the previous theorem.</p>
+<h2 id="the-kr-regular-and-kr-degenerate-partition">The Kr-Regular and Kr-Degenerate Partition</h2>
+<p><strong>Definition (the Kr-partition).</strong> The <strong>Krein norm</strong> is $\langle\breve Q\rangle_*=|Q_t|^{2}-|Q_r|^{2}$. The <strong>Kr-regular set</strong> is $\{\langle\breve Q\rangle_*\neq0\}$, the <strong>Kr-degenerate set</strong> is $\{\langle\breve Q\rangle_*=0\}$; an element is Kr-regular or Kr-degenerate accordingly.</p>
+<p><strong>Theorem (the partition).</strong>
+$$
+\mathbb B_{\mathrm{red}}=\{|Q_t|\neq|Q_r|\}\sqcup\{|Q_t|=|Q_r|\},
+$$
+and the Kr-degenerate set is the cone $\{|Q_t|=|Q_r|\}$ generated by the torus $\{Q_t=e^{i\alpha}t,\ Q_r=e^{i\beta}t;\ t\ge0\}$.</p>
+<p><em>Proof.</em> For any real number $\langle\breve Q\rangle_*$ one has $\langle\breve Q\rangle_*\neq0$ or $\langle\breve Q\rangle_*=0$, and $|Q_t|^{2}-|Q_r|^{2}=0$ iff $|Q_t|=|Q_r|$; the parametrisation with $t\ge0$ runs over all such pairs since $Q_t$ and $Q_r$ are complex.</p>
+<p><strong>Theorem (the Kr-degenerate set is a cone).</strong> The Kr-degenerate set is invariant under multiplication by $\mathbb C^{*}$: $\langle\lambda\breve Q\rangle_*=|\lambda|^{2}\langle\breve Q\rangle_*$ for $\lambda\in\mathbb C$; it is closed, arcwise connected and has real dimension $3$, with the origin as its only singular set.</p>
+<p><em>Proof.</em> The scaling identity is the expansion $|\lambda Q_t|^{2}-|\lambda Q_r|^{2}=|\lambda|^{2}(|Q_t|^{2}-|Q_r|^{2})$, which also proves the invariance of regularity. $\{0\}$ is the vertex; the set $\{|Q_t|=|Q_r|=t&gt;0\}$ is the product of the two circles of radius $t$: a torus, connected, of real dimension $3$ with the vertex adjoined. Away from the origin the defining function $\langle\breve Q\rangle_*$ has gradient $2(q_1,q_2,-q_3,-q_4)\neq0$: the cone is smooth outside $0$.</p>
+<h2 id="the-two-sign-regions">The Two Sign Regions</h2>
+<p><strong>Theorem (the sign regions).</strong> The Kr-regular set is the disjoint union $\mathcal K_+\sqcup\mathcal K_-$ of
+$$
+\mathcal K_+=\{|Q_t|&gt;|Q_r|\},\qquad \mathcal K_-=\{|Q_t|&lt;|Q_r|\},
+$$
+both open, arcwise connected, invariant under multiplication by $\mathbb C^{*}$ and under the involution of the bar; the multiplication by $\vec u_{\mathrm r}$ and the star exchange them.</p>
+<p><em>Proof.</em> $\langle\breve Q\rangle_*$ is continuous and real-valued and vanishes exactly on the cone, so each of $\mathcal K_{\pm}$ is open and is a union of connected components of the complement. Scaling by $\lambda\in\mathbb C^{*}$ multiplies $\langle\breve Q\rangle_*$ by $|\lambda|^{2}$ and preserves each region; multiplication by $\vec u_{\mathrm r}$ sends $(Q_t,Q_r)$ to $(Q_r,Q_t)$ and negates the norm, so it exchanges the regions; the star has $Q^{*}_t=\bar Q_t$, $Q^{*}_r=-\bar Q_r$ and preserves $|Q_t|^{2}-|Q_r|^{2}$; the bar conjugates the coefficients and preserves the norm. Connectivity: for $\breve Q\in\mathcal K_+$ the path $s\mapsto(Q_t,sQ_r)$, $s\in[0,1]$, stays in $\mathcal K_+$ because $|sQ_r|\le|Q_r|&lt;|Q_t|$, and joins $\breve Q$ to the punctured scalar line, which is connected; for $\breve Q\in\mathcal K_-$ the path $s\mapsto(sQ_t,Q_r)$ joins $\breve Q$ to the punctured axis line, which is connected.</p>
+<p><strong>Corollary (the two lines).</strong> The scalar line $\mathbb C$ minus $0$ lies in $\mathcal K_+$; the axis line $\mathbb C\vec u_{\mathrm r}$ minus $0$ lies in $\mathcal K_-$; the two idempotent lines lie in the cone.</p>
+<p><em>Proof.</em> On $\mathbb C\cdot1$: $\langle\breve Q\rangle_*=|a|^{2}&gt;0$; on $\mathbb C\cdot\vec u_{\mathrm r}$: $-|a|^{2}&lt;0$; on $\mathbb C\Pi_{\mathrm{id},\pm}$ one of $Q_\pm$ vanishes and $\langle\breve Q\rangle_*=\mathrm{Re}(Q_+\bar Q_-)=0$.</p>
+<h2 id="the-witt-index-and-the-lagrangian-planes">The Witt Index and the Lagrangian Planes</h2>
+<p><strong>Theorem (the Witt index).</strong> Let $b(\breve Q_1,\breve Q_2)=\mathrm{Re}\langle\breve Q_1,\breve Q_2\rangle_*$; in the real coordinates this is $q_1q_1'+q_2q_2'-q_3q_3'-q_4q_4'$, a symmetric bilinear form of signature $(2,2)$. Its Witt index is $2$: the maximal totally isotropic subspaces are the real $2$-planes on which $b$ vanishes identically, and they exist.</p>
+<p><em>Proof.</em> If $W$ is totally isotropic then $W\subset W^{\perp}$ and $\dim W\le\tfrac12\dim\mathbb R^{4}=2$. The plane $\mathbb C(1+\vec u_{\mathrm r})$ is totally isotropic: for $\breve Q=\lambda(1+\vec u_{\mathrm r})$ and $\breve Q'=\mu(1+\vec u_{\mathrm r})$ one has $Q_t=Q_r=\lambda$ and $Q'_t=Q'_r=\mu$, so $b(\breve Q,\breve Q')=\mathrm{Re}(\lambda\bar\mu-\lambda\bar\mu)=0$. Hence the Witt index is $2$.</p>
+<p><strong>Theorem (the Lagrangian planes).</strong> The Lagrangian planes of $b$ form two circles
+$$
+\mathcal L^{(1)}=\bigl\{\mathbb C(e^{i\theta}+\vec u_{\mathrm r}):\theta\in S^{1}\bigr\},\qquad
+\mathcal L^{(2)}=\bigl\{\operatorname{span}_{\mathbb R}\bigl\{e^{i\theta}(1+\vec u_{\mathrm r}),\ e^{i\theta}(i-i\vec u_{\mathrm r})\bigr\}:\theta\in S^{1}\bigr\}.
+$$
+Each plane of $\mathcal L^{(1)}$ is a complex line; the planes of $\mathcal L^{(2)}$ are not complex lines; through the point $[1+\vec u_{\mathrm r}]$ there pass exactly the two planes $\mathbb C(1+\vec u_{\mathrm r})$ and $\operatorname{span}_{\mathbb R}\{1+\vec u_{\mathrm r},i-i\vec u_{\mathrm r}\}$, one from each family.</p>
+<p><em>Proof.</em> Let $v=1+\vec u_{\mathrm r}=e_1+e_3$; then $b(v,w)=w_1-w_3$, so $v^{\perp}=\{w:w_1=w_3\}$, of dimension $3$. A vector of $v^{\perp}$ is isotropic iff $w_1^2+w_2^2=w_3^2+w_4^2$, which with $w_1=w_3$ gives $w_2^2=w_4^2$, that is $w_2=\pm w_4$. The sign $+$ gives the plane $w_1=w_3$, $w_2=w_4$, that is $w=(w_1+iw_2)(1+\vec u_{\mathrm r})$: the complex line $\mathbb C(1+\vec u_{\mathrm r})$; the sign $-$ gives $w_1=w_3$, $w_2=-w_4$, that is $\operatorname{span}_{\mathbb R}\{1+\vec u_{\mathrm r},i-i\vec u_{\mathrm r}\}$. These are the only two, and multiplying by $e^{i\theta}$ produces two circles of them since multiplication by $e^{i\theta}$ scales $b$ by $1$. The plane of the second family is not a complex line because $i(1+\vec u_{\mathrm r})$ is not in it: $i+i\vec u_{\mathrm r}$ has coordinates $(w_1,w_2,w_3,w_4)=(0,1,0,1)$; the equation of the plane is $w_1=w_3$ and $w_2=-w_4$, and it fails ($1\neq-1$).</p>
+<p><strong>Corollary (the idempotent lines are Lagrangian).</strong> The two idempotent lines lie in $\mathcal L^{(1)}$: $\mathbb C\Pi_{\mathrm{id},++}=\mathbb C(e^{-i\pi/2}+\vec u_{\mathrm r})$ and $\mathbb C\Pi_{\mathrm{id},--}=\mathbb C(e^{i\pi/2}+\vec u_{\mathrm r})$, the members of $\mathcal L^{(1)}$ at $\theta=\mp\pi/2$.</p>
+<p><em>Proof.</em> $-i(-i+\vec u_{\mathrm r})=-1-i\vec u_{\mathrm r}=-(1+i\vec u_{\mathrm r})=-2\Pi_{\mathrm{id},++}$ and $i(i+\vec u_{\mathrm r})=-1+i\vec u_{\mathrm r}=-(1-i\vec u_{\mathrm r})=-2\Pi_{\mathrm{id},--}$; so the two lines are the members of $\mathcal L^{(1)}$ with $\theta=-\pi/2$ and $\theta=\pi/2$.</p>
+<h2 id="the-doubly-null-set">The Doubly-Null Set</h2>
+<p><strong>Definition (doubly null).</strong> An element is <strong>doubly null</strong> if it is null for the reduced norm and degenerate for the Krein norm: $\langle\breve Q\rangle_{\mathrm{ts}}=0$ and $\langle\breve Q\rangle_*=0$.</p>
+<p><strong>Theorem (the doubly-null set).</strong>
+$$
+\{\langle\breve Q\rangle_{\mathrm{ts}}=0\}\cap\{\langle\breve Q\rangle_*=0\}=\mathbb C\Pi_{\mathrm{id},++}\cup\mathbb C\Pi_{\mathrm{id},--}=\Sigma_{01}\cup\Sigma_{00}.
+$$
+The doubly-null set is the union of the two idempotent lines; it is <strong>not</strong> the singleton $\{0\}$.</p>
+<p><em>Proof.</em> $\langle\breve Q\rangle_{\mathrm{ts}}=0$ means $Q_+=0$ or $Q_-=0$ (the two idempotent lines); on those lines $\langle\breve Q\rangle_*=\mathrm{Re}(Q_+\bar Q_-)=0$. Conversely if $Q_+Q_-\neq0$ then $\{Q_+,Q_-\}\subset\mathbb C^{*}$ and $\langle\breve Q\rangle_*=\mathrm{Re}(Q_+\bar Q_-)$ can be $0$ (for instance $(Q_+,Q_-)=(1,i)$), so the intersection is exactly the two lines. In the notation of the four strata, the punctured idempotent lines are $\Sigma_{01}$ and the origin is $\Sigma_{00}$.</p>
+<p><strong>Corollary (the generic cone point is a unit).</strong> The Kr-degenerate cone is not contained in the non-invertible set: the points with $|Q_t|=|Q_r|=t&gt;0$ and $Q_t=Q_r$ have $Q_+=t(1-i)\neq0$ and $Q_-=t(1+i)\neq0$.</p>
+<p><em>Proof.</em> Direct evaluation of $Q_\pm=Q_t\mp iQ_r$ at $Q_t=Q_r=t$.</p>
+<h2 id="the-comparison-with-the-algebraic-strata">The Comparison with the Algebraic Strata</h2>
+<p><strong>Theorem (the position of the four strata).</strong>
+| stratum | the Kr-partition |
+|---|---|
+| $\Sigma_{10}=\{Q_+=Q_-\neq0\}=\mathbb C^{*}\cdot1$ | contained in $\mathcal K_+$ |
+| $\Sigma_{01}=\mathbb C\Pi_{\mathrm{id},++}^{\bullet}\cup\mathbb C\Pi_{\mathrm{id},--}^{\bullet}$ | contained in the cone |
+| $\Sigma_{00}=\{0\}$ | the vertex of the cone |
+| $\Sigma_{11}$ | meets $\mathcal K_+$ ($(Q_+,Q_-)=(1,2)$), meets $\mathcal K_-$ ($(Q_+,Q_-)=(-i,i)$), meets the cone ($(Q_+,Q_-)=(1,i)$) |</p>
+<p><em>Proof.</em> $\Sigma_{10}$ is $\{Q_r=0,\ Q_t\neq0\}$, on which $\langle\breve Q\rangle_*=|Q_t|^{2}&gt;0$, so $\Sigma_{10}\subset\mathcal K_+$. $\Sigma_{01}$ is the punctured idempotent lines, in the cone, and $\Sigma_{00}$ is the origin. The witnesses: for $(Q_+,Q_-)=(1,2)$ one has $Q_t=\tfrac32$ and $Q_r=\tfrac{2-1}{2i}=-\tfrac{i}{2}$, so $\langle\breve Q\rangle_*=\tfrac94-\tfrac14=2&gt;0$; for $(Q_+,Q_-)=(-i,i)$ one has $Q_t=0$ and $Q_r=1$, so $\langle\breve Q\rangle_*=-1&lt;0$; for $(Q_+,Q_-)=(1,i)$ one has $Q_t=\tfrac{1+i}{2}$ and $Q_r=\tfrac{i-1}{2i}$, of equal modulus $1/\sqrt{2}$, so $\langle\breve Q\rangle_*=0$. In each of the three pairs $Q_+\neq Q_-$ and $Q_+Q_-\neq0$, so the three witnesses lie in $\Sigma_{11}$.</p>
+<p><strong>Corollary (the partitions are transverse).</strong> Neither partition refines the other: $\Sigma_{10}\subset\mathcal K_+$ shows that an algebraic stratum can lie in a single region; $\Sigma_{11}$ meets all three parts of the Kr-partition; and the cone contains the whole of $\Sigma_{01}\cup\Sigma_{00}$ while it contains points of $\Sigma_{11}$ as well.</p>
+<p><em>Proof.</em> The four rows of the table.</p>
+<h2 id="the-definite-twin">The Definite Twin</h2>
+<p><strong>Theorem (the definite twin has no degenerate locus).</strong> For $\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_t|^{2}+|Q_r|^{2}$ the zero set is the singleton $\{0\}$; the set $\mathbb B_{\mathrm{red}}\setminus\{0\}$ is a single region of positive sign, and the level sets are the spheres $\sqrt c\,S^{3}$ for $c&gt;0$.</p>
+<p><em>Proof.</em> A sum of two moduli squared vanishes iff both vanish. The level set computation is that of the norms article.</p>
+<p><strong>Corollary (the comparison of the twins).</strong> $\langle\cdot\rangle_{\mathrm{ts}*}-\langle\cdot\rangle_{*}=2|Q_r|^{2}\ge0$ and $\langle\cdot\rangle_{\mathrm{ts}*}+\langle\cdot\rangle_{*}=2|Q_t|^{2}\ge0$: the two sesquilinear norms are the sum and the difference of the same two squares. The indefinite twin has the degenerate cone $\{|Q_t|=|Q_r|\}$; the definite twin has no degenerate locus other than the origin, and its level sets are the spheres.</p>
+<p><em>Proof.</em> Add and subtract the two definitions.</p>
+<h2 id="the-restrictions-to-the-remarkable-planes">The Restrictions to the Remarkable Planes</h2>
+<p><strong>Theorem (the restrictions).</strong> On the eight remarkable planes the Krein norm restricts as follows:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>plane</th>
+<th>parameter</th>
+<th>$\langle\breve Q\rangle_*$</th>
+<th>signature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb C\cdot1$</td>
+<td>$Q=a$</td>
+<td>$|a|^{2}$</td>
+<td>positive definite</td>
+</tr>
+<tr>
+<td>$\mathbb C\cdot\vec u_{\mathrm r}$</td>
+<td>$Q=a\vec u_{\mathrm r}$</td>
+<td>$-|a|^{2}$</td>
+<td>negative definite</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},++}$</td>
+<td>$Q=b\Pi_{\mathrm{id},++}$</td>
+<td>$0$</td>
+<td>identically null</td>
+</tr>
+<tr>
+<td>$\mathbb C\Pi_{\mathrm{id},--}$</td>
+<td>$Q=b\Pi_{\mathrm{id},--}$</td>
+<td>$0$</td>
+<td>identically null</td>
+</tr>
+<tr>
+<td>$\operatorname{span}_{\mathbb R}\{1,\vec u_{\mathrm r}\}$</td>
+<td>$Q=a+b\vec u_{\mathrm r}$</td>
+<td>$a^{2}-b^{2}$</td>
+<td>$(1,1)$</td>
+</tr>
+<tr>
+<td>$\operatorname{span}_{\mathbb R}\{i,i\vec u_{\mathrm r}\}$</td>
+<td>$Q=ai+bi\vec u_{\mathrm r}$</td>
+<td>$a^{2}-b^{2}$</td>
+<td>$(1,1)$</td>
+</tr>
+<tr>
+<td>$\operatorname{span}_{\mathbb R}\{1,i\vec u_{\mathrm r}\}$</td>
+<td>$Q=a+d\,i\vec u_{\mathrm r}$</td>
+<td>$a^{2}-d^{2}$</td>
+<td>$(1,1)$</td>
+</tr>
+<tr>
+<td>$\operatorname{span}_{\mathbb R}\{i,\vec u_{\mathrm r}\}$</td>
+<td>$Q=ai+b\vec u_{\mathrm r}$</td>
+<td>$a^{2}-b^{2}$</td>
+<td>$(1,1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Proof.</em> Substitute $Q_t,Q_r$ on each plane in $|Q_t|^{2}-|Q_r|^{2}$: on $\mathbb C\Pi_{\mathrm{id},++}$ one has $(Q_+,Q_-)=(b,0)$ and $\langle\breve Q\rangle_*=\mathrm{Re}(b\cdot0)=0$; on the four real planes $Q_t$ and $Q_r$ are, respectively, $a$ and $b$; $ai$ and $bi$; $a$ and $di$; $ai$ and $b$, giving $a^{2}-b^{2}$, $a^{2}-b^{2}$, $a^{2}-d^{2}$, $a^{2}-b^{2}$.</p>
+<p><strong>Corollary (the isotropic planes are the Lagrangian ones).</strong> The two idempotent lines are the only complex lines among the eight planes on which $\langle\breve Q\rangle_*$ vanishes identically; they are Lagrangian.</p>
+<p><em>Proof.</em> The table: the only identically-null rows are the idempotent lines. They are complex lines of the isotropic cone, hence Lagrangian by the theorem on the Lagrangian planes.</p>
+<h2 id="summary">Summary</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Krein norm</td>
+<td>$\langle\breve Q\rangle_*=|Q_t|^{2}-|Q_r|^{2}=q_1^{2}+q_2^{2}-q_3^{2}-q_4^{2}$</td>
+</tr>
+<tr>
+<td>signature</td>
+<td>$(2,2)$ over $\mathbb R$; $(1,1)$ over $\mathbb C$</td>
+</tr>
+<tr>
+<td>fundamental symmetry</td>
+<td>the tessarine sign $\breve Q\mapsto Q_t-Q_r\vec u_{\mathrm r}$</td>
+</tr>
+<tr>
+<td>Kr-regular</td>
+<td>$\{|Q_t|\neq|Q_r|\}=\mathcal K_+\sqcup\mathcal K_-$</td>
+</tr>
+<tr>
+<td>Kr-degenerate</td>
+<td>the cone $\{|Q_t|=|Q_r|\}$, over the Clifford torus $T^{2}$, dim $3$</td>
+</tr>
+<tr>
+<td>doubly null</td>
+<td>$\mathbb C\Pi_{\mathrm{id},++}\cup\mathbb C\Pi_{\mathrm{id},--}=\Sigma_{01}\cup\Sigma_{00}$</td>
+</tr>
+<tr>
+<td>Witt index</td>
+<td>$2$; Lagrangian planes: two circles $\mathcal L^{(1)},\mathcal L^{(2)}$</td>
+</tr>
+<tr>
+<td>definite twin</td>
+<td>$\langle\breve Q\rangle_{\mathrm{ts}*}=|Q_t|^{2}+|Q_r|^{2}$, zero set $\{0\}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+<th>article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\langle\breve Q\rangle_*$</td>
+<td>the Krein norm, $|Q_t|^{2}-|Q_r|^{2}$</td>
+<td><em>The Forms of the Algebra of the Reduced Biquaternions</em></td>
+</tr>
+<tr>
+<td>$\mathcal K_{\pm}$</td>
+<td>the two sign regions</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$b$</td>
+<td>the real form $\mathrm{Re}\langle\cdot,\cdot\rangle_*$ of signature $(2,2)$</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\mathcal L^{(1)},\mathcal L^{(2)}$</td>
+<td>the two circles of Lagrangian planes</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>$\Sigma_{ij}$</td>
+<td>the four algebraic strata</td>
+<td><em>The Four Strata of the Reduced Biquaternion Algebra</em></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>János Bognár, <em>Indefinite Inner Product Spaces</em> (Springer, 1974), for Krein spaces, fundamental symmetries, the Witt index and Lagrangian subspaces.</li>
+<li>Werner Greub, <em>Linear Algebra</em> (Springer, 1975), for the Witt index and the isotropic subspaces of a symmetric bilinear form.</li>
+<li><a href="the-forms-of-the-algebra-of-the-reduced-biquaternions.html">The Forms of the Algebra of the Reduced Biquaternions</a>, for the four forms, their inertias and the bridge identity.</li>
+<li><a href="the-algebraic-norms-of-the-reduced-biquaternion-algebra-cones-and-level-sets.html">The Algebraic Norms of the Reduced Biquaternion Algebra: Cones and Level Sets</a>, for the level sets and cones of the four norms.</li>
+<li><a href="the-four-strata-of-the-reduced-biquaternion-algebra.html">The Four Strata of the Reduced Biquaternion Algebra</a>, for the strata $\Sigma_{ij}$.</li>
+<li><a href="norm-and-invertibility-in-the-algebra-of-the-reduced-biquaternions.html">Norm and Invertibility in the Algebra of the Reduced Biquaternions</a>, for the invertibility criterion.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
