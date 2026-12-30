@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Material: The Congruence Group and Generator Classes — Biquaternion Universe</title>
+  <meta name="description" content="The congruence preserving the biquaternion norm is the norm-unit subgroup of. This article identifies the group, the congruence Lie algebra and the four…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-material-the-congruence-group-and-generator-classes"><strong>Biquaternion Material: The Congruence Group and Generator Classes</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The congruence preserving the biquaternion norm is the norm-unit subgroup of $\mathbb B^\times$. This article identifies the group, the congruence Lie algebra and the four generator classes, with the signature convention on the material slice.</p>
+<h2 id="the-group-and-the-lie-algebra">The group and the Lie algebra</h2>
+<p>$G_N=\{g\in\mathbb B^\times:|N(g)|=1\}$; modulo the central phase kernel the effective group is the Lorentz group (projective $\mathrm{PSL}(2,\mathbb C)$). Its Lie algebra is the traceless part
+$$
+\mathfrak{sl}(2,\mathbb C)_{\mathbb R}
+=A^-_{\mathrm{tr}}\oplus A^+_{\mathrm{tr}}
+=\mathfrak{su}(2)\oplus i\mathfrak{su}(2),
+$$
+where $A^-_{\mathrm{tr}}$ generates rotations and $A^+_{\mathrm{tr}}$ generates boosts.</p>
+<h2 id="signature">Signature</h2>
+<p>$N(\tilde Q)=-q'_t{}^2+|\vec q|^2$ on $\mathbb B_\Phi$, inertia $(3,1)$; the negative direction is $i\mathbb R e_t$. Timelike means $N&lt;0$; spacelike means $N&gt;0$; null means $N=0$.</p>
+<h2 id="the-four-classes">The four classes</h2>
+<ul>
+<li>Elliptic: conjugate to an anti-Hermitian traceless rotation; periodic compact orbits.</li>
+<li>Hyperbolic: conjugate to a Hermitian traceless boost $i\vec u$; non-compact hyperbolic orbits; timelike generator.</li>
+<li>Parabolic: null $X\neq0$ with $X^2=0$; unipotent translation.</li>
+<li>Loxodromic: generic non-aligned rotation plus boost.</li>
+</ul>
+<p>A generic congruence generator is loxodromic, not hyperbolic; the pure hyperbolic class is the boost class. There is no hyperbolic flow inside $\mathbb B_\Phi=\mathfrak u(2)$.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, no positive cone, no Gibbs state and no entropy are defined.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

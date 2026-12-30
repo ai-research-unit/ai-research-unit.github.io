@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Material: The Signature Obstruction to a Thermal Circle — Biquaternion Universe</title>
+  <meta name="description" content="This is the biquaternion instance of the obstruction chain: signature on forbids a positive cone, hence a state, a KMS condition, an imaginary-time circle…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-material-the-signature-obstruction-to-a-thermal-circle"><strong>Biquaternion Material: The Signature Obstruction to a Thermal Circle</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This is the biquaternion instance of the obstruction chain: signature $(3,1)$ on $\mathbb B_\Phi$ forbids a positive cone, hence a state, a KMS condition, an imaginary-time circle and a Matsubara ladder. The non-compactness of a hyperbolic orbit is a corollary.</p>
+<h2 id="the-chain">The chain</h2>
+<p>On $\mathbb B_\Phi=\{iq'_t e_t+\vec q\}$ the form $N=-q'_t{}^2+|\vec q|^2$ has inertia $(3,1)$ and the negative direction is $i\mathbb R e_t$. There is no positive cone and no order unit. Therefore there is no density matrix and no state in the sense of the informational sector. Without a state there is no KMS condition in the Tomita--Takesaki sense. Without KMS there is no imaginary-time circle. Without a circle there is no discrete Matsubara ladder.</p>
+<h2 id="corollary-and-comparison">Corollary and comparison</h2>
+<p>The boost congruence has non-compact hyperbolic orbits; a compact circle cannot be extracted from them. Internal rotations in $\mathfrak u(2)$ are periodic in real time but are not a thermal circle: they carry no state and no KMS condition. In $\mathbb B_\Psi$ the positive cone exists and the modular flow is compact; that is where the thermal circle belongs.</p>
+<h2 id="propositions">Propositions</h2>
+<p><strong>Proposition.</strong> There is no positive cone and no Gibbs state on $\mathbb B_\Phi$.</p>
+<p><strong>Proposition.</strong> The absence of a thermal circle on $\mathbb B_\Phi$ follows from the signature, not from a dynamical choice.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state or entropy is defined; "circle" appears only in the negation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

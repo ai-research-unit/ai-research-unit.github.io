@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion Material: Hyperbolic Orbits and the Level Sets of $N$ — Biquaternion Universe</title>
+  <meta name="description" content="This article writes the boost congruence on explicitly, identifies the level sets of and compares the hyperbola with the Bloch ball of.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-material-hyperbolic-orbits-and-the-level-sets-of-math0"><strong>Biquaternion Material: Hyperbolic Orbits and the Level Sets of $N$</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This article writes the boost congruence on $\mathbb B_\Phi$ explicitly, identifies the level sets of $N$ and compares the hyperbola with the Bloch ball of $\mathbb B_\Psi$.</p>
+<h2 id="the-boost-on-the-material-sector">The boost on the material sector</h2>
+<p>For a real unit vector $\vec u$ let $g_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u$, with $N(g_\theta)=1$. For $x=iq'_t e_t+\vec q$ write $q_\parallel=\vec q\cdot\vec u$, $q_\perp$ perpendicular. Then
+$$
+q'_t\mapsto q'_t\cosh\theta+q_\parallel\sinh\theta,\qquad
+q_\parallel\mapsto q_\parallel\cosh\theta+q'_t\sinh\theta,
+$$
+and $q_\perp$ is unchanged. The invariant $N=-q'_t{}^2+|\vec q|^2$ is preserved; the orbit is the hyperbola $-q'_t{}^2+q_\parallel^2=\text{const}$.</p>
+<h2 id="level-sets-and-strata">Level sets and strata</h2>
+<p>The level sets of $N$ are the hyperboloids $N&lt;0$, $N&gt;0$ and the null cone $N=0$. The boost orbits are the hyperbolas on these level sets; on the null cone the orbit approaches the boundary. The four strata of N-regularity and radiality are preserved by the congruence because $N$ and $B$ transform appropriately under the congruence.</p>
+<h2 id="against-the-bloch-ball">Against the Bloch ball</h2>
+<p>In $\mathbb B_\Psi$ the same congruence acts on states and the orbit lies in the Bloch ball; a boost shifts the scalar part and the weight, and the temperature is a period. In $\mathbb B_\Phi$ there is no state and no positive cone: the orbit is a hyperbola and the parameter is a rapidity. The level-set geometry is shared, the positivity is not.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No thermal state is defined; no Gibbs state, entropy or partition function is claimed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

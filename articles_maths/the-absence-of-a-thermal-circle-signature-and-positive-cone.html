@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Absence of a Thermal Circle: Signature and Positive Cone — Biquaternion Universe</title>
+  <meta name="description" content="This article states the obstruction in the correct order. The primary chain is algebraic: the signature of on the material sector forbids a positive cone…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-absence-of-a-thermal-circle-signature-and-positive-cone"><strong>The Absence of a Thermal Circle: Signature and Positive Cone</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This article states the obstruction in the correct order. The primary chain is algebraic: the signature of $N$ on the material sector forbids a positive cone; a positive cone is needed for a state; a state for a KMS condition; a KMS condition for an imaginary-time circle; a circle for a discrete Matsubara ladder. Real non-periodicity of a hyperbolic orbit is a corollary.</p>
+<h2 id="the-chain">The chain</h2>
+<p>On $A^-$ the form $N$ is indefinite of signature $(3,1)$ in the biquaternion instance. There is no positive cone and no order unit in $A^-$. Without a positive cone there is no density matrix and no state in the sense of the informational theory. Without a state there is no KMS condition in the Tomita--Takesaki sense. Without KMS there is no imaginary-time circle of circumference $\beta$. Without a circle there is no discrete Matsubara ladder.</p>
+<h2 id="the-corollary">The corollary</h2>
+<p>A hyperbolic congruence orbit is non-compact; a compact circle cannot be extracted from it. Internal elliptic rotations are periodic in real time, but periodicity in real time is not a thermal circle: they carry no positive cone, no state and no KMS condition. The absence of the circle is fixed by the signature.</p>
+<h2 id="what-a-circle-would-require">What a circle would require</h2>
+<p>A thermal circle requires both a positive cone, to define a state and a Gibbs weight, and a compact period, to close the imaginary-time direction. Neither is available on $A^-$. The positive-cone theory lives on $A^+$; the material sector carries the hyperbolic side of the same congruence group.</p>
+<h2 id="propositions">Propositions</h2>
+<p><strong>Proposition.</strong> There is no positive cone on the material sector and hence no Gibbs state there.</p>
+<p><strong>Proposition.</strong> The non-compactness of a hyperbolic orbit is a corollary of the indefinite signature, not an independent obstruction.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, no positive cone, no Gibbs state and no entropy are defined; the word "circle" appears only in the negation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Material Congruence Flow Transfers and What It Refuses — Biquaternion Universe</title>
+  <meta name="description" content="This bridge article lists the transfer between the two sectors without overclaiming. The question is what the material congruence flow shares with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-material-congruence-flow-transfers-and-what-it-refuses"><strong>What the Material Congruence Flow Transfers and What It Refuses</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This bridge article lists the transfer between the two sectors without overclaiming. The question is what the material congruence flow shares with informational thermality and what it cannot carry.</p>
+<h2 id="what-transfers">What transfers</h2>
+<ol>
+<li><strong>The invariant.</strong> The biquaternion norm $N$ is preserved by the congruence subgroup in both sectors, up to the same factor $|N(g)|^2$.</li>
+<li><strong>The generator classes.</strong> Rotations, boosts, null translations and generic loxodromic generators are classified on the congruence Lie algebra; the exchange $J$ swaps rotation and boost classes.</li>
+<li><strong>The additive parameter.</strong> The congruence parameter is additive in both readings: a period on $A^+$, a rapidity on $A^-$.</li>
+<li><strong>The analytic identity.</strong> A KMS-type identity can be written for a linear functional on $A^-$, but as a formal analytic identity on a half-plane, not as a state condition.</li>
+<li><strong>The semigroup.</strong> Wick rotation produces a heat semigroup on the material coordinate space, with continuous spectrum.</li>
+</ol>
+<h2 id="what-is-refused">What is refused</h2>
+<ol>
+<li><strong>No positive cone.</strong> $N$ is indefinite of signature $(3,1)$ on the biquaternion material slice; there is no order unit and no state space.</li>
+<li><strong>No Gibbs state and no entropy.</strong> Without a positive cone there is no density matrix and no entropy functional on $A^-$.</li>
+<li><strong>No thermal circle.</strong> A hyperbolic orbit is non-compact; the internal elliptic rotations are periodic in real time but carry no state and no KMS condition.</li>
+<li><strong>No Matsubara ladder.</strong> The continuous spectrum of the Wick-rotated operator has no discrete frequency grid.</li>
+</ol>
+<h2 id="the-comparison-table">The comparison table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>informational sector $A^+$</th>
+<th>material sector $A^-$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cone</td>
+<td>positive cone $C_+$</td>
+<td>none; $N$ of signature $(3,1)$</td>
+</tr>
+<tr>
+<td>object</td>
+<td>Gibbs state</td>
+<td>congruence orbit</td>
+</tr>
+<tr>
+<td>parameter</td>
+<td>period $\beta$</td>
+<td>rapidity $\theta$</td>
+</tr>
+<tr>
+<td>generator</td>
+<td>modular Hamiltonian, compact</td>
+<td>boost in $A^+_{\mathrm{tr}}$, non-compact</td>
+</tr>
+<tr>
+<td>analytic identity</td>
+<td>KMS condition for a state</td>
+<td>formal identity for a linear functional</td>
+</tr>
+<tr>
+<td>imaginary time</td>
+<td>thermal circle, discrete ladder</td>
+<td>continuous heat semigroup</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

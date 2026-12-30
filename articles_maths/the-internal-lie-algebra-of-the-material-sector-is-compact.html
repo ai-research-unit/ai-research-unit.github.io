@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Internal Lie Algebra of the Material Sector Is Compact — Biquaternion Universe</title>
+  <meta name="description" content="Let be an associative real algebra with involution and let be its material sector. The commutator closes on, so is a real Lie algebra. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-internal-lie-algebra-of-the-material-sector-is-compact"><strong>The Internal Lie Algebra of the Material Sector Is Compact</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Let $(A,\sigma)$ be an associative real algebra with involution and let $A^-$ be its material sector. The commutator closes on $A^-$, so $A^-$ is a real Lie algebra. This article isolates the compactness fact that governs every later article of the material thermal series: in the finite-dimensional instances the material Lie algebra is compact, and no internal one-parameter subgroup has exponential growth. In the biquaternion instance $A^-=\mathbb B_\Phi\cong\mathfrak u(2)$.</p>
+<h2 id="the-material-lie-algebra">The material Lie algebra</h2>
+<p>The commutator Lie algebra of $A^-$ is closed by $[A^-,A^-]\subseteq A^-$. For a finite-dimensional complex $\mathrm C^*$-algebra $A$, the material sector is the anti-fixed space of the adjoint involution and its commutator algebra is a compact real Lie algebra: the tangent space at the identity of the compact unitary group $U(A)$.</p>
+<p>In the biquaternion instance
+$$
+\mathbb B_\Phi=\{i q'_t e_t+\vec q:q'_t\in\mathbb R,\ \vec q\in\mathbb R^3\}\cong\mathfrak u(2)
+\cong\mathfrak u(1)\oplus\mathfrak{su}(2).
+$$
+The centre is $i\mathbb R e_t$. It acts trivially by congruence because it is central.</p>
+<h2 id="compact-closure-and-absence-of-growth">Compact closure and absence of growth</h2>
+<p>Every one-parameter subgroup $e^{tX}$, $X\in\mathfrak u(2)$, is contained in a maximal torus. It therefore has compact closure in $U(2)$. If the eigenvalues of $X$ are $i\lambda_1,i\lambda_2$, then the flow has frequencies $|\lambda_1|,|\lambda_2|$:</p>
+<ul>
+<li>if $|\lambda_1|=|\lambda_2|$ (including the centre), the flow is periodic;</li>
+<li>if the two frequencies are rationally independent, the flow is dense in a torus and is not periodic, but its closure is compact;</li>
+<li>in neither case does $\|e^{tX}\|$ grow exponentially.</li>
+</ul>
+<p>Thus there is no hyperbolic flow inside $A^-$. A boost is not generated by an element of $A^-$: its generator is Hermitian traceless and lies in $A^+$. It acts on $A^-$ by congruence.</p>
+<h2 id="propositions">Propositions</h2>
+<p><strong>Proposition.</strong> For a finite-dimensional complex $\mathrm C^*$-algebra $A$, every one-parameter subgroup of $A^-$ has compact closure in $U(A)$ and no non-zero exponential growth.</p>
+<p><strong>Proposition.</strong> In $\mathbb B_\Phi$, the central element $i e_t$ acts trivially under $C_g(x)=gxg^*$, and the effective internal action is that of $\mathrm{SU}(2)$.</p>
+<h2 id="standing-boundary">Standing boundary</h2>
+<p>This article defines no state, no positive cone, no Gibbs state and no entropy. It records the compactness that makes an internal thermal circle impossible to obtain from $A^-$ alone; the circle, if it exists, belongs to the positive-cone theory on $A^+$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

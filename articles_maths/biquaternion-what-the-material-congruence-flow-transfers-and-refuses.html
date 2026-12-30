@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biquaternion: What the Material Congruence Flow Transfers and Refuses — Biquaternion Universe</title>
+  <meta name="description" content="This article states, for the biquaternion instance, the transfer and the refusal of the material congruence flow relative to informational thermality.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="biquaternion-what-the-material-congruence-flow-transfers-and-refuses"><strong>Biquaternion: What the Material Congruence Flow Transfers and Refuses</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This article states, for the biquaternion instance, the transfer and the refusal of the material congruence flow relative to informational thermality.</p>
+<h2 id="transfers">Transfers</h2>
+<ul>
+<li>The norm $N$ and its level sets are preserved by the congruence group in both sectors.</li>
+<li>The congruence Lie algebra is the traceless part $A^-_{\mathrm{tr}}\oplus A^+_{\mathrm{tr}}$; the classes elliptic, hyperbolic, parabolic and loxodromic are shared.</li>
+<li>The congruence parameter is additive: a period on $\mathbb B_\Psi$, a rapidity on $\mathbb B_\Phi$.</li>
+<li>The formal KMS-type identity and the Wick-rotated heat semigroup exist on the material side as analytic objects.</li>
+</ul>
+<h2 id="refusals">Refusals</h2>
+<ul>
+<li>$\mathbb B_\Phi$ has no positive cone: $N$ is indefinite of signature $(3,1)$ and there is no order unit.</li>
+<li>There is no Gibbs state, no density matrix and no entropy functional on $\mathbb B_\Phi$.</li>
+<li>There is no thermal circle and no discrete Matsubara ladder; the hyperbolic orbit is non-compact.</li>
+<li>The internal Lie algebra $\mathfrak u(2)$ is compact and has no hyperbolic flow; the boost generator lies outside $\mathbb B_\Phi$.</li>
+</ul>
+<h2 id="conclusion">Conclusion</h2>
+<p>The material congruence flow is the hyperbolic shadow of the informational modular flow: same group, same invariant, different positivity and different compactness.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Congruence Group and Its Four Classes of One-Parameter Subgroups — Biquaternion Universe</title>
+  <meta name="description" content="The congruence preserves the material sector and multiplies the norm by. The preserving subgroup is the ambient norm-preserving group. This article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-congruence-group-and-its-four-classes-of-one-parameter-subgroups"><strong>The Congruence Group and Its Four Classes of One-Parameter Subgroups</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The congruence $C_g(x)=gx\sigma(g)$ preserves the material sector and multiplies the norm by $|N(g)|^2$. The preserving subgroup is the ambient norm-preserving group. This article identifies it, its Lie algebra and the four classes of one-parameter subgroups acting on the material sector.</p>
+<h2 id="the-preserving-group">The preserving group</h2>
+<p>Assume $N$ is multiplicative and $\sigma$-invariant. Then
+$$
+N(C_g x)=N(g)N(x)N(\sigma(g))=|N(g)|^2N(x).
+$$
+Hence
+$$
+G_N=\{g\in A^\times:|N(g)|=1\}.
+$$
+In the biquaternion instance $G_N=\{g\in\mathbb B^\times:|N(g)|=1\}$; modulo the central phase kernel the effective group is the Lorentz group (projective $\mathrm{PSL}(2,\mathbb C)$, matrix image $\mathrm{SL}(2,\mathbb C)$). Its Lie algebra is the traceless part of $\mathbb B$,
+$$
+\mathfrak{sl}(2,\mathbb C)_{\mathbb R}
+=\underbrace{A^-_{\mathrm{tr}}}_{\text{rotations }\mathfrak{su}(2)}
+\oplus\underbrace{A^+_{\mathrm{tr}}}_{\text{boosts }i\mathfrak{su}(2)}.
+$$</p>
+<h2 id="signature-convention">Signature convention</h2>
+<p>On the material slice
+$$
+N(\tilde Q)=-q_t'^2+|\vec q|^2,\qquad \text{inertia }(3,1).
+$$
+The negative direction is the imaginary scalar line $i\mathbb R e_t$. A material element is timelike when $N&lt;0$, spacelike when $N&gt;0$ and null when $N=0$. The rotation generators are spacelike; the boost generators are timelike. The distinction between the material internal Lie algebra $A^-\cong\mathfrak u(2)$ and the congruence Lie algebra $\mathfrak{sl}(2,\mathbb C)_{\mathbb R}$ is essential: the boost lies in $A^+_{\mathrm{tr}}$, not in $A^-$.</p>
+<h2 id="the-four-classes">The four classes</h2>
+<p>Let $X$ be a non-zero generator of the congruence Lie algebra acting on $A^-$. Up to conjugacy:</p>
+<ol>
+<li><strong>Elliptic.</strong> $X$ is conjugate to an anti-Hermitian traceless element (a rotation). $e^{tX}$ is periodic and its real orbits on the material sector are compact.</li>
+<li><strong>Hyperbolic.</strong> $X$ is conjugate to a Hermitian traceless element $i\vec u$ (a boost). $e^{tX}$ is non-compact; the real orbit is a hyperbola and the generator is timelike.</li>
+<li><strong>Parabolic.</strong> $X\neq0$ and $X^2=0$ (null). $e^{tX}$ is a null translation (unipotent).</li>
+<li><strong>Loxodromic.</strong> A generic element with rotation and boost parts not aligned. $e^{tX}$ has both a rotational and a hyperbolic factor.</li>
+</ol>
+<p>The phrase "the generic material flow is hyperbolic" is therefore not correct. The pure hyperbolic class is the boost class; the pure elliptic class is the rotation class; a generic non-aligned congruence generator is loxodromic. There is no internal hyperbolic flow at all: the internal Lie algebra is $\mathfrak u(2)$.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, no positive cone, no Gibbs state and no entropy is defined here. The word "congruence" is used in its algebraic sense; "modular" is used only as the algebraic cousin and no Tomita--Takesaki flow on $\mathbb B$ is assumed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

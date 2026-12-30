@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reduced Biquaternion Material Imaginary Time on the Declared Axis — Biquaternion Universe</title>
+  <meta name="description" content="On the declared material layer the imaginary-time direction and the heat semigroup reduce to a two-dimensional explicit model. This article writes the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="reduced-biquaternion-material-imaginary-time-on-the-declared-axis"><strong>Reduced Biquaternion Material Imaginary Time on the Declared Axis</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>On the declared material layer $\mathcal M_{\vec u_{\mathrm r}}=\operatorname{span}_{\mathbb R}\{ie_t,\vec u_{\mathrm r}\}$ the imaginary-time direction and the heat semigroup reduce to a two-dimensional explicit model. This article writes the Wick rotation, the semigroup and the absence of a circle.</p>
+<h2 id="the-reduced-wick-rotation">The reduced Wick rotation</h2>
+<p>The layer coordinates are $x=a\,ie_t+b\,\vec u_{\mathrm r}$; $N(x)=-a^2+b^2$. Wick rotation $a\mapsto i c a$ turns $N$ into the positive definite symbol $c^2a^2+b^2$. The reduced heat equation is the Laplacian on the two-dimensional real plane $(a,b)$; its heat kernel is a Gaussian and its spectrum is continuous.</p>
+<h2 id="no-thermal-circle">No thermal circle</h2>
+<p>The layer is a plane with two null rays; there is no compact direction. The Matsubara frequencies $\omega_n=2\pi n/\beta$ have no circle to be quantised on. The two null rays are the boundary at which the hyperbolic orbit escapes; they are not a thermal identification.</p>
+<h2 id="comparison-with-the-reduced-informational-theory">Comparison with the reduced informational theory</h2>
+<p>The reduced informational theory uses the same plane with the state segment and the Born weight. The material layer uses it with $N$ indefinite, no positive cone and no state. The comparison is made in the Part VIII relations block; this article states only the material layer.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, no positive cone, no Gibbs state and no entropy are defined on the reduced material layer.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

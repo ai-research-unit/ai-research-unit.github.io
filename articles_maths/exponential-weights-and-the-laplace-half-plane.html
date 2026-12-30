@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exponential Weights and the Laplace Half-Plane — Biquaternion Universe</title>
+  <meta name="description" content="The scalar weight is the algebraic shadow of a partition function. This article computes it for a generator of the congruence Lie algebra and shows that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="exponential-weights-and-the-laplace-half-plane"><strong>Exponential Weights and the Laplace Half-Plane</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The scalar weight $\theta\mapsto\tau(e^{-\theta X})$ is the algebraic shadow of a partition function. This article computes it for a generator of the congruence Lie algebra and shows that the Laplace transform converges on a half-plane, not on a strip.</p>
+<h2 id="elliptic-and-hyperbolic-weights">Elliptic and hyperbolic weights</h2>
+<p>Let $X$ be traceless and $\pm\lambda$ its eigenvalues. For a rotation (elliptic) generator the eigenvalues are $\pm i\lambda$ and $\tau(e^{-\theta X})\sim\cos(\theta\lambda)$, bounded and oscillatory. For a boost (hyperbolic) generator the eigenvalues are real, $\pm\lambda$, and $\tau(e^{-\theta X})\sim\cosh(\theta\lambda)$, exponentially growing.</p>
+<h2 id="the-laplace-transform">The Laplace transform</h2>
+<p>For a hyperbolic generator
+$$
+Z(\beta)=\int_0^\infty e^{-\beta\theta}\cosh(\theta\lambda)\,d\theta
+$$
+converges exactly for $\mathrm{Re}\,\beta&gt;\lambda$, a half-plane. For an elliptic generator it converges for $\mathrm{Re}\,\beta&gt;0$, again a half-plane. No strip occurs: this is a one-sided Laplace transform of a real-one-parameter flow.</p>
+<h2 id="where-a-strip-would-come-from">Where a strip would come from</h2>
+<p>A strip arises only after complexifying $\theta\mapsto\theta+i\phi$. In the positive-cone theory the width is the KMS period and produces a thermal state. Here there is no state and no KMS condition. The complexified parameter may be used formally, but its width is set by the rapidity spectrum, not by a temperature. The Legendre transform $\sup_\theta(\beta\theta-\log\tau(e^{-\theta X}))$ is the would-be potential: a convex function on the half-plane, not the free energy of a state.</p>
+<h2 id="propositions">Propositions</h2>
+<p><strong>Proposition.</strong> The Laplace transform of the hyperbolic weight converges on $\mathrm{Re}\,\beta&gt;\lambda$ and diverges on the complementary closed half-plane.</p>
+<p><strong>Proposition.</strong> No strip of convergence is associated with a thermal state because no state and no KMS condition are defined.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No partition function of a state is claimed. The integral is an analytic transform of a weight, not a trace over a positive cone.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

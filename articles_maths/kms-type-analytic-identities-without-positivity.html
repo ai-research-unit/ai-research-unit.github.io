@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KMS-type Analytic Identities without Positivity — Biquaternion Universe</title>
+  <meta name="description" content="The KMS condition in the positive-cone theory is an analytic-continuation identity attached to a state. Without a positive cone there is no state, but the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="kms-type-analytic-identities-without-positivity"><strong>KMS-type Analytic Identities without Positivity</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The KMS condition in the positive-cone theory is an analytic-continuation identity attached to a state. Without a positive cone there is no state, but the same analytic identity can be stated for a linear functional.</p>
+<h2 id="the-identity">The identity</h2>
+<p>Let $\varphi:A\to\mathbb C$ be a linear functional and let $\alpha_\theta(x)=g_\theta xg_\theta^*$ be the congruence flow. The KMS-type identity at complex parameter $\zeta$ is
+$$
+\varphi(\alpha_\zeta(x)y)=\varphi(y\alpha_{\zeta+i\chi}(x))
+$$
+where both sides are defined, and $\chi$ is a shift in the complexified flow parameter. For a genuine KMS state the shift is the period $\beta$ and the strip width is a temperature. Here $\chi$ has the dimension of a rapidity and is fixed by the hyperbolic generator.</p>
+<h2 id="what-is-not-claimed">What is not claimed</h2>
+<ul>
+<li>No $C^*$-algebraic state is assumed; a general linear functional need not be positive or normalised.</li>
+<li>No Gibbs form is forced: no positive cone and no density matrix exist in $A^-$.</li>
+<li>No modular operator and no Tomita--Takesaki conjugation are constructed; "modular" is the algebraic cousin of the congruence flow.</li>
+<li>No thermal circle is produced.</li>
+</ul>
+<h2 id="existence-and-non-existence">Existence and non-existence</h2>
+<p>For the biquaternion algebra and a hyperbolic generator, an example is the scalar coordinate functional continued along the weight of the preceding article; the identity holds on the half-plane of convergence. For a functional supported on the null cone, the continuation has no common domain with the shifted functional and the identity fails. The formal identity is neither automatic nor empty; it is a condition on the functional and on its domain.</p>
+<h2 id="boundary">Boundary</h2>
+<p>The title says "without positivity" precisely: an analytic identity on a linear functional, not a thermal state, not an entropy and not a partition function.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

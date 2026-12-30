@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hyperbolic Congruence Orbit on the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="A boost acts by congruence on the material sector. This article computes the orbit and the invariant: the hyperbola on which the boost moves an element.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-hyperbolic-congruence-orbit-on-the-material-sector"><strong>The Hyperbolic Congruence Orbit on the Material Sector</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>A boost acts by congruence on the material sector. This article computes the orbit and the invariant: the hyperbola $\{N=\text{const}\}$ on which the boost moves an element. The comparison object is the Bloch ball of the informational sector, where the same congruence moves a state.</p>
+<h2 id="the-boost-congruence">The boost congruence</h2>
+<p>Take a real unit vector $\vec u$ and let $g_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u$. Since $N(g_\theta)=1$, $g_\theta\in G_N$ and $C_{g_\theta}(x)=g_\theta xg_\theta^*$ preserves $A^-$. For $x=iq'_t e_t+\vec q$, write $q_\parallel=\vec q\cdot\vec u$ and $q_\perp$ perpendicular. The boost rescales
+$$
+q'_t\mapsto q'_t\cosh\theta+q_\parallel\sinh\theta,\qquad
+q_\parallel\mapsto q_\parallel\cosh\theta+q'_t\sinh\theta,
+$$
+with $q_\perp$ unchanged. Therefore $(q'_t,q_\parallel)$ moves on the hyperbola $-q'_t{}^2+q_\parallel^2=\text{const}$ while $N(x)=-q'_t{}^2+|\vec q|^2$ stays fixed.</p>
+<h2 id="orbits-and-level-sets">Orbits and level sets</h2>
+<ul>
+<li>$N(x)&lt;0$ (timelike): the orbit is a hyperbola in the $(q'_t,q_\parallel)$-plane.</li>
+<li>$N(x)&gt;0$ (spacelike): the orbit is a hyperbola in the complementary nappe of the level set.</li>
+<li>$N(x)=0$ (null): the orbit approaches the null cone and has no compact cycle.</li>
+<li>There is no periodic boost orbit; the only fixed line is $q'_t=q_\parallel=0$.</li>
+</ul>
+<h2 id="comparison-with-the-informational-sector">Comparison with the informational sector</h2>
+<p>In the Hermitian sector the same congruence acts on states; the positive cone and trace normalisation make the orbit a segment of the Bloch ball and the temperature parameter a period. On the material sector there is no positive cone and no trace normalisation of a state; the parameter is the rapidity of the hyperbolic orbit. The geometry is shared: one group, one invariant $N$, two orbits.</p>
+<h2 id="boundary">Boundary</h2>
+<p>The orbit is not a thermal state. No Gibbs state, entropy or partition function is defined here.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

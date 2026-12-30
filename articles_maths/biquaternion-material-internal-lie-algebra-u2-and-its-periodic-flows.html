@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Biquaternion Material Internal Lie Algebra $\mathfrak u(2)$ and Its Periodic Flows — Biquaternion Universe</title>
+  <meta name="description" content="The biquaternion material sector is as a real Lie algebra. This article records the internal flows and separates them from the boost congruence, which is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-biquaternion-material-internal-lie-algebra-math0-and-its-periodic-flows"><strong>The Biquaternion Material Internal Lie Algebra $\mathfrak u(2)$ and Its Periodic Flows</strong></h1>
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The biquaternion material sector is $\mathbb B_\Phi\cong\mathfrak u(2)$ as a real Lie algebra. This article records the internal flows and separates them from the boost congruence, which is generated outside the sector.</p>
+<h2 id="the-algebra">The algebra</h2>
+<p>$\mathbb B_\Phi=\{iq'_t e_t+\vec q:q'_t\in\mathbb R,\ \vec q\in\mathbb R^3\}$. Its centre is $i\mathbb R e_t$; the noncentral part is $\mathfrak{su}(2)$. Every one-parameter subgroup has compact closure in the maximal torus: a single-frequency flow is periodic; a generic two-frequency flow is dense in a torus and not periodic; no internal flow has exponential growth.</p>
+<h2 id="internal-flows-against-the-boost">Internal flows against the boost</h2>
+<p>The central $i e_t$ acts trivially by congruence. The internal rotations are elliptic. A boost generator is Hermitian traceless, $i\vec u\in A^+_{\mathrm{tr}}$, and acts on $\mathbb B_\Phi$ by $x\mapsto g_\theta xg_\theta^*$; it is not in the internal Lie algebra $\mathfrak u(2)$. This is the biquaternion instance of the general distinction between the material Lie algebra and the congruence Lie algebra.</p>
+<h2 id="propositions">Propositions</h2>
+<p><strong>Proposition.</strong> Every one-parameter subgroup of $\mathbb B_\Phi$ has compact torus closure and no internal exponential growth.</p>
+<p><strong>Proposition.</strong> No boost is generated by an element of $\mathbb B_\Phi$; its generator is in $\mathbb B_\Psi$.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state or entropy is defined. The periodic internal rotations are not a thermal circle.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
