@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/introduction-to-the-biquaternion-universe.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions $\mathbb{H}$ over the reals $\mathbb{R}$) is the common space of Material Physics, Relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (the material sector) carries the four-vectors of Relativity and the action layer of Material Physics, its Hermitian subspace $\mathbb{B}_{\Psi}$ (the informational sector) carries the operator algebra of quantum physics, and the Lorentz group is the unit-norm isometry condition on the full algebra and acts on both sectors.
+**Claim.** The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ (the complexification of the quaternions $\mathbb{H}$ over the reals $\mathbb{R}$) is the common space of Material Physics, Relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (the material sector) carries the four-vectors of Relativity and the forces of Material Physics, its Hermitian subspace $\mathbb{B}_{\Psi}$ (the informational sector) carries the operator algebra of quantum physics, and the Lorentz group is the unit-norm isometry condition on the full algebra and acts on both sectors.
 
 **The chain has one home.** The passage from one declared direction to the oriented orthonormal basis and the basis of the two projectors is stated once in [the Dirac field for a chosen axis](the-dirac-field-in-a-particular-spatial-direction_simplified.html); this introduction names it and does not restate it.
 
@@ -33,7 +33,7 @@ $$
 \tilde Q_\Phi = i q'_t\,e_t + \vec Q_\Phi = i q'_t\,e_t + q_x\vec e_x + q_y\vec e_y + q_z\vec e_z \in \mathbb{B}_{\Phi},
 $$
 
-with $q'_t$ (the material temporal coordinate, a length) and $\vec Q_\Phi$ (the material space). Its coordinates are $(i q'_t,q_x,q_y,q_z)$: three real spatial directions and one imaginary temporal direction. It is the home of the four-vectors of relativistic physics — position, velocity, momentum, force, potential, current — and of the action layer of Material Physics, the forces and Lagrangians built from those elements. The proper orthochronous Lorentz group $SO_{+}(1,3)$ (the connected Lorentz group with time orientation) is realized through its double cover $SL(2,\mathbb{C})$ (the complex special linear group in two dimensions), which is exactly the group of biquaternions of unit norm,
+with $q'_t$ (the material temporal coordinate, a length) and $\vec Q_\Phi$ (the material space). Its coordinates are $(i q'_t,q_x,q_y,q_z)$: three real spatial directions and one imaginary temporal direction. It is the home of the four-vectors of relativistic physics — position, velocity, momentum, force, potential, current — and of the forces of Material Physics built from those elements. The proper orthochronous Lorentz group $SO_{+}(1,3)$ (the connected Lorentz group with time orientation) is realized through its double cover $SL(2,\mathbb{C})$ (the complex special linear group in two dimensions), which is exactly the group of biquaternions of unit norm,
 
 $$
 SL(2,\mathbb{C}) \;\cong\; \{\tilde U_{\mathrm{lor}} \in \mathbb{B} : \tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t\},
@@ -77,7 +77,7 @@ is the positive-definite probability weight on $\mathbb{B}_{\Psi}$, where the ba
 
 ### The evidence is structural, not empirical
 
-That $\mathbb{B}_{\Phi}$ is the material sector carrying the four-vectors of Relativity, and that $\mathbb{B}_{\Psi}$ carries the operator algebra of quantum physics, is established mathematics. The reading of $\mathbb{B}_{\Phi}$ as the home of the action layer of Material Physics is an interpretation built on that algebra. That nature uses this structure is the hypothesis of the programme. The evidence currently available is structural rather than empirical: the same algebra naturally contains both frameworks, together with relationships between them that become visible only in a common algebraic language. The framework is a research programme, not a finished theory, and it has no empirical contact yet.
+That $\mathbb{B}_{\Phi}$ is the material sector carrying the four-vectors of Relativity, and that $\mathbb{B}_{\Psi}$ carries the operator algebra of quantum physics, is established mathematics. The reading of $\mathbb{B}_{\Phi}$ as the home of the forces of Material Physics is an interpretation built on that algebra. That nature uses this structure is the hypothesis of the programme. The evidence currently available is structural rather than empirical: the same algebra naturally contains both frameworks, together with relationships between them that become visible only in a common algebraic language. The framework is a research programme, not a finished theory, and it has no empirical contact yet.
 
 ## The Two Sectors Side by Side
 
@@ -86,7 +86,7 @@ That $\mathbb{B}_{\Phi}$ is the material sector carrying the four-vectors of Rel
 | Fixed by | $\flat=-{}^{*}$, equivalently ${}^{*}$ eigenvalue $-1$ | ${}^{*}$, equivalently ${}^{*}$ eigenvalue $+1$ |
 | Coordinates | $(i q'_t,q_x,q_y,q_z)$: three real space directions, one imaginary time direction | $(q_t,i q'_x,i q'_y,i q'_z)$: three imaginary space directions, one real time direction |
 | Form | norm $\langle\tilde{Q}\rangle_{\natural}=\sum_{\imath}Q_{\imath}^2$, one negative direction | Hermitian form $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}=\sum_{\imath}Q_{1\imath}\overline{Q_{2\imath}}$, positive definite |
-| Carries | four-vectors (position, velocity, momentum, force, potential, current) and the action layer of Material Physics built on them | observables, states and measurement operators of a qubit |
+| Carries | four-vectors (position, velocity, momentum, force, potential, current) and the forces of Material Physics built on them | observables, states and measurement operators of a qubit |
 | Group or operation | the Lorentz group (unit-norm elements of the full algebra) acts on this sector by congruence | the same Lorentz congruence acts here; only its $*$-unitary part is a channel, while a boost is a frame change |
 | Not | not closed under multiplication, so it cannot carry a group | not a subalgebra; the product of two Hermitian elements is Hermitian only when they commute |
 
@@ -137,7 +137,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Five-Sentence Summary
 
-1. The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is the common space of Material Physics, Relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ carries the four-vectors and the material action layer, its Hermitian subspace $\mathbb{B}_{\Psi}$ carries the operator algebra, and the Lorentz group is the norm-one isometry condition on the whole algebra and acts on both sectors.
+1. The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is the common space of Material Physics, Relativity and quantum physics: its anti-Hermitian subspace $\mathbb{B}_{\Phi}$ carries the four-vectors and the forces of Material Physics, its Hermitian subspace $\mathbb{B}_{\Psi}$ carries the operator algebra, and the Lorentz group is the norm-one isometry condition on the whole algebra and acts on both sectors.
 2. One element carries eight real parameters split four and four: $\mathbb{B}_{\Phi}$ takes $(i q'_t,q_x,q_y,q_z)$ and $\mathbb{B}_{\Psi}$ takes $(q_t,i q'_x,i q'_y,i q'_z)$, and multiplication by $i$ exchanges the sectors.
 3. The material sector's norm $\langle\tilde{Q}\rangle_{\natural}$ is the interval with one negative direction; the unit-norm rotors form $SL(2,\mathbb{C})$ and act on both sectors, only the rotation part being $*$-unitary on $\mathbb{B}_{\Psi}$, while a boost is a frame change, not a channel.
 4. The informational sector's Hermitian form is the positive-definite probability weight; its Hermitian elements are the observables, its idempotents the pure states, its positive elements the mixed states, and measurement and reversible evolution are properties of the acting element.
