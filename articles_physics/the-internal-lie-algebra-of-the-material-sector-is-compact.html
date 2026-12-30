@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Internal Lie Algebra of the Material Sector Is Compact — Biquaternion Universe</title>
+  <meta name="description" content="Let be a finite-dimensional complex -algebra with conjugate-linear involution, and let be the material and informational sectors. The commutator closes…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-internal-lie-algebra-of-the-material-sector-is-compact"><strong>The Internal Lie Algebra of the Material Sector Is Compact</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-internal-lie-algebra-of-the-material-sector-is-compact_simplified.html">Simplified version of this article</a></p>
+
+
+
+
+<h2 id="introduction">Introduction</h2>
+<p>Let $(A,\sigma)$ be a finite-dimensional complex $\mathrm{C}^{*}$-algebra with conjugate-linear involution, and let
+$$
+A^{-}=\{x\in A:\sigma(x)=-x\},\qquad A^{+}=\{x\in A:\sigma(x)=x\}
+$$
+be the material and informational sectors. The commutator closes on $A^{-}$, so $A^{-}$ is a real Lie algebra. This article states the structural fact that governs the material thermal series: in the complex finite-dimensional case $A^{-}$ is a <strong>compact real Lie algebra</strong>. Every internal one-parameter subgroup $e^{tX}$, $X\in A^{-}$, has compact closure, its eigenvalues lie on the unit circle, and no non-zero $X\in A^{-}$ generates exponential growth. In the biquaternion instance $A^{-}=\mathbb{B}_{\Phi}\cong\mathfrak{u}(2)$.</p>
+<p>Compactness is an internal statement about $A^{-}$. It is not a statement about the congruence group $G_N$, which also contains the boosts. A boost generator is Hermitian traceless, lies in $A^{+}_{\mathrm{tr}}$, and is not in $A^{-}$; the distinction between the compact internal algebra and the non-compact congruence algebra is why a hyperbolic flow can act on the material sector without belonging to it.</p>
+<h2 id="the-material-sector-as-a-lie-algebra">The Material Sector as a Lie Algebra</h2>
+<p><strong>Commutator closure.</strong> For $x,y\in A^{-}$,
+$$
+\sigma(xy-yx)=\sigma(y)\sigma(x)-\sigma(x)\sigma(y)=(-y)(-x)-(-x)(-y)=yx-xy=-(xy-yx),
+$$
+so $[x,y]\in A^{-}$.</p>
+<p><strong>Tangent of the unitary group.</strong> In a complex algebra with involution,
+$$
+A^{-}=T_{1}U(A)=\{X\in A:\exp(tX)\in U(A)\ \text{for all}\ t\in\mathbb R\}.
+$$
+For $x\in A^{-}$, $\sigma(ix)=\overline{i}\sigma(x)=ix$, so $iA^{-}\subseteq A^{+}$; the same computation gives $iA^{+}\subseteq A^{-}$ and hence $A^{-}=iA^{+}$.</p>
+<p><strong>Finite-dimensional classification.</strong> Every finite-dimensional complex $\mathrm{C}^{*}$-algebra is a finite direct sum of matrix algebras,
+$$
+A\cong\bigoplus_{j=1}^{r}M_{n_j}(\mathbb C),
+\qquad
+A^{-}\cong\bigoplus_{j=1}^{r}\mathfrak{u}(n_j).
+$$
+The material Lie algebra is therefore a direct sum of compact unitary Lie algebras.</p>
+<h2 id="compactness-and-absence-of-growth">Compactness and Absence of Growth</h2>
+<p>For $X\in A^{-}$ the element $iX$ is Hermitian. With the spectral theorem,
+$$
+e^{tX}=U\operatorname{diag}(e^{it\lambda_1},\dots,e^{it\lambda_m})U^{*},
+\qquad \lambda_k\in\mathbb R.
+$$
+Every eigenvalue has modulus one, $\lVert e^{tX}\rVert=1$ for all $t$, and the closure of $t\mapsto e^{tX}$ is a compact subgroup of the unitary group. No non-zero $X\in A^{-}$ has exponential growth.</p>
+<p>In the biquaternion algebra
+$$
+\mathbb B_{\Phi}=\{iq'_te_t+\vec q:q'_t\in\mathbb R,\ \vec q\in\mathbb R^3\}
+=A_2\oplus B_1,\qquad A_2=i\mathbb R e_t,\quad B_1=\mathbb R^3,
+$$
+with centre $i\mathbb R e_t$ and derived algebra
+$$
+[\vec q_1,\vec q_2]=2\,\vec q_1\times\vec q_2.
+$$
+Rescaling the vector basis by $\frac12$ gives $\mathfrak{su}(2)$, so $\mathbb B_{\Phi}\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)\cong\mathfrak{u}(2)$. The central element $ie_t$ acts trivially by congruence; the effective internal action is $\mathrm{SU}(2)$. The boost generator $i\vec u\in A^{+}_{\mathrm{tr}}$ acts by
+$$
+x\longmapsto g_\theta xg_\theta^{*},\qquad
+g_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u,\qquad N(g_\theta)=1.
+$$
+It is not an element of $\mathfrak{u}(2)$ and its orbit is a hyperbola.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state or entropy is constructed. Compactness of $A^{-}$ makes an internal thermal circle impossible to obtain from $A^{-}$ alone: an internal flow is periodic in real time but carries no state and no KMS condition. The thermal circle of the informational sector is a circle of the positive-cone theory on $A^{+}$, not a by-product of the compactness of $A^{-}$.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Mathematics source: <a href="../articles_maths/the-internal-lie-algebra-of-the-material-sector-is-compact.html">The Internal Lie Algebra of the Material Sector Is Compact</a>.</li>
+<li><a href="the-congruence-group-and-its-four-parameter-classes.html">The Congruence Group and Its Four Parameter Classes</a>.</li>
+<li><a href="the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

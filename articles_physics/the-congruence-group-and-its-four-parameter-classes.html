@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Congruence Group and Its Four Parameter Classes — Biquaternion Universe</title>
+  <meta name="description" content="The congruence is the two-sided action of the ambient algebra on its sectors. For every and,; the map is linear,, and is invertible exactly when is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-congruence-group-and-its-four-parameter-classes"><strong>The Congruence Group and Its Four Parameter Classes</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-congruence-group-and-its-four-parameter-classes_simplified.html">Simplified version of this article</a></p>
+
+
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The congruence
+$$
+C_g(x)=gx\sigma(g)
+$$
+is the two-sided action of the ambient algebra on its sectors. For every $g\in A$ and $x\in A^{\pm}$, $C_g(x)\in A^{\pm}$; the map is linear, $C_{g_1g_2}=C_{g_1}\circ C_{g_2}$, and $C_g$ is invertible exactly when $g$ is invertible. When $N$ is multiplicative and $\sigma$-invariant, $N(C_g x)=N(g)N(x)N(\sigma(g))$, so the unit-norm subgroup preserves $N$.</p>
+<p>This article states the Lie algebra of the congruence group and the four classes of its one-parameter subgroups. It is a statement about a group acting on both sectors; no state, positive cone, Gibbs state or entropy is assumed.</p>
+<h2 id="the-lie-algebra-of-the-congruence-group">The Lie Algebra of the Congruence Group</h2>
+<p>Differentiate along $g=e^{tZ}$:
+$$
+\left.\frac{d}{dt}\right|_{t=0}C_{e^{tZ}}(x)=Zx+x\sigma(Z).
+$$
+For $Z\in A^{-}$ this is the adjoint action $[Z,x]$, the compact material action. For $Z\in A^{+}$ it is the Jordan action $Zx+xZ$, the boost direction. In the biquaternion instance, subtracting the trace,
+$$
+\mathfrak{sl}(2,\mathbb C)_{\mathbb R}=A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}},
+\qquad
+A^{-}_{\mathrm{tr}}=\operatorname{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\},\quad
+A^{+}_{\mathrm{tr}}=\operatorname{span}_{\mathbb R}\{i\vec e_x,i\vec e_y,i\vec e_z\}.
+$$
+The first summand is compact rotation, the second hyperbolic boost. The central line $i\mathbb R e_t$ acts trivially, so the effective algebra is the displayed traceless part.</p>
+<h2 id="the-four-classes-of-one-parameter-subgroups">The Four Classes of One-Parameter Subgroups</h2>
+<p>For a traceless generator $X$ put
+$$
+\Delta=-\det X=\lambda^{2},
+$$
+where $\lambda$ is either eigenvalue of $X$. Then $X^{2}=\Delta I$, and the four classes are:</p>
+<ol>
+<li><strong>elliptic</strong>: $\Delta\in\mathbb R$, $\Delta&lt;0$; eigenvalues $\pm i\lambda$; the flow is periodic;</li>
+<li><strong>hyperbolic</strong>: $\Delta\in\mathbb R$, $\Delta&gt;0$; eigenvalues $\pm\lambda$; the flow is non-periodic and unbounded;</li>
+<li><strong>parabolic</strong>: $\Delta=0$, $X\neq0$; $X$ is nilpotent; $e^{tX}=I+tX$ grows polynomially;</li>
+<li><strong>loxodromic</strong>: $\Delta\in\mathbb C\setminus\mathbb R$; the eigenvalues have both real and imaginary parts; the flow spirals.</li>
+</ol>
+<p>Every non-zero traceless generator belongs to exactly one class, and the class is invariant under conjugation by the unit-norm congruence group and under positive rescaling.</p>
+<p>In the biquaternion algebra a rotation and a boost rotor are
+$$
+g^{\mathrm{rot}}_\theta=\cos(\theta/2)e_t+\sin(\theta/2)\vec u,
+\qquad
+g^{\mathrm{bst}}_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u,
+$$
+both of norm one. The rotation has trace $2\cos(\theta/2)\in[-2,2]$ and is elliptic; the boost has trace $2\cosh(\theta/2)&gt;2$ and is hyperbolic. Their generators are
+$$
+X^{\mathrm{rot}}=\vec u\in A^{-}_{\mathrm{tr}},\qquad
+X^{\mathrm{bst}}=i\vec u\in A^{+}_{\mathrm{tr}},
+$$
+with $\Delta(\vec u)=-1$ and $\Delta(i\vec u)=+1$. For a general traceless generator $X=\alpha\vec u+i\beta\vec v$ with $c=\vec u\cdot\vec v$,
+$$
+\Delta=\beta^{2}-\alpha^{2}-2i\alpha\beta c.
+$$
+Thus the pure hyperbolic class is exactly $A^{+}_{\mathrm{tr}}$, the pure elliptic class is $A^{-}_{\mathrm{tr}}$, and the internal material Lie algebra contains no hyperbolic one-parameter subgroup.</p>
+<h2 id="boundary">Boundary</h2>
+<p>The four-class classification is a group-theoretic statement on the congruence group, not a thermal classification. No class is identified with a temperature, a Gibbs weight or an entropy. The hyperbolic class is the class of boosts; the elliptic class is the class of rotations.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Mathematics source: <a href="../articles_maths/the-congruence-group-and-its-four-parameter-classes.html">The Congruence Group and Its Four Parameter Classes</a>.</li>
+<li><a href="the-internal-lie-algebra-of-the-material-sector-is-compact.html">The Internal Lie Algebra of the Material Sector Is Compact</a>.</li>
+<li><a href="the-hyperbolic-congruence-orbit-on-the-material-sector.html">The Hyperbolic Congruence Orbit on the Material Sector</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

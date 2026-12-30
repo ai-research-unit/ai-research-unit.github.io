@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Absence of a Thermal Circle: Signature and Positive Cone (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The obstruction to a thermal circle on the material sector is algebraic: the positive cone lies in and. Hence no positive cone on, no state, no KMS…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-absence-of-a-thermal-circle-signature-and-positive-cone-simplified"><strong>The Absence of a Thermal Circle: Signature and Positive Cone (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-absence-of-a-thermal-circle-signature-and-positive-cone.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The obstruction to a thermal circle on the material sector is algebraic: the positive cone $C_{+}$ lies in $A^{+}$ and $C_{+}\cap A^{-}=\{0\}$. Hence no positive cone on $A^{-}$, no state, no KMS condition, no thermal circle and no Matsubara ladder. The biquaternion signature $(3,1)$ is a strengthening, not the primary reason.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-chain-in-order">1. The chain in order</h3>
+<ol>
+<li>$C_{+}\subseteq A^{+}$ and $C_{+}\cap A^{-}=\{0\}$.</li>
+<li>No positive cone on $A^{-}$, hence no order unit.</li>
+<li>No state (no positive normalized functional) on $A^{-}$.</li>
+<li>No KMS condition, no modular flow and no KMS strip.</li>
+<li>No thermal circle and no discrete Matsubara ladder.</li>
+</ol>
+<p>For $x\in A^{-}$, $x^{2}=-x\sigma(x)\in -C_{+}$; material squares point into the negative of the informational cone.</p>
+<h3 id="2-signature">2. Signature</h3>
+<p>In the biquaternion algebra $N$ has signature $(3,1)$ on $A^{-}$, independently forbidding a positive-definite order. But in the quaternion algebra the material norm is positive definite and there is still no positive cone, so positivity of the norm is not the obstruction.</p>
+<h3 id="3-internal-compactness-is-not-a-thermal-circle">3. Internal compactness is not a thermal circle</h3>
+<p>Internal elliptic flows are periodic in real time, but their parameter is a rotation angle, not an inverse temperature; they carry no state, no KMS condition and no entropy.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state, partition function or entropy is constructed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

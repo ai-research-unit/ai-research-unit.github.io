@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/index.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/disclaimer.html</loc>
@@ -586,6 +586,58 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/information-thermodynamics-erasure-work-and-the-demon-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-local-thermal-state-of-a-fluid.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-chemical-potential-is-the-phases-frequency.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-equation-of-state-in-biquaternion-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-local-entropy-current.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/covariant-local-equilibrium-and-tolman-temperature.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-partition-function-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-free-energy-functional-at-finite-temperature.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -1257,26 +1309,6 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-local-thermal-state-of-a-fluid.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-chemical-potential-is-the-phases-frequency.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-equation-of-state-in-biquaternion-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-local-entropy-current.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/covariant-local-equilibrium-and-tolman-temperature.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/causal-dissipative-fluid-physics-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -1293,43 +1325,35 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-internal-lie-algebra-of-the-material-sector-is-compact.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-congruence-group-and-its-four-parameter-classes.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-hyperbolic-congruence-orbit-on-the-material-sector.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/rapidity-as-the-material-thermal-parameter.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/exponential-weights-and-the-laplace-half-plane.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/kms-type-analytic-identities-without-positivity.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-imaginary-time-direction-and-the-heat-semigroup.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-closed-time-path-action-one-action-on-two-branches.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-schwinger-keldysh-formalism-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-discrete-lattice-and-the-thermal-circle.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-absence-of-a-thermal-circle-signature-and-positive-cone.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -1425,14 +1449,6 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-partition-function-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-free-energy-functional-at-finite-temperature.html</loc>
-    <lastmod>2026-12-30</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/equilibrium-partition-function-in-a-moving-frame.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
@@ -1446,6 +1462,30 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-kms-condition-and-the-biquaternion-framework.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-closed-time-path-action-one-action-on-two-branches.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-schwinger-keldysh-formalism-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-discrete-lattice-and-the-thermal-circle.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics/what-the-material-congruence-flow-transfers-and-what-it-refuses.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
@@ -6433,6 +6473,58 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-chemical-potential-is-the-phases-frequency_simplified.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-equation-of-state-in-biquaternion-form_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-local-entropy-current_simplified.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/covariant-local-equilibrium-and-tolman-temperature_simplified.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it_simplified.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits_simplified.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum_simplified.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-matsubara-thermal-formalism-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-partition-function-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-free-energy-functional-at-finite-temperature_simplified.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/entropy-rates-and-tensor-powers-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
@@ -6562,15 +6654,15 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/spin-1-the-vector-carrier-its-action-and-its-three-states_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/spin-half-the-plane-carrier-the-idempotent-and-the-ideal_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/spin-zero-the-line-carrier-the-centre-and-the-scalar_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-invariant-density-which-pairing-the-action-can-integrate_simplified.html</loc>
@@ -7101,26 +7193,6 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-chemical-potential-is-the-phases-frequency_simplified.html</loc>
-    <lastmod>2026-12-22</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-equation-of-state-in-biquaternion-form_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-local-entropy-current_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/covariant-local-equilibrium-and-tolman-temperature_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/causal-dissipative-fluid-physics-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-21</lastmod>
   </url>
@@ -7137,44 +7209,36 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html</loc>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-internal-lie-algebra-of-the-material-sector-is-compact_simplified.html</loc>
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-congruence-group-and-its-four-parameter-classes_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-hyperbolic-congruence-orbit-on-the-material-sector_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/rapidity-as-the-material-thermal-parameter_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/exponential-weights-and-the-laplace-half-plane_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time_simplified.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/kms-type-analytic-identities-without-positivity_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-matsubara-thermal-formalism-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-imaginary-time-direction-and-the-heat-semigroup_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-closed-time-path-action-one-action-on-two-branches_simplified.html</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-schwinger-keldysh-formalism-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-discrete-lattice-and-the-thermal-circle_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-absence-of-a-thermal-circle-signature-and-positive-cone_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit_simplified.html</loc>
@@ -7269,14 +7333,6 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-partition-function-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-free-energy-functional-at-finite-temperature_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/equilibrium-partition-function-in-a-moving-frame_simplified.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -7290,7 +7346,31 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-kms-condition-and-the-biquaternion-framework_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-closed-time-path-action-one-action-on-two-branches_simplified.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-schwinger-keldysh-formalism-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-discrete-lattice-and-the-thermal-circle_simplified.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/what-the-material-congruence-flow-transfers-and-what-it-refuses_simplified.html</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/relativity-in-biquaternionic-form_simplified.html</loc>
@@ -7894,7 +7974,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime_simplified.html</loc>
@@ -9646,7 +9726,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/wave-particle-duality-and-the-fourier-transform_simplified.html</loc>
@@ -10774,7 +10854,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_physics_simplified/maxwells-theory-on-non-commutative-spaces-and-quaternions_simplified.html</loc>
@@ -15582,7 +15662,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-generalised-riemann-hypothesis-and-the-extended-hypothesis.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/heights-on-projective-space-and-the-product-formula.html</loc>
@@ -15594,7 +15674,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/transcendence-lindemann-weierstrass-gelfond-schneider-and-schanuels-conjecture.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/maximal-curves-and-the-simplicity-hypothesis-over-function-fields.html</loc>
@@ -17281,10 +17361,6 @@
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-half-perimeter-functional-and-the-sum-bound.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
@@ -17306,7 +17382,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-primal-face-of-the-two-error-bound-decompositions-and-the-achievability-question.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/modular-spectral-flats-and-cube-exclusion-acceleration.html</loc>
@@ -17318,11 +17394,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/arithmetic-rate-transfer-across-places.html</loc>
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-object-bridge-what-a-map-from-number-theory-to-tensor-placements-must-supply.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html</loc>
@@ -17338,7 +17410,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/structured-read-matrix-product-circuits-the-model-and-the-hypotheses.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/fractal-geometry.html</loc>
@@ -17722,7 +17794,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-two-error-bound-on-an-informational-sector.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/description-length-on-an-informational-sector.html</loc>
@@ -18438,7 +18510,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/quantum-complexity-the-circuit-model-and-the-classes.html</loc>
@@ -22586,7 +22658,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/biquaternion-bit-accounting-and-the-two-error-bound.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit-github-io.onrender.com/articles_maths/the-reduced-informational-theory-on-biquaternions-a-declared-axis-and-its-diagonal-layer.html</loc>

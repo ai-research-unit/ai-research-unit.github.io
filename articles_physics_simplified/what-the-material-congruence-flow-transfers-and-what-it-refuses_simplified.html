@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Material Congruence Flow Transfers and What It Refuses (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material congruence flow shares the group action, the invariant norm, the additive parameter, a formal KMS-type analytic shape and a continuous…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-material-congruence-flow-transfers-and-what-it-refuses-simplified"><strong>What the Material Congruence Flow Transfers and What It Refuses (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-material-congruence-flow-transfers-and-what-it-refuses.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material congruence flow shares the group action, the invariant norm, the additive parameter, a formal KMS-type analytic shape and a continuous heat semigroup with informational thermality. It cannot carry a positive cone, a state, a Gibbs weight, an entropy, a thermal circle or a Matsubara ladder.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-transfers">1. What transfers</h3>
+<ul>
+<li><strong>Norm and level sets:</strong> $N(C_gx)=N(g)N(x)N(\sigma(g))$; on the unit-norm subgroup $N(C_gx)=N(x)$.</li>
+<li><strong>Generator classes:</strong> $Zx+x\sigma(Z)$ gives the adjoint action for $Z\in A^{-}$ and the Jordan action for $Z\in A^{+}$; in the biquaternion algebra $A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}}$ with elliptic/hyperbolic/parabolic/loxodromic classes.</li>
+<li><strong>Additive parameter:</strong> period $\beta$ on the informational side, rapidity $\theta$ on the material side; additivity is shared, periodicity is not.</li>
+<li><strong>Formal analytic identity:</strong> $\varphi(a\alpha_{t+i\chi}(b))=\psi(\alpha_t(b)a)$ for linear functionals, a KMS-type shape rather than a KMS condition.</li>
+<li><strong>Wick rotation and heat semigroup:</strong> the central $j=ie_t$ and the elliptic semigroup with continuous spectrum.</li>
+<li><strong>Sector exchange:</strong> $J(x)=jx$ is an anti-homomorphism exchanging generator classes, not flows.</li>
+</ul>
+<h3 id="2-what-is-refused">2. What is refused</h3>
+<p>$C_{+}\subseteq A^{+}$ and $C_{+}\cap A^{-}=\{0\}$; for $x\in A^{-}$, $x^{2}=-x\sigma(x)\in -C_{+}$. Hence no positive cone on $A^{-}$, no state, no density matrix, no Gibbs state $\rho=e^{-\beta H}/Z$, no partition function of a state, no entropy, no KMS condition, no modular operator, no thermal circle and no Matsubara ladder. Rapidity is not a temperature.</p>
+<h3 id="3-why-the-refusals-are-structural">3. Why the refusals are structural</h3>
+<p>Positivity is on $A^{+}$; the boost generator $H\in A^{+}_{\mathrm{tr}}$ is outside the compact $A^{-}$; $J$ does not preserve the cone and does not exchange exponentials.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state, partition function or entropy is defined on the material sector.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

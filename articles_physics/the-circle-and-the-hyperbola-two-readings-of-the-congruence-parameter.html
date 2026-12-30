@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Circle and the Hyperbola: Two Readings of the Congruence Parameter — Biquaternion Universe</title>
+  <meta name="description" content="This is a bridge article between the material and informational sectors. One congruence group acts on both; on the informational sector its parameter is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter"><strong>The Circle and the Hyperbola: Two Readings of the Congruence Parameter</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter_simplified.html">Simplified version of this article</a></p>
+
+
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This is a bridge article between the material and informational sectors. One congruence group acts on both; on the informational sector its parameter is a modular period, on the material sector its parameter is a hyperbolic rapidity. The article compares the two readings, states the exact relation between them, and records why the congruence action — the algebraic content of the Lorentz group — cannot be assigned to one sector alone.</p>
+<p>The short answer to the sector question is this: the congruence group is not a material group. It acts on the whole algebra and preserves both sectors. On $A^{+}$ its boosts act projectively on the positive cone and shift a Gibbs inverse temperature; on $A^{-}$ its boosts move a hyperbola of constant norm and have a rapidity. The difference between the two readings is the presence or absence of a positive cone and a state, not the presence or absence of the group. The internal Lie algebra $A^{-}$ is compact and contains only rotations; the boost generator lies in $A^{+}_{\mathrm{tr}}$ and acts on $A^{-}$ from outside. Relativity is therefore a congruence structure of the biquaternion algebra, not a material-sector property.</p>
+<h2 id="the-shared-object">The Shared Object</h2>
+<p>The congruence
+$$
+C_g(x)=gx\sigma(g)
+$$
+preserves both sectors: for $\sigma(x)=sx$ with $s=\pm1$,
+$$
+\sigma\bigl(gx\sigma(g)\bigr)=g\sigma(x)\sigma(g)=s\,C_g(x).
+$$
+When $N$ is multiplicative and $\sigma$-invariant,
+$$
+N(C_gx)=N(g)N(x)N(\sigma(g)).
+$$
+On the unit-norm subgroup $N(C_gx)=N(x)$. The derivative at $g=e^{tZ}$ is
+$$
+\left.\frac{d}{dt}\right|_{t=0}C_{e^{tZ}}(x)=Zx+x\sigma(Z);
+$$
+for $Z\in A^{-}$ it is $[Z,x]$, for $Z\in A^{+}$ it is $Zx+xZ$. In the biquaternion instance the effective algebra is
+$$
+\mathfrak{sl}(2,\mathbb C)_{\mathbb R}=A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}}.
+$$</p>
+<h2 id="the-two-readings">The Two Readings</h2>
+<p><strong>Informational sector $A^{+}$.</strong> The positive cone supplies states. A Gibbs state has the form
+$$
+\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=\operatorname{tr}(e^{-\beta H}).
+$$
+The modular Hamiltonian $K=-\log\rho$ generates the modular flow, and the KMS condition is the analytic boundary condition
+$$
+F_{a,b}(t+i\beta)=\omega\bigl(\sigma_t(b)a\bigr).
+$$
+In imaginary time the parameter is a circle $\mathbb R/\beta\mathbb Z$; Fourier analysis gives the discrete Matsubara ladder $\omega_n=2\pi n/\beta$. A boost acts on the positive cone and, after trace normalization, on the Bloch ball as the projective action of $\mathrm{SO}^{+}(1,3)$; along the axis of a Gibbs state it shifts $\beta\mapsto\beta-\theta/\lvert\vec h_\Psi\rvert$.</p>
+<p><strong>Material sector $A^{-}$.</strong> There is no positive cone and no state. The hyperbolic congruence generated by $H\in A^{+}$ acts by
+$$
+g_\theta=\exp(\theta H/2),\qquad C_{g_\theta}(x)=g_\theta xg_\theta^{*}.
+$$
+The parameter is the rapidity $\theta\in\mathbb R$, additive and unbounded. The orbit is a hyperbola of constant $N$, with the null cone as boundary at $\theta\to\pm\infty$; the exponential weight has a Laplace half-plane and the Wick-rotated operator has a heat semigroup with continuous spectrum. There is no thermal circle and no discrete Matsubara ladder. Internal elliptic rotations are periodic in real time, but they carry no state and no KMS condition.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>informational sector $A^{+}$</th>
+<th>material sector $A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cone</td>
+<td>positive cone $C_{+}$</td>
+<td>none; $C_{+}\cap A^{-}=\{0\}$</td>
+</tr>
+<tr>
+<td>object</td>
+<td>state / density matrix</td>
+<td>congruence orbit</td>
+</tr>
+<tr>
+<td>boost action</td>
+<td>projective action on states; shifts $\beta$</td>
+<td>hyperbolic orbit; rapidity $\theta$</td>
+</tr>
+<tr>
+<td>parameter</td>
+<td>period $\beta&gt;0$</td>
+<td>rapidity $\theta\in\mathbb R$</td>
+</tr>
+<tr>
+<td>flow geometry</td>
+<td>circle $\mathbb R/\beta\mathbb Z$</td>
+<td>hyperbola, non-compact</td>
+</tr>
+<tr>
+<td>analytic domain</td>
+<td>KMS strip $0&lt;\operatorname{Im}z&lt;\beta$</td>
+<td>Laplace half-plane, no strip</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>discrete Matsubara ladder</td>
+<td>continuous</td>
+</tr>
+<tr>
+<td>generator location</td>
+<td>boost acts from $A^{+}$ on states</td>
+<td>lift acts from $A^{+}$ on $A^{-}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-sector-exchange">The Sector Exchange</h2>
+<p>When the algebra has a central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$, the map $J(x)=jx$ exchanges the sectors: $J(A^{+})=A^{-}$, $J(A^{-})=A^{+}$, $J^{2}=-1$. Since $j$ is central,
+$$
+J(xy)=-J(x)J(y),
+$$
+so $J$ is an anti-homomorphism. It exchanges generator classes: in the biquaternion algebra $J(\vec u)=i\vec u$ sends a rotation generator to a boost generator. It does not exchange the one-parameter flows, because $\exp(tJ(X))\neq J(\exp(tX))$ in general. It also does not preserve the positive cone.</p>
+<h2 id="why-relativity-is-not-confined-to-the-material-sector">Why Relativity Is Not Confined to the Material Sector</h2>
+<p>The algebraic content of the Lorentz group is the congruence group $G_N$ together with $N$ and its traceless Lie algebra $\mathfrak{sl}(2,\mathbb C)_{\mathbb R}$. That structure acts on both sectors: on $A^{+}$ it is the projective Lorentz action on the Bloch ball and a boost shifts the Gibbs inverse temperature; on $A^{-}$ it gives hyperbolic orbits with rapidity. The boost generator is Hermitian traceless, $H\in A^{+}_{\mathrm{tr}}$, not an element of the compact internal material Lie algebra $A^{-}$.</p>
+<p>Thus "relativity is the material theory" misplaces both halves: the group is shared by the two sectors, and the boost generator does not even belong to $A^{-}$. What is specific to the material sector is the absence of a positive cone and a state, which turns the same group parameter into a rapidity instead of a period. What is specific to the informational sector is the positive cone and state structure, not a different group. The circle and the hyperbola are two readings of one congruence parameter.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state is claimed on the material sector. The article compares the two readings of one congruence parameter; it does not identify the material sector with a thermal system.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Mathematics source: <a href="../articles_maths/the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>.</li>
+<li><a href="what-the-material-congruence-flow-transfers-and-what-it-refuses.html">What the Material Congruence Flow Transfers and What It Refuses</a>.</li>
+<li><a href="inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

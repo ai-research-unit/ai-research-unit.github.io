@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Material Congruence Flow Transfers and What It Refuses — Biquaternion Universe</title>
+  <meta name="description" content="This bridge article lists what the material congruence flow shares with informational thermality and what it cannot carry. The lists are not a dictionary…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-material-congruence-flow-transfers-and-what-it-refuses"><strong>What the Material Congruence Flow Transfers and What It Refuses</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-material-congruence-flow-transfers-and-what-it-refuses_simplified.html">Simplified version of this article</a></p>
+
+
+
+
+<h2 id="introduction">Introduction</h2>
+<p>This bridge article lists what the material congruence flow shares with informational thermality and what it cannot carry. The lists are not a dictionary identifying the two theories; they separate the part of the thermal formalism that is algebraic and group-theoretic from the part that requires a positive cone, a state and an entropy. The material congruence transfers the group action, the invariant, the additive parameter, a formal analytic identity and a continuous heat semigroup. It refuses the positive cone, the state, the Gibbs weight, the entropy, the thermal circle and the Matsubara ladder.</p>
+<h2 id="what-transfers">What Transfers</h2>
+<p><strong>1. The norm and its level sets.</strong> The congruence preserves the material sector for every $g\in A$, and
+$$
+N(C_g x)=N(g)N(x)N(\sigma(g)).
+$$
+On the unit-norm subgroup $G_N$ the factor is one, so $N(C_gx)=N(x)$: the norm, its level sets and the null cone transfer.</p>
+<p><strong>2. The generator decomposition and the four classes.</strong> The derivative of $C_{e^{tZ}}$ is $Zx+x\sigma(Z)$; for $Z\in A^{-}$ it is the adjoint action $[Z,x]$, for $Z\in A^{+}$ it is the Jordan action $Zx+xZ$. In the biquaternion algebra the traceless effective algebra splits as $A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}}$, and a non-zero generator falls into one of four classes according to $\Delta=-\det X$: elliptic, hyperbolic, parabolic or loxodromic. The classification and the identification of the hyperbolic class with the boost direction transfer.</p>
+<p><strong>3. The additive parameter.</strong> Every one-parameter subgroup has an additive real parameter. On the informational side a compact modular subgroup yields a period $\beta$ (addition modulo $\beta$); on the material side a hyperbolic subgroup yields a rapidity $\theta$ (ordinary addition on $\mathbb R$). Additivity is the common algebraic property; periodicity is not.</p>
+<p><strong>4. The formal analytic identity.</strong> For a linear functional $\varphi$ and the holomorphic continuation $\alpha_z$ of the congruence, the boundary relation
+$$
+\varphi\bigl(a\alpha_{t+i\chi}(b)\bigr)=\psi\bigl(\alpha_t(b)a\bigr)
+$$
+is a formal analytic identity for functionals. It transfers as a KMS-type shape, not as a KMS condition.</p>
+<p><strong>5. The Wick rotation and the heat semigroup.</strong> The central imaginary direction $j=ie_t$ and the map $J(x)=jx$ transfer; the Wick-rotated material operator has a heat semigroup with continuous spectrum. It transfers as an elliptic semigroup on an auxiliary coordinate space, not as a state-updating map.</p>
+<p><strong>6. The sector-exchange anti-homomorphism.</strong> The map $J$ exchanges $A^{+}$ and $A^{-}$, satisfies $J^{2}=-1$ and $J(xy)=-J(x)J(y)$, and exchanges rotation and boost generator classes.</p>
+<h2 id="what-is-refused">What Is Refused</h2>
+<p><strong>1. No positive cone on the material sector.</strong> The positive cone $C_{+}$ lies in $A^{+}$ and
+$$
+C_{+}\cap A^{-}=\{0\}.
+$$
+For $x\in A^{-}$, $x^{2}=-x\sigma(x)\in -C_{+}$; there is no order unit and no cone of sums of squares inside $A^{-}$.</p>
+<p><strong>2. No state and no density matrix.</strong> A state is a positive normalized functional; without a positive cone on $A^{-}$ there is no state on $A^{-}$, no density matrix and no state space.</p>
+<p><strong>3. No Gibbs state, partition function of a state or entropy.</strong> There is no positive cone to form $\rho=e^{-\beta H}/Z$, and no entropy functional on states of $A^{-}$. The scalar weight $\tau(e^{-\theta X})$ is not a partition function of a state.</p>
+<p><strong>4. No KMS condition and no modular operator.</strong> Without a state and positivity the formal analytic identity is not a KMS condition; there is no Tomita–Takesaki modular operator and no modular conjugation.</p>
+<p><strong>5. No thermal circle, no period and no Matsubara ladder.</strong> The hyperbolic congruence is non-compact; its parameter is a rapidity on $\mathbb R$, not a period. The heat semigroup has continuous spectrum. Internal elliptic rotations are periodic in real time but carry no state and no KMS condition.</p>
+<p><strong>6. No identification of the parameter with a temperature.</strong> The rapidity $\theta$ is a hyperbolic orbit coordinate, not an inverse temperature. The displacement law $\beta\mapsto\beta-\theta/\lvert\vec h_\Psi\rvert$ belongs to the informational sector and uses its positive cone and trace normalization.</p>
+<h2 id="why-the-refusals-are-structural">Why the Refusals Are Structural</h2>
+<ol>
+<li><strong>The cone is on the other sector.</strong> $C_{+}\subseteq A^{+}$; positivity is an informational-sector property. A cone cannot be moved to $A^{-}$ by the congruence because $C_{+}\cap A^{-}=\{0\}$, and the central exchange $J$ does not preserve the cone.</li>
+<li><strong>The boost generator is Hermitian.</strong> The compact internal Lie algebra $A^{-}$ contains only rotations; the hyperbolic congruence is generated by $H\in A^{+}$. The material sector internal flows are compact; the hyperbolic flow acts from outside.</li>
+<li><strong>The exchange is an anti-homomorphism.</strong> $J$ exchanges the sectors and generator classes but not the exponentials; it does not identify a state on $A^{+}$ with a positive object on $A^{-}$.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>informational sector $A^{+}$</th>
+<th>material sector $A^{-}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cone</td>
+<td>positive cone $C_{+}$</td>
+<td>none; $C_{+}\cap A^{-}=\{0\}$; signature $(3,1)$ in $\mathbb B$</td>
+</tr>
+<tr>
+<td>object</td>
+<td>Gibbs state / density matrix</td>
+<td>congruence orbit</td>
+</tr>
+<tr>
+<td>parameter</td>
+<td>period $\beta&gt;0$</td>
+<td>rapidity $\theta\in\mathbb R$</td>
+</tr>
+<tr>
+<td>analytic identity</td>
+<td>KMS condition for a state</td>
+<td>formal identity for linear functionals</td>
+</tr>
+<tr>
+<td>imaginary time</td>
+<td>thermal circle, discrete ladder</td>
+<td>continuous heat semigroup</td>
+</tr>
+<tr>
+<td>entropy</td>
+<td>defined on states</td>
+<td>not defined</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state, partition function or entropy is defined on the material sector. The transfer list does not assert that the material sector is a thermal system; it lists the algebraic structures that survive without positivity, and the refusal list is the boundary of the material thermal series.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Mathematics source: <a href="../articles_maths/what-the-material-congruence-flow-transfers-and-what-it-refuses.html">What the Material Congruence Flow Transfers and What It Refuses</a>.</li>
+<li><a href="the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>.</li>
+<li><a href="the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

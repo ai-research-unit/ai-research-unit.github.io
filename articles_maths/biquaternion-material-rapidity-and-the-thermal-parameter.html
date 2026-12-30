@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Biquaternion Material Rapidity and the Thermal Parameter — Biquaternion Universe</title>
-  <meta name="description" content="On the biquaternion material sector the boost parameter is a rapidity. This article states its additivity, its range and its relation to the inverse…">
+  <meta name="description" content="In the biquaternion material slice the hyperbolic congruence is the boost with rapidity. This article computes the rapidity of the boost orbit, compares…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,15 +75,149 @@
 
 
 <h2 id="introduction">Introduction</h2>
-<p>On the biquaternion material sector the boost parameter is a rapidity. This article states its additivity, its range and its relation to the inverse temperature of the informational sector.</p>
-<h2 id="the-rapidity">The rapidity</h2>
-<p>The congruence element $g_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u$ has $\theta\in\mathbb R$ and $g_{\theta_1}g_{\theta_2}=g_{\theta_1+\theta_2}$. Hence the induced congruence flow is additive in $\theta$. The parameter is unbounded and has no period; as $\theta\to\pm\infty$ the orbit approaches the null cone.</p>
-<h2 id="against-the-period">Against the period</h2>
-<p>On $\mathbb B_\Psi$ the same congruence acts on states and the inverse temperature is the circumference of a thermal circle; the Matsubara frequencies are discrete. On $\mathbb B_\Phi$ there is no positive cone, no state and no circle; the parameter is the rapidity and the spectrum of the Wick-rotated material operator is continuous.</p>
-<h2 id="the-displacement-formula">The displacement formula</h2>
-<p>In the informational sector a boost along the axis of a Gibbs state shifts $\beta\mapsto\beta-\theta_{\mathrm{rap}}/|\vec h_\Psi|$. The product $\beta|\vec h_\Psi|$ is the axis rapidity. This is the exact sense in which one congruence parameter is read as a period on one sector and as a rapidity on the other.</p>
+<p>In the biquaternion material slice the hyperbolic congruence is the boost
+$$
+g_\theta=\exp(\theta i\vec u/2)=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u,
+$$
+with rapidity $\theta\in\mathbb R$. This article computes the rapidity of the boost orbit, compares it with the informational period $\beta$, and records the exact displacement formula for the Gibbs inverse temperature under the same boost. The material sector has no state, no positive cone, no Gibbs state, no entropy and no KMS condition; the displacement formula is an informational statement included to show the relation between the two readings of one congruence parameter.</p>
+<p><strong>Conventions.</strong> $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$; material slice $x=iq'_te_t+\vec q$, $N=-q_t'^{2}+\lvert\vec q\rvert^{2}$; informational Hermitian elements $\rho=\frac12(e_t+i\vec s)$ with density matrix condition $\lvert\vec s\rvert\le1$. The unit vector $\vec u$ is the boost axis.</p>
+<h2 id="rapidity-of-the-boost-orbit">Rapidity of the Boost Orbit</h2>
+<p><strong>Boost action.</strong> With $x=iq'_te_t+q_\parallel\vec u+\vec q_\perp$,
+$$
+q'_t\longmapsto q'_t\cosh\theta-q_\parallel\sinh\theta,\qquad
+q_\parallel\longmapsto q_\parallel\cosh\theta-q'_t\sinh\theta,\qquad
+\vec q_\perp\longmapsto\vec q_\perp .
+$$
+The combinations $q'_t\pm q_\parallel$ scale as $e^{\mp\theta}$. The orbit is a hyperbola of constant $N$; as $\theta\to\pm\infty$ it approaches the null rays $q'_t=\pm q_\parallel$. The parameter $\theta$ is additive under composition:
+$$
+g_{\theta_1}g_{\theta_2}=g_{\theta_1+\theta_2},\qquad C_{g_{\theta_1}}\circ C_{g_{\theta_2}}=C_{g_{\theta_1+\theta_2}}.
+$$</p>
+<p><strong>Range and velocity parameter.</strong> The rapidity ranges over all of $\mathbb R$, and
+$$
+\tanh\theta\in(-1,1)
+$$
+is the velocity parameter of the boost. The boundary $\pm1$ is reached only as $\theta\to\pm\infty$. There is no real period: if $g_{\theta+T}=g_\theta$ for all $\theta$ with $T\neq0$, then on the material slice the coordinate $q'_t+q_\parallel$ would be multiplied by $e^{-T}$, impossible unless $q'_t+q_\parallel=0$ for all $x$. The orbit is unbounded; the hyperbolic subgroup has non-compact closure.</p>
+<p><strong>Boundary at the null cone.</strong> On a timelike level $N=-m^{2}&lt;0$, write $q'_t=m\cosh s$, $q_\parallel=m\sinh s$ (with $q_\perp=0$ for simplicity). The boost sends $s\mapsto s-\theta$ (depending on the displayed sign convention), and $q'_t\pm q_\parallel=m e^{\pm(s-\theta)}$. As $\theta\to\pm\infty$ one combination tends to $0$ and the other to $\infty$: the orbit approaches a null ray. The null cone is the boundary of the hyperbolic orbit, not a point of the orbit.</p>
+<h2 id="rapidity-against-the-informational-period">Rapidity against the Informational Period</h2>
+<p>The rapidity is a coordinate on a non-compact hyperbola; the informational period $\beta$ is the circumference of a compact modular circle. In the biquaternion instance:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>informational period $\beta$</th>
+<th>material rapidity $\theta$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>group</td>
+<td>compact modular circle on $\mathbb B_{\Psi}$</td>
+<td>hyperbolic subgroup of $G_N$</td>
+</tr>
+<tr>
+<td>range</td>
+<td>$\beta&gt;0$</td>
+<td>$\theta\in\mathbb R$</td>
+</tr>
+<tr>
+<td>geometry</td>
+<td>Bloch sphere / imaginary time circle</td>
+<td>hyperbola in $\mathbb B_{\Phi}$</td>
+</tr>
+<tr>
+<td>composition</td>
+<td>addition modulo $\beta$</td>
+<td>ordinary addition</td>
+</tr>
+<tr>
+<td>spectral consequence</td>
+<td>Matsubara ladder $\omega_n=2\pi n/\beta$</td>
+<td>continuous spectrum</td>
+</tr>
+<tr>
+<td>positivity</td>
+<td>positive density matrix</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>The hyperbolic subgroup is generated by $i\vec u\in\mathbb B_{\Psi,\mathrm{tr}}$ (Hermitian), while the internal material Lie algebra $\mathbb B_{\Phi}\cong\mathfrak u(2)$ is compact and generated by $\vec u\in\mathbb B_{\Phi,\mathrm{tr}}$ (anti-Hermitian). The internal rotation $e^{t\vec u}=\cos t\,e_t+\sin t\,\vec u$ has period $2\pi$ in its real angle; that period is not a thermal circle, because no state and no KMS condition are attached to it.</p>
+<h2 id="displacement-of-the-gibbs-inverse-temperature">Displacement of the Gibbs Inverse Temperature</h2>
+<p>The boost rotor acts on the informational sector by the projective congruence
+$$
+\rho\longmapsto \frac{g_\theta\rho g_\theta}{\operatorname{tr}(g_\theta\rho g_\theta)}.
+$$
+Let a Gibbs state have Bloch vector $s_\parallel\vec u$ with
+$$
+s_\parallel=\tanh\Theta,\qquad \Theta=\beta\lvert\vec h_\Psi\rvert,
+$$
+where $\vec h_\Psi$ is the axis of the modular Hamiltonian and $\beta$ the inverse temperature. On the axis the projective action of $g_\theta$ is the Möbius transformation
+$$
+s_\parallel\longmapsto \frac{s_\parallel-\tanh\theta}{1-s_\parallel\tanh\theta}
+=\tanh(\Theta-\theta).
+$$
+Hence the dimensionless parameter shifts:
+$$
+\Theta\longmapsto\Theta-\theta,
+\qquad
+\boxed{\;\beta\longmapsto\beta-\frac{\theta}{\lvert\vec h_\Psi\rvert}\; }.
+$$
+The formula is exact for the projective action of the boost on the Gibbs state. It is a statement about the informational sector; the material sector has no $\beta$ and no density matrix. If $\beta-\theta/\lvert\vec h_\Psi\rvert$ becomes negative, the reading of the state flips to the opposite axis; this is the chart change of the Bloch ball under the boost, not a negative temperature on $\mathbb B_{\Phi}$.</p>
+<p><strong>Why the shift is not a period.</strong> The shift is linear in $\theta$ and unbounded; composing boosts adds rapidities, so the parameter is a line, not a circle. The state $s_\parallel$ remains in $(-1,1)$ for finite $\theta$ and approaches $\pm1$ only as $\theta\to\pm\infty$; the boundary sphere is approached, not identified. There is no identification $\theta\sim\theta+T$ and no Matsubara ladder.</p>
+<h2 id="relation-to-the-material-weight-and-heat-semigroup">Relation to the Material Weight and Heat Semigroup</h2>
+<p>The scalar weight $\tau(e^{-\theta X})$ for a boost generator $X=i\vec u$ is $\cosh(\theta)$ (with the normalized trace), and its one-sided Laplace transform converges on $\operatorname{Re}s&gt;1$; the transform has poles at $s=\pm1$, and the rightmost pole is the rapidity growth rate. Wick rotation of the material coordinate $q'_t=ic\tau$ gives the Euclidean Laplacian on $\mathbb R^4$ and a heat semigroup with continuous spectrum. These are the material replacements for the KMS strip and the Matsubara ladder; they are developed in <a href="biquaternion-material-exponential-weights-and-the-laplace-half-plane.html">Biquaternion Material Exponential Weights and the Laplace Half-Plane</a> and <a href="biquaternion-material-imaginary-time-and-the-heat-semigroup.html">Biquaternion Material Imaginary Time and the Heat Semigroup</a>.</p>
 <h2 id="boundary">Boundary</h2>
-<p>No state, positive cone, Gibbs state, entropy or KMS condition is defined on $\mathbb B_\Phi$.</p>
+<p>No state, positive cone, Gibbs state, entropy, partition function or KMS condition is defined on $\mathbb B_{\Phi}$. The rapidity is the additive parameter of the boost congruence; the displacement formula belongs to the informational sector and uses its density matrices. The internal rotation period $2\pi$ is not a thermal circle.</p>
+<h2 id="summary">Summary</h2>
+<p>The biquaternion boost $g_\theta=\exp(\theta i\vec u/2)$ has additive rapidity $\theta\in\mathbb R$, velocity parameter $\tanh\theta\in(-1,1)$, and hyperbolic orbits in $\mathbb B_{\Phi}$ that approach the null cone as $\theta\to\pm\infty$; it has no period. A period $\beta$ is a compact modular-circle circumference on $\mathbb B_{\Psi}$; a rapidity is a coordinate on a non-compact hyperbola in $\mathbb B_{\Phi}$. The same boost acts projectively on Bloch states and displaces the Gibbs inverse temperature by $\beta\mapsto\beta-\theta/\lvert\vec h_\Psi\rvert$. The internal rotation period $2\pi$ is not a thermal circle. No state or thermal structure exists on $\mathbb B_{\Phi}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_\theta=\exp(\theta i\vec u/2)$</td>
+<td>boost rotor</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>rapidity, additive and unbounded</td>
+</tr>
+<tr>
+<td>$\tanh\theta$</td>
+<td>velocity parameter of the boost</td>
+</tr>
+<tr>
+<td>$q'_t\pm q_\parallel$</td>
+<td>null-ray combinations scaling as $e^{\mp\theta}$</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>informational inverse temperature / period</td>
+</tr>
+<tr>
+<td>$\Theta=\beta\lvert\vec h_\Psi\rvert$</td>
+<td>dimensionless thermal rapidity</td>
+</tr>
+<tr>
+<td>$\beta\mapsto\beta-\theta/\lvert\vec h_\Psi\rvert$</td>
+<td>boost displacement of the Gibbs inverse temperature</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="rapidity-as-the-material-thermal-parameter.html">Rapidity as the Material Thermal Parameter</a>. The general version.</li>
+<li><a href="biquaternion-material-hyperbolic-orbits-and-level-sets.html">Biquaternion Material: Hyperbolic Orbits and the Level Sets of $N$</a>. The boost orbit and level sets.</li>
+<li><a href="biquaternion-the-circle-and-the-hyperbola-in-the-two-sectors.html">Biquaternion: The Circle and the Hyperbola in the Two Sectors</a>. The Bloch-ball and thermal-circle comparison.</li>
+<li><a href="biquaternion-material-exponential-weights-and-the-laplace-half-plane.html">Biquaternion Material Exponential Weights and the Laplace Half-Plane</a>. The hyperbolic weight and half-plane.</li>
+<li><a href="biquaternion-material-imaginary-time-and-the-heat-semigroup.html">Biquaternion Material Imaginary Time and the Heat Semigroup</a>. The continuous-spectrum side.</li>
+<li><a href="temperature-as-a-period-and-thermal-time.html">Temperature as a Period and Thermal Time</a>. The informational period.</li>
+</ul>
       </div>
     </main>
   </div>

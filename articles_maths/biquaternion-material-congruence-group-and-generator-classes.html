@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Biquaternion Material: The Congruence Group and Generator Classes — Biquaternion Universe</title>
-  <meta name="description" content="The congruence preserving the biquaternion norm is the norm-unit subgroup of. This article identifies the group, the congruence Lie algebra and the four…">
+  <meta name="description" content="In the biquaternion algebra the congruence group is the algebraic Lorentz group: its effective part is, acting on both sectors of. This article computes…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,27 +75,174 @@
 
 
 <h2 id="introduction">Introduction</h2>
-<p>The congruence preserving the biquaternion norm is the norm-unit subgroup of $\mathbb B^\times$. This article identifies the group, the congruence Lie algebra and the four generator classes, with the signature convention on the material slice.</p>
-<h2 id="the-group-and-the-lie-algebra">The group and the Lie algebra</h2>
-<p>$G_N=\{g\in\mathbb B^\times:|N(g)|=1\}$; modulo the central phase kernel the effective group is the Lorentz group (projective $\mathrm{PSL}(2,\mathbb C)$). Its Lie algebra is the traceless part
+<p>In the biquaternion algebra $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ the congruence group is the algebraic Lorentz group: its effective part is $\mathrm{PSL}_2(\mathbb C)\cong\mathrm{SO}^{+}(1,3)$, acting on both sectors of $\mathbb B$. This article computes the group, its kernel, the induced action on the material slice and the four classes of traceless generators. No state, positive cone, Gibbs state or entropy is assumed.</p>
+<p><strong>Conventions.</strong> The basis is $e_t=1,e_x,e_y,e_z$, with $e_x^{2}=e_y^{2}=e_z^{2}=e_t$, $e_xe_y=e_z$ cyclic, and central $i$ with $i^{2}=-1$, $i^{*}=-i$. The involution is $(\lambda\otimes q)^{*}=\overline\lambda\otimes\bar q$. The sectors are
+$$
+\mathbb B_{\Psi}=\{q_t e_t+i\vec q\},\qquad
+\mathbb B_{\Phi}=\{iq'_te_t+\vec q\},
+$$
+with $N(iq'_te_t+\vec q)=-q_t'^{2}+\lvert\vec q\rvert^{2}$ of signature $(3,1)$ and $\mathbb B_{\Phi}\cong\mathfrak u(2)$ as a real Lie algebra. The congruence is $C_g(x)=gx g^{*}$.</p>
+<h2 id="the-congruence-group">The Congruence Group</h2>
+<p><strong>The norm.</strong> On $\mathbb B$ the norm is multiplicative and $\sigma$-invariant:
+$$
+N(xy)=N(x)N(y),\qquad N(x^{*})=\overline{N(x)}.
+$$
+The congruence preserves both sectors and multiplies the norm by $\lvert N(g)\rvert^{2}$:
+$$
+N(C_g x)=\lvert N(g)\rvert^{2}N(x).
+$$
+The preserving subgroup is therefore
+$$
+G_N=\{g\in\mathbb B:\lvert N(g)\rvert=1\}.
+$$</p>
+<p><strong>The kernel.</strong> Let $z=e^{i\theta}e_t$ be a central phase, $\theta\in\mathbb R$. Then $z^{*}=e^{-i\theta}e_t=z^{-1}$ and
+$$
+C_z(x)=zxz^{-1}=x.
+$$
+Hence the central phase circle
+$$
+K=\{e^{i\theta}e_t:\theta\in\mathbb R\}\cong U(1)
+$$
+lies in the kernel of the congruence. The effective group is
+$$
+G_N/K\cong\mathrm{PSL}_2(\mathbb C)\cong\mathrm{SO}^{+}(1,3),
+$$
+the identity component of the Lorentz congruence group.</p>
+<p><strong>The action on the material slice.</strong> Write $g=a e_t+i\vec b$ with $a\in\mathbb C$, $\vec b\in\mathbb C^{3}$, and a material element as $x=iq'_te_t+\vec q$ with $q'_t\in\mathbb R,\vec q\in\mathbb R^{3}$. The product $gxg^{*}$ is again of the form $iq'_t{}' e_t+\vec q'$ with real $q'_t{}'$ and $\vec q'$: the sector is preserved. On the coordinates the action is a Lorentz transformation (up to the central phase), and it leaves $N$ invariant when $g\in G_N$. The orbit structure is analysed in <a href="biquaternion-material-hyperbolic-orbits-and-level-sets.html">Biquaternion Material: Hyperbolic Orbits and the Level Sets of $N$</a>.</p>
+<h2 id="the-congruence-lie-algebra">The Congruence Lie Algebra</h2>
+<p>The derivative at the identity of $C_{e^{tX}}$ is
+$$
+D_X(x)=Xx+xX^{*}.
+$$
+The effective traceless algebra is $\mathfrak{sl}(2,\mathbb C)_{\mathbb R}$ of real dimension six. It splits into the material (anti-Hermitian) and informational (Hermitian traceless) parts:
 $$
 \mathfrak{sl}(2,\mathbb C)_{\mathbb R}
-=A^-_{\mathrm{tr}}\oplus A^+_{\mathrm{tr}}
-=\mathfrak{su}(2)\oplus i\mathfrak{su}(2),
+=\mathbb B_{\Phi,\mathrm{tr}}\oplus\mathbb B_{\Psi,\mathrm{tr}},
 $$
-where $A^-_{\mathrm{tr}}$ generates rotations and $A^+_{\mathrm{tr}}$ generates boosts.</p>
-<h2 id="signature">Signature</h2>
-<p>$N(\tilde Q)=-q'_t{}^2+|\vec q|^2$ on $\mathbb B_\Phi$, inertia $(3,1)$; the negative direction is $i\mathbb R e_t$. Timelike means $N&lt;0$; spacelike means $N&gt;0$; null means $N=0$.</p>
-<h2 id="the-four-classes">The four classes</h2>
+where
+$$
+\mathbb B_{\Phi,\mathrm{tr}}=\{\vec q:\vec q\in\mathbb R^{3}\}\quad(\text{rotations}),
+\qquad
+\mathbb B_{\Psi,\mathrm{tr}}=\{i\vec q:\vec q\in\mathbb R^{3}\}\quad(\text{boosts}).
+$$
+The trace is the normalized trace $\tau$ with $\tau(e_t)=1$: $\tau(iq'_te_t)=iq'_t$ and $\tau(\vec q)=\tau(i\vec q)=0$, so the traceless condition removes the $e_t$ component. The material internal Lie algebra $\mathbb B_{\Phi}\cong\mathfrak u(2)$ is compact; the boost directions lie in $\mathbb B_{\Psi,\mathrm{tr}}$, not in $\mathbb B_{\Phi}$.</p>
+<h2 id="the-four-classes-of-generators">The Four Classes of Generators</h2>
+<p>For a traceless element $X\in\mathfrak{sl}(2,\mathbb C)_{\mathbb R}$, put
+$$
+\Delta=-\det X=\frac12\operatorname{tr}(X^{2})=\mu^{2}\quad\text{if }X\text{ has eigenvalues }\pm\mu .
+$$
+The four classes are determined by $\Delta$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>$\Delta$</th>
+<th>eigenvalues</th>
+<th>representative</th>
+<th>geometry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>elliptic</td>
+<td>$-\lambda^{2}&lt;0$</td>
+<td>$\pm i\lambda$</td>
+<td>$X=\vec e_x$</td>
+<td>compact rotation</td>
+</tr>
+<tr>
+<td>hyperbolic</td>
+<td>$+\lambda^{2}&gt;0$</td>
+<td>$\pm\lambda$</td>
+<td>$X=i\vec e_x$</td>
+<td>boost, non-compact hyperbola</td>
+</tr>
+<tr>
+<td>parabolic</td>
+<td>$0$</td>
+<td>$0,0$ (Jordan block)</td>
+<td>$X=\vec e_x+i\vec e_y$</td>
+<td>null rotation</td>
+</tr>
+<tr>
+<td>loxodromic</td>
+<td>non-real</td>
+<td>$\pm\mu$, $\mu^{2}=\Delta$</td>
+<td>$X=(1+i)\vec e_x$</td>
+<td>boost times rotation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Verification of the representatives.</strong></p>
 <ul>
-<li>Elliptic: conjugate to an anti-Hermitian traceless rotation; periodic compact orbits.</li>
-<li>Hyperbolic: conjugate to a Hermitian traceless boost $i\vec u$; non-compact hyperbolic orbits; timelike generator.</li>
-<li>Parabolic: null $X\neq0$ with $X^2=0$; unipotent translation.</li>
-<li>Loxodromic: generic non-aligned rotation plus boost.</li>
+<li>Elliptic: $\vec e_x^{2}=-e_t$, so $\Delta=-1$ and the eigenvalues are $\pm i$; $\exp(t\vec e_x)=\cos t\,e_t+\sin t\,\vec e_x$ is periodic with period $2\pi$.</li>
+<li>Hyperbolic: $(i\vec e_x)^{2}=i^{2}\vec e_x^{2}=(-1)(-e_t)=+e_t$, so $\Delta=+1$ and the eigenvalues are $\pm1$; $\exp(\theta i\vec e_x)=\cosh\theta\,e_t+i\sinh\theta\,\vec e_x$ is the boost flow.</li>
+<li>Parabolic: $(\vec e_x+i\vec e_y)^{2}=\vec e_x^{2}+i(\vec e_x\vec e_y+\vec e_y\vec e_x)+i^{2}\vec e_y^{2}=-e_t+0+e_t=0$; the generator is nilpotent, $\Delta=0$.</li>
+<li>Loxodromic: $((1+i)\vec e_x)^{2}=(1+i)^{2}\vec e_x^{2}=2i(-e_t)=-2i e_t$, so $\Delta=-2i\notin\mathbb R$; the eigenvalues are $\pm\sqrt{-2i}=\pm(1-i)$, with both growth and rotation.</li>
 </ul>
-<p>A generic congruence generator is loxodromic, not hyperbolic; the pure hyperbolic class is the boost class. There is no hyperbolic flow inside $\mathbb B_\Phi=\mathfrak u(2)$.</p>
+<p><strong>Normalisation of the flow.</strong> The congruence flow is generated by $g_\theta=\exp(\theta X/2)$ when $X$ is the Lie-algebra generator of the rotor; the factor $1/2$ is the spinor convention. Thus the boost rotor is
+$$
+g_\theta=\exp(\theta i\vec u/2)=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u,
+$$
+and the rotation rotor is $R_t=\exp(t\vec u)=\cos t\,e_t+\sin t\,\vec u$.</p>
+<h2 id="the-effective-algebra-and-the-internal-compact-part">The Effective Algebra and the Internal Compact Part</h2>
+<p>The split $\mathfrak{sl}(2,\mathbb C)_{\mathbb R}=\mathbb B_{\Phi,\mathrm{tr}}\oplus\mathbb B_{\Psi,\mathrm{tr}}$ has three real dimensions on each side:</p>
+<ul>
+<li>$\mathbb B_{\Phi,\mathrm{tr}}=\mathbb R^{3}$ with the commutator bracket is $\mathfrak{su}(2)$ (equivalently the Lie algebra of rotations); its flow has compact closure and periodic orbits.</li>
+<li>$\mathbb B_{\Psi,\mathrm{tr}}=i\mathbb R^{3}$ is the boost subspace; its generators are Hermitian and produce hyperbolic one-parameter subgroups. It is not a Lie subalgebra: $[\mathbb B_{\Psi,\mathrm{tr}},\mathbb B_{\Psi,\mathrm{tr}}]\subseteq\mathbb B_{\Phi,\mathrm{tr}}$ (the commutator of two boosts is a rotation), while $[\mathbb B_{\Phi,\mathrm{tr}},\mathbb B_{\Psi,\mathrm{tr}}]\subseteq\mathbb B_{\Psi,\mathrm{tr}}$.</li>
+</ul>
+<p>The material internal Lie algebra $\mathbb B_{\Phi}=\mathbb R i e_t\oplus\vec{\mathbb R}^{3}\cong\mathfrak u(2)=\mathfrak u(1)\oplus\mathfrak{su}(2)$ contains the compact centre $i\mathbb R e_t$ and the compact rotations. It contains no boost generator: every internal one-parameter subgroup is compact. The hyperbolic congruence is generated from $\mathbb B_{\Psi,\mathrm{tr}}$ and acts on $\mathbb B_{\Phi}$ from outside.</p>
 <h2 id="boundary">Boundary</h2>
-<p>No state, no positive cone, no Gibbs state and no entropy are defined.</p>
+<p>No state, positive cone, Gibbs state, entropy or KMS condition is defined here. The group $G_N$ and its generator classes are algebraic data; the material slice has no positive cone.</p>
+<h2 id="summary">Summary</h2>
+<p>In $\mathbb B$ the congruence group preserving $N$ is $G_N=\{g:\lvert N(g)\rvert=1\}$; the central phase circle $K=\{e^{i\theta}e_t\}$ acts trivially, and $G_N/K\cong\mathrm{PSL}_2(\mathbb C)\cong\mathrm{SO}^{+}(1,3)$. The congruence preserves both sectors and acts on $\mathbb B_{\Phi}$ by Lorentz transformations. The effective traceless Lie algebra splits as $\mathbb B_{\Phi,\mathrm{tr}}\oplus\mathbb B_{\Psi,\mathrm{tr}}$, rotations and boosts. Generators fall into four classes according to $\Delta=-\det X$: elliptic ($\Delta&lt;0$), hyperbolic ($\Delta&gt;0$), parabolic ($\Delta=0$) and loxodromic ($\Delta\notin\mathbb R$), with representatives $\vec e_x$, $i\vec e_x$, $\vec e_x+i\vec e_y$ and $(1+i)\vec e_x$. The internal Lie algebra $\mathbb B_{\Phi}\cong\mathfrak u(2)$ is compact and contains no hyperbolic flow.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$</td>
+<td>biquaternion algebra</td>
+</tr>
+<tr>
+<td>$C_g(x)=gxg^{*}$</td>
+<td>congruence</td>
+</tr>
+<tr>
+<td>$G_N=\{g:\lvert N(g)\rvert=1\}$</td>
+<td>norm-preserving congruence group</td>
+</tr>
+<tr>
+<td>$K=\{e^{i\theta}e_t\}$</td>
+<td>central phase kernel</td>
+</tr>
+<tr>
+<td>$\mathfrak{sl}(2,\mathbb C)_{\mathbb R}=\mathbb B_{\Phi,\mathrm{tr}}\oplus\mathbb B_{\Psi,\mathrm{tr}}$</td>
+<td>rotation/boost split</td>
+</tr>
+<tr>
+<td>$\Delta=-\det X$</td>
+<td>generator discriminant</td>
+</tr>
+<tr>
+<td>$\vec e_x,i\vec e_x,\vec e_x+i\vec e_y,(1+i)\vec e_x$</td>
+<td>elliptic, hyperbolic, parabolic, loxodromic representatives</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-congruence-group-and-its-four-parameter-classes.html">The Congruence Group and Its Four Classes of One-Parameter Subgroups</a>. The general version.</li>
+<li><a href="biquaternion-material-hyperbolic-orbits-and-level-sets.html">Biquaternion Material: Hyperbolic Orbits and the Level Sets of $N$</a>. The hyperbolic class on $\mathbb B_{\Phi}$.</li>
+<li><a href="biquaternion-material-rapidity-and-the-thermal-parameter.html">Biquaternion Material: Rapidity and the Thermal Parameter</a>. The boost parameter.</li>
+<li><a href="biquaternion-material-internal-lie-algebra-u2-and-its-periodic-flows.html">The Biquaternion Material Internal Lie Algebra $\mathfrak u(2)$ and Its Periodic Flows</a>. The compact internal part.</li>
+<li><a href="biquaternion-material-signature-obstruction-to-a-thermal-circle.html">Biquaternion Material: The Signature Obstruction to a Thermal Circle</a>. The signature $(3,1)$.</li>
+</ul>
       </div>
     </main>
   </div>

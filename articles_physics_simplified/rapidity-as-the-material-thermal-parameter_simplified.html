@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapidity as the Material Thermal Parameter (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The additive parameter of the hyperbolic congruence on the material sector is the rapidity. It is the hyperbolic angle along a constant-norm orbit…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="rapidity-as-the-material-thermal-parameter-simplified"><strong>Rapidity as the Material Thermal Parameter (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/rapidity-as-the-material-thermal-parameter.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The additive parameter of the hyperbolic congruence on the material sector is the rapidity $\theta\in\mathbb R$. It is the hyperbolic angle along a constant-norm orbit, it adds under collinear boosts, and it is unbounded. It is not a temperature and not a period.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-rapidity-adds">1. Rapidity adds</h3>
+<p>With $g_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u$,
+$$
+g_{\theta_1}g_{\theta_2}=g_{\theta_1+\theta_2},\qquad \theta\in\mathbb R.
+$$
+The coordinates transform with $\cosh\theta$ and $\sinh\theta$; the orbit is a hyperbola and the null cone is the limit $\theta\to\pm\infty$.</p>
+<h3 id="2-not-a-temperature">2. Not a temperature</h3>
+<p>The informational displacement
+$$
+\beta\longmapsto\beta-\frac{\theta_{\mathrm{rap}}}{\lvert\vec h_\Psi\rvert}
+$$
+uses a state, a Hamiltonian and trace normalization. The material sector has no positive cone and no state, so $\theta$ is a congruence rapidity, not an inverse temperature.</p>
+<h3 id="3-internal-rotations">3. Internal rotations</h3>
+<p>Internal elliptic flows are periodic in real time, but carry no state and no KMS condition; their period is a rotation angle, not a thermal period.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, Gibbs state, partition function or entropy is defined on the material sector.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hyperbolic Congruence Orbit on the Material Sector (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A hyperbolic congruence acts on the material slice by a hyperbolic rotation in the time-longitudinal plane and leaves the transverse part fixed.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-hyperbolic-congruence-orbit-on-the-material-sector-simplified"><strong>The Hyperbolic Congruence Orbit on the Material Sector (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-hyperbolic-congruence-orbit-on-the-material-sector.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> A hyperbolic congruence acts on the material slice by a hyperbolic rotation in the time-longitudinal plane and leaves the transverse part fixed. The norm is invariant, the orbit is a hyperbola of constant norm, and the parameter is a rapidity, not a period.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-explicit-action">1. The explicit action</h3>
+<p>Writing $x=iq'_te_t+q_\parallel\vec u+\vec q_\perp$,
+$$
+\begin{aligned}
+q'_t&amp;\longmapsto q'_t\cosh\theta-q_\parallel\sinh\theta,\\
+q_\parallel&amp;\longmapsto q_\parallel\cosh\theta-q'_t\sinh\theta,\\
+\vec q_\perp&amp;\longmapsto\vec q_\perp.
+\end{aligned}
+$$
+The norm $N=-q_t'^{2}+\lvert\vec q\rvert^{2}$ is invariant.</p>
+<h3 id="2-the-orbit">2. The orbit</h3>
+<p>For $N(x)=c$ the orbit is a branch of
+$$
+q_t'^{2}-q_\parallel^{2}=-c.
+$$
+Timelike $c&lt;0$: two branches; spacelike $c&gt;0$: one hyperbola branch; null $c=0$: two null rays approached as $\theta\to\pm\infty$. The fixed set is the transverse plane $q'_t=q_\parallel=0$.</p>
+<h3 id="3-bloch-ball-comparison">3. Bloch ball comparison</h3>
+<p>On $A^{+}$ the same congruence acts on states; after trace normalization it is the projective Lorentz action on the Bloch ball, with radius $\tanh\theta$ along the boost axis. On $A^{-}$ there is no positive cone and no trace normalization.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state or entropy is constructed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

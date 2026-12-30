@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Internal Lie Algebra of the Material Sector Is Compact (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The material sector of a finite-dimensional complex -algebra is a compact real Lie algebra; in the biquaternion case. Every internal flow is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-internal-lie-algebra-of-the-material-sector-is-compact-simplified"><strong>The Internal Lie Algebra of the Material Sector Is Compact (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-internal-lie-algebra-of-the-material-sector-is-compact.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The material sector $A^{-}$ of a finite-dimensional complex $\mathrm{C}^{*}$-algebra is a compact real Lie algebra; in the biquaternion case $\mathbb B_{\Phi}\cong\mathfrak{u}(2)$. Every internal flow is a compact rotation or dense in a torus, never exponential growth. Boost generators lie in $A^{+}_{\mathrm{tr}}$, not in $A^{-}$; compactness of $A^{-}$ does not create a thermal circle.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-math6-is-the-lie-algebra-of-the-unitary-group">1. $A^{-}$ is the Lie algebra of the unitary group</h3>
+<p>$A^{-}$ is closed under the commutator, and $A^{-}=iA^{+}=T_1U(A)$. For a finite-dimensional complex $\mathrm{C}^{*}$-algebra,
+$$
+A\cong\bigoplus_j M_{n_j}(\mathbb C),\qquad A^{-}\cong\bigoplus_j\mathfrak{u}(n_j).
+$$</p>
+<h3 id="2-internal-flows-have-no-growth">2. Internal flows have no growth</h3>
+<p>For $X\in A^{-}$, $iX$ is Hermitian with real eigenvalues $\lambda_k$, so
+$$
+e^{tX}=U\operatorname{diag}(e^{it\lambda_1},\dots,e^{it\lambda_m})U^{*}.
+$$
+All eigenvalues have modulus one, $\lVert e^{tX}\rVert=1$, and the flow has compact closure. No non-zero $X\in A^{-}$ generates exponential growth.</p>
+<h3 id="3-biquaternion-instance-and-the-boost">3. Biquaternion instance and the boost</h3>
+<p>$\mathbb B_{\Phi}\cong\mathfrak{u}(1)\oplus\mathfrak{su}(2)\cong\mathfrak{u}(2)$; the centre $ie_t$ acts trivially, so the effective action is $\mathrm{SU}(2)$. The boost generator $i\vec u$ lies in $A^{+}_{\mathrm{tr}}$, not in $\mathfrak{u}(2)$, and its orbit is a hyperbola.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state or entropy is claimed. An internal flow is periodic in real time but carries no state and no KMS condition; a thermal circle belongs to the positive-cone theory on $A^{+}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

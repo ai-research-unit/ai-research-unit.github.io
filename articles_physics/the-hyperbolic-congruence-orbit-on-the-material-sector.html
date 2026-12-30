@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hyperbolic Congruence Orbit on the Material Sector — Biquaternion Universe</title>
+  <meta name="description" content="On the material slice a hyperbolic congruence acts on the time and longitudinal coordinates as a hyperbolic rotation and leaves the transverse coordinates…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-hyperbolic-congruence-orbit-on-the-material-sector"><strong>The Hyperbolic Congruence Orbit on the Material Sector</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-hyperbolic-congruence-orbit-on-the-material-sector_simplified.html">Simplified version of this article</a></p>
+
+
+
+
+<h2 id="introduction">Introduction</h2>
+<p>On the material slice a hyperbolic congruence acts on the time and longitudinal coordinates as a hyperbolic rotation and leaves the transverse coordinates fixed. The norm is invariant and the orbit is a hyperbola of constant norm. This is the material reading of the boost: a congruence orbit, not a state orbit, with a rapidity rather than a period.</p>
+<h2 id="the-explicit-action">The Explicit Action</h2>
+<p>Write the material slice as
+$$
+x=iq'_te_t+\vec q,\qquad q'_t\in\mathbb R,\quad \vec q\in\mathbb R^3,
+$$
+and decompose $\vec q=q_\parallel\vec u+\vec q_\perp$ with $\vec q_\perp\cdot\vec u=0$. With the boost rotor
+$$
+g_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u,
+$$
+direct multiplication gives
+$$
+\begin{aligned}
+q'_t&amp;\longmapsto q'_t\cosh\theta-q_\parallel\sinh\theta,\\
+q_\parallel&amp;\longmapsto q_\parallel\cosh\theta-q'_t\sinh\theta,\\
+\vec q_\perp&amp;\longmapsto\vec q_\perp.
+\end{aligned}
+$$
+The norm is invariant:
+$$
+N(C_{g_\theta}(x))=N(x),\qquad N(x)=-q_t'^{2}+\lvert\vec q\rvert^{2}.
+$$</p>
+<h2 id="the-orbit-and-its-invariant">The Orbit and Its Invariant</h2>
+<p>For $N(x)=c$ the pair $(q'_t,q_\parallel)$ traces one branch of
+$$
+q_t'^{2}-q_\parallel^{2}=-c
+\quad\text{or}\quad
+q_\parallel^{2}-q_t'^{2}=c,
+$$
+with $\vec q_\perp$ constant.</p>
+<ul>
+<li>For $c&lt;0$ (timelike) there are two branches, $q'_t&gt;0$ and $q'_t&lt;0$, not mixed by a proper orthochronous boost.</li>
+<li>For $c&gt;0$ (spacelike) the orbit is one branch of a hyperbola in the $(q'_t,q_\parallel)$ plane.</li>
+<li>For $c=0$ (null) the two null rays $q'_t=\pm q_\parallel$ are approached as $\theta\to\pm\infty$ but not attained at finite rapidity.</li>
+</ul>
+<p>A point is fixed exactly when $q'_t=q_\parallel=0$; this is the two-dimensional transverse plane $\operatorname{span}\{\vec e_\perp\}$. No non-zero timelike or longitudinal vector is fixed.</p>
+<p>The full unit-norm congruence group preserves $N$ and acts on each level set as the proper orthochronous Lorentz group: transitively on the one-sheeted hyperboloid $N=s^{2}&gt;0$, with two sheets on $N=-m^{2}&lt;0$, and with the two null cones on $N=0$. The one-parameter boost orbit is only a one-dimensional hyperbola along a chosen direction.</p>
+<h2 id="comparison-with-the-bloch-ball">Comparison with the Bloch Ball</h2>
+<p>On the informational sector the same congruence acts on Hermitian elements. A state is
+$$
+\rho=\frac12(e_t+i\vec s),\qquad \lvert\vec s\rvert\le1.
+$$
+A boost rotor is Hermitian and satisfies $g_\theta g_\theta^{*}=g_\theta^{2}\neq e_t$, so the raw image does not preserve the trace. After normalization the action is the projective Lorentz action on the Bloch ball, the Klein model of hyperbolic three-space; the maximally mixed state goes to Bloch radius $\tanh\theta$ along the boost axis. On the material sector there is no positive cone and no trace normalization: the orbit is a hyperbola of constant $N$, and the parameter is a rapidity rather than a period.</p>
+<h2 id="boundary">Boundary</h2>
+<p>The article constructs no state, no positive cone, no Gibbs state and no entropy. The orbit is a congruence orbit on the material sector; the word "boost" names the hyperbolic one-parameter subgroup, not a thermal state or a channel.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Mathematics source: <a href="../articles_maths/the-hyperbolic-congruence-orbit-on-the-material-sector.html">The Hyperbolic Congruence Orbit on the Material Sector</a>.</li>
+<li><a href="rapidity-as-the-material-thermal-parameter.html">Rapidity as the Material Thermal Parameter</a>.</li>
+<li><a href="the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

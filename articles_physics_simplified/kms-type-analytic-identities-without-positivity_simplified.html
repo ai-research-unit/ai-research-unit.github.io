@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KMS-Type Analytic Identities without Positivity (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The KMS condition needs a state and positivity. For linear functionals and a holomorphically continued congruence one can still state the same…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="kms-type-analytic-identities-without-positivity-simplified"><strong>KMS-Type Analytic Identities without Positivity (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/kms-type-analytic-identities-without-positivity.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The KMS condition needs a state and positivity. For linear functionals and a holomorphically continued congruence one can still state the same boundary shape,
+$$
+\varphi\bigl(a\alpha_{t+i\chi}(b)\bigr)=\psi\bigl(\alpha_t(b)a\bigr).
+$$
+It is a KMS-type analytic identity, not a KMS condition; it has no modular operator and no thermal circle.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-positivity-is-used-by-the-state">1. Positivity is used by the state</h3>
+<p>The KMS condition requires $z\mapsto\omega(a\sigma_z(b))$ to be analytic in $0&lt;\operatorname{Im}z&lt;\beta$ and to satisfy the boundary exchange at $t+i\beta$. The state $\omega$ supplies positivity.</p>
+<h3 id="2-the-formal-shape">2. The formal shape</h3>
+<p>For linear functionals $\varphi,\psi$ not assumed positive, the pair satisfies a KMS-type identity at $\chi$ if the boundary relation holds for all $a,b$. In finite dimension analyticity is automatic, because $\alpha_z(b)$ is a finite sum of exponentials of matrices; the content is the boundary relation, which is imposed.</p>
+<h3 id="3-what-is-lost">3. What is lost</h3>
+<p>There is no positive cone on $A^{-}$, no state, no modular operator, no Gibbs weight and no entropy. For a generic functional no $\chi$ satisfies the boundary relation; on the null cone the shifted functional can fail to share a domain with the unshifted one.</p>
+<h2 id="boundary">Boundary</h2>
+<p>The identity is a formal analytic relation for linear functionals; it is not a KMS condition.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

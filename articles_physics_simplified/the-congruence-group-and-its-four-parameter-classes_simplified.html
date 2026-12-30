@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Congruence Group and Its Four Parameter Classes (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The congruence preserves both sectors and acts on the whole algebra. Its Lie algebra splits as in the biquaternion case; a traceless generator is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-congruence-group-and-its-four-parameter-classes-simplified"><strong>The Congruence Group and Its Four Parameter Classes (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-congruence-group-and-its-four-parameter-classes.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> The congruence $C_g(x)=gx\sigma(g)$ preserves both sectors and acts on the whole algebra. Its Lie algebra splits as $A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}}$ in the biquaternion case; a traceless generator is elliptic, hyperbolic, parabolic or loxodromic according to $\Delta=-\det X$. The pure hyperbolic class is exactly the boost class $A^{+}_{\mathrm{tr}}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-congruence-and-its-infinitesimal-action">1. The congruence and its infinitesimal action</h3>
+<p>$C_g$ is linear, $C_{g_1g_2}=C_{g_1}\circ C_{g_2}$, and preserves $A^{\pm}$. Along $g=e^{tZ}$,
+$$
+\left.\frac{d}{dt}\right|_{t=0}C_{e^{tZ}}(x)=Zx+x\sigma(Z).
+$$
+For $Z\in A^{-}$ this is $[Z,x]$; for $Z\in A^{+}$ it is $Zx+xZ$.</p>
+<h3 id="2-the-four-classes">2. The four classes</h3>
+<p>With $\Delta=-\det X$ and $X^{2}=\Delta I$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>class</th>
+<th>$\Delta$</th>
+<th>flow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>elliptic</td>
+<td>negative real</td>
+<td>periodic</td>
+</tr>
+<tr>
+<td>hyperbolic</td>
+<td>positive real</td>
+<td>non-periodic, unbounded</td>
+</tr>
+<tr>
+<td>parabolic</td>
+<td>zero</td>
+<td>polynomial growth</td>
+</tr>
+<tr>
+<td>loxodromic</td>
+<td>non-real</td>
+<td>growth and oscillation</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every non-zero traceless generator is exactly one of these.</p>
+<h3 id="3-biquaternion-instance">3. Biquaternion instance</h3>
+<p>$X^{\mathrm{rot}}=\vec u\in A^{-}_{\mathrm{tr}}$ has $\Delta=-1$; $X^{\mathrm{bst}}=i\vec u\in A^{+}_{\mathrm{tr}}$ has $\Delta=+1$. For $X=\alpha\vec u+i\beta\vec v$,
+$$
+\Delta=\beta^{2}-\alpha^{2}-2i\alpha\beta c,\qquad c=\vec u\cdot\vec v.
+$$
+The internal material Lie algebra contains no hyperbolic one-parameter subgroup.</p>
+<h2 id="boundary">Boundary</h2>
+<p>The classification is group-theoretic; no class is a temperature, Gibbs weight or entropy.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

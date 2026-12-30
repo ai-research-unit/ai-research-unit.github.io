@@ -85,7 +85,7 @@ with the coordinate lattice of <a href="biquaternion-bit-accounting-congruence-d
 <p>The distinctions that the article is written to preserve are:
 - the bits counted in the dyadic lattice and the congruence class are <strong>coordinate bits</strong>, not a von Neumann entropy and not an entanglement measure;
 - the ternary entropy $h(\gamma,\alpha,\beta)$ is the <strong>counting entropy</strong> of the three error classes, not the entropy of a reduced state;
-- the two-error bound is a <strong>lower bound</strong> on the cost of a tensor with two errors; it does not prove the Riemann hypothesis, the ABC conjecture or Schanuel's conjecture, and no statement in the corpus does;
+- the two-error bound is a <strong>lower bound</strong> on the cost of a tensor with two errors, not an upper bound and not a construction;
 - the parameter $\beta$ is the dyadic fraction $b/(b+q)$ of the per-coordinate bit budget (the congruence class carries $q/(b+q)$), not a state-space parameter and not a probability of a reduced state.</p>
 <h2 id="the-shared-index-of-the-biquaternion-algebra">The Shared Index of the Biquaternion Algebra</h2>
 <p><strong>Definition.</strong> In a chosen biquaternion basis $e_1,\dots,e_4$ of the complex vector space $\mathbb B$ (the basis $\{e_t,\vec e_x,\vec e_y,\vec e_z\}$ in the quaternion convention), the shared index of the algebra factor is
@@ -146,7 +146,7 @@ $$</p>
 - the coordinate counts are $8q=16$ congruence bits on the full algebra and $4q=8$ on the Hermitian slice, with $b=3,q=2$;
 - the fractions are $\alpha=\log_2(1+3\lVert L\rVert_F/\lVert Y\rVert_F)$, $\beta=b/(b+q)$, $\gamma=1-\alpha-\beta$;
 - the entropy term is $\Delta(S)h(\gamma,\alpha,\beta)$, the ternary counting entropy of the three classes of corrections, not the $2$-bit reduced-slice entropy of the shared index and not the von Neumann entropy of any biquaternion register state.</p>
-<p><strong>The bound is a lower bound.</strong> It forbids a cheap decomposition of a tensor with a small error and a congruence error; it is not an upper bound, not a construction, and not a positivity statement. In particular it does not establish the Riemann hypothesis, the ABC conjecture or Schanuel's conjecture. For the biquaternion algebra the statement is the general theorem applied at $A=\mathbb B$; no special biquaternion improvement is claimed.</p>
+<p><strong>The bound is a lower bound.</strong> It forbids a cheap decomposition of a tensor with a small error and a congruence error; it is not an upper bound, not a construction, and not a positivity statement. For the biquaternion algebra the statement is the general theorem applied at $A=\mathbb B$; no special biquaternion improvement is claimed.</p>
 <h2 id="what-the-bits-are-and-are-not">What the Bits Are and Are Not</h2>
 <p><strong>Coordinate bits.</strong> The bits $8q$, $4q$, $b$ are bits of the coordinates of $\tilde Q$ in the lattice $\Lambda_b$ and the congruence class modulo $2^q$. They count the precision of an element of $\mathbb B$ or of its Hermitian slice. They are not the von Neumann entropy of a state and not an entanglement measure; the warning is stated in <a href="biquaternion-bit-accounting-congruence-dyadic-approximation-and-bit-loss.html">Biquaternion Bit Accounting</a> and holds here.</p>
 <p><strong>Counting entropy.</strong> The ternary entropy $h(\gamma,\alpha,\beta)$ is the Shannon entropy of a three-outcome type; it counts the type class of correction placements in the two-error bound and is multiplied by the half-perimeter $\Delta(S)$. It has no state space, no reduced slice and no monotonicity under the restriction order; it is not a spectral point and not a von Neumann entropy.</p>
@@ -199,7 +199,7 @@ $$</p>
 </tr>
 <tr>
 <td>status</td>
-<td>lower-bound theory; not a proof of RH, ABC or Schanuel</td>
+<td>lower-bound theory; not an upper bound and not a construction</td>
 </tr>
 </tbody>
 </table></div>

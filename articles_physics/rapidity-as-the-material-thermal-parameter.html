@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapidity as the Material Thermal Parameter — Biquaternion Universe</title>
+  <meta name="description" content="On the material sector the additive parameter of the hyperbolic congruence is the rapidity. It is the coordinate along a hyperbola of constant norm, it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="rapidity-as-the-material-thermal-parameter"><strong>Rapidity as the Material Thermal Parameter</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/rapidity-as-the-material-thermal-parameter_simplified.html">Simplified version of this article</a></p>
+
+
+
+
+<h2 id="introduction">Introduction</h2>
+<p>On the material sector the additive parameter of the hyperbolic congruence is the rapidity $\theta\in\mathbb R$. It is the coordinate along a hyperbola of constant norm, it adds under composition of collinear boosts, and it is unbounded. It is not a temperature and not a period.</p>
+<p>This article records the parameter's algebraic properties and its relation to the informational reading. The displacement of an inverse temperature by a boost belongs to the informational sector; on the material sector there is no state, no positive cone and no Gibbs weight.</p>
+<h2 id="the-hyperbolic-parameter">The Hyperbolic Parameter</h2>
+<p>With a real unit vector $\vec u$ and a boost rotor
+$$
+g_\theta=\cosh(\theta/2)e_t+i\sinh(\theta/2)\vec u,
+\qquad N(g_\theta)=1,
+$$
+the congruence is
+$$
+\begin{aligned}
+q'_t&amp;\longmapsto q'_t\cosh\theta-q_\parallel\sinh\theta,\\
+q_\parallel&amp;\longmapsto q_\parallel\cosh\theta-q'_t\sinh\theta.
+\end{aligned}
+$$
+The parameter $\theta$ labels the orbit and satisfies
+$$
+g_{\theta_1}g_{\theta_2}=g_{\theta_1+\theta_2},
+\qquad
+\theta\in\mathbb R.
+$$
+The orbit is a hyperbola $q_t'^{2}-q_\parallel^{2}=\text{const}$; the null cone is approached as $\theta\to\pm\infty$ and is not attained at finite rapidity.</p>
+<p><strong>Why it is a rapidity.</strong> Under a boost the coordinate pair transforms by $\cosh$ and $\sinh$, so the parameter is the hyperbolic angle. For collinear boosts the angles add. The infinite range and the additivity are shared with a Lorentz boost rapidity; neither is shared with a period, which is a coordinate on a circle modulo $\beta$.</p>
+<h2 id="the-two-readings-of-the-same-parameter">The Two Readings of the Same Parameter</h2>
+<p>The congruence group is shared by both sectors. On the informational sector its parameter can be a modular period $\beta$ of a Gibbs state; on the material sector the hyperbolic parameter is $\theta$. The informational displacement law
+$$
+\beta\longmapsto\beta-\frac{\theta_{\mathrm{rap}}}{\lvert\vec h_\Psi\rvert}
+$$
+uses a state, a Hamiltonian and trace normalization. It does not define a temperature on the material sector, where there is no positive cone and no state. The material parameter is the rapidity of a congruence orbit, not an inverse temperature.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state, partition function or entropy is defined on the material sector. The rapidity is not identified with a temperature. The internal elliptic flows are periodic in real time but carry no state and no KMS condition.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hyperbolic-congruence-orbit-on-the-material-sector.html">The Hyperbolic Congruence Orbit on the Material Sector</a>.</li>
+<li><a href="inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a>.</li>
+<li><a href="the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

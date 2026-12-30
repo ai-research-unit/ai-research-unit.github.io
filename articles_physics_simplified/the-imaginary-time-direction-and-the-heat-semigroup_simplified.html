@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Imaginary-Time Direction and the Heat Semigroup (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On the material sector the imaginary-time direction is a non-compact line, not a circle. The Wick-rotated operator has a heat semigroup with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-imaginary-time-direction-and-the-heat-semigroup-simplified"><strong>The Imaginary-Time Direction and the Heat Semigroup (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-imaginary-time-direction-and-the-heat-semigroup.html">Full version of this article</a></p>
+
+
+<p><strong>Claim.</strong> On the material sector the imaginary-time direction is a non-compact line, not a circle. The Wick-rotated operator has a heat semigroup with continuous spectrum and no Matsubara ladder; no state, positive cone, Gibbs state or entropy is present.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-imaginary-direction">1. The imaginary direction</h3>
+<p>The central element $j=ie_t$ satisfies $j^{2}=-e_t$, $j^{*}=-j$; the map $J(x)=jx$ is an anti-homomorphism exchanging $A^{+}$ and $A^{-}$. It is the algebraic imaginary direction, not a state.</p>
+<h3 id="2-heat-semigroup">2. Heat semigroup</h3>
+<p>On the auxiliary imaginary-time coordinate space,
+$$
+P_s=e^{s\Delta_{\mathrm E}},\qquad P_sP_t=P_{s+t},
+$$
+with heat kernel $K_s(u)=(4\pi s)^{-2}e^{-\lvert u\rvert^{2}/(4s)}$. The Fourier multiplier is $e^{-s\lvert k\rvert^{2}}$, so the spectrum is continuous.</p>
+<h3 id="3-no-matsubara-ladder">3. No Matsubara ladder</h3>
+<p>A Matsubara ladder requires a circle $\mathbb R/\beta\mathbb Z$ and a discrete spectrum $2\pi n/\beta$. The material heat semigroup is not a state-updating map and has no equilibrium state; the decay $P_s\to0$ is spreading on a non-compact plane, not relaxation to a Gibbs state.</p>
+<h2 id="boundary">Boundary</h2>
+<p>The semigroup acts on an auxiliary coordinate space; no state, positive cone, Gibbs state or entropy is constructed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

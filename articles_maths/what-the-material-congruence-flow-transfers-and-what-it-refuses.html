@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>What the Material Congruence Flow Transfers and What It Refuses — Biquaternion Universe</title>
-  <meta name="description" content="This bridge article lists the transfer between the two sectors without overclaiming. The question is what the material congruence flow shares with…">
+  <meta name="description" content="This bridge article lists what the material congruence flow shares with informational thermality and what it cannot carry. The lists are not a dictionary…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,64 +75,141 @@
 
 
 <h2 id="introduction">Introduction</h2>
-<p>This bridge article lists the transfer between the two sectors without overclaiming. The question is what the material congruence flow shares with informational thermality and what it cannot carry.</p>
-<h2 id="what-transfers">What transfers</h2>
+<p>This bridge article lists what the material congruence flow shares with informational thermality and what it cannot carry. The lists are not a dictionary identifying the two theories; they separate the part of the thermal formalism that is algebraic and group-theoretic from the part that requires a positive cone, a state and an entropy. The material congruence transfers the group action, the invariant, the additive parameter, a formal analytic identity and a continuous heat semigroup. It refuses the positive cone, the state, the Gibbs weight, the entropy, the thermal circle and the Matsubara ladder.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional complex algebra with involution, $A^{\pm}$ its sectors, $N$ the norm, $C_{+}\subseteq A^{+}$ the positive cone, and $C_g(x)=gx\sigma(g)$ the congruence. The material sector $A^{-}$ carries the commutator Lie algebra; the congruence group is $G_N=\{g:\lvert N(g)\rvert=1\}$ in the complex case. In the biquaternion instance $A=\mathbb B$, $A^{-}=\mathbb B_{\Phi}$, $N=-q_t'^{2}+\lvert\vec q\rvert^{2}$ of signature $(3,1)$, and the effective congruence Lie algebra is $\mathfrak{sl}(2,\mathbb C)_{\mathbb R}=A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}}$. The biquaternion details are in <a href="biquaternion-what-the-material-congruence-flow-transfers-and-refuses.html">Biquaternion: What the Material Congruence Flow Transfers and Refuses</a>.</p>
+<h2 id="what-transfers">What Transfers</h2>
+<p><strong>1. The norm and its level sets.</strong> The congruence preserves the material sector for every $g\in A$, and
+$$
+N(C_g x)=N(g)N(x)N(\sigma(g)).
+$$
+On the unit-norm subgroup $G_N$ the factor is one, so $N(C_g x)=N(x)$: the norm, its level sets and the null cone transfer. The same identity holds on $A^{+}$; the invariant is shared by both sectors.</p>
+<p><strong>2. The generator decomposition and the four classes in the matrix case.</strong> The derivative of $C_{e^{tZ}}$ is $Zx+x\sigma(Z)$; for $Z\in A^{-}$ it is the adjoint action $[Z,x]$, for $Z\in A^{+}$ it is the Jordan action $Zx+xZ$. In the biquaternion (and more generally the $\mathfrak{sl}(2,\mathbb C)$ simple factor) the traceless effective algebra splits as $A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}}$, and a non-zero generator falls into one of four classes according to $\Delta=-\det X$: elliptic, hyperbolic, parabolic or loxodromic. The classification of generator classes transfers; the identification of the hyperbolic class with the boost direction transfers. The four-class statement is a statement about the matrix/simple factor, not a theorem about every associative algebra.</p>
+<p><strong>3. The additive parameter.</strong> Every one-parameter subgroup has an additive real parameter. On the informational side a compact modular subgroup yields a period $\beta$ (addition modulo $\beta$); on the material side a hyperbolic subgroup yields a rapidity $\theta$ (ordinary addition on $\mathbb R$). Additivity is the common algebraic property. Periodicity is not: it is the extra property of the compact informational circle.</p>
+<p><strong>4. The formal analytic identity.</strong> For a linear functional $\varphi$ and the holomorphic continuation $\alpha_z$ of the congruence, the boundary relation
+$$
+\varphi\bigl(a\alpha_{t+i\chi}(b)\bigr)=\psi\bigl(\alpha_t(b)a\bigr)
+$$
+can be stated and can hold (for a central flow and trace, or for a non-positive Gibbs-like weight built from an invertible factor). This is the KMS-type identity of <a href="kms-type-analytic-identities-without-positivity.html">KMS-type Analytic Identities without Positivity</a>. It transfers as a formal analytic condition on functionals, not as a state condition.</p>
+<p><strong>5. The Wick rotation and heat semigroup.</strong> Where a material coordinate chart exists, the complex change of coordinates turns an indefinite norm into a Euclidean one, the Lorentzian d'Alembertian into an elliptic operator, and yields a heat semigroup with continuous spectrum. In the biquaternion chart $q'_t=ic\tau$ gives the Euclidean Laplacian on $\mathbb R^4$ and the Gaussian heat kernel. The semigroup transfers as an analytic semigroup on a coordinate space; it does not transfer a state interpretation.</p>
+<p><strong>6. The sector exchange as an anti-homomorphism.</strong> If a central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$ exists, then $J(x)=jx$ exchanges $A^{+}$ and $A^{-}$ and satisfies $J(xy)=-J(x)J(y)$; it exchanges generator classes (rotation ↔ boost in the biquaternion algebra) but not the exponentials of the flows. This statement transfers whenever the central exchange exists.</p>
+<h2 id="what-is-refused">What Is Refused</h2>
+<p><strong>1. No positive cone on the material sector.</strong> The positive cone $C_{+}$ lies in $A^{+}$ and
+$$
+C_{+}\cap A^{-}=\{0\}.
+$$
+For $x\in A^{-}$, $x^{2}=-x\sigma(x)\in -C_{+}$; material squares point into the negative of the informational cone. There is no order unit and no cone of sums of squares inside $A^{-}$.</p>
+<p><strong>2. No state and no density matrix.</strong> A state is a positive normalized functional; without a positive cone on $A^{-}$ there is no state on $A^{-}$, no density matrix, no trace-class positive element and no state space.</p>
+<p><strong>3. No Gibbs state, no partition function of a state, no entropy.</strong> There is no positive cone to form $\rho=e^{-\beta H}/Z$ (or to normalize a weight), and there is no entropy functional on states of $A^{-}$. The scalar weight $\tau(e^{-\theta X})$ is not a partition function of a state; it is an analytic transform of a linear functional.</p>
+<p><strong>4. No KMS condition and no modular operator.</strong> The KMS condition is a condition on a state and a modular flow; without a state and positivity, the formal analytic identity of the previous list is not a KMS condition, there is no Tomita–Takesaki modular operator and no modular conjugation. The indefinite Krein replacement also requires a self-dual cone, absent here.</p>
+<p><strong>5. No thermal circle, no period and no Matsubara ladder.</strong> The hyperbolic congruence is non-compact; its parameter is a rapidity on $\mathbb R$, not a period. The heat semigroup has continuous spectrum. Internal elliptic rotations are periodic in real time but carry no state, no KMS condition and no imaginary-time identification.</p>
+<p><strong>6. No identification of the parameter with a temperature.</strong> The rapidity $\theta$ is a hyperbolic orbit coordinate, not an inverse temperature. The displacement formula $\beta\mapsto\beta-\theta/\lvert\vec h_\Psi\rvert$ belongs to the informational sector and uses its positive cone and trace normalization; it does not define a temperature on $A^{-}$.</p>
+<h2 id="why-the-refusals-are-structural">Why the Refusals Are Structural</h2>
+<p>The refusals are not technical gaps that a better choice of weight could repair. They follow from three structural facts:</p>
 <ol>
-<li><strong>The invariant.</strong> The biquaternion norm $N$ is preserved by the congruence subgroup in both sectors, up to the same factor $|N(g)|^2$.</li>
-<li><strong>The generator classes.</strong> Rotations, boosts, null translations and generic loxodromic generators are classified on the congruence Lie algebra; the exchange $J$ swaps rotation and boost classes.</li>
-<li><strong>The additive parameter.</strong> The congruence parameter is additive in both readings: a period on $A^+$, a rapidity on $A^-$.</li>
-<li><strong>The analytic identity.</strong> A KMS-type identity can be written for a linear functional on $A^-$, but as a formal analytic identity on a half-plane, not as a state condition.</li>
-<li><strong>The semigroup.</strong> Wick rotation produces a heat semigroup on the material coordinate space, with continuous spectrum.</li>
+<li><strong>The cone is on the other sector.</strong> $C_{+}\subseteq A^{+}$; positivity is an informational-sector property. A cone cannot be moved to $A^{-}$ by the congruence because $C_{+}\cap A^{-}=\{0\}$, and the central exchange $J$ does not preserve the cone: $J(C_{+})\subseteq A^{-}$ is not a cone of squares.</li>
+<li><strong>The boost generator is Hermitian.</strong> The compact internal Lie algebra $A^{-}$ contains only rotations; the hyperbolic congruence is generated by $H\in A^{+}$. The material sector internal flows are compact; the hyperbolic flow acts from outside.</li>
+<li><strong>The exchange is an anti-homomorphism.</strong> $J$ exchanges the sectors and the generator classes but not the exponentials; it does not identify a state on $A^{+}$ with any positive object on $A^{-}$.</li>
 </ol>
-<h2 id="what-is-refused">What is refused</h2>
-<ol>
-<li><strong>No positive cone.</strong> $N$ is indefinite of signature $(3,1)$ on the biquaternion material slice; there is no order unit and no state space.</li>
-<li><strong>No Gibbs state and no entropy.</strong> Without a positive cone there is no density matrix and no entropy functional on $A^-$.</li>
-<li><strong>No thermal circle.</strong> A hyperbolic orbit is non-compact; the internal elliptic rotations are periodic in real time but carry no state and no KMS condition.</li>
-<li><strong>No Matsubara ladder.</strong> The continuous spectrum of the Wick-rotated operator has no discrete frequency grid.</li>
-</ol>
-<h2 id="the-comparison-table">The comparison table</h2>
+<h2 id="the-comparison-table">The Comparison Table</h2>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>item</th>
-<th>informational sector $A^+$</th>
-<th>material sector $A^-$</th>
+<th>informational sector $A^{+}$</th>
+<th>material sector $A^{-}$</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>cone</td>
-<td>positive cone $C_+$</td>
-<td>none; $N$ of signature $(3,1)$</td>
+<td>positive cone $C_{+}$</td>
+<td>none; $C_{+}\cap A^{-}=\{0\}$; signature $(3,1)$ in $\mathbb B$</td>
 </tr>
 <tr>
 <td>object</td>
-<td>Gibbs state</td>
+<td>Gibbs state / density matrix</td>
 <td>congruence orbit</td>
 </tr>
 <tr>
 <td>parameter</td>
-<td>period $\beta$</td>
-<td>rapidity $\theta$</td>
+<td>period $\beta&gt;0$</td>
+<td>rapidity $\theta\in\mathbb R$</td>
+</tr>
+<tr>
+<td>group</td>
+<td>compact modular subgroup on the state</td>
+<td>hyperbolic congruence, non-compact</td>
 </tr>
 <tr>
 <td>generator</td>
-<td>modular Hamiltonian, compact</td>
-<td>boost in $A^+_{\mathrm{tr}}$, non-compact</td>
+<td>modular Hamiltonian</td>
+<td>boost in $A^{+}_{\mathrm{tr}}$, not in $A^{-}$</td>
 </tr>
 <tr>
 <td>analytic identity</td>
 <td>KMS condition for a state</td>
-<td>formal identity for a linear functional</td>
+<td>formal identity for linear functionals</td>
 </tr>
 <tr>
 <td>imaginary time</td>
 <td>thermal circle, discrete ladder</td>
 <td>continuous heat semigroup</td>
 </tr>
+<tr>
+<td>entropy</td>
+<td>defined on states</td>
+<td>not defined</td>
+</tr>
 </tbody>
 </table></div>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state, partition function or entropy is defined on the material sector. The transfer list does not assert that the material sector is a thermal system; it lists the algebraic structures that survive without positivity. The refusal list is the boundary of the material thermal series.</p>
+<h2 id="summary">Summary</h2>
+<p>The material congruence flow transfers the norm and its level sets, the generator decomposition (and the four generator classes in the matrix case), the additive parameter, a formal KMS-type analytic identity for linear functionals, the Wick rotation and heat semigroup, and the sector-exchange anti-homomorphism. It refuses the positive cone (since $C_{+}\cap A^{-}=\{0\}$ and material squares lie in $-C_{+}$), the state and density matrix, the Gibbs state, partition function and entropy, the KMS condition and modular operator, the thermal circle and Matsubara ladder, and any identification of rapidity with a temperature. The refusals are structural: positivity lies in $A^{+}$, the boost generator lies in $A^{+}_{\mathrm{tr}}$, and the exchange $J$ is an anti-homomorphism.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_g(x)=gx\sigma(g)$</td>
+<td>congruence</td>
+</tr>
+<tr>
+<td>$G_N$</td>
+<td>norm-preserving congruence subgroup</td>
+</tr>
+<tr>
+<td>$C_{+}\cap A^{-}=\{0\}$</td>
+<td>no cone on the material sector</td>
+</tr>
+<tr>
+<td>$x^{2}=-x\sigma(x)\in -C_{+}$</td>
+<td>material squares point into the negative cone</td>
+</tr>
+<tr>
+<td>$\theta,\beta$</td>
+<td>rapidity and period, the two readings of a parameter</td>
+</tr>
+<tr>
+<td>$J(x)=jx$</td>
+<td>central exchange anti-homomorphism</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="what-transfers-between-the-two-sector-theories.html">What Transfers Between the Two Sector Theories</a>. The general transfer classification for the two sectors.</li>
+<li><a href="the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>. The bridge between the two readings.</li>
+<li><a href="the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>. The obstruction chain in detail.</li>
+<li><a href="the-congruence-group-and-its-four-parameter-classes.html">The Congruence Group and Its Four Parameter Classes</a>. The generator classes.</li>
+<li><a href="kms-type-analytic-identities-without-positivity.html">KMS-type Analytic Identities without Positivity</a>. The formal identity.</li>
+<li><a href="biquaternion-what-the-material-congruence-flow-transfers-and-refuses.html">Biquaternion: What the Material Congruence Flow Transfers and Refuses</a>. The biquaternion instance.</li>
+</ul>
       </div>
     </main>
   </div>

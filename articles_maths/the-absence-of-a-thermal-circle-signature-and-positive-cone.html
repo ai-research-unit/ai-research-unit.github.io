@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Absence of a Thermal Circle: Signature and Positive Cone — Biquaternion Universe</title>
-  <meta name="description" content="This article states the obstruction in the correct order. The primary chain is algebraic: the signature of on the material sector forbids a positive cone…">
+  <meta name="description" content="This article states the obstruction to a thermal circle on the material sector in the correct order. The primary chain is algebraic: the positive cone of…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,18 +75,113 @@
 
 
 <h2 id="introduction">Introduction</h2>
-<p>This article states the obstruction in the correct order. The primary chain is algebraic: the signature of $N$ on the material sector forbids a positive cone; a positive cone is needed for a state; a state for a KMS condition; a KMS condition for an imaginary-time circle; a circle for a discrete Matsubara ladder. Real non-periodicity of a hyperbolic orbit is a corollary.</p>
-<h2 id="the-chain">The chain</h2>
-<p>On $A^-$ the form $N$ is indefinite of signature $(3,1)$ in the biquaternion instance. There is no positive cone and no order unit in $A^-$. Without a positive cone there is no density matrix and no state in the sense of the informational theory. Without a state there is no KMS condition in the Tomita--Takesaki sense. Without KMS there is no imaginary-time circle of circumference $\beta$. Without a circle there is no discrete Matsubara ladder.</p>
-<h2 id="the-corollary">The corollary</h2>
-<p>A hyperbolic congruence orbit is non-compact; a compact circle cannot be extracted from it. Internal elliptic rotations are periodic in real time, but periodicity in real time is not a thermal circle: they carry no positive cone, no state and no KMS condition. The absence of the circle is fixed by the signature.</p>
-<h2 id="what-a-circle-would-require">What a circle would require</h2>
-<p>A thermal circle requires both a positive cone, to define a state and a Gibbs weight, and a compact period, to close the imaginary-time direction. Neither is available on $A^-$. The positive-cone theory lives on $A^+$; the material sector carries the hyperbolic side of the same congruence group.</p>
-<h2 id="propositions">Propositions</h2>
-<p><strong>Proposition.</strong> There is no positive cone on the material sector and hence no Gibbs state there.</p>
-<p><strong>Proposition.</strong> The non-compactness of a hyperbolic orbit is a corollary of the indefinite signature, not an independent obstruction.</p>
+<p>This article states the obstruction to a thermal circle on the material sector in the correct order. The primary chain is algebraic: the positive cone of the algebra lies in the informational sector and meets the material sector only at $0$; hence there is no positive cone on $A^{-}$, no state, no KMS condition, no imaginary-time circle and no discrete Matsubara ladder. In the biquaternion instance the norm on the material sector is indefinite of signature $(3,1)$, which independently forbids a positive-definite order there; but the signature is a biquaternion-specific strengthening, not the general reason. In the quaternion algebra the material sector has a positive-definite norm and still has no positive cone, so the primary obstruction cannot be the signature alone.</p>
+<p><strong>Conventions.</strong> $(A,\sigma)$ is a finite-dimensional complex algebra with involution, $A^{\pm}$ its sectors, and
+$$
+C_{+}=\left\{\sum_{j}a_j\sigma(a_j):a_j\in A\right\}\subseteq A^{+}
+$$
+the positive cone of sums of $\sigma$-squares. $N$ is the algebra norm and $H$ the positive-definite Hermitian form. In the biquaternion algebra $A=\mathbb B$ and $A^{-}=\mathbb B_{\Phi}=\{iq'_te_t+\vec q\}$, $N=-q_t'^{2}+\lvert\vec q\rvert^{2}$. No state, Gibbs weight or entropy is constructed.</p>
+<h2 id="the-chain-in-its-correct-order">The Chain in Its Correct Order</h2>
+<p>The obstruction has five steps, in this order:</p>
+<ol>
+<li><strong>The positive cone is informational.</strong> $C_{+}\subseteq A^{+}$, and $C_{+}\cap A^{-}=\{0\}$.</li>
+<li><strong>No positive cone on the material sector.</strong> A cone of squares in $A^{-}$ would have to lie in $A^{+}\cap A^{-}=\{0\}$; hence $A^{-}$ carries no positive cone and no order unit.</li>
+<li><strong>No state on the material sector.</strong> A state is a positive normalized linear functional; without a positive cone there is no positivity and no state.</li>
+<li><strong>No KMS condition in the material sector.</strong> The KMS condition is an analytic condition on a state; without a state there is no modular flow and no KMS strip.</li>
+<li><strong>No thermal circle and no Matsubara ladder.</strong> The circle of circumference $\beta$ and the frequencies $\omega_n=2\pi n/\beta$ are consequences of the KMS/Gibbs structure.</li>
+</ol>
+<p>Steps 4 and 5 are conditional on the positive-cone theory; they are not independent failures. The non-compactness of the hyperbolic orbit and the absence of a real period are corollaries of the same structure (and, in the biquaternion case, of the indefinite signature), not separate obstructions.</p>
+<p><strong>Proposition (the cone is informational).</strong> For every $a\in A$, $a\sigma(a)\in A^{+}$. Hence $C_{+}\subseteq A^{+}$ and
+$$
+C_{+}\cap A^{-}=\{0\}.
+$$</p>
+<p><em>Proof.</em> Since $\sigma$ is an anti-automorphism with $\sigma^{2}=\mathrm{id}$,
+$$
+\sigma\bigl(a\sigma(a)\bigr)=\sigma(\sigma(a))\sigma(a)=a\sigma(a),
+$$
+so $a\sigma(a)$ is fixed. A sum of fixed elements is fixed, hence lies in $A^{+}$. If $x\in C_{+}\cap A^{-}$, then $x\in A^{+}$ and $\sigma(x)=-x$, so $x=-x$ and $x=0$. $\square$</p>
+<p><strong>Proposition (squares of material elements point into the negative cone).</strong> For $x\in A^{-}$,
+$$
+x^{2}=-x\sigma(x)\in -C_{+},
+$$
+and $x$ has no non-zero idempotent: if $x^{2}=x$ then $x=0$.</p>
+<p><em>Proof.</em> Since $\sigma(x)=-x$, we have $x\sigma(x)=x(-x)=-x^{2}$, hence $x^{2}=-x\sigma(x)$. For an idempotent $x\in A^{-}$, $x=x^{2}=-x\sigma(x)\in -C_{+}$ while also $x\in A^{-}$; more directly, $\sigma(x^{2})=\sigma(x)^{2}=x^{2}=x$, so $x\in A^{+}$, and $x\in A^{+}\cap A^{-}=\{0\}$. $\square$</p>
+<p>The cone $C_{+}$ is not merely absent from $A^{-}$: the product structure sends material squares into the negative of the informational cone. This is why $A^{-}$ cannot be given the order of the informational theory.</p>
+<h2 id="the-biquaternion-signature">The Biquaternion Signature</h2>
+<p>In the biquaternion instance the norm restricted to the material slice is
+$$
+N(iq'_te_t+\vec q)=-q_t'^{2}+\lvert\vec q\rvert^{2}.
+$$
+The basis $(ie_t,\vec e_x,\vec e_y,\vec e_z)$ is orthogonal for $N$ with
+$$
+N(ie_t)=-1,\qquad N(\vec e_x)=N(\vec e_y)=N(\vec e_z)=+1,
+$$
+so the signature is $(3,1)$. The null cone $N=0$ is non-trivial: it consists of the null rays $q'_t=\pm\lvert\vec q\rvert$, and the scaled idempotents live there. There is no positive-definite quadratic form proportional to $N$ on $\mathbb B_{\Phi}$, and no order unit.</p>
+<p>This signature is a <strong>biquaternion-specific</strong> fact. It reinforces the general obstruction and explains the Lorentzian geometry of the congruence orbits, but it is not the general reason for the absence of a cone:</p>
+<ul>
+<li>In the quaternion algebra $\mathbb H$ with quaternion conjugation, $A^{-}=\operatorname{Im}\mathbb H$ has the positive-definite norm $\lvert\vec q\rvert^{2}$, and still $C_{+}\cap A^{-}=\{0\}$: the positive cone is $\mathbb R_{\ge0}$ in $A^{+}=\mathbb R$. So positive-definite signature alone does not produce a positive cone on $A^{-}$.</li>
+<li>In a general complex $\mathrm{C}^{*}$-algebra the material sector is compact and skew-Hermitian, but the positive cone remains in $A^{+}$; the absence of a cone on $A^{-}$ is the sector statement, not a signature statement.</li>
+</ul>
+<p>The correct order is therefore: <strong>sector membership of the cone</strong> $\to$ no cone on $A^{-}$ $\to$ no state on $A^{-}$ $\to$ no KMS on $A^{-}$ $\to$ no thermal circle; and, in the biquaternion instance, the indefinite signature is an additional structural confirmation of the same absence.</p>
+<h2 id="what-a-thermal-circle-would-require">What a Thermal Circle Would Require</h2>
+<p>A thermal circle of circumference $\beta$ on the informational sector requires both:</p>
+<ol>
+<li>a <strong>positive cone and a state</strong>, to form the Gibbs weight $\rho_\beta=e^{-\beta H}/Z$ and the modular flow;</li>
+<li>a <strong>compact imaginary-time direction</strong>, to identify the modular parameter modulo $\beta$ and to quantize the Matsubara frequencies.</li>
+</ol>
+<p>On the material sector neither is available. The hyperbolic congruence is non-compact and has no period; the internal elliptic rotations are periodic in their real flow angle, but they have no state, no KMS condition and no imaginary-time identification. A periodic internal rotation is not a thermal circle: its period is an angle in $\mathfrak u(2)$, not an inverse temperature $\beta$, and it does not produce a discrete Matsubara ladder.</p>
+<h2 id="the-internal-rotations-are-not-thermal-circles">The Internal Rotations Are Not Thermal Circles</h2>
+<p>In the biquaternion algebra $\mathbb B_{\Phi}\cong\mathfrak u(2)$ is a compact Lie algebra; every internal one-parameter subgroup has compact closure, and a single-frequency rotation is periodic. It is important not to read this as a thermal circle:</p>
+<ul>
+<li>the internal generator is anti-Hermitian, $X\in A^{-}_{\mathrm{tr}}$, while the boost generator is Hermitian, $H\in A^{+}_{\mathrm{tr}}$; the compact flow is the rotation class, not the hyperbolic class;</li>
+<li>the internal period is a rotation angle, not an inverse temperature;</li>
+<li>there is no positive cone, no state, no KMS condition and no Gibbs weight on $\mathbb B_{\Phi}$.</li>
+</ul>
+<p>The periodic internal flow and the absent thermal circle are compatible: compactness of the internal Lie algebra says nothing about positivity or states.</p>
 <h2 id="boundary">Boundary</h2>
-<p>No state, no positive cone, no Gibbs state and no entropy are defined; the word "circle" appears only in the negation.</p>
+<p>No state, positive cone, Gibbs state, partition function or entropy is defined on the material sector. The word "circle" appears only in the negation. The signature $(3,1)$ and the absence of a positive cone are structural facts about the algebra, not a thermal phase.</p>
+<h2 id="summary">Summary</h2>
+<p>The positive cone $C_{+}$ lies in the informational sector $A^{+}$ and meets $A^{-}$ only at $0$; material squares lie in $-C_{+}$; there are no non-zero idempotents in $A^{-}$. Hence $A^{-}$ has no positive cone, no state, no KMS condition, no thermal circle and no discrete Matsubara ladder. In the biquaternion instance $N$ on $\mathbb B_{\Phi}$ has signature $(3,1)$ and no positive-definite order, which reinforces the absence but is not the general reason: the quaternion material sector has positive-definite norm and still no positive cone. Internal elliptic rotations are periodic in real time but are not thermal circles.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_{+}$</td>
+<td>positive cone of sums $a\sigma(a)$ in $A^{+}$</td>
+</tr>
+<tr>
+<td>$C_{+}\cap A^{-}=\{0\}$</td>
+<td>the primary obstruction: no cone on the material sector</td>
+</tr>
+<tr>
+<td>$N=-q_t'^{2}+\lvert\vec q\rvert^{2}$</td>
+<td>biquaternion material norm, signature $(3,1)$</td>
+</tr>
+<tr>
+<td>$x^{2}=-x\sigma(x)\in -C_{+}$</td>
+<td>material squares point into the negative cone</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>inverse temperature of the informational thermal circle, absent on $A^{-}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-material-sector-of-an-algebra-with-involution.html">The Material Sector of an Algebra with Involution</a>. The sector decomposition and the positivity statements.</li>
+<li><a href="the-positive-cone-of-the-informational-sector.html">The Positive Cone of the Informational Sector</a>. The cone $C_{+}$ and its properties.</li>
+<li><a href="the-idempotents-of-the-informational-sector-and-the-material-n-null-cone.html">The Idempotents of the Informational Sector and the Material N-Null Cone</a>. Idempotents and the material null cone.</li>
+<li><a href="the-internal-lie-algebra-of-the-material-sector-is-compact.html">The Internal Lie Algebra of the Material Sector Is Compact</a>. Internal compact rotations.</li>
+<li><a href="kms-type-analytic-identities-without-positivity.html">KMS-type Analytic Identities without Positivity</a>. What survives of the analytic identity without a cone.</li>
+<li><a href="biquaternion-material-signature-obstruction-to-a-thermal-circle.html">Biquaternion Material: The Signature Obstruction to a Thermal Circle</a>. The biquaternion instance.</li>
+</ul>
       </div>
     </main>
   </div>

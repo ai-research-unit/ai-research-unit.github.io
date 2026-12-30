@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exponential Weights and the Laplace Half-Plane — Biquaternion Universe</title>
+  <meta name="description" content="The scalar weight is the algebraic shadow of a partition function. For a generator of the congruence Lie algebra and a linear functional with, this…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="exponential-weights-and-the-laplace-half-plane"><strong>Exponential Weights and the Laplace Half-Plane</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/exponential-weights-and-the-laplace-half-plane_simplified.html">Simplified version of this article</a></p>
+
+
+
+
+<h2 id="introduction">Introduction</h2>
+<p>The scalar weight
+$$
+\theta\longmapsto\tau\bigl(e^{-\theta X}\bigr)
+$$
+is the algebraic shadow of a partition function. For a generator of the congruence Lie algebra and a linear functional $\tau$ with $\tau(1)=1$, this article computes its growth and shows that its Laplace transform converges on a half-plane, not on a KMS strip. The functional is not assumed positive and is not a state; no Gibbs weight or entropy is assumed.</p>
+<h2 id="the-weight-from-the-eigenvalues">The Weight from the Eigenvalues</h2>
+<p>Let $\mu_1,\dots,\mu_m$ be the eigenvalues of a traceless generator $X$ of the congruence Lie algebra, with algebraic multiplicities. Then
+$$
+\tau\bigl(e^{-\theta X}\bigr)=\sum_{k=1}^{r}p_k(\theta)e^{-\theta\mu_k},
+$$
+where $p_k$ is a polynomial of degree at most $m_k-1$ arising from the Jordan blocks of $X$. If $X$ is diagonalizable, $p_k$ is constant.</p>
+<p>For a $2\times2$ traceless generator with eigenvalues $\pm\mu$, $\mu^{2}=\Delta=-\det X$, the normalized weight has the four biquaternion cases: elliptic oscillations for $\Delta&lt;0$, real exponential growth/decay for $\Delta&gt;0$, a polynomial for $\Delta=0$, and complex exponential with oscillation for non-real $\Delta$. If $\lambda_+$ is the maximal exponential rate of the weight, the weight grows at most like a polynomial times $e^{\lambda_+\theta}$.</p>
+<h2 id="the-laplace-transform-and-the-half-plane">The Laplace Transform and the Half-Plane</h2>
+<p>The Laplace transform
+$$
+F(s)=\int_0^\infty e^{-s\theta}\tau\bigl(e^{-\theta X}\bigr)\,d\theta
+$$
+converges absolutely for $\operatorname{Re}s&gt;\lambda_+$ and defines an analytic function there; it diverges for $\operatorname{Re}s&lt;\lambda_+$. On the line $\operatorname{Re}s=\lambda_+$ convergence depends on polynomial and oscillation factors.</p>
+<p>This is a <strong>half-plane</strong>, not a strip. The informational KMS condition uses a strip $0&lt;\operatorname{Im}z&lt;\beta$ of width $\beta$ and a periodic boundary exchange. The material sector has neither a positive cone nor a state; the Laplace variable $s$ is not a modular parameter and the transform is not a partition function of a state.</p>
+<h2 id="the-legendre-transform">The Legendre Transform</h2>
+<p>The exponential weight has a Legendre transform, the logarithmic growth rate of the weight, in the same way that a Laplace transform of a measure has a rate function. In the material sector this is an analytic transform of a linear functional. It is not a free energy, because no state and no probability normalization are present.</p>
+<h2 id="boundary">Boundary</h2>
+<p>No state, positive cone, Gibbs state or entropy is constructed. The weight $\tau(e^{-\theta X})$ is not a partition function of a state; it is an analytic transform of a linear functional. The half-plane is not a KMS strip and the absence of a strip is structural, not a technical gap.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li>Mathematics source: <a href="../articles_maths/exponential-weights-and-the-laplace-half-plane.html">Exponential Weights and the Laplace Half-Plane</a>.</li>
+<li><a href="kms-type-analytic-identities-without-positivity.html">KMS-Type Analytic Identities without Positivity</a>.</li>
+<li><a href="the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
