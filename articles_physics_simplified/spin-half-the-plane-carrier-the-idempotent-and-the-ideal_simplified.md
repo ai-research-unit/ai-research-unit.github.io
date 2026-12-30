@@ -41,9 +41,9 @@ The even dimension is the reason there is no spin-one module: every finite-dimen
 
 An operator statement is a statement about $\mathfrak{k}$ or about the algebra, and it can be made without choosing anything. A state statement needs the ideal, because an amplitude is a component, and a component is a coefficient in a basis of an ideal. The cost of a state is one idempotent, and it is paid once per frame. That is the precise sense in which the closure is the carrier of states and not of operators.
 
-### 5. The generic model fixes the carrier, not the sector
+### 5. Material Physics fixes the carrier, not the sector
 
-The generic model fixes the carrier, its dimension, its action, its closure, the idempotent and the two states. It does not fix the group, the mass, the Yukawa matrix, the copy index or the particle content. The carrier is a slot; whether a sector writes one Weyl field or eight is the sector's business.
+Material Physics fixes the carrier, its dimension, its action, its closure, the idempotent and the two states. It does not fix the group, the mass, the Yukawa matrix, the copy index or the particle content. The carrier is a slot; whether a sector writes one Weyl field or eight is the sector's business.
 
 ## The Strongest Objection
 
@@ -62,7 +62,7 @@ The generic model fixes the carrier, its dimension, its action, its closure, the
 2. Its closure is the spinor space $S_+$, of dimension $4$, and then the algebra itself, of dimension $8$.
 3. The plane is named by an idempotent, and the idempotent carries an axis; the axis is a frame and not a datum.
 4. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier.
-5. The generic model fixes the carrier and not the group, the mass, the Yukawa matrix, the copy index or the particle content.
+5. Material Physics fixes the carrier and not the group, the mass, the Yukawa matrix, the copy index or the particle content.
 
 ## One-Sentence Version
 
@@ -72,4 +72,4 @@ The spin-half carrier is the plane $\Sigma(\vec u)$, of dimension $2$ and closur
 
 - The fuller discussion of the idempotent, the conjugation of the ideal, the module obstruction, the state/operator distinction, the sector reading and the further reading.
 
-Kept: the carrier/closure table, the idempotent and the axis, the irreducibility and the two states, the even-module obstruction, the state/operator distinction, the generic-model disclaimers, and the carrier-not-ideal objection.
+Kept: the carrier/closure table, the idempotent and the axis, the irreducibility and the two states, the even-module obstruction, the state/operator distinction, the carrier disclaimers, and the carrier-not-ideal objection.

@@ -15,7 +15,7 @@ $$
 
 realising the observables on a Hilbert space (the Fock space of the mode expansion) with bosonic or fermionic statistics. In the finite-dimensional sector the algebra of a qubit is $\mathbb{B}_{\Psi}$; its observables satisfy the Pauli commutation relations, the reversible flow is the $*$-unitary congruence, and the state is a positive functional on the algebra. Entropy, relative entropy and the Gibbs state are functionals of the state on the promoted algebra; they are not produced by the promotion.
 
-**Status.** The promotion is standard canonical quantisation as Material Physics states it; the finite-dimensional identification $\mathbb{B}\cong M_2(\mathbb{C})$ is the framework's. The article states the boundary and makes no new prediction.
+**Status.** Informational-Material Relations (bridge article). The promotion is standard canonical quantisation as Material Physics states it; the finite-dimensional identification $\mathbb{B}\cong M_2(\mathbb{C})$ is the framework's. The article states the boundary and makes no new prediction.
 
 ## The Finite-Dimensional Check
 

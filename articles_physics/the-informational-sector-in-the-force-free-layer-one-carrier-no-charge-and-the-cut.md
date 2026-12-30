@@ -5,13 +5,13 @@
 
 ## Introduction
 
-**What this article is.** This category's instance of *The Informational Sector*. The layer is the de-gauged one: the couplings are taken to zero along the ray that holds the masses fixed, so the four free Lagrangian types survive with their masses and every vertex is deleted. What that does to the informational slot is severe and worth stating precisely: **there is no second carrier to be entangled with**, so the Generic construction's subject matter — a joint state of two systems — has no instance here.
+**What this article is.** This category's instance of *The Informational Sector*. The layer is the de-gauged one: the couplings are taken to zero along the ray that holds the masses fixed, so the four free Lagrangian types survive with their masses and every vertex is deleted. What that does to the informational slot is severe and worth stating precisely: **there is no second carrier to be entangled with**, so the general construction's subject matter — a joint state of two systems — has no instance here.
 
 **The claim.** What the slot can hold in this layer is not a composition but a **cut**. The state of a free carrier is Gaussian, its entropy across a division is fixed by the two-point function evaluated on the two sides of that division, and the only content of the area law available here is the statement that the entropy is proportional to the number of bonds crossing the cut and not to the number of sites inside it. **The carrier supplies the bond dimension; the cut supplies the count.**
 
 **Why the slot is not empty.** A layer with no interaction still has a vacuum, and a vacuum of a local theory is entangled across every division. The area law is a statement about that entanglement, and it is the one informational object that survives de-gauging: no charge, no diagram, no running, but an entropy per bond.
 
-**What is used.** The de-gauging move and the four free types are this category's; the discrete area law, its bound and its attainment are *The Area Law of Entanglement Entropy in Biquaternionic Form*, which is the Generic slot's instance of the same statement; the construction is the Generic slot's.
+**What is used.** The de-gauging move and the four free types are this category's; the discrete area law, its bound and its attainment are *The Area Law of Entanglement Entropy in Biquaternionic Form*, which is the general slot's instance of the same statement; the construction is the general slot's.
 
 
 ## The Source Table

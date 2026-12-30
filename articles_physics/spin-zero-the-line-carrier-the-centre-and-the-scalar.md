@@ -7,7 +7,7 @@
 
 **The claim.** The spin-zero carrier is the line $\mathbb{R}e_t$, of real dimension $1$, acted on trivially, and its closure is the centre $\mathbb{B}_C=\mathbb{C}e_t$, of real dimension $2$. The line is the carrier; the centre is its closure. The centre is the commutant of the whole algebra, fixed pointwise by every unit element, and it is the answer to a question about the other two carriers: it is what conjugation cannot move, and it is therefore named without any choice at all. The carrier has one state; a scalar has one complex component in every frame, and that is what the count says.
 
-**What the article does.** It states the carrier, its action, its closure, the commutant and the one state. It keeps the line apart from the centre and states what the generic model fixes and what it leaves to a sector. It does not choose a group, a potential, a mass, a vacuum or a coupling, and it does not classify scalars. The roster is [The Carrier Roster](the-carrier-roster-three-spins-and-no-fourth.html); the order of the three carriers is [Particle Spins in the Biquaternion Algebra](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html); the group's acceptance is [What a Group Can Accept](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html).
+**What the article does.** It states the carrier, its action, its closure, the commutant and the one state. It keeps the line apart from the centre and states what Material Physics fixes and what it leaves to a sector. It does not choose a group, a potential, a mass, a vacuum or a coupling, and it does not classify scalars. The roster is [The Carrier Roster](the-carrier-roster-three-spins-and-no-fourth.html); the order of the three carriers is [Particle Spins in the Biquaternion Algebra](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html); the group's acceptance is [What a Group Can Accept](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html).
 
 **The scope.** The article is at no rung and at no group. It states the carrier that every sector draws from, before any sector says whether it accepts a scalar.
 
@@ -48,7 +48,7 @@ The scalar can be read as an invariant or as a rotor. As an invariant, it is a f
 
 ## What Material Physics Fixes and What It Does Not
 
-The generic model fixes the carrier, its dimension, its trivial action, its closure and its one state. It does not fix five things:
+Material Physics fixes the carrier, its dimension, its trivial action, its closure and its one state. It does not fix five things:
 
 - **The group.** A group may accept the scalar or decline it; the acceptance is a representation-theoretic fact about the group.
 - **The potential.** A potential is a choice of terms on the scalar, not a carrier statement; the symmetric minimum at the origin is a model's input.
@@ -66,7 +66,7 @@ The same carrier supplies the scalars of every other sector, and the same one st
 
 ## Summary
 
-The spin-zero carrier is the line $\mathbb{R}e_t$, of real dimension $1$, acted on trivially, with closure the centre $\mathbb{B}_C=\mathbb{C}e_t$, of dimension $2$. The centre is the commutant, fixed pointwise by every unit element; the line is the carrier, the centre is its closure. The carrier has one state; a scalar has one complex component in every frame. The generic model fixes the carrier and not the group, the potential, the mass, the vacuum or the coupling.
+The spin-zero carrier is the line $\mathbb{R}e_t$, of real dimension $1$, acted on trivially, with closure the centre $\mathbb{B}_C=\mathbb{C}e_t$, of dimension $2$. The centre is the commutant, fixed pointwise by every unit element; the line is the carrier, the centre is its closure. The carrier has one state; a scalar has one complex component in every frame. Material Physics fixes the carrier and not the group, the potential, the mass, the vacuum or the coupling.
 
 ## Further Reading
 

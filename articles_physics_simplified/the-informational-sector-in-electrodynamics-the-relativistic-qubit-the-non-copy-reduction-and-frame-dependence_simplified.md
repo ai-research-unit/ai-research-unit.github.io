@@ -29,7 +29,7 @@ The spin entropy is $h((1+|\vec s|)/2)$, a function of the **radius**. A boost r
 
 ## What the Article Does Not Claim
 
-- No restatement of the tensor product, the count or the entropy chain: those are the Generic slot's.
+- No restatement of the tensor product, the count or the entropy chain: those are the general slot's.
 - No field-theoretic entanglement: the reduction is over a finite polarisation index, not a region.
 - No frame dependence at sharp momentum: there is none, and the invariance is exact.
 - No computation of the QED vacuum's entanglement; this is the kinematics such a computation would rest on.

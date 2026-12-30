@@ -32,9 +32,9 @@ A unit rotor acts on the material sector by conjugation, and on $\mathfrak{k}$ t
 
 The third polarization is not added by hand. A massive vector has three independent polarization directions, and the carrier has three dimensions; the third state is a dimension of the carrier, not an extra ingredient.
 
-### 4. The generic model fixes the carrier, not the sector
+### 4. Material Physics fixes the carrier, not the sector
 
-The generic model fixes the carrier, its dimension, its action, its closure and its three states. It does not fix:
+Material Physics fixes the carrier, its dimension, its action, its closure and its three states. It does not fix:
 
 - the group — a group may accept the vector or decline it;
 - the action — Proca, Maxwell or a connection are all readings of the same carrier;
@@ -59,7 +59,7 @@ The absence of a fourth carrier is a roster statement. The tensor products retur
 1. The spin-one carrier is the real vector part $\mathfrak{k}$, of dimension $3$, acted on by conjugation, with closure the material sector $\mathbb{B}_{\Phi}$, of dimension $4$.
 2. The algebra's non-commutativity is located exactly on $\mathfrak{k}$: the commutator closes, the product fails on the three squares.
 3. The adjoint action rotates $\mathfrak{k}$ with weights $+1$, $0$, $-1$, so the carrier has three states and the third polarization is a dimension.
-4. The generic model fixes the carrier and not the group, the action, the mass or the coupling.
+4. Material Physics fixes the carrier and not the group, the action, the mass or the coupling.
 5. A sector decides whether it accepts a vector; the Primordial Model's fifteen connections are one such fill.
 
 ## One-Sentence Version
@@ -70,4 +70,4 @@ The spin-one carrier is the canonical vector part $\mathfrak{k}$, of dimension $
 
 - The fuller discussion of the carrier/closure distinction, the derivation of the adjoint spectrum, the comparison with the other two carriers, the sector reading and the further reading.
 
-Kept: the carrier table, the bracket and the three squares, the adjoint weights and the three states, the generic-model disclaimers, and the no-fourth caveat.
+Kept: the carrier table, the bracket and the three squares, the adjoint weights and the three states, the carrier disclaimers, and the no-fourth caveat.

@@ -9,7 +9,7 @@ Material Physics is built by four declarations: a carrier, an action, a promotio
 
 **Statement.** An action $S[\Phi]=\int d^4x\,\mathcal L(\Phi,\partial\Phi)$ and a variational principle $\delta S/\delta\Phi=0$ fix the carrier fields, the kinetic and interaction terms, the wave operator and the classical equations of motion. They do not fix a state: the state is a positive functional on the algebra of observables, supplied by the framework's informational sector, evolving under the Hamiltonian that the action's promotion provides. The finite-dimensional information measures — entropy, relative entropy, mutual information, the Gibbs state — are properties of the state, not terms in the action.
 
-**Status.** Framework statement, Material Physics. The action's role is standard classical field theory; the state's role is standard quantum mechanics; the article's content is the boundary between them.
+**Status.** Framework statement, Informational-Material Relations (bridge article; the action-side statements are Material Physics's, the state-side statements Informational Quantum Physics's). The action's role is standard classical field theory; the state's role is standard quantum mechanics; the article's content is the boundary between them.
 
 ## What the Lagrangian Fixes
 
@@ -23,7 +23,7 @@ Material Physics is built by four declarations: a carrier, an action, a promotio
 
 **The state as a positive functional.** On the finite-dimensional biquaternion algebra the state is a positive Hermitian element of trace one; on the field algebra it is a positive normalised functional. The action does not select it. The preparation, the bath and the constraint select it, and the framework's promotion and thermodynamic closure state how.
 
-**The entropy and its relatives.** The von Neumann entropy, the relative entropy, the mutual information and the discord are functionals of the state. Their inequalities are the information-theoretic laws of the register; the generic model uses them in the informational sector without rewriting the action.
+**The entropy and its relatives.** The von Neumann entropy, the relative entropy, the mutual information and the discord are functionals of the state. Their inequalities are the information-theoretic laws of the register; the informational-sector articles use them without rewriting the action.
 
 **The thermal state.** The Gibbs state is selected by the free-energy variational principle, not by the action. The action supplies the Hamiltonian $H$ whose exponential is the Gibbs state; the principle that selects the exponential is thermodynamic and informational.
 

@@ -15,7 +15,7 @@ $$
 
 equivalently the observables obey $i\hbar\dot{\hat A}=[\hat A,\hat H]$. The field equation fixes $\hat H$ and hence the flow; the state is the initial condition and the information content, supplied by the informational sector. In the fluid picture the same dynamics is written as the Schrödinger fluid equations: continuity for the density and the Hamilton–Jacobi equation for the phase, with the quantum potential.
 
-**Status.** Standard canonical and fluid formulations, at Material Physics's level. The article states the relation between the promoted field equation and the finite-dimensional state flow; it adds no new equation.
+**Status.** Informational-Material Relations (bridge article); the canonical and fluid formulations are Material Physics's. The article states the relation between the promoted field equation and the finite-dimensional state flow; it adds no new equation.
 
 ## The Field Equation's Role
 

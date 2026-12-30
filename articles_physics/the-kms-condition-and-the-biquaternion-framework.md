@@ -157,7 +157,7 @@ The thermal formalism downstream of the KMS condition is usually reached by a Wi
 
 **The standard route, quoted.** The usual treatment continues the real time, $\tau = it'$ with $t' = -i\tau$: the material-time coefficient $i t'$ becomes the real $\tau$, the $i t'$ metric becomes the Euclidean metric, and the wave biquaternion is read on the real scalar axis, where its biquaternion norm is definite. This is correct, and it is what the literature does (*Interpretation of the Wick Rotation in the Biquaternion Universe*).
 
-**The alternative route, which needs no rotation.** The imaginary direction is already in the material sector, so the thermal construction can stay there. The wave biquaternion is kept as the material element
+**The alternative route, which needs no rotation.** The imaginary direction is already in the material sector, so the imaginary-time bookkeeping of the construction can stay there; the state does not: the positive cone is not in $\mathbb{B}_{\Phi}$ (see the boundary note below). The wave biquaternion is kept as the material element
 $$
 \tilde{P}_{\Phi,E} = i\omega_n e_t + \vec p_\Phi \in \mathbb{B}_{\Phi} ,
 $$
@@ -174,6 +174,8 @@ The fermionic case deserves a separate note. In the standard formulation, the an
 In the biquaternion framework, fermionic fields are spinors: they lie in the fundamental module of the algebra, which is a two-dimensional complex representation. The operator $(-1)^F$ that appears in the standard treatment (the fermion number mod 2) is defined on the Fock space of a fermionic field theory. To read the fermionic KMS condition in the biquaternion framework, one would need to introduce a $\mathbb{Z}/2$ **grading** on the algebra — a decomposition of the algebra into even and odd parts with respect to the fermion number, together with the rule that fermionic operators anticommute rather than commute. This grading is an additional structure that is not automatically present in the biquaternion algebra; it would need to be specified.
 
 The fermionic KMS condition might then be readable as a statement about the spin structure of the algebra, with the antiperiodicity corresponding to a specific transformation of the spinor module. This is a direction for future work, not a result of the present article.
+
+**Boundary: no positive cone in the material sector.** The material sector $\mathbb{B}_{\Phi}$ is the anti-Hermitian half of the algebra; its algebra norm $\langle\tilde Q\rangle_{\natural}=-{r'_t}^2+|\vec r|^2$ is indefinite of signature $(3,1)$, and there is no positive cone, no order unit, no density matrix, no Gibbs state and no entropy there. The state $\omega_\beta$ is a positive linear functional on the algebra, i.e. an object of the informational sector, and the KMS condition is a condition on that state. What the material sector contributes is the imaginary-time direction $i t'$ and the d'Alembertian; it is not the carrier of the thermal state. The operator-level congruence picture (no state on $\mathbb{B}_{\Phi}$, hyperbolic rapidity, Laplace half-plane, heat semigroup) is developed in *The Circle and the Hyperbola: Two Readings of the Congruence Parameter* and *What the Material Congruence Flow Transfers and What It Refuses*.
 
 ## What Is Established and What Is Interpretation
 

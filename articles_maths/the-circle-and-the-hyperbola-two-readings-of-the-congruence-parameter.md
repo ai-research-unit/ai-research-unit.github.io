@@ -4,25 +4,130 @@
 
 ## Introduction
 
-This is a bridge article between the material and informational sectors. One congruence group acts on both; on the informational sector its parameter is a modular period, on the material sector its parameter is a hyperbolic rapidity. The article compares the two readings and states the exact relation between them.
+This is a bridge article between the material and informational sectors. One congruence group acts on both; on the informational sector its parameter is a modular period, on the material sector its parameter is a hyperbolic rapidity. The article compares the two readings, states the exact relation between them, and records why the congruence action — the algebraic content of the Lorentz group — cannot be assigned to one sector alone.
 
-## The shared object
+The short answer to the sector question is this: the congruence group is not a material group. It acts on the whole algebra and preserves both sectors. On $A^{+}$ its boosts act projectively on the positive cone and shift a Gibbs inverse temperature; on $A^{-}$ its boosts move a hyperbola of constant norm and have a rapidity. The difference between the two readings is the presence or absence of a positive cone and a state, not the presence or absence of the group. The internal Lie algebra $A^{-}$ is compact and contains only rotations; the boost generator lies in $A^{+}_{\mathrm{tr}}$ and acts on $A^{-}$ from outside. Relativity is therefore a congruence structure of the biquaternion algebra, not a material-sector property.
 
-The congruence $C_g(x)=gxg^*$ acts on the whole algebra and preserves both sectors. The norm $N$ is preserved by $G_N$ up to the factor $|N(g)|^2$; on the unit-norm subgroup it is invariant. The same group of rotations and boosts acts on $A^+$ and on $A^-$.
+**Conventions.** $(A,\sigma)$ is a finite-dimensional complex algebra with involution, $A^{\pm}$ its sectors, $N$ the norm, $H$ the positive-definite Hermitian form, and $C_g(x)=gx\sigma(g)$ the congruence. In the biquaternion instance $A=\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$, $\sigma={}^{*}$, $A^{-}=\mathbb B_{\Phi}$, $A^{+}=\mathbb B_{\Psi}$, and $N$ on $\mathbb B_{\Phi}$ has signature $(3,1)$. The central exchange, when present, is an element $j$ with $j^{2}=-1$, $\sigma(j)=-j$, central; in $\mathbb B$ it is $j=ie_t$.
 
-## The two readings
+## The Shared Object
 
-- On the **informational** sector $A^+$, the positive cone supplies states and a trace normalisation. The modular Hamiltonian generates a compact flow; inverse temperature is the circumference $\beta$ of the thermal circle; the KMS condition is the analytic-continuation identity; the Matsubara frequencies are discrete.
-- On the **material** sector $A^-$, there is no positive cone. The boost generates a non-compact hyperbolic orbit; the parameter is the rapidity $\theta\in\mathbb R$; the weight has a Laplace half-plane; the heat semigroup has continuous spectrum; there is no thermal circle and no discrete Matsubara ladder.
-
-## The sector exchange
-
-The central element $j=ie_t$ exchanges the two sectors, $J(x)=jx$, with $j^2=-1$. Because $j$ is central,
+**Proposition (the congruence preserves both sectors).** For every $g\in A$ and every $x\in A^{s}$ with $s=\pm1$ (so that $\sigma(x)=sx$),
 $$
-J(xy)=jxy,\qquad J(x)J(y)=jxjy=j^2xy=-xy=-J(xy).
+\sigma\bigl(gx\sigma(g)\bigr)=g\,\sigma(x)\,\sigma(g)=s\,gx\sigma(g).
 $$
-Thus $J$ is an anti-homomorphism, not an algebra homomorphism; $J$ maps $A^\pm$ to $A^\mp$ and $N(Jx)=-N(x)$, swapping timelike and spacelike. At the level of generators, $J$ sends a boost generator to a rotation generator and conversely. It does not send the exponential flow to the exponential flow: $\exp(tJ(X))\neq J(\exp(tX))$ because $J$ reverses the product. The correct statement is that $J$ exchanges the **generator classes**, not the flows.
+Hence $C_g$ maps $A^{+}$ to $A^{+}$ and $A^{-}$ to $A^{-}$.
 
-## Conclusion
+*Proof.* Since $\sigma$ is an anti-automorphism, $\sigma(gx\sigma(g))=\sigma(\sigma(g))\sigma(x)\sigma(g)=g(sx)\sigma(g)=sC_g(x)$. $\square$
 
-The two readings are not two independent theories and not one theory with two names. They are the two sector actions of one congruence group, distinguished by the presence or absence of a positive cone and by the compactness of the one-parameter subgroup.
+**The norm and the group.** When $N$ is multiplicative and $\sigma$-invariant,
+$$
+N(C_g x)=N(g)N(x)N(\sigma(g)).
+$$
+Over $\mathbb C$ with conjugate-linear $\sigma$ this is $\lvert N(g)\rvert^{2}N(x)$, and the preserving subgroup is $G_N=\{g:\lvert N(g)\rvert=1\}$. Thus the same group $G_N$, with the same norm identity, acts on both sectors. In the biquaternion case the central phase $K=\{e^{i\theta}e_t\}$ acts trivially and $G_N/K\cong\mathrm{PSL}_2(\mathbb C)$.
+
+**The effective Lie algebra.** The derivative of $C_{e^{tZ}}$ at $t=0$ is
+$$
+x\longmapsto Zx+x\sigma(Z).
+$$
+For $Z\in A^{-}$ this is the commutator $[Z,x]$, the adjoint action of the compact material Lie algebra; for $Z\in A^{+}$ it is the Jordan action $Zx+xZ$, the direction of boosts. In the biquaternion instance the effective traceless algebra is
+$$
+\mathfrak{sl}(2,\mathbb C)_{\mathbb R}=A^{-}_{\mathrm{tr}}\oplus A^{+}_{\mathrm{tr}}\quad(\text{as a vector space}),
+$$
+rotations in $A^{-}_{\mathrm{tr}}$ and boosts in $A^{+}_{\mathrm{tr}}$. The four classes of one-parameter subgroups (elliptic, hyperbolic, parabolic, loxodromic) are the four normal forms of traceless generators; the pure hyperbolic class is the boost class.
+
+## The Two Readings
+
+### Informational sector $A^{+}$
+
+The positive cone $C_{+}\subseteq A^{+}$ supplies states. A state $\rho$ is a positive normalized element (or linear functional); a trace normalization makes $\rho$ a density matrix; a Gibbs state has the form
+$$
+\rho_\beta=\frac{e^{-\beta H}}{Z(\beta)},\qquad Z(\beta)=\operatorname{tr}(e^{-\beta H}).
+$$
+The modular Hamiltonian $K=-\log\rho$ generates the modular flow, and the KMS condition is the analytic boundary condition
+$$
+F_{a,b}(t+i\beta)=\omega\bigl(\sigma_t(b)a\bigr).
+$$
+In imaginary time the parameter is a **circle** $\mathbb R/\beta\mathbb Z$ of circumference $\beta$; Fourier analysis on the circle gives the discrete Matsubara ladder $\omega_n=2\pi n/\beta$. A boost acts on the positive cone and, after trace normalization, on the Bloch ball as the projective action of $\mathrm{SO}^{+}(1,3)$; on the axis of a Gibbs state it displaces the inverse temperature by $\beta\mapsto\beta-\theta/\lvert\vec h_\Psi\rvert$.
+
+### Material sector $A^{-}$
+
+There is no positive cone on $A^{-}$ and no state. The hyperbolic congruence is generated by a Hermitian element $H\in A^{+}$ and acts by
+$$
+g_\theta=\exp(\theta H/2),\qquad C_{g_\theta}(x)=g_\theta xg_\theta^{*}.
+$$
+The parameter is the **rapidity** $\theta\in\mathbb R$, additive and unbounded. The orbit is a hyperbola of constant $N$, with the null cone as boundary at $\theta\to\pm\infty$; the exponential weight has a Laplace half-plane; the Wick-rotated operator has a heat semigroup with continuous spectrum. There is no thermal circle and no discrete Matsubara ladder. Internal elliptic rotations are periodic in their real flow angle, but they carry no state and no KMS condition.
+
+### The comparison table
+
+| item | informational sector $A^{+}$ | material sector $A^{-}$ |
+|---|---|---|
+| cone | positive cone $C_{+}$ | none; $C_{+}\cap A^{-}=\{0\}$ |
+| object | state / density matrix | congruence orbit |
+| boost action | projective action on states; shifts $\beta$ | hyperbolic orbit; rapidity $\theta$ |
+| parameter | period $\beta>0$ | rapidity $\theta\in\mathbb R$ |
+| flow geometry | circle $\mathbb R/\beta\mathbb Z$ | hyperbola, non-compact |
+| analytic domain | KMS strip $0<\operatorname{Im}z<\beta$ | Laplace half-plane, no strip |
+| spectrum | discrete Matsubara ladder | continuous |
+| generator location | boost acts from $A^{+}$ on states | lift acts from $A^{+}$ on $A^{-}$; internal $A^{-}$ compact |
+
+## The Sector Exchange
+
+When the algebra has a central $j$ with $j^{2}=-1$ and $\sigma(j)=-j$, the map $J(x)=jx$ exchanges the sectors: $J(A^{+})=A^{-}$, $J(A^{-})=A^{+}$, and $J^{2}=-1$. Because $j$ is central,
+$$
+J(xy)=jxy,\qquad J(x)J(y)=jxjy=j^{2}xy=-xy=-J(xy).
+$$
+Thus $J$ is an **anti-homomorphism**, not an algebra homomorphism. For the norm, $N(Jx)=N(j)N(x)=\varepsilon_j N(x)$ with $\varepsilon_j=N(j)\in\{\pm1\}$; in the biquaternion algebra $j=ie_t$ has $\varepsilon_j=-1$, so $N(Jx)=-N(x)$.
+
+At the level of generators, in the biquaternion algebra $J(\vec u)=i\vec u$ sends a rotation generator to a boost generator, and $J(i\vec u)=-\vec u$ sends a boost generator to a rotation generator. It exchanges the rotation and boost classes; it does not preserve the parabolic or loxodromic classes separately in general.
+
+**It does not exchange the flows.** Because $J$ is an anti-homomorphism,
+$$
+\exp\bigl(tJ(X)\bigr)\neq J\bigl(\exp(tX)\bigr)
+$$
+in general. For example, with $X=\vec u$ a rotation generator,
+$$
+J\bigl(e^{t\vec u}\bigr)=ie_t(\cos t+\sin t\,\vec u)=i\cos t\,e_t+i\sin t\,\vec u,
+\qquad
+e^{tJ(\vec u)}=e^{t i\vec u}=\cosh t+i\sinh t\,\vec u .
+$$
+The left side is a rotated phase factor, the right side is a boost rotor. What $J$ exchanges is the **generator classes**, not the one-parameter flows. This is why one must not conclude from "J exchanges $A^{+}$ and $A^{-}$" that the material and informational theories are identified or that their thermal structures are exchanged: the positive cone is not preserved, and the exponential of the exchanged generator is not the exchange of the exponential.
+
+## Why Relativity Is Not Confined to the Material Sector
+
+The algebraic content of the Lorentz group is the congruence group $G_N$ together with the quadratic form $N$ and its traceless Lie algebra $\mathfrak{sl}(2,\mathbb C)_{\mathbb R}$. That structure acts on both sectors:
+
+- on $A^{+}$ it acts on Hermitian elements; after trace normalization it is the projective Lorentz action on the Bloch ball (the Klein model of hyperbolic three-space), and a boost shifts the Gibbs inverse temperature;
+- on $A^{-}$ it acts on skew-Hermitian elements by hyperbolic orbits with rapidity;
+- the boost generator is Hermitian traceless, $H\in A^{+}_{\mathrm{tr}}$, not an element of the compact internal material Lie algebra $A^{-}$.
+
+Thus the statement "relativity is the material theory" misplaces both halves: the group is shared by the two sectors, and the boost generator does not even belong to $A^{-}$. What is specific to the material sector is the absence of a positive cone and a state, which turns the same group parameter into a rapidity instead of a period. Conversely, what is specific to the informational sector is the positive cone and state structure, not a different group. The circle and the hyperbola are two readings of one congruence parameter; the group is the same.
+
+## Boundary
+
+No state, positive cone, Gibbs state, entropy, partition function or KMS condition is defined on the material sector. The comparison table is a comparison of two actions of one group, not an identification of the two sectors. The displacement formula belongs to the informational sector and uses its positive cone; the material sector has only the hyperbolic orbit and its rapidity.
+
+## Summary
+
+The congruence $C_g(x)=gx\sigma(g)$ preserves both $A^{+}$ and $A^{-}$, and $G_N$ acts on both with the same norm identity. On the informational sector the positive cone supplies states, the modular Hamiltonian, the KMS strip of width $\beta$ and the thermal circle with Matsubara frequencies. On the material sector there is no positive cone; the hyperbolic congruence moves a hyperbola with additive rapidity $\theta\in\mathbb R$, no period and continuous spectrum. The central exchange $J(x)=jx$ is an anti-homomorphism, exchanging the sectors and the rotation/boost generator classes but not the exponentials of the flows. Relativity is a congruence structure shared by both sectors: the boost generator lies in $A^{+}_{\mathrm{tr}}$ and acts on both, while the internal material Lie algebra $A^{-}$ is compact and contains only rotations. The difference between the circle and the hyperbola is the positive cone, not the group.
+
+## Summary of Notation
+
+| symbol | meaning |
+| --- | --- |
+| $C_g(x)=gx\sigma(g)$ | congruence preserving both sectors |
+| $G_N$ | norm-preserving congruence subgroup |
+| $A^{-}_{\mathrm{tr}},A^{+}_{\mathrm{tr}}$ | rotation and boost parts of the effective Lie algebra |
+| $\beta$ | period of the informational modular circle |
+| $\theta$ | rapidity of the material hyperbolic congruence |
+| $J(x)=jx$ | central exchange anti-homomorphism, $j^{2}=-1$ |
+| $\varepsilon_j=N(j)\in\{\pm1\}$ | norm sign of the exchange |
+
+## Further Reading
+
+- [What the Material Congruence Flow Transfers and What It Refuses](what-the-material-congruence-flow-transfers-and-what-it-refuses.html). The transfer and refusal lists in the general theory.
+- [The Congruence Group and Its Four Parameter Classes](the-congruence-group-and-its-four-parameter-classes.html). Elliptic, hyperbolic, parabolic and loxodromic generator classes.
+- [Rapidity as the Material Thermal Parameter](rapidity-as-the-material-thermal-parameter.html). The material reading of the parameter.
+- [Temperature as a Period and Thermal Time](temperature-as-a-period-and-thermal-time.html). The informational reading of the parameter.
+- [The Sector Exchange by a Central Element](the-sector-exchange-by-a-central-element.html). The exchange $J$ and its forms.
+- [Biquaternion: The Circle and the Hyperbola in the Two Sectors](biquaternion-the-circle-and-the-hyperbola-in-the-two-sectors.html). The biquaternion instance of this bridge.

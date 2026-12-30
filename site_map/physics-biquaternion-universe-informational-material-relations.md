@@ -48,10 +48,6 @@
 
 ### Thermal States, Boosted Frames and the Material Direction
 
-<a href="../articles_physics/the-partition-function-in-biquaternionic-form.html">The Partition Function in Biquaternionic Form</a>
-
-<a href="../articles_physics/the-free-energy-functional-at-finite-temperature.html">The Free-Energy Functional at Finite Temperature</a>
-
 <a href="../articles_physics/equilibrium-partition-function-in-a-moving-frame.html">Equilibrium Partition Function in a Moving Frame</a>
 
 <a href="../articles_physics/impurity-in-a-boosted-frame.html">Impurity in a Boosted Frame: The Invariant and the Read Value</a>
@@ -59,3 +55,17 @@
 <a href="../articles_physics/inverse-temperature-as-a-rapidity.html">Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound</a>
 
 <a href="../articles_physics/the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a>
+
+<a href="../articles_physics/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time</a>
+
+<a href="../articles_physics/the-closed-time-path-action-one-action-on-two-branches.html">The Closed-Time-Path Action: One Action on Two Branches</a>
+
+<a href="../articles_physics/the-schwinger-keldysh-formalism-in-biquaternionic-form.html">The Schwinger–Keldysh Formalism in Biquaternionic Form</a>
+
+<a href="../articles_physics/the-discrete-lattice-and-the-thermal-circle.html">The Discrete Lattice and the Thermal Circle</a>
+
+### Thermality Compared: The Circle and the Hyperbola
+
+<a href="../articles_physics/the-circle-and-the-hyperbola-two-readings-of-the-congruence-parameter.html">The Circle and the Hyperbola: Two Readings of the Congruence Parameter</a>
+
+<a href="../articles_physics/what-the-material-congruence-flow-transfers-and-what-it-refuses.html">What the Material Congruence Flow Transfers and What It Refuses</a>

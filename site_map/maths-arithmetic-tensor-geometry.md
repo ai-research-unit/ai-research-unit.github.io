@@ -6,8 +6,6 @@
 
 <a href="../articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
 
-<a href="../articles_maths/arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html">Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open</a>
-
 <a href="../articles_maths/the-half-perimeter-functional-and-the-sum-bound.html">The Half-Perimeter Functional and the Sum Bound</a>
 
 <a href="../articles_maths/submodular-spectral-functionals-and-the-half-perimeter.html">Submodular Spectral Functionals and the Half-Perimeter</a>
@@ -25,8 +23,6 @@
 <a href="../articles_maths/distance-changes-forced-by-probes.html">Distance Changes Forced by Probes</a>
 
 <a href="../articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>
-
-<a href="../articles_maths/the-object-bridge-what-a-map-from-number-theory-to-tensor-placements-must-supply.html">The Object Bridge: What a Map from Number Theory to Tensor Placements Must Supply</a>
 
 <a href="../articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a>
 

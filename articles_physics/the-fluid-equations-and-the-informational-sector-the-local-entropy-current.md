@@ -15,7 +15,7 @@ $$
 
 with equality for reversible (non-dissipative) flow. In a local thermal state at inverse temperature $\beta$ the current is the local Gibbs entropy flux; in the finite-dimensional register the global entropy $S(\tilde\rho)=-2\,\mathrm{Sc}(\tilde\rho\log\tilde\rho)$ is the integral of the entropy density over a slice. The classical Euler equations conserve $j_{\imath}$ and the stress-energy tensor; the second law is the non-negativity of $\sigma$.
 
-**Status.** Standard relativistic fluid mechanics and local thermodynamics, at Material Physics's level. The absorbed entropy-current article owns the biquaternionic derivation; this article states the informational-sector reading and the boundary.
+**Status.** Informational-Material Relations (bridge article); the fluid mechanics and local thermodynamics are Material Physics's. The absorbed entropy-current article owns the biquaternionic derivation; this article states the informational-sector reading and the boundary.
 
 ## From the Polar Action to the Fluid
 

@@ -138,7 +138,7 @@ Take $A=\mathbb B\cong\mathbb C^4\cong\mathbb R^8$, the biquaternions, with matr
 
 ## Scope and Warnings
 
-1. **A lower-bound theory.** The two-error bound forbids a cheap decomposition; it is not an upper bound and not a construction. It does not prove the Riemann hypothesis, the ABC conjecture or Schanuel's conjecture, and no statement in the corpus does. A positivity statement or a primal object would be a different theorem.
+1. **A lower-bound theory.** The two-error bound forbids a cheap decomposition; it is not an upper bound and not a construction. A positivity statement or a primal object would be a different theorem.
 2. **Spectral points are not entropies.** The quantity $P_k$ on the $k$-flat is the pointwise supremum of the spectral functional $\Delta(S)\log_2\sigma_S$; the von Neumann entropy of a reduced slice is not a spectral point and the ternary entropy is not a state entropy, as [Spectral Points and Entropy: Rank, von Neumann and the Counting Entropy](spectral-points-and-entropy-rank-von-neumann-and-the-counting-entropy.html) proves.
 3. **Bits are not entropy.** The bits of $\log_2d$ and of the congruence class are lattice counts; they coincide numerically on a maximally entangled shared index and on a uniform type, but the identities are coincidences of the maximally mixed and uniform cases, not identifications of the quantities.
 4. **The modulus and the field.** The theorem is stated for an even integer modulus $D\ge2$ and for tensors over $\mathbb R$ or $\mathbb C$; the arithmetic transfer adds the places of a number field and is conditional on the stated covering and certificate hypotheses. The hypotheses of Theorems 16.4 and 16.7 are part of the statements and cannot be dropped.

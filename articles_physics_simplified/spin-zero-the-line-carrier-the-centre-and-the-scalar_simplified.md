@@ -32,9 +32,9 @@ The state count is $2\cdot0+1=1$, and the centre is one complex dimension. A sin
 
 The scalar can be read as an invariant or as a rotor. As an invariant, it is a function on the frame with values in the centre; as a rotor, it is the magnitude and phase that multiply the other carriers. The carrier is the same one state in both readings; the difference is the sector's choice of how to write it.
 
-### 4. The generic model fixes the carrier, not the sector
+### 4. Material Physics fixes the carrier, not the sector
 
-The generic model fixes the carrier, its dimension, its trivial action, its closure and its one state. It does not fix the group, the potential, the mass, the vacuum or the coupling. A group may accept the scalar or decline it; a potential is a choice of terms on the scalar; a scalar mass is a coefficient in the potential; a vacuum value is a model's decision; a scalar may be gauged or not.
+Material Physics fixes the carrier, its dimension, its trivial action, its closure and its one state. It does not fix the group, the potential, the mass, the vacuum or the coupling. A group may accept the scalar or decline it; a potential is a choice of terms on the scalar; a scalar mass is a coefficient in the potential; a vacuum value is a model's decision; a scalar may be gauged or not.
 
 The absence of a fourth carrier is a roster statement. The centre is a closure of the line, not a fourth carrier; the line and the centre are two objects, and the carrier is the line.
 
@@ -55,7 +55,7 @@ The absence of a fourth carrier is a roster statement. The centre is a closure o
 2. Its closure is the centre $\mathbb{B}_C=\mathbb{C}e_t$, of real dimension $2$.
 3. The centre is the commutant of the whole algebra, fixed pointwise by every unit element.
 4. The carrier has one state; a scalar has one complex component in every frame.
-5. The generic model fixes the carrier and not the group, the potential, the mass, the vacuum or the coupling.
+5. Material Physics fixes the carrier and not the group, the potential, the mass, the vacuum or the coupling.
 
 ## One-Sentence Version
 
@@ -65,4 +65,4 @@ The spin-zero carrier is the line $\mathbb{R}e_t$, of dimension $1$ and closure 
 
 - The fuller discussion of the commutant computation, the carrier/closure distinction, the invariant/rotor reading, the sector reading and the further reading.
 
-Kept: the carrier/closure table, the commutant definition, the fixed-pointwise property, the one-state count, the central vacuum reading, and the generic-model disclaimers.
+Kept: the carrier/closure table, the commutant definition, the fixed-pointwise property, the one-state count, the central vacuum reading, and the carrier disclaimers.

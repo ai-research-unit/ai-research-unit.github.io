@@ -107,7 +107,7 @@ Open: whether the reformulation leads to new results; how the fermionic twist an
 2. Both statistics share that boundary relation, differing only in the time-ordered functions — fermionic antiperiodicity and thence the two Matsubara families.
 3. The material sector's time coordinate $i t'$ is imaginary by construction, so the KMS shift runs along a direction the algebra already supplies, and $\mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}=\mathbb{B}$ realizes the complexified time direction.
 4. The modular Hamiltonian $-\log\rho$ is Hermitian and hence lies in $\mathbb{B}_{\Psi}$, an algebraic fact; the interpretive reading connects temperature, modular evolution and the shift to that sector.
-5. The downstream thermal formalism can stay in $\mathbb{B}_{\Phi}$ using the Hermitian form, agreeing with the Wick-rotated route by an identity, while the fermionic case awaits a $\mathbb{Z}/2$ grading.
+5. The imaginary-time bookkeeping of the downstream thermal formalism can stay in $\mathbb{B}_{\Phi}$ using the Hermitian form, agreeing with the Wick-rotated route by an identity; the state itself is an informational-sector object, since $\mathbb{B}_{\Phi}$ has no positive cone, while the fermionic case awaits a $\mathbb{Z}/2$ grading.
 
 ## One-Sentence Version
 
@@ -118,3 +118,5 @@ The KMS condition is intrinsically an imaginary-time statement, and the biquater
 - The introduction's organization and conventions, the derivation of Matsubara frequencies in detail, the future-work list, and the summary, notation table and further reading.
 
 Kept: the two-clause statement with its characterizing theorem; the boson/fermion distinction; the origin of the imaginary-time formalism; the material sector's $i t'$ and d'Alembertian; all three parts of the structural fit including the two boxed identities; both thermal routes with the positivity argument; the fermionic grading caveat; and the established/interpretation/open ledger.
+
+**Boundary.** $\mathbb{B}_{\Phi}$ has no positive cone: its norm is indefinite of signature $(3,1)$, so there is no density matrix, no Gibbs state and no entropy on the material sector. The state $\omega_\beta$ is a positive functional on the algebra, i.e. an informational-sector object; the material sector supplies the imaginary-time direction and the d'Alembertian, not the state.

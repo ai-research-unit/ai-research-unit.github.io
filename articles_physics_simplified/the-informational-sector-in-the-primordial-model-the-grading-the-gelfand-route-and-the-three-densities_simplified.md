@@ -21,13 +21,13 @@ For the mean-field magnet $m=\tanh((m+h)/T)$ at $T=0.8<1$: at $h=10^{-6}$, $m=0.
 
 ### 4. What the three densities can be entangled with
 
-- Within $\mathbb{B}_\Psi$: the Generic construction, the count $3\to15$ and the entropy chain, unchanged.
+- Within $\mathbb{B}_\Psi$: the general construction, the count $3\to15$ and the entropy chain, unchanged.
 - Between $\mathbb{B}_\Phi$ and $\mathbb{B}_\Psi$: nothing, because a reduction there would be a partial trace over a factor, and a direct sum of subspaces has no factors. The operation that extracts a phase is a character, not a trace.
 - What replaces it: **a direct sum over phases**, each phase carrying a tensor power of the module. The informational structure is a family of qubit systems indexed by a phase, not one system with two sectors.
 
 ## What the Article Does Not Claim
 
-- It does not restate the tensor product, the partial trace or the entropy chain: those are the Generic slot's.
+- It does not restate the tensor product, the partial trace or the entropy chain: those are the general slot's.
 - The mean-field magnet is a demonstration that the limits fail to commute, not a claim about the primordial vacuum.
 - The infinite-volume limit is subsequential; nothing here asserts that it exists.
 - The three densities are three carriers in one algebra, not three strata.
@@ -37,5 +37,5 @@ For the mean-field magnet $m=\tanh((m+h)/T)$ at $T=0.8<1$: at $h=10^{-6}$, $m=0.
 1. The star splits the algebra into Hermitian and anti-Hermitian four-dimensional summands, which is a grading.
 2. Strict superselection needs a central projection, and $\mathbb{C}\mathrm I$ has none.
 3. Phases live in the state space, are labelled by characters, and the mean-field magnet shows the limits failing to commute at $\pm0.7104118$.
-4. Inside the informational summand everything is the Generic construction; between the summands no reduced state exists.
+4. Inside the informational summand everything is the general construction; between the summands no reduced state exists.
 5. So the composition rule here is a direct sum over phases, each factor an ordinary qubit system.

@@ -346,18 +346,6 @@
 
 <a href="../articles_physics_simplified/relativistic-wigner-function-and-quantum-kinetics_simplified.html">The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping (simplified)</a>
 
-#### The Local Thermal State and the Three Tests
-
-<a href="../articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html">The Local Thermal State of a Fluid (simplified)</a>
-
-<a href="../articles_physics_simplified/the-chemical-potential-is-the-phases-frequency_simplified.html">The Chemical Potential Is the Phase's Frequency (simplified)</a>
-
-<a href="../articles_physics_simplified/the-equation-of-state-in-biquaternion-form_simplified.html">The Equation of State in Biquaternion Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-local-entropy-current_simplified.html">The Local Entropy Current (simplified)</a>
-
-<a href="../articles_physics_simplified/covariant-local-equilibrium-and-tolman-temperature_simplified.html">Covariant Local Equilibrium and Tolman Temperature (simplified)</a>
-
 #### The Departures from Equilibrium
 
 <a href="../articles_physics_simplified/causal-dissipative-fluid-physics-in-biquaternionic-form_simplified.html">Causal Dissipative Fluid Physics in Biquaternionic Form (simplified)</a>
@@ -368,29 +356,23 @@
 
 <a href="../articles_physics_simplified/the-two-fluid-model-in-biquaternionic-form_simplified.html">The Two-Fluid Model in Biquaternionic Form (simplified)</a>
 
-#### The Ledger
+#### Material Thermal Structure: The Congruence Action on the Material Sector
 
-<a href="../articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html">The Thermodynamics of a Quantum Fluid: Status of the Derivation (simplified)</a>
+<a href="../articles_physics_simplified/the-internal-lie-algebra-of-the-material-sector-is-compact_simplified.html">The Internal Lie Algebra of the Material Sector Is Compact (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it_simplified.html">The Non-Relativistic Spin-Half Thermodynamics: The Pauli Gas the Band Does Not Write and the Limit That Would Produce It (simplified)</a>
+<a href="../articles_physics_simplified/the-congruence-group-and-its-four-parameter-classes_simplified.html">The Congruence Group and Its Four Parameter Classes (simplified)</a>
 
-<a href="../articles_physics_simplified/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits_simplified.html">The Non-Relativistic Scalar's Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits (simplified)</a>
+<a href="../articles_physics_simplified/the-hyperbolic-congruence-orbit-on-the-material-sector_simplified.html">The Hyperbolic Congruence Orbit on the Material Sector (simplified)</a>
 
-<a href="../articles_physics_simplified/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum_simplified.html">The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum (simplified)</a>
+<a href="../articles_physics_simplified/rapidity-as-the-material-thermal-parameter_simplified.html">Rapidity as the Material Thermal Parameter (simplified)</a>
 
-<a href="../articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html">The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert (simplified)</a>
+<a href="../articles_physics_simplified/exponential-weights-and-the-laplace-half-plane_simplified.html">Exponential Weights and the Laplace Half-Plane (simplified)</a>
 
-#### Material Thermal Formalisms
+<a href="../articles_physics_simplified/kms-type-analytic-identities-without-positivity_simplified.html">KMS-Type Analytic Identities without Positivity (simplified)</a>
 
-<a href="../articles_physics_simplified/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time_simplified.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time (simplified)</a>
+<a href="../articles_physics_simplified/the-imaginary-time-direction-and-the-heat-semigroup_simplified.html">The Imaginary-Time Direction and the Heat Semigroup (simplified)</a>
 
-<a href="../articles_physics_simplified/the-matsubara-thermal-formalism-in-biquaternionic-form_simplified.html">The Matsubara Thermal Formalism in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-closed-time-path-action-one-action-on-two-branches_simplified.html">The Closed-Time-Path Action: One Action on Two Branches (simplified)</a>
-
-<a href="../articles_physics_simplified/the-schwinger-keldysh-formalism-in-biquaternionic-form_simplified.html">The Schwinger–Keldysh Formalism in Biquaternionic Form (simplified)</a>
-
-<a href="../articles_physics_simplified/the-discrete-lattice-and-the-thermal-circle_simplified.html">The Discrete Lattice and the Thermal Circle (simplified)</a>
+<a href="../articles_physics_simplified/the-absence-of-a-thermal-circle-signature-and-positive-cone_simplified.html">The Absence of a Thermal Circle: Signature and Positive Cone (simplified)</a>
 
 ### Neighbouring Objects, Deformations and Branches Not Taken
 

@@ -13,7 +13,7 @@ $$
 
 of dimension $3$, acted on by conjugation, and its closure is the material sector $\mathbb{B}_{\Phi}=\mathbb{R}(ie_t)\oplus\mathfrak{k}$, of dimension $4$. The carrier is canonical: no idempotent, no axis and no frame is needed to name it. The algebra's non-commutativity is located exactly on $\mathfrak{k}$: the commutator of two vector elements is a vector element, while the product of two is not, and the three failures are the three squares. The adjoint action of a rotor rotates $\mathfrak{k}$ with weights $+1$, $0$, $-1$, so the carrier has three states, and the third polarization of a massive vector is one of its dimensions rather than an extra ingredient.
 
-**What the article does.** It states the carrier, its action, its closure, the non-commutativity, the adjoint weights and the three states. It keeps the carrier apart from its closure and states what the generic model fixes and what it leaves to a sector. It does not choose a group, a mass, an action or a coupling, and it does not classify particles. The group's acceptance is a separate filter, stated in [What a Group Can Accept](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html); the roster that fixes the three carriers is [The Carrier Roster](the-carrier-roster-three-spins-and-no-fourth.html); the order in which the three carriers are read is [Particle Spins in the Biquaternion Algebra](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html).
+**What the article does.** It states the carrier, its action, its closure, the non-commutativity, the adjoint weights and the three states. It keeps the carrier apart from its closure and states what Material Physics fixes and what it leaves to a sector. It does not choose a group, a mass, an action or a coupling, and it does not classify particles. The group's acceptance is a separate filter, stated in [What a Group Can Accept](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html); the roster that fixes the three carriers is [The Carrier Roster](the-carrier-roster-three-spins-and-no-fourth.html); the order in which the three carriers are read is [Particle Spins in the Biquaternion Algebra](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html).
 
 **The scope.** The article is at no rung and at no group. It states the carrier that every sector draws from, before any sector says whether it accepts a vector.
 
@@ -66,7 +66,7 @@ The generators are the same three units. The inner derivation $\mathrm{ad}_{\vec
 
 ## What Material Physics Fixes and What It Does Not
 
-The generic model fixes the carrier, its dimension, its action, its closure and its three states. It does not fix four things:
+Material Physics fixes the carrier, its dimension, its action, its closure and its three states. It does not fix four things:
 
 - **The group.** A group may accept the vector or decline it; the acceptance is a representation-theoretic fact about the group, and the electromagnetic sector's roster is spin one alone for reasons of its group, not of the carrier.
 - **The action.** A dimension-three carrier can be a Proca field, a Maxwell field or a connection; the carrier says *vector*, not *which vector action*.
@@ -83,7 +83,7 @@ The same carrier supplies the vector bosons of every other sector, and the same 
 
 ## Summary
 
-The spin-one carrier is the real vector part $\mathfrak{k}$, of dimension $3$, acted on by conjugation, with closure the material sector $\mathbb{B}_{\Phi}$, of dimension $4$. The algebra's non-commutativity is located exactly on $\mathfrak{k}$; the commutator closes and the product fails on the three squares. The adjoint action rotates $\mathfrak{k}$ with weights $+1$, $0$, $-1$, so the carrier has three states. The generic model fixes the carrier and not the group, the action, the mass or the coupling; a sector decides whether it accepts a vector.
+The spin-one carrier is the real vector part $\mathfrak{k}$, of dimension $3$, acted on by conjugation, with closure the material sector $\mathbb{B}_{\Phi}$, of dimension $4$. The algebra's non-commutativity is located exactly on $\mathfrak{k}$; the commutator closes and the product fails on the three squares. The adjoint action rotates $\mathfrak{k}$ with weights $+1$, $0$, $-1$, so the carrier has three states. Material Physics fixes the carrier and not the group, the action, the mass or the coupling; a sector decides whether it accepts a vector.
 
 ## Further Reading
 

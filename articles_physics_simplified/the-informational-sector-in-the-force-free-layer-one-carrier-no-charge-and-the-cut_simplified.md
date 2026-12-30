@@ -9,7 +9,7 @@
 
 ### 1. De-gauging removes the counterpart
 
-Couplings go to zero along the ray holding the masses fixed. The carrier keeps its mass and loses its charge, and with the charge go the constraint, the division into field and source, and the vertex. So two regions of the free field are not two coupled systems, and the Generic reduction — over a factor, into a reduced state of a subsystem — has no instance here.
+Couplings go to zero along the ray holding the masses fixed. The carrier keeps its mass and loses its charge, and with the charge go the constraint, the division into field and source, and the vertex. So two regions of the free field are not two coupled systems, and the general reduction — over a factor, into a reduced state of a subsystem — has no instance here.
 
 ### 2. The area law has two readings
 

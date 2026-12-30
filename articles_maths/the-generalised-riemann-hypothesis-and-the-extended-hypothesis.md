@@ -35,7 +35,7 @@ For the principal character, $L(s,\chi_0)=\zeta(s)\prod_{p\mid q}(1-p^{-s})$, so
 | GRH-grand | all automorphic $L$-functions on $\mathrm{GL}_n$ | open; includes Artin $L$-functions when holomorphic | zeta functions of varieties: theorem (Deligne); the general automorphic statement is separate |
 | Lindelöf | $L(\tfrac12+it)\ll_\varepsilon(1+\lvert t\rvert)^\varepsilon$ | open; weaker than RH (RH implies it) | theorem in many cases |
 
-The rows are ordered by increasing strength in the number-field column, except that the ERH row is a naming convention and not a separate mathematical statement. A claim of having proved "the extended Riemann hypothesis" must specify which row is meant; a proof of the function-field theorem, for instance, is not a proof of any number-field row.
+The rows are ordered by increasing strength in the number-field column, except that the ERH row is a naming convention and not a separate mathematical statement.
 
 ## What Follows from the Generalised Hypotheses
 
@@ -51,7 +51,7 @@ for $(a,q)=1$, with explicit constants, $\digamma_{\mathrm{tot}}$ being Euler's 
 
 For $\zeta$, the first $10^{13}$ zeros have been verified numerically (rigorously up to height $3\cdot10^{12}$), and the classical zero-free region is of the shape $\Re s>1-c/\log\lvert t\rvert$ (with Vinogradov–Korobov refinements); see [The Riemann Hypothesis](the-riemann-hypothesis.html). For Dirichlet $L$-functions and Dedekind zeta functions, numerical verification is available for ranges of conductors and heights, but no general proof exists. The best unconditional bounds for primes in arithmetic progressions are far weaker than the GRH form; the Siegel–Walfisz theorem gives the GRH-shaped estimate only for moduli $q\le(\log x)^A$, and the possible exceptional zero (Siegel zero) is the obstruction to uniformity. The function-field theorem is proved, and the failure of the analogue of the grand simplicity hypothesis in positive characteristic is recorded in [Maximal Curves and the Simplicity Hypothesis over Function Fields](maximal-curves-and-the-simplicity-hypothesis-over-function-fields.html); simplicity is a separate issue from the location of the zeros.
 
-## The Disambiguation of the Claim
+## The Naming of the Extended Hypothesis
 
 The phrase "the extended Riemann hypothesis" has at least the following readings in circulation, and the corpus distinguishes them.
 
@@ -61,7 +61,7 @@ The phrase "the extended Riemann hypothesis" has at least the following readings
 4. **The function-field reading.** The analogous statement for curves and varieties over finite fields, which is a theorem of Weil and Deligne and is not a number-field statement at all.
 5. **The Lindelöf reading.** The Lindelöf hypothesis is sometimes mentioned alongside RH; it is weaker than RH for $\zeta$ and is a different statement.
 
-A claim that "the extended Riemann hypothesis is proved" is therefore incomplete until it names the class of $L$-functions, the base field, the normalization of the critical line and whether the statement is over number fields or function fields. The corpus makes no assertion that any of readings 1–3 has been proved, and the arithmetic tensor geometry of Part IV is a lower-bound theory, not a proof of any of them.
+The phrase "the extended Riemann hypothesis" is therefore incomplete unless it names the class of $L$-functions, the base field, the normalization of the critical line and whether the statement is over number fields or function fields.
 
 ## Summary
 

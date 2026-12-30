@@ -9,7 +9,7 @@ The fluid equations leave the pressure and the temperature undetermined. The the
 
 **Statement.** The closure takes the fluid data — a density, a frame and the pressure supplied by the action — together with the thermal parameter $\Theta=\beta\,\lvert\vec h_{\Psi}\rvert$, and returns a local thermal state: the local Gibbs state on the local algebra, with free-energy functional $F_{\mathrm{loc}}$, equation of state, KMS condition and entropy current. Its three tests are determinacy (exact for rigid flow, to zeroth order in the expansion otherwise), consistency (Euler and Gibbs–Duhem relations) and integrability (one potential per proper volume). The finite-dimensional specialisation is the Gibbs state of the informational sector; the field-level construction is Material Physics's thermodynamic section.
 
-**Status.** Framework statement, Material Physics, with the thermodynamic section owning the field-level theorems. The article boundaries the closure against the informational sector; no new thermodynamic identity is claimed.
+**Status.** Framework statement, Informational-Material Relations (bridge article), with the thermodynamic section of Material Physics owning the field-level theorems. The article boundaries the closure against the informational sector; no new thermodynamic identity is claimed.
 
 ## What the Closure Supplies
 

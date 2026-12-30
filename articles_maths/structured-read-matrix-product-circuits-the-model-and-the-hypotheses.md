@@ -4,7 +4,7 @@
 
 The matrix-product criterion of [Spectral Bounds for Matrix Products](spectral-bounds-for-matrix-products.html) is stated for a circuit whose memory has a product basis, whose coordinates split into two controllers $C,D$, two followers $E,F$ and an auxiliary factor with a slot coordinate, whose reads have two forms (phase A and phase B), and whose steps carry a correction of bounded relative rank. The same article gives the slice formula and the hypothesis list of Lemma 17.1, but not the elementary matrices of a read. This article fixes a formal definition of such a circuit: the memory and its coordinate split, the two read forms, the step operator and its correction, the read-out projectors and the slice formula, the two phase budgets, and the parameter list with the inequalities of Lemma 17.1.
 
-The status is that of a specification. Where the recorded statement names an object without a formula, the definition here is a corpus choice, marked (S1)–(S7); it is chosen so that the slice formula and the hypothesis list are well typed. Nothing in this article asserts that a circuit meeting the hypotheses exists, constructs a matrix-multiplication algorithm, or proves or refutes a number-theoretic conjecture. The existence question is recorded in [Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open](arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html); the lower-bound theorems are in their own articles.
+The status is that of a specification. Where the recorded statement names an object without a formula, the definition here is a corpus choice, marked (S1)–(S7); it is chosen so that the slice formula and the hypothesis list are well typed. Nothing in this article asserts that a circuit meeting the hypotheses exists or constructs a matrix-multiplication algorithm; the lower-bound theorems are in their own articles.
 
 ## The memory and the coordinate split
 
@@ -144,7 +144,7 @@ The symbol $c$ is the fixed constant of the two budget inequalities; it is unrel
 
 **Not fixed by the recorded statement.** The elementary gate set that realises a read; the maps $\mu_j,\tau_j$; the internal cyclic decomposition of $G_E,G_F$; the size parameter in "polynomially bounded prime divisors" (taken as $N^{D_0}$ in (L6)); the order of the phases in a circuit; the additive versus composition reading of the correction; any bound on $b_A,b_B$ beyond (L7); the number of slots $\kappa$ beyond $n_\kappa\le n_{\mathrm{aux}}$; and the realisation of a designated read-out as a coordinate factor.
 
-**Existence.** The definition does not construct a circuit meeting (L1)–(L8), and proves no theorem about one. The existence of a structured-read circuit with these parameters is open; [Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open](arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html) records the conditional row of the claim table.
+**Existence.** The definition does not construct a circuit meeting (L1)–(L8), and proves no theorem about one. The existence of a structured-read circuit with these parameters is open.
 
 ## Consistency check
 
@@ -190,7 +190,6 @@ A structured-read matrix-product circuit is fixed as a product-basis memory of $
 
 - [Spectral Bounds for Matrix Products](spectral-bounds-for-matrix-products.html), for the slice formula, the placement and the statement of Lemma 17.1.
 - [Arithmetic Rate Transfer Across Places](arithmetic-rate-transfer-across-places.html), for the transfer theorem that excludes a certificate of bound $w-g$.
-- [Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open](arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html), for the status of the $n^{9/4}$ claim.
 - [Modular Spectral Flats and Cube-Exclusion Acceleration](modular-spectral-flats-and-cube-exclusion-acceleration.html), for trivalent programs and cube exclusion in the same geometric setting.
 - [The Half-Perimeter Functional and the Sum Bound](the-half-perimeter-functional-and-the-sum-bound.html), for the functional $H$ and the half-perimeter.
 - Volker Strassen, "The asymptotic spectrum of tensors", *Journal für die reine und angewandte Mathematik* 384 (1988), 102–152.

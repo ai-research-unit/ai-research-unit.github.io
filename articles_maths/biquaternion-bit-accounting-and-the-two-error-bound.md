@@ -15,7 +15,7 @@ with the coordinate lattice of [Biquaternion Bit Accounting: Congruence, Dyadic 
 The distinctions that the article is written to preserve are:
 - the bits counted in the dyadic lattice and the congruence class are **coordinate bits**, not a von Neumann entropy and not an entanglement measure;
 - the ternary entropy $h(\gamma,\alpha,\beta)$ is the **counting entropy** of the three error classes, not the entropy of a reduced state;
-- the two-error bound is a **lower bound** on the cost of a tensor with two errors; it does not prove the Riemann hypothesis, the ABC conjecture or Schanuel's conjecture, and no statement in the corpus does;
+- the two-error bound is a **lower bound** on the cost of a tensor with two errors, not an upper bound and not a construction;
 - the parameter $\beta$ is the dyadic fraction $b/(b+q)$ of the per-coordinate bit budget (the congruence class carries $q/(b+q)$), not a state-space parameter and not a probability of a reduced state.
 
 ## The Shared Index of the Biquaternion Algebra
@@ -91,7 +91,7 @@ $$
 - the fractions are $\alpha=\log_2(1+3\lVert L\rVert_F/\lVert Y\rVert_F)$, $\beta=b/(b+q)$, $\gamma=1-\alpha-\beta$;
 - the entropy term is $\Delta(S)h(\gamma,\alpha,\beta)$, the ternary counting entropy of the three classes of corrections, not the $2$-bit reduced-slice entropy of the shared index and not the von Neumann entropy of any biquaternion register state.
 
-**The bound is a lower bound.** It forbids a cheap decomposition of a tensor with a small error and a congruence error; it is not an upper bound, not a construction, and not a positivity statement. In particular it does not establish the Riemann hypothesis, the ABC conjecture or Schanuel's conjecture. For the biquaternion algebra the statement is the general theorem applied at $A=\mathbb B$; no special biquaternion improvement is claimed.
+**The bound is a lower bound.** It forbids a cheap decomposition of a tensor with a small error and a congruence error; it is not an upper bound, not a construction, and not a positivity statement. For the biquaternion algebra the statement is the general theorem applied at $A=\mathbb B$; no special biquaternion improvement is claimed.
 
 ## What the Bits Are and Are Not
 
@@ -116,7 +116,7 @@ $$
 | lower-bound fraction | $\gamma=1-\alpha-\beta$; informative when $\gamma>0$ |
 | counting entropy | $h(\gamma,\alpha,\beta)=-\sum P_i\log_2P_i$; not a von Neumann entropy |
 | modular bound | $\gamma w(Y)-P_k(Z)\le\alpha K_L+\beta K_G+\Delta(S)h(\gamma,\alpha,\beta)$ |
-| status | lower-bound theory; not a proof of RH, ABC or Schanuel |
+| status | lower-bound theory; not an upper bound and not a construction |
 
 ## Further Reading
 

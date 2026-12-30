@@ -69,7 +69,7 @@ Established (physics): the KMS condition and its strip of width $\beta$; compact
 
 Established (algebra): the local complex structure with its $i$ and $c$; the material sector with $i c t'$; that the thermal direction is the same algebraic direction; the identity making the material-sector and rotated thermal routes agree; the corpus's result that $c$ is required by the algebra and a temperature is not.
 
-Interpretation: that the parallel is precise enough to be called a local thermal structure; that it lives on the field of states and not on the manifold; that the thermal structure is the compactification of the same direction; and that the disanalogy — algebra scale against state scale — answers the question.
+Interpretation: that the parallel is precise enough to be called a local thermal structure; that it lives on the field of states and not on the manifold; that the thermal structure is the compactification of the same direction; and that the disanalogy — algebra scale against state scale — answers the question. **Boundary:** $\mathbb{B}_{\Phi}$ has no positive cone (its norm is indefinite of signature $(3,1)$), so there is no density matrix, Gibbs state or entropy on the material sector; the state is an informational-sector object and the material sector supplies the imaginary-time direction.
 
 Open: whether the scale's state-dependence can be given an algebraic home (whether the modular Hamiltonian plays the role the central imaginary plays for the algebra), and whether the structure has consequences beyond restating Tolman's law and the KMS condition.
 

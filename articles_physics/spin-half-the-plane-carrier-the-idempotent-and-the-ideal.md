@@ -17,7 +17,7 @@ $$
 
 of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, and its closure is the spinor space $S_+=\mathbb{B}\cdot\tfrac12(e_t+i\vec u)$, of real dimension $4$, which then closes into the whole algebra, of dimension $8$. The plane is named by an idempotent, and the idempotent carries an axis: the axis is a frame and not a datum. Left multiplication acts irreducibly on the ideal, and the ideal is the closure, not the carrier. The carrier has two states; the closure has four real dimensions; and the distinction between a state and an operator is the distinction between the ideal and the algebra.
 
-**What the article does.** It states the carrier, its action, its closure, the idempotent and the axis, the irreducibility, and the two states. It keeps the carrier apart from its closure and states what the generic model fixes and what it leaves to a sector. It does not choose a group, a mass, a Yukawa matrix, a copy index or a particle content. The roster is [The Carrier Roster](the-carrier-roster-three-spins-and-no-fourth.html); the order of the three carriers is [Particle Spins in the Biquaternion Algebra](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html); the group's acceptance is [What a Group Can Accept](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html).
+**What the article does.** It states the carrier, its action, its closure, the idempotent and the axis, the irreducibility, and the two states. It keeps the carrier apart from its closure and states what Material Physics fixes and what it leaves to a sector. It does not choose a group, a mass, a Yukawa matrix, a copy index or a particle content. The roster is [The Carrier Roster](the-carrier-roster-three-spins-and-no-fourth.html); the order of the three carriers is [Particle Spins in the Biquaternion Algebra](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html); the group's acceptance is [What a Group Can Accept](what-a-group-can-accept-a-carrier-must-transform-in-a-representation.html).
 
 **The scope.** The article is at no rung and at no group. It states the carrier that every sector draws from, before any sector says whether it accepts a spinor.
 
@@ -59,7 +59,7 @@ The distinction between a state and an operator is the distinction between the i
 
 ## What Material Physics Fixes and What It Does Not
 
-The generic model fixes the carrier, its dimension, its action, its closure, the idempotent and the two states. It does not fix five things:
+Material Physics fixes the carrier, its dimension, its action, its closure, the idempotent and the two states. It does not fix five things:
 
 - **The group.** A group may accept the spinor or decline it; the acceptance is a representation-theoretic fact about the group.
 - **The mass.** A fermion mass is a coefficient in the Yukawa sector, not a carrier statement; the carrier supplies the two states and not their splitting.
@@ -77,7 +77,7 @@ The same carrier supplies the fermions of every other sector, and the same two s
 
 ## Summary
 
-The spin-half carrier is the plane $\Sigma(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, with closure the spinor space $S_+$, of dimension $4$, and then the algebra itself, of dimension $8$. The plane is named by an idempotent, and the axis is a frame. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier. The generic model fixes the carrier and not the group, the mass, the Yukawa matrix, the copy index or the particle content.
+The spin-half carrier is the plane $\Sigma(\vec u)$, of real dimension $2$, acted on by left multiplication by the circle about $\vec u$, with closure the spinor space $S_+$, of dimension $4$, and then the algebra itself, of dimension $8$. The plane is named by an idempotent, and the axis is a frame. Left multiplication is irreducible on the ideal; the carrier has two states; the ideal is the closure, not the carrier. Material Physics fixes the carrier and not the group, the mass, the Yukawa matrix, the copy index or the particle content.
 
 ## Further Reading
 

@@ -346,18 +346,6 @@
 
 <a href="../articles_physics/relativistic-wigner-function-and-quantum-kinetics.html">The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping</a>
 
-#### The Local Thermal State and the Three Tests
-
-<a href="../articles_physics/the-local-thermal-state-of-a-fluid.html">The Local Thermal State of a Fluid</a>
-
-<a href="../articles_physics/the-chemical-potential-is-the-phases-frequency.html">The Chemical Potential Is the Phase's Frequency</a>
-
-<a href="../articles_physics/the-equation-of-state-in-biquaternion-form.html">The Equation of State in Biquaternion Form</a>
-
-<a href="../articles_physics/the-local-entropy-current.html">The Local Entropy Current</a>
-
-<a href="../articles_physics/covariant-local-equilibrium-and-tolman-temperature.html">Covariant Local Equilibrium and Tolman Temperature</a>
-
 #### The Departures from Equilibrium
 
 <a href="../articles_physics/causal-dissipative-fluid-physics-in-biquaternionic-form.html">Causal Dissipative Fluid Physics in Biquaternionic Form</a>
@@ -368,29 +356,23 @@
 
 <a href="../articles_physics/the-two-fluid-model-in-biquaternionic-form.html">The Two-Fluid Model in Biquaternionic Form</a>
 
-#### The Ledger
+#### Material Thermal Structure: The Congruence Action on the Material Sector
 
-<a href="../articles_physics/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation.html">The Thermodynamics of a Quantum Fluid: Status of the Derivation</a>
+<a href="../articles_physics/the-internal-lie-algebra-of-the-material-sector-is-compact.html">The Internal Lie Algebra of the Material Sector Is Compact</a>
 
-<a href="../articles_physics/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html">The Non-Relativistic Spin-Half Thermodynamics: The Pauli Gas the Band Does Not Write and the Limit That Would Produce It</a>
+<a href="../articles_physics/the-congruence-group-and-its-four-parameter-classes.html">The Congruence Group and Its Four Parameter Classes</a>
 
-<a href="../articles_physics/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits.html">The Non-Relativistic Scalar's Thermodynamics: $w=\tfrac23$, a Negative Trace, and the Order of Two Limits</a>
+<a href="../articles_physics/the-hyperbolic-congruence-orbit-on-the-material-sector.html">The Hyperbolic Congruence Orbit on the Material Sector</a>
 
-<a href="../articles_physics/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html">The Classical Scalar Thermodynamics: An Interval With No Zero-Point Sum</a>
+<a href="../articles_physics/rapidity-as-the-material-thermal-parameter.html">Rapidity as the Material Thermal Parameter</a>
 
-<a href="../articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">The Classical Fluid's Thermodynamics: A Barotropic Fluid Is Isentropic, and the Heat It Cannot Convert</a>
+<a href="../articles_physics/exponential-weights-and-the-laplace-half-plane.html">Exponential Weights and the Laplace Half-Plane</a>
 
-#### Material Thermal Formalisms
+<a href="../articles_physics/kms-type-analytic-identities-without-positivity.html">KMS-Type Analytic Identities without Positivity</a>
 
-<a href="../articles_physics/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time</a>
+<a href="../articles_physics/the-imaginary-time-direction-and-the-heat-semigroup.html">The Imaginary-Time Direction and the Heat Semigroup</a>
 
-<a href="../articles_physics/the-matsubara-thermal-formalism-in-biquaternionic-form.html">The Matsubara Thermal Formalism in Biquaternionic Form</a>
-
-<a href="../articles_physics/the-closed-time-path-action-one-action-on-two-branches.html">The Closed-Time-Path Action: One Action on Two Branches</a>
-
-<a href="../articles_physics/the-schwinger-keldysh-formalism-in-biquaternionic-form.html">The Schwinger–Keldysh Formalism in Biquaternionic Form</a>
-
-<a href="../articles_physics/the-discrete-lattice-and-the-thermal-circle.html">The Discrete Lattice and the Thermal Circle</a>
+<a href="../articles_physics/the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>
 
 ### Neighbouring Objects, Deformations and Branches Not Taken
 

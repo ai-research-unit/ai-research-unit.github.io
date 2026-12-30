@@ -13,7 +13,7 @@
 2. **The two sides of a joint state here are not copies.** The electron's factor is the spinor module; the photon's is the two-dimensional transverse polarisation space, which is a **quotient of the vector carrier by the gauge direction**. Both are $\mathbb{C}^2$, and they are not the same object: one is a spin index, the other a helicity index. So the reduction is over a factor that is not a copy of the first, and the count $3+3+9$ has a different meaning than it does for two electrons.
 3. **Frame dependence is the little group and nothing else.** At sharp momenta a boost acts on the spin factor by the two little-group rotations $\tilde U_{\mathrm{Wig},1}\otimes\tilde U_{\mathrm{Wig},2}$, which are local unitaries, so the Schmidt coefficients, the concurrence and the entanglement entropy are **invariant**. With momentum superposition the reduced entropy is **frame-dependent**, and the Wigner angle's momentum dependence is the whole of the effect.
 
-**What is used.** The qubit as the defining module is the corpus's; the $*$-unitarity failure of the Lorentz action on $S$ is *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*; the boost action and the Wigner angle are *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*; the entropy of a spin state is *Spin Entropy and the Lorentz Group in Biquaternionic Form*. The construction is the Generic slot's.
+**What is used.** The qubit as the defining module is the corpus's; the $*$-unitarity failure of the Lorentz action on $S$ is *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*; the boost action and the Wigner angle are *The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence*; the entropy of a spin state is *Spin Entropy and the Lorentz Group in Biquaternionic Form*. The construction is the general slot's.
 
 ## The Relativistic Qubit
 
@@ -42,7 +42,7 @@
 | the invariance group of the second factor | $SU(2)$ | $U(1)$ (the polarisation phase) |
 | what a boost does to the second factor | little-group rotation | little-group rotation **plus** the polarisation phase |
 
-**The consequence for the reconstruction.** A two-qubit state is reconstructed from its marginals and its correlation matrix; here the same reconstruction holds, but the correlation matrix's nine entries mix a spin direction with a helicity direction, so **no entry of it is a spin-spin correlation**. That is the precise sense in which the joint object is not two copies of one thing, and it is why the Generic construction is cited rather than applied verbatim.
+**The consequence for the reconstruction.** A two-qubit state is reconstructed from its marginals and its correlation matrix; here the same reconstruction holds, but the correlation matrix's nine entries mix a spin direction with a helicity direction, so **no entry of it is a spin-spin correlation**. That is the precise sense in which the joint object is not two copies of one thing, and it is why the general construction is cited rather than applied verbatim.
 
 ## Frame Dependence
 
@@ -60,7 +60,7 @@ and this is what makes the two regimes legible. The entropy is a function of the
 
 ## What This Instance Does Not Do
 
-- **No construction is repeated.** The tensor product, the count, the three obstructions and the entropy chain are the Generic slot's.
+- **No construction is repeated.** The tensor product, the count, the three obstructions and the entropy chain are the general slot's.
 - **No field-theoretic entanglement.** The reduction here is over a finite-dimensional polarisation index, not over a region of space; the type-III statement, where the reduced state does not exist as a density matrix, is not in this category.
 - **No claim that entanglement is frame-dependent at sharp momentum.** It is not, and the invariance is the exact statement.
 - **No claim that the QED vacuum's entanglement is computed here.** That is the slot's open work; what is written is the two-carrier kinematics on which it would rest.

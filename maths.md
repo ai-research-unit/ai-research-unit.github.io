@@ -4709,8 +4709,6 @@
 <a href="articles_maths/arithmetic-tensor-geometry.html">Arithmetic Tensor Geometry: The Two-Error Bound for Shared Indices</a>
 <!-- the public synthesis: the two-error bound for shared indices; the definitions, the theorem statement, the unit-triangle count and the proof map; citations to the advanced articles of the category. -->
 
-<a href="articles_maths/arithmetic-tensor-geometry-and-the-number-theoretic-conjectures-what-the-corpus-holds-and-what-is-open.html">Arithmetic Tensor Geometry and the Number-Theoretic Conjectures: What the Corpus Holds and What Is Open</a>
-<!-- the public confrontation: the two-error bound and its lower-bound scope; the positivity criteria of the Riemann and ABC hypotheses and Schanuel's conjecture; the complexity prerequisites and the status of the $n^{9/4}$ claim against Lemma 17.1; the exact non-identifications of rank, von Neumann entropy and counting entropy; the claim/object/what-would-settle table. -->
 
 <a href="articles_maths/the-half-perimeter-functional-and-the-sum-bound.html">The Half-Perimeter Functional and the Sum Bound</a>
 <!-- finite planar point sets and the half-perimeter of the convex hull; the functional $H(D_I(d))=\Delta(I)\log_2d$; dilation and the moving-index estimate; the geometric sum bound. -->
@@ -4739,8 +4737,6 @@
 <a href="articles_maths/arithmetic-rate-transfer-across-places.html">Arithmetic Rate Transfer Across Places</a>
 <!-- places of a number field; the product formula; the field trace with a multiplier; place-wise budgets; archimedean transfer and transfer through a finite prime; the modular obstruction, the covering lemma and the line versions. -->
 
-<a href="articles_maths/the-object-bridge-what-a-map-from-number-theory-to-tensor-placements-must-supply.html">The Object Bridge: What a Map from Number Theory to Tensor Placements Must Supply</a>
-<!-- the receiving data of the transfer theorems; the definition and logical shape of an object bridge; necessary conditions and the covering budget; the obstructions for the Riemann hypothesis, ABC and Schanuel's conjecture; the checklist. -->
 
 <a href="articles_maths/the-field-trace-the-discriminant-and-the-covering-lemma.html">The Field Trace, the Discriminant and the Covering Lemma</a>
 <!-- the trace pairing and the dual lattice; the different and the discriminant; the covering radius and the covering lemma; the number-field covering input. -->
@@ -5238,7 +5234,7 @@
 <!-- additive hyperbolic parameter; range $\mathbb R$; boundary at the null cone; displacement of the informational $\beta$; a length, not a period. -->
 
 <a href="articles_maths/exponential-weights-and-the-laplace-half-plane.html">Exponential Weights and the Laplace Half-Plane</a>
-<!-- the weight $\theta\mapsto\tau(e^{-\theta X})$; elliptic oscillation and hyperbolic growth; Laplace convergence $\mathrm{Re}\,\beta>\lambda$; no strip without a state; Legendre transform. -->
+<!-- the weight $\theta\mapsto\tau(e^{-\theta X})$; elliptic oscillation and hyperbolic growth; Laplace convergence $\mathrm{Re}\,s>\lambda$; no strip without a state; Legendre transform. -->
 
 <a href="articles_maths/kms-type-analytic-identities-without-positivity.html">KMS-type Analytic Identities without Positivity</a>
 <!-- an analytic-continuation identity for a linear functional; no state assumed; no Gibbs form; existence and non-existence examples. -->
@@ -5247,7 +5243,7 @@
 <!-- Wick rotation of the material symbol; elliptic operator; heat kernel on the material coordinate space $\mathbb R^4$; continuous spectrum; no Matsubara ladder. -->
 
 <a href="articles_maths/the-absence-of-a-thermal-circle-signature-and-positive-cone.html">The Absence of a Thermal Circle: Signature and Positive Cone</a>
-<!-- signature $(3,1)$ $\to$ no positive cone $\to$ no state $\to$ no KMS $\to$ no circle; non-periodicity as a corollary; internal rotations are not thermal. -->
+<!-- sector membership of the positive cone $\to$ no positive cone on $A^-$ $\to$ no state $\to$ no KMS $\to$ no circle; signature $(3,1)$ in the biquaternion instance reinforces the absence; non-periodicity is a corollary; internal rotations are not thermal. -->
 
 
 
@@ -5730,7 +5726,7 @@
 <!-- computable functions and Turing machines; decidability and undecidability; the halting problem and the recursion theorems; the relation to the formal logic of Part I. -->
 
 <a href="articles_maths/complexity-classes-cook-levin-and-the-matrix-multiplication-exponent.html">Complexity Classes, Cook–Levin and the Matrix-Multiplication Exponent</a>
-<!-- P, NP, polynomial-time reductions and NP-completeness; the Cook–Levin theorem; diagonalization and its limits; the matrix multiplication tensor, Strassen's 7 product bound, the exponent omega, the upper and lower bounds, and the status of an n^{9/4} claim. -->
+<!-- P, NP, polynomial-time reductions and NP-completeness; the Cook–Levin theorem; diagonalization and its limits; the matrix multiplication tensor, Strassen's 7 product bound, the exponent omega, and the upper and lower bounds. -->
 
 <a href="articles_maths/quantum-complexity-the-circuit-model-and-the-classes.html">Quantum Complexity: The Circuit Model, the Query Model and the Classes</a>
 <!-- uniform circuit families; the query model and oracles; the adversary and polynomial methods; BQP and QMA; the local Hamiltonian problem; open questions. -->
@@ -9638,7 +9634,7 @@ Rows: I.1 the ambient algebra, II.1 the two regular families, IV.1 the two-sided
 <!-- Wick-rotated d'Alembertian; heat kernel on the material coordinate space; continuous spectrum; no Matsubara ladder. -->
 
 <a href="articles_maths/biquaternion-material-signature-obstruction-to-a-thermal-circle.html">Biquaternion Material: The Signature Obstruction to a Thermal Circle</a>
-<!-- signature $(3,1)$ on $\mathbb B_\Phi$; no positive cone, no state, no KMS, no circle; comparison with $\mathbb B_\Psi$. -->
+<!-- sector membership of the positive cone $\to$ no positive cone on $\mathbb B_\Phi$, no state, no KMS, no circle; signature $(3,1)$ reinforces the absence; comparison with $\mathbb B_\Psi$. -->
 
 
 
