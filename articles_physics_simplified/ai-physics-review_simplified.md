@@ -133,7 +133,7 @@ The biquaternion algebra already contains both special relativity and quantum ph
 - The derivation of the four forms and the four algebraic norms, the matrix-trace reading, and the Krein form.
 - The interlock of the commutator and anticommutator, and the detailed algebraic steps of the Lorentz action.
 - The Wigner-rotation treatment of entanglement with spread momentum, and the boundary of the single-qubit statement.
-- The catalogues of established results in physics (Maxwell's four equations collapsing to $\tilde\nabla_\Phi\tilde F=-Z\tilde J_{\Phi}$, the Klein–Gordon–Dirac factorisation) and in mathematics (the sesqualgebras, the twelve biquaternion structures, the Bochner theorem for the biquaternion transform), with their article counts.
+- The catalogues of established results in physics (Maxwell's four equations collapsing to $\tilde\nabla_\Phi\tilde F=-Z\tilde J_{\Phi}$, the Klein–Gordon–Dirac factorisation, the optional reading of the polar word as a probability fluid and pilot wave) and in mathematics (the sesqualgebras, the twelve biquaternion structures, the Bochner theorem for the biquaternion transform), with their article counts.
 - The Primordial Model and vacuum-restructuring details beyond the counts and the scale bound, the Excitation Ladder Theory of Flavour, and the multi-qubit extension's three-qubit measures and parity rule.
 - The examination and refusal of three claimed dimensionless relations (the algebrodynamical charge, Barut's quartic lepton formula, the Bhabha–Gel'fand–Yaglom spin–mass formula), and the twelve common misreadings.
 - The full Summary of Notation table and the article's own Summary.
