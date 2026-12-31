@@ -308,6 +308,8 @@ The velocity potential's global existence. Inverting $\mathbb{F}=\mathrm{d}A-ig_
 
 The four eigenvalue labels' flow at a crossing. At $\rho_{k}=\rho_{l}$ the frame's two directions degenerate and the effective description has a residual $\mathrm{U}(2)$ on that pair. Whether the fluid there is a four-fluid with a symmetry or a two-fluid with a doubled label is not settled, and the answer decides what the restructuring looks like.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Summary
 
 The $\mathrm{SU}(4)$ action's fluid reading has four objects and one coupling. The four eigenvalue labels ($\rho_{k}$, the diagonal of $P$) come from the polar decomposition — signed labels that are callable densities only on a non-traceless branch; the velocity is the frame's covariant logarithmic derivative $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$, a $\mathfrak{u}(4)$-valued object with second-order frame dynamics; the equation of state is $V$ of the eigenvalues, barotropic with four pressures; and the vorticity is the connections' curvature, a variable whose equation is first order in it (second order in $A$) rather than a derived quantity with no equation of its own.

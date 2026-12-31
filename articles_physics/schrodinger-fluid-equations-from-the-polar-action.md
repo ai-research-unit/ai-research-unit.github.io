@@ -211,6 +211,8 @@ with no separate invariance under either factor. The involution is **anti-linear
 
 **3. The nodal set.** The action is regular at a node and the chart is not. Whether a fluid statement can be made node by node, and not only where the phase is defined, is open, and it is the same question as in the polar companion.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Summary
 
 **The result.** The polar action of the scalar Schrödinger field, varied in its two coordinates, gives the fluid pair as the coordinates' Euler–Lagrange equations: the phase's equation is continuity for the density, and the scale's equation is the guidance equation with Madelung's quantum potential.

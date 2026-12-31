@@ -57,7 +57,7 @@ The two projectors $\tilde\Pi_{\mathrm{id},++}=\tfrac12(e_t+ i\vec u_{\mathrm r}
 1. Replacing the gradient by the covariant derivative gives the coupled pair, and the interaction term is forced by localizing the central phase rather than added by hand.
 2. The conjugate entry is not the negative of the entry, so the electric and magnetic potentials act differently on the two members, and the $i$ factor makes the connection Hermitian.
 3. The pair is exactly covariant massive as well as massless, because the linear mass term takes the same central factor as the derivative.
-4. The bilinear $i\tilde\Xi\tilde\Xi^{*}$ is invariant, anti-Hermitian, in the material sector, and of the $ic\rho$ form, but it is not conserved: an exact solution gives divergence $-2e^{-2Q_t}$.
+4. The bilinear $i\tilde\Xi\tilde\Xi^{*}$ is invariant, anti-Hermitian, in the material sector, and of the $ic\rho$ form, but it is not conserved: an exact solution gives divergence $-2e^{-2Q_t}$. A conserved Hermitian current of the pair exists (the two-part current of The Current Algebra) but it also fails on this solution.
 5. An external identity fixes the mixed invariant by pairing the boson potential with the matter source only on the solution set, and the algebra supplies the coupling's home but not its current or its charge's value.
 
 ## One-Sentence Version

@@ -271,7 +271,7 @@ $$
 \oint\vec v\cdot d\vec l=\frac{1}{\nu_m}n,
 $$
 
-with $n$ the degree of the phase map, independent of the loop's shape (The Nodal Set and Quantized Circulation). The charge is an object of the algebra because it is the winding of the field into the central unit circle, and the phase is only a coordinate on that circle.
+with $n$ the degree of the phase map, independent of the loop's shape ([The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html)). The charge is an object of the algebra because it is the winding of the field into the central unit circle, and the phase is only a coordinate on that circle.
 
 ## The Spin-Half Fluid, and the Convergence
 

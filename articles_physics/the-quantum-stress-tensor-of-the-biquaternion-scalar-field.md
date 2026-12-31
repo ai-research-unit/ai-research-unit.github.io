@@ -16,9 +16,9 @@ with $w_{\mathrm{fl}}$ the energy density and $\vec S_{\mathrm P}$ the energy fl
 The derivation of the tensor is not repeated here. The canonical energy–momentum tensor of the translation current is derived in [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html), and the field-theoretic tensor with its positive energy density, its improvement and its conservation is derived in [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html). Both are cited and neither is reproduced. What this article adds is the element, its $\natural$ reading, its polar decomposition, and the negative claim of the closing sections: the quantum stress is not a thermal pressure.
 
 The polar variables are those of [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html), and
-the fluid reading of the same variables — density, action, acceleration and vorticity — is [The Spin-Zero Fluid](the-spin-zero-fluid.html). The field is $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{phs}}}e_t$ with $\lVert\tilde\Xi\rVert>0$ real, the four-momentum is $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}$, the four-velocity is $\tilde V_{\Phi}=\tilde P_{\Phi}/m$, and the quantum potential is
+the fluid reading of the same variables — density, action, acceleration and vorticity — is [The Spin-Zero Fluid](the-spin-zero-fluid.html). The field is $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{pha}}}e_t$ with $\lVert\tilde\Xi\rVert>0$ real, the four-momentum is $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}$, the four-velocity is $\tilde V_{\Phi}=\tilde P_{\Phi}/m$, and the quantum potential is
 
-Throughout, $\theta_{\mathrm{phs}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
+Throughout, $\theta_{\mathrm{pha}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{pha}})$ has modulus one.
 
 $$
 Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert},
@@ -118,23 +118,23 @@ which is the content of the imported statement $\sum_{\imath}\partial T_{\imath\
 
 ### The polar components
 
-**The element's two entries separate into an amplitude part and a phase part.** The central field has two real components, $\xi_1=\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{phs}}$ and $\xi_2=\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{phs}}$ with $\theta_{\mathrm{phs}}=2\pi S_{\tilde\Xi}$. The energy density is the sum of the two, and the cross terms cancel:
+**The element's two entries separate into an amplitude part and a phase part.** The central field has two real components, $\xi_1=\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{pha}}$ and $\xi_2=\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{pha}}$ with $\theta_{\mathrm{pha}}=2\pi S_{\tilde\Xi}$. The energy density is the sum of the two, and the cross terms cancel:
 
 $$
 w_{\mathrm{fl}}=\tfrac12\left[\left(\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\right)^{2}+\lvert\nabla\lVert\tilde\Xi\rVert\rvert^{2}\right]
-+\tfrac12\rho_{\mathrm{num}}\left[\left(\frac{\partial\theta_{\mathrm{phs}}}{\partial r'_t}\right)^{2}+\lvert\nabla\theta_{\mathrm{phs}}\rvert^{2}\right]
++\tfrac12\rho_{\mathrm{num}}\left[\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t}\right)^{2}+\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}\right]
 +\tfrac124\pi^{2}\nu_m^{2}\rho_{\mathrm{num}} .
 $$
 
 The same substitution in the flux gives
 
 $$
-\vec S_{\mathrm P}=-\left[\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\vec\nabla_\Phi\lVert\tilde\Xi\rVert+\rho_{\mathrm{num}}\frac{\partial\theta_{\mathrm{phs}}}{\partial r'_t}\vec\nabla_\Phi\theta_{\mathrm{phs}}\right].
+\vec S_{\mathrm P}=-\left[\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\vec\nabla_\Phi\lVert\tilde\Xi\rVert+\rho_{\mathrm{num}}\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t}\vec\nabla_\Phi\theta_{\mathrm{pha}}\right].
 $$
 
-The verification is one multiplication. Writing $\xi_1=\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{phs}}$ and $\xi_2=\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{phs}}$, the sum $\dot\xi_1^{2}+\dot\xi_2^{2}$ is $\dot{\lVert\tilde\Xi\rVert}^{2}+\rho_{\mathrm{num}}\dot\theta_{\mathrm{phs}}^{2}$, and the sum $\vec\nabla_\Phi\xi_1\cdot\nabla\xi_1+\vec\nabla_\Phi\xi_2\cdot\nabla\xi_2$ is $\lvert\nabla\lVert\tilde\Xi\rVert\rvert^{2}+\rho_{\mathrm{num}}\lvert\nabla\theta_{\mathrm{phs}}\rvert^{2}$; the flux is minus the same two sums with one derivative of each factor.
+The verification is one multiplication. Writing $\xi_1=\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{pha}}$ and $\xi_2=\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{pha}}$, the sum $\dot\xi_1^{2}+\dot\xi_2^{2}$ is $\dot{\lVert\tilde\Xi\rVert}^{2}+\rho_{\mathrm{num}}\dot\theta_{\mathrm{pha}}^{2}$, and the sum $\vec\nabla_\Phi\xi_1\cdot\nabla\xi_1+\vec\nabla_\Phi\xi_2\cdot\nabla\xi_2$ is $\lvert\nabla\lVert\tilde\Xi\rVert\rvert^{2}+\rho_{\mathrm{num}}\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}$; the flux is minus the same two sums with one derivative of each factor.
 
-The phase part is the flow. Using $\vec\nabla_\Phi\theta_{\mathrm{phs}}=2\pi \vec p$ and $\partial\theta_{\mathrm{phs}}/\partial r'_t=-2\pi E$,
+The phase part is the flow. Using $\vec\nabla_\Phi\theta_{\mathrm{pha}}=2\pi \vec p$ and $\partial\theta_{\mathrm{pha}}/\partial r'_t=-2\pi E$,
 
 $$
 \vec S_{\mathrm P}=-\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\vec\nabla_\Phi\lVert\tilde\Xi\rVert+\frac{(2\pi)^{2} \rho_{\mathrm{num}}E}{h^{2}}\,\vec p,
@@ -364,11 +364,11 @@ The quantum stress is not a thermal pressure. It does not depend on the temperat
 | $\tilde\nabla_\Phi$ | Biquaternionic gradient, $e_t\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial R_{\imath}$ |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ | d'Alembertian; $\Delta_\Phi-\partial^{2}/\partial{r'_{t}}^{2}$ on the material sector |
 | $r'_t$ | Material time, a length |
-| $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{phs}}}e_t$ | The central scalar field in polar form |
+| $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{pha}}}e_t$ | The central scalar field in polar form |
 | $\lVert\tilde\Xi\rVert$ | The amplitude, positive real |
 | $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ | Proper density |
 | $S_{\tilde\Xi}$ | Action of the field |
-| $\theta_{\mathrm{phs}}=2\pi S_{\tilde\Xi}$ | Phase angle |
+| $\theta_{\mathrm{pha}}=2\pi S_{\tilde\Xi}$ | Phase angle |
 | $\tilde P_{\Phi}=iEe_t+\vec p_\Phi$ | Four-momentum, the gradient of the action |
 | $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ | Four-velocity of the fluid |
 | $E,\ \vec p$ | Energy and momentum of the flow |
@@ -388,7 +388,7 @@ The quantum stress is not a thermal pressure. It does not depend on the temperat
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
 | $2\,\mathrm{Sc}(\tilde Q)$ | Trace reading |
 | $\xi$ | A real scalar component of the central field |
-| $\xi_1,\xi_2$ | Its components, $\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{phs}}$ and $\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{phs}}$ |
+| $\xi_1,\xi_2$ | Its components, $\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{pha}}$ and $\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{pha}}$ |
 | $T_{j\imath}$ | Spatial block of the imported tensor |
 | $\vec\nu_1,\vec\nu_2$ | Wave vectors of the two modes of the check |
 | $\nu'_{it}=\sqrt{\lvert\vec\nu_i\rvert^{2}+\nu_m^{2}}$ | Temporal wave numbers of the two modes; no velocity factor, since $\nu_m$ carries it |

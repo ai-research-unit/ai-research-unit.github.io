@@ -79,7 +79,7 @@ Where the algebra exceeds a complex number — the rotor. With $\tilde\Xi=\lVert
 
 ### 5. The classical limit is the fluid, and its width is the quantum potential
 
-Expanding the two offsets to first order with $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{phs}}}u$,
+Expanding the two offsets to first order with $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{pha}}}u$,
 
 $$
 \tilde\Xi^{*}\Bigl(r-\frac{\vec s}{2}\Bigr)\tilde\Xi\Bigl(r+\frac{\vec s}{2}\Bigr)=\rho_{\mathrm{num}}(r)e^{i\theta_{\mathrm{sft}}}\bigl(1+\mathcal{O}(s^{2})\bigr),\quad \theta_{\mathrm{sft}}=2\pi\vec s\cdot\vec\nabla_\Phi S_{\tilde\Xi}\in\mathbb{R},

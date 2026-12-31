@@ -27,7 +27,7 @@ Two consequences, both the spin's conservation in embryo: $\partial_{\imath}(\ve
 
 ### 2. The divergence is a torque, and it is antisymmetric for an algebraic reason
 
-Differentiating the spin element $\tilde S_{\Psi}=\varrho\tfrac{h}{4\pi}i\vec u_s$ along the flow and inserting the rotor's equation gives a divergence plus a source:
+Differentiating the spin element $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec u_s$ along the flow and inserting the rotor's equation gives a divergence plus a source:
 
 $$
 \partial_{r'_t}S_{\Psi,t,k\jmath}+\partial_{\imath}S_{\Psi,k,k\jmath}=\tau_{k\jmath},\qquad \tau_{k\jmath}=\tfrac12\bigl(\Omega_{\imath,\imath}S_{\Psi,\imath,\jmath}-\Omega_{\imath,\jmath}S_{\Psi,k,k}\bigr),
@@ -48,7 +48,7 @@ Why it is natural and not arbitrary: a spinning particle's spin is an angular mo
 ### 4. Why it is automatic in the algebra
 
 $$
-\tilde S_{\Psi}=\varrho\frac{1}{4\pi}i\vec u_s,\qquad \vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural},\qquad \vec u_s^{2}=-e_t,
+\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s,\qquad \vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural},\qquad \vec u_s^{2}=-e_t,
 $$
 
 with the scalar slot empty, $\mathrm{Sc}(\tilde S_{\Psi})=0$, and the vector slot carrying $i$ times a real direction. A temporal component is precisely a scalar-slot component in the corpus's convention, so the vanishing of the scalar slot *is* the statement that the direction has no part along the time axis. The element carries a vector and the tensor needs a bivector, so the bivector is the dual of the direction with the flow:

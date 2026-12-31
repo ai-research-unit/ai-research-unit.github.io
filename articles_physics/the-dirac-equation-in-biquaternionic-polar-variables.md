@@ -21,7 +21,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\,\tilde\Xi_{R},
 $$
 
-and the same article states what the pair does not need: no column, no anticommuting array, no separate state space, no idempotent decomposition, no chiral projector, no Clifford algebra, no second-order equation. The closed subspace is not on that list: the projector is a polynomial in the frame's third unit, so the field's space needs no separate definition. The field is the element, the operator is the element, and the multiplication is the algebra's own. The subscript `sp` is the corpus's caret for the spinor role, beside `scl` for the scalar role and `fop` for the field operator, as the caret table of *Algebra and Element Conventions* fixes it.
+and the same article states what the pair does not need: no second-order equation. The subscript `sp` is the corpus's caret for the spinor role, beside `scl` for the scalar role and `fop` for the field operator, as the caret table of *Algebra and Element Conventions* fixes it.
 
 This article substitutes a parametrisation of that one element into that one equation and reads what comes out. The parametrisation is the complete polar decomposition (*The Complete Polar Decomposition of an N-Regular Biquaternion*), in the exponential form it takes in *The Complete Polar Decomposition of an N-Regular Biquaternion*:
 
@@ -45,7 +45,7 @@ $$
 
 The scalar part is real and at least one, so the factor grows instead of turning; only the bivector part carries the $i$. The rotor is the opposite case: no $i$ stands in front of it, $\vec u_{\mathrm r}^2=-e_t$ makes the argument square negative, and $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{rot}}}{2}\,e_t+\sin\tfrac{\theta_{\mathrm{rot}}}{2}\,\vec u_{\mathrm r}$ has modulus one. Reading $\exp(i\theta_{\mathrm{rot}}\vec u)$ as an imaginary quantity is the error the two signs separate.
 
-The word has eight real parameters against the element's eight real components, and on its domain it is a bijection: it adds no object and drops no datum.
+The word has eight real parameters against the element's eight real components, and on its domain it is a bijection: it drops no datum.
 
 **The domain is the whole of the first qualification of this article.** In the corpus's vocabulary, an element is N-Regular when $N\neq0$ and N-Null when $N=0$, and $N$ is the determinant (*The Meaning of Regularity and Non-Regularity*). The word is a parametrisation of the group of invertibles, so
 
@@ -58,8 +58,6 @@ and it fails on every N-Null element. There is no third case and no extension of
 Two points of discipline come first, because both are ways of losing the alignment.
 
 **The word is not a split of the field.** It is a re-coordinatisation of the element. Every factor is read from the element and the product is the element. Nothing is put into a slot.
-
-**The word brings nothing in behind it.** No module, no ideal, no projector, no column, no state space stands behind the four factors. Whatever the word is used for, the object it parametrises is still one element of $\mathbb{B}$, and the equation it is put into is still one element acting on another.
 
 What the article establishes is short, and each item is one sentence:
 
@@ -354,9 +352,15 @@ Compare the two displays term by term. The temporal slots agree in sign. The spa
 
 **Why the sign is reversed, in one line.** The star conjugation fixes the boost and inverts the rotor, so applied to the field it leaves the boost in place and cancels the rotor; the bilinear therefore carries the velocity twice and the spin not at all. The outer factor $i$ then reverses the spatial part, because a real spatial vector times $i$ is imaginary while the temporal slot is already imaginary.
 
-The current needs the velocity once and a fixed timelike direction once, and the fixed direction is the odd element the even algebra does not contain. That is the polar form of the negative result of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, where the non-conservation of $i\tilde\Xi\tilde\Xi^{*}$ is exhibited on an exact solution and the conserved current is left open. The word says why: the algebra's product of the field with its conjugate cancels the frame, and a current is a frame.
+**The current is the natural conjugate of the mirror bilinear.** $\natural$ keeps the temporal slot and reverses the spatial part, so conjugating the bilinear restores the sign: by the identity of [The Current Algebra](the-current-algebra.html), on the N-regular set
 
-Nothing here denies that the standard theory has a conserved current. It says which object of the algebra is it, and the answer is: none, without the odd element. The current of the standard theory is $\rho_{\mathrm{num}}\tilde V_{\Phi}$, and the word displays it as the density times a frame factor.
+$$
+\tilde J_{\Phi}=i\bigl(\tilde\Xi\tilde\Xi^{*}\bigr)^{\natural}=i\,\bar{\tilde\Xi}\,\tilde\Xi^{\natural} .
+$$
+
+The current is therefore an element the algebra builds from the field and its two conjugations; no direction is added from outside. What stays open is conservation and not the object: the divergence test of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* reads the temporal slot and the divergence of the spatial part, the natural conjugation keeps the first and reverses the second, and on the lightlike exact solution exhibited there the two tests coincide at $-2\,e^{-2Q_t}$, which does not vanish; that solution lies on the cone, where the word does not exist. Whether the element current is conserved on N-regular solutions remains open, as that article records.
+
+Nothing here denies that the standard theory has a conserved current. The object is settled and it is the algebra's: $\tilde J_{\Phi}=i(\tilde\Xi\tilde\Xi^{*})^{\natural}$, the natural conjugate of the mirror bilinear, on the N-regular set. Conservation is not settled: the minimal-coupling article's divergence test fails on the lightlike solution it exhibits, which lies on the cone.
 
 ### The Spin Is the Density Times the Rotor
 
@@ -562,13 +566,15 @@ Four things are nevertheless not a relabelling.
 
 **The equation's content is named.** The momentum is the phase gradient, the velocity is the boost, the mass term is the four-vector factor with its scale in $\nu_m$, and the mass shell is the frame's unitarity. The last is the sharpest: the solvability condition on the momentum is the statement that the boost is a boost. Each of the four is a reading of the chart and not a new equation, and the chart's domain is the Regular field.
 
-**The failing bilinear is explained in one line.** The algebra's $i\tilde\Xi\tilde\Xi^{*}$ is the current with its direction reversed, because the star conjugation fixes the boost and cancels the rotor. That is a fact about the two conjugations, and it is why the conserved current needs the odd element.
+**The failing bilinear is explained in one line.** The algebra's $i\tilde\Xi\tilde\Xi^{*}$ is the current with its direction reversed, because the star conjugation fixes the boost and cancels the rotor. That is a fact about the two conjugations; the natural conjugation of that bilinear, $i(\tilde\Xi\tilde\Xi^{*})^{\natural}$, restores the sign and is the current. What remains open is conservation on solutions; [The Current Algebra](the-current-algebra.html), §*The Conserved Hermitian Current of the Pair*, proves that the Hermitian current $(\langle\tilde\Xi\rangle_*,-i\langle\tilde\Xi,e_{\imath}\tilde\Xi\rangle_*)$ is conserved on the massless one-sided solution and that its two-part form is conserved on the pair, and that $\tilde J_\Phi$ of the sum is not.
 
-What the polar form does **not** add is the point of this article. It adjoins no object: no column, no array, no module, no ideal, no projector, no state space, no basis. The field was one element and the word is a parametrisation of it, so the equation is exactly the parent's equation and nothing is carried in behind the four factors. The only thing the polar form adds is a qualification, and the qualification is one condition: every statement of this article holds for the Regular field and for no other.
+The equation is exactly the parent's equation. The only thing the polar form adds is a qualification, and the qualification is one condition: every statement of this article holds for the Regular field and for no other.
+
+**The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach.** The conserved current gives the pair $(\rho_{P},\vec j)$ at this rung, with $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert=\gamma\rho_{\mathrm{num}}=\langle\tilde\Xi\rangle_{*}$ and the four-velocity $\tilde V_{\Phi}=\tilde J_{\Phi}/\rho_{\mathrm{num}}$, and the flow line of $\vec v=\vec j/\rho_{P}$ is the beable of the pilot-wave reading. Both are optional approaches, and there is nothing wrong with an optional approach. The current is single, so the pair and the guidance are single; the non-closure of the four brackets belongs to the spin-half fluid and not to the pair. Continuity carries $\rho_{P}$ along the flow, and the frequency statement is the empirical bridge the guidance does not use. The reading is exact off the cone, of measure zero, and no slicing enters: the four-velocity is built from the boost. The spin direction is the rotor's, and the reading chooses no axis: where a measurement declares one, it is the declared-context axis. The form of the reading is [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
 
 ## Open Questions
 
-1. **The conserved current.** The current the word supplies is $\rho_{\mathrm{num}}\tilde V_{\Phi}$, and the algebra's own bilinear is its mirror image. Which object of the algebra is conserved on solutions remains open, as the minimal-coupling article records. The polar form explains the failure and does not repair it.
+1. **The conserved current.** The current the word supplies is $\rho_{\mathrm{num}}\tilde V_{\Phi}$, the algebra's own bilinear $i\tilde\Xi\tilde\Xi^{*}$ is its mirror image, and the natural conjugation of that bilinear is the current itself: $\tilde J_{\Phi}=i(\tilde\Xi\tilde\Xi^{*})^{\natural}=i\bar{\tilde\Xi}\,\tilde\Xi^{\natural}$, by the identity of [The Current Algebra](the-current-algebra.html). So the object is an element of the algebra and the reading needs no posit for it. What remains open is conservation: on the lightlike exact solution of the minimal-coupling article the current and the mirror have the same divergence, $-2\,e^{-2Q_t}$, and the solution lies on the cone. The object is settled and the conservation is not.
 
 2. **The angle's status.** The angle is read by no bilinear, and it is a connection angle under the central phase symmetry. Whether it is observable through an interference of two branches, where the norm's argument enters the beat, is not settled here.
 

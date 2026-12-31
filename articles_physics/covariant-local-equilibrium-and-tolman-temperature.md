@@ -248,7 +248,7 @@ The category now has two conditions on the velocity, and they answer different q
 | Part of the gradient | antisymmetric | symmetric |
 | What it forbids | vorticity | expansion, shear, acceleration |
 | Which flows satisfy it | gradient flows; the scalar field | uniform translation; inertial observers |
-| Where it is used | The Spin-Half Fluid of the Biquaternion Dirac Field, The Nodal Set and Quantized Circulation | this article, [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html) |
+| Where it is used | The Spin-Half Fluid of the Biquaternion Dirac Field, [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) | this article, [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html) |
 | What it is a statement of | the flow is a gradient | the flow is in local equilibrium |
 
 A flow that satisfies both is a uniform translation, and it is the only one. A flow that satisfies neither is a general flow, and it is what the dissipative articles describe. The two conditions together exhaust the flat-frame decomposition of the velocity's gradient into its symmetric and antisymmetric parts, so nothing about the gradient is left over.

@@ -151,6 +151,8 @@ Three points of the comparison are worth separating.
 
 **Not claimed.** The Born rule is not derived from a dynamical law, and the weight is not a consequence of unitarity alone. The Hermitian form does not select a preferred observable or a preferred basis. The double scalar $2\,\mathrm{Sc}$ is not an additional field; it is the matrix trace read in the image.
 
+**The probability fluid.** The flow of the polar word states the same assignment in a second language: the pair of density and current, with the equivariance of the density along the flow. The identification of a weight with a typical initial beable is the same imported postulate and not a derivation. The reading is optional: The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. It is stated in [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## The Main Objections
 
 **"This is only the matrix trace in new notation."** In the $\mathsf M_2(\mathbb C)$ image the formula is the standard trace rule, and that is not denied. What the derivation adds is that the state and the observable are two elements of one sector, that the positive cone and the unit weight are fixed by the involution, and that the pairing is the Hermitian form of the algebra rather than an independently postulated inner product. The numerical equivalence is the price of an empirically equivalent reformulation; the structural difference is that the state space is the sector's own cone rather than an auxiliary state space.

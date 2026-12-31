@@ -173,6 +173,8 @@ The value chart leaves $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$, the 
 - It does not claim "rank four" without its rung: the scalar rung loses all eight dimensions, the first-order rung four.
 - It does not claim the two cones are the same kind of object: only their level sets coincide at $\nu_m=0$.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. At zero mass the reading stops: a null current, not a fluid. See [The Relativistic Quantum Space as a Fluid](../articles_physics/the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Five-Sentence Summary
 
 1. The fluid chart fails on the value cone (codimension two) and the Fourier chart on the pole set (codimension one), and the mass is exactly the spacing between the label cone and the pole set, so at $\nu_m=0$ the two failures coincide.

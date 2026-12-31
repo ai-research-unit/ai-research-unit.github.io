@@ -58,6 +58,10 @@ $$
 
 The flow is irrotational, $\vec\nabla_\Phi\times\vec v=0$, and the circulation vanishes around any loop not enclosing a node. **There is no spin density and no spin current**: the field is a scalar, the only bilinear available is $\lvert\Xi\rvert^{2}$, and a multiplying scalar carries no direction. The absence is a statement about the field and not a defect of the writing.
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The pair $(\rho,\vec j)$ with $\vec v=\vec j/\rho=\vec\nabla_\Phi S/m$ is the flow of the polar word and its flow line is the beable; continuity carries $\rho$ along the flow, the frequency statement is the empirical bridge and is used by neither, and the reading is exact off the nodal set, of measure zero and never crossed. No particle beable, no configuration space, no slicing is added.
+
 ## Five-Sentence Summary
 
 1. One differentiation puts the polar form into the equation as two brackets, a real amplitude rate and an imaginary phase rate, exactly and with nothing dropped.

@@ -78,6 +78,8 @@ The non-relativistic limit collapses the word to a scale, a phase and a sign, an
 - It does not add dynamics: the domain is where the chart exists, the families are fields outside it, and the non-preservation belongs to flows already given.
 - It does not add a condition excluding the cone; no such condition is in the corpus.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The cone is the boundary of the reading, and of measure zero. See [The Relativistic Quantum Space as a Fluid](../articles_physics/the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Five-Sentence Summary
 
 1. The word exists if and only if $N\neq0$, and all four extractions fail together, so there is no partial word.

@@ -299,6 +299,8 @@ The cone is codimension two and the divergence is genuine. $\lvert N\rvert\to0$ 
 
 No statement about measurement. The two numbers are properties of the element. Whether a given configuration of a physical field puts an event on the cone is a question about the field's values, and is not settled here.
 
+**Which number is the probability density is a choice of reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading may take the chart-free Euclidean size $\langle\tilde\Xi\rangle_{*}$ or the conserved magnitude $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert$ as its density, and probability is not required to be the conserved density. The velocity is $\vec v=\vec j/\rho_{P}$ and the continuity equation carries $\rho_{P}$ along the flow; the pair is defined off the cone, which is where the ratio of this article has no value. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Summary
 
 The field has two numbers and the reading uses one. The modulus of the quaternionic norm is the proper density, $\rho_{\mathrm{num}}=\varrho^{2}$; the Euclidean size is $\langle\tilde\Xi\rangle_{*}=\varrho^{2}\cosh\theta_{\mathrm{rap}}$; their ratio is the flow's Lorentz factor.

@@ -262,7 +262,7 @@ which for a matrix is $\bigl(\operatorname{tr}(X^{*}X)\bigr)^{1/2}$, the norm th
 | $\theta_{\mathrm{mgn}}$ | the angle between a magnetic moment and the field |
 | $\theta_{\mathrm{pha}}$ | the phase angle of a complex number or of a gate, $\theta_{\mathrm{pha}}=\arg\omega$ |
 | $\theta_{\mathrm{phb}}$ | the second phase angle, the split-complex phase of a reduced biquaternion |
-| $\theta_{\mathrm{phs}}$ | the phase of a scalar field, $\theta_{\mathrm{phs}}=2\pi S/h$, a full-turn angle |
+| $\theta_{\mathrm{phs}}$ | retired: the scalar-field phase, written $\theta_{\mathrm{pha}}$ in the polar-word articles, $\theta_{\mathrm{pha}}=2\pi S$ |
 | $\theta_{\mathrm{pla}}$ | the angle in the first invariant plane |
 | $\theta_{\mathrm{plb}}$ | the angle in the second invariant plane |
 | $\theta_{\mathrm{prc}}$ | the precession angle of a gyroscope |

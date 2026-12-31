@@ -30,7 +30,7 @@ What is not new. The corpus has the formal character of the $\varepsilon_{\mathr
 | where the action constant appears | with the algebra's numbers | a limit on it does this |
 |---|---|---|
 | the mass term | $\nu_m=m$, $\;-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=4\pi^{2}\nu_m^{2}$ | $\nu_m\to\infty$: the mass term diverges |
-| the phase | $\theta_{\mathrm{phs}}=2\pi\,\mathrm{Sc}\!\left(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural}\right)$ | a pure number; nothing left to move |
+| the phase | $\theta_{\mathrm{pha}}=2\pi\,\mathrm{Sc}\!\left(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural}\right)$ | a pure number; nothing left to move |
 | the bracket | $[x,p]=i\,\frac{1}{2\pi}$ | it vanishes: the Poisson bracket |
 
 The three rows do not agree, and that is the argument. The third is the classical result; the first is its opposite, since $\Box_\Phi-4\pi^{2}\nu_m^{2}$ stiffens until propagation is suppressed. One knob cannot deliver both.
@@ -106,7 +106,7 @@ The order is a number the author states, and the error is what the number buys. 
 
 ## The Rule
 
-Write the state and apply the momentum. Take $\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)$ with $A>0$ real and $S$ real, so that the gradient is $\vec\nabla_\Phi\Xi=(\vec\nabla_\Phi\ln A+i\vec\nabla_\Phi\theta_{\mathrm{phs}})\Xi$. With $\hbar=1/(2\pi)$ the momentum $\vec p=-i\hbar\vec\nabla_\Phi$ acts as
+Write the state and apply the momentum. Take $\Xi=A\exp\!\left(i\theta_{\mathrm{pha}}\right)$ with $A>0$ real and $S$ real, so that the gradient is $\vec\nabla_\Phi\Xi=(\vec\nabla_\Phi\ln A+i\vec\nabla_\Phi\theta_{\mathrm{pha}})\Xi$. With $\hbar=1/(2\pi)$ the momentum $\vec p=-i\hbar\vec\nabla_\Phi$ acts as
 
 $$
 \vec p\,\Xi=\left(\vec\nabla_\Phi S-i\,\frac{1}{2\pi}\vec\nabla_\Phi\ln A\right)\Xi .
@@ -175,9 +175,9 @@ $$
 i\,\partial_t\Xi=-\frac{1}{4\pi m}\Delta_\Phi\Xi+2\pi V\Xi .
 $$
 
-Substitute the amplitude and the phase, $\Xi=Ae^{i\theta_{\mathrm{phs}}}$ with $A>0$ and $S$ real. Two real equations follow, and neither is an approximation:
+Substitute the amplitude and the phase, $\Xi=Ae^{i\theta_{\mathrm{pha}}}$ with $A>0$ and $S$ real. Two real equations follow, and neither is an approximation:
 
-Throughout, $\theta_{\mathrm{phs}}:=2\pi S$ is the phase, a real angle: the polar form separates the amplitude $\lvert\Xi\rvert=A$ from the phase, so $S$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
+Throughout, $\theta_{\mathrm{pha}}:=2\pi S$ is the phase, a real angle: the polar form separates the amplitude $\lvert\Xi\rvert=A$ from the phase, so $S$ is real and $\exp(i\theta_{\mathrm{pha}})$ has modulus one.
 
 $$
 \partial_t S+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi A}{A}=0 ,
@@ -271,7 +271,7 @@ What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When 
 |---|---|
 | $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$ | The parameter of the limit; the only dimensionless combination the model offers |
 | $L$ | The length over which the amplitude varies; supplied by the problem |
-| $\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)$ | The state in amplitude and phase; $A>0$ real and central, $S$ the action of the state, real and central |
+| $\Xi=A\exp\!\left(i\theta_{\mathrm{pha}}\right)$ | The state in amplitude and phase; $A>0$ real and central, $S$ the action of the state, real and central |
 | $\rho=\frac{1}{4\pi^{2}\nu_{\Phi}^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert$ | The quantum potential over the kinetic energy; the error of the limit |
 | $N$ | The order kept by the approximation; the limit keeps order $0$ in the phase equation and all orders in the continuity equation |
 | $\epsilon^{N+1}$ | The size of the remainder the approximation drops |

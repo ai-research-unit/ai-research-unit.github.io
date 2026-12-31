@@ -76,6 +76,8 @@ Varied in fluid variables the action returns the same equations. The connection 
 - It does not claim Takabayasi's and Halbwachs–Hillion's readings are equivalent: they have not been compared term by term.
 - It does not claim a subsidiary condition is derived from the biquaternion Dirac equation: no article does that.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The three choices are the spin-half fluid's, not the probability pair's, of which there is one. See [The Relativistic Quantum Space as a Fluid](../articles_physics/the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Five-Sentence Summary
 
 1. The word is a section of an injective map from eight parameters to one element, with circle fibres at vanishing rapidity and vanishing rotor angle on which the fluid variables are constant, and ranges that remove the identification $(\varrho,\theta_{\mathrm{pha}})\sim(-\varrho,\theta_{\mathrm{pha}}+\pi)$.

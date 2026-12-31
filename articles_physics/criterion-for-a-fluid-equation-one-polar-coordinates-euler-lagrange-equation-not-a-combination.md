@@ -320,10 +320,6 @@ A system of first-order equations with fluid names can be written for any field 
 
 At the spinor rung the fluid is under-determined and the corpus says so rather than hiding it. An under-determined set is a family of fluids, not a fluid, in the same sense that [The Equation of State and the Barotropic Condition](the-equation-of-state-and-the-barotropic-condition.html) says a fluid without a law of state is a family of fluids. The failure is not a shortage of equations — there are eight for eight coordinates — but four vanishing momenta, which is to say four rates the equations never determine. A rung that fails closure fails the reading in a specific and nameable way, and the name is the corank.
 
-### Not a Claim about Ontology
-
-The reading adds no beable, no trajectory and no measurement theory. It is a re-coordinatisation of one equation into two or four or fifteen real equations, each of which is the original equation. This article's claim is about the form of the derivation, not about what exists, and the corpus's opening article makes the same denial at greater length.
-
 What this article does not claim. That the polar chart is the only correct chart of these fields, or that a field *really is* a fluid underneath its equation. The criterion tests a derivation and does not inventory what exists: a rung that fails it is not less real, and one that passes it is not more. Nor is the criterion sufficient for a fluid to be *physically* a fluid — the corpus's own verdict is that the spinor rung needs constitutive structure beyond the derivation, and that the primordial rung's vorticity is never generated but only given. A pass on all three tests licenses the reading and not the physics.
 
 ## What the Criterion Buys

@@ -122,6 +122,10 @@ The charged equations differ from the free ones in **one place**: $\partial_{\im
 - That the coefficients are computed, or that the two-fluid model's spin structure or the spin's coupling to the heat channel beyond existence has been written.
 - That the equilibrium identity is a definition — it is a diagnostic and a fixed point.
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The spin fluid is one reading and the probability pair is another: the pair $(\rho_{\mathrm{num}},\vec j)$ and the guidance at the spinor rung are single because the conserved current is single, and the three choices of the spin-fluid transport belong to the spin fluid and not to the pair.
+
 ## Five-Sentence Summary
 
 1. A spin fluid has two currents and two intensive variables — temperature and the spin potential conjugate to the antisymmetric polarization — and its first law carries the extra term $\tfrac12\omega_{k\jmath}dS_{\Psi,k\jmath}$.

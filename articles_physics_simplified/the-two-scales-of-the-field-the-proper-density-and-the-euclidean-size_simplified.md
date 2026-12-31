@@ -138,6 +138,10 @@ One boost, two angles, and the difference is how the carrier transforms: a spino
 - It does not extend the reading of the size as $j_{0}$ beyond the spinor rung: at the vector rung the current is the field strength's.
 - It does not settle whether a physical field puts an event on the cone.
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading may take the chart-free Euclidean size $\langle\tilde\Xi\rangle_{*}$ or the conserved magnitude $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert$ as its density; probability is not required to be the conserved density. The velocity is $\vec v=\vec j/\rho_{P}$, continuity carries $\rho_{P}$ along the flow, and the pair is defined off the cone, which is where the ratio of this article has no value.
+
 ## Five-Sentence Summary
 
 1. The proper density is the modulus of the quaternionic norm while the Euclidean size is the sum of squared coefficient moduli, and the norm never exceeds the size in modulus, with equality only for a real element up to a complex unit.

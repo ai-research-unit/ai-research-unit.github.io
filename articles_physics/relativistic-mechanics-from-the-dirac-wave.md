@@ -13,7 +13,7 @@ The biquaternionic Dirac equation is first order and its solutions are waves. At
 
 The claim, stated narrowly. The mass shell is the leading term of a short-wavelength expansion of the Dirac wave. It is not predicted by the algebra nor created by the limit: $\nu_m=m$ is already there. What the limit supplies is the reading of the phase gradient as the mechanical momentum, and with it the flow.
 
-The parameter is the companion's. With $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$, the spinor phase $\theta_{\mathrm{phs}}=2\pi S_{\tilde\Xi}$ real because the action of the field is real, the small quantity is $\epsilon=1/(2\pi\nu_{\Phi}L)=\frac{1}{2\pi pL}$, $L$ the length over which $A$ varies. The criterion and the error operator are established in *The Non-Quantum Limit of the Biquaternion Model* and are used here, not restated.
+The parameter is the companion's. With $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{pha}}\right)\xi$, the spinor phase $\theta_{\mathrm{pha}}=2\pi S_{\tilde\Xi}$ real because the action of the field is real, the small quantity is $\epsilon=1/(2\pi\nu_{\Phi}L)=\frac{1}{2\pi pL}$, $L$ the length over which $A$ varies. The criterion and the error operator are established in *The Non-Quantum Limit of the Biquaternion Model* and are used here, not restated.
 
 What this is not. It is not the $\beta\ll1$ limit of *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, which subtracts the rest phase and yields a non-relativistic wave; this yields a relativistic flow. The two compose, as §*Where the Two Limits Meet* says.
 
@@ -33,9 +33,9 @@ $$
 
 The product $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ is the central scalar $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, which with $r'_{t}=t$ is $-\partial_{t}^{2}+\vec\nabla_\Phi^{2}$, so each half obeys $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0$. The passage from the first-order pair to that second-order equation is the subject of §*Plane-wave solutions* of *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*; what matters here is that the operator is scalar, so the expansion never has to choose a value.
 
-The expansion. Write $\tilde\Xi=Ae^{i\theta_{\mathrm{phs}}}\xi$ with $A>0$ real, $S_{\tilde\Xi}$ real and $\xi$ slowly varying. The action carries the subscript of the field it belongs to because this article also carries the spin $\tilde S_{\Psi,k}$, and the bare letter would be read for either. Then
+The expansion. Write $\tilde\Xi=Ae^{i\theta_{\mathrm{pha}}}\xi$ with $A>0$ real, $S_{\tilde\Xi}$ real and $\xi$ slowly varying. The action carries the subscript of the field it belongs to because this article also carries the spin $\tilde S_{\Psi,k}$, and the bare letter would be read for either. Then
 
-Throughout, $\theta_{\mathrm{phs}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
+Throughout, $\theta_{\mathrm{pha}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{pha}})$ has modulus one.
 
 $$
 \tilde\nabla_\Phi\tilde\Xi=2\pi\left(\partial_{t}S_{\tilde\Xi}\,e_{t}+i\nabla S_{\tilde\Xi}\right)\tilde\Xi+\mathcal{O}(\epsilon),
@@ -77,7 +77,7 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,qA_{\imath},
 $$
 
-$q$ the charge and $\tilde A_{\Phi}=\sum_{\imath}A_{\imath}e_{\imath}$ the potential, whose temporal entry is $A_{t}=i\xi_{\mathrm{pot}}$. The source article writes the same coefficient as $2\pi i\,q$, and the two agree, both being one over an action. The mass cancels in that ratio, and that cancellation is the physical content: the coefficient is $2\pi$ and not a function of $m$, because the charge couples the same way whatever the mass. Written with $\nu_m$ beside the $m$ it was made from, the coefficient would read as one that grows with the mass, whereas it is the same number for the electron and for the proton. The cancellation is what makes that visible, and it is the reason $\frac{1}{2\pi}$ is the form written here. Acting on $A\exp(i\theta_{\mathrm{phs}})$ the entries become $2\pi(\partial_{t}S_{\tilde\Xi}-q\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)$, the two shifts being opposite, which is the invariant content.
+$q$ the charge and $\tilde A_{\Phi}=\sum_{\imath}A_{\imath}e_{\imath}$ the potential, whose temporal entry is $A_{t}=i\xi_{\mathrm{pot}}$. The source article writes the same coefficient as $2\pi i\,q$, and the two agree, both being one over an action. The mass cancels in that ratio, and that cancellation is the physical content: the coefficient is $2\pi$ and not a function of $m$, because the charge couples the same way whatever the mass. Written with $\nu_m$ beside the $m$ it was made from, the coefficient would read as one that grows with the mass, whereas it is the same number for the electron and for the proton. The cancellation is what makes that visible, and it is the reason $\frac{1}{2\pi}$ is the form written here. Acting on $A\exp(i\theta_{\mathrm{pha}})$ the entries become $2\pi(\partial_{t}S_{\tilde\Xi}-q\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)$, the two shifts being opposite, which is the invariant content.
 
 The sign of $q$ is a convention, stated once. The covariant derivative $\partial+2\pi i\,qA$ makes the mechanical momentum $\vec\pi=\vec p-q\vec A$ and the temporal entry $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+q\xi_{\mathrm{pot}}$; the article uses this sign throughout, so $\Pi_{t}$ and $\vec\pi$ carry their usual signs. *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* writes the opposite sign of the same charge letter $q$; the two displays are one law with $q\mapsto-q$, and a reader comparing them must match the sign of the mechanical momentum.
 
@@ -175,7 +175,7 @@ The mass is recovered rather than derived: $\nu_m$ carried it. The spin is absen
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$ | The wave in amplitude and phase; $A>0$ real, $S_{\tilde\Xi}$ the action of the field, $\xi$ slowly varying; the companion writes the exponent $\frac{\nu_miS_{\tilde\Xi}}{m}$, which is the same number |
+| $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{pha}}\right)\xi$ | The wave in amplitude and phase; $A>0$ real, $S_{\tilde\Xi}$ the action of the field, $\xi$ slowly varying; the companion writes the exponent $\frac{\nu_miS_{\tilde\Xi}}{m}$, which is the same number |
 | $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}=\frac{1}{2\pi pL}$ | The parameter of the limit; $L$ the length over which $A$ varies |
 | $\nu_m=m$ | The mass wave number; the reciprocal of the Compton wavelength |
 | $E=-\partial_{t}S_{\tilde\Xi}$, $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ | Energy and momentum read off the phase |

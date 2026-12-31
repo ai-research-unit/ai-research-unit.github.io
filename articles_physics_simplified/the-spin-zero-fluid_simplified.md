@@ -48,6 +48,10 @@ The amplitude is positive on both sheets and the energy is not: the marker densi
 
 The ledger: established are the collapse to three data, the pair exactly with no term dropped, the mass shell with $2mQ_{\mathrm{qnt}}$, the current and the identification of conservation with the transport equation, the Euler equation, the vanishing vorticity and the absence of an equation of state. Interpretation is that the pair is a fluid's equations rather than a rewriting with fluid words — the warrant being the count, the types of the factors and the non-relativistic limit. Not claimed: that the fluid's linear equation makes its data linear, since they obey the nonlinear system and the interference term is the measure; and not claimed that the barotropic condition is met. Among the three fluids of the block this is the only column that is a gradient flow, which single fact explains four rows of the comparison at once — zero vorticity, circulation fixed by one function's winding, a force that is a gradient, and a degenerately density-dependent potential.
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The pair $(\rho_{\mathrm{chg}},\vec j)$ with $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert$ and $\vec v=\vec j/\rho_{P}$, and the flow line of $\vec v$ as the beable, are that reading here; continuity carries $\rho_{P}$ along the flow and the reading is exact off the nodal set.
+
 ## Five-Sentence Summary
 
 1. On a central field the word collapses to a scale, an action and a sign, the last being the phase's half turn read off the element.

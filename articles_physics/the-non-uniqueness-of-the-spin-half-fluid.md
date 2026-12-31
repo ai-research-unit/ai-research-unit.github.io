@@ -143,6 +143,8 @@ The strongest objection is that this makes the fluid arbitrary. The answer is th
 
 The second objection is that the corpus should have made the choice once and for all. That is a fair request and this article does not satisfy it. What it does is state where the choice is made, so that a later article can make it explicitly rather than by silence.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The three choices the word leaves open belong to the spin-half fluid and not to the probability pair, whose current is single; the reading chooses among none of them. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## What Is Established and What Is Interpretation
 
 Established. That the map from parameters to elements is injective on the stated ranges except at $\theta_{\mathrm{rap}}=0$ and $\theta_{\mathrm{rot}}=0$, where a circle of parameter choices returns one element and the fluid variables are constant on the circle. That the ranges remove the identification $(\varrho,\theta_{\mathrm{pha}})\sim(-\varrho,\theta_{\mathrm{pha}}+\pi)$, checked to $3.55\times10^{-16}$. That the Gordon split is defined up to a total divergence. That the sign $\varepsilon$ is a function of four parameters.

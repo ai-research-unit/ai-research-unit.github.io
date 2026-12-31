@@ -142,6 +142,8 @@ The transverse projection's explicit form. The Euler equation is stated by struc
 
 **The spacelike branch.** The chart's second branch has a negative mass term and a different sign of the charge. Whether the fluid reading is the same read with the opposite pressure sign, or whether the branch is not a fluid at all, is not answered in the corpus.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Summary
 
 The Proca polar action varies into four equations, and the fluid's two are the divergence across them and the transverse part of the frame's transport. The divergence is the Lorenz condition, which is continuity because the field is the current. The part orthogonal to the flow is the Euler equation, with a density-gradient force and no other. The scale's equation is the fourth and is not a fluid equation. The mass term is algebraic and quadratic, so the pressure is a function of the density alone, the equation of state is stiff with sound speed $1$, and the vorticity has no baroclinic source. One divergence, one projection, and an equation of state read off the only non-derivative term of the action.

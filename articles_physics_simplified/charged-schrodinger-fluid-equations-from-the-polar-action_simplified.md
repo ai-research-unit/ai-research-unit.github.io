@@ -49,6 +49,10 @@ One momentum still vanishes identically and the Hessian is degenerate in one dir
 
 No new equation: continuity and guidance are the free article's with covariant letters, the vorticity identity is a statement about the velocity's definition rather than a third equation, and the polar companion's closure argument is repeated, not extended. The connection is external throughout; whether varying the functional with respect to $\tilde A_\Phi$ reproduces the Maxwell equation with the phase current as source is left open. What is added is status, not content: the vorticity identity is an identity of the chart rather than a theorem about solutions, and the quantum potential is charge-blind because the connection is central.
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use.
+
 ## Five-Sentence Summary
 
 1. The connection is a central imaginary addition with one place to go, the phase rate.

@@ -5,18 +5,18 @@
 
 ## Introduction
 
-The claim of this article is that the object of the relativistic quantum theory of this corpus is a fluid, and that the fluid is not a model laid over the theory but the algebra's own factorisation of one element. The object is one element $\tilde\Xi$ of $\mathbb{B}$ at each event. Its polar word writes that element as four factors. Each factor is a variable a fluid is described by: a density, a velocity, a spin direction and an action. The word consumes every real datum of the element, so the reading adds no field and loses no datum.
+The claim of this article is that the object of the relativistic quantum theory of this corpus is a fluid, and that the fluid is not a model laid over the theory but the algebra's own factorisation of one element. The object is one element $\tilde\Xi$ of $\mathbb{B}$ at each event. Its polar word writes that element as four factors. Each factor is a variable a fluid is described by: a density, a velocity, a spin direction and an action. The word consumes every real datum of the element, so the reading loses no datum.
 
 Three statements follow, and the article takes them in order. The reading is exact where it exists, because the word is a bijection on the invertibles of the algebra. The reading has a domain, because the word exists iff $N(\tilde\Xi)\neq0$, and the locus where it fails is the zero-divisor cone. The reading has a price, and the price is that domain: every statement of this reading is a statement about the Regular field.
 
-What the reading does not do is stated near the end. It is not second quantization, not thermodynamics, not a hidden-variable ontology, and not a superfluid in the condensed-matter sense. Each of those four is a distinct subject with its own article elsewhere in the corpus, and the fluid of this reading is none of them.
+What the reading does not do is stated near the end. It is not second quantization, not thermodynamics, and not a superfluid in the condensed-matter sense. Each of those three is a distinct subject with its own article elsewhere in the corpus, and the fluid of this reading is none of them.
 
 The fluid family has thirty-six articles and this is the first of them. It is the first of the twenty-seven that read the one element; the nine that state an ordinary fluid's data and the obstructions to a wave reading are the classical layer of *The Skeleton*, listed in *From the Element to the Fluid Equations* under *Biquaternion Universe Material Physics* beside the five steps they are measured against, which is the only regime in which an ordinary fluid is ordinary — the Euler and continuity equations in biquaternionic form, the vorticity form, viscosity and the dissipation function, the equation of state, the reverse Madelung map with its direction, its Clebsch hierarchy and its one exceptional linear case — eight of them with no element of the algebra and no field at all, so that the reading rests on a base stated in advance and stated where the skeleton is.
 
-This article states the framework of the twenty-six that read the element: the object, the word, the four variables, the domain and the four denials. Those twenty-five are grouped by spin in the fluid articles themselves — *Spin-Fluid Physics in Biquaternionic Form* and the per-carrier articles beside it — where each carrier's action, equation, fluid and apparatus stand in one band; the scalar group is a ladder. [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) and [The Charged Schrödinger Fluid](charged-schrodinger-fluid-equations-from-the-polar-action.html)
+This article states the framework of the twenty-six that read the element: the object, the word, the four variables, the domain and the three denials. Those twenty-five are grouped by spin in the fluid articles themselves — *Spin-Fluid Physics in Biquaternionic Form* and the per-carrier articles beside it — where each carrier's action, equation, fluid and apparatus stand in one band; the scalar group is a ladder. [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) and [The Charged Schrödinger Fluid](charged-schrodinger-fluid-equations-from-the-polar-action.html)
 take the first-order rung, on which the boost and the rotor are both absent, the density is the conserved one and no norm constrains the velocity.
 The Spin-Zero Fluid takes the scalar case, in which the word collapses to two factors, with [The Quantum Stress Tensor of the
-Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) for its energy and flux and The Nodal Set and Quantized Circulation for its charge, and [The Charged Spin-Zero Fluid](the-charged-spin-zero-fluid.html) for the same
+Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) for its energy and flux and [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) for its charge, and [The Charged Spin-Zero Fluid](the-charged-spin-zero-fluid.html) for the same
 field with a connection. The Spin-Half Fluid and the Takabayasi Correspondence takes the spinor case, in which
 all four survive, with The Spin-Half Fluid of the Biquaternion Dirac Field for its frame, The Spin Energy-Momentum Tensor for its spin current and [The Electrodynamic Fluid](the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html) for its coupling, and for why a central connection adds a force and no torque.
 The Spin-One Fluid takes the vector case, with The Charged Proca Fluid for its coupling. The closing group is the algebra that reads all of them: the bilinears, the choices the word leaves open, the
@@ -30,7 +30,7 @@ $$
 \tilde\Xi=\Xi_t e_t+\Xi_x\vec e_x+\Xi_y\vec e_y+\Xi_z\vec e_z ,
 $$
 
-with the basis $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$. Nothing stands behind the element. There is no column, no spinor index, no separate state space, no minimal left ideal, no projector and no Clifford algebra. The field is the element and the operator is an element.
+with the basis $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$.
 
 The two equations of the reading are the algebra's own operators acting on that element. The scalar case is the biquaternionic Klein–Gordon equation
 
@@ -159,29 +159,51 @@ other five.
 
 The reading and the thermal block meet at one object and nowhere else. The stress tensor of the scalar field is an article of this reading and it is also the object the thermal block's equation of state is built on. The meeting is recorded in both articles and is not a dependency of this one.
 
-### Not a hidden-variable ontology
-
-The word adds no beable. The reading is a re-coordinatisation of one equation into two or four real equations, and every one of those equations is the original equation. Nothing is added to the theory's ontology, no trajectories of particles are posited, and no measurement theory is proposed.
-
-The guidance equation is a reading and not a postulate. That $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ is the definition of the phase gradient in a fluid that has one, and the corpus states it as an identity. A reader who wants the Bohmian programme will find its algebra here and its ontology absent, deliberately.
-
 ### Not a superfluid
 
 The words agree and the objects do not. In condensed matter a quantum fluid is a many-body state with a macroscopic wave function, an order parameter and a spectrum of excitations. Here there is one element, and the "wave function" is the field itself. The vocabulary of the reading — density, velocity, vorticity, circulation, spin — is the vocabulary of fluid physics, and it is used because the algebra supplies those variables, not because a condensate is present.
 
-The one place the vocabulary pays is the nodal set. The quantisation of circulation around a nodal line is a theorem about this field, and it is the same theorem that a superfluid's circulation obeys. That agreement is stated in The Nodal Set and Quantized Circulation as an agreement of formulas, with the physical difference named.
+The one place the vocabulary pays is the nodal set. The quantisation of circulation around a nodal line is a theorem about this field, and it is the same theorem that a superfluid's circulation obeys. The circulation is the winding plus the flux, $\oint\vec\pi\cdot\mathrm d\vec l=h\,n+q\,\digamma_{\mathrm{flx}}$, stated in [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html), §*The Coupled Word*, and in [The Charged Spin-Zero Fluid](the-charged-spin-zero-fluid.html), §*The Circulation*; the fuller statement is [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html), where the agreement of formulas is named with the physical difference.
 
 ## What Is Established and What Is Interpretation
 
-Established. That the field is one element with eight real data and no hidden structure. That the word is a bijection between the N-Regular elements and the eight parameters, so the fluid's variables are a re-coordinatisation. That the four factors are of four algebraic types and that each is read by a different bilinear. That the current reads the scale and the boost and the spin reads the scale and the rotor, with the phase in neither. That the word exists exactly on the invertibles, and that the cone is the nodal set in the scalar case and strictly larger in the spinor case. That the two-factor decomposition survives on the cone.
+Established. That the field is one element with eight real data. That the word is a bijection between the N-Regular elements and the eight parameters, so the fluid's variables are a re-coordinatisation. That the four factors are of four algebraic types and that each is read by a different bilinear. That the current reads the scale and the boost and the spin reads the scale and the rotor, with the phase in neither. That the word exists exactly on the invertibles, and that the cone is the nodal set in the scalar case and strictly larger in the spinor case. That the two-factor decomposition survives on the cone.
 
 Interpretation. That this reading deserves the name of a fluid. The count and the types make it a canonical re-coordinatisation; they do not by themselves make the variables a fluid's. The physical identification — scale as density, boost as velocity, rotor as spin, phase gradient as momentum — is the programme's step, and it is taken here once and used throughout the reading. It is supported by the limits: in the non-relativistic limit the pair becomes the Madelung system, and in the tensor formulation of the spinor case the same variables appear under other names.
 
 Not claimed. It is not claimed that the fluid is the fundamental object and the field derived from it. The order is the reverse: the element is given and the fluid is read from it. Nor is it claimed that every solution has a fluid description; the cone is the exception, and it is populated.
 
+## The Probability Fluid and the Pilot Wave
+
+**The sentence.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The polar word is a re-coordinatisation and contains a density, a velocity and a stress; what one makes of them is a reading, and the algebra forces none.
+
+**The probability fluid is the pair of density and current.** The density can be taken as the chart-free Euclidean size $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, positive for every $\tilde\Xi\neq0$, or as the conserved magnitude $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert$ of the temporal slot of the current, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$; at the spinor rung the two coincide, and at the scalar rungs they differ by the Lorentz factor $\gamma$ ([The Two Scales of the Field](the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html)). The velocity is
+$$
+\vec v=\frac{\vec j}{\rho_{P}},\qquad \partial_{t'}\rho_{P}+\vec\nabla_\Phi\cdot\vec j=0,
+$$
+the continuity equation with its velocity shown, where $\vec j$ is the spatial slot of the current. The four-vector is $\tilde V_{\Phi}=\tilde J_{\Phi}/\rho_{\mathrm{num}}$, and in the scalar case $\tilde V_{\Phi}=\tilde\nabla_\Phi S/m$. Probability is not required to be the conserved density: either number may be read as a weight.
+
+**Equivariance is the preservation statement.** Continuity carries $\rho_{P}$ along the flow: a weight identified with $\rho_{P}$ at one slice keeps its normalisation along every flow line. That the numbers are observed frequencies is a separate empirical statement — the corpus's frequency gap — and neither the fluid pair nor the guidance uses it; it is the shared bridge and not a condition of the reading.
+
+**The pilot wave and the beable.** The pilot-wave reading adds two propositions: the wave is real, and there are definite beables. The wave is the element, which is the field and not a device; the beable is a **flow line**, the integral curve of $\vec v=\vec j/\rho_{P}$ (equivalently of $\tilde V_{\Phi}=\tilde J_{\Phi}/\rho_{\mathrm{num}}$) on the N-regular set. A flow line is a property of the one element at an event: no configuration space, no particle, no wave functional, no second object. The guidance is one-way — the curve is a function of the element and the element is not changed by the curve, which is what a flow line is — and there is no collapse; a branch not taken is not a world, because there is one element and no global wavefunction to branch.
+
+**No foliation.** The four-velocity is built from the boost: $u_{\imath}=j_{\imath}/\rho_{\mathrm{num}}$ is a Lorentz vector and $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ is the boost's own velocity. No preferred simultaneity enters. A particle beable would need a slicing; the flow-line beable does not.
+
+**The domain is the cone.** The word exists iff $N(\tilde\Xi)\neq0$, so the reading is exact off the zero-divisor cone, of real codimension two and of measure zero. In the scalar case the cone is the nodal set and $\rho=0$ is invariant: the flow does not cross a node, and the quantum potential diverges there. In the spinor case the cone is larger than the nodal set: the parts of definite value and the one-sided massless plane waves lie on it at every event and have no fluid description anywhere — they are the boundary of the reading and not a probability inside it. What fails at the cone is the parametrisation and never the equation.
+
+**Two scope notes on the current and the spin fluid.** The conserved current is the algebra's own element: $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}=i(\tilde\Xi\tilde\Xi^{*})^{\natural}=i\bar{\tilde\Xi}\,\tilde\Xi^{\natural}$ on the N-regular set, the natural conjugate of the mirror bilinear $i\tilde\Xi\tilde\Xi^{*}$, as [The Current Algebra](the-current-algebra.html) proves. What is open is conservation on solutions, not the object: the minimal-coupling article's divergence test fails on the lightlike solution it exhibits, which lies on the cone. The Hermitian current of [The Current Algebra](the-current-algebra.html), §*The Conserved Hermitian Current of the Pair*, is conserved on the one-sided massless solution and on the pair; $\tilde J_\Phi$ is not, on the pair nor on the lightlike solution. And the spin-half fluid's non-closure — the four brackets constrained and not determined, with the three independent choices of transport — belongs to the spin-half fluid and not to the pair, whose current is single.
+
+**Spin and the chosen axis.** The spin direction $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ is read from the rotor, a property of the element; the wave equation chooses no axis. Where a measurement describes an axis, it is the chosen axis of the declared-context layer ([The Chosen Axis](the-chosen-axis-one-direction-one-involution-one-bit.html), [The Declared Context Is the Reduced Biquaternion Algebra](the-declared-context-is-the-reduced-biquaternion-algebra.html)), the same axis the corpus's probability rule uses ([The Born Rule from the Hermitian Form](the-born-rule-from-the-hermitian-form-derivation-and-comparison.html)).
+
+**A flow reading, not particle Bohmian mechanics.** The reading is local and pointwise at an event. It is not the configuration-space pilot wave of the non-relativistic theory: no particle beable, no wave functional over field configurations, no velocity field on $3N$ coordinates. These are not in $\mathbb{B}$ and are not added here.
+
+**Against the standard account.** The guidance is current over density: $u_{\imath}=j_{\imath}/\rho_{\mathrm{num}}$ in general and the phase gradient $\partial_{\imath}S/m$ in the scalar case, and the curved-space Bohm–Dirac velocity $e^{\imath}{}_{\mu}\,\bar\psi\gamma^{\mu}\psi/\bar\psi\psi$ is the spinor current over the spinor density. The foliation that particle Bohmian mechanics needs is absent: the flow reading builds $u$ from the boost and imports none. Spin is not in the beable but in the wave: $\vec s$ is read from the rotor, a property of the element. No back-reaction is automatic for a flow line — the curve is a function of the element, not the reverse. Empty branches are a configuration-space artefact and do not arise: there is one element per event and no global wavefunction to branch. Quantum equilibrium is the typicality of the initial beable and is the shared empirical bridge (R1); the nodes are the known measure-zero boundary of the flow.
+
+**Against the Bohm–Hiley field form.** The field form shares the form and not the arena. Its guidance is the functional current over the functional density on the space of field configurations, where the wave object is a functional and the beable a configuration; the guidance here is $u_{\imath}=j_{\imath}/\rho_{\mathrm{num}}$, pointwise at an event and a function of the one element. The corpus carries no wave functional and no configuration space, so the two are not shown equivalent, and the equality stays open: the form is shared, the arena is not. See [The Force-Free Trajectory: The Guidance Equation with No Connection](the-force-free-trajectory-the-guidance-equation-with-no-connection.html).
+
 ## Summary
 
-The relativistic quantum field of this corpus is one element of $\mathbb{B}$ at each event, with eight real data and no structure behind it. Its polar word writes the element as four factors, and the four factors are the variables of a fluid.
+The relativistic quantum field of this corpus is one element of $\mathbb{B}$ at each event, with eight real data. Its polar word writes the element as four factors, and the four factors are the variables of a fluid.
 
 The count closes. The scale is one real number, the angle one, the boost a rapidity and a unit axis three, the rotor an angle and a unit axis three, and $1+1+3+3=8$ against the element's eight real components. A re-description that uses every datum and leaves nothing free is a change of coordinates. That is the warrant for the word "fluid".
 
@@ -214,6 +236,10 @@ The family is thirty-six articles in three places. This one opens the eight that
 | $\gamma=\cosh\theta_{\mathrm{rap}}$ | Lorentz factor |
 | $\vec v=\tanh\theta_{\mathrm{rap}}\vec u_{\mathrm{rap}}$ | Three-velocity |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | The current |
+| $\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$ | Euclidean size; the chart-free positive density |
+| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Charge density; the temporal slot of the current |
+| $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert$ | Conserved density magnitude; $\vec v=\vec j/\rho_{P}$ |
+| $\vec j$ | Spatial slot of the current |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\tilde S_{\Psi}$ | The spin element, Hermitian |
 | $\nu_m=m$ | Mass wave number |
@@ -226,4 +252,6 @@ The family is thirty-six articles in three places. This one opens the eight that
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the fluid formulation and its relativistic extension.
 - Erwin Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* **40** (1926) 322–326, for the non-relativistic pair that the scalar case reduces to.
 - Luca Fabbri, *Dirac Theory in Hydrodynamic Form* (2023), for the non-uniqueness of the spin-half-fluid system.
+- David Bohm, "A Suggested Interpretation of the Quantum Theory in Terms of 'Hidden' Variables," *Physical Review* **85** (1952) 166–193, for the guidance equation and the quantum potential that the probability-fluid and pilot-wave readings name.
+- Detlef Dürr, Sheldon Goldstein, Roderich Tumulka and Nino Zanghì, "Bohmian Mechanics," in *Quantum Physics Without Quantum Philosophy* (Springer, 2013), for quantum equilibrium: equivariance and typicality.
 - The companion articles: [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), [Introduction to the Four Strata of N-Regularity and Radiality](introduction-to-the-four-strata-of-n-regularity-and-radiality.html).

@@ -73,9 +73,9 @@ Three properties follow immediately and they are the ones the article uses.
 
 ### Why this ordering, in these letters
 
-The ordering is fixed by the requirement that the momentum marginal reproduce the polar form's momentum. The corpus writes the plane-wave phase as $\tilde\Xi\propto e^{i\theta_{\mathrm{phs}}}$ with $\vec\nabla_\Phi S_{\tilde\Xi}=\vec p$, because the derivative on the material sector is $\partial/\partial R_{\imath}=\partial/\partial r_{\imath}$ and $\vec\nabla_\Phi\tilde\Xi=(2\pi i)\vec p\,\tilde\Xi$. So the combination whose $s$-dependence is $e^{+i\theta_{\mathrm{spa}}}$ is $\tilde\Xi^{*}(r-\vec s/2)\tilde\Xi(r+\vec s/2)$, and it is that combination that the kernel $e^{-i\theta_{\mathrm{spa}}}$ must multiply. Pairing the kernel with the other ordering puts the momentum at its negative, which is the sign error described above in its corpus form.
+The ordering is fixed by the requirement that the momentum marginal reproduce the polar form's momentum. The corpus writes the plane-wave phase as $\tilde\Xi\propto e^{i\theta_{\mathrm{pha}}}$ with $\vec\nabla_\Phi S_{\tilde\Xi}=\vec p$, because the derivative on the material sector is $\partial/\partial R_{\imath}=\partial/\partial r_{\imath}$ and $\vec\nabla_\Phi\tilde\Xi=(2\pi i)\vec p\,\tilde\Xi$. So the combination whose $s$-dependence is $e^{+i\theta_{\mathrm{spa}}}$ is $\tilde\Xi^{*}(r-\vec s/2)\tilde\Xi(r+\vec s/2)$, and it is that combination that the kernel $e^{-i\theta_{\mathrm{spa}}}$ must multiply. Pairing the kernel with the other ordering puts the momentum at its negative, which is the sign error described above in its corpus form.
 
-Throughout, $\theta_{\mathrm{phs}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
+Throughout, $\theta_{\mathrm{pha}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{pha}})$ has modulus one.
 
 The half-offset is fixed by the requirement that the first moment be the current and not twice it. With the full offset, the transform reproduces the density after a rescaling but the first moment comes out with the wrong coefficient, and the wrong coefficient is a factor of two that no normalisation can repair. The half-offset is the standard choice and the corpus adopts it for the standard reason.
 
@@ -234,7 +234,7 @@ The Dirac case is where this becomes structural, and this article does not const
 
 ### The limit, in one line
 
-In the limit in which the phase varies slowly the Wigner element collapses onto the mass shell and becomes the fluid's phase-space density. Write the field in the polar form's variables, $\tilde\Xi=\lVert\tilde\Xi\rVert\,e^{i\theta_{\mathrm{phs}}}u$ with $u$ a fixed unit element, and expand the two offsets to first order:
+In the limit in which the phase varies slowly the Wigner element collapses onto the mass shell and becomes the fluid's phase-space density. Write the field in the polar form's variables, $\tilde\Xi=\lVert\tilde\Xi\rVert\,e^{i\theta_{\mathrm{pha}}}u$ with $u$ a fixed unit element, and expand the two offsets to first order:
 
 $$
 \tilde\Xi^{*}\!\left(r-\frac{\vec s}{2}\right)\tilde\Xi\!\left(r+\frac{\vec s}{2}\right)

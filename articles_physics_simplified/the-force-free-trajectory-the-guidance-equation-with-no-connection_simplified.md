@@ -75,6 +75,10 @@ The force is not switched off; the generator that would produce it is not gauged
 
 It does not add a connection or a force. It reads the free solutions as trajectories.
 
+## The Probability Fluid and the Pilot Wave
+
+The integral curve of the polar velocity is the flow line, and reading it as the definite beable is the pilot-wave reading. The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The guidance is one-way (no back-reaction), no slicing enters because the velocity is built from the boost, and the reading is exact off the zero-divisor cone. No particle beable and no configuration space are added. The Bohm–Hiley field form shares the current-over-density form but not the arena: it guides a field configuration by a functional current over a functional density on the space of configurations, while this flow line is guided by the pointwise $u_{\imath}=j_{\imath}/\rho_{\mathrm{num}}$; the corpus carries no wave functional, so the equality is not established here.
+
 ## The Bottom Line
 
 Three velocities, three straight lines, no connection.

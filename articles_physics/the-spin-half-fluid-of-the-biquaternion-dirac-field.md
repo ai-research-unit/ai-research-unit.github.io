@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The fluid of the Dirac field carries three data at each event — a density, a frame element, and a spin direction — and the frame element is what makes it a spin fluid rather than a dust. The density is $\rho_{\mathrm{num}}$. The frame element is the boost of the polar form, whose square is the four-velocity. The spin direction is the rotor's image of the declared axis. Two labels, one class and one member. The class is the *spin fluid*, a medium whose velocity is not a gradient because it carries an orientation; the member this block treats is the *spin-half* one, the fluid of the Dirac field, whose spin element is $\tilde S_{\Psi}=\varrho\tfrac{h}{4\pi}i\vec s$ and whose weight is therefore $\tfrac12$. The other sections' fluids carry no orientation, and the vector fluid's is a four-vector rather than a rotor; the phrase *spin fluid* is kept for the class wherever the general statement needs it. The current is the density times the frame element, the spin is the density times the rotor, and the angle of the word is read by neither.
+The fluid of the Dirac field carries three data at each event — a density, a frame element, and a spin direction — and the frame element is what makes it a spin fluid rather than a dust. The density is $\rho_{\mathrm{num}}$. The frame element is the boost of the polar form, whose square is the four-velocity. The spin direction is the rotor's image of the declared axis. Two labels, one class and one member. The class is the *spin fluid*, a medium whose velocity is not a gradient because it carries an orientation; the member this block treats is the *spin-half* one, the fluid of the Dirac field, whose spin element is $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec s$ and whose weight is therefore $\tfrac12$. The other sections' fluids carry no orientation, and the vector fluid's is a four-vector rather than a rotor; the phrase *spin fluid* is kept for the class wherever the general statement needs it. The current is the density times the frame element, the spin is the density times the rotor, and the angle of the word is read by neither.
 
 The article assembles two results that already exist and derives neither. The polar form of the Dirac equation, with its four factors, its velocity and its spin, is [The Dirac Equation in Biquaternionic Polar Variables](the-dirac-equation-in-biquaternionic-polar-variables.html). The split of the current into a convection part and a spin part is [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html). Both are cited at the point of use, and the displays below that repeat their formulas are quotations, marked as such.
 
@@ -61,14 +61,14 @@ The norm being $-1$ is stronger than the corresponding statement for the scalar 
 The spin element is the density times $\frac{1}{2\pi 2}$ times the rotor's image of the declared axis. The polar article proves
 
 $$
-\tilde S_{\Psi}=\varrho\,\frac{1}{4\pi}\,i\,\vec s,
+\tilde S_{\Psi}=\rho_{\mathrm{num}}\,\frac{1}{4\pi}\,i\,\vec s,
 \qquad
 \vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural},
 \qquad
 \vec s^{2}=-e_t,
 $$
 
-with $\tilde u_{\mathrm r}$ the spatial rotor. In this category's letters the prefactor is $\rho_{\mathrm{num}}^{1/2}$, the scale; the spin direction $\vec s$ is a unit real vector, the element is Hermitian because of the central $i$, and the declared axis $\vec e_z$ does not survive: only its image does.
+with $\tilde u_{\mathrm r}$ the spatial rotor. In this category's letters the prefactor is $\rho_{\mathrm{num}}$, the density; the spin direction $\vec s$ is a unit real vector, the element is Hermitian because of the central $i$, and the declared axis $\vec e_z$ does not survive: only its image does.
 
 Three absences are exact and each has a reason. The central angle is absent, because $\natural$ does not conjugate it and the product cancels it. The boost is absent, because a boost does not rotate a spin direction in the rest frame, and the word respects that by putting the spin in the factor the boost leaves alone. And the declared axis is absent, because the rotor's image is what the field carries; a reader who wants a preferred axis of the algebra will not find one, and the absence is the algebra's way of saying that the axis is a convention of the frame and not a property of the field.
 
@@ -82,7 +82,7 @@ $$
 
 so the temporal slot is the charge density $i\gamma\rho_{\mathrm{num}}$ and the spatial part is the current density $\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm{rap}}$. The current reads four parameters — the scale, the rapidity and the two angles of the direction — and it reads neither the central angle nor the spatial rotor.
 
-The algebra's own bilinear is not this current, and the polar article proves why: $i\tilde\Xi\tilde\Xi^{*}$ leaves the boost in place and cancels the rotor, so it carries the velocity twice; the outer $i$ then reverses the spatial part, so the bilinear is the current of the mirror image of the motion. The conserved current needs the velocity once and a fixed timelike direction once, and the fixed direction is the odd element the even algebra does not contain. That is a negative result about the algebra and not about the physics: the standard theory has its conserved current, and the word exhibits it as the density times a frame factor.
+The algebra's own bilinear is not this current, and the polar article proves why: $i\tilde\Xi\tilde\Xi^{*}$ leaves the boost in place and cancels the rotor, so it carries the velocity twice; the outer $i$ then reverses the spatial part, so the bilinear is the current of the mirror image of the motion. The natural conjugation of that bilinear is the current itself: $\tilde J_{\Phi}=i(\tilde\Xi\tilde\Xi^{*})^{\natural}=i\bar{\tilde\Xi}\,\tilde\Xi^{\natural}$ by the identity of [The Current Algebra](the-current-algebra.html), because $\natural$ keeps the temporal slot and reverses the spatial part. The object is the algebra's; conservation on solutions is the open statement, the divergence test failing on the lightlike solution of the minimal-coupling article, which lies on the cone. The Hermitian current of [The Current Algebra](the-current-algebra.html), §*The Conserved Hermitian Current of the Pair*, is conserved on the one-sided massless solution and on the pair; $\tilde J_\Phi$ of the sum is not.
 
 ### The Gordon split
 
@@ -119,7 +119,7 @@ $$
 =\frac{1}{m}\left(\frac{\partial^{2}S_{\tilde\Xi}}{\partial R_{\jmath}\partial R_{\imath}}-\frac{\partial^{2}S_{\tilde\Xi}}{\partial R_{\imath}\partial R_{\jmath}}\right)=0 .
 $$
 
-The scalar flow is therefore closed: it is the gradient of a single function, and every closed-loop integral of it is fixed by the winding of the action. That is the fact *The Nodal Set and Quantized Circulation* uses, and it is exact for every solution and not only for a plane wave. The qualification the scalar article carries is that the four-velocity is invertible only where the quantum potential vanishes; the closure does not depend on that qualification and holds everywhere the action is defined.
+The scalar flow is therefore closed: it is the gradient of a single function, and every closed-loop integral of it is fixed by the winding of the action. That is the fact [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) uses, and it is exact for every solution and not only for a plane wave. The qualification the scalar article carries is that the four-velocity is invertible only where the quantum potential vanishes; the closure does not depend on that qualification and holds everywhere the action is defined.
 
 ### The Dirac case is a frame
 
@@ -218,7 +218,7 @@ What can reach rank four is the raw derivative, and it reaches it through the ac
 
 The reading's real yield is not a rank but two structural statements, and both are about what the spin-half fluid does not carry. The first is that its vorticity has no independent dynamics. The object it is built from is the frame's logarithmic derivative, which is the Maurer–Cartan form of the Lorentz group and is flat by construction, $\mathrm{d}(\tilde U^{-1}\mathrm{d}\tilde U)+(\tilde U^{-1}\mathrm{d}\tilde U)\wedge(\tilde U^{-1}\mathrm{d}\tilde U)=0$. So the vorticity is a function of the frame and of nothing else, and it obeys no transport law of its own: there is no field whose evolution is a vorticity equation, and the Helmholtz and Kelvin statements of a classical fluid have no counterpart here. A classical rotational flow has a vorticity that is derived and then transported; the spin-half fluid has a vorticity that is read off the frame and never transported.
 
-The second is that the invariant of a loop is a Lorentz transformation and not a number. For the scalar flow the circulation around a loop is the period of the potential and, where the potential is an angle, an integer multiple of $1/\nu_m$. For the Dirac flow the same loop integral is the holonomy of the frame's connection, an element of the Lorentz group, and the closed scalar's quantum sits inside it as the central factor rather than as the whole element. So the quantised circulation of *The Nodal Set and Quantized Circulation* is the abelian shadow of a non-abelian holonomy, and the Clebsch pair is not two extra fluid fields: it is a way of writing three functions the frame already had, so the count of eight is untouched by it.
+The second is that the invariant of a loop is a Lorentz transformation and not a number. For the scalar flow the circulation around a loop is the period of the potential and, where the potential is an angle, an integer multiple of $1/\nu_m$. For the Dirac flow the same loop integral is the holonomy of the frame's connection, an element of the Lorentz group, and the closed scalar's quantum sits inside it as the central factor rather than as the whole element. So the quantised circulation of [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) is the abelian shadow of a non-abelian holonomy, and the Clebsch pair is not two extra fluid fields: it is a way of writing three functions the frame already had, so the count of eight is untouched by it.
 
 ## The Frozen-Frame Sector
 
@@ -230,9 +230,9 @@ The degeneration is not a physical limit in which interesting physics is lost. I
 
 ### The scalar field is the sector with no frame to freeze
 
-The scalar polar form has a scale and a phase and nothing else, so its velocity is a gradient by construction. The word is $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{phs}}}e_t$, and the two parameters are the amplitude and the action. There is no third factor, so there is no frame element, so there is nothing whose gradient could make the flow non-closed. The scalar field is therefore the frozen-frame sector in the precise sense that it is the sector with no frame: a frame that does not exist cannot vary.
+The scalar polar form has a scale and a phase and nothing else, so its velocity is a gradient by construction. The word is $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{pha}}}e_t$, and the two parameters are the amplitude and the action. There is no third factor, so there is no frame element, so there is nothing whose gradient could make the flow non-closed. The scalar field is therefore the frozen-frame sector in the precise sense that it is the sector with no frame: a frame that does not exist cannot vary.
 
-Throughout, $\theta_{\mathrm{phs}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
+Throughout, $\theta_{\mathrm{pha}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{pha}})$ has modulus one.
 
 The identification is worth stating as an inclusion rather than as an analogy. Every scalar solution, read through the Dirac polar form, has a velocity that is a gradient and a spin direction that is a constant — and the constant is not arbitrary, since the axis is the declared one. Conversely, a Dirac solution whose frame is constant and whose central angle carries the phase gradient is a scalar solution up to the spin direction. So the scalar sector is the intersection of two conditions, and the Dirac sector is what the second condition removes.
 
@@ -259,7 +259,7 @@ $$
 \vec s(x)=\tilde u_{\mathrm r}(x)\,\vec e_z\,\tilde u_{\mathrm r}^{\natural}(x),
 $$
 
-with $\langle\tilde V_\Phi\rangle_{\natural}=-1$ and $\vec s^{2}=-e_t$. The frame element is an element of $\mathbb{B}_\Phi$ and is written with its indices low, as the frame conventions require; the spin direction is a real unit vector and the spin element is $\rho_{\mathrm{num}}^{1/2}(\frac{1}{2\pi 2})i\vec s$ in $\mathbb{B}_\Psi$.
+with $\langle\tilde V_\Phi\rangle_{\natural}=-1$ and $\vec s^{2}=-e_t$. The frame element is an element of $\mathbb{B}_\Phi$ and is written with its indices low, as the frame conventions require; the spin direction is a real unit vector and the spin element is $\rho_{\mathrm{num}}(\frac{1}{2\pi 2})i\vec s$ in $\mathbb{B}_\Psi$.
 
 The triple is not a set of independent fields. The Dirac equation ties the three, and the tie is what the polar article leaves open in its §*What the general field leaves open*: the equation relates the two parts' words, and the algebra supplies no canonical rule fixing one from the other. A fluid reading of the Dirac field has therefore to impose the tie as a closure, exactly as the non-relativistic spin-fluid literature does, and the articles on spin fluid physics do that.
 
@@ -280,7 +280,7 @@ Twelve statements, each one line, and each with its reason. This is what the spi
 1. It carries three data at each event: a density, a frame element and a spin direction. That is the definition of a spin fluid, and the frame element is what makes it one rather than a dust.
 2. The velocity is the frame's inverse square, $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$, and it is invertible wherever the field is non-zero — stronger than the scalar case, where the velocity is invertible only where $Q_{\mathrm{qnt}}$ vanishes.
 3. The current reads four of the eight parameters — the scale, the rapidity and the two angles of the direction — and reads neither the central angle nor the rotor.
-4. The spin is the rotor's image of a declared axis, $\tilde S_{\Psi}=\varrho\frac{1}{4\pi}i\vec s$ with $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The declared axis does not survive; only its image is a property of the field.
+4. The spin is the rotor's image of a declared axis, $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$ with $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The declared axis does not survive; only its image is a property of the field.
 5. The current splits by Gordon into convection and bound magnetisation. The second term is conserved by antisymmetry alone, carries no total charge, and cannot be removed from the magnetic moment.
 6. The flow is not a gradient. The velocity has three functions of the four coordinates where a gradient supplies one, and the gap of two is exactly what the phrase *spin fluid* names.
 7. The word carries the spin, and this is the only one of the three that does. The scalar and Proca words have no orientation slot; the rotor is the Dirac word's fourth factor.
@@ -352,11 +352,13 @@ Interpretation. That the spin-half fluid belongs to the class the non-relativist
 
 Not claimed. It is not claimed that the vorticity and the spin direction are tied at each event. They are independent parameters of the word, and the tie is the field equation's, not the kinematics'. It is not claimed that the frozen-frame sector is the non-relativistic limit: the non-relativistic limit of the polar article is a different reduction, in which the frame loses its boost and the rotor precesses, and a reader who wants that limit should read it there.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. At this rung the conserved current is single, so the pair $(\rho_{P},\vec j)$ with $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert=\gamma\rho_{\mathrm{num}}=\langle\tilde\Xi\rangle_{*}$ and the guidance $\vec v=\vec j/\rho_{P}$ are single; the non-closure of the four brackets, the density normalisation and the subsidiary condition for the spin transport belong to the spin-half fluid and not to the pair — the three independent choices of the spin-fluid transport are this fluid's underdetermination (R5). The beable of the pilot-wave reading is the flow line of $\vec v$; continuity carries $\rho_{P}$ along it; no slicing enters, the four-velocity being the boost; and the reading chooses no axis, the spin direction being the rotor's. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Summary
 
 Compared with the block's other two fluids, this one is the only one whose word carries the spin, and the only one whose fluid data leave the stress undetermined. The scalar fluid is a gradient flow with a Korteweg stress and no orientation; the spin-one fluid is a charged flow with a London response and no orientation; this one carries an orientation, and the orientation is exactly the extra structure that a Cosserat medium has and a dust does not. The counts run two, four and eight for parameters and equations alike, and no case is a truncation of another.
 
-The Dirac field's fluid is a triple at each event: the proper density $\rho_{\mathrm{num}}$, the frame element $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, and the spin direction $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The current is the density times the frame element, the spin is the density's square root times $(\frac{1}{2\pi 2})i\vec s$, and the central angle is read by neither. The Gordon decomposition splits the current into a convection part and a bound spin part, which is a magnetisation current and contributes nothing to the total charge.
+The Dirac field's fluid is a triple at each event: the proper density $\rho_{\mathrm{num}}$, the frame element $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, and the spin direction $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The current is the density times the frame element, the spin is the density times $(\frac{1}{2\pi 2})i\vec s$, and the central angle is read by neither. The Gordon decomposition splits the current into a convection part and a bound spin part, which is a magnetisation current and contributes nothing to the total charge.
 
 The flow is not a gradient. The scalar field's velocity is $\tilde\nabla_\Phi S_{\tilde\Xi}/m$, so its one-form is closed identically; the Dirac field's velocity is a unit element squared, so its one-form is closed only when the frame is constant. The counting makes the obstruction visible: a unit timelike element carries three functions of the coordinates and a gradient carries one, so two functions at each event are unaccounted for, and those two are the frame's variation. The vorticity $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is the antisymmetrised gradient of the frame element, read through the velocity; it vanishes for the scalar flow, it is non-zero for a shear flow with a varying rapidity, and the check gave a circulation of $0.217\,277\,988\,784\,168\,5$ against the same closed form to fifteen digits.
 
@@ -385,13 +387,13 @@ The scalar case is the frozen-frame sector: with no frame element there is nothi
 | $\tilde U_{\Psi,\mathrm b}$ | The boost factor of the frame |
 | $\tilde u_{\mathrm r}$ | The spatial rotor |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction, with $\vec s^{2}=-e_t$ |
-| $\tilde S_{\Psi}=\rho_{\mathrm{num}}^{1/2}\frac{1}{4\pi}i\vec s$ | Spin element, Hermitian |
+| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$ | Spin element, Hermitian |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Number current |
 | $v_{\Phi,\imath}$ | Components of $\tilde V_\Phi$, index low |
 | $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ | Vorticity 2-form |
 | $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}$ | Four-momentum of the scalar field |
 | $S_{\tilde\Xi}$ | Action of the scalar field |
-| $\theta_{\mathrm{phs}}$ | $2\pi S_{\tilde\Xi}$, the spinor phase that the exponential carries |
+| $\theta_{\mathrm{pha}}$ | $2\pi S_{\tilde\Xi}$, the spinor phase that the exponential carries |
 | $\nu_m=m$ | Mass wave number |
 | $\Sigma_{\imath\jmath}$ | Spin generator of the Gordon decomposition |
 | $\varepsilon_{\imath}$ | Sign weight, $+1$ temporal and $-1$ spatial |

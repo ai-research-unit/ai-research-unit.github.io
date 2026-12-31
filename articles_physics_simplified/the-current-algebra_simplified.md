@@ -79,15 +79,17 @@ The scalar case has two brackets and closes: with the boost at $e_t$ and the rot
 ## What the Article Does Not Claim
 
 - It does not claim the three bilinears exhaust the quadratic invariants of the algebra: they exhaust those built from the word's own factors.
-- It does not claim $i\tilde\Xi\tilde\Xi^{*}$ is not conserved: a non-conservation is recorded on one class of solutions and the general question is left open.
+- Conservation is recorded, not settled: the Hermitian current $j_0=\langle\tilde\Xi\rangle_*$, $j_{\imath}=-i\langle\tilde\Xi,e_{\imath}\tilde\Xi\rangle_*$ is conserved on the one-sided massless solution, and on the pair $j_0=\langle\tilde\Xi_R\rangle_*+\langle\tilde\Xi_L\rangle_*$, $j_{\imath}=i\langle\tilde\Xi_L,e_{\imath}\tilde\Xi_L\rangle_*-i\langle\tilde\Xi_R,e_{\imath}\tilde\Xi_R\rangle_*$ is conserved; its spatial slots are $\tilde J_\Phi$'s and its temporal slot is $\tilde J_\Phi$'s divided by $i$. $\tilde J_\Phi$ of the sum is not conserved on a two-mode massive superposition, and on the lightlike zero-divisor solution the divergence is $-2e^{-2Q_t}$.
 - It does not claim the four brackets are independent — only that no bilinear separates them.
 - It does not claim the naming is proved: that the current is the fluid's current and the spin the fluid's spin, that the phase gradient is the momentum, that the doubling is the origin of zitterbewegung, and that the underdetermination is the spin-half fluid's non-closure are readings, argued in the case articles.
+
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The probability-fluid reading takes the current bilinear; it declares that current rather than deriving it from the even algebra. See [The Relativistic Quantum Space as a Fluid](../articles_physics/the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
 
 ## Five-Sentence Summary
 
 1. Each bilinear reads two of the word's four factors and kills the other two by an inverting conjugation: the current the scale and boost, the spin the scale and rotor, the norm the scale and the phase doubled.
 2. The current is invariant under phase and rotor with exact zeros, its natural norm is $-\rho_{\mathrm{num}}^{2}$, and the scalar case carries the quantum term instead.
-3. The mirror bilinear $i\tilde\Xi\tilde\Xi^{*}$ agrees in the temporal slot and reverses the spatial part, carries the velocity twice and the spin not at all, and its conservation is open.
+3. The mirror bilinear $i\tilde\Xi\tilde\Xi^{*}$ agrees in the temporal slot and reverses the spatial part, carries the velocity twice and the spin not at all; its natural conjugate is the current, $\tilde J_\Phi=i(\tilde\Xi\tilde\Xi^{*})^{\natural}$, and conservation on solutions is open.
 4. A two-branch superposition has its density beating at the difference of the rates and its norm's argument running at their sum, which is where zitterbewegung's factor of two comes from.
 5. The derivative of the word separates into four brackets of four types, of which the bilinears supply two and half of the others, so the scalar case closes and the spinor case does not.
 

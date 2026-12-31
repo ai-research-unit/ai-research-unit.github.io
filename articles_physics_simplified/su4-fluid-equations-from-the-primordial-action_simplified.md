@@ -86,6 +86,10 @@ The eight Weyl fields enter only through $j_a$ and the Yukawa matrix: they are n
 
 The velocity's source moves from the field to the condensate, the vorticity moves from a derived quantity to a field with its own first-order equation, and continuity moves from a separate equation to an on-shell consequence; what does not change is that the equations come from varying an action and reading which term supplies which object. The mode count is the check, and it must be stated in the phase it is taken: symmetric, $15\times2+16+32=78$; broken, $9\times2+6\times3+10+32=78$, the total the same because the six scalars are the six longitudinal modes. And the reading constrains nothing — it is a change of chart of a transcribed action, whose content is the location of each object in a term, not a new equation; the chart's singularity at a level crossing and the restoration of the symmetry are the same point, which is why the chart is worth using.
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use.
+
 ## Five-Sentence Summary
 
 1. The $\mathrm{SU}(4)$ action takes an exact fluid chart with four objects — four eigenvalue labels, one frame velocity $\Omega_{\imath}$, one curvature vorticity and one coupling — and that is the rung's mark: two objects where the eight rungs had one.

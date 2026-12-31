@@ -26,7 +26,7 @@ with $\Xi$ a complex number at each point of space, $V$ real, and $m$ the mass. 
 
 **Two points of discipline come first, because both are ways of losing the reading.**
 
-**The word is not a split of the field.** It is a change of coordinates on one complex number: the modulus and the angle are read from the number and the product is the number. Nothing is put into a slot and nothing stands behind the two factors.
+**The word is not a split of the field.** It is a change of coordinates on one complex number: the modulus and the angle are read from the number and the product is the number. Nothing is put into a slot.
 
 **No carrier is declared.** The field is not an element of a module, not a column and not a matrix array; it is a complex number at each point, and the polar form is defined at every point where it does not vanish.
 
@@ -200,9 +200,11 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 
 **What was checked.** Three identities on a Gaussian packet: the equation to $5\times10^{-9}$, the Hamilton–Jacobi equation to $2\times10^{-12}$, and the continuity equation to a relative $10^{-6}$; the plane-wave dispersion $\omega=2\pi(k^{2}/(8\pi^{2}m)+V)$ to machine precision.
 
+**The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach.** Read as a probability fluid, the pair $(\rho,\vec j)$ with $\vec v=\vec j/\rho$ is the flow of the polar word, and reading its flow lines as the beable is the pilot-wave reading. Both are optional approaches, and there is nothing wrong with an optional approach: the continuity equation carries $\rho$ along the flow, which is the preservation statement, and the frequency statement stays the corpus's empirical bridge and is used by neither the continuity equation nor the guidance. The reading is exact off the nodal set, of measure zero and never crossed, and it is local at each event: no particle beable, no configuration space, no slicing. Its form is [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Open Questions
 
-**1. The reading of the quantum potential.** Whether $Q$ is a potential in the same sense as $V$, or a term that records the curvature of the amplitude and nothing more, is not settled here, and the article takes no position on the de Broglie–Bohm interpretation beyond naming it.
+**1. The reading of the quantum potential.** Whether $Q$ is a potential in the same sense as $V$, or a term that records the curvature of the amplitude and nothing more, is not settled here. That reading is optional: the probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading is stated in [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
 
 **2. The relativistic companion.** Whether this equation, with its absent mass shell, is the non-relativistic limit of the biquaternionic Klein–Gordon equation is not checked here. The second-order companion's mass shell is the natural comparison, and the passage from two branches to one is the subject of *The Klein–Gordon Equation in the Non-Quantum Limit*.
 

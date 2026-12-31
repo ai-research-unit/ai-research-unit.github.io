@@ -65,7 +65,7 @@ The norm is invariant under both frames and it is the only bilinear that sees th
 
 The phase enters doubled, and the range of the phase is a consequence. The field carries $e^{i\theta_{\mathrm{pha}}}$ and the norm carries $e^{2i\theta_{\mathrm{pha}}}$. Two consequences follow and both are used below: the modulus $\rho_{\mathrm{num}}$ is unchanged by a shift of the phase through a half turn, and the norm's argument traverses a full turn while the phase traverses a half turn. The range $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ that the polar articles use is not a convention chosen for convenience: it is the range that makes the map from the phase to the norm's argument a bijection.
 
-The phase is a coordinate angle and the norm is its only trace. A shift of the phase that is constant in space and time changes the field by a central phase and changes no bilinear of this article. The norm's argument is the one place the shift is visible, and it is invisible there too once the shift is a half turn. That is the sense in which the phase is a coordinate and not an observable, and it is developed for the scalar case in The Nodal Set and Quantized Circulation.
+The phase is a coordinate angle and the norm is its only trace. A shift of the phase that is constant in space and time changes the field by a central phase and changes no bilinear of this article. The norm's argument is the one place the shift is visible, and it is invisible there too once the shift is a half turn. That is the sense in which the phase is a coordinate and not an observable, and it is developed for the scalar case in [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html).
 
 ## The Mirror Bilinear
 
@@ -86,9 +86,74 @@ With $\varrho=1.3$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{rap}}=0.89997$ a
 
 The star conjugation inverts the rotor and fixes the boost, so the bilinear carries the velocity twice and the spin not at all; the outer $i$ then reverses the spatial part, because a real spatial vector times $i$ is imaginary while the temporal slot is already imaginary.
 
-Which of the two is conserved is open, and the corpus says so. [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html) exhibits the non-conservation of $i\tilde\Xi\tilde\Xi^{*}$ on an exact solution. The word says why the object is the wrong shape: a current is a frame and the algebra's product cancels the frame into its square, so the bilinear's spatial part runs opposite to the motion. The conserved current of the standard theory is $\rho_{\mathrm{num}}\tilde V_{\Phi}$, and the word exhibits it as the density times a frame factor rather than as a product of the field with itself.
+The two are one object read with and without the natural conjugation, and the identity below makes the second the current. [The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism](the-minimal-coupling-in-biquaternionic-form.html) exhibits the non-conservation of $i\tilde\Xi\tilde\Xi^{*}$ on an exact solution, and the natural conjugate has the same divergence there; conservation on solutions is open, and the corpus says so. The word says why the bare bilinear has the wrong shape: a current is a frame and the algebra's product cancels the frame into its square, so the bilinear's spatial part runs opposite to the motion, and the natural conjugation is the one-sign change that restores it.
 
 The lesson is not that the algebra lacks a current. It is that a bilinear of an element with its own conjugate cannot produce a four-vector of the algebra's own type, because the two factors multiply to a scalar and a frame rather than to a direction. The direction has to be supplied, and the word supplies it through the boost.
+
+### The Current Is the Natural Conjugate of the Mirror Bilinear
+
+The algebra does supply the current, with one further conjugation.
+
+*Proposition.* On the N-regular set of the word above,
+
+$$
+\tilde J_{\Phi}=i\bigl(\tilde\Xi\tilde\Xi^{*}\bigr)^{\natural}=i\,\bar{\tilde\Xi}\,\tilde\Xi^{\natural}.
+$$
+
+*Proof.* By the norm proposition $\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{2}$. The natural conjugation fixes the central $i$ and the real density and negates the vector part, so $\bigl(\tilde U_{\Psi,\mathrm b}^{2}\bigr)^{\natural}=\cosh\theta_{\mathrm{rap}}\,e_t-i\sinh\theta_{\mathrm{rap}}\,\vec u_{\mathrm b}=\tilde U_{\Psi,\mathrm b}^{-2}$. The outer $i$ then gives $i\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{-2}=\rho_{\mathrm{num}}\tilde V_{\Phi}=\tilde J_{\Phi}$. The second form is the antimorphism $(AB)^{\natural}=B^{\natural}A^{\natural}$ with $(\tilde\Xi^{*})^{\natural}=\bar{\tilde\Xi}$.
+
+**Checked numerically.** Over random words, with the scale, the angle, the rapidity, the boost axis, the rotor angle and the rotor axis all varied, the two sides agree in every slot to below $2\times10^{-15}$. On the numeric display of §*The Mirror Bilinear* the identity returns $2.42192\,i\,e_t+1.73481\,\vec e_x$, which is the current's own entry.
+
+**What the natural conjugation does.** It is the one-sign change the mirror needed. $\natural$ preserves the temporal slot and reverses the spatial part, so the conjugate of the mirror bilinear is the mirror read with the motion reversed. The direction is not added from outside: the algebra's two conjugations, star and then natural, give the current from the field alone.
+
+**What the identity does not settle.** It is a statement about the word on the N-regular set, not a conservation law. The divergence test of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J\bigr)$, reads the temporal slot and the divergence of the spatial part. The natural conjugation keeps the temporal slot and reverses the spatial part, so the two tests differ by twice the spatial divergence; where the spatial part is divergence-free they coincide. On the lightlike exact solution exhibited in that article the spatial part depends on time alone, the two divergences therefore coincide at $-2\,e^{-2Q_t}$, and neither vanishes. That solution has $\langle\tilde\Xi_R\rangle_\natural=0$: it lies on the cone, where the word and the polar current do not exist, so the identity says nothing there and conservation on the N-regular set stays open, as the polar article records.
+
+### The Conserved Hermitian Current of the Pair
+
+The Hermitian form of [Norm and Pairing Conventions](norm-and-pairing-conventions.html) supplies a current that is conserved. Write $\langle A,B\rangle_{*}=\mathrm{Sc}(A B^{*})$ for the Hermitian form and $\langle A\rangle_{*}=\mathrm{Sc}(A A^{*})$ for the Hermitian norm, both of [Norm and Pairing Conventions](norm-and-pairing-conventions.html). The star reverses the order of a product and sends the space unit to its negative, $e_{\imath}^{*}=-e_{\imath}$, so the space unit is anti-self-adjoint for the form, $\langle e_{\imath}A,B\rangle_{*}=-\langle A,e_{\imath}B\rangle_{*}$. Two consequences are used below: $\langle A,e_{\imath}A\rangle_{*}$ is pure imaginary, and
+
+$$
+\partial_{\imath}\langle A,e_{\imath}A\rangle_{*}=2i\,\operatorname{Im}\langle\partial_{\imath}A,e_{\imath}A\rangle_{*} .
+$$
+
+*Proposition, one element.* Let $\tilde\Xi$ solve the massless one-sided equation $\tilde\nabla_\Phi\tilde\Xi=0$. With
+
+$$
+j_0=\langle\tilde\Xi\rangle_{*},\qquad j_{\imath}=-i\langle\tilde\Xi,e_{\imath}\tilde\Xi\rangle_{*},
+$$
+
+the divergence vanishes, $\partial j_0/\partial r'_{t}+\sum_{\imath}\partial j_{\imath}/\partial r_{\imath}=0$.
+
+*Proof.* With $\tilde\nabla_\Phi=-i\partial/\partial r'_{t}+e_{\imath}\partial/\partial r_{\imath}$ the equation gives $\partial_{r'_{t}}\tilde\Xi=-i\,e_{\imath}\partial_{r_{\imath}}\tilde\Xi$. Put $c_{\imath}=\langle\partial_{r_{\imath}}\tilde\Xi,e_{\imath}\tilde\Xi\rangle_{*}$. Then
+
+$$
+\partial_{r'_{t}}\langle\tilde\Xi\rangle_{*}=2\operatorname{Re}\langle\partial_{r'_{t}}\tilde\Xi,\tilde\Xi\rangle_{*}=2\operatorname{Re}\bigl(-i\langle e_{\imath}\partial_{r_{\imath}}\tilde\Xi,\tilde\Xi\rangle_{*}\bigr)=2\operatorname{Re}\bigl(i\,c_{\imath}\bigr)=-2\operatorname{Im}c_{\imath},
+$$
+
+and by the second consequence $\partial_{r_{\imath}}j_{\imath}=-i\cdot2i\,\operatorname{Im}c_{\imath}=+2\operatorname{Im}c_{\imath}$; the sum is zero.
+
+*Proposition, the pair.* Let the two components solve the chiral pair $\tilde\nabla_\Phi\tilde\Xi_{R}=2\pi\nu_m\tilde\Xi_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R}$. With
+
+$$
+j_0=\langle\tilde\Xi_R\rangle_{*}+\langle\tilde\Xi_L\rangle_{*},\qquad j_{\imath}=i\langle\tilde\Xi_L,e_{\imath}\tilde\Xi_L\rangle_{*}-i\langle\tilde\Xi_R,e_{\imath}\tilde\Xi_R\rangle_{*},
+$$
+
+the same divergence vanishes.
+
+*Proof.* The pair gives $\partial_{r'_{t}}\tilde\Xi_{R}=i\bigl(2\pi\nu_m\tilde\Xi_{L}-e_{\imath}\partial_{r_{\imath}}\tilde\Xi_{R}\bigr)$ and $\partial_{r'_{t}}\tilde\Xi_{L}=i\bigl(2\pi\nu_m\tilde\Xi_{R}+e_{\imath}\partial_{r_{\imath}}\tilde\Xi_{L}\bigr)$. The mass terms of $\partial_{r'_{t}}j_0$ are $2\operatorname{Re}\bigl(i\,2\pi\nu_m(\langle\tilde\Xi_L,\tilde\Xi_R\rangle_{*}+\langle\tilde\Xi_R,\tilde\Xi_L\rangle_{*})\bigr)=2\operatorname{Re}\bigl(i\,2\pi\nu_m\,2\operatorname{Re}\langle\tilde\Xi_R,\tilde\Xi_L\rangle_{*}\bigr)=0$. The remaining terms are the one-element step in $\tilde\Xi_R$, with the sign of the spatial slot reversed for $\tilde\Xi_L$ because the second member carries $(\tilde\nabla_\Phi)^{\natural}$, and the two cancel. At $\nu_m=0$ the pair decouples and each summand is conserved separately, $(\langle\tilde\Xi_R\rangle_{*},-i\langle\tilde\Xi_R,e_{\imath}\tilde\Xi_R\rangle_{*})$ and $(\langle\tilde\Xi_L\rangle_{*},i\langle\tilde\Xi_L,e_{\imath}\tilde\Xi_L\rangle_{*})$.
+
+**Relation to the current.** The corpus's display of the current is $\tilde J_{\Phi}=ij_0e_t+\vec j$ with $j_0\ge0$, and direct expansion gives $j_0=\langle\tilde\Xi\rangle_{*}$ and $j_{\imath}=-i\langle\tilde\Xi,e_{\imath}\tilde\Xi\rangle_{*}$, that is
+
+$$
+\tilde J_{\Phi}=i\langle\tilde\Xi\rangle_{*}e_t-i\langle\tilde\Xi,e_{\imath}\tilde\Xi\rangle_{*}e_{\imath}.
+$$
+
+The components of the proposition are the corpus's own $j_0$ and $\vec j$, and $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi\bigr)=\partial j_0/\partial r'_{t}+\sum_{\imath}\partial j_{\imath}/\partial r_{\imath}$; what the proposition adds is that this test vanishes on the solutions named. On the pair the sum splits: each part carries the one-sided current of its own equation, the $L$ part with its spatial slot reversed, and the two-part current carries no cross product $\langle\tilde\Xi_R,\tilde\Xi_L\rangle_{*}$; $\tilde J_\Phi$ of the sum $\tilde\Xi_R+\tilde\Xi_L$ does carry it, in density and in flux, and does not vanish there.
+
+**Checked numerically.** On a superposition of two one-sided massless modes of real frequency $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi\bigr)$ is $8\times10^{-10}$ by a central difference at step $10^{-6}$, and the components $(j_0,j_{\imath})$ of the proposition give the same number; the spatial slots of the two agree and $j_0=-i[\tilde J_\Phi]_0$. A single massive plane wave gives $3\times10^{-12}$, its $\tilde J_\Phi$ being constant. On a two-mode superposition of massive plane waves the divergence of the two-part current is $2\times10^{-9}$ at the same step, and $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi\bigr)$ of the sum is $-5.41$ at the tested point. On the lightlike solution of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* one part vanishes, the two-part current is the components of $\tilde J_\Phi$, and the divergence is $-2\,e^{-2Q_t}$, as that article states.
+
+**On the cone.** The Hermitian norm is definite, $\langle\tilde\Xi\rangle_{*}\ge0$ with equality only at the zero element, where the quaternion norm $\langle\tilde\Xi\rangle_{\natural}=\tilde\Xi\,\tilde\Xi^{\natural}$ is indefinite. On a one-sided massless plane wave the polarisation is a zero divisor, $\tilde\Xi\,\tilde\Xi^{\natural}=0$, and the Hermitian norm is positive ($0.958$ for the tested polarisation, whose normalisation is free), so $j_0=\langle\tilde\Xi\rangle_{*}>0$ there and the Hermitian current does not vanish: the current is defined at the events where the polar word is not.
+
 
 ## The Doubling of the Rate
 
@@ -149,13 +214,15 @@ The strongest objection is that the naming is arbitrary. One could call the curr
 
 The second objection is that the phase is unobservable and therefore not a fluid variable. The answer is that the phase is unobservable only up to the half turn, and that the half turn is a global shift while the phase's gradient is local. The gradient is the momentum and it is observable through the current; the phase itself is the potential of that momentum. A fluid's velocity potential is a coordinate, and the corpus's phrase for the phase is exactly that.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The current is the bilinear the reading takes; its own mirror is $i\tilde\Xi\tilde\Xi^{*}$, and the reading declares its current as the frame-carrying bilinear read from the boost factor rather than deriving it from the even algebra. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## What Is Established and What Is Interpretation
 
-Established. That the current is invariant under the phase and under the rotor, and that it equals the density times the boost's inverse square. That the spin is invariant under the phase and under the boost, and that it equals the density times the rotor's image of the declared axis. That the norm is invariant under both frames and reads the phase doubled. That $i\tilde\Xi\tilde\Xi^{*}$ has the temporal slot of the current and the reversed spatial part. That the current's natural norm is $-\rho_{\mathrm{num}}^{2}$. That a two-branch superposition has density beating at the difference of the rates and norm argument running at their sum. That the derivative of the word separates into four brackets of four types.
+Established. That the current is invariant under the phase and under the rotor, and that it equals the density times the boost's inverse square. That the spin is invariant under the phase and under the boost, and that it equals the density times the rotor's image of the declared axis. That the norm is invariant under both frames and reads the phase doubled. That $i\tilde\Xi\tilde\Xi^{*}$ has the temporal slot of the current and the reversed spatial part. That the current is the algebra's own element, $\tilde J_{\Phi}=i(\tilde\Xi\tilde\Xi^{*})^{\natural}=i\bar{\tilde\Xi}\,\tilde\Xi^{\natural}$ on the N-regular set, the natural conjugate of that bilinear. That the current's natural norm is $-\rho_{\mathrm{num}}^{2}$. That a two-branch superposition has density beating at the difference of the rates and norm argument running at their sum. That the derivative of the word separates into four brackets of four types.
 
 Interpretation. That the current is the fluid's current and the spin is the fluid's spin. That the phase's gradient is the momentum. That the doubling of the rate is the origin of zitterbewegung. That the underdetermination of the four brackets is the spin-half fluid's non-closure rather than a defect of the algebra. Each of these is argued in the case articles and none is proved here.
 
-It is not claimed that the three bilinears exhaust the quadratic invariants of the algebra; they exhaust those built from the word's own factors. It is not claimed that $i\tilde\Xi\tilde\Xi^{*}$ is not conserved; the corpus records a non-conservation on one class of solutions and leaves the general question open. It is not claimed that the four brackets are independent, only that no bilinear separates them.
+It is not claimed that the three bilinears exhaust the quadratic invariants of the algebra; they exhaust those built from the word's own factors. Conservation is recorded, not settled. §*The Conserved Hermitian Current of the Pair* proves that the Hermitian current is conserved on the one-sided massless solution, where it is the corpus's test of $\tilde J_\Phi$ read in components, and that the two-part current is conserved on the pair; $\tilde J_\Phi$ of the sum is not conserved on a two-mode massive superposition, and on the lightlike zero-divisor solution of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* the divergence is $-2e^{-2Q_t}$. It is not claimed that the four brackets are independent, only that no bilinear separates them.
 
 ## Summary
 
@@ -163,7 +230,7 @@ The word's four factors and the algebra's three bilinears are the subject. Each 
 
 The count of independent readings is therefore three against four factors, and the phase and the spin never appear in one bilinear. The algebra's own product $i\tilde\Xi\tilde\Xi^{*}$ does not add a reading: it re-reads the scale and the boost with the spatial part reversed, and the reversal is the star conjugation cancelling the rotor.
 
-The current's square is $-\rho_{\mathrm{num}}^{2}$ and its length is the density. The norm's argument runs at twice the field's phase, which fixes the phase's range to a half turn and makes a two-branch superposition beat at the difference of its rates while its norm's argument runs at their sum.
+The current's square is $-\rho_{\mathrm{num}}^{2}$ and its length is the density; the current itself is the natural conjugate of the algebra's mirror bilinear. The norm's argument runs at twice the field's phase, which fixes the phase's range to a half turn and makes a two-branch superposition beat at the difference of its rates while its norm's argument runs at their sum.
 
 The derivative of the word separates into four brackets of four types, and the bilinears supply the values of two and the derivatives of none in isolation. That is the non-closure of the spin-half fluid in the algebra's own terms, and it is why the scalar case closes on two brackets and the spinor case does not.
 
@@ -183,6 +250,9 @@ The derivative of the word separates into four brackets of four types, and the b
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ | Spin element |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm |
 | $\tilde\nabla_\Phi$ | Algebra's derivative, $-ie_t\partial_{r'_{t}}+\vec\nabla_\Phi$ |
+| $\langle A,B\rangle_{*}=\mathrm{Sc}(AB^{*})$, $\langle A\rangle_{*}$ | Hermitian form and Hermitian norm |
+| $j_0=\langle\tilde\Xi\rangle_{*}$, $j_{\imath}=-i\langle\tilde\Xi,e_{\imath}\tilde\Xi\rangle_{*}$ | Conserved Hermitian current, one-sided solution |
+| $j_0=\langle\tilde\Xi_R\rangle_{*}+\langle\tilde\Xi_L\rangle_{*}$, $j_{\imath}=i\langle\tilde\Xi_L,e_{\imath}\tilde\Xi_L\rangle_{*}-i\langle\tilde\Xi_R,e_{\imath}\tilde\Xi_R\rangle_{*}$ | Conserved Hermitian current of the pair |
 
 ## Further Reading
 

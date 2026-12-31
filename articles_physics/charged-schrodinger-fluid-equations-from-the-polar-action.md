@@ -212,6 +212,8 @@ There is no spin current, and the reason is not a vanishing momentum but an abse
 
 **The connection's back-reaction.** The connection is external throughout. Whether the functional's variation with respect to $\tilde A_\Phi$ reproduces the Maxwell equation with the phase current as source is the polar companion's question, and the answer would close the loop between the two Noether currents.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Summary
 
 The coupled polar action of the Schrödinger field varies into the charged fluid's equations. The connection is a central imaginary addition to the bracket, so it joins the phase and reaches nothing else: continuity survives with the mechanical momentum as the velocity, the quantum potential keeps Madelung's form, and the single vanishing momentum stays vanishing. The vorticity identity is obtained without the equation, because the velocity is a shifted gradient and the curl of a gradient is zero. The coupling adds one thing the free chart does not have, a redundant direction, and the direction is the phase, whose conjugate momentum is the charge. Nothing in the fluid's equations changes except the velocity, and that is the exact content of the polar companion's sentence that the connection is a shift and not a factor.

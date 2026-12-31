@@ -88,6 +88,8 @@ Not the sign of the energy: in the standard treatment that is the sign of a Hami
 - It does not claim the two sheets are related by a symmetry.
 - It does not claim the constraint's fluid consequence (a speed locked to a spin angle), which belongs to another article.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The sign is anatomy of the word, not an addition of the reading. See [The Relativistic Quantum Space as a Fluid](../articles_physics/the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Five-Sentence Summary
 
 1. $\varepsilon$ is the scalar part over the modulus of the norm, a function of four parameters, complex off the orthogonal locus and vanishing at a rotor angle of $\pi$ with orthogonal axes.

@@ -50,6 +50,10 @@ For $\vec s_\Psi=(0.3,0,0.4)$ and a sharp measurement along $e_z$, $p_+=\tfrac12
 
 It does not derive the frequency interpretation, does not select a preferred observable or basis, and does not replace Gleason's theorem in higher dimensions. It does not claim that the Hermitian form alone determines a dynamical law. It states that the form of the assignment and the objects it relates are fixed by the algebra.
 
+## The Probability Fluid and the Pilot Wave
+
+The flow of the polar word states the same assignment in a second language: the pair of density and current, with the equivariance of the density along the flow. The identification of a weight with a typical initial beable is the same imported postulate and not a derivation. The reading is optional: The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach.
+
 ## Five-Sentence Summary
 
 1. State and observable are Hermitian elements of one sector.

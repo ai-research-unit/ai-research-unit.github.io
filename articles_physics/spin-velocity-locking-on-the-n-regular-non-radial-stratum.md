@@ -187,6 +187,8 @@ with the sign the branch's, so the velocity's transport is tied to the spin's �
 
 The lock is a constraint on the state and not a dynamics. It reduces the number of independent fields and it does not close the system.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The locking is a kinematics of the word; the reading adds nothing to it and asks nothing of it. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## What Is Established and What Is Interpretation
 
 Established. The closed form of $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})$, checked on six configurations. The theorem that $\Sigma_{10}$ is exactly the orthogonal locus with $c_b^{2}c_a^{2}=1$, proved from that form. The dimension count of six. The kinematic table, checked against the word at three spin angles. The absence of a finite rapidity at the antipode, checked at three rapidities. The helicity formula in the aligned configuration, checked at three angles.

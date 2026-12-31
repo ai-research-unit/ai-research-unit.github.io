@@ -151,7 +151,7 @@ $$
 
 the first term because $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ is a gradient and the phase's single valuedness makes its circulation an integer multiple of $h$, the second because the circulation of the vector potential is the magnetic flux through any surface the loop bounds.
 
-The canonical quantisation is untouched and the mechanical one is shifted. *The Nodal Set and Quantized Circulation* proves that a loop linking a nodal line carries $\oint\vec p\cdot\mathrm{d}\vec l=h n$, and that the circulation of $\vec p/m$ is $hn/m$. That statement is unchanged, because it is a statement about the angle and the nodes and neither the coupling nor the connection enters it. What the coupling changes is the fluid's circulation, and it changes it by the flux: $\omega=qF/m$, so the loop integral of the velocity is $h n/m+q\digamma_{\mathrm{flx}}/m$.
+The canonical quantisation is untouched and the mechanical one is shifted. [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) proves that a loop linking a nodal line carries $\oint\vec p\cdot\mathrm{d}\vec l=h n$, and that the circulation of $\vec p/m$ is $hn/m$. That statement is unchanged, because it is a statement about the angle and the nodes and neither the coupling nor the connection enters it. What the coupling changes is the fluid's circulation, and it changes it by the flux: $\omega=qF/m$, so the loop integral of the velocity is $h n/m+q\digamma_{\mathrm{flx}}/m$.
 
 The flux term survives where the field strength vanishes on the loop. A loop encircling a solenoid has $\vec B=0$ on itself and $\digamma_{\mathrm{flx}}\ne0$ through it, so its mechanical circulation is shifted while its vorticity is zero at every point it passes. **The fluid's circulation is therefore not determined by the vorticity it carries**, because the potential is not determined by the field. The free article's identification of circulation with the winding of one function is exactly what the coupling breaks, and the break is topological and not dynamical.
 
@@ -285,6 +285,8 @@ Interpretation. That the mechanical velocity *is* a fluid's velocity rather than
 
 Not claimed. It is not claimed that the charged fluid has a vorticity dynamics: its vorticity is a function of the connection and obeys no transport law. It is not claimed that it is a superfluid, a condensate, or a plasma in the dynamical sense. It is not claimed that the quantum stress is a pressure, or that the charge repairs the sign of the charge density. It is not claimed that the connection supplies the missing closure of the general field: the general field's brackets are underdetermined in the free case, and the coupling, being central, does not change that.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The pair $(\rho_{\mathrm{chg}},\vec j)$ with $\rho_{P}=\lvert\rho_{\mathrm{chg}}\rvert$ and the guidance $\vec v=\vec j/\rho_{P}$ are that reading here, with the mechanical velocity the coupling supplies; the flow line of $\vec v$ is the beable. Continuity carries $\rho_{P}$ along the flow, the frequency statement is the empirical bridge and is not used by the guidance, and the reading is exact off the nodal set. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Summary
 
 The charged Klein–Gordon equation is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$, and the word is the free article's $\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon$ substituted into it.
@@ -328,7 +330,7 @@ The charge-sign boundary moves with the potential at $|qa'_t|=|E|$ and is invari
 - *The Lagrangian and the Klein–Gordon Equation in Polar Variables*, for the action and the current in the chart.
 - [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html), for the central connection and the curvature.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), for the localisation that produces the coupling.
-- *The Nodal Set and Quantized Circulation*, for the winding the flux is added to.
+- [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html), for the winding the flux is added to.
 - [The Clebsch Potentials and the Rank of the Vorticity](the-clebsch-potentials-and-the-rank-of-the-vorticity.html), for the rank table this fluid fills differently.
 - [The Equation of State and the Barotropic Condition](the-equation-of-state-and-the-barotropic-condition.html), for the criterion the charged fluid still fails.
 - *The Klein Paradox in Biquaternionic Form*, for the field theory of the charge-sign boundary.

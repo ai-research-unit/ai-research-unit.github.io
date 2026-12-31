@@ -103,6 +103,8 @@ with the branch's sign, so the velocity's transport is tied to the spin's — bu
 - It does not claim the antipode's null velocity is a massless particle.
 - It does not claim to impose the Frenkel condition or to supply the spin's transport.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The locking is anatomy of the word; the reading neither needs it nor changes it. See [The Relativistic Quantum Space as a Fluid](../articles_physics/the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## Five-Sentence Summary
 
 1. The stratum needs $N\neq0$ and $B^{2}=0$, which is two real conditions on eight parameters, giving six dimensions and, after scale and phase, one internal angle plus a direction and a transverse axis.

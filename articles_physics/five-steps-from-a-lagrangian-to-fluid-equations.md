@@ -87,7 +87,7 @@ Where the bijection fails, and the failure is part of the definition. Three loci
 | field | the singular set | what fails there | where it is stated |
 | --- | --- | --- | --- |
 | spinor, scalar | the zero-divisor cone $N(\tilde\Xi)=0$ | no polar decomposition exists; the field has no density | [The Domain of the Polar Decomposition](the-domain-of-the-polar-decomposition-n-regular-elements-and-the-zero-divisor-cone.html) |
-| scalar, Schrödinger | the nodal set $\varrho=0$ | the phase is undefined, the velocity diverges | The Nodal Set and Quantized Circulation |
+| scalar, Schrödinger | the nodal set $\varrho=0$ | the phase is undefined, the velocity diverges | [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) |
 | matrix, $\mathrm{SU}(4)$ | the crossings $\rho_{k}=\rho_{l}$ | the pair's guidance entry is $0/0$ | [The SU(4) Fluid Equations](su4-fluid-equations-from-the-primordial-action.html) |
 
 The three are one phenomenon at three rungs, and the article says so because a reader will otherwise read them as three defects. In each case the word's map ceases to be a bijection: at the cone the field is not invertible and the word does not exist; at the node the scale vanishes and the phase's coordinate degenerates; at the crossing two eigenvalues coincide and the frame's action on the pair is undefined. The fluid chart is a chart, and a chart has a singular locus. The field equations survive where the chart does not, and that asymmetry is the subject of the third of this article's equivalences.

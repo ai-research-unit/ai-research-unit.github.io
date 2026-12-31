@@ -104,7 +104,7 @@ The two families are the answer to the obvious objection. The objection says tha
 
 The nodal set is where the field vanishes and the cone is where its norm vanishes, and the second contains the first and is strictly larger. For the scalar field the two coincide, because the centre's norm is $\Xi_t^{2}$ and a vanishing norm is a vanishing field. For the spinor field they do not.
 
-On the centre the element is a single complex number, the norm is its square, and the norm vanishes exactly when the number does. So the scalar fluid's chart fails exactly at the wave's nodes, and there the density vanishes too, which is why the scalar fluid can be read as a fluid with vortices rather than as a chart with holes. The Nodal Set and Quantized Circulation works that case and the difference is its subject.
+On the centre the element is a single complex number, the norm is its square, and the norm vanishes exactly when the number does. So the scalar fluid's chart fails exactly at the wave's nodes, and there the density vanishes too, which is why the scalar fluid can be read as a fluid with vortices rather than as a chart with holes. [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) works that case and the difference is its subject.
 
 **In the spinor case the chart fails where the fluid is loudest.** Both families above have a non-vanishing density on part of their extent, so the chart's boundary cuts through the region where a fluid reading would be most confident. That is a structural fact about the algebra and it is the reason this article exists.
 
@@ -164,6 +164,8 @@ What a reader should not conclude. That the chart's failure is a failure of the 
 
 What a reader should conclude. That the fluid reading is exact on the interior of the domain, that its boundary is populated, and that the population is physically named. That is the precise sense in which the reading is a chart.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading is exact off the zero-divisor cone, which is its boundary and is of measure zero. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## What Is Established and What Is Interpretation
 
 Established. That the word exists exactly on the elements of nonzero norm. That the cone is a complex hypersurface of real codimension two, checked along all eight coordinate directions at a zero divisor. That it is a cone, checked at three scales. That the two families lie on it with non-vanishing density. That the scalar case's cone is the nodal set and the spinor case's is strictly larger. That the Klein–Gordon and Dirac flows do not preserve the cone, checked at two times each. That the Schrödinger flow does.
@@ -199,4 +201,4 @@ The domain is a condition at each event. The Klein–Gordon flow and the Dirac f
 - David Hestenes, "Space–time structure of the Dirac theory," in *Clifford Algebras and their Applications in Mathematical Physics* (Reidel, 1986), for the spinor as a frame and the extent of the frame description.
 - Roger Penrose and Wolfgang Rindler, *Spinors and Space-Time*, vol. 1 (Cambridge University Press, 1984), for the null flag and the two-component spinor as a degenerate direction.
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the nodal set of the non-relativistic fluid and the limits of the reading.
-- The companion articles: [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), The Nodal Set and Quantized Circulation, The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html).
+- The companion articles: [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html), The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Spectrum of a Biquaternion](the-spectrum-of-a-biquaternion.html).

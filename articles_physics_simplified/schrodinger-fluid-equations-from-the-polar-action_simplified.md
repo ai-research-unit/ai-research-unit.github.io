@@ -79,6 +79,10 @@ The action is first order in time, so $p_\varrho=\partial\mathcal L_{\mathrm{fl}
 
 Each is a property of the order of the equation and not of the correspondence. **A reader who carries the relativistic fluid's two sheets, its $\gamma$ or its mass shell into this chart will look for them and conclude the map failed.**
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use.
+
 ## Five-Sentence Summary
 
 1. The polar action has two coordinates, and each fluid equation is one coordinate's Euler–Lagrange equation rather than a combination of components.

@@ -188,6 +188,8 @@ It is not a conserved quantity. It is a function of the word's parameters at an 
 
 What it is. The scalar part of the element relative to the modulus of its norm: the one number in the word that mixes the two frames, and therefore the one that detects a degeneracy of the spectrum.
 
+**The reading.** The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The sign is a derived number of the word and not a datum the reading adds. See [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+
 ## What Is Established and What Is Interpretation
 
 Established. That $\varepsilon$ is the scalar part over the modulus and is a function of four parameters, displayed as two cosines and a dot product. That it is complex off the orthogonal locus, real on it, and zero at $\theta_{\mathrm{rot}}=\pi$ with $\kappa=0$, checked at three rapidities. That $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})=1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$, checked at six random configurations. That the sector is exactly the locus $\varepsilon=\pm1$, proved from that display. That $\lvert\varepsilon\rvert=1$ is a seven-dimensional level set containing the six-dimensional sector, with the numerical counterexample $0.468467+0.847037i$. That the rigidity constraint is the sector's defining identity and has two branches.

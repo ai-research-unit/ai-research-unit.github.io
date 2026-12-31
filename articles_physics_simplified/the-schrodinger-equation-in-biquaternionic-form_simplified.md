@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. The field is one complex number, not one element
 
-The case of a glyph carries the coefficient and the tilde the vector part, and a field that stays in the centre carries no vector part and so takes no tilde. The spin-zero field has one amplitude and one phase at each point: $\Xi\in\mathbb B_C=\operatorname{span}_{\mathbb R}\{e_t,ie_t\}$, of complex dimension one. Nothing stands behind it, and the polar form $\Xi=\varrho e^{i\theta}$ is undefined only at $\Xi=0$, a point and not the zero-divisor cone of the element-valued writing.
+The case of a glyph carries the coefficient and the tilde the vector part, and a field that stays in the centre carries no vector part and so takes no tilde. The spin-zero field has one amplitude and one phase at each point: $\Xi\in\mathbb B_C=\operatorname{span}_{\mathbb R}\{e_t,ie_t\}$, of complex dimension one. The polar form $\Xi=\varrho e^{i\theta}$ is undefined only at $\Xi=0$, a point and not the zero-divisor cone of the element-valued writing.
 
 ### 2. The operator is real, and that is forced
 

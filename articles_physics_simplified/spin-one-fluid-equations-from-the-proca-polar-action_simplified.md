@@ -43,6 +43,10 @@ The two branches differ by the sign of the mass term and by the sign of the char
 
 The count of conserved densities is one, the charge, and no spin: the spin of the massive vector is not in the chart, because the material sector's word carries the direction of the flow and not an orientation.
 
+## The Probability Fluid and the Pilot Wave
+
+The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use.
+
 ## Five-Sentence Summary
 
 1. The polar action's field term is a full quadratic minus the divergence's square, with the field strength written as $r\Omega+dr\wedge u$ in the chart.
