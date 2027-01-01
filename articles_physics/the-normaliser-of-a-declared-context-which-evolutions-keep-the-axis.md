@@ -60,3 +60,4 @@ It does not claim einselection or a pointer basis. It does not claim that any ph
 - [Decoherence as Idempotent Projection](decoherence-as-idempotent-projection.html)
 - [The Chosen Axis: One Direction, One Involution, One Bit](the-chosen-axis-one-direction-one-involution-one-bit.html)
 - [The Normaliser: The Unitaries That Keep One Axis](../articles_maths/the-normaliser-the-unitaries-that-keep-one-axis.html), the algebraic counterpart.
+- [Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), for the third stability notion — the normaliser — kept distinct from the fixed points and the stable tower of its record criterion.

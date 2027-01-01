@@ -751,6 +751,11 @@
 <a href="articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit</a>
 <!-- the dual-number centraliser: an isotropic vector, the element and its minimal polynomial, the centraliser, its idempotents, why no Hermitian element reaches this row, what a declaration without a question means -->
 
+### Ocean-Particle Theory
+
+<a href="articles_physics/ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>
+<!-- An additional theory, independent from the core of the Biquaternion Universe theory: the excitations are quantum and particles are transient localized excitations of a medium; a record is an excitation the declared channel leaves fixed and that has no lower rung; the selection step is not supplied. -->
+
 ## Biquaternion Universe Material Physics
 
 <!-- **The action layer of the material sector.** The category answers one question — what

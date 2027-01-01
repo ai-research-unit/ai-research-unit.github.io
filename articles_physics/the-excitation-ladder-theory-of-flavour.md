@@ -202,7 +202,7 @@ The first is a dispersion relation. A medium has $\omega(k)$, and a tower is the
 
 The corpus supplies exactly the ontology this theory wants, and none of the dynamics. The biquaternion algebra is field-first: a module, spin structures, no points. It has no dispersion relation, because it is kinematics. The first debt is therefore one the corpus cannot pay, and claiming otherwise would be the one unrecoverable error available here.
 
-What the theory does not owe is a derivation of three. Three is what the charged-lepton tower measures; the count is an input, and a theory that owed three would have assumed its own answer.
+What the theory does not owe is a derivation of three. Three is what the charged-lepton tower measures; the count is an input, and a theory that owed three would have assumed its own answer. A different additional theory in the corpus reuses this article's rung-1 stability clause as one half of its criterion for a record — [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html): a record is an excitation with no lower rung that the declared channel also leaves fixed; the two halves are not the same property.
 
 ## The Ledger
 
@@ -284,3 +284,4 @@ The letter $\rho$ carries the mass ratio in this article and is given the subscr
 - [Lepton Flavour in the Primordial Model: No Generator Joins the Two Copies](lepton-flavour-in-the-primordial-model.html). The operator's chiral structure, and the question of the generation matrix that the mass sector leaves open.
 - [The Primordial Model: Four Lines, Fifteen Generators, One Declaration](the-primordial-model-four-lines-fifteen-generators-one-declaration.html). The frame whose module the ladder multiplies.
 - `articles_internal/the-measured-dimensionless-numbers.md`. The same twelve masses as entries $01/31$ to $10/31$, with Koide's $Q$ quoted for all four rows and the reason it is a relation and not one of the thirty-one.
+- [Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), for the additional theory that reuses this article's rung-1 stability clause in a criterion for a record.

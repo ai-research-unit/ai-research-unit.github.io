@@ -75,6 +75,8 @@ Kept: local conservation $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$ with the excha
 | [The Creation Tension and Its Conservation](the-creation-tension-and-its-conservation.html) | the stress and its signs, the boost, the combined sector, the sector exchange |
 | [Micro-Grain, Open Problems and Observational Status](micro-grain-open-problems-and-observational-status.html) | the micro-grain, the discrete-gravity comparisons, the four open items, the observational ledger |
 
+An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), imports this layer's micro-grain and its creation ledger and does not belong to this subcategory: it adds one hypothesis this layer does not make, that the excitations on the grain are quantum, and it reads the same rate as the handle on a selection problem it does not close.
+
 ## The Model in One Table
 
 | issue | status |
@@ -95,3 +97,4 @@ Kept: local conservation $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$ with the excha
 - [Creation Pressure and the Two Branches](creation-pressure-and-the-two-branches.html), for the thermodynamics and the branches.
 - [The Creation Tension and Its Conservation](the-creation-tension-and-its-conservation.html), for the stress and the exchange.
 - [Micro-Grain, Open Problems and Observational Status](micro-grain-open-problems-and-observational-status.html), for the ledger.
+- [Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), for the additional theory that imports this layer's micro-grain and creation ledger.

@@ -225,3 +225,7 @@
 <a href="../articles_physics/worked-case-one-axis-two-sectors-the-projector-and-the-null-ray.html">Worked Case: One Axis, Two Sectors — the Projector and the Null Ray</a>
 
 <a href="../articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit</a>
+
+### Ocean-Particle Theory
+
+<a href="../articles_physics/ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>

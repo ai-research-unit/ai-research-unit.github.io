@@ -757,6 +757,11 @@
 <a href="articles_physics_simplified/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit_simplified.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit (simplified)</a>
 <!-- the dual-number centraliser with no non-trivial idempotent; the Hermitian reality condition supplies the bit. -->
 
+### Ocean-Particle Theory
+
+<a href="articles_physics_simplified/ocean-particle-theory-transient-excitations-records-and-the-selection-gap_simplified.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap (simplified)</a>
+<!-- An additional theory, independent from the core of the Biquaternion Universe theory, in the simplified register: a medium whose particles are transient localized excitations and whose excitations are quantum; a record is an excitation the declared channel leaves fixed and that has no lower rung; the selection step is not supplied. -->
+
 ## Biquaternion Universe Material Physics
 
 <!-- **The action layer of the material sector.** The category answers one question — what

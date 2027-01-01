@@ -74,7 +74,7 @@ the unit slice of the reduced layer's non-negative cone ([The Non-Negative Cone 
 
 ## 6. What This Article Does Not Claim
 
-It does not claim that $\mathbb{B}$ is a quotient of, or maps onto, the reduced algebra. It does not claim that the reduced star is the biquaternion star's opposite; the restriction of the biquaternion star is the reduced star. It states no dynamics and no field equation.
+It does not claim that $\mathbb{B}$ is a quotient of, or maps onto, the reduced algebra. It does not claim that the reduced star is the biquaternion star's opposite; the restriction of the biquaternion star is the reduced star. It states no dynamics and no field equation. An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), cites this article's 'canonical inside $\mathbb{B}_{\mathrm{red}}$ and chosen in $\mathbb{B}$' as the exact statement of what its preferred-basis reading supplies a provenance for; the choice stays external to the algebra.
 
 ## Summary
 
@@ -108,3 +108,4 @@ It does not claim that $\mathbb{B}$ is a quotient of, or maps onto, the reduced 
 - [The Non-Negative Cone and the Coordinatewise Order of the Reduced Biquaternions](../articles_maths/the-non-negative-cone-and-the-coordinatewise-order-of-the-reduced-biquaternions.html).
 - [The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton](the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html), the dictionary this algebra serves.
 - [The Reduced Biquaternion Algebra: A Commutative Two-Dimensional Layer](../articles_maths/the-reduced-biquaternion-algebra-a-commutative-two-dimensional-layer.html) and [The Centraliser of a Hermitian Root: The Copy of the Reduced Algebra](../articles_maths/the-centraliser-of-a-hermitian-root-the-copy-of-the-reduced-algebra.html), the algebraic counterparts.
+- [Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), for the additional theory that reads the choice of copy this article locates, and adds no derivation of it.

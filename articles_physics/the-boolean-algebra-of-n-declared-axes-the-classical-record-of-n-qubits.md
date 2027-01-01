@@ -47,7 +47,7 @@ The state's diagonal coordinates in the $n$-fold Peirce basis are the $2^n$ Born
 
 ## 5. What This Article Does Not Claim
 
-It does not claim that $\mathbb{C}^{2^n}$ is $C(X)$ for a connected record space. It does not claim a macroscopic apparatus, a scale, a dynamics or an outcome rule. It does not claim that the symmetric group is a physical symmetry; it is the atom permutations of the normaliser.
+It does not claim that $\mathbb{C}^{2^n}$ is $C(X)$ for a connected record space. It does not claim a macroscopic apparatus, a scale, a dynamics or an outcome rule. An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), takes this finite record as the only record space available and proposes that a record is an excitation the declared channel leaves fixed and that has no lower rung; it adds neither a scale nor an outcome rule. It does not claim that the symmetric group is a physical symmetry; it is the atom permutations of the normaliser.
 
 ## Summary
 
@@ -73,3 +73,4 @@ It does not claim that $\mathbb{C}^{2^n}$ is $C(X)$ for a connected record space
 - [The Normaliser of a Declared Context: Which Evolutions Keep the Axis](the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html)
 - [The Informational Sector: Multi-Qubit Composition, Entanglement and Entropy](the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html)
 - [The Boolean Algebra of $n$ Declared Axes](../articles_maths/the-boolean-algebra-of-n-declared-axes.html), the algebraic counterpart.
+- [Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), for the record criterion proposed on this finite record, and the macroscopic limit it does not supply.

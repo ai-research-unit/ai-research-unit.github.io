@@ -143,7 +143,7 @@ At the present epoch creation exceeds annihilation, so the average is expansion,
 
 ## What This Article Does Not Claim
 
-It does not derive $\Lambda$: the identification is an ansatz. It does not derive the creation rate: $\Gamma$ is an input, and the coupling that sets it is open. It does not claim the dark branch is testable as against $\Lambda$CDM: the background coincides with it. It does not claim the baryon branch is viable: it is rejected. It does not claim the fixed point is reached from a generic initial state: $g=3$ is repulsive, so a constant dark density is a condition assumed for the epoch, not an outcome.
+It does not derive $\Lambda$: the identification is an ansatz. It does not derive the creation rate: $\Gamma$ is an input, and the coupling that sets it is open. It does not claim the dark branch is testable as against $\Lambda$CDM: the background coincides with it. It does not claim the baryon branch is viable: it is rejected. It does not claim the fixed point is reached from a generic initial state: $g=3$ is repulsive, so a constant dark density is a condition assumed for the epoch, not an outcome. An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), uses $w_{\mathrm{eff}}=-\Gamma/(3H)$ as its only handle and inherits this row's verdict: the bound $|\Gamma/H-3|<0.06$ constrains an input and is not a test.
 
 ## Further Reading
 
@@ -151,3 +151,4 @@ It does not derive $\Lambda$: the identification is an ansatz. It does not deriv
 - [The Creation Tension and Its Conservation](the-creation-tension-and-its-conservation.html), for the stress whose pressure $p_c$ is.
 - [FLRW in the Frame Route](flrw-in-the-frame-route.html), for the frame the Friedmann equations are written on.
 - [Micro-Grain, Open Problems and Observational Status](micro-grain-open-problems-and-observational-status.html), for the open items.
+- [Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), for the additional theory whose only handle on its event rate is this article's $w_{\mathrm{eff}}=-\Gamma/(3H)$.

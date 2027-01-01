@@ -62,7 +62,7 @@ At the present epoch creation exceeds annihilation, so the average is expansion,
 
 ## What This Article Does Not Claim
 
-It does not claim the model is a corpus result or derived from $\mathbb B$. It does not claim a new prediction. It does not claim the micro-grain construction. It does not claim $\Lambda$ is derived rather than identified. It does not claim the baryon branch is viable. It does not claim the fixed point is attracting. It does not use energy conditions as a criterion: what is kept is local conservation with exchange and a negative-pressure tension, not a negative-energy density.
+It does not claim the model is a corpus result or derived from $\mathbb B$. It does not claim a new prediction. It does not claim the micro-grain construction. It does not claim $\Lambda$ is derived rather than identified. It does not claim the baryon branch is viable. It does not claim the fixed point is attracting. It does not use energy conditions as a criterion: what is kept is local conservation with exchange and a negative-pressure tension, not a negative-energy density. An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), takes this grain as its medium and adds one hypothesis this article does not make, that the excitations on it are quantum; the coupling that sets $\Gamma$ is one of the four open items it inherits.
 
 ## Further Reading
 
@@ -70,3 +70,4 @@ It does not claim the model is a corpus result or derived from $\mathbb B$. It d
 - [Creation Pressure and the Two Branches](creation-pressure-and-the-two-branches.html), for the thermodynamics.
 - [The Creation Tension and Its Conservation](the-creation-tension-and-its-conservation.html), for the stress and the exchange.
 - [Introduction to the Biquaternion Universe](introduction-to-the-biquaternion-universe.html), for the core theory this subcategory is independent of.
+- [Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), for the additional theory that takes this grain as its medium and adds quantum excitations on it.
