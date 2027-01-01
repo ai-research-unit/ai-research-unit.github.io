@@ -21,7 +21,7 @@ The metric's wave: $\lvert\nu_{t'}\rvert=\lvert\nu_\Phi\rvert$, speed $1$, no di
 
 ### 3. The pair and the quantum potential
 
-$\partial_{t'}\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{chg}}\vec v)=0$ and $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}$ with $\digamma_{\mathrm{qnt}}=-\Box_\Phi\varrho/(8\pi^{2}\nu_m\varrho)$. There is **no equation of state at a point**: the quantum term gives a stress and not a pressure. The layer is first-quantised: its number is conserved, the ocean's is not. The polar reading of this layer's element is the corpus's probability fluid; the layer is the ocean's excitation content and not the medium, whose only wave equation is the metric's.
+$\partial_{t'}\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{chg}}\vec v)=0$ and $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}$ with $\digamma_{\mathrm{qnt}}=-\Box_\Phi\varrho/(8\pi^{2}\nu_m\varrho)$. There is **no equation of state at a point**: the quantum term gives a stress and not a pressure. The layer is first-quantised: its number is conserved, the ocean's is not. The polar reading of this layer's element is the corpus's probability fluid; the layer is the ocean's excitation content and not the medium, whose only wave equation is the metric's ([The Spacetime Medium and the Probability Fluid](../articles_physics/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html)).
 
 ### 4. The selection gap as two absences
 

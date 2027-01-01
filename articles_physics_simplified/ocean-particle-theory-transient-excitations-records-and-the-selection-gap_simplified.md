@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The theory is an additional theory, independent of the core framework and stated as such. Spacetime is a medium; a particle is a transient localized excitation of it, created and annihilated, with no identity that persists and no trajectory; the excitations are quantum and the medium is not; and a record is an excitation the dynamics does not take out of itself. It sharpens the ontology and offers a candidate criterion for what counts as a record; it does not close the measurement problem, and the selection step — what makes one record actual — is not supplied.
 
-**Symbols:** $\Gamma=\dot N/N=\dot n/n+3H$ creation rate, $g=\Gamma/H$, $p_c=-(\rho+p)\Gamma/(3H)$ creation pressure, $w_{\mathrm{eff}}=-g/3$, $\vec u$ the declared pointer axis, $\Pi_\pm=\tfrac12(e_t\pm i\vec u)$ the pointer idempotents, $\mathbb A_{\vec u}$ the declared context, $\mathbb C^{2^n}$ the classical record of $n$ declared axes, O1, O2, O18, O19 the algebraic obstructions, $w_2$ the second Stiefel–Whitney class.
+**Symbols:** $\Gamma=\dot N/N=\dot n/n+3H$ creation rate, $g=\Gamma/H$, $p_c=-(\rho+p)\Gamma/(3H)$ creation pressure, $w_{\mathrm{eff}}=-g/3$, $\vec u$ the declared pointer axis, $\Pi_\pm=\tfrac12(e_t\pm i\vec u)$ the pointer idempotents, $\mathbb A_{\vec u}$ the declared context, $\mathbb C^{2^n}$ the classical record of $n$ declared axes, O1, O2, O18, O19 the algebraic obstructions, $w_2$ the second Stiefel–Whitney class, $\nu_m=m$ the mass as a frequency.
 
 ## The Load-Bearing Ideas
 
