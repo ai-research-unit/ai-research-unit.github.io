@@ -757,17 +757,6 @@
 <a href="articles_physics_simplified/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit_simplified.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit (simplified)</a>
 <!-- the dual-number centraliser with no non-trivial idempotent; the Hermitian reality condition supplies the bit. -->
 
-### Ocean-Particle Theory
-
-<a href="articles_physics_simplified/ocean-particle-theory-transient-excitations-records-and-the-selection-gap_simplified.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap (simplified)</a>
-<!-- An additional theory, independent from the core of the Biquaternion Universe theory, in the simplified register: a medium whose particles are transient localized excitations and whose excitations are quantum; a record is an excitation the declared channel leaves fixed and that has no lower level with the same quantum numbers; the selection step is not supplied. -->
-
-<a href="articles_physics_simplified/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung_simplified.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung (simplified)</a>
-<!-- the record criterion evaluated in the one-mode core, in the simplified register: the number operator is the pointer idempotent, one candidate rung, and the coincidence is degenerate. -->
-
-<a href="articles_physics_simplified/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content_simplified.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content (simplified)</a>
-<!-- the identity question between the ocean medium and the probability fluid asked in the simplified register: constitutive is a response law and not a substance; the reading uses eight real data and the grain two; the asymmetric relation that remains, the fluid describing the excitation content on the medium. -->
-
 ## Biquaternion Universe Material Physics
 
 <!-- **The action layer of the material sector.** The category answers one question — what
@@ -7890,6 +7879,19 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics_simplified/micro-grain-open-problems-and-observational-status_simplified.html">Micro-Grain, Open Problems and Observational Status (simplified)</a>
 <!-- P1: a Planck-scale micro-grain, dynamical and non-countable, not a lattice; the four open items; observationally $\Lambda$CDM, with $w_{\mathrm{eff}}=-\Gamma/(3H)$ the only handle and no new prediction. -->
+
+### Ocean-Particle Theory
+
+<!-- **The ocean and its equations, in the simplified register.** The block states the Ocean-Particle Theory — spacetime a medium, a particle a transient localized excitation of it, the excitations quantum and the medium not, a record an excitation the declared channel leaves fixed — and reads the equations the medium obeys against the five an ordinary ocean is described by. The creation layer is the block immediately above, *Biquaternion Universe Dynamic Theory*; the excitation layer's equations are the fluid series of *Biquaternion Universe Material Physics* and are linked, not repeated. The block adds no equation of its own and no quantisation of the medium. -->
+
+<a href="articles_physics_simplified/ocean-particle-theory-transient-excitations-records-and-the-selection-gap_simplified.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap (simplified)</a>
+<!-- An additional theory, independent from the core of the Biquaternion Universe theory, in the simplified register: a medium whose particles are transient localized excitations and whose excitations are quantum; a record is an excitation the declared channel leaves fixed and that has no lower level with the same quantum numbers; the selection step is not supplied. -->
+
+<a href="articles_physics_simplified/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung_simplified.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung (simplified)</a>
+<!-- the record criterion evaluated in the one-mode core, in the simplified register: the number operator is the pointer idempotent, one candidate rung, and the coincidence is degenerate. -->
+
+<a href="articles_physics_simplified/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content_simplified.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content (simplified)</a>
+<!-- the identity question between the ocean medium and the probability fluid asked in the simplified register: constitutive is a response law and not a substance; the reading uses eight real data and the grain two; the asymmetric relation that remains, the fluid describing the excitation content on the medium. -->
 
 ### External Constructions
 

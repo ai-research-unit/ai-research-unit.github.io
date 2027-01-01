@@ -75,7 +75,7 @@ Kept: local conservation $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$ with the excha
 | [The Creation Tension and Its Conservation](the-creation-tension-and-its-conservation.html) | the stress and its signs, the boost, the combined sector, the sector exchange |
 | [Micro-Grain, Open Problems and Observational Status](micro-grain-open-problems-and-observational-status.html) | the micro-grain, the discrete-gravity comparisons, the four open items, the observational ledger |
 
-An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), imports this layer's micro-grain and its creation ledger and does not belong to this subcategory: it adds one hypothesis this layer does not make, that the excitations on the grain are quantum, and it reads the same rate as the handle on a selection problem it does not close.
+An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), imports this layer's micro-grain and its creation ledger and is a separate additional theory, not a part of this subcategory; it sits in the next subsection of this category (*Ocean-Particle Theory*): it adds one hypothesis this layer does not make, that the excitations on the grain are quantum, and it reads the same rate as the handle on a selection problem it does not close.
 
 ## The Model in One Table
 

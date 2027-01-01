@@ -116,6 +116,14 @@
 
 <a href="../articles_physics/micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>
 
+### Ocean-Particle Theory
+
+<a href="../articles_physics/ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>
+
+<a href="../articles_physics/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung</a>
+
+<a href="../articles_physics/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content</a>
+
 ### External Constructions
 
 <a href="../articles_physics/an-external-construction-of-space-from-quaternionic-spinors.html">An External Construction of Space from Quaternionic Spinors</a>

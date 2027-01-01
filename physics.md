@@ -365,7 +365,10 @@
      theorems (Schmidt, MUB/KS, no-cloning, Bell bounds) and the qutrit boundary sit outside that algebra. Material Physics keeps its own informational sector, whose articles state what the action, the Lagrangian,
      the promotion, the field equation, the fluid equations and the thermodynamic closure add to this layer.
      It is interpretation-neutral and model-neutral: no action is written here, no carrier is chosen and no
-     field is promoted. *Biquaternion Universe Material Physics* assumes this layer throughout and restates none
+     field is promoted. **One block sits here only by its method**: the record criterion's worked case reads
+     the dephasing channel by this layer's vocabulary and is listed in the ocean block of *Biquaternion Universe
+     Gravity and Cosmology* with the additional theory it belongs to. *Biquaternion Universe Material Physics*
+     assumes this layer throughout and restates none
      of it; the promotion of a bracket to a commutator, the Fock space, the action, the Lagrangian, the fluid
      equations and the thermal state belong to that category and stay there. **The proof-level primaries are in
      mathematics:** Part VIII *Informational Theory on Biquaternions* for the finite-dimensional quantum-information
@@ -750,17 +753,6 @@
 
 <a href="articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit</a>
 <!-- the dual-number centraliser: an isotropic vector, the element and its minimal polynomial, the centraliser, its idempotents, why no Hermitian element reaches this row, what a declaration without a question means -->
-
-### Ocean-Particle Theory
-
-<a href="articles_physics/ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>
-<!-- An additional theory, independent from the core of the Biquaternion Universe theory: the excitations are quantum and particles are transient localized excitations of a medium; a record is an excitation the declared channel leaves fixed and that has no lower level with the same quantum numbers; the selection step is not supplied. -->
-
-<a href="articles_physics/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung</a>
-<!-- the criterion evaluated in the finite one-fermionic-mode core: the number operator is the pointer idempotent, both rungs are fixed, the energetic reading of the second half is unsatisfiable, the sectorial reading gives one candidate; the coincidence is degenerate. -->
-
-<a href="articles_physics/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content</a>
-<!-- the identity question between the ocean medium and the probability fluid answered in the negative: constitutive is a response law of a medium in spacetime and the constituent question is answered by the micro-grain; the reading is read from the eight data of one element; the density is a function of the boost; the domain is the N-regular set; the architecture reads the fluid from the field equation; the relation that remains is that the fluid describes the excitation content on the medium. -->
 
 ## Biquaternion Universe Material Physics
 
@@ -7990,6 +7982,19 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics/micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>
 <!-- P1: a Planck-scale micro-grain, dynamical and non-countable, not a lattice; the four open items; observationally $\Lambda$CDM, with $w_{\mathrm{eff}}=-\Gamma/(3H)$ the only handle and no new prediction. -->
+
+### Ocean-Particle Theory
+
+<!-- **The ocean and its equations.** The block states the Ocean-Particle Theory — a medium of spacetime, a particle a transient localized excitation of it, the excitations quantum and the medium not, a record an excitation the declared channel leaves fixed — and reads the equations the medium obeys against the five an ordinary ocean is described by: the event continuity with its source, the energy balance with the creation pressure and its two branches, the creation tension and the exchange, the metric's wave, and the excitation layer's pair. The creation layer is the block immediately above, *Biquaternion Universe Dynamic Theory*; the excitation layer's equations are the fluid series of *Biquaternion Universe Material Physics* and are linked, not repeated. The block adds no equation of its own and no quantisation of the medium. -->
+
+<a href="articles_physics/ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>
+<!-- An additional theory, independent from the core of the Biquaternion Universe theory: the excitations are quantum and particles are transient localized excitations of a medium; a record is an excitation the declared channel leaves fixed and that has no lower level with the same quantum numbers; the selection step is not supplied. -->
+
+<a href="articles_physics/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung</a>
+<!-- the criterion evaluated in the finite one-fermionic-mode core: the number operator is the pointer idempotent, both rungs are fixed, the energetic reading of the second half is unsatisfiable, the sectorial reading gives one candidate; the coincidence is degenerate. -->
+
+<a href="articles_physics/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content</a>
+<!-- the identity question between the ocean medium and the probability fluid answered in the negative: constitutive is a response law of a medium in spacetime and the constituent question is answered by the micro-grain; the reading is read from the eight data of one element; the density is a function of the boost; the domain is the N-regular set; the architecture reads the fluid from the field equation; the relation that remains is that the fluid describes the excitation content on the medium. -->
 
 ### External Constructions
 

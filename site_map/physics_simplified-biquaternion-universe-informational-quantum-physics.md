@@ -225,11 +225,3 @@
 <a href="../articles_physics_simplified/worked-case-one-axis-two-sectors-the-projector-and-the-null-ray_simplified.html">Worked Case: One Axis, Two Sectors — the Projector and the Null Ray (simplified)</a>
 
 <a href="../articles_physics_simplified/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit_simplified.html">Worked Case: The Dual-Number Centraliser — a Declaration That Buys No Bit (simplified)</a>
-
-### Ocean-Particle Theory
-
-<a href="../articles_physics_simplified/ocean-particle-theory-transient-excitations-records-and-the-selection-gap_simplified.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap (simplified)</a>
-
-<a href="../articles_physics_simplified/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung_simplified.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung (simplified)</a>
-
-<a href="../articles_physics_simplified/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content_simplified.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content (simplified)</a>

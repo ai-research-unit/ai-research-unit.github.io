@@ -7,6 +7,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The ocean-particle medium and the probability fluid are not one object, and the corpus has no sentence in which they could be. The word *constitutive* in the corpus is a response law — two functions of the point, the pair $\vec D=\epsilon\vec E$ and $\vec B=\mu\vec H$ — and a response law of a medium in spacetime is not the substance of spacetime. In that sense the ocean's hypothesis states nothing new, because the corpus already has the medium as the general case and the vacuum as its limit. The only relation the corpus's sentences permit is asymmetric: the probability fluid describes the **excitation content** on the medium.
 
+**The kind of argument.** The points below turn on what a statement presupposes — a function of the point on the manifold, a test on two descriptions of one element, a stage on the stage above it — and not on a calculation; the only computations are the two identities quoted in *What This Simplification Omits*.
+
 **Symbols:** $\tilde\Xi$ the element at an event, $N=\langle\tilde\Xi\rangle_{\natural}$ the quaternionic norm, $\langle\tilde\Xi\rangle_{*}$ the Euclidean size, $\mathcal N$ the zero-divisor cone, $\varrho$ the scale, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rot}}$ the phase, rapidity and rotation angles, $\rho_{\mathrm{num}}=\varrho^{2}$, $\rho_B=\langle\tilde\Xi\rangle_{*}$, $\rho_P=\lvert\rho_{\mathrm{chg}}\rvert$, $\gamma=\cosh\theta_{\mathrm{rap}}$, $l_P$ the grain's minimum edge, $\Gamma$ the creation rate, $p_c$ the creation pressure, $w_{\mathrm{eff}}=-g/3$, $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ the metric on the frame field, O18 and O19 the obstruction rows.
 
 ## The Load-Bearing Ideas
@@ -39,7 +41,7 @@ The medium has none of these: its data are written on every cell, and the Dynami
 
 ### 5. The order in the architecture
 
-The corpus's models share one order: carrier, invariant density, Lagrangian, action, field equation, currents, promotion, correlators, regulator, **polar chart and fluid**, thermodynamics. The fluid is read from the field equation and *the reading changes no equation*; the state is a second input the architecture does not produce. The medium hypothesis asks to be a carrier, before the algebra. Identifying the two would be asserting that stage 10 is stage 0, and it would need a Lagrangian on the grain.
+The corpus's models share one order: carrier, invariant density, Lagrangian, action, field equation, currents, promotion, correlators, regulator, **polar chart and fluid**, thermodynamics. The fluid is read from the field equation and *the reading changes no equation*; the state is a second input the architecture does not produce. The medium hypothesis asks to be a carrier, before the algebra. Identifying the two would be asserting that stage 10 is stage 0, and it would need a Lagrangian on the grain. The argument is about what the corpus's architecture can host, not about a logical impossibility of a medium–fluid identification in another framework.
 
 Two corpus statements forbid the inside-algebra version: the metric is carried on an adopted frame field and *the curvature cannot reside in the algebra*; and the medium is not quantised — *a quantum metric is refused* — so *what the corpus can host is a classical medium with the quantum excitations in the imported module*.
 
@@ -48,11 +50,13 @@ Two corpus statements forbid the inside-algebra version: the metric is carried o
 - **The medium is the probability fluid** — refused: no element of $\mathbb{B}$ per cell, a frame it would have to supply, a cone and a mass shell it does not have, an order inverted.
 - **The medium is the electromagnetic medium** — refused: a response law on a manifold is not what the manifold is made of; in that sense the hypothesis is vacuous.
 - **The medium is the effective vacuum** — refused: an interpretation of a nonlinear response, with no density, no velocity and no continuum of its own.
-- **The fluid describes the excitation content on the medium** — the only relation the corpus's sentences permit, and it is asymmetric.
+- **The fluid describes the excitation content on the medium** — the only relation the corpus's sentences permit, it is asymmetric, and it is an inference from those sentences and not a corpus result.
+
+**What a positive identification would require.** An element of $\mathbb{B}$ per cell, a frame per cell, a counterpart of the cone and of the mass shell, a Lagrangian on the grain, and a coupling between the sectors; the corpus writes none of the five.
 
 **The grounds for the last.** The ocean article says what is quantum: *what this hypothesis asserts is quantum is the excitation content, not the metric*. It cites the fluid reading on one object only — the flow line of $\vec v=\vec j/\rho_P$, the beable, in the three grounds refusing a single particle with one trajectory — and as a reading, not as a medium. The polar chart is available to any element by the count alone.
 
-**What is not claimed.** Which field is the excitation field: no article writes one, and the corpus states that the two sectors do not couple. Nor that the medium does not exist, nor that the reading is wrong: *the probability fluid as well as the pilot wave is a reading — an optional approach ... the algebra forces none*.
+**What is not claimed.** That the composition is stated anywhere: it is an inference from the sentences quoted. Which field is the excitation field: no article writes one, and the corpus states that the two sectors do not couple. Nor that the medium does not exist, nor that the reading is wrong: *the probability fluid as well as the pilot wave is a reading — an optional approach ... the algebra forces none*.
 
 ## Five-Sentence Summary
 
