@@ -21,7 +21,7 @@ $\nabla_\mu(\rho_{\mathrm{num}}V^\mu)=0$ is the Klein–Gordon current $\tilde J
 
 ### 3. The per-event ledger and the swept volume
 
-$E_P+W_T=0$: the expansion does work on the tension and the tension hands it to the excitation. For a dark event with $E_P=1$, $\mathrm{d}V=1/\rho_d=9.1\times10^{121}\,l_P^{3}$, a cube of side $4.5\times10^{40}\,l_P$, which is $730\,\mathrm{km}$ with $l_P=1.616\times10^{-35}\,\mathrm{m}$. With $\Gamma=3H$ the count grows as $N\propto a^{3}$ while $n$ is constant: one statement.
+$E_P+W_T=0$: the expansion does work on the tension and the tension hands it to the excitation. For a dark event with $E_P=1$, $\mathrm{d}V=1/\rho_d=9.1\times10^{121}\,l_P^{3}$, a cube of side $4.5\times10^{40}\,l_P$. With $\Gamma=3H$ the count grows as $N\propto a^{3}$ while $n$ is constant: one statement.
 
 ### 4. The entropy vanishes in the dark branch
 
@@ -38,6 +38,8 @@ The metric's wave carries the quadrupole flux, $P=\tfrac15\langle(\mathrm{d}^{3}
 ### 7. The dark branch is exactly the vacuum
 
 With $\rho+p=0$ one has $Q^\nu=0$, and $\nabla_\mu(-\rho_d g^{\mu\nu})=0$ gives $\partial^\nu\rho_d=0$: uniform $\rho_d$, stress $\Lambda g^{\mu\nu}$, no frame. The identification $\rho_d=\Lambda/(8\pi)$ is an ansatz; the statement is that the identified stress is exactly $\Lambda$'s.
+
+**The probability fluid and the excitation content.** The probability fluid is the polar reading of one element of $\mathbb B$ per event and carries no equation of its own; this block labels that element the excitation content, whose equation is (O6), the excitation layer's Klein–Gordon equation of one element, recorded as imported. **The fluid describes the excitation content on the medium and is not the medium**: the medium's only wave equation is the metric's, (O5), the water's own wave equation is the one the ocean lacks, and identity fails on carrier, variables, frame, domain and order. The relation is a labelling, not a derivation: no excitation stress in (O5), no grain coefficient in (O6), only the Lorentz rotor conjugation. No Born weight, no frequency, no stochastic law.
 
 ## One-Sentence Version
 

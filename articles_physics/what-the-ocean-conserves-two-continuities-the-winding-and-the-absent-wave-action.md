@@ -64,11 +64,11 @@ is about a **population of events** and has a source. The first is a conservatio
 $$
 \mathrm{d}V=\frac{E_P}{\rho_d}=\frac{1}{\rho_d}=9.1\times10^{121}\,l_P^{3} ,
 $$
-a cube of side $4.5\times10^{40}\,l_P$. With $l_P=1.616\times10^{-35}\,\mathrm{m}$ the side is $7.3\times10^{5}\,\mathrm{m}$, some $730\,\mathrm{km}$.
+a cube of side $4.5\times10^{40}\,l_P$: the number is the dimensionless side in the Original Planck Units, and no conversion to another unit is made.
 
 *Proof.* The work of the tension is $-\int p_T\,\mathrm{d}V=\rho_d\,\mathrm{d}V$ for $p_T=-\rho_d$; setting it equal to $E_P=1$ gives $\mathrm{d}V=1/\rho_d$; the cube root is $(1/\rho_d)^{1/3}=4.5\times10^{40}$ in units of $l_P$.
 
-**What the number is and is not.** It is the linear size of the volume one dark event sweeps, $730\,\mathrm{km}$ — a statement of the model's scale, not a prediction: the identification that fixes $E_P$ in Planck units is the corpus's ($E_P=1$ in the Original Planck Units where $h=1$), and the density's value carries a convention flag (the note on the value is in [the ledger](the-equations-of-the-particle-ocean-the-status-ledger.html)). The statement is the corpus's $n\propto a^{0}$, $N\propto a^{3}$ read per event.
+**What the number is and is not.** It is the linear size of the volume one dark event sweeps, $4.5\times10^{40}\,l_P$ — a statement of the model's scale, not a prediction: the identification that fixes $E_P$ in Planck units is the corpus's ($E_P=1$ in the Original Planck Units where $h=1$), and the density's value carries a convention flag (the note on the value is in [the ledger](the-equations-of-the-particle-ocean-the-status-ledger.html)). The statement is the corpus's $n\propto a^{0}$, $N\propto a^{3}$ read per event.
 
 **The count's growth.** $\dot N/N=\Gamma$ with $\Gamma=3H$ gives $N\propto a^{3}$: the count per proper volume is constant and the count per comoving volume grows — the two are the same statement, since $n=N/a^{3}$ is constant.
 
@@ -121,7 +121,7 @@ so $\rho_d$ is uniform and the stress is $\Lambda g^{\mu\nu}$ covariantly: **the
 ## Checks
 
 1. **The two continuities.** The element's current is conserved ($\nabla_\mu(\rho_{\mathrm{num}}V^\mu)=0$) while the count grows ($\nabla_\mu(nu^\mu)=\Gamma n$); no datum equates $\rho_{\mathrm{chg}}$ with $n$.
-2. **The swept volume.** With $\rho_d=1.1\times10^{-122}$: $\mathrm{d}V=1/\rho_d=9.1\times10^{121}\,l_P^{3}$; the cube root is $4.5\times10^{40}\,l_P$; times $l_P=1.616\times10^{-35}\,\mathrm{m}$ gives $7.3\times10^{5}\,\mathrm{m}$.
+2. **The swept volume.** With $\rho_d=1.1\times10^{-122}$: $\mathrm{d}V=1/\rho_d=9.1\times10^{121}\,l_P^{3}$; the cube root is the dimensionless side $4.5\times10^{40}$, i.e. $4.5\times10^{40}\,l_P$.
 3. **The count.** With $\Gamma=3H$ and $n$ constant: $\dot N/N=3H$, $N\propto a^{3}$.
 4. **The bulk production.** $\zeta_{\mathrm{blk}}\theta^{2}=(\rho+p)\Gamma$ on the background ([The Creation Pressure as a Bulk Viscosity](the-creation-pressure-as-a-bulk-viscosity-the-coefficient-the-dissipation-function-and-the-relaxation-time.html)); $\rho+p=0$ makes it zero.
 5. **The vacuum.** $\nabla_\mu(-\rho_d g^{\mu\nu})=-\partial^\nu\rho_d=0$: the stress is $\Lambda g^{\mu\nu}$ with $\rho_d$ uniform.
@@ -133,11 +133,15 @@ so $\rho_d$ is uniform and the stress is $\Lambda g^{\mu\nu}$ covariantly: **the
 - It does not derive $\Lambda$: the identification is an ansatz, and the proposition is that the identified stress is exactly $\Lambda$'s.
 - It does not treat the entropy production beyond the bulk channel: the shear, heat and quantum channels are the corpus's own and are not re-derived here.
 
+The continuity that is conserved for one element is the excitation layer's — the same equation the fluid series writes as the probability fluid's continuity of $\rho_{\mathrm{chg}}$; the medium's continuity carries the source.
+
+**The probability fluid and the excitation content.** The probability fluid of the fluid corpus is the polar reading of one element of $\mathbb B$ at each event, a function of its eight real data alone, and it carries no equation of its own. This block labels that element the **excitation content**: its equation is the excitation layer, (O6), $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$, with the polar word, the pair and $\digamma_{\mathrm{qnt}}$, recorded as the corpus's and imported ([The Equations of the Particle Ocean](the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water.html), [The Drops and the Water](the-drops-and-the-water-the-excitation-layer-the-two-wave-speeds-and-the-selection-gap-in-equation-language.html)). So **the probability fluid describes the excitation content on the medium, and is not the medium**: the medium's only wave equation is the metric's, (O5), the water's own wave equation is the one the ocean lacks, and identity is refused on five counts — carrier, variables, frame, domain, order ([The Spacetime Medium and the Probability Fluid](the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html)). The relation is a labelling and not a derivation: no source $T_{\imath\jmath}$ from the excitations' stress in (O5), no coefficient from the grain in (O6), the sectors coupling only through the Lorentz rotor conjugation — the two absences being the selection gap written as equations. It gives no Born weight, no frequency and no stochastic law ([Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), §*The Excitation Content and the Probability Fluid*).
+
 ## Summary
 
 - The ocean conserves its total stress-energy, with the sectors exchanging $\pm Q^\nu$; it does not conserve the excitation count — the source in the continuity is the hypothesis.
 - Two continuities must not be conflated: $\nabla_\mu(\rho_{\mathrm{num}}V^\mu)=0$ for one element (conserved, first-quantised) and $\nabla_\mu(nu^\mu)=\Gamma n$ for the population (sourced).
-- Per event, $E_P+W_T=0$: the expansion's work on the tension is the excitation's energy; for a dark event with $E_P=1$ the swept volume is $1/\rho_d=9.1\times10^{121}\,l_P^{3}$, a cube of side $730\,\mathrm{km}$.
+- Per event, $E_P+W_T=0$: the expansion's work on the tension is the excitation's energy; for a dark event with $E_P=1$ the swept volume is $1/\rho_d=9.1\times10^{121}\,l_P^{3}$, a cube of side $4.5\times10^{40}\,l_P$.
 - The entropy production is a sum of squares; the bulk term $\zeta_{\mathrm{blk}}\theta^{2}=(\rho+p)\Gamma$ vanishes in the dark branch, so the creation there is not an irreversible process.
 - The winding $\oint\tilde V_{\Phi}\cdot\mathrm{d}\vec l=n/\nu_m=n/m$ is the one conserved, quantised, excitation-like number the medium's vocabulary supplies without a rate.
 - The ocean's two real waves carry standard conserved fluxes — the metric's quadrupole flux and the excitation's Klein–Gordon current — and the water carries none: there is no water wave.

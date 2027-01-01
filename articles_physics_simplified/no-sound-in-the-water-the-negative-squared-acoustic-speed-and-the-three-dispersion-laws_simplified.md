@@ -35,6 +35,8 @@ The wave energy of an ordinary surface wave is $\tfrac12\rho_{\mathrm{mass}}gA^{
 
 A different dark sector — a potential, a scalar field — would have a different acoustic speed, and a positive $v_{\mathrm{snd}}^{2}$ would refute the identification $\Lambda\leftrightarrow-p_c$. The corpus's honest background statement stands: the dark branch is not distinguished from $\Lambda$CDM.
 
+**The probability fluid and the excitation content.** The probability fluid is the polar reading of one element of $\mathbb B$ per event and carries no equation of its own; this block labels that element the excitation content, whose equation is (O6), the excitation layer's Klein–Gordon equation of one element, recorded as imported. **The fluid describes the excitation content on the medium and is not the medium**: the medium's only wave equation is the metric's, (O5), the water's own wave equation is the one the ocean lacks, and identity fails on carrier, variables, frame, domain and order. The relation is a labelling, not a derivation: no excitation stress in (O5), no grain coefficient in (O6), only the Lorentz rotor conjugation. No Born weight, no frequency, no stochastic law.
+
 ## One-Sentence Version
 
 The medium's effective fluid has $w=-1$, hence a negative squared acoustic speed, hence a density mode that grows at a rate $\lvert k\rvert$ at every scale and a linearised operator with no Cauchy problem: the ocean has no sound.

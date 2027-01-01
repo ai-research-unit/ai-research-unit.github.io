@@ -5,7 +5,7 @@
 
 **Claim.** For the barotropic fluid the thermodynamic closure is already one of the fluid's own equations — $p=p(\rho)$ forces $\sigma=\sigma(\rho)$ and an isentropic flow — and the one thing the band cannot do is convert mechanical dissipation into entropy, because $T\dot\sigma=\digamma_{\mathrm{dis}}$ has a known left side and an unknown factor $T$.
 
-**Symbols:** $p$ pressure, $\rho$ density, $\varepsilon$ energy density, $n$ number density, $\sigma$ entropy density, $T$ temperature, $\mu$ chemical potential, $\vec u$ velocity, $t$ time; $\digamma_{\mathrm{dis}}$ the Rayleigh dissipation function; $\mu_{\mathrm{vis}}$ shear viscosity, $\zeta$ bulk viscosity, $S_{ij}$ the strain rate, $\theta=\nabla\cdot\vec u$ the divergence, $c_s$ sound speed, $\gamma$ the polytropic exponent.
+**Symbols:** $p$ pressure, $\rho$ density, $\varepsilon$ energy density, $n$ number density, $\sigma$ entropy density, $T$ temperature, $\mu$ chemical potential, $\vec u$ velocity, $t$ time; $\digamma_{\mathrm{dis}}$ the Rayleigh dissipation function; $\mu_{\mathrm{vis}}$ shear viscosity, $\zeta_{\mathrm{blk}}$ bulk viscosity (in the traceless-shear convention), $S_{ij}$ the strain rate, $\sigma_{\mathrm{sh},ij}=S_{ij}-\frac13\theta\delta_{ij}$ its traceless part, $\theta=\nabla\cdot\vec u$ the divergence, $c_s$ sound speed, $\gamma$ the polytropic exponent.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ With the Gibbs relation $\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{
 
 ### 2. The dissipation is computable, the entropy production is not
 
-The Rayleigh function $\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}S_{ij}S_{ij}+\zeta\theta^{2}$ is computed from the strain and the two coefficients, but $T\dot\sigma=\digamma_{\mathrm{dis}}$ cannot be evaluated because $T$ is a state variable the band does not carry. The consequence is a sign and not a value: heating is always positive, so $\dot\sigma\geq0$ follows from $\digamma_{\mathrm{dis}}\geq0$ for any positive $T$ — the second law is a statement the band can make, while the magnitude is a conversion it cannot. This is cleaner than saying the thermodynamics is missing: the mechanics of dissipation is complete and the thermal bookkeeping needs one number per state.
+The Rayleigh function $\digamma_{\mathrm{dis}}=2\mu_{\mathrm{vis}}\sigma_{\mathrm{sh},ij}\sigma_{\mathrm{sh},ij}+\zeta_{\mathrm{blk}}\theta^{2}$ is computed from the strain and the two coefficients, but $T\dot\sigma=\digamma_{\mathrm{dis}}$ cannot be evaluated because $T$ is a state variable the band does not carry. The consequence is a sign and not a value: heating is always positive, so $\dot\sigma\geq0$ follows from $\digamma_{\mathrm{dis}}\geq0$ for any positive $T$ — the second law is a statement the band can make, while the magnitude is a conversion it cannot. This is cleaner than saying the thermodynamics is missing: the mechanics of dissipation is complete and the thermal bookkeeping needs one number per state.
 
 ### 3. The three solutions, and the band's limit
 

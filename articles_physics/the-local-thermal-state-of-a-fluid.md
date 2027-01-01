@@ -139,10 +139,10 @@ Determinacy without consistency gives a pressure that ignores the second law; co
 
 For a rigid flow the proper volume of a fluid element is constant along its worldline, so the only quantity that changes at the element is the temperature; the state therefore has one degree of freedom beyond its identity, and one function of that variable suffices. For an expanding flow the proper volume changes, and the pressure at an event then depends on how fast the volume is changing — that is, on the expansion $\theta$ — unless the substance relaxes instantaneously.
 
-With $\theta\neq0$ the thermodynamic identity at the event acquires a term proportional to $\theta$ and to a bulk viscosity $\zeta$,
+With $\theta\neq0$ the thermodynamic identity at the event acquires a term proportional to $\theta$ and to a bulk viscosity $\zeta_{\mathrm{blk}}$,
 
 $$
-p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}-\zeta\,\theta+\cdots,
+p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}-\zeta_{\mathrm{blk}}\,\theta+\cdots,
 $$
 
 so the pressure is no longer a function of $(\rho_{\mathrm{num}},\beta)$ alone. The two equilibrium parts are the split defined above, and the ellipsis carries the rest of the first-order corrections along with the relaxation structure. The ellipsis hides the relaxation structure of [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html), and this article stops at the point where the ellipsis begins: under the rigidity condition $\theta=0$, the extra term vanishes, and the pressure is a function of the local data after all.
@@ -244,7 +244,7 @@ The local thermal state of the fluid is the triple $\bigl(\rho_{\mathrm{num}}(x)
 
 The flow's gradient decomposes into $\theta=\partial_{\imath} v_{\Phi,\imath}$, $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ and $a_{\Phi,\jmath}=v_{\Phi,\imath}\partial_{\imath} v_{\Phi,\jmath}$; the rigidity condition $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}=0$ makes the first two vanish and leaves the vorticity free, so rigid flows may rotate.
 
-A local equation of state must be determinate, $p_{\mathrm{th}}(x)=\mathfrak{F}(\rho_{\mathrm{num}}(x),\beta(x))$ with no gradient on the right; must satisfy Euler's and Gibbs–Duhem's relations at each event, with $s_{\mathrm{ent}}=-(\beta/T)\partial p_{\mathrm{th}}/\partial\beta$ the chain-rule form of the second; and must come from one potential per unit proper volume, $p_{\mathrm{th}}=-\;f+\mu_{\mathrm{chm}}n_{\mathrm{num}}$, $s_{\mathrm{ent}}=-\partial f/\partial T$. Determinacy needs the rigid flow, because an expanding flow adds $-\zeta\theta$ to the pressure. Integrability is the requirement most often skipped, and it is the one that fails silently when a pressure is written down without a potential.
+A local equation of state must be determinate, $p_{\mathrm{th}}(x)=\mathfrak{F}(\rho_{\mathrm{num}}(x),\beta(x))$ with no gradient on the right; must satisfy Euler's and Gibbs–Duhem's relations at each event, with $s_{\mathrm{ent}}=-(\beta/T)\partial p_{\mathrm{th}}/\partial\beta$ the chain-rule form of the second; and must come from one potential per unit proper volume, $p_{\mathrm{th}}=-\;f+\mu_{\mathrm{chm}}n_{\mathrm{num}}$, $s_{\mathrm{ent}}=-\partial f/\partial T$. Determinacy needs the rigid flow, because an expanding flow adds $-\zeta_{\mathrm{blk}}\theta$ to the pressure. Integrability is the requirement most often skipped, and it is the one that fails silently when a pressure is written down without a potential.
 
 The quantum part violates determinacy at second order: $p_{\mathrm{qnt}}=\rho_{\mathrm{num}}\digamma_{\mathrm{qnt}}=-\tfrac{h^{2}}{16\pi^{2}m}\Box_\Phi\rho_{\mathrm{num}}+\tfrac{h^{2}}{32\pi^{2}m}\lvert\vec\nabla_\Phi\rho_{\mathrm{num}}\rvert^{2}/\rho_{\mathrm{num}}$, checked on a Gaussian to $1.8\times10^{-5}$ on a grid of spacing $3\times10^{-3}$, with the central value $\digamma_{\mathrm{qnt}}(0)=0.999\,982$ against $\frac{1}{4\pi^{2}}/(4m\sigma^{2})=1$. So the equation of state is local to order $\frac{1}{4\pi^{2}}$ and not exactly, and the two labels $p_{\mathrm{th}}$ and $p_{\mathrm{qnt}}$ exist to keep the exact statement and the approximate one apart.
 
@@ -273,7 +273,7 @@ The quantum part violates determinacy at second order: $p_{\mathrm{qnt}}=\rho_{\
 | $\theta=\partial_{\imath} v_{\Phi,\imath}$ | Expansion |
 | $\omega_{\imath\jmath}$ | Vorticity |
 | $a_{\Phi,\jmath}$ | Acceleration |
-| $\zeta$ | Bulk viscosity |
+| $\zeta_{\mathrm{blk}}$ | Bulk viscosity |
 | $f=F/V_{0}$ | Free energy per unit proper volume |
 | $V_{0}$ | Proper volume |
 | $\mu_{\mathrm{chm}}n_{\mathrm{num}}$ | The chemical term of Euler's relation |

@@ -64,6 +64,18 @@ Objective collapse needs a rate, a localization basis and a mass density; the co
 
 The only observable attached to the rate is $w_{\mathrm{eff}}=-\Gamma/(3H)$, so $|1+w|<0.02$ is $|\Gamma/H-3|<0.06$; this is not a test, because $\Gamma$ is an input and the fixed point is not attracting. **Epistemic reading:** the ocean is there, one drop is actual, we cannot say which — it adds no commitment and keeps the corpus's interpretation-neutrality, and it changes no physics. **Ontic reading:** the ocean genuinely produces one record per event — it is the only reading that could become a theory, it imports a collapse-type law with the rate and basis the ledger says are missing, and it would break the neutrality. This article states the epistemic reading as its own.
 
+### 8. The excitation content and the probability fluid
+
+**The relation that holds is asymmetric: the probability fluid describes the excitation content, and is not the medium.**
+
+- **The fluid's field is (O6).** The probability fluid is the polar reading of one element of $\mathbb B$ per event, a function of its eight real data alone; this theory labels that field the **excitation content**, and the corpus writes its equation as the excitation layer, (O6): $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$, recorded as imported. The reading adds no equation to it.
+- **The medium's only wave equation is the metric's, (O5).** $\Box_\Phi\bar h_{\imath\jmath}=-16\pi T_{\imath\jmath}$, speed $1$, no dispersion. The water's own wave equation is the one equation the ocean lacks: the grain has no wave equation and no Lagrangian. So no wave equation of the fluid is an equation of the medium.
+- **Identity is refused on five counts** — carrier (no element of $\mathbb B$ per cell), variables (tension and rate, not density and velocity; the vocabulary of pressure, temperature and dissipation cannot be borrowed), frame (the fluid's density is built from the element's own timelike direction while the metric is carried on a frame field), domain (a cone and a mass shell the medium has not), order (the fluid is stage 10, the medium asks to be stage 0); and a quantum metric is refused.
+- **The relation is a labelling, not a coupling.** No source $T_{\imath\jmath}$ from the excitations' stress in (O5); no coefficient from the grain in (O6); the sectors couple only through the Lorentz rotor conjugation. Those two absences are the selection gap written as equations.
+- **What it does not give.** No derivation of (O6) from the grain, no coupling, no Born weight, no frequency, no stochastic law (the osmotic velocity is the amplitude's logarithmic gradient, not a diffusion drift), and no answer to the missing sentence: one excitation per event with Born weights is a law of the medium, and the fluid is a chart of the excitations that law would produce.
+
+In the epistemic reading the relation is a description and nothing more; in the ontic reading it would need the law the ledger says is missing.
+
 ## Five-Sentence Summary
 
 1. Spacetime is a medium, a particle is a transient localized excitation with no trajectory, the excitations are quantum and the medium is not, and a record is an excitation the dynamics does not take out of itself.
@@ -71,6 +83,7 @@ The only observable attached to the rate is $w_{\mathrm{eff}}=-\Gamma/(3H)$, so 
 3. A record is an excitation the declared channel leaves fixed and that has no lower level with the same quantum numbers — conditional on the declared axis, finite, with a degenerate worked case (one candidate rung, the coincidence of the number operator and the pointer idempotent), and a two-sided test on any future mechanism.
 4. The preferred basis is read as the medium's local mode structure, adding a provenance for the declared axis and no mechanism; a quantum metric is refused, so the corpus can host only a classical medium with quantum excitations.
 5. The selection gap stays open — the theory sharpens the ontology and changes the language of the problem, not the physics.
+6. The probability fluid describes the excitation content — the corpus's field (O6), the excitation layer — and is not the medium, whose only wave equation is the metric's (O5); the relation is a labelling, not a derivation.
 
 ## One-Sentence Version
 
@@ -80,4 +93,4 @@ The ocean-particle theory is an additional theory, independent of the core frame
 
 - The worked case's arithmetic ($N=\Pi_-$, the two readings of the second half, the transverse difference $\tfrac25i\vec e_z$); the full measurement ledger and its five results; the creation-ledger arithmetic ($p_c$, the fixed point $n\propto a^{g-3}$, the rejected baryon branch $g\simeq6.6$, all-frame positivity); the finite-core results in their operator form; the gravity interface in its article-by-article form (the trace packaging, the two-sided derivative, the modular temperature, the trace collapse, the uncoupled sectors); the debt ledger's fifteen rows; the six failure loci; the four checks with their numerical deviations; the notation table and further reading.
 
-Kept: the four named hypotheses and what is imported; the three grounds for refusing a single trajectory; the record criterion with its two halves, its axis-conditional status, the worked case and its degenerate verdict, what it buys and its three limits; the preferred-basis reading and its consistency with the declared-context dictionary; the refusal of a quantum metric; the five open questions, the missing sentence, and the one handle that is not a test; the two readings and the neutrality each costs.
+Kept: the four named hypotheses and what is imported; the relation with the probability fluid (the fluid describes the excitation content, (O6), and is not the medium); the three grounds for refusing a single trajectory; the record criterion with its two halves, its axis-conditional status, the worked case and its degenerate verdict, what it buys and its three limits; the preferred-basis reading and its consistency with the declared-context dictionary; the refusal of a quantum metric; the five open questions, the missing sentence, and the one handle that is not a test; the two readings and the neutrality each costs.

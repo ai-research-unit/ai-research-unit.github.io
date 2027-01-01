@@ -35,6 +35,8 @@ It does not settle the identification of the two halves — the coincidence $N=\
 4. Read as the flavour clause, it selects the occupied rung, and the criterion has one candidate.
 5. With a different pointer axis the rung is moved by the channel and there is no candidate.
 
+**The probability fluid and the excitation content.** The probability fluid is the polar reading of one element of $\mathbb B$ per event and carries no equation of its own; this block labels that element the excitation content, whose equation is (O6), the excitation layer's Klein–Gordon equation of one element, recorded as imported. **The fluid describes the excitation content on the medium and is not the medium**: the medium's only wave equation is the metric's, (O5), the water's own wave equation is the one the ocean lacks, and identity fails on carrier, variables, frame, domain and order. The relation is a labelling, not a derivation: no excitation stress in (O5), no grain coefficient in (O6), only the Lorentz rotor conjugation. No Born weight, no frequency, no stochastic law.
+
 ## One-Sentence Version
 
 In the one-mode core the record criterion is met by the single occupied rung, degenerately, and only if its "no lower rung" is read as "no lower level with the same quantum numbers".

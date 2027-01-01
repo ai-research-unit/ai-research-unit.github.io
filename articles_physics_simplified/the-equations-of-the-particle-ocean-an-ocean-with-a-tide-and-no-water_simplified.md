@@ -31,6 +31,8 @@ Keeps the tide $H$, the creation pressure as friction, the ledgers, $p=-\rho$, t
 
 The rate's form (B1), the covariant continuity and the exchange's ambiguity (B2), the bulk viscosity (C1), no sound (D1), what the ocean conserves (E1), the drops and the water (F1), the status ledger (G1), and this map (A1). **Adds**: algebra on the corpus's equations. **Does not add**: an equation derived from the algebra, a dynamics of the grain, a supplier of $\Gamma$, a cross term, a selection rule.
 
+**The probability fluid and the excitation content.** The probability fluid is the polar reading of one element of $\mathbb B$ per event and carries no equation of its own; this block labels that element the excitation content, whose equation is (O6), the excitation layer's Klein–Gordon equation of one element, recorded as imported. **The fluid describes the excitation content on the medium and is not the medium**: the medium's only wave equation is the metric's, (O5), the water's own wave equation is the one the ocean lacks, and identity fails on carrier, variables, frame, domain and order. The relation is a labelling, not a derivation: no excitation stress in (O5), no grain coefficient in (O6), only the Lorentz rotor conjugation. No Born weight, no frequency, no stochastic law.
+
 ## One-Sentence Version
 
 The corpus's ocean has four of the five equations of a fluid, a tide and no water: the block states that precisely.

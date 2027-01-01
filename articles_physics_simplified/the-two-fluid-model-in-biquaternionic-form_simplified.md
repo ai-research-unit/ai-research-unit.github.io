@@ -91,7 +91,7 @@ shows how quickly they part: the first close to one, the second already three ti
 
 Evaluated once, at $\rho_{\mathrm{num,sup}}=0.7$, $\rho_{\mathrm{num,nrm}}=0.3$, $\rho_{\mathrm{num}}=1$, $B_{\mathrm{frc}}=0.1$, $w=0.2$ and $T=2$: the friction force is $0.7\times0.3\times0.1\times0.2=0.004\,200\,000\,000$ and the production is $0.004\,200\,000\,000\times0.2/2=0.000\,420\,000\,000$ — both positive, the production scaling as $w^{2}$, the mark of a force linear in the relative speed and a production quadratic in it. The four degenerations: $w=0$ both vanish; $x_{\mathrm{nrm}}=0$ both vanish; $T\to\infty$ the production vanishes while the force does not; and no thermal coupling.
 
-Why mutual friction and not viscosity: viscosity acts within a component, mutual friction between them — two channels of the same second law, appearing as separate squares in the production. A two-fluid system has one more coefficient than a one-fluid system, $B_{\mathrm{frc}}$ beside $\zeta$, $\digamma_{\mathrm{vis}}$ and $\kappa_{\mathrm{th}}$, and no more; a model with more is describing something else.
+Why mutual friction and not viscosity: viscosity acts within a component, mutual friction between them — two channels of the same second law, appearing as separate squares in the production. A two-fluid system has one more coefficient than a one-fluid system, $B_{\mathrm{frc}}$ beside $\zeta_{\mathrm{blk}}$, $\digamma_{\mathrm{vis}}$ and $\kappa_{\mathrm{th}}$, and no more; a model with more is describing something else.
 
 ### 5. The Josephson-type phase coupling
 

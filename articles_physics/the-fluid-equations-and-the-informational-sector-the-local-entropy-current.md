@@ -83,11 +83,11 @@ $$
 
 $$
 \sigma=\frac{\eta}{T}\sigma_{\mu\nu}\sigma^{\mu\nu}
-+\frac{\zeta}{T}\theta^2
++\frac{\zeta_{\mathrm{blk}}}{T}\theta^2
 +\frac{\kappa}{T^2}(\partial_\mu T_\perp)^2\ge0,
 $$
 
-with shear viscosity $\eta\ge0$, bulk viscosity $\zeta\ge0$ and heat conductivity $\kappa\ge0$. The perfect fluid has $\sigma=0$; the dissipative corrections make the second law strict. The coefficients are the fluid's transport data and are not derived from the algebra.
+with shear viscosity $\eta\ge0$, bulk viscosity $\zeta_{\mathrm{blk}}\ge0$ and heat conductivity $\kappa\ge0$. The perfect fluid has $\sigma=0$; the dissipative corrections make the second law strict. The coefficients are the fluid's transport data and are not derived from the algebra.
 
 **Reversibility.** Reversible flow is the case $\sigma=0$: no shear, no expansion and no heat conduction. In that case the entropy current is conserved like a number current, and the local state is transported without entropy production. The distinction between reversible and dissipative flow is the distinction between zero and positive production; it is not a distinction between two state theories.
 
@@ -135,13 +135,13 @@ Steps one to three are the fluid's; steps four and five are the informational se
 
 - The number current is conserved by the continuity equation and is the Noether current of the global phase symmetry.
 - The stress-energy tensor is conserved by translation invariance; for a perfect fluid its projections give the Euler and energy equations.
-- The entropy current's divergence is non-negative for $\eta,\zeta,\kappa\ge0$ and vanishes for reversible flow.
+- The entropy current's divergence is non-negative for $\eta,\zeta_{\mathrm{blk}},\kappa\ge0$ and vanishes for reversible flow.
 - The global entropy equals the integral of the local entropy density when the state factorises across the slice; otherwise the mutual information corrects the integral.
 - The local Gibbs state has trace one and positive spectrum; its entropy is maximal at infinite temperature and tends to zero at zero temperature.
 
 ## The Limits
 
-The entropy current is not a Noether current and is not derived from the Lagrangian. The local thermal state requires a thermodynamic closure; without it the fluid has a density and a velocity but no entropy current. The global entropy as an integral of local entropy density requires a factorised state across the slice; for a correlated state the integral is not the full entropy. The transport coefficients $\eta,\zeta,\kappa$ are fluid data and are not computed here. The local entropy is a thermodynamic functional and not a count of microstates in a quantum-gravity sense.
+The entropy current is not a Noether current and is not derived from the Lagrangian. The local thermal state requires a thermodynamic closure; without it the fluid has a density and a velocity but no entropy current. The global entropy as an integral of local entropy density requires a factorised state across the slice; for a correlated state the integral is not the full entropy. The transport coefficients $\eta,\zeta_{\mathrm{blk}},\kappa$ are fluid data and are not computed here. The local entropy is a thermodynamic functional and not a count of microstates in a quantum-gravity sense.
 
 ## The Interpretations
 

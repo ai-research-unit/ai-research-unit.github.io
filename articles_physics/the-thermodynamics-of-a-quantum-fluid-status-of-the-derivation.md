@@ -67,7 +67,7 @@ Seven articles turn the triple into a fluid with an equation of state, an entrop
 
 [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html) assembles $(\rho_{\mathrm{num}},p_{\mathrm{th}},\tilde V_\Phi)$ at $\beta(x)$ and states what a local equation of state requires. [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) writes $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$. [The Local Entropy Current](the-local-entropy-current.html) declares the current Hermitian and writes the second law as one divergence. [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html) splits the density into a condensate and a normal part with mutual friction. [Spin Fluid Physics in Biquaternionic Form](spin-fluid-physics-in-biquaternionic-form.html) adds $\mu_{\mathrm{spn}}$ and states the closure failure. [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) reads the spin's conservation off the rotor. [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html) is the transcription that makes the layer's equations hyperbolic.
 
-What the layer establishes. That the field's thermodynamics is a fluid thermodynamics with one new thermodynamic variable — the spin potential — and one non-thermal pressure — the quantum potential. The requirement a local equation of state must meet is threefold — determinacy, the pointwise Euler and Gibbs–Duhem pair, and one potential per volume — and the layer's two failures are on the first: expansion adds $-\zeta\theta$ and the quantum pressure is nonlocal in the density at second order in the gradient expansion, so what is local is the statement to that order and not all orders. That the second law is one divergence and its positivity one declaration. That the pure state has zero entropy production, so entropy in this framework is friction between components and never a property of the condensate.
+What the layer establishes. That the field's thermodynamics is a fluid thermodynamics with one new thermodynamic variable — the spin potential — and one non-thermal pressure — the quantum potential. The requirement a local equation of state must meet is threefold — determinacy, the pointwise Euler and Gibbs–Duhem pair, and one potential per volume — and the layer's two failures are on the first: expansion adds $-\zeta_{\mathrm{blk}}\theta$ and the quantum pressure is nonlocal in the density at second order in the gradient expansion, so what is local is the statement to that order and not all orders. That the second law is one divergence and its positivity one declaration. That the pure state has zero entropy production, so entropy in this framework is friction between components and never a property of the condensate.
 
 ## What the Algebra Supplies, and Where
 
@@ -185,7 +185,7 @@ The transcriptions are 6, 13, 14 and 21 — one in the state layer and three in 
 
 4. The relaxation times and $\beta$. Whether $\tau_q$, $\tau_\pi$ and $\tau_\mathcal{B}$ are functions of the imaginary-time circumference, and in what combination, is not established. [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html) declines to speculate and says so.
 
-5. The transport coefficients from the field. $\zeta$, $\digamma_{\mathrm{vis}}$ and $\kappa_{\mathrm{th}}$ are not computed from the field in the category. The two-fluid and spin articles name the mechanisms — friction, shear, spin diffusion — and not the values.
+5. The transport coefficients from the field. $\zeta_{\mathrm{blk}}$, $\digamma_{\mathrm{vis}}$ and $\kappa_{\mathrm{th}}$ are not computed from the field in the category. The two-fluid and spin articles name the mechanisms — friction, shear, spin diffusion — and not the values.
 
 6. The nodal solutions' dynamics. Existence, stability and interaction of nodal solutions are open; [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) proves the kinematic statements and leaves the dynamical ones.
 
@@ -250,7 +250,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$ | Causal front speed |
 | $\tau_q$, $\tau_\pi$, $\tau_\mathcal{B}$ | Relaxation times |
 | $\tanh\theta_{\mathrm{rap}}=\vec v$, $\gamma$ | Velocity and boost factor |
-| $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
+| $\zeta_{\mathrm{blk}}$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $\mathrm{Sc}$, $\langle\ \rangle_{\natural}$ | Scalar part, quaternionic norm |
 | $\mathbb{B}$, $\mathbb{B}_\Phi$, $\mathbb{B}_\Psi$ | The algebra and its two sectors |
 

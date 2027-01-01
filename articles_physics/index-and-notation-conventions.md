@@ -130,6 +130,7 @@ The state takes the stigma $Ϛ$ in *Reserved Letters Conventions*, §*The State:
 | support map, $\mathrm{spt}$ | $\varsigma_{\mathrm{spt}}$ |
 | Grassmann sources in a functional integral | $\varsigma_{\mathrm{grs}}$ |
 | shear viscosity | $\digamma_{\mathrm{vis}}$ |
+| bulk viscosity, the coefficient of $\theta$ with the traceless shear $\sigma_{\mathrm{sh},\imath\jmath}=S_{\imath\jmath}-\tfrac13\theta\delta_{\imath\jmath}$ | $\zeta_{\mathrm{blk}}$ |
 | Sommerfeld parameter of the Coulomb problem | $\digamma_{\mathrm{smt}}$ |
 | Wolfenstein $\bar\eta$ | $\digamma_{\mathrm{wlf}}$ |
 | the Wolfenstein mixing amplitude $s_{12}$ of the CKM matrix | $\digamma_{\mathrm{ckm},12}$ |
@@ -149,6 +150,8 @@ The state takes the stigma $Ϛ$ in *Reserved Letters Conventions*, §*The State:
 | a kinematic rapidity | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rap}}$ |
 | baryon asymmetry | $\digamma_{\mathrm{bau}}$ |
 | magnetic diffusivity | $\digamma_{\mathrm{dif}}$ |
+| the shape coefficient of a metric-dependent dispersion of the excitation layer, a pure number in $\nu_{t'}^{2}=\nu_\Phi^{2}\bigl(1+\digamma_{\mathrm{dsp}}(2\pi\nu_\Phi l_P)^{2}+\dots\bigr)$, fixed by nothing in the corpus | $\digamma_{\mathrm{dsp}}$ |
+| the transverse transport coefficient of the creation exchange, $Q^\mu=\Gamma(\rho+p)u^\mu-\digamma_{\mathrm{ex}}\partial^\mu_\perp\rho$ | $\digamma_{\mathrm{ex}}$ |
 | the quantum potential, $\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$, and its osmotic form $\digamma_{\mathrm{qnt}}=-\frac{m}{2}(\lvert\vec v_{\mathrm{osm}}\rvert^{2}+2\digamma_{\mathrm{osm}}\vec\nabla_\Phi\cdot\vec v_{\mathrm{osm}})$ | $\digamma_{\mathrm{qnt}}$ |
 | the eta invariant | $\varsigma_{\mathrm{aPS}}$ |
 | 't Hooft symbols | $\varsigma_{\mathrm{thf},\imath\jmath a}$ |

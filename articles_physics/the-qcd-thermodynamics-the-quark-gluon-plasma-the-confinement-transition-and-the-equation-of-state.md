@@ -231,8 +231,8 @@ discrepancy is the strong-coupling regime's, and the article states it.
 measured and lattice values sit near the bound, and the proximity is the category's qualitative statement about the
 plasma's perfection.
 
-**The bulk viscosity.** $\zeta$ vanishes for a conformal fluid and is nonzero for QCD because the trace anomaly is
-nonzero. The relation $\zeta\propto(\epsilon-3p)$'s deviation is the statement, and the bulk viscosity's peak near
+**The bulk viscosity.** $\zeta_{\mathrm{blk}}$ vanishes for a conformal fluid and is nonzero for QCD because the trace anomaly is
+nonzero. The relation $\zeta_{\mathrm{blk}}\propto(\epsilon-3p)$'s deviation is the statement, and the bulk viscosity's peak near
 $T_c$ is the softest-point signature.
 
 **The conductivity.** The quark-number and colour conductivities are transport coefficients of the plasma and are
@@ -280,7 +280,7 @@ chiral Lagrangian's free limit. The check is that the two descriptions' low-temp
 | $\langle\bar qq\rangle$ | chiral condensate |
 | $\Delta$ | trace anomaly, $(\epsilon-3p)/T^4$ |
 | $c_s$ | speed of sound |
-| $\eta$, $\zeta$ | shear and bulk viscosities |
+| $\eta$, $\zeta_{\mathrm{blk}}$ | shear and bulk viscosities |
 | $N_f$ | flavour number |
 | $\alpha_s$ | the strong coupling |
 

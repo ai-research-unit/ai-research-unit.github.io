@@ -19,9 +19,9 @@ Nothing the block adds is derived from $\mathbb{B}$: the algebra supplies $\Box_
 
 ### 2. The three numbers
 
-$\lvert\Gamma/H-3\rvert<0.06$, admissible only if $\Gamma\propto H$; $v_{\mathrm{snd}}^{2}=-1$, exact under $\Lambda\leftrightarrow-p_c$; $n\propto a^{0}$ with $N\propto a^{3}$, the fixed point, whose swept volume per dark event is $1/\rho_d=9.1\times10^{121}\,l_P^{3}$, a cube of side $730\,\mathrm{km}$.
+$\lvert\Gamma/H-3\rvert<0.06$, admissible only if $\Gamma\propto H$; $v_{\mathrm{snd}}^{2}=-1$, exact under $\Lambda\leftrightarrow-p_c$; $n\propto a^{0}$ with $N\propto a^{3}$, the fixed point, whose swept volume per dark event is $1/\rho_d=9.1\times10^{121}\,l_P^{3}$, a cube of side $4.5\times10^{40}\,l_P$.
 
-A **bookkeeping flag**: with $H_0=1.18\times10^{-61}$ and $\Omega_\Lambda=0.7$, $\Lambda=3\Omega_\Lambda H_0^{2}=2.91\times10^{-122}$ and $\Lambda/(8\pi)$-type densities are $1.16\times10^{-123}$; the quoted $\rho_d\simeq1.1\times10^{-122}$ is a factor $2.6$ from $\Lambda$ and a factor $9.5$ from $\Lambda/(8\pi)$. No sign and no branch changes; the swept side goes from $730\,\mathrm{km}$ to $1.6\times10^{3}\,\mathrm{km}$ with the smaller density. State the convention or replace the number.
+A **bookkeeping flag**: with $H_0=1.18\times10^{-61}$ and $\Omega_\Lambda=0.7$, $\Lambda=3\Omega_\Lambda H_0^{2}=2.91\times10^{-122}$ and $\Lambda/(8\pi)$-type densities are $1.16\times10^{-123}$; the quoted $\rho_d\simeq1.1\times10^{-122}$ is a factor $2.6$ from $\Lambda$ and a factor $9.5$ from $\Lambda/(8\pi)$. No sign and no branch changes; the swept side goes from $4.5\times10^{40}\,l_P$ to $9.5\times10^{40}\,l_P$ with the smaller density. State the convention or replace the number.
 
 ### 3. The covariance column
 
@@ -34,6 +34,8 @@ A shear constitutive relation is missing, so the viscosity identification is a b
 ### 5. The falsification ledger, and what it is not
 
 A positive squared acoustic speed; a fixed-number rate; a rest-frame tension; a source $T_{\imath\jmath}$ from the excitations; a nonzero $\digamma_{\mathrm{dsp}}$; a measurable transverse exchange: each would kill one row. It is **not a test list**: the block fails the corpus's four conditions for a test at the second, its rate being an input.
+
+**The probability fluid and the excitation content.** The probability fluid is the polar reading of one element of $\mathbb B$ per event and carries no equation of its own; this block labels that element the excitation content, whose equation is (O6), the excitation layer's Klein–Gordon equation of one element, recorded as imported. **The fluid describes the excitation content on the medium and is not the medium**: the medium's only wave equation is the metric's, (O5), the water's own wave equation is the one the ocean lacks, and identity fails on carrier, variables, frame, domain and order. The relation is a labelling, not a derivation: no excitation stress in (O5), no grain coefficient in (O6), only the Lorentz rotor conjugation. No Born weight, no frequency, no stochastic law.
 
 ## One-Sentence Version
 

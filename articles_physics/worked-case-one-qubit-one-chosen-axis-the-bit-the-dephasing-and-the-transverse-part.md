@@ -148,7 +148,7 @@ $$
 \tilde\Pi_+(\vec u)\tilde\Pi_+(\vec v)-\tilde\Pi_+(\vec v)\tilde\Pi_+(\vec u)=-\tfrac12\,\vec u\times\vec v .
 $$
 
-*Proof.* The products are $\tfrac14(e_t+i\vec u+i\vec v-\vec u\vec v)$ and its reverse $\tfrac14(e_t+i\vec v+i\vec u-\vec v\vec u)$; subtracting and writing $\vec u\vec v=-\vec u\cdot\vec v+\vec u\times\vec v$ gives $\tfrac14(-\vec u\vec v+\vec v\vec u)=-\tfrac12\vec u\times\vec v$. $\square$
+*Proof.* The products are $\tfrac14(e_t+i\vec u+i\vec v-\vec u\vec v)$ and its reverse $\tfrac14(e_t+i\vec v+i\vec u-\vec v\vec u)$; subtracting and writing $\vec u\vec v=-\vec u\cdot\vec v+\vec u\times\vec v$ gives $\tfrac14(-\vec u\vec v+\vec v\vec u)=-\tfrac12\vec u\times\vec v$.
 
 **Numbers.** $\vec u\times\vec e_x=(0,\tfrac45,0)$, so
 

@@ -75,6 +75,8 @@ $$
 
 **The polar word's content.** The layer is first-quantised: one element, its current conserved, no creation or annihilation inside the layer. The rate $\Gamma$ is the ocean's, not the layer's — the layer's number is conserved and the ocean's is not ([What the Ocean Conserves](what-the-ocean-conserves-two-continuities-the-winding-and-the-absent-wave-action.html)).
 
+**What the reading is.** The polar reading of this layer's element is the corpus's probability fluid; the layer is the ocean's excitation content and not the medium, whose only wave equation is the metric's, (O5). The identity of the medium with the fluid is refused in [The Spacetime Medium and the Probability Fluid](the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html).
+
 ## The Selection Gap in Equation Language
 
 The theory declares a gap: nothing in it makes one record actual rather than another, and no Born weight is derived as a frequency ([Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html)). Written as equations, the gap is two absences.

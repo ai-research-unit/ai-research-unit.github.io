@@ -49,10 +49,10 @@ $$
 with no derivative of any field on the right-hand side — a dependence on a gradient is a dependence on the neighbourhood, and a neighbourhood is not an event. For a rigid flow the element's proper volume is constant along its worldline, so the state has one degree of freedom beyond its identity and one function suffices; for an expanding flow the pressure depends on how fast the volume changes, since the thermodynamic identity acquires
 
 $$
-p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}-\zeta\,\theta+\cdots
+p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}-\zeta_{\mathrm{blk}}\,\theta+\cdots
 $$
 
-($\zeta$ the bulk viscosity, the ellipsis the rest of the first-order and relaxation structure). So: a fluid whose flow is rigid has a local equation of state; a fluid whose flow expands has one only at zeroth order in the expansion rate, and under rigidity the extra term vanishes.
+($\zeta_{\mathrm{blk}}$ the bulk viscosity, the ellipsis the rest of the first-order and relaxation structure). So: a fluid whose flow is rigid has a local equation of state; a fluid whose flow expands has one only at zeroth order in the expansion rate, and under rigidity the extra term vanishes.
 
 ### 4. Requirement 2, thermodynamic consistency: the two identities and the sign of the chain rule
 
@@ -103,7 +103,7 @@ Numerically, at $a=1$, $T=2$: $p_{\mathrm{th}}=16/3=5.333\,333\,333$, $s_{\mathr
 ## What the Article Does Not Claim
 
 - The triple is the complete local state — true of a one-component fluid in local equilibrium and not a theorem about every fluid; a fluid with several conserved charges needs one density per charge.
-- Rigidity is not satisfied by every flow of interest; an expanding flow needs the dissipative structure ($\zeta\theta$ and beyond).
+- Rigidity is not satisfied by every flow of interest; an expanding flow needs the dissipative structure ($\zeta_{\mathrm{blk}}\theta$ and beyond).
 - $p_{\mathrm{qnt}}$ is not local in the strict sense; the failure is quantified as a second-gradient dependence.
 - No pointwise metric exists: the thermal structure is a pointwise period, as the gate article settled — the article does not argue that a local temperature exists; it takes the gate verdict as given.
 - The equation of state is not given here: the article states what it must satisfy; the equation-of-state article gives it. The entropy current and two-component fluids are other articles' subjects.
@@ -113,7 +113,7 @@ Numerically, at $a=1$, $T=2$: $p_{\mathrm{th}}=16/3=5.333\,333\,333$, $s_{\mathr
 
 1. The local thermal state is the triple of density $\lVert\tilde\Xi\rVert^{2}$, thermal pressure and flow element $\tilde P_\Phi/m$ of norm $-c^{2}$, read at the pointwise period $\beta(x)=\frac{1}{2\pi T}$, with the entropy density and chemical potential functions of these rather than independent fields.
 2. The flow's gradient decomposes into expansion, vorticity and acceleration with all indices low, and the rigidity condition kills the expansion and shear while the rotating case moves to the thermal form with $T$ in the denominator.
-3. A local equation of state must be determinate, thermodynamically consistent and integrable, and determinacy holds only for a rigid flow, since an expanding one adds $-\zeta\theta$ and with it a dependence on the neighbourhood.
+3. A local equation of state must be determinate, thermodynamically consistent and integrable, and determinacy holds only for a rigid flow, since an expanding one adds $-\zeta_{\mathrm{blk}}\theta$ and with it a dependence on the neighbourhood.
 4. Consistency is Euler's relation and Gibbs–Duhem, giving $\partial p_{\mathrm{th}}/\partial\beta=-(\beta/T)s_{\mathrm{ent}}$, and integrability is the existence of one potential $f$ whose mixed derivatives commute — the requirement most often skipped because the two identities can be imposed without one.
 5. The quantum pressure depends on the density's second derivative, so determinacy fails at second-gradient order while consistency and integrability are kept for the thermal part — the effective pressure being local only to order $\frac{1}{4\pi^{2}}$.
 
