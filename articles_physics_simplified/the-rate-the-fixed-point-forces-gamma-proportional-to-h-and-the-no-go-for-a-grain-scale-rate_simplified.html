@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Rate the Fixed Point Forces: $\Gamma\propto H$ and the No-Go for a Grain-Scale Rate (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-rate-the-fixed-point-forces-math0-and-the-no-go-for-a-grain-scale-rate-simplified"><strong>The Rate the Fixed Point Forces: $\Gamma\propto H$ and the No-Go for a Grain-Scale Rate (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-rate-the-fixed-point-forces-gamma-proportional-to-h-and-the-no-go-for-a-grain-scale-rate.html">Full version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<p><strong>Claim.</strong> The fixed point needs $\Gamma=3H$, and the one bound the corpus attaches to the rate, $\lvert1+w\rvert&lt;0.02$, is $\lvert\Gamma/H-3\rvert&lt;0.06$. A rate that is a fixed absolute number — the grain's frequency, a mass, a power of the dark density — keeps the bound only where $H$ lies within $2\%$ of the rate's value: fixed at $3H_0$ it fails at $z\simeq0.044$, and fixed at any other number it fails over the whole observed epoch. The rate must be proportional to the expansion rate.</p>
+<p><strong>Symbols:</strong> $\Gamma$ creation rate, $g=\Gamma/H$, $w_{\mathrm{eff}}=-g/3$, $H(z)$ expansion rate with $H_0=1.18\times10^{-61}$, $\Omega_m=0.3$, $\Omega_\Lambda=0.7$, $c$ the coefficient of $\Gamma=cH$, $l_P$ the grain's minimum edge.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-bound-is-a-bound-on-the-rate">1. The bound is a bound on the rate</h3>
+<p>$w_{\mathrm{eff}}=-\Gamma/(3H)=-g/3$, so $\lvert1+w\rvert&lt;0.02$ is $\lvert g-3\rvert&lt;0.06$, i.e. $g\in(2.94,3.06)$.</p>
+<h3 id="2-a-constant-rate-fails-quickly">2. A constant rate fails quickly</h3>
+<p>Fix $\Gamma=3H_0=3.54\times10^{-61}$ today. Then $g(z)=3H_0/H(z)$: $3.00$ at $z=0$, $2.94$ at $z=0.044$, $2.29$ at $z=0.5$, $1.70$ at $z=1$, $1.01$ at $z=2$; and $\lvert1+w\rvert$ is $0$, $0.02$, $0.24$, $0.43$, $0.66$. The band is left at $z\simeq0.044$ — the whole observed epoch beyond a few hundredths of a redshift excludes a fixed rate.</p>
+<h3 id="3-the-scales-and-why-each-fails">3. The scales, and why each fails</h3>
+<p>$l_P^{-1}=1$, a mass $m$, $\rho_d^{1/4}=3.24\times10^{-31}$ are fixed numbers thirty orders above $3H_0=3.54\times10^{-61}$ or more, and every fixed number fails by the same argument: $H$ varies by a factor $3$ between $z=0$ and $z=2$ and a fixed number does not vary. $\rho_d^{1/2}=1.05\times10^{-61}$ is near $3H_0$ only because in the dark branch $H\propto\rho_d^{1/2}$, so a rate $\propto\rho_d^{1/2}$ <strong>is</strong> a rate $\propto H$ rewritten.</p>
+<h3 id="4-the-no-go">4. The no-go</h3>
+<p>Let $\Gamma$ be a fixed function of the corpus's own scales — $l_P$, a mass, $\rho_d$ — with no dependence on $H$. Then it equals $3H$ at one epoch at most, and the bound holds only within $2\%$ in $H$ of that crossing (an interval of width $\Delta\ln(1+z)\simeq0.013$, which for the crossing at $z=0$ is $z\lesssim0.044$). A rate consistent with the bound over the epoch satisfies $2.94&lt;\Gamma/H&lt;3.06$ at every observed $z$, whose simplest form is $\Gamma=cH(z)$ with $c=3\pm0.06$. The no-go is about the <strong>shape</strong> of the rate and not about the number: $c=3$ is chosen (the fixed point) and only pinned by the data.</p>
+<h3 id="5-what-survives-and-its-geometric-reading">5. What survives, and its geometric reading</h3>
+<p>$\Gamma=3H$ means $\mathrm{d}N/N=3\,\mathrm{d}\ln a$: three events per excitation per $e$-fold, i.e. one event per excitation per $1/(3H)$ of proper time, and $N\propto a^{3}$. The expansion supplies exactly the clock the fixed point needs.</p>
+<h3 id="6-what-the-article-does-not-claim">6. What the article does not claim</h3>
+<p>It does not derive $c$; it does not derive that the expansion is the only clock; it does not claim a test (the bound constrains the shape of an input); and it does not compare a running $w_{\mathrm{eff}}(z)$ with the data, since the corpus's bound is the bound on a constant $w$.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fixed point pins the creation rate to the expansion — $\Gamma=3H$ to within $0.06$ in $\Gamma/H$ — so any rate built from the grain, a mass or a power of the dark density is a constant, and a constant keeps the bound only in a narrow interval around one epoch.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The table of $z$, $H/H_0$, $g$, $w_{\mathrm{eff}}$ and $\lvert1+w\rvert$, and the proof of the constant-rate proposition.</li>
+<li>The full list of candidate scales with its last two rows ($3H_0$ and $3H(z)$), and the remark that the $\rho_d^{1/2}$ candidate is the surviving form re-expressed.</li>
+<li>The checks, the counting check $\mathrm{d}N/N=3\,\mathrm{d}\ln a$, and the further reading.</li>
+</ul>
+<p>Kept: the bound as a rate bound, the constant-rate failure with its two numbers, the scale argument, the no-go, the geometric reading, and the non-claims.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

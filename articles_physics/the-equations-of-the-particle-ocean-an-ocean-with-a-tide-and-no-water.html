@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Equations of the Particle Ocean: An Ocean With a Tide and No Water — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water"><strong>The Equations of the Particle Ocean: An Ocean With a Tide and No Water</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water_simplified.html">Simplified version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory</a> is stated as four hypotheses: spacetime is a medium; a particle is a transient localized excitation of it; the excitations support superpositions; a record is an excitation the declared channel leaves fixed. An ordinary ocean is described by five equations. <strong>Does the corpus already write them for this ocean, and if so, which, where, and which one is missing?</strong></p>
+<p><strong>The answer, first.</strong> Four of the five are written, all in this category: the continuity with a source, the energy balance with the creation pressure, the law of state $p=-\rho$, the total conservation with an exchange — plus the one wave equation the medium's side has and the excitation layer it imports. The fifth slot, the momentum equation, is filled <strong>on a homogeneous isotropic background only</strong>, by one transport coefficient and not by an equation. <strong>The one equation the ocean does not have is the wave equation of its own water</strong> — the medium has a tide, in $H=\dot a/a$, and no water wave, because the grain has no wave equation.</p>
+<p><strong>What this article is.</strong> A map: the five slots (§<em>The Five Slots of an Ordinary Ocean</em>), the six equations and where each is written (§<em>The Six Equations and Where They Are Written</em>), the two layers side by side (§<em>The Two Layers</em>) and the momentum slot (§<em>What Plays the Momentum Slot</em>), what the analogy cannot supply (§<em>What the Analogy Cannot Supply</em>), and the eight articles of the block (§<em>The Eight Articles of the Block</em>). <strong>It proves nothing new.</strong> Every statement is another article's, and its status is in <a href="the-equations-of-the-particle-ocean-the-status-ledger.html">the ledger</a>.</p>
+<h2 id="the-five-slots-of-an-ordinary-ocean">The Five Slots of an Ordinary Ocean</h2>
+<p>An ocean is described by five equations, and each of the five is a different kind of statement.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>slot</th>
+<th>what it says</th>
+<th>for an ordinary ocean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. continuity</td>
+<td>how the amount changes</td>
+<td>no source: the water is conserved</td>
+</tr>
+<tr>
+<td>2. momentum</td>
+<td>how the flow accelerates</td>
+<td>Euler (or Navier–Stokes), with the pressure and the friction</td>
+</tr>
+<tr>
+<td>3. law of state</td>
+<td>what the pressure is</td>
+<td>a barotropic law $p=p(\rho)$, or a constant $w$</td>
+</tr>
+<tr>
+<td>4. waves</td>
+<td>what propagates</td>
+<td>surface waves, sound, and the waves of the medium's own variables</td>
+</tr>
+<tr>
+<td>5. energy</td>
+<td>what the work does</td>
+<td>the energy balance, with the dissipation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The corpus's ocean is the same five slots with the amount replaced by the event count, the water by the medium, the drops by the excitations.</p>
+<h2 id="the-six-equations-and-where-they-are-written">The Six Equations and Where They Are Written</h2>
+<p>The block's working set is six equations; five of them fill the slots above and the sixth is the excitation layer.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>equation</th>
+<th>what it is</th>
+<th>where written</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(O1)</td>
+<td>$\dot n+3Hn=\Gamma n$</td>
+<td>continuity with a source: the definition of the rate rearranged</td>
+<td><a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a></td>
+</tr>
+<tr>
+<td>(O2)</td>
+<td>$\dot\rho+3H(\rho+p)=\Gamma(\rho+p)$, $p_c=-\dfrac{(\rho+p)\Gamma}{3H}$</td>
+<td>the energy balance with the creation pressure</td>
+<td><a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a></td>
+</tr>
+<tr>
+<td>(O3)</td>
+<td>$T^{\mathrm{eff}}_{\mu\nu}=-\rho_d\,g_{\mu\nu}$</td>
+<td>the law of state $p=-\rho$: the combined sector is vacuum-like exactly</td>
+<td><a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a></td>
+</tr>
+<tr>
+<td>(O4)</td>
+<td>$\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$, $\nabla_\mu T^{\mu\nu}_m=Q^\nu$, $\nabla_\mu T^{\mu\nu}_{\mathrm{create}}=-Q^\nu$, $Q^\nu=\Gamma(\rho+p)u^\nu$</td>
+<td>the total conservation with the exchange</td>
+<td><a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a></td>
+</tr>
+<tr>
+<td>(O5)</td>
+<td>$\Box_\Phi\bar h_{\imath\jmath}=-16\pi T_{\imath\jmath}$</td>
+<td>the medium's only wave equation: the metric's, speed $1$, no dispersion</td>
+<td><a href="gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a></td>
+</tr>
+<tr>
+<td>(O6)</td>
+<td>$\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0$, the polar word, the pair, $\digamma_{\mathrm{qnt}}$</td>
+<td>the excitation layer, imported: one fermionic mode and no bosonic ladder</td>
+<td><a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, <a href="the-spin-zero-fluid.html">The Spin-Zero Fluid</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What each row does to the five slots.</strong> (O1) fills slot 1 — and its source is the hypothesis, not a consequence: the ocean's continuity equation <strong>is</strong> the hypothesis. (O2) fills slot 5: the expansion balances the growth against the creation pressure. (O3) fills slot 3: $p=-\rho$, with no second parameter and no compressibility. (O5) and (O6) fill slot 4 with two waves, the metric's and the excitations', and the medium's own "wave" is the growth of <a href="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">No Sound in the Water</a> — an anti-sound. <strong>Slot 2 — the momentum slot — is the one filled by a transport coefficient and not by an equation.</strong></p>
+<h2 id="the-two-layers">The Two Layers</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>the medium, (O1)–(O5)</th>
+<th>the excitations, (O6)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>carrier</td>
+<td>the cell complex, minimum edge $l_P$</td>
+<td>one element $\tilde\Xi\in\mathbb{B}$ per event</td>
+</tr>
+<tr>
+<td>density</td>
+<td>none of its own ($\rho_T=0$ in the rest frame)</td>
+<td>$\rho_{\mathrm{num}}=\varrho^{2}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$</td>
+</tr>
+<tr>
+<td>velocity</td>
+<td>none: $u_\mu$ is the congruence of the neighbourhood</td>
+<td>$\vec v=\vec j/\rho_P$</td>
+</tr>
+<tr>
+<td>law of state</td>
+<td>$p=-\rho$</td>
+<td>none at a point</td>
+</tr>
+<tr>
+<td>waves</td>
+<td>$\Box_\Phi\bar h_{\imath\jmath}=0$, speed $1$, no dispersion</td>
+<td>$\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$, dispersive, group speed $&lt;1$</td>
+</tr>
+<tr>
+<td>source</td>
+<td>$\Gamma$, an input</td>
+<td>no source in the layer: the layer is first-quantised</td>
+</tr>
+<tr>
+<td>quantised?</td>
+<td>no</td>
+<td>imported</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table's two columns do not share.</strong> They share the algebra's letters and nothing dynamical: the sectors couple only through the Lorentz rotor conjugation, and no term of either layer sources the other (<a href="the-drops-and-the-water-the-excitation-layer-the-two-wave-speeds-and-the-selection-gap-in-equation-language.html">The Drops and the Water</a>). The <strong>identity</strong> question between the medium of this theory and the probability fluid of the corpus's fluid series is answered in the negative in <a href="the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid</a>: the medium is a constitutive response law and not a substance, and the fluid is the polar reading of one element at an event.</p>
+<h2 id="what-plays-the-momentum-slot">What Plays the Momentum Slot</h2>
+<p><strong>The question.</strong> A momentum equation needs a velocity field. The medium has none: the only momentum statement on its side is the exchange $Q^\nu$. So what is the momentum slot?</p>
+<p><strong>The answer.</strong> On a homogeneous isotropic background the <strong>creation pressure is a bulk-viscous pressure</strong> of one coefficient,
+$$
+\zeta_{\mathrm{blk}}=\frac{(\rho+p)\Gamma}{9H^{2}} ,
+$$
+and its Rayleigh dissipation function is exactly the source of the balance, $\zeta_{\mathrm{blk}}\theta^{2}=(\rho+p)\Gamma$: the creation and the friction are one term read twice (<a href="the-creation-pressure-as-a-bulk-viscosity-the-coefficient-the-dissipation-function-and-the-relaxation-time.html">The Creation Pressure as a Bulk Viscosity</a>). The coefficient vanishes in the dark branch, where $\rho+p=0$, so <strong>the momentum slot is filled where the model does not live and empty where it does.</strong></p>
+<p><strong>What is written instead of a momentum equation.</strong> The energy balance, with the exchange: the medium's fluid has a continuity (O1), a law of state (O3) and an energy balance (O2), and no Euler equation. The corpus's Euler equation exists for the excitation layer (<a href="the-euler-and-continuity-equations-in-biquaternionic-form.html">The Euler and Continuity Equations in Biquaternionic Form</a>) and for the other fluids of the series; it is not written for the medium.</p>
+<h2 id="what-the-analogy-cannot-supply">What the Analogy Cannot Supply</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>an ocean has</th>
+<th>the corpus's ocean</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a wave equation for the water</td>
+<td>a wave equation for the grain $l_P$</td>
+<td>absent: no Lagrangian on the grain, no stiffness and no inertia</td>
+</tr>
+<tr>
+<td>a free surface</td>
+<td>a boundary between two media</td>
+<td>absent: the grain is defined on every cell, the medium has no singular set</td>
+</tr>
+<tr>
+<td>a dispersion of the surface wave</td>
+<td>a coefficient $\digamma_{\mathrm{dsp}}$ in $\nu_{t'}^{2}=\nu_\Phi^{2}(1+\digamma_{\mathrm{dsp}}(2\pi\nu_\Phi l_P)^{2}+\dots)$</td>
+<td>absent: a shape, not a prediction</td>
+</tr>
+<tr>
+<td>a wind</td>
+<td>a supplier of $\Gamma$</td>
+<td>open: the corpus's first open item in this subcategory</td>
+</tr>
+<tr>
+<td>a tide</td>
+<td>$H=\dot a/a$, the scale factor</td>
+<td>present: the one thing the analogy keeps</td>
+</tr>
+<tr>
+<td>the fluid pushed by its drops</td>
+<td>a coupling of the excitations back onto the grain</td>
+<td>absent: no coupling beyond the Lorentz rotor conjugation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the analogy keeps.</strong> The tide, and the creation pressure as a friction, and the conservation ledgers, and $p=-\rho$ as the law of state, and two waves. <strong>What it loses.</strong> The water wave, the surface, the wind and the back-reaction. Each absence is the corpus's own open item under another name — a Lagrangian on the grain, a coupling of the sectors, a supplier of $\Gamma$, a covariant grain.</p>
+<h2 id="the-eight-articles-of-the-block">The Eight Articles of the Block</h2>
+<p>The block's equations are stated in seven articles and mapped here. In the order in which the physics runs:</p>
+<ol>
+<li><strong><a href="the-rate-the-fixed-point-forces-gamma-proportional-to-h-and-the-no-go-for-a-grain-scale-rate.html">The Rate the Fixed Point Forces: $\Gamma\propto H$ and the No-Go for a Grain-Scale Rate</a></strong> — the fixed point as a condition on the rate: $\lvert\Gamma/H-3\rvert&lt;0.06$ over the observed epoch, so the rate must track $H$; no scale of the grain, a mass or the dark density survives.</li>
+<li><strong><a href="the-covariant-continuity-of-the-events-and-the-ambiguity-of-the-exchange.html">The Covariant Continuity of the Events and the Ambiguity of the Exchange</a></strong> — (O1) written covariantly and forced; (O4) written covariantly and ambiguous by one transverse vector field.</li>
+<li><strong><a href="the-creation-pressure-as-a-bulk-viscosity-the-coefficient-the-dissipation-function-and-the-relaxation-time.html">The Creation Pressure as a Bulk Viscosity: The Coefficient, the Dissipation Function, and the Relaxation Time</a></strong> — the momentum slot on the background: $\zeta_{\mathrm{blk}}$, the dissipation identity, the dimensionless ratio, the inviscid dark branch.</li>
+<li><strong><a href="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws</a></strong> — $v_{\mathrm{snd}}^{2}=-1$, the growth at rate $\lvert k\rvert$, the elliptic operator, the two real waves and the absent third.</li>
+<li><strong><a href="what-the-ocean-conserves-two-continuities-the-winding-and-the-absent-wave-action.html">What the Ocean Conserves: Two Continuities, the Winding, and the Absent Wave Action</a></strong> — the conservation ledger, the element's current against the population's count, the winding, the absent water wave action.</li>
+<li><strong><a href="the-drops-and-the-water-the-excitation-layer-the-two-wave-speeds-and-the-selection-gap-in-equation-language.html">The Drops and the Water: The Excitation Layer, the Two Wave Speeds, and the Selection Gap in Equation Language</a></strong> — (O6) restated, the two speeds, the gap as two missing cross terms.</li>
+<li><strong><a href="the-equations-of-the-particle-ocean-the-status-ledger.html">The Equations of the Particle Ocean: The Status Ledger</a></strong> — the status of every statement, the three numbers, the covariance column, the failure conditions.</li>
+<li><strong>This article</strong> — the map.</li>
+</ol>
+<p><strong>The three articles the block already had.</strong> <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a> — the four hypotheses, the debt ledger, the one observational handle; <a href="worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung</a> — the record criterion in the finite one-mode core; <a href="the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid</a> — why the medium is not the probability fluid.</p>
+<h2 id="what-the-block-adds-and-what-it-does-not">What the Block Adds and What It Does Not</h2>
+<p><strong>Adds.</strong> Algebra on the corpus's equations: the viscosity coefficient, the dissipation identity, the dimensionless ratio, the acoustic speed and its growth, the elliptic operator and its cutoff, the covariant continuity, the exchange's ambiguity, the rate's form, the ledger. Each is a computation from the corpus's own equations; <strong>none is a new ontology, a new field, a new rate or a prediction.</strong></p>
+<p><strong>Does not add.</strong> No equation derived from $\mathbb{B}$: the algebra supplies $\Box_\Phi$, the polar word and the fluid pair, and nothing else. No dynamics of the grain. No supplier for $\Gamma$. No cross term between the layers. No selection rule, no Born weights derived, no closure of the measurement problem.</p>
+<p><strong>The one sentence of the block.</strong> The corpus's ocean already has four of the five equations of a fluid, a tide and no water, and the block's work is to state that precisely — which is a completion of the fluid and not a new ontology.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The five slots.</strong> Slot 1: (O1). Slot 2: the bulk viscosity on the background. Slot 3: (O3). Slot 4: (O5) and (O6). Slot 5: (O2). The count is five and the six equations are (O1)–(O6).</li>
+<li><strong>The coefficients.</strong> $\zeta_{\mathrm{blk}}=(\rho+p)\Gamma/(9H^{2})$ equals $0$ at the dark branch ($\rho+p=0$) and $\rho_m g/(9H)$ in the baryon branch; $\tau_{\mathcal{B}}\theta=g/3$.</li>
+<li><strong>The speeds.</strong> The metric's $1$ with no dispersion; the excitation's group speed $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}&lt;1$; the medium's mode is a growth at $\lvert k\rvert=2\pi\lvert\nu_\Phi\rvert$.</li>
+<li><strong>The absences.</strong> No Lagrangian on the grain, no coupling of the sectors, no supplier of $\Gamma$: three absences, each the corpus's own, each named in the ledger.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>An ordinary ocean is described by continuity, momentum, law of state, waves and energy; the corpus's ocean has four of the five written — (O1), (O2), (O3) and, with (O5) and the imported (O6), its waves — and the momentum slot is filled <strong>on the background only</strong>, by a bulk viscosity and not by an equation.</li>
+<li>The one equation the ocean lacks is the wave equation of its own water: the medium has a tide, $H=\dot a/a$, and no water wave, because the grain has no wave equation and no Lagrangian.</li>
+<li>The two layers share letters and nothing dynamical: the medium's density, velocity and law of state differ from the excitations', the sectors do not couple, and the probability fluid is not the medium.</li>
+<li>The block adds algebra on the corpus's six equations — the viscosity coefficient and its dissipation identity, the dimensionless ratio, $v_{\mathrm{snd}}^{2}=-1$, the elliptic operator, the covariant continuity, the exchange's ambiguity, the rate's form, the ledger — and adds no equation of its own.</li>
+<li><strong>The failure case.</strong> Slot 2 is supplied only on the background and vanishes in the dark branch; slot 4's medium wave is absent; the wind, the surface and the back-reaction are absent. The block is a completion of the fluid, not a new ontology.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(O1)–(O6)</td>
+<td>the six equations: continuity, balance, law of state, conservation, metric wave, excitation layer</td>
+</tr>
+<tr>
+<td>$n$, $N$, $\Gamma$, $g$</td>
+<td>excitation density, count, rate, $g=\Gamma/H$</td>
+</tr>
+<tr>
+<td>$H$, $a$, $\theta$</td>
+<td>expansion rate; scale factor (the tide); expansion scalar $3H$</td>
+</tr>
+<tr>
+<td>$\rho$, $p$, $p_c$</td>
+<td>matter density and pressure; creation pressure $-(\rho+p)\Gamma/(3H)$</td>
+</tr>
+<tr>
+<td>$\rho_d$, $\Lambda$</td>
+<td>dark density; the vacuum stress $\Lambda g^{\mu\nu}$</td>
+</tr>
+<tr>
+<td>$\rho_T$, $p_T$</td>
+<td>tension rest-frame density, zero; tension pressure $-\rho_d$</td>
+</tr>
+<tr>
+<td>$Q^\nu$</td>
+<td>exchange $\Gamma(\rho+p)u^\nu$; zero in the dark branch</td>
+</tr>
+<tr>
+<td>$\zeta_{\mathrm{blk}}$, $\tau_{\mathcal{B}}$</td>
+<td>bulk viscosity $(\rho+p)\Gamma/(9H^{2})$; relaxation time estimate $g/(9H)$</td>
+</tr>
+<tr>
+<td>$v_{\mathrm{snd}}$</td>
+<td>acoustic speed; $v_{\mathrm{snd}}^{2}=-1$</td>
+</tr>
+<tr>
+<td>$l_P$, $\nu_\Phi$, $\nu_{t'}$, $\nu_m$</td>
+<td>grain's minimum edge; spatial, temporal and mass wave numbers</td>
+</tr>
+<tr>
+<td>$\Box_\Phi$, $\bar h_{\imath\jmath}$, $\tilde\Xi$, $\digamma_{\mathrm{qnt}}$</td>
+<td>wave operator; metric perturbation; element; quantum potential</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>, for the four hypotheses and the debt ledger.</li>
+<li><a href="the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content</a>, for the medium against the fluid.</li>
+<li><a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>, for (O1), (O2), the fixed point and the branches.</li>
+<li><a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>, for (O3), (O4) and the combined sector.</li>
+<li><a href="gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a>, for (O5).</li>
+<li><a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a> and <a href="the-spin-zero-fluid.html">The Spin-Zero Fluid</a>, for (O6).</li>
+<li><a href="biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth</a>, for the creation layer this block completes.</li>
+<li><a href="the-equations-of-the-particle-ocean-the-status-ledger.html">The Equations of the Particle Ocean: The Status Ledger</a>, for the status of every statement on this map.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

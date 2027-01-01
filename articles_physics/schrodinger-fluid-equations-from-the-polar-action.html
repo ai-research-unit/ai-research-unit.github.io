@@ -94,7 +94,7 @@ $$</p>
 <p><strong>The densities are one density.</strong> With $\rho=\varrho^{2}$ the density, the action variable is $S=\theta_{\mathrm{pha}}/(2\pi)$, defined modulo $1$. <strong>The proper density and the charge density coincide</strong>, and the parent's $2\,\mathrm{Sc}(\Xi^{\star}\Xi)=2\varrho^{2}$ is twice the density, the factor being the corpus's normalization of the norm.</p>
 <p><strong>The action and the potential.</strong> Time is $t'$ and the spatial derivative is $\vec\nabla_\Phi$; the potential is $V(\vec r)$, real. The quantum potential is</p>
 <p>$$
-Q=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho}.
+\digamma_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho}.
 $$</p>
 <p><strong>The operator setting is the only setting this article uses, and the constant setting is named where a closed form is quoted.</strong> Fluid equations are partial differential equations in space and time, so they need the spatial gradients; the closed forms of the polar companion are quoted only as checks.</p>
 <h2 id="the-action-in-the-word">The Action in the Word</h2>
@@ -121,14 +121,56 @@ $$</p>
 <p>$$
 \mathcal E_{\mathrm{gr}}[\rho]=+\frac{1}{32\pi^{2}m}\int\frac{\sum_k(\partial_k\rho)^{2}}{\rho},
 \qquad
-\frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho}=Q,
+\frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho}=\digamma_{\mathrm{qnt}},
 $$</p>
-<p>with $Q=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. <em>Proof.</em> Varying the integrand and integrating by parts once leaves $\int\delta\rho\bigl[-2\Delta_\Phi\rho/\rho+(\vec\nabla_\Phi\rho)^{2}/\rho^{2}\bigr]$, and with $\varrho^{2}=\rho$ that bracket is $-4\Delta_\Phi\varrho/\varrho$, so the variation is $-\frac{4}{32\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}=Q$.</p>
+<p>with $\digamma_{\mathrm{qnt}}=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. <em>Proof.</em> Varying the integrand and integrating by parts once leaves $\int\delta\rho\bigl[-2\Delta_\Phi\rho/\rho+(\vec\nabla_\Phi\rho)^{2}/\rho^{2}\bigr]$, and with $\varrho^{2}=\rho$ that bracket is $-4\Delta_\Phi\varrho/\varrho$, so the variation is $-\frac{4}{32\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}=\digamma_{\mathrm{qnt}}$.</p>
 <p><strong>Three readings follow, and none of them is a restatement.</strong></p>
 <p><em>The quantum potential is a chemical potential.</em> It is the change in the fluid's gradient energy when one particle is added at fixed volume: a property of the medium, computed from the medium, vanishing where the density is uniform. <strong>A potential is given from outside and felt by a test particle; this is neither</strong>, and calling it one is what makes it look mysterious.</p>
-<p><em>The quantum stress is that functional's stress, read as a pressure.</em> The identity $\sum_j\partial_j\sigma_{Q,jk}=-\rho\,\partial_k Q$ is, in this language, the statement that a functional of the density has a stress and that the force is its divergence: <strong>a gradient energy exerts a pressure on itself.</strong></p>
+<p><em>The quantum stress is that functional's stress, read as a pressure.</em> The identity $\sum_j\partial_j\sigma_{\mathrm{qnt},jk}=-\rho\,\partial_k \digamma_{\mathrm{qnt}}$ is, in this language, the statement that a functional of the density has a stress and that the force is its divergence: <strong>a gradient energy exerts a pressure on itself.</strong></p>
 <p><em>The fluid is of Korteweg type and not of Euler type.</em> A Korteweg fluid's stress depends on the gradients of the density; an Euler fluid's does not. <strong>The fourth term is exactly what makes the stress gradient-dependent</strong>, so the fluid's type is fixed by the presence of that term and by nothing else.</p>
 <p><strong>And the current a quantum potential cannot enter.</strong> The mass current is $\partial\mathcal L_{\mathrm{fl}}/\partial(\vec\nabla_\Phi S)=-\rho\vec\nabla_\Phi S/m$, so <strong>no term built from $\varrho$ alone can appear in it, however large</strong>: the split is what differentiating with respect to one variable means, not a feature a different Lagrangian might avoid. It would take a term mixing $\vec\nabla_\Phi S$ with $\varrho$, and the box has none: the gradient term is free of $\vec\nabla_\Phi S$ and the bracket is free of $\varrho$ at fixed density. <strong>Translation invariance sees both terms, so the quantum potential is a stress and not a flow.</strong></p>
+<h2 id="the-osmotic-velocity-and-the-quantum-potential-in-its-square-and-divergence">The Osmotic Velocity, and the Quantum Potential in Its Square and Divergence</h2>
+<p><strong>A third velocity is read off the same scale, and the quantum potential is written in its square and its divergence.</strong> With $\rho=\varrho^{2}$ the density and $\digamma_{\mathrm{osm}}=1/(4\pi m)$ — the set anchors on $h=1$, so the reduced action is $1/(2\pi)$ and $\digamma_{\mathrm{osm}}$ is that reduced action over twice the mass — the <strong>osmotic velocity</strong> is</p>
+<p>$$
+\vec v_{\mathrm{osm}}=\digamma_{\mathrm{osm}}\frac{\vec\nabla_\Phi\rho}{\rho}=\frac{1}{4\pi m}\vec\nabla_\Phi\ln\rho=\frac{1}{2\pi m}\frac{\vec\nabla_\Phi\varrho}{\varrho},
+$$</p>
+<p>the logarithmic gradient of the density: a velocity read from the amplitude alone.</p>
+<p><strong>The identity.</strong></p>
+<p>$$
+\boxed{\;\digamma_{\mathrm{qnt}}=-\frac{m}{2}\Bigl(\lvert\vec v_{\mathrm{osm}}\rvert^{2}+2\digamma_{\mathrm{osm}}\,\vec\nabla_\Phi\cdot\vec v_{\mathrm{osm}}\Bigr).\;}
+$$</p>
+<p><em>Proof.</em> With $\vec v_{\mathrm{osm}}=2\digamma_{\mathrm{osm}}\vec\nabla_\Phi\varrho/\varrho$, the square is $4\digamma_{\mathrm{osm}}^{2}(\vec\nabla_\Phi\varrho)^{2}/\varrho^{2}$ and the divergence is $2\digamma_{\mathrm{osm}}\bigl[\Delta_\Phi\varrho/\varrho-(\vec\nabla_\Phi\varrho)^{2}/\varrho^{2}\bigr]$, so the bracket is $4\digamma_{\mathrm{osm}}^{2}\Delta_\Phi\varrho/\varrho$; the factor $2m\digamma_{\mathrm{osm}}^{2}=1/(8\pi^{2}m)$ returns the quantum potential of the previous section.</p>
+<p><strong>Checked numerically.</strong> On $\rho=e^{-x^{2}}$ with $m=1$ in one space dimension:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$x$</th>
+<th>$\digamma_{\mathrm{qnt}}$</th>
+<th>$-\frac{m}{2}\bigl(\lvert\vec v_{\mathrm{osm}}\rvert^{2}+2\digamma_{\mathrm{osm}}\,\partial_x v_{\mathrm{osm}}\bigr)$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.3$</td>
+<td>$1.152\,528\times10^{-2}$</td>
+<td>$1.152\,528\times10^{-2}$</td>
+</tr>
+<tr>
+<td>$0.7$</td>
+<td>$6.459\,225\times10^{-3}$</td>
+<td>$6.459\,225\times10^{-3}$</td>
+</tr>
+<tr>
+<td>$1.2$</td>
+<td>$-5.572\,665\times10^{-3}$</td>
+<td>$-5.572\,665\times10^{-3}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The residuals are $0$, $2.6\times10^{-18}$ and $1.7\times10^{-18}$.</p>
+<p><strong>What the identity is.</strong> A rewriting of the same functional: the quantum potential of the previous section, in the square of a logarithmic gradient and its divergence. <strong>No new field, no new equation, no ensemble and no free coefficient</strong>: the diffusivity is fixed by the reduced action and the mass exactly as the gradient term's coefficient is, and the sign is the minus that term carries in $\mathcal L_{\mathrm{fl}}$. The two velocities are the pair's two velocities and do not replace one another: $\vec v_{\mathrm{osm}}$ is the amplitude's and is a gradient, $\vec v$ is the phase's and is a gradient, and $\digamma_{\mathrm{qnt}}$ is read from the first while the flow is read from the second.</p>
+<p><strong>What it is not: a stochastic dynamics.</strong> The name and the object are Nelson's: in stochastic mechanics the osmotic velocity is the half-difference of the forward and the backward drift of a diffusion with coefficient $\digamma_{\mathrm{osm}}=1/(4\pi m)$, and the quantum potential is the same combination of the square of that velocity and its divergence. The corpus's fluid has one deterministic flow $\vec v=\vec\nabla_\Phi S/m$, no Brownian process, no second drift, no ensemble of trajectories and no configuration space; <strong>the osmotic velocity here is a third velocity read from the amplitude and not a stochastic drift.</strong> A stochastic reading would have to import a Wiener process, an initial distribution over beables and the $3N$ coordinates to distribute them on, and none of the three is in $\mathbb{B}$ (<a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, §<em>The Probability Fluid and the Pilot Wave</em>).</p>
+<p><strong>Where it leaves the reading.</strong> With the identity stated, the fluid's quantum potential has a second unary name: the square-and-divergence combination of the osmotic velocity. Whether a dynamics built on a diffusion could be attached to it is a question about a reading of the corpus and not about this article.</p>
 <h2 id="one-functional-in-two-charts">One Functional in Two Charts</h2>
 <p><strong>The descriptions of this layer are one functional written in two coordinate systems.</strong> The element chart writes it in the field; the polar chart writes it in the scale and the phase, and the fluid chart is the polar chart in the letters a medium is described by, with $\rho=\varrho^{2}$ and $\vec v=\vec\nabla_\Phi S/m$. <strong>Nothing is added or dropped in passing between them</strong>, and the substitution above is the whole of the passage.</p>
 <p><strong>Each chart is kept for what it alone shows.</strong> The field chart makes the algebra's structure visible and makes the equation one line. The polar and fluid charts make the interpretation available, because density and velocity are what a medium is described by. <strong>A claim that survives both is a claim about the object; a claim that survives one is a claim about a coordinate choice.</strong></p>
@@ -153,9 +195,9 @@ $$</p>
 <h2 id="the-variation-the-scale-equation-is-the-guidance">The Variation: The Scale Equation Is the Guidance</h2>
 <p><strong>Varying $\varrho$ gives the second member of the pair.</strong> The scale appears in the phase's coefficient and in the gradient energy, and its Euler–Lagrange equation is</p>
 <p>$$
-\partial_{t'}S+\frac{(\vec\nabla_\Phi S)^{2}}{2m}+V+Q=0,
+\partial_{t'}S+\frac{(\vec\nabla_\Phi S)^{2}}{2m}+V+\digamma_{\mathrm{qnt}}=0,
 \qquad
-Q=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho},
+\digamma_{\mathrm{qnt}}=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho},
 $$</p>
 <p>which is the quantum Hamilton–Jacobi equation. <strong>The derivation is one line and it is where the quantum potential comes from</strong>: the gradient energy is quadratic in $\vec\nabla_\Phi\varrho$, so its variation produces a divergence, and the divergence divided by $\varrho$ is the quantum potential.</p>
 <p><strong>The objection, and the answer.</strong> A reader will object that a guidance equation obtained by varying a density is a density equation and not a guidance equation, because it contains no trajectory. The answer is that the guidance equation is the statement that the flow is the phase gradient, and that statement is the coefficient of the phase's rate once the scale's equation is used. The two equations are one Hamilton–Jacobi pair: the second fixes the velocity, the first transports the density along it.</p>
@@ -217,10 +259,12 @@ $$</p>
 <p><strong>1. The reverse map and the other articles.</strong> The word is bijective onto the non-zero complex numbers, so the reverse map is total on the field it is used for. Whether a corpus statement that took the Regular class as its domain survives that simplification is a question about the other articles and not about this one.</p>
 <p><strong>2. The stress's improvement term.</strong> The quantum stress is defined up to an improvement, and whether the fluid reading fixes the improvement by requiring the stress to be the variation of the gradient energy is open.</p>
 <p><strong>3. The nodal set.</strong> The action is regular at a node and the chart is not. Whether a fluid statement can be made node by node, and not only where the phase is defined, is open, and it is the same question as in the polar companion.</p>
+<p><strong>4. The osmotic form and a stochastic reading.</strong> The identity above is stated and is not a dynamics. Whether a diffusion on a configuration space can be built on it, and whether an imported stochastic dynamics would touch the corpus's frequency gap, is a question about a reading and not a statement of this article; the corpus's Born weight remains a pairing and not a frequency theorem.</p>
 <p><strong>The reading.</strong> The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The fluid pair and its flow line as beable are that reading; the continuity equation carries the density along the flow and the frequency statement is the empirical bridge the pair does not use. See <a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, §<em>The Probability Fluid and the Pilot Wave</em>.</p>
 <h2 id="summary">Summary</h2>
 <p><strong>The result.</strong> The polar action of the scalar Schrödinger field, varied in its two coordinates, gives the fluid pair as the coordinates' Euler–Lagrange equations: the phase's equation is continuity for the density, and the scale's equation is the guidance equation with Madelung's quantum potential.</p>
 <p><strong>The functional reading.</strong> The gradient energy is a functional of the density whose functional derivative is the quantum potential; its stress is the quantum stress; and the fluid is of Korteweg type with no adjustable coupling.</p>
+<p><strong>The osmotic form.</strong> The same quantum potential is $\digamma_{\mathrm{qnt}}=-\frac{m}{2}\bigl(\lvert\vec v_{\mathrm{osm}}\rvert^{2}+2\digamma_{\mathrm{osm}}\vec\nabla_\Phi\cdot\vec v_{\mathrm{osm}}\bigr)$ with $\vec v_{\mathrm{osm}}=\digamma_{\mathrm{osm}}\vec\nabla_\Phi\ln\rho$ and $\digamma_{\mathrm{osm}}=1/(4\pi m)$: an identity in the amplitude's logarithmic gradient and its divergence, not a stochastic dynamics.</p>
 <p><strong>The retirement.</strong> The eight-parameter word, the internal frame, the Lorentz factor in the density, the four vanishing momenta and the absent spin current were properties of the element-valued carrier. <strong>One momentum vanishes here, the charge density is the density, and there is no rotor to carry a spin.</strong></p>
 <p><strong>The route adds no equation and no solution.</strong> It adds the assignment of each fluid equation to one coordinate and the exact statement of the two coordinates the fluid uses.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -257,12 +301,20 @@ $$</p>
 <td>the fluid Lagrangian</td>
 </tr>
 <tr>
-<td>$Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$</td>
+<td>$\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$</td>
 <td>the quantum potential</td>
 </tr>
 <tr>
 <td>$\mathcal E_{\mathrm{gr}}[\rho]$</td>
-<td>the gradient-energy functional; $\delta\mathcal E_{\mathrm{gr}}/\delta\rho=Q$</td>
+<td>the gradient-energy functional; $\delta\mathcal E_{\mathrm{gr}}/\delta\rho=\digamma_{\mathrm{qnt}}$</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{osm}}=1/(4\pi m)$</td>
+<td>the diffusivity of the osmotic form; the reduced action $1/(2\pi)$ over twice the mass</td>
+</tr>
+<tr>
+<td>$\vec v_{\mathrm{osm}}=\digamma_{\mathrm{osm}}\vec\nabla_\Phi\ln\rho$</td>
+<td>the osmotic velocity, a third velocity read from the amplitude</td>
 </tr>
 <tr>
 <td>$p_{\varrho}=0$</td>
@@ -283,6 +335,8 @@ $$</p>
 <li>Takehiko Takabayasi, "On the formulation of quantum mechanics associated with classical pictures," <em>Progress of Theoretical Physics</em> <strong>8</strong> (1952) 143–182, for the fluid reading of the pair.</li>
 <li>David Bohm, "A suggested interpretation of the quantum theory in terms of hidden variables," <em>Physical Review</em> <strong>85</strong> (1952) 166–193, for the quantum potential and the guidance equation.</li>
 <li>Peter R. Holland, <em>The Quantum Theory of Motion</em> (Cambridge University Press, 1993), for the variational derivation of the Madelung pair and its limits.</li>
+<li>Edward Nelson, "Derivation of the Schrödinger equation from Newtonian mechanics," <em>Physical Review</em> <strong>150</strong> (1966) 1079–1085, and <em>Quantum Fluctuations</em> (Princeton University Press, 1985), for the osmotic velocity and the diffusion whose drifts have it as half-difference.</li>
+<li>Detlef Dürr, Sheldon Goldstein and Nino Zanghì, "Quantum equilibrium and the origin of absolute uncertainty," <em>Journal of Statistical Physics</em> <strong>67</strong> (1992) 843–907, for equivariance and the typicality premise of the quantum-equilibrium reading.</li>
 </ul>
       </div>
     </main>

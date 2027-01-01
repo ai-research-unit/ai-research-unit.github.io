@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws-simplified"><strong>No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">Full version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<p><strong>Claim.</strong> The effective fluid of the medium has $w=-1$, so its squared acoustic speed is $v_{\mathrm{snd}}^{2}=-1$: the sound speed is imaginary, a density mode grows at a rate $\lvert k\rvert$ at every scale, and the ocean has a wave equation and no sound.</p>
+<p><strong>Symbols:</strong> $w$ equation-of-state parameter, $v_{\mathrm{snd}}^{2}=\mathrm{d}p/\mathrm{d}\rho$ squared acoustic speed, $\nu_\Phi$ wave number, $\nu_{t'}$ temporal wave number, $\nu_m=m$ mass wave number, $g=\Gamma/H$, $l_P$ the grain's minimum edge.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-squared-acoustic-speed-is-the-parameter-math10">1. The squared acoustic speed is the parameter $w$</h3>
+<p>For $p=w\rho$ with constant $w$ the adiabatic derivative is $v_{\mathrm{snd}}^{2}=\mathrm{d}p/\mathrm{d}\rho=w$. The dark branch has $w_{\mathrm{eff}}=-1$, so $v_{\mathrm{snd}}^{2}=-1$ and $v_{\mathrm{snd}}=\pm i$. Two caveats: in the dark branch $\delta\rho_d=0$, so the statement is about a barotropic family and not about a fluctuation of a constant; and the baryon branch is phantom, $w_{\mathrm{eff}}\simeq-2.2$, so <strong>no branch has a positive squared acoustic speed</strong>.</p>
+<h3 id="2-the-mode-grows-it-does-not-oscillate">2. The mode grows, it does not oscillate</h3>
+<p>A linearised density mode with wave number $k$ obeys $\delta\ddot\rho=-v_{\mathrm{snd}}^{2}k^{2}\delta\rho$. With $v_{\mathrm{snd}}^{2}=-1$ this is $\delta\ddot\rho=k^{2}\delta\rho$: the roots are real, $\pm k$, and the mode grows as $e^{\lvert k\rvert t'}$. The frequency squared is $-k^{2}$ for every $k$; the Hubble friction shifts the rate at $k\lesssim H$ and never makes it an oscillation.</p>
+<h3 id="3-the-operator-is-elliptic-so-the-fluid-is-not-closed">3. The operator is elliptic, so the fluid is not closed</h3>
+<p>The symbol of $\partial_{t'}^{2}+\vec\nabla_\Phi^{2}$ is $-(\omega^{2}+k^{2})$, a definite form: no characteristic cone, no Cauchy problem, no finite propagation speed. This is not a Lorentz violation — $v_{\mathrm{snd}}^{2}$ is a rest-frame scalar — but the effective description needs a cutoff, and the only one on offer is the grain at $l_P$. In the dark branch the equation is vacuous ($\delta\rho_d=0$); it bites only in the rejected baryon branch.</p>
+<h3 id="4-the-three-dispersion-laws-and-the-fourth-that-is-absent">4. The three dispersion laws, and the fourth that is absent</h3>
+<p>The metric's: $\lvert\nu_{t'}\rvert=\lvert\nu_\Phi\rvert$, speed $1$, no dispersion. The excitations': $\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$, dispersive, group speed $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}&lt;1$. The medium's own: $\nu_{t'}^{2}=-\nu_\Phi^{2}$, a growth at rate $\lvert k\rvert=2\pi\lvert\nu_\Phi\rvert$. Surface waves: absent — a surface wave needs two media and a boundary, and the grain is defined on every cell.</p>
+<h3 id="5-no-term-in-the-wave-energy">5. No term in the wave energy</h3>
+<p>The wave energy of an ordinary surface wave is $\tfrac12\rho_{\mathrm{mass}}gA^{2}$, quadratic and proportional to the water's density. Here the medium's rest-frame density is zero ($\rho_T=0$) and its boosted density is negative: there is no quadratic medium term, and the ocean stores wave energy in its drops, not in its medium.</p>
+<h3 id="6-what-a-positive-squared-speed-would-mean">6. What a positive squared speed would mean</h3>
+<p>A different dark sector — a potential, a scalar field — would have a different acoustic speed, and a positive $v_{\mathrm{snd}}^{2}$ would refute the identification $\Lambda\leftrightarrow-p_c$. The corpus's honest background statement stands: the dark branch is not distinguished from $\Lambda$CDM.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The medium's effective fluid has $w=-1$, hence a negative squared acoustic speed, hence a density mode that grows at a rate $\lvert k\rvert$ at every scale and a linearised operator with no Cauchy problem: the ocean has no sound.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks: the derivative, the roots at $k=0.1,1,7$ (frequency squared $-0.01,-1,-49$), the symbol's definiteness, and the Klein–Gordon contrast at three $(\nu_\Phi,\nu_m)$ pairs with residual of $\nu_\Phi^{2}+\nu_m^{2}-\nu_{t'}^{2}$ below $1.5\times10^{-14}$ (relative $1.5\times10^{-16}$).</li>
+<li>The proofs of the three propositions and the derivation of the mode equation from the linearised balance.</li>
+<li>The remark that the shortest scale grows fastest, the discussion of the hierarchy of speeds, and the further reading.</li>
+</ul>
+<p>Kept: the acoustic speed, the growth, the ellipticity and the cutoff, the three dispersion laws with the absent fourth, the absent medium wave-energy term, and what a positive squared speed would mean.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Equations of the Particle Ocean: The Status Ledger — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-equations-of-the-particle-ocean-the-status-ledger"><strong>The Equations of the Particle Ocean: The Status Ledger</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-equations-of-the-particle-ocean-the-status-ledger_simplified.html">Simplified version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The block of the <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory</a> states that the five equations of an ordinary ocean are, for the corpus's ocean, four already written, one supplied on a homogeneous isotropic background by a transport coefficient, and the wave equation of the water absent. The equations are collected in <a href="the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water.html">The Equations of the Particle Ocean: An Ocean With a Tide and No Water</a>. Which of them are the corpus's, which are the block's own algebra or inference, which are imported, and what would kill each?</p>
+<p><strong>The answer, first.</strong> Every <strong>tensor</strong> equation the block uses is the corpus's own: (O1), (O2), (O3), (O4), (O5) and the excitation layer (O6), each stated elsewhere and each with a named carrier. What the block adds is <strong>algebra on those equations</strong>: the viscosity coefficient, the dissipation identity, the dimensionless ratio, the acoustic speed, the covariance statements and the underdetermination of the exchange. Nothing the block adds is derived from the algebra $\mathbb{B}$; the algebra supplies the wave operator $\Box_\Phi$, the polar word and the fluid pair, and nothing else.</p>
+<p><strong>What the article does.</strong> It lays out the ledger (§<em>The Ledger</em>), collects the three numbers the block actually uses (§<em>The Three Numbers</em>), states the covariance column (§<em>The Covariance Column</em>), lists what would kill each claim (§<em>What Would Kill Each Claim</em>), states what is not claimed (§<em>What Is Not Claimed</em>), and gives the falsification ledger (§<em>The Falsification Ledger</em>).</p>
+<h2 id="the-ledger">The Ledger</h2>
+<p>The status column uses the corpus's three grades: <strong>the corpus's</strong> (stated and derived elsewhere in the corpus); <strong>algebra</strong> (follows from the corpus's equations by computation, here); <strong>inference / ansatz</strong> (an identification made in the block and not a corpus derivation); <strong>imported</strong> (stated in the quantum layer and not derived in this block); <strong>open</strong> (not written anywhere).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>equation or statement</th>
+<th>what it is</th>
+<th>status</th>
+<th>what it would need</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(O1) $\dot n+3Hn=\Gamma n$</td>
+<td>continuity with a source</td>
+<td>the corpus's; the definition of $\Gamma$ rearranged</td>
+<td>a mechanism for $\Gamma$</td>
+</tr>
+<tr>
+<td>(O2) $\dot\rho+3H(\rho+p)=\Gamma(\rho+p)$</td>
+<td>energy balance with the creation pressure</td>
+<td>the corpus's</td>
+<td>the covariant exchange off FLRW</td>
+</tr>
+<tr>
+<td>(O3) $T^{\mathrm{eff}}_{\mu\nu}=-\rho_d g_{\mu\nu}$</td>
+<td>law of state, $p=-\rho$</td>
+<td>the corpus's; exact in the dark branch</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>(O4) $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$ with $\pm Q^\nu$ between the sectors</td>
+<td>total conservation with the exchange</td>
+<td>the corpus's</td>
+<td>the covariant form of $Q^\nu$</td>
+</tr>
+<tr>
+<td>(O5) $\Box_\Phi\bar h_{\imath\jmath}=-16\pi T_{\imath\jmath}$</td>
+<td>the medium's only wave equation</td>
+<td>the corpus's</td>
+<td>an action that would produce it</td>
+</tr>
+<tr>
+<td>(O6) $\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0$, the polar word, the pair, $\digamma_{\mathrm{qnt}}$</td>
+<td>the excitation layer</td>
+<td>the corpus's; imported</td>
+<td>an imported quantum module</td>
+</tr>
+<tr>
+<td>$\zeta_{\mathrm{blk}}=(\rho+p)\Gamma/(9H^{2})$</td>
+<td>the ocean's bulk viscosity, the coefficient the background sees, in the traceless-shear convention (the full-strain-rate convention of the viscosity article reads $\zeta_{\mathrm{blk}}+\tfrac23\digamma_{\mathrm{vis}}$)</td>
+<td>algebra on the corpus's equations</td>
+<td>a transport law to say what the coefficient is made of</td>
+</tr>
+<tr>
+<td>$\zeta_{\mathrm{blk}}\theta^{2}=(\rho+p)\Gamma$</td>
+<td>the source is the dissipation function (traceless-shear convention; the full-strain-rate form is $\theta^{2}(\zeta_{\mathrm{blk}}+\tfrac23\digamma_{\mathrm{vis}})$)</td>
+<td>algebra</td>
+<td>nothing; exact on FLRW</td>
+</tr>
+<tr>
+<td>$\tau_{\mathcal{B}}\theta=g/3$: $1$ at $g=3$, where $\zeta_{\mathrm{blk}}=0$; $2.2$ in the baryon branch</td>
+<td>the dimensionless number; a $0/0$ limit at the dark branch</td>
+<td>algebra</td>
+<td>a second-order closure with a $\tau_{\mathcal{B}}$</td>
+</tr>
+<tr>
+<td>$v_{\mathrm{snd}}^{2}=-1$</td>
+<td>no sound; growth at rate $\lvert k\rvert$</td>
+<td>algebra</td>
+<td>nothing; a consequence of $w=-1$</td>
+</tr>
+<tr>
+<td>no water term in the wave energy</td>
+<td>$\rho_T=0$ in the rest frame</td>
+<td>the corpus's</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$\oint\tilde V_{\Phi}\cdot\mathrm{d}\vec l=n/\nu_m=n/m$</td>
+<td>the one conserved excitation-like number</td>
+<td>the corpus's</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$\nabla_\mu(nu^\mu)=\Gamma n$, $\Gamma$ a scalar</td>
+<td>the covariant continuity</td>
+<td>algebra</td>
+<td>the scalar supplier of $\Gamma$</td>
+</tr>
+<tr>
+<td>$Q^\mu=\Gamma(\rho+p)u^\mu+W^\mu$, $W^\mu u_\mu=0$</td>
+<td>the exchange's one-function ambiguity</td>
+<td>algebra</td>
+<td>a constitutive relation for $W^\mu$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table states as a whole.</strong> The equations are given and the additions are computations: the block is a <strong>completion of the fluid, not an ontology</strong>. Every row's "what it would need" is an item of the corpus's own open lists under another name.</p>
+<h2 id="the-three-numbers">The Three Numbers</h2>
+<ol>
+<li><strong>$\lvert\Gamma/H-3\rvert&lt;0.06$</strong> — the rate's bound. It is admissible only if $\Gamma\propto H$: a constant rate leaves the band at $z\simeq0.044$, and the surviving form is $\Gamma=cH$ with $c=3\pm0.06$ (<a href="the-rate-the-fixed-point-forces-gamma-proportional-to-h-and-the-no-go-for-a-grain-scale-rate.html">The Rate the Fixed Point Forces</a>).</li>
+<li><strong>$v_{\mathrm{snd}}^{2}=-1$</strong> — the squared acoustic speed, at the identification $\Lambda\leftrightarrow-p_c$ and the fixed point $g=3$; the "sound" grows at rate $\lvert k\rvert$ and the linearised operator is elliptic (<a href="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">No Sound in the Water</a>).</li>
+<li><strong>$n\propto a^{0}$</strong> — the count per proper volume constant at the fixed point, with $N\propto a^{3}$; the swept volume of one dark event is $1/\rho_d=9.1\times10^{121}\,l_P^{3}$, a cube of side $730\,\mathrm{km}$ (<a href="what-the-ocean-conserves-two-continuities-the-winding-and-the-absent-wave-action.html">What the Ocean Conserves</a>).</li>
+</ol>
+<p><strong>A bookkeeping flag on $\rho_d\simeq1.1\times10^{-122}$.</strong> The identification writes $\rho_d=\Lambda/(8\pi)\simeq1.1\times10^{-122}$ in Planck units. With $H_0=1.18\times10^{-61}$ in Planck units and $\Omega_\Lambda=0.7$, the critical density is $3H_0^{2}/(8\pi)=1.66\times10^{-123}$, so $\Omega_\Lambda\rho_c=1.16\times10^{-123}$ and $\Lambda=3\Omega_\Lambda H_0^{2}=2.91\times10^{-122}$: the quoted $1.1\times10^{-122}$ agrees with $\Lambda$ itself (to a factor $2.6$) and not with $\Lambda/(8\pi)$ (a factor $9.5$ below). In the corpus's Original Planck Units ($h=1$, not $\hbar=1$) the conversion may carry factors of $2\pi$ that this remark does not include, so the comparison is made in one convention throughout. No sign and no branch changes; the swept volume's side changes as $\rho_d^{-1/3}$, so the $730\,\mathrm{km}$ becomes $1.54\times10^{3}\,\mathrm{km}$ if the smaller density is used. <strong>What to do:</strong> state the convention in which $1.1\times10^{-122}$ is a density, or replace the number. The flag is a convention question and not a refutation of anything in the ledger.</p>
+<h2 id="the-covariance-column">The Covariance Column</h2>
+<p>Every tensor equation of the ledger is a relativistic equation, with two entries and two exceptions.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>equation</th>
+<th>relativistic status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(O1)</td>
+<td>the $u$-component of $\nabla_\mu(nu^\mu)=\Gamma n$; $\Gamma$ is a scalar, $\Gamma=\dot n/n+\theta$</td>
+</tr>
+<tr>
+<td>$g=3$</td>
+<td>the covariant statement $\Gamma=\theta$ (so $\dot n=0$)</td>
+</tr>
+<tr>
+<td>(O2)</td>
+<td>the $00$ component of (O4) with (O3)</td>
+</tr>
+<tr>
+<td>(O3)</td>
+<td>manifestly covariant; in the dark branch $Q^\nu=0$, so $\nabla_\mu T^{\mu\nu}_{\mathrm{tot}}=0$ gives $\partial^\nu\rho_d=0$ and the stress is exactly $\Lambda g^{\mu\nu}$</td>
+</tr>
+<tr>
+<td>(O4)</td>
+<td>covariant, with $Q^\nu$ a four-vector; its transverse part is not fixed (see the ledger's last row)</td>
+</tr>
+<tr>
+<td>(O5)</td>
+<td>covariant; speed $1$ from the null cone; no dispersion</td>
+</tr>
+<tr>
+<td>(O6)</td>
+<td>covariant; the dispersion $\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$ is the mass shell with $h=1$</td>
+</tr>
+<tr>
+<td>$\zeta_{\mathrm{blk}}$</td>
+<td>a rest-frame scalar, a relativistic transport coefficient; the shear part has no constitutive relation</td>
+</tr>
+<tr>
+<td>$v_{\mathrm{snd}}^{2}=-1$</td>
+<td>a rest-frame scalar, but the linearised operator is <strong>not hyperbolic</strong></td>
+</tr>
+<tr>
+<td>the grain $l_P$</td>
+<td>in no equation; no covariant formulation: a fixed lattice is excluded by the Lorentz bounds</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The verdict on the column.</strong> At the level of what is written the set is relativistic — the stress, the exchange, the metric wave and the excitation layer are covariant, and the dark branch is $\Lambda$ exactly — and the two places where relativity is not yet satisfied are the elliptic perturbation equation, which needs a cutoff, and the grain, which has no covariant formulation. Neither is used to compute anything in the dark branch.</p>
+<h2 id="what-would-kill-each-claim">What Would Kill Each Claim</h2>
+<ul>
+<li><strong>The bulk-viscosity identification</strong> is a statement about a homogeneous isotropic background, where the shear rate is $H\delta_{\imath\jmath}$ and its traceless part vanishes. Off that background the identification would need a <strong>constitutive relation for the shear part</strong> — a transport law for each channel — which the corpus does not supply. The identification is a background-level equivalence of one term, not a transport law for the creation stress.</li>
+<li><strong>$\tau_{\mathcal{B}}\theta=g/3$</strong> kills the first-order reading as a controlled approximation wherever the coefficient is nonzero: at $2.2$ in the baryon branch a Navier–Stokes ocean is not in its own hydrodynamic regime, and any statement beyond the background needs the Israel–Stewart form with a $\tau_{\mathcal{B}}$ the corpus does not give. At the dark branch the coefficient vanishes and the question does not arise.</li>
+<li><strong>$v_{\mathrm{snd}}^{2}=-1$</strong> is exact only under the identification $\Lambda\leftrightarrow-p_c$. A model with a different dark sector — a potential, a scalar field — would have a different acoustic speed, and any positive $v_{\mathrm{snd}}^{2}$ would be a refutation of the identification at that level.</li>
+<li><strong>The absence of the wave-energy term</strong> is exact only because $\rho_T=0$ in the rest frame. A tension with a rest-frame energy would restore a water term and change the all-frame positivity statement.</li>
+<li><strong>The rate's form $\Gamma=cH$</strong> is exact only if the observed bound holds over the epoch; the coefficient $c=3$ is chosen and pinned to $\pm0.06$, not derived. A rate that is a fixed number is excluded, and so is any candidate with no expansion in it.</li>
+<li><strong>The covariance of the exchange</strong> is an ansatz: the transverse part is invisible to the background, so a datum that saw it would decide candidate (i) against candidate (ii) or the reverse.</li>
+</ul>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<p>No equation of the block is derived from $\mathbb{B}$. The algebra supplies the wave operator $\Box_\Phi$, the polar word and the fluid pair, and nothing else; the medium's equations are the Dynamic Theory's, in the imported module's language. The block adds no dynamics, no new field, no rate and no prediction. It does not derive $\Lambda$, does not derive $\Gamma$, does not select an outcome and does not close the measurement problem: the selection gap is stated as an absence of cross terms and not repaired.</p>
+<h2 id="the-falsification-ledger">The Falsification Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>if this were found</th>
+<th>it would kill</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a positive squared acoustic speed of the effective fluid</td>
+<td>the identification $\Lambda\leftrightarrow-p_c$ at this level</td>
+</tr>
+<tr>
+<td>a creation rate that is a fixed number in the corpus's own scales</td>
+<td>the fixed point's reading $\Gamma=3H$</td>
+</tr>
+<tr>
+<td>a tension with $\rho_T\ne0$ in the rest frame</td>
+<td>the absence of the water's wave-energy term</td>
+</tr>
+<tr>
+<td>a source $T_{\imath\jmath}$ from the excitations' stress</td>
+<td>the claim that the two layers are decoupled — and with it the statement of the selection gap as an absence</td>
+</tr>
+<tr>
+<td>a metric-dependent dispersion of the excitation layer, with a nonzero $\digamma_{\mathrm{dsp}}$</td>
+<td>the same decoupling, on the other side</td>
+</tr>
+<tr>
+<td>a transverse part of the exchange measurable in a departure from homogeneity</td>
+<td>the claim that the background cannot fix it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the ledger is not.</strong> It is not a test list. The corpus's four conditions for a test are stated in <a href="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>; the block fails them at the second, since its rate is an input and no value or scale for it is derived. Each row above is a <strong>conditional</strong>: what would have to be found for a specific statement to fall.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The statuses.</strong> Each row's "the corpus's" is the statement of another article and each is linked from the map; each "algebra" row is proved in the article named in the row's section.</li>
+<li><strong>The numbers.</strong> $\lvert\Gamma/H-3\rvert&lt;0.06$; $v_{\mathrm{snd}}^{2}=-1$; $n\propto a^{0}$ with $N\propto a^{3}$: each evaluated in its own article.</li>
+<li><strong>The density flag.</strong> $3H_0^{2}/(8\pi)=1.66\times10^{-123}$; $\Omega_\Lambda\rho_c=1.16\times10^{-123}$; $\Lambda=3\Omega_\Lambda H_0^{2}=2.91\times10^{-122}$; the quoted $1.1\times10^{-122}$ is a factor $2.6$ from $\Lambda$ and a factor $9.5$ from $\Lambda/(8\pi)$.</li>
+<li><strong>The swept volume's dependence.</strong> $\mathrm{d}V\propto\rho_d^{-1}$, so its side $\propto\rho_d^{-1/3}$: from $\rho_d=1.1\times10^{-122}$ to $1.16\times10^{-123}$ the side goes from $730\,\mathrm{km}$ to $1.54\times10^{3}\,\mathrm{km}$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>Every tensor equation the block uses is the corpus's own — (O1) to (O6) — and every addition is algebra on them: the viscosity coefficient, the dissipation identity, the dimensionless ratio, the acoustic speed, the covariant continuity and the exchange's ambiguity.</li>
+<li>Nothing the block adds is derived from $\mathbb{B}$: the algebra supplies $\Box_\Phi$, the polar word and the fluid pair, and nothing else.</li>
+<li>The three numbers are $\lvert\Gamma/H-3\rvert&lt;0.06$ (admissible only if $\Gamma\propto H$), $v_{\mathrm{snd}}^{2}=-1$ (at $\Lambda\leftrightarrow-p_c$) and $n\propto a^{0}$ with $N\propto a^{3}$ (the fixed point).</li>
+<li>On covariance, the set is relativistic at the level written and the dark branch is $\Lambda$ exactly; the two unmet places are the elliptic perturbation equation, which needs a cutoff, and the grain, which has no covariant formulation.</li>
+<li>Each claim has a failure condition, and each failure condition is the corpus's own open item under another name: a shear constitutive relation, a second-order closure, a different dark sector, a rest-frame tension, a scalar supplier for $\Gamma$, a transverse exchange.</li>
+<li><strong>The failure case.</strong> The ledger is a status list and not a test list: the block fails the corpus's own four conditions for a test at the second, its rate being an input. The density's quoted value also carries a convention flag: $1.1\times10^{-122}$ is a factor $9.5$ from $\Lambda/(8\pi)$, and the convention should be stated or the number replaced.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(O1)–(O6)</td>
+<td>the six equations of the map: continuity, balance, law of state, conservation, metric wave, excitation layer</td>
+</tr>
+<tr>
+<td>$n$, $N$, $\Gamma$, $g$</td>
+<td>density, count, rate, $g=\Gamma/H$</td>
+</tr>
+<tr>
+<td>$p_c$, $w_{\mathrm{eff}}$</td>
+<td>creation pressure; $w_{\mathrm{eff}}=-g/3$</td>
+</tr>
+<tr>
+<td>$\zeta_{\mathrm{blk}}$, $\theta$, $\tau_{\mathcal{B}}$</td>
+<td>bulk viscosity $(\rho+p)\Gamma/(9H^{2})$; expansion scalar; bulk relaxation time estimate</td>
+</tr>
+<tr>
+<td>$v_{\mathrm{snd}}$</td>
+<td>acoustic speed, $v_{\mathrm{snd}}^{2}=-1$</td>
+</tr>
+<tr>
+<td>$\rho_d$, $\Lambda$</td>
+<td>dark density; $\Lambda g^{\mu\nu}$ the vacuum stress</td>
+</tr>
+<tr>
+<td>$\rho_T$, $p_T$</td>
+<td>tension rest-frame density, zero; tension pressure $-\rho_d$</td>
+</tr>
+<tr>
+<td>$Q^\nu$, $W^\mu$</td>
+<td>the exchange and its transverse ambiguity</td>
+</tr>
+<tr>
+<td>$\Box_\Phi$, $\bar h_{\imath\jmath}$, $\tilde\Xi$, $\digamma_{\mathrm{qnt}}$</td>
+<td>wave operator; metric perturbation; element; quantum potential</td>
+</tr>
+<tr>
+<td>$l_P$</td>
+<td>the grain's minimum edge; no covariant formulation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water.html">The Equations of the Particle Ocean: An Ocean With a Tide and No Water</a>, for the map the ledger reads.</li>
+<li><a href="the-creation-pressure-as-a-bulk-viscosity-the-coefficient-the-dissipation-function-and-the-relaxation-time.html">The Creation Pressure as a Bulk Viscosity: The Coefficient, the Dissipation Function, and the Relaxation Time</a>, for the viscosity rows.</li>
+<li><a href="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws</a>, for the acoustic row.</li>
+<li><a href="the-rate-the-fixed-point-forces-gamma-proportional-to-h-and-the-no-go-for-a-grain-scale-rate.html">The Rate the Fixed Point Forces: $\Gamma\propto H$ and the No-Go for a Grain-Scale Rate</a>, for the rate's row.</li>
+<li><a href="the-covariant-continuity-of-the-events-and-the-ambiguity-of-the-exchange.html">The Covariant Continuity of the Events and the Ambiguity of the Exchange</a>, for the covariance column.</li>
+<li><a href="what-the-ocean-conserves-two-continuities-the-winding-and-the-absent-wave-action.html">What the Ocean Conserves: Two Continuities, the Winding, and the Absent Wave Action</a>, for the conservation rows.</li>
+<li><a href="the-drops-and-the-water-the-excitation-layer-the-two-wave-speeds-and-the-selection-gap-in-equation-language.html">The Drops and the Water: The Excitation Layer, the Two Wave Speeds, and the Selection Gap in Equation Language</a>, for the excitation-layer rows.</li>
+<li><a href="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>, for why a ledger is not a test list.</li>
+<li><a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>, for the block's own debt ledger.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

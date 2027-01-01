@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Equations of the Particle Ocean: An Ocean With a Tide and No Water (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water-simplified"><strong>The Equations of the Particle Ocean: An Ocean With a Tide and No Water (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water.html">Full version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<p><strong>Claim.</strong> An ordinary ocean has five equations; the corpus's ocean has four of the five written, the momentum slot filled on the background only by a bulk viscosity, and the wave equation of its own water absent. The block of articles is a map and a set of computations on the corpus's own equations, not a new ontology.</p>
+<p><strong>Symbols:</strong> (O1)–(O6) the six equations, $H=\dot a/a$ the tide, $\Gamma$ the rate, $p_c$ the creation pressure, $\zeta_{\mathrm{blk}}$ the bulk viscosity, $v_{\mathrm{snd}}$ the acoustic speed, $l_P$ the grain's minimum edge, $Q^\nu$ the exchange.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-five-slots-and-what-fills-them">1. The five slots and what fills them</h3>
+<p>Continuity: (O1) $\dot n+3Hn=\Gamma n$, whose source is the hypothesis. Momentum: <strong>not an equation</strong> — on a homogeneous isotropic background the creation pressure is a bulk-viscous pressure, $\zeta_{\mathrm{blk}}=(\rho+p)\Gamma/(9H^{2})$, with $\zeta_{\mathrm{blk}}\theta^{2}=(\rho+p)\Gamma$: creation and friction are one term read twice, and the coefficient vanishes in the dark branch where $\rho+p=0$. Law of state: (O3) $p=-\rho$. Waves: (O5) the metric's, speed $1$, no dispersion, and the imported (O6); the medium's own mode is not a wave but a growth, $v_{\mathrm{snd}}^{2}=-1$. Energy: (O2) the balance with the creation pressure.</p>
+<h3 id="2-the-six-equations-and-where-they-live">2. The six equations and where they live</h3>
+<p>(O1), (O2) in the two-branches article; (O3), (O4) in the creation-tension article; (O5) in the gravitational-wave article; (O6) the excitation layer, imported. <strong>The one equation the ocean lacks is the wave equation of its own water</strong>: the grain has no wave equation, no Lagrangian, no stiffness.</p>
+<h3 id="3-the-two-layers">3. The two layers</h3>
+<p>The medium: the cell complex, no density of its own, no velocity, $p=-\rho$, the metric wave, the rate as an input, no quantisation. The excitations: one element $\tilde\Xi$ per event, $\rho_{\mathrm{chg}}=\gamma\varrho^{2}$, velocity $\vec v=\vec j/\rho_P$, no equation of state at a point, the dispersive wave, first-quantised and imported. They share the algebra's letters and nothing dynamical: the sectors do not couple.</p>
+<h3 id="4-what-the-analogy-keeps-and-what-it-loses">4. What the analogy keeps and what it loses</h3>
+<p>Keeps the tide $H$, the creation pressure as friction, the ledgers, $p=-\rho$, two waves. Loses the water wave, the free surface, the wind and the back-reaction — each the corpus's own open item under another name.</p>
+<h3 id="5-the-blocks-eight-articles">5. The block's eight articles</h3>
+<p>The rate's form (B1), the covariant continuity and the exchange's ambiguity (B2), the bulk viscosity (C1), no sound (D1), what the ocean conserves (E1), the drops and the water (F1), the status ledger (G1), and this map (A1). <strong>Adds</strong>: algebra on the corpus's equations. <strong>Does not add</strong>: an equation derived from the algebra, a dynamics of the grain, a supplier of $\Gamma$, a cross term, a selection rule.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The corpus's ocean has four of the five equations of a fluid, a tide and no water: the block states that precisely.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The six-row table of the equations with its links, the two-layer table in full, the list of the eight articles with their descriptions, and the checks.</li>
+<li>The further reading.</li>
+</ul>
+<p>Kept: the five slots and their fillers, the absent water wave, the two layers, what the analogy keeps and loses, and what the block adds and does not.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

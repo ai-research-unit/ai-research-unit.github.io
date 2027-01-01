@@ -153,16 +153,16 @@ $$</p>
 <h3 id="the-exact-pair">The exact pair</h3>
 <p><strong>For the operator setting the two brackets are a Hamilton–Jacobi equation and a continuity equation, both exact.</strong> Put $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ into the display and separate the real and the imaginary parts:</p>
 <p>$$
-\boxed{\;\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+Q=0,\qquad
+\boxed{\;\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+\digamma_{\mathrm{qnt}}=0,\qquad
 \frac{\partial \varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot\Bigl(\varrho^{2}\frac{\vec\nabla_\Phi S}{m}\Bigr)=0,\;}
 $$</p>
 <p>with the quantum potential</p>
 <p>$$
-Q=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi \varrho}{\varrho}.
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi \varrho}{\varrho}.
 $$</p>
-<p><strong>The first is a Hamilton–Jacobi equation with one extra term, and the second is a continuity equation for $\rho=\varrho^{2}$.</strong> Together they are the standard Madelung fluid: the first is the guidance equation of the de Broglie–Bohm reading, with $Q$ the term that separates it from classical Hamilton–Jacobi, and the second is the conservation of the density along the guidance flow. Takabayasi read the same pair as a fluid formulation and Bohm as a trajectory theory.</p>
-<p><strong>The operator in the quantum potential is the Laplacian and not the d'Alembertian.</strong> The equation is first order in time and second order in space, so the second derivative in $Q$ is the spatial one and the temporal derivative never enters it. That is a fact about the equation and not a choice of notation.</p>
-<p><strong>The pair is equivalent to the equation, and neither half is an approximation.</strong> The real part says that the phase's gradient is the momentum; the imaginary part says that the density is conserved. Neither is expanded in a small parameter, and the only place the pair fails is the nodal set, where $\varrho$ vanishes and $Q$ is undefined.</p>
+<p><strong>The first is a Hamilton–Jacobi equation with one extra term, and the second is a continuity equation for $\rho=\varrho^{2}$.</strong> Together they are the standard Madelung fluid: the first is the guidance equation of the de Broglie–Bohm reading, with $\digamma_{\mathrm{qnt}}$ the term that separates it from classical Hamilton–Jacobi, and the second is the conservation of the density along the guidance flow. Takabayasi read the same pair as a fluid formulation and Bohm as a trajectory theory.</p>
+<p><strong>The operator in the quantum potential is the Laplacian and not the d'Alembertian.</strong> The equation is first order in time and second order in space, so the second derivative in $\digamma_{\mathrm{qnt}}$ is the spatial one and the temporal derivative never enters it. That is a fact about the equation and not a choice of notation.</p>
+<p><strong>The pair is equivalent to the equation, and neither half is an approximation.</strong> The real part says that the phase's gradient is the momentum; the imaginary part says that the density is conserved. Neither is expanded in a small parameter, and the only place the pair fails is the nodal set, where $\varrho$ vanishes and $\digamma_{\mathrm{qnt}}$ is undefined.</p>
 <p><strong>The pair was checked on a Gaussian packet.</strong> For the free packet $\Xi=(1+\tau)^{-1/2}\exp(-x^{2}/(2\sigma^{2}(1+\tau)))$ with $\tau=i\hbar t'/(m\sigma^{2})$, the equation's residual is below $5\times10^{-9}$, the Hamilton–Jacobi identity holds to $2\times10^{-12}$ at every point sampled and at every time, and the continuity residual $\lvert\partial_{t'}\rho+\vec\nabla_\Phi\cdot\vec j\rvert$ stays below $1.4\times10^{-8}$ against terms of size $1.2\times10^{-2}$, a relative residual of $10^{-6}$.</p>
 <h3 id="the-current-and-the-transport-equation">The current and the transport equation</h3>
 <p><strong>The density and the current are the two halves of the continuity equation.</strong></p>
@@ -190,7 +190,7 @@ $$</p>
 <p><strong>What was checked.</strong> Three identities on a Gaussian packet: the equation to $5\times10^{-9}$, the Hamilton–Jacobi equation to $2\times10^{-12}$, and the continuity equation to a relative $10^{-6}$; the plane-wave dispersion $\omega=2\pi(k^{2}/(8\pi^{2}m)+V)$ to machine precision.</p>
 <p><strong>The probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach.</strong> Read as a probability fluid, the pair $(\rho,\vec j)$ with $\vec v=\vec j/\rho$ is the flow of the polar word, and reading its flow lines as the beable is the pilot-wave reading. Both are optional approaches, and there is nothing wrong with an optional approach: the continuity equation carries $\rho$ along the flow, which is the preservation statement, and the frequency statement stays the corpus's empirical bridge and is used by neither the continuity equation nor the guidance. The reading is exact off the nodal set, of measure zero and never crossed, and it is local at each event: no particle beable, no configuration space, no slicing. Its form is <a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, §<em>The Probability Fluid and the Pilot Wave</em>.</p>
 <h2 id="open-questions">Open Questions</h2>
-<p><strong>1. The reading of the quantum potential.</strong> Whether $Q$ is a potential in the same sense as $V$, or a term that records the curvature of the amplitude and nothing more, is not settled here. That reading is optional: the probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading is stated in <a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, §<em>The Probability Fluid and the Pilot Wave</em>.</p>
+<p><strong>1. The reading of the quantum potential.</strong> Whether $\digamma_{\mathrm{qnt}}$ is a potential in the same sense as $V$, or a term that records the curvature of the amplitude and nothing more, is not settled here. That reading is optional: the probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading is stated in <a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, §<em>The Probability Fluid and the Pilot Wave</em>.</p>
 <p><strong>2. The relativistic companion.</strong> Whether this equation, with its absent mass shell, is the non-relativistic limit of the biquaternionic Klein–Gordon equation is not checked here. The second-order companion's mass shell is the natural comparison, and the passage from two branches to one is the subject of <em>The Klein–Gordon Equation in the Non-Quantum Limit</em>.</p>
 <p><strong>3. The WKB series.</strong> The pair of this article is the first term of the series of <em>The Schrödinger Equation in the Non-Quantum Limit</em>. Whether the polar coordinates simplify the higher orders is not examined.</p>
 <p><strong>4. Nodes and circulation.</strong> The quantised circulation about a nodal line is named and not derived, and its relation to the fluid reading of <em>The Relativistic Quantum Space as a Fluid</em> is left to that article.</p>
@@ -198,7 +198,7 @@ $$</p>
 <p><strong>The equation.</strong> $i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi$ with $\Delta_\Phi=\sum_{k}\partial^{2}_{r_k}$, $\Xi$ a complex number, $V$ real.</p>
 <p><strong>The word.</strong> $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $\varrho&gt;0$: two real functions, a bijection on the punctured plane, defined exactly off the nodal set. It has two factors and not four, because the field has no vector part to be boosted or turned.</p>
 <p><strong>The propagator.</strong> In the constant setting $\Xi(t')=e^{-i2\pi E t'}\Xi(0)$: a pure phase, modulus frozen, angle running at $-2\pi E$. One rate, the energy, and no gap.</p>
-<p><strong>The pair.</strong> $\partial_{t'}S+\lvert\vec\nabla_\Phi S\rvert^{2}/2m+V+Q=0$ and $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S/m)=0$, with $Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$: Madelung's pair, exact, and equivalent to the equation off the nodal set.</p>
+<p><strong>The pair.</strong> $\partial_{t'}S+\lvert\vec\nabla_\Phi S\rvert^{2}/2m+V+\digamma_{\mathrm{qnt}}=0$ and $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S/m)=0$, with $\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$: Madelung's pair, exact, and equivalent to the equation off the nodal set.</p>
 <p><strong>The current.</strong> $\vec j=\varrho^{2}\vec\nabla_\Phi S/m$, irrotational away from nodes, and $\rho=\varrho^{2}$ positive by construction.</p>
 <p><strong>The domain.</strong> The complement of the nodal set, which is a point at each event and not a cone, because the centre has no zero divisors.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -267,7 +267,7 @@ $$</p>
 <td>the energy, a fixed real number in the constant setting; the operator is $2\pi E$</td>
 </tr>
 <tr>
-<td>$Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$</td>
+<td>$\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$</td>
 <td>The quantum potential</td>
 </tr>
 <tr>

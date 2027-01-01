@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws"><strong>No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws_simplified.html">Simplified version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> An ocean carries three kinds of wave: a wave of its own surface, a wave of the fluid's density (the sound), and any wave that passes through it from elsewhere. <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory</a> reads the expanding universe as a medium whose effective equation of state is $p=-\rho$. What wave of its own density does that medium support, and what is the acoustic speed of a fluid with $w=-1$?</p>
+<p><strong>The answer, first.</strong> None. For $p=w\rho$ with constant $w$ the adiabatic derivative is $v_{\mathrm{snd}}^{2}=\mathrm{d}p/\mathrm{d}\rho=w$, so $v_{\mathrm{snd}}^{2}=-1$: the squared acoustic speed is negative, the sound speed is imaginary, and a linearised density mode does not oscillate — it grows at a rate proportional to its wave number, at every scale. The ocean has a wave equation and no sound.</p>
+<p><strong>What the article does.</strong> It fixes the objects (§<em>Objects and Conventions</em>), proves the acoustic speed (§<em>The Acoustic Speed of a $p=-\rho$ Fluid</em>), solves the mode equation and states what the negative sign does to it (§<em>The Mode Equation and the Growth</em>), states the resulting non-hyperbolicity and its cutoff (§<em>The Elliptic Operator and the Cutoff</em>), collects the three wave types of the ocean in one table with the fourth that is absent (§<em>The Three Dispersion Laws</em>), shows that the wave energy has no term in the medium (§<em>The Wave Energy Has No Medium Term</em>), and states what a positive squared speed would mean (§<em>What a Positive Squared Speed Would Mean</em>).</p>
+<h2 id="objects-and-conventions">Objects and Conventions</h2>
+<p>A barotropic fluid has $p=p(\rho)$, and for constant $w$ it has $p=w\rho$. The <strong>adiabatic acoustic speed squared</strong> is the derivative of the pressure along a constant-entropy sequence,
+$$
+v_{\mathrm{snd}}^{2}=\left.\frac{\mathrm{d}p}{\mathrm{d}\rho}\right|_{s},
+$$
+which the corpus states and uses at the fluids of its own series, with $v_{\mathrm{snd}}$ the sound speed and $\tfrac12\rho gA^{2}$ the wave energy of an ordinary surface wave.</p>
+<p>The effective fluid of the medium is the one whose equation of state is fixed by the fixed point of the balance: with $n\propto a^{g-3}$ and $w_{\mathrm{eff}}=-g/3$ (<a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>), the dark branch $g=3$ has $w_{\mathrm{eff}}=-1$. The wave number is $\nu_\Phi$ in cycles per unit length and $k=2\pi\nu_\Phi$ in radians, and the dispersion of a mode is written $\nu_{t'}^{2}(\nu_\Phi)$, with $\nu_{t'}$ the temporal wave number.</p>
+<p>The three wave types of the ocean are: the metric's, whose wave equation is the medium-side equation (<a href="gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a>); the excitations', whose wave equation is the Klein–Gordon equation of one element (<a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>); and the medium's own, which is the subject of this article.</p>
+<h2 id="the-acoustic-speed-of-a-math21-fluid">The Acoustic Speed of a $p=-\rho$ Fluid</h2>
+<p><strong>Proposition (the squared acoustic speed is the parameter $w$).</strong> For a barotropic fluid with constant $w$, the adiabatic acoustic speed squared equals the equation-of-state parameter,
+$$
+v_{\mathrm{snd}}^{2}=\left.\frac{\mathrm{d}p}{\mathrm{d}\rho}\right|_{s}=\frac{\mathrm{d}(w\rho)}{\mathrm{d}\rho}=w .
+$$
+For the effective fluid of the dark branch, $w_{\mathrm{eff}}=-1$, so
+$$
+\boxed{\;v_{\mathrm{snd}}^{2}=-1\;},\qquad v_{\mathrm{snd}}=\pm i .
+$$</p>
+<p><em>Proof.</em> The derivative is direct: $p=w\rho$ with $w$ constant gives $\mathrm{d}p/\mathrm{d}\rho=w$. The value $w=-1$ is the fixed-point condition $g=3$ read as an equation of state.</p>
+<p><strong>Two qualifications, stated before the proposition is used.</strong> <em>First</em>, in the dark branch the density is constant, so $\delta\rho_d=0$: there are no perturbations of the effective fluid to propagate, and the proposition is about a barotropic family with $w=-1$ rather than about a fluctuation of a constant. The constant branch and the negative squared speed are the same sentence from two sides: a fluid that does not cluster and a fluid whose sound does not propagate. <em>Second</em>, the baryon branch is phantom, $w_{\mathrm{eff}}=-g/3\simeq-2.2$, so the squared speed is negative there too: <strong>no branch of the corpus's own model has a positive squared acoustic speed.</strong> That is a consequence of identifying the dark density with the creation pressure, and not a defect of the derivation.</p>
+<h2 id="the-mode-equation-and-the-growth">The Mode Equation and the Growth</h2>
+<p>A linearised density mode of the effective fluid with wave number $k$ obeys the pressure-restoring equation
+$$
+\delta\ddot\rho=-v_{\mathrm{snd}}^{2}k^{2}\,\delta\rho ,
+$$
+obtained from the linearisation of the balance with $\vec\nabla_\Phi^{2}\to-k^{2}$ and the gravitational term set aside. With $v_{\mathrm{snd}}^{2}=-1$ it becomes
+$$
+\delta\ddot\rho=+k^{2}\,\delta\rho ,
+\qquad
+\nu_{t'}^{2}(\nu_\Phi)=-\nu_\Phi^{2},
+$$
+with $k=2\pi\nu_\Phi$ the wave number in radians, so that the growth rate is $\lvert k\rvert=2\pi\lvert\nu_\Phi\rvert$.</p>
+<p><strong>Proposition (the two roots are real).</strong> At $v_{\mathrm{snd}}^{2}=-1$ the mode equation has the roots $\pm k$ for the growth rate, so a mode of wave number $k$ (in radians) grows as $e^{\lvert k\rvert t'}$ and does not oscillate. The frequency squared is negative for every $k$, and the growth rate is proportional to $\lvert k\rvert$ at every scale.</p>
+<p><em>Proof.</em> $\delta\ddot\rho=k^{2}\delta\rho$ is solved by $e^{\pm kt'}$, and $k&gt;0$ makes the two exponents real and opposite in sign. The negative branch is a decaying mode and the positive branch a growing one; neither is an oscillation.</p>
+<p><strong>The Hubble friction does not change the sign.</strong> With the expansion's damping term present the equation reads $\delta\ddot\rho+2H\delta\dot\rho=k^{2}\delta\rho$. The friction shifts the growth rate at $k\lesssim H$ and leaves it $\lvert k\rvert$ at $k\gg H$; it never turns the growth into an oscillation, because it does not change the sign of the $k^{2}$ term. <strong>The ocean's "sound" is therefore a growth at a rate unbounded in $\lvert k\rvert$: the shortest scale grows fastest.</strong></p>
+<h2 id="the-elliptic-operator-and-the-cutoff">The Elliptic Operator and the Cutoff</h2>
+<p><strong>Proposition (the linearised operator is elliptic).</strong> The equation of the mode, $\partial_{t'}^{2}\delta\rho+\vec\nabla_\Phi^{2}\delta\rho=0$, has a symbol that is definite rather than of signature $(-,+,+,+)$,
+$$
+\partial_{t'}^{2}\,\delta\rho+\vec\nabla_\Phi^{2}\,\delta\rho=0
+\quad\Longrightarrow\quad
+\text{symbol}=-\bigl(\omega^{2}+k^{2}\bigr),
+$$
+so there is no characteristic cone, no Cauchy problem in the fluid's own variables, and no finite propagation speed.</p>
+<p><em>Proof.</em> The symbol of $\partial_{t'}^{2}+\vec\nabla_\Phi^{2}$ on $e^{i(\omega t'-kx)}$ is $-(\omega^{2}+k^{2})$, a definite quadratic form; a hyperbolic operator requires an indefinite one, with one sign distinct from the rest.</p>
+<p><strong>What the ellipticity does and does not say.</strong> It is not a Lorentz violation: $v_{\mathrm{snd}}^{2}=-1$ is a rest-frame scalar and the equation is written in the corpus's own letters. What fails is the <strong>closure</strong> of the effective description: a definite symbol means the initial-value problem is not posed by the fluid alone, and the growth rate $\lvert k\rvert$ means the description needs a cutoff — the only cutoff on offer is the grain at $l_P$. In the dark branch the equation is vacuous, since $\delta\rho_d=0$; the statement bites only in the baryon branch, which is rejected. So the corpus's effective fluid is not a complete relativistic system, and its closure is the grain.</p>
+<h2 id="the-three-dispersion-laws">The Three Dispersion Laws</h2>
+<p>Collected, the ocean's waves:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mode</th>
+<th>wave equation</th>
+<th>dispersion</th>
+<th>speed</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the metric's</td>
+<td>$\Box_\Phi\bar h_{\imath\jmath}=0$</td>
+<td>$\lvert\nu_{t'}\rvert=\lvert\nu_\Phi\rvert$</td>
+<td>$1$, no dispersion</td>
+<td>the corpus's</td>
+</tr>
+<tr>
+<td>the excitations'</td>
+<td>$(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$</td>
+<td>$\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$</td>
+<td>group speed $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}&lt;1$, dispersive at $\nu_\Phi\simeq m$</td>
+<td>the corpus's</td>
+</tr>
+<tr>
+<td>the medium's own</td>
+<td>$\partial_{t'}^{2}\delta\rho+\vec\nabla_\Phi^{2}\delta\rho=0$</td>
+<td>$\nu_{t'}^{2}=-\nu_\Phi^{2}$</td>
+<td>growth rate $\lvert k\rvert=2\pi\lvert\nu_\Phi\rvert$, no wave</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>surface waves</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>absent: the medium has no boundary</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>No free surface.</strong> A surface wave needs a boundary between two media. The corpus's grain is defined on every cell, the medium side has no singular set, and there is no second medium: the nearest object to a mean depth is the scale factor $a(t)$ and the nearest thing to a tide is $H=\dot a/a$. There is no surface wave because there is no surface.</p>
+<p><strong>The three laws are ordered by their speeds.</strong> The metric's mode travels at $1$ with no dispersion; the excitations' is dispersive and slower, its group speed $v_g=\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}$ falling below $1$ at $\nu_\Phi\lesssim m$; the medium's own mode does not travel at all. In the corpus's hierarchy the metric's wave is the fastest, the excitation's is a massive wave of an element, and the "sound" of the medium is neither.</p>
+<h2 id="the-wave-energy-has-no-medium-term">The Wave Energy Has No Medium Term</h2>
+<p>In the Atlantic the energy of a wave on the surface is quadratic in the amplitude and proportional to the water's density, $\tfrac12\rho_{\mathrm{mass}}gA^{2}$. Here the medium's own rest-frame energy density is zero — the pure tension has $\rho_T=0$ and $p_T=-\rho_d$ (<a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>) — and its boosted density is negative, $T'_{00}=-\gamma^{2}v^{2}\rho_d&lt;0$.</p>
+<p><strong>Corollary (no quadratic medium term).</strong> A quadratic wave-energy density proportional to the medium's density is absent, because that density is zero in the rest frame and negative in every other. The only quadratic energies the ocean has are the excitations' (a stress of the field) and the metric wave's own (quadratic in $\bar h_{\imath\jmath}$). <strong>The ocean cannot store wave energy in its medium; it stores it in its drops.</strong></p>
+<h2 id="what-a-positive-squared-speed-would-mean">What a Positive Squared Speed Would Mean</h2>
+<p>$v_{\mathrm{snd}}^{2}=-1$ is exact under the identification $\Lambda\leftrightarrow-p_c$ and the fixed point $g=3$. A model with a different dark sector — a potential, a scalar field, a modified expansion history — would have a different acoustic speed, and any positive $v_{\mathrm{snd}}^{2}$ would be a refutation of the identification at this level: a positive squared speed is a pressure that resists compression, and $p=-\rho$ with the creation pressure does not resist it. The statement therefore discriminates between the corpus's identification and any other dark sector, and the corpus's background statement stays the honest one: the dark branch is not distinguished from $\Lambda$CDM.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The derivative.</strong> For $p=-\rho$ the derivative is $v_{\mathrm{snd}}^{2}=-1$ exactly; for $p=w\rho$ it is $w$.</li>
+<li><strong>The roots.</strong> $\delta\ddot\rho=k^{2}\delta\rho$ has the roots $\pm k$: for $k=0.1,1,7$ (radians) the frequency squared is $\omega^{2}=-0.01,-1,-49$, the roots are real, $\pm0.1,\pm1,\pm7$, and $\nu_{t'}^{2}=\omega^{2}/(2\pi)^{2}=-\nu_\Phi^{2}$ with $\nu_\Phi=k/(2\pi)$.</li>
+<li><strong>The symbol.</strong> The symbol of $\partial_{t'}^{2}+\vec\nabla_\Phi^{2}$ is $-(\omega^{2}+k^{2})$: definite, hence elliptic; a hyperbolic operator's symbol would be indefinite.</li>
+<li><strong>The two other waves, for contrast.</strong> The Klein–Gordon dispersion $\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$ was verified at $(\nu_\Phi,\nu_m)=(0.3,1),(5,0.2),(10,3)$ with residual of $\nu_\Phi^{2}+\nu_m^{2}-\nu_{t'}^{2}$ below $1.5\times10^{-14}$ (relative $1.5\times10^{-16}$) and group speeds $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}=0.287,0.999,0.958$; the metric's dispersion is $\lvert\nu_{t'}\rvert=\lvert\nu_\Phi\rvert$, speed $1$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The adiabatic acoustic speed squared of a barotropic fluid is its $w$; for the dark branch's effective fluid $w=-1$, so $v_{\mathrm{snd}}^{2}=-1$ and the sound speed is imaginary.</li>
+<li>The linearised mode equation $\delta\ddot\rho=-v_{\mathrm{snd}}^{2}k^{2}\delta\rho$ becomes the growth equation $\delta\ddot\rho=k^{2}\delta\rho$: the roots are real, $\pm k$, and the mode grows at a rate $\lvert k\rvert$ at every scale; no mode oscillates.</li>
+<li>The linearised operator is elliptic — definite symbol, no characteristic cone, no Cauchy problem — so the effective fluid is not a closed relativistic system; the cutoff it needs is the grain at $l_P$, and in the dark branch the equation is vacuous because $\delta\rho_d=0$.</li>
+<li>The ocean has three wave types — the metric's (speed $1$, no dispersion), the excitations' (dispersive, group speed $&lt;1$), and the medium's own (a growth, not a wave) — and no surface wave, because there is no surface.</li>
+<li>The wave energy has no term in the medium, whose rest-frame density is zero: the ocean stores wave energy in its drops.</li>
+<li><strong>The failure case.</strong> The "sound" is a growth unbounded in wave number; no branch has a positive squared acoustic speed; and the absence of one is a consequence of the identification, not a gap that a better derivation could fill. A positive squared speed would refute the identification.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$w$, $w_{\mathrm{eff}}$</td>
+<td>equation-of-state parameter; $w_{\mathrm{eff}}=-g/3$, $-1$ in the dark branch</td>
+</tr>
+<tr>
+<td>$v_{\mathrm{snd}}$</td>
+<td>acoustic speed; $v_{\mathrm{snd}}^{2}=w=-1$</td>
+</tr>
+<tr>
+<td>$\nu_\Phi$, $k$</td>
+<td>spatial wave number in cycles and in radians, $k=2\pi\nu_\Phi$</td>
+</tr>
+<tr>
+<td>$\nu_{t'}$, $\nu_m$, $\omega$</td>
+<td>temporal wave number; mass wave number $\nu_m=m$; $\omega=2\pi\nu_{t'}$ in radians</td>
+</tr>
+<tr>
+<td>$\delta\rho$</td>
+<td>linearised density perturbation of the effective fluid</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>$g=\Gamma/H$; fixed point $g=3$, baryon branch $g\simeq6.6$</td>
+</tr>
+<tr>
+<td>$\rho_T$, $p_T$</td>
+<td>tension rest-frame density, zero; tension pressure $-\rho_d$</td>
+</tr>
+<tr>
+<td>$l_P$</td>
+<td>the grain's minimum edge; the only cutoff on offer</td>
+</tr>
+<tr>
+<td>$a$, $H$</td>
+<td>scale factor and expansion rate, the nearest thing to a depth and a tide</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-creation-pressure-as-a-bulk-viscosity-the-coefficient-the-dissipation-function-and-the-relaxation-time.html">The Creation Pressure as a Bulk Viscosity: The Coefficient, the Dissipation Function, and the Relaxation Time</a>, for the dissipation of the same effective fluid.</li>
+<li><a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>, for the fixed point, $w_{\mathrm{eff}}=-g/3$, the dark branch and the rejected baryon branch.</li>
+<li><a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>, for $\rho_T=0$, the boost that makes the tension's density negative, and the combined sector.</li>
+<li><a href="gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a>, for the metric's wave, its speed read from the null cone and the quadrupole flux.</li>
+<li><a href="the-spin-zero-fluid.html">The Spin-Zero Fluid</a>, for the mass shell with the quantum potential of the excitation layer.</li>
+<li><a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, for the excitation's dispersion and the pair.</li>
+<li><a href="causal-dissipative-fluid-physics-in-biquaternionic-form.html">Causal Dissipative Fluid Physics in Biquaternionic Form</a>, for the front speeds of a causal fluid and the bound they impose.</li>
+<li><a href="the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water.html">The Equations of the Particle Ocean: An Ocean With a Tide and No Water</a>, for the map of the block this article belongs to.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

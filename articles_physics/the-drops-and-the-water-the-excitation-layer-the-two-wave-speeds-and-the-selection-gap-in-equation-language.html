@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Drops and the Water: The Excitation Layer, the Two Wave Speeds, and the Selection Gap in Equation Language — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-drops-and-the-water-the-excitation-layer-the-two-wave-speeds-and-the-selection-gap-in-equation-language"><strong>The Drops and the Water: The Excitation Layer, the Two Wave Speeds, and the Selection Gap in Equation Language</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-drops-and-the-water-the-excitation-layer-the-two-wave-speeds-and-the-selection-gap-in-equation-language_simplified.html">Simplified version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> In the ocean of <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory</a> the medium is the water and the excitations are the drops. The medium's wave equation is the metric's, $\Box_\Phi\bar h_{\imath\jmath}=-16\pi T_{\imath\jmath}$. What equations does the excitation layer write, what are its wave speeds, and where does the gap the theory declares — the selection gap — sit when it is written as an equation?</p>
+<p><strong>The answer, first.</strong> The excitation layer is the corpus's, and it is a layer of one element: the Klein–Gordon equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$ with $\nu_m=m$, its dispersion $\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$, the polar word and the pair (continuity plus the mass shell with a quantum potential). Its wave is dispersive with a group speed below $1$, where the metric's is $1$ with no dispersion: <strong>the two wave speeds are the two speeds the ocean has.</strong> And the selection gap, written as an equation, is an <strong>absence of cross terms</strong>: the medium's equation has no source from the excitations' stress, and the excitation's equation has no coefficient from the grain $l_P(x)$.</p>
+<p><strong>What the article does.</strong> It fixes the objects (§<em>Objects and Conventions</em>), states the layer's equation and its dispersion (§<em>The Layer's Equation and Its Dispersion</em>), states the two wave speeds (§<em>The Two Wave Speeds</em>), gives the pair and the quantum potential (§<em>The Pair and the Quantum Potential</em>), writes the gap as an absence of cross terms (§<em>The Selection Gap in Equation Language</em>), states the shape a cross term would take (§<em>What a Cross Term Would Have to Look Like</em>), and collects the checks and the non-claims.</p>
+<h2 id="objects-and-conventions">Objects and Conventions</h2>
+<p>The excitation layer is one element $\tilde\Xi\in\mathbb{B}$ per event, with the polar word
+$$
+\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r} ,
+$$
+$\varrho\ge0$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\tilde U_{\Psi,\mathrm b}$ the Hermitian boost factor and $\tilde u_{\mathrm r}$ a real unit rotor (<a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>). Its densities are $\rho_{\mathrm{num}}=\varrho^{2}$ and $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$, its four-velocity is read from the boost, and its velocity field is $\vec v=\vec j/\rho_P$ with $\rho_P=\lvert\rho_{\mathrm{chg}}\rvert$.</p>
+<p>The wave numbers are $\nu_\Phi$ (spatial), $\nu_{t'}$ (temporal) and $\nu_m$ (mass), with $\nu_m=m$ in the Original Planck Units; a plane wave is written $e^{2\pi i(\nu_\Phi x-\nu_{t'}t')}$.</p>
+<p>The medium's equation is $\Box_\Phi\bar h_{\imath\jmath}=-16\pi T_{\imath\jmath}$, with the speed $1$ read off the N-null cone and no dispersion (<a href="gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a>); the grain is a cell complex with minimum edge $l_P$ and no Lagrangian on it (<a href="micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>).</p>
+<h2 id="the-layers-equation-and-its-dispersion">The Layer's Equation and Its Dispersion</h2>
+<p><strong>The equation.</strong> The layer's wave equation is the Klein–Gordon equation in the corpus's letters,
+$$
+\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0 ,
+\qquad \nu_m=m ,
+$$
+the massive case of its polar-form equation, with the massless case $\Box_\Phi\tilde\Xi=0$ the $m=0$ degeneracy.</p>
+<p><strong>Proposition (the dispersion and the group speed).</strong> On a plane wave the equation gives
+$$
+\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2} ,
+\qquad
+v_g=\frac{\partial\nu_{t'}}{\partial\nu_\Phi}=\frac{\nu_\Phi}{\sqrt{\nu_\Phi^{2}+\nu_m^{2}}}&lt;1 ,
+$$
+so the excitations' wave is dispersive, with a group speed below $1$ and tending to $1$ only for $\nu_\Phi\gg\nu_m$; in radians, with $\omega=2\pi\nu_{t'}$ and $k_\Phi=2\pi\nu_\Phi$, the same speed is $v_g=k_\Phi/\sqrt{k_\Phi^{2}+4\pi^{2}m^{2}}$.</p>
+<p><em>Proof.</em> Substituting $e^{2\pi i(\nu_\Phi x-\nu_{t'}t')}$ into $(\Box_\Phi-4\pi^{2}\nu_m^{2})$ gives the symbol $-4\pi^{2}(\nu_\Phi^{2}-\nu_{t'}^{2}+\nu_m^{2})$, which vanishes at $\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$; differentiating gives the group speed, which is below $1$ for every finite $\nu_\Phi$ and tends to $1$ as $\nu_\Phi\to\infty$.</p>
+<p><strong>Where the dispersion bites.</strong> The dispersion is a function of the ratio $\nu_\Phi/\nu_m=\nu_\Phi/m$: the wave is dispersive at the crossover $\nu_\Phi\simeq\nu_m=m$, i.e. at wavelengths $\lambda\simeq1/m$ (in radians, $k_\Phi\simeq2\pi m$), one factor $2\pi$ above the corpus's mass length $1/(2\pi m)$, and it is nearly dispersionless for $\lambda\ll1/m$. For a mass of the order of the Planck mass the crossover is at the grain's own scale, $\lambda\simeq l_P$.</p>
+<h2 id="the-two-wave-speeds">The Two Wave Speeds</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>wave</th>
+<th>dispersion</th>
+<th>speed</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the metric's</td>
+<td>$\lvert\nu_{t'}\rvert=\lvert\nu_\Phi\rvert$</td>
+<td>$1$, no dispersion</td>
+<td>the medium's equation</td>
+</tr>
+<tr>
+<td>the excitations'</td>
+<td>$\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$</td>
+<td>group speed $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}&lt;1$</td>
+<td>the layer's equation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the ordering says.</strong> The metric's wave is the fast one, at the N-null cone's speed $1$ with no dispersion, and it is the wave of the medium. The excitation's wave is slower and dispersive, and it is the wave of an element. <strong>The ocean has exactly two wave speeds, and they are these</strong>; the medium's own effective fluid supplies neither — its "sound" is a growth, not a wave (<a href="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws</a>).</p>
+<p><strong>What the ordering does not say.</strong> It does not say that one wave is the medium and the other the drop in any dynamical sense: the two equations live in two layers that the corpus states do not couple beyond the Lorentz rotor conjugation.</p>
+<h2 id="the-pair-and-the-quantum-potential">The Pair and the Quantum Potential</h2>
+<p><strong>The pair.</strong> The excitation layer's two equations are the scalar fluid's pair,
+$$
+\partial_{t'}\rho_P+\vec\nabla_\Phi\cdot\bigl(\rho_P\vec v\bigr)=0 ,
+\qquad
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,\digamma_{\mathrm{qnt}} ,
+$$
+with the quantum potential
+$$
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\,\frac{\Box_\Phi\varrho}{\varrho}
+$$
+(<a href="the-spin-zero-fluid.html">The Spin-Zero Fluid</a>). The first is the continuity of the conserved charge: the corpus writes it $\partial_{t'}\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{chg}}\vec v)=0$, the same equation where $\rho_{\mathrm{chg}}&gt;0$, and in the fluid reading $\rho_P=\lvert\rho_{\mathrm{chg}}\rvert$ with $\vec j=\rho_P\vec v$ (equivalently $\nabla_\mu(\rho_{\mathrm{num}}V^\mu)=0$, the divergence of $\tilde J_\Phi$); the second is the mass shell corrected by the scale's own curvature.</p>
+<p><strong>What the pair is not.</strong> There is <strong>no equation of state at a point</strong>: the quantum term admits a stress $(\sigma_{\mathrm{qnt},\imath\jmath})$ and not a pressure, so no barotropic law closes the pair. The layer's two equations are a continuity and a mass shell, not a fluid's five.</p>
+<p><strong>The polar word's content.</strong> The layer is first-quantised: one element, its current conserved, no creation or annihilation inside the layer. The rate $\Gamma$ is the ocean's, not the layer's — the layer's number is conserved and the ocean's is not (<a href="what-the-ocean-conserves-two-continuities-the-winding-and-the-absent-wave-action.html">What the Ocean Conserves</a>).</p>
+<h2 id="the-selection-gap-in-equation-language">The Selection Gap in Equation Language</h2>
+<p>The theory declares a gap: nothing in it makes one record actual rather than another, and no Born weight is derived as a frequency (<a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>). Written as equations, the gap is two absences.</p>
+<p><strong>Absence 1 (no source for the metric's wave from the excitations).</strong> The medium's equation is
+$$
+\Box_\Phi\bar h_{\imath\jmath}=-16\pi\,T_{\imath\jmath} ,
+$$
+and the corpus supplies no $T_{\imath\jmath}$ from the excitations' stress: the sectors couple only through the Lorentz rotor conjugation, and a rank-two object of a layer packaged into one biquaternion returns its trace, $\sum A_{\imath\jmath}\varepsilon_\imath\bar\varepsilon_\jmath=\bigl(\sum_\imath A_{\imath\imath}\bigr)e_t$, so a single-element packaging cannot carry the trace-free part — the same collapse that loses the polarizations of $\bar h_{\imath\jmath}$ (<a href="gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a>, §<em>The Wave Operator, the Redundancy, and the Counting in the Framework</em>). <strong>The drops do not source the water's equation.</strong></p>
+<p><strong>Absence 2 (no coefficient for the excitation's equation from the grain).</strong> The layer's equation has the constant symbol $(\Box_\Phi-4\pi^{2}\nu_m^{2})$, with no coefficient built from the grain. If the grain left a trace on the propagation, the trace would have one shape — a series in the only dimensionless ratio available, $\nu_\Phi l_P$:
+$$
+\nu_{t'}^{2}=\nu_\Phi^{2}\Bigl(1+\digamma_{\mathrm{dsp}}\bigl(2\pi\nu_\Phi l_P\bigr)^{2}+\dots\Bigr) ,
+$$
+with $\digamma_{\mathrm{dsp}}$ a pure number. Nothing fixes $\digamma_{\mathrm{dsp}}$, and the corpus states that the grain supplies no Lagrangian: <strong>the display is the shape an answer would take and not a prediction.</strong> <strong>The water leaves no trace on the drops' propagation.</strong></p>
+<p><strong>Why these two absences are the gap.</strong> A theory that made the drops source the water would have a back-reaction, hence a coupling of the two layers, hence a dynamics of the grain; a theory that made the water set the drops' propagation would have a metric-dependent dispersion, hence a preferred structure at the grain scale. The absence of both is the statement that the layers are decoupled, and it is the same absence as the missing selection rule stated in equation language: no cross term, no mechanism.</p>
+<h2 id="what-a-cross-term-would-have-to-look-like">What a Cross Term Would Have to Look Like</h2>
+<p><strong>In the metric's equation.</strong> A source $T_{\imath\jmath}$ built from the excitations' stress — a rank-two object of the layer that survives the packaging instead of collapsing to its trace. The corpus states the collapse and writes no such term; a positive identification would require an element-valued stress together with a packaging that returns a frame-indexed rank two.</p>
+<p><strong>In the excitation's equation.</strong> The dispersion coefficient $\digamma_{\mathrm{dsp}}$ of the display above, or equivalently an $l_P(x)$-dependent coefficient in the symbol. Nothing in the corpus produces it; a derivation would need a Lagrangian on the grain.</p>
+<p><strong>In the coupling.</strong> A term in the medium's action linear in the grain's displacement and in the excitation's stress; the corpus's two layers have no such term.</p>
+<p><strong>What would follow from a cross term.</strong> A dispersion of the metric's wave at order $(\nu_\Phi l_P)^{2}$ and a modified mass shell for the excitations: each is a falsifiable shape, and neither has a coefficient.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The dispersion.</strong> The symbol of $(\Box_\Phi-4\pi^{2}\nu_m^{2})$ on $e^{2\pi i(\nu_\Phi x-\nu_{t'}t')}$ vanishes at $\nu_{t'}=\sqrt{\nu_\Phi^{2}+\nu_m^{2}}$: residual of $\nu_\Phi^{2}+\nu_m^{2}-\nu_{t'}^{2}$ below $1.5\times10^{-14}$ (relative $1.5\times10^{-16}$) at $(\nu_\Phi,\nu_m)=(0.3,1),(5,0.2),(10,3)$.</li>
+<li><strong>The group speed.</strong> $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}$ is $0.287$ at $(\nu_\Phi,\nu_m)=(0.3,1)$, $0.999$ at $(5,0.2)$, $0.958$ at $(10,3)$: below $1$ in every case.</li>
+<li><strong>The two speeds, side by side.</strong> The metric's dispersion $\lvert\nu_{t'}\rvert=\lvert\nu_\Phi\rvert$ has speed $1$ exactly; the excitation's is below it at every finite $k$.</li>
+<li><strong>The quantum potential.</strong> $\digamma_{\mathrm{qnt}}=-\Box_\Phi\varrho/(8\pi^{2}\nu_m\varrho)$: dimensionally a frequency, entering the mass shell as $2m\digamma_{\mathrm{qnt}}$; the massless limit $\nu_m\to0$ needs $\Box_\Phi\varrho/\varrho\to0$ or the term is singular, which is the corpus's statement of the domain.</li>
+<li><strong>The absences.</strong> No $T_{\imath\jmath}$ from the excitations' stress is written in the corpus; no $\digamma_{\mathrm{dsp}}$ is fixed; both are checked as absences in the corpus's own catalogues of open items.</li>
+</ol>
+<h2 id="what-this-article-does-not-claim">What This Article Does Not Claim</h2>
+<ul>
+<li>It does not supply a cross term, a coefficient $\digamma_{\mathrm{dsp}}$ or a stress $T_{\imath\jmath}$: both absences are the content, not a gap in the writing.</li>
+<li>It does not claim the excitations' wave is the medium's wave or that the metric's wave is the drop's: the two equations are two layers.</li>
+<li>It does not give an equation of state for the excitation fluid: none exists at a point.</li>
+<li>It does not derive the selection rule: the gap is stated, not closed.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The excitation layer's wave equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$ with $\nu_m=m$; its dispersion is $\nu_{t'}^{2}=\nu_\Phi^{2}+\nu_m^{2}$ and its group speed $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}&lt;1$, dispersive at $\lambda\simeq1/m$.</li>
+<li>The ocean has exactly two wave speeds: the metric's, $1$ with no dispersion, and the excitation's, dispersive and slower. The medium's own "sound" is a growth and not a wave.</li>
+<li>The layer's pair is the continuity of $\rho_{\mathrm{chg}}$ and the mass shell $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}$ with $\digamma_{\mathrm{qnt}}=-\Box_\Phi\varrho/(8\pi^{2}\nu_m\varrho)$; there is no equation of state at a point, the quantum term giving a stress and not a pressure.</li>
+<li><strong>The selection gap in equation language is two absences.</strong> The medium's equation $\Box_\Phi\bar h_{\imath\jmath}=-16\pi T_{\imath\jmath}$ has no source from the excitations' stress, and the excitation's equation has no coefficient from the grain: no cross term, hence no coupling, hence no mechanism.</li>
+<li>The shape a cross term would take is a series in $(\nu_\Phi l_P)^{2}$ with a coefficient $\digamma_{\mathrm{dsp}}$ nothing fixes: a shape and not a prediction.</li>
+<li><strong>The failure case.</strong> Both absences are the content: the layers are decoupled by the corpus's own statements, and this article writes that decoupling as two missing terms.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tilde\Xi$, $\varrho$, $\theta_{\mathrm{pha}}$</td>
+<td>the element at an event, its scale, its phase</td>
+</tr>
+<tr>
+<td>$\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$</td>
+<td>the Hermitian boost factor; the real unit rotor</td>
+</tr>
+<tr>
+<td>$\nu_\Phi$, $\nu_{t'}$, $\nu_m$</td>
+<td>spatial, temporal and mass wave numbers; $\nu_m=m$</td>
+</tr>
+<tr>
+<td>$k_\Phi$, $v_g$</td>
+<td>wave number in radians $k_\Phi=2\pi\nu_\Phi$; group speed $\nu_\Phi/\sqrt{\nu_\Phi^{2}+\nu_m^{2}}$</td>
+</tr>
+<tr>
+<td>$\rho_P$</td>
+<td>conserved density magnitude $\lvert\rho_{\mathrm{chg}}\rvert$; $\vec j=\rho_P\vec v$</td>
+</tr>
+<tr>
+<td>$\rho_{\mathrm{num}}$, $\rho_{\mathrm{chg}}$, $\vec v$</td>
+<td>marker density, conserved charge density, flow velocity</td>
+</tr>
+<tr>
+<td>$\digamma_{\mathrm{qnt}}$, $\sigma_{\mathrm{qnt},\imath\jmath}$</td>
+<td>quantum potential $-\Box_\Phi\varrho/(8\pi^{2}\nu_m\varrho)$; quantum stress</td>
+</tr>
+<tr>
+<td>$\Box_\Phi$, $\bar h_{\imath\jmath}$, $T_{\imath\jmath}$</td>
+<td>the corpus's wave operator; trace-reversed metric perturbation; source</td>
+</tr>
+<tr>
+<td>$l_P$, $\digamma_{\mathrm{dsp}}$</td>
+<td>the grain's minimum edge; the unfixed dispersion coefficient</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, for the element, the polar word and the pair.</li>
+<li><a href="the-spin-zero-fluid.html">The Spin-Zero Fluid</a>, for the mass shell with the quantum potential and the absence of an equation of state at a point.</li>
+<li><a href="gravitational-waves-in-biquaternionic-form.html">Gravitational Waves in Biquaternionic Form</a>, for the metric's wave, its speed and the inherited operator.</li>
+<li><a href="micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>, for the grain and the absence of a Lagrangian on it.</li>
+<li><a href="the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.html">The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap</a>, for the source $T_{\imath\jmath}$ the metric's equation is written with.</li>
+<li><a href="no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws</a>, for the third, non-wave, mode.</li>
+<li><a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>, for the selection gap in the theory's own words.</li>
+<li><a href="the-equations-of-the-particle-ocean-the-status-ledger.html">The Equations of the Particle Ocean: The Status Ledger</a>, for the status of (O5) and (O6).</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

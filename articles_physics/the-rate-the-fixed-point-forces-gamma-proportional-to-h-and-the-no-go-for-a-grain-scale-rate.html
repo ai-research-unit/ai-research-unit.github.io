@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Rate the Fixed Point Forces: $\Gamma\propto H$ and the No-Go for a Grain-Scale Rate — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-rate-the-fixed-point-forces-math0-and-the-no-go-for-a-grain-scale-rate"><strong>The Rate the Fixed Point Forces: $\Gamma\propto H$ and the No-Go for a Grain-Scale Rate</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-rate-the-fixed-point-forces-gamma-proportional-to-h-and-the-no-go-for-a-grain-scale-rate_simplified.html">Simplified version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory</a> takes the creation rate $\Gamma$ as an input and reads the dark branch as the fixed point $\Gamma=3H$, where the count per proper volume is constant and $w_{\mathrm{eff}}=-1$. The rate is a rate per excitation per unit time, so a first guess for it is a number built out of the theory's own scales: the grain's frequency $l_P^{-1}$, a mass $m$, a density power. Can such a rate be $\Gamma$?</p>
+<p><strong>The answer, first.</strong> No. The fixed point, held against the one bound the corpus attaches to it, pins the rate to the expansion: $\lvert\Gamma/H-3\rvert&lt;0.06$ over the observed epoch, i.e. $\Gamma$ must track $H$ to two per cent in $w_{\mathrm{eff}}$. A rate that is a fixed absolute number — the grain's frequency $1$, a mass, $\rho_d^{1/4}$, $\rho_d^{1/2}$ — keeps the bound only where $H$ lies within $2\%$ of the rate's value: fixed at $3H_0$ it fails at $z\simeq0.044$, and fixed at any other number it fails over the whole observed epoch. <strong>The rate is a functional condition, not a parameter: it must be proportional to the expansion rate.</strong></p>
+<p><strong>What the article does.</strong> It fixes the objects and the bound (§<em>Objects and the Bound</em>), exhibits the failure of a constant rate (§<em>A Constant Rate Fails</em>), lists the scales and their values (§<em>The Scales That Are Excluded</em>), states the no-go (§<em>The No-Go</em>), gives what survives and its geometric reading (§<em>What Survives</em>), and collects the checks and the non-claims.</p>
+<h2 id="objects-and-the-bound">Objects and the Bound</h2>
+<p>The effective equation of state is $w_{\mathrm{eff}}=-\Gamma/(3H)=-g/3$ with $g\equiv\Gamma/H$; the dark branch is the fixed point $g=3$ and the baryon branch is $g\simeq6.6$ (<a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>). The one observational bound the corpus attaches to the rate is the $\Lambda$CDM bound
+$$
+\lvert1+w\rvert&lt;0.02
+\quad\Longleftrightarrow\quad
+\left\lvert\frac{\Gamma}{H}-3\right\rvert&lt;0.06 ,
+$$
+derived from $w_{\mathrm{eff}}=-g/3$ in <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>, §<em>The One Observational Handle, and Why It Is Not Yet a Test</em>.</p>
+<p>A background is needed to evaluate $H$ at a redshift; the one used is $\Lambda$CDM with $\Omega_\Lambda=0.7$ and $\Omega_m=0.3$,
+$$
+H(z)=H_0\sqrt{\Omega_m(1+z)^{3}+\Omega_\Lambda},\qquad H_0=1.18\times10^{-61}\ \ \text{(Planck units)} .
+$$</p>
+<h2 id="a-constant-rate-fails">A Constant Rate Fails</h2>
+<p>A rate that is a fixed absolute number and is fixed at its present value, $\Gamma=\Gamma_0=3H_0=3.54\times10^{-61}$, gives $g(z)=\Gamma_0/H(z)=3H_0/H(z)=3/(H/H_0)$. Evaluated:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$z$</th>
+<th>$H/H_0$</th>
+<th>$g=\Gamma/H$</th>
+<th>$w_{\mathrm{eff}}=-g/3$</th>
+<th>$\lvert1+w\rvert$</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>$1$</td>
+<td>$3.00$</td>
+<td>$-1.00$</td>
+<td>$0$</td>
+<td>inside</td>
+</tr>
+<tr>
+<td>$0.044$</td>
+<td>$1.020$</td>
+<td>$2.94$</td>
+<td>$-0.98$</td>
+<td>$0.020$</td>
+<td>at the bound</td>
+</tr>
+<tr>
+<td>$0.5$</td>
+<td>$1.309$</td>
+<td>$2.29$</td>
+<td>$-0.76$</td>
+<td>$0.24$</td>
+<td>outside</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>$1.761$</td>
+<td>$1.70$</td>
+<td>$-0.57$</td>
+<td>$0.43$</td>
+<td>outside</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$2.966$</td>
+<td>$1.01$</td>
+<td>$-0.34$</td>
+<td>$0.66$</td>
+<td>outside</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Proposition (a constant rate satisfies the bound only to $z\simeq0.04$).</strong> With $\Gamma=\Gamma_0=3H_0$ fixed at $z=0$, $\lvert\Gamma/H-3\rvert&lt;0.06$ holds for $z$ up to $0.044$ and fails beyond it.</p>
+<p><em>Proof.</em> $\Gamma/H=3H_0/H(z)$ is $2.94$ at $z=0.044$ ($H/H_0=1.0205$) and $2.29$ at $z=0.5$ ($H/H_0=1.309$); the ratio falls monotonically, so it leaves the band $(2.94,3.06)$ at $z\simeq0.044$.</p>
+<p><strong>What the table says.</strong> $\lvert1+w\rvert$ reaches $0.24$ by $z=0.5$ — a factor of twelve above the bound. A rate that is a fixed number is not a slightly wrong candidate; it is excluded at the first epoch at which $H$ departs from its present value, which the data reach within a redshift of a few hundredths.</p>
+<h2 id="the-scales-that-are-excluded">The Scales That Are Excluded</h2>
+<p>Only one scale in the corpus lies within a factor of a few of $3H_0$, and it is the square root of the dark density: $1.05\times10^{-61}$ against $3.54\times10^{-61}$. Collected, with the epoch at which each fixed number equals $3H(z)$ — one crossing at most, since $3H(z)$ rises monotonically with $z$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>candidate rate</th>
+<th>its value in Planck units</th>
+<th>where it equals $3H(z)$</th>
+<th>what the bound does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$l_P^{-1}$ (the grain's frequency)</td>
+<td>$1$</td>
+<td>at $1+z\simeq1.4\times10^{40}$</td>
+<td>the bound holds only within $\Delta\ln(1+z)\simeq0.013$ of the crossing; the crossing is far outside the observed epoch</td>
+</tr>
+<tr>
+<td>a mass $m$ (an excitation's rest frequency)</td>
+<td>any fixed $m$</td>
+<td>once, at $3H(z)=m$, if $m\ge3H_0$; never if $m&lt;3H_0$</td>
+<td>the bound holds only within $2\%$ in $H$ of the crossing; for $m&lt;3H_0$ it fails over the whole epoch</td>
+</tr>
+<tr>
+<td>$\rho_d^{1/4}$ (the dark density's fourth root)</td>
+<td>$3.24\times10^{-31}$</td>
+<td>at $1+z\simeq1.4\times10^{20}$</td>
+<td>as the grain's frequency: the crossing is outside the observed epoch</td>
+</tr>
+<tr>
+<td>$\rho_d^{1/2}$</td>
+<td>$1.05\times10^{-61}$</td>
+<td>never for $z\ge0$: below $3H_0$</td>
+<td>fails at $z\simeq0.044$</td>
+</tr>
+<tr>
+<td>$3H_0$</td>
+<td>$3.54\times10^{-61}$</td>
+<td>at $z=0$</td>
+<td>fails beyond $z\simeq0.044$ (§<em>A Constant Rate Fails</em>)</td>
+</tr>
+<tr>
+<td>$3H(z)$</td>
+<td>$3.54\times10^{-61}$ today</td>
+<td>always</td>
+<td>survives: it is the expansion rate</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remark (why every scale fails the same way).</strong> Each scale of the first four rows is a fixed number, and every fixed number fails by the proposition above: $H(z)$ varies by a factor $3$ between $z=0$ and $z=2$ while a fixed rate does not vary at all. The dark density's square root is the only scale near $3H_0$ — in the dark branch $H\propto\rho_d^{1/2}$ — <strong>which is the same statement</strong> as $\Gamma\propto H$: a rate $\Gamma=\digamma\,\rho_d^{1/2}$ is a rate proportional to $H$ with the coefficient $\digamma$ read off the de Sitter relation. So one candidate is not excluded: it is the surviving form, with its coefficient re-expressed.</p>
+<h2 id="the-no-go">The No-Go</h2>
+<p><strong>Proposition (no grain-scale or density-scale rate is $\Gamma$).</strong> Let the creation rate be a fixed function of the corpus's own scales — $l_P$, a mass $m$, $\rho_d$ — with no dependence on $H$. Then the fixed point $\Gamma=3H$ holds at no more than one epoch, and the bound holds only in an interval of $z$ around it of width $\Delta\ln(1+z)\simeq0.013$ (since it requires $H$ within $2\%$ of the rate's value; for the crossing at $z=0$ that interval is $z\lesssim0.044$). A rate consistent with the bound over the observed epoch therefore satisfies
+$$
+2.94&lt;\frac{\Gamma}{H}&lt;3.06\quad\text{at every observed }z ,
+$$
+and the simplest form that does so is $\Gamma=cH(z)$ with $c=3\pm0.06$.</p>
+<p><em>Proof.</em> The first statement is the proposition of §<em>A Constant Rate Fails</em> applied to the value of the rate at the one epoch where it equals $3H$: a fixed number equals $3H(z)$ at one $z$ at most, and equals it, in general, at none — $3H(z)=3H_0\sqrt{\Omega_m(1+z)^{3}+\Omega_\Lambda}$ is monotone increasing in $z$ and equals $3H_0$ at $z=0$, so a fixed rate crosses it once if it exceeds $3H_0$ and never otherwise. The second is the restatement of the bound: $\lvert\Gamma/H-3\rvert&lt;0.06$ over the epoch is $\Gamma/H\in(2.94,3.06)$, and that is $c=3\pm0.06$ when the ratio is constant.</p>
+<p><strong>What the no-go does and does not say.</strong> It says that the rate the fixed point needs cannot come from the grain, from a mass, or from a power of the dark density, because all of those are constants and a constant keeps the bound only in a narrow interval around one epoch. It does not say that the <em>coefficient</em> $c$ is derived: $c=3$ is the fixed point's own value chosen to give $w_{\mathrm{eff}}=-1$, and the bound is what pins it to two per cent. And it does not exclude a rate whose functional form is different from $H$ — a rate that tracks $H$ to within six per cent over the observed epoch could be $H$ times a slowly varying function; the form $\Gamma=cH$ is the simplest that survives.</p>
+<h2 id="what-survives">What Survives</h2>
+<p><strong>The geometric reading.</strong> With $\Gamma=3H$, the count per excitation grows as $\mathrm{d}N/N=3H\,\mathrm{d}t'=3\,\mathrm{d}\ln a$: three events per excitation per $e$-fold of expansion, i.e. <strong>one event per excitation per $1/(3H)$ of proper time</strong> — the mean time between events of one excitation is a third of the expansion time. The rate is a rate per excitation and the expansion supplies exactly the clock: this is the one dimensionless coincidence the model carries, and it is a coincidence the fixed point writes.</p>
+<p><strong>The count.</strong> $\Gamma=cH$ integrates to $N\propto a^{c}$: $N\propto a^{3}$ at the fixed point, the corpus's $n\propto a^{0}$ statement, and $n\propto a^{c-3}$ in general.</p>
+<p><strong>What the coefficient's status is.</strong> $c=3$ is chosen (it is the fixed point), and the data pin it to $3\pm0.06$; nothing in the corpus computes it. The no-go's content is therefore about the <strong>shape</strong> of $\Gamma$ — its dependence on $H$ — and not about the number.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The rate bound.</strong> $\lvert1+w\rvert&lt;0.02$ with $w=-g/3$ is $\lvert g-3\rvert&lt;0.06$: $g\in(2.94,3.06)$.</li>
+<li><strong>The constant-rate failure.</strong> $g=3H_0/H(z)$ is $2.94$ at $z=0.044$, $2.29$ at $z=0.5$, $1.70$ at $z=1$, $1.01$ at $z=2$; $\lvert1+w\rvert$ is $0.02,0.24,0.43,0.66$; the band is left at $z=0.044$.</li>
+<li><strong>The scales.</strong> $3H_0=3.54\times10^{-61}$, $\rho_d^{1/2}=1.05\times10^{-61}$, $\rho_d^{1/4}=3.24\times10^{-31}$, $l_P^{-1}=1$ in Planck units. The crossings of $3H(z)$: $1+z\simeq1.4\times10^{40}$ for $l_P^{-1}$ and $1.4\times10^{20}$ for $\rho_d^{1/4}$ (solving $3H_0\sqrt{\Omega_m(1+z)^{3}+\Omega_\Lambda}=$ the rate), and none for $\rho_d^{1/2}$, which is $3.4$ times below $3H_0$. No scale except the expansion rate keeps the bound over the epoch.</li>
+<li><strong>The counting.</strong> $\mathrm{d}N/N=3H\,\mathrm{d}t'=3\,\mathrm{d}\ln a$, so $\Delta t'=1/(3H)$ per event per excitation and $N\propto a^{3}$.</li>
+</ol>
+<h2 id="what-this-article-does-not-claim">What This Article Does Not Claim</h2>
+<ul>
+<li>It does not derive the coefficient: $c=3$ is the fixed point's own value; the bound constrains it, nothing computes it.</li>
+<li>It does not derive that the expansion is the only clock available: it states that any candidate rate built from the corpus's own scales is a constant and fails.</li>
+<li>It does not claim a test: the bound constrains the shape of an input, and the corpus's own conditions for a test require a derived quantity (<a href="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>).</li>
+<li>It does not claim the bound applies to a running $w$ — the corpus's $\lvert1+w\rvert&lt;0.02$ is the bound on a constant $w$; $w_{\mathrm{eff}}(z)$ enters the fixed point necessarily running if $g$ is not constant, and that comparison with data is not made here.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The fixed point needs $\Gamma=3H$; the corpus's one rate bound, $\lvert1+w\rvert&lt;0.02$, is $\lvert\Gamma/H-3\rvert&lt;0.06$.</li>
+<li>A constant rate fixed at $3H_0$ satisfies the bound only to $z\simeq0.044$; by $z=0.5$ it gives $w_{\mathrm{eff}}=-0.76$ and $\lvert1+w\rvert=0.24$, twelve times the bound.</li>
+<li>No grain-scale or density-scale rate survives: $l_P^{-1}=1$, a mass, $\rho_d^{1/4}=3.24\times10^{-31}$ are fixed numbers, each equals $3H(z)$ at one $z$ at most, and the bound is kept only within $2\%$ in $H$ of that crossing; $\rho_d^{1/2}=1.05\times10^{-61}$ is near $3H_0$ only because in the dark branch $H\propto\rho_d^{1/2}$, which is the surviving form re-expressed.</li>
+<li><strong>The no-go.</strong> Any rate consistent with the bound over the observed epoch is $\Gamma=cH(z)$ with $c=3\pm0.06$: the rate must be proportional to the expansion rate.</li>
+<li>With $\Gamma=3H$ the rate is one event per excitation per $1/(3H)$ of proper time, and $N\propto a^{3}$.</li>
+<li><strong>The failure case.</strong> The coefficient is not derived — $c=3$ is chosen and only pinned; the no-go constrains the shape of an input, and the corpus has no derivation of the shape either.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Gamma$</td>
+<td>creation rate, $\Gamma=\dot N/N$; the input</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>$\Gamma/H$; fixed point $3$, baryon branch $6.6$</td>
+</tr>
+<tr>
+<td>$w_{\mathrm{eff}}$</td>
+<td>$-g/3$; the effective equation of state</td>
+</tr>
+<tr>
+<td>$H(z)$, $H_0$</td>
+<td>expansion rate; its present value $1.18\times10^{-61}$ in Planck units</td>
+</tr>
+<tr>
+<td>$\Omega_m$, $\Omega_\Lambda$</td>
+<td>$0.3$, $0.7$: the background used</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>the coefficient of the surviving form $\Gamma=cH$; $3\pm0.06$</td>
+</tr>
+<tr>
+<td>$l_P$, $m$, $\rho_d$</td>
+<td>the grain's minimum edge; a mass; the dark density</td>
+</tr>
+<tr>
+<td>$\Delta t'$</td>
+<td>mean time between events of one excitation, $1/(3H)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>, for $w_{\mathrm{eff}}=-\Gamma/(3H)$ and the bound $|1+w|&lt;0.02$.</li>
+<li><a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>, for the fixed point, $n\propto a^{g-3}$, the dark branch and the baryon branch.</li>
+<li><a href="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>, for why a bound on an input is not a test.</li>
+<li><a href="micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>, for the open coupling that sets $\Gamma$ and the grain's scale.</li>
+<li><a href="the-equations-of-the-particle-ocean-the-status-ledger.html">The Equations of the Particle Ocean: The Status Ledger</a>, for the status of every statement used here.</li>
+<li><a href="the-covariant-continuity-of-the-events-and-the-ambiguity-of-the-exchange.html">The Covariant Continuity of the Events and the Ambiguity of the Exchange</a>, for the same rate written covariantly.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
