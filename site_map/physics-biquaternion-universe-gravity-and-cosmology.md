@@ -124,6 +124,22 @@
 
 <a href="../articles_physics/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content</a>
 
+<a href="../articles_physics/the-equations-of-the-particle-ocean-an-ocean-with-a-tide-and-no-water.html">The Equations of the Particle Ocean: An Ocean With a Tide and No Water</a>
+
+<a href="../articles_physics/the-rate-the-fixed-point-forces-gamma-proportional-to-h-and-the-no-go-for-a-grain-scale-rate.html">The Rate the Fixed Point Forces: $\Gamma\propto H$ and the No-Go for a Grain-Scale Rate</a>
+
+<a href="../articles_physics/the-covariant-continuity-of-the-events-and-the-ambiguity-of-the-exchange.html">The Covariant Continuity of the Events and the Ambiguity of the Exchange</a>
+
+<a href="../articles_physics/the-creation-pressure-as-a-bulk-viscosity-the-coefficient-the-dissipation-function-and-the-relaxation-time.html">The Creation Pressure as a Bulk Viscosity: The Coefficient, the Dissipation Function, and the Relaxation Time</a>
+
+<a href="../articles_physics/no-sound-in-the-water-the-negative-squared-acoustic-speed-and-the-three-dispersion-laws.html">No Sound in the Water: The Negative Squared Acoustic Speed and the Three Dispersion Laws</a>
+
+<a href="../articles_physics/what-the-ocean-conserves-two-continuities-the-winding-and-the-absent-wave-action.html">What the Ocean Conserves: Two Continuities, the Winding, and the Absent Wave Action</a>
+
+<a href="../articles_physics/the-drops-and-the-water-the-excitation-layer-the-two-wave-speeds-and-the-selection-gap-in-equation-language.html">The Drops and the Water: The Excitation Layer, the Two Wave Speeds, and the Selection Gap in Equation Language</a>
+
+<a href="../articles_physics/the-equations-of-the-particle-ocean-the-status-ledger.html">The Equations of the Particle Ocean: The Status Ledger</a>
+
 ### External Constructions
 
 <a href="../articles_physics/an-external-construction-of-space-from-quaternionic-spinors.html">An External Construction of Space from Quaternionic Spinors</a>
