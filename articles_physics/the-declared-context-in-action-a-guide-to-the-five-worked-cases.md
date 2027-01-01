@@ -82,3 +82,4 @@ The declared context of a unit vector $\vec u$ is the maximal commutative subalg
 - [The Boolean Algebra of $n$ Declared Axes: The Record of $n$ Qubits](the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html)
 - [The Dual-Number Context: A Declaration That Carries No Bit](the-dual-number-context-a-declaration-that-carries-no-bit.html)
 - [One Axis, Two Sectors: The Measurement Axis and the Null Ray](one-axis-two-sectors-the-measurement-axis-and-the-null-ray.html)
+- [Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung](worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html), a sixth case outside this chain: the same axis and the same channel, read against the one fermionic mode, where the number operator turns out to be a pointer idempotent.

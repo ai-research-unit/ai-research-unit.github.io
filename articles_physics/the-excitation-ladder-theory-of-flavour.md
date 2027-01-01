@@ -202,7 +202,7 @@ The first is a dispersion relation. A medium has $\omega(k)$, and a tower is the
 
 The corpus supplies exactly the ontology this theory wants, and none of the dynamics. The biquaternion algebra is field-first: a module, spin structures, no points. It has no dispersion relation, because it is kinematics. The first debt is therefore one the corpus cannot pay, and claiming otherwise would be the one unrecoverable error available here.
 
-What the theory does not owe is a derivation of three. Three is what the charged-lepton tower measures; the count is an input, and a theory that owed three would have assumed its own answer. A different additional theory in the corpus reuses this article's rung-1 stability clause as one half of its criterion for a record — [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html): a record is an excitation with no lower rung that the declared channel also leaves fixed; the two halves are not the same property.
+What the theory does not owe is a derivation of three. Three is what the charged-lepton tower measures; the count is an input, and a theory that owed three would have assumed its own answer. A different additional theory in the corpus reuses this article's rung-1 stability clause as one half of its criterion for a record — [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html): a record is an excitation with no lower level carrying its quantum numbers that the declared channel also leaves fixed; the two halves are not the same property.
 
 ## The Ledger
 

@@ -47,7 +47,7 @@ The state's diagonal coordinates in the $n$-fold Peirce basis are the $2^n$ Born
 
 ## 5. What This Article Does Not Claim
 
-It does not claim that $\mathbb{C}^{2^n}$ is $C(X)$ for a connected record space. It does not claim a macroscopic apparatus, a scale, a dynamics or an outcome rule. An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), takes this finite record as the only record space available and proposes that a record is an excitation the declared channel leaves fixed and that has no lower rung; it adds neither a scale nor an outcome rule. It does not claim that the symmetric group is a physical symmetry; it is the atom permutations of the normaliser.
+It does not claim that $\mathbb{C}^{2^n}$ is $C(X)$ for a connected record space. It does not claim a macroscopic apparatus, a scale, a dynamics or an outcome rule. An additional theory in the corpus, [Ocean-Particle Theory](ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html), takes this finite record as the only record space available and proposes that a record is an excitation the declared channel leaves fixed and that has no lower level carrying its quantum numbers; it adds neither a scale nor an outcome rule. It does not claim that the symmetric group is a physical symmetry; it is the atom permutations of the normaliser.
 
 ## Summary
 

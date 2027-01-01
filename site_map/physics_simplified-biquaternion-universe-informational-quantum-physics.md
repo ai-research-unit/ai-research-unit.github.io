@@ -229,3 +229,5 @@
 ### Ocean-Particle Theory
 
 <a href="../articles_physics_simplified/ocean-particle-theory-transient-excitations-records-and-the-selection-gap_simplified.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap (simplified)</a>
+
+<a href="../articles_physics_simplified/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung_simplified.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung (simplified)</a>

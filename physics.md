@@ -754,7 +754,10 @@
 ### Ocean-Particle Theory
 
 <a href="articles_physics/ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a>
-<!-- An additional theory, independent from the core of the Biquaternion Universe theory: the excitations are quantum and particles are transient localized excitations of a medium; a record is an excitation the declared channel leaves fixed and that has no lower rung; the selection step is not supplied. -->
+<!-- An additional theory, independent from the core of the Biquaternion Universe theory: the excitations are quantum and particles are transient localized excitations of a medium; a record is an excitation the declared channel leaves fixed and that has no lower level with the same quantum numbers; the selection step is not supplied. -->
+
+<a href="articles_physics/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung</a>
+<!-- the criterion evaluated in the finite one-fermionic-mode core: the number operator is the pointer idempotent, both rungs are fixed, the energetic reading of the second half is unsatisfiable, the sectorial reading gives one candidate; the coincidence is degenerate. -->
 
 ## Biquaternion Universe Material Physics
 
