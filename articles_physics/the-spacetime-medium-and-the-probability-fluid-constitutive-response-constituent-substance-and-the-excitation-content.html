@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content"><strong>The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content_simplified.html">Simplified version of this article</a></p>
+
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory</a> states that spacetime is a medium. The fluid articles read a fluid off one element of $\mathbb{B}$ at each event. Is the fluid that medium?</p>
+<p><strong>The answer, first.</strong> No identification is available, and the failure is structural rather than a gap in a derivation. The word <em>constitutive</em> has one sense in the corpus — a response law, the statement the equations leave free — and a response law of a medium in spacetime cannot be the substance of spacetime. Read in that sense the ocean's hypothesis states nothing new, because the corpus already has the medium as the general case and the vacuum as its limit; its content is therefore in the other sense, the constituent one, and the corpus's only object there is the micro-grain, which carries no element of $\mathbb{B}$. The reading and the grain are attached to opposite ends of the corpus's architecture: the fluid is read from the field equation, and the grain is a candidate for what the manifold is made of. The one relation the corpus's sentences permit is asymmetric: the probability fluid describes the <strong>excitation content</strong> on the medium, and the medium is not the fluid.</p>
+<p><strong>What the article does.</strong> It fixes the objects and the two senses of the word (§<em>Objects and Conventions</em>), proves that the constitutive object is a medium in spacetime and that the hypothesis would be vacuous in that sense (§<em>The Two Senses</em>), states the carrier of the reading and the carrier of the grain and shows that the corpus's own test for a re-coordinatisation does not apply between them (§<em>The Carrier of the Reading</em>), shows that the reading's density presupposes a local timelike direction and that the identification would therefore be circular (§<em>The Frame in the Density</em>), compares the domains (§<em>The Domain</em>), places the two in the architecture (§<em>The Order</em>), gives the verdict on the four candidate identities and states the relation that remains (§<em>The Four Candidates</em>), lists the degeneration strata and the failure locus, and closes with what is established and what is interpretation.</p>
+<h2 id="objects-and-conventions">Objects and Conventions</h2>
+<p><strong>The algebra and its two norms.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with basis $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$, the scalar $i$ central. The quaternionic norm $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\sum_{\imath} Q_{\imath}^{2}$ is complex, multiplicative and vanishes on the zero-divisor cone $\mathcal N$; the Euclidean size $\langle\tilde Q\rangle_{*}=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ is real and definite. The cone is of real codimension two and of measure zero.</p>
+<p><strong>The polar word and its data.</strong> On the N-regular elements, $N(\tilde\Xi)\ne0$,
+$$
+\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
+\qquad
+\varrho&gt;0,\quad \theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}],\quad \theta_{\mathrm{rap}}\ge0,\quad \theta_{\mathrm{rot}}\in[0,2\pi],
+$$
+with the boost $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rap}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rap}}}{2}\vec u_{\mathrm b}$ and the rotor $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{rot}}}{2}e_t+\sin\frac{\theta_{\mathrm{rot}}}{2}\vec u_{\mathrm r}$. The word is a bijection between the N-regular elements and eight real data — a scale, one number; an angle, one; a boost, a rapidity and a unit axis, three; a rotor, an angle and a unit axis, three; $1+1+3+3=8$ — and the count leaves no parameter free <a href="the-relativistic-quantum-space-as-a-fluid.html"><em>The Relativistic Quantum Space as a Fluid</em></a>.</p>
+<p><strong>The four objects the corpus calls a medium or a fluid of space.</strong> They are the subject of the article and they are kept distinct throughout:</p>
+<ol>
+<li><strong>the probability fluid</strong> — the polar word read as a density, a velocity and a stress; the pair $(\rho_B,\vec j)$ with $\rho_B=\langle\tilde\Xi\rangle_{*}$ or the conserved magnitude $\rho_P=\lvert\rho_{\mathrm{chg}}\rvert$, the velocity $\vec v=\vec j/\rho_P$, continuity $\partial_{t'}\rho_P+\vec\nabla_\Phi\cdot\vec j=0$ on the N-regular set <a href="the-relativistic-quantum-space-as-a-fluid.html"><em>The Relativistic Quantum Space as a Fluid</em></a>, <a href="the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html"><em>The Two Scales of the Field: The Proper Density and the Euclidean Size</em></a>;</li>
+<li><strong>the ocean-particle medium</strong> — the medium hypothesis of the Ocean-Particle Theory: spacetime is a medium, a particle a transient localized excitation of it; the nearest corpus object is the Dynamic Theory's micro-grain <a href="micro-grain-open-problems-and-observational-status.html"><em>Micro-Grain, Open Problems and Observational Status</em></a>;</li>
+<li><strong>the electromagnetic medium</strong> — the constitutive pair $\vec D=\epsilon\vec E$, $\vec B=\mu\vec H$, the speed $c=1/\sqrt{\epsilon\mu}$ and the impedance $Z=\sqrt{\mu/\epsilon}$, a medium in spacetime with the vacuum as its limit <a href="electromagnetism-in-media-the-local-complex-structure-at-work.html"><em>Electromagnetism in Media: The Local Complex Structure at Work</em></a>;</li>
+<li><strong>the effective vacuum</strong> — the vacuum with a field-dependent susceptibility, which <em>becomes a medium</em> <a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html"><em>The Electrodynamic Effective Theory</em></a>, and the deformed vacuum whose medium reading is <em>an interpretation, though a natural one given the constitutive relations</em> <a href="maxwells-theory-on-non-commutative-spaces-and-quaternions.html"><em>Maxwell's Theory on Non-Commutative Spaces and Quaternions</em></a>.</li>
+</ol>
+<p><strong>The architecture's stages.</strong> The corpus's action-based models follow one dependency order: the carrier and content; the invariant density; the Lagrangian; the action; the field equation; the currents; the promotion; the correlators; the regulator; the polar chart and fluid; the thermodynamics <a href="the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state.html"><em>The Same Architecture Underlies Every Action-Based Model in the Corpus</em></a>. The polar chart is read from the field equation, and the state is the model's second input. The two statements used below are that article's: <em>the reading changes no equation</em>, and <em>stage 11 takes stage 10 and a state, and the state is not produced anywhere in the table</em>.</p>
+<h2 id="the-two-senses-constitutive-is-a-response-law-constituent-is-a-substance">The Two Senses: Constitutive Is a Response Law, Constituent Is a Substance</h2>
+<p><strong>Definition (the corpus's constitutive relations).</strong> The constitutive relations of a medium are the pair
+$$
+\vec D=\epsilon\,\vec E,\qquad \vec B=\mu\,\vec H,
+\qquad\text{equivalently}\qquad c=\frac{1}{\sqrt{\epsilon\mu}},\quad Z=\sqrt{\frac{\mu}{\epsilon}},
+$$
+two real positive functions of the point, the speed and the impedance of the medium there. The corpus's one use of the word is this pair and the statement the balance laws leave free. In the stress article the freedom is a superpotential, and <em>the fluid's pressure at a point is unambiguous only relative to a constitutive statement</em> <a href="stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html"><em>Stress–Energy Conservation Laws and the Field Action in Biquaternionic Form</em></a>; in the spin-half fluid the missing object is a transport law, and <em>a Cosserat medium needs a constitutive law for its couple stress and the balance laws alone do not fix one</em> <a href="the-non-uniqueness-of-the-spin-half-fluid.html"><em>The Non-Uniqueness of the Spin-Half Fluid</em></a>.</p>
+<p><strong>Proposition (the constitutive object is a medium in spacetime and not its substance).</strong> A constitutive relation is an assignment of two real positive functions on the spacetime point; its carrier presupposes the continuum, and cannot be what the continuum is made of.</p>
+<p><em>Proof.</em> The corpus defines the medium through the conversion between the temporal length the algebra carries and the clock, $r'_t=c\,t'$, the factor $c$ being local: the phase of the local complex structure <em>does not vary</em> while <em>what varies is the unit</em>, and the unit is $c$ <a href="the-local-complex-structure-and-the-speed-of-light.html"><em>The Local Complex Structure and the Speed of Light</em></a>. A function of the point presupposes the point, that is the manifold on which $\epsilon$ and $\mu$ are declared. The constituent question asks what the manifold is made of: its candidate, the micro-grain, is a cell complex with a minimum edge $l_P$ whose <em>continuum metric is emergent</em> and which is <em>not countable against particles</em> <a href="micro-grain-open-problems-and-observational-status.html"><em>Micro-Grain</em></a>. The emergent object cannot be the carrier of a relation that is defined on it; the relation lives one level above the manifold, the grain one level below. ∎</p>
+<p><strong>Proposition (the hypothesis read in the constitutive sense would be vacuous).</strong> If <em>spacetime is a medium</em> meant the constitutive sense only, it would assert what the corpus already holds of every configuration: the medium is the general case and the vacuum is its limit.</p>
+<p><em>Proof.</em> The Maxwell articles reverse the usual emphasis and state it: <em>the medium is the general case and the vacuum is its limit, because the complex structure of the algebra is local</em> <a href="electromagnetism-in-media-the-local-complex-structure-at-work.html"><em>Electromagnetism in Media</em></a>. The vacuum is the case $\epsilon=\mu=1$, in which $c=1$ and $Z=1$, and no point of spacetime is excluded from the local structure. So the constitutive sense holds everywhere already, and the hypothesis's content lies entirely in the constituent sense. ∎</p>
+<p><strong>Corollary (the two questions are different, and the corpus treats them as such).</strong> The constitutive object is a medium in spacetime; the constituent object is a hypothesis about spacetime. No article of the corpus attempts the transition between them, and the ocean article's own nearest object is the grain and not the electromagnetic medium.</p>
+<h2 id="the-carrier-of-the-reading">The Carrier of the Reading</h2>
+<p><strong>Proposition (the reading's variables are functions of the eight data of one element).</strong> Every variable of the fluid reading is a function of the eight real data of $\tilde\Xi$ at one event, and a quantity that is not a function of those eight data is not a variable of the reading.</p>
+<p><em>Proof.</em> The word uses all eight data and leaves no parameter free, and the corpus's own criterion says what that means: <em>a re-description whose parameters can vary is a model of the field; a re-description whose parameters cannot vary is the field in other coordinates</em> <a href="the-relativistic-quantum-space-as-a-fluid.html"><em>The Relativistic Quantum Space as a Fluid</em></a>. The variables are read from the bilinears: the current $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ reads the scale and the boost, the spin bilinear $\tilde S_{\Psi}$ reads the scale and the rotor, the quaternionic norm $\langle\tilde\Xi\rangle_{\natural}=\rho_{\mathrm{num}}e^{2i\theta_{\mathrm{pha}}}$ carries the phase, and the velocity is $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$. Every fluid variable the corpus writes — density, velocity, spin, stress, vorticity, circulation — is composed of those. ∎</p>
+<p><strong>Corollary (the vocabulary the algebra supplies).</strong> The corpus states the boundary in its own words: <em>the vocabulary of circulation, vorticity and spin can be borrowed from fluid physics, because those are the variables the algebra supplies. The vocabulary of pressure, temperature and dissipation cannot, because those are variables the algebra does not supply</em> <a href="the-fluid-wave-correspondence-which-constant-each-field-carries.html"><em>The Fluid–Wave Correspondence: Which Constant Each Field Carries</em></a>.</p>
+<p><strong>Proposition (the grain's data are not the eight data of an element).</strong> At an event the micro-grain carries a local size, one positive length and dynamical, and the Dynamic Theory carries the number density $n$ and the creation rate $\Gamma$; no bilinear of $\mathbb{B}$ reads either.</p>
+<p><em>Proof.</em> The grain is a cell complex with minimum edge $l_P$, <em>its local size is dynamical</em> <a href="micro-grain-open-problems-and-observational-status.html"><em>Micro-Grain</em></a>; the Dynamic Theory's data are $\Gamma\equiv\dot N/N=\dot n/n+3H$ and the creation pressure $p_c=-(\rho+p)\Gamma/(3H)$, with the effective equation of state $w_{\mathrm{eff}}=-g/3$ for $\Gamma=gH$ <a href="biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html"><em>Biquaternion Universe Dynamic Theory: Creation Pressure and Growth</em></a>. Each of these is a number attached to a cell or to an epoch. A bilinear of $\mathbb{B}$ is a function of the eight coefficients of one element; none of these numbers is among them. ∎</p>
+<p><strong>Proposition (no re-coordinatisation between the two carriers).</strong> The corpus's test for a re-coordinatisation does not apply to the passage from the fluid to the grain, because the test presupposes that both descriptions describe the same element's data.</p>
+<p><em>Proof.</em> The test is applied in the anchor article to the passage from the field to the fluid, where the object is one element and the question is whether the eight parameters exhaust it. Here the two candidates are one element's eight data and a cell's length together with a rate; no assignment of an element of $\mathbb{B}$ to a cell is written anywhere in the corpus, and the corpus's finite core carries exactly one fermionic mode and no bosonic ladder <a href="fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html"><em>Fock Space and Creation/Annihilation Operators in Biquaternionic Form</em></a>, so the medium has nothing in the core to be the carrier of a field. ∎</p>
+<p><strong>Remark (the failure is not a count).</strong> The mismatch is not the number eight against the number two: a map could be written between a manifold and a cell complex. The mismatch is that the corpus contains no such map, and that the two objects are defined at different stages of the architecture, which the next proposition but one states.</p>
+<h2 id="the-frame-in-the-density">The Frame in the Density</h2>
+<p><strong>Proposition (the density is a function of the element's own timelike direction).</strong> Off the cone the two densities of the reading satisfy $\rho_{\mathrm{num}}=\lvert N(\tilde\Xi)\rvert=\varrho^{2}$ and $\rho_B=\langle\tilde\Xi\rangle_{*}=\gamma\,\rho_{\mathrm{num}}$, with
+$$
+\frac{\langle\tilde\Xi\rangle_{*}}{\lvert N(\tilde\Xi)\rvert}=\cosh\theta_{\mathrm{rap}}=\gamma\ge1,
+$$
+the ratio exact and equal to the rapidity the velocity is built from; the same boost supplies $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$.</p>
+<p><em>Proof.</em> The identity $\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4A^{2}$ is Lagrange's identity in $\mathbb{R}^{4}$ applied to the real and imaginary four-vectors of the coefficients, and the ratio is the rapidity of the polar decomposition; both are <a href="the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html"><em>The Two Scales of the Field</em></a>, where the ratio is proved from the eight real coordinates. The velocity formula is the anchor article's. ∎</p>
+<p><strong>Corollary (the frame is read and not supplied).</strong> The reading's density at an event is a function of the element's local timelike direction, and the metric of the corpus is carried on an adopted frame field, $g_{\imath\jmath}(x)=\langle\tilde E_{\Phi,\imath}(x),\tilde E_{\Phi,\jmath}(x)\rangle_{\natural}$ <a href="curved-spacetime-and-the-biquaternion-framework.html"><em>Curved Spacetime and the Biquaternion Framework</em></a>.</p>
+<p><strong>Proposition (the identification is circular unless the grain carries a frame).</strong> If the medium were the fluid, the grain would have to supply at each cell the local timelike direction from which the density is built — while that direction is a datum of the emergent metric that the grain is introduced to produce.</p>
+<p><em>Proof.</em> By the preceding proposition the density at an event is a function of $\theta_{\mathrm{rap}}$ and $\vec u_{\mathrm b}$, the element's own boost, and the spin is read from the rotor. In the corpus the local frame is the frame field, and the metric is the bilinear of it; the grain's data are a length and a count <a href="micro-grain-open-problems-and-observational-status.html"><em>Micro-Grain</em></a>. So the identification requires per-cell frame data that neither the grain hypothesis nor the Dynamic Theory writes; without them the density of the reading is built from the frame that the medium is supposed to produce, which is a circle and not a derivation. ∎</p>
+<h2 id="the-domain">The Domain</h2>
+<p><strong>Proposition (the reading's domain is the N-regular set).</strong> The word exists exactly where $N(\tilde\Xi)\ne0$. The excluded set is the zero-divisor cone, of real codimension two and of measure zero, populated, the nodal set in the scalar case and strictly larger in the spinor case <a href="the-domain-of-the-polar-decomposition-n-regular-elements-and-the-zero-divisor-cone.html"><em>The Domain of the Polar Decomposition: N-Regular Elements and the Zero-Divisor Cone</em></a>; the corpus states both halves: <em>the cone is the exception, and it is populated</em> <a href="the-relativistic-quantum-space-as-a-fluid.html"><em>The Relativistic Quantum Space as a Fluid</em></a>.</p>
+<p><strong>Corollary (three further failures of the reading, each at a stratum).</strong> At $m=0$ the two charts fail together and the reading stops with them: <em>a null current and not a fluid</em> <a href="the-massless-fluid-where-the-label-and-value-charts-both-fail.html"><em>The Massless Fluid: Where the Label and Value Charts Both Fail</em></a>. On the static scalar configuration the gradient is spacelike, so <em>there is no unit timelike $u$ and the perfect-fluid reading is not available</em> <a href="the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html"><em>The Classical Scalar Fluid</em></a>. In the spinor case the four brackets do not close, and a transport law must be supplied <a href="the-non-uniqueness-of-the-spin-half-fluid.html"><em>The Non-Uniqueness of the Spin-Half Fluid</em></a>.</p>
+<p><strong>Proposition (the domain has no medium-side counterpart).</strong> The corpus's medium carries no singular set: the grain's data are defined on every cell, and no article of the Dynamic Theory singles out a subset of cells.</p>
+<p><em>Proof.</em> The grain's two data are a local size and a count, written at every cell; the creation pressure is a function of the density and the rate, with no excluded configuration; the two degenerate corners the Dynamic Theory does state — $\Gamma=0$, where $p_c=0$, and $\rho+p=0$ — are conditions on the fluid's state and not a singular set of the medium <a href="creation-pressure-and-the-two-branches.html"><em>Creation Pressure and the Two Branches</em></a>. Hence the identity would have to make the cone a property of the medium. Nothing of the kind is written, and a codimension-two set with a mass shell is a property of a field and its equation. ∎</p>
+<h2 id="the-order-in-the-architecture">The Order in the Architecture</h2>
+<p><strong>Proposition (the fluid is downstream of a field equation and the medium is upstream of the carrier).</strong> In the architecture the polar chart and the fluid are stage 10, read from the field equation of stage 5; the carrier and the Lagrangian are stages 1 to 3. The medium hypothesis asks to be a carrier. An identification of the medium with the fluid is therefore the assertion that stage 10 is stage 0, and it would require a Lagrangian on the grain.</p>
+<p><em>Proof.</em> The stages and their dependencies are the architecture article's: <em>the reading branch is stages 10 and 11 ... it leaves the action branch at the field equation, stage 5, and reads that equation twice</em>, and <em>the reading changes no equation</em> <a href="the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state.html"><em>The Same Architecture</em></a>. The carrier roster is the algebra's three value spaces; the field is one element of $\mathbb{B}$ with a Lagrangian density invariant under the local action. The grain has neither an element nor a density; it has a length and a rate. Hence the promotion is not a derivation but the supply of a Lagrangian on the grain, and that object is in no article. ∎</p>
+<p><strong>Corollary (the state would become a datum of the medium).</strong> The thermodynamics is stage 11 and takes the fluid and a state; <em>the state is not produced anywhere in the table; it is the model's second input</em>. An identification that made the medium the fluid would make the state a datum of the medium, which no article of the Dynamic Theory or of the ocean writes.</p>
+<p><strong>Corollary (two of the corpus's statements forbid the inside-algebra version).</strong> The metric is carried by a frame field on an adopted base and <em>the curvature cannot reside in the algebra</em> <a href="curved-spacetime-and-the-biquaternion-framework.html"><em>Curved Spacetime and the Biquaternion Framework</em></a>; and the framework is not a non-commutative geometry, so promoting its fields to operators is not a quantisation of spacetime <a href="quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html"><em>Quantum Gravity in the Biquaternion Framework</em></a>. The ocean article draws the conclusion in its own words: <em>the medium itself is not quantised: a quantum metric is refused</em>, and <em>what the corpus can host is a classical medium with the quantum excitations in the imported module</em>.</p>
+<h2 id="the-four-candidates">The Four Candidates</h2>
+<p><strong>The four identities, and the verdict on each.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>identity</th>
+<th>what it would need</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the medium is the probability fluid</td>
+<td>an element of $\mathbb{B}$ per cell; a frame per cell; the cone as a property of the medium; a Lagrangian on the grain</td>
+<td>refused: the carrier is absent, the frame is circular, the domain has no counterpart, the order is inverted</td>
+</tr>
+<tr>
+<td>the medium is the electromagnetic medium</td>
+<td>the constitutive pair to be the substance of spacetime</td>
+<td>refused: a response law on a manifold is not what the manifold is made of; in that sense the hypothesis is vacuous</td>
+</tr>
+<tr>
+<td>the medium is the effective vacuum</td>
+<td>the nonlinear constitutive relation to be a substance</td>
+<td>refused: an interpretation of a nonlinear response, with no density, no velocity and no continuum of its own</td>
+</tr>
+<tr>
+<td>the fluid describes the excitation content on the medium</td>
+<td>that the excitation content is a field</td>
+<td>the only relation the corpus's sentences permit</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Proposition (the relation that remains is asymmetric).</strong> There is no sentence of the corpus in which the medium is a field element; there are sentences in which the excitation content is quantum and separate from the metric; and the polar chart is available for any element by the count alone. Hence the only composition of the two the corpus permits is: the fluid reads the excitation field, and the medium is what the excitations are excitations of.</p>
+<p><em>Proof.</em> The ocean article states what is quantum: <em>what this hypothesis asserts is quantum is the excitation content, not the metric</em> <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html"><em>Ocean-Particle Theory</em></a>. The same article cites the fluid reading on one object only — the flow line of $\vec v=\vec j/\rho_P$, the beable of the reading, in the three grounds on which a single particle with one trajectory is refused — and cites it as a reading, not as a medium. The reading is a chart of one element (the count) and its availability to a field does not depend on which field is presented to it. So the composition is: the excitation content is a field, the reading applies to it, and the medium is that of which the field is the excitation content. ∎</p>
+<p><strong>What the proposition does not claim.</strong> It does not identify which field is the excitation field: no article writes a field whose excitations are the ocean's particles, and the corpus states that the two sectors do not couple — <em>the only coupling is the Lorentz rotor conjugation</em> <a href="cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html"><em>Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source</em></a>. It does not say that the medium does not exist, and it does not say that the reading is wrong. It says that the corpus supplies the chart and the excitation content and no carrier for the medium.</p>
+<h2 id="degeneration-strata-read-against-the-medium">Degeneration Strata, Read Against the Medium</h2>
+<p><strong>The strata of the reading.</strong> Each of the corpus's strata is listed with the medium-side counterpart it would need for an identification.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>stratum</th>
+<th>condition</th>
+<th>what fails</th>
+<th>medium-side counterpart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the cone</td>
+<td>$N(\tilde\Xi)=0$</td>
+<td>the four-factor word; in the scalar case the density vanishes</td>
+<td>none</td>
+</tr>
+<tr>
+<td>the spinor cone</td>
+<td>$N(\tilde\Xi)=0$ with $\langle\tilde\Xi\rangle_{*}\ne0$</td>
+<td>the word while the field keeps its full size</td>
+<td>none</td>
+</tr>
+<tr>
+<td>the massless corner</td>
+<td>$m=0$</td>
+<td>the label and value charts together: a null current and not a fluid</td>
+<td>none: the grain has no mass shell</td>
+</tr>
+<tr>
+<td>the static scalar field</td>
+<td>gradient spacelike</td>
+<td>no unit timelike $u$; the perfect-fluid reading unavailable</td>
+<td>none</td>
+</tr>
+<tr>
+<td>the spinor brackets</td>
+<td>the four brackets constrained and not determined</td>
+<td>a transport law must be supplied: a constitutive law</td>
+<td>none written</td>
+</tr>
+<tr>
+<td>the two-fluid split</td>
+<td>temperature above zero</td>
+<td>the density split into a condensate and a normal part</td>
+<td>none: the split is <em>called two-fluid by analogy with the classical helium literature and not by structure</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two-fluid comparison, stated once.</strong> The corpus's two-fluid model is a description of one field's state and not two fields, it splits $\rho_{\mathrm{num}}$ into two non-negative parts, and its limit $x_{\mathrm{nrm}}=0$ is the pure state <a href="the-two-fluid-model-in-biquaternionic-form.html"><em>The Two-Fluid Model in Biquaternionic Form</em></a>. A two-component medium is the classical helium structure the word borrows from; the corpus states that the borrowing is the word's and not the structure's. This is the same distinction the article is about, at the level of the fluid's own vocabulary: a name borrowed from media physics is not a medium.</p>
+<p><strong>The strata of the medium.</strong> The Dynamic Theory's own corners are not counterparts of these: $\Gamma=0$, where the creation pressure vanishes; the fixed point $g=3$, the dark branch $w=-1$; the rejected baryon branch $g\simeq6.6$, phantom; and $\rho+p=0$, the degenerate corner of the creation pressure. None of the four corresponds to a stratum of the field.</p>
+<p><strong>The one place the vocabularies meet.</strong> The spin-half fluid needs a transport law that the balance laws do not fix, and the corpus's analogy for the missing law is a medium with structure: <em>a Cosserat medium needs a constitutive law for its couple stress</em>. A medium with a structure of its own would be one candidate supplier. The corpus makes no such link: the grain has no fields of its own, the coupling between the sectors is absent, and the vocabulary of the missing law is the spin fluid's and not the micro-grain's. The place is recorded and nothing is claimed of it.</p>
+<h2 id="the-failure-locus">The Failure Locus</h2>
+<ul>
+<li><strong>The two refusals.</strong> The medium is not quantised and a quantum metric is refused <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html"><em>Ocean-Particle Theory</em></a>; the metric is carried by a frame field on an adopted base and the curvature cannot reside in the algebra <a href="curved-spacetime-and-the-biquaternion-framework.html"><em>Curved Spacetime and the Biquaternion Framework</em></a>.</li>
+<li><strong>The finite core.</strong> One fermionic mode and no bosonic ladder; the vacuum is a minimal idempotent of the informational sector and a zero divisor, its family over $\vec u\in S^{2}$, and the framework singles out no point <a href="the-biquaternion-vacuum-as-a-minimal-idempotent.html"><em>The Biquaternion Vacuum as a Minimal Idempotent</em></a>. A medium's local mode structure therefore has nothing in the core to be the mode structure of.</li>
+<li><strong>No coupling.</strong> The two sectors do not couple; the only coupling is the Lorentz rotor conjugation <a href="cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html"><em>Cosmology in the Biquaternion Framework</em></a>.</li>
+<li><strong>The creation rate.</strong> <em>The creation rate is an input in every article of the subcategory</em>; the coupling that sets $\Gamma$ is the micro-grain's first open item <a href="micro-grain-open-problems-and-observational-status.html"><em>Micro-Grain</em></a>.</li>
+<li><strong>The measurement ledger.</strong> O18, no time and no Hamiltonian; O19, the measurement problem is not addressed by the algebra; and the Born weights are not derived from the algebra <a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html"><em>What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</em></a>, <a href="the-born-rule-from-the-hermitian-form-derivation-and-comparison.html"><em>The Born Rule from the Hermitian Form: Derivation and Comparison</em></a>.</li>
+</ul>
+<h2 id="what-is-established-and-what-is-interpretation">What Is Established and What Is Interpretation</h2>
+<p><strong>Established, and quoted from the corpus.</strong> That the word <em>constitutive</em> names a response law and that the constitutive medium of the Maxwell articles is a medium in spacetime with the vacuum as its limit. That the polar word is a bijection onto eight real data and that the reading's variables are functions of those data. That the reading's domain is the N-regular set, that the cone is of codimension two and measure zero and is populated, that the reading stops at $m=0$ and on the spacelike gradient, and that the spinor brackets do not close. That the architecture reads the fluid from the field equation and takes the state as a second input. That the medium hypothesis's nearest corpus object is the micro-grain, which has a length and a rate and no element of $\mathbb{B}$. That the medium is not quantised, that a quantum metric is refused, that the metric is carried and the curvature cannot reside in the algebra, that the core has one fermionic mode and no bosonic ladder, and that the sectors do not couple.</p>
+<p><strong>Established by this article.</strong> That the constitutive object and the constituent question are disjoint, the one being a pair of functions on the manifold and the other a hypothesis about the manifold — and that the ocean's hypothesis, read in the constitutive sense, would be vacuous because the vacuum is already the limit of the medium. That the reading's density is a function of the element's own local timelike direction, so that an identification would be circular unless the grain carried a frame. That the corpus's test for a re-coordinatisation does not apply between the two carriers, so the question is not whether the count matches but whether a map exists, and none does. That the only composition the corpus's sentences permit is asymmetric: the fluid reads the excitation content on the medium.</p>
+<p><strong>Interpretation, and not claimed.</strong> The reading of the probability fluid as a description of the excitation content is a reading of the corpus's sentences and is not derived: it presupposes that the excitation content is a field of the corpus's kind, and the corpus writes no such field. Nothing here says that a grainy spacetime does not exist, that the ocean theory is false, or that the fluid reading is anything other than optional: <em>the probability fluid as well as the pilot wave is a reading — an optional approach, and there is nothing wrong with an optional approach ... the algebra forces none</em>.</p>
+<h2 id="checks">Checks</h2>
+<p>The two identities this article uses on the reading's densities were recomputed on $100$ random N-regular elements, from the eight real coefficients and independently of the polar parameters. With $\tilde Q=a+ib$ in real four-vectors $a$ and $b$: the identity $\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4(\lvert a\rvert^{2}\lvert b\rvert^{2}-(a\cdot b)^{2})$ holds with worst relative deviation $5.2\times10^{-16}$; the ratio $\langle\tilde Q\rangle_{*}/\lvert N\rvert$ lies in $[1.06,\,10.84]$ on the sample, so it is $\ge1$ in every case, and equals $1$ on the parallel case $a\parallel b$, which is $\theta_{\mathrm{rap}}=0$; and no element of the sample falls on the cone.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The corpus uses <em>medium</em> in four senses; <em>constitutive</em> is one of them and it is a response law, not a substance. The response-law sense is a medium in spacetime, with the vacuum as its limit, and the ocean's hypothesis read in that sense says nothing new.</li>
+<li>The probability fluid is the polar reading of one element: eight real data, $1+1+3+3$, used with no parameter free; the corpus states that the reading is optional and that the algebra forces none of it.</li>
+<li>The grain's data are a length and a count; no element of $\mathbb{B}$ is assigned to a cell; the corpus's test for a re-coordinatisation does not apply, and no map exists between the two carriers.</li>
+<li>The reading's density is a function of the element's own timelike direction ($\langle\tilde\Xi\rangle_{*}/\lvert N\rvert=\cosh\theta_{\mathrm{rap}}$), while the metric is carried on a frame field: an identification is circular unless the grain carries a frame, which nothing writes.</li>
+<li>The reading's domain is the N-regular set, of codimension two and measure zero, populated, ending at $m=0$ and on the spacelike gradient; the medium has no singular set and no mass shell.</li>
+<li>The architecture reads the fluid from the field equation and takes the state as a second input; the medium hypothesis asks to be a carrier. The identification would need a Lagrangian on the grain, and none exists.</li>
+<li>The one relation the corpus's sentences permit is asymmetric: the probability fluid describes the excitation content on the medium.</li>
+<li><strong>The failure case.</strong> The identification fails at the carrier (no element of $\mathbb{B}$ per cell), at the frame (the density is read from the frame the medium is meant to produce), at the domain (a cone and a mass shell that no cell complex has), and at the order (stage 10 against stage 0); and two corpus statements forbid the inside-algebra version: the medium is not quantised and a quantum metric is refused.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$</td>
+<td>the biquaternion algebra</td>
+</tr>
+<tr>
+<td>$\tilde\Xi$</td>
+<td>the element at an event; the field</td>
+</tr>
+<tr>
+<td>$N(\tilde\Xi)=\langle\tilde\Xi\rangle_{\natural}=\sum_{\imath} Q_{\imath}^{2}$</td>
+<td>the quaternionic norm; complex; vanishing on the cone</td>
+</tr>
+<tr>
+<td>$\langle\tilde\Xi\rangle_{*}=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$</td>
+<td>the Euclidean size; positive and definite</td>
+</tr>
+<tr>
+<td>$\mathcal N$</td>
+<td>the zero-divisor cone, codimension two, measure zero</td>
+</tr>
+<tr>
+<td>$\varrho$, $\rho_{\mathrm{num}}=\varrho^{2}$</td>
+<td>the scale and the proper density of the polar word</td>
+</tr>
+<tr>
+<td>$\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rot}}$</td>
+<td>the phase, the rapidity and the rotation angle</td>
+</tr>
+<tr>
+<td>$\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$</td>
+<td>the Hermitian boost factor and the real unit rotor</td>
+</tr>
+<tr>
+<td>$\rho_P=\lvert\rho_{\mathrm{chg}}\rvert$, $\rho_B=\langle\tilde\Xi\rangle_{*}$</td>
+<td>the conserved density magnitude and the Euclidean size</td>
+</tr>
+<tr>
+<td>$\gamma=\cosh\theta_{\mathrm{rap}}=\langle\tilde\Xi\rangle_{*}/\lvert N\rvert$</td>
+<td>the ratio of the two scales; the boost</td>
+</tr>
+<tr>
+<td>$\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$</td>
+<td>the four-velocity read from the boost</td>
+</tr>
+<tr>
+<td>$\epsilon$, $\mu$, $c$, $Z$</td>
+<td>the constitutive pair, the speed and the impedance of the medium</td>
+</tr>
+<tr>
+<td>$l_P$, $\Gamma$, $p_c$, $w_{\mathrm{eff}}$</td>
+<td>the grain's minimum edge, the creation rate, the creation pressure, the effective equation of state</td>
+</tr>
+<tr>
+<td>$g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$</td>
+<td>the metric carried on the frame field</td>
+</tr>
+<tr>
+<td>O18, O19</td>
+<td>the obstruction rows for the time and Hamiltonian, and for the outcome selection</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<p><strong>The medium hypothesis and its ledger.</strong>
+- <a href="ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html">Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</a> — the four hypotheses, the statement that the medium is not quantised, and the citation of the flow-line beable.
+- <a href="micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a> — the cell complex, $l_P$, the emergent metric, and the first open item.
+- <a href="biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth</a> and <a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a> — the creation pressure, the fixed point, the rejected branch and $\Gamma$ as an input.
+- <a href="the-biquaternion-vacuum-as-a-minimal-idempotent.html">The Biquaternion Vacuum as a Minimal Idempotent</a> — the one-mode vacuum, the zero divisor and the family over $S^{2}$.
+- <a href="curved-spacetime-and-the-biquaternion-framework.html">Curved Spacetime and the Biquaternion Framework</a> and <a href="quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html">Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature</a> — the metric on the frame field, the curvature outside the algebra, the refused quantum metric.
+- <a href="cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html">Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source</a> — the trace collapse and the uncoupled sectors.</p>
+<p><strong>The fluid reading.</strong>
+- <a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a> — the object, the word, the count, the domain, the three denials.
+- <a href="the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size.html">The Two Scales of the Field: The Proper Density and the Euclidean Size</a> — $\rho_{\mathrm{num}}$, $\langle\tilde\Xi\rangle_{*}$ and the ratio as the boost.
+- <a href="the-domain-of-the-polar-decomposition-n-regular-elements-and-the-zero-divisor-cone.html">The Domain of the Polar Decomposition: N-Regular Elements and the Zero-Divisor Cone</a> — the cone and the chart's boundary.
+- <a href="the-massless-fluid-where-the-label-and-value-charts-both-fail.html">The Massless Fluid: Where the Label and Value Charts Both Fail</a> — the null current at $m=0$.
+- <a href="the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html">The Classical Scalar Fluid: A Perfect Fluid Whose Density Is the Energy and Whose Flow Is the Gradient</a> — the static configuration, where the reading is unavailable.
+- <a href="the-two-fluid-model-in-biquaternionic-form.html">The Two-Fluid Model in Biquaternionic Form</a> — the split of the density and the helium analogy.
+- <a href="the-non-uniqueness-of-the-spin-half-fluid.html">The Non-Uniqueness of the Spin-Half Fluid</a> — the missing transport law and the Cosserat analogy.
+- <a href="the-fluid-wave-correspondence-which-constant-each-field-carries.html">The Fluid–Wave Correspondence: Which Constant Each Field Carries</a> — the vocabulary the algebra supplies and the vocabulary it does not.</p>
+<p><strong>The constitutive medium.</strong>
+- <a href="electromagnetism-in-media-the-local-complex-structure-at-work.html">Electromagnetism in Media: The Local Complex Structure at Work</a> — the medium as the general case, the vacuum as its limit.
+- <a href="the-local-complex-structure-and-the-speed-of-light.html">The Local Complex Structure and the Speed of Light</a> — the local structure, the fixed phase and the varying unit.
+- <a href="stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html">Stress–Energy Conservation Laws and the Field Action in Biquaternionic Form</a> — the superpotential freedom and the constitutive section.
+- <a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Electrodynamic Effective Theory: Euler–Heisenberg, the Derivative Cut, and the Media Background</a> — the vacuum with a field-dependent susceptibility.
+- <a href="maxwells-theory-on-non-commutative-spaces-and-quaternions.html">Maxwell's Theory on Non-Commutative Spaces and Quaternions</a> — the deformed vacuum as a medium, as an interpretation.</p>
+<p><strong>The architecture and the ledger.</strong>
+- <a href="the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state.html">The Same Architecture Underlies Every Action-Based Model in the Corpus from the Lagrangian to the Fluid and the Thermal State</a> — the stages, the reading branch and the second input.
+- <a href="fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html">Fock Space and Creation/Annihilation Operators in Biquaternionic Form</a> — one fermionic mode and no bosonic ladder.
+- <a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a> — O18 and O19.
+- <a href="the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form: Derivation and Comparison</a> — the frequency gap.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
