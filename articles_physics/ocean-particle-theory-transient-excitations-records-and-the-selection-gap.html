@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap — Biquaternion Universe</title>
+  <meta name="description" content="Status. This is an additional theory, independent from the core of the Biquaternion Universe theory explained in Introduction to the Biquaternion…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../site_map.html">Site map</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="ocean-particle-theory-transient-excitations-records-and-the-selection-gap"><strong>Ocean-Particle Theory: Transient Excitations, Records and the Selection Gap</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/ocean-particle-theory-transient-excitations-records-and-the-selection-gap_simplified.html">Simplified version of this article</a></p>
+
+
+<h2 id="what-this-theory-is">What This Theory Is</h2>
+<p><strong>Status.</strong> This is an additional theory, independent from the core of the Biquaternion Universe theory explained in <a href="introduction-to-the-biquaternion-universe.html">Introduction to the Biquaternion Universe</a>. It imports the micro-grain of <a href="biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth</a> and the one fermionic Fock mode of <a href="fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html">Fock Space and Creation/Annihilation Operators in Biquaternionic Form</a>, and it adds four named hypotheses, of which one — that the excitations are quantum while the medium is not — is an import the finite core does not supply. It is a speculative layer built on the corpus, not a corpus result, and nothing here is claimed as derived from the biquaternion algebra. Units: $h=c_0=G=k_B=1$.</p>
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<p><strong>The claim, in one sentence.</strong> Spacetime is a medium; a particle is a transient localized excitation of it, created and annihilated, with no identity that persists and no trajectory; the excitations are quantum, the medium is not; and a record is an excitation the dynamics does not take out of itself.</p>
+<p><strong>What the theory does not claim.</strong> It does not close the measurement problem and it is not introduced as a solution of it. The selection step — what makes one record actual — is not supplied here and no part of this article supplies it: the corpus's obstruction O19 states that the measurement problem is not addressed by the algebra, by three absences, and this theory adds no algebra. It does not quantise the metric, does not derive the Born rule, does not fix the rate of its own events, and predicts no number that differs from standard quantum mechanics.</p>
+<h2 id="the-four-hypotheses">The Four Hypotheses</h2>
+<p>Each hypothesis is named for its content, and the names are used throughout:</p>
+<ol>
+<li><strong>the medium hypothesis</strong> — there is one medium;</li>
+<li><strong>the excitation hypothesis</strong> — a particle is a transient localized excitation of it;</li>
+<li><strong>the superposition hypothesis</strong> — the excitations support superpositions;</li>
+<li><strong>the record hypothesis</strong> — a record is a stable excitation.</li>
+</ol>
+<p><strong>The medium hypothesis.</strong> Spacetime is a medium, not a pregiven manifold on which fields are placed. The nearest object the corpus already has is the first hypothesis of the Dynamic Theory: spacetime discrete at a micro-scale, carried by a cell complex with minimum edge $l_P$, local size dynamical, <strong>continuum metric emergent</strong> and not countable against particles (<a href="micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>).</p>
+<p><strong>The excitation hypothesis.</strong> A particle is a localized excitation of the medium, created and annihilated; it has no identity that persists through its creation and disappearance, and no trajectory. The corpus already reads the reaction
+$$
+\varnothing \;\longleftrightarrow\; P + T,
+\qquad E_P+W_T=0 ,
+$$
+with $T$ a local tension of negative pressure and the creation rate $\Gamma\equiv\dot N/N=\dot n/n+3H$ (<a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>). A dive is the same reaction read in the other direction: with $\Gamma&lt;0$ the creation pressure is positive and pulls (<a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>).</p>
+<p><strong>The superposition hypothesis.</strong> The excitations support superpositions of patterns: the excitation content of the medium can be in a superposition of configurations. This is the clause that separates the theory from a classical fluid with creation, and it is the clause the finite core does not supply: the algebra has exactly one fermionic mode and no bosonic mode, the gravitational sector is not quantised, and the framework is not a non-commutative geometry (<a href="fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html">Fock Space and Creation/Annihilation Operators in Biquaternionic Form</a>; <a href="quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html">Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature</a>). A medium carrying quantum excitations is not refused; it is <strong>imported</strong> — the fermionic Fock space is a module over the algebra, and the bosonic one is an imported module outright. This hypothesis is stated as an import: it is not a result of the corpus, and the finite core does not contain it. <strong>What this hypothesis asserts is quantum is the excitation content, not the metric.</strong> The medium itself is not quantised: a quantum metric is refused (§<em>The Gravity Interface</em>), and what the corpus can host is a classical medium with the quantum excitations in the imported module.</p>
+<p><strong>The record hypothesis.</strong> A record is a localized excitation that the dynamics does not take out of itself. This is the hypothesis that does the new work, and §<em>What the Theory Adds</em> makes it a criterion by joining two corpus facts.</p>
+<p><strong>The one sentence the picture refuses.</strong> "A single particle with one trajectory" is refused on three separate grounds, and they are kept apart because they are not the same claim.</p>
+<ul>
+<li>In the fluid reading of the relativistic quantum theory the beable is a <strong>flow line</strong>, the integral curve of $\vec v=\vec j/\rho_P$; the reading needs no preferred slicing, and a <em>particle</em> beable would need a foliation the corpus does not have (<a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>).</li>
+<li>In quantum field theory a particle is a pole of a propagator; there is no measured radius and no trajectory between measurements; the path integral sums over trajectories and selects none.</li>
+<li>The finite algebra carries one fermionic mode and no bosonic ladder, so "field" is primary in the framework's own finite sector and "particle" is not (§<em>What the Corpus Already Holds</em>).</li>
+</ul>
+<p>None of the three closes the measurement problem. Each of the three removes the same false picture.</p>
+<h2 id="what-the-corpus-already-holds">What the Corpus Already Holds</h2>
+<p><strong>The ontology is the corpus's, at two scales.</strong> The flavour article states it in the corpus's own words: <strong>there are no elementary particles, only fields and their levels of combined excitation</strong>; flavour 1 is the ground level, flavour 2 the first combined level, flavour 3 the second; the ladder has three rungs and no fourth (<a href="the-excitation-ladder-theory-of-flavour.html">The Excitation Ladder Theory of Flavour</a>). Two further statements of that article bear on the record hypothesis: a level decays only if a lower level exists with the same quantum numbers and enough phase space, so "rung 1 is the bottom of its tower, so there is no lower rung to fall to, and it is stable by conservation rather than by accident"; and the ladder fails in mass and works in $\sqrt m$ only as a coordinate. The ontology is therefore a <em>reading of a spectrum</em>, not a derivation of it.</p>
+<p><strong>The micro-grain and the creation ledger.</strong> The Dynamic Theory is an optional phenomenological layer, declared independent of the core, in which a grainy medium and a continuous creation process are written down as a classical stress; its two hypotheses are exactly the medium hypothesis and the excitation hypothesis of this theory, with the superposition hypothesis absent. Its content, in the order its articles give: the creation pressure $p_c=-\frac{\rho+p}{3H}\Gamma$, which vanishes at $\Gamma=0$ and is negative for $\Gamma&gt;0$; the fixed point for $\Gamma=gH$, $n\propto a^{g-3}$ with $w_{\mathrm{eff}}=-g/3$, the dark branch $g=3$ and the rejected baryon-dust branch $g\simeq6.6$, not attracting, so $g=3$ has to hold throughout the epoch; and all-frame positivity of the combined particle-plus-tension sector, $T^{\mathrm{eff}}_{\mu\nu}=-\rho_d g_{\mu\nu}$ (<a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>; <a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>). The first open item of that subcategory states that the creation rate is an input in every article of it, and what makes $\varnothing\leftrightarrow P+T$ happen is not supplied. That is the same gap as the selection gap, in another sector: something happens at a rate, and the corpus writes the rate down without a mechanism.</p>
+<p><strong>The finite core: one fermionic mode, no bosonic ladder.</strong> Raising and lowering operators satisfy $\{\vec\Pi_{\mathrm{nil},+-},\vec\Pi_{\mathrm{nil},-+}\}=e_t$ with squares zero, the number operator is an idempotent, and the fermion-parity grading is conjugation by a Hermitian element; one bosonic mode would need $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_t$, and the scalar part of a commutator vanishes while $2\,\mathrm{Sc}(e_t)=2$, so the only relation of that form that can hold in $\mathbb B$ has coefficient zero. The vacuum is a minimal idempotent $\tfrac12(e_t+i\vec u_{\mathrm r})$ of the informational sector and a zero divisor; the family over $\vec u\in S^2$ is the vacuum manifold, and the framework singles out no point (<a href="the-biquaternion-vacuum-as-a-minimal-idempotent.html">The Biquaternion Vacuum as a Minimal Idempotent</a>). The medium of this theory is therefore an object the algebra carries one mode of, not an object the algebra is; everything macroscopic in the picture belongs to the imported module.</p>
+<p><strong>The measurement ledger.</strong> Five corpus results fix what this theory is arguing with.</p>
+<ul>
+<li><strong>One operator, two readings.</strong> States and observables are two element types in $\mathbb B_\Psi$ read by one operation form; the Born weight is that form; the probability is not a frequency and no ensemble is constructed from the algebra (<a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>; <a href="the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form: Derivation and Comparison</a>).</li>
+<li><strong>O18: the algebra selects no time and no Hamiltonian.</strong> Inner derivations are the only dynamics, and any Hermitian element is a Hamiltonian once declared; a collapse rate therefore cannot even be written down from the algebra.</li>
+<li><strong>O19: the measurement problem is not addressed by the algebra.</strong> By O1 there is no canonical maximal commutative subalgebra, so no preferred outcome basis is singled out; by O2 there is no nontrivial central split, so there are no algebraic branch labels; and by O18 there is no extra dynamics to break the $*$-unitary evolution. The three ingredients a solution needs — a preferred basis, branch labels, modified dynamics — are all absent. The declared-context dictionary does not close O19: its conditional update is labelled by the index and no index is selected, and the dephasing channel averages the two outcomes (<a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a>).</li>
+<li><strong>"No preferred basis" means no axis is selected, not that the basis apparatus is missing.</strong> The corpus has the whole apparatus for a <em>chosen</em> axis: for a declared unit direction $\vec u$, the context $\mathbb A_{\vec u}=\mathbb C e_t\oplus\mathbb C(i\vec u)$ with its two idempotents $\tilde\Pi_\pm(\vec u)=\tfrac12(e_t\pm i\vec u)$, the state segment $\mathcal D_{\vec u}$ with Born weights $p_\pm=\tfrac12(1\pm s)$, the dephasing channel, the finite Boolean algebra of $n$ declared axes $\mathbb C^{2^n}$, and the normaliser as the stability condition (<a href="the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton</a>). Inside the reduced layer the context is canonical: "the context is canonical inside $\mathbb B_{\mathrm{red}}$ and chosen in $\mathbb B$". What O1 denies is a <em>canonical</em> copy in $\mathbb B$: the axis family is an $\mathbb{RP}^2$ of directions, one $*$-unitary conjugacy class, and "every classical interpretation of the algebra requires a choice of axis, and the choice is not derivable from the algebra". This theory adds no apparatus and no conjecture about the apparatus's existence; it proposes a provenance for the one datum the apparatus takes as input.</li>
+<li><strong>Decoherence gives a segment, not an endpoint.</strong> With the pointer axis $\vec u$ declared, the dephasing channel maps the Bloch ball onto the diameter along $\vec u$, fixes the two pointer idempotents, and sends every interior state to a point strictly between them; the segment is a classical probability space whose mixedness is a spin expectation and not an entropy (<a href="decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>). The two endpoints are reached only by the rank-one conditional update — that is, by declaration. And the record of $n$ qubits on declared axes is $\mathbb A_{\vec u_1}\otimes\cdots\otimes\mathbb A_{\vec u_n}\cong\mathbb C^{2^n}$, a finite Boolean algebra, "finite, not $C(X)$" (<a href="the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits</a>).</li>
+</ul>
+<h2 id="what-the-theory-adds">What the Theory Adds</h2>
+<h3 id="the-trajectory-correction-what-the-measurement-problem-is-not">The trajectory correction: what the measurement problem is not</h3>
+<p><strong>The first contribution is negative and correct.</strong> The measurement problem is not "which trajectory did the excitation take?" A theory in which there is no persistent particle and no trajectory cannot generate that confused version of the problem, and the confusion is common enough to be worth removing: the question is why a superposition of possibilities yields one definite record, not where a particle was in between.</p>
+<p>This contribution is not new in substance: quantum mechanics already says that a particle has no definite trajectory between measurements, the path integral sums over trajectories, and the flow-line reading is a field-current statement. The theory adds no content here; it adds a vocabulary in which the confusion does not arise.</p>
+<h3 id="the-record-is-a-stable-excitation">The record is a stable excitation</h3>
+<p><strong>The new statement of this theory.</strong> The question "what is a record in a quantum ocean?" has a candidate answer assembled from two corpus results and no new algebra.</p>
+<p><strong>Definition (record).</strong> A record is a localized excitation that the declared channel leaves fixed and that has no lower rung to fall to.</p>
+<p>The two halves are separate corpus results, and each half is one sentence.</p>
+<ol>
+<li><strong>Fixed by the channel.</strong> The pointer idempotents $\Pi_\pm=\tfrac12(e_t\pm i\vec u)$ are the fixed points of the dephasing channel; the channel sends every interior state to the segment between them; the endpoints are reached only by the rank-one conditional update (<a href="decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>). A record, in the channel's own terms, is a fixed point.</li>
+<li><strong>Stable by conservation.</strong> A level decays only if a lower level exists with the same quantum numbers and enough phase space; rung 1 is stable because there is no lower rung (<a href="the-excitation-ladder-theory-of-flavour.html">The Excitation Ladder Theory of Flavour</a>). A record, in the ladder's own terms, is a bottom rung.</li>
+</ol>
+<p><strong>The reading, and the identification it proposes.</strong> Put the two sentences together and a record is an excitation whose support has stopped: the channel does not move it, and the tower has no rung beneath it to fall to. The two halves are <strong>not the same property</strong>. One is a statement about a spectrum: there is no lower level with the same quantum numbers and enough phase space. The other is a statement about a conditional expectation: the declared channel is the dephasing onto the declared pointer subalgebra, and its fixed points are the two pointer idempotents. A pointer idempotent need not be a bottom rung, and a bottom rung need not be fixed by any dephasing channel. <strong>The identification of the two — a record is the excitation that both halves pick out — is proposed here, not proved.</strong> It can fail in either direction.</p>
+<p><strong>No worked case, and the second condition.</strong> The criterion may pick out nothing, both endpoints, or one of them, and the reason is exact. The fixed-point half is conditional on the declared axis $\vec u$: the channel takes $\vec u$ as an input and fixes no representative. The "no lower rung" half is conditional on a declared Hamiltonian: "lower" needs an energy ordering, and the algebra selects no Hamiltonian (O18). The criterion is therefore <strong>doubly conditional</strong> — on a declared axis and on a declared energy ordering — and in the finite one-fermionic-mode core, where both pointer idempotents are fixed by the channel, the fixed-point half alone selects both endpoints and only the declared ordering can separate them. No worked case in the corpus exhibits an excitation that satisfies both halves, and this article supplies none.</p>
+<p><strong>What this buys.</strong> Two things, and no more.</p>
+<ol>
+<li><strong>A candidate answer to one of the questions the corpus leaves open</strong> — what counts as a measurement record — phrased in the ocean's own terms: an excitation fixed by the declared channel with no lower rung in the declared tower.</li>
+<li><strong>A two-sided test on any future mechanism.</strong> A mechanism that claims to produce records must supply both a channel whose fixed points are records and a tower whose bottom rung is a record. A mechanism that supplies one and not the other falsifies the identification: an einselection dynamics producing a pointer basis with no stable-excitation tower, or a spectrum with a stable ground level and no pointer channel, would each break the proposed convergence. This is what makes the criterion useful — it constrains a future mechanism from two sides — and it is also why the criterion is not a construction.</li>
+</ol>
+<p><strong>Four limits, stated before the idea is used.</strong></p>
+<ul>
+<li><strong>The criterion is for finite records.</strong> The Boolean record of a declared context is finite: $\mathbb C^{2^n}$, with $n$ the number of declared axes. The corpus states that a macroscopic, spatially extended record needs a continuum it does not supply; it would require a limit, a field algebra or an adjoined scale. The criterion therefore does not reach the macroscopic records actually seen.</li>
+<li>The channel takes the axis $\vec u$ as an input and fixes no representative, so "the channel leaves the record fixed" is a statement conditional on $\vec u$.</li>
+<li>The "no lower rung" half needs a declared Hamiltonian, and the algebra selects none (O18); without a declared ordering the half is undefined.</li>
+<li><strong>The definition is a criterion, not a selection rule.</strong> It says which excitations, once actual, would count as records. It does not say which one becomes actual; that is §<em>What the Theory Does Not Do</em>.</li>
+</ul>
+<h3 id="the-preferred-basis-a-provenance-for-the-declared-axis">The preferred basis: a provenance for the declared axis</h3>
+<p><strong>What the theory offers.</strong> The preferred-basis problem asks which observable the collapse is supposed to be in — why position rather than momentum, why this axis rather than that. An ocean of localized excitations answers with a reading rather than a mechanism: <strong>the natural question of a medium is the local one</strong> — where the excitation is — so the position basis is not a designed coincidence but the basis in which the medium's excitations are counted. The pointer axis $\vec u$ is then read as the medium's local mode structure: the corpus says of the axis that "one axis is chosen … and by nothing in the algebra" (<a href="decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>), and the reading says what such a choice is a choice of. It does not remove the choice and it does not make the axis canonical.</p>
+<p><strong>What is still an input.</strong> The axis enters the channel as a declared datum, no einselection dynamics is derived, and the Born weight is the pairing form and not a measure over a preferred basis. The theory suggests where the axis should come from; it does not produce it. The suggestion is a proposal and the derivation is open.</p>
+<p><strong>Is the reading consistent with the declared-context dictionary?</strong> Yes in the weak sense, and it is a new assumption. The dictionary builds the record from an axis that is given: $\mathbb A_{\vec u}$ is the commutative pointer subalgebra of the declared axis, the record is its Boolean atoms, the dephasing is the conditional expectation onto it, and the dictionary's own table marks the declared context as a "declared copy" and its construction as from a chosen axis. This reading does not add an object to that dictionary and does not alter any of its statements: the axis remains the input. What it adds is a <strong>provenance</strong> for the input — the medium's local mode structure — and a provenance is a new assumption, not a derivation: the dictionary contains no medium, no locality, and nothing that selects an axis. So the reading is consistent with the dictionary and is not supplied by it. The dictionary also carries a third stability notion — the declared context is preserved exactly by the normaliser of $\mathbb A_{\vec u}$, diagonal phases and the exchange of the two idempotents — which is neither "fixed by the channel" nor "no lower rung"; the three should not be conflated.</p>
+<h3 id="the-gravity-interface">The gravity interface</h3>
+<p>The statements in this section are the gravity articles' own.</p>
+<ul>
+<li><strong>The metric is carried, not derived.</strong> Given a frame field $\tilde E_{\Phi,\imath}\in\mathbb B_\Phi$, $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_\natural$; the framework carries the FLRW line element for all three signs of $k$ with arbitrary scale factor and lapse. The algebra supplies the local Lorentz group at every point and "supplies nothing that determines" the frame: the base is a manifold with a metric adopted, not derived (<a href="curved-spacetime-and-the-biquaternion-framework.html">Curved Spacetime and the Biquaternion Framework</a>).</li>
+<li><strong>The connection lives in the Lie subspace; the curvature cannot live in the algebra.</strong> $\vec\Gamma_\imath$ is valued in the six-real-dimensional Lie subspace $\mathrm{span}_{\mathbb R}\{\vec e_\imath,i\vec e_\imath\}$; the derivative is two-sided, $D_\imath\tilde Q=\partial_\imath\tilde Q+\vec\Gamma_\imath\tilde Q+\tilde Q\vec\Gamma_\imath^*$, and the commutator is not the infinitesimal generator — for Hermitian $G$ the generator is $\tfrac12\{G,\tilde Q\}$. A copy sits at one point and its biquaternion norm has constant coefficients, so the curvature can be carried only by the frame field that identifies each tangent space with $\mathbb B_\Phi$.</li>
+<li><strong>No quantisation of the gravitational sector, for a structural reason.</strong> The gravitational connection is two-sided while the Maxwell and Dirac connections are one-sided, so the quantisation techniques transcribed for those fields do not transfer; and the framework is not a non-commutative geometry, so promoting its fields to operators is not a quantisation of spacetime (<a href="quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html">Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature</a>).</li>
+<li><strong>Cosmology cannot be sourced.</strong> The framework's packaging of a rank-two object is the trace over the two-dimensional fibre: $\sum_{\imath\jmath}T_{\imath\jmath}\varepsilon_\imath\varepsilon_\jmath^{\natural}$ returns the interval trace, so a perfect fluid becomes $(-\rho+3p)e_t$ and radiation becomes zero; a cosmological source in rank-two form has no route yet. And the two sectors do not couple: the only coupling is the Lorentz rotor conjugation, and "the extra sector is dark energy" is named the framework's most tempting overclaim (<a href="cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html">Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source</a>). The dynamic theory's $T^{\mathrm{eff}}_{\mu\nu}=-\rho_d g_{\mu\nu}$ is written in standard tensor language and is imported, not algebra-built.</li>
+<li><strong>A grainy base costs a topological condition.</strong> The algebra bundle glues by $Q\mapsto\Lambda Q\Lambda^{-1}$, and since $\Lambda$ and $-\Lambda$ induce the same automorphism the structure group is $\mathrm{SO}_+(1,3)$ and no spin structure is needed; but the one-sided Dirac field needs $w_2=0$ (<a href="two-obstructions-the-spin-structure-and-the-idempotent.html">Two Obstructions: the Spin Structure and the Idempotent</a>). An ocean whose medium is grainy and whose particles are fermionic carries that condition on its base.</li>
+</ul>
+<p><strong>What the theory therefore adds to gravity, and what it cannot.</strong> It adds a name for what the dynamic theory already hypothesises — an emergent continuum metric from a grainy medium — and it points at the right open edge: it is precisely in giving the medium quantum <strong>excitations</strong> that the corpus's refusal of a quantum <strong>metric</strong> has to be navigated. It cannot add a quantum metric: quantising the ocean would require the very promotion the corpus states is not a quantisation of spacetime, and curvature cannot be stored in the algebra. <strong>The only reading the corpus can host is a classical medium with quantum excitations on it, where the excitations live in the imported module and not in the finite core.</strong></p>
+<h3 id="the-collapse-interface-the-missing-rate">The collapse interface: the missing rate</h3>
+<p>Objective collapse (GRW, CSL, Penrose–Diósi) needs a stochastic term with a rate, a preferred localization basis, and a mass density to localize. The theory is friendly to two of the three: a localized excitation gives a natural localization basis reading, and "mass density" is itself coarse-grained if particles are transient. Against the third the corpus is exact: O18 says the algebra selects no time and no Hamiltonian, so a collapse rate cannot even be written down, and the corpus states in the same breath that objective collapse is not hostable. The zero-divisor cone is static; there is no flow on it.</p>
+<p>So the theory can motivate a stochastic event ontology and cannot host one. What it would need is a rate of "dive" events — a number — and a generator. Neither is in the corpus; on the dynamic-theory side, the rate is an input too.</p>
+<h3 id="does-this-refine-the-corpuss-position-on-the-measurement-problem">Does this refine the corpus's position on the measurement problem?</h3>
+<p><strong>The question, put directly.</strong> Does the theory refine the corpus's position on the measurement problem, or leave it where it stands? <strong>It refines the statement of the position and leaves the verdict.</strong></p>
+<ul>
+<li><strong>The verdict is unchanged.</strong> O19 stands as written: no basis selected by the algebra (the declared axis and its Boolean apparatus are the corpus's, and the axis is chosen), no branch labels, no modified dynamics, and "the algebraic structure is compatible with any of the standard interpretations and with none in particular". The theory adds no algebra, so it can re-word a sentence without moving a result.</li>
+<li><strong>The first absence becomes a question with a candidate provenance.</strong> O1 ("no canonical maximal commutative subalgebra") states a lack of a <em>canonical</em> copy in $\mathbb B$, and the declared-context dictionary supplies the apparatus once the axis is chosen; what it does not supply is where the axis comes from. The preferred-basis reading says what <em>kind</em> of thing would supply one — a local mode structure of the medium — as a reading, not a derivation, with the declared axis still an input. A lack becomes a "from what?".</li>
+<li><strong>The ledger gains a candidate entry it does not have: what counts as a record.</strong> The corpus states what a record <em>looks like</em> once the axes are declared — the finite Boolean algebra of product idempotents — and has no criterion for when a physical item is a record. The record hypothesis is a proposal for such a criterion, doubly conditional and finite.</li>
+<li><strong>The prohibitions are sharpened, not relaxed.</strong> O18 (no time, no Hamiltonian) is what blocks the theory from hosting objective collapse of its own, and O18 with O19 is what keeps the ontology from turning into a committed interpretation.</li>
+</ul>
+<p><strong>What a full refinement would take.</strong> A number: a rate derived from the theory's event rate, or a length at which the grain would show. Neither exists; the one handle is $w_{\mathrm{eff}}=-\Gamma/(3H)$ and $\Gamma$ is an input.</p>
+<h2 id="what-the-theory-does-not-do">What the Theory Does Not Do</h2>
+<p><strong>The selection gap, in the ocean's own language.</strong> The excitations are quantum (the superposition hypothesis): the excitation content can be in a superposition of patterns, while the medium itself is not quantised. A detector made of ocean excitations entangles with them; the combined system evolves into a superposition of records; decoherence suppresses interference between them and gives a mixture. That chain is the measurement problem with the nouns changed, and it is not closed by any of the four hypotheses.</p>
+<p><strong>"You cannot say which drop emerges" is unpredictability, not selection.</strong> The sentence is a statement about prediction: the theory gives a Born weight to each pattern and no rule for which one occurs. Probability is a measure over possibilities; it is not a mechanism that makes one possibility actual. The measurement problem asks why one record is actual at all, and "we cannot say which" answers a different question — the one operational quantum mechanics answers correctly.</p>
+<p><strong>The five questions the theory does not answer</strong>, stated so that a future version can be checked against them.</p>
+<ol>
+<li>Which outcome occurs — what makes one branch the actual one.</li>
+<li>Why the Born weights — the pairing form is a form and not a mechanism; the frequency reading is not derived.</li>
+<li>Why localization rather than another basis — the theory offers a reading and no mechanism (§<em>The Preferred Basis: A Provenance for the Declared Axis</em>).</li>
+<li>What counts as a measurement record — the definition of §<em>The Record Is a Stable Excitation</em> is a proposed identification, doubly conditional (on the declared axis and on a declared Hamiltonian), finite, and may pick out nothing.</li>
+<li>Why no regress — a record that is a stable excitation of the medium does not need an observer, which removes the regress; it does not remove the selection step.</li>
+</ol>
+<p><strong>The missing sentence.</strong> To turn the picture into a dynamics one has to write down: <em>the medium has a fundamental law by which each event produces exactly one localized excitation, with Born-rule weights.</em> With that sentence the theory becomes an objective-collapse-style event theory <strong><em>if</em></strong> it also specifies what an event is, its rate, why the weights are Born, why the localization basis is position, whether any prediction differs from standard quantum mechanics, and whether it is compatible with energy conservation and relativity. Without that sentence the picture is a metaphor for indeterminacy and not a dynamics.</p>
+<h2 id="the-one-observational-handle-and-why-it-is-not-yet-a-test">The One Observational Handle, and Why It Is Not Yet a Test</h2>
+<p><strong>Where a number would go.</strong> In the dynamic-theory layer the creation rate is a parameter and the only observable attached to it is the effective equation of state
+$$
+w_{\mathrm{eff}}=-\frac{\Gamma}{3H},
+$$
+so the dark branch $\Gamma=3H$ is $w=-1$ exactly, and a departure from $\Lambda$CDM and a departure from constant density are the same statement. If "emerge" and "dive" are two event rates, the net rate is $\Gamma=\Gamma_{\mathrm{emerge}}-\Gamma_{\mathrm{dive}}$, and the bound on $w$ converts directly into a bound on the net rate:
+$$
+|1+w|&lt;0.02 \quad\Longleftrightarrow\quad \left|\frac{\Gamma}{H}-3\right|&lt;0.06 .
+$$</p>
+<p><strong>Why this is not a test.</strong> It fails the corpus's own conditions for a test at the second: the framework's rate is an input and no value or scale for it is derived, so a bound on it constrains a parameter rather than testing a derived quantity (<a href="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>). <strong>A test would require a $\Gamma$ derived from the theory's own event rate — a rate of creation and dive computed from the medium's structure — and no such derivation exists anywhere in the corpus; this theory does not supply one either.</strong> Worse for the picture, the fixed point is not attracting, so the requirement is not a bound but an identity held throughout the epoch, which the dynamic theory lists as an assumption on the coupling.</p>
+<p><strong>What it does say.</strong> The observation is consistent with the picture only if the net rate stays pinned at $3H$ at the per-cent level across the epoch. Any future collapse-rate candidate imported into the picture inherits that pinning: a stochastic rate that perturbs the background by more than that is excluded, and one that does not cannot be that rate. That is a real constraint on the picture's ambitions, and it is the only one the corpus currently attaches to any rate of events.</p>
+<h2 id="the-two-readings-of-the-ocean">The Two Readings of the Ocean</h2>
+<p><strong>Epistemic reading.</strong> "The ocean is there; one drop is actual; we cannot say which." The outcome is definite and unknown. This is a hidden-variable or instrumentalist stance; it declines the foundational question, and it still owes the Born weights. It does not solve the measurement problem, and it is not presented as a solution.</p>
+<p><strong>Ontic reading.</strong> "The ocean genuinely produces one localized record per event; there is no superposition of records." This adds a physical law. It is the only reading that could become a theory, and the law it adds is an objective-collapse-style event rule, with the rate and the basis the corpus's ledger says are missing. It is an import, not a consequence of the ocean metaphor and not a consequence of the algebra.</p>
+<p><strong>What each reading does to the corpus's interpretation-neutrality.</strong> The obstruction catalogue states it in its own words: "The algebraic structure is compatible with any of the standard interpretations and with none in particular." The <strong>epistemic reading adds no commitment</strong> and leaves that neutrality intact; the <strong>ontic reading would break it</strong> — it commits to a collapse-type event ontology, one of the readings the corpus explicitly declines to choose. That is the price of the only reading that could be a theory. The two readings are not equivalent and the difference is not verbal: the first changes no physics, the second changes the dynamics.</p>
+<p><strong>This theory states the epistemic reading as its own</strong>, and carries the ontic reading as the open branch a future version would have to commit to.</p>
+<h2 id="the-debt-ledger">The Debt Ledger</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>what it is</th>
+<th>status</th>
+<th>what blocks it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time and a generator</td>
+<td>the one-parameter evolution the "emerge and dive" presupposes</td>
+<td>open</td>
+<td>O18: the algebra selects no time and no Hamiltonian; the dynamics must be imported</td>
+</tr>
+<tr>
+<td>A selection rule</td>
+<td>the mechanism that makes one record actual</td>
+<td>open</td>
+<td>O19: no axis selected by the algebra (O1), no branch labels (O2), no modified dynamics (O18)</td>
+</tr>
+<tr>
+<td>A preferred basis</td>
+<td>the axis $\vec u$</td>
+<td>input</td>
+<td>the channel takes $\vec u$ as a declared datum and fixes no representative</td>
+</tr>
+<tr>
+<td>An energy ordering</td>
+<td>the "lower" of "no lower rung"</td>
+<td>input</td>
+<td>the algebra selects no Hamiltonian (O18); the record criterion's second half is undefined without a declared ordering</td>
+</tr>
+<tr>
+<td>A worked case of the record criterion</td>
+<td>an excitation satisfying both halves</td>
+<td>open</td>
+<td>no example in the corpus; in the finite one-fermionic-mode core both pointer idempotents are fixed and only the declared ordering can separate them</td>
+</tr>
+<tr>
+<td>Born weights as probabilities</td>
+<td>a frequency or a mechanism</td>
+<td>open</td>
+<td>the Born weight is the pairing form; the frequency reading is not derived</td>
+</tr>
+<tr>
+<td>A record space of macroscopic size</td>
+<td>a continuum or a field algebra</td>
+<td>open</td>
+<td>the finite algebra gives $\mathbb C^{2^n}$; the continuum record requires a limit, a field algebra or an adjoined scale</td>
+</tr>
+<tr>
+<td>A rate of events</td>
+<td>$\Gamma_{\mathrm{dive}}$</td>
+<td>open</td>
+<td>not in the corpus; the dynamic theory's $\Gamma$ is an input in every article</td>
+</tr>
+<tr>
+<td>A scale</td>
+<td>$m_P$ or $l_P$</td>
+<td>input</td>
+<td>the algebra fixes no scale; the micro-grain's $l_P$ is declared</td>
+</tr>
+<tr>
+<td>A coupling of the two sectors</td>
+<td>$\mathbb B_\Phi$ to $\mathbb B_\Psi$</td>
+<td>open</td>
+<td>no coupling beyond Lorentz rotor conjugation; no $T_{\imath\jmath}$ contribution</td>
+</tr>
+<tr>
+<td>A rank-two cosmological source</td>
+<td>a carrier that does not collapse to the trace</td>
+<td>open</td>
+<td>the packaging returns the interval trace; radiation gives zero</td>
+</tr>
+<tr>
+<td>A quantum metric</td>
+<td>the "quantum" of the "quantum ocean"</td>
+<td>refused</td>
+<td>the two-sided connection; the framework is not a non-commutative geometry; curvature cannot live in the algebra</td>
+</tr>
+<tr>
+<td>A spin structure condition</td>
+<td>$w_2=0$ on a curved grainy base</td>
+<td>required</td>
+<td>the one-sided Dirac field is obstructed by $w_2$</td>
+</tr>
+<tr>
+<td>An entropy law for the grain</td>
+<td>volume-law against area-law</td>
+<td>open</td>
+<td>independent micro-cells give volume law while Bekenstein–Hawking is area law</td>
+</tr>
+<tr>
+<td>Lorentz viability of the grain</td>
+<td>emergent or causal grain</td>
+<td>open</td>
+<td>a fixed lattice breaks Lorentz invariance; not shown to survive the bounds</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-would-kill-the-picture">What Would Kill the Picture</h2>
+<ol>
+<li><strong>A derived preferred basis.</strong> If a pointer basis is produced by an einselection dynamics from the medium's own couplings, the preferred-basis reading adds nothing to it: the mechanism, not the metaphor, would be doing the work.</li>
+<li><strong>A classical medium.</strong> If the medium is the dynamic theory's classical stress and nothing more, the superposition hypothesis is empty, the theory touches no measurement question at all, and the picture collapses back into "particles are temporary excitations", which is standard and needs no new ontology.</li>
+<li><strong>The claim to a quantum metric.</strong> If "quantum ocean" is presented as a non-commutative or operator-valued geometry, the claim is refused by the two-sided obstruction and by the fact that promoting the algebra's fields is not a quantisation of the base.</li>
+<li><strong>A fixed lattice.</strong> If the grain is a fixed lattice rather than an emergent or causal one, Lorentz invariance is broken and the hypothesis is excluded by the bounds — the dynamic theory's own open item.</li>
+<li><strong>A grainy curved base with a Dirac field.</strong> The spin-structure condition $w_2=0$ has to hold; the theory has to say why it does.</li>
+<li><strong>The two halves of the record criterion fail to coincide.</strong> A mechanism that produces a pointer channel with no stable tower, or a spectrum with a stable ground level and no pointer channel, falsifies the proposed identification; no example of coincidence is on record.</li>
+</ol>
+<h2 id="checks">Checks</h2>
+<p>The checks below were run in exact floating point on the biquaternion multiplication $(q_0,\vec q)(r_0,\vec r)=(q_0r_0-\vec q\cdot\vec r,\ q_0\vec r+r_0\vec q+\vec q\times\vec r)$ over $\mathbb C$, with $\natural(q_0,\vec q)=(q_0,-\vec q)$ and $\mathrm{Sc}(q_0,\vec q)=q_0$, on the counts stated.</p>
+<p><strong>1. No bosonic ladder.</strong> Over $100$ random pairs $A,B\in\mathbb B$, $\max\lvert2\,\mathrm{Sc}([A,B])\rvert=0$, while $2\,\mathrm{Sc}(e_t)=2$; so $[a,a^\dagger]=e_t$ has no solution, and a bosonic excitation ladder is not an object of the algebra.</p>
+<p><strong>2. The dephasing channel and the record criterion.</strong> Over $100$ random states, $\Pi_+\rho\Pi_++\Pi_-\rho\Pi_-=\tfrac12\big(e_t+(\vec u\cdot\vec s)\,i\vec u\big)$ with maximum deviation $5.6\times10^{-17}$; all $100$ sampled states with $0&lt;\lvert\vec u\cdot\vec s\rvert&lt;1$ are mapped to a point strictly between the endpoints; the pointer idempotents are fixed over $100$ random axes, maximum deviation $2.2\times10^{-16}$. This is the channel half of the record criterion, verified.</p>
+<p><strong>3. The packaging collapses a symmetric rank-two array to its interval trace, exactly.</strong> With $\varepsilon_0=ie_t$ and $\varepsilon_k=\vec e_k$, for $100$ random real symmetric $4\times4$ arrays $T$,
+$$
+\sum_{\imath\jmath}T_{\imath\jmath}\,\varepsilon_\imath\varepsilon_\jmath^{\natural}
+=\big(-T_{00}+T_{11}+T_{22}+T_{33}\big)e_t ,
+$$
+maximum deviation $0$. The off-diagonal terms cancel pairwise: for spatial $\imath\neq\jmath$, $-\vec e_\imath\vec e_\jmath-\vec e_\jmath\vec e_\imath=0$ by anticommutativity; for a time–space pair, $(ie_t)(-\vec e_\jmath)+\vec e_\jmath(ie_t)=0$. Consequence, on the same run: $\mathrm{diag}(1,0,0,0)\mapsto -e_t$, $\mathrm{diag}(1,\tfrac13,\tfrac13,\tfrac13)\mapsto -1.11\times10^{-16}\,e_t$ (zero to machine precision), $\mathrm{diag}(2.3,0.7,0.7,0.7)\mapsto-0.2\,e_t$ — the $(-\rho+3p)e_t$ and its radiation zero, recomputed.</p>
+<p><strong>4. Arithmetic of the fixed point.</strong> $g=3\Rightarrow w_{\mathrm{eff}}=-1$; $g=6.6\Rightarrow w_{\mathrm{eff}}=-2.2$; $\lvert1+w\rvert&lt;0.02\Leftrightarrow\lvert g-3\rvert&lt;0.06$, and with $g=\Gamma/H$ the same bound is $\lvert\Gamma/H-3\rvert&lt;0.06$.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The four hypotheses, named for their content: the medium hypothesis, the excitation hypothesis, the superposition hypothesis, the record hypothesis. The first two are the Dynamic Theory's two hypotheses and are that layer's input; the superposition hypothesis is an import — about the excitation content, not the metric, and the finite core does not supply it; the record hypothesis is this theory's proposed identification.</li>
+<li>The trajectory sentence is standard in substance: the flow-line reading is a field current with no particle beable and no foliation, and in field theory a particle is a pole. The theory removes a false picture and solves nothing.</li>
+<li>The new candidate statement: <strong>a record is an excitation that the declared channel leaves fixed and that has no lower rung</strong> — a proposed identification, not a derived equivalence, of the pointer idempotent and of rung-1 stability. It is a criterion, doubly conditional (on the declared axis and on a declared Hamiltonian), and finite: with the axis alone both pointer idempotents are fixed by the channel, so only the declared ordering can separate them, and the criterion may pick out nothing, both endpoints or one of them. No worked case exhibits an excitation satisfying both halves.</li>
+<li>What the criterion buys: a candidate answer to "what counts as a record", and a two-sided test on any future mechanism (a channel without a stable tower, or a stable tower without a channel, falsifies the identification). It is not a construction.</li>
+<li>The preferred basis is read as the medium's local mode structure: a reading, not a mechanism; the axis stays an input; it contradicts no step of the declared-context dictionary and adds a provenance the dictionary does not contain.</li>
+<li>Gravity: the metric is carried by a frame field on an adopted base, the connection lies in the Lie subspace, the curvature cannot reside in the algebra, the gravitational sector is not quantisable in the framework's terms, the framework is not a non-commutative geometry, cosmology's source collapses to its trace, and the sectors do not couple. A "quantum ocean" cannot be a quantum metric; the only reading the corpus can host is a classical medium with the quantum excitations in the imported module.</li>
+<li>Objective collapse is blocked by O18 (no time, no rate) and O19 (no basis, no labels, no modified dynamics).</li>
+<li>The theory does not answer: which outcome, why Born, why position, what counts as a record, why no regress. "You cannot say which drop emerges" is unpredictability, not selection.</li>
+<li>The missing sentence: a law that makes exactly one localized excitation actual per event, with Born weights — an import, not a consequence; the ontic reading that supplies it would break the corpus's interpretation-neutrality, and the epistemic reading keeps it and changes no physics.</li>
+<li>One handle exists and is not a test: $w_{\mathrm{eff}}=-\Gamma/(3H)$; the $\Lambda$CDM bound is a bound on the net rate and fails the corpus's condition for a test because $\Gamma$ is an input, and a test would need a $\Gamma$ derived from the theory's event rate, which does not exist.</li>
+<li>The honest verdict: <strong>the theory sharpens the ontology and offers a two-sided record criterion; it does not close the selection gap, and as stated it changes the language of the problem and not the physics.</strong></li>
+<li>What it refines in the corpus's position: the statement, not the verdict — O19 unchanged; the preferred-basis absence becomes a question of provenance, the measurement ledger gains a candidate entry ("what counts as a record"), and the prohibitions sharpen.</li>
+<li>Standing: <strong>an additional theory, independent of the core framework and stated as such</strong> — the footing of the Primordial Model, the Excitation Ladder Theory of Flavour and the Biquaternion Universe Dynamic Theory. The status is a placement, not a licence: it makes no claim above a corpus result.</li>
+</ul>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$</td>
+<td>biquaternion algebra; in the finite core, the operator algebra of one fermionic mode</td>
+</tr>
+<tr>
+<td>$\vec e_\imath$</td>
+<td>vector quaternion units, $\vec e_\imath^2=-e_t$; $\vec e_x\vec e_y=\vec e_z$</td>
+</tr>
+<tr>
+<td>$\natural$</td>
+<td>quaternion conjugation: fixes scalars, negates vectors, $\mathbb C$-linear</td>
+</tr>
+<tr>
+<td>$\varepsilon_\imath$</td>
+<td>material basis $\varepsilon_0=ie_t$, $\varepsilon_k=\vec e_k$; $\langle\varepsilon_\imath,\varepsilon_\jmath\rangle_\natural=\mathrm{diag}(-1,1,1,1)$</td>
+</tr>
+<tr>
+<td>$\sum_{\imath\jmath}T_{\imath\jmath}\varepsilon_\imath\varepsilon_\jmath^{\natural}$</td>
+<td>the framework's packaging of a rank-two array; returns the interval trace</td>
+</tr>
+<tr>
+<td>$\Pi_\pm=\tfrac12(e_t\pm i\vec u)$</td>
+<td>pointer idempotents; fixed points of the dephasing channel</td>
+</tr>
+<tr>
+<td>$\vec u$</td>
+<td>the declared pointer axis, the input the channel does not fix</td>
+</tr>
+<tr>
+<td>$\vec s$</td>
+<td>the Bloch vector of the state, $\rho=\tfrac12(e_t+i\vec s)$</td>
+</tr>
+<tr>
+<td>$\varnothing\leftrightarrow P+T$</td>
+<td>creation event: particle plus local tension, $E_P+W_T=0$</td>
+</tr>
+<tr>
+<td>$\Gamma\equiv\dot N/N$</td>
+<td>fractional creation rate per particle; net rate $\Gamma_{\mathrm{emerge}}-\Gamma_{\mathrm{dive}}$ if dives are counted</td>
+</tr>
+<tr>
+<td>$g\equiv\Gamma/H$</td>
+<td>rate in units of the expansion rate; fixed point $g=3$</td>
+</tr>
+<tr>
+<td>$p_c=-\frac{\rho+p}{3H}\Gamma$</td>
+<td>creation pressure; negative for $\Gamma&gt;0$</td>
+</tr>
+<tr>
+<td>$w_{\mathrm{eff}}=-g/3$</td>
+<td>effective equation of state of the created sector; $w=-1$ at $g=3$</td>
+</tr>
+<tr>
+<td>O1, O2, O18, O19</td>
+<td>algebraic obstructions: no canonical maximal commutative subalgebra; no nontrivial central split; no selected time or Hamiltonian; the measurement problem not addressed</td>
+</tr>
+<tr>
+<td>$w_2$</td>
+<td>second Stiefel–Whitney class; obstructs the one-sided Dirac field, not the algebra bundle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="introduction-to-the-biquaternion-universe.html">Introduction to the Biquaternion Universe</a>, for the "New Results" list, the status words <em>proved</em> / <em>proposed</em> / <em>ledger</em>, and the phrase in which the additional theories are recorded.</li>
+<li><a href="the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html">The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry</a>, for the "An additional theory, independent of the core" paragraph and the definition of the core it stands apart from.</li>
+<li><a href="ai-physics-review.html">AI Physics Review</a>, for §<em>New Results</em> → <em>In Physics: the New Rows</em>, where the additional theories carry their rows.</li>
+<li><a href="the-excitation-ladder-theory-of-flavour.html">The Excitation Ladder Theory of Flavour</a>, for the corpus's own version of the ontology: no elementary particles, only fields and levels; rung 1 stable by conservation.</li>
+<li><a href="biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html">Biquaternion Universe Dynamic Theory: Creation Pressure and Growth</a>, for the subcategory's two hypotheses, the creation pressure, the fixed point and the dark branch.</li>
+<li><a href="creation-pressure-and-the-two-branches.html">Creation Pressure and the Two Branches</a>, for the derivation, the degenerate case $\rho+p=0$, the fixed point and the rejected baryon branch.</li>
+<li><a href="the-creation-tension-and-its-conservation.html">The Creation Tension and Its Conservation</a>, for the work ledger and all-frame positivity of the combined sector.</li>
+<li><a href="micro-grain-open-problems-and-observational-status.html">Micro-Grain, Open Problems and Observational Status</a>, for the micro-grain, the nenuphar picture and the four open items including the coupling that sets $\Gamma$.</li>
+<li><a href="fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html">Fock Space and Creation/Annihilation Operators in Biquaternionic Form</a>, for the one fermionic mode and the absence of a bosonic ladder in $\mathbb B$.</li>
+<li><a href="the-biquaternion-vacuum-as-a-minimal-idempotent.html">The Biquaternion Vacuum as a Minimal Idempotent</a>, for the vacuum as a minimal idempotent, a zero divisor, and the vacuum manifold $S^2$.</li>
+<li><a href="the-relativistic-quantum-space-as-a-fluid.html">The Relativistic Quantum Space as a Fluid</a>, for the flow-line beable, the single velocity field, and the statement that a particle beable would need a slicing.</li>
+<li><a href="decoherence-as-idempotent-projection.html">Decoherence as Idempotent Projection</a>, for the segment against the endpoint, the declared pointer axis, and the fixed pointer idempotents.</li>
+<li><a href="the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html">The Classical Domain as a Declared Context: A Dictionary for Copenhagen's Formal Skeleton</a>, for the record as Boolean atoms, the index that is not selected, and the open O19.</li>
+<li><a href="the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html">The Boolean Algebra of n Declared Axes: The Classical Record of n Qubits</a>, for $\mathbb C^{2^n}$ and the phrase "finite, not $C(X)$".</li>
+<li><a href="the-declared-context-is-the-reduced-biquaternion-algebra.html">The Declared Context Is the Reduced Biquaternion Algebra</a>, for "canonical inside $\mathbb{B}_{\mathrm{red}}$ and chosen in $\mathbb{B}$" and the $\mathbb{RP}^2$ of axes.</li>
+<li><a href="the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html">The Normaliser of a Declared Context: Which Evolutions Keep the Axis</a>, for the stability condition that is neither "fixed by the channel" nor "no lower rung".</li>
+<li><a href="states-observables-and-the-born-weight.html">States, Observables and the Born Weight</a>, for the one operation form and the Born weight as that form.</li>
+<li><a href="the-born-rule-from-the-hermitian-form-derivation-and-comparison.html">The Born Rule from the Hermitian Form: Derivation and Comparison</a>, for what the Born weight is and is not derived from.</li>
+<li><a href="what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a>, for O1, O2, O18 and O19 in their own statements.</li>
+<li><a href="curved-spacetime-and-the-biquaternion-framework.html">Curved Spacetime and the Biquaternion Framework</a>, for the frame route, the two-sided derivative, and the statement that the algebra supplies the connection and its curvature but determines neither.</li>
+<li><a href="the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap.html">The Einstein Field Equations in the Biquaternion Framework: The Linearised Dictionary and the Non-Linear Gap</a>, for the imported dynamics and the open non-linear equation.</li>
+<li><a href="quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html">Quantum Gravity in the Biquaternion Framework: The Two-Sided Obstruction and the Modular Temperature</a>, for the absence of a quantisation of the gravitational sector, the not-a-non-commutative-geometry trap, and the modular route.</li>
+<li><a href="cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html">Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source</a>, for the trace collapse of the rank-two source, the uncoupled sectors, and the status of $\Lambda$.</li>
+<li><a href="two-obstructions-the-spin-structure-and-the-idempotent.html">Two Obstructions: the Spin Structure and the Idempotent</a>, for the algebra bundle unobstructed and the one-sided field obstructed by $w_2$.</li>
+<li><a href="what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html">What Would Count as a Test: The Four Conditions and the Barrier of Empirical Equivalence</a>, for the four conditions and why the rate's bound is not yet a test.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

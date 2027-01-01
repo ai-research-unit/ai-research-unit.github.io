@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://a-i-research-unit.gitlab.io/index.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/disclaimer.html</loc>
@@ -14,11 +14,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/introduction-to-the-biquaternion-universe.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/ai-physics-review.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/why-biquaternions.html</loc>
@@ -70,7 +70,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spectral-triple-obstruction-why-the-natural-candidate-fails.html</loc>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/algebra-and-element-conventions.html</loc>
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/states-observables-and-the-born-weight.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-hermitian-gns-construction-in-the-biquaternion-framework.html</loc>
@@ -370,7 +370,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-born-rule-from-the-hermitian-form-derivation-and-comparison.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/unitarity-from-centrality-the-biquaternion-norm-preservation-theorem.html</loc>
@@ -450,7 +450,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/decoherence-as-idempotent-projection.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-informational-sector-multi-qubit-composition-entanglement-and-entropy.html</loc>
@@ -690,7 +690,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-declared-context-is-the-reduced-biquaternion-algebra.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-duo-complex-carrier-a-spinor-space-and-its-algebra.html</loc>
@@ -714,7 +714,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-normaliser-of-a-declared-context-which-evolutions-keep-the-axis.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-dual-number-context-a-declaration-that-carries-no-bit.html</loc>
@@ -722,7 +722,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-boolean-algebra-of-n-declared-axes-the-classical-record-of-n-qubits.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-calculus-of-a-declared-context-what-the-reduced-layer-supplies.html</loc>
@@ -734,7 +734,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-classical-domain-as-a-declared-context-a-dictionary-for-copenhagens-formal-skeleton.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-declared-context-in-action-a-guide-to-the-five-worked-cases.html</loc>
@@ -759,6 +759,10 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit.html</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/ocean-particle-theory-transient-excitations-records-and-the-selection-gap.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state.html</loc>
@@ -918,11 +922,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-biquaternion-vacuum-as-a-minimal-idempotent.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form.html</loc>
@@ -1154,7 +1158,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-relativistic-quantum-space-as-a-fluid.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-current-algebra.html</loc>
@@ -1846,7 +1850,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-excitation-ladder-theory-of-flavour.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-number-of-generations-and-the-biquaternion-algebra.html</loc>
@@ -5486,7 +5490,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/curved-spacetime-and-the-biquaternion-framework.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-gram-matrix-as-the-only-metric.html</loc>
@@ -5574,7 +5578,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/matter-into-the-frame-the-variation-that-defines-the-source.html</loc>
@@ -5626,7 +5630,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/two-obstructions-the-spin-structure-and-the-idempotent.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/black-hole-thermodynamics-in-biquaternionic-form.html</loc>
@@ -5658,7 +5662,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/flrw-in-the-frame-route.html</loc>
@@ -5666,11 +5670,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/biquaternion-universe-dynamic-theory-creation-pressure-and-growth.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/creation-pressure-and-the-two-branches.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-creation-tension-and-its-conservation.html</loc>
@@ -5678,7 +5682,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/micro-grain-open-problems-and-observational-status.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/an-external-construction-of-space-from-quaternionic-spinors.html</loc>
@@ -6647,6 +6651,10 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/worked-case-the-dual-number-centraliser-a-declaration-that-buys-no-bit_simplified.html</loc>
     <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/ocean-particle-theory-transient-excitations-records-and-the-selection-gap_simplified.html</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state_simplified.html</loc>
@@ -24874,11 +24882,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/physics.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/physics_simplified.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/site_map.html</loc>
