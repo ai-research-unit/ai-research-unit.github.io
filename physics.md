@@ -759,6 +759,9 @@
 <a href="articles_physics/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung</a>
 <!-- the criterion evaluated in the finite one-fermionic-mode core: the number operator is the pointer idempotent, both rungs are fixed, the energetic reading of the second half is unsatisfiable, the sectorial reading gives one candidate; the coincidence is degenerate. -->
 
+<a href="articles_physics/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content</a>
+<!-- the identity question between the ocean medium and the probability fluid answered in the negative: constitutive is a response law of a medium in spacetime and the constituent question is answered by the micro-grain; the reading is read from the eight data of one element; the density is a function of the boost; the domain is the N-regular set; the architecture reads the fluid from the field equation; the relation that remains is that the fluid describes the excitation content on the medium. -->
+
 ## Biquaternion Universe Material Physics
 
 <!-- **The action layer of the material sector.** The category answers one question — what

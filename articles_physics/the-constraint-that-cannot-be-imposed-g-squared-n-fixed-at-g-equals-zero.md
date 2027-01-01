@@ -67,13 +67,13 @@ coupling. That is the article's title in one sentence.
 carries one term that the mean field removes,
 
 $$
-\mathcal Q=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 the quantum potential of the scalar $h$. Its sign is the one the guidance equation carries in [the
 trajectory article](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). It
 measures the curvature of the amplitude, and the amplitude's fluctuation about the mean field is $O(N^{-1/2})$, so
-$\mathcal Q$ is suppressed by the same counting and vanishes in the mean-field limit. So the corner's deletion is real: it is $\mathcal Q$, and it
+$\digamma_{\mathrm{qnt}}$ is suppressed by the same counting and vanishes in the mean-field limit. So the corner's deletion is real: it is $\digamma_{\mathrm{qnt}}$, and it
 is the only term the corner can be said to delete. Everything else the strong sector's corner deletes — the
 non-planar diagrams, the $1/N^{2}$ weights, the topological series — was never there.
 
@@ -143,18 +143,18 @@ meaning is clearest.
 continuity equation and the Hamilton–Jacobi equation
 
 $$
-\partial_tS+\frac{(\nabla S)^{2}}{2m}+V+\mathcal Q=0 .
+\partial_tS+\frac{(\nabla S)^{2}}{2m}+V+\digamma_{\mathrm{qnt}}=0 .
 $$
 
-**The mean field.** $\mathcal Q$ is the only term carrying the factor $1/(2\pi)^{2}$, and it vanishes when $\rho$ is smooth on
+**The mean field.** $\digamma_{\mathrm{qnt}}$ is the only term carrying the factor $1/(2\pi)^{2}$, and it vanishes when $\rho$ is smooth on
 the scale $1/(2\pi p)$. The large-$N$ reading is the same statement: the collective field's fluctuation about its mean is
-$O(N^{-1/2})$, $\mathcal Q$ is built from that fluctuation's derivatives, and the term disappears in the limit.
+$O(N^{-1/2})$, $\digamma_{\mathrm{qnt}}$ is built from that fluctuation's derivatives, and the term disappears in the limit.
 
-**What the equation becomes.** Without $\mathcal Q$ the equation is the classical Hamilton–Jacobi equation and the
+**What the equation becomes.** Without $\digamma_{\mathrm{qnt}}$ the equation is the classical Hamilton–Jacobi equation and the
 fluid is the classical one. The corner's deletion is visible as the disappearance of one term from one equation, and
 the rest of the equation is untouched.
 
-**What the corner refuses.** A back-reaction of the quantum potential on the mean field. $\mathcal Q$ is a
+**What the corner refuses.** A back-reaction of the quantum potential on the mean field. $\digamma_{\mathrm{qnt}}$ is a
 correction to the potential, not a source: it does not appear in the continuity equation, so it cannot change the
 flow's divergence. The refusal is structural.
 

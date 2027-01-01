@@ -88,7 +88,7 @@ $$
 \mathcal N(\tilde\Upsilon_\Phi)=\nu_t'{}^{2}-\lvert\vec\nu_\Phi\rvert^{2}-\nu_m^{2}.
 $$
 
-**Its zero is the free shell**, $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}$. The [Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) states the same locus with the quantum potential in it, as a radius: $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$, which is this section's wave-number reading line for line, $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}+2mQ_{\mathrm{qnt}}$. **Setting the quantum potential to zero recovers the pole exactly.** So the pole set is the locus on which that potential vanishes, its position — not its residue — is what the potential moves, and the article's first sentence, that a mode is a point where the four-velocity is a unit, is the same equation read as a velocity rather than as a symbol. **The two articles are one computation in two charts**, and the chart in which the support is a single clean sheet is the chart in which the symbol is one number per label.
+**Its zero is the free shell**, $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}$. The [Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) states the same locus with the quantum potential in it, as a radius: $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}$, which is this section's wave-number reading line for line, $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}+2m\digamma_{\mathrm{qnt}}$. **Setting the quantum potential to zero recovers the pole exactly.** So the pole set is the locus on which that potential vanishes, its position — not its residue — is what the potential moves, and the article's first sentence, that a mode is a point where the four-velocity is a unit, is the same equation read as a velocity rather than as a symbol. **The two articles are one computation in two charts**, and the chart in which the support is a single clean sheet is the chart in which the symbol is one number per label.
 
 **How far the numbers sit from the pole, and what the residue is.** Put $\lvert\vec\nu_\Phi\rvert=0$ and $\nu_m=1$, and approach from below with $\nu_t'=\nu_m-\epsilon$. The symbol has magnitude $\lvert\mathcal N\rvert=2\epsilon-\epsilon^{2}$ and the propagator's has
 
@@ -257,7 +257,7 @@ $$
 | --- | --- | --- | --- |
 | Schrödinger | the quantum potential as a functional derivative; the velocity not canonical | the density and the whole quantum layer | $Q$ |
 | charged Schrödinger | the coupling as one substitution in the phase; two locally invariant combinations | the curvature | $\vec B$ |
-| Klein–Gordon | the shell as an equation of motion; the indefinite gradient energy | the density and $Q_{\mathrm{qnt}}$ | the defect of the norm |
+| Klein–Gordon | the shell as an equation of motion; the indefinite gradient energy | the density and $\digamma_{\mathrm{qnt}}$ | the defect of the norm |
 | charged Klein–Gordon | the coupling as a change of variable; a coupling-blind quantum sector | the curvature, in the kinetic chart | $F$ |
 | spinor | the canonical table; the non-closure in the Dirac bracket | the scale and the rotor | the frame's derivative |
 | charged spinor | the coupling's reach: the phase and the boost, never the rotor | the rotor's response | the loop invariant |

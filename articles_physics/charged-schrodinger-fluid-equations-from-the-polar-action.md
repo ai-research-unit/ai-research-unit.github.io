@@ -101,12 +101,12 @@ Three statements, and each is a warrant.
 Varying $\varrho$ gives the covariant Hamilton–Jacobi equation, and the article's sharpest statement is about what does **not** change.
 
 $$
-\partial_{t'}S+\frac{\vec\pi^{2}}{2m}+V+q\,\omicron_{\mathrm{pot}}+Q=0,
+\partial_{t'}S+\frac{\vec\pi^{2}}{2m}+V+q\,\omicron_{\mathrm{pot}}+\digamma_{\mathrm{qnt}}=0,
 \qquad
-Q=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
+\digamma_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
 $$
 
-with $\vec\pi=\vec\nabla_\Phi S-q\vec A$ the mechanical momentum and $V$ the potential. For a stationary state $S=-Et+\dots$ the line reads $\mathcal E=\vec\pi^{2}/2m+V+Q$ with $\mathcal E=E-q\omicron_{\mathrm{pot}}$ the mechanical energy. $Q$ is Madelung's, letter for letter.
+with $\vec\pi=\vec\nabla_\Phi S-q\vec A$ the mechanical momentum and $V$ the potential. For a stationary state $S=-Et+\dots$ the line reads $\mathcal E=\vec\pi^{2}/2m+V+\digamma_{\mathrm{qnt}}$ with $\mathcal E=E-q\omicron_{\mathrm{pot}}$ the mechanical energy. $\digamma_{\mathrm{qnt}}$ is Madelung's, letter for letter.
 
 Why the quantum potential is charge-blind. The gradient energy is $\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(D_{\imath}\Xi)^{*}(D_{\imath}\Xi)$, and its $\varrho$-dependent part is $\frac{1}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$ with no $A$ in it. The covariant derivative acts on the phase and on the scale separately, and the connection is central, so it cannot enter the scale's term. The quantum potential is the variation of a term the connection never sees.
 
@@ -231,7 +231,7 @@ The coupled polar action of the Schrödinger field varies into the charged fluid
 | $\varkappa=-q$ | coupling in the fluid's letters |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | vorticity; equals $\varkappa\vec B/m$ identically |
 | $\digamma_{\mathrm{cph}}$ | $\exp(2\pi iq\Gamma)$, the local phase transformation |
-| $Q$ | Madelung's quantum potential, charge-blind |
+| $\digamma_{\mathrm{qnt}}$ | Madelung's quantum potential, charge-blind |
 
 ## Further Reading
 

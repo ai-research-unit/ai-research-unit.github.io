@@ -24,6 +24,8 @@ Each hypothesis is named for its content, and the names are used throughout:
 
 **The medium hypothesis.** Spacetime is a medium, not a pregiven manifold on which fields are placed. The nearest object the corpus already has is the first hypothesis of the Dynamic Theory: spacetime discrete at a micro-scale, carried by a cell complex with minimum edge $l_P$, local size dynamical, **continuum metric emergent** and not countable against particles ([Micro-Grain, Open Problems and Observational Status](micro-grain-open-problems-and-observational-status.html)).
 
+**What this medium is not.** It is not the medium of the Maxwell articles, whose constitutive relations are a response law of a medium in spacetime with the vacuum as its limit, and it is not the probability fluid of the fluid reading, which is the polar reading of one element at an event. The two senses of *constitutive* are kept apart, and the question of an identity between this medium and that fluid is answered in the negative in [The Spacetime Medium and the Probability Fluid](the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html): the only composition the corpus's sentences permit is that the fluid describes the excitation content on the medium.
+
 **The excitation hypothesis.** A particle is a localized excitation of the medium, created and annihilated; it has no identity that persists through its creation and disappearance, and no trajectory. The corpus already reads the reaction
 $$
 \varnothing \;\longleftrightarrow\; P + T,
@@ -215,7 +217,7 @@ Five items stand open. Each one is a named absence with a named obstruction, and
 3. **The claim to a quantum metric.** If "quantum ocean" is presented as a non-commutative or operator-valued geometry, the claim is refused by the two-sided obstruction and by the fact that promoting the algebra's fields is not a quantisation of the base.
 4. **A fixed lattice.** If the grain is a fixed lattice rather than an emergent or causal one, Lorentz invariance is broken and the hypothesis is excluded by the bounds — the dynamic theory's own open item.
 5. **A grainy curved base with a Dirac field.** The spin-structure condition $w_2=0$ has to hold; the theory has to say why it does.
-6. **The two halves of the record criterion fail to coincide.** A mechanism that produces a pointer channel with no stable tower, or a spectrum with a stable ground level and no pointer channel, falsifies the proposed identification; no example of coincidence is on record.
+6. **The two halves of the record criterion fail to coincide.** A mechanism that produces a pointer channel with no stable tower, or a spectrum with a stable ground level and no pointer channel, falsifies the proposed identification; the only example of coincidence on record is the degenerate one of the worked case.
 
 ## Checks
 

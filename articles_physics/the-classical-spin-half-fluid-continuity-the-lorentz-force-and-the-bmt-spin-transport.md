@@ -97,7 +97,7 @@ with the spin's contribution at this order absent. The free flow is geodesic; th
 
 The force is transverse to the flow, because $F_{\imath\jmath}$ is antisymmetric and $V$ is the contraction; the acceleration changes the direction and not the norm, which is the statement that the velocity is a unit element.
 
-What is dropped is one term and it is the whole of the quantum potential. In the polar fluid the Euler equation carries $-\partial_{\imath}Q/m$ with $Q=-(h^{2}/4\pi^{2})\Box_\Phi\varrho/(2m\varrho)$; **here $Q$ is absent**, and the fluid is classical in the sense that its acceleration is the field's and not the amplitude's.
+What is dropped is one term and it is the whole of the quantum potential. In the polar fluid the Euler equation carries $-\partial_{\imath}\digamma_{\mathrm{qnt}}/m$ with $\digamma_{\mathrm{qnt}}=-(h^{2}/4\pi^{2})\Box_\Phi\varrho/(2m\varrho)$; **here $\digamma_{\mathrm{qnt}}$ is absent**, and the fluid is classical in the sense that its acceleration is the field's and not the amplitude's.
 
 ## The Spin Transport
 

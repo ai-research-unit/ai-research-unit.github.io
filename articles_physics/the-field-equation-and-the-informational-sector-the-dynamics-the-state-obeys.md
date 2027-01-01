@@ -100,15 +100,15 @@ The Bloch vector precesses about the Hamiltonian axis $\vec h$ at angular freque
 $$
 \partial_t\rho+\nabla\cdot(\rho\nabla\theta)=0,
 \qquad
-\partial_t\theta+\tfrac12\lvert\nabla\theta\rvert^2+V+Q=0,
+\partial_t\theta+\tfrac12\lvert\nabla\theta\rvert^2+V+\digamma_{\mathrm{qnt}}=0,
 $$
 
-where $Q$ is the quantum potential. The continuity equation conserves the number current $j=\rho\nabla\theta$; the Hamilton–Jacobi equation governs the phase.
+where $\digamma_{\mathrm{qnt}}$ is the quantum potential. The continuity equation conserves the number current $j=\rho\nabla\theta$; the Hamilton–Jacobi equation governs the phase.
 
-**The quantum potential.** The term $Q$ is proportional to $\hbar^2$ and contains derivatives of $\sqrt{\rho}$:
+**The quantum potential.** The term $\digamma_{\mathrm{qnt}}$ is proportional to $\hbar^2$ and contains derivatives of $\sqrt{\rho}$:
 
 $$
-Q=-\frac{\hbar^2}{2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}.
+\digamma_{\mathrm{qnt}}=-\frac{\hbar^2}{2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}.
 $$
 
 It is the noncommutativity of the promoted algebra written in the polar variables. It is not an entropy term, and its presence does not change the informational-thermodynamic ledger; it modifies the phase dynamics, not the definition of entropy.

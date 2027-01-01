@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The polar action of the scalar Schrödinger field has two coordinates, the scale $\varrho$ and the phase $\theta_{\mathrm{pha}}$. Varying the phase gives continuity and varying the scale gives the guidance equation, each as one coordinate's Euler–Lagrange equation and not as a combination of components. The conserved object is the density $\rho=\varrho^{2}$, and the quantum potential is the functional derivative of the gradient energy.
 
-**Symbols:** $\varrho>0$ the scale, $\rho=\varrho^{2}$ the density; $\theta_{\mathrm{pha}}$ the phase with $S=\theta_{\mathrm{pha}}/(2\pi)$; $\vec v=\vec\nabla_\Phi S/m$ the flow; $V(\vec r)$ the real potential; $Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$ the quantum potential; $\mathcal E_{\mathrm{gr}}$ the gradient energy; $\mathcal L_{\mathrm{fl}}$ the fluid Lagrangian; $m$ the mass.
+**Symbols:** $\varrho>0$ the scale, $\rho=\varrho^{2}$ the density; $\theta_{\mathrm{pha}}$ the phase with $S=\theta_{\mathrm{pha}}/(2\pi)$; $\vec v=\vec\nabla_\Phi S/m$ the flow; $V(\vec r)$ the real potential; $\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$ the quantum potential; $\mathcal E_{\mathrm{gr}}$ the gradient energy; $\mathcal L_{\mathrm{fl}}$ the fluid Lagrangian; $m$ the mass.
 
 ## The Load-Bearing Ideas
 
@@ -36,12 +36,12 @@ Because $\sum_k(\partial_k\varrho)^{2}=\frac{1}{4}\sum_k(\partial_k\rho)^{2}/\rh
 $$
 \mathcal E_{\mathrm{gr}}[\rho]=\frac{1}{32\pi^{2}m}\int\frac{\sum_k(\partial_k\rho)^{2}}{\rho},
 \qquad
-\frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho}=Q=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}.
+\frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho}=\digamma_{\mathrm{qnt}}=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}.
 $$
 
-Three readings follow. **$Q$ is a chemical potential**, the cost of one more particle at fixed volume, computed from the medium and vanishing at uniform density; calling it a potential makes it look given from outside, and it is not. **The quantum stress is that functional's stress read as a pressure**, so the force is the divergence of a stress a gradient energy exerts on itself. **And the fluid is Korteweg, not Euler**, because its stress depends on density gradients, which is exactly what the fourth term supplies.
+Three readings follow. **$\digamma_{\mathrm{qnt}}$ is a chemical potential**, the cost of one more particle at fixed volume, computed from the medium and vanishing at uniform density; calling it a potential makes it look given from outside, and it is not. **The quantum stress is that functional's stress read as a pressure**, so the force is the divergence of a stress a gradient energy exerts on itself. **And the fluid is Korteweg, not Euler**, because its stress depends on density gradients, which is exactly what the fourth term supplies.
 
-**The mass current cannot see $Q$.** It is $\partial\mathcal L_{\mathrm{fl}}/\partial(\vec\nabla_\Phi S)=-\rho\vec\nabla_\Phi S/m$, and no term built from $\varrho$ alone can enter it. It would take a term mixing $\vec\nabla_\Phi S$ with $\varrho$, and the box has none. **Translation invariance sees both terms, so the quantum potential is a stress and not a flow.**
+**The mass current cannot see $\digamma_{\mathrm{qnt}}$.** It is $\partial\mathcal L_{\mathrm{fl}}/\partial(\vec\nabla_\Phi S)=-\rho\vec\nabla_\Phi S/m$, and no term built from $\varrho$ alone can enter it. It would take a term mixing $\vec\nabla_\Phi S$ with $\varrho$, and the box has none. **Translation invariance sees both terms, so the quantum potential is a stress and not a flow.**
 
 ### 4. The phase's equation is continuity
 
@@ -58,10 +58,10 @@ $$
 Varying $\varrho$ gives the quantum Hamilton–Jacobi equation,
 
 $$
-\partial_{t'}S+\frac{(\vec\nabla_\Phi S)^{2}}{2m}+V+Q=0,\qquad Q=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}.
+\partial_{t'}S+\frac{(\vec\nabla_\Phi S)^{2}}{2m}+V+\digamma_{\mathrm{qnt}}=0,\qquad \digamma_{\mathrm{qnt}}=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}.
 $$
 
-**The derivation is one line**: the gradient energy is quadratic in $\vec\nabla_\Phi\varrho$, so its variation produces a divergence, and the divergence divided by $\varrho$ is $Q$. The objection that varying a density gives a density equation and no trajectory is answered by what the pair is: the guidance equation states that the flow is the phase gradient, and the density equation transports the density along it. **And the pair closes exactly here**, because the potential is a function of position alone, so no frame equation is needed to close it.
+**The derivation is one line**: the gradient energy is quadratic in $\vec\nabla_\Phi\varrho$, so its variation produces a divergence, and the divergence divided by $\varrho$ is $\digamma_{\mathrm{qnt}}$. The objection that varying a density gives a density equation and no trajectory is answered by what the pair is: the guidance equation states that the flow is the phase gradient, and the density equation transports the density along it. **And the pair closes exactly here**, because the potential is a function of position alone, so no frame equation is needed to close it.
 
 ### 6. One vanishing momentum, and the viscosity bar that does not transfer
 
@@ -97,6 +97,6 @@ The scalar polar action's two coordinate equations are the fluid's continuity an
 
 ## What This Simplification Omits
 
-- The conventions restatement; the slot-by-slot check of the action's signs; the proof of the functional derivative; the fuller three readings of $Q$; the chart-failure discussion at a node; the constraint algebra; the open questions; the notation table and further reading.
+- The conventions restatement; the slot-by-slot check of the action's signs; the proof of the functional derivative; the fuller three readings of $\digamma_{\mathrm{qnt}}$; the chart-failure discussion at a node; the constraint algebra; the open questions; the notation table and further reading.
 
-Kept: the claim; the symbol list; the two routes and the assignment; the action and its boxed Lagrangian; the gradient energy with $Q$ as its derivative and the three readings; continuity with the density as the conserved object; guidance with its one-line derivation; the single vanishing momentum; the anti-linear involution replacing the parity bar; and the table of what the first-order equation does not have.
+Kept: the claim; the symbol list; the two routes and the assignment; the action and its boxed Lagrangian; the gradient energy with $\digamma_{\mathrm{qnt}}$ as its derivative and the three readings; continuity with the density as the conserved object; guidance with its one-line derivation; the single vanishing momentum; the anti-linear involution replacing the parity bar; and the table of what the first-order equation does not have.

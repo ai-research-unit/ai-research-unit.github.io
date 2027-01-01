@@ -72,7 +72,7 @@ The accuracy: the arithmetic closes at $4.4\times10^{-17}$ and the operator iden
 
 ### 6. When the wave dies, the count survives
 
-With the state written as amplitude and phase, dropping the quantum potential $Q$ turns a second-order equation into a first-order one, and the parameter measuring the degradation is $\epsilon=1/(2\pi\nu_\Phi L)$, while the conservation law does not degrade at all — it was not an approximation of the wave description but the element description, which does not depend on the phase.
+With the state written as amplitude and phase, dropping the quantum potential $\digamma_{\mathrm{qnt}}$ turns a second-order equation into a first-order one, and the parameter measuring the degradation is $\epsilon=1/(2\pi\nu_\Phi L)$, while the conservation law does not degrade at all — it was not an approximation of the wave description but the element description, which does not depend on the phase.
 
 For the electron at $\beta=0.01$, $\nu_m=1.670\times10^{-23}$ and $\nu_\Phi=1.670\times10^{-25}$, so at $L=2.468\times10^{25}$ the parameter is $\epsilon=3.86\times10^{-2}$; the Gaussian ratio agrees with a fourth-order difference of the quantum term at one hundred values to $1.4\times10^{-6}$, so the term that is dropped is measured rather than asserted.
 

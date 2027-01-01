@@ -765,6 +765,9 @@
 <a href="articles_physics_simplified/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung_simplified.html">Worked Case: The Record Criterion — Fixed by the Channel and No Lower Rung (simplified)</a>
 <!-- the record criterion evaluated in the one-mode core, in the simplified register: the number operator is the pointer idempotent, one candidate rung, and the coincidence is degenerate. -->
 
+<a href="articles_physics_simplified/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content_simplified.html">The Spacetime Medium and the Probability Fluid: Constitutive Response, Constituent Substance, and the Excitation Content (simplified)</a>
+<!-- the identity question between the ocean medium and the probability fluid asked in the simplified register: constitutive is a response law and not a substance; the reading uses eight real data and the grain two; the asymmetric relation that remains, the fluid describing the excitation content on the medium. -->
+
 ## Biquaternion Universe Material Physics
 
 <!-- **The action layer of the material sector.** The category answers one question — what

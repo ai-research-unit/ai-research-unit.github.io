@@ -149,7 +149,7 @@ No generic solution is known. The field equation is nonlinear for a non-quadrati
 4. The current $n u$ is not conserved: its divergence is the field equation's right side.
 5. The pressure depends on $\xi$ as well as $\epsilon$; the fluid is not barotropic.
 6. The static field has a spacelike gradient and no fluid reading; the massless plane wave is a null dust and the massive one is a patchwise perfect fluid.
-7. The non-quantum pair is the quantum pair with $Q=0$; the real scalar has no phase.
+7. The non-quantum pair is the quantum pair with $\digamma_{\mathrm{qnt}}=0$; the real scalar has no phase.
 
 ## Open Questions
 
@@ -173,7 +173,7 @@ There is no conserved particle number and no phase. The scalar's continuity is t
 | $\epsilon=\tfrac12 n^{2}+V$ | the energy density |
 | $p=\tfrac12 n^{2}-V$ | the pressure |
 | $w=p/\epsilon$ | the equation-of-state parameter |
-| $Q$ | the quantum potential, absent in the classical band |
+| $\digamma_{\mathrm{qnt}}$ | the quantum potential, absent in the classical band |
 
 ## Further Reading
 

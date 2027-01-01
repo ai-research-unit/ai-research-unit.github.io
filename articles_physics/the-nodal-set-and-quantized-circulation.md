@@ -133,7 +133,7 @@ The product is regular at the node and vanishes there. This is not a coincidence
 The quantum potential diverges at the node while the quantum energy stays finite and negative. The quantum potential is fixed by the corpus's sign convention,
 
 $$
-Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert},
 $$
 
 and for the linear core, with no dependence on the axial coordinate, the box is the transverse Laplacian,
@@ -144,18 +144,18 @@ $$
 \qquad
 \frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}=\frac{1}{r^{2}},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{1}{r^{2}} .
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{1}{r^{2}} .
 $$
 
 The potential diverges as $-1/r^{2}$ at the node. The quantum energy density does not: it is the density times the potential, and in the form of [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) it is
 
 $$
-w_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}
+w_{\mathrm{qnt}}=\rho_{\mathrm{num}}\digamma_{\mathrm{qnt}}
 =-\frac{1}{8\pi^{2}\nu_m}\left(A^{2}r^{2}\right)\frac{1}{r^{2}}
 =-\frac{A^{2}}{8\pi^{2}m},
 $$
 
-a constant. Checked on a grid from $r=0.05$ to $r=0.5$ with $A=1.3$ and the quantum potential in units of $\frac{1}{4\pi^{2}}/m$, so that $\frac{1}{4\pi^{2}}/2m=\tfrac12$: $Q_{\mathrm{qnt}}r^{2}$ came out as $-0.500\,000\,000$ at three radii and $w_{\mathrm{qnt}}$ as $-0.845\,000\,000$, against $-A^{2}/2=-0.845$ exactly. So the divergence of the potential and the vanishing of the density cancel, and the node carries a finite negative energy density rather than an infinite one.
+a constant. Checked on a grid from $r=0.05$ to $r=0.5$ with $A=1.3$ and the quantum potential in units of $\frac{1}{4\pi^{2}}/m$, so that $\frac{1}{4\pi^{2}}/2m=\tfrac12$: $\digamma_{\mathrm{qnt}}r^{2}$ came out as $-0.500\,000\,000$ at three radii and $w_{\mathrm{qnt}}$ as $-0.845\,000\,000$, against $-A^{2}/2=-0.845$ exactly. So the divergence of the potential and the vanishing of the density cancel, and the node carries a finite negative energy density rather than an infinite one.
 
 The sign is the corpus's and it is worth a sentence. A negative quantum energy density is not a negative energy: the total quantum energy of a state is the integral of a positive quantity, as the quantum-stress article shows, and what is negative here is the density's local value in a region where the classical energy is larger. The vortex core is such a region, and the cancellation between the potential's divergence and the density's vanishing is the mechanism that keeps the total finite.
 
@@ -298,7 +298,7 @@ What remains open is dynamical: existence, stability and interaction of nodal so
 | $A$ | Slope of the linear core, $f=Ar$ |
 | $\nu_t$ | Temporal wave number of the ansatz, $E=\nu_t$ |
 | $\nu_m=m$ | Mass wave number |
-| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ | Quantum potential |
+| $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ | Quantum potential |
 | $w_{\mathrm{qnt}}$ | Quantum energy density |
 | $\Box_\Phi$ | D'Alembertian of the material sector |
 | $\delta_{\imath\jmath}$ | The one metric, all coefficients $+1$; indices stay low |

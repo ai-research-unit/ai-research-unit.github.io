@@ -5,7 +5,7 @@
 
 **Claim.** A non-relativistic gas has $p=\frac23\varepsilon$ and $w=\frac23$, not $\frac13$, its trace is negative, $\varepsilon-3p=-\varepsilon$ — the block's only negative trace at a physical state — and the non-relativistic and thermal limits commute for the free band and not for the interacting one.
 
-**Symbols:** $n$ the number density; $\varepsilon$ the energy density; $p$ the pressure; $w=p/\varepsilon$ the equation-of-state ratio; $T$ the temperature; $m$ the mass; $\langle k^{2}\rangle$ the mean squared wave number; $\lambda_T=h/\sqrt{2\pi mT}$ the thermal wavelength; $Q_{\mathrm{qnt}}$ the quantum potential.
+**Symbols:** $n$ the number density; $\varepsilon$ the energy density; $p$ the pressure; $w=p/\varepsilon$ the equation-of-state ratio; $T$ the temperature; $m$ the mass; $\langle k^{2}\rangle$ the mean squared wave number; $\lambda_T=h/\sqrt{2\pi mT}$ the thermal wavelength; $\digamma_{\mathrm{qnt}}$ the quantum potential.
 
 ## The Load-Bearing Ideas
 

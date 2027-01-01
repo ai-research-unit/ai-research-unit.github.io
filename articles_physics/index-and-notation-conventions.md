@@ -116,6 +116,7 @@ The state takes the stigma $Ϛ$ in *Reserved Letters Conventions*, §*The State:
 - The group factor is $\digamma_{\mathrm{cph}}$: the central unit element that multiplies a field, $\tilde\Xi\mapsto\digamma_{\mathrm{cph}}\tilde\Xi$. It is the exponential of the connection angle, $\digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}})$, and the angle is written $\theta$ with a long subscript and never as the factor.
 - The rescaling factor is $\digamma_{\mathrm{cfm}}$: the conformal factor of the metric, $g_{\imath\jmath}\mapsto\digamma_{\mathrm{cfm}}^{2}g_{\imath\jmath}$; the dilation of an element, $\tilde Q\mapsto\digamma_{\mathrm{cfm}}\tilde Q$; and any free scale of a solution.
 - The mixture weight of a convex combination is $\digamma_{\mathrm{mix}}$, as in $\digamma_{\mathrm{mix}}\vec a+(1-\digamma_{\mathrm{mix}})\vec b$.
+- The osmotic diffusivity of the fluid reading is $\digamma_{\mathrm{osm}}=1/(4\pi m)$, the reduced action $1/(2\pi)$ over twice the mass, in the osmotic velocity $\vec v_{\mathrm{osm}}=\digamma_{\mathrm{osm}}\vec\nabla_\Phi\ln\rho$ and in the identity that writes the quantum potential in it, $\digamma_{\mathrm{qnt}}=-\frac{m}{2}(\lvert\vec v_{\mathrm{osm}}\rvert^{2}+2\digamma_{\mathrm{osm}}\vec\nabla_\Phi\cdot\vec v_{\mathrm{osm}})$. It is not $\digamma_{\mathrm{dif}}$, which is the magnetic diffusivity of the shock articles.
 - The Lyapunov exponent is $\varkappa_{\mathrm{lyp}}$, with its direction as an argument, $\varkappa_{\mathrm{lyp}}(v)$.
 
 **What the letter η used to carry.** The letter η is retired from every scalar sense and kept for the spectrum. The replacement is fixed.
@@ -148,6 +149,7 @@ The state takes the stigma $Ϛ$ in *Reserved Letters Conventions*, §*The State:
 | a kinematic rapidity | $\theta_{\mathrm{rap}}$, $\theta_{\mathrm{rap}}$ |
 | baryon asymmetry | $\digamma_{\mathrm{bau}}$ |
 | magnetic diffusivity | $\digamma_{\mathrm{dif}}$ |
+| the quantum potential, $\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$, and its osmotic form $\digamma_{\mathrm{qnt}}=-\frac{m}{2}(\lvert\vec v_{\mathrm{osm}}\rvert^{2}+2\digamma_{\mathrm{osm}}\vec\nabla_\Phi\cdot\vec v_{\mathrm{osm}})$ | $\digamma_{\mathrm{qnt}}$ |
 | the eta invariant | $\varsigma_{\mathrm{aPS}}$ |
 | 't Hooft symbols | $\varsigma_{\mathrm{thf},\imath\jmath a}$ |
 | the spacetime array | $\delta_{\imath\jmath}$ |

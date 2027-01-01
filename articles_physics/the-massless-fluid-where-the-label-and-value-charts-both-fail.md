@@ -7,7 +7,7 @@
 
 This article separates two statements about mass that are easy to run together, and it keeps them apart throughout. The first is about a fluid that exists. The second is about what is left when the fluid's own variables have gone to zero or to infinity. **They are not the same statement, and the difference is not a matter of emphasis: in the first the fluid equations hold everywhere, and in the second there is no fluid at all.**
 
-At every positive mass the fluid is fully defined. The four-factor word exists because every value has a nonzero norm; the density is the field's own scale, $\rho_{\mathrm{num}}=\varrho^{2}$; the four-velocity is invertible at a mode and departs from the unit by $2Q_{\mathrm{qnt}}/m$ otherwise; the quantum potential, the quantum stress and the acceleration are finite at that $m$; and the first-order symbol is invertible. Nothing in that regime is a limit and nothing in it is singular, and no section of this article changes any of it.
+At every positive mass the fluid is fully defined. The four-factor word exists because every value has a nonzero norm; the density is the field's own scale, $\rho_{\mathrm{num}}=\varrho^{2}$; the four-velocity is invertible at a mode and departs from the unit by $2\digamma_{\mathrm{qnt}}/m$ otherwise; the quantum potential, the quantum stress and the acceleration are finite at that $m$; and the first-order symbol is invertible. Nothing in that regime is a limit and nothing in it is singular, and no section of this article changes any of it.
 
 At zero mass, on the label cone, the fluid description stops. The word has no value, the logarithm does not exist, the generator diverges, the inverse does not exist, and the density, the quantum potential and the stress are either zero or divergent there. **What remains is a direction, an intensity and the sign of the energy**: a null current, not a fluid. Calling that object a fluid at zero density is a manner of speaking, and the cone is not an inhabited state of the fluid.
 
@@ -93,7 +93,7 @@ The last row is the point of the table. A label on the cone with a nonzero mass 
 | the set it approaches | the label cone, since $N(\tilde P_\Phi)=-m^{2}\to0$ | none: $N(\tilde\Xi)$ does not contain $m$ |
 | $\rho_{\mathrm{num}}$ | $m^{2}\to0$ | fixed by the field |
 | $\gamma=E/m$ | $\to\infty$ | $\to\infty$ |
-| $Q_{\mathrm{qnt}}$ | $\propto1/m$ | $\propto1/m$ |
+| $\digamma_{\mathrm{qnt}}$ | $\propto1/m$ | $\propto1/m$ |
 | what the fluid loses | the rest frame | the quantum layer |
 
 The field does not thin as its mass vanishes: $\rho_{\mathrm{num}}=\varrho^{2}$ is the field's own scale, and the mass is a parameter of the equation and not of the value. A fixed field keeps its density at every mass, and what the vanishing mass destroys is the quantum layer, not the density.
@@ -118,14 +118,14 @@ The speed rises from below and the rise is a square root. At fixed energy, $\lve
 Family two holds the field fixed and varies the mass, and the mass appears in exactly one place: as $1/m$ in the quantum potential. Since $\Box_\Phi\varrho/\varrho$ is a functional of the shape alone,
 
 $$
-Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}\ \propto\ \frac{1}{m},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}\ \propto\ \frac{1}{m},
 \qquad
-p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}\ \propto\ \frac{1}{m},
+p_{\mathrm{qnt}}=\rho_{\mathrm{num}}\digamma_{\mathrm{qnt}}\ \propto\ \frac{1}{m},
 $$
 
-and the quantum stress $\sigma_{Q,ij}$ carries the same factor. So the whole quantum layer of a fixed field diverges as the mass vanishes. Checked on the two-mode superposition $\rho_{\mathrm{num}}=1+\digamma_{\mathrm{amp}}^{2}+2\digamma_{\mathrm{amp}}\cos(\Delta k\,x)$ with $\digamma_{\mathrm{amp}}=0.2$ and $\Delta k=1$ in units of $\nu_m$:
+and the quantum stress $\sigma_{\mathrm{qnt},ij}$ carries the same factor. So the whole quantum layer of a fixed field diverges as the mass vanishes. Checked on the two-mode superposition $\rho_{\mathrm{num}}=1+\digamma_{\mathrm{amp}}^{2}+2\digamma_{\mathrm{amp}}\cos(\Delta k\,x)$ with $\digamma_{\mathrm{amp}}=0.2$ and $\Delta k=1$ in units of $\nu_m$:
 
-| $m$ | $Q_{\mathrm{qnt}}$ | $mQ_{\mathrm{qnt}}$ |
+| $m$ | $\digamma_{\mathrm{qnt}}$ | $m\digamma_{\mathrm{qnt}}$ |
 | --- | --- | --- |
 | $1$ | $-0.010417$ | $-0.010417$ |
 | $0.5$ | $-0.020833$ | $-0.010417$ |
@@ -133,23 +133,23 @@ and the quantum stress $\sigma_{Q,ij}$ carries the same factor. So the whole qua
 
 The third column is constant, and that constancy is the $1/m$ law. Halving the mass doubles the potential, and no refinement of the arithmetic changes the exponent.
 
-The force is the exception, and it is the whole of the physics. The acceleration law is $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and $\gamma^{-1}=m/E$ cancels the $1/m$:
+The force is the exception, and it is the whole of the physics. The acceleration law is $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi \digamma_{\mathrm{qnt}}$, and $\gamma^{-1}=m/E$ cancels the $1/m$:
 
 $$
 \frac{\mathrm{d}\vec p}{\mathrm{d}t}=\frac{1}{8\pi^{2}E}\,\vec\nabla_\Phi\Bigl(\frac{\Box_\Phi\varrho}{\varrho}\Bigr),
 $$
 
-which contains no mass at all. At fixed energy the rate of momentum transfer is the same at every mass: **the Bohm potential diverges and the Bohm force does not.** A reader who quotes "$Q_{\mathrm{qnt}}$ diverges" as the statement that the guidance fails near the wall has quoted the potential and not the force.
+which contains no mass at all. At fixed energy the rate of momentum transfer is the same at every mass: **the Bohm potential diverges and the Bohm force does not.** A reader who quotes "$\digamma_{\mathrm{qnt}}$ diverges" as the statement that the guidance fails near the wall has quoted the potential and not the force.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The velocity defect is the fastest divergence in the reading. Since $\langle\tilde V_\Phi\rangle_{\natural}=-1-2Q_{\mathrm{qnt}}/m$ and $Q_{\mathrm{qnt}}\propto1/m$, the defect grows as $1/m^{2}$: $-0.021$ at $2\pi\nu_m=4.05\times10^{-20}$, $-0.083$ at $8.10\times10^{-20}$ and $-0.333$ at $1.62\times10^{-19}$, a factor four for each halving. So the velocity is invertible only at a mode, and its departure from the unit is the quantity that fails first.
+The velocity defect is the fastest divergence in the reading. Since $\langle\tilde V_\Phi\rangle_{\natural}=-1-2\digamma_{\mathrm{qnt}}/m$ and $\digamma_{\mathrm{qnt}}\propto1/m$, the defect grows as $1/m^{2}$: $-0.021$ at $2\pi\nu_m=4.05\times10^{-20}$, $-0.083$ at $8.10\times10^{-20}$ and $-0.333$ at $1.62\times10^{-19}$, a factor four for each halving. So the velocity is invertible only at a mode, and its departure from the unit is the quantity that fails first.
 
 ### What the Approach Does, Said in Fluid Words
 
 - The fluid does not thin. The density is the field's own scale, and the mass does not enter it.
 - The frame degrades. The rest frame exists at every $m>0$, costs a factor $\gamma\propto1/m$, and has no value at $m=0$.
-- The quantum layer goes first. $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ diverge as $1/m$: the Bohm reading needs a mass, and a massless equation supplies none.
+- The quantum layer goes first. $\digamma_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$ and $\sigma_{\mathrm{qnt},ij}$ diverge as $1/m$: the Bohm reading needs a mass, and a massless equation supplies none.
 - The guidance is last and it does not go. The momentum rate is mass-free, so a massless field still pushes.
 - The momentum's frame goes, and nothing else about it does. The direction, the intensity and the sign are untouched.
 
@@ -160,7 +160,7 @@ Set $m=0$ and every quantity above stops being a value of a fluid. Each item, an
 | what stops | why |
 | --- | --- |
 | the density as a fluid density | $\rho_{\mathrm{num}}=0$ at every event, and $\gamma$ has no value, so there is no rest volume to divide by |
-| $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ | $1/m$ against a fixed field |
+| $\digamma_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{\mathrm{qnt},ij}$ | $1/m$ against a fixed field |
 | $\gamma$, and with it the rest frame | $E/m$ at $m=0$ |
 | the three-velocity | its limit is the unit speed, and there is no frame in which to measure it |
 | the four-factor word | $N=0$ |
@@ -179,7 +179,7 @@ an N-null element of $\mathbb{B}_{\Phi}$ with $N(\tilde J_{\Phi})=0$ and $\tilde
 
 $\gamma$ and $\lvert\vec v\rvert$ do not belong among the quantities of the corner. Both are family one's, they are limits and not values, and the table carries neither. That difference is the whole difference between a fluid approaching a wall and the wall itself.
 
-This is neither a failure of the reading nor a defect of the algebra. $\rho_{\mathrm{num}}$, $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and of $m$, and at the corner $\varrho=0$ and $m=0$: a quantity whose definition divides by either has no value there. No change of chart produces a fluid where the fluid's own variables have gone, which is why the corner is examined here as the end of a limit and not as a state.
+This is neither a failure of the reading nor a defect of the algebra. $\rho_{\mathrm{num}}$, $\digamma_{\mathrm{qnt}}$ and $\sigma_{\mathrm{qnt},ij}$ are functions of $\varrho$ and of $m$, and at the corner $\varrho=0$ and $m=0$: a quantity whose definition divides by either has no value there. No change of chart produces a fluid where the fluid's own variables have gone, which is why the corner is examined here as the end of a limit and not as a state.
 
 ## The Label Chart at Zero Mass
 

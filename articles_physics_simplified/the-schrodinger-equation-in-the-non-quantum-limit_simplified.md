@@ -5,7 +5,7 @@
 
 **Claim.** Counting one spatial derivative of the phase as order zero and one spatial derivative of the scale as order $\epsilon$, the parent's exact pair separates into three orders — the Hamilton–Jacobi equation, the transport equation, which is exact at every order, and the quantum potential at order two — so the limit truncates one line and leaves the other untouched, and the discarded term is never uniformly small.
 
-**Symbols:** $\varrho$ the scale (amplitude); $\theta_{\mathrm{pha}}$ the phase; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\vec\nabla_\Phi$ the biquaternionic gradient; $\Delta_\Phi$ its Laplacian; $\nu_\Phi=\lvert\vec p\rvert$ the phase's wave number; $L$ the length over which the scale varies, $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$; $\epsilon=1/(2\pi\nu_\Phi L)$; $Q$ the quantum potential; $V$ the potential; $m$ the mass; $\nu_m$ the mass frequency.
+**Symbols:** $\varrho$ the scale (amplitude); $\theta_{\mathrm{pha}}$ the phase; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\vec\nabla_\Phi$ the biquaternionic gradient; $\Delta_\Phi$ its Laplacian; $\nu_\Phi=\lvert\vec p\rvert$ the phase's wave number; $L$ the length over which the scale varies, $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$; $\epsilon=1/(2\pi\nu_\Phi L)$; $\digamma_{\mathrm{qnt}}$ the quantum potential; $V$ the potential; $m$ the mass; $\nu_m$ the mass frequency.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ The momentum acting on the field separates as $\vec p\,\Xi=[\vec\nabla_\Phi S-i\
 
 ### 2. Order zero is the eikonal, and its quadratic form is the cone's
 
-Deleting $Q$ from the real line leaves $\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V-E=0$, the Hamilton–Jacobi equation, and since $\vec\nabla_\Phi S$ is a real quaternion with $\langle\vec\nabla_\Phi S\rangle_{\natural}=\lvert\vec\nabla_\Phi S\rvert^{2}$, it reads $\frac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$: the kinetic energy is the biquaternion norm of the phase gradient. The same quadratic form whose vanishing defines the zero-divisor cone is the one set equal to the kinetic energy, so the forbidden region needs no separate postulate. The characters are the trajectories, $\frac{d\vec r}{dt'}=\frac{\vec p}{m}$ and $\frac{d\vec p}{dt'}=-\vec\nabla_\Phi V$, with wave fronts $S=\text{const}$ and rays their orthogonal trajectories. For a separable $V=\sum_{\imath} V_{\imath}(x_{\imath})$, $S_{\imath}(x_{\imath})=\pm\int^{x_{\imath}}\sqrt{2m(E_{\imath}-V_{\imath}(\zeta))}\,\mathrm{d}\zeta$, the two signs being the two directions and the turning points $E_{\imath}=V_{\imath}$ where the branches meet.
+Deleting $\digamma_{\mathrm{qnt}}$ from the real line leaves $\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V-E=0$, the Hamilton–Jacobi equation, and since $\vec\nabla_\Phi S$ is a real quaternion with $\langle\vec\nabla_\Phi S\rangle_{\natural}=\lvert\vec\nabla_\Phi S\rvert^{2}$, it reads $\frac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$: the kinetic energy is the biquaternion norm of the phase gradient. The same quadratic form whose vanishing defines the zero-divisor cone is the one set equal to the kinetic energy, so the forbidden region needs no separate postulate. The characters are the trajectories, $\frac{d\vec r}{dt'}=\frac{\vec p}{m}$ and $\frac{d\vec p}{dt'}=-\vec\nabla_\Phi V$, with wave fronts $S=\text{const}$ and rays their orthogonal trajectories. For a separable $V=\sum_{\imath} V_{\imath}(x_{\imath})$, $S_{\imath}(x_{\imath})=\pm\int^{x_{\imath}}\sqrt{2m(E_{\imath}-V_{\imath}(\zeta))}\,\mathrm{d}\zeta$, the two signs being the two directions and the turning points $E_{\imath}=V_{\imath}$ where the branches meet.
 
 ### 3. Order one is the transport, and it is exact
 
@@ -23,11 +23,11 @@ $\frac{\partial\varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot(\varrho^{2}\frac{\
 
 ### 4. Order two is the quantum potential, and its ratio is not bounded
 
-The deleted term is $Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, the parent's own expression, the third term of the real line and the only term the limit deletes. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(2\pi\nu_\Phi\sigma)$, $\frac{\lvert Q\rvert}{E-V}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$:
+The deleted term is $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, the parent's own expression, the third term of the real line and the only term the limit deletes. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(2\pi\nu_\Phi\sigma)$, $\frac{\lvert \digamma_{\mathrm{qnt}}\rvert}{E-V}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$:
 
 | $\lvert x\rvert/\sigma$ | $0$ | $1$ | $\sqrt2$ | $2$ | $3$ |
 | --- | --- | --- | --- | --- | --- |
-| $\lvert Q\rvert/(\epsilon^{2}(E-V))$ | $0.500$ | $0.250$ | $0$ | $0.500$ | $1.750$ |
+| $\lvert \digamma_{\mathrm{qnt}}\rvert/(\epsilon^{2}(E-V))$ | $0.500$ | $0.250$ | $0$ | $0.500$ | $1.750$ |
 
 The ratio vanishes at $\sqrt2\,\sigma$ and grows as $x^{2}$ beyond, so for every $\epsilon$ it reaches one at $x\simeq2\sigma/\epsilon$: no value of the parameter makes the expansion uniform on a region fixed in advance, and the region shrinks as $\epsilon$ does. The limit needs no region and has no remainder — it is the statement of which terms survive; the approximation needs both, and the table is what a claim of approximation has to carry. The limit is not a map on the state space: two nearby plane waves are each semiclassical exactly, but their sum has envelope parameter $1/(\delta k\,L)$, large when they are close, so $\lim(\Xi_1+\Xi_2)\ne\lim\Xi_1+\lim\Xi_2$ — a ray with a density is not an element of the module.
 

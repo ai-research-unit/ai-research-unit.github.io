@@ -205,8 +205,8 @@ Each rung walks the same five steps with a different word, and the slots are fil
 
 | rung | polar word | density | velocity | vorticity | continuity | density's own equation |
 | --- | --- | --- | --- | --- | --- | --- |
-| Schrödinger | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\vec\nabla_\Phi S/m$, a gradient | zero identically — the curl of a gradient | $\partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\!\cdot\!(\rho_{\mathrm{num}}\vec v)=0$, strict | guidance with the quantum potential $Q_{\mathrm{qnt}}$ |
-| Klein–Gordon | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\partial_{\imath}S/m$, a four-gradient | zero identically in the covariant sense | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$, strict | the mass shell, $\sum_{\imath}V_{\imath}V_{\imath}=-1-2Q_{\mathrm{qnt}}/m$ |
+| Schrödinger | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\vec\nabla_\Phi S/m$, a gradient | zero identically — the curl of a gradient | $\partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\!\cdot\!(\rho_{\mathrm{num}}\vec v)=0$, strict | guidance with the quantum potential $\digamma_{\mathrm{qnt}}$ |
+| Klein–Gordon | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\partial_{\imath}S/m$, a four-gradient | zero identically in the covariant sense | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$, strict | the mass shell, $\sum_{\imath}V_{\imath}V_{\imath}=-1-2\digamma_{\mathrm{qnt}}/m$ |
 | Dirac | $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | $\rho_{\mathrm{num}}$, a factor of the word | $i\tilde U_{\Psi,\mathrm b}^{-2}$, a unit element | the frame's Maurer–Cartan form, an identity, no dynamics | the phase's equation, strict, conserving the bilinear $\tilde J$ | an algebraic constraint — four vanishing momenta |
 | Proca | $\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}$ | $\varrho=\sqrt{-A^{2}}$, the field's own norm | $A_{\imath}/\varrho$, the field's direction | $\varrho\,\omega=F-\mathrm{d}\varrho\wedge u$, the covariant curl of the current | the Lorenz condition, and the divergence of the field equation is an identity | the Lorenz/longitudinal slot — "not a fluid equation" |
 | $\mathrm{SU}(4)$ | $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, four eigenvalues and a frame | $\rho_{k}$, four signed labels | $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ | the connection's curvature, fifteen components, dynamical | $D\!\cdot\!j=0$, an identity whose ordinary form fails | the eigenvalue wave equation with the centrifugal source |
@@ -255,7 +255,7 @@ The third state is a novelty and not a promotion: fifteen internal components an
 
 ### Euler: Variation, Projection, Curvature
 
-At the scalar rungs the acceleration law is a variation's consequence, and it is the *gradient* of another equation rather than an independent one. The amplitude's Euler–Lagrange equation is the guidance equation at the Schrödinger rung and the mass shell at the Klein–Gordon rung, and the force in either is $-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$ — the gradient of the quantum potential. So Euler is not varied; it is differentiated. The Lagrangian and the Spin-Zero Fluid says the count exactly: *two real fields, two equations, and the third equation is the second's gradient, and it is not independent.*
+At the scalar rungs the acceleration law is a variation's consequence, and it is the *gradient* of another equation rather than an independent one. The amplitude's Euler–Lagrange equation is the guidance equation at the Schrödinger rung and the mass shell at the Klein–Gordon rung, and the force in either is $-\gamma^{-1}\vec\nabla_\Phi \digamma_{\mathrm{qnt}}$ — the gradient of the quantum potential. So Euler is not varied; it is differentiated. The Lagrangian and the Spin-Zero Fluid says the count exactly: *two real fields, two equations, and the third equation is the second's gradient, and it is not independent.*
 
 At the frame rungs the acceleration law is a projection. The Proca rung is explicit: the two transverse components of the frame's equation are the fluid's Euler equation, the part orthogonal to the flow, and there is no coordinate whose equation it is. The projection is where the slot is weakest, because a projection is defined only where the frame exists and only along the directions the flow selects.
 
@@ -337,8 +337,8 @@ Third, the precise place where each claim can be attacked. The table of §*Which
 **Three objects are exactly the free ones.**
 
 - *The gradient energy.* $-\dfrac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, unchanged: it carries the amplitude, and the connection acts on the phase.
-- *The quantum potential and the quantum stress.* $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and its derivatives, and the identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}}$ holds in the same letters.
-- *The right-hand side of the mass shell.* $-1-2Q_{\mathrm{qnt}}/m$ is the free display's; the coupling's only trace in the shell is that the velocity beside it is mechanical.
+- *The quantum potential and the quantum stress.* $\digamma_{\mathrm{qnt}}$ and $\sigma_{\mathrm{qnt},ij}$ are functions of $\varrho$ and its derivatives, and the identity $\partial_j\sigma_{\mathrm{qnt},j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}\digamma_{\mathrm{qnt}}$ holds in the same letters.
+- *The right-hand side of the mass shell.* $-1-2\digamma_{\mathrm{qnt}}/m$ is the free display's; the coupling's only trace in the shell is that the velocity beside it is mechanical.
 
 **The count is the content.** A term added to the action changes the number of objects; a substitution in a variable cannot. **That is exactly the difference between "the charge couples" and "the equation changed", and it is invisible to an account written equation by equation**, because each equation is a different arrangement of the same objects and every arrangement absorbs the substitution without comment. The action states it in one line: the ledger of what the coupling touches has one entry, and the other three columns are copied from the free page.
 
@@ -389,7 +389,7 @@ The primordial rung is the strong case because it is the same decomposition at $
 | $\Omega_{\imath}$ | $U^{\dagger}D_{\imath}U$, the covariant frame derivative; the fluid's velocity at the primordial rung |
 | $\Xi$ | the $4\times4$ Hermitian scalar of the primordial rung — a different object from $\tilde\Xi$, and the tilde is the whole of the distinction |
 | $P$ | $\mathrm{diag}(\rho_{1},\dots,\rho_{4})$, the eigenvalues of $\Xi$; the four densities |
-| $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$; the corpus writes the action quantum as $\frac{1}{2\pi}$ and never by a letter of its own, so $h^{2}/4\pi^{2}=(\frac{1}{2\pi})^{2}$ is the action quantum squared and the $4\pi^{2}$ is not a stray factor |
+| $\digamma_{\mathrm{qnt}}$ | the quantum potential, $-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$; the corpus writes the action quantum as $\frac{1}{2\pi}$ and never by a letter of its own, so $h^{2}/4\pi^{2}=(\frac{1}{2\pi})^{2}$ is the action quantum squared and the $4\pi^{2}$ is not a stray factor |
 | $D_{\imath}$ | $\partial_{\imath}-ig_{4}A_{\imath}$, the covariant derivative; $F$ its curvature |
 | slot | one of the six places a fluid equation can fill: density, continuity, velocity, vorticity, acceleration, state |
 

@@ -68,7 +68,7 @@ Three, and the third is where the quantum potential is dropped.
 3. $p=nT$ and $\varepsilon=\tfrac32nT$ are consistent with $p=\tfrac23\varepsilon$.
 4. $p\propto n^{5/3}$ at $n\lambda_{T}^{3}\gg1$.
 5. The free dispersion is the term-by-term limit of the relativistic one, so the limits commute.
-6. $\nabla^{2}\sqrt{n}=0$ for a plane wave, so $Q_{\mathrm{qnt}}=0$.
+6. $\nabla^{2}\sqrt{n}=0$ for a plane wave, so $\digamma_{\mathrm{qnt}}=0$.
 
 ## Summary
 

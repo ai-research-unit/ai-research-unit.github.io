@@ -11,7 +11,7 @@ The previous articles argued that a fluid with a pressure maps to a nonlinear wa
 
 The order parameter is the fundamental object: it is what the theory is written in and what the experiment measures. The fluid is derived from it. The linear Schrödinger equation is the non-interacting limit of the Gross–Pitaevskii equation, and it is reached by setting the coupling to zero, which is also the limit in which the fluid loses its pressure.
 
-The constant is written $\frac{1}{2\pi}$ here because the medium is a condensate, and the same slot is written $\sigma_{\mathrm{dsp}}$ in the map's general form. The two are the same object at two values of the physics: it is a length squared over a time in the classical dispersion case and an action per particle here, and the second-gradient term is $Q_{\mathrm{qnt}}$ in this article's notation and $Q_{\mathrm{kor}}$ in [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html).
+The constant is written $\frac{1}{2\pi}$ here because the medium is a condensate, and the same slot is written $\sigma_{\mathrm{dsp}}$ in the map's general form. The two are the same object at two values of the physics: it is a length squared over a time in the classical dispersion case and an action per particle here, and the second-gradient term is $\digamma_{\mathrm{qnt}}$ in this article's notation and $Q_{\mathrm{kor}}$ in [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html).
 
 A uniform condensate with repulsive interaction gives the chemical potential and the healing length; a trapped condensate gives the Thomas–Fermi profile and its radius; an attractive condensate gives a bright soliton whose amplitude and width are fixed by its chemical potential. Each is exact, each is checked by substitution, and each is a place where the fluid's variables can be read off the order parameter.
 
@@ -74,7 +74,7 @@ g\rho_{\mathrm{num}}(r)=\mu_{\mathrm{chm}}-\tfrac12m\omega_{\mathrm{tr}}^{2}r^{2
 R_{\mathrm{TF}}=\sqrt{\frac{2\mu_{\mathrm{chm}}}{m\omega_{\mathrm{tr}}^{2}}} .
 $$
 
-The radius is where the density vanishes, and the profile is an inverted parabola. The approximation is the neglect of $Q_{\mathrm{qnt}}$, which is legitimate when $R_{\mathrm{TF}}\gg\xi$ and fails at the edge.
+The radius is where the density vanishes, and the profile is an inverted parabola. The approximation is the neglect of $\digamma_{\mathrm{qnt}}$, which is legitimate when $R_{\mathrm{TF}}\gg\xi$ and fails at the edge.
 
 With $g=-g_{\mathrm{att}}<0$ the equation admits
 
@@ -150,7 +150,7 @@ The reading's denial stands: the sharing is of formulas, not of objects, and the
 | $\omega_{\mathrm{tr}}$ | Trap frequency |
 | $R_{\mathrm{TF}}=\sqrt{2\mu_{\mathrm{chm}}/(m\omega_{\mathrm{tr}}^{2})}$ | Thomas–Fermi radius |
 | $g_{\mathrm{att}}=-g>0$ | Attractive coupling |
-| $Q_{\mathrm{qnt}}$ | Quantum potential |
+| $\digamma_{\mathrm{qnt}}$ | Quantum potential |
 
 ## Further Reading
 

@@ -90,15 +90,15 @@ first order in $S$. Differentiating it with respect to the time $r'_{t}$ and usi
 
 $$
 \partial_{t'}\vec v=\frac{1}{m}\vec\nabla_{\Phi}\,\partial_{t'}S
-=\frac{1}{m}\vec\nabla_{\Phi}\Bigl(-\frac{1}{2m}\lvert\vec\nabla_{\Phi}S\rvert^{2}-V-Q\Bigr)
-=-\bigl(\vec v\cdot\vec\nabla_{\Phi}\bigr)\vec v-\frac{1}{m}\vec\nabla_{\Phi}(V+Q),
+=\frac{1}{m}\vec\nabla_{\Phi}\Bigl(-\frac{1}{2m}\lvert\vec\nabla_{\Phi}S\rvert^{2}-V-\digamma_{\mathrm{qnt}}\Bigr)
+=-\bigl(\vec v\cdot\vec\nabla_{\Phi}\bigr)\vec v-\frac{1}{m}\vec\nabla_{\Phi}(V+\digamma_{\mathrm{qnt}}),
 $$
 
 which is Euler with the quantum force. Each equality is a step and each is worth naming. The first is the guidance relation differentiated — nothing else; it is where the second derivative of $S$ enters. The second substitutes the quantum Hamilton–Jacobi equation, which is the scale's equation. The third identifies $\vec\nabla_{\Phi}S/m$ with $\vec v$ and the gradient of $\tfrac12\lvert\vec\nabla S\rvert^{2}/m^{2}$ with the convective term.
 
 The three equalities show exactly where the force comes from. The right-hand side's first term is the convective term — the transport of the velocity by itself; the second is the gradient of the potential and the quantum potential. The force is the gradient of the scale's equation, and the acceleration is the derivative of the phase's guidance relation, and the two meet in the convective term. That is the whole of S4 at the gradient rungs, and it is why the corpus's sentence is compressed: "Euler is not varied; it is differentiated" says the first equality, and the rest is substitution.
 
-**The step is classical and older than the chart.** It is the one that takes Bernoulli to Euler: the acceleration law is the gradient of a relation already in hand, and not an independent postulate. What the chart adds is the quantum potential inside the gradient — the force $\vec\nabla_\Phi(V+Q)/m$ — and not the step.
+**The step is classical and older than the chart.** It is the one that takes Bernoulli to Euler: the acceleration law is the gradient of a relation already in hand, and not an independent postulate. What the chart adds is the quantum potential inside the gradient — the force $\vec\nabla_\Phi(V+\digamma_{\mathrm{qnt}})/m$ — and not the step.
 
 **The exactness, stated plainly.** The chain is an identity on solutions of the field equation, and it involves no approximation: the substitution in the second equality is the field equation itself, and the third is a renaming. **The article therefore quotes no residual.** There is no numerical check to run, because there is no approximation to test — the identity is algebraic once the field equation is imposed, and a numerical residual would measure the finite-difference step and not the identity.
 
@@ -274,7 +274,7 @@ The order table is the article's accounting and its honesty. The number of first
 | $J_{\imath}$ | a cyclic coordinate's conjugate current; first order by construction |
 | cyclic | a coordinate the Lagrangian does not contain, only its derivatives |
 | spare derivative | the one derivative a first-order equation leaves unspent |
-| $Q$ | the quantum potential; the scale's equation's contribution to the force |
+| $\digamma_{\mathrm{qnt}}$ | the quantum potential; the scale's equation's contribution to the force |
 | $\Omega_{\imath}$, $M_{kl}$, $q_{kl}$ | the matrix rung's internal velocity, pair momentum and inertia |
 | $\Pi_{\imath,kl}$ | the matrix rung's pair momentum flux |
 

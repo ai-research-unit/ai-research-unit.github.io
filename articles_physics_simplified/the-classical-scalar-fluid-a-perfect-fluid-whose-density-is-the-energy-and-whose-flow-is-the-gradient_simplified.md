@@ -5,7 +5,7 @@
 
 **Claim.** A real classical scalar field is a perfect fluid wherever its gradient is timelike — $u_{\imath}=\partial_{\imath}\xi/\sqrt{(\partial\xi)^{2}}$, $\epsilon=\frac12 n^{2}+V$, $p=\frac12 n^{2}-V$, $n^{2}=(\partial\xi)^{2}$, $\omega_{\imath\jmath}=0$ — with a potential flow and no barotropic equation of state, because the pressure depends on the field's value as well as on the energy.
 
-**Symbols:** $\xi$ the real central scalar with $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=-g\rho_{\mathrm{src}}$ and potential $V(\xi)=\frac12m^{2}\xi^{2}+\cdots$; $T_{\imath\jmath}$ the stress in the inertia $(+,-,-,-)$, so $(\partial\xi)^{2}=\dot\xi^{2}-\lvert\nabla\xi\rvert^{2}$ at $c=1$; $n^{2}=(\partial\xi)^{2}$; $u_{\imath}$ the unit flow; $\epsilon$ the energy density, $p$ the pressure; $\omega_{\imath\jmath}$ the vorticity; $w=p/\epsilon$; $c_s$ the sound speed; $Q$ the quantum potential; $\rho_{\mathrm{src}}$ the prescribed source.
+**Symbols:** $\xi$ the real central scalar with $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=-g\rho_{\mathrm{src}}$ and potential $V(\xi)=\frac12m^{2}\xi^{2}+\cdots$; $T_{\imath\jmath}$ the stress in the inertia $(+,-,-,-)$, so $(\partial\xi)^{2}=\dot\xi^{2}-\lvert\nabla\xi\rvert^{2}$ at $c=1$; $n^{2}=(\partial\xi)^{2}$; $u_{\imath}$ the unit flow; $\epsilon$ the energy density, $p$ the pressure; $\omega_{\imath\jmath}$ the vorticity; $w=p/\epsilon$; $c_s$ the sound speed; $\digamma_{\mathrm{qnt}}$ the quantum potential; $\rho_{\mathrm{src}}$ the prescribed source.
 
 ## The Load-Bearing Ideas
 

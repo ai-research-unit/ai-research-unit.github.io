@@ -314,7 +314,7 @@ The $T\to0$ limit is exact and shown in four displays: $\rho_{\mathrm{num}}\to\r
 | $\omega_{\mathrm{Jsn}}$ | Josephson frequency |
 | $\mu_{\mathrm{chm,sup}}$, $\mu_{\mathrm{chm,nrm}}$ | Chemical potentials |
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Viscosities and conductivity |
-| $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$ | Quantum potential and quantum pressure |
+| $\digamma_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$ | Quantum potential and quantum pressure |
 | $\gamma_{\mathrm{sup}}$, $\gamma_{\mathrm{nrm}}$ | Boost factors of the two components |
 | $\langle\ \rangle_{\natural}$, $\mathrm{Sc}$ | Quaternionic norm, scalar part |
 | $\frac{1}{2\pi}$, $m$ | Reduced action quantum, mass |

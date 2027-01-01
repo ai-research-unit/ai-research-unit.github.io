@@ -78,20 +78,20 @@ Take the real part, or the gradient of the phase equation. The result is the qua
 $$
 m\frac{\mathrm{D}\vec v}{\mathrm{D}t}
 =q\bigl(\vec E+\vec v\times\vec B\bigr)
--\nabla Q
+-\nabla \digamma_{\mathrm{qnt}}
 +\nabla\bigl(\vec\mu\cdot\vec B\bigr),
 \qquad
-Q=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 with $\vec\mu=(gq/2m)\vec s$ the magnetic moment and $\mathrm{D}/\mathrm{D}t=\partial_{t}+\vec v\cdot\nabla$. **Three forces and no pressure**: the Lorentz force, the gradient of the quantum potential, and the Stern–Gerlach force. The quantum potential is the Schrödinger fluid's; the spin force is the new term.
 
 The spin force is the gradient of the magnetic coupling. It is not a pressure and it is not null: it points along the gradient of $\vec s\cdot\vec B$, and it is the term that splits a beam in an inhomogeneous field. A fluid element with spin up and one with spin down feel opposite forces, and the two components separate.
 
-The quantum potential is a stress, not an equation of state. The stress's divergence is minus the density times the gradient of $Q$, and the stress is
+The quantum potential is a stress, not an equation of state. The stress's divergence is minus the density times the gradient of $\digamma_{\mathrm{qnt}}$, and the stress is
 
 $$
-\sigma_{Q,ij}=\frac{1}{16\pi^{2}m}\rho\,\partial_{i}\partial_{j}\ln\rho,
+\sigma_{\mathrm{qnt},ij}=\frac{1}{16\pi^{2}m}\rho\,\partial_{i}\partial_{j}\ln\rho,
 $$
 
 which is the Schrödinger fluid's stress. The spin adds a momentum flux whose divergence is the Stern–Gerlach force; its explicit form is the gradient of the coupling $\vec\mu\cdot\vec B$, not a null pressure. Neither stress is a function of the density alone, so the fluid has no equation of state in the thermodynamic sense.
@@ -178,8 +178,8 @@ The band's missing action is the only gap. The fluid has stresses and no equatio
 | $\vec v$ | $\frac{1}{2\pi m}\nabla S-\frac{q}{m}\vec A$ |
 | $\vec s=\frac{1}{4\pi}\chi^{\dagger}\vec\sigma\chi$ | the spin density |
 | $\vec\mu=\frac{gq}{2m}\vec s$ | the magnetic moment |
-| $Q$ | the quantum potential |
-| $\sigma_{Q}$ | the quantum stress; the spin momentum flux is $\nabla(\vec\mu\cdot\vec B)$ |
+| $\digamma_{\mathrm{qnt}}$ | the quantum potential |
+| $\sigma_{\mathrm{qnt}}$ | the quantum stress; the spin momentum flux is $\nabla(\vec\mu\cdot\vec B)$ |
 
 ## Further Reading
 

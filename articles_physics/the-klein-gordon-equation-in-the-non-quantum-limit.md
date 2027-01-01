@@ -79,7 +79,7 @@ The order table, with the two columns that matter.
 
 The second column is the reason a reader can be misled. The discarded term is order $\epsilon^{2}$ against the kinetic energy and order $\delta^{2}$ against the rest energy, and it is the same term. A claim that the limit is good at order $\epsilon^{2}$ and a claim that it is good at order $\delta^{2}$ are claims about two different denominators, and only the first is a statement about the phase.
 
-Which denominator is the right one. The mass shell is a difference of two terms, each of size $m^{2}$ for a slow particle, so the error of the relation is not the size of the shift against the largest term. Holding $E$ fixed and shifting the right side by $2mQ_{\mathrm{qnt}}$ moves the momentum by $\delta p/p=mQ/p^{2}=Q/(2T_{\mathrm{kin}})\sim\epsilon^{2}/2$. The momentum is what the limit's equations use, and against the momentum the error is $\epsilon^{2}$.
+Which denominator is the right one. The mass shell is a difference of two terms, each of size $m^{2}$ for a slow particle, so the error of the relation is not the size of the shift against the largest term. Holding $E$ fixed and shifting the right side by $2m\digamma_{\mathrm{qnt}}$ moves the momentum by $\delta p/p=mQ/p^{2}=\digamma_{\mathrm{qnt}}/(2T_{\mathrm{kin}})\sim\epsilon^{2}/2$. The momentum is what the limit's equations use, and against the momentum the error is $\epsilon^{2}$.
 
 ## Order Zero: the Mass Shell as a Normalisation
 
@@ -134,13 +134,13 @@ The fluid reading, and where it stops. Density $\rho_{\mathrm{num}}$, four-veloc
 The discarded term.
 
 $$
-Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
 and the parent's second form of it, which is the sharper one:
 
 $$
-Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right].
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right].
 $$
 
 The second form says the quantum potential is a functional of the density alone. It is the curvature of the density on a logarithmic scale, so it is large where the density varies rapidly in proportion, and it is defined without reference to the phase, hence at a node as well.
@@ -150,9 +150,9 @@ The operator is the d'Alembertian and not the Laplacian, and that is the family'
 Its size has two readings.
 
 $$
-\frac{\lvert 2mQ_{\mathrm{qnt}}\rvert}{m^{2}}=\frac{h^{2}}{(2\pi)^{2} m^{2}L^{2}}=\delta^{2},
+\frac{\lvert 2m\digamma_{\mathrm{qnt}}\rvert}{m^{2}}=\frac{h^{2}}{(2\pi)^{2} m^{2}L^{2}}=\delta^{2},
 \qquad
-\frac{\lvert Q_{\mathrm{qnt}}\rvert}{T_{\mathrm{kin}}}\sim\epsilon^{2} .
+\frac{\lvert \digamma_{\mathrm{qnt}}\rvert}{T_{\mathrm{kin}}}\sim\epsilon^{2} .
 $$
 
 The first says the mass shell is undisturbed on scales large against the Compton wavelength. The second says the momentum is undisturbed at order $\epsilon^{2}$. Both are true and they answer different questions, and a reader who uses the first to bound the limit's error in the momentum is bounding the wrong quantity.
@@ -245,7 +245,7 @@ The norm reading was checked against the pair. The scalar part of $\langle\tilde
 
 The two parameters were checked against each other. $\delta=\frac{1}{2\pi mL}$ and $\epsilon=\frac{1}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/m=\sinh\theta_{\mathrm{rap}}$, so $\delta<\epsilon$ exactly when $\sinh\theta_{\mathrm{rap}}<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
 
-The discarded term's two sizes were checked. $2\lvert Q_{\mathrm{qnt}}\rvert/m=\frac{1}{4\pi^{2}}/(m^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
+The discarded term's two sizes were checked. $2\lvert \digamma_{\mathrm{qnt}}\rvert/m=\frac{1}{4\pi^{2}}/(m^{2}L^{2})=\delta^{2}$ and $\lvert \digamma_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
 
 What was not checked. No numerical solution of the time-dependent Klein–Gordon equation was run and no flux was computed. The claims are about terms and identities, and both were verified as algebra.
 
@@ -279,7 +279,7 @@ With a connection the pair is the same pair in the mechanical variables, and the
 | $\delta=1/(2\pi\nu_mL)=\epsilon\sinh\theta_{\mathrm{rap}}$ | The one-particle parameter |
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iqA_{\imath}$ | The covariant derivative; $q$ the coupling, $-q$ the electric charge |
 | $\mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-qa'_{t})$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A$ | The mechanical energy and momentum |
-| $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential |
+| $\digamma_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential |
 
 ## Further Reading
 

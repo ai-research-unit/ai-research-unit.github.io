@@ -8,7 +8,7 @@
 
 ## Introduction
 
-This article writes the biquaternionic Klein–Gordon equation in the polar variables of the N-Regular element. On the central class the word collapses to a scale, an angle and a sign, and the equation separates into two exact real equations: a relativistic continuity equation for $\rho_{\mathrm{num}}=\varrho^{2}$ and a relativistic quantum Hamilton–Jacobi equation with quantum potential $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$. The pair is the relativistic Madelung fluid, exact and not an approximation, away from the nodal set. The reading is explicit: the density is $\rho_{\mathrm{num}}=\varrho^{2}$, the four-velocity is the phase gradient over the mass, $\tilde V_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, the flow is irrotational off the nodes, and the quantum potential is the logarithmic curvature of that density, so it depends on the density and not on the phase. That fluid is Takabayasi's spin-$0$ quantum fluid, and it is the relativistic analogue of Madelung's pair. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode.
+This article writes the biquaternionic Klein–Gordon equation in the polar variables of the N-Regular element. On the central class the word collapses to a scale, an angle and a sign, and the equation separates into two exact real equations: a relativistic continuity equation for $\rho_{\mathrm{num}}=\varrho^{2}$ and a relativistic quantum Hamilton–Jacobi equation with quantum potential $\digamma_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$. The pair is the relativistic Madelung fluid, exact and not an approximation, away from the nodal set. The reading is explicit: the density is $\rho_{\mathrm{num}}=\varrho^{2}$, the four-velocity is the phase gradient over the mass, $\tilde V_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, the flow is irrotational off the nodes, and the quantum potential is the logarithmic curvature of that density, so it depends on the density and not on the phase. That fluid is Takabayasi's spin-$0$ quantum fluid, and it is the relativistic analogue of Madelung's pair. The general solution in free space is the Fourier superposition of plane-wave modes, and the word re-reads each mode.
 
 The Klein–Gordon equation of this corpus is one element of $\mathbb{B}$ acted on by the algebra's own d'Alembertian. *The Free Klein–Gordon Equation in Biquaternionic Form* writes it as
 
@@ -135,12 +135,12 @@ $$
 the two temporal slots being the algebra's own: the temporal slot of $\tilde\nabla_\Phi S_{\tilde\Xi}$ is $-i\partial S_{\tilde\Xi}/\partial r'_t$ and the temporal slot of $\tilde P_{\Phi}$ is $iE$. Substituting the two readings into the amplitude equation,
 
 $$
-E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
-which is the mass shell with the mass term shifted by the quantum potential. The shift is the only place the amplitude enters, and it enters as a curvature: $Q_{\mathrm{qnt}}$ is the d'Alembertian of the amplitude divided by the amplitude.
+which is the mass shell with the mass term shifted by the quantum potential. The shift is the only place the amplitude enters, and it enters as a curvature: $\digamma_{\mathrm{qnt}}$ is the d'Alembertian of the amplitude divided by the amplitude.
 
 **The companion's dispersion relation, and its remainder.** Multiplying by $-1$ puts the same statement on the four-wavevector,
 
@@ -150,11 +150,11 @@ $$
 
 which is the companion's $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_m^{2}$ with one term added. The added term vanishes exactly when $\Box_\Phi \varrho=0$: a plane wave of constant amplitude satisfies that, and a wave packet, a bound state, or any field whose amplitude is not annihilated by $\Box_\Phi$ does not.
 
-**The quantum potential is the WKB one with the Laplacian promoted.** The WKB article writes $Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\vec\nabla_\Phi^{2}A}{A}$ for the stationary state, with $A$ its real amplitude and $\vec\nabla_\Phi^{2}$ the Laplacian. Since $m/(24\pi^{2}\nu_m^{2})=\frac{1}{4\pi^{2}}/(2m)$, the coefficient is the same and $\Box_\Phi$ replaces the Laplacian: $Q_{\mathrm{qnt}}$ is the static quantum potential with the second derivative taken in four coordinates instead of three. The term appears only because the operator is second order: a first-order operator applied to $\varrho e^{i\theta_{\mathrm{pha}}}$ returns one derivative of the amplitude and no curvature, which is why the polar form of the Dirac wave stops at the eikonal and the four-momentum (*Relativistic Mechanics from the Dirac Wave*).
+**The quantum potential is the WKB one with the Laplacian promoted.** The WKB article writes $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\vec\nabla_\Phi^{2}A}{A}$ for the stationary state, with $A$ its real amplitude and $\vec\nabla_\Phi^{2}$ the Laplacian. Since $m/(24\pi^{2}\nu_m^{2})=\frac{1}{4\pi^{2}}/(2m)$, the coefficient is the same and $\Box_\Phi$ replaces the Laplacian: $\digamma_{\mathrm{qnt}}$ is the static quantum potential with the second derivative taken in four coordinates instead of three. The term appears only because the operator is second order: a first-order operator applied to $\varrho e^{i\theta_{\mathrm{pha}}}$ returns one derivative of the amplitude and no curvature, which is why the polar form of the Dirac wave stops at the eikonal and the four-momentum (*Relativistic Mechanics from the Dirac Wave*).
 
 ### The quantum potential depends on the density alone
 
-The bracket $\Box_\Phi \varrho/\varrho$ carries the amplitude and its second derivatives, so $Q_{\mathrm{qnt}}$ appears to need the amplitude rather than the density. It does not. With $u=\ln \varrho$,
+The bracket $\Box_\Phi \varrho/\varrho$ carries the amplitude and its second derivatives, so $\digamma_{\mathrm{qnt}}$ appears to need the amplitude rather than the density. It does not. With $u=\ln \varrho$,
 
 $$
 \Box_\Phi e^{u}=e^{u}\left(\Box_\Phi u+(\partial u)^{2}\right),
@@ -165,12 +165,12 @@ $$
 so that $\Box_\Phi \varrho/\varrho=\Box_\Phi u+(\partial u)^{2}$, and with $u=\tfrac12\ln\rho_{\mathrm{num}}$,
 
 $$
-\boxed{\;Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right]\;}
+\boxed{\;\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right]\;}
 $$
 
-The quantum potential is a functional of the density and of nothing else. The density is unchanged when the central phase is shifted, so $Q_{\mathrm{qnt}}$ is defined without reference to the phase. The bracket separates as well: its first term is the d'Alembertian of the logarithm of the density, and its second is the squared gradient of that logarithm, whose spatial part enters with $+$ and whose temporal part enters with $-$ because $\Box_\Phi$ is a d'Alembertian and not a Laplacian.
+The quantum potential is a functional of the density and of nothing else. The density is unchanged when the central phase is shifted, so $\digamma_{\mathrm{qnt}}$ is defined without reference to the phase. The bracket separates as well: its first term is the d'Alembertian of the logarithm of the density, and its second is the squared gradient of that logarithm, whose spatial part enters with $+$ and whose temporal part enters with $-$ because $\Box_\Phi$ is a d'Alembertian and not a Laplacian.
 
-The identity is not an accident of the logarithm. It states that $Q_{\mathrm{qnt}}$ is the curvature of the density on a logarithmic scale, so it is large where the density varies rapidly in proportion to itself, small where the density is nearly flat, and small for a wave packet whose envelope is broad compared with $\frac{1}{2\pi\nu_m}$. Everywhere else in the pair $\frac{1}{2\pi}$ is absorbed into the angle, into $\tilde\Upsilon_{\Phi}$ and into $\nu_m$; in $Q_{\mathrm{qnt}}$ it stays, because $Q_{\mathrm{qnt}}$ compares a quantum curvature with a rest energy.
+The identity is not an accident of the logarithm. It states that $\digamma_{\mathrm{qnt}}$ is the curvature of the density on a logarithmic scale, so it is large where the density varies rapidly in proportion to itself, small where the density is nearly flat, and small for a wave packet whose envelope is broad compared with $\frac{1}{2\pi\nu_m}$. Everywhere else in the pair $\frac{1}{2\pi}$ is absorbed into the angle, into $\tilde\Upsilon_{\Phi}$ and into $\nu_m$; in $\digamma_{\mathrm{qnt}}$ it stays, because $\digamma_{\mathrm{qnt}}$ compares a quantum curvature with a rest energy.
 
 ### The transport equation
 
@@ -329,17 +329,17 @@ The angle is $\theta_{\mathrm{rst}}=2\pi\nu_m r'_t$: the mass wave number and th
 Substituting $E=m+T_{\mathrm{kin}}$ into the amplitude equation,
 
 $$
-E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}
 \qquad\Longrightarrow\qquad
-2mT_{\mathrm{kin}}+T_{\mathrm{kin}}^{2}=\lvert\vec p\rvert^{2}+2mQ_{\mathrm{qnt}} .
+2mT_{\mathrm{kin}}+T_{\mathrm{kin}}^{2}=\lvert\vec p\rvert^{2}+2m\digamma_{\mathrm{qnt}} .
 $$
 
-Dropping $T_{\mathrm{kin}}^{2}$ and dropping $\partial^{2}\varrho/\partial {r'_{t}}^{2}$ against $\Delta_\Phi \varrho$ in $Q_{\mathrm{qnt}}$,
+Dropping $T_{\mathrm{kin}}^{2}$ and dropping $\partial^{2}\varrho/\partial {r'_{t}}^{2}$ against $\Delta_\Phi \varrho$ in $\digamma_{\mathrm{qnt}}$,
 
 $$
-T_{\mathrm{kin}}=\frac{\lvert\vec p\rvert^{2}}{2m}+Q_{\mathrm{qnt}},
+T_{\mathrm{kin}}=\frac{\lvert\vec p\rvert^{2}}{2m}+\digamma_{\mathrm{qnt}},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
 $$
 
 which is the WKB article's quantum Hamilton–Jacobi equation with $V=0$: the same kinetic energy, the same $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$, and the same quantum potential. The first dropped term is of relative order $T_{\mathrm{kin}}/(2m)$ and the second of order $v^{2}$.
@@ -456,7 +456,7 @@ Three things are nevertheless not a relabelling.
 
 **The two defects become one mechanism.** The sign of the charge is the sign of the energy, and the reason is that the current is the density times the four-velocity. That is one line in these variables and a computation in the others. It also says what a repair would cost: the coefficient $\rho_{\mathrm{num}}/m$ cannot be made negative without ceasing to be positive, so the sign cannot be removed by rewriting the current; only the sign of the energy can change it, and the sign of the energy is the branch.
 
-**The stress tensor is read off the same two functions.** The density and the four-velocity are the two ingredients of the energy–momentum tensor of the scalar field, so the polar variables give it without a separate computation: the tensor is built from $\rho_{\mathrm{num}}$, $\tilde V_{\Phi}$ and $Q_{\mathrm{qnt}}$, as *The Quantum Stress Tensor of the Biquaternion Scalar Field* writes it. The fluid reading and the tensor reading are one reading in these coordinates.
+**The stress tensor is read off the same two functions.** The density and the four-velocity are the two ingredients of the energy–momentum tensor of the scalar field, so the polar variables give it without a separate computation: the tensor is built from $\rho_{\mathrm{num}}$, $\tilde V_{\Phi}$ and $\digamma_{\mathrm{qnt}}$, as *The Quantum Stress Tensor of the Biquaternion Scalar Field* writes it. The fluid reading and the tensor reading are one reading in these coordinates.
 
 **The algebra's own structure becomes legible.** The four-momentum is the gradient of the action, the mass shell is the quaternionic norm of that gradient, the transport equation is the scalar part of a divergence, and the algebra's polar word is seen to carry nothing on a spin-$0$ wave that the amplitude and the action do not already carry.
 
@@ -525,7 +525,7 @@ $$
 
 with $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A$ and $\mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-qa'_{t})$. At $q=0$ these are the two boxed lines of §*The Equation in Polar Variables* term for term.
 
-**The quantum potential is the free one and the frozen frame is not a constraint.** $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ carries the scale and its second derivatives, the scale is inert, and no derivative of the potential reaches it: the coupling shifts the two leading terms of the mass shell and leaves the order-two term alone. The count is two functions, two second-order equations, and momenta that are the velocities; the connection enters as an additive shift of the brackets and adds no condition. Holding the six frame parameters fixed is therefore a restriction on the description imposed before the variation, not a relation that the equations cannot remove — a loss of description, and not a constraint. *The Covariant Derivative and Connection in Biquaternionic Form* makes the same count on the eight-parameter chart, where no multiplier is needed either.
+**The quantum potential is the free one and the frozen frame is not a constraint.** $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ carries the scale and its second derivatives, the scale is inert, and no derivative of the potential reaches it: the coupling shifts the two leading terms of the mass shell and leaves the order-two term alone. The count is two functions, two second-order equations, and momenta that are the velocities; the connection enters as an additive shift of the brackets and adds no condition. Holding the six frame parameters fixed is therefore a restriction on the description imposed before the variation, not a relation that the equations cannot remove — a loss of description, and not a constraint. *The Covariant Derivative and Connection in Biquaternionic Form* makes the same count on the eight-parameter chart, where no multiplier is needed either.
 
 **The current is invariant, the vorticity is the field, and the circulation is the winding plus the flux.** With $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_{\mathrm{mech},\Phi}/m$ the current is the density times the mechanical four-velocity, and its invariance is a cancellation inside one component rather than between two terms of a bilinear: the phase's shift and the potential's cancel. The velocity's curl is
 
@@ -565,11 +565,11 @@ the added coefficient $2\pi iq$ being the connection article's $i\kappa$ at $\ka
 
 2. **The nodal set.** At a node the phase is undefined, the current vanishes, and the transport equation stays meaningful while the action does not. Whether the winding of the action around a nodal line carries a topological charge, and whether that charge is an object of the algebra rather than of the phase, is taken up in [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html).
 
-3. **Minimal coupling.** The current is $\rho_{\mathrm{num}}\tilde P_{\Phi}/m$, and the minimal coupling adds a coupling times the four-potential to the four-momentum. Both halves are decided in §*The Coupled Word*: the replacement acts on the current, and $Q_{\mathrm{qnt}}$ is untouched. What the coupled treatment costs is one hypothesis — the potential varying slowly on the scale $L$ — and that belongs to the limit, not to the chart.
+3. **Minimal coupling.** The current is $\rho_{\mathrm{num}}\tilde P_{\Phi}/m$, and the minimal coupling adds a coupling times the four-potential to the four-momentum. Both halves are decided in §*The Coupled Word*: the replacement acts on the current, and $\digamma_{\mathrm{qnt}}$ is untouched. What the coupled treatment costs is one hypothesis — the potential varying slowly on the scale $L$ — and that belongs to the limit, not to the chart.
 
 4. **The current of a general field.** The bilinear that serves as the current for a central field admits two readings once the field is general: the scalar-slot coefficient of each directional product, which is additive over the four coefficients, and the vector slots of the algebra, which hold no diagonal term at all. The two readings cannot both give the conserved current of a sector-valued element. Whether the correct current is one of them, another bilinear of the even algebra, or needs the odd element as [the Dirac companion](the-dirac-equation-in-biquaternionic-polar-variables.html) argues in its §*The Bilinear That Is Not the Current*, is open. It is the first question for the general field, and nothing in the scalar case answers it.
 
-5. **Trajectories, and the speed of light.** The amplitude equation defines trajectories by $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$, and $Q_{\mathrm{qnt}}$ enters them as a potential. Whether the resulting flow respects the light cone as a limit, and whether the relativistic polar form admits a trajectory reading at all, is the standing difficulty of the de Broglie–Bohm programme in its relativistic form. The polar variables relocate it rather than remove it.
+5. **Trajectories, and the speed of light.** The amplitude equation defines trajectories by $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$, and $\digamma_{\mathrm{qnt}}$ enters them as a potential. Whether the resulting flow respects the light cone as a limit, and whether the relativistic polar form admits a trajectory reading at all, is the standing difficulty of the de Broglie–Bohm programme in its relativistic form. The polar variables relocate it rather than remove it.
 
 ## Summary
 
@@ -581,7 +581,7 @@ $$
 \vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}\right)-\frac{\partial}{\partial r'_t}\!\left(\rho_{\mathrm{num}}\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\right)=0,
 $$
 
-which together are equivalent to the one complex equation. The pair is Takabayasi's relativistic fluid physics of a spin-$0$ fluid, written in the one length unit of the material sector. In the momentum variables $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=\partial S_{\tilde\Xi}/\partial r'_t$ the first reads $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$, and the second is the exact relativistic analogue of the WKB transport equation. The pair reduces to the WKB pair when the action is dominated by its rest term $-m\,r'_t$ and $\Box_\Phi \varrho$ is replaced by $\Delta_\Phi \varrho$. The quantum potential is the logarithmic curvature of the density, so it is a functional of $\rho_{\mathrm{num}}$ alone.
+which together are equivalent to the one complex equation. The pair is Takabayasi's relativistic fluid physics of a spin-$0$ fluid, written in the one length unit of the material sector. In the momentum variables $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=\partial S_{\tilde\Xi}/\partial r'_t$ the first reads $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}$, and the second is the exact relativistic analogue of the WKB transport equation. The pair reduces to the WKB pair when the action is dominated by its rest term $-m\,r'_t$ and $\Box_\Phi \varrho$ is replaced by $\Delta_\Phi \varrho$. The quantum potential is the logarithmic curvature of the density, so it is a functional of $\rho_{\mathrm{num}}$ alone.
 
 The phase gradient is the four-momentum, $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}$, and in polar variables the quaternionic norm of a gradient reads $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_m^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$. The boxed dispersion relation of the companion is the case $\Box_\Phi \varrho=0$, which a plane wave satisfies and a general wave does not.
 
@@ -591,7 +591,7 @@ The algebra's polar word degenerates on a central field: the scale is the amplit
 
 **A value outside the centre is not a harder version of this one; it is four copies of it, and four copies are four fields.** The carrier admits one, so the statement below is the algebra's and not the spin-zero field's: it records what the operator does when the value is not restricted, which is the four-scalar theory the centre excludes. Because $\Box_\Phi$ is central, the equation is the four equations for the coefficients, the solution space is $\mathbb{C}^{4}\otimes S$, and each coefficient carries its own pair, so eight real functions obey eight real equations with no constraint among them. A constant polarization is the intermediate case: $\tilde\Xi=\tilde Q_{\mathrm{amp}}g$ solves the equation exactly when $g$ does, the four coefficients are proportional, and the density is $\langle\tilde Q_{\mathrm{amp}}\rangle_{*}\lvert g\rvert^{2}E/(m)$, which is one scalar solution with a free biquaternion weight and is what a plane wave is. The charge density of a general field is exactly additive over the four coefficients with the same sign for all, and so is the current read one spatial direction at a time, $\vec j=\sum_{\imath}\rho_{\imath}\nabla S_{\imath}/m$. What fails is the reading that puts the current in the vector slots of the algebra: those slots hold no diagonal term, so that reading is empty on every field the article treats and off-diagonal on a general one. The companion's bilinear is a current for a central field, its extension rests on which reading is chosen, and that choice is open.
 
-**The coupled case is the same pair in the mechanical variables, and the chart's contribution is the type table.** The connection enters as one additive central element, real in the temporal slot and central imaginary in the three spatial ones, so it joins the scale bracket and the phase bracket and neither frame bracket. The factorisation is exact, the pair is the free pair with $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A$ and $\mathcal E=-(\partial_{r'_t}S_{\tilde\Xi}-qa'_t)$, and $Q_{\mathrm{qnt}}$ is untouched because the scale is inert. The current is then invariant, the vorticity is $q\vec B$ exactly, the circulation is $h\,n+q\digamma_{\mathrm{flx}}$, and the frozen frame remains a restriction on the description and not a constraint. What the chart cannot carry is the algebra's second operator, and the reason is exact: the curvature term is a pure vector conjugated by the field, $\mathrm{Sc}$ is conjugation-invariant, so its scalar part vanishes identically and the pair cannot tell the two operators apart. The fork sits in the vector brackets the pair never reads, and a central field in a nonzero field strength solves the pair and not the algebra's equation.
+**The coupled case is the same pair in the mechanical variables, and the chart's contribution is the type table.** The connection enters as one additive central element, real in the temporal slot and central imaginary in the three spatial ones, so it joins the scale bracket and the phase bracket and neither frame bracket. The factorisation is exact, the pair is the free pair with $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+q\vec A$ and $\mathcal E=-(\partial_{r'_t}S_{\tilde\Xi}-qa'_t)$, and $\digamma_{\mathrm{qnt}}$ is untouched because the scale is inert. The current is then invariant, the vorticity is $q\vec B$ exactly, the circulation is $h\,n+q\digamma_{\mathrm{flx}}$, and the frozen frame remains a restriction on the description and not a constraint. What the chart cannot carry is the algebra's second operator, and the reason is exact: the curvature term is a pure vector conjugated by the field, $\mathrm{Sc}$ is conjugation-invariant, so its scalar part vanishes identically and the pair cannot tell the two operators apart. The fork sits in the vector brackets the pair never reads, and a central field in a nonzero field strength solves the pair and not the algebra's equation.
 
 ## Summary of Notation
 
@@ -625,8 +625,8 @@ The algebra's polar word degenerates on a central field: the scale is the amplit
 | $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\pi qA_{\imath}$ | The bracket's coefficient in the coupled case |
 | $\digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm{d}\vec l$ | Magnetic flux through a loop |
 | $\tilde F,\ \vec B$ | Field strength; $\vec B=\vec\nabla_\Phi\times\vec A$ |
-| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | Relativistic quantum potential; central and real |
-| $u=\ln \varrho$ | Logarithm of the amplitude; $Q_{\mathrm{qnt}}$ is read on $u$ |
+| $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | Relativistic quantum potential; central and real |
+| $u=\ln \varrho$ | Logarithm of the amplitude; $\digamma_{\mathrm{qnt}}$ is read on $u$ |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Quaternionic norm; on $\tilde\Xi$ it is $\Xi_t^{2}$ |
 | $\langle\tilde Q\rangle_{*}=\mathrm{Sc}(\tilde Q\tilde Q^{*})$ | Hermitian norm; on $\tilde\Xi$ it is $\rho_{\mathrm{num}}$ |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Polar modulus, the principal square root of $\langle\tilde\Xi\rangle_{\natural}$; complex, with $\varrho\,e^{i\theta_{\mathrm{pha}}}=\varrho$ on the centre |

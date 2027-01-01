@@ -141,7 +141,7 @@ For a pure shear, $\theta=0$ and $\partial_{\imath} T=0$, so $\sigma_{\mathrm{en
 
 ### What the quantum part could have contributed, and does not
 
-On the solutions of the polar form the entropy density of the state is zero — the state is pure — so the entropy current of this article is the zero element and the second law reads $0\ge0$. **A reader who expects $Q_{\mathrm{qnt}}$ to appear as a source in the production will not find it**, and the absence is a statement: gradient corrections do not dissipate.
+On the solutions of the polar form the entropy density of the state is zero — the state is pure — so the entropy current of this article is the zero element and the second law reads $0\ge0$. **A reader who expects $\digamma_{\mathrm{qnt}}$ to appear as a source in the production will not find it**, and the absence is a statement: gradient corrections do not dissipate.
 
 The conservation of the stress is a separate equation from the second law. With $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ and with the quantum part of the stress included, the conservation law is
 
@@ -149,10 +149,10 @@ $$
 \mathrm{Sc}\left((\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_\Psi\right)=0
 $$
 
-on the fields that solve the equation of motion, and it holds *because* the flow obeys the mass shell that $Q_{\mathrm{qnt}}$ modifies,
+on the fields that solve the equation of motion, and it holds *because* the flow obeys the mass shell that $\digamma_{\mathrm{qnt}}$ modifies,
 
 $$
-E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,Q_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,\digamma_{\mathrm{qnt}},
 $$
 
 quoted from The Klein–Gordon Equation in Biquaternionic Polar Variables. **The quantum potential appears in the mass shell and not in the production**, and that placement is the content of the polar-form article's derivation: the correction is what the flow has to satisfy, not what the flow leaks.
@@ -161,7 +161,7 @@ The quantum term changes which flows conserve the stress; it does not change how
 
 ### Where entropy production does come from: the two components
 
-In a state that is not pure — a state with a condensate and an excitation gas — the condensate's stress is the quantum one and the gas carries the entropy; the condensate's flow and the gas's flow are two elements, and their relative motion dissipates through mutual friction. **The dissipation is not proportional to $Q_{\mathrm{qnt}}$; it is proportional to the relative velocity and to a friction coefficient**, and $Q_{\mathrm{qnt}}$ enters only through the condensate's mass shell.
+In a state that is not pure — a state with a condensate and an excitation gas — the condensate's stress is the quantum one and the gas carries the entropy; the condensate's flow and the gas's flow are two elements, and their relative motion dissipates through mutual friction. **The dissipation is not proportional to $\digamma_{\mathrm{qnt}}$; it is proportional to the relative velocity and to a friction coefficient**, and $\digamma_{\mathrm{qnt}}$ enters only through the condensate's mass shell.
 
 This is the standard picture of a two-fluid system and it is [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html)'s subject. The article states the mechanism here for one reason: a reader who wants to know where the quantum part enters the second law should be told that it enters through the *coupling* and not through a source term. The entropy current of this article remains the single-component one; the two-component version is written by adding a second current and letting the two exchange momentum.
 
@@ -195,7 +195,7 @@ Established, and standard. That the entropy current is $s_{\mathrm{ent}}\gamma(e
 
 The corpus writes the entropy current as an *element* whose Hermiticity is the statement that its temporal slot is a density and not a displacement, and it writes the second law as the scalar part of the algebra's own divergence. The declaration is what makes the inequality real, and the declaration is the article's, in the sense that this is where the category makes it and every later article inherits it.
 
-Interpretation, and marked as such. That the quantum stress enters the constraint and not the production. This follows from the placement of $Q_{\mathrm{qnt}}$ in the mass shell, which is the polar-form article's result, and from the vanishing of the pure state's entropy; it is the corpus's reading of a standard fact about gradient corrections and it is not a new theorem.
+Interpretation, and marked as such. That the quantum stress enters the constraint and not the production. This follows from the placement of $\digamma_{\mathrm{qnt}}$ in the mass shell, which is the polar-form article's result, and from the vanishing of the pure state's entropy; it is the corpus's reading of a standard fact about gradient corrections and it is not a new theorem.
 
 Not claimed. That the production's first-order form is the whole story — it is not, and the relaxation structure is the dissipative article's. That the entropy current of a spin fluid is this one — it is not, and the spin article adds a term. That mutual friction has been derived here — it has not. That the functional of the coarse-graining article and the current of this article are the same object — they are not, and the section above says how they differ.
 
@@ -207,7 +207,7 @@ The self-contraction is the proper entropy density squared, $J_{\Phi,\mathrm{ent
 
 The second law is one divergence, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})=\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gamma v_{k})=\sigma_{\mathrm{ent}}\ge0$. An ideal fluid has $\sigma_{\mathrm{ent}}=0$ because $\sigma_{\mathrm{spc}}$ is constant along the flow; off equilibrium the production is $\sigma_{\mathrm{ent}}=T^{-1}(\zeta\theta^{2}+2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}+\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T)$ plus relaxation terms, a sum of squares whose sign is the non-negativity of the transport coefficients. Evaluated once at $T=2$, the three terms of the bracket are $\zeta\theta^{2}=0.025\,000$, $2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}=0.120\,000$ and $\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T=0.010\,000$, which is $\sigma_{\mathrm{ent}}=0.077\,500$ after the division by $T$.
 
-The quantum part does not enter the production. It enters the mass shell, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$, and the stress is conserved on the flows that obey it; the pure state has no entropy, so its current vanishes and the second law is saturated. Entropy from a quantum fluid comes from friction between the component that carries the quantum stress and the component that carries the entropy, which is [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html)'s subject and is not derived here.
+The quantum part does not enter the production. It enters the mass shell, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}$, and the stress is conserved on the flows that obey it; the pure state has no entropy, so its current vanishes and the second law is saturated. Entropy from a quantum fluid comes from friction between the component that carries the quantum stress and the component that carries the entropy, which is [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html)'s subject and is not derived here.
 
 The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html) is cited and not duplicated: it owns the state's entropy, this article owns the field's current, and the Hermiticity declaration made here is inherited by [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html), which writes no fresh $\mathrm{Re}$.
 
@@ -233,7 +233,7 @@ The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coar
 | $\tilde Q^{*}$ | The conjugation; $\tilde Q^{*}=\tilde Q$ is Hermiticity |
 | $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ | Energy–momentum element |
 | $w_{\mathrm{fl}}$, $p_{\mathrm{th}}$ | Energy density, thermal pressure |
-| $Q_{\mathrm{qnt}}$ | Quantum potential, with the minus sign |
+| $\digamma_{\mathrm{qnt}}$ | Quantum potential, with the minus sign |
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $\theta=\partial_{\imath} v_{\Phi,\imath}$ | Expansion |
 | $\sigma_{\mathrm{sh},\imath\jmath}$ | Shear of the flow, indices low |

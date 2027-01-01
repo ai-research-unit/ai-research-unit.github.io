@@ -8,7 +8,7 @@
 $$
 \boxed{\;\frac1N=0.333\ \text{(content)};\qquad
 \frac{1}{N^{2}}=0.111\ \text{(absent)};\qquad
-\text{the deletion is}\ \mathcal Q,\ \text{not a}\ 1/N\ \text{term}.\;}
+\text{the deletion is}\ \digamma_{\mathrm{qnt}},\ \text{not a}\ 1/N\ \text{term}.\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -30,7 +30,7 @@ The entropy is additive across factors because the Gaussian measure factorises. 
 The corner's coordinate is $1/N$. Its only deletion is the quantum potential
 
 $$
-\mathcal Q=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -77,7 +77,7 @@ term rather than a series.
 ## What the Article Does Not Claim
 
 - It does not claim $1/N$ is undefined; it is a ratio of integers.
-- It does not claim nothing is deleted; $\mathcal Q$ is.
+- It does not claim nothing is deleted; $\digamma_{\mathrm{qnt}}$ is.
 - It does not claim the strong sector's series is absent; there it exists and is truncated.
 - It does not claim the counting is wrong; it claims it counts copies.
 

@@ -159,7 +159,7 @@ the non-relativistic dispersion in the corpus's letters, and the same two number
 
 ### The other term, and why it is absent
 
-The corpus's polar article's amplitude equation carries a quantum potential $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}$, which is $O(\epsilon^{2})$ against the kinetic energy and $O(\delta^{2})$ against the rest energy. **For a plane wave the amplitude is constant, so that term vanishes identically and the only truncation left is the kinetic one made above.** That is why the present article and the non-quantum-limit article do not disagree about the same equation: they discard different terms, and for the mode treated here the other term is not merely small but zero.
+The corpus's polar article's amplitude equation carries a quantum potential $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}$, which is $O(\epsilon^{2})$ against the kinetic energy and $O(\delta^{2})$ against the rest energy. **For a plane wave the amplitude is constant, so that term vanishes identically and the only truncation left is the kinetic one made above.** That is why the present article and the non-quantum-limit article do not disagree about the same equation: they discard different terms, and for the mode treated here the other term is not merely small but zero.
 
 ## The Two Answers, Side by Side
 

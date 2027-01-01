@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/index-and-notation-conventions.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/physics-units-and-the-original-planck-units.html</loc>
@@ -590,7 +590,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-local-thermal-state-of-a-fluid.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-chemical-potential-is-the-phases-frequency.html</loc>
@@ -598,11 +598,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-equation-of-state-in-biquaternion-form.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-local-entropy-current.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/covariant-local-equilibrium-and-tolman-temperature.html</loc>
@@ -610,7 +610,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html</loc>
@@ -618,11 +618,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html</loc>
@@ -766,6 +766,10 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content.html</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -1166,7 +1170,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-current-algebra.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html</loc>
@@ -1190,23 +1194,23 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-massless-fluid-where-the-label-and-value-charts-both-fail.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-klein-gordon-equation-in-biquaternionic-polar-variables.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spin-zero-fluid.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-charged-spin-zero-fluid.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-quantum-stress-tensor-of-the-biquaternion-scalar-field.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-dirac-equation-in-biquaternionic-polar-variables.html</loc>
@@ -1226,7 +1230,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spin-half-fluid-of-the-biquaternion-dirac-field.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spin-half-fluid-and-the-takabayasi-correspondence.html</loc>
@@ -1238,7 +1242,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/five-steps-from-a-lagrangian-to-fluid-equations.html</loc>
@@ -1246,7 +1250,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spare-derivative-in-the-polar-chart.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances.html</loc>
@@ -1254,19 +1258,19 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/schrodinger-fluid-equations-from-the-polar-action.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/charged-schrodinger-fluid-equations-from-the-polar-action.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-euler-and-continuity-equations-in-biquaternionic-form.html</loc>
@@ -1290,7 +1294,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-fluid-wave-correspondence-which-constant-each-field-carries.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-clebsch-potentials-and-the-rank-of-the-vorticity.html</loc>
@@ -1302,7 +1306,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/interacting-bose-gases-condensate-and-depletion.html</loc>
@@ -1310,11 +1314,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-wigner-function-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/relativistic-wigner-function-and-quantum-kinetics.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/causal-dissipative-fluid-physics-in-biquaternionic-form.html</loc>
@@ -1330,7 +1334,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-two-fluid-model-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-internal-lie-algebra-of-the-material-sector-is-compact.html</loc>
@@ -1434,7 +1438,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/worked-case-the-schrodinger-equation-and-the-central-switch.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-action-and-the-informational-sector-what-the-lagrangian-fixes-and-what-the-state-adds.html</loc>
@@ -1446,7 +1450,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-field-equation-and-the-informational-sector-the-dynamics-the-state-obeys.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-fluid-equations-and-the-informational-sector-the-local-entropy-current.html</loc>
@@ -3466,7 +3470,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-non-quantum-limit-of-the-biquaternion-model.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop.html</loc>
@@ -3486,7 +3490,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-dirac-equation-in-the-non-quantum-limit.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea.html</loc>
@@ -3494,11 +3498,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust.html</loc>
@@ -3550,7 +3554,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-schrodinger-equation-in-biquaternionic-polar-variables.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-fourier-transform-and-the-schrodinger-equation-in-biquaternionic-form.html</loc>
@@ -3602,7 +3606,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-schrodinger-equation-in-the-non-quantum-limit.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-non-quantum-limit-of-the-action-principle-and-the-lagrangian.html</loc>
@@ -3706,7 +3710,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index.html</loc>
@@ -3842,7 +3846,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/worked-case-the-non-relativistic-limit-of-a-scalar-mode.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/worked-case-the-three-states-of-a-massive-vector-at-rest.html</loc>
@@ -3858,7 +3862,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html</loc>
@@ -3906,7 +3910,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-free-fluids-three-charts-and-no-source.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source.html</loc>
@@ -3930,7 +3934,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/wave-particle-duality-and-the-fourier-transform.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/wave-particle-duality-and-the-count-of-degrees-of-freedom.html</loc>
@@ -4026,7 +4030,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html</loc>
@@ -4034,7 +4038,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything.html</loc>
@@ -4046,7 +4050,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census.html</loc>
@@ -5850,7 +5854,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-nodal-set-and-quantized-circulation.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element.html</loc>
@@ -6486,7 +6490,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-chemical-potential-is-the-phases-frequency_simplified.html</loc>
@@ -6494,11 +6498,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-equation-of-state-in-biquaternion-form_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-local-entropy-current_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/covariant-local-equilibrium-and-tolman-temperature_simplified.html</loc>
@@ -6506,7 +6510,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it_simplified.html</loc>
@@ -6514,11 +6518,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert_simplified.html</loc>
@@ -6662,6 +6666,10 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/worked-case-the-record-criterion-fixed-by-the-channel-and-no-lower-rung_simplified.html</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-spacetime-medium-and-the-probability-fluid-constitutive-response-constituent-substance-and-the-excitation-content_simplified.html</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
@@ -7062,7 +7070,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-current-algebra_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-uniqueness-of-the-spin-half-fluid_simplified.html</loc>
@@ -7086,23 +7094,23 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-massless-fluid-where-the-label-and-value-charts-both-fail_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-klein-gordon-equation-in-biquaternionic-polar-variables_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-spin-zero-fluid_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-charged-spin-zero-fluid_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-quantum-stress-tensor-of-the-biquaternion-scalar-field_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-dirac-equation-in-biquaternionic-polar-variables_simplified.html</loc>
@@ -7134,7 +7142,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/five-steps-from-a-lagrangian-to-fluid-equations_simplified.html</loc>
@@ -7142,7 +7150,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-spare-derivative-in-the-polar-chart_simplified.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances_simplified.html</loc>
@@ -7150,19 +7158,19 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band_simplified.html</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/schrodinger-fluid-equations-from-the-polar-action_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/charged-schrodinger-fluid-equations-from-the-polar-action_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient_simplified.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-euler-and-continuity-equations-in-biquaternionic-form_simplified.html</loc>
@@ -7186,7 +7194,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-fluid-wave-correspondence-which-constant-each-field-carries_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-clebsch-potentials-and-the-rank-of-the-vorticity_simplified.html</loc>
@@ -7198,7 +7206,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map_simplified.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/interacting-bose-gases-condensate-and-depletion_simplified.html</loc>
@@ -7206,11 +7214,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-wigner-function-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/relativistic-wigner-function-and-quantum-kinetics_simplified.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/causal-dissipative-fluid-physics-in-biquaternionic-form_simplified.html</loc>
@@ -9346,7 +9354,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-quantum-limit-of-the-biquaternion-model_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop_simplified.html</loc>
@@ -9374,11 +9382,11 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport_simplified.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-klein-gordon-equation-in-the-non-quantum-limit_simplified.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust_simplified.html</loc>
@@ -9430,7 +9438,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-schrodinger-equation-in-biquaternionic-polar-variables_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-fourier-transform-and-the-schrodinger-equation-in-biquaternionic-form_simplified.html</loc>
@@ -9482,7 +9490,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-schrodinger-equation-in-the-non-quantum-limit_simplified.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-quantum-limit-of-the-action-principle-and-the-lagrangian_simplified.html</loc>
@@ -9678,7 +9686,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-force-free-trajectory-the-guidance-equation-with-no-connection_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics_simplified.html</loc>
@@ -9750,7 +9758,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/wave-particle-duality-and-the-fourier-transform_simplified.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/wave-particle-duality-and-the-count-of-degrees-of-freedom_simplified.html</loc>
@@ -9846,7 +9854,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram_simplified.html</loc>
@@ -9854,7 +9862,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything_simplified.html</loc>
@@ -9866,7 +9874,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/four-corners-on-four-coordinates-the-only-category-without-a-composite_simplified.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census_simplified.html</loc>
@@ -11674,7 +11682,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-nodal-set-and-quantized-circulation_simplified.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-non-regular-non-radial-stratum-in-the-informational-sector-the-zero-element_simplified.html</loc>

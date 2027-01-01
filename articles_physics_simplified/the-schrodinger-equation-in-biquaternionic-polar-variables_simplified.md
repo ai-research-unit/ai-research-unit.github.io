@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** Substituting the polar form $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ of one complex number into $i\,\partial_{r'_t}\Xi=\left(-\frac{1}{4\pi m}\Delta_\Phi+2\pi V\right)\Xi$ turns the equation into two real brackets equated to the conjugated operator, and in the constant setting the propagator is a pure phase whose rate is the energy. The field has one amplitude, one phase, one rate, and an exact Madelung pair follows from the same substitution with nothing dropped.
 
-**Symbols:** $\varrho>0$ the amplitude; $\theta_{\mathrm{pha}}$ the phase; $S=\theta_{\mathrm{pha}}/(2\pi)$ the action variable; $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ the real operator in the operator setting and $2\pi E$ in the constant setting; $E$ the energy, a real constant; $V$ the real potential; $m$ the mass; $Q$ the quantum potential; $\vec j$ the current; $\nu_m$ the mass frequency.
+**Symbols:** $\varrho>0$ the amplitude; $\theta_{\mathrm{pha}}$ the phase; $S=\theta_{\mathrm{pha}}/(2\pi)$ the action variable; $-\frac{1}{4\pi m}\Delta_\Phi+2\pi V$ the real operator in the operator setting and $2\pi E$ in the constant setting; $E$ the energy, a real constant; $V$ the real potential; $m$ the mass; $\digamma_{\mathrm{qnt}}$ the quantum potential; $\vec j$ the current; $\nu_m$ the mass frequency.
 
 ## The Load-Bearing Ideas
 
@@ -40,12 +40,12 @@ For a plane wave $\Xi=\Xi_{0}e^{i(\vec k\cdot\vec r-\omega t')}$ the operator se
 Put $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $S=\theta_{\mathrm{pha}}/(2\pi)$ and separate real and imaginary parts:
 
 $$
-\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+Q=0,\qquad
+\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+\digamma_{\mathrm{qnt}}=0,\qquad
 \frac{\partial \varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot\Bigl(\varrho^{2}\frac{\vec\nabla_\Phi S}{m}\Bigr)=0,
-\qquad Q=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi \varrho}{\varrho}.
+\qquad \digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi \varrho}{\varrho}.
 $$
 
-The first is a Hamilton–Jacobi equation with one extra term, the second a continuity equation for $\rho=\varrho^{2}$, and **neither is an approximation**: no small parameter is expanded and the only place the pair fails is the nodal set, where $\varrho$ vanishes and $Q$ is undefined. The second derivative in $Q$ is spatial and not temporal because the equation is first order in time and second order in space, which is a fact about the equation and not a choice of notation.
+The first is a Hamilton–Jacobi equation with one extra term, the second a continuity equation for $\rho=\varrho^{2}$, and **neither is an approximation**: no small parameter is expanded and the only place the pair fails is the nodal set, where $\varrho$ vanishes and $\digamma_{\mathrm{qnt}}$ is undefined. The second derivative in $\digamma_{\mathrm{qnt}}$ is spatial and not temporal because the equation is first order in time and second order in space, which is a fact about the equation and not a choice of notation.
 
 ### 5. The current, the irrotational flow, and what is absent
 
@@ -67,7 +67,7 @@ The probability fluid (as well as the pilot wave) is a reading — an optional a
 1. One differentiation puts the polar form into the equation as two brackets, a real amplitude rate and an imaginary phase rate, exactly and with nothing dropped.
 2. In the constant setting the propagator is a pure phase $e^{-i2\pi Et'}$: the amplitude is frozen and the energy is the one rate.
 3. The plane-wave frequency is $2\pi E$, so the dispersion relation defines the frequency rather than constraining the field.
-4. The operator setting gives the exact Madelung pair, a quantum Hamilton–Jacobi equation and a continuity equation, with a spatial quantum potential $Q=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}$.
+4. The operator setting gives the exact Madelung pair, a quantum Hamilton–Jacobi equation and a continuity equation, with a spatial quantum potential $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}$.
 5. The current is $\varrho^{2}\vec\nabla_\Phi S/m$, the flow is irrotational, and a scalar field carries no spin density to be conserved.
 
 ## One-Sentence Version

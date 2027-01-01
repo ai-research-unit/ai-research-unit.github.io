@@ -37,7 +37,7 @@ is the same theory for every $N$: a multiplicity that multiplies nothing. The li
 ### 4. The one term still deleted
 
 $$
-\mathcal Q=\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\digamma_{\mathrm{qnt}}=\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 the quantum potential. It vanishes when the field is mean-field classical, because the $N$ copies average. It is the only term the corner deletes. The non-planar weights and the topological series were never there to delete.
@@ -49,7 +49,7 @@ the quantum potential. It vanishes when the field is mean-field classical, becau
 | $1/N$ at $N=3$ | $0.333$ | $0.333$ |
 | $g^{2}N$ | $\lambda\neq0$ | $0$ |
 | non-planar weight | $1/N^{2}=0.111$ | $0$ (no diagram) |
-| deleted term | planar-order remainder | $\mathcal Q$ only |
+| deleted term | planar-order remainder | $\digamma_{\mathrm{qnt}}$ only |
 
 The same numeral $0.333$ in both columns, and only one of them is a correction's size.
 
@@ -79,7 +79,7 @@ single term, and the constraint that was meant to organise it has nothing to org
 ## What the Article Does Not Claim
 
 - It does not claim the planar limit is wrong; it claims it cannot be stated without a coupling.
-- It does not claim the corner deletes nothing; it deletes $\mathcal Q$.
+- It does not claim the corner deletes nothing; it deletes $\digamma_{\mathrm{qnt}}$.
 - It does not claim $1/N$ is meaningless; it is a number about content.
 - It does not claim $N_c\to\infty$ is a theory here; it is a statement about a symbol.
 

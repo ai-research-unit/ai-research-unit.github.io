@@ -83,10 +83,10 @@ The approximation needs a domain and the limit does not. The Gaussian ratio $\rh
 |---|---|---|
 | the operation | $\epsilon\to0$, formal | keep terms to order $N$ |
 | taken on | a family of solutions with one phase | one solution, one region |
-| what survives | eikonal, and the exact continuity | eikonal, the amplitude correction, and $Q$ at $N=2$ |
+| what survives | eikonal, and the exact continuity | eikonal, the amplitude correction, and $\digamma_{\mathrm{qnt}}$ at $N=2$ |
 | the error | a discarded term, not bounded | order $\epsilon^{N+1}$ in the region |
 | fails at | nowhere; the passage is formal | caustics, and a fast-varying amplitude |
-| who needs it | the twelve limit articles | the Fourier articles, which price $Q$ |
+| who needs it | the twelve limit articles | the Fourier articles, which price $\digamma_{\mathrm{qnt}}$ |
 
 The words are not interchangeable in a sentence. "In the non-quantum limit the phase obeys Hamilton–Jacobi" is a statement about equations. "To second order the phase obeys Hamilton–Jacobi with the quantum potential" is a statement about a solution on a region. The first needs no length; the second needs $L$.
 
@@ -185,13 +185,13 @@ $$
 \partial_t A^{2}+\vec\nabla_\Phi\cdot\left(\frac{A^{2}\vec\nabla_\Phi S}{m}\right)=0 .
 $$
 
-Drop the third term of the first. It is the quantum potential $Q$, and its size against the kinetic term is the criterion:
+Drop the third term of the first. It is the quantum potential $\digamma_{\mathrm{qnt}}$, and its size against the kinetic term is the criterion:
 
 $$
-\frac{\lvert Q\rvert}{\lvert\vec\nabla_\Phi S\rvert^{2}/2m}=\frac{1}{(2\pi)^{2} p^{2}L^{2}}=\epsilon^{2} .
+\frac{\lvert \digamma_{\mathrm{qnt}}\rvert}{\lvert\vec\nabla_\Phi S\rvert^{2}/2m}=\frac{1}{(2\pi)^{2} p^{2}L^{2}}=\epsilon^{2} .
 $$
 
-When it is small the phase equation is Hamilton–Jacobi and the continuity equation is untouched, because it never contained $Q$:
+When it is small the phase equation is Hamilton–Jacobi and the continuity equation is untouched, because it never contained $\digamma_{\mathrm{qnt}}$:
 
 $$
 \partial_t S+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V=0 ,
@@ -222,7 +222,7 @@ A Gaussian waist gives the ratio in closed form. Take $A=\exp\left(-x^{2}/(4\sig
 $$
 \rho(x)=\epsilon^{2}\left\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\right\rvert ,
 \qquad
-\rho=\frac{\lvert Q\rvert}{E-V} .
+\rho=\frac{\lvert \digamma_{\mathrm{qnt}}\rvert}{E-V} .
 $$
 
 | $\lvert x\rvert/\sigma$ | $0$ | $1$ | $\sqrt{2}$ | $2$ | $3$ |
@@ -275,7 +275,7 @@ What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When 
 | $\rho=\frac{1}{4\pi^{2}\nu_{\Phi}^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert$ | The quantum potential over the kinetic energy; the error of the limit |
 | $N$ | The order kept by the approximation; the limit keeps order $0$ in the phase equation and all orders in the continuity equation |
 | $\epsilon^{N+1}$ | The size of the remainder the approximation drops |
-| $Q=-\frac{m}{8\pi^{2}\nu_m^{2}}\frac{\Delta_\Phi A}{A}$ | The quantum potential; central, real, and the term the limit drops |
+| $\digamma_{\mathrm{qnt}}=-\frac{m}{8\pi^{2}\nu_m^{2}}\frac{\Delta_\Phi A}{A}$ | The quantum potential; central, real, and the term the limit drops |
 | $\nu_{\Phi}=\lvert\vec p\rvert$, $\nu_m=m$ | The momentum and mass wave numbers; the action constant is one, so a wave number and the momentum it counts are one number |
 | $\beta=\lvert\vec v\rvert$ | The parameter of the other limit, internal to $\tilde V_{\Phi}$ |
 

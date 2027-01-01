@@ -75,15 +75,15 @@ Evaluated once, with $\zeta=0.1$, $\theta=0.5$, $\digamma_{\mathrm{vis}}=0.2$, $
 
 ### 6. The quantum part enters the constraint, not the production
 
-On the solutions of the polar form the state is pure, so its entropy density is zero, the entropy current is the zero element and the second law reads $0\ge0$. A reader who expects $Q_{\mathrm{qnt}}$ to appear as a source in the production will not find it, and the absence is a statement: gradient corrections do not dissipate. Stress conservation is a separate equation: with $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ ($w_{\mathrm{fl}}$ the energy density, $\vec S_{\mathrm P}$ the momentum flux) and the quantum part of the stress included, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_\Psi)=0$ on the fields solving the equation of motion, and it holds *because* the flow obeys the mass shell that $Q_{\mathrm{qnt}}$ modifies,
+On the solutions of the polar form the state is pure, so its entropy density is zero, the entropy current is the zero element and the second law reads $0\ge0$. A reader who expects $\digamma_{\mathrm{qnt}}$ to appear as a source in the production will not find it, and the absence is a statement: gradient corrections do not dissipate. Stress conservation is a separate equation: with $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ ($w_{\mathrm{fl}}$ the energy density, $\vec S_{\mathrm P}$ the momentum flux) and the quantum part of the stress included, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_\Psi)=0$ on the fields solving the equation of motion, and it holds *because* the flow obeys the mass shell that $\digamma_{\mathrm{qnt}}$ modifies,
 
 $$
-E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}},
 $$
 
 so the quantum potential appears in the shell and not in the production — the correction is what the flow has to satisfy, not what the flow leaks. The quantum term changes which flows conserve the stress; it does not change how much entropy a given flow produces.
 
-Where production does come from, in an impure state (a condensate plus an excitation gas): the condensate carries the quantum stress and the gas the entropy, and their relative motion dissipates through mutual friction — proportional to the relative velocity and a friction coefficient, not to $Q_{\mathrm{qnt}}$, which enters only through the condensate's mass shell. The derivation of mutual friction from the rotor's equation of motion is not in the category, and the article marks it open. The entropy current here remains the single-component one; the two-component version adds a second current and lets the two exchange momentum; the spin fluid's current is not this one either, gaining a term from a second chemical potential.
+Where production does come from, in an impure state (a condensate plus an excitation gas): the condensate carries the quantum stress and the gas the entropy, and their relative motion dissipates through mutual friction — proportional to the relative velocity and a friction coefficient, not to $\digamma_{\mathrm{qnt}}$, which enters only through the condensate's mass shell. The derivation of mutual friction from the rotor's equation of motion is not in the category, and the article marks it open. The entropy current here remains the single-component one; the two-component version adds a second current and lets the two exchange momentum; the spin fluid's current is not this one either, gaining a term from a second chemical potential.
 
 ## What the Article Does Not Claim
 

@@ -141,21 +141,21 @@ so the phase's rate is $2\pi$ times the energy and the parenthesis of the displa
 **For the operator setting the two brackets are a Hamilton–Jacobi equation and a continuity equation, both exact.** Put $\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ into the display and separate the real and the imaginary parts:
 
 $$
-\boxed{\;\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+Q=0,\qquad
+\boxed{\;\frac{\partial S}{\partial t'}+\frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V+\digamma_{\mathrm{qnt}}=0,\qquad
 \frac{\partial \varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot\Bigl(\varrho^{2}\frac{\vec\nabla_\Phi S}{m}\Bigr)=0,\;}
 $$
 
 with the quantum potential
 
 $$
-Q=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi \varrho}{\varrho}.
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi \varrho}{\varrho}.
 $$
 
-**The first is a Hamilton–Jacobi equation with one extra term, and the second is a continuity equation for $\rho=\varrho^{2}$.** Together they are the standard Madelung fluid: the first is the guidance equation of the de Broglie–Bohm reading, with $Q$ the term that separates it from classical Hamilton–Jacobi, and the second is the conservation of the density along the guidance flow. Takabayasi read the same pair as a fluid formulation and Bohm as a trajectory theory.
+**The first is a Hamilton–Jacobi equation with one extra term, and the second is a continuity equation for $\rho=\varrho^{2}$.** Together they are the standard Madelung fluid: the first is the guidance equation of the de Broglie–Bohm reading, with $\digamma_{\mathrm{qnt}}$ the term that separates it from classical Hamilton–Jacobi, and the second is the conservation of the density along the guidance flow. Takabayasi read the same pair as a fluid formulation and Bohm as a trajectory theory.
 
-**The operator in the quantum potential is the Laplacian and not the d'Alembertian.** The equation is first order in time and second order in space, so the second derivative in $Q$ is the spatial one and the temporal derivative never enters it. That is a fact about the equation and not a choice of notation.
+**The operator in the quantum potential is the Laplacian and not the d'Alembertian.** The equation is first order in time and second order in space, so the second derivative in $\digamma_{\mathrm{qnt}}$ is the spatial one and the temporal derivative never enters it. That is a fact about the equation and not a choice of notation.
 
-**The pair is equivalent to the equation, and neither half is an approximation.** The real part says that the phase's gradient is the momentum; the imaginary part says that the density is conserved. Neither is expanded in a small parameter, and the only place the pair fails is the nodal set, where $\varrho$ vanishes and $Q$ is undefined.
+**The pair is equivalent to the equation, and neither half is an approximation.** The real part says that the phase's gradient is the momentum; the imaginary part says that the density is conserved. Neither is expanded in a small parameter, and the only place the pair fails is the nodal set, where $\varrho$ vanishes and $\digamma_{\mathrm{qnt}}$ is undefined.
 
 **The pair was checked on a Gaussian packet.** For the free packet $\Xi=(1+\tau)^{-1/2}\exp(-x^{2}/(2\sigma^{2}(1+\tau)))$ with $\tau=i\hbar t'/(m\sigma^{2})$, the equation's residual is below $5\times10^{-9}$, the Hamilton–Jacobi identity holds to $2\times10^{-12}$ at every point sampled and at every time, and the continuity residual $\lvert\partial_{t'}\rho+\vec\nabla_\Phi\cdot\vec j\rvert$ stays below $1.4\times10^{-8}$ against terms of size $1.2\times10^{-2}$, a relative residual of $10^{-6}$.
 
@@ -204,7 +204,7 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 
 ## Open Questions
 
-**1. The reading of the quantum potential.** Whether $Q$ is a potential in the same sense as $V$, or a term that records the curvature of the amplitude and nothing more, is not settled here. That reading is optional: the probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading is stated in [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
+**1. The reading of the quantum potential.** Whether $\digamma_{\mathrm{qnt}}$ is a potential in the same sense as $V$, or a term that records the curvature of the amplitude and nothing more, is not settled here. That reading is optional: the probability fluid (as well as the pilot wave) is a reading — an optional approach, and there is nothing wrong with an optional approach. The reading is stated in [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), §*The Probability Fluid and the Pilot Wave*.
 
 **2. The relativistic companion.** Whether this equation, with its absent mass shell, is the non-relativistic limit of the biquaternionic Klein–Gordon equation is not checked here. The second-order companion's mass shell is the natural comparison, and the passage from two branches to one is the subject of *The Klein–Gordon Equation in the Non-Quantum Limit*.
 
@@ -220,7 +220,7 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 
 **The propagator.** In the constant setting $\Xi(t')=e^{-i2\pi E t'}\Xi(0)$: a pure phase, modulus frozen, angle running at $-2\pi E$. One rate, the energy, and no gap.
 
-**The pair.** $\partial_{t'}S+\lvert\vec\nabla_\Phi S\rvert^{2}/2m+V+Q=0$ and $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S/m)=0$, with $Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$: Madelung's pair, exact, and equivalent to the equation off the nodal set.
+**The pair.** $\partial_{t'}S+\lvert\vec\nabla_\Phi S\rvert^{2}/2m+V+\digamma_{\mathrm{qnt}}=0$ and $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S/m)=0$, with $\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$: Madelung's pair, exact, and equivalent to the equation off the nodal set.
 
 **The current.** $\vec j=\varrho^{2}\vec\nabla_\Phi S/m$, irrotational away from nodes, and $\rho=\varrho^{2}$ positive by construction.
 
@@ -244,7 +244,7 @@ and the circulation around any closed loop that encloses no node vanishes. The e
 | $\Delta_\Phi$ | Spatial Laplacian, $\sum_{k}\partial^{2}_{r_k}$ |
 | $\hbar=1/(2\pi)$ | The corpus setting at $h=1$ |
 | $E$ | the energy, a fixed real number in the constant setting; the operator is $2\pi E$ |
-| $Q=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$ | The quantum potential |
+| $\digamma_{\mathrm{qnt}}=-\Delta_\Phi\varrho/(8\pi^{2}m\varrho)$ | The quantum potential |
 | $E=k^{2}/(8\pi^{2}m)+V$ | The energy of a plane wave of wave number $k$ |
 
 **On the rotor.** The four-factor word $\Xi=\varrho e^{i\theta_{\mathrm{pha}}}U_{\mathrm b}u_{\mathrm r}$ does not appear in this article. It is the parametrisation of a field that carries a vector part, it is treated in *The Complete Polar Decomposition of an N-Regular Biquaternion*, and its Bose-like reading of a precessing frame belongs to the two-component case.

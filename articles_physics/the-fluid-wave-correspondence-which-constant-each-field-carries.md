@@ -58,7 +58,7 @@ So the folk statement is one condition on the velocity and two on the force, and
 With $\digamma_{\mathrm{acc}}$ arbitrary, the $Ξ_{\mathrm{wfn}}$ built from the flow obeys a Schrödinger equation whose potential is whatever $\digamma_{\mathrm{acc}}$ happens to be. For the fluid to be the reading of a wave equation of the theory's form, the potential must be
 
 $$
-\digamma_{\mathrm{acc}}=\frac{V(\rho_{\mathrm{num}})}{m}+\frac{Q_{\mathrm{qnt}}}{m} ,
+\digamma_{\mathrm{acc}}=\frac{V(\rho_{\mathrm{num}})}{m}+\frac{\digamma_{\mathrm{qnt}}}{m} ,
 $$
 
 a function of the density plus the quantum term. Miss the first and the fluid is the reading of an equation with an external potential, which is linear and is not a law of the fluid; miss the second and the equation is nonlocal. [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html) exhibits the first failure with a number.
@@ -170,7 +170,7 @@ The reading's two denials are one statement: the reading is a re-coordinatisatio
 | $S$ | Action; the phase is $2\pi S$ |
 | $V(\rho_{\mathrm{num}})$ | Nonlinear term of the reverse map |
 | $p_{\mathrm{th}}$ | Thermodynamic pressure |
-| $Q_{\mathrm{qnt}}$ | Quantum potential |
+| $\digamma_{\mathrm{qnt}}$ | Quantum potential |
 | $\vec\omega_{\mathrm{vrt}}$ | Vorticity |
 | $\digamma_{\mathrm{kin}}$ | Kinematic viscosity |
 | $\omicron_{\mathrm{aux}}$ | Auxiliary wave function of the KdV scattering problem |

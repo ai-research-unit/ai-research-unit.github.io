@@ -101,7 +101,7 @@ One letter, three objects — the worst collision in the corpus: the polar frame
 
 ### 6. The count: one substitution, three untouched objects
 
-Minimal coupling is $\vec v\mapsto\vec v_{\mathrm{mech}}$ and nothing else. Three objects stay free: the **gradient energy** (it carries the amplitude), the **quantum potential and stress** with $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}}$, and the **mass shell's right side** $-1-2Q_{\mathrm{qnt}}/m$. **The count is the content**: a term added to the action changes the number of objects, a substitution cannot — which is the difference between "the charge couples" and "the equation changed", and is invisible equation by equation.
+Minimal coupling is $\vec v\mapsto\vec v_{\mathrm{mech}}$ and nothing else. Three objects stay free: the **gradient energy** (it carries the amplitude), the **quantum potential and stress** with $\partial_j\sigma_{\mathrm{qnt},j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}\digamma_{\mathrm{qnt}}$, and the **mass shell's right side** $-1-2\digamma_{\mathrm{qnt}}/m$. **The count is the content**: a term added to the action changes the number of objects, a substitution cannot — which is the difference between "the charge couples" and "the equation changed", and is invisible equation by equation.
 
 ### 7. The classical layer, and which columns move
 

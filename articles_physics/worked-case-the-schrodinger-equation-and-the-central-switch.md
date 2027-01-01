@@ -197,7 +197,7 @@ The velocity is the phase gradient over the mass; it is irrotational away from n
 **The polar pair.** The real and imaginary parts of the equation are the exact Madelung pair,
 
 $$
-\partial_{r'_t}S+\frac{|\vec\nabla_\Phi S|^{2}}{2m}+V+Q=0,
+\partial_{r'_t}S+\frac{|\vec\nabla_\Phi S|^{2}}{2m}+V+\digamma_{\mathrm{qnt}}=0,
 \qquad
 \partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\left(\rho\frac{\vec\nabla_\Phi S}{m}\right)=0,
 $$
@@ -205,7 +205,7 @@ $$
 with the quantum potential
 
 $$
-Q=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}.
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi\varrho}{\varrho}.
 $$
 
 The first line is the Hamilton–Jacobi equation with the quantum potential; the second is the continuity equation. Both are exact off the nodal set and neither is an approximation. The pair is a material-sector calculation: it reads the density and the phase, and it contains no state on the Bloch ball and no spin.
@@ -470,7 +470,7 @@ The pair is the Hermitian energy Hamiltonian $\tilde H_{\Psi,\mathrm{ham}}=H_E e
 | $\rho=|\Xi|^{2}=\mathrm{Sc}(\Xi^{*}\Xi)$ | scalar density; position Born weight |
 | $\vec j=\frac{1}{4\pi m i}(\Xi^{*}\vec\nabla_\Phi\Xi-\Xi\vec\nabla_\Phi\Xi^{*})=\rho\frac{\vec\nabla_\Phi S}{m}$ | scalar probability current |
 | $\Xi=\varrho e^{i\theta_{\mathrm{pha}}}$, $S=\theta_{\mathrm{pha}}/(2\pi)$ | polar word; amplitude and action |
-| $Q=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}$ | quantum potential of the Madelung pair |
+| $\digamma_{\mathrm{qnt}}=-\frac{\Delta_\Phi\varrho}{8\pi^{2}m\varrho}$ | quantum potential of the Madelung pair |
 | $\vec p=\vec k/(2\pi)$ | de Broglie momentum |
 | $E=\frac{\vec p^{\,2}}{2m}+V=\frac{k^{2}}{8\pi^{2}m}+V$ | energy of a plane wave |
 | $\omega=2\pi E$ | frequency; phase rate |

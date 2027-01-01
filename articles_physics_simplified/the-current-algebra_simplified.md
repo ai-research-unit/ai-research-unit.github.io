@@ -33,7 +33,7 @@ $$
 \langle\tilde J_{\Phi}\rangle_{\natural}=-\rho_{\mathrm{num}}^{2},
 $$
 
-so the current is a timelike element of fixed square and the density is its modulus: the current carries four of the eight parameters and its length carries one of those four, which is why a fluid can be described by a density and a direction and why the other four parameters need another bilinear. The scalar case is the exception: with the boost collapsed the formula returns the rest velocity, the fluid's velocity is the phase gradient instead, and the current's norm then carries the quantum term, $\langle\tilde J_{\Phi}\rangle_{\natural}=-\rho_{\mathrm{num}}^{2}(1+2Q_{\mathrm{qnt}}/m)$, the display giving $-2.8561$ against $\rho_{\mathrm{num}}^{2}=2.8561$ on the same element.
+so the current is a timelike element of fixed square and the density is its modulus: the current carries four of the eight parameters and its length carries one of those four, which is why a fluid can be described by a density and a direction and why the other four parameters need another bilinear. The scalar case is the exception: with the boost collapsed the formula returns the rest velocity, the fluid's velocity is the phase gradient instead, and the current's norm then carries the quantum term, $\langle\tilde J_{\Phi}\rangle_{\natural}=-\rho_{\mathrm{num}}^{2}(1+2\digamma_{\mathrm{qnt}}/m)$, the display giving $-2.8561$ against $\rho_{\mathrm{num}}^{2}=2.8561$ on the same element.
 
 ### 3. The mirror bilinear re-reads scale and boost
 

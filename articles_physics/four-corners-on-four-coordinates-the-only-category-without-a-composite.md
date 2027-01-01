@@ -41,7 +41,7 @@ The four coordinates are the four ways the layer can be scaled, and each has a c
 | classical limit | $\varepsilon_{\mathrm{cls}}$ | the vacuum energy, a constant | $0$ |
 | non-relativistic | $v$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | the packet's diffraction | $6.1\times10^{-12}$ |
-| mean field | $1/N$ | the quantum potential $\mathcal Q$ | $0.333$ |
+| mean field | $1/N$ | the quantum potential $\digamma_{\mathrm{qnt}}$ | $0.333$ |
 
 **What a coordinate is.** A parameter that can be varied while the content is held fixed: $\varepsilon_{\mathrm{cls}}$ in the density,
 $v$ in the solution, $\lambda_m/L$ in the apparatus, $N$ in the colour label. Each is a knob the layer does not
@@ -103,7 +103,7 @@ The density is where each corner's deleted term lives, and the four terms have f
 
 **The four deletions.** The action corner's term is the constant $\tfrac12\mathrm{tr}\ln G^{-1}$; the speed
 corner's is $p^{4}/8m^{3}$; the length corner's is the packet's diffraction, of order $\varepsilon_{\mathrm{ad}}$; the
-multiplicity corner's is the quantum potential $\mathcal Q$. Four terms, four coefficients.
+multiplicity corner's is the quantum potential $\digamma_{\mathrm{qnt}}$. Four terms, four coefficients.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -113,7 +113,7 @@ packet's width and carries $\lambda_m/L$. The quantum potential comes from the p
 $\frac{1}{8\pi^{2}m}$.
 
 **What each is a function of.** The constant is a function of nothing; $p^{4}$ of the momentum; the diffraction of
-the aperture; $\mathcal Q$ of the density's curvature. Only the last is a function of the field, which is why only
+the aperture; $\digamma_{\mathrm{qnt}}$ of the density's curvature. Only the last is a function of the field, which is why only
 the last is a term of the density in the strict sense — the other three are corrections to a determinant, a
 dispersion relation and an apparatus.
 

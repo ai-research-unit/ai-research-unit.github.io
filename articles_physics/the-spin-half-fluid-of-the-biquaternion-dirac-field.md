@@ -278,7 +278,7 @@ The accounting explains why the spin-half fluid needs one more equation than the
 Twelve statements, each one line, and each with its reason. This is what the spin-half fluid is.
 
 1. It carries three data at each event: a density, a frame element and a spin direction. That is the definition of a spin fluid, and the frame element is what makes it one rather than a dust.
-2. The velocity is the frame's inverse square, $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$, and it is invertible wherever the field is non-zero — stronger than the scalar case, where the velocity is invertible only where $Q_{\mathrm{qnt}}$ vanishes.
+2. The velocity is the frame's inverse square, $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$, and it is invertible wherever the field is non-zero — stronger than the scalar case, where the velocity is invertible only where $\digamma_{\mathrm{qnt}}$ vanishes.
 3. The current reads four of the eight parameters — the scale, the rapidity and the two angles of the direction — and reads neither the central angle nor the rotor.
 4. The spin is the rotor's image of a declared axis, $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$ with $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The declared axis does not survive; only its image is a property of the field.
 5. The current splits by Gordon into convection and bound magnetisation. The second term is conserved by antisymmetry alone, carries no total charge, and cannot be removed from the magnetic moment.
@@ -302,7 +302,7 @@ The three relativistic fluid articles of the block can be put side by side, and 
 | density | $\rho_{\mathrm{num}}=\varrho^{2}$, a bilinear | $\varrho=\sqrt{-A^{2}}$, the field's own norm | $\rho_{\mathrm{num}}$, a factor of the word |
 | velocity | $\partial_{\imath} S/m$, a gradient | $A_{\imath}/\varrho$, the field's direction | $i\tilde U^{-2}$, the frame |
 | continuity | the imaginary part of the wave equation | the Lorenz condition | the conservation of $\tilde J$, a separate statement |
-| force | $-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, a gradient | $-\vec\nabla_\Phi\ln \varrho-E_{\imath}/\varrho$ | the divergence of the stress, antisymmetric part included |
+| force | $-\gamma^{-1}\vec\nabla_\Phi \digamma_{\mathrm{qnt}}$, a gradient | $-\vec\nabla_\Phi\ln \varrho-E_{\imath}/\varrho$ | the divergence of the stress, antisymmetric part included |
 | vorticity | zero identically | $\varrho\,\omega=F-\mathrm{d}\varrho\wedge u$ | the antisymmetrised frame gradient |
 | spin in the word | none | none | the rotor |
 | equation of state | none; a Korteweg stress | $p=\epsilon=\tfrac12m^{2}\varrho^{2}$ | none; the spin's transport closes the system |

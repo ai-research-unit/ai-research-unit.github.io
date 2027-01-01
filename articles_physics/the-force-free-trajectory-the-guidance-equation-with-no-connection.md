@@ -57,7 +57,7 @@ $$
 with a quantum potential
 
 $$
-Q=-\frac{1}{8\pi^{2}m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
 $$
 
 For a plane wave $\rho$ is constant, and the quantum potential vanishes. The velocity is the gradient of the phase
@@ -155,7 +155,7 @@ changing it.
 The scalar polar form has a quantum potential:
 
 $$
-Q=-\frac{1}{8\pi^{2}m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
 $$
 
 The potential is not a force in the gauge sense; it is the term that the polar decomposition produces when the
@@ -230,7 +230,7 @@ limits are the straight line, the null geodesic and the point at rest.
 | $S$ | the phase |
 | $u_{\imath}$ | the velocity |
 | $U$ | the spinor frame |
-| $Q$ | the quantum potential |
+| $\digamma_{\mathrm{qnt}}$ | the quantum potential |
 
 ## Further Reading
 

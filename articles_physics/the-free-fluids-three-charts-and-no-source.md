@@ -56,10 +56,10 @@ $$
 and the Euler equation is
 
 $$
-u_{\imath}\partial_{\imath} u_{\jmath}=-\frac{1}{m}\partial_{\jmath} Q,
+u_{\imath}\partial_{\imath} u_{\jmath}=-\frac{1}{m}\partial_{\jmath} \digamma_{\mathrm{qnt}},
 $$
 
-where $Q$ is the quantum potential. For a plane wave $Q=0$, and the Euler equation is the free one.
+where $\digamma_{\mathrm{qnt}}$ is the quantum potential. For a plane wave $\digamma_{\mathrm{qnt}}=0$, and the Euler equation is the free one.
 
 **The Dirac chart.** The Dirac field is written as a density times a frame:
 
@@ -112,10 +112,10 @@ ones.
 The Euler equation is the momentum conservation. For the scalar it is
 
 $$
-u_{\imath}\partial_{\imath} u_{\jmath}=-\frac{1}{m}\partial_{\jmath} Q,
+u_{\imath}\partial_{\imath} u_{\jmath}=-\frac{1}{m}\partial_{\jmath} \digamma_{\mathrm{qnt}},
 $$
 
-with the quantum potential $Q$. For a plane wave $Q=0$, and the equation is the free one:
+with the quantum potential $\digamma_{\mathrm{qnt}}$. For a plane wave $\digamma_{\mathrm{qnt}}=0$, and the equation is the free one:
 
 $$
 u_{\imath}\partial_{\imath} u_{\jmath}=0 .

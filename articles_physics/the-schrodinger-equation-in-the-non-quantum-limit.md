@@ -90,7 +90,7 @@ $$
 \frac{\lvert\vec\nabla_\Phi S\rvert^{2}}{2m}+V-E=0 ,
 $$
 
-the Hamilton–Jacobi equation for a particle of energy $E$ in the potential $V$. In the parent's letters the real line is $\partial_{t'}S+\lvert\vec\nabla_\Phi S\rvert^{2}/2m+V+Q=0$ with $S$ carrying the time dependence, and for a stationary state $S=-Et'+W$ the two forms are one.
+the Hamilton–Jacobi equation for a particle of energy $E$ in the potential $V$. In the parent's letters the real line is $\partial_{t'}S+\lvert\vec\nabla_\Phi S\rvert^{2}/2m+V+\digamma_{\mathrm{qnt}}=0$ with $S$ carrying the time dependence, and for a stationary state $S=-Et'+W$ the two forms are one.
 
 The phase gradient is the real quaternion $\vec\nabla_\Phi S=\sum_{\imath}(\partial S/\partial R_{\imath})\vec e_{\imath}$, and $\langle\vec\nabla_\Phi S\rangle_{\natural}=\lvert\vec\nabla_\Phi S\rvert^{2}$ because $\vec\nabla_\Phi S\,\vec\nabla_\Phi S^{\natural}=\lvert\vec\nabla_\Phi S\rvert^{2}e_{t}$. The eikonal is then one line in the centre,
 
@@ -159,7 +159,7 @@ The parent's word has $\varrho>0$ by construction, as the square root of the mod
 **The discarded term is the quantum potential.**
 
 $$
-Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
+\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
 $$
 
 the parent's own expression, and it is the third term of the real line and the only term the limit deletes.
@@ -167,12 +167,12 @@ the parent's own expression, and it is the third term of the real line and the o
 Its ratio to the kinetic energy is $\epsilon^{2}$ but is not bounded. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(2\pi\nu_{\Phi}\sigma)$,
 
 $$
-\frac{\lvert Q\rvert}{E-V}=\epsilon^{2}\left\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\right\rvert .
+\frac{\lvert \digamma_{\mathrm{qnt}}\rvert}{E-V}=\epsilon^{2}\left\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\right\rvert .
 $$
 
 | $\lvert x\rvert/\sigma$ | $0$ | $1$ | $\sqrt{2}$ | $2$ | $3$ |
 |---|---|---|---|---|---|
-| $\lvert Q\rvert/(\epsilon^{2}(E-V))$ | $0.500$ | $0.250$ | $0$ | $0.500$ | $1.750$ |
+| $\lvert \digamma_{\mathrm{qnt}}\rvert/(\epsilon^{2}(E-V))$ | $0.500$ | $0.250$ | $0$ | $0.500$ | $1.750$ |
 
 The ratio vanishes at $\sqrt{2}\,\sigma$ and grows as $x^{2}$ beyond it, so for every $\epsilon$ it reaches one at $x\simeq2\sigma/\epsilon$. No value of the parameter makes the expansion uniform on a region fixed in advance, and the region shrinks as $\epsilon$ shrinks.
 
@@ -224,7 +224,7 @@ No numerical solution of the time-dependent problem was run: the limit is a stat
 
 The field is the parent's polar word $\varrho\,e^{i\theta_{\mathrm{pha}}}$, and the parent prints the exact pair it obeys. The limit assigns one power of $\epsilon=1/(2\pi\nu_{\Phi}L)$ to each spatial derivative of the scale and none to a derivative of the phase, and orders the pair's two lines by that rule.
 
-The real line has three orders. Order zero is the Hamilton–Jacobi equation, read in the algebra as $\frac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$, whose characters are the classical trajectories. Order two is the quantum potential $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$, the only term the limit deletes. Order one is present as the scale's gradient, and it is what the first correction keeps.
+The real line has three orders. Order zero is the Hamilton–Jacobi equation, read in the algebra as $\frac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$, whose characters are the classical trajectories. Order two is the quantum potential $\digamma_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$, the only term the limit deletes. Order one is present as the scale's gradient, and it is what the first correction keeps.
 
 The imaginary line is the transport equation and it is not an expansion: $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S/m)=0$ holds at every order and the limit cannot spoil it. It gives $\varrho^{2}=C^{2}/\lvert p\rvert$ in one dimension and the van Vleck determinant in three.
 
@@ -247,7 +247,7 @@ The cost is one restriction. The pair is closed only for a central field, which 
 | $\vec\nabla_\Phi S$ | Phase gradient; real quaternion in $\mathbb{B}_{H}$ |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter of the limit |
 | $\nu_{\Phi}=\lvert\vec p\rvert$ | The phase's wave number |
-| $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; central real scalar |
+| $\digamma_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; central real scalar |
 | $\Delta_\Phi$ | The Laplacian of the material sector |
 
 ## Further Reading

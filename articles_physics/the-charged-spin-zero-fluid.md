@@ -93,9 +93,9 @@ The velocity is the mechanical one and it is the only velocity the fluid has: $\
 $$
 \tilde V_\Phi=\frac{1}{m}\tilde P_{\mathrm{mech},\Phi},
 \qquad
-\tilde P_{\mathrm{mech},\Phi}\tilde P_{\mathrm{mech}\natural,\Phi}=-m^{2}-2mQ_{\mathrm{qnt}},
+\tilde P_{\mathrm{mech},\Phi}\tilde P_{\mathrm{mech}\natural,\Phi}=-m^{2}-2m\digamma_{\mathrm{qnt}},
 \qquad
-\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-\frac{2Q_{\mathrm{qnt}}}{m}.
+\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-\frac{2\digamma_{\mathrm{qnt}}}{m}.
 $$
 
 The last display is the free article's statement with the potential folded in, and it says what it said before: the four-velocity is invertible exactly where the quantum potential vanishes, and nowhere else. The coupling does not change that and cannot: a shift of the momentum cannot change the relation between the momentum's norm and the mass.
@@ -162,37 +162,37 @@ What that earns and what it does not. The relation $h n+q\digamma_{\mathrm{flx}}
 The gradient of the coupled mass shell gives the Lorentz force and the free quantum force, and the two terms come from the one gradient. The mass shell is
 
 $$
-\tilde P_{\mathrm{mech}}\cdot\tilde P_{\mathrm{mech}}=-m^{2}-2mQ_{\mathrm{qnt}},
+\tilde P_{\mathrm{mech}}\cdot\tilde P_{\mathrm{mech}}=-m^{2}-2m\digamma_{\mathrm{qnt}},
 $$
 
 and differentiating it and contracting with the velocity gives, in four-vector form,
 
 $$
-m\frac{\mathrm{d}V_{\imath}}{\mathrm{d}\tau}=-q\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}-\partial_{\imath} Q_{\mathrm{qnt}},
+m\frac{\mathrm{d}V_{\imath}}{\mathrm{d}\tau}=-q\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}-\partial_{\imath} \digamma_{\mathrm{qnt}},
 $$
 
 whose spatial slots are the display a reader expects:
 
 $$
 \frac{\mathrm{d}\vec p_{\mathrm{mech}}}{\mathrm{d}t}
-=-q\bigl(\vec E+\vec v\times\vec B\bigr)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}},
+=-q\bigl(\vec E+\vec v\times\vec B\bigr)-\gamma^{-1}\vec\nabla_\Phi \digamma_{\mathrm{qnt}},
 \qquad
 \vec p_{\mathrm{mech}}=\vec p+q\vec A .
 $$
 
-The sign of the four-vector form is the metric's and the spatial form is the check. With all the indices low, the Lorentz term is $-q\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}$, whose spatial slots are $-qE_i\gamma-q(\vec v\times\vec B)_i\gamma$; dividing by the $\gamma$ that converts $\mathrm{d}/\mathrm{d}\tau$ to $\mathrm{d}/\mathrm{d}t$ leaves the display above with both of its sub-terms at order zero in $\gamma$. With $q=-e$ the negative of the elementary charge the display reads $q(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, which is the standard Lorentz force on a charge $q$: the sign is the coupling's, and the mass shell is what fixes it, because the potential energy is $-q\omicron_{\mathrm{pot}}$. The free article's $-q\to0$ case is its own acceleration law, term for term.
+The sign of the four-vector form is the metric's and the spatial form is the check. With all the indices low, the Lorentz term is $-q\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}$, whose spatial slots are $-qE_i\gamma-q(\vec v\times\vec B)_i\gamma$; dividing by the $\gamma$ that converts $\mathrm{d}/\mathrm{d}\tau$ to $\mathrm{d}/\mathrm{d}t$ leaves the display above with both of its sub-terms at order zero in $\gamma$. With $q=-e$ the negative of the elementary charge the display reads $q(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi \digamma_{\mathrm{qnt}}$, which is the standard Lorentz force on a charge $q$: the sign is the coupling's, and the mass shell is what fixes it, because the potential energy is $-q\omicron_{\mathrm{pot}}$. The free article's $-q\to0$ case is its own acceleration law, term for term.
 
-The check was carried out symbolically and it is exact. Taking an arbitrary action $S$ and an arbitrary potential $A_{\imath}$ in one time and one space dimension, defining $Q_{\mathrm{qnt}}$ by the mass shell above and $V=\tilde P_{\mathrm{mech}}/m$, the identity
+The check was carried out symbolically and it is exact. Taking an arbitrary action $S$ and an arbitrary potential $A_{\imath}$ in one time and one space dimension, defining $\digamma_{\mathrm{qnt}}$ by the mass shell above and $V=\tilde P_{\mathrm{mech}}/m$, the identity
 
 $$
-\sum_{\jmath}\varepsilon_{\jmath} V_{\jmath}\partial_{\jmath} P_{\mathrm{mech},\imath}+q\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}+\partial_{\imath} Q_{\mathrm{qnt}}=0
+\sum_{\jmath}\varepsilon_{\jmath} V_{\jmath}\partial_{\jmath} P_{\mathrm{mech},\imath}+q\sum_{\jmath}\varepsilon_{\jmath} F_{\imath\jmath}V_{\jmath}+\partial_{\imath} \digamma_{\mathrm{qnt}}=0
 $$
 
 was verified to hold in both slots with no residual term. Each of the three terms has a reading: the first is the acceleration, the second is the Lorentz force with the sign the metric gives a lower index, and the third is the free article's quantum gradient, unchanged.
 
 The Lorentz force is a force and not a stress, and that is the structural statement. A flow whose only force is a gradient has no transverse force and therefore generates no vorticity; the free article says exactly this, and it is why the free scalar fluid cannot rotate. The coupling adds a transverse force without adding a stress, because the field is external: the quantum stress is computed from $\varrho$ and its derivatives, the connection does not enter it, and the field's own stress belongs to the field. So the charged scalar fluid has a prescribed vorticity, a transverse force, and still one stress.
 
-The quantum potential is untouched, and the reason is worth stating. $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ depends on the amplitude and its second derivatives. The coupling shifts the momentum and not the amplitude; the amplitude equation is the mass shell with the mechanical momentum and the same curvature term. So the third-order character of the force survives, and with it the free article's "no equation of state", which this article does not restate because nothing in it moves.
+The quantum potential is untouched, and the reason is worth stating. $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ depends on the amplitude and its second derivatives. The coupling shifts the momentum and not the amplitude; the amplitude equation is the mass shell with the mechanical momentum and the same curvature term. So the third-order character of the force survives, and with it the free article's "no equation of state", which this article does not restate because nothing in it moves.
 
 ## The Sign, the Threshold and the Klein Paradox
 
@@ -222,14 +222,14 @@ Twelve statements, each one line, and each with its reason. This is what the cha
 
 1. The word is unchanged and the coupling is a shift, not a parameter. The scale, the angle and the branch; the connection enters the two central brackets and neither frame bracket, and the count of the field's data is the free article's.
 2. The marker density is $\varrho^{2}$ and the conserved density is the mechanical phase rate times it. $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+qa'_t)/m$, and it is invariant, which the free one was not.
-3. The velocity is the mechanical momentum over the mass, and it is the only velocity the fluid has. It is invertible exactly where $Q_{\mathrm{qnt}}$ vanishes, as before.
+3. The velocity is the mechanical momentum over the mass, and it is the only velocity the fluid has. It is invertible exactly where $\digamma_{\mathrm{qnt}}$ vanishes, as before.
 4. The flow is irrotational exactly where the field strength vanishes. $\omega=qF/m$, exact, with no quantum correction.
 5. The vorticity's rank is the field strength's: $0$, $2$ or $4$, and $4$ exactly where $\vec E\cdot\vec B\ne0$. No free fluid of the block reaches rank four with its vorticity proper.
 6. The circulation is $h n+q\digamma_{\mathrm{flx}}$, and the flux term survives on a loop where the field strength vanishes.
 7. The canonical circulation is untouched. $\oint\vec p\cdot\mathrm{d}\vec l=h n$ still comes from the nodes and the coupling does not enter it.
 8. The force is the Lorentz force plus the free quantum gradient, and the free acceleration law is the $q=0$ case of the coupled one, term for term.
 9. There is no new stress. The quantum stress is the free article's Korteweg stress, unchanged, and the field's stress is the field's.
-10. There is still no equation of state. $Q_{\mathrm{qnt}}$ carries two derivatives of $\ln \varrho$, and no function of the density's value produces it.
+10. There is still no equation of state. $\digamma_{\mathrm{qnt}}$ carries two derivatives of $\ln \varrho$, and no function of the density's value produces it.
 11. The charge density's sign can change on a fixed branch, at $|qa'_t|=|E|$, and the number density's cannot: the boundary moves and does not vanish.
 12. The degenerate set is unchanged. $\varrho=0$, codimension two, and the connection cannot reach it because the connection cannot reach the scale.
 
@@ -297,7 +297,7 @@ The density is $\varrho^{2}$ and the conserved density is the mechanical phase r
 
 The vorticity is $qF/m$ exactly, so the fluid is irrotational exactly where the field strength vanishes. Its rank is $0$, $2$ or $4$, and four exactly where $\vec E\cdot\vec B\ne0$, which is the rank no free fluid of the block reaches with its vorticity proper. The circulation is $h n+q\digamma_{\mathrm{flx}}$, and the flux term survives where the field strength vanishes on the loop.
 
-The force is the Lorentz force plus the free quantum gradient, $\mathrm{d}\vec p_{\mathrm{mech}}/\mathrm{d}t=-q(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and it comes from the one gradient of the coupled mass shell. The quantum potential, the Korteweg stress and the absence of an equation of state are untouched, because the field is external and the amplitude is untouched.
+The force is the Lorentz force plus the free quantum gradient, $\mathrm{d}\vec p_{\mathrm{mech}}/\mathrm{d}t=-q(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi \digamma_{\mathrm{qnt}}$, and it comes from the one gradient of the coupled mass shell. The quantum potential, the Korteweg stress and the absence of an equation of state are untouched, because the field is external and the amplitude is untouched.
 
 The charge-sign boundary moves with the potential at $|qa'_t|=|E|$ and is invariant, and the number density's sign never moves. The degenerate set is $\varrho=0$, as it was. The reverse map's domain is now a set of triples — density, action, connection — and it is well defined on orbits rather than on triples.
 
@@ -315,12 +315,12 @@ The charge-sign boundary moves with the potential at $|qa'_t|=|E|$ and is invari
 | $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action |
 | $\tilde P_\Phi=iE e_t+\vec p_\Phi$ | The canonical momentum; $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+q\tilde A_\Phi$ | The mechanical momentum; invariant |
-| $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-2Q_{\mathrm{qnt}}/m$ |
+| $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-2\digamma_{\mathrm{qnt}}/m$ |
 | $\rho_{\mathrm{chg}}$ | The charge density; $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+qa'_t)/m$ |
 | $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | The field strength; $\det F$ is $(\vec E\cdot\vec B)^{2}$ up to a factor |
 | $\omega_{\imath\jmath}$ | The vorticity; $\omega=qF/m$ |
 | $\digamma_{\mathrm{flx}}$ | The flux through a loop; $\oint\vec A\cdot\mathrm{d}\vec l$ |
-| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | The quantum potential; untouched by the coupling |
+| $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | The quantum potential; untouched by the coupling |
 | $\nu_m=m$ | The mass wave number |
 
 ## Further Reading

@@ -79,7 +79,7 @@ The spin is a rotor, not an independent field. $\tilde S_{\Psi}=\rho\tfrac{1}{4\
 
 The spin's conservation is the rotor's equation. $\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}\tilde u_{\mathrm r}$ with $\vec\Omega_{\imath}$ real, and the spin current's divergence is the antisymmetric part of $\vec\Omega_{\imath}$ contracted with the spin. No separate spin equation is added to the framework.
 
-The quantum potential is the mass shell's correction and not a pressure. $Q_{\mathrm{qnt}}=-(\frac{1}{4\pi^{2}}/2m)\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$, entering as $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$. The article that writes it with the other sign is wrong, and the sign is fixed by the non-relativistic reduction.
+The quantum potential is the mass shell's correction and not a pressure. $\digamma_{\mathrm{qnt}}=-(\frac{1}{4\pi^{2}}/2m)\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$, entering as $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\digamma_{\mathrm{qnt}}$. The article that writes it with the other sign is wrong, and the sign is fixed by the non-relativistic reduction.
 
 The entropy inequality is one divergence and one declaration. $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})\ge0$ with $\tilde J_{\Phi,\mathrm{ent}}$ Hermitian. The inequality is a statement about a real number because the current's four coefficients are real, and the corpus declares that once.
 
@@ -234,7 +234,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\tilde V_{\Phi,\mathrm{sup}}$, $\tilde V_{\Phi,\mathrm{nrm}}$ | Condensate and normal flows |
 | $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ | Energy–momentum element |
 | $w_{\mathrm{fl}}$, $p_{\mathrm{th}}$, $p_{\mathrm{qnt}}$, $p_{\mathrm{eff}}$ | Energy density, thermal and quantum pressures, their sum |
-| $Q_{\mathrm{qnt}}$ | Quantum potential, minus sign, always with the mass shell |
+| $\digamma_{\mathrm{qnt}}$ | Quantum potential, minus sign, always with the mass shell |
 | $\tilde S_{\Psi}=\rho\tfrac{1}{4\pi}i\vec s$ | Spin element |
 | $\vec s$ | Spin direction |
 | $\mu_{\mathrm{spn}}$ | Spin potential |

@@ -260,18 +260,18 @@ The second moment of the Wigner element about the flow momentum is the phase-spa
 $$
 \mathrm{Var}(p)=\frac{1}{16\pi^{2}\sigma^{2}},
 \qquad
-Q_{\mathrm{qnt}}(r_0)=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}\bigg|_{r_0}
+\digamma_{\mathrm{qnt}}(r_0)=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}\bigg|_{r_0}
 =\frac{1}{16\pi^{2}m\sigma^{2}},
 $$
 
-at the centre $r_0$ of a packet at rest, where the box is the spatial Laplacian in that frame and the variance is taken along one direction. The two are equal up to the mass: $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m$.
+at the centre $r_0$ of a packet at rest, where the box is the spatial Laplacian in that frame and the variance is taken along one direction. The two are equal up to the mass: $\digamma_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m$.
 
-One clause about the dimension, because the box and the variance must be counted the same way. The display is one-dimensional. In three dimensions the Laplacian contributes one such term per direction, so the ratio at the centre is $-3/(2\sigma^{2})$ and the identity reads $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}_{\mathrm{tr}}(p)/m$, where $\mathrm{Var}_{\mathrm{tr}}(p)=\sum_{\imath\in\{x,y,z\}}\mathrm{Var}(p_{\imath})$ is the trace of the momentum covariance and not the variance along one axis. Per component the three-dimensional identity carries a factor of three, and a reader who compares a one-dimensional formula with a three-dimensional simulation will find exactly that factor and no other. The computation is one line: for $\lVert\tilde\Xi\rVert\propto e^{-(r-r_0)^{2}/(4\sigma^{2})}$ the ratio $\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$ at the centre is $-1/(2\sigma^{2})$, and the minus signs of the quantum potential and of the second derivative cancel.
+One clause about the dimension, because the box and the variance must be counted the same way. The display is one-dimensional. In three dimensions the Laplacian contributes one such term per direction, so the ratio at the centre is $-3/(2\sigma^{2})$ and the identity reads $\digamma_{\mathrm{qnt}}(r_0)=\mathrm{Var}_{\mathrm{tr}}(p)/m$, where $\mathrm{Var}_{\mathrm{tr}}(p)=\sum_{\imath\in\{x,y,z\}}\mathrm{Var}(p_{\imath})$ is the trace of the momentum covariance and not the variance along one axis. Per component the three-dimensional identity carries a factor of three, and a reader who compares a one-dimensional formula with a three-dimensional simulation will find exactly that factor and no other. The computation is one line: for $\lVert\tilde\Xi\rVert\propto e^{-(r-r_0)^{2}/(4\sigma^{2})}$ the ratio $\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$ at the centre is $-1/(2\sigma^{2})$, and the minus signs of the quantum potential and of the second derivative cancel.
 
 The identity is the bridge to the stress. The quantum potential is the term that modifies the mass shell in the corpus's polar form,
 
 $$
-E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,Q_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,\digamma_{\mathrm{qnt}},
 $$
 
 and the variance is the spread of the Wigner distribution about the flow momentum. So the modification of the shell by the quantum potential is the statement that the fluid's momentum is the *mean* of a distribution whose width is not zero, and the amount by which the mean sits off the classical shell is set by that width. [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) reaches the same term from the stress and states that it is not a thermal pressure; the identification here is the phase-space statement of that sentence.
@@ -286,7 +286,7 @@ Both statements were checked numerically on the Gaussian used for the marginal t
 |---|---|
 | $\mathrm{Var}(p)$ from the Wigner distribution | $0.0253286$ |
 | $\frac{1}{4\pi^{2}}/(4\sigma^{2})$ | $0.0253$ |
-| $Q_{\mathrm{qnt}}$ at the centre, from finite differences | $0.0252741$ |
+| $\digamma_{\mathrm{qnt}}$ at the centre, from finite differences | $0.0252741$ |
 | $\mathrm{Var}(p)/m$ | $0.0253286$ |
 
 The two numerical values agree to about $2\times10^{-3}$, which is the accuracy of a second difference on a grid of spacing $0.033$; the two exact values agree identically, since both are $\frac{1}{4\pi^{2}}/(4\sigma^{2})$ with the position in units of $1/\nu_m$. The agreement is the check that the Wigner normalisation and the quantum potential's sign are consistent: a plus sign on the quantum potential would give $-1$ in the third row, and the discrepancy would be visible at once.
@@ -322,7 +322,7 @@ One awkwardness the algebra produces, recorded rather than hidden. The product $
 
 ## What Is Established and What Is Interpretation
 
-Established. The definition of the biquaternionic Wigner element, and its reduction to the standard transform in the fixed-unit case. The column table of the zeroth moment: the scalar part is the density at all four rungs, and the remainder is the spin density at the Dirac rung, the polarization at the Proca rung (one rank higher) and the four partial densities at the matrix rung. The zeroth and first moments as density and current, the first stated on the scalar part and justified by the vanishing of the commutator's scalar part. The temporal moment with the element's $i$ restored. The quadrature decomposition, exact in the fixed-unit case. The classical limit $\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$ to leading order in the offset. The Gaussian identity $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m$. The numerical checks: marginal residuals $7.1\times10^{-7}$ and $4.0\times10^{-6}$, the peak value $2$ to the last digit a double holds, $\mathrm{Var}(p)=0.0253286$ against $\frac{1}{4\pi^{2}}/(4\sigma^{2})=0.0253$, $Q_{\mathrm{qnt}}(r_0)=0.0252741$, and the negativity minimum $-0.712\,261\,129\,8$ with $1.89\%$ of the grid negative.
+Established. The definition of the biquaternionic Wigner element, and its reduction to the standard transform in the fixed-unit case. The column table of the zeroth moment: the scalar part is the density at all four rungs, and the remainder is the spin density at the Dirac rung, the polarization at the Proca rung (one rank higher) and the four partial densities at the matrix rung. The zeroth and first moments as density and current, the first stated on the scalar part and justified by the vanishing of the commutator's scalar part. The temporal moment with the element's $i$ restored. The quadrature decomposition, exact in the fixed-unit case. The classical limit $\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$ to leading order in the offset. The Gaussian identity $\digamma_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m$. The numerical checks: marginal residuals $7.1\times10^{-7}$ and $4.0\times10^{-6}$, the peak value $2$ to the last digit a double holds, $\mathrm{Var}(p)=0.0253286$ against $\frac{1}{4\pi^{2}}/(4\sigma^{2})=0.0253$, $\digamma_{\mathrm{qnt}}(r_0)=0.0252741$, and the negativity minimum $-0.712\,261\,129\,8$ with $1.89\%$ of the grid negative.
 
 Interpretation. That the Wigner element is the object that mediates between the quantum state and the fluid, and that the fluid description is the $\varepsilon_{\mathrm{cls}}\to0$ projection of it. Both are standard readings; the article's contribution is the letters in which they are written and the explicit separation of what is imported from what is supplied.
 
@@ -344,7 +344,7 @@ by the polar form's identity for the bracket; the scalar part is taken because t
 
 In a fixed unit element the element splits exactly, $\tilde W_\Xi=\bigl(W[a]+W[b]\bigr)+i\bigl(W[a,b]-W[b,a]\bigr)$ with $a=\lVert\tilde\Xi\rVert\cos(2\pi S_{\tilde\Xi})$ and $b=\lVert\tilde\Xi\rVert\sin(2\pi S_{\tilde\Xi})$ the two quadratures, so the real part is the phase-space image of the density and the imaginary part the phase-space image of the quadrature correlation. A rotating unit adds rotor gradients at first order in the offset, which is the Wigner picture of the spin-half-fluid article's statement that the vorticity is sourced by rotor gradients.
 
-The classical limit is the fluid: $\tilde W_\Xi\to\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$, shell-supported, so the fluid picture is a projection of the Wigner picture and not an independent description. The width the projection discards is the quantum potential for a Gaussian, $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m=\frac{1}{4\pi^{2}}/(4m\sigma^{2})$, and the part the projection cannot make positive is measured on a two-level superposition at $-0.712\,261\,129\,8$, with $1.89\%$ of the sampled phase space negative.
+The classical limit is the fluid: $\tilde W_\Xi\to\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$, shell-supported, so the fluid picture is a projection of the Wigner picture and not an independent description. The width the projection discards is the quantum potential for a Gaussian, $\digamma_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m=\frac{1}{4\pi^{2}}/(4m\sigma^{2})$, and the part the projection cannot make positive is measured on a two-level superposition at $-0.712\,261\,129\,8$, with $1.89\%$ of the sampled phase space negative.
 
 ## Summary of Notation
 
@@ -371,7 +371,7 @@ The classical limit is the fluid: $\tilde W_\Xi\to\rho_{\mathrm{num}}\delta^{3}(
 | $a$, $b$ | Quadratures, $\lVert\tilde\Xi\rVert\cos(2\pi S_{\tilde\Xi})$ and $\lVert\tilde\Xi\rVert\sin(2\pi S_{\tilde\Xi})$ |
 | $u$ | A fixed unit element |
 | $\tilde U_{\mathrm{rot}}$ | Rotor of the polar form |
-| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$ | Quantum potential, with the minus sign |
+| $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$ | Quantum potential, with the minus sign |
 | $\sigma$ | Position width of a Gaussian packet |
 | $\mathrm{Var}(p)$ | Second moment of the Wigner distribution about the flow momentum, along one direction |
 | $\mathrm{Var}_{\mathrm{tr}}(p)$ | Its trace over the three directions, the three-dimensional reading |

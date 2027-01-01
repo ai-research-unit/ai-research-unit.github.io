@@ -19,13 +19,13 @@ series is deleted rather than never having existed.
 $$
 \boxed{\;\frac1N=\frac13=0.333\ \text{(content)};\qquad
 \frac{1}{N^{2}}=0.111\ \text{(QCD's first correction, absent here)};\qquad
-\text{the corner's deletion is}\ \mathcal Q,\ \text{not a}\ 1/N\ \text{term}.\;}
+\text{the corner's deletion is}\ \digamma_{\mathrm{qnt}},\ \text{not a}\ 1/N\ \text{term}.\;}
 $$
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **The four parts.** (1) The corner is $1/N\to0$; the coordinate is the inverse colour number. (2) The term it
-deletes is the quantum potential $\mathcal Q=-\frac{1}{8\pi^{2}m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ — and $\mathcal Q$
+deletes is the quantum potential $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ — and $\digamma_{\mathrm{qnt}}$
 carries no $N$. (3) The number it prints is $0.333$, which is a ratio of integers. (4) What it refuses is a
 truncation: the discarded piece is not a term of a series in the corner's own coordinate.
 
@@ -47,8 +47,8 @@ article](../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at
 **The composition.** Six quark fields, each in three colours, give eighteen one-colour copies. The counting of
 content is multiplication: $6\times3=18$. No vertex multiplies a further factor, because there is no vertex.
 
-**What the corner's coordinate measures.** Nothing that the corner deletes. The deletion is $\mathcal Q$, and
-$\mathcal Q$ is proportional to $\frac{1}{4\pi^{2}}$ and to $1/m$ and to nothing colour-related. So the coordinate and the
+**What the corner's coordinate measures.** Nothing that the corner deletes. The deletion is $\digamma_{\mathrm{qnt}}$, and
+$\digamma_{\mathrm{qnt}}$ is proportional to $\frac{1}{4\pi^{2}}$ and to $1/m$ and to nothing colour-related. So the coordinate and the
 deleted term are indexed by different quantities: the corner is labelled $1/N$ and its only deletion is labelled
 $\frac{1}{4\pi^{2}}$.
 
@@ -181,7 +181,7 @@ its entries. That is the whole of the corner's distance.
 2. The strong sector's correction. $1/N^{2}=1/9=0.111$, absent here.
 3. The entropy. $\ln3=1.0986$ nats.
 4. The colour copies. $6$ quark fields $\times3=18$; the roster's total is $6+6+12+1+18=37$ print lines.
-5. The deleted term. $\mathcal Q=-\frac{1}{8\pi^{2}m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ has coefficient $\frac{1}{8\pi^{2}m}$ and
+5. The deleted term. $\digamma_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ has coefficient $\frac{1}{8\pi^{2}m}$ and
    no factor of $N$.
 6. The mismatch. The coordinate is $1/N$ and the deletion is $\frac{1}{4\pi^{2}}$: different quantities, so the corner's
    distance does not measure its deletion.
@@ -204,7 +204,7 @@ is deleted rather than never having existed.
 |---|---|
 | $N$ | the number of colours, $3$ |
 | $1/N$ | the corner's coordinate, $0.333$ |
-| $\mathcal Q$ | the quantum potential, the corner's only deletion |
+| $\digamma_{\mathrm{qnt}}$ | the quantum potential, the corner's only deletion |
 | $S_{\mathrm{colour}}$ | $\ln N$ nats |
 | $37$ | the number of colour-resolved carrier lines |
 
